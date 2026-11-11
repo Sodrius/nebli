@@ -1,7 +1,7 @@
 # Especificação curada — 69 Hemostasia, trombose, embolia e infarto (UC03 P4, Patologia; Luiz Fernando Ferraz da Silva; 60 lâminas).
 # Ordem = slides. AnKing (seções First Aid do assunto, decididas nota a nota) → NEBLI vivo → autoral SÓ para lacuna provada (busca/cobertura.tsv).
 # O professor: "se vocês entenderem essa primeira partezinha de hemostasia normal, toda a parte seguinte fica muito simples" → peso no começo.
-import pathlib as _pl, re as _re, sys as _sys
+import json, pathlib as _pl, re as _re, sys as _sys
 HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, ORG, finalizar, acervo
@@ -37,6 +37,7 @@ A_, B_, C_, D_, E_, F_, G_, H_ = ("A-hemostasia-normal", "B-endotelio", "C-plaqu
                                   "F-trombo", "G-embolia", "H-infarto")
 _EXT = "fora do princípio da aula"
 EXCLUIDOS = [
+ (1792240579867, "outro assunto: calcificação distrófica da placa (aula 11, acúmulos), não trombose"),
  (1473986043060, "repete o Ca2+ dos grânulos densos de 1474059949481 e 1473995468409 (verificador por casos 06/11)"),
  (1473995504794, "repete o fator VII da via extrínseca de 1473995568285 (verificador por casos 06/11)"),
  (1488847779733, "repete o tempo de sangramento prolongado de 1473986177028 (verificador por casos 06/11)"),
@@ -54,9 +55,8 @@ EXCLUIDOS = [
  (1473986362035, "mesma resposta (adhesion) de 1473986009866; o defeito de adesão por falta de GPIb fica no Extra de c-adesao-agregacao"),
  (1473986036899, "mesma resposta (GPIIb/IIIa) de 1488847733019, que liga o ADP ao clopidogrel"),
  (1473995463276, "mesma resposta (liver) de 1473995761090, que já liga fígado e hemostasia secundária"),
- (1474340546188, "mesma resposta (thrombosis) de 1474333732502; o exemplo de estase pós-infarto entra por 1568212550823"),
- (1791054019646, "angina instável (NEBLI vivo, suspenso): cardiologia, fora do recorte; a ruptura de placa entra por sh-1791054019772"),
- (1791780360633, "TNF e IL-1 ativando o endotélio (aula 38, suspenso): moléculas de adesão da inflamação aguda, não trombose"),
+ (1791054019646, "outro assunto: angina instável (NEBLI vivo, suspenso): cardiologia, fora do recorte; a ruptura de placa entra por sh-1791054019772"),
+ (1791780360633, "outro assunto: TNF e IL-1 ativando o endotélio (aula 38, suspenso): moléculas de adesão da inflamação aguda, não trombose"),
  (1473982141617, "mesma ideia de 1473986117229 (plug primário frágil), que diz o porquê (GPIIb/IIIa com fibrinogênio)"),
  (1473986004354, "mesma ideia de 1473986117229 em pergunta sim/não"),
  (1473986172487, "contagem normal de plaquetas: valor de laboratório, não é processo da aula"),
@@ -112,7 +112,7 @@ FORA_DO_RECORTE = [
 
 CARDS = [
  # ---------- Lâmina 2: as quatro fases ----------
- au("c-fases", ORG("<b>Hemostasis</b> phases after vessel injury, in order:<br>- <b>arteriole</b> contracts: {{c1::vasoconstriction}}<br>- <b>platelets</b> adhere and aggregate: {{c1::primary}} hemostasis<br>- <b>fibrin</b> cements the plug: {{c1::secondary}} hemostasis<br>- <b>tissue plasminogen activator (tPA) and thrombomodulin</b> limit the clot: {{c1::balance}} phase"),
+ au("c-fases", ORG("<b>Hemostasis</b> phases after vessel injury, in order:<br>- <b>arteriole</b> contracts: {{c1::vasoconstriction}}<br>- <b>platelets</b> adhere and aggregate: {{c1::primary}} hemostasis<br>- <b>fibrin</b> cements the plug: {{c1::secondary}} hemostasis<br>- <b>tPA</b> and thrombomodulin limit the clot: {{c1::balance::not fibrinolysis}} phase"),
     "V-pilar", A_, "As quatro fases da hemostasia", 2, "lâmina 2; transcrição p.4", motivacao="m1", organizador=True,
     organizacao_fonte="fontes/transcricao.txt", organizacao_trecho="A hemostasia, ela se dá em, basicamente, quatro fases",
     fontes=F("transcrição p.4", "A hemostasia, ela se dá em, basicamente, quatro fases"),
@@ -182,6 +182,11 @@ CARDS = [
  K(1473995720927, "V-hy", D_, "Vitamina K: II, VII, IX, X, C e S", 12, "lâmina 15: proteínas C e S dependentes de K"),
  K(1473995740705, "A-aula", D_, "Falta de K reduz proteína C e S", 12, "lâmina 15: C e S dependentes de vitamina K", text="<div>What anticoagulant proteins have decreased activity in <b>vitamin K deficiency</b>? {{c1::Protein C}} and {{c1::protein S}}</div>"),
  K(1473995761090, "A-aula", D_, "Insuficiência hepática compromete a secundária", 13, "prova 2018 P3 1.5: hepatopatia compromete a hemostasia secundária"),
+ au("c-cirrose-plaquetas", "<b>Cirrhosis</b> bleeds through both hemostasis arms, with few liver-made clotting factors and {{c1::thrombocytopenia}} from <b>hypersplenism</b>",
+    "V-prova", D_, "Cirrose: fatores baixos e plaquetopenia por hiperesplenismo", 13, "prova 2025 P4 3.4 e 2018 P3 1.5", motivacao="m57",
+    fontes=F("prova 2025 P4 3.4 (gabarito)", "Pacientes hepatopatas podem ter hiperesplenismo o que cursa com queda de plaquetas"),
+    sem_imagem="lâmina 13 é esquema da cascata, sem figura de cirrose",
+    extra="Factor loss hits secondary hemostasis (prolonged PT); platelet loss hits primary hemostasis.<br>Early bleeding consumes more platelets and worsens the problem."),
  K(1486591400578, "V-hy", D_, "Hepatopatia aumenta o TP", 13, "prova 2018 P3 1.5"),
  # ---------- Lâmina 14: fibrinólise ----------
  K(1474060034604, "A-aula", D_, "Fibrinólise remove o trombo", 14, "lâmina 14: fibrinólise"),
@@ -202,7 +207,18 @@ CARDS = [
  # ---------- Lâminas 18–19: Virchow e dano endotelial ----------
  K(1474340536548, "V-hy", E_, "Tríade de Virchow", 18, "lâmina 18; provas 2025 P4 1.3 e 2016 P2 2.9", text="<div>What are the three major risk factors for <u>thrombosis</u> ({{c4::Virchow}} triad)?<br>- {{c1::stasis}} of blood flow<br>- {{c1::endothelial}} cell damage<br>- {{c1::hypercoagulability}}</div>"),
  K(1474340539643, "A-aula", E_, "Estase e turbulência aumentam trombose", 24, "lâminas 24 a 27: fluxo"),
+ au("c-turbulencia-placa", "A <b>plaque</b> that only narrows the lumen makes flow {{c1::turbulent}}, which injures the <b>endothelium</b> and favors thrombosis even without rupture",
+    "A-aula", E_, "Placa sem ruptura turbilhona e lesa o endotélio", 24, "apostila (mat-02): principal causa de turbilhonamento é a aterosclerose; prova 2016 P2 2.9", duplicacao_ok="turbulent aqui é consequência de a placa estreitar a luz; em c-turbulencia é consequência da vasoconstrição reflexa; as causas e o bloco da aula diferem", motivacao="m54",
+    fontes=F("apostila de patologia (mat-02)", "A principal causa de turbilhonamento é a aterosclerose"),
+    sem_imagem="lâminas 24 a 27 mostram fluxo em esquema já usado no card de estase e turbulência",
+    extra="So endothelial damage and abnormal flow feed each other: turbulence injures the endothelium, and a dysfunctional endothelium favors thrombosis."),
+ K(1474340546188, "A-step", E_, "Imobilização causa trombose por estase", 24, "prova 2025 P4 1.3: voo longo reduz o retorno venoso (estase)", fields_override={"Text": "<b>Immobilization</b>, <b>cardiac wall dysfunction</b> (arrhythmia, MI) and <b>aneurysm</b> disrupt blood flow, causing {{c1::stasis}}, which <u>increases</u> risk of thrombosis"}, extra_add="Long flights and bed rest slow venous return, so blood pools and platelets and factors stay in contact with the wall.<br>Aneurysms and akinetic cardiac walls also pool blood, so mural thrombi form there."),
  K(1471898867686, "V-hy", E_, "Ruptura de placa e trombose coronária", 20, "lâminas 20 a 22 (exemplo da aterosclerose); provas 2015 P3 1.2 e 2015 P3sub 1.4"),
+ au("c-ruptura-placa", "When an atherosclerotic <b>plaque ruptures</b>, its exposed {{c1::lipid core}} is thrombogenic, so platelets adhere and <b>tissue factor</b> fires the cascade, forming an occlusive thrombus",
+    "V-prova", E_, "Ruptura da placa expõe núcleo lipídico trombogênico", 19, "lâminas 20 a 22; provas 2018 P3 3.3, 2017 P3 2.5 e 2015 P3sub 1.4", motivacao="m55",
+    fontes=F("prova 2018 P3 3.3 (gabarito)", "esta pode se romper expondo seu núcleo lipídico"),
+    sem_imagem="a placa rota está na foto do compartilhado sh-1791054019772",
+    extra="Platelet plug first (primary hemostasis), then fibrin (secondary), then occlusion and distal ischemia.<br>Shear from turbulent flow raises the chance of rupture."),
  K(1568212550823, "R-detalhe", E_, "Estase na parede que não contrai forma trombo mural", 28, "lâminas 28 a 30 (exemplo: miocárdio que não contrai)"),
  # ---------- Lâmina 31: hipercoagulabilidade ----------
  K(1474340615751, "A-aula", E_, "Estado hipercoagulável", 31, "lâmina 31: excesso de pró-coagulante ou falta de anticoagulante"),
@@ -213,6 +229,12 @@ CARDS = [
  K(1474340722065, "A-aula", E_, "Perda gestacional recorrente", 31, "lâmina 31: abortos de repetição", text="<div>{{c2::Hypercoagulable}} <b>states</b> are often complicated by <u>recurrent</u> {{c1::pregnancy}} <b>loss</b> (women)</div>"),
  K(1474340718532, "V-hy", E_, "Estrogênio aumenta fatores", 31, "lâmina 31: anticoncepcionais e gestação"),
  K(1487815405384, "V-hy", E_, "Síndrome antifosfolípide", 31, "lâmina 31: síndrome antifosfolípide"),
+ au("c-neoplasia-tf", "<b>Cancers</b> often cause thrombosis because tumor cells release {{c1::tissue factor}}, which switches on the coagulation cascade",
+    "V-prova", E_, "Neoplasia é tromboplástica (fator tecidual)", 31, "lâmina 31 (neoplasia entre as causas adquiridas); transcrição p.60; prova 2025 P4 2.7", motivacao="m53",
+    fontes=F("transcrição p.60", "neoplasia tem muito efeito tromboplástico"),
+    sem_imagem="lista da lâmina 31, sem figura",
+    extra="So in cancer-associated thrombosis the hyperactive phase is secondary hemostasis (coagulation).<br>Mucin-secreting adenocarcinomas, such as pancreatic cancer, are the classic cause."),
+ K(1482971593747, "A-step", E_, "Tromboflebite migratória (Trousseau) no adenocarcinoma de pâncreas", 31, "transcrição p.60: neoplasia é muito trombogênica; prova 2025 P4 2.7"),
  # ---------- Lâminas 32–34: características do trombo ----------
  au("c-arterial-venoso", ORG("<b>Thrombi</b> by what causes them:<br>- <b>turbulence and endothelial damage</b>, mostly platelets and fibrin: {{c1::arterial}}<br>- <b>stasis</b>, rich in red cells: {{c1::venous}}"),
     "V-pilar", F_, "Trombo arterial × venoso", 32, "lâmina 32; apostila cap.1; monitoria", motivacao="m36", organizador=True,
@@ -244,7 +266,7 @@ CARDS = [
     "A-aula", G_, "Obstrução acima de 60%: cor pulmonale", 39, "lâmina 39; transcrição p.66", motivacao="m41",
     fontes=F("lâmina 39", "> 60% de obstrução – Cor pulmonale"),
     sem_imagem="lâmina 39 é texto; o êmbolo está nas fotos dos cards de exemplo",
-    extra="The lung has a large functional reserve, so small emboli go unnoticed.<br>A massive embolus makes the right ventricle pump against a sudden rise in pulmonary resistance."),
+    extra="The lung has a large functional reserve, so small emboli go unnoticed.<br>A massive embolus makes the right ventricle pump against a sudden rise in pulmonary resistance, so output falls: obstructive shock, decompensated when hypotension, lactic acidosis and organ failure appear."),
  K(1474426389805, "A-aula", G_, "Hipertensão pulmonar por êmbolos crônicos", 39, "lâmina 39: consequências tardias"),
  K(1474426307667, "V-hy", G_, "TEP com D-dímero elevado", 39, "lâmina 14 (D-dímero no TEP)"),
  K(1474426236322, "V-hy", G_, "Dupla circulação torna o TEP silencioso", 40, "lâminas 40 a 47 (exemplo do TEP): circulação brônquica", text="<div>Emboli in the <b>lung</b> are often clinically silent because of its dual blood supply, from the pulmonary arteries and the {{c1::bronchial}} arteries</div>"),
@@ -263,16 +285,22 @@ CARDS = [
  K(1463334152127, "V-hy", H_, "Torção testicular: infarto hemorrágico", 52, "lâmina 52: torção"),
  K(1487469816961, "V-hy", H_, "Necrose coagulativa nos infartos, exceto cérebro", 52, "lâminas 52 e 53: o infarto é necrose coagulativa, salvo no cérebro"),
  K(1487469877849, "V-hy", H_, "Infarto cerebral: necrose liquefativa", 54, "lâmina 54 (exemplo: AVC)"),
+ au("c-liquefacao-colageno", "<b>Ischemic necrosis</b> liquefies in the <b>brain</b> but stays coagulative in organs like the lung, because brain tissue lacks a {{c1::collagen}} framework",
+    "V-prova", H_, "Cérebro liquefaz por falta de arcabouço colágeno", 52, "prova 2016 P2 2.11; lâmina 54", motivacao="m56",
+    fontes=F("prova 2016 P2 2.11 (gabarito)", "há uma estrutura de colágeno e fibras elásticas que, em vigência de necrose, pode manter a estrutura"),
+    sem_imagem="o infarto cerebral está nas fotos do compartilhado do AVC",
+    extra="The CNS scaffold is made of the cells' own processes (neurons, glia), so when they die nothing holds the shape.<br>The lung keeps collagen and elastic fibers, and the ghost outline persists."),
  # ---------- Lâminas 55–58: vermelho × branco ----------
- K(1487469843369, "V-hy", H_, "Infarto vermelho", 55, "lâmina 55; provas 2015 P3sub 1.5 e 2016 P2 2.11", extra_add="" + IMG("infarto-vermelho")),
+ K(1487469843369, "V-hy", H_, "Infarto vermelho", 55, "lâmina 55; provas 2015 P3sub 1.5 e 2016 P2 2.11", extra_add="" + IMG("infarto-vermelho"), fields_override={"Text": "<div>What type of <u>infarct</u> occurs with <b>venous occlusion</b>, tissues with multiple blood supplies (e.g., liver, lungs, intestine, testes), or <b>reperfusion</b>? </div><br><div>{{c1::Red (hemorrhagic) infarct}}</div>"}),
  K(1487469835042, "V-hy", H_, "Infarto pálido", 57, "lâmina 57; prova 2018 P3 3.4", extra_add="" + IMG("infarto-branco")),
  # ---------- Lâmina 59: fatores ----------
  au("c-colateral", "A <b>slowly developing</b> arterial occlusion causes a smaller infarct than a sudden one, because it allows {{c1::collateral circulation}} to develop",
     "A-aula", H_, "Oclusão lenta permite colaterais", 59, "lâmina 59; transcrição p.90; prova 2018 P3 3.4", motivacao="m51",
     fontes=F("transcrição p.90", "Se eu tenho um quadro lento, eu posso ter desenvolvimento de colaterais"),
     sem_imagem="lâmina 59 é lista de fatores sem figura",
-    extra="Infarct size also depends on the vessel caliber, the tissue's vulnerability to hypoxia, blood oxygen content and how fast flow is restored."),
+    extra="Infarct size also depends on the vessel caliber, the tissue's vulnerability to hypoxia, blood oxygen content, how fast flow is restored (access to treatment) and underlying diseases."),
  K(1481771752557, "R-detalhe", H_, "Cérebro: dano irreversível após 5 min", 59, "lâmina 59: vulnerabilidade à hipóxia"),
+ K(1487470274721, "A-step", H_, "Reperfusão após trombolítico gera radicais livres", 59, "prova 2015 P1 3.4: t-PA dissolve o trombo e a reperfusão lesa"),
 ]
 
 STRIP_IMG = {"ak1474340712036": ["6a033fc58b336b6eb6ada44e24a7fa5c.webp"], "ak1474426307667": ["2bcd2eccefc95458787af167a8a211af.webp"],
@@ -280,6 +308,11 @@ STRIP_IMG = {"ak1474340712036": ["6a033fc58b336b6eb6ada44e24a7fa5c.webp"], "ak14
              "ak1463334152127": ["54ec9d91b48700280e8b1fe923f92f58.webp"], "ak1568212550823": ["37456b443a2eb91404576a797577500e.webp"],
              "ak1473986370477": ["753d443cb002375ee5a7936cf6530e6a.webp"], "ak1473986020742": ["753d443cb002375ee5a7936cf6530e6a.webp"]}
 
+# correções feitas no Anki vivo (Codex, rodada de comentários 11/11) reconciliadas por nebli.reconcilia
+for _k, _v in json.loads((HERE / "correcoes-vivas.json").read_text()).items():
+    _c = next((c for c in CARDS if c["key"] == _k), None)
+    if _c is not None:
+        _c.setdefault("fields_override", {}).update({f: x for f, x in _v.items() if not f.startswith("_")})
 finalizar(CARDS, HERE, BUSCA)
 
 from nebli.spec_lib import _call as _chamada
@@ -312,7 +345,8 @@ VERSO = {"ak1474423006579": "Fat, nitrogen gas and amniotic fluid emboli are the
  "ak1474340567887": "Heparin-like molecules on the endothelium enhance it, and heparin works the same way.",
  "ak1473986174744": "A prolonged bleeding time points to a platelet problem, that is, primary hemostasis.",
  "ak1488847779733": "Antiplatelet drugs impair aggregation, so the primary plug takes longer to form.",
- "ak1474340718532": "This is why estrogen-containing contraceptives and pregnancy raise the risk of venous thrombosis.",
+ "ak1482971593747": "- Tumor tissue factor and mucin keep the cascade switched on, so clots form and dissolve in shifting veins",
+ "ak1474340718532": "This is why estrogen-containing contraceptives and pregnancy raise the risk of venous thrombosis.<br>Anabolic steroids also cause acquired hypercoagulability; with a long flight (stasis) they cover two arms of Virchow.",
  "ak1474426422178": "A post-mortem clot is soft, not attached and not layered, because it formed without flow.",
  "ak1474426238805": "Small emboli are dissolved by fibrinolysis.",
  "ak1474426389805": "Organized emboli narrow the pulmonary arteries and raise resistance over time.",
@@ -322,7 +356,7 @@ VERSO = {"ak1474423006579": "Fat, nitrogen gas and amniotic fluid emboli are the
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
-DUPLICACAO = {"c-fases": "ganho: ordena as quatro fases com o papel de cada uma; os AnKing cobram cada fase solta",
+DUPLICACAO = {"c-neoplasia-tf": "ganho: dá o mecanismo (fator tecidual do tumor); ak1482971593747 cobra a síndrome de Trousseau", "c-liquefacao-colageno": "ganho: dá o porquê (sem arcabouço de colágeno); o AnKing do AVC só nomeia a necrose liquefativa", "ak1474340546188": "ganho: imobilização como causa de estase (prova 2025 P4 1.3); 1474333732502 define trombose", "c-fases": "ganho: ordena as quatro fases com o papel de cada uma; os AnKing cobram cada fase solta",
  "c-adesao-agregacao": "ganho: contrasta os dois tipos de ligação que o professor separa; os AnKing cobram o receptor de cada um",
  "c-endotelio-pro": "ganho: reúne o lado pró-trombótico do endotélio ativado com o inibidor do ativador de plasminogênio, ausente no AnKing",
  "c-turbulencia": "ganho: liga a vasoconstrição ao contato da plaqueta com a matriz (fala do professor); 1473986015897 só diz que o vWF liga o colágeno exposto",
@@ -344,7 +378,7 @@ IMAGENS_VISTAS = {
 }
 REVISAO = {}
 ESCOPO = {"objetivo": "Entender a hemostasia normal em quatro fases comandadas pelo endotélio e, como consequência, a trombose (tríade de Virchow, trombo arterial × venoso, destino), a embolia e o infarto (vermelho × branco); doenças e fármacos só como pontos do processo.",
-          "centrais": [["Fases", "c-fases"], ["Adesão e agregação", "c-adesao-agregacao"], ["Trombo arterial e venoso", "c-arterial-venoso"], ["Destino do trombo", "c-destino"],
+          "centrais": [["Prova", "c-cirrose-plaquetas", "c-ruptura-placa", "c-neoplasia-tf", "c-liquefacao-colageno"], ["Fases", "c-fases"], ["Adesão e agregação", "c-adesao-agregacao"], ["Trombo arterial e venoso", "c-arterial-venoso"], ["Destino do trombo", "c-destino"],
                        ["Embolia", "c-embolia"], ["Endotélio ativado", "c-endotelio-pro"], ["Tríade de Virchow", "ak1474340536548"], ["Infarto vermelho e branco", "ak1487469843369", "sh-1792117377198"]],
           "exemplos": ["sh-1791054019772", "ak1474340546188", "ak1471899426119", "ak1474426236322", "ak1474426241278", "ak1474426314905", "sh-1792117376722", "sh-1792117377748"],
           "outras_aulas": []}
