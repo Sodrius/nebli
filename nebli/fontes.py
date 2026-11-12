@@ -145,13 +145,13 @@ def coletar(run: Path, uc: str, componente: str, aula: str, turma_componente=Non
     cache_uc.mkdir(parents=True, exist_ok=True)
     arquivos, buscas = [], []
     uc_pessoal = PESSOAL / "Material de estudo" / "A - Primeiro ano (2026)" / uc
-    comp = _achar_pasta(uc_pessoal, componente)
+    comp = _achar_pasta(uc_pessoal, componente) if componente else uc_pessoal  # UC sem nível de matéria (UC19: UC19/02 - Aula)
     pasta_aula = _achar_pasta(comp, aula) if comp else None
     buscas.append({"onde": "drive pessoal: pasta da aula", "caminho": str(pasta_aula or (comp or uc_pessoal) / aula), "existe": bool(pasta_aula)})
     for f in sorted(pasta_aula.rglob("*")) if pasta_aula else []:
         if f.is_file():
             _registrar(run, arquivos, "pessoal", "aula", f, None)
-    soltos = [f for base in (uc_pessoal, comp) if base and base.is_dir() for f in base.iterdir() if f.is_file()]
+    soltos = [f for base in dict.fromkeys(x for x in (uc_pessoal, comp) if x) if base.is_dir() for f in base.iterdir() if f.is_file()]
     outros = [f for f in (uc_pessoal / "Outros").rglob("*") if f.is_file()] if (uc_pessoal / "Outros").is_dir() else []
     buscas.append({"onde": "drive pessoal: arquivos da matéria/UC e Outros", "caminho": str(uc_pessoal), "existe": uc_pessoal.is_dir(),
                    "arquivos": len(soltos) + len(outros)})

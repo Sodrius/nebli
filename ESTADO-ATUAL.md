@@ -25,7 +25,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |
 | Claude | UC07 AN06 Meninges, ventrículos e líquor | instalada, formalização pendente |
-| Claude | UC19 · 02 Farmacocinética I (v20), em seguida 03, 05, 06, 07 | abrindo |
+| Claude | UC19 · 02 Farmacocinética I (v20) — `deck-aula-uc19-fc02-farmacocinetica-i-2026-11-12` | passos 1–3 feitos: fontes lidas/descartadas, slides reais (184 lâminas dos pptx; o PDF do Drive é despejo de texto do NEBLI), lista congelada (393 itens, 19 de outra aula; gerador `lista_gerar.py`). Falta: busca, spec, revisor, instalar. Parar depois dela (Davi, 12/11) |
 | Codex | Todos os Tabs faltantes/pendentes; novo padrão permanente de profundidade | 12/11: retomada autorizada; geração e auditoria em andamento |
 
 ## Fila
