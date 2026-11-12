@@ -102,6 +102,15 @@ class GatesV20Tests(unittest.TestCase):
             self.assertTrue(g.g10_foco(run, {"entries": base, "compartilhados": {}})[1])
             run2 = _run(d, _lista([_item("L1")], clinica_e_tema=True, motivo_clinica="Grand Round: a clínica é o tema da aula inteira"))
             self.assertTrue(g.g10_foco(run2, clin)[1])
+        with tempfile.TemporaryDirectory() as d3:
+            run = _run(d3, _lista([_item("L1")]))
+            base = [_entry(f"p{i}", ["L1"]) for i in range(10)]
+            clin = {"entries": base + [_entry("t", ["L1"], "What is the treatment for shock? {{c1::IV fluids}}")], "compartilhados": {}}
+            dose = {"entries": base + [_entry("d", ["L1"], "Loading dose = target concentration × {{c1::Vd}}")], "compartilhados": {}}
+            self.assertFalse(g.g10_foco(run, dose)[1])  # fora da farmacologia, “dose” conta como clínica
+            self.assertTrue(g.g10_foco(run, dict(dose, lesson="2026-uc19-farmacologia-02-x"))[1])  # na farmacologia, dose é FK
+            trat = dict(clin, lesson="2026-uc19-farmacologia-02-x")
+            self.assertFalse(g.g10_foco(run, trat)[1])  # tratamento continua clínica na farmacologia
 
     def test_g11_revisao_ausente_desatualizada_ou_aberta_reprova(self):
         with tempfile.TemporaryDirectory() as d:

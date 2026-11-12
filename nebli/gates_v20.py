@@ -222,7 +222,12 @@ def g10_foco(run, plan):
     if n["exemplo"] > n["principio"]:
         pend.append(f"exemplo ({n['exemplo']}) pesa mais que princípio ({n['principio']})")
     entries = plan.get("entries", [])
-    clin = [e["key"] for e in entries if CLINICA.search(_txt(_frente(e)))]
+    # 12/11 (UC19 02): em aula de farmacologia a dose é o objeto da farmacocinética (ataque, manutenção, fração da dose), não conduta;
+    # “dose” sozinha não conta como clínica ali. Tratamento, paciente, idoso etc. continuam contando.
+    rx = CLINICA
+    if "farmacologia" in str(plan.get("lesson_id") or plan.get("lesson") or plan.get("deck") or "").lower() or "farmacologia" in str(d.get("aula", "")).lower():
+        rx = re.compile(CLINICA.pattern.replace(r"dos(?:e|ing)|", r"dosing|dosage|"), re.I)
+    clin = [e["key"] for e in entries if rx.search(_txt(_frente(e)))]
     share = len(clin) / max(1, len(entries))
     if not d.get("clinica_e_tema") and share > 0.05:
         pend.append(f"clínica {share:.0%} > 5% (aula de processo): {clin[:4]}")

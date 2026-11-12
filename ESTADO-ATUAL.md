@@ -12,7 +12,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 - **UC03 P4 (Claude):** entregues 65, 67, 69, 70, 75 (+74); **72 Regulação do sistema imune INSTALADA, formalização pendente** (43 cards; revisor 10/13 + 3 corrigidos); 66 Transplantes sem material (pulada). Restantes da P4 conforme cronograma.
 - **UC08 P2 (Claude, nebli-9d):** Fisiologia · Função hepatobiliar (secreção pancreática e biliar) com plano pronto (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`).
 - **UC07 (Claude/Codex):** AN01, AN03, AN04 entregues e revistos por prova/resumo (12/11); **AN06 Meninges, ventrículos e líquor INSTALADA, formalização pendente**. Regras em `REGRAS-UC07.md`.
-- **UC19 farmacologia (Claude):** **01 Introdução e mecanismos de ação ENTREGUE** (12/11; 59 notas/77 cards = 52 próprias + 7 associadas; 58 verdes, 18 azuis, 1 rosa; clínica 3%; gates v19 128/128; Tab pelo Codex). Próxima: 02 Farmacocinética I pelo v20, depois 03, 05, 06 e extra 07 (aula 04 sem lâmina). Plano `PLANO-FARMACO-2026-11-12.md`.
+- **UC19 farmacologia (Claude):** 01 entregue (59 notas/77 cards). **02 Farmacocinética I INSTALADA** (12/11; 85 notas/108 cards: 46 AnKing, 1 Ankisthesia, 38 autorais, 3 associadas; 61 verdes, 41 azuis, 6 rosas; v20, revisor único 2 passadas; Tab pelo Codex). **Pendente:** gravar no Anki as 3 correções da formatação final (c-fu, c-cyp2c19, c-idade; já no plano) com `/usr/bin/python3 <scratchpad>/fix02.py` ou `nebli.delta` sem apagar, e pedir ao revisor o reparecer desses 3 — o Anki recusava ler notas (Collection lifecycle operation) por 30+ min. Parar depois (Davi, 12/11): 03, 05, 06, 07 ficam para outra rodada.
 - **Comentários:** rodada 12/11b sem pendência viva (Claude). Codex: rodada 12/11 aplicada (72 notas, sync); **regeneração geral de Tabs interrompida e não auditada** (parou sem cota).
 - **Complemento:** projeção de revisões/dia pelo uso real nas Estatísticas (12/11); Anki lento corrigido (tick sem texto das notas e `relabel` só quando a coleção muda).
 - **Depois da UC01:** UC02 pelo calendário novo (P4 cancelada); revisão geral dos decks antigos **partindo do deck vivo**, incluindo a lista de AnKing clínico sem item da aula para Davi aprovar suspensão (análise de 12/11: ~19% dos AnKing da UC03 com cara de clínica).
@@ -26,7 +26,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |
 | Claude | UC07 AN06 Meninges, ventrículos e líquor | instalada, formalização pendente |
-| Claude | UC19 · 02 Farmacocinética I (v20) — `deck-aula-uc19-fc02-farmacocinetica-i-2026-11-12` | passos 1–3 feitos: fontes lidas/descartadas, slides reais (184 lâminas dos pptx; o PDF do Drive é despejo de texto do NEBLI), lista congelada (393 itens, 19 de outra aula; gerador `lista_gerar.py`). Falta: busca, spec, revisor, instalar. Parar depois dela (Davi, 12/11) |
+| Claude | UC19 · 02 Farmacocinética I (`deck-aula-uc19-fc02-farmacocinetica-i-2026-11-12`) | instalada; falta gravar 3 correções de formatação (ver Retomar aqui) |
 | Codex | Todos os Tabs faltantes/pendentes; novo padrão permanente de profundidade | 12/11: retomada autorizada; geração e auditoria em andamento |
 
 ## Fila
