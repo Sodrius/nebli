@@ -4,6 +4,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **12/11 — UC01 Fisiologia 07 Sistemas de transporte na membrana ENTREGUE pelo v20 (Claude, nebli-34).** `NEBLI::UC01::P1::Fisiologia::07 Sistemas de transporte na membrana`, suspenso: 46 cards novos (41 notas: 29 autorais, 7 AnKing, 5 MCAT) + 9 associadas; 17 verdes/23 azuis/6 rosas; clínica 0%; 32/32 lâminas com conteúdo e 30/31 questões/exercícios com card (q-0078 marcada para a aula 15: o gabarito do banco diverge do cálculo, ver Perguntas); revisor único (12 autorais corrigidos + 9 de completude), formatação final 29/29. Combinado com nebli-1c (Biocel 03): a 03 associa estes cards. **Pendente:** bandeiras dos 46 (editor do Anki aberto; `bandeira-pendente` no journal), sync. Corrida `arquivos-trabalho/deck-aula-uc01-fi07-sistemas-transporte-2026-11-12`.
 - **12/11 — Fisiologia revista para só o que é da aula (Claude, nebli-34; F-20261112-CLAUDE-09).** UC08 Motilidade I/II, Secreção gástrica, Digestão e absorção: +16 autorais (revisor único: 10 ok + 6 corrigidos, aplicados), 6 retirados sem apagar (suspensos `NEBLI::retirado::fora-da-aula-<aula>` ou devolvidos à aula dona: Hirschsprung → BC10, GLP-1/DPP-4 → UC03 BQ16). Hepatobiliar e UC01 Fisio 02 conferidas sem mudança. Corrida `arquivos-trabalho/revisao-fisiologia-2026-11-12`. **Pendente:** bandeiras dos 16 novos (editor do Anki aberto recusou; rodar `aplicar.py`, idempotente, com o editor fechado); sync. Tabs: todos os faltantes gerados (fora da fisiologia 121/121; fisiologia em `arquivos-trabalho/tabs-2026-11-12b`).
 - **12/11 — UC01 Fisiologia 02 Compartimentos e homeostase ENTREGUE pelo v20 (Claude, nebli-34).** `NEBLI::UC01::P1::Fisiologia::02 Compartimentos e homeostase`, suspenso: 75 cards (65 próprios + associados; 48 notas: 25 autorais, 20 AnKing, 3 MCAT; 9 notas NEBLI vivas associadas); 40 verdes/24 azuis/1 rosa; clínica 0%; 31/31 lâminas com conteúdo e 31/31 questões/exercícios da aula com card (20 de outras aulas marcadas); revisor único (5 faltas + 12 corrigidos, todos resolvidos) e formatação final 25/25. Pendente: Tab (Codex), sync.
 - **12/11 — UC03 72 Regulação do sistema imune pelo pipeline v20 (Claude): 16/16 gates.** 38 cards, todos disponíveis (11 notas novas: 9 autorais + 2 AnKing; 18 associadas da 45/51/65/67); clínica tirada (fármacos viraram verso); 13 notas diretas da manhã apagadas com backup (autorizado). **Pendente:** AN06 pelo v20 (corrida `deck-aula-uc07-an06-…-v20-2026-11-12` só aberta); sync.
@@ -22,9 +23,9 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 | Executor | Trabalho | Estado |
 |---|---|---|
-| Claude (nebli-34) | **UC01 Pista B · 07 Sistemas de transporte na membrana** (depois 15, 17, 19… da pista B) | **Com Claude (nebli-34), em andamento 12/11.** Pista A (Bioquímica) livre; pista C com outra sessão (abaixo). |
+| Claude (nebli-34) | **UC01 Pista B · 07 Sistemas de transporte na membrana** | ENTREGUE 12/11 (suspenso). Próxima da pista B: **15 Potencial de repouso — Com Claude (nebli-34)**. Pista A (Bioquímica) livre; pista C com outra sessão. |
 | Claude (pista C) | **UC01 Pista C · 03 Membrana plasmática** (depois 10, 14, 16… da pista C) | **Com Claude, em andamento 12/11 (Davi: “roda a próxima da uc01”).** |
-| Claude (nebli-34) | **UC01 Pista B · 02 Compartimentos e homeostase** (`arquivos-trabalho/deck-aula-uc01-fi02-compartimentos-homeostase-2026-11-12`) | **ENTREGUE e parado (Davi).** 15/16 gates v20 (falta só Tab, Codex). Próxima da pista B: 07 Sistemas de transporte na membrana (livre). |
+| Claude (nebli-34) | **UC01 Pista B · 02 Compartimentos e homeostase** (`arquivos-trabalho/deck-aula-uc01-fi02-compartimentos-homeostase-2026-11-12`) | **ENTREGUE e parado (Davi).** 15/16 gates v20 (falta só Tab, Codex).  |
 | Claude (nebli-34) | Reforma v20 do pipeline | aplicada 12/11 (ver Retomar aqui) |
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |
@@ -41,6 +42,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 4. Revisão geral partindo do deck vivo (quando Davi pedir).
 
 ## Perguntas para Davi (abertas)
+
+- 12/11 · UC01 Fisio 07 · q-0078 (despolarizar de −60 para −30 mV muda o transporte de Ca2+): o banco dá “aumentaria”, mas pela força Vm − E_Ca a entrada por canal diminui. Suposição: sem card até você decidir; item marcado para a aula 15.
 
 - 22/10 · UC08 an11 · Pacote da UC08 com cards do Kenhub (uso pessoal): publicar sem as notas do Kenhub ou não publicar? Suposição: nada publicado.
 - 14/10 · 62/61 · Compartilhados de aulas antigas suspensos (IHC/DAB, tríade portal, eotaxina, MBP): dessuspender só eles? Suposição: não.

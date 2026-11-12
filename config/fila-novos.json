@@ -1,5 +1,5 @@
 {
- "_doc": "faixa de 'due' por aula: due = base + ordem*10 + ord (fila de novos na ordem dos slides). Nova aula recebe o próximo bloco de 20000.",
+ "_doc": "faixa de 'due' por aula: due = base + ordem*10 + ord (fila de novos na ordem dos slides). Nova aula recebe o pr\u00f3ximo bloco de 20000.",
  "faixas": {
   "an01": 0,
   "an02": 100000,
@@ -148,7 +148,20 @@
   "dp3": 3890000,
   "hs64": 3910000,
   "ct56": 3930000,
+  "pt65": 3950000,
   "u7an01v2": 3970000,
-  "u7an04": 4070000
+  "pt69": 3990000,
+  "u7an03": 4010000,
+  "im67": 4030000,
+  "pt75": 4050000,
+  "u7an04": 4070000,
+  "pt70": 4090000,
+  "u19fa01": 4110000,
+  "fi12": 4130000,
+  "im72r": 4150000,
+  "fi02": 4170000,
+  "u19fc02": 4190000,
+  "u19fc03": 4210000,
+  "fi07": 4230000
  }
 }
