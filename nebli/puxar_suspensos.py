@@ -84,6 +84,9 @@ def puxar(A, nota, cards, deck, aula, log):
     """Chamado pelo apply dentro de escrita(): move para o deck da aula nova, dessuspende e marca para reavaliação."""
     if not suspensa_de_davi(nota, cards):
         return False
+    # 12/11 (F-20261112-CLAUDE-09): deck de origem todo suspenso é suspensão da fase (aula antiga), não de Davi: não puxar
+    if all(not A("findCards", query=f'deck:"{d}" -is:suspended') for d in {c["deckName"] for c in cards}):
+        return False
     ids = [c["cardId"] for c in cards if c["queue"] == -1]  # só os suspensos; os ativos ficam onde Davi estuda
     A("changeDeck", cards=ids, deck=deck)
     A("unsuspend", cards=ids)

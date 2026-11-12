@@ -21,6 +21,9 @@ class FakeAnki:
             return [self.notes[n] for n in k["notes"]]
         if a == "cardsInfo":
             return [self.cards[c] for c in k["cards"]]
+        if a == "findCards":  # cards não suspensos do deck de origem (deck vivo, salvo se marcado como da fase)
+            deck = k["query"].split('"')[1]
+            return [] if deck in getattr(self, "decks_suspensos", ()) else [c for c, v in self.cards.items() if v["deckName"] == deck and v["queue"] != -1] or [99]
 
 
 class PuxarTests(unittest.TestCase):
@@ -48,7 +51,7 @@ class PuxarTests(unittest.TestCase):
         def AA(a, **k):
             ops.append((a, k)); return A(a, **k)
         self.assertTrue(p.puxar(AA, A.notes[1792000000003], [A.cards[13], A.cards[14]], "NEBLI::Nova", "x", lambda **k: log.append(k)))
-        self.assertEqual(ops[0][1]["cards"], [14])
+        self.assertEqual([o for o in ops if o[0] == "changeDeck"][0][1]["cards"], [14])
 
     def test_excluir_so_outro_assunto(self):
         base = {"lesson_id": "2026-uc03-nova", "entries": []}
@@ -68,8 +71,13 @@ class PuxarTests(unittest.TestCase):
         A = FakeAnki(); log = []
         n = A.notes[1792000000001]
         self.assertTrue(p.puxar(A, n, [A.cards[11]], "NEBLI::Nova", "2026-uc03-nova", lambda **k: log.append(k)))
-        self.assertEqual(A.ops, ["changeDeck", "unsuspend", "addTags"])
+        self.assertEqual([o for o in A.ops if o != "findCards"], ["changeDeck", "unsuspend", "addTags"])
         self.assertFalse(p.puxar(A, A.notes[1792000000002], [A.cards[12]], "NEBLI::Nova", "x", lambda **k: None))
+
+    def test_deck_de_origem_todo_suspenso_e_fase_nao_davi(self):
+        A = FakeAnki(); A.decks_suspensos = {"NEBLI::Velha"}
+        self.assertFalse(p.puxar(A, A.notes[1792000000001], [A.cards[11]], "NEBLI::Nova", "x", lambda **k: None))
+        self.assertNotIn("changeDeck", A.ops)
 
 
 if __name__ == "__main__":
