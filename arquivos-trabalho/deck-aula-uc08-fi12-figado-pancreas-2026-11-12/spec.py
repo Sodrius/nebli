@@ -8,7 +8,7 @@ from nebli.spec_lib import ak, au, sh, ORG, finalizar, acervo
 PIPELINE_VERSAO = 19
 SECOES_MOTIVO = ""
 SECOES_DA_AULA = [l for l in (HERE / "busca" / "secoes-da-aula.txt").read_text(encoding="utf-8").split() if l]
-AUTORAL_EXCECAO = ""
+AUTORAL_EXCECAO = "Aula de mecanismo (CFTR, troca Cl−/HCO3−, vacúolo ácido, FXR/FGF19, transportadores da êntero-hepática): o AnKing tem fatos soltos sem esses elos; cada autoral prova lacuna nos três caminhos e está no mapa"
 MODO = "aula"
 PIPELINE = "anking-primeiro"
 RUN_ID = "uc08-fi12-20261112a"
@@ -34,6 +34,8 @@ def F(loc, trecho):
 
 FORA_DO_RECORTE = []
 EXCLUIDOS = [
+ (1472672275670, "nomes da classe das resinas (colestiramina, colestipol, colesevelam): farmacologia da UC19, não processo da aula (F-20261112-CLAUDE-06)"),
+ (1472673114787, "resinas aumentando a HMG-CoA redutase: farmacologia das resinas (UC19); o exercício pergunta a síntese de ácido biliar e a colesterolemia, já em k-sequestrante e 1472673121602"),
  (1791014717050, "outro assunto: secretina estimulando o pepsinogênio na célula principal, aula Secreção gástrica"),
  (1791780607096, "outro assunto: microbiota estimulando a produção de colipase, aula de microbiota"),
  (1791780607423, "outro assunto: microbiota no metabolismo de gluconato e ácidos biliares, aula de microbiota; os secundários entram por k-secundarios"),
@@ -85,7 +87,7 @@ CARDS = [
     "A-aula", B_, "Colipase ancora a lipase", 3, "lâmina 3; Aires p.931", motivacao="m8",
     fontes=F("lâmina 3", "Pró-colipase (inativa)"), sem_imagem="relação molecular sem figura na aula que mostre a colipase",
     extra="Bile salts coat the droplet and would push lipase away.<br>Colipase is secreted as procolipase and activated by trypsin."),
- au("k-endo-exo", "<b>Pancreatic proteases</b> cut proteins in two ways: trypsin, chymotrypsin and elastase cut inside the chain, whereas {{c1::carboxypeptidase}} removes amino acids from its end",
+ au("k-endo-exo", "Among the <b>pancreatic proteases</b>, trypsin, chymotrypsin and elastase are <u>endopeptidases</u>, and the only <u>exopeptidase</u>, which removes amino acids from the end of the chain, is {{c1::carboxypeptidase}}",
     "A-aula", B_, "Endopeptidases × exopeptidase", 3, "lâmina 3; Aires p.931", motivacao="m9",
     fontes=F("lâmina 3", "Pró-carboxipeptidase – exopeptidase (inativa)"), imagem="fi12-enzimas.png",
     extra="Endopeptidases make peptides; only the exopeptidase frees single amino acids.<br>Brush-border peptidases finish the job." + IMG("enzimas")),
@@ -104,7 +106,7 @@ CARDS = [
     "A-aula", C_, "Anidrase carbônica forma o HCO3− no ducto", 3, "lâmina 3; Aires p.928", motivacao="m12",
     fontes=F("lâmina 3", "H2O + CO2 ⇄ HCO3− + H+ (AC)"), sem_imagem="a figura da célula ductal está em k-secretina-camp-cftr",
     extra="The same enzyme makes acid in the parietal cell, but there the H+ goes to the lumen.<br>Here the H+ goes to the blood, the mirror image."),
- au("k-na-agua-paracelular", "As bicarbonate makes the <b>pancreatic duct</b> lumen negative, Na+ and water follow between the cells by the {{c1::paracellular}} route",
+ au("k-na-agua-paracelular", "As bicarbonate makes the <b>pancreatic duct</b> lumen <u>negative</u>, Na+ and water follow it into the lumen by the {{c1::paracellular}} pathway",
     "A-aula", C_, "Na+ e água pela via paracelular", 3, "lâmina 3; Aires p.929", motivacao="m13",
     fontes=F("lâmina 3", "Na+ / H2O entre as células (setas + e −)"), sem_imagem="a figura da célula ductal está em k-secretina-camp-cftr",
     extra="Water follows the salt, which is why the juice stays isotonic.<br>This is how 1.5 L of juice comes from a small gland."),
@@ -113,7 +115,7 @@ CARDS = [
  K(1482115290110, "A-aula", C_, "Fluxo alto: HCO3− alto", 3, "Aires p.930"),
  K(1474670595105, "A-aula", C_, "Fibrose cística: insuficiência pancreática", 3, "Aires p.934: CFTR defeituoso no ducto"),
  # ---------- Lâmina 3: fases ----------
- au("k-fases-pancreas", ORG("<b>Pancreatic secretion</b> by phase of the meal:<br><br>- vagal reflexes before food arrives, about 10%: {{c1::cephalic}}<br>- stomach distension, about 10%: {{c1::gastric}}<br>- chyme releasing secretin and CCK, about 80%: {{c1::intestinal}}"),
+ au("k-fases-pancreas", ORG("<b>Pancreatic secretion</b> by phase of the meal:<br><br>- <b>cephalic</b> (vagal reflexes before food arrives): {{c1::10}}%<br>- <b>gastric</b> (stomach distension): {{c1::10}}%<br>- <b>intestinal</b> (chyme releasing secretin and CCK): {{c1::80}}%"),
     "V-pilar", D_, "Fases cefálica, gástrica e intestinal", 3, "lâmina 3; Aires p.932–933", motivacao="m16", organizador=True,
     organizacao_fonte="fontes/slides.txt", organizacao_trecho="FASES\nCEFÁLICA – GÁSTRICA - INTESTINAL\n10%\n10%\n80%",
     fontes=F("lâmina 3", "FASES CEFÁLICA – GÁSTRICA - INTESTINAL 10% 10% 80%"), imagem="fi12-fases.png",
@@ -122,10 +124,14 @@ CARDS = [
  # ---------- Lâmina 4: autodigestão ----------
  K(1482115500165, "V-pilar", E_, "Proteases saem inativas (zimogênios)", 4, "lâmina 4 (exercício); lâmina 3"),
  sh(1792659601722, "azul", E_, "Grânulos de zimogênio no polo apical", 4, "F-20261110-CLAUDE-03: suspenso em outra aula (embriologia/histologia), vem dessuspenso para Davi reavaliar; grânulos de zimogênio protegem contra a autodigestão", reavaliar=True),
- au("k-inibidor-tripsina", "<b>Acinar cells</b> pack a {{c1::trypsin inhibitor}} into zymogen granules, so trypsin activated by mistake is blocked before it digests the pancreas",
+ au("k-inibidor-tripsina", "<b>Acinar cells</b> keep an inhibitor of {{c1::trypsin}}, the enzyme that activates the other zymogens, inside their zymogen granules to block <u>premature</u> activation",
     "V-prova", E_, "Inibidor de tripsina protege o pâncreas", 4, "lâminas 3–4 (exercício); Aires p.932, 935", motivacao="m20",
     fontes=F("lâmina 3", "INIBIDOR DE TRIPSINA"), sem_imagem="a lista de enzimas com o inibidor está em k-endo-exo",
-    extra="It blocks only 10–20% of the trypsin, enough for a small leak.<br>A mutated inhibitor (SPINK1) predisposes to pancreatitis."),
+    extra="It blocks only 10 to 20% of the trypsin, enough for a small leak.<br>A mutated inhibitor (SPINK1) predisposes to pancreatitis."),
+ au("k-h-atpase", "In <b>acinar cells</b>, an H+ ATPase pumps protons into the condensing vacuoles, and their {{c1::low pH}} keeps the stored proteases <u>inactive</u>",
+    "A-aula", E_, "Vacúolo ácido protege contra a autodigestão", 4, "lâmina 3; exercício da lâmina 4; Aires p.936", motivacao="m24",
+    fontes=F("lâmina 3", "H+ ATPase"), imagem="fi12-acinar.png",
+    extra="Zymogens in impermeable granules, the trypsin inhibitor and acidic vacuoles all keep the proteases inactive until the duodenum.<br>The slide marks this pump as H+ ATPase (1)." + IMG("acinar")),
  K(1482115492876, "V-pilar", E_, "Enteropeptidase ativa o tripsinogênio", 4, "lâmina 4 (exercício); Aires p.931"),
  K(1482115490061, "A-aula", E_, "Primeiro passo: tripsinogênio → tripsina", 4, "Aires p.931"),
  K(1482115504921, "V-pilar", E_, "Tripsina ativa todas as pró-enzimas", 4, "lâmina 4; Aires p.931"),
@@ -139,10 +145,10 @@ CARDS = [
  K(1482115360476, "R-detalhe", F_, "O fígado sintetiza a bile", 6, "lâmina 6"),
  K(1482115388869, "V-pilar", F_, "7α-hidroxilase é o passo limitante", 6, "lâmina 6: CYP7A1; Ninja Nerd"),
  K(1472673075971, "A-aula", F_, "Ácidos biliares derivam do colesterol", 6, "lâmina 6; lâmina 7 (exercício)"),
- au("k-primarios", "From cholesterol, the <b>liver</b> makes two primary bile acids: {{c1::cholic}} acid and {{c1::chenodeoxycholic}} acid",
-    "A-aula", F_, "Ácidos biliares primários", 6, "lâmina 6; Aires p.940", motivacao="m26",
-    fontes=F("lâmina 6", "Ácido cólico / Ácido quenodesoxicólico"), imagem="fi12-bile.png",
-    extra="Both come from the 7α-hydroxylase (CYP7A1) pathway.<br>Cholic acid has three OH groups, chenodeoxycholic acid two." + IMG("bile")),
+ au("k-primarios", "From cholesterol, the <b>liver</b> makes the two primary bile acids, {{c1::cholic}} acid and {{c1::chenodeoxycholic}} acid",
+    "A-aula", F_, "Ácidos biliares primários", 6, "lâmina 6; Aires p.940", motivacao="m27",
+    fontes=F("lâmina 6", "Ácido cólico / Ácido quenodesoxicólico"), sem_imagem="dois nomes; a lâmina 6 inteira está no organizador da circulação êntero-hepática",
+    extra="Both come from the 7α-hydroxylase (CYP7A1) pathway.<br>Cholic acid has three OH groups, chenodeoxycholic acid two."),
  K(1482115348463, "A-aula", F_, "Conjugação com glicina ou taurina", 6, "lâmina 6: TAURINA/GLICINA"),
  K(1482115351278, "A-aula", F_, "Conjugar aumenta a solubilidade", 6, "Aires p.940–941"),
  K(1482115357618, "A-aula", F_, "Anfipáticos emulsificam lipídios", 6, "Aires p.935, 941"),
@@ -150,48 +156,50 @@ CARDS = [
  K(1482115562039, "A-aula", F_, "Micelas levam lipídios à borda em escova", 6, "Aires p.935"),
  K(1482115393714, "V-pilar", F_, "Bile ajuda a digerir e absorver lipídios", 6, "lâmina 2: digestão de macronutrientes"),
  K(1482115395969, "A-aula", F_, "Bile excreta colesterol", 6, "lâmina 7 (exercício): colesterolemia"),
- au("k-secundarios", "In the <b>colon</b>, bacteria remove a hydroxyl group from primary bile acids and turn them into {{c1::secondary}} bile acids such as deoxycholic and lithocholic acid",
-    "A-aula", F_, "Ácidos biliares secundários", 6, "lâmina 6; Ninja Nerd; Aires p.940", motivacao="m29",
+ au("k-secundarios", "In the <b>colon</b>, bacteria remove a hydroxyl group from the two primary bile acids and form the secondary bile acids {{c1::deoxycholic}} acid and {{c1::lithocholic}} acid",
+    "A-aula", F_, "Ácidos biliares secundários", 6, "lâmina 6; Ninja Nerd; Aires p.940", motivacao="m30",
     fontes=F("lâmina 6", "CÓLON AB1ario → AB2ario"), sem_imagem="a figura da bile está em k-primarios",
     extra="Cholic acid becomes deoxycholic acid, chenodeoxycholic acid becomes lithocholic acid.<br>Secondary acids are also reabsorbed and join the pool."),
  # ---------- Lâmina 6: vesícula e regulação ----------
  K(1482115362763, "A-aula", G_, "A vesícula armazena e concentra", 6, "lâmina 6: vesícula biliar (50 mL)"),
- au("k-vesicula-concentra", "Between meals the <b>gallbladder</b> absorbs water and ions, turning isotonic liver bile into {{c1::hypertonic}} stored bile",
-    "A-aula", G_, "Vesícula: isotônica → hipertônica", 6, "lâmina 6; Aires p.943", motivacao="m31",
+ au("k-volumes-bile", "<b>Hepatocytes</b> secrete about {{c1::900 mL}} of bile per day, and between meals about half goes to the <b>gallbladder</b>, which holds only about {{c2::50 mL}}",
+    "A-aula", G_, "Volumes da bile", 6, "lâmina 6; Aires p.939", motivacao="m35",
+    fontes=F("lâmina 6", "900 mL/dia"), sem_imagem="a lâmina 6 inteira está no organizador da circulação êntero-hepática",
+    extra="The gallbladder absorbs water and ions, so a large volume is stored in a small space.<br>During digestion about 500 mL a day reaches the duodenum, a mix of gallbladder and liver bile."),
+ au("k-vesicula-concentra", "Between meals the <b>gallbladder</b> concentrates bile by absorbing {{c1::water and ions}}, while bile acids and pigments stay behind",
+    "A-aula", G_, "Vesícula: isotônica → hipertônica", 6, "lâmina 6; Aires p.943", motivacao="m32",
     fontes=F("lâmina 6", "BILE ISOTÔNICA / BILE HIPERTÔNICA"), sem_imagem="a figura da bile está em k-primarios",
-    extra="Bile acids and pigments have no transporter in that epithelium, so they stay and concentrate 5–10 times.<br>Too much cholesterol for the bile salts precipitates as gallstones."),
+    extra="Stored bile ends up 5 to 10 times more concentrated; the slide calls it hypertonic (Aires: the epithelium absorbs isotonically).<br>Too much cholesterol for the bile salts precipitates as gallstones."),
  K(1482115365440, "V-pilar", G_, "CCK é o principal estímulo da ejeção da bile", 6, "lâmina 6: CCK (colagogo)"),
  K(1482021838448, "A-aula", G_, "CCK contrai a vesícula", 6, "lâmina 6"),
  K(1482021846216, "A-aula", G_, "CCK relaxa o esfíncter de Oddi", 6, "Aires p.942"),
  K(1482021894404, "A-aula", G_, "Secretina aumenta a secreção de bile", 6, "lâmina 6: secretina (colerético)"),
- au("k-colagogo-coleretico", "<b>Bile flow</b> after a meal:<br><br>- CCK contracts the gallbladder, a {{c1::cholagogue}} effect<br>- secretin adds bicarbonate-rich fluid from the bile ducts, a {{c1::choleretic}} effect",
-    "A-aula", G_, "Colagogo × colerético", 6, "lâmina 6; Aires p.939", motivacao="m32",
+ au("k-colagogo-coleretico", "After a meal, CCK empties the <b>gallbladder</b> in a {{c1::cholagogue}} effect, whereas secretin adds bicarbonate-rich fluid from the <b>bile ducts</b> in a {{c1::choleretic}} effect",
+    "A-aula", G_, "Colagogo × colerético", 6, "lâmina 6; Aires p.939", motivacao="m33",
     fontes=F("lâmina 6", "CCK (Colagogo) / SECRETINA (Colerético)"), sem_imagem="a figura da bile está em k-primarios",
-    extra="Cholagogue empties stored bile, choleretic increases bile made.<br>Returning bile salts are the strongest choleretic of all."),
+    extra="Returning bile salts are also choleretic: they stimulate the liver to secrete more bile.<br>The suffix -agogue means leading out, so a cholagogue pushes bile out of the gallbladder."),
  # ---------- Lâmina 6: circulação êntero-hepática ----------
  K(1472673086434, "V-pilar", H_, "95% dos ácidos biliares voltam ao fígado", 6, "lâmina 6: 95%, circulação êntero-hepática"),
  K(1482115382071, "V-pilar", H_, "Íleo terminal absorve sais biliares", 6, "lâmina 6: ÍLEO"),
- au("k-entero-hepatica", ORG("<b>Bile salt transporters</b> along the enterohepatic circulation:<br><br>- hepatocyte into the canaliculus: {{c1::BSEP}}<br>- ileal lumen into the enterocyte: {{c1::ASBT}}<br>- enterocyte into portal blood: {{c2::OST-α/β}}<br>- portal blood back into the hepatocyte: {{c2::NTCP}}"),
-    "V-pilar", H_, "Transportadores da circulação êntero-hepática", 6, "lâmina 6; Aires p.938–941", motivacao="m37", organizador=True,
+ au("k-entero-hepatica", ORG("<b>Bile salt transporters</b> along the enterohepatic circulation:<br><br>- <b>hepatocyte</b> into the canaliculus: {{c1::BSEP}}<br>- <b>ileal lumen</b> into the enterocyte: {{c1::ASBT}}<br>- enterocyte into <b>portal blood</b>: OST-α/β<br>- portal blood back into the <b>hepatocyte</b>: {{c1::NTCP}}"),
+    "V-pilar", H_, "Transportadores da circulação êntero-hepática", 6, "lâmina 6; Aires p.938–941", motivacao="m39", organizador=True,
     organizacao_fonte="fontes/slides.txt", organizacao_trecho="CIRCULAÇÃO ENTEROHEPÁTICA\nNTCP\nOATP\nASBT\nOST-α\nOST-β",
-    fontes=F("lâmina 6", "NTCP OATP ASBT OST-α OST-β BSEP"), imagem="fi12-entero-hepatica.png",
-    extra="BSEP is the ATP-driven bile salt export pump; ASBT and NTCP use the Na+ gradient.<br>OATP also takes bile salts up from portal blood." + IMG("entero-hepatica")),
+    fontes=F("lâmina 6", "NTCP OATP ASBT OST-α OST-β BSEP"), imagem="fi12-bile.png",
+    extra="BSEP, bile salt export pump (ATP-driven).<br>ASBT, apical sodium-dependent bile acid transporter.<br>OST-α/β, organic solute transporter.<br>NTCP, Na+-taurocholate cotransporting polypeptide; it and ASBT use the Na+ gradient.<br>OATP also takes bile salts up from portal blood." + IMG("bile")),
  au("k-fxr-fgf19", "When bile acids reach the <b>ileum</b>, they activate FXR, which releases {{c1::FGF19}} into portal blood to repress bile acid synthesis in the liver",
-    "V-pilar", H_, "FXR → FGF19 freia a CYP7A1", 6, "lâmina 6", motivacao="m38",
+    "V-pilar", H_, "FXR → FGF19 freia a CYP7A1", 6, "lâmina 6", motivacao="m40",
     fontes=F("lâmina 6", "FXR → FGF19"), sem_imagem="a figura da circulação êntero-hepática está em k-entero-hepatica",
-    extra="FGF19 lowers 7α-hydroxylase (CYP7A1), so the liver makes only what is lost.<br>Less bile acid returning means less FGF19 and more synthesis."),
+    extra="FXR is the farnesoid X receptor, a bile acid sensor; FGF19 is fibroblast growth factor 19.<br>FGF19 lowers 7α-hydroxylase (CYP7A1), so the liver makes only what is lost.<br>Less bile acid returning means less FGF19 and more synthesis."),
  K(1482115391361, "A-aula", H_, "Sais biliares inibem a 7α-hidroxilase", 6, "lâmina 6; Ninja Nerd"),
  # ---------- Lâmina 7: sequestrante (exercício) ----------
- au("k-sequestrante", "A drug that blocks ileal bile acid reabsorption lowers <b>FGF19</b>, so the liver turns more cholesterol into bile acids and plasma {{c1::LDL}} falls",
-    "V-prova", I_, "Exercício: sequestrante, síntese e colesterolemia", 7, "lâmina 7 (exercício)", motivacao="m40",
+ au("k-sequestrante", "A drug that blocks ileal bile acid reabsorption lowers <b>FGF19</b>, so the liver converts more cholesterol into bile acids and refills its cholesterol by taking up more circulating {{c1::LDL}}, which lowers plasma cholesterol",
+    "V-prova", I_, "Exercício: sequestrante, síntese e colesterolemia", 7, "lâmina 7 (exercício)", motivacao="m42",
     fontes=F("lâmina 7", "impede a reabsorção dos sais biliares nos intestinos"), sem_imagem="exercício em texto; a figura da circulação êntero-hepática está em k-entero-hepatica",
-    extra="Less bile acid returns, so FXR in the ileum makes less FGF19 and CYP7A1 is released.<br>To make new bile acids the hepatocyte uses its cholesterol and takes up more LDL from the blood."),
+    extra="Less bile acid returns, so FXR in the ileum makes less FGF19 and CYP7A1 is released.<br>To make new bile acids the hepatocyte uses its cholesterol and puts more LDL receptors on its surface."),
  K(1472673094113, "V-prova", I_, "Resinas ligam ácidos biliares no lúmen", 7, "lâmina 7 (exercício)"),
  K(1472673105758, "V-prova", I_, "Resinas aumentam a síntese e gastam colesterol hepático", 7, "lâmina 7 (exercício)"),
- K(1472673114787, "A-aula", I_, "Resinas aumentam a HMG-CoA redutase", 7, "lâmina 7 (exercício)"),
  K(1472673121602, "V-prova", I_, "Resinas aumentam receptor de LDL", 7, "lâmina 7 (exercício): colesterolemia"),
  K(1472673129980, "A-aula", I_, "Resinas baixam o LDL", 7, "lâmina 7 (exercício)"),
- K(1472672275670, "R-detalhe", I_, "Colestiramina é resina de ácido biliar", 7, "lâmina 7: o fármaco do exercício"),
  K(1472673168254, "A-aula", I_, "Resinas causam esteatorreia", 7, "Aires p.943: perda de sais biliares → má absorção de gordura"),
  K(1476583124449, "A-aula", I_, "Vitaminas lipossolúveis dependem de íleo, pâncreas e bile", 7, "Aires p.943"),
 ]
@@ -218,7 +226,14 @@ for _c in _ak:
     for _f in ("Extra",):
         _v = _n.get(_f, {}).get("value", "")
         if "<img" in _v:
+            _C1 = _re.compile(r"(?:\s*<br\s*/?>\s*)*(?:<(?:em|span|i|div)[^>]*>\s*)*(?:Photo\s*cr(?:<[^>]*>)*edit|Image\s*cr(?:<[^>]*>)*edit|Image licensed|Image\(s\) licensed|Image\(s\) provided)[\s\S]*?(?=<img|\Z)", _re.I)
+            _C2 = _re.compile(r"(?:\s*<br\s*/?>\s*)*<(em|i|span)\b[^>]*>(?:(?!</\1>)[\s\S])*?(?:Wikimedia Commons|Public domain|CC BY)(?:(?!</\1>)[\s\S])*?</\1>", _re.I)
+            _v = _C2.sub("", _C1.sub("", _v))
+            _v = _re.sub(r'<span[^>]*>(?:(?!</span>).)*?Photo credit:.*?</span>', "", _v, flags=_re.S)
+            _v = _re.sub(r'[^<>]*(?:<a[^>]*>[^<]*</a>,?\s*)+<a[^>]*creativecommons[^>]*>[^<]*</a>,?\s*via[^<]*', "", _v)
             _v = _re.sub(r'\swidth="\d+"', "", _v)
+            if _c["src"] == 1482115337224:
+                _v = _re.sub(r'<img src="f826f724045847ea9be8a5b2c440a5d4\.png"[^>]*>', "", _v)
             _ov[_f] = _re.sub(r"<img(?![^>]*style=)", '<img style="width:100%;max-width:850px;height:auto"', _v)
     if not _ov:
         _c.pop("fields_override")
@@ -261,9 +276,7 @@ VERSO = {
  "ak1482021846216": "- Relaxing the sphincter lets bile and pancreatic juice enter the duodenum",
  "ak1482021894404": "- Secretin acts on the bile duct cells, adding bicarbonate-rich fluid (choleretic)",
  "ak1472673094113": "- Bound bile acids are lost in the stool instead of returning to the liver",
- "ak1472673114787": "- The depleted hepatocyte makes more cholesterol as well as taking more LDL",
  "ak1472673129980": "- More LDL receptors on the hepatocyte clear LDL from the blood",
- "ak1472672275670": "- Colestipol and colesevelam belong to the same class",
  "ak1472673168254": "- Fewer bile acids in the lumen means fewer micelles to absorb fat",
  "ak1482021861281": "- CCK alone gives little bicarbonate, but it amplifies the secretin effect",
  "ak1482115284201": "- At low flow little bicarbonate is exchanged, so chloride stays high",
@@ -288,7 +301,7 @@ VERSO = {
  "ak1476583124449": "- Losing ileal bile salt reabsorption shrinks the pool and leaves fat in the stool",
 }
 REESCRITA_MOTIVOS = {k: {"Extra": "acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing"} for k in VERSO}
-_MOT = {1482115290110: "a frente mostrava high visível ao lado da lacuna c2 (resposta entregue)", 1482115342571: "a lacuna era Bile, entregue por bile salts na mesma frase; passa a cobrar o componente principal (bile acids) da lâmina 6",
+_MOT = {"_extra_1482115337224": None, 1482115290110: "a frente mostrava high visível ao lado da lacuna c2 (resposta entregue)", 1482115342571: "a lacuna era Bile, entregue por bile salts na mesma frase; passa a cobrar o componente principal (bile acids) da lâmina 6",
  1482115337224: "lacuna com tags sub/sup contava como 4 palavras; mesmo conteúdo em texto simples e contexto da célula acinar", 1482115492876: "lacuna de 3+ palavras com o sinônimo; o sinônimo sai da lacuna e fica visível",
  1472673094113: "lacuna com o exemplo entre parênteses; o exemplo fica visível fora da lacuna", 1472673105758: "negrito numa oração inteira; destaque reduzido ao sujeito",
  1472673168254: "lacuna c2 com a lista entre parênteses e negrito dentro do cloze; lista visível, sem negrito na lacuna"}
@@ -297,9 +310,12 @@ for _c in CARDS:
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = _MOT.get(_c["src"], "negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing")
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
-        c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
+        if c.get("fields_override", {}).get("Extra"):
+            c["fields_override"]["Extra"] = VERSO[c["key"]] + "<br><br>" + c["fields_override"]["Extra"]
+        else:
+            c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
 finalizar(CARDS, HERE, BUSCA)
-DUPLICACAO = {"ak1482115395969": "ganho: a bile como via de excreção do colesterol (exercício da lâmina 7); 1472673075971 cobra a origem dos ácidos biliares e 1472673105758 o esgotamento pelas resinas", "ak1472673105758": "ganho: resinas esgotam o colesterol hepático ao forçar nova síntese (exercício da lâmina 7), relação diferente da origem (1472673075971)", "ak1472673114787": "ganho: resinas aumentam a HMG-CoA redutase (resposta increase em outro alvo); 1482021894404 cobra a secretina aumentando a bile"}
+DUPLICACAO = {"k-inibidor-tripsina": "ganho: o inibidor guardado nos grânulos bloqueia a tripsina ativada antes da hora (exercício da lâmina 4); os AnKing com resposta trypsin cobram quem ativa as pró-enzimas", "ak1482115326502": "ganho: componente aquoso estimulado pela secretina (lâmina 3, ducto); a cópia viva 1482021886990 cobra a função da secretina sobre o HCO3−, mesma resposta em outro alvo", "ak1482115290110": "ganho: fluxo alto dá HCO3− alto; 1482115284201 cobra o lado do Cl− em fluxo baixo, o par do mesmo gráfico com lacunas diferentes", "ak1472673129980": "ganho: efeito clínico das resinas sobre o LDL plasmático; k-sequestrante cobra o elo FGF19 → síntese → captação de LDL do exercício", "ak1482115395969": "ganho: a bile como via de excreção do colesterol (exercício da lâmina 7); 1472673075971 cobra a origem dos ácidos biliares e 1472673105758 o esgotamento pelas resinas", "ak1472673105758": "ganho: resinas esgotam o colesterol hepático ao forçar nova síntese (exercício da lâmina 7), relação diferente da origem (1472673075971)",}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
@@ -316,3 +332,15 @@ ESCOPO = {"objetivo": "Secreção pancreática (ácino e ducto, fases, proteçã
           "centrais": [("pilares", *[c["key"] for c in CARDS if str(c.get("motivo", "")).startswith("V-")])],
           "exemplos": [], "outras_aulas": ["Secreção gástrica", "Digestão e absorção dos nutrientes", "Anatomia 11 Fígado, pâncreas e vias biliares"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+REESCRITA_MOTIVOS.setdefault("ak1482115337224", {})["Extra"] = "retirada a figura da célula parietal gástrica (outra aula); fica só a figura da regulação da secreção pancreática, que mostra o alvo"
+
+for _c in CARDS:
+    if _c["key"] == "ak1472673168254":
+        _c.setdefault("fields_override", {})["Extra"] = "- Fewer bile acids in the lumen means fewer micelles to absorb fat"
+        _c.pop("extra_add", None)
+REESCRITA_MOTIVOS.setdefault("ak1472673168254", {})["Extra"] = "Extra original trazia varfarina (Step 2, outra aula); fica só o porquê ligado à aula"
+for _c in CARDS:
+    if _c.get("kind") == "compartilhado" or str(_c.get("key", "")).startswith("sh-"):
+        for _f in ("Text", "Extra", "Front", "Back"):
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {}).setdefault(_f, "cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida")

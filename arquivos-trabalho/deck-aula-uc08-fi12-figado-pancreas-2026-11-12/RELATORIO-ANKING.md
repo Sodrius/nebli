@@ -4,7 +4,7 @@ Comparação com a fonte capturada no build. IDs de origem preservados.
 
 ## ak1482359635387 — fonte 1482359635387
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -23,12 +23,23 @@ Secondary to decreased bicarbonate secretion<br><br><img src="7ca52b7c873f4ecb16
 ```
 Depois:
 ```html
-Secondary to decreased bicarbonate secretion<br><br><img src="7ca52b7c873f4ecb1615748b16d3c7ec.webp" width="1000px"><br><br>- Without pancreatic bicarbonate the acid chyme is not neutralized
+- Without pancreatic bicarbonate the acid chyme is not neutralized<br><br>Secondary to decreased bicarbonate secretion<br><br><img style="width:100%;max-width:850px;height:auto" src="7ca52b7c873f4ecb1615748b16d3c7ec.webp" width="1000px">
 ```
 
 ## ak1482115337224 — fonte 1482115337224
 
-**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+**Text** — lacuna com tags sub/sup contava como 4 palavras; mesmo conteúdo em texto simples e contexto da célula acinar
+
+Antes:
+```html
+<div><div>Which <u>second messenger</u> is released upon binding of <b>cholecystokinin</b> to <b>CCK</b><sub><b>A</b></sub> receptors?</div><br><div>{{c1::IP<sub>3</sub>/Ca<sup>2+</sup>}}</div></div>
+```
+Depois:
+```html
+Which <u>second messenger</u> is released when <b>cholecystokinin</b> binds CCK<sub>A</sub> receptors on acinar cells?<br><br>{{c1::IP3/Ca2+}}
+```
+
+**Extra** — retirada a figura da célula parietal gástrica (outra aula); fica só a figura da regulação da secreção pancreática, que mostra o alvo
 
 Antes:
 ```html
@@ -36,12 +47,12 @@ Antes:
 ```
 Depois:
 ```html
-<img src="e14118bcde21d62b514b133df69b1226.png" width="400"><img src="f826f724045847ea9be8a5b2c440a5d4.png" width="400"><br><br>- Acetylcholine uses the same Ca2+ pathway on acinar cells
+- Acetylcholine uses the same Ca2+ pathway on acinar cells<br><br><img style="width:100%;max-width:850px;height:auto" src="e14118bcde21d62b514b133df69b1226.png">
 ```
 
 ## ak1482115420919 — fonte 1482115420919
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -52,9 +63,20 @@ Depois:
 <div><u>Pancreatic</u> and <u>salivary</u> {{c1::α-amylases}} hydrolyze 1,4-glycosidic bonds in {{c2::starch}}</div>
 ```
 
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+<img src="4a8ba294e04f55662e07c7bfb3f43ed7.png" width="400">
+```
+Depois:
+```html
+- It makes maltose and limit dextrins; brush-border enzymes finish the job<br><br><img style="width:100%;max-width:850px;height:auto" src="4a8ba294e04f55662e07c7bfb3f43ed7.png">
+```
+
 ## ak1482115326502 — fonte 1482115326502
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -65,17 +87,46 @@ Depois:
 <div>Release of the <b>aqueous (HCO<sub>3</sub><sup>-</sup>) component</b> of <u>pancreatic secretion</u> is <i>primarily</i> stimulated by {{c1::secretin}}</div>
 ```
 
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+- High pH keeps zymogens inactive<br><br>- Release of the <b>enzymatic component</b> of <u>pancreatic secretion</u> is <i>primarily</i> stimulated by <b>cholecystokinin (CCK)</b>
+```
+Depois:
+```html
+- High pH keeps zymogens inactive<br><br>- Release of the <b>enzymatic component</b> of <u>pancreatic secretion</u> is <i>primarily</i> stimulated by <b>cholecystokinin (CCK)</b><br><br>- Acid chyme releases secretin, which reaches the ducts through the blood
+```
+
 ## ak1482115329490 — fonte 1482115329490
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+<img src="e14118bcde21d62b514b133df69b1226.png" width="400">
+```
+Depois:
+```html
+- cAMP opens CFTR in the duct cell, which drives bicarbonate secretion<br><br><img style="width:100%;max-width:850px;height:auto" src="e14118bcde21d62b514b133df69b1226.png">
+```
 
 ## ak1482115311272 — fonte 1482115311272
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+<img src="e351f71ed8f9121ca7591e63640f113b.png" width="400"><br><br><img src="bb27ac6c7b99423e8b4410199fc1dee8.png" width="400">
+```
+Depois:
+```html
+- Cl− is exchanged for HCO3−, so the juice loses chloride as it gains bicarbonate<br><br><img style="width:100%;max-width:850px;height:auto" src="e351f71ed8f9121ca7591e63640f113b.png"><br><br><img style="width:100%;max-width:850px;height:auto" src="bb27ac6c7b99423e8b4410199fc1dee8.png">
+```
 
 ## ak1482115280312 — fonte 1482115280312
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -94,12 +145,12 @@ vs. <b>saliva</b> which is <u>isotonic</u> at the start, but <u>hypotonic</u> at
 ```
 Depois:
 ```html
-vs. <b>saliva</b> which is <u>isotonic</u> at the start, but <u>hypotonic</u> at secretion<br><br><img src="b174b6f7d0bbf0bc445f42427aa130f1.png" width="600"><br><br>- Ducts add water with the ions, so tonicity matches plasma
+- Ducts add water with the ions, so tonicity matches plasma<br><br>vs. <b>saliva</b> which is <u>isotonic</u> at the start, but <u>hypotonic</u> at secretion<br><br><img style="width:100%;max-width:850px;height:auto" src="b174b6f7d0bbf0bc445f42427aa130f1.png">
 ```
 
 ## ak1482115284201 — fonte 1482115284201
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -110,9 +161,20 @@ Depois:
 <div>At <u>{{c2::low}}</u> flow rates, the <b>pancreatic secretions</b> have <u>high</u> {{c1::Cl<sup>-</sup>}} concentration</div>
 ```
 
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+<b><u>L</u></b>ow f<b><u>L</u></b>ow = High "ch<b><u>L</u></b>o" (Ch<u><b>L</b></u>oride)<br><br><img src="b174b6f7d0bbf0bc445f42427aa130f1.png" width="600">
+```
+Depois:
+```html
+- At low flow little bicarbonate is exchanged, so chloride stays high<br><br><b><u>L</u></b>ow f<b><u>L</u></b>ow = High "ch<b><u>L</u></b>o" (Ch<u><b>L</b></u>oride)<br><br><img style="width:100%;max-width:850px;height:auto" src="b174b6f7d0bbf0bc445f42427aa130f1.png">
+```
+
 ## ak1482115290110 — fonte 1482115290110
 
-**Text** — PENDENTE: justificar alteração
+**Text** — a frente mostrava high visível ao lado da lacuna c2 (resposta entregue)
 
 Antes:
 ```html
@@ -120,7 +182,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>At <u>{{c2::high}}</u> flow rates, the <b>pancreatic secretions</b> have <u>high</u> {{c1::HCO<sub>3</sub><sup>-</sup>}} concentration</div>
+At <u>{{c2::high}}</u> flow rates, <b>pancreatic secretions</b> are rich in {{c1::HCO<sub>3</sub><sup>-</sup>}}
 ```
 
 **Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
@@ -131,12 +193,12 @@ Antes:
 ```
 Depois:
 ```html
-<b><u>H</u></b>igh "p<b><u>H</u></b>low" = <b><u>H</u></b>igh "<b><u>H</u></b>co" (<u><b>H</b></u>CO<sub>3</sub><sup>-</sup>)<br><br><img src="b174b6f7d0bbf0bc445f42427aa130f1.png" width="650"><br><br>- Secretin speeds the duct exchange, so HCO3− rises as Cl− falls
+- Secretin speeds the duct exchange, so HCO3− rises as Cl− falls<br><br><b><u>H</u></b>igh "p<b><u>H</u></b>low" = <b><u>H</u></b>igh "<b><u>H</u></b>co" (<u><b>H</b></u>CO<sub>3</sub><sup>-</sup>)<br><br><img style="width:100%;max-width:850px;height:auto" src="b174b6f7d0bbf0bc445f42427aa130f1.png">
 ```
 
 ## ak1474670595105 — fonte 1474670595105
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -155,16 +217,25 @@ Antes:
 ```
 Depois:
 ```html
-<img src="68687a4508ee18bf8c96e042bb5e33e7.webp" style="font-style: italic;" width="720"><br><br><img src="57415c3098c611047896481565fb6256.webp" width="700px"><br><br>- A defective CFTR in duct cells lowers bicarbonate and water, so thick juice plugs the ducts
+- A defective CFTR in duct cells lowers bicarbonate and water, so thick juice plugs the ducts<br><br><img src="68687a4508ee18bf8c96e042bb5e33e7.webp" style="font-style: italic;"><br><br><img style="width:100%;max-width:850px;height:auto" src="57415c3098c611047896481565fb6256.webp" width="700px">
 ```
 
 ## ak1482021861281 — fonte 1482021861281
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- CCK alone gives little bicarbonate, but it amplifies the secretin effect
+```
 
 ## ak1482115492876 — fonte 1482115492876
 
-**Text** — PENDENTE: justificar alteração
+**Text** — lacuna de 3+ palavras com o sinônimo; o sinônimo sai da lacuna e fica visível
 
 Antes:
 ```html
@@ -172,7 +243,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><b>Trypsinogen</b> is converted to <b>trypsin</b> via {{c1::enteropeptidase <span style="font-style: italic;">(</span><b style="font-style: italic;">enterokinase<span style="font-style: italic;">)</span>}}, a brush-border enzyme on duodenal and jejunal mucosa</div>
+<b>Trypsinogen</b> is converted to <b>trypsin</b> by {{c1::enteropeptidase}} (enterokinase), a brush-border enzyme on duodenal and jejunal mucosa
 ```
 
 **Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
@@ -183,12 +254,12 @@ Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorpt
 ```
 Depois:
 ```html
-Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img src="572302ac92e9226fee3d992f84c72478.webp" width="1176"><br><br>- Activation only starts in the duodenum, away from the pancreas
+- This keeps protein digestion away from the pancreas itself<br><br>Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img style="width:100%;max-width:850px;height:auto" src="572302ac92e9226fee3d992f84c72478.webp">
 ```
 
 ## ak1482971291518 — fonte 1482971291518
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -207,10 +278,21 @@ Antes:
 ```
 Depois:
 ```html
-<b>- Injury to parenchyma</b> or <b>ductal obstruction</b> (impairs blood flow) causes <u>acinar cell dysfunction</u>, which causes intra-acinar trypsinogen activation → activation/release of other pancreatic autodigestive enzymes<br><br>- This card was restructured to add trypsinogen as the primary enzyme that is activated to form trypsin (March 2026)<br><br><img src="572302ac92e9226fee3d992f84c72478.webp" width="1176"><br><br><img src="d1910c9148f9198e031efcdf3e607bef.webp" width="950"><br><br>- Alcohol or a gallstone in the duct can trigger activation inside the gland
+- Alcohol or a gallstone in the duct can trigger activation inside the gland<br><br><b>- Injury to parenchyma</b> or <b>ductal obstruction</b> (impairs blood flow) causes <u>acinar cell dysfunction</u>, which causes intra-acinar trypsinogen activation → activation/release of other pancreatic autodigestive enzymes<br><br>- This card was restructured to add trypsinogen as the primary enzyme that is activated to form trypsin (March 2026)<br><br><img style="width:100%;max-width:850px;height:auto" src="572302ac92e9226fee3d992f84c72478.webp"><br><br><img style="width:100%;max-width:850px;height:auto" src="d1910c9148f9198e031efcdf3e607bef.webp">
 ```
 
 ## ak1482115342571 — fonte 1482115342571
+
+**Text** — a lacuna era Bile, entregue por bile salts na mesma frase; passa a cobrar o componente principal (bile acids) da lâmina 6
+
+Antes:
+```html
+<div>{{c1::Bile}} is composed of bile salts, phospholipids, cholesterol, bilirubin, water, and ions</div>
+```
+Depois:
+```html
+<b>Bile</b> solids are mostly {{c1::bile acids}}, then phospholipids, cholesterol and a little bilirubin
+```
 
 **Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
 
@@ -220,7 +302,7 @@ Antes:
 ```
 Depois:
 ```html
-- Bile acids are about two-thirds of bile solids, then phospholipids and cholesterol
+- About 67% bile acids, 22% phospholipids, 4% cholesterol, 4.5% protein
 ```
 
 ## ak1482115388869 — fonte 1482115388869
@@ -238,11 +320,20 @@ Depois:
 
 ## ak1472673075971 — fonte 1472673075971
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- 7α-hydroxylase (CYP7A1) is the first and rate-limiting step
+```
 
 ## ak1482115348463 — fonte 1482115348463
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -253,13 +344,33 @@ Depois:
 <div>In the liver, <b>bile acids</b> are <u>conjugated</u> to the amino acids {{c1::glycine}} or {{c1::taurine}} to form {{c3::bile salts}}</div>
 ```
 
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- Conjugation keeps them ionized in the gut, so they stay in the lumen until the ileum
+```
+
 ## ak1482115351278 — fonte 1482115351278
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+Bile salts have a decreased pK, which favors the A<sup>-</sup> form in the alkaline duodenum
+```
+Depois:
+```html
+Bile salts have a decreased pK, which favors the A<sup>-</sup> form in the alkaline duodenum<br><br>- Ionized bile salts cannot cross the jejunal membrane passively
+```
 
 ## ak1482115395969 — fonte 1482115395969
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -270,17 +381,46 @@ Depois:
 <div>One function of <b>bile</b> is <u>excretion</u> of {{c1::cholesterol}} and bilirubin</div>
 ```
 
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+Body's primary means of eliminating cholesterol
+```
+Depois:
+```html
+Body's primary means of eliminating cholesterol<br><br>- Bile is the main route to remove cholesterol from the body
+```
+
 ## ak1482021846216 — fonte 1482021846216
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+Facilitates ejection of bile from the gallbladder into the small intestine
+```
+Depois:
+```html
+Facilitates ejection of bile from the gallbladder into the small intestine<br><br>- Relaxing the sphincter lets bile and pancreatic juice enter the duodenum
+```
 
 ## ak1482021894404 — fonte 1482021894404
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+
+Antes:
+```html
+Also causes increased pancreatic bicarbonate secretion, alkalinizing bile
+```
+Depois:
+```html
+Also causes increased pancreatic bicarbonate secretion, alkalinizing bile<br><br>- Secretin acts on the bile duct cells, adding bicarbonate-rich fluid (choleretic)
+```
 
 ## ak1472673086434 — fonte 1472673086434
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -299,7 +439,7 @@ Antes:
 ```
 Depois:
 ```html
-<img src="c56059cd90517751e9304c7dfd9429a0.png" width="400"><br><br>- The pool recirculates several times a day; only a small fecal loss is replaced by new synthesis
+- The pool recirculates several times a day; only a small fecal loss is replaced by new synthesis<br><br><img style="width:100%;max-width:850px;height:auto" src="c56059cd90517751e9304c7dfd9429a0.png">
 ```
 
 ## ak1482115382071 — fonte 1482115382071
@@ -315,9 +455,9 @@ Allows for high concentration of bile salts along the <u>entire</u> small intest
 ```
 Depois:
 ```html
-Allows for high concentration of bile salts along the <u>entire</u> small intestine, maximizing lipid digestion/absorption; loss of the terminal ileum (e.g., <b>Crohn</b>) results in <u>fat malabsorption</u><br><br>
+- A Na+-coupled transporter (ASBT) takes them up there<br><br>Allows for high concentration of bile salts along the <u>entire</u> small intestine, maximizing lipid digestion/absorption; loss of the terminal ileum (e.g., <b>Crohn</b>) results in <u>fat malabsorption</u><br><br>
 
-<img src="c56059cd90517751e9304c7dfd9429a0.png" width="400"><br><br>- A Na+-coupled transporter (ASBT) takes them up there
+<img style="width:100%;max-width:850px;height:auto" src="c56059cd90517751e9304c7dfd9429a0.png">
 ```
 
 ## ak1482115391361 — fonte 1482115391361
@@ -335,7 +475,7 @@ Depois:
 
 ## ak1472673094113 — fonte 1472673094113
 
-**Text** — PENDENTE: justificar alteração
+**Text** — lacuna com o exemplo entre parênteses; o exemplo fica visível fora da lacuna
 
 Antes:
 ```html
@@ -343,10 +483,10 @@ Antes:
 ```
 Depois:
 ```html
-<div>{{c1::Bile acid resins (e.g., cholestyramine)}} bind <b>bile acids</b> in the intestinal lumen, <u>preventing</u> absorption and recycling to the liver<br></div>
+{{c1::Bile acid resins}} (e.g., cholestyramine) bind <b>bile acids</b> in the intestinal lumen, <u>preventing</u> absorption and recycling to the liver
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
 
 Antes:
 ```html
@@ -354,10 +494,21 @@ Cationic resins<br><br><img src="8e6a46b1beb08d60af857d404a50dd53.jpg" width="55
 ```
 Depois:
 ```html
-Cationic resins<br><br><img src="8e6a46b1beb08d60af857d404a50dd53.jpg" width="553" style="width: 1017.38px;">
+- Bound bile acids are lost in the stool instead of returning to the liver<br><br>Cationic resins<br><br><img src="8e6a46b1beb08d60af857d404a50dd53.jpg" style="width: 1017.38px;">
 ```
 
 ## ak1472673105758 — fonte 1472673105758
+
+**Text** — negrito numa oração inteira; destaque reduzido ao sujeito
+
+Antes:
+```html
+<div><b>Bile acid resins</b> (e.g., cholestyramine) <u>interrupt</u> bile acid recycling and <b>promote synthesis of new bile acids</b>, depleting liver {{c1::cholesterol}} stores<br></div>
+```
+Depois:
+```html
+<b>Bile acid resins</b> (e.g., cholestyramine) <u>interrupt</u> bile acid recycling and promote synthesis of new bile acids, depleting liver {{c1::cholesterol}} stores
+```
 
 **Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
 
@@ -370,22 +521,9 @@ Depois:
 - Without FGF19 feedback the liver keeps converting cholesterol into bile acids
 ```
 
-## ak1472673114787 — fonte 1472673114787
-
-**Text** — PENDENTE: justificar alteração
-
-Antes:
-```html
-<div><b>Bile acid resins</b> (e.g., cholestyramine) indirectly {{c1::<u>increase</u>}} <i>HMG-CoA reductase</i> activity and thus {{c1::<u>increase</u>}} cholesterol synthesis by the liver<br></div>
-```
-Depois:
-```html
-<div><b>Bile acid resins</b> (e.g., cholestyramine) indirectly {{c1::increase}} <i>HMG-CoA reductase</i> activity and thus {{c1::increase}} cholesterol synthesis by the liver<br></div>
-```
-
 ## ak1472673121602 — fonte 1472673121602
 
-**Text** — PENDENTE: justificar alteração
+**Text** — negrito retirado de dentro das lacunas (padrão do MODELOS-AUTORAL C1), conteúdo igual ao AnKing
 
 Antes:
 ```html
@@ -409,15 +547,20 @@ Depois:
 
 ## ak1472673129980 — fonte 1472673129980
 
-Sem alteração nos campos de conteúdo.
+**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
 
-## ak1472672275670 — fonte 1472672275670
+Antes:
+```html
 
-Sem alteração nos campos de conteúdo.
+```
+Depois:
+```html
+- More LDL receptors on the hepatocyte clear LDL from the blood
+```
 
 ## ak1472673168254 — fonte 1472673168254
 
-**Text** — PENDENTE: justificar alteração
+**Text** — lacuna c2 com a lista entre parênteses e negrito dentro do cloze; lista visível, sem negrito na lacuna
 
 Antes:
 ```html
@@ -425,7 +568,18 @@ Antes:
 ```
 Depois:
 ```html
-<div><b>Bile acid resins</b> can lead to {{c1::steatorrhea}}, which may <u>impair</u> the absorption of {{c2::fat-soluble vitamins (A, D, E, K)}}<br></div>
+<b>Bile acid resins</b> can lead to {{c1::steatorrhea}}, which may <u>impair</u> the absorption of {{c2::fat-soluble vitamins}} (A, D, E, K)
+```
+
+**Extra** — Extra original trazia varfarina (Step 2, outra aula); fica só o porquê ligado à aula
+
+Antes:
+```html
+<div>Watch for excess anti-coagulation in patients on warfarin (thus also exacerbated with vitamin K deficiency)</div>
+```
+Depois:
+```html
+- Fewer bile acids in the lumen means fewer micelles to absorb fat
 ```
 
 ## sh-1790999836353 — fonte 1482021911657
@@ -434,7 +588,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1790999836180 — fonte 1482021883479
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -445,7 +599,7 @@ Depois:
 <div><b>Secretin</b> is secreted from {{c1::<b>S</b>}}<b> cells</b> in the {{c2::<b>duodenum</b>}}</div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -458,7 +612,7 @@ Depois:
 
 ## sh-1790999836655 — fonte 1482021864452
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -469,7 +623,7 @@ Depois:
 <div data-nebli-organizacao="true"><b>GI hormones: release stimuli</b><br><br>Peptides and distension in the <b>stomach</b>: {{c1::gastrin}}<br><b>Acid</b> in the duodenum: {{c1::secretin}}<br><b>Fat and amino acids</b> in the duodenum: {{c1::CCK}}</div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -482,7 +636,7 @@ G cells release gastrin, which promotes gastric acid secretion. Duodenal S cells
 
 ## sh-1790999836479 — fonte 1482021827543
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -493,7 +647,7 @@ Depois:
 <div><div><b>Cholecystokinin</b> (CCK)<b> </b>is secreted from {{c1::<b>I</b>}}<b> cells</b> in the {{c2::<b>duodenum</b>}} and the {{c2::<b>jejunum</b>}} </div></div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -510,7 +664,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792659601976 — fonte 1482115296382
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -527,7 +681,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792659602727 — fonte 1482021831523
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -540,7 +694,7 @@ Acts on <b>neural muscarinic pathways</b> to cause pancreatic secretion<br><br>-
 
 ## sh-1791000305327 — fonte 1482115442644
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -551,7 +705,7 @@ Depois:
 Pancreatic α-amylase is secreted in its {{c1::<b>active</b>}} form.
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -568,7 +722,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792659602228 — fonte 1482115305907
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -585,7 +739,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792659602475 — fonte 1482115316095
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -598,7 +752,7 @@ Secretin is the main hormonal stimulus for pancreatic ductal bicarbonate secreti
 
 ## sh-1791000307300 — fonte 1482115500165
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -615,7 +769,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791000307677 — fonte 1482115504921
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -628,7 +782,7 @@ Depois:
 
 ## sh-1791000307927 — fonte 1482115509710
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -641,7 +795,7 @@ Depois:
 
 ## sh-1791000308052 — fonte 1482115513922
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -662,7 +816,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1792659606225 — fonte 1482115360476
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -675,7 +829,7 @@ Depois:
 
 ## sh-1791000309302 — fonte 1482115357618
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -688,7 +842,7 @@ Emulsification makes small droplets so lipase has more surface to work on
 
 ## sh-1791000310050 — fonte 1482115554891
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -701,7 +855,7 @@ e.g., cholesterol, monoglycerides, free fatty acids<br><br><img src="341242f96d2
 
 ## sh-1791000310176 — fonte 1482115562039
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -714,7 +868,7 @@ Depois:
 
 ## sh-1792713407129 — fonte 1482115393714
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -725,7 +879,7 @@ Depois:
 A <b>bile</b> auxilia a digestão e a absorção de {{c1::lipídios}}.
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -738,7 +892,7 @@ Thus bile is important in absorption of <b>fat-soluble vitamins</b><i> </i><br><
 
 ## sh-1792713406870 — fonte 1482115362763
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -749,7 +903,7 @@ Depois:
 Qual <b>órgão armazena e concentra a bile</b>? {{c1::Vesícula biliar}}.
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -762,7 +916,7 @@ Depois:
 
 ## sh-1791000309066 — fonte 1482115365440
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -779,7 +933,7 @@ Sem alteração nos campos de conteúdo.
 
 ## sh-1791000313527 — fonte 1476583124449
 
-**Text** — PENDENTE: justificar alteração
+**Text** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html
@@ -790,7 +944,7 @@ Depois:
 <div>Absorption of <b>fat-soluble vitamins</b> is <u>dependent</u> on the <b>intact</b> {{c2::<b>ileum</b>}}, {{c2::<b>pancreatic</b>}} <b>secretions</b>, and {{c2::<b>bile</b>}} <b>emulsification</b></div>
 ```
 
-**Extra** — PENDENTE: justificar alteração
+**Extra** — cópia NEBLI viva associada de outra aula; a diferença para o AnKing vem da edição feita na aula de origem (tradução, negrito ou verso) e não foi alterada nesta corrida
 
 Antes:
 ```html

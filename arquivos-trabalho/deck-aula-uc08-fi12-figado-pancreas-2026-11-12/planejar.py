@@ -16,7 +16,7 @@ PASSOS = [
  ("Célula acinar: enzimas", "3", [
   ("p2-1", "explicar", "CCK e acetilcolina estimulam a célula acinar por receptores Gq que elevam o Ca2+ intracelular.", "lâmina 3; Aires p.927", ["acinar"], "k-acinar-ca"),
   ("p2-2", "organizar", "Enzimas pancreáticas por substrato: α-amilase (amido), lipase e colesterol-éster-hidrolase (gordura), proteases (proteína).", "lâmina 3; Aires p.931", ["amylase"], "k-enzimas-substrato"),
-  ("p2-3", "distinguir", "Amilase e lipase saem ativas; as proteases, fosfolipase A2 e colipase saem como pró-enzimas.", "lâmina 3; Aires p.931", ["trypsinogen"], "k-zimogenios"),
+  ("p2-3", "distinguir", "Amilase e lipase saem ativas; as proteases, fosfolipase A2 e colipase saem como pró-enzimas.", "lâmina 3; Aires p.931", ["inactive"], "k-zimogenios"),
   ("p2-4", "explicar", "Colipase é cofator que ancora a lipase na gotícula de gordura recoberta por sais biliares.", "lâmina 3; Aires p.931", ["colipase"], "k-colipase"),
   ("p2-5", "decorar", "Tripsina, quimotripsina e elastase são endopeptidases; carboxipeptidase é exopeptidase.", "lâmina 3; Aires p.931", ["endopeptidase"], "k-endo-exo"),
  ]),
@@ -30,15 +30,16 @@ PASSOS = [
  ]),
  ("Fases da secreção pancreática", "3", [
   ("p4-1", "organizar", "Fases cefálica, gástrica e intestinal respondem por 10%, 10% e 80% da secreção pancreática.", "lâmina 3", ["intestinal"], "k-fases-pancreas"),
-  ("p4-2", "explicar", "A fase cefálica é vagal (acetilcolina) e predominantemente enzimática; a intestinal é hormonal (secretina e CCK).", "Aires p.932–933", ["vagal"], "k-fase-cefalica"),
+  ("p4-2", "distinguir", "A fase cefálica é vagal (acetilcolina) e predominantemente enzimática; a intestinal é hormonal (secretina e CCK).", "Aires p.932–933", ["vagal"], "k-fase-cefalica"),
   ("p4-3", "explicar", "Secretina e CCK se potencializam: juntas produzem mais bicarbonato que a soma das duas separadas.", "Aires p.933", ["potentiat"], "k-potencializacao"),
  ]),
  ("Por que o pâncreas não se autodigere", "4", [
   ("p5-1", "explicar", "As proteases ficam inativas como zimogênios em grânulos de membrana impermeável.", "lâmina 4 (exercício); Aires p.935", ["zymogen"], "k-graos-zimogenio"),
-  ("p5-2", "explicar", "O inibidor de tripsina, armazenado nos grânulos, bloqueia a tripsina ativada precocemente.", "lâminas 3–4; Aires p.932, 935", ["trypsin inhibitor"], "k-inibidor-tripsina"),
+  ("p5-2", "explicar", "O inibidor de tripsina, armazenado nos grânulos, bloqueia a tripsina ativada precocemente.", "lâminas 3–4; Aires p.932, 935", ["trypsin"], "k-inibidor-tripsina"),
   ("p5-3", "explicar", "A enteropeptidase da borda em escova duodenal ativa o tripsinogênio em tripsina.", "lâmina 4; Aires p.931", ["enteropeptidase"], "k-enteropeptidase"),
   ("p5-4", "explicar", "A tripsina ativa as demais pró-enzimas, numa cascata que só começa no duodeno.", "lâmina 4; Aires p.931", ["trypsin"], "k-tripsina-ativa-outras"),
   ("p5-5", "e-se", "Tripsina ativada dentro do pâncreas (álcool, cálculo no ducto) causa pancreatite aguda.", "lâmina 4; Aires p.934", ["pancreatitis"], "k-pancreatite"),
+  ("p5-6", "explicar", "Uma H+-ATPase acidifica os vacúolos de condensação, e o pH baixo mantém as proteases inativas.", "lâmina 3; exercício da lâmina 4; Aires p.936", ["low pH"], "k-h-atpase"),
  ]),
  ("Bile: composição e síntese dos ácidos biliares", "6", [
   ("p6-1", "decorar", "A bile é principalmente ácidos biliares (67%), depois fosfolipídio (22%) e colesterol (4%), cerca de 900 mL/dia.", "lâmina 6; Aires p.937", ["bile acids"], "k-composicao-bile"),
@@ -46,25 +47,28 @@ PASSOS = [
   ("p6-3", "decorar", "Os ácidos biliares primários são o cólico e o quenodesoxicólico.", "lâmina 6; Aires p.940", ["cholic"], "k-primarios"),
   ("p6-4", "explicar", "Conjugados com taurina ou glicina, os ácidos biliares ficam ionizados e solúveis (sais biliares).", "lâmina 6; Aires p.940–941", ["glycine"], "k-conjugacao"),
   ("p6-5", "explicar", "Os sais biliares formam micelas que emulsificam a gordura e a levam à borda em escova.", "Aires p.935, 941", ["micelle"], "k-micelas"),
-  ("p6-6", "explicar", "Bactérias do intestino desidroxilam os primários em secundários (desoxicólico, litocólico).", "lâmina 6; Ninja Nerd; Aires p.940", ["deoxycholic"], "k-secundarios"),
+  ("p6-6", "e-se", "Bactérias do intestino desidroxilam os primários em secundários (desoxicólico, litocólico).", "lâmina 6; Ninja Nerd; Aires p.940", ["deoxycholic"], "k-secundarios"),
  ]),
  ("Bile: transporte, vesícula e regulação", "6", [
   ("p7-1", "explicar", "A BSEP bombeia ativamente (ATP) os sais biliares do hepatócito para o canalículo.", "lâmina 6; Aires p.939", ["BSEP"], "k-bsep"),
   ("p7-2", "explicar", "A vesícula guarda a bile entre as refeições e a concentra absorvendo água e íons: de isotônica a hipertônica.", "lâmina 6; Aires p.943", ["gallbladder"], "k-vesicula-concentra"),
   ("p7-3", "distinguir", "A CCK contrai a vesícula e relaxa o esfíncter de Oddi (colagogo); a secretina aumenta o volume aquoso da bile (colerético).", "lâmina 6; Aires p.939, 942", ["cholagogue"], "k-colagogo-colerético"),
   ("p7-4", "explicar", "Os próprios sais biliares que voltam ao fígado estimulam a secreção de bile (efeito colerético dos sais).", "Aires p.940, 943", ["choleretic"], "k-sais-coleretico"),
+  ("p7-5", "decorar", "O fígado secreta cerca de 900 mL de bile por dia; metade vai à vesícula, que guarda só uns 50 mL.", "lâmina 6; Aires p.939", ["900 mL"], "k-volumes-bile"),
  ]),
  ("Circulação êntero-hepática e FXR/FGF19", "6", [
   ("p8-1", "explicar", "Cerca de 95% dos sais biliares são reabsorvidos no íleo terminal pelo ASBT (cotransporte com Na+).", "lâmina 6; Aires p.941", ["ileum"], "k-asbt-ileo"),
   ("p8-2", "explicar", "Do enterócito do íleo os sais saem para o sangue portal pelo OST-α/β.", "lâmina 6", ["OST"], "k-ost"),
   ("p8-3", "explicar", "O hepatócito recapta os sais do sangue portal pelo NTCP (com Na+) e pelo OATP.", "lâmina 6; Aires p.938", ["NTCP"], "k-ntcp"),
   ("p8-4", "organizar", "Circulação êntero-hepática: fígado → BSEP → bile → duodeno → íleo (ASBT) → porta → hepatócito (NTCP).", "lâmina 6; Aires p.941–942", ["enterohepatic"], "k-entero-hepatica"),
-  ("p8-5", "explicar", "No íleo o ácido biliar ativa o FXR, que induz FGF19; o FGF19 chega ao fígado e reprime a CYP7A1.", "lâmina 6", ["FGF19"], "k-fxr-fgf19"),
+  ("p8-5", "e-se", "No íleo o ácido biliar ativa o FXR, que induz FGF19; o FGF19 chega ao fígado e reprime a CYP7A1.", "lâmina 6", ["FGF19"], "k-fxr-fgf19"),
   ("p8-6", "decorar", "O pool de sais biliares recircula de 4 a 12 vezes por dia; só 0,2–0,6 g/dia se perde nas fezes e é reposto.", "Aires p.941", ["recirculat"], "k-pool-ciclos"),
  ]),
  ("Sequestrante de sais biliares e colesterol", "7", [
-  ("p9-1", "e-se", "Bloquear a reabsorção de sais biliares tira o freio do FGF19 e aumenta a síntese hepática pela CYP7A1.", "lâmina 7 (exercício)", ["bile acid sequestrant"], "k-sequestrante-sintese"),
+  ("p9-1", "explicar", "Bloquear a reabsorção de sais biliares tira o freio do FGF19 e aumenta a síntese hepática pela CYP7A1.", "lâmina 7 (exercício)", ["FGF19"], "k-sequestrante-sintese"),
   ("p9-2", "e-se", "Para repor os sais perdidos o fígado consome colesterol, capta mais LDL e a colesterolemia cai.", "lâmina 7 (exercício)", ["LDL"], "k-sequestrante-colesterol"),
+  ("p9-4", "explicar", "Resinas ligam os ácidos biliares no lúmen e impedem que voltem ao fígado.", "lâmina 7 (exercício)", ["resins"], "k-resinas-ligam"),
+  ("p9-5", "explicar", "O hepatócito sem colesterol aumenta receptores de LDL e a HMG-CoA redutase.", "lâmina 7 (exercício)", ["LDL receptor"], "k-resinas-ldlr"),
   ("p9-3", "e-se", "Íleo terminal ressecado ou doente perde sais biliares: má absorção de gordura (esteatorreia) e diarreia.", "Aires p.943", ["steatorrhea"], "k-ileo-perda"),
  ]),
 ]
@@ -112,6 +116,8 @@ L += [{"fonte": "exercicio", "ref": "lâmina 4", "item": "Explicar por que o pâ
 for i in itens:
     if "Aires" in i[3]:
         L.append({"fonte": "livro", "ref": "Aires " + i[3].split("Aires ")[1].split(";")[0], "item": i[2], "cards": [i[5]]})
+L += [{"fonte": "prova", "ref": "Exercício lâmina 4 q1", "item": "Por que o pâncreas não se autodigere: zimogênios em grânulos, inibidor de tripsina, ativação só no duodeno", "cards": ["k-graos-zimogenio", "k-inibidor-tripsina", "k-enteropeptidase"]},
+      {"fonte": "prova", "ref": "Exercício lâmina 7 q2", "item": "Sequestrante de sais biliares: síntese hepática sobe sem FGF19 e a colesterolemia cai pela captação de LDL", "cards": ["k-sequestrante-sintese", "k-sequestrante-colesterol", "k-fxr-fgf19"]}]
 L += [{"fonte": "video", "ref": "Ninja Nerd Bile Synthesis", "item": "CYP7A1 é o passo limitante, inibido pelos ácidos biliares; conjugação e 7α-desidroxilação bacteriana", "cards": ["k-cyp7a1", "k-secundarios"]},
       {"fonte": "video", "ref": "Armando Pancreas", "item": "Células S liberam secretina com o ácido e células I liberam CCK com gordura e proteína", "cards": ["k-secretina-celula-s", "k-cck-celula-i"]}]
 json.dump({"_como": "F-20261112-CLAUDE-03 (v19): lista do que o deck tem que cobrir (E3); chaves k-* trocadas pelas reais na E5", "linhas": L},
