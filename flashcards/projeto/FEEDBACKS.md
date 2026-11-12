@@ -1490,3 +1490,151 @@ Davi, literal (11/11):
 > toma cuidado para não puxar coisas de outras aulas também: seja específico para a aula que está trtando, que no caso já tem transcrição e é a aula
 
 Aplicação: completar AN04 dentro do recorte da transcrição; seleção de estudo exige relação identificável em prova ou resumo de veterano, sem usar presença do órgão como licença para toda clínica. Cobertura completa e fila dessuspensa são conferidas separadamente. Imagens precisam mostrar o alvo perguntado. Sem começar outra aula antes de entregar esta.
+
+## F-20261111-CODEX-03 — farmacologia por aula, relatório AnKing, cards únicos e projeção
+
+Davi, literal (11/11):
+
+> quero que o deck seja principalmente anking, com poucos autorais
+> seja um deck de teoria, mas que ajude para a prática
+> tenha também conta, mas só conta que eu possa fazer de cabeça, relembrar fórmula ou compreender um assunto, não realmente parar e fazer conta na mão
+> quero que seja organizado de forma similar à apostila, mas com uns a mais do anking para algumas coisas, porque pode ser útil pros steps
+> quero realmente aprender esse conteúdo
+> ao invés de ir colocando fármacos específicos a cada deck aula, vamos fazer um deck só com os principais fármacos que preciso conhecer o mecanismo
+> o deck vai ser como nos outros, então, um deck aula por aula, mas com um deck aula extra com conteúdo dos principais fármacos
+> também quero que, a partir de agora, tenha sempre um relatório com o que do anking foi reescrito e porquê depois de criar cada deck. isso é importante que fique para vc e pro claude pras próximas.
+> também a quantidade de cards que deve aparecer nos títulos dos decks é a quantidade de cards diferentes
+> um card repetido entra só uma vez
+> cards de etimologia não tem entrado no deck
+> quero um add on que adicione um gráfico nas stats de cada deck, seguindo o padrão que já há nessa área, que adicione a seguinte informação:
+> fazendo a projeção do que já fizemos até aqui, quantos cards vc vai ter acumulados caso faça todas as revisões diárias em x tempo (vai até um ano, mostrando no mesmo esquema do gráfico future due)
+> vai servir para eu saber se devo fazer mais ou menos cards novos diariamente a fim de conseguir aguentar todas as revisões
+> quando for fazer deck da prova toda tem que ser aleatória a ordem dos cards novos e a revisão dos velhos tem que seguir o padrão que o deck nebli já segue (tipo, primeiro por mais antigos, depois sorteio…)
+> deixa o add-on pronto e o que for mudança de pipeline deixa pronto para as próximas vezes qeue eu pedir deck
+
+Esclarecimentos literais:
+
+> opde manter só o drive
+> etimologia é isso mesmo, quero 2 por dia só, mas quero que sempre enrte os dois como os dois primeiros
+
+Aplicação: plano e prompt em PLANO-FARMACO-2026-11-12; plano29/10 arquivado com hash. Molde v18 e gate relatorio_anking exigem diff e porquê. Add-on conta união por origem+ordinal no ramo e mantém irmãos. Estudo para prova usa novos aleatórios e revisão por vencimento. Gráfico empírico até365dias carregado e visto no Anki, sem modificar FSRS. Etimologia é rotina separada de2novos/dia primeiro na fila geral; foi retirada a interpretação anterior de associação obrigatória em cada aula.
+
+## F-20261112-CODEX-01 — comentários e Tabs completos; exemplares de verdade
+
+Davi, literal:
+
+> corrige todos os comentários e regera todos os tabs também
+> nos comentários, se atém bem aos exemplares
+> vc tem sempre lido todos os exemplares?
+
+Aplicação em andamento: rodada comentarios-2026-11-12, leitura integral dos quatro guias e confronto por tipo/operacão de recuperação, com hashes e exemplares concretos por proposta. Regeneração geral de Tabs explicitamente autorizada nesta rodada; depois das correções, atualizar os afetados. Não alegar leitura antiga que não esteja comprovada.
+
+## F-20261112-CLAUDE-01 — UC01 agora; decks prontos primeiro, revisão geral no fim partindo do que existe
+
+Davi, literal (12/11), depois de saber que toda a UC03 P1 já tem deck (v2 de 16–17/10):
+
+> vamos rodar uc01, então
+> vamos deixando os decks prontos, no final vamos revisar tudo para subir o nível conforme o pipeline que foi melhorando, mas daí a gnt nn precisa realmente começar do 0, opde partir de onde estava
+
+Aplicação: (1) fila atual = UC01 P1 na ordem do calendário (`banco/aulas_uc01.yml`), uma aula por vez pelo pipeline vigente, em sequência até Davi parar; deck novo de aula antiga entra suspenso (MEMORY §10). (2) Decks antigos (UC03 P1 v2 etc.) não são refeitos agora; a revisão geral no fim parte do deck vivo (preserva IDs/histórico) e só sobe o nível pelo pipeline atual — nunca recomeçar do zero. (3) Lâminas: Drive pessoal primeiro; aula sem slide na pasta pessoal usa a pasta da aula no Drive da turma (`TURMA 114/1º ano/UC01 - Fundamentos da Ciência Médica`).
+
+## F-20261112-CLAUDE-02 — parar; planejar a UC01; exemplares/anti lidos de verdade; decks com falta de informação
+
+Davi, literal (12/11), durante a E1 da UC01 Bioquímica 01:
+
+> para, não tô gostando
+> vamos planejar como será a criação de deck da uc01
+> também vamos ajustar para vc realmente conseguir ler o exemplares e antiexemplares sempre (pORQUE ELES SÃO OS ARQUIVOS MAIS IMPORTANTES PARA GUIAR OS AUTORAIS QUE SERÃO FEITOS)
+> também precisamos ajustar, porque os decks não tem tido tudo que deveriam, no geral falta info
+
+Estado: corrida `deck-aula-uc01-bq01-reacoes-quimicas-v2-2026-11-12` parada na E1 (fontes extraídas, nada registrado, nada instalado). Aplicação: em planejamento com Davi (ver chat de 12/11).
+
+> essa aula a gnt nn vai cobrir
+
+Aplicação: UC01 Bioquímica 01 Reações químicas fica fora da UC01 (sem deck). Corrida `deck-aula-uc01-bq01-reacoes-quimicas-v2-2026-11-12` arquivada como não usada.
+
+## F-20261112-CLAUDE-03 — leitura sem atalho, MODELOS-AUTORAL, lista do que cobrir no pipeline, limpeza do repo
+
+Davi, literal (12/11), respondendo às propostas 1–3:
+
+> TIRA ISSO DE PODER PULAR ESSA LEITURA PQ OUTRA CONVERSA LEU
+> ÓTIMO, PODE APLICAR A PROPOSTA 1 COM VÁRIOS EXEMPLARES, PARA TODA CONVERSA LER E SE GUIAR
+> PROPOSTA 2 É BOA E TEM QUE FAZER PARTE DO PIPELIEN, UMA LISTA COM TUDO QUE TEM QUE SABER, CONFORME AS FONTES, ISSO PDOE ESTAR MAIS INTEGRADO AO PIPELIEN QUE JÁ EXISTE, EM ALGUMA ESTPA. DEIXA ISSO FIXO NO PIPELINE, UM PLANEJAMENTO PRÉ-BUSCA DE CARDS, CONFORME A AULA, QUE COLOCA TUDO QUE O DCK TEM QUE COBRIR CONFORME AS VÁRIAS FONTES
+> isso tudo tem que entrar em todo o pipeline
+> sinto que estamos com excesso de arquivo e falta de direcionamento: inflamos os arquivos aqui do repo, o que tem atrapalhado, falta direcionament
+> planeja uma limpa de coisa inútil também
+
+> o modelos autoral tem que ser realmente amplo, abordar os vários tipos de feedback que já deixei no anki, sem ficar metendo migué e colocando pouca coisa
+> já deixei feedback de mt coisa, o que é essencial ser analisado pra toda conversa o claude saber fazer autoral em conteúdo, forma da indução e formatação (negrito, tamanho comentário e sublinhado)
+
+> tem que ter bem analisado para compreender realmente o que quero a partir do cross over de vários comentários, para identificar o que é bom, o que é ruim, o que quero
+> também coloca no pipelien como obrigatório que haja modelos apra autorais, a depender do que será ensinado, daí cada autoral é filho de um modelo já consolidado que eu já elogiei
+> modelos .  por tipo de card
+> identifica como fazer isso e apica
+
+> quero tirar burocracia do pipeline e deixar ele mais simples também, especialmente esse monte de arquivo que tá confuso e os gates, os quais tem que ser funcionais
+> também quero que sempre veja o meu drive pessoal para realmete observar o que há de arquivo fonte
+> também quero que as fontes todas que já enunciei (prova, material extra, bibliografia, slides...) sejam sempre cobertos para gerar o que tem que ser sabido da aula, indo com anking fisrt
+
+> quero melhroar qualidade, diminuindo gasto de token e deixando mais como quero
+
+## F-20261112-CLAUDE-04 — UC19 farmaco: tirar o deck-prova antigo e deixar fontes e qualidade prontas para rodar
+
+Davi, literal (12/11):
+
+> tira o deck prova antigo, ajuta o estado antigo e deixa tudo pronto para começar a rodar
+> daí deixa pronto todas as fontes e a garantia de que sairão com qualidade (formatação dos cards, completude e alta profundidade)
+
+Achado: a árvore UC19 inteira (441 notas/545 cards, 117 estudados) já tinha sido apagada da coleção entre 08/11 13h10 e 09/11 16h25, sem recibo de executor; restavam só etiquetas UC19 em 11 notas compartilhadas da UC03/UC08, removidas com recibo. Retrato do backup de 08/11 guardado. Aplicação: fontes por aula prontas em `arquivos-trabalho/uc19-farmaco-fontes-2026-11-12/` (Drive da turma e pessoal conferidos; compilados do NEBLI isolados como não-lâminas; OCR e páginas PNG; pptx convertidos; 360 questões/objetivos por aula). Qualidade: os gates gerais (formatação do vivo, cobertura por lâmina, matriz de fontes, profundidade, revisor) mais o gate duro novo `nebli/uc19_farmaco.py` com testes. Plano e MEMORY reescritos no lugar.
+
+
+> simplificar o pipeline é deixá-lo mais simples e direcionado para o objetivo: gerar o deck como já especifiquei, não ficar cumprindo metazinha
+
+Aplicação: proposta em `flashcards/projeto/PLANO-SIMPLIFICACAO-2026-11-12.md` (aguarda aprovação de Davi). Já aplicado (v19): leitura sem atalho, MODELOS-AUTORAL.md, autoral filho de modelo elogiado, lista do que cobrir congelada na E3.
+
+## F-20261112-CLAUDE-04 — estatísticas do add-on e projeção pelo uso real (pedidos que ficaram com o Codex sem cota)
+
+Davi, literal (12/11), colado de uma sessão do Codex que parou no limite de uso:
+
+> deixa a usabilidade do add on mais próxima à do que já há em stats, com formatação igual, poder passar o mouse por cima, designa mais inteligente
+> projeção de revisões pega o que já fiz, independente do que falei que ia fazer ou planejo, pega realmente me upadrão de uso e projeta pro futuro, me dando informações ssobre, especialmente quantas revisões por dia vou ter se mantiver esse padrõa de uso (não quantas revisões acumuladsa se parar de fazer, quantas revisões se eu continuar revisando todos os dias adequadamente e seguindo .  oque já faço
+> qualquer dúvida pergunta
+> adiciona isso ao plano / plano tem que ser mandado no chat, sucinto
+
+Aplicação: seção 6 do PLANO-SIMPLIFICACAO-2026-11-12.
+
+> v19 tem que ser bem ampla nas fontes, elas indicam realmente o que deve entrar, além de puxar os ankigns
+
+Aplicação: PLANO-SIMPLIFICACAO etapa 3 (passos 2–4) e gates 2–5: as fontes decidem o que entra; AnKing é puxado para cada item e das seções do assunto.
+
+> ótimo, vale para tudo
+> as conversas outras estão rodando, conversa com elas para que elas sigam fazendo o que pedi + o que vc está tentando fazer
+> não vai ter piloto, garante que funciona direto
+> só quero que vc ajuste que o que tem que ser simpels é cada vez ue eu pedir pra criar um deck
+> vc vai rodr isso quando as outras conversa acabarem
+
+Aplicação: plano APROVADO (vale para Claude e Codex). Sem corrida-piloto: testes de cada gate e do fluxo inteiro antes de liberar. O alvo da simplificação é o pedido de deck (“faz a aula X” → 5 passos). Execução começa quando as outras conversas terminarem; elas foram avisadas para seguir o que Davi pediu + as regras v19 já vigentes.
+
+> deixa o plano pronto para eu só pedir
+> roda a simplificação de pipeline, daí vc roda
+> vou deixar à noite
+> tem que manter e subir a qualidade, sem baixar ou perder coisa a cada vez que gerar o deck
+> garante isso, pensando bem no que quero
+
+> avisa as outras que elas podem continuar para fazer o que pedi sguindo os padrões de qualidade, daí quando eu quiser rodarei o plano de simplificar
+
+Aplicação: a reforma só roda quando Davi pedir (“roda a simplificação de pipeline”); sem congelamento das outras conversas, que seguem o que ele pediu com os padrões de qualidade (MODELOS-AUTORAL, autoral filho de modelo, lista de todas as fontes, AnKing primeiro).
+
+> por enquanto roda o ajuste de add on e o que não for mudança de pipeline só
+
+## F-20261112-CLAUDE-05 — UC07: rever os decks feitos, suspender o lateral, completar lacunas, nomes curtos sempre
+
+Davi, literal (12/11):
+
+> antes, volta vendo os decks já feitos e suspende o que nã ocabe para prova ou não está no resumo veteranos, tem mt coisa que é lateral
+> seja consciete para isso
+> dessuspende o que for realmente importante para essas coisas e identifica lacunas também
+> elmbra de sempre ir arrumando os clozes que vc achar e estiverem inadequados conforme o que já conversamos de padrão (tipo o da medula espinal)
+> o que for lacuna já complta
+
+Aplicação: seleção card a card contra provas e resumos de veteranos (não por palavra solta), suspensões pessoais de Davi preservadas, lacunas das provas completadas na mesma rodada (AnKing primeiro), nome mínimo dos IO corrigido sempre que encontrado (rótulo e seta regerados por `nebli.kenhub.renomear`). Recibo `arquivos-trabalho/uc07-selecao-2026-11-12/`.
