@@ -14,7 +14,7 @@ for f in ("fontes.json", "fontes-decl.json"):
     ev["youtube"] = [dict(C("canais/ninjanerd-bile-synthesis.txt", "Ninja Nerd, Bile Synthesis, inteiro em 12/11", "CYP7A1 limitante, conjugação, secundários bacterianos"), canal="Ninja Nerd", url="https://youtu.be/-L4i_2EHWQU"),
                      dict(C("canais/armando-pancreas.txt", "Armando Hasudungan, Pancreas, inteiro em 12/11", "células S e I, secretina e CCK"), canal="Armando Hasudungan", url="https://youtu.be/9TSt9IuozMg")]
     ev["caoc"] = NL("pasta da turma da UC08 (Fisiologia vazia), pasta pessoal (só o slide), sem material do CAOC para esta aula", "nenhum: as lâminas, os exercícios e o Aires cobrem a aula")
-    ev["veteranos"] = NL("pasta pessoal UC08 e Não compartilhar/Provas/UC08, pasta da turma (Material para Estudos só de anatomia)", "sem resumo de veterano da fisiologia hepatobiliar; lista do que cobrir vem das lâminas, exercícios e Aires")
+    ev["veteranos"] = [C("fontes/apostila-uc08.txt", "Apostila Guia UC08, Aula 7 pp. 28–30, inteira", "três defesas contra a autodigestão, ducto, fases, ácidos biliares, difusão × ASBT, FXR/FGF19, volumes da bile")]
     m = d.setdefault("materiais_uc", {})
     m[unicodedata.normalize("NFC", "Função hepatobiliar e metabolismo - aula 5.pdf")] = {"descartado": "é o próprio slide da aula, lido inteiro como fontes/slides.pdf"}
     json.dump(d, open(f, "w"), ensure_ascii=False, indent=1)

@@ -4,6 +4,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **12/11 — UC08 P2 Fisiologia: Função hepatobiliar e secreção pancreática ENTREGUE (Claude).** `NEBLI::UC08::P2::Fisiologia::Função hepatobiliar e secreção pancreática`: 54 cards novos (31 AnKing, 19 autorais) + 30 associados, 24 verdes/28 azuis/2 rosas; gates v19 126/126; revisor único 6 rodadas (completude ok com lâminas, exercícios, Aires e apostila guia Aula 7; 19/19 autorais; 48/48 verificador; formatação 19/19 no vivo). Grânulos de zimogênio puxados para reavaliação. Pendente: sync, Tab (Codex). Corrida `deck-aula-uc08-fi12-figado-pancreas-2026-11-12`.
 - **12/11 — REFORMA v20 APLICADA (Claude, nebli-34).** Pipeline em 5 passos (`nebli.fontes` → `nebli.lista` → montar → um revisor → instalar), 12 gates (`nebli/gates_v20.py`), leitura curta e inteira (MEMORY, MODELOS-AUTORAL, GUIA-4, pipeline), AnKing a serviço da aula, clínica ≤ 5% fora de aula clínica. Corridas abertas antes seguem pelos gates da versão delas. Desfazer: tag `pre-reforma-2026-11-12` + `python3 -m nebli.limpeza restaurar`.
 - **UC01 → UC02 (fila atual):** fila oficial em `flashcards/projeto/FILA-UC01-UC02.md` — UC01 com 37 decks em 3 pistas (A Bioquímica 16 · B Fisiologia + Biologia Molecular 13 · C Biologia Celular 8), na ordem do cronograma, suspensos, sem slide = sem deck, integração básico-clínica fora; depois UC02 (28 com slide; calendário novo). Cada conversa reivindica a próxima aula da sua pista aqui e roda `/deck-aula`. Cache das provas da UC01 pronto em `.cache/fontes/UC01`.
 - **UC03 P4 (Claude):** entregues 65, 67, 69, 70, 75 (+74); **72 Regulação do sistema imune INSTALADA, formalização pendente** (43 cards; revisor 10/13 + 3 corrigidos); 66 Transplantes sem material (pulada). Restantes da P4 conforme cronograma.
@@ -18,6 +19,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 | Executor | Trabalho | Estado |
 |---|---|---|
+| Claude (nebli-34) | **UC01 Pista B** (Fisiologia de membranas + Biologia Molecular), começando por **02 Compartimentos e homeostase** | 12/11: em andamento (v20) |
 | Claude (nebli-34) | Reforma v20 do pipeline | aplicada 12/11 (ver Retomar aqui) |
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |

@@ -26,5 +26,5 @@ for _p in json.load(open('mapa-de-profundidade.json'))['passos']:
     for _it in _p['itens']:
         _mp[_idk[_it['id']]] = _it['cards']
 _t = open('inventario.py').read()
-_t = _re2.sub(r"'(k-[a-z0-9-]+)'", lambda m: repr(_mp[m.group(1)][0]) if m.group(1) in _mp and m.group(1) not in _mp[m.group(1)] else m.group(0), _t)
+_t = _re2.sub(r"'(k-[\w-]+)'", lambda m: repr(_mp[m.group(1)][0]) if m.group(1) in _mp and m.group(1) not in _mp[m.group(1)] else m.group(0), _t)
 open('inventario.py', 'w').write(_t)

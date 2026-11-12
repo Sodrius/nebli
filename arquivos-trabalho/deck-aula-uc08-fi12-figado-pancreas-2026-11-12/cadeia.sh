@@ -7,6 +7,7 @@ export PYTHONPATH=/Users/davisousa/NEBLI
 /usr/bin/python3 artefatos_e5.py | tail -1
 /usr/bin/python3 build.py 2>&1 | grep -E "ISSUES|notas"
 /usr/bin/python3 inv_completa.py | tail -1
+/usr/bin/python3 fontes_extra.py
 /usr/bin/python3 - <<'PY'
 import pathlib
 g=pathlib.Path('REVISAO-AUTORAIS-gerado.md').read_text(); p=pathlib.Path('REVISAO-AUTORAIS.md')

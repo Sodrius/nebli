@@ -20,13 +20,19 @@ A = {
    "princípio geral que explica o fenômeno da aula numa frase, com a lacuna no nome", "crescimento pela ponta vira bicarbonato que neutraliza o ácido; figura da lâmina 2 no verso", "k-alcalinizar-quimo"),
  "k-sequestrante": ("Exercício: sequestrante e colesterolemia", "lâmina 7 (exercício)", "LDL", "Busca: AnKing dá as resinas aumentando a síntese e o receptor de LDL em cards separados, sem o elo FGF19 da lâmina 6 que o exercício pede", "Bloquear a reabsorção de sais biliares solta a CYP7A1, gasta colesterol e baixa o LDL", "mecanismo",
    "T1", "1791631347467", "HDAC inhibitors prevent histones from being {{c1::deacetylated}}", "1791627550702", "Insulin, via AKT, phosphorylates FOXO1 and keeps it out of the {{c1::nucleus}}",
-   "intervenção farmacológica → mecanismo → consequência clínica nomeada", "agonista parcial → abstinência vira bloqueio da reabsorção → FGF19 baixo → mais síntese → LDL baixo", "k-sequestrante-sintese"),
+   "intervenção farmacológica → mecanismo → consequência clínica nomeada", "agonista parcial → abstinência vira bloqueio da reabsorção → FGF19 baixo → mais síntese → LDL baixo", "k-sequestrante"),
  "k-h-atpase": ("Vacúolo ácido", "lâmina 3; exercício da lâmina 4; Aires p.936", "low pH", "Busca: nenhum AnKing do vacúolo ácido das células acinares (busca zymogen granules prevent: 0)", "O pH baixo dos vacúolos mantém as proteases inativas no pâncreas", "mecanismo",
    "T1", "1791557945582", "{{c1::Dermatophytes}} contain {{c2::keratinase}}, allowing them to subsist off keratin", "1791625435907", "Tregs depend on {{c1::IL-2 secreted by activated conventional T cells}}",
    "agente e ação visíveis levam ao efeito nomeado na lacuna", "dermatófito com queratinase vira bomba de prótons que acidifica o vacúolo; figura da célula acinar", "k-h-atpase"),
  "k-volumes-bile": ("Volumes da bile", "lâmina 6; Aires p.939", "900 mL", "Busca: AnKing dá composição e armazenamento sem os volumes da lâmina 6", "O fígado faz 900 mL/dia e a vesícula guarda 50 mL", "fato-chave",
    "T5", "1791023354943", "About two-thirds of all saliva comes from the {{c1::submandibular}} glands", "1793301691345", "assembly stops at the {{c1::scarcest}} component",
    "dois números situados no mesmo contexto, um dando sentido ao outro", "dois quintos do jejuno vira 900 mL produzidos × 50 mL guardados; verso explica a concentração", "k-volumes-bile"),
+ "k-secundarios-difusao": ("Difusão × ASBT na absorção", "apostila Aula 7 p.29", "secondary", "Busca: AnKing dá íleo terminal e 95% reciclados, nenhum a difusão simples dos secundários", "Secundários lipossolúveis passam por difusão; primários conjugados precisam do ASBT", "comparacao",
+   "T3", "1791575690369", "Yeasts reproduce asexually mainly by {{c1::budding}}, which gives unequal cells", "1791023819869", "During peristalsis, circular muscle immediately behind the bolus",
+   "dois modos do mesmo processo com o critério visível em cada lado", "brotamento × fissão vira difusão × transportador na absorção dos ácidos biliares", "k-secundarios-difusao"),
+ "k-na-h-ductal": ("Na+/H+ e Na+/K+/2Cl− no ducto", "lâmina 3; apostila Aula 7 p.28", "Na+/H+", "Busca: AnKing dá anidrase carbônica gástrica e trocadores renais, nenhum o lado basolateral do ducto pancreático", "O H+ sai pelo Na+/H+ e o Cl− entra pelo Na+/K+/2Cl−, movidos pela Na+/K+-ATPase", "mecanismo",
+   "T1", "1791557942606", "Azoles inhibit the conversion of {{c1::lanosterol}} to {{c1::ergosterol}}", "1791631343592", "Histone N-terminal tails stick out of the nucleosome",
+   "transportador nomeado na lacuna com a força que o move visível", "conversão química vira troca iônica movida pelo gradiente de Na+; figura da célula ductal", "k-na-h-ductal"),
  "k-colipase": ("Colipase ancora a lipase", "lâmina 3; Aires p.931", "colipase", "Busca: nenhum AnKing de colipase como cofator da lipase (1791780607096 é microbiota)", "A lipase pancreática precisa da colipase para agir sobre gordura coberta por sais biliares", "mecanismo",
    "T1", "1791625434983", "Tregs constitutively express {{c1::CTLA-4}}, which strips B7 from antigen-presenting cells", "1791627549152", "An activator has a DNA-binding domain and an {{c1::activation domain}}",
    "molécula auxiliar nomeada na lacuna e o que ela faz visível na mesma frase", "CTLA-4 que retira B7 vira colipase que ancora a lipase na gotícula; verso com o porquê (sais biliares afastam a lipase)", "k-colipase"),
@@ -59,7 +65,7 @@ A = {
    "propriedade nomeada do órgão com a consequência funcional na própria frente", "sinusoide descontínuo vira bile hipertônica; o mecanismo (absorve água e íons) fica visível antes da lacuna", "k-vesicula-concentra"),
  "k-colagogo-coleretico": ("Colagogo × colerético", "lâmina 6; Aires p.939", "cholagogue", "Busca: AnKing dá CCK contraindo a vesícula e secretina aumentando a bile em cards separados, sem os nomes dos dois efeitos da lâmina", "CCK esvazia a vesícula (colagogo); secretina aumenta a bile (colerético)", "comparacao",
    "T3", "1792166970014", "Autoimmune diseases come from {{c1::adaptive}} immunity, and autoinflammatory diseases from {{c1::innate}} immunity", "1791023819869", "During peristalsis, circular muscle immediately behind the bolus",
-   "os dois lados no mesmo índice, cada um com o critério visível", "autoimune × autoinflamatório vira CCK contrai × secretina acrescenta fluido; os nomes dos efeitos na lacuna", "k-colagogo-colerético"),
+   "os dois lados no mesmo índice, cada um com o critério visível", "autoimune × autoinflamatório vira CCK contrai × secretina acrescenta fluido; os nomes dos efeitos na lacuna", "k-colagogo-coleretico"),
  "k-entero-hepatica": ("Transportadores da êntero-hepática", "lâmina 6; Aires p.938–941", "BSEP", "Busca: AnKing dá 95% reciclados e o íleo terminal, nenhum nomeia BSEP, ASBT ou NTCP", "Cada etapa da circulação êntero-hepática tem seu transportador", "comparacao",
    "T4", "1792787231967", "Folding into a ligand-sensitive shape: {{c1::riboswitch}}", "1791984889849", "1) acute phase: …, 2) subacute…",
    "título com o eixo, uma linha por item com o critério concreto e o nome na lacuna", "alvo do antifúngico vira trecho do circuito; siglas expandidas no verso; OST-α/β visível para não passar de quatro lacunas", "k-entero-hepatica"),
@@ -90,6 +96,7 @@ json.dump(dec, open(H / "decisoes.json", "w"), ensure_ascii=False, indent=1)
 (H / "REVISAO-AUTORAIS-gerado.md").write_text("\n".join(rev) + "\n\nOrganizadores necessários: sim — a aula enumera as fases da secreção pancreática e os transportadores da circulação êntero-hepática.\n")
 N = lambda *ns: [r(n) for n in ns]
 MAP = {k: [k] for k in A}
+MAP.pop("k-secundarios-difusao", None)
 MAP.update({
  "k-secretina-celula-s": N(1482021911657, 1482021883479), "k-cck-celula-i": N(1482021864452, 1482021827543),
  "k-secretina-x-cck": ["sh-1790999836655"] + N(1482115334134, 1482115326502), "k-alcalinizar-quimo": ["k-alcalinizar"] + N(1482359635387, 1482115547887),
@@ -103,7 +110,7 @@ MAP.update({
  "k-conjugacao": N(1482115348463, 1482115351278), "k-micelas": N(1482115357618, 1482115554891, 1482115562039, 1482115393714),
  "k-bsep": ["k-entero-hepatica"], "k-vesicula-concentra": ["k-vesicula-concentra"] + N(1482115362763),
  "k-colagogo-colerético": ["k-colagogo-coleretico"] + N(1482115365440, 1482021838448, 1482021846216, 1482021894404),
- "k-sais-coleretico": ["k-colagogo-coleretico"], "k-asbt-ileo": N(1482115382071), "k-ost": ["k-entero-hepatica"], "k-ntcp": ["k-entero-hepatica"],
+ "k-sais-coleretico": ["k-colagogo-coleretico"], "k-asbt-ileo": N(1482115382071), "k-ost": ["k-entero-hepatica"], "k-secundarios-difusao": ["k-secundarios-difusao"], "k-ntcp": ["k-entero-hepatica"],
  "k-entero-hepatica": ["k-entero-hepatica"] + N(1472673086434), "k-fxr-fgf19": ["k-fxr-fgf19"] + N(1482115391361), "k-pool-ciclos": N(1472673086434),
  "k-sequestrante-sintese": ["k-sequestrante"] + N(1472673105758, 1472673114787, 1482115395969), "k-resinas-ligam": N(1472673094113), "k-resinas-ldlr": N(1472673121602, 1472673114787),
  "k-sequestrante-colesterol": ["k-sequestrante"] + N(1472673129980), "k-ileo-perda": N(1472673168254, 1476583124449),

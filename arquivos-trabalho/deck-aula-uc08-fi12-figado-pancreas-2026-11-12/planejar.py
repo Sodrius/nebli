@@ -24,6 +24,7 @@ PASSOS = [
   ("p3-1", "explicar", "A secretina eleva cAMP na célula ductal e abre o CFTR, liberando Cl− para o lúmen.", "lâmina 3; Aires p.929", ["CFTR"], "k-secretina-camp-cftr"),
   ("p3-2", "explicar", "O Cl− que sai pelo CFTR volta trocado por HCO3− no trocador Cl−/HCO3− da membrana apical.", "lâmina 3; Aires p.928–929", ["chloride"], "k-troca-cl-hco3"),
   ("p3-3", "explicar", "A anidrase carbônica forma o HCO3− a partir de CO2 e H2O; o H+ sai pela membrana basolateral para o sangue.", "lâmina 3; Aires p.928", ["carbonic anhydrase"], "k-anidrase-ductal"),
+  ("p3-7", "explicar", "O H+ sai do ducto pelo trocador Na+/H+, movido pelo Na+ baixo que a Na+/K+-ATPase mantém; o Na+/K+/2Cl− traz o Cl− do CFTR.", "lâmina 3; apostila Aula 7 p.28; Aires p.928", ["Na+/H+"], "k-na-h-ductal"),
   ("p3-4", "explicar", "O lúmen fica negativo e Na+ e água seguem o bicarbonato pela via paracelular.", "lâmina 3; Aires p.929", ["paracellular"], "k-na-agua-paracelular"),
   ("p3-5", "e-se", "Na fibrose cística o CFTR defeituoso reduz bicarbonato e água: suco espesso obstrui os ductos.", "Aires p.934", ["cystic fibrosis"], "k-fc-pancreas"),
   ("p3-6", "decorar", "O suco pancreático é isotônico e alcalino, cerca de 1,5 L/dia, e o HCO3− sobe com o fluxo enquanto o Cl− cai.", "lâmina 3; Aires p.930", ["isotonic"], "k-suco-isotonico"),
@@ -61,6 +62,7 @@ PASSOS = [
   ("p8-2", "explicar", "Do enterócito do íleo os sais saem para o sangue portal pelo OST-α/β.", "lâmina 6", ["OST"], "k-ost"),
   ("p8-3", "explicar", "O hepatócito recapta os sais do sangue portal pelo NTCP (com Na+) e pelo OATP.", "lâmina 6; Aires p.938", ["NTCP"], "k-ntcp"),
   ("p8-4", "organizar", "Circulação êntero-hepática: fígado → BSEP → bile → duodeno → íleo (ASBT) → porta → hepatócito (NTCP).", "lâmina 6; Aires p.941–942", ["enterohepatic"], "k-entero-hepatica"),
+  ("p8-7", "distinguir", "Secundários, lipossolúveis, são absorvidos por difusão simples; primários conjugados precisam do ASBT.", "apostila Aula 7 p.29", ["diffusion"], "k-secundarios-difusao"),
   ("p8-5", "e-se", "No íleo o ácido biliar ativa o FXR, que induz FGF19; o FGF19 chega ao fígado e reprime a CYP7A1.", "lâmina 6", ["FGF19"], "k-fxr-fgf19"),
   ("p8-6", "decorar", "O pool de sais biliares recircula de 4 a 12 vezes por dia; só 0,2–0,6 g/dia se perde nas fezes e é reposto.", "Aires p.941", ["recirculat"], "k-pool-ciclos"),
  ]),
@@ -118,6 +120,23 @@ for i in itens:
         L.append({"fonte": "livro", "ref": "Aires " + i[3].split("Aires ")[1].split(";")[0], "item": i[2], "cards": [i[5]]})
 L += [{"fonte": "prova", "ref": "Exercício lâmina 4 q1", "item": "Por que o pâncreas não se autodigere: zimogênios em grânulos, inibidor de tripsina, ativação só no duodeno", "cards": ["k-graos-zimogenio", "k-inibidor-tripsina", "k-enteropeptidase"]},
       {"fonte": "prova", "ref": "Exercício lâmina 7 q2", "item": "Sequestrante de sais biliares: síntese hepática sobe sem FGF19 e a colesterolemia cai pela captação de LDL", "cards": ["k-sequestrante-sintese", "k-sequestrante-colesterol", "k-fxr-fgf19"]}]
+L += [{"fonte": "apostila", "ref": f"Apostila UC08 Aula 7 {r}", "item": it, **({"cards": c} if c else {"motivo": m})} for r, it, c, m in [
+ ("p.28", "Secretina das células S pela acidez; CCK das células I por lipídios, proteínas e carboidratos", ["k-secretina-celula-s", "k-cck-celula-i"], ""),
+ ("p.28", "Grânulos de zimogênio em pH ácido, enzimas inativas e inibidor de tripsina: três defesas contra a autodigestão", ["k-graos-zimogenio", "k-inibidor-tripsina", "k-h-atpase"], ""),
+ ("p.28", "Enzimas por substrato, ativas e inativas", ["k-enzimas-substrato", "k-zimogenios"], ""),
+ ("p.28", "Secretina age no ducto extralobular; anidrase carbônica, troca HCO3−/Cl−, canal de Cl−, trocador H+/Na+ e Na+/K+/2Cl−", ["k-secretina-camp-cftr", "k-anidrase-ductal", "k-na-h-ductal"], ""),
+ ("p.28", "Simpático inibe a secreção exócrina; vago também estimula o bicarbonato", None, "detalhe autonômico secundário; a aula ensina a regulação hormonal e a fase cefálica vagal, que estão em k-fases-pancreas"),
+ ("p.29", "Lúmen negativo atrai Na+ pela via paracelular e a água segue; suco isotônico e alcalino, 1,5 L/dia", ["k-na-agua-paracelular", "k-suco-isotonico"], ""),
+ ("p.29", "Fases cefálica e gástrica 20–30%, intestinal 70–80%", ["k-fases-pancreas"], ""),
+ ("p.29", "Ácidos biliares 67% da bile, feitos do colesterol; primários cólico e quenodesoxicólico", ["k-composicao-bile", "k-primarios"], ""),
+ ("p.29", "Via clássica 75% e alternativa 25%; CYP7A1 inibida pelo ácido biliar", ["k-cyp7a1"], ""),
+ ("p.29", "Conjugação com taurina e glicina reduz toxicidade e aumenta solubilidade", ["k-conjugacao"], ""),
+ ("p.29", "95% reabsorvidos no íleo; secundários por difusão simples, primários pelo ASBT e OST-α/β", ["k-asbt-ileo", "k-secundarios-difusao", "k-ost"], ""),
+ ("p.29", "Diminuir a reabsorção aumenta o uso do colesterol e baixa a colesterolemia (colestiramina)", ["k-sequestrante-sintese", "k-sequestrante-colesterol"], ""),
+ ("p.30", "NTCP com Na+, OATP com Cl−; BSEP exporta do hepatócito", ["k-ntcp", "k-bsep"], ""),
+ ("p.30", "FXR no ileócito induz FGF19, que reduz a CYP7A1", ["k-fxr-fgf19"], ""),
+ ("p.30", "Bile 1 L/dia, 500 mL ao intestino, vesícula 15–50 mL concentra; isotônica → hipertônica", ["k-volumes-bile", "k-vesicula-concentra"], ""),
+ ("p.30", "CCK colagogo e abre o esfíncter de Oddi; colerético é aumentar a produção", ["k-colagogo-colerético"], "")]]
 L += [{"fonte": "video", "ref": "Ninja Nerd Bile Synthesis", "item": "CYP7A1 é o passo limitante, inibido pelos ácidos biliares; conjugação e 7α-desidroxilação bacteriana", "cards": ["k-cyp7a1", "k-secundarios"]},
       {"fonte": "video", "ref": "Armando Pancreas", "item": "Células S liberam secretina com o ácido e células I liberam CCK com gordura e proteína", "cards": ["k-secretina-celula-s", "k-cck-celula-i"]}]
 json.dump({"_como": "F-20261112-CLAUDE-03 (v19): lista do que o deck tem que cobrir (E3); chaves k-* trocadas pelas reais na E5", "linhas": L},

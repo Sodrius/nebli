@@ -87,7 +87,7 @@ Depois:
 <div>Release of the <b>aqueous (HCO<sub>3</sub><sup>-</sup>) component</b> of <u>pancreatic secretion</u> is <i>primarily</i> stimulated by {{c1::secretin}}</div>
 ```
 
-**Extra** — acrescenta o porquê ligado à aula (lâminas 2–7, Aires), sem mudar a frente AnKing
+**Extra** — o Extra original dizia que pH alto mantém os zimogênios inativos, o contrário da aula (vacúolo ácido, lâmina 3 e apostila p.28); fica o porquê da secretina e a linha da CCK
 
 Antes:
 ```html
@@ -95,7 +95,7 @@ Antes:
 ```
 Depois:
 ```html
-- High pH keeps zymogens inactive<br><br>- Release of the <b>enzymatic component</b> of <u>pancreatic secretion</u> is <i>primarily</i> stimulated by <b>cholecystokinin (CCK)</b><br><br>- Acid chyme releases secretin, which reaches the ducts through the blood
+- Acid chyme releases secretin, which reaches the ducts through the blood<br>- The enzymatic component is driven mainly by cholecystokinin (CCK)
 ```
 
 ## ak1482115329490 — fonte 1482115329490
@@ -315,7 +315,7 @@ Antes:
 ```
 Depois:
 ```html
-- Its product sets how much cholesterol becomes bile acid
+- It drives the classic neutral route, about 75% of synthesis; the acidic alternative route gives about 25%
 ```
 
 ## ak1472673075971 — fonte 1472673075971

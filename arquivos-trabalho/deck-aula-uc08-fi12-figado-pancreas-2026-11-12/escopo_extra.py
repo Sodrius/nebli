@@ -7,6 +7,7 @@ e = json.load(open("escopo.json"))
 e["cards_de_conexao"] = ["k-alcalinizar", "k-sequestrante"]
 e["uso_das_fontes"] = {"aula": ["k-alcalinizar", "k-secretina-camp-cftr", "k-fases-pancreas", "k-entero-hepatica", "k-fxr-fgf19", "k-vesicula-concentra"],
  "prova": ["k-inibidor-tripsina", "k-sequestrante", r(1482115492876), r(1472673121602)],
+ "apostila": ["k-secundarios-difusao", "k-h-atpase", "k-inibidor-tripsina", "k-fxr-fgf19"],
  "bibliografia": ["k-colipase", "k-endo-exo", "k-anidrase-ductal", "k-na-agua-paracelular", r(1482115290110)]}
 P = lambda *c: {"cards": list(c)}
 pv = {"Exercício lâmina 4 q1": P(r(1482115500165), "k-inibidor-tripsina", r(1482115492876), r(1482971291518)),
