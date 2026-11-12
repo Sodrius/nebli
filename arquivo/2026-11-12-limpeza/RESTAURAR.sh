@@ -22,3 +22,8 @@ git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-AJUSTE-DECKS-2026-10
 git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-KENHUB-2026-10-16.md' 'flashcards/projeto/PLANO-KENHUB-2026-10-16.md'
 git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-UC07-KENHUB-2026-10-17.md' 'flashcards/projeto/PLANO-UC07-KENHUB-2026-10-17.md'
 git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PROPOSTA-UC07-COBERTURA-2026-11-05.md' 'flashcards/projeto/PROPOSTA-UC07-COBERTURA-2026-11-05.md'
+git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-ANKING-PRIMEIRO-2026-10-15.md' 'flashcards/projeto/PLANO-ANKING-PRIMEIRO-2026-10-15.md'
+git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-CONTINUACAO-DECKS.md' 'flashcards/projeto/PLANO-CONTINUACAO-DECKS.md'
+git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PROPOSTA-AUDITORIA-COBERTURA-2026-11-03.md' 'flashcards/projeto/PROPOSTA-AUDITORIA-COBERTURA-2026-11-03.md'
+git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-QUALIDADE-2026-10-25.md' 'flashcards/projeto/PLANO-QUALIDADE-2026-10-25.md'
+git mv 'arquivo/2026-11-12-limpeza/flashcards-projeto/PESQUISA-APRENDIZAGEM-2026-10-25.md' 'flashcards/projeto/PESQUISA-APRENDIZAGEM-2026-10-25.md'
