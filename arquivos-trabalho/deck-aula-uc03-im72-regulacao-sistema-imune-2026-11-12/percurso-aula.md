@@ -1,0 +1,33 @@
+# Percurso da aula 72 (sem slides)
+
+- p.2: Bom dia ou boa tarde. Eu nunca sei que horário essa aula vai ter. A aula de hoje é sobre regulação da resposta imune. O que isso nos diz de início? Bom, o que d
+- p.4: Aqui, poderíamos dizer em que momentos vemos que é necessária a regulação da resposta imune. Tem muitos momentos em que ela é importante. O primeiro é para conv
+- p.6: Isso se refere ao sistema nervoso central e ao olho, tanto na retina como na câmara anterior do olho. Para levar de forma didática, se começamos o estudo da res
+- p.8: No início de uma resposta, normalmente, temos elementos pró- inﬂamatórios, como prostaglandinas e leucotrienos, citocinas IL-1, IL-6 e TNF-alfa, produção de rad
+- p.12: Vamos seguir para os elementos de imunidade adquirida. Aqui já conhecemos de antemão que vai ter muita coisa, porque já foi visto em grande parte nas aulas ante
+- p.14: Qual é o propósito? Que não tenha início de resposta de novos clones de linfócitos B enquanto tiver anticorpo feito frente à mesma especiﬁcidade que essa célula
+- p.16: Ela ﬁca pronta, tranquila para ter uma segunda gravidez de um ﬁlho de RH positivo sem problema. Isso é o principal sobre células B, produção de anticorpos e reg
+- p.18: . Isso funciona da seguinte forma: é interessante porque enquanto nas primeiras divisões de um linfócito T estimulado pela APC e com o antígeno, esses são espec
+- p.20: O objetivo é ganhar espaço quando já se atingiu a meta inicial, que é uma expansão suﬁciente para, se pensam na célula CD4, ter uma atividade efetora acima de s
+- p.22: Existem dois sistemas para diminuir a expansão dos linfócitos T. O primeiro é a ação do CTLA-4. Para entender essa molécula, é importante lembrar que a estimula
+- p.24: A atividade reguladora do PD-1 não é a única que limita a ação efetora dos linfócitos T, havendo outros sinais que mantêm a atividade baixa. Além disso, existem
+- p.26: Elas são geradas no timo através de processos de seleção positiva e negativa. A seleção positiva escolhe timócitos que interagem com moléculas de MHC, enquanto 
+- p.29: O fator de transcrição Aire, presente nas células epiteliais medulares do timo, permite a expressão de uma variedade de antígenos, aumentando o leque de interaç
+- p.31: Bom, a princípio é isso aqui. Eu falei que são geradas no timo, por reconhecimento de interação do TCR, do timócito medular, com essa célula epitelial da medula
+- p.33: Bom, isso aqui é uma elucubração. A princípio, essas TregFos- P3 positivas geradas no timo são chamadas de naturais, as outras, induzidas. E elas conseguem inte
+- p.35: Quando tem sinais de dano associados aos sinais de perigo, então, nesse caso aí, então a ativação dessa célula T ganha, digamos assim, um componente novo a favo
+- p.37: Se não fosse assim, eu não teria, digamos assim, a possibilidade de fazer uma resposta. Algumas mais rebuscadas que outras, umas mais demonstradas que outras, m
+- p.39: Bom, outros exemplos, por exemplo, que elas fariam citocina reguladora, como IL-10 ou TGF-B. E, por último, tem-se sugerido que elas, de forma parecida com o fó
+- p.41: Bom, então, isso aqui é um pouco o resumo do anterior, ou roubando a IL-2 ou, de alguma forma, com a CTLA-4 bloqueando a interação. Do BCT1 e BCT2, da molécula 
+- p.43: Então, células reguladoras existem fora aquelas que são geradas no timo? Sim. Então, elas podem ser geradas em qualquer momento, em qualquer processo infeccioso
+- p.45: Essas células TREG são chamadas reguladoras adaptativas, porque acontecem no decorrer da resposta, então elas são frequentemente induzidas pelo TGFP. Então, ess
+- p.47: Mas isso será na aula correspondente. Bom, então, a regulação da resposta imune, então, pode ser induzida por linfócitos TREG adaptativo, então, operam em esses
+- p.49: Outra coisa que a gente tem que falar em regulação, que é uma coisa que mais ou menos vocês já sabem, é que, digamos assim, existe como uma concorrência entre d
+- p.51: Então, se você tem uma célula CD4, que em um primeiro contato com o antígeno, ele foi dado em um contexto que favorecia a TH1, então ela sempre vai, mais para f
+- p.53: Bom, então, assim, ilustração disso aí, se a gente tem uma célula que é digamos assim, que foi induzida, a célula T que foi induzida para virar Th2, se tiver an
+- p.55: E a mesma coisa se refere ao contrário. Se eu tenho células TH2, interfere no padrão TH1. Então, é tipo assim. Se tem células TH2, então faz citocina. Então, te
+- p.59: Se tem T3, interfere. E T17 é a mesma coisa. Veja aqui que a TGF-beta, que é uma indutora de células reguladoras, junto com IN6, gera TH16. Bom, então, se a gen
+- p.61: Bom, e agora já praticamente ﬁnalizado, então, além de todos esses elementos que a gente tem visto de regulação, elementos sistêmicos que não fazem parte do sis
+- p.63: Normalmente, digamos assim, ele é produzido por células da supra renal, tá? E, curiosamente, digamos assim, citocinas, tal como IL-1, IL-6 e todas essas, vão at
+- p.65: E para ﬁnalizar, o fato de que o sistema imune esteja conectado com o sistema imune, com o sistema nervoso central e o sistema nervoso vegetativo, faz pensar qu
+- p.67: Então, faltou dizer para vocês que, em relação aos órgãos imunoprivilegiados, então você tem que ter uma série de medidas especiais para que o sistema imune não
