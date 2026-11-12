@@ -22,7 +22,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 | Executor | Trabalho | Estado |
 |---|---|---|
-| Claude (nebli-34) | **UC01 Pista B · 07 Sistemas de transporte na membrana** (depois 15, 17, 19… da pista B) | **Com Claude (nebli-34), em andamento 12/11.** Outras sessões: pistas A (Bioquímica) e C (Biologia Celular) livres. |
+| Claude (nebli-34) | **UC01 Pista B · 07 Sistemas de transporte na membrana** (depois 15, 17, 19… da pista B) | **Com Claude (nebli-34), em andamento 12/11.** Pista A (Bioquímica) livre; pista C com outra sessão (abaixo). |
+| Claude (pista C) | **UC01 Pista C · 03 Membrana plasmática** (depois 10, 14, 16… da pista C) | **Com Claude, em andamento 12/11 (Davi: “roda a próxima da uc01”).** |
 | Claude (nebli-34) | **UC01 Pista B · 02 Compartimentos e homeostase** (`arquivos-trabalho/deck-aula-uc01-fi02-compartimentos-homeostase-2026-11-12`) | **ENTREGUE e parado (Davi).** 15/16 gates v20 (falta só Tab, Codex). Próxima da pista B: 07 Sistemas de transporte na membrana (livre). |
 | Claude (nebli-34) | Reforma v20 do pipeline | aplicada 12/11 (ver Retomar aqui) |
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
