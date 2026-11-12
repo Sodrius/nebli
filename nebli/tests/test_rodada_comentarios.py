@@ -12,5 +12,43 @@ class FalaTests(unittest.TestCase):
         self.assertEqual(fala_pendente("faltou organizador CORRIGIDO 22/10/26 (Claude): organizador criado (ce-camadas)"), "")
 
 
+class V19Tests(unittest.TestCase):
+    """F-20261112-CLAUDE-03: card reescrito na rodada é filho de Modelo elogiado; MODELOS-AUTORAL lido nesta rodada."""
+
+    def _rodada(self, tmp, item, lido=True):
+        import json
+        from nebli import rodada_comentarios as rc
+        r = {"modelos_sha256": rc._sha(rc.MODELOS), "itens": [item], "sync": True}
+        (tmp / "RODADA.json").write_text(json.dumps(r))
+        if lido:
+            d = {"leitura_sha256": {"flashcards/projeto/MODELOS-AUTORAL.md": rc._sha(rc.MODELOS)},
+                 "leitura_aprendizados": {"flashcards/projeto/MODELOS-AUTORAL.md": ["x" * 60, "y" * 60]}}
+            (tmp / "exemplares-lidos.json").write_text(json.dumps(d))
+        A = lambda acao, **kw: []
+        return dict((nome.split(":")[0] + ("|v19" if "v19" in nome else ""), ok) for nome, ok in rc.verificar(tmp, A))
+
+    def test_reescrito_sem_modelo_reprova_e_com_modelo_passa(self):
+        import tempfile
+        from pathlib import Path
+        from nebli.gates import modelos_por_tipo
+        tipo, nids = next((t, n) for t, n in modelos_por_tipo().items() if n)
+        base = {"nid": 1, "corrigido": True, "reescrito": True, "modelo": {"tipo": tipo, "nid": "0"}, "tab": "pendente: Anki aberto"}
+        with tempfile.TemporaryDirectory() as d:
+            res = self._rodada(Path(d), base)
+            self.assertFalse(next(ok for k, ok in res.items() if k.startswith("[duro] passo 6 (v19)")))
+            base["modelo"]["nid"] = sorted(nids)[0]
+            res = self._rodada(Path(d), base)
+            self.assertTrue(next(ok for k, ok in res.items() if k.startswith("[duro] passo 6 (v19)")))
+            res = self._rodada(Path(d), dict(base, reescrito=None))
+            self.assertFalse(next(ok for k, ok in res.items() if k.startswith("[duro] passo 6 (v19)")))
+
+    def test_leitura_obrigatoria(self):
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            res = self._rodada(Path(d), {"nid": 1, "corrigido": True, "reescrito": False}, lido=False)
+            self.assertFalse(next(ok for k, ok in res.items() if k.startswith("[duro] leitura v19")))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -18,6 +18,14 @@ Para cada item, RODADA.json registra:
   corrigido   true, ou "pendente: motivo" (pedido de interface que depende de reinício)
 Itens da mesma família podem repetir causa e prevenção ("familia": nome). O passo 7 (aplicar) é conferido no vivo:
 comentário termina em CORRIGIDO, tag de comando removida, bandeira vermelha devolvida, e "sync": true.
+
+Pipeline v19 (F-20261112-CLAUDE-03, F-20261112-CODEX-01: "nos comentários, se atém bem aos exemplares"):
+  leitura     antes de corrigir, `python3 -m nebli.leitura registrar <pasta>` com aprendizados próprios; o MODELOS-AUTORAL.md
+              registrado tem de ser a versão de quando a rodada abriu (ou a atual)
+  anotado     vale nid/indicação no MODELOS-AUTORAL.md (regra principal) além dos GUIA-1/2/3 (histórico)
+  reescrito   true/false em todo item corrigido; quando true: "modelo": {"tipo": "T<n>", "nid": Modelo elogiado da §T<n>}
+              e "tab": "atual" (conferido no vivo) ou "pendente: motivo"
+Pendência também = Tab marcado como ruim (tecla do add-on) cujo card ainda existe e cuja explicação não mudou.
 """
 import json
 import re
@@ -28,7 +36,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 GUIAS = {g: RAIZ / "flashcards" / "projeto" / f"{g}.md" for g in ("GUIA-1-REGRAS", "GUIA-2-EXEMPLARES", "GUIA-3-ANTI")}
 COMANDO = "NEBLI::comando::"
-_CORR = re.compile(r"\b(?:CORRIGIDO|VISTO)\s*,?\s*\d{1,2}\s*[,/]\s*\d{1,2}\s*[,/]\s*\d{2,4}\s*\.?(?:\s*\((?:Claude|Codex)\)[^.]*(?:\.|$))?", re.I)
+_CORR = re.compile(r"\b(?:CORRIGIDO|VISTO)[ \t]*,?[ \t]*\d{1,2}[ \t]*[,/][ \t]*\d{1,2}[ \t]*[,/][ \t]*\d{2,4}[ \t]*\.?(?:[ \t]*\((?:Claude|Codex)\)[^\n.]*(?:\.|(?=\n)|$))?", re.I)
 
 
 def _clean(s):
@@ -38,8 +46,11 @@ def _clean(s):
 
 def fala_pendente(comentario):
     """Texto de Davi depois do último CORRIGIDO (vazio = nada pendente)."""
-    partes = _CORR.split(_clean(comentario))
-    return partes[-1].strip(" .") if partes else ""
+    import html
+    texto = re.sub(r'<br\s*/?>|</(?:div|p)>', '\n', comentario or '', flags=re.I)
+    texto = html.unescape(re.sub(r'<[^>]+>', ' ', texto))
+    partes = _CORR.split(texto)
+    return _clean(partes[-1]).strip(" .") if partes else ""
 
 
 def pendencias(A):
@@ -61,7 +72,33 @@ def pendencias(A):
         it = itens.setdefault(c["note"], {"nid": c["note"], "tipos": [], "fala": ""})
         if "bandeira-vermelha" not in it["tipos"]:
             it["tipos"].append("bandeira-vermelha")
+    for cid, nid in _tabs_ruins(A):
+        it = itens.setdefault(nid, {"nid": nid, "tipos": [], "fala": ""})
+        if "tab-ruim" not in it["tipos"]:
+            it["tipos"].append("tab-ruim")
     return itens
+
+
+def _tabs_ruins(A):
+    """[(card, nota)] dos Tabs marcados como ruins ainda na mesma explicação, só de cards que existem."""
+    try:
+        import contextlib, io
+        from nebli import explicacoes
+        with contextlib.redirect_stdout(io.StringIO()):
+            ev = explicacoes.bad_tabs()
+    except Exception:
+        return []
+    cids = [int(e["card"]) for e in ev]
+    vivos = {c["cardId"]: c["note"] for c in (A("cardsInfo", cards=cids) if cids else []) if c and c.get("cardId")}
+    return [(c, vivos[c]) for c in cids if c in vivos]
+
+
+MODELOS = RAIZ / "flashcards" / "projeto" / "MODELOS-AUTORAL.md"
+
+
+def _sha(p):
+    import hashlib
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else ""
 
 
 def abrir(pasta, A):
@@ -72,8 +109,10 @@ def abrir(pasta, A):
         it["card"] = _clean(n["fields"].get("Text", n["fields"].get("Front", {"value": ""}))["value"])[:300]
         it["aula"] = next((t[7:] for t in n["tags"] if t.startswith("NEBLI::2026-")), "")
         it.update({"familia": "", "similares": {"busca": "", "nids": [], "corrigidos": []}, "causa": "",
-                   "prevencao": {"gate": "", "nao_mecanizavel": "", "indicacao": "", "exemplo": ""}, "corrigido": False})
-    r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "itens": [itens[k] for k in sorted(itens)], "sync": False}
+                   "prevencao": {"gate": "", "nao_mecanizavel": "", "indicacao": "", "exemplo": ""}, "corrigido": False,
+                   "reescrito": None, "modelo": {"tipo": "", "nid": ""}, "tab": ""})
+    r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "modelos_sha256": _sha(MODELOS),
+         "itens": [itens[k] for k in sorted(itens)], "sync": False}
     (pasta / "RODADA.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(itens)
 
@@ -94,8 +133,15 @@ def verificar(pasta, A):
         return [("[duro] passo 1: RODADA.json aberto por `nebli.rodada_comentarios abrir`", False)]
     itens = {int(i["nid"]): i for i in r.get("itens", [])}
     guia = {k: p.read_text(encoding="utf-8") if p.exists() else "" for k, p in GUIAS.items()}
+    modelos_txt = MODELOS.read_text(encoding="utf-8") if MODELOS.exists() else ""
+    from nebli.gates import modelos_por_tipo
+    tipos = modelos_por_tipo(modelos_txt)
     gates = _gates_existentes()
     out, por_passo = [], {k: [] for k in range(2, 8)}
+    v19 = "modelos_sha256" in r  # rodadas abertas antes de 12/11 seguem o contrato antigo
+    if itens and v19:  # rodada vazia não corrige card, não exige leitura
+        out.append(_leitura(pasta, r))
+    sem_modelo, tab_conferir = [], {}
     for nid, it in itens.items():
         s = it.get("similares") or {}
         if len(str(s.get("busca", "")).strip()) < 15 or not s.get("nids"):
@@ -107,10 +153,23 @@ def verificar(pasta, A):
         if not mecan or len(str(pv.get("indicacao", "")).strip()) < 30 or len(str(pv.get("exemplo", "")).strip()) < 20:
             por_passo[4].append(nid)
         ind = str(pv.get("indicacao", "")).strip()[:60]
-        if str(nid) not in guia["GUIA-2-EXEMPLARES"] + guia["GUIA-3-ANTI"] or (ind and ind not in guia["GUIA-1-REGRAS"]):
+        if (str(nid) not in guia["GUIA-2-EXEMPLARES"] + guia["GUIA-3-ANTI"] + modelos_txt
+                or (ind and ind not in guia["GUIA-1-REGRAS"] + modelos_txt)):
             por_passo[5].append(nid)
         if it.get("corrigido") is not True and not str(it.get("corrigido", "")).startswith("pendente:"):
             por_passo[6].append(nid)
+        if it.get("corrigido") is True and v19:
+            mo = it.get("modelo") or {}
+            if it.get("reescrito") not in (True, False):
+                sem_modelo.append(nid)
+            elif it["reescrito"]:
+                if str(mo.get("nid", "")) not in tipos.get(str(mo.get("tipo", "")), set()):
+                    sem_modelo.append(nid)
+                tab = str(it.get("tab", ""))
+                if tab == "atual":
+                    tab_conferir[nid] = True
+                elif not tab.startswith("pendente:"):
+                    sem_modelo.append(nid)
     # passo 7, no vivo: o que foi dado como corrigido não continua pendente
     vivos = pendencias(A)
     for nid, it in itens.items():
@@ -126,8 +185,36 @@ def verificar(pasta, A):
     out.append((f"[duro] passo 1: todas as pendências vivas estão na rodada" + (f": novas {novos[:6]}" if novos else ""), not novos))
     for k in range(2, 8):
         out.append((f"[duro] passo {k}: {rot[k]}" + (f": faltam {por_passo[k][:6]}" if por_passo[k] else ""), not por_passo[k]))
-    out.append(("[duro] passo 7: sincronizado depois da escrita (\"sync\": true)", r.get("sync") is True))
+    if v19:
+        out.append(("[duro] passo 6 (v19): card reescrito é filho de um Modelo elogiado do seu tipo (modelo.tipo/nid da §Tn do "
+                "MODELOS-AUTORAL) e tem Tab atual ou pendência declarada; todo corrigido diz se foi reescrito"
+                    + (f": faltam {sem_modelo[:6]}" if sem_modelo else ""), not sem_modelo))
+    if tab_conferir:
+        try:
+            from nebli import explicacoes
+            q = "nid:" + ",".join(str(n) for n in tab_conferir)
+            c = explicacoes.cobertura(q, call=A)
+            ruim = {k: v for k, v in c.items() if k != "atual" and v}
+        except Exception as e:  # sem base do Tab não há como provar "atual"
+            ruim = {"erro": str(e)[:80]}
+        out.append(("[duro] passo 7 (v19): Tab dos cards reescritos atual no vivo" + (f": {ruim}" if ruim else ""), not ruim))
+    out.append(("[duro] passo 7: sincronizado depois da escrita (\"sync\": true)", r.get("sync") is True or not itens))
     return out
+
+
+def _leitura(pasta, r):
+    """F-20261112-CLAUDE-03: MODELOS-AUTORAL lido inteiro NESTA rodada (nebli.leitura registrar <pasta>), na versão de quando a
+    rodada abriu ou na atual (o passo 5 pode reescrevê-lo), com ≥ 2 aprendizados próprios."""
+    rot = "[duro] leitura v19: MODELOS-AUTORAL.md lido nesta rodada (nebli.leitura registrar <pasta>, ≥ 2 aprendizados)"
+    try:
+        d = json.loads((pasta / "exemplares-lidos.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return (rot + ": exemplares-lidos.json ausente", False)
+    rel = "flashcards/projeto/MODELOS-AUTORAL.md"
+    lido = (d.get("leitura_sha256") or {}).get(rel, "")
+    apr = [a for a in (d.get("leitura_aprendizados") or {}).get(rel, []) if len(str(a).strip()) >= 50]
+    ok = bool(lido) and lido in {r.get("modelos_sha256"), _sha(MODELOS)} and len(apr) >= 2
+    return (rot + ("" if ok else ": versão lida ≠ vigente ou aprendizados < 2"), ok)
 
 
 def main(argv=None):
