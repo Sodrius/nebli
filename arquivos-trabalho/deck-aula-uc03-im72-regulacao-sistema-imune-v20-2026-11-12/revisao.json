@@ -1,0 +1,127 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (agente revisor-unico)",
+  "execucao": "revisor-unico-20261112-145555-im72 + revisor-unico-20261112-th-treg-inata-im72"
+ },
+ "plan_hash_revisado": "54da9a06ce16b4a7",
+ "completude": [
+  {
+   "item": "L49/L50/L57",
+   "veredito": "falta",
+   "o_que_falta": "Lamina 50: cada padrao CD4 e induzido pela propria citocina (IFN-g Th1, IL-4 Th2, TGF-b Th3/Treg, IL-21 Th17) e Th3 interfere em Th1/Th2 (lamina 57). Os cards de acervo so cobrem a inibicao (Th2 por IFN-g, Th1 por IL-4/IL-10, Th17), nao a regulacao positiva que e o principio da lamina.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\">Helper T-cell patterns are pushed by their own cytokine:<br><br>- Th1: {{c1::IFN-γ}}<br>- Th2: {{c1::IL-4}}<br>- Th17: {{c1::IL-21}}<br>- Th3 and Treg: {{c1::TGF-β}}</div> | Verso: A pattern that starts first keeps itself going, and its cytokines block the other patterns.<br>Th3, a regulatory type, blocks Th1 and Th2.<br><br> (tipo T4, modelo 1792787231967; fonte lamina 50 e 56-57)",
+   "resolucao": "criado th-padroes-org (organizador T4) com Th17 por TGF-β + IL-6, como na aula e no Abbas (IL-21 da proposta não é o indutor ensinado)"
+  },
+  {
+   "item": "L33/L35",
+   "veredito": "falta",
+   "o_que_falta": "Itens do plano apontam L33 e L35 (Treg naturais reconhecem o proprio na mesma celula dendritica e impedem a T naive vizinha; sinais de perigo diminuem a supressao e a T naive faz IL-2), mas nenhum card do plano diz isso (o card natural x induzida so cobre a origem; o organizador de mecanismos nao tem o efeito do perigo). O professor chama de 'elucubracao', entao peso baixo, mas e a explicacao de por que a resposta ao estranho ainda acontece.",
+   "proposta": "Frente: Natural <b>Tregs</b> that recognize self peptides on the same dendritic cell keep a nearby naive T cell <u>switched off</u>, but {{c1::danger signals}} lower Treg suppression and let it make IL-2 and proliferate | Verso: Without danger signals, a foreign antigen on that dendritic cell would be ignored.<br>Suppression by Tregs is lifted, not removed.<br><br> (tipo T1, modelo 1791625434983; fonte lamina 33 e 35)",
+   "resolucao": "criado treg-perigo (T1, rosa) com o texto proposto, encurtado no fim"
+  },
+  {
+   "item": "L22",
+   "veredito": "falta",
+   "o_que_falta": "A fala da lamina 22 (anti-CTLA-4 em humanos causou tempestade de citocinas e proliferacao: prova da importancia do CTLA-4) e item da lista (saber L22), mas nao esta em nenhum card nem verso. Linha de verso, nao card novo.",
+   "proposta": "Acrescentar ao Extra de ctla4-afinidade: 'An early anti-CTLA-4 antibody trial in humans caused massive cytokine release and cell proliferation, showing how much this brake matters.'",
+   "resolucao": "linha do ensaio anti-CTLA-4 acrescentada ao verso de ctla4-afinidade"
+  },
+  {
+   "item": "L65",
+   "veredito": "falta",
+   "o_que_falta": "Lamina 65 (estrogenos tendem a potencializar a resposta imune; neuroendocrino-imunologia pouco conhecida) esta nos itens de cortisol-eixo mas em nenhum texto. Linha de verso.",
+   "proposta": "Acrescentar ao Extra de cortisol-eixo: 'Estrogens tend to boost immune responses, the other clear neuroendocrine effect.' (se o verso passar de ~45 palavras, deixar so esta linha e a das siglas)",
+   "resolucao": "linha dos estrógenos acrescentada ao verso de cortisol-eixo"
+  },
+  {
+   "item": "L2-L10, L11-L14/L16, L15-L20, L21/L24, L25-L31, L37-L47, L53-L59, L61-L63, L67, O1-O4, objetivos, provas P34/P42/P49/P54/P48",
+   "veredito": "ok",
+   "o_que_falta": "Demais itens cobertos por card autoral ou associado que faz lembrar a relacao (AICD, ALPS, AIRE/APECED, IPEX, Treg natural x induzida, CD25/FOXP3, Treg por TGF-b, inibicao Th1/Th2/Th17, TGF-b so x com IL-6, cortisol, camara anterior do olho). Rhogam e abatacepte em verso conforme decisao de Davi. Itens de outras aulas (81 tumores, GR1, 63, 37, 67, 31) corretamente fora.",
+   "proposta": "",
+   "resolucao": ""
+  }
+ ],
+ "cards": [
+  {
+   "key": "regulacao-para-que-org",
+   "veredito": "ok",
+   "problema": "Herda o T4 (titulo com eixo, uma linha por motivo, nome na lacuna), todos os motivos vem da lamina 3, lacunas unicas. Opcional: sublinhar harmless e damaged (atributo que induz) alem do negrito no titulo.",
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "inata-tempo-org",
+   "veredito": "corrigir",
+   "problema": "Divisao em duas linhas e correta (72 h na aula, slide 8) e IL-10 saiu da lacuna (A3). Resta a linha 3: 'lipid mediators that end inflammation' ainda aceita resolvinas/protectinas (duas respostas, B2); a aula so da lipoxinas (slides 7-8), mediador do acido araquidonico.",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Activated macrophages</b> change their output over time:<br><br>- early: prostaglandins, leukotrienes, IL-1, IL-6 and TNF<br>- after about {{c1::72 hours}}: IL-10 and TGF-β rise<br>- arachidonic-acid mediators that end inflammation: {{c1::lipoxins}}</div>",
+   "verso": "The same macrophages that start inflammation help end it, like repair after the battle.",
+   "resolucao": "linha das lipoxinas trocada para arachidonic-acid mediators, como proposto"
+  },
+  {
+   "key": "igg-fcgr2b",
+   "veredito": "corrigir",
+   "problema": "FcγRIIB aparece sem nome em lugar nenhum (sigla so o card, B7) e a frente nao diz o que a relacao ensina (retroalimentacao: IgG previa freia B naive). A aula fala so de 'receptor Fc'; manter o nome na lacuna esta certo (Abbas cap 4), mas o verso precisa dizer o que e.",
+   "frente": "Specific <b>IgG</b> made earlier <u>feeds back on naive B cells</u>: antigen coated with it binds the BCR and the inhibitory Fc receptor {{c1::FcγRIIB}} together, and the B cell is shut off",
+   "verso": "FcγRIIB is the inhibitory Fc receptor for IgG; it blocks BCR signaling.<br>No new B-cell clones start while specific IgG is present.<br>Anti-D (RhoGAM) uses this to stop Rh sensitization, and maternal antibody can blunt infant vaccines.<br><br>",
+   "resolucao": "frente/verso substituídos pelo texto proposto no spec e plano reconstruído"
+  },
+  {
+   "key": "checkpoints-org",
+   "veredito": "corrigir",
+   "problema": "A linha 2 entrega a resposta pela sigla: 'binds PD-L1' denuncia PD-1 (termo lexical, B3). A linha 1 repete o fato de ctla4-afinidade (B7 x CD28) com a lacuna trocada (A3). O eixo da lamina 21 e ativacao x fase efetora: usar esse criterio como pista visivel e deixar os ligantes no verso.",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>T-cell checkpoints</b>:<br><br>- <i>activation</i> brake, a negative second signal after repeated stimulation: {{c1::CTLA-4}}<br>- <i>effector</i> brake on clones that keep dividing without clearing the antigen: {{c1::PD-1}}</div>",
+   "verso": "CTLA-4 binds B7.1 and B7.2; PD-1 binds PD-L1 and PD-L2.<br>Blocking either releases T cells, with autoimmunity as the risk.<br>CTLA-4-Ig (abatacept) does the opposite by occupying B7.<br><br>",
+   "resolucao": "frente/verso substituídos pelo texto proposto no spec e plano reconstruído"
+  },
+  {
+   "key": "ctla4-afinidade",
+   "veredito": "ok",
+   "problema": "T1 fiel ao modelo (molecula e relacao visiveis, lacuna unica em CD28, verso com o porque). Depende da correcao de checkpoints-org para nao repetir o mesmo fato; ver falta L22 (linha de verso).",
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "treg-mecanismos-org",
+   "veredito": "corrigir",
+   "problema": "O titulo 'How Tregs suppress' apresenta a lista como completa, mas a lamina 37/39 lista tambem adenosina e granzimas (anti 1792624477502: lista tem que ter tudo). Como o professor as chama de sugeridas, o certo e dizer 'main ways' e citar as duas no verso, nao omiti-las.",
+   "frente": "<div data-nebli-organizacao=\"true\">Main ways <b>Tregs</b> suppress other T cells:<br><br>- soak up IL-2 through its high-affinity receptor chain: {{c1::CD25}}<br>- strip B7 from dendritic cells: {{c1::CTLA-4}}<br>- secrete inhibitory cytokines such as TGF-β, IL-35 and {{c1::IL-10}}</div>",
+   "verso": "CD25 and CTLA-4 deprive effector T cells of IL-2 and costimulation, and the cytokines suppress them directly and by dampening dendritic cells.<br>Adenosine and granzymes have also been proposed.<br><br>",
+   "resolucao": "frente/verso substituídos pelo texto proposto no spec e plano reconstruído"
+  },
+  {
+   "key": "cortisol-eixo",
+   "veredito": "corrigir",
+   "problema": "CRH e ACTH aparecem como sigla sem nome (B7). A frente esta boa (cadeia curta, uma lacuna por card). Verso: tirar a linha sobre corticoides como imunossupressores (farmaco) e trazer o nome das siglas e o estrogeno (L65).",
+   "frente": "",
+   "verso": "CRH is corticotropin-releasing hormone and ACTH is adrenocorticotropic hormone.<br>The loop is closed: the stronger the inflammation, the more cortisol brakes it.<br>Estrogens tend to boost immune responses, the other clear neuroendocrine effect.<br><br>",
+   "resolucao": "frente/verso substituídos pelo texto proposto no spec e plano reconstruído"
+  },
+  {
+   "key": "sh-1791625435657",
+   "veredito": "corrigir",
+   "problema": "Associado (nao autoral): 'Which interleukin attenuates the inflammatory response? IL-10' repete sh-1791743349160 (IL-10 e TGF-b suprimem macrofagos) e fica sem relacao propria. Um fato, um card: retirar este da lista de associados da 72.",
+   "frente": "",
+   "verso": "",
+   "resolucao": "associado retirado do plano da 72 (duplica sh-1791743349160); fica só na aula de origem"
+  },
+  {
+   "key": "th-padroes-org",
+   "veredito": "ok",
+   "problema": "Th17 por TGF-β + IL-6 bate com slides 51 e 59 (o IL-21 do slide 50 nao e o indutor falado); Treg/Th3 por TGF-β sozinho no verso, sem repetir; verso traz auto-reforco (51) e bloqueio cruzado (52-58) com Th3 bloqueando Th1/Th2 (57). T4: titulo com eixo, uma linha por padrao, lacunas unicas, sem resposta dupla.",
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "treg-perigo",
+   "veredito": "ok",
+   "problema": "Fiel aos slides 33-35: Treg naturais na mesma celula dendritica seguram a T naive; sinais de perigo reduzem a supressao e a T naive faz IL-2/prolifera; verso marca como hipotese ('elucubracao') e explica o porque. Lacuna unica e curta (leve: fica no meio da frase, B4 aceita aqui por ordem natural).",
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  }
+ ],
+ "plan_hash_final": "979289e5600944bf"
+}

@@ -1,0 +1,819 @@
+{
+ "o_que_a_aula_ensina": "A aula 72 ensina que toda resposta imune é regulada para não lesar o próprio, tolerar o inócuo e terminar quando cumpre a função, e mostra os freios em ordem: mediadores tardios da inata (IL-10, TGF-β, lipoxinas), IgG que bloqueia novas células B, morte induzida por ativação (Fas/FasL), checkpoints CTLA-4 e PD-1, células T reguladoras FOXP3 (timo/AIRE, induzidas por TGF-β), inter-regulação dos padrões Th e o eixo hipotálamo-hipófise-adrenal.",
+ "onde_se_encaixa": "Depende da 45 Ativação de T, 49 Células B, 64 Hipersensibilidade e 67 Mucosas; prepara 81 Imunologia dos tumores (checkpoints, Treg) e as aulas de autoimunidade.",
+ "o_que_lembrar": "IgG + FcγRIIB bloqueia B naive (Rhogam); AICD por Fas/FasL (ALPS); CTLA-4 x PD-1; Treg FOXP3 do timo (AIRE, IPEX) e induzidas por TGF-β e como suprimem; citocinas de um padrão Th inibem os outros; IL-1/IL-6 → ACTH → cortisol.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    2,
+    10
+   ],
+   "papel": "principio",
+   "titulo": "Por que regular; regulação da resposta inata"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    11,
+    16
+   ],
+   "papel": "principio",
+   "titulo": "IgG bloqueia B naive (anti-Rh)"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    15,
+    20
+   ],
+   "papel": "principio",
+   "titulo": "Morte induzida por ativação"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    21,
+    24
+   ],
+   "papel": "principio",
+   "titulo": "CTLA-4 e PD-1"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    23,
+    47
+   ],
+   "papel": "principio",
+   "titulo": "Células T reguladoras"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    49,
+    59
+   ],
+   "papel": "principio",
+   "titulo": "Inter-regulação dos padrões Th"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    61,
+    67
+   ],
+   "papel": "principio",
+   "titulo": "Eixo neuroendócrino e imunoprivilégio"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "saber": "A resposta imune precisa de regulação porque, sem freio, lesa o próprio organismo que a monta",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "A regulação serve para conviver com o próprio danificado, tolerar antígenos inócuos, não lesar tecido, terminar a resposta e proteger sítios imunoprivilegiados",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "Sem regulação o organismo reage ao próprio e a inócuos (alergia, asma) e não consegue encerrar a resposta",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "SNC e olho (retina, câmara anterior) são imunoprivilegiados: ali é melhor menos resposta do que perder a função",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "Macrófagos ativados produzem primeiro PGs, LTs, IL-1, IL-6, TNF e NO e depois lipoxinas, IL-10 e TGF-β, que freiam a inflamação",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "Na cultura de macrófagos estimulados, IL-1/IL-6/TNF dominam no início e IL-10 domina após cerca de 72 horas",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B1",
+   "saber": "A fase anti-inflamatória tardia vem depois da destrutiva, como quem repara depois da batalha",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "saber": "IgG ligada ao antígeno coliga BCR e receptor Fc da célula B naive e dá sinal negativo que bloqueia a ativação",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "saber": "Antígeno com IgG prévia age sobre a B naive pelo BCR e pelo receptor Fc da IgG, ativando enzimas que bloqueiam a sinalização do BCR",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "saber": "Na profilaxia com Rhogam, o anti-Rh liga as hemácias Rh+ fetais e impede a sensibilização da mãe Rh-",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "saber": "Sem Rhogam, a mãe Rh- sensibilizada no primeiro parto faz IgG anti-Rh que atravessa a placenta e lesa o segundo feto Rh+",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B3",
+   "saber": "A reestimulação continuada de T efetores induz sua apoptose: morte celular induzida por ativação (AICD)",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "saber": "Anticorpo materno pode bloquear a resposta à vacina; por isso algumas vacinas esperam o anticorpo materno cair",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B3",
+   "saber": "A AICD depende de Fas e FasL na superfície das T ativadas após várias divisões",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B3",
+   "saber": "Após várias divisões a T expressa Fas; reestimulada, expressa FasL, e a interação FasL–Fas induz apoptose",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B3",
+   "saber": "Na ALPS há defeito de Fas ou FasL: linfadenomegalia, esplenomegalia e hepatomegalia",
+   "tipo": "T7",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B3",
+   "saber": "A AICD libera espaço nos órgãos linfoides depois que a expansão clonal cumpriu a meta",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B4",
+   "saber": "CTLA-4 com B7.1/B7.2 controla a ativação; PD-1 com PD-L1/PD-L2 controla a atividade efetora",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B4",
+   "saber": "CTLA-4 surge após rounds de ativação e liga B7 com mais afinidade que CD28, dando sinal negativo; anti-CTLA-4 em humanos causou tempestade de citocinas",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B4",
+   "saber": "PD-1 não é o único freio da fase efetora; as Treg FOXP3+ são células com função reguladora definida",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B5",
+   "saber": "AIRE nas células epiteliais medulares do timo expressa antígenos teciduais; o timócito que os reconhece morre ou vira Treg FOXP3+",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B5",
+   "saber": "Seleção positiva escolhe timócitos que interagem com MHC; seleção negativa elimina os de alta afinidade pelo próprio, e alguns viram Treg",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B5",
+   "saber": "Falta de AIRE causa autoimunidade (APECED); falta de FOXP3 é mais grave e causa IPEX, com autoimunidade generalizada",
+   "tipo": "T7",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B5",
+   "saber": "Treg naturais vêm do timo; Treg induzidas surgem na periferia, por exemplo frente a antígenos da dieta no intestino",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B5",
+   "saber": "Treg naturais reconhecem o próprio apresentado junto e impedem a ativação de T naive vizinhas na mesma célula dendrítica",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B5",
+   "saber": "Sinais de perigo e dano diminuem a supressão pelas Treg e deixam a T naive se ativar e produzir IL-2",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B5",
+   "saber": "Treg suprimem consumindo IL-2 (CD25), por adenosina e por CTLA-4 que desativa a célula dendrítica (IDO)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B5",
+   "saber": "Treg também secretam IL-10 e TGF-β e talvez usem granzimas para matar as células reguladas",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B5",
+   "saber": "IL-2 roubada e CTLA-4 limitam a ativação; IL-10 e TGF-β regulam a fase efetora",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B5",
+   "saber": "Treg também surgem durante infecções e reações ao próprio danificado e regulam respostas ao próprio e ao não próprio",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B5",
+   "saber": "Treg adaptativas são induzidas por TGF-β, como no intestino frente à comida e à microbiota",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B5",
+   "saber": "Treg adaptativas regulam frequentemente pela produção de TGF-β",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B6",
+   "saber": "O CD4 pode virar Th1, Th2, Th3, Th17 conforme o contexto da primeira estimulação",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B6",
+   "saber": "O padrão Th da primeira resposta se mantém porque suas citocinas inibem outros padrões, como na asma que persiste",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B6",
+   "saber": "Células Th1 presentes impedem a indução de Th2",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B6",
+   "saber": "Células Th2 interferem no padrão Th1, e o IFN-γ das Th1 impede Th2 e Th17",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L57",
+   "fonte": "lamina",
+   "ref": "57",
+   "bloco": "B6",
+   "saber": "Th3, um tipo regulador, interfere na ativação para Th1 ou Th2",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L59",
+   "fonte": "lamina",
+   "ref": "59",
+   "bloco": "B6",
+   "saber": "TGF-β induz Treg e, com IL-6, induz Th17; Th1 ou Th2 dificultam a iniciação de Th17",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L61",
+   "fonte": "lamina",
+   "ref": "61",
+   "bloco": "B7",
+   "saber": "O cortisol endógeno é um dos imunorreguladores mais potentes",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "L63",
+   "fonte": "lamina",
+   "ref": "63",
+   "bloco": "B7",
+   "saber": "IL-1 e IL-6 agem no hipotálamo, que leva a hipófise a liberar ACTH e a adrenal a liberar cortisol, que freia o sistema imune",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "L65",
+   "fonte": "lamina",
+   "ref": "65",
+   "bloco": "B7",
+   "saber": "Estrógenos tendem a potencializar a resposta imune; a neuroendócrino-imunologia ainda é pouco conhecida",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "L67",
+   "fonte": "lamina",
+   "ref": "67",
+   "bloco": "B7",
+   "saber": "Nos órgãos imunoprivilegiados há medidas que impedem a ativação para não perder neurônios da retina ou turvar a câmara anterior",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "O1",
+   "fonte": "apostila",
+   "ref": "objetivo 1",
+   "arquivo": "F1",
+   "bloco": "B2",
+   "saber": "A eficiência da resposta a regula: eliminação do antígeno, IgG inibidora e moléculas inibidoras (checkpoints)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "O2",
+   "fonte": "apostila",
+   "ref": "objetivo 2",
+   "arquivo": "F1",
+   "bloco": "B6",
+   "saber": "Os padrões de resposta T se inter-regulam pelas citocinas de cada padrão",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "O3",
+   "fonte": "apostila",
+   "ref": "objetivo 3",
+   "arquivo": "F1",
+   "bloco": "B3",
+   "saber": "A contração da resposta após a expansão ocorre por AICD e pelos checkpoints",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "O4",
+   "fonte": "apostila",
+   "ref": "objetivo 4",
+   "arquivo": "F1",
+   "bloco": "B5",
+   "saber": "Treg: origem tímica ou periférica e papel na fisiologia e na autoimunidade",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "F2-1",
+   "fonte": "transcricao",
+   "ref": "fala inteira",
+   "arquivo": "F2",
+   "bloco": "B1",
+   "saber": "A fala percorre inata, IgG, AICD, checkpoints, Treg, padrões Th e cortisol como freios da resposta",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "F56-1",
+   "fonte": "transcricao",
+   "ref": "cópia da turma",
+   "arquivo": "F56",
+   "bloco": "B1",
+   "saber": "Mesma transcrição na pasta da turma: confirma a sequência da aula e os sítios imunoprivilegiados",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "A16-1",
+   "fonte": "apostila",
+   "ref": "Aula 12 cap 2",
+   "arquivo": "F16",
+   "bloco": "B5",
+   "saber": "Na seleção negativa a interação forte leva à apoptose ou à conversão em Treg; AIRE (APECED) e FOXP3 (IPEX)",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "A16-2",
+   "fonte": "apostila",
+   "ref": "Aula 12 cap 4",
+   "arquivo": "F16",
+   "bloco": "B2",
+   "saber": "IgG regula eliminando o antígeno e por FcR que bloqueia a B quando BCR e FcR se aproximam pelo mesmo antígeno; Rhogam",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "A16-3",
+   "fonte": "apostila",
+   "ref": "Aula 6 cap 4",
+   "arquivo": "F16",
+   "bloco": "B4",
+   "saber": "IL-2 mantém as Treg; CTLA-4 reconhece B7-1/B7-2 e é o principal receptor inibitório da T",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "R17-1",
+   "fonte": "resumo",
+   "ref": "Grande Resumo P2",
+   "arquivo": "F17",
+   "bloco": "B4",
+   "saber": "CTLA-4 com B7 inativa a T, ao contrário de CD28; anti-CTLA-4 mantém a resposta efetora contra o câncer",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "R17-2",
+   "fonte": "resumo",
+   "ref": "Grande Resumo P2",
+   "arquivo": "F17",
+   "bloco": "B5",
+   "saber": "Treg tímicas ou periféricas expressam FOXP3 e competem por IL-2 pelo CD25",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "R20-1",
+   "fonte": "resumo",
+   "ref": "Grande Resumo P1",
+   "arquivo": "F20",
+   "bloco": "B5",
+   "saber": "No timo, AIRE expõe antígenos próprios; TCD4 autorreativos que expressam FOXP3 escapam e regulam na periferia",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "R60-1",
+   "fonte": "monitoria",
+   "ref": "Resumo da P1",
+   "arquivo": "F60",
+   "bloco": "B5",
+   "saber": "TCD4 FOXP3+ escapam da seleção negativa e previnem autoimunidade regulando leucócitos na periferia",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "R23-1",
+   "fonte": "resumo",
+   "ref": "Resumo Imuno P2-P4",
+   "arquivo": "F23",
+   "bloco": "B5",
+   "saber": "Treg naturais FOXP3+ do timo dependem de IL-2; CTLA-4 é freio tardio da ativação",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "M57-1",
+   "fonte": "monitoria",
+   "ref": "Mapa 1",
+   "arquivo": "F57",
+   "bloco": "B5",
+   "saber": "Treg induzida por TGF-β; mucosas ricas em Treg",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "M58-1",
+   "fonte": "monitoria",
+   "ref": "Mapa 2",
+   "arquivo": "F58",
+   "bloco": "B2",
+   "saber": "Mecanismos de regulação: anatomia, seleção do repertório, eficiência (IgG), interações celulares e Treg (IL-10, TGF-β)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "M59-1",
+   "fonte": "monitoria",
+   "ref": "Mapa 3",
+   "arquivo": "F59",
+   "bloco": "B6",
+   "saber": "Com TGF-β e IL-6, Th17; com TGF-β, Treg que produz IL-10 e TGF-β e bloqueia DC, macrófagos e Th1",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "P34-1",
+   "fonte": "prova",
+   "ref": "P2 2015 6.2-6.3",
+   "arquivo": "F34",
+   "bloco": "B5",
+   "saber": "AIRE (APECED) e FOXP3 (IPEX) mostram a relevância da seleção tímica; timócito que falha morre ou vira Treg",
+   "tipo": "T7",
+   "fora": ""
+  },
+  {
+   "id": "P42-1",
+   "fonte": "prova",
+   "ref": "P2 Sub 2015 6.1-6.2",
+   "arquivo": "F42",
+   "bloco": "B5",
+   "saber": "Treg nascem de timócitos autorreativos e na periferia limitam a expansão clonal e controlam a resposta",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "P49-1",
+   "fonte": "prova",
+   "ref": "P3 2025 4.1",
+   "arquivo": "F49",
+   "bloco": "B5",
+   "saber": "O timo gera Treg naturais FOXP3+ que saem e mantêm a tolerância periférica suprimindo efetores e APC",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "P54-1",
+   "fonte": "prova",
+   "ref": "P4 2024 1.8",
+   "arquivo": "F54",
+   "bloco": "B4",
+   "saber": "Anti-PD-L1 libera a T efetora (risco de autoimunidade); CTLA-4-Ig (abatacepte) bloqueia CD80/CD86 e inibe a ativação T",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "P48-1",
+   "fonte": "prova",
+   "ref": "P3 2024 2.11",
+   "arquivo": "F48",
+   "bloco": "B7",
+   "saber": "O cérebro é imunoprivilegiado por mecanismos físicos e biológicos que mantêm tolerância",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "P55-1",
+   "fonte": "prova",
+   "ref": "P4 2025 2.4",
+   "arquivo": "F55",
+   "bloco": "B5",
+   "saber": "Microambiente tumoral com Treg, M2, IL-10/TGF-β e PD-L1 favorece evasão",
+   "tipo": "T4",
+   "fora": "outra aula: 81 Imunologia dos tumores (evasão tumoral)"
+  },
+  {
+   "id": "P51-1",
+   "fonte": "prova",
+   "ref": "P4 2017 1.5",
+   "arquivo": "F51",
+   "bloco": "B4",
+   "saber": "PD-L1 tumoral inibe T efetoras",
+   "tipo": "T1",
+   "fora": "outra aula: 81 Imunologia dos tumores (PD-L1 na evasão)"
+  },
+  {
+   "id": "P44-1",
+   "fonte": "prova",
+   "ref": "P3 2016",
+   "arquivo": "F44",
+   "bloco": "B5",
+   "saber": "Treg favorecem o tumor ao suprimir a resposta citotóxica",
+   "tipo": "T1",
+   "fora": "outra aula: 81 Imunologia dos tumores (Treg e tumor)"
+  },
+  {
+   "id": "P38-1",
+   "fonte": "prova",
+   "ref": "P2 2019 2.12",
+   "arquivo": "F38",
+   "bloco": "B5",
+   "saber": "Percentual de Treg e sobrevida na sepse",
+   "tipo": "T1",
+   "fora": "outra aula: 31 Complemento e sepse (caso de sepse do Grand Round)"
+  },
+  {
+   "id": "P29-1",
+   "fonte": "prova",
+   "ref": "P1 2018 2.3",
+   "arquivo": "F29",
+   "bloco": "B5",
+   "saber": "Quebra de tolerância e autoimunidade em psicose",
+   "tipo": "T1",
+   "fora": "outra aula: Grand Round 1 (esquizofrenia e autoimunidade)"
+  },
+  {
+   "id": "P31-1",
+   "fonte": "prova",
+   "ref": "P1 2023",
+   "arquivo": "F31",
+   "bloco": "B5",
+   "saber": "Microbiota, tolerância periférica e esquizofrenia",
+   "tipo": "T1",
+   "fora": "outra aula: Grand Round 1 (esquizofrenia e microbiota)"
+  },
+  {
+   "id": "P36-1",
+   "fonte": "prova",
+   "ref": "P2 2017",
+   "arquivo": "F36",
+   "bloco": "B6",
+   "saber": "Th1/Th17 contra P. brasiliensis controladas por Treg",
+   "tipo": "T1",
+   "fora": "outra aula: 63 Resposta imune a fungos"
+  },
+  {
+   "id": "P40-1",
+   "fonte": "prova",
+   "ref": "P2 2024",
+   "arquivo": "F40",
+   "bloco": "B1",
+   "saber": "Resolução da inflamação pulmonar por Treg e IL-10 em magros e obesos",
+   "tipo": "T1",
+   "fora": "outra aula: 37 Inflamação, início e resolução"
+  },
+  {
+   "id": "P46-1",
+   "fonte": "prova",
+   "ref": "P3 2018",
+   "arquivo": "F46",
+   "bloco": "B5",
+   "saber": "Treg locais na tolerância das mucosas",
+   "tipo": "T1",
+   "fora": "outra aula: 67 Imunidade de mucosas"
+  },
+  {
+   "id": "B63-1",
+   "fonte": "livro",
+   "ref": "Abbas, anergia/CTLA-4/PD-1",
+   "arquivo": "F63",
+   "bloco": "B4",
+   "saber": "Reconhecimento sem coestimulação ou com CTLA-4/PD-1 leva à anergia; bloqueá-los quebra a anergia",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "B63-2",
+   "fonte": "livro",
+   "ref": "Abbas, Treg",
+   "arquivo": "F63",
+   "bloco": "B5",
+   "saber": "Treg CD25+ FOXP3+ dependem de IL-2; mutação de FOXP3 causa IPEX; suprimem por CTLA-4, IL-10, TGF-β e consumo de IL-2",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "B63-3",
+   "fonte": "livro",
+   "ref": "Abbas, Fas",
+   "arquivo": "F63",
+   "bloco": "B3",
+   "saber": "Fas/FasL induz apoptose de T ativadas; mutação de FAS causa ALPS",
+   "tipo": "T1",
+   "fora": ""
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "5": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "9": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "23": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "27": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "28": "fala repete o ponto da página anterior, já itemizado",
+  "30": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "32": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "34": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "36": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "38": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "40": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "42": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "44": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "46": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "48": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "50": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "52": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "54": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "56": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "58": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "60": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "62": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "64": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha",
+  "66": "capa, título de seção ou figura sem texto legível; o conteúdo vem na fala da página vizinha"
+ }
+}
