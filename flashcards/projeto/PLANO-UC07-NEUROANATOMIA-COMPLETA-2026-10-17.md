@@ -3,7 +3,7 @@
 Pedido de Davi (F-20261017-CLAUDE-01/02/03): um deck por unidade do Kenhub, na ordem do Kenhub, `NEBLI::UC07::<módulo>::<submódulo>`, para
 estudar neuroanatomia a longo prazo e saber de verdade. O piloto (tronco encefálico › visão geral e anatomia de superfície, 117 notas,
 67/67 estruturas) foi aprovado: “é exatamente isso que quero”. Este plano replica o piloto 50 vezes, uma unidade por vez.
-Regras e limites: [PLANO-UC07-KENHUB](PLANO-UC07-KENHUB-2026-10-17.md), MEMORY §2/§6/§15. Depois da neuro: outros temas de anatomia (nome do deck a decidir).
+Regras e limites: [PLANO-UC07-KENHUB](arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-UC07-KENHUB-2026-10-17.md), MEMORY §2/§6/§15. Depois da neuro: outros temas de anatomia (nome do deck a decidir).
 
 **Fechamento em 20/10/2026:** 51/51 unidades ENTREGUES; cobertura dos quizzes auditada sem falhas. A tabela preserva a data histórica de instalação nas primeiras linhas. O conjunto ativo foi calibrado depois pelas aulas e apostilas: 836 cards ativos e 2.048 em reserva suspensa.
 

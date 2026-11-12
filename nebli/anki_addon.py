@@ -14,6 +14,7 @@ do ramo sem mexer no preset do resto do NEBLI.
 from __future__ import annotations
 
 import json
+import time
 import re
 from pathlib import Path
 
@@ -48,6 +49,16 @@ def relabel(col, strip, log):
         "from cards group by did") if did in filtered}
     steps, conflicts = rotulos.plan(decks, home, filtered, strip=strip,
                                     home_stats=home_stats, filtered_stats=filtered_stats)
+    if not strip:
+        from nebli.contagem_unica import counts
+        ids = [did for did, name in decks.items() if rotulos.in_tree(name)]
+        unique = counts(decks, col.db.all(
+            "select c.id,c.nid,c.ord,c.did,c.odid,c.queue,c.type,n.tags,'' "  # 12/11: sem n.flds (não usado; pesava a cada tick)
+            'from cards c join notes n on n.id=c.nid '
+            'where c.did in (' + ','.join(map(str, ids or [0])) + ') '
+            'or c.odid in (' + ','.join(map(str, ids or [0])) + ')'), filtered)
+        steps = [(did, f"{rotulos.canonical(leaf)} ({'|'.join(map(str, unique[did]))})")
+                 for did, leaf in steps]
     for path in conflicts:
         log(f"conflito: mais de um deck com o nome {path}; ramo sem contagem")
     changed = 0
@@ -209,7 +220,7 @@ def answer_count_request(mw):
 
 
 
-# Estudo completo (04/11): inclui suspensos com registro persistente e restauração ao sair do filtrado.
+# Estudo completo: desde 05/11 NÃO inclui suspensos (revoga F-20261104-CODEX-04); o registro de suspensão só limpa resíduos antigos.
 # F-20261011-CLAUDE-02/03: filtrado com todos os cards do ramo,
 # reagendando pelo FSRS (Davi: "reagenda tb"), sem mexer em configuração. Fora da árvore NEBLI, como os outros filtrados.
 
@@ -260,40 +271,32 @@ def study_deck(col, mw, deck_id, log):
     ids = _branch_ids(col, branch)
     name = study_name(branch)
     fid = _filtered_id(col, name)
-    # O Anki exclui enterrados e suspensos do filtrado: desenterrar o ramo e
-    # incluir os suspensos com recuperação persistente da escolha pessoal (04/11).
-    enterrados = col.find_cards("(" + " or ".join(f"did:{i}" for i in ids) + ") is:buried")
-    if enterrados:
+    # Enterrados também ficam fora (05/11): o Anki já os exclui do filtrado; não desenterrar.
+    # 05/11 (Davi: "não quero que apareçam os cards suspensos"): suspensos NÃO entram no estudo.
+    # Se uma versão anterior deixou cards liberados neste filtrado, esvazia e devolve a suspensão antes de reconstruir.
+    if fid is not None and _study_suspension_path(mw).exists():
         try:
-            col.sched.unbury_cards(enterrados)
-        except AttributeError:  # Anki sem unbury_cards: desenterra deck a deck
-            for i in ids:
-                col.sched.unbury_deck(i)
-    query = "(" + " or ".join(f"did:{i}" for i in ids) + ")"
-    suspended = col.find_cards(query + " is:suspended")
+            col.sched.empty_filtered_deck(fid)
+        except Exception:
+            pass
+        restore_study_suspensions(mw, log)
+    query = "(" + " or ".join(f"did:{i}" for i in ids) + ") -is:suspended -is:buried"
     cards = col.find_cards(query)
     filtered = col.sched.get_or_create_filtered_deck(deck_id=fid or 0)
     if fid is None:
         filtered.name = name
     del filtered.config.search_terms[:]
-    filtered.config.search_terms.add(search=query,
-                                     limit=max(9999, len(cards)), order=ORDER_ADDED)
+    # Novos aleatórios; revisões pela prioridade nativa do preset do deck.
+    # Termos separados impedem a ordem de criação de dominar os cards antigos.
+    filtered.config.search_terms.add(search=f'({query}) is:new',
+                                     limit=max(9999, len(cards)), order=1)
+    filtered.config.search_terms.add(search=f'({query}) -is:new',
+                                     limit=max(9999, len(cards)), order=6)
     filtered.config.reschedule = True
     out = col.sched.add_or_update_filtered_deck(filtered)
     fid = fid or out.id
-    if suspended:
-        path = _study_suspension_path(mw)
-        records = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-        records.update({str(cid): int(fid) for cid in suspended})
-        # Persistir ANTES de liberar temporariamente: permite recuperar após falha/reinício.
-        _save_study_suspensions(path, records)
-        try:
-            col.sched.unsuspend_cards(suspended)
-            col.sched.rebuild_filtered_deck(fid)
-        finally:
-            restore_study_suspensions(mw, log)
     col.decks.select(fid)
-    log(f"estudo para prova: {name} ({len(cards)} cards, {len(suspended)} suspensos temporários, {len(enterrados)} desenterrados, reagenda pelo FSRS)")
+    log(f"estudo para prova: {name} ({len(cards)} cards, suspensos e enterrados fora, reagenda pelo FSRS)")
     mw.moveToState("overview")
     return name, len(cards)
 
@@ -467,6 +470,26 @@ def action_request(mw, log):
         capture_interface(mw, data, log)
         return
     col = mw.col
+    if data.get('acao') == 'auditar_fila':
+        queued = col.sched.get_queued_cards(fetch_limit=10000, intraday_learning_only=False)
+        cards = [dict(id=q.card.id, did=q.card.deck_id, tipo=q.card.ctype) for q in queued.cards]
+        (REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/fila-nativa.json').write_text(json.dumps(cards))
+        return
+    if data.get('acao') == 'auditar_projecao':
+        from nebli.projecao_stats import collect, project
+        import time
+        cards, logs, pace = collect(col, data.get('busca', 'deck:current'))
+        result = project(cards, logs, today=col.sched.today, now=time.time(), new_per_day=round(pace))
+        result.update(cards=len(cards), logs=len(logs), pace=pace)
+        (REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/projecao-viva.json').write_text(json.dumps(result))
+        from aqt import dialogs
+        from aqt.qt import QTimer
+        dialog = dialogs.open('NewDeckStats', mw)
+        def capture():
+            dialog.grab().save(str(REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/stats-vivo.png'))
+            dialog.form.web.evalWithCallback("JSON.stringify({painel:!!document.getElementById('nebli-projecao'),grafico:!!document.querySelector('#np-graph svg'),texto:document.getElementById('np-summary')?.textContent})", lambda value: (REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/stats-dom.json').write_text(value))
+        QTimer.singleShot(8000, capture)
+        return
     did = next((d.id for d in col.decks.all_names_and_ids() if rotulos.canonical(d.name) == data.get("deck")), None)
     result = {"pedido": data, "encontrado": did is not None}
     if data["acao"] == "renomear_decks":
@@ -533,7 +556,20 @@ def action_request(mw, log):
     (REPO / "arquivos-trabalho" / "anki-acao-resposta.json").write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
 
 
+_RELABEL = {}
+
+
 def tick(mw, store, log):
+    from nebli import projecao_stats
+    _atual = max(Path(projecao_stats.__file__).stat().st_mtime_ns, (Path(projecao_stats.__file__).parent / 'projecao.py').stat().st_mtime_ns)
+    if getattr(projecao_stats, '_source_mtime', None) != _atual:
+        import importlib
+        from aqt import gui_hooks
+        if getattr(projecao_stats, '_registered', False):
+            gui_hooks.stats_dialog_will_show.remove(projecao_stats.attach)
+            gui_hooks.webview_did_receive_js_message.remove(projecao_stats.bridge)
+        importlib.reload(projecao_stats)
+    projecao_stats.register()
     browser_setup_open(mw)
     answer_count_request(mw)
     restore_study_suspensions(mw, log)
@@ -541,7 +577,14 @@ def tick(mw, store, log):
     restore_study_suspensions(mw, log)
     auto_memory(mw, store, log)
     locked = LOCK.exists()
-    changed = relabel(mw.col, strip=locked, log=log)
+    # 12/11 (Anki lento): relabel varre a tabela de cards; só roda quando a coleção mudou ou a cada 2 min.
+    chave = (mw.col.mod, mw.col.db.scalar("select max(id) from revlog"), locked)
+    agora = time.time()
+    if chave != _RELABEL.get("chave") or agora - _RELABEL.get("em", 0) > 120:
+        changed = relabel(mw.col, strip=locked, log=log)
+        _RELABEL.update(chave=(mw.col.mod, mw.col.db.scalar("select max(id) from revlog"), locked), em=agora)
+    else:
+        changed = 0
     if not locked:
         changed += undo_deck_limits(mw.col, store, log)
         changed += release_new(mw.col, mw, store, log)

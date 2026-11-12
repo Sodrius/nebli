@@ -74,6 +74,12 @@ def gate_duro():
     """F-20261015-CLAUDE-06: nada é instalado sem os gates duros do pipeline AnKing-primeiro (busca nos 3 caminhos em todos os
     acervos, matriz de cobertura, prova de lacuna e rechecagem de cada autoral, irmãos completos)."""
     from nebli import gates
+    if int(plan.get("pipeline_versao") or 1) >= 20:  # reforma v20: os 11 gates de antes da instalação, todos verdes
+        from nebli import gates_v20
+        falhas = [label for label, ok in gates_v20.verificar(HERE, plan, fase="pre") if ok is not True]
+        if falhas:
+            raise SystemExit("Gate v20 reprovado — não instalar:\n  " + "\n  ".join(falhas))
+        return
     if not gates.pipeline_novo(HERE, plan):
         return
     falhas = [label for label, ok in gates.cobertura_anking(HERE, plan) if ok is not True]

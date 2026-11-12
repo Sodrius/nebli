@@ -362,12 +362,42 @@ def matriz_fontes(run, plan):
                 prob.append(f"linha {i}: cards fora do plano {ruins[:2]}")
         elif len(str(l.get("motivo", "")).strip()) < 30:
             prob.append(f"linha {i}: sem card nem motivo")
-        if l.get("fonte") in ("lamina", "transcricao", "prova"):
+        if l.get("fonte") in ("lamina", "transcricao", "prova", "exercicio"):
             base += 1
             fora += 0 if cs else 1
     if base and fora / base > 0.10:
-        prob.append(f"{fora}/{base} linhas de lâmina/fala/prova fora (> 10%)")
+        prob.append(f"{fora}/{base} linhas de lâmina/fala/prova/exercício fora (> 10%)")
+    if int(plan.get("pipeline_versao") or 1) >= 19:
+        prob += lista_congelada_cumprida(run, linhas)
     return [(label + (f": {prob[:4]}" if prob else ""), not prob)]
+
+
+def _norm_item(l):
+    return (str(l.get("fonte")), str(l.get("ref")), re.sub(r"\s+", " ", str(l.get("item", ""))).strip().lower())
+
+
+def lista_congelada_cumprida(run, linhas):
+    """F-20261112-CLAUDE-03 (“UMA LISTA COM TUDO QUE TEM QUE SABER, CONFORME AS FONTES […] UM PLANEJAMENTO PRÉ-BUSCA DE CARDS”).
+    A lista do que o deck tem que cobrir é congelada na E3 (`etapas/E3-lista.json`, antes da busca). Na E5/E7: (1) nenhum item da
+    lista some ou muda; (2) item de prova ou de exercício termina com card (só sai com motivo que começa por 'outra aula:');
+    (3) todo item da lista tem card ou motivo próprio. Item novo pode entrar depois; item congelado não sai."""
+    run = Path(run)
+    try:
+        cong = json.loads((run / "etapas" / "E3-lista.json").read_text(encoding="utf-8")).get("linhas") or []
+    except (OSError, ValueError, AttributeError):
+        return ["lista do que cobrir não congelada na E3 (etapas/E3-lista.json; registre a E3 com a matriz-fontes.json pronta)"]
+    atuais = {_norm_item(l): l for l in linhas}
+    prob = []
+    for c in cong:
+        k = _norm_item(c)
+        l = atuais.get(k)
+        if l is None:
+            prob.append(f"item congelado sumiu ou mudou: {c.get('fonte')} {c.get('ref')}")
+            continue
+        if c.get("fonte") in ("prova", "exercicio") and not (l.get("cards") or []) and \
+                not str(l.get("motivo", "")).strip().lower().startswith("outra aula:"):
+            prob.append(f"{c.get('fonte')} {c.get('ref')} sem card (prova e exercício só saem por 'outra aula:')")
+    return prob
 
 
 def sugestao_apos_tres_rodadas(run, resultados):
@@ -775,7 +805,9 @@ def profundidade(run, plan):
         return k if (k in entries or (k.startswith("sh-") and k[3:] in comp)) else None
     esc = json.loads((run / "escopo.json").read_text(encoding="utf-8")) if (run / "escopo.json").exists() else {}
     lat = set(esc.get("clinica_lateral", []))
-    total = sum(len(e.get("cards", [])) or 1 for e in entries.values()) + sum(v.get("n_cards", 1) for v in comp.values())
+    # F-20261109-CLAUDE-01: em neuroanatomia o IO do Kenhub é a maioria (decorar estruturas); identificações não entram na conta de proporção
+    _io = lambda v: "Nome PT" in (v.get("fields") or {}) or v.get("kind") == "kenhub"
+    total = sum(len(e.get("cards", [])) or 1 for e in entries.values() if not _io(e)) + sum(v.get("n_cards", 1) for v in comp.values() if not _io(v))
     passos = [p_ for p_ in m.get("passos", []) if isinstance(p_, dict)]
     itens = _itens(m)
     probs = []
@@ -907,10 +939,34 @@ def imagens_legiveis(run, plan):
     from nebli import imagens_cards
     ruins = imagens_cards.imagens_legiveis(plan)
     fontes = imagens_cards.fontes_visiveis_sob_imagem(plan)
-    return [("[duro] imagem autoral sem largura fixa pequena; conferir arquivo e render no celular" +
+    # Novas corridas desde o feedback de10/11 medem TODAS as figuras com CSS vivo.
+    # O hash impede reutilizar uma aprovação depois de trocar o campo.
+    from nebli.layout_imagens import verificar_arquivo
+    data_run = re.search(r"(20\d{2})-(\d{2})-(\d{2})", Path(run).name)
+    novas = bool(data_run and tuple(map(int, data_run.groups())) >= (2026, 11, 10))
+    medidas = verificar_arquivo(run, plan) if novas else []
+    return [("[duro] figura de qualquer origem sem largura fixa pequena; conferir arquivo e render no celular" +
              (f": {ruins[:5]}" if ruins else ""), not ruins),
+            ("[duro] F-20261110-CODEX-01: tamanho real das figuras a390px" +
+             (f": {medidas[:5]}" if medidas else ""), not medidas),
             ("[duro] sem fonte visível abaixo da imagem" +
              (f": {fontes[:5]}" if fontes else ""), not fontes)]
+
+
+def destaque_anking(plan):
+    """Uma adaptação não pode apagar todo destaque visível da fonte."""
+    from nebli.decks import Anki
+    from nebli.qualidade_comentarios import negrito_traducao
+    entries = [e for e in plan.get('entries', [])
+               if e.get('origin') == 'AnKing' and str(e.get('src', '')).isdigit()
+               and e.get('fields', {}).get('Text')]
+    ids = sorted({int(e['src']) for e in entries})
+    fontes = {n['noteId']: n for n in Anki()('notesInfo', notes=ids)} if ids else {}
+    ruins = [e['key'] for e in entries if int(e['src']) not in fontes or
+             not negrito_traducao(fontes[int(e['src'])]['fields'].get('Text', {}).get('value', ''),
+                                 e['fields']['Text'])]
+    return [("[duro] adaptação AnKing preserva destaque visível da fonte" +
+             (f": {ruins[:6]}" if ruins else ""), not ruins)]
 
 
 COMPREENSAO_DESDE = 20261023  # corridas posteriores (ou PIPELINE_VERSAO ≥ 5) exigem compreensão da aula e fidelidade ao slide
@@ -1106,11 +1162,43 @@ def fidelidade_ao_slide(run, plan):
     return out
 
 
+def plan_checks_frentes(run, plan):
+    """Gates das frentes que valem em qualquer versão (também no v20): relatório AnKing, UC07, UC19, correções vigentes,
+    plano não vazio e fontes Only_Step_2 fora."""
+    out = []
+    from nebli.relatorio_anking import verify as verificar_relatorio_anking
+    out += verificar_relatorio_anking(run, plan)
+    from nebli.uc07_cobertura import verificar as verificar_uc07
+    out += verificar_uc07(run, plan)
+    from nebli.uc19_farmaco import verificar as verificar_uc19
+    out += verificar_uc19(run, plan)
+    from nebli.correcoes_vigentes import verificar as verificar_correcoes
+    out += verificar_correcoes(run, plan)
+    entries = plan["entries"]
+    out.append(("plano contém cards", bool(entries)))
+    if int(plan.get("pipeline_versao") or 1) >= 9:
+        from nebli.decks import Anki
+        from nebli.qualidade_comentarios import step2_only
+        fontes = {int(e['src']) for e in entries if str(e.get('src', '')).isdigit()}
+        fontes |= {int(k) for k in plan.get('compartilhados', {}) if str(k).isdigit()}
+        fontes |= {int(v['source_nid']) for v in plan.get('compartilhados', {}).values()
+                   if str(v.get('source_nid', '')).isdigit()}
+        notas_fontes = Anki()('notesInfo', notes=sorted(fontes)) if fontes else []
+        fora = step2_only([n for n in notas_fontes if n])
+        out.append(("[duro] seleção sem fonte marcada Only_Step_2 (tag Step2 junto de Step1 não exclui)"
+                    + (f": {fora[:6]}" if fora else ""), not fora))
+    return out
+
+
 def plan_checks(run, plan):
     from nebli import lint_cards
     out = []
+    from nebli.relatorio_anking import verify as verificar_relatorio_anking
+    out += verificar_relatorio_anking(run, plan)
     from nebli.uc07_cobertura import verificar as verificar_uc07
     out += verificar_uc07(run, plan)
+    from nebli.uc19_farmaco import verificar as verificar_uc19
+    out += verificar_uc19(run, plan)
     from nebli.correcoes_vigentes import verificar as verificar_correcoes
     out += verificar_correcoes(run, plan)
     entries = plan["entries"]
@@ -1148,6 +1236,7 @@ def plan_checks(run, plan):
         out += exemplares_lidos(run)  # F-20261021-CLAUDE-06
         out += imagens_batem(run, plan)  # F-20261022-CLAUDE-01
         out += imagens_legiveis(run, plan)  # F-20261103-CODEX-03
+        out += destaque_anking(plan)  # F-20261110: perda de negrito na tradução
         out += profundidade(run, plan)  # F-20261022-CLAUDE-04
         out += cobertura_por_lamina(run, plan)  # F-20261106-CLAUDE-01
         out += matriz_fontes(run, plan)  # F-20261110-CLAUDE-01
@@ -1159,6 +1248,7 @@ def plan_checks(run, plan):
             out += v7_pre(run, plan) + passo_a_passo_pre(run, plan)  # F-20261023-CLAUDE-01/02
             if int(plan.get("pipeline_versao") or 1) >= 10:
                 out += exemplo_da_aula(run, plan)  # F-20261029-CLAUDE-03
+            out += modelos_citados(run, plan)  # F-20261112-CLAUDE-03 (v19)
         if plan.get("modo") == "prova" or Path(run).name.startswith("deck-prova"):
             out.append(("[duro] corrida deck-prova-* roda no modo prova (MODO = \"prova\")", plan.get("modo") == "prova"))
             out += deck_prova(run, plan)  # F-20261029-CLAUDE-04
@@ -1608,7 +1698,9 @@ def linha_e_provas(run, plan):
     hist_ok = len(str(d.get("historia", "")).strip()) >= 200 and isinstance(passos, list) and all(
         isinstance(p_, dict) and (i == len(passos) - 1 or len(str(p_.get("liga_ao_proximo", "")).strip()) >= 20) for i, p_ in enumerate(passos))
     conex = d.get("cards_de_conexao", [])
-    total = sum(len(e.get("cards", [])) or 1 for e in entries.values()) + sum(v.get("n_cards", 1) for v in comp.values())
+    # F-20261109-CLAUDE-01: em neuroanatomia o IO do Kenhub é a maioria (decorar estruturas); identificações não entram na conta de proporção
+    _io = lambda v: "Nome PT" in (v.get("fields") or {}) or v.get("kind") == "kenhub"
+    total = sum(len(e.get("cards", [])) or 1 for e in entries.values() if not _io(e)) + sum(v.get("n_cards", 1) for v in comp.values() if not _io(v))
     ncon = sum((len(entries[k].get("cards", [])) or 1) for k in conex if k in entries) if isinstance(conex, list) else 0
     no_passo = {k for p_ in passos if isinstance(p_, dict) for k in p_.get("cards", [])} if isinstance(passos, list) else set()
     con_ok = (isinstance(conex, list) and len(conex) >= 2 and all(k in entries and entries[k].get("origin") == "Autoral" and k in no_passo for k in conex)
@@ -1641,6 +1733,76 @@ def linha_e_provas(run, plan):
                 ("; provas não disponíveis, busca e autorização documentadas; sem inferir recorrência" if provas_ausentes else "") +
                 (f"; pendentes {pend[:4]}" if pend else ""), (bool(ids) or provas_ausentes) and not pend))
     return out
+
+
+def aprendizados_copiados(run, aps):
+    """F-20261112-CLAUDE-03: leitura feita noutra conversa não vale. Os aprendizados desta corrida são escritos por quem leu agora:
+    um aprendizado idêntico ao de outra corrida (exemplares-lidos.json de arquivos-trabalho/*) é cópia e reprova."""
+    raiz = Path(__file__).resolve().parent.parent / "arquivos-trabalho"
+    norm = lambda x: re.sub(r"\s+", " ", str(x)).strip().lower()
+    meus = {norm(x) for v in (aps or {}).values() for x in (v or []) if len(norm(x)) >= 50}
+    outros = set()
+    for f in raiz.glob("*/exemplares-lidos.json"):
+        if f.parent.resolve() == Path(run).resolve():
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for chave in ("leitura_aprendizados", "guias_aprendizados"):
+            v = d.get(chave)
+            if isinstance(v, dict):
+                outros |= {norm(x) for xs in v.values() for x in (xs or [])}
+    copiados = sorted(meus & outros)
+    return [f"aprendizado copiado de outra corrida: '{c[:60]}…'" for c in copiados[:3]]
+
+
+def modelos_por_tipo(txt=None):
+    """{'T1': {nid,…}, …}: os **Modelo <nid>** de cada seção §Tn da Parte D do MODELOS-AUTORAL.md (só cards elogiados por Davi)."""
+    if txt is None:
+        mod = Path(__file__).resolve().parents[1] / "flashcards" / "projeto" / "MODELOS-AUTORAL.md"
+        txt = mod.read_text(encoding="utf-8") if mod.exists() else ""
+    out = {}
+    for m in re.finditer(r"^## §(T\d)\b(.*?)(?=^## |^# |\Z)", txt, re.S | re.M):
+        out[m.group(1)] = set(re.findall(r"\*\*Modelo (\d{13})", m.group(2)))
+    return out
+
+
+def modelos_citados(run, plan):
+    """F-20261112-CLAUDE-03 (“cada autoral é filho de um modelo já consolidado que eu já elogiei; modelos por tipo de card”).
+    Em corrida v19 cada autoral do plano tem, na sua linha do REVISAO-AUTORAIS.md: `tipo: T<n>`; `MODELO <nid>` que é um **Modelo**
+    da seção §T<n> do MODELOS-AUTORAL.md vigente; `ANTI <nid>` que é um **Anti** do arquivo; os trechos literais `modelo: "…"` e
+    `anti: "…"` (≥ 30 caracteres, presentes no arquivo); `semelhança:` e `adaptação:` preenchidos. Prova de que o arquivo foi aberto
+    nesta corrida e de que o autoral herdou a estrutura de um card que Davi aprovou."""
+    if int(plan.get("pipeline_versao") or 1) < 19:
+        return []
+    run = Path(run)
+    mod = Path(__file__).resolve().parents[1] / "flashcards" / "projeto" / "MODELOS-AUTORAL.md"
+    txt = mod.read_text(encoding="utf-8") if mod.exists() else ""
+    tipos = modelos_por_tipo(txt)
+    an = set(re.findall(r"\*\*Anti (\d{13})", txt))
+    flat = re.sub(r"\s+", " ", txt)
+    rev = (run / "REVISAO-AUTORAIS.md").read_text(encoding="utf-8") if (run / "REVISAO-AUTORAIS.md").exists() else ""
+    ruins = []
+    for e in [e for e in plan.get("entries", []) if e.get("origin") == "Autoral"]:
+        linha = next((l for l in rev.splitlines() if re.search(re.escape(e["key"]) + r"\b.*par:", l)), "")
+        t = re.search(r"tipo:\s*(T\d)", linha)
+        m_mo = re.search(r"MODELO\s+(\d{13})", linha); m_an = re.search(r"ANTI\s+(\d{13})", linha)
+        q_mo = re.search(r'modelo:\s*"([^"]{30,})"', linha); q_an = re.search(r'anti:\s*"([^"]{30,})"', linha)
+        sem = re.search(r"semelhan[çc]a:\s*(.{15,}?)(?:—|;|$)", linha); ada = re.search(r"adapta[çc][ãa]o:\s*(.{15,}?)(?:—|;|$)", linha)
+        falta = []
+        if not (t and m_mo and m_mo.group(1) in tipos.get(t.group(1), set())):
+            falta.append("tipo/MODELO fora da seção do tipo")
+        if not (m_an and m_an.group(1) in an):
+            falta.append("ANTI")
+        if not (q_mo and q_an and re.sub(r"\s+", " ", q_mo.group(1)) in flat and re.sub(r"\s+", " ", q_an.group(1)) in flat):
+            falta.append("trechos literais")
+        if not (sem and ada):
+            falta.append("semelhança/adaptação")
+        if falta:
+            ruins.append(f"{e['key']} ({', '.join(falta)})")
+    return [("[duro] cada autoral é filho de um Modelo elogiado do seu tipo no MODELOS-AUTORAL.md (tipo: Tn, MODELO <nid>, ANTI <nid>, "
+             "trechos literais, semelhança e adaptação; F-20261112-CLAUDE-03)" + (f": {ruins[:4]}" if ruins else ""), not ruins)]
 
 
 def exemplares_lidos(run):
@@ -1700,6 +1862,8 @@ def exemplares_lidos(run):
                 pend.append(f"{rel} não lido na versão vigente")
             if sum(1 for x in aps.get(rel, []) if len(str(x).strip()) >= 50) < 2:
                 pend.append(f"{rel}: < 2 aprendizados")
+        if _etapa.versao(Path(run)) >= 19:  # F-20261112-CLAUDE-03: “TIRA ISSO DE PODER PULAR ESSA LEITURA PQ OUTRA CONVERSA LEU”
+            pend += aprendizados_copiados(run, aps)
         ultimo = ultimo_feedback()
         if not ultimo or d.get("feedbacks_lidos_ate") != ultimo:
             pend.append(f"feedbacks_lidos_ate ≠ {ultimo} (ler as FEEDBACKS novas até a mais recente)")
@@ -1709,7 +1873,9 @@ def exemplares_lidos(run):
     return out
 
 
-GUIAS = ("GUIA-1-REGRAS.md", "GUIA-2-EXEMPLARES.md", "GUIA-3-ANTI.md")
+# F-20261112-CLAUDE-03: os exemplares e anti-exemplares que guiam o autoral ficam num arquivo curto, lido INTEIRO em toda conversa
+# (MODELOS-AUTORAL.md); GUIA-2/GUIA-3 viram histórico de consulta (continuam gerados e usados pela rodada de comentários).
+GUIAS = ("GUIA-1-REGRAS.md", "MODELOS-AUTORAL.md")
 LEITURA_OBRIGATORIA = tuple(f"flashcards/projeto/{g}" for g in GUIAS) + (
     "flashcards/projeto/GUIA-4-AULA.md",  # compreensão da aula: exemplares e anti-exemplares de DECK inteiro
     "MEMORY.md",
@@ -2035,28 +2201,18 @@ def cores_rubrica(plan):
 
 
 def inducao_clozes(plan):
-    from nebli.qualidade_comentarios import preferencia_sem_iniciais, sigla_curta
-    ruins = []
+    iniciais = []
     organizadores_ruins = []
     for e in plan.get("entries", []):
         if e.get("origin") == "AnKing":
             continue
         txt = e.get("fields", {}).get("Text", "")
-        grupos = {}
-        for n, corpo in _CLOZE_FULL.findall(txt):
-            grupos.setdefault(n, []).append(corpo)
-        for n, itens in grupos.items():
-            respostas = [re.sub(r'<[^>]+>', '', c.split('::')[0]).strip() for c in itens]
-            if sum(not sigla_curta(r) for r in respostas) < 3 or preferencia_sem_iniciais(e):
-                continue
-            for corpo in itens:
+        if int(plan.get("pipeline_versao") or 1) >= 16:
+            for _, corpo in _CLOZE_FULL.findall(txt):
                 partes = corpo.split("::")
-                resp = re.sub(r"<[^>]+>", "", partes[0]).strip()
-                dica = partes[1].strip() if len(partes) > 1 else ""
-                if sigla_curta(resp):
-                    continue
-                if not dica or (resp and dica[0].lower() != resp[0].lower()):
-                    ruins.append(f"{e['key']}/c{n}"); break
+                if len(partes) > 1 and re.fullmatch(r"[A-Za-zÀ-ÿ]…", partes[1].strip()):
+                    iniciais.append(e["key"])
+                    break
         # F-20261020-CODEX-05: organizadores são listas verticais e economizam notas
         # usando irmãos (índices diferentes). Contrastes complementares são a exceção:
         # usam o mesmo índice para um lado não entregar o outro.
@@ -2065,15 +2221,14 @@ def inducao_clozes(plan):
             indices = {n for n, _ in itens}
             vertical = len(re.findall(r"<br\s*/?>", txt, re.I)) >= max(1, len(itens) - 1)
             contraste = bool(e.get("contraste_complementar"))
-            # F-20261023-CLAUDE-05 (v8): organizador com todos os clozes no mesmo índice (1 1 1), com a 1ª letra de dica
+            # F-20261023-CLAUDE-05 (v8): conjunto no mesmo índice; sem iniciais automáticas (08/11).
             v8 = int(plan.get("pipeline_versao") or 1) >= 8
             indices_ok = len(indices) == 1 if (contraste or v8) else len(indices) >= min(2, len(itens))
             if int(plan.get("pipeline_versao") or 1) >= 9 and e.get("organizacao_preferencia_davi"):
                 indices_ok = bool(indices)  # exceção explícita; revisor julga recuperação e vazamento
             if len(itens) < 2 or not vertical or not indices_ok:
                 organizadores_ruins.append(e["key"])
-    return [("[duro] indução: card que esconde 3+ itens tem dica com a 1ª letra em cada lacuna ({{c1::Coagulative::C…}})"
-             + (f": {ruins[:4]}" if ruins else ""), not ruins),
+    return [("[duro] indução: sem pistas de inicial nas novas autorias" + (f": {iniciais[:4]}" if iniciais else ""), bool(plan.get("entries")) and not iniciais),
             ("[duro] organizador: tópicos verticais e clozes distintos; contraste complementar usa um só índice"
              + (f": {organizadores_ruins[:4]}" if organizadores_ruins else ""), not organizadores_ruins)]
 
@@ -2195,6 +2350,26 @@ def main(argv=None):
         print("ok: fontes com evidências rastreáveis; revisão semântica continua obrigatória")
         return 0
     checks = []
+    plan_v20 = None
+    if (run / "plan.json").exists():
+        plan_v20 = json.loads((run / "plan.json").read_text(encoding="utf-8"))
+        if int(plan_v20.get("pipeline_versao") or 1) < 20:
+            plan_v20 = None
+    if plan_v20 is None and not (run / "plan.json").exists():
+        from nebli.etapa import versao as _versao
+        if _versao(run) >= 20:
+            print("FALHA plan.json ausente: monte a lista (nebli.lista), o spec e rode python3 build.py na corrida")
+            return 1
+    if plan_v20 is not None:  # reforma v20 (12/11): só os 12 gates funcionais + frentes
+        from nebli import gates_v20
+        RUN["dir"] = run
+        fase = "pos" if (run / "receipt.json").exists() else "pre"
+        checks = gates_v20.verificar(run, plan_v20, fase=fase, com_anki=not args.sem_anki)
+        for label, ok in checks:
+            print({True: "ok   ", False: "FALHA", None: "?    "}[ok], label)
+        failed = [label for label, ok in checks if ok is not True]
+        print(f"\n{len(checks) - len(failed)} de {len(checks)} gates v20 ({fase})." + ("" if not failed else " Não entregar."))
+        return 1 if failed else 0
     if not (run / "fontes.json").exists():
         checks.append(("fontes.json na corrida", False)); data = {}
     else:

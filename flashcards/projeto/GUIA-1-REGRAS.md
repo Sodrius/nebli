@@ -1,5 +1,13 @@
 # GUIA 1 — Regras: como Davi quer cada card
 
+## Conferência da rodada12/11
+
+- Kenhub primeiro com julgamento: conferir vista, estrutura e ponta da seta; figura de estrutura vizinha não atende o alvo.
+- O verso explica uma ligação causal concreta por agente, ação e consequência, em inglês, sem repetir só a frente.
+- Contexto permanece visível, o mecanismo induz o nome e a lacuna recupera o alvo essencial mais curto inequívoco.
+- Organizador compara linhas pelo mesmo critério e escolhe índices deliberados; pedido adicional mantém a nota anterior.
+- Elogio aprova a dimensão explicitamente citada; preservar a edição de Davi sem atribuir aprovação às mudanças do executor.
+
 ## Critérios vigentes de escrita e conferência
 
 - Não inserir iniciais automaticamente, mesmo com três ou mais lacunas; o critério semântico visível deve discriminar o alvo. Gerador preserva o texto e o gate v16 recusa iniciais em nova autoria.
@@ -37,7 +45,7 @@
 - **Comando de comentário ou escrita:** reparar a operação de recuperação na frente e explicar no verso o passo causal que faltava, com poucas linhas; não remover a marcação só porque há um texto anterior. Se o card já tinha sido corrigido e o pedido remanescente está atendido, conferir no vivo antes de limpar a tag.
 - **Indicador de gostei:** manter o coração fora da área da bandeira em todas as escalas; conferir no Anki depois de reiniciar o add-on e registrar a inspeção visual antes de fechar o comentário.
 
-Ler os quatro guias INTEIROS antes de escrever ou revisar qualquer card (gate `exemplares_lidos`, v10 com a leitura obrigatória inteira de `gates.LEITURA_OBRIGATORIA`): este (regras), `GUIA-2-EXEMPLARES.md` (modelos), `GUIA-3-ANTI.md` (erros) e `GUIA-4-AULA.md` (o deck inteiro: entender a aula, exemplo × princípio). Tudo aqui saiu dos comentários literais de Davi (`comentarios-cards.jsonl`; 451 casos analisados no guia vivo em 31/10/2026) e dos cards que ele marcou com X. O histórico completo, nota a nota, fica em `GUIA_CARDS.md` (consulta, não leitura obrigatória).
+Ler INTEIROS o MODELOS-AUTORAL.md, este guia e o GUIA-4 antes de escrever ou revisar qualquer card (v19; GUIA-2/GUIA-3 são histórico de consulta) (gate `exemplares_lidos`, v10 com a leitura obrigatória inteira de `gates.LEITURA_OBRIGATORIA`): este (regras), `GUIA-2-EXEMPLARES.md` (modelos), `GUIA-3-ANTI.md` (erros) e `GUIA-4-AULA.md` (o deck inteiro: entender a aula, exemplo × princípio). Tudo aqui saiu dos comentários literais de Davi (`comentarios-cards.jsonl`; 451 casos analisados no guia vivo em 31/10/2026) e dos cards que ele marcou com X. O histórico completo, nota a nota, fica em `GUIA_CARDS.md` (consulta, não leitura obrigatória).
 
 A pergunta de todo card: **"isso agrega algo no conhecimento ou está só para ficar bonito?"** Um bom card **explica algo e ajuda a decorar** — o processo e o nome, juntos (custo-efetividade).
 
@@ -86,7 +94,7 @@ A pergunta de todo card: **"isso agrega algo no conhecimento ou está só para f
 - **O cloze é o que deve ser lembrado** em cada linha; o critério de cada item fica visível e induz.
 - **Índices:** o mesmo c1 para um conjunto que se recupera junto; grupos reais em c1/c2 ("agrupa 2 clozes por card"). Não inserir iniciais automaticamente, mesmo com3+itens. A pista deve vir de um critério semântico discriminante. Siglas curtas nunca recebem inicial. Pistas semânticas necessárias e índices editados por Davi são preservados.
 - **Classificação com fonte**, nunca inventada: "esses cards organizadores não podem ter classificação inventada por você, tem que ter uma fonte". Não misturar critérios para fabricar um conjunto.
-- Ao criar o organizador, **aposentar os avulsos** que ele cobre (suspender, sem apagar).
+- Ao criar organizador no planejamento inicial, avaliar avulsos redundantes. Pedido de organizador em comentário cria outra nota e preserva a anterior; só aposentar avulsos com decisão explícita que respeite esse pedido.
 
 ## 5. O verso (comentário)
 

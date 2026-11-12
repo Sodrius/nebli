@@ -1638,3 +1638,36 @@ Davi, literal (12/11):
 > o que for lacuna já complta
 
 Aplicação: seleção card a card contra provas e resumos de veteranos (não por palavra solta), suspensões pessoais de Davi preservadas, lacunas das provas completadas na mesma rodada (AnKing primeiro), nome mínimo dos IO corrigido sempre que encontrado (rótulo e seta regerados por `nebli.kenhub.renomear`). Recibo `arquivos-trabalho/uc07-selecao-2026-11-12/`.
+
+> planeja também, depois disso, a geração em massa que faremos dos decks da uc01 e uc02
+
+## F-20261112-CLAUDE-05 — Anki lento; decisões da geração UC01
+
+Davi, literal (12/11):
+
+> anki tá mt lento / não sei pq / arruma isso
+> vamos uc01 inteira / 3 conversa / decks suspensos / aula de integração fora / aula sem lâmina não faz / p4 foi cancelada, usa o calendário novo
+
+Aplicação: (1) Lentidão: o tick do add-on (a cada 2 s) rodava `relabel` com `contagem_unica`, puxando cards + texto completo das notas (`n.flds`, não usado) da árvore NEBLI inteira; Anki a 84% de CPU parado. Corrigido: sem `n.flds` e `relabel` só quando a coleção muda (col.mod + último revlog) ou a cada 2 min; Anki caiu para 0–14% (top). (2) PLANO-GERACAO-UC01-UC02: só a UC01 agora, 3 conversas em paralelo, decks suspensos, aulas de integração básico-clínica fora, aula sem lâmina não é feita, UC02 P4 cancelada e calendário novo.
+
+## F-20261112-CLAUDE-06 — excesso de clínica, faltam processos da aula
+
+Davi, literal (12/11):
+
+> TAMBÉM QUERO REPORTAR UM PROBLEMA: TÁ TENDO EXCESSO DE CLÍNICA, QUE NÃO É O FOCO DE MTS AULAS, MSA FALTANDO PROCESSOS DE VERDADE
+> CLÍNICA CABE, MAS BEM MENOS
+> AO QUE ESTOU VENDO, TEMOS QUE AUMENTAR A QUANTIDADE DE CARDS DIRETAMENTE RELACIONADOS À AULA
+> TÁ ENTRANDO UNS NADA A VER SÓ POR SEREM CLÍNICAI
+
+> analisa isso e me fala o que acha, ainda não vamos mudar nada
+
+Aplicação: nenhuma mudança de regra ainda (as edições em MEMORY e MODELOS-AUTORAL feitas antes desta fala foram desfeitas); só análise.
+
+> quero manter a ideia de que o anking tem que servir para algo específico da aula, de verdade
+
+Aplicação: entra no PLANO-SIMPLIFICACAO como princípio da seleção (seção “AnKing a serviço da aula”), junto das propostas da análise de clínica de 12/11.
+
+> roda toda a reforma, as conversas podem terminar como estão
+> estou usando o anki, então ajeita tudo, mas evita realmente zuar meu progresso
+
+Aplicação: reforma do PLANO-SIMPLIFICACAO executada em 12/11 sem nenhuma escrita no Anki (só leitura para validar); compactação de corridas com prioridade baixa.

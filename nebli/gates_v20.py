@@ -1,0 +1,266 @@
+"""Os 12 gates do pipeline v20 (reforma de 12/11/2026, F-20261112-CLAUDE-03/06).
+
+“simplificar o pipeline é deixá-lo mais simples e direcionado para o objetivo: gerar o deck como já especifiquei, não ficar cumprindo
+metazinha”. Cada gate trava um erro que Davi já apontou; nenhum confere formulário. Corridas com PIPELINE_VERSAO >= 20 usam só estes
+(mais os das frentes: relatório AnKing, UC07, UC19, correções vigentes, Only_Step_2); corridas antigas seguem pelos gates da versão delas.
+
+    python3 -m nebli.gates <corrida> [--sem-anki]     # escolhe v20 sozinho pelo plan.json
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[1]
+LEITURA = ("MEMORY.md", "flashcards/projeto/MODELOS-AUTORAL.md", "flashcards/projeto/GUIA-4-AULA.md",
+           "flashcards/projeto/EXECUCAO-DECK-AULA.md")
+CLINICA = re.compile(r"\b(treat(?:ed|ment|s)?|therap(?:y|ies)|drug of choice|first[- ]line|management|prophyla\w*|dos(?:e|ing)|"
+                     r"presents? with|presenting|patients?|symptoms?|diagnos\w*|most common cause|epidemiolog\w*|prevalen\w*|"
+                     r"inciden\w*|risk factors?|prognos\w*|mortality|IV drug users?|demographic|age group|elderly|pregnan\w*)\b", re.I)
+CLOZE = re.compile(r"\{\{c\d+::(.*?)\}\}", re.S)
+
+
+def _json(p):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def _sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+
+def _txt(h):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", str(h or ""))).strip()
+
+
+def _frente(e):
+    f = e.get("fields") or {}
+    return f.get("Text") or f.get("Front") or f.get("Nome PT") or ""
+
+
+def _itens_card(plan):
+    """{chave_do_card: [ids de itens]} para entradas e associados."""
+    out = {e["key"]: list(e.get("itens") or []) for e in plan.get("entries", [])}
+    out.update({f"sh-{n}": list(v.get("itens") or []) for n, v in (plan.get("compartilhados") or {}).items()})
+    return out
+
+
+# 1 ─ leitura nesta conversa
+def g1_leitura(run):
+    from nebli.gates import aprendizados_copiados, ultimo_feedback
+    d = _json(Path(run) / "exemplares-lidos.json") or {}
+    sha, aps = d.get("leitura_sha256") or {}, d.get("leitura_aprendizados") or {}
+    pend = [f"{r} não lido na versão vigente" for r in LEITURA if sha.get(r) != _sha(RAIZ / r)]
+    pend += [f"{r}: < 2 aprendizados próprios" for r in LEITURA if sum(len(str(x).strip()) >= 50 for x in aps.get(r, [])) < 2]
+    pend += aprendizados_copiados(run, aps)
+    if d.get("feedbacks_lidos_ate") != ultimo_feedback():
+        pend.append(f"FEEDBACKS não lidas até {ultimo_feedback()}")
+    return ("[1] leitura inteira nesta conversa (MEMORY, MODELOS-AUTORAL, GUIA-4, pipeline; aprendizados próprios)" + (f": {pend[:3]}" if pend else ""), not pend)
+
+
+# 2 ─ fontes amplas, Drive pessoal primeiro
+def g2_fontes(run):
+    run = Path(run)
+    d = _json(run / "fontes.json")
+    if not d or "arquivos" not in d:
+        return ("[2] fontes amplas: fontes.json do nebli.fontes ausente", False)
+    pend = []
+    onde = " ".join(b.get("onde", "") for b in d.get("buscas", []))
+    for alvo in ("drive pessoal: pasta da aula", "drive pessoal: provas", "drive da turma: pasta da aula"):
+        if alvo not in onde:
+            pend.append(f"busca não feita: {alvo}")
+    if not d.get("slides") or not (run / str(d.get("slides"))).exists():
+        pend.append("sem lâmina (UC01: aula sem lâmina não é feita)")
+    busca = d.get("busca_uc") or {}
+    achados = {a["arquivo"] for a in busca.get("achados", [])}
+    if len(busca.get("termos", [])) < 3:
+        pend.append("busca_uc ausente (python3 -m nebli.fontes buscar <corrida> ≥ 3 termos da aula)")
+    for a in d["arquivos"]:
+        est = a.get("estado")
+        if est == "lido":
+            t = a.get("texto")
+            if not t or not ((run / t).exists() or (RAIZ / t).exists()):
+                pend.append(f"{a['id']} lido sem texto extraído")
+        elif est == "descartado":
+            if len(str(a.get("motivo", "")).strip()) < 20:
+                pend.append(f"{a['id']} descartado sem motivo")
+        elif a.get("categoria") in ("prova", "uc") and busca and a["id"] not in achados:
+            continue  # coberto pela busca registrada na UC inteira
+        else:
+            pend.append(f"{a['id']} ({Path(str(a.get('original'))).name[:35]}) sem decisão: lido ou descartado")
+    for f in achados:
+        a = next((x for x in d["arquivos"] if x["id"] == f), None)
+        if a and a.get("estado") not in ("lido", "descartado"):
+            pend.append(f"{f} tem trecho da aula (busca_uc) e não foi lido")
+    ref = d.get("referencia") or {}
+    if not (len(str(ref.get("livro", ""))) >= 3 and len(str(ref.get("secao", ""))) >= 3):
+        pend.append("referência da aula (livro + seção) não declarada; se não souber, perguntar a Davi")
+    return ("[2] fontes amplas: Drive pessoal, provas, turma, banco e bibliografia procurados; todo arquivo decidido" + (f": {pend[:4]}" if pend else ""), not pend)
+
+
+# 3 ─ lista completa e congelada antes da busca
+def g3_lista(run):
+    from nebli import lista
+    run = Path(run)
+    pend = lista.problemas(run)
+    meta = _json(run / "etapas" / "lista-congelada.meta.json")
+    cong = run / "etapas" / "lista-congelada.json"
+    if not meta or not cong.exists() or _sha(cong) != meta.get("sha256"):
+        pend.append("lista não congelada (python3 -m nebli.lista congelar <corrida>) antes da busca")
+    else:
+        busca = [p for p in (run / "busca").rglob("*") if p.is_file()] if (run / "busca").is_dir() else []
+        cedo = [p.name for p in busca if p.stat().st_mtime < meta["em"]]
+        if cedo:
+            pend.append(f"busca feita antes de congelar a lista: {cedo[:2]}")
+    return ("[3] lista do que tem que ser sabido, de todas as fontes, completa e congelada antes da busca" + (f": {pend[:4]}" if pend else ""), not pend)
+
+
+# 4 ─ lista cumprida
+def g4_cumprida(run, plan):
+    from nebli import lista
+    d = _json(Path(run) / "lista.json") or {}
+    cong = lista.congelada(run) or {"itens": []}
+    atual = {i.get("id"): i for i in d.get("itens", [])}
+    usos = {}
+    for k, ids in _itens_card(plan).items():
+        for i in ids:
+            usos.setdefault(i, []).append(k)
+    pend = []
+    for c in cong.get("itens", []):
+        a = atual.get(c.get("id"))
+        if a is None or (a.get("fonte"), str(a.get("ref")), a.get("saber")) != (c.get("fonte"), str(c.get("ref")), c.get("saber")):
+            pend.append(f"item congelado {c.get('id')} sumiu ou mudou")
+    for i in d.get("itens", []):
+        fora = str(i.get("fora", "")).strip()
+        if fora:
+            if i.get("fonte") in ("prova", "exercicio") and not fora.lower().startswith("outra aula:"):
+                pend.append(f"{i['id']} ({i.get('fonte')}) fora sem ser de outra aula")
+        elif not usos.get(i.get("id")):
+            pend.append(f"{i['id']} sem card que o faça lembrar")
+    return ("[4] todo item da lista termina em card (prova/exercício só sai por outra aula; item congelado não some)" + (f": {pend[:5]}" if pend else ""), not pend)
+
+
+# 5 ─ AnKing a serviço da aula
+def g5_anking(run, plan):
+    d = _json(Path(run) / "lista.json") or {}
+    validos = {i.get("id") for i in d.get("itens", []) if not str(i.get("fora", "")).strip()}
+    pend = []
+    for k, ids in _itens_card(plan).items():
+        if not ids:
+            pend.append(f"{k} sem item da aula")
+        elif set(ids) - validos:
+            pend.append(f"{k}: item inexistente {sorted(set(ids) - validos)[:2]}")
+    for e in plan.get("entries", []):
+        if e.get("origin") == "Autoral" and len(str(e.get("lacuna", "")).strip()) < 30:
+            pend.append(f"{e['key']} autoral sem 'lacuna' (busca do item em AnKing e acervos sem card que sirva)")
+    return ("[5] AnKing a serviço da aula: todo card aponta o item que faz lembrar; autoral só com lacuna registrada" + (f": {pend[:5]}" if pend else ""), not pend)
+
+
+# 6 ─ autoral filho de modelo elogiado
+def g6_modelo(run, plan):
+    from nebli.gates import modelos_citados
+    r = modelos_citados(run, plan)
+    return ("[6] " + r[0][0].replace("[duro] ", ""), r[0][1]) if r else ("[6] autoral filho de modelo", True)
+
+
+# 7 ─ forma do card
+def g7_forma(run, plan):
+    from nebli import lint_cards
+    from nebli.gates import inducao_clozes, cores_rubrica
+    from nebli.verificador_casos import forma_das_lacunas
+    pend = []
+    for key, _t, _x, issues in lint_cards.from_plan(Path(run) / "plan.json"):
+        pend += [f"{key}: {m[:60]}" for nivel, m in issues if nivel == "dura"]
+    for e in plan.get("entries", []):
+        pend += [f"{e['key']}: {p[:60]}" for p in (forma_das_lacunas(e, e.get("origin") == "Autoral") or [])]
+    pend += [lab for lab, ok in inducao_clozes(plan) + cores_rubrica(plan) if ok is not True]
+    return ("[7] forma: lacuna curta e única, sem inicial, negrito fora da lacuna, sigla com nome, verso curto, cor pela rubrica" + (f": {pend[:5]}" if pend else ""), not pend)
+
+
+# 8 ─ imagem
+def g8_imagem(run, plan):
+    from nebli.gates import imagens_legiveis
+    d = _json(Path(run) / "lista.json") or {}
+    visuais = {i.get("id") for i in d.get("itens", []) if i.get("tipo") == "T6"}
+    pend = [lab for lab, ok in imagens_legiveis(run, plan) if ok is not True]
+    for e in plan.get("entries", []):
+        if set(e.get("itens") or []) & visuais and "<img" not in json.dumps(e.get("fields", {})):
+            pend.append(f"{e['key']}: item visual (T6) sem figura real")
+    return ("[8] imagem real, focal, legível a 390 px, sem fonte embaixo; conceito visual com figura" + (f": {pend[:5]}" if pend else ""), not pend)
+
+
+# 9 ─ sem duplicata
+def g9_duplicata(plan):
+    vistos, pend = {}, []
+    for e in plan.get("entries", []):
+        resp = frozenset(_txt(m.split("::")[0]).lower() for m in CLOZE.findall(_frente(e)))
+        if not resp:
+            continue
+        if resp in vistos and not e.get("duplicacao_ok"):
+            pend.append(f"{e['key']} repete a resposta de {vistos[resp]}")
+        vistos.setdefault(resp, e["key"])
+    return ("[9] sem card repetido (mesma resposta só com ganho declarado)" + (f": {pend[:4]}" if pend else ""), not pend)
+
+
+# 10 ─ peso do princípio e clínica
+def g10_foco(run, plan):
+    d = _json(Path(run) / "lista.json") or {}
+    blocos = {b.get("id"): b for b in d.get("blocos", [])}
+    papel_item = {i.get("id"): blocos.get(i.get("bloco"), {}).get("papel") for i in d.get("itens", [])}
+    n = {"principio": 0, "exemplo": 0}
+    for k, ids in _itens_card(plan).items():
+        papeis = {papel_item.get(i) for i in ids}
+        if "principio" in papeis:
+            n["principio"] += 1
+        elif "exemplo" in papeis:
+            n["exemplo"] += 1
+    pend = []
+    if n["exemplo"] > n["principio"]:
+        pend.append(f"exemplo ({n['exemplo']}) pesa mais que princípio ({n['principio']})")
+    entries = plan.get("entries", [])
+    clin = [e["key"] for e in entries if CLINICA.search(_txt(_frente(e)))]
+    share = len(clin) / max(1, len(entries))
+    if not d.get("clinica_e_tema") and share > 0.05:
+        pend.append(f"clínica {share:.0%} > 5% (aula de processo): {clin[:4]}")
+    return (f"[10] foco na aula: princípio pesa mais que exemplo; clínica ≤ 5% fora de aula clínica (medida: {share:.0%})" + (f": {pend[:3]}" if pend else ""), not pend)
+
+
+# 11 ─ revisão única
+def g11_revisao(run, plan):
+    r = _json(Path(run) / "revisao.json") or {}
+    pend = []
+    if r.get("plan_hash_final") != plan.get("selection_hash"):
+        pend.append("revisao.json não corresponde ao plano atual (rever ou registrar as correções e o hash final)")
+    rev = r.get("revisor") or {}
+    if not (rev.get("identidade") and rev.get("execucao")):
+        pend.append("revisor sem identidade/execução rastreável")
+    autorais = {e["key"] for e in plan.get("entries", []) if e.get("origin") == "Autoral"}
+    vistos = {c.get("key") for c in r.get("cards", [])}
+    if autorais - vistos:
+        pend.append(f"autorais sem parecer: {sorted(autorais - vistos)[:3]}")
+    abertos = [p.get("key") or p.get("item") for p in r.get("cards", []) + r.get("completude", [])
+               if p.get("veredito") in ("corrigir", "falta") and len(str(p.get("resolucao", "")).strip()) < 10]
+    if abertos:
+        pend.append(f"apontamentos sem resolução: {abertos[:4]}")
+    return ("[11] um revisor (completude + qualidade), apontamentos resolvidos, ligado ao plano final" + (f": {pend[:4]}" if pend else ""), not pend)
+
+
+def verificar(run, plan, fase="pre", com_anki=True):
+    """fase 'pre' (antes de instalar) ou 'pos' (depois do apply: inclui o 12)."""
+    from nebli.gates import plan_checks_frentes, live_checks
+    run = Path(run)
+    out = [g1_leitura(run), g2_fontes(run), g3_lista(run), g4_cumprida(run, plan), g5_anking(run, plan), g6_modelo(run, plan),
+           g7_forma(run, plan), g8_imagem(run, plan), g9_duplicata(plan), g10_foco(run, plan), g11_revisao(run, plan)]
+    out += plan_checks_frentes(run, plan)
+    if fase == "pos":
+        if com_anki:
+            vivos = live_checks(plan, run)
+            falhas = [lab for lab, ok in vivos if ok is not True]
+            out.append(("[12] instalado = plano (ordem, texto vivo, árvore)" + (f": {falhas[:3]}" if falhas else ""), not falhas))
+        else:
+            out.append(("[12] instalado = plano: conferir com o Anki aberto (sem --sem-anki)", None))
+    return out

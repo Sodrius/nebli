@@ -1,6 +1,6 @@
 # Calibração de qualidade e aprendizagem durável — 25/10/2026
 
-Estado: respostas recebidas em 25/10; aplicação em andamento. Este documento registra evidências, não concorre com MEMORY. Q14 rejeitada por falta de clareza; nenhuma decisão inferida. Plano executável em `PLANO-QUALIDADE-2026-10-25.md`.
+Estado: respostas recebidas em 25/10; aplicação em andamento. Este documento registra evidências, não concorre com MEMORY. Q14 rejeitada por falta de clareza; nenhuma decisão inferida. Plano executável em `arquivo/2026-11-12-limpeza/flashcards-projeto/PLANO-QUALIDADE-2026-10-25.md`.
 
 ## Respostas e interpretação aceita
 

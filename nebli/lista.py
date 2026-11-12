@@ -1,0 +1,169 @@
+"""Passo 3 do pipeline v20 — a lista do que tem que ser sabido (F-20261112-CLAUDE-03: “UMA LISTA COM TUDO QUE TEM QUE SABER,
+CONFORME AS FONTES […] UM PLANEJAMENTO PRÉ-BUSCA DE CARDS”). Substitui compreensão, mapa, matriz, motivações, escopo, inventário e tipos.
+
+    python3 -m nebli.lista esqueleto <corrida>   # cria lista.json com uma linha por lâmina e por questão de prova (a preencher)
+    python3 -m nebli.lista ver <corrida>         # o que falta
+    python3 -m nebli.lista congelar <corrida>    # confere e congela (etapas/lista-congelada.json); a busca só roda depois
+
+lista.json:
+  o_que_a_aula_ensina / onde_se_encaixa / o_que_lembrar   (três frases pensadas, GUIA-4 §1)
+  clinica_e_tema (bool) + motivo_clinica                    (só Grand Round, distúrbios…: libera o teto de clínica)
+  blocos: [{id, laminas:[a,b], papel: principio|exemplo|motivacao|resumo|repeticao, titulo, ilustra (exemplo → id do princípio)}]
+  itens:  [{id, fonte: lamina|transcricao|prova|exercicio|apostila|resumo|livro|video|monitoria, ref, arquivo (id do fontes.json),
+            bloco, saber (o que Davi tem de lembrar, como relação, ≥ 25 caracteres), tipo: T1..T7, fora (motivo, se não vira card)}]
+  laminas_sem_conteudo: {"1": "capa", …}
+Item de prova/exercício só fica fora com motivo que começa por “outra aula:”. Todo arquivo lido do fontes.json tem ≥ 1 item.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+FONTES = ("lamina", "transcricao", "prova", "exercicio", "apostila", "resumo", "livro", "video", "monitoria")
+PAPEIS = ("principio", "exemplo", "motivacao", "resumo", "repeticao")
+TIPOS = tuple(f"T{i}" for i in range(1, 8))
+
+
+def _ler(run):
+    p = Path(run) / "lista.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def paginas_slides(run):
+    p = Path(run) / "fontes" / "slides.txt"
+    if not p.exists():
+        return {}
+    t = p.read_text(encoding="utf-8")
+    return {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"===== página (\d+) =====\n(.*?)(?=\n===== página |\Z)", t, re.S)}
+
+
+def questoes_banco(run):
+    p = Path(run) / "fontes" / "banco-questoes.txt"
+    return re.findall(r"===== (q-\d+) =====", p.read_text(encoding="utf-8")) if p.exists() else []
+
+
+def esqueleto(run):
+    run = Path(run)
+    if (run / "lista.json").exists():
+        raise SystemExit("lista.json já existe (não sobrescrevo)")
+    itens = [{"id": f"L{n}", "fonte": "lamina", "ref": str(n), "bloco": "", "saber": "", "tipo": "", "fora": ""}
+             for n, txt in sorted(paginas_slides(run).items())]
+    itens += [{"id": q.upper().replace("-", ""), "fonte": "prova", "ref": q, "arquivo": "banco", "bloco": "", "saber": "", "tipo": "", "fora": ""}
+              for q in questoes_banco(run)]
+    try:
+        fontes = json.loads((run / "fontes.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        fontes = {"arquivos": []}
+    for a in fontes.get("arquivos", []):
+        if a.get("slides") or a.get("origem") == "banco":
+            continue
+        cat = {"prova": "prova", "aula": "apostila", "uc": "resumo", "material": "exercicio"}.get(a.get("categoria"), "apostila")
+        itens.append({"id": f"{a['id']}-1", "fonte": cat, "ref": Path(str(a.get("original", ""))).name[:80], "arquivo": a["id"],
+                      "bloco": "", "saber": "", "tipo": "", "fora": "", "_nota": "ler o arquivo; uma linha por ponto da aula; apagar se não houver"})
+    d = {"o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "clinica_e_tema": False, "motivo_clinica": "",
+         "blocos": [], "itens": itens, "laminas_sem_conteudo": {}}
+    (run / "lista.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"lista.json criada com {len(itens)} linhas para preencher")
+
+
+def problemas(run):
+    run = Path(run)
+    d = _ler(run)
+    if not d:
+        return ["lista.json ausente (python3 -m nebli.lista esqueleto <corrida>)"]
+    probs = []
+    for campo, n in (("o_que_a_aula_ensina", 150), ("onde_se_encaixa", 60), ("o_que_lembrar", 80)):
+        if len(str(d.get(campo, "")).strip()) < n:
+            probs.append(f"{campo} não escrito (≥ {n} caracteres)")
+    if d.get("clinica_e_tema") and len(str(d.get("motivo_clinica", "")).strip()) < 40:
+        probs.append("clinica_e_tema sem motivo (≥ 40 caracteres)")
+    blocos = {b.get("id"): b for b in d.get("blocos", []) if isinstance(b, dict)}
+    if not blocos:
+        probs.append("sem blocos de lâminas (papel princípio/exemplo…)")
+    for b in blocos.values():
+        if b.get("papel") not in PAPEIS:
+            probs.append(f"bloco {b.get('id')}: papel inválido")
+        if b.get("papel") == "exemplo" and b.get("ilustra") not in blocos:
+            probs.append(f"bloco {b.get('id')}: exemplo sem 'ilustra' (id do bloco de princípio)")
+    itens = d.get("itens", [])
+    ids = [i.get("id") for i in itens]
+    if len(set(ids)) != len(ids):
+        probs.append("ids de item repetidos")
+    for i in itens:
+        rid = i.get("id")
+        if i.get("fonte") not in FONTES:
+            probs.append(f"{rid}: fonte inválida")
+        if len(str(i.get("saber", "")).strip()) < 25:
+            probs.append(f"{rid}: 'saber' vazio ou vago (o que Davi tem de lembrar, ≥ 25 caracteres)")
+        fora = str(i.get("fora", "")).strip()
+        if fora:
+            if i.get("fonte") in ("prova", "exercicio") and not fora.lower().startswith("outra aula:"):
+                probs.append(f"{rid}: questão de {i.get('fonte')} só fica fora com 'outra aula: …'")
+            elif len(fora) < 20:
+                probs.append(f"{rid}: motivo de fora curto")
+        else:
+            if i.get("tipo") not in TIPOS:
+                probs.append(f"{rid}: tipo de card T1–T7 ausente")
+            if i.get("bloco") not in blocos:
+                probs.append(f"{rid}: bloco ausente/inválido")
+    sem = {str(k) for k in (d.get("laminas_sem_conteudo") or {})}
+    com_item = {str(i.get("ref")) for i in itens if i.get("fonte") == "lamina"}
+    for n, txt in paginas_slides(run).items():
+        if str(n) not in com_item and str(n) not in sem:
+            probs.append(f"lâmina/página {n} sem item nem motivo em laminas_sem_conteudo")
+    for q in questoes_banco(run):
+        if not any(i.get("fonte") == "prova" and str(i.get("ref")) == q for i in itens):
+            probs.append(f"questão {q} do banco sem item")
+    try:
+        fontes = json.loads((run / "fontes.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        fontes = {"arquivos": []}
+    usados = {str(i.get("arquivo")) for i in itens}
+    for a in fontes.get("arquivos", []):
+        if a.get("estado") == "lido" and not a.get("slides") and a.get("origem") != "banco" and a["id"] not in usados:
+            probs.append(f"arquivo lido {a['id']} ({Path(str(a.get('original'))).name[:40]}) sem nenhum item na lista")
+    if fontes.get("referencia") and sum(1 for i in itens if i.get("fonte") == "livro") < 3:
+        probs.append("livro de referência com menos de 3 itens")
+    return probs
+
+
+def congelar(run):
+    run = Path(run)
+    probs = problemas(run)
+    if probs:
+        raise SystemExit("lista incompleta, não congelada:\n  " + "\n  ".join(probs[:25]))
+    raw = (run / "lista.json").read_bytes()
+    (run / "etapas").mkdir(exist_ok=True)
+    (run / "etapas" / "lista-congelada.json").write_bytes(raw)
+    (run / "etapas" / "lista-congelada.meta.json").write_text(json.dumps(
+        {"sha256": hashlib.sha256(raw).hexdigest(), "em": time.time()}, indent=1))
+    print(f"lista congelada: {len(json.loads(raw)['itens'])} itens")
+
+
+def congelada(run):
+    p = Path(run) / "etapas" / "lista-congelada.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def main(argv):
+    if len(argv) != 2 or argv[0] not in ("esqueleto", "ver", "congelar"):
+        print(__doc__)
+        return 1
+    cmd, run = argv
+    if cmd == "esqueleto":
+        esqueleto(run)
+    elif cmd == "congelar":
+        congelar(run)
+    else:
+        probs = problemas(run)
+        print("\n".join(probs[:60]) or "lista completa")
+        return 1 if probs else 0
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

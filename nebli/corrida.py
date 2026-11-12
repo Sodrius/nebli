@@ -113,7 +113,8 @@ MOLDE = Path(__file__).parent / "molde"
 
 def molde(pasta: Path):
     pasta.mkdir(parents=True, exist_ok=True)
-    for f in ("spec.py", "inventario.py", "build.py", "apply.py", "compreensao-aula.json", "motivacoes.json", "qualidade-autorais.json", "matriz-fontes.json"):
+    # v20 (reforma 12/11): só spec, build e apply; fontes.json vem do nebli.fontes e lista.json do nebli.lista esqueleto
+    for f in ("spec.py", "build.py", "apply.py"):
         if not (pasta / f).exists():
             shutil.copy(MOLDE / f, pasta / f)
             print("copiado", f)

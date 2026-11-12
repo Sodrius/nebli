@@ -46,10 +46,10 @@ def kh(key, src, cod, bloco, alvo, slide, motivo, nome=None, **kw):
                 origin="Kenhub", **({"nome": nome} if nome else {}), **kw)
 
 
-def sh(nid, cor, bloco, alvo, slide, motivo, reavaliar=False):
+def sh(nid, cor, bloco, alvo, slide, motivo, reavaliar=False, **kw):
     """reavaliar=True (F-20261110-CLAUDE-03): nota NEBLI de outra aula suspensa por Davi, puxada dessuspensa para ELE decidir;
     origem declarada, fora do julgamento do revisor (não é autoral desta corrida)."""
-    d = dict(key=f"sh-{nid}", kind="compartilhado", nid=nid, cor=cor, bloco=bloco, alvo=alvo, evid=f"Slide {slide}", motivo=motivo)
+    d = dict(key=f"sh-{nid}", kind="compartilhado", nid=nid, cor=cor, bloco=bloco, alvo=alvo, evid=f"Slide {slide}", motivo=motivo, **kw)
     if reavaliar:
         d["origin"] = "NEBLI-reavaliar-Davi"
     return d

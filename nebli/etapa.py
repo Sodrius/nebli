@@ -130,6 +130,60 @@ def problemas_motivacoes(run: Path):
     return probs
 
 
+FONTES_LISTA = ("lamina", "transcricao", "apostila", "resumo", "prova", "exercicio", "livro", "video")
+
+
+def problemas_lista(run: Path):
+    """F-20261112-CLAUDE-03: na E3, antes de buscar, `matriz-fontes.json` é a LISTA DO QUE O DECK TEM QUE COBRIR, montada de todas as
+    fontes: uma linha por lâmina de conteúdo, página da fala, questão de prova (com gabarito), questão de exercício da aula, ponto da
+    apostila/resumo e seção do livro de referência; `item` diz o que Davi tem de saber (≥ 25 caracteres, relação recuperável, não
+    título). Cards ainda não são exigidos; a lista é congelada e conferida na E5/E7 (`gates.lista_congelada_cumprida`)."""
+    run = Path(run)
+    try:
+        linhas = json.loads((run / "matriz-fontes.json").read_text(encoding="utf-8")).get("linhas") or []
+    except (OSError, ValueError, AttributeError):
+        return ["matriz-fontes.json ausente ou inválida"]
+    probs = [] if linhas else ["lista vazia"]
+    for i, l in enumerate(linhas):
+        if l.get("fonte") not in FONTES_LISTA:
+            probs.append(f"linha {i}: fonte '{l.get('fonte')}' fora de {FONTES_LISTA}")
+        it = str(l.get("item", "")).strip()
+        if len(it) < 25 or it.startswith("<"):
+            probs.append(f"linha {i}: item não diz o que saber (≥ 25 caracteres)")
+    tem = lambda f, r=None: any(l.get("fonte") == f and (r is None or str(l.get("ref")) == str(r)) for l in linhas)
+    try:
+        import importlib.util
+        sp = importlib.util.spec_from_file_location("inv_lista", run / "inventario.py")
+        mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
+        conteudo = [x[0] for x in getattr(mod, "SLIDES", []) if x[1] == "conteudo"]
+    except (OSError, ImportError, AttributeError, SyntaxError):
+        conteudo = []
+    if not conteudo and not (run / "percurso-aula.md").exists():
+        probs.append("inventario.py sem lâminas de conteúdo")
+    probs += [f"lâmina {n} sem item" for n in conteudo if not tem("lamina", n)]
+    tr = run / "fontes" / "transcricao.txt"
+    if tr.exists():
+        for m in re.finditer(r"===== página (\d+) =====\n(.*?)(?=\n===== página |\Z)", tr.read_text(encoding="utf-8"), re.S):
+            if len(m.group(2).split()) >= 40 and not tem("transcricao", m.group(1)):
+                probs.append(f"fala p.{m.group(1)} sem item")
+    provas = "\n".join(a.read_text(encoding="utf-8", errors="ignore") for a in sorted((run / "fontes").glob("provas*")) if a.is_file())
+    for m in re.finditer(r"^── \[([^\]]+)\] (\S+)", provas, re.M):
+        if not tem("prova", f"{m.group(1).strip()} {m.group(2)}"):
+            probs.append(f"prova {m.group(1).strip()} {m.group(2)} sem item")
+    if any((run / "fontes").glob("exercicio*")) and not tem("exercicio"):
+        probs.append("há lista de exercícios da aula em fontes/ e nenhum item de exercício")
+    try:
+        decl = json.loads((run / "fontes-decl.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        decl = {}
+    if decl.get("referencia") and sum(1 for l in linhas if l.get("fonte") == "livro") < 3:
+        probs.append("livro de referência com menos de 3 itens (ler a seção e listar o que ela ensina sobre a aula)")
+    if any(isinstance(v, dict) and v.get("texto") for v in (decl.get("materiais_uc") or {}).values()) and \
+            not any(l.get("fonte") in ("apostila", "resumo") for l in linhas):
+        probs.append("apostila/resumo lido sem nenhum item")
+    return probs
+
+
 def versao(run: Path) -> int:
     m = re.search(r"^PIPELINE_VERSAO\s*=\s*(\d+)", (Path(run) / "spec.py").read_text(encoding="utf-8"), re.M) if (Path(run) / "spec.py").exists() else None
     return int(m.group(1)) if m else 0
@@ -138,6 +192,10 @@ def versao(run: Path) -> int:
 def exigir_planejamento(run: Path, etapa: str = "a busca"):
     """Chamada pelas ferramentas de busca: sem compreensão e mapa prontos (E2 e E3 registradas), não roda (corridas v7)."""
     run = Path(run)
+    if versao(run) >= 20:  # reforma v20: a busca só roda com a lista do que tem que ser sabido congelada
+        if not (run / "etapas" / "lista-congelada.json").exists():
+            raise SystemExit(f"{etapa} recusada: congele antes a lista (python3 -m nebli.lista congelar {run})")
+        return
     if versao(run) < 7:
         return
     feitas = {r["etapa"] for r in registros(run)}
@@ -177,6 +235,12 @@ def registrar(run: Path, etapa: str, nota: str):
             raise SystemExit("motivações incompletas: " + "; ".join(probs[:5]))
         (run / "etapas").mkdir(exist_ok=True)
         (run / "etapas" / "E3-motivacoes.json").write_bytes((run / "motivacoes.json").read_bytes())
+    if etapa == "E3" and versao(run) >= 19:  # F-20261112-CLAUDE-03: lista do que o deck tem que cobrir, antes da busca, congelada
+        probs = problemas_lista(run)
+        if probs:
+            raise SystemExit("lista do que cobrir incompleta: " + "; ".join(probs[:6]))
+        (run / "etapas").mkdir(exist_ok=True)
+        (run / "etapas" / "E3-lista.json").write_bytes((run / "matriz-fontes.json").read_bytes())
     if len(nota.strip()) < 40:
         raise SystemExit("nota da etapa curta demais: diga o que foi feito e decidido (≥ 40 caracteres)")
     linha = {"etapa": etapa, "em": datetime.now(timezone.utc).isoformat(timespec="seconds"), "nota": nota.strip(), "artefatos": arts}

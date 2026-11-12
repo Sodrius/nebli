@@ -69,6 +69,8 @@ def build():
                                     # F-20261016-CLAUDE-08: autoral antigo da própria aula mantido por sh() conta no teto de autoral (gate)
                                     "deck_proprio": any(re.sub(r" \(\d+\|\d+\|\d+\)", "", x["deckName"]) == spec.DECK
                                                         for x in A("cardsInfo", cards=(_ni or {}).get("cards", [])))}
+            if c.get("itens"):  # v20: itens da lista que o associado faz lembrar
+                shared[str(c["nid"])]["itens"] = list(c["itens"])
             if c.get("origin"):  # F-20261110-CLAUDE-03: suspenso puxado para Davi reavaliar declara a origem
                 shared[str(c["nid"])]["origin"] = c["origin"]
             if UC == "uc07":
@@ -189,6 +191,23 @@ def build():
                        "origens_cards": {o: sum(len(e["cards"]) for e in entries if e["origin"] == o) for o in origens},
                        "compartilhados_associados": len(shared), "creditos_removidos": sum(bool(e["credito_removido"]) for e in entries)}}
     plan["selection_hash"] = h([(e["key"], e["fields_hash"], e["cards"]) for e in entries])
+    if plan['pipeline_versao'] >= 18:
+        from nebli.relatorio_anking import generate
+        originals = {int(v['source_nid']) for v in shared.values() if str(v.get('source_nid', '')).isdigit()}
+        source_info = {**info, **{n['noteId']: n for n in A('notesInfo', notes=sorted(originals)) if n}}
+        linked = A('notesInfo', notes=[int(n) for n in shared]) if shared else []
+        plan['anking_compartilhados'] = []
+        for note in linked:
+            src = shared[str(note['noteId'])].get('source_nid')
+            if not src or int(src) not in source_info:
+                continue
+            original = source_info[int(src)]
+            if 'AnKing' not in original.get('modelName', ''):
+                continue
+            fields = {k: v['value'] for k, v in note['fields'].items()}
+            fields.update(getattr(spec, 'SHARED_FIELDS', {}).get(str(note['noteId']), {}))
+            plan['anking_compartilhados'].append(dict(key=f"sh-{note['noteId']}", src=int(src), origin='AnKing', fields=fields))
+        generate(HERE, plan, source_info, getattr(spec, 'REESCRITA_MOTIVOS', {}))
     return plan, issues
 
 

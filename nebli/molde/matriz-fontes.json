@@ -1,5 +1,5 @@
 {
- "_como": "F-20261110-CLAUDE-01, E3 (antes de buscar) e conferida na E7. Uma linha por lâmina de conteúdo, por página da fala com conteúdo, por questão de prova (id como em fontes/provas-*.txt), por ponto da apostila/resumo e por seção do livro. 'cards' = chaves do plano que recuperam o item; sem card, 'motivo' próprio (≥ 30 caracteres). Fora ≤ 10% das linhas de lâmina/fala/prova.",
+ "_como": "F-20261112-CLAUDE-03 (v19): LISTA DO QUE O DECK TEM QUE COBRIR, feita na E3 ANTES de buscar e congelada pela etapa (etapas/E3-lista.json). Uma linha por lâmina de conteúdo, página da fala com conteúdo, questão de prova (id como em fontes/provas-*.txt, item = o que a questão e o gabarito pedem), questão de exercício da aula, ponto da apostila/resumo e ≥ 3 pontos da seção do livro. 'item' = o que Davi tem de saber, como relação recuperável (≥ 25 caracteres), nunca o título. Na E5 cada linha recebe 'cards' (chaves do plano) ou 'motivo' (≥ 30); prova e exercício só saem com motivo 'outra aula: …'. Item congelado não some nem muda; item novo pode entrar. Fora ≤ 10% das linhas de lâmina/fala/prova/exercício.",
  "linhas": [
   {
    "fonte": "lamina",
@@ -19,6 +19,12 @@
    "fonte": "prova",
    "ref": "2024 P3 1.7",
    "item": "<o que a questão e o gabarito pedem>",
+   "cards": []
+  },
+  {
+   "fonte": "exercicio",
+   "ref": "Lista Fred, Reações químicas, 2",
+   "item": "<o que a questão de exercício pede para saber>",
    "cards": []
   },
   {

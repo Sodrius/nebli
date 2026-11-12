@@ -500,3 +500,53 @@ def test_matriz_fontes_passa_com_todas_as_fontes_ligadas(tmp_path):
               {"fonte": "livro", "ref": "cap", "item": "seção do livro da aula", "motivo": "detalhe do livro sem objetivo cobrado na aula"}]
     plan = {"pipeline_versao": 17, "entries": [{"key": "c-a"}]}
     assert _g.matriz_fontes(_matriz_run(tmp_path, linhas), plan)[0][1] is True
+
+
+# F-20261112-CLAUDE-03 (pipeline v19): autoral filho de Modelo elogiado do seu tipo; lista congelada na E3; leitura sem atalho.
+def test_modelos_citados_exige_modelo_do_tipo_e_trechos(tmp_path):
+    from nebli import gates as _g
+    txt = (Path(_g.__file__).resolve().parents[1] / "flashcards" / "projeto" / "MODELOS-AUTORAL.md").read_text(encoding="utf-8")
+    t1 = sorted(_g.modelos_por_tipo(txt)["T1"])[0]
+    t5 = sorted(_g.modelos_por_tipo(txt)["T5"])[0]
+    import re as _re
+    anti = _re.findall(r"\*\*Anti (\d{13})", txt)[0]
+    q = _re.sub(r"\s+", " ", txt)[1000:1040].replace('"', "'")
+    plan = {"pipeline_versao": 19, "entries": [{"key": "au-x", "origin": "Autoral"}]}
+    def linha(tipo, mod, quote=q):
+        return (f'- au-x — par: §T — tipo: {tipo} — MODELO {mod} — ANTI {anti} — modelo: "{quote}" — anti: "{quote}" '
+                f"— semelhança: mesma cadeia causa efeito — adaptação: conteúdo da aula trocado\n")
+    (tmp_path / "REVISAO-AUTORAIS.md").write_text(linha("T1", t1))
+    assert _g.modelos_citados(tmp_path, plan)[0][1] is True
+    (tmp_path / "REVISAO-AUTORAIS.md").write_text(linha("T1", t5))  # modelo de outro tipo
+    assert _g.modelos_citados(tmp_path, plan)[0][1] is False
+    (tmp_path / "REVISAO-AUTORAIS.md").write_text(linha("T1", t1, "trecho inventado que nao existe no arquivo de modelos"))
+    assert _g.modelos_citados(tmp_path, plan)[0][1] is False
+    assert _g.modelos_citados(tmp_path, {"pipeline_versao": 18, "entries": []}) == []
+
+
+def test_lista_congelada_nao_perde_item_e_prova_precisa_de_card(tmp_path):
+    from nebli import gates as _g
+    cong = [{"fonte": "prova", "ref": "2021 Q6", "item": "ΔG positivo leva a reação no sentido inverso"},
+            {"fonte": "lamina", "ref": 3, "item": "células lotadas de macromoléculas aceleram encontros"}]
+    (tmp_path / "etapas").mkdir()
+    (tmp_path / "etapas" / "E3-lista.json").write_text(json.dumps({"linhas": cong}, ensure_ascii=False))
+    ok = [dict(cong[0], cards=["c-a"]), dict(cong[1], cards=["c-b"])]
+    assert _g.lista_congelada_cumprida(tmp_path, ok) == []
+    sem_card = [dict(cong[0], motivo="detalhe que não precisa de card nesta aula"), dict(cong[1], cards=["c-b"])]
+    assert any("sem card" in p for p in _g.lista_congelada_cumprida(tmp_path, sem_card))
+    sumiu = [dict(cong[1], cards=["c-b"])]
+    assert any("sumiu" in p for p in _g.lista_congelada_cumprida(tmp_path, sumiu))
+
+
+def test_aprendizado_copiado_de_outra_corrida_reprova(tmp_path):
+    from nebli import gates as _g
+    raiz = Path(_g.__file__).resolve().parents[1] / "arquivos-trabalho"
+    outro = next(raiz.glob("*/exemplares-lidos.json"), None)
+    if outro is None:
+        return
+    d = json.loads(outro.read_text(encoding="utf-8"))
+    ap = next((x for v in (d.get("leitura_aprendizados") or {}).values() for x in v if len(str(x)) >= 50), None)
+    if ap is None:
+        return
+    assert _g.aprendizados_copiados(tmp_path, {"MEMORY.md": [ap]})
+    assert _g.aprendizados_copiados(tmp_path, {"MEMORY.md": ["aprendizado escrito agora nesta conversa, novo e específico " * 2]}) == []
