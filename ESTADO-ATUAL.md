@@ -4,6 +4,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **12/11 — Claude, PARADO no meio da formalização v20 (limite de uso):** a 72 (`deck-aula-uc03-im72-regulacao-sistema-imune-v20-2026-11-12`) tem fontes, lista congelada, spec e build; 13/15 gates pré verdes; faltam gate 7 (verde/ESCOPO centrais), revisor único (`revisao.json`), apagar as 13 notas criadas hoje (autorizado por Davi, com backup), apply e gate 12. AN06 v20 só tem a corrida aberta; AN06 e 72 seguem instaladas pelo caminho direto e utilizáveis.
 - **12/11 — UC08 P2 Fisiologia: Função hepatobiliar e secreção pancreática ENTREGUE (Claude).** `NEBLI::UC08::P2::Fisiologia::Função hepatobiliar e secreção pancreática`: 54 cards novos (31 AnKing, 19 autorais) + 30 associados, 24 verdes/28 azuis/2 rosas; gates v19 126/126; revisor único 6 rodadas (completude ok com lâminas, exercícios, Aires e apostila guia Aula 7; 19/19 autorais; 48/48 verificador; formatação 19/19 no vivo). Grânulos de zimogênio puxados para reavaliação. Pendente: sync, Tab (Codex). Corrida `deck-aula-uc08-fi12-figado-pancreas-2026-11-12`.
 - **12/11 — REFORMA v20 APLICADA (Claude, nebli-34).** Pipeline em 5 passos (`nebli.fontes` → `nebli.lista` → montar → um revisor → instalar), 12 gates (`nebli/gates_v20.py`), leitura curta e inteira (MEMORY, MODELOS-AUTORAL, GUIA-4, pipeline), AnKing a serviço da aula, clínica ≤ 5% fora de aula clínica. Corridas abertas antes seguem pelos gates da versão delas. Desfazer: tag `pre-reforma-2026-11-12` + `python3 -m nebli.limpeza restaurar`.
 - **UC01 → UC02 (fila atual):** fila oficial em `flashcards/projeto/FILA-UC01-UC02.md` — UC01 com 37 decks em 3 pistas (A Bioquímica 16 · B Fisiologia + Biologia Molecular 13 · C Biologia Celular 8), na ordem do cronograma, suspensos, sem slide = sem deck, integração básico-clínica fora; depois UC02 (28 com slide; calendário novo). Cada conversa reivindica a próxima aula da sua pista aqui e roda `/deck-aula`. Cache das provas da UC01 pronto em `.cache/fontes/UC01`.
@@ -19,13 +20,13 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 | Executor | Trabalho | Estado |
 |---|---|---|
-| Claude (nebli-34) | **UC01 Pista B** (Fisiologia de membranas + Biologia Molecular), começando por **02 Compartimentos e homeostase** | 12/11: em andamento (v20) |
+| Claude (nebli-34) | **UC01 Pista B · 02 Compartimentos e homeostase** (`arquivos-trabalho/deck-aula-uc01-fi02-compartimentos-homeostase-2026-11-12`) | 12/11: **parado no passo 2 (fontes), limite de uso.** Leitura registrada (re-registrar: MEMORY mudou); fontes coletadas e `buscar` feito; lidos slides (38), exercícios 1–4 (5–11 = outras aulas), banco (desta aula: q-0002/0072, 0033, 0076, 0134/0176, 0139, 0140, 0141/0182/0227, 0183; demais = outras aulas), resumo Aoyama p3–5, composta 2024 Q5/11/12/13, P1 2021 Q2–4, Berne & Levy cap. 2 (`livros/`). Falta: marcar estados no fontes.json + `referencia`, `nebli.lista esqueleto/congelar`, busca, spec, revisor, gates, apply (suspenso), relato. Depois disso, parar (Davi). |
 | Claude (nebli-34) | Reforma v20 do pipeline | aplicada 12/11 (ver Retomar aqui) |
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |
 | Claude | UC07 AN06 Meninges, ventrículos e líquor | instalada, formalização pendente |
 | Claude | UC19 · 02 Farmacocinética I (v20), em seguida 03, 05, 06, 07 | abrindo |
-| Codex | Regeneração geral de Tabs | interrompida sem auditoria (retomar só combinando) |
+| Codex | Todos os Tabs faltantes/pendentes; novo padrão permanente de profundidade | 12/11: retomada autorizada; geração e auditoria em andamento |
 
 ## Fila
 
