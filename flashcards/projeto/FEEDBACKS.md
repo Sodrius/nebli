@@ -1684,3 +1684,46 @@ Davi, literal (12/11):
 > Seguindo a ordem e entrando organizado suspenso no anki conforme o cronograma
 
 Aplicação: PLANO-GERACAO-UC01-UC02 (mapa aula × lâmina, ordem do cronograma, árvore e suspensão), UC01 primeiro e UC02 em seguida.
+
+> manda todas as conversas pararem quando criarem o deck que estão fazendo
+
+Aplicação (12/11): todas as conversas terminam o deck em andamento e param, sem abrir o próximo (avisadas por mensagem; nebli-34 termina a UC01 Fisiologia 02).
+
+
+## F-20261112-CODEX-02 — todos os Tabs faltantes; profundidade maior permanente
+
+Davi, literal:
+
+> roda todos os tabs faltantes
+> quero que vc suba um nível de profundidade nos tabs
+> pode deixar bem mais profundo, mantendo tamanho e fluidez a partir de agora
+> padrão pros próximos sempre
+
+Aplicação: preencher ausentes e pendentes dos cards NEBLI, preservando Tabs válidos existentes. Padrão permanente no config/explicacao-tab.md, GUIA-EXPLICACOES-TAB e MEMORY: mais elos causais e consequências dedutíveis dentro da extensão habitual e dos mesmos três parágrafos, sem perder fluidez. Mudança de estilo não autoriza regeneração global automática.
+
+## F-20261112-CLAUDE-08 — no deck só o que é da aula; tudo da aula dentro
+
+Davi, literal (12/11):
+
+> roda a próxima
+> tira o que não tiver sido dado na aula do deck anterior e não coloca no próximo
+> para estar no deck, tem que ser da aula: tudo da aula tem que estar e não pode estar o que não foi dado
+
+> o que for de apostila, banco ou outras coisas pode estar, na realidade, desde que seja um card que faz sentido com a aula
+
+Aplicação: regra reescrita no MEMORY §2 e no pipeline (passo 3). UC19 02 conferida card a card contra as lâminas: tudo liga a uma lâmina; `ak-pgp-atp` (resistência tumoral, além do efluxo já coberto por `ak-pgp-local`) retirado (suspenso com `NEBLI::retirado::fora-da-aula-uc19-02`, sem apagar). UC19 03 montada com a regra desde a lista.
+
+## F-20261112-CLAUDE-09 — Tabs faltantes de novo; fisiologia só com o que é da aula
+
+Davi, literal (12/11):
+
+> roda todos os tabs faltantes
+> quero que vc suba um nível de profundidade nos tabs
+> pode deixar bem mais profundo, mantendo tamanho e fluidez a partir de agora
+> padrão pros próximos sempre
+>
+> também melhora todas a de fisiologia para ser mais realmente cobrindo .  oque for do material e deixando de lado o que não tiver sido dado na aula. completo, mas não voado
+>
+> o que for de apostila, banco ou outras coisas pode estar, na realidade, desde que seja um card que faz sentido com a aula
+
+Aplicação: profundidade do Tab já era regra permanente (F-20261112-CODEX-02, `config/explicacao-tab.md`); gerados todos os ausentes com `--pendentes` (preserva Tabs válidos). Fisiologia conferida deck a deck contra lâminas, apostila, provas e livro da aula, **contando as notas associadas de outras aulas** (`tag:NEBLI::<aula>`), não só o deck: corrida `arquivos-trabalho/revisao-fisiologia-2026-11-12` (plano.json, journal.jsonl). Fora da aula: suspenso com `NEBLI::retirado::fora-da-aula-<aula>`; nota compartilhada volta só para a aula dona (`NEBLI::retirado::de-<aula>`); nada apagado. Regra já escrita em F-20261112-CLAUDE-08 (MEMORY §2).
