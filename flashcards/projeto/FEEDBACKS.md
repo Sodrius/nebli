@@ -1671,3 +1671,16 @@ Aplicação: entra no PLANO-SIMPLIFICACAO como princípio da seleção (seção 
 > estou usando o anki, então ajeita tudo, mas evita realmente zuar meu progresso
 
 Aplicação: reforma do PLANO-SIMPLIFICACAO executada em 12/11 sem nenhuma escrita no Anki (só leitura para validar); compactação de corridas com prioridade baixa.
+
+## F-20261112-CLAUDE-07 — rodagem da UC01 e UC02: fidelidade à aula, base do ciclo básico
+
+Davi, literal (12/11):
+
+> quando vc terminar já vamos fazer a rodagem dos decks da uc01 e uc02
+> prioridade para fidelidade à aula, especialmente na uc02, que tem mt coisa que quero levar pra vida
+> menos clínica, portanto, mais foco em puxar a base do ciclo básico
+> planeja começar pela uc01
+> sem slide = sem deck
+> Seguindo a ordem e entrando organizado suspenso no anki conforme o cronograma
+
+Aplicação: PLANO-GERACAO-UC01-UC02 (mapa aula × lâmina, ordem do cronograma, árvore e suspensão), UC01 primeiro e UC02 em seguida.
