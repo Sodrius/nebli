@@ -7,3 +7,10 @@ Busca nos acervos em `busca/semantica.jsonl` (todas as bases, inclusive NEBLI-vi
 - fibras do centro branco — tipo: T4 — MODELO 1792065031181 — ANTI 1792677734151 — modelo: "Antifungals by target: / - bind ergosterol: {{c1::polyenes}}" — anti: "Structural description of a virion: Capsid {{c1::symmetry}}" — semelhança: título com o eixo, critério concreto por linha (o que a fibra liga), lacuna no nome da classe — adaptação: três classes da fonte (Machado/GaKa: projeção × associação; comissurais na apostila), exemplos visíveis só onde não entregam; fórnix fora da frente por precisão. Fonte: P1 1K28 Q13 (gabarito: corpo caloso, comissura anterior e fórnix são comissurais), GaKa centro branco medular. decora: comissurais, de associação, de projeção — ok.
 
 Checklist do MODELOS-AUTORAL conferido nos três: frente PT com contexto (órgão/estrutura), lacuna de 1–2 palavras, uma resposta, sem iniciais, negrito só no contexto fora da lacuna, verso EN de 1–2 linhas com o porquê, figura real quando visual (trígonos: Kenhub da fossa romboide; sulco: Kenhub do sulco hipotalâmico; fibras: conceito sem figura focal disponível).
+
+## Revisor independente (Sonnet, 12/11) e decisão do executor
+
+- trígonos: aprovado (figura não vista pelo revisor; executor conferiu a figura Kenhub da fossa romboide).
+- sulco hipotalâmico: revisar → Extra corrigido ("marks the boundary between the two"); concordo, o sulco separa tálamo e hipotálamo, não divide o diencéfalo inteiro.
+- fibras: revisar → "comissura anterior" na frente entregava "comissurais" pelo radical; frente com "ex.: corpo caloso" e Extra sem repetir a frente. Concordo. Aplicado.
+- Nomes curtos também nos 5 IO do Machado (Parte opercular, Parte orbital, Rostro, Giros curtos, Giro longo). "Estrias medulares do IV ventrículo" mantido: a seta original está certa e o qualificador separa da estria medular do tálamo.
