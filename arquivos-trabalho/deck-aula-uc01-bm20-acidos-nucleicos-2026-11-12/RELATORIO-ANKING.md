@@ -38,7 +38,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="71adb4aea8fca2e0cb381be822ac6668.webp"><br><br><img src="bm20-s36.png" style="width:100%;max-width:700px;height:auto">
+<img style="width:100%;max-width:700px;height:auto" src="71adb4aea8fca2e0cb381be822ac6668.webp"><br><br>Its loops: acceptor stem (CCA end), D loop (dihydrouridine), TΨC loop (ribothymidine, pseudouridine, cytidine) and anticodon loop.<br><br><img src="bm20-s36.png" style="width:100%;max-width:700px;height:auto">
 ```
 
 ## trna-cca — fonte 1467927212415
@@ -90,6 +90,17 @@ Depois:
 ```
 
 ## octamero — fonte 1467682132293
+
+**Text** — lacuna movida de nucleosome para twice: nucleosome já é a resposta da nota associada 1791631342915 (conferência final F-12)
+
+Antes:
+```html
+<div>A(n) {{c1::nucleosome}} is made up of a <b>strand of DNA</b> wrapped <i>nearly twice</i> around <i>two</i> copies of H2A, H2B, H3, and H4</div>
+```
+Depois:
+```html
+<div>A(n) <b>nucleosome</b> is made up of a <b>strand of DNA</b> wrapped nearly {{c1::twice}} around <i>two</i> copies of H2A, H2B, H3, and H4</div>
+```
 
 **Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
 
