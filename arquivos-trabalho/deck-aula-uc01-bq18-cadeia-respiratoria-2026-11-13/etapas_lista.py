@@ -1,0 +1,180 @@
+# Gera lista.json (passo 3 do v20) — escrito à mão a partir das fontes lidas nesta conversa.
+import json, pathlib
+R = pathlib.Path(__file__).parent
+d = json.loads((R/'lista.json').read_text())
+d['o_que_a_aula_ensina'] = ("As coenzimas reduzidas (NADH, FADH2) entregam elétrons a uma cadeia de transportadores na membrana mitocondrial interna, "
+ "ordenados por potencial de óxido-redução crescente até o O2 (ΔG°' = −nFΔE°'; NADH→O2 libera ~220 kJ/mol). Quatro complexos (I NADH-CoQ, II succinato-CoQ, III CoQ-cit c com ciclo Q, IV citocromo oxidase) "
+ "e dois móveis (CoQ, cit c); I, III e IV bombeiam H+ (4+4+2 por NADH; FADH2 pula o I). A energia vira força próton-motriz (Mitchell) que a ATP sintase F0F1 usa (sítios O/L/T); "
+ "transporte e síntese são acoplados e o ADP regula os dois (controle respiratório). Saldo: P/O 3 e 2 (38 ou 36 ATP/glicose) ou 2,5 e 1,5. Inibidores (rotenona/amital I, malonato II, antimicina III, CN/CO IV, oligomicina ATP sintase) param o O2; desacopladores (DNP, UCP1) aceleram o O2 sem ATP. Lançadeiras malato-aspartato e glicerol-3-fosfato levam o NADH citosólico.")
+d['onde_se_encaixa'] = "Última aula de Bioquímica da P3 da UC01: fecha glicólise (14), Krebs (17) e gliconeogênese (16); é para onde vão as coenzimas reduzidas de todo o catabolismo e a base de todo cálculo de saldo de ATP com inibidores que as provas pedem."
+d['o_que_lembrar'] = "Ordem dos componentes pelo E°' e o ΔG; o que cada complexo tem e faz e quanto H+ bombeia; ciclo Q; quimiosmose e ATP sintase; controle pelo ADP; P/O e saldos (38/36; 2,5/1,5); inibidor × desacoplador (oximetria e reversão por DNP ou succinato); lançadeiras por tecido."
+d['clinica_e_tema'] = False; d['motivo_clinica'] = ''
+d['blocos'] = [
+ {"id":"B1","laminas":[1,11],"papel":"principio","nome":"Óxido-redução e energia: por que existe a cadeia"},
+ {"id":"B2","laminas":[12,39],"papel":"principio","nome":"Componentes e complexos I–IV, CoQ, ciclo Q, cit c"},
+ {"id":"B3","laminas":[40,45],"papel":"principio","nome":"Inibidores da cadeia e queda de potencial por complexo"},
+ {"id":"B4","laminas":[46,57],"papel":"principio","nome":"Quimiosmose, ATP sintase, controle respiratório e saldo"},
+ {"id":"B5","laminas":[58,65],"papel":"principio","nome":"Oligomicina, desacopladores e oximetria"},
+ {"id":"B6","laminas":[66,68],"papel":"principio","nome":"Lançadeiras do NADH citosólico"}]
+d['laminas_sem_conteudo'] = {"1":"analogia de abertura (mitocôndria como usina de força), sem fato próprio"}
+L = {
+ 2:("B1","T5","Mitocôndria do tamanho de uma bactéria (0,5 × 1 µm); ~2 mil por célula, 1/5 do volume celular"),
+ 3:("B1","T6","A membrana interna é muito mais rica em partículas proteicas que a externa: abriga a cadeia e a ATP sintase"),
+ 4:("B1","T5","Oxidação completa da glicose: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O"),
+ 5:("B1","T1","Nos aeróbios as coenzimas reduzidas são reoxidadas cedendo elétrons ao O2, que recebe 4 e− e liga H+ formando H2O, com grande liberação de energia"),
+ 6:("B1","T1","Reação de óxido-redução: um par perde elétrons (redutor) e outro ganha (oxidante); a tendência de um par a ganhar elétrons é o potencial de óxido-redução E"),
+ 7:("B1","T1","Exemplo Fe2+/Cu2+: a oxidação de um par está sempre acoplada à redução do outro"),
+ 8:("B1","T1","ΔG°' = −nFΔE°': a energia livre de uma reação redox vem da diferença de potencial (n elétrons, F 96,5 kJ/V·mol)"),
+ 9:("B1","T6","Tabela de E°': NAD+/NADH −0,32 V; ubiquinona ~+0,05 V; citocromo c +0,25 V; O2/H2O +0,82 V"),
+ 10:("B1","T1","E°' maior = maior afinidade por elétrons; ΔE°' = E°'(oxidante) − E°'(redutor); positivo é espontâneo (piruvato + NADH → lactato: +0,13 V)"),
+ 11:("B1","T1","NADH → O2: ΔE°' 1,14 V, ΔG°' ≈ −220 kJ/mol, contra ~31 kJ/mol para formar um ATP"),
+ 12:("B2","T4","Os transportadores formam 4 complexos; CoQ e citocromo c ficam fora dos complexos e são móveis"),
+ 13:("B2","T1","A célula transforma a energia das coenzimas em gradiente de prótons; os transportadores ficam em ordem de potencial crescente até o O2, o de maior potencial"),
+ 14:("B1","T5","ΔG°' da síntese de ATP = +30,5 kJ/mol: a queda NADH→O2 cabe vários ATP"),
+ 15:("B2","T6","Figura da cadeia: NADH entra no I, succinato no II, ambos à CoQ → III → cit c → IV → O2; I e III bombeiam 4 H+, IV 2 H+"),
+ 16:("B2","T6","Figura da cadeia completa na membrana interna (mesma da 15)"),
+ 17:("B2","T5","Todos os componentes da cadeia são proteínas, exceto a CoQ; grupos prostéticos FMN, FAD, centros Fe-S e heme"),
+ 18:("B2","T5","A ubiquinona (coenzima Q) é uma benzoquinona lipossolúvel"),
+ 19:("B2","T5","Citocromos são hemeproteínas que transportam elétrons pelo ferro do heme (Fe3+ ⇄ Fe2+)"),
+ 20:("B2","T5","Proteínas ferro-enxofre transportam um elétron por vez pelos centros Fe-S"),
+ 21:("B2","T2","Complexo I (NADH:ubiquinona oxidorredutase): ~42 cadeias, 1 FMN e 6–7 Fe-S; NADH + H+ + FMN → NAD+ + FMNH2 → centros Fe-S → CoQ"),
+ 22:("B2","T1","Exclusão de prótons no complexo I: centros Fe-S só recebem elétrons, então os H+ do FMNH2 saem para o espaço intermembranas"),
+ 23:("B2","T6","Complexo I bombeia 4 H+ da matriz para o espaço intermembranas por par de elétrons"),
+ 24:("B2","T1","Complexo II (succinato-CoQ redutase): segunda entrada; contém a succinato desidrogenase, única enzima do Krebs na membrana, com FAD; os H+ do FADH2 voltam à matriz e ele não bombeia"),
+ 25:("B2","T1","CoQ: quinona com longa cauda isoprênica; hidrofóbica, move-se na fase lipídica (os outros são fixos); recebe 2 H+ e 2 e− e vira QH2"),
+ 26:("B2","T2","Três estados da CoQ: ubiquinona (Q), semiquinona (QH•, radical) e ubiquinol (QH2)"),
+ 27:("B2","T4","A CoQ recebe elétrons do complexo I, do complexo II, da glicerol-3-fosfato desidrogenase e da acil-CoA desidrogenase"),
+ 28:("B2","T2","Complexo III (CoQ-citocromo c redutase): QH2 → cit b → Fe-S → cit c1 → cit c"),
+ 29:("B2","T6","Figura da cadeia (mesma da 15), situando o complexo III"),
+ 30:("B2","T2","Ciclo Q, parte 1: QH2 no sítio Qo dá 1 e− à via Fe-S → c1 → c e outro ao cit b, que reduz Q no sítio Qi"),
+ 31:("B2","T2","Ciclo Q, parte 2: segunda QH2 repete; o elétron do cit b completa o QH• do sítio Qi a QH2"),
+ 32:("B2","T5","Ciclo Q, saldo: QH2 + 2 cit c(ox) + 2 H+(matriz) → Q + 2 cit c(red) + 4 H+ fora"),
+ 33:("B2","T2","Ciclo Q em duas etapas, cada uma reduz 1 cit c, consome 1 H+ da matriz e põe 2 H+ fora"),
+ 34:("B2","T5","Citocromo c: proteína pequena e periférica na face externa da membrana interna; liga o complexo III ao IV"),
+ 35:("B2","T1","Complexo IV (citocromo oxidase): 2 citocromos a (a, a3) e 2 íons cobre; doa 4 e− ao O2; 4 cit c(red) + 8 H+ + O2 → 4 cit c(ox) + 4 H+ fora + 2 H2O"),
+ 36:("B2","T6","Estrutura do complexo III: citocromo b, proteína Fe-S de Rieske e citocromo c1"),
+ 37:("B2","T6","Complexo IV usa 4 H+ da matriz como substrato da água e bombeia outros 4 por O2 (2 por par de elétrons)"),
+ 38:("B2","T1","P/O: 2,5 para NADH e 1,5 para FADH2, porque o FADH2 pula o bombeamento do complexo I"),
+ 39:("B2","T6","Figura da cadeia completa (mesma da 15)"),
+ 40:("B3","T1","Inibidores param o transporte de elétrons e todas as vias que dependem da cadeia para reoxidar coenzimas"),
+ 41:("B3","T4","Inibidores e sua origem: amital (barbitúrico), rotenona (inseticida), antimicina A (antibiótico), cianeto"),
+ 42:("B3","T4","Onde param: rotenona/amital entre NADH e CoQ (I); antimicina A entre cit b e c1 (III); cianeto e CO entre cit a3 e O2 (IV)"),
+ 43:("B3","T6","Com um inibidor, os componentes antes do bloqueio ficam reduzidos e os depois oxidados"),
+ 44:("B3","T6","Potenciais dos componentes na mitocôndria em repouso crescem de NADH (−0,32) ao O2 (+0,82)"),
+ 45:("B3","T6","Queda de potencial grande nos complexos I (0,36 V), III (0,19 V) e IV (0,58 V), suficiente para ATP; pequena no II"),
+ 46:("B4","T1","Teoria quimiosmótica (Mitchell): a energia do transporte de elétrons vira força próton-motriz (potencial de membrana 0,1–0,2 V, matriz negativa e alcalina)"),
+ 47:("B4","T5","Equações clássicas: NADH + ½ O2 + 3 ADP + 3 Pi → 3 ATP (P/O = 3); FADH2 → 2 ATP (P/O = 2)"),
+ 48:("B4","T2","ATP sintase: F1 na matriz (catalítica), haste e F0 na membrana (canal de H+); oligomicina se liga ao F0 e bloqueia os prótons"),
+ 49:("B4","T6","Vesículas da membrana interna sem as esferas F1 transportam elétrons mas não fazem ATP: F1 é a parte catalítica"),
+ 50:("B4","T6","Estrutura da ATP sintase: F1 α3β3 com haste central γ ligada ao anel c do F0, que gira com os prótons"),
+ 51:("B4","T2","Mecanismo de mudança de ligação: 3 sítios catalíticos, cada um em uma conformação (O aberta, L frouxa, T apertada); a rotação os alterna"),
+ 52:("B4","T4","Translocases: a adenina nucleotídeo translocase troca ATP da matriz por ADP do citosol; a fosfato translocase leva Pi com H+ para dentro"),
+ 53:("B4","T1","Controle respiratório: transporte de elétrons e síntese de ATP são acoplados; dos substratos (coenzimas, O2, ADP, Pi) só o ADP fica limitante e regula os dois"),
+ 54:("B4","T4","Saldo clássico por glicose: glicólise 2 NADH + 2 ATP líquidos; piruvato→acetil-CoA 2 NADH; Krebs 6 NADH, 2 FADH2, 2 GTP; com 3 e 2 ATP = 38 (malato-aspartato) ou 36 (glicerol-3-fosfato)"),
+ 55:("B4","T5","Rendimento atual: NADH 2,5 ATP e FADH2 1,5 ATP; total 30 ou 32 por glicose conforme a lançadeira"),
+ 56:("B4","T1","ATP e NADH altos freiam glicólise (PFK-1, piruvato quinase), PDH e Krebs (citrato sintase, isocitrato e α-cetoglutarato desidrogenases); ADP/AMP ativam: a carga energética coordena as vias com a fosforilação oxidativa"),
+ 57:("B4","T5","Equação da respiração aeróbia: glicose + 6 O2 → 6 CO2 + 6 H2O + 38 ATP"),
+ 58:("B5","T1","Inibidores param o transporte e as vias que dependem da reoxidação das coenzimas (repete a 40)"),
+ 59:("B5","T4","Estruturas de amital, rotenona, antimicina A e cianeto (repete a 41)"),
+ 60:("B5","T4","Sítios de rotenona, antimicina A e cianeto/CO na cadeia (repete a 42)"),
+ 61:("B5","T1","Oligomicina inibe a síntese de ATP: liga-se ao F0 e torna-o impermeável a prótons"),
+ 62:("B5","T1","Desacopladores (DNP, FCCP): hidrofóbicos, atravessam a membrana, pegam H+ fora e soltam na matriz, desfazendo o gradiente"),
+ 63:("B5","T6","Mecanismo do DNP: protonado atravessa a membrana e libera o H+ na matriz"),
+ 64:("B5","T6","Oximetria: mitocôndrias + succinato consomem O2 devagar; ADP + Pi aceleram (e fazem ATP); cianeto para o consumo"),
+ 65:("B5","T6","Oximetria: oligomicina para o consumo de O2 e a síntese de ATP; DNP volta o consumo de O2 sem ATP (desacoplado)"),
+ 66:("B6","T1","O NADH citosólico não atravessa a membrana interna: lançadeiras passam seus elétrons a um composto que atravessa (malato-aspartato e glicerol-3-fosfato)"),
+ 67:("B6","T2","Lançadeira malato-aspartato (fígado, rim, coração): oxaloacetato → malato no citosol, malato entra e regenera NADH na matriz"),
+ 68:("B6","T2","Lançadeira glicerol-3-fosfato (músculo esquelético, cérebro): DHAP → glicerol-3-P no citosol; a desidrogenase com FAD da membrana passa os elétrons à CoQ"),
+}
+itens = []
+for n in range(2, 69):
+    b, t, s = L[n]; itens.append({"id":f"L{n}","fonte":"lamina","ref":str(n),"bloco":b,"saber":s,"tipo":t,"fora":""})
+Q = [
+ ("q-0106","B5","T1","Palmitato (131 ATP): sem O2 ou com oligomicina sobra só o custo de ativação (−2); com DNP, com ou sem oligomicina, a cadeia gira e só sobram os GTP do Krebs (8 − 2 = 6) [gabarito D]"),
+ ("q-0107","B2","T2","Redução de um elétron por vez do O2: O2 → O2•− (radical) → H2O2 (não radical) → OH• (radical) + OH− → H2O; o complexo IV evita isso segurando os intermediários"),
+ ("q-0170","B2","T5","Uma NADH oxidada bombeia 10 H+ (I 4 + III 4 + IV 2); FADH2 bombeia 6 [gabarito B]"),
+ ("q-0281","B5","T1","β-hidroxibutirato no coração: sem O2 não é oxidado (NADH acumula e para o Krebs); com DNP a cadeia gira mas só sobra o GTP do Krebs"),
+ ("q-0284","B5","T1","Antimicina × oligomicina: ambas param o consumo de O2 após ADP; o DNP volta o consumo só na oligomicina (o bloqueio do III não depende do gradiente)"),
+ ("q-0289","B5","T1","Amital bloqueia o complexo I: NADH deixa de ser oxidado, FADH2 segue (entra na CoQ); o ATP cai ao da fosforilação no substrato e do FADH2; DNP não reverte"),
+ ("q-0311","B5","T1","Com DNP, glicose no fígado rende só 4 ATP (2 da glicólise + 2 GTP do Krebs): a cadeia gira mas não há ATP oxidativo [gabarito D]"),
+ ("q-0315","B5","T1","Inibidor do consumo de O2 revertido por DNP é o de ATP sintase (oligomicina), não rotenona nem malonato [gabarito C]"),
+ ("q-0323","B5","T6","Oximetria com piruvato: rotenona para o O2 e o succinato o retoma (contorna o I); DNP zera o potencial e o O2 é consumido até acabar [1 = A, 2 = C]"),
+ ("q-0399","B6","T5","Com P/O 3 e 2: glicose rende 36 ATP no músculo (glicerol-fosfato) e 38 no fígado (malato-aspartato) [gabarito D]"),
+ ("q-0312","B4","T1","V/F: desacoplador não acelera a produção de ATP (acelera o O2); o acoplamento é por prótons, o elétron não vai à ATP sintase; elétrons entram pelo I ou II, CoQ → III → cit c → IV → O2 (itens de Krebs são da 17)"),
+ ("q-0325","B5","T1","Com oligomicina, glicose no fígado rende 2 ATP: a cadeia para pela contrapressão do gradiente, PDH e Krebs param, sobra a glicólise anaeróbia [gabarito E]"),
+ ("q-0387","B5","T1","Com DNP, glicose no fígado rende 4 ATP (só fosforilação no nível do substrato) [gabarito D]"),
+ ("q-0388","B4","T1","V/F igual à q-0312: desacoplador F; elétron do IV para a ATP sintase F; caminho I/II → CoQ → III → cit c → IV → O2 V (itens de Krebs são da 17)"),
+ ("q-0400","B5","T6","Mesma oximetria da q-0323: rotenona (succinato retoma o O2) × dinitrofenol (potencial cai a zero, O2 acaba)"),
+]
+for ref,b,t,s in Q:
+    itens.append({"id":ref.upper().replace('-',''),"fonte":"prova","ref":ref,"arquivo":"banco","bloco":b,"saber":s,"tipo":t,"fora":""})
+X = [
+ ("F1-1","apostila","F1","Etapa 1, 1.1","B1","T1","Parcelar a queda: liberar ~220 kJ/mol de uma vez viraria calor; em degraus cada queda bombeia H+"),
+ ("F2-1","apostila","F2","Etapa 1, 3.1","B4","T2","Mudança de ligação: o ATP se forma no sítio T; a energia da rotação serve para liberá-lo (T → O)"),
+ ("F5-1","exercicio","F5","objetivo 1","B1","T3","E°' é o potencial em condições padrão (pH 7, 1 M); E é o real, que depende da razão oxidado/reduzido"),
+ ("F5-2","exercicio","F5","objetivo 2","B2","T4","Grupos que transportam elétrons: FMN e Fe-S no I; FAD e Fe-S no II; quinona na CoQ; heme nos citocromos; cobre no IV"),
+ ("F5-3","exercicio","F5","objetivo 3","B2","T5","O O2 consumido é estequiométrico com o NADH: um NADH reduz meio O2 (um átomo de O) a uma H2O"),
+ ("F5-4","exercicio","F5","objetivo 4","B5","T1","Malato + rotenona: sem consumo de O2; succinato + rotenona: consome; com cianeto ou antimicina nenhum dos dois consome"),
+ ("F5-5","exercicio","F5","objetivo 5 (5a–5h)","B5","T1","Pode haver consumo de O2 sem potencial e sem ATP (DNP), mas não ATP oxidativo sem potencial de membrana"),
+ ("F5-6","exercicio","F5","objetivo 7","B3","T1","Malato + antimicina A: NADH, complexo I, CoQ e cit b reduzidos; cit c1, c, a e a3 oxidados"),
+ ("F5-7","exercicio","F5","objetivo 9","B2","T1","Succinato→fumarato rende menos ATP que malato→oxaloacetato porque entrega elétrons por FAD à CoQ, pulando o complexo I"),
+ ("F5-8","exercicio","F5","objetivo 10","B4","T1","Sem substrato oxidável só há síntese de ATP se um gradiente de prótons for imposto: prova que o gradiente é o intermediário"),
+ ("F5-9","exercicio","F5","objetivo 11","B5","T1","Cianeto ou oligomicina param O2 e ATP; o DNP volta o consumo de O2 só na oligomicina e não volta o ATP em nenhum"),
+ ("F5-10","exercicio","F5","objetivo 12","B4","T1","Sem ADP não há oxidação contínua de NADH: o gradiente sobe até a cadeia parar (controle respiratório)"),
+ ("F5-11","exercicio","F5","objetivo 13","B4","T1","O ATP feito na matriz chega ao citosol pela ATP/ADP translocase, em troca de ADP"),
+ ("F5-12","exercicio","F5","objetivo 14","B4","T5","Hemácia não faz fosforilação oxidativa (não tem mitocôndria: 2 ATP por glicose); o tecido nervoso faz"),
+ ("F5-13","exercicio","F5","objetivo 15","B6","T2","Lançadeira do malato oxida o NADH glicolítico na cadeia"),
+ ("F5-14","exercicio","F5","texto e q17, q20","B2","T1","Superóxido nasce nos complexos I e III (semiquinona da CoQ ou FMN reagindo com O2), mais quando o gradiente está alto por falta de ADP"),
+ ("F5-15","exercicio","F5","q18","B2","T5","Radical livre: espécie com elétron não pareado, instável e reativa, que inicia reação em cadeia"),
+ ("F5-16","exercicio","F5","q22","B2","T4","Defesas: superóxido dismutase (2 O2•− → H2O2 + O2), catalase (2 H2O2 → 2 H2O + O2), glutationa peroxidase; antioxidantes da dieta (vitaminas C e E)"),
+ ("F5-17","exercicio","F5","discussão 2","B4","T1","A velocidade da cadeia cai quando ATP/ADP sobe e sobe quando ATP/ADP cai"),
+ ("F5-18","exercicio","F5","discussão 4","B5","T1","Falta de ADP ou Pi para a cadeia como a oligomicina; com DNP a cadeia gira mesmo sem ADP/Pi; oligomicina + DNP: O2 volta, ATP não"),
+ ("F5-19","exercicio","F5","discussão 6","B5","T1","Proteínas desacopladoras: UCP1 (termogenina) do tecido adiposo marrom deixa H+ voltar fora da ATP sintase e gera calor (recém-nascido); UCP2–5 desacoplam pouco e reduzem ROS"),
+ ("F5-20","exercicio","F5","problema 14","B4","T1","Em anaerobiose cada glicose rende só 2 ATP, ATP/ADP cai, PFK-1 é ativada e o consumo de glicose sobe (efeito Pasteur)"),
+ ("F5-21","exercicio","F5","problema 15","B5","T1","Oligomicina ou antimicina param Krebs e β-oxidação (NADH acumula) e a glicólise vira lactato; DNP acelera Krebs e β-oxidação sem ATP"),
+ ("F5-22","exercicio","F5","laboratório multimídia","B3","T4","Malonato inibe o complexo II competindo com o succinato; azida, como CN e CO, inibe o IV; FCCP é desacoplador como o DNP"),
+ ("F5-23","exercicio","F5","laboratório multimídia (TMPD)","B3","T5","TMPD é doador artificial de elétrons ao citocromo c e ao complexo IV"),
+ ("F5-24","exercicio","F5","p. 33 q8","B6","T3","Malato-aspartato é reversível e rende NADH mitocondrial (mais ATP); glicerol-3-fosfato é irreversível, funciona com NADH citosólico baixo e rende menos (FADH2)"),
+ ("F8-1","resumo","F8","p. 26","B3","T1","Antimicina inibe o III: complexo I e CoQ ficam reduzidos, cit c e IV oxidados (duplicata do resumo P2)"),
+ ("F45-1","resumo","F45","p. 38–39","B6","T2","Malato-aspartato: OAA → malato (MDH citosólica), malato entra trocado por α-cetoglutarato, vira OAA e NADH na matriz, OAA → aspartato sai trocado por glutamato; só os elétrons atravessam, não o NAD+"),
+ ("F46-1","resumo","F46","p. 25","B2","T5","Complexo II, CoQ e cit c não translocam H+; só I, III e IV bombeiam"),
+ ("F46-2","resumo","F46","p. 26","B5","T1","Com rotenona, a adição de succinato reduz o II e a cadeia segue pela via do FAD, contornando o bloqueio do I"),
+ ("F46-3","resumo","F46","p. 27","B5","T1","Desacopladores baixam o gradiente e estimulam a oxidação de NADH e FADH2, com mais consumo de O2, mas sem ATP"),
+ ("F46-4","resumo","F46","p. 27–28","B2","T7","Deficiência de coenzima Q10 (primária e secundária)",),
+ ("F47-1","prova","F47","q5","B5","T1","Amital (complexo I) na P2 turma 93: efeito em NADH e FADH2, ATP por glicose e DNP não reverte (= q-0289)"),
+ ("F47-2","prova","F47","q4e","B4","T1","Trecho α-cetoglutarato → oxaloacetato do Krebs com DNP: só fica o GTP"),
+ ("F48-1","prova","F48","q3","B5","T1","Leveduras com oligomicina: sem ATP oxidativo, a fermentação passa a ser a fonte; ATP/ADP cai, PFK-1 sobe e o consumo de glicose aumenta"),
+ ("F48-2","prova","F48","q2 e q6","B5","T1","β-hidroxibutirato sem O2 e com DNP (= q-0281) e antimicina × oligomicina pelo DNP (= q-0284)"),
+ ("F49-1","prova","F49","p. 6","B4","T1","Hemácia (só glicólise, 2 ATP) precisa de 19 mol de glicose para igualar 1 mol oxidado no fígado (38 ATP)"),
+ ("F58-1","resumo","F58","p. 9–10","B2","T5","No complexo II os prótons do FADH2 voltam à matriz; complexo II contém também citocromo b"),
+ ("F58-2","resumo","F58","p. 13","B4","T1","ATP/ADP translocase troca ATP da matriz por ADP do citosol; se inibida, colapsam a cadeia e a fosforilação oxidativa"),
+ ("F58-3","resumo","F58","p. 12","B5","T1","Para saber se o inibidor é da cadeia ou da ATP sintase, junta-se desacoplador: se o O2 volta, é da ATP sintase"),
+ ("F60-1","prova","F60","p. 5","B4","T1","P3 bioquímica: hemácia × hepatócito com malato-aspartato: 19 mol de glicose"),
+ ("F60-2","prova","F60","p. 2 e 7","B5","T1","P3 bioquímica: oligomicina revertida por DNP; rotenona × DNP na oximetria (1 = A, 2 = C)"),
+ ("F60-3","prova","F60","p. 8","B4","T1","Leveduras com O2 consomem menos glicose que sem O2 porque a fosforilação oxidativa rende muito mais ATP e o ATP alto freia a PFK-1"),
+ ("F61-1","prova","F61","q7, q9, q10","B5","T1","Caderno P3: saldo com oligomicina (2) e com DNP (4); inibidor revertido por DNP = oligomicina"),
+ ("F61-2","prova","F61","q8","B2","T5","Caderno P3 2024: 10 H+ bombeados por NADH"),
+ ("F61-3","prova","F61","q29, q32, q42, q45","B5","T1","Caderno P3: antimicina × oligomicina, amital, V/F do acoplamento, rotenona × DNP"),
+ ("F61-4","prova","F61","q6 e q31","B4","T1","Oxirredução e trecho do Krebs com DNP"),
+ ("F14-1","prova","F14","p. 24","B5","T1","P1 2020: glicose no fígado com DNP rende 4 ATP e com oligomicina 2 ATP"),
+ ("F71-1","livro","F71","p. 160 e 163","B4","T1","P/O 3 e 2 foram revistos: 10 e 6 H+ por par, ~4 H+ por ATP no citosol (3 pela ATP sintase + 1 do transporte de Pi/ADP) → 2,5 e 1,5"),
+ ("F71-2","livro","F71","p. 164","B3","T1","Com um inibidor em qualquer ponto, todos os componentes antes ficam reduzidos e a cadeia toda para, sem gradiente nem ATP"),
+ ("F71-3","livro","F71","p. 165–166","B5","T1","UCP1 (termogenina) do tecido adiposo marrom deixa os H+ voltarem fora da ATP sintase: menor P/O e calor (termogênese do recém-nascido)"),
+ ("F71-4","livro","F71","p. 166–167","B5","T1","A fosforilação no nível do substrato (1,3-BPG, PEP, succinil-CoA) não depende do gradiente e não é afetada por desacopladores"),
+ ("F71-5","livro","F71","p. 155–156","B2","T2","Ciclo Q: 2 H+ consumidos da matriz e 4 bombeados para o espaço intermembranas por par de elétrons"),
+ ("F71-6","livro","F71","p. 156","B2","T5","No complexo IV o O2 se liga ao centro heme a3–CuB e só sai como água: intermediários parcialmente reduzidos não são liberados"),
+]
+for idd,fonte,arq,ref,b,t,s in X:
+    it={"id":idd,"fonte":fonte,"ref":ref,"arquivo":arq,"bloco":b,"saber":s,"tipo":t,"fora":""}
+    itens.append(it)
+FORA = {
+ "F5-23":"outra aula: 19 Simulação da função mitocondrial (laboratório multimídia, sem lâmina; TMPD só aparece lá)",
+ "F46-4":"outra aula: integração básico-clínica Deficiência de coenzima Q10 (fora por decisão de Davi)",
+ "F47-2":"outra aula: 17 Ciclo de Krebs (intermediários e enzimas do trecho; o princípio do DNP está na q-0311)",
+ "F61-4":"outra aula: 17 Ciclo de Krebs (oxirredução no Krebs e trecho α-cetoglutarato → oxaloacetato)",
+}
+for i in itens:
+    if i['id'] in FORA: i['fora']=FORA[i['id']]
+d['itens'] = itens
+(R/'lista.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
+print(len(itens))
