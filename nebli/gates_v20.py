@@ -137,11 +137,11 @@ def g4_cumprida(run, plan):
     for i in d.get("itens", []):
         fora = str(i.get("fora", "")).strip()
         if fora:
-            if i.get("fonte") in ("prova", "exercicio") and not fora.lower().startswith("outra aula:"):
-                pend.append(f"{i['id']} ({i.get('fonte')}) fora sem ser de outra aula")
+            if i.get("fonte") in ("prova", "exercicio") and not lista.fora_valido(fora):
+                pend.append(f"{i['id']} ({i.get('fonte')}) fora sem ser de outra aula nem assunto não dado")
         elif not usos.get(i.get("id")):
             pend.append(f"{i['id']} sem card que o faça lembrar")
-    return ("[4] todo item da lista termina em card (prova/exercício só sai por outra aula; item congelado não some)" + (f": {pend[:5]}" if pend else ""), not pend)
+    return ("[4] todo item da lista termina em card (prova/exercício só sai por outra aula ou assunto não dado; item congelado não some)" + (f": {pend[:5]}" if pend else ""), not pend)
 
 
 # 5 ─ AnKing a serviço da aula

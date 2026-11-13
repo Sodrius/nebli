@@ -12,7 +12,7 @@ lista.json:
   itens:  [{id, fonte: lamina|transcricao|prova|exercicio|apostila|resumo|livro|video|monitoria, ref, arquivo (id do fontes.json),
             bloco, saber (o que Davi tem de lembrar, como relação, ≥ 25 caracteres), tipo: T1..T7, fora (motivo, se não vira card)}]
   laminas_sem_conteudo: {"1": "capa", …}
-Item de prova/exercício só fica fora com motivo que começa por “outra aula:”. Todo arquivo lido do fontes.json tem ≥ 1 item.
+Item de prova/exercício só fica fora com motivo que começa por “outra aula:” ou “não dado na aula:” (F-20261112-CLAUDE-08: no deck só o que a aula deu), seguido do porquê. Todo arquivo lido do fontes.json tem ≥ 1 item.
 """
 from __future__ import annotations
 
@@ -70,6 +70,15 @@ def esqueleto(run):
     print(f"lista.json criada com {len(itens)} linhas para preencher")
 
 
+PREFIXOS_FORA = ("outra aula:", "não dado na aula:")
+
+
+def fora_valido(fora):
+    """Prova/exercício fora da lista: de outra aula, ou assunto que a aula não deu (F-20261112-CLAUDE-08), com o porquê (≥ 15 caracteres)."""
+    f = str(fora).strip().lower()
+    return any(f.startswith(p) and len(f) - len(p) >= 15 for p in PREFIXOS_FORA)
+
+
 def problemas(run):
     run = Path(run)
     d = _ler(run)
@@ -101,8 +110,8 @@ def problemas(run):
             probs.append(f"{rid}: 'saber' vazio ou vago (o que Davi tem de lembrar, ≥ 25 caracteres)")
         fora = str(i.get("fora", "")).strip()
         if fora:
-            if i.get("fonte") in ("prova", "exercicio") and not fora.lower().startswith("outra aula:"):
-                probs.append(f"{rid}: questão de {i.get('fonte')} só fica fora com 'outra aula: …'")
+            if i.get("fonte") in ("prova", "exercicio") and not fora_valido(fora):
+                probs.append(f"{rid}: questão de {i.get('fonte')} só fica fora com 'outra aula: …' ou 'não dado na aula: …' e o porquê")
             elif len(fora) < 20:
                 probs.append(f"{rid}: motivo de fora curto")
         else:

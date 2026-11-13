@@ -19,7 +19,7 @@ Comandos com `/usr/bin/python3` (tem PyMuPDF e fastembed). Corrida: `arquivos-tr
 ## 3. Lista do que tem que ser sabido (antes de buscar)
 
 1. `python3 -m nebli.lista esqueleto <corrida>` cria `lista.json` com uma linha por lâmina e por questão do banco.
-2. Preencher, pensando como professor e aluno (GUIA-4): o que a aula ensina, onde se encaixa, o que lembrar; blocos de lâminas com papel (princípio, exemplo — o que o professor chama de exemplo é exemplo); e **uma linha por coisa a saber** de cada fonte lida: lâmina, página da fala, questão de prova com o gabarito, questão de exercício, ponto da apostila/resumo, ponto do livro. `saber` = a relação que Davi tem de reconstruir (não o título); `tipo` = T1–T7 do MODELOS-AUTORAL. Item de prova/exercício só fica fora se for de outra aula. Lâmina sem conteúdo (capa, vídeo) vai em `laminas_sem_conteudo`.
+2. Preencher, pensando como professor e aluno (GUIA-4): o que a aula ensina, onde se encaixa, o que lembrar; blocos de lâminas com papel (princípio, exemplo — o que o professor chama de exemplo é exemplo); e **uma linha por coisa a saber** de cada fonte lida: lâmina, página da fala, questão de prova com o gabarito, questão de exercício, ponto da apostila/resumo, ponto do livro. `saber` = a relação que Davi tem de reconstruir (não o título); `tipo` = T1–T7 do MODELOS-AUTORAL. Item de prova/exercício/apostila/livro só fica fora se for de outra aula ou trouxer assunto que a aula não deu (F-20261112-CLAUDE-08: no deck só o que faz sentido com a aula, e tudo o que a aula deu). Lâmina sem conteúdo (capa, vídeo) vai em `laminas_sem_conteudo`.
 3. `python3 -m nebli.lista congelar <corrida>`. A busca recusa rodar antes disso; item congelado não some depois.
 
 ## 4. Montar, AnKing primeiro

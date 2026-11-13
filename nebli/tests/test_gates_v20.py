@@ -48,6 +48,10 @@ class ListaTests(unittest.TestCase):
             self.assertTrue(any("outra aula" in p for p in lista.problemas(run)))
             run = _run(d, _lista([_item("L1", ref="1"), _item("L2", ref="2"), _item("Q1", fonte="prova", ref="q-1", fora="outra aula: inflamação aguda")]))
             self.assertEqual(lista.problemas(run), [])
+            run = _run(d, _lista([_item("L1", ref="1"), _item("L2", ref="2"), _item("Q1", fonte="prova", ref="q-1", fora="não dado na aula: cinética de saturação não aparece nas lâminas")]))
+            self.assertEqual(lista.problemas(run), [])
+            run = _run(d, _lista([_item("L1", ref="1"), _item("L2", ref="2"), _item("Q1", fonte="prova", ref="q-1", fora="não dado na aula:")]))
+            self.assertTrue(any("não dado na aula" in p for p in lista.problemas(run)))
 
     def test_saber_vago_e_lista_vazia_reprovam(self):
         with tempfile.TemporaryDirectory() as d:
