@@ -80,6 +80,30 @@ Depois:
 <div>{{c2::Extracellular}}<b> fluid volume</b> can be measured using {{c1::inulin}} or <b>mannitol</b></div>
 ```
 
+## rpe-evans — fonte 1474746821687
+
+**Text** — formatação (negrito/itálico/sublinhado) tirada de dentro da lacuna; texto igual
+
+Antes:
+```html
+<div>{{c2::<b>Plasma</b>}}<b> volume</b> can be measured by using {{c1::<b>radiolabeled albumin</b>}} or <b>Evans blue</b></div>
+```
+Depois:
+```html
+<div>{{c2::Plasma}}<b> volume</b> can be measured by using {{c1::radiolabeled albumin}} or <b>Evans blue</b></div>
+```
+
+**Extra** — revisão pós-entrega: uma linha da aula acrescentada ao Extra sem apagar o original, ligando o card ao item; créditos de imagem tirados
+
+Antes:
+```html
+
+```
+Depois:
+```html
+A marker that stays in one compartment measures that compartment: volume = amount injected ÷ concentration.
+```
+
 ## plasma-proteinas — fonte 1474746813236
 
 **Text** — formatação (negrito/itálico/sublinhado) tirada de dentro da lacuna; texto igual
@@ -168,6 +192,19 @@ Antes:
 Depois:
 ```html
 <div>The major <u>anions</u> of {{c3::extracellular}}<b> fluid</b> are {{c2::Cl<sup>-</sup>}} and {{c1::HCO<sub>3</sub><sup>-</sup>}} (bicarbonate)</div>
+```
+
+## rpe-sal-osm — fonte 1474747022806
+
+**Extra** — revisão pós-entrega: uma linha da aula acrescentada ao Extra sem apagar o original, ligando o card ao item; créditos de imagem tirados
+
+Antes:
+```html
+Excess Na<sup>+</sup> and Cl<sup>-</sup> → increased ECF osmolarity → fluid shifts from ICF to ECF due to osmosis → ECF volume expansion, ICF volume contraction<br><br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table>
+```
+Depois:
+```html
+Excess Na<sup>+</sup> and Cl<sup>-</sup> → increased ECF osmolarity → fluid shifts from ICF to ECF due to osmosis → ECF volume expansion, ICF volume contraction<br><br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table><br><br>Water leaves the cells toward the saltier extracellular fluid, so ICF shrinks and ECF grows.
 ```
 
 ## nacl-fora — fonte 1474746866845
