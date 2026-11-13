@@ -21,8 +21,8 @@ def set_due(A, card, due):
     try:
         A("setSpecificValueOfCard", card=card, keys=["due"], newValues=[due], warning_check=True)
     except RuntimeError as err:
-        if "protected state" not in str(err): raise
-        _RECUSADOS.append((due, card))
+        if "protected state" not in str(err) and "Close the affected editor" not in str(err): raise
+        _RECUSADOS.append((due, card))  # editor aberto (12/11): reposição pelo add-on, como no protected state
 
 
 def pedir_reposicao(deck):
@@ -92,7 +92,12 @@ def main():
     with escrita(A, f"{plan['short'].upper()} {plan['run_id']}"):
         ensure_clones()
         shared_ids = [int(k) for k in plan["compartilhados"]]
-        if set(A("findNotes", query=f'"tag:{LESSON_TAG}"')) - set(shared_ids):
+        ja = {}  # retomada (12/11): notas já criadas por este apply, pelo journal
+        if (HERE / "journal.jsonl").exists():
+            for _l in (HERE / "journal.jsonl").read_text().splitlines():
+                _d = json.loads(_l)
+                if _d.get("op") == "addNote": ja[_d["key"]] = _d["nid"]
+        if set(A("findNotes", query=f'"tag:{LESSON_TAG}"')) - set(shared_ids) - set(ja.values()):
             raise SystemExit("A aula já tem cards — reconciliar antes de reaplicar")
         shared = A("notesInfo", notes=shared_ids)
         before = {"decks_uc08": [d for d in A("deckNames") if d.startswith("NEBLI") and "UC08" in d],
@@ -110,15 +115,22 @@ def main():
         if wrong: A("setDeckConfigId", decks=wrong, configId=root["id"]); log(op="preset", decks=wrong)
         results = []
         for e in plan["entries"]:  # ordem do plano = sequência da aula: criação e fila de novos seguem os slides
-            nid = A("addNote", note={"deckName": DECK, "modelName": e["model"], "fields": e["fields"], "tags": e["tags"],
-                                     "options": {"allowDuplicate": True}})
-            log(op="addNote", key=e["key"], nid=nid)
+            if e["key"] in ja:
+                nid = ja[e["key"]]
+            else:
+                nid = A("addNote", note={"deckName": DECK, "modelName": e["model"], "fields": e["fields"], "tags": e["tags"],
+                                         "options": {"allowDuplicate": True}})
+                log(op="addNote", key=e["key"], nid=nid)
             cards = A("cardsInfo", cards=A("findCards", query=f"nid:{nid}"))
             ords = sorted(c["ord"] for c in cards); want = sorted(x["ord"] for x in e["cards"])
             if ords != want: raise RuntimeError(f"{e['key']}: ords {ords} != {want}")
             for c in cards:
                 flag = next(x["flag"] for x in e["cards"] if x["ord"] == c["ord"])
-                A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[flag], warning_check=True)
+                try:
+                    A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[flag], warning_check=True)
+                except RuntimeError as err:
+                    if "Close the affected editor" not in str(err): raise
+                    log(op="bandeira-pendente", key=e["key"], card=c["cardId"], flag=flag)
             for c in cards:  # fila de novos na ordem dos slides
                 set_due(A, c["cardId"], BASE + e["order"] * 10 + c["ord"])
             results.append({"key": e["key"], "nid": nid})
@@ -130,8 +142,12 @@ def main():
             A("addTags", notes=[n["noteId"]], tags=f"{LESSON_TAG} NEBLI::compartilhado::{plan['short']} NEBLI::cor::{LESSON}::{s['cor']} {s['ordem_tag']}")
             for c in A("cardsInfo", cards=n["cards"]):
                 if c["flags"] in RANK and RANK[FLAG[s["cor"]]] > RANK[c["flags"]]:
-                    A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[FLAG[s["cor"]]], warning_check=True)
-                    log(op="flag-compartilhado", card=c["cardId"], de=c["flags"], para=FLAG[s["cor"]])
+                    try:
+                        A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[FLAG[s["cor"]]], warning_check=True)
+                        log(op="flag-compartilhado", card=c["cardId"], de=c["flags"], para=FLAG[s["cor"]])
+                    except RuntimeError as err:
+                        if "Close the affected editor" not in str(err): raise
+                        log(op="bandeira-pendente", key=f"sh-{n['noteId']}", card=c["cardId"], flag=FLAG[s["cor"]])
             log(op="addTags-compartilhado", nid=n["noteId"], cor=s["cor"], ordem=s["ordem_tag"])
         # F-20261101-CLAUDE-03: compartilhado que Davi suspendeu em outra aula vem para esta, dessuspenso, para ele reavaliar
         from nebli.decks import em_tela
