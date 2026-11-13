@@ -39,6 +39,30 @@ Depois:
 <img src="2cf6062b53dd2941a675e619f59a05aa" width="757">
 ```
 
+## rpe-base-bronsted — fonte 1559946485118
+
+**Text** — formatação tirada de dentro das lacunas (MODELOS C1); sentido igual
+
+Antes:
+```html
+A/an {{c2::<b>Brønsted-Lowry</b>}}&nbsp;base is a substance that {{c1::accepts H<sup>+</sup>}}.
+```
+Depois:
+```html
+A/an {{c2::Brønsted-Lowry}}&nbsp;<b>base</b> is a substance that {{c1::accepts H<sup>+</sup>}}.
+```
+
+**Extra** — crédito ou link externo tirado pela limpeza do build (MEMORY §5); conteúdo igual
+
+Antes:
+```html
+<div><div><a href="https://www.youtube.com/watch?v=ELpqyBoLZ4c">YouTube Link</a></div></div>
+```
+Depois:
+```html
+<div><div></div></div>
+```
+
 ## ka-forte — fonte 1557891047292
 
 **Text** — dica de alternativa “strong or weak” removida da lacuna (MODELOS B5, conferência final); sentido igual
@@ -76,6 +100,30 @@ Antes:
 Depois:
 ```html
 <div>A <b>strong acid</b> (e.g., HCl) has a(n) {{c1::lower}} <b>pK</b> than a weak acid</div>
+```
+
+## rpe-poliprotico — fonte 1559946921266
+
+**Text** — lacuna longa (“losing more than a single proton per molecule”) reduzida a “proton” e dica “doing what?” removida (MODELOS B4, B5); sentido igual
+
+Antes:
+```html
+{{c1::Polyprotic acids}}&nbsp;are specific&nbsp;acids&nbsp;that are capable of {{c2::losing <b>more than a single proton</b> per molecule::doing what?}}.
+```
+Depois:
+```html
+{{c1::Polyprotic acids}}&nbsp;are acids that can lose <b>more than one</b> {{c2::proton}} per molecule.
+```
+
+**Extra** — crédito ou link externo tirado pela limpeza do build (MEMORY §5); conteúdo igual
+
+Antes:
+```html
+<div><a href="https://www.youtube.com/watch?v=h2qdrfrgWEw">YouTube Link</a></div>
+```
+Depois:
+```html
+<div></div>
 ```
 
 ## tampao-def — fonte 1559953450602
@@ -126,6 +174,36 @@ Depois:
 ```
 
 ## bicarb-ha — fonte 1475178170007
+
+Sem alteração nos campos de conteúdo.
+
+## rpe-tampoes-lec — fonte 1475178146449
+
+**Text** — sigla e negrito tirados de dentro da lacuna (MODELOS B4, C1); sentido igual
+
+Antes:
+```html
+<div>The major buffers of the <u>extracellular fluid</u> are {{c1::<b>bicarbonate (HCO<sub>3</sub><sup>-</sup>)</b>}} and {{c2::<b>phosphate</b>}}</div>
+```
+Depois:
+```html
+<div>The major buffers of the <u>extracellular fluid</u> are {{c1::bicarbonate}} (HCO<sub>3</sub><sup>-</sup>) and {{c2::phosphate}}</div>
+```
+
+## rpe-bicarb-sangue — fonte 1555792610095
+
+**Extra** — crédito ou link externo tirado pela limpeza do build (MEMORY §5); conteúdo igual
+
+Antes:
+```html
+<div><img src="6eb9e77e211d33aa9aee0db0dba4ac18.jpg"></div><div><em><span style="font-size: 10pt;">Photo credit:<a href="https://commons.wikimedia.org/wiki/File:Buffer_Part_1.png">BruceBlaus</a>,&nbsp;<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</span></em></div><br><div><a href="https://www.youtube.com/watch?v=ArmELNEfXs0">YouTube Link</a></div>
+```
+Depois:
+```html
+<div><img src="6eb9e77e211d33aa9aee0db0dba4ac18.jpg"></div>
+```
+
+## rpe-bicarb-base — fonte 1475178159080
 
 Sem alteração nos campos de conteúdo.
 
@@ -231,4 +309,43 @@ Antes:
 Depois:
 ```html
 <div><u>High</u> arterial pH (metabolic alkalosis) causes <i>compensatory</i> {{c1::hypo}}<b>ventilation</b> with consequent {{c1::increased}} <b>P<sub>CO2</sub></b></div>
+```
+
+## rpe-co2-sobe — fonte 1475204000469
+
+**Text** — formatação tirada de dentro das lacunas (MODELOS C1); sentido igual
+
+Antes:
+```html
+<div><div><div><u>Increased</u> CO<sub>2</sub> causes a(n) {{c1::<u>decrease</u>}} in <b>arterial</b> <b>pH</b> </div></div></div>
+```
+Depois:
+```html
+<div><div><div><u>Increased</u> CO<sub>2</sub> causes a(n) {{c1::decrease}} in <b>arterial pH</b> </div></div></div>
+```
+
+## rpe-co2-cai — fonte 1475204021869
+
+**Text** — formatação tirada de dentro das lacunas (MODELOS C1); sentido igual
+
+Antes:
+```html
+<div><div><div><u>Decreased</u> CO<sub>2</sub>, secondary to hyperventilation, causes a(n) {{c1::<u>increase</u>}} in <b>arterial</b> <b>pH</b> </div></div></div>
+```
+Depois:
+```html
+<div><div><div><u>Decreased</u> CO<sub>2</sub>, secondary to hyperventilation, causes a(n) {{c1::increase}} in <b>arterial pH</b> </div></div></div>
+```
+
+## rpe-quimiorreceptor — fonte 1473462274943
+
+**Text** — “(hyperventilation)” e sublinhado tirados da lacuna (MODELOS B4, C1); sentido igual
+
+Antes:
+```html
+<div>In response to {{c2::<u>decreased</u>}} <b>pH</b> sensed by<b> chemoreceptors</b>, the breathing rate {{c1::<u>increases</u> (hyperventilation)}}</div>
+```
+Depois:
+```html
+<div>In response to {{c2::decreased}} <b>pH</b> sensed by <b>chemoreceptors</b>, the breathing rate {{c1::increases}} (hyperventilation)</div>
 ```

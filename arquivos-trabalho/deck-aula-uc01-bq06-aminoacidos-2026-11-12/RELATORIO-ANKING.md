@@ -32,6 +32,19 @@ Depois:
 <div>The amino acids {{c1::aspartate}} and {{c1::glutamate}} are <u>negatively</u> charged at body pH (<i>acidic</i>)</div>
 ```
 
+## rpe-glicina-aquiral — fonte 1554069225449
+
+**Extra** — esquema SVG de 193 px, ilegível no celular, trocado por uma linha de texto (MEMORY §5)
+
+Antes:
+```html
+<div><img alt="The structure of glycine. It has a carbon linked to hydrogen, carboxylate ion, dashed hydrogen, and wedged ammonia ion." src="4feb8dc6f0722d5d5b573ca4aee056dd.webp" width="193"></div><i><span style="font-size: 10pt;">Photo credit:&nbsp;<a href="https://openstax.org/details/books/organic-chemistry">OpenStax</a>,&nbsp;<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>&nbsp;</span></i><br><img src="8d79fb39e800a6c5a26c915052aac9f5.svg" width="980"><br><i><span style="font-size: 10pt;"><a href="https://commons.wikimedia.org/wiki/File:Overview_proteinogenic_amino_acids-ENG.svg">original: Sponk, modified: isk</a>, CC0, via Wikimedia Commons</span></i><br>
+```
+Depois:
+```html
+Its side chain is a hydrogen, so the α carbon carries two identical groups.
+```
+
 ## histamina — fonte 1472426375356
 
 Sem alteração nos campos de conteúdo.
@@ -73,6 +86,10 @@ Depois:
 <div><b>Effect of pH:&nbsp;</b><br></div><div><b>-&nbsp;</b>The <i>ionization state </i>of an amino acid varies with pH cause each group has <u>its own pka</u></div><div><b>-&nbsp;</b>Amino acids at <i>physiological pH&nbsp;</i>exist as <b>dipolar </b>ions where the carboxyl group is deprotonated and the amino group is protonated&nbsp;</div><div><b>-</b>&nbsp;At an acidic pH of ~2 or below, both the amino group (-NH3+)&nbsp;and the carboxyl group are protonated (-COOH)</div><div>- As the pH is raised, the carboxylic acid gives up a proton</div><div>- The dipolar form persists until the pH approaches <b>9</b>, when the protonated amino group loses a proton</div>
 ```
 
+## rpe-anfotero — fonte 1554069794495
+
+Sem alteração nos campos de conteúdo.
+
 ## pi-def — fonte 1554070429016
 
 **Text** — sigla tirada de dentro da lacuna e formatação fora (MODELOS B4, C1); sentido igual
@@ -96,6 +113,19 @@ Antes:
 Depois:
 ```html
 <div>The charges cancel out to make a neutral molecule.</div><br><div><u>Note ↓:</u>&nbsp;Here we see the isoelectric point being horizontal, but look at the axes, they aren't how they usually are. Usually the pH is the Y-Axis while the acid/base equivalents located on the X-Axis.</div><div></div>
+```
+
+## rpe-apolar-interior — fonte 1554076676784
+
+**Extra** — crédito ou link externo tirado pela limpeza do build (MEMORY §5); conteúdo igual
+
+Antes:
+```html
+<div>When multiple <b>hydrophobic molecules</b> are in water, the molecules group together spontaneously.</div><div>&nbsp;</div><div>As the protein folds, it takes on an organized structure and, thus, its entropy decreases.</div><div>&nbsp;</div><div>The <u>combined</u> molecules have <u>less surface area</u> touching water, so fewer water molecules are needed to interact with the hydrophobic surface.</div><div>&nbsp;</div><div>This means <i>more water molecules can roam freely,</i> which is an <i>increase</i> in entropy, while for the molecule itself, there is less entropy since it becomes an ordered structure.</div><div><img src="ec7bef46c0d97c480651e5a338d99aa4.jpg" style="width: 608px;"></div><div><span style="font-size: 10pt;"><i>Photo credit: <a href="https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Atomic_and_Molecular_Properties/Intermolecular_Forces/Hydrophobic_Interactions">LibreTexts</a>, <span class="cc-license-identifier">CC BY-SA 4.0</span></i></span></div>
+```
+Depois:
+```html
+<div>When multiple <b>hydrophobic molecules</b> are in water, the molecules group together spontaneously.</div><div>&nbsp;</div><div>As the protein folds, it takes on an organized structure and, thus, its entropy decreases.</div><div>&nbsp;</div><div>The <u>combined</u> molecules have <u>less surface area</u> touching water, so fewer water molecules are needed to interact with the hydrophobic surface.</div><div>&nbsp;</div><div>This means <i>more water molecules can roam freely,</i> which is an <i>increase</i> in entropy, while for the molecule itself, there is less entropy since it becomes an ordered structure.</div><div><img src="ec7bef46c0d97c480651e5a338d99aa4.jpg" style="width: 608px;"></div>
 ```
 
 ## ligacao-peptidica — fonte 1554077765117

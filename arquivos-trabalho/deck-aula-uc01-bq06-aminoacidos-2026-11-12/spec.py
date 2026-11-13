@@ -6,7 +6,7 @@ _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, ORG, finalizar  # todos os irmãos, cor pela rubrica, dica de 1ª letra, busca por autoral
 
 PIPELINE_VERSAO = 20  # reforma 12/11: 5 passos, 12 gates (nebli/gates_v20.py)
-REESCRITA_MOTIVOS = {"ph-baixo": {"Extra": "link do Khan Academy removido pela limpeza do build (não abre no celular); conteúdo igual"}, "pi-def": {"Extra": "link do Khan Academy removido pela limpeza do build; conteúdo igual"}, "ligacao-peptidica": {"Extra": "link do Khan Academy removido pela limpeza do build; conteúdo igual"}, 'sh-1792240362581': {"Extra": "nota NEBLI viva de outra aula; esta corrida não a altera", "Text": "nota NEBLI viva de outra aula; esta corrida não a altera"}, "sh-1794532251861": {"Extra": "nota NEBLI viva de outra aula; esta corrida não a altera", "Text": "nota NEBLI viva de outra aula; esta corrida não a altera"}}  # {chave: {campo: motivo concreto}}; inclusive tradução, Extra e limpeza de créditos
+REESCRITA_MOTIVOS = {"rpe-glicina-aquiral": {"Extra": "esquema SVG de 193 px, ilegível no celular, trocado por uma linha de texto (MEMORY §5)"}, "rpe-apolar-interior": {"Extra": "crédito ou link externo tirado pela limpeza do build (MEMORY §5); conteúdo igual"}, "ph-baixo": {"Extra": "link do Khan Academy removido pela limpeza do build (não abre no celular); conteúdo igual"}, "pi-def": {"Extra": "link do Khan Academy removido pela limpeza do build; conteúdo igual"}, "ligacao-peptidica": {"Extra": "link do Khan Academy removido pela limpeza do build; conteúdo igual"}, 'sh-1792240362581': {"Extra": "nota NEBLI viva de outra aula; esta corrida não a altera", "Text": "nota NEBLI viva de outra aula; esta corrida não a altera"}, "sh-1794532251861": {"Extra": "nota NEBLI viva de outra aula; esta corrida não a altera", "Text": "nota NEBLI viva de outra aula; esta corrida não a altera"}}  # {chave: {campo: motivo concreto}}; inclusive tradução, Extra e limpeza de créditos
 SECOES_MOTIVO = ""  # v20: opcional; a seção do recurso só serve para achar candidatos
 SECOES_DA_AULA = []  # v20: opcional (o AnKing entra porque serve a um item da lista, não por estar na seção)
 AUTORAL_EXCECAO = ""  # só corridas com PIPELINE_VERSAO < 5; na 5 o autoral não tem teto, mas cada um prova lacuna em todos os acervos
@@ -17,7 +17,7 @@ SHORT = "bq06"
 LESSON = "2026-uc01-bioquimica-06-aminoacidos"
 DECK = "NEBLI::UC01::P1::Bioquímica::06 Aminoácidos"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 12/11/2026"
-MEDIA = {f: f"img/{f}" for f in ("bq06-glicina.png", "bq06-histidina.png", "bq06-eletroforese.png")}
+MEDIA = {f: f"img/{f}" for f in ("bq06-glicina.png", "bq06-histidina.png", "bq06-eletroforese.png", "bq06-glutamato.png")}
 IMG = lambda f: f'<img src="{f}" style="width:100%;max-width:700px;height:auto">'
 BUSCA = ("Três caminhos (12/11/2026): seções de recurso do AnKing (busca/secoes); palavra-chave em AnKing e Referências Externas (busca/anking.txt); "
          "significado em todos os acervos (busca/semantica.jsonl). ")
@@ -101,7 +101,45 @@ CARDS = [
     extra='Ribosomes make only α peptide bonds.<br>The γ link also makes glutathione resistant to common peptidases.', itens=['Q0340'], lacuna=LAC_),
 ]
 
+# Revisão pós-entrega (F-20261113-CLAUDE-01/03/04/05): auditoria de completude + seções inteiras do recurso (busca/secoes-tema.txt)
+CARDS += [
+ au('rpe-siglas', ORG('<b>Amino acid abbreviations</b> that look alike:<br><br>- asparagine: {{c1::Asn}}<br>- aspartate: {{c1::Asp}}<br>- glutamine: {{c1::Gln}}<br>- glutamate: {{c1::Glu}}'), 'R-detalhe', A_, 'siglas parecidas', 3, "lâmina 3",
+    extra='One-letter codes: Asn N, Asp D, Gln Q and Glu E.<br>The amides (Asn, Gln) are polar uncharged, the acids (Asp, Glu) negatively charged.', itens=['L3'], organizador=True, lacuna=LAC_),
+ ak('rpe-glicina-aquiral', 1554069225449, 'A-aula', A_, 'glicina não é quiral', 7, "lâmina 7 (seção MCAT UWorld Amino Acids)", itens=['L7']),
+ ak('rpe-anfotero', 1554069794495, 'A-aula', A_, 'forma anfótera', 9, "lâmina 9: forma anfótera ou zwitteriônica (seção MCAT Amino Acids)", itens=['L9']),
+ au('rpe-meia-ionizacao', 'When the <b>pH equals the pKa</b> of a group, {{c1::half}} of its molecules are ionized, so the titration curve is flattest there', 'V-pilar', A_, 'pH = pKa, metade ionizada', 10, "lâminas 10-11; lista q3 b-e",
+    extra='Each flat buffering zone is centered on one pKa and spans about 1 pH unit on each side.<br>In alanine, half of the carboxyls are ionized at pK1 and half of the amino groups at pK2.', itens=['L10'], lacuna=LAC_),
+ au('rpe-etapas-titulacao', 'As OH- is added to <b>glycine</b>, the first group to lose its proton is the {{c1::α-carboxyl}}, giving the neutral zwitterion at the pI', 'V-pilar', A_, 'ordem das desprotonações', 10, "lâminas 9-11; resumo de veterano",
+    extra='A carboxyl is a stronger acid than an ammonium, so it goes first (pKa 2.34 against 9.60 for the α-NH3+).<br>Each deprotonation gives one flat buffering zone.<br>An ionizable side chain adds a third step.', itens=['L9', 'F10-1'], lacuna=LAC_),
+ au('rpe-carga-curva', ORG('<b>Glycine</b> net charge along its titration curve:<br><br>- pH = pK1: {{c1::+0.5}}<br>- pH = pI: {{c1::0}}<br>- pH = pK2: {{c1::−0.5}}<br>- end of the curve: −1'), 'A-aula', A_, 'carga ao longo da curva', 10, "lista q3a",
+    extra='Each pK is the midpoint of one deprotonation.<br>The charge falls by one unit per group, from +1 at the start to −1 at the end.<br><br>' + IMG('bq06-glicina.png'), itens=['F5-3'], organizador=True, lacuna=LAC_),
+ au('rpe-aspartato-forma', '<b>Aspartate</b> with both carboxyls protonated and the amino group protonated (net +1) predominates only below pH {{c1::2}}', 'A-aula', A_, 'forma do aspartato antes do 1º equivalente', 11, "prova 2020 q6; q-0147; lista q4",
+    extra='That is the stretch before the first equivalent of OH-, below pK1 1.99.<br>The net charge is 0 from 1.99 to 3.90, −1 up to 9.90 and −2 above it.<br>The figure shows glutamate, the other acidic amino acid, with the same three stages at 2.19, 4.25 and 9.67.<br><br>' + IMG('bq06-glutamato.png'), itens=['Q0147', 'F5-4'], lacuna=LAC_),
+ au('rpe-imidazol', 'A side-chain <b>imidazole ring</b> with a pKa of 6 to 7 gives up or takes back a proton near body pH, so {{c1::histidine}} is the main buffering residue of proteins', 'V-pilar', A_, 'imidazol da His tampona', 12, "lâmina 12; Lehninger 3.1",
+    extra='A protonated ring releases H+ when the pH rises.<br>A deprotonated ring takes H+ back when the pH falls.<br>Hemoglobin buffers blood this way.', itens=['L12'], lacuna=LAC_),
+ au('rpe-pka-proteina', 'Inside a <b>protein</b>, the pKa of a side chain shifts with the local {{c1::polarity}}, water exclusion and hydrogen bonds around it', 'A-aula', A_, 'pKa muda dentro da proteína', 12, "lâmina 12; resumo de veterano Aula 3",
+    extra='Free amino acids barely buffer blood.<br>In a protein the shifted pKa of a side chain, like histidine, can fall near pH 7.4.', itens=['F10-1', 'L12'], lacuna=LAC_),
+ au('rpe-pi-tampona-mal', 'An <b>amino acid</b> resists pH changes least at its {{c1::isoelectric point}}', 'A-aula', A_, 'no pI tampona mal', 13, "lâmina 13 (relação entre pI e tamponamento)",
+    extra='The pI lies between the two pKas, far from both.<br>Buffering is best within about 1 pH unit of a pKa.<br>Glycine buffers near 2.3 and 9.6, not at its pI of 5.97.', itens=['L13'], lacuna=LAC_),
+ au('rpe-pi-basico', 'For a basic amino acid like <b>histidine</b>, the zero-charge form lies between the side-chain pKa and the α-NH3+ pKa, so its pI is about {{c1::7.6}}', 'V-prova', A_, 'pI de aminoácido básico', 13, "lâminas 11 e 13",
+    extra='The pI averages those two pKas, (6.0 + 9.17)/2, about 7.6.<br>Acidic amino acids average their two lowest pKas, basic ones their two highest.<br>Lysine gives (9.06 + 10.54)/2, about 9.8.<br><br>' + IMG('bq06-histidina.png'), itens=['L13', 'L11'], lacuna=LAC_),
+ au('rpe-alanina-pi', '<b>Alanine</b>, like glycine, has no ionizable side chain, so its pI is about {{c1::6}}', 'A-aula', A_, 'pI da alanina', 13, "prova 2024 q9",
+    extra='pI = (2.35 + 9.87)/2, about 6.1.<br>At pH 9.8 alanine is above its pI, so it is negative and runs to the anode (+).', itens=['F15-1'], lacuna=LAC_),
+ au('rpe-fracoes', '<b>Serum protein</b> band nearest the anode (+) at the alkaline pH of the run: {{c1::albumin}}', 'R-detalhe', A_, 'ordem das frações séricas', 15, "lâmina 15",
+    extra='Albumin has the lowest pI, so it is the most negative at that pH.<br>The order toward the cathode (−) is α1, α2, β and γ globulins.<br>Gamma globulins stay nearest the application point.', itens=['L15'], lacuna=LAC_),
+ ak('rpe-apolar-interior', 1554076676784, 'A-aula', A_, 'apolares no interior da proteína', 14, "resumo de veterano Aula 3 (seção MCAT Proteins and Amino Acids)", itens=['F10-1']),
+ au('rpe-gsh-pi', 'In <b>glutathione</b>, the glutamate side-chain carboxyl is used in the γ bond, so the zero-charge form lies between the two free carboxyls and its pI is {{c1::2.5}}', 'A-aula', A_, 'pI da glutationa', 16, "prova composta, glutationa b (gabarito oficial 2,5)",
+    extra='The two free carboxyls have pKa 2.1 and 2.9, and their average is the pI.<br>The side-chain pKa of 4.0 is not used.<br>The other free groups are the cysteine SH (8.3) and the α-NH3+ (10.4).', itens=['Q0340', 'F16-1'], lacuna=LAC_),
+ au('rpe-gsh-eletroforese', ORG('<b>Glutathione</b> (pI 2.5) on an electrophoresis strip:<br><br>- pH 2.5: {{c1::does not move}}<br>- pH 12: moves to the {{c1::anode}}'), 'A-aula', A_, 'eletroforese da glutationa', 16, "prova composta, glutationa c",
+    extra='At its pI the net charge is zero, so there is no migration.<br>At pH 4 the charge is −1 and at pH 12 it is −3, so it runs farther at pH 12.', itens=['F16-1', 'F17-1'], organizador=True, lacuna=LAC_),
+ au('rpe-hepta-carga', 'At pH 5, above its pI of 3.1, the <b>heptapeptide</b> Ala-Cys-Asp-Val-Cys-Val-Ala with a disulfide has a net charge of {{c1::−1}}', 'A-aula', A_, 'carga do heptapeptídeo em pH 5', 16, "prova composta (q-0345)",
+    extra='The charges are +1 from α-NH3+, −1 from the C-terminal COO- and −1 from Asp.<br>Both Cys sit in the disulfide and stay neutral.', itens=['Q0345'], lacuna=LAC_),
+ au('rpe-etapas-peptidica', 'A <b>peptide bond</b> forms by condensation, in which a carboxyl and an amino group release {{c1::water}}', 'A-aula', A_, 'etapas da ligação peptídica', 16, "lâmina 16; resumo de veterano",
+    extra='In the cell the ribosome catalyzes this step.<br>The new carbon-nitrogen bond is partly double, so it cannot rotate.<br>The chain turns only at the α carbons.', itens=['L16', 'F5-5'], lacuna=LAC_),
+]
+
 finalizar(CARDS, HERE, BUSCA)
+next(c for c in CARDS if c['key'] == 'rpe-glicina-aquiral')['extra'] = 'Its side chain is a hydrogen, so the α carbon carries two identical groups.'
 
 _FIX = {'basicos': '<div>The amino acids {{c1::lysine}} and {{c1::arginine}} are <u>positively</u> charged at body pH (<i>basic</i>) </div>', 'acidos': '<div>The amino acids {{c1::aspartate}} and {{c1::glutamate}} are <u>negatively</u> charged at body pH (<i>acidic</i>)</div>', 'gaba': '<div>{{c1::γ-aminobutyric acid}} (GABA) is a <u>neurotransmitter</u> derived from the <b>amino acid</b> {{c2::glutamate}}</div>', 'ph-baixo': 'A {{c2::low}}&nbsp;<b>pH</b> will cause amino acids to be {{c1::fully protonated}}.', 'pi-def': '{{c1::Isoelectric point}} (pI) is the&nbsp;<i>pH</i>&nbsp;at which an amino acid is in {{c2::zwitterion}}&nbsp;form.'}
 _FIXM = {'basicos': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'acidos': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'gaba': 'formatação e sigla tiradas de dentro da lacuna (MODELOS C1, B4); sentido igual', 'ph-baixo': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'pi-def': 'sigla tirada de dentro da lacuna e formatação fora (MODELOS B4, C1); sentido igual'}
@@ -113,10 +151,10 @@ VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de vers
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
-DUPLICACAO = {}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
+DUPLICACAO = {"rpe-imidazol": "ganho: aqui a His tampona pelo imidazol; em histamina ela é precursora", "rpe-pi-tampona-mal": "ganho: aqui o pI é onde o tampão falha; em curva-glicina é o ponto de virada da curva", }  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {"bq06-glicina.png": "lâmina 10: curva de titulação da glicina com pK1 2,34, pK2 9,60, pI 5,97 e as zonas de tampão", "bq06-histidina.png": "lâmina 11: curva de titulação da histidina em três estágios (pK 1,82, 6,0 e 9,17)", "bq06-eletroforese.png": "lâmina 15: fita de eletroforese de proteínas séricas com albumina perto do polo + e globulinas até o polo −"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
+IMAGENS_VISTAS = {"bq06-glutamato.png": "lâmina 11: curva de titulação do glutamato em três estágios (pK1 2,19, pKR 4,25, pK2 9,67) com as formas iônicas", "bq06-glicina.png": "lâmina 10: curva de titulação da glicina com pK1 2,34, pK2 9,60, pI 5,97 e as zonas de tampão", "bq06-histidina.png": "lâmina 11: curva de titulação da histidina em três estágios (pK 1,82, 6,0 e 9,17)", "bq06-eletroforese.png": "lâmina 15: fita de eletroforese de proteínas séricas com albumina perto do polo + e globulinas até o polo −"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "aminoácido: estrutura, classes pelo R, ionização, curvas, pI e ligação peptídica", "centrais": [["estrutura", "estrutura-geral", "classes", "met-pro", "propriedades"], ["ionização", "zwitterion", "pka-alfa", "curva-glicina"], ["pI", "pi-def", "calculo-pi", "migracao", "pi-peptideo"], ["peptídica", "ligacao-peptidica"]], "exemplos": ["eletroforese"], "outras_aulas": ["níveis de estrutura e ponte S-S (08 Proteínas I)", "cromatografia (11 Purificação)", "Hb e efeito Bohr (12-13)"]}
+ESCOPO = {"objetivo": "aminoácido: estrutura, classes pelo R, ionização, curvas, pI e ligação peptídica", "centrais": [["estrutura", "estrutura-geral", "classes", "met-pro", "propriedades"], ["ionização", "zwitterion", "pka-alfa", "curva-glicina"], ["pI", "pi-def", "calculo-pi", "rpe-pi-basico", "rpe-meia-ionizacao", "rpe-etapas-titulacao", "rpe-imidazol", "migracao", "pi-peptideo"], ["peptídica", "ligacao-peptidica"]], "exemplos": ["eletroforese"], "outras_aulas": ["níveis de estrutura e ponte S-S (08 Proteínas I)", "cromatografia (11 Purificação)", "Hb e efeito Bohr (12-13)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
