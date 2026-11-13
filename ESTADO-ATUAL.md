@@ -25,7 +25,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 | Executor | Trabalho | Estado |
 |---|---|---|
-| Claude (nebli-34) | **UC01 Pista B · 07 e 15** | ENTREGUES 12/11 (suspensos). Pista B segue com nebli-b2 (17, 19, 23). Pista A livre; pista C com outra sessão. |
+| — | **Divisão da UC01 até o fim (Davi, 12/11: "os que estão fazendo a uc01 devem rodar até terminarem a uc01")** | Cada pista roda a matéria INTEIRA, na ordem do cronograma, uma aula por vez, reivindicando cada uma aqui antes. **A · Bioquímica** (sessão da pista A; 01 fora): 04 → 05 → 06 → Proteínas → Purificação → Hb I/II → Enzimas I/II/lab → Carboidratos → Metabolismo → Glicólise; as de P3 (Gliconeogênese, Krebs/TE I, Simulação, TE II) ficam com nebli-34 depois da Biomol. **B · Fisiologia** (nebli-87 = "nebli-b2"): 17 → 19 → 23 → Sinalização I → Sinalização II → Transporte de água. **C · Biologia Celular** (nebli-1c): 10 → 14 → 16 → Compartimentos III → Núcleo interfásico → Divisão celular → Morte celular. **D · Biologia Molecular** (nebli-34): Ácidos nucleicos → Replicação → Transcrição → Tradução → Regulação; depois Bioquímica P3 de trás para a frente. nebli-e9 só UC19. |
+| Claude (nebli-34) | **Com Claude: UC01 Pista D · Biologia Molecular** (20 Ácidos nucleicos primeiro) | em andamento 12/11. Antes: Fisio 02, 07 e 15 entregues (suspensos), bandeiras de 07/15/UC08 gravadas 70/70. |
 | Claude (pista A) | **Com Claude: UC01 Pista A · 04 pH e tampões → 05 Estrutura de lipídeos → 06 Aminoácidos** | em andamento 12/11 (uma de cada vez, em sequência) |
 | Claude (pista B, nebli-b2) | **Com Claude: UC01 Pista B · 17 Propriedades passivas → 19 Potencial de ação → 23 Transmissão sináptica** | em andamento 12/11 (uma de cada vez, em sequência) |
 | Claude (pista C, nebli-1c) | **UC01 Pista C · 10 Técnicas e citoesqueleto → 14 Compartimentos I → 16 Compartimentos II** (nesta ordem; 03 entregue) | **Com Claude (12/11)**: 10 em andamento; 14 e 16 reivindicadas. 03: entregue, bandeiras gravadas 60/60. |
@@ -34,8 +35,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |
 | Claude | UC07 AN06 Meninges, ventrículos e líquor | instalada, formalização pendente |
-| Claude | UC19 · 02 Farmacocinética I (`deck-aula-uc19-fc02-farmacocinetica-i-2026-11-12`) | instalada; 3 correções de formatação gravadas; 1 AnKing fora da aula retirado (12/11) |
-| Claude | **UC19 · 03 Farmacocinética II** (`deck-aula-uc19-fc03-farmacocinetica-ii-2026-11-12`) | montada e aprovada; instalação parada por editor aberto (só `c-tipos` entrou) — retomar com apply.py (12/11) |
+| Claude (nebli-e9) | UC19 · 02 Farmacocinética I (`deck-aula-uc19-fc02-farmacocinetica-i-2026-11-12`) | instalada; 3 correções de formatação gravadas; 1 AnKing fora da aula retirado (12/11) |
+| Claude (nebli-e9) | **UC19 · 03 Farmacocinética II** (`deck-aula-uc19-fc03-farmacocinetica-ii-2026-11-12`) | **instalada** (12/11; 35 notas/45 cards + 6 associadas, readback limpo); falta parecer de formatação final (revisor rodando) e Tab (Codex). Depois: UC19 04–07, só UC19 |
 | Codex | Todos os Tabs faltantes/pendentes; novo padrão permanente de profundidade | 12/11: concluído; 922 gerados, auditoria dos 7.812 cards sem pendências |
 
 ## Fila
