@@ -130,6 +130,11 @@ def build():
         if "extra" in c: fields["Extra"] = c["extra"]
         if c.get("extra_add"): fields["Extra"] = (fields["Extra"] + "<br><br>" if fields["Extra"] else "") + c["extra_add"]  # figura de livro/AnKing (F-15)
         for k, v in c.get("fields_override", {}).items(): fields[k] = v
+        if kind == "text" and c["key"] in ("trna-cca", "trna-anticodon", "rnapol-primer"):  # MODELOS-AUTORAL C1: nada de destaque dentro da lacuna
+            fields["Text"] = re.sub(r"\{\{c\d+::.*?\}\}", lambda m: re.sub(r"</?(?:b|i|u|strong|em)>", "", m.group(0)), fields["Text"])
+        if kind == "text" and fields.get("Extra"):  # F-20261103-CODEX-03: figura de acervo com largura fixa < 500 px vira responsiva
+            fields["Extra"] = re.sub(r'<img([^>]*?)\s(?:width|height)="?\d+"?', r'<img\1', fields["Extra"])
+            fields["Extra"] = re.sub(r'<img(?![^>]*style=)', '<img style="width:100%;max-width:700px;height:auto"', fields["Extra"])
         if kind == "kenhub":
             pass
         elif kind in ("text", "autoral", "anatoking"):
