@@ -267,6 +267,13 @@ def source_evidence(run, data):
 def require_sources(run):
     """Bloqueio antes de escrever seleção no Anki; não admite bypass de fontes."""
     run = Path(run)
+    plan_path = run / "plan.json"
+    if plan_path.exists() and int(json.loads(plan_path.read_text()).get("pipeline_versao") or 0) >= 20:
+        from nebli import gates_v20  # corrida v20: fontes.json tem outro formato; vale o gate 2 do v20
+        label, ok = gates_v20.g2_fontes(run)
+        if not ok:
+            raise SystemExit(f"Fontes incompletas; nada instalado:\n- {label}")
+        return
     try:
         data = json.loads((run / "fontes.json").read_text())
         failed = [label for label, ok in sources(run, data) if ok is not True]

@@ -1792,3 +1792,11 @@ Davi, literal (13/11):
 
 Aplicação: MEMORY §4 e §2 reescritos. (1) Busca AnKing do TEMA da aula, não só por palavra de item: percorrer as seções do recurso que cobrem o tema (First Aid/B&B/Pathoma/MCAT da bioquímica, fisiologia ou biologia celular correspondente) com `nebli.semantica secoes|buscar` e palavra-chave com sinônimos, ler os candidatos e puxar todo card de MECANISMO/base que serve a um item da aula; autoral só depois de provar que o AnKing não tem. (2) UC01 é ciclo básico de fundamentos: clínica fica quase zero (doença só se a lâmina/prova da aula a ensina, e mesmo assim como mecanismo); antídoto, tratamento, sinal clínico, causa de morte, epidemiologia, diagnóstico e associação de doença que a aula não deu saem (retirar sem apagar: suspender com `NEBLI::retirado::clinica-uc01`). Vale para todos os decks UC01 já feitos (revisão pós-entrega) e os próximos. Avisado a todas as sessões.
 
+## F-20261113-CLAUDE-05 — puxar bem os AnKing, amplos, sem fugir da aula
+
+Davi, literal (13/11):
+
+> avisa pra ter especial atenção pra puxar bem os ankings, tentar ser amplos, mas sem fugir da aula
+
+Aplicação: reforça a F-20261113-CLAUDE-04 no MEMORY §4. Amplo = ler as seções inteiras do recurso que cobrem o tema da aula (First Aid, Costanzo/B&B/Pathoma, Sketchy, MCAT) e puxar todo card de mecanismo, definição, número ou comparação que corresponda a algo que a aula ensina ou que a prova/resumo cobra, inclusive os que parecem óbvios ou LowYield; sem fugir = card de doença, tratamento, fármaco, sinal clínico ou assunto de outra aula fica fora, mesmo sendo HY. Avisado a todas as sessões.
+
