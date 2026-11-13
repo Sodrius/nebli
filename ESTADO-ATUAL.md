@@ -44,7 +44,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 | Claude (nebli-34) | **Com Claude: UC01 Bioquímica P3 · 18 Cadeia respiratória (transporte de elétrons I e II)** (`arquivos-trabalho/deck-aula-uc01-bq18-cadeia-respiratoria-2026-11-13`) | em andamento 13/11 (fontes). Depois: 17 Ciclo de Krebs → 16 Gliconeogênese. 19 Simulação mitocondrial sem lâmina nos dois Drives: fora pela regra da UC01. Biologia Molecular 20–24 entregue. |
 | Claude (nebli-8f, pista A) | **UC01 Pista A · 04 pH e tampões, 05 Estrutura de lipídeos e 06 Aminoácidos ENTREGUES** (12/11); próxima da pista: 08 Proteínas I (livre; nebli-1c associa a ela as lâminas 8–11 da BC18) | 15/16 gates cada (falta Tab, Codex); conferência de 3 decks feita |
 | Claude (pista B, nebli-b2) | UC01 Fisiologia 17, 19 e 23 | ENTREGUES 12/11 (falta Tab, Codex). Parada: 24 e 30 passaram para nebli-1c (13/11) |
-| Claude (nebli-1c) | **Com Claude: UC01 Fisiologia 24 Sinalização celular I e II** (`arquivos-trabalho/deck-aula-uc01-fi24-sinalizacao-celular-2026-11-13`); depois 30 Transporte de água (resto da pista B; nebli-b2 inativa) | Pista C (Biologia Celular 03–41) CONCLUÍDA 13/11 (41: 46 cards + 25 associadas, 15/16 gates, falta Tab). 24 aberta. |
+| Claude (nebli-1c) | **UC01 Fisiologia: 24 Sinalização ✓, 30 Transporte de água em revisão** (resto da pista B; nebli-b2/87 inativa) | Pista C (Biologia Celular 03–41) CONCLUÍDA 13/11. 24 entregue 13/11: 59 cards suspensos + 30 associadas (UC03 BQ10, Fisio 23, 02, BC03, 40); revisor 2 passadas (10 faltas, 20 corrigidos); formatação 46/46; 15/16 gates, falta Tab. 30: 31 cards montados, segunda passada do revisor. |
 | Claude (nebli-34) | **UC01 Pista B · 02 Compartimentos e homeostase** (`arquivos-trabalho/deck-aula-uc01-fi02-compartimentos-homeostase-2026-11-12`) | **ENTREGUE e parado (Davi).** 15/16 gates v20 (falta só Tab, Codex).  |
 | Claude (nebli-34) | Reforma v20 do pipeline | aplicada 12/11 (ver Retomar aqui) |
 | Claude | UC03 P4 · 72 Regulação do sistema imune | instalada, formalização pendente |
@@ -62,6 +62,10 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 4. Revisão geral partindo do deck vivo (quando Davi pedir).
 
 ## Perguntas para Davi (abertas)
+
+- 13/11 · UC01 Fisio 30 · q-0138 (célula que recuperou o volume após estresse hipertônico): o banco dá D (citoplasma abaixo da pressão osmótica externa, compensado por pressão hidrostática); pela fisiologia de célula animal (sem parede) vale E (osmolaridade intracelular fica alta, em equilíbrio com o meio). Suposição: o card segue E; o banco não foi alterado.
+
+- 13/11 · UC01 Fisio 24 · q-0023 (toxina pertussis): o banco dá gabarito A (PKC) e explica que o AMPc cai; a mesma questão nas provas (q-0116, q-0215, comentário da P2 2024) dá B (aumento da PKA), que é o que a fisiologia diz (Gi ribosilada não inibe a adenilato ciclase). Suposição: o card segue B; o banco não foi alterado.
 
 - 12/11 · UC01 Fisio 17/19 · Gabaritos do banco errados ou contraditórios: q-0084 (mielina “aumenta a resistência axial”), q-0104 (inativação “impede efluxo de K+”) e versões da mesma questão com respostas diferentes (q-0026/0122/0171; q-0025/0172/0384). Suposição: os cards seguem a física da aula e do Berne; o banco não foi alterado.
 
