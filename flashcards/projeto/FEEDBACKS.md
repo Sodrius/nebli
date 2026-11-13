@@ -1774,3 +1774,13 @@ Davi, literal (13/11):
 > roda tods os tabs novos com grande profundidade, coloca no pipelien para subir um nível da explicação dos tabs
 
 Aplicação: (1) gerados os Tabs dos 731 cards NEBLI sem Tab (decks UC01 entregues em 12–13/11 e UC19 01–03), com `--pendentes`, preservando os existentes. (2) `config/explicacao-tab.md` ganhou o nível acima do de 12/11: fundamento pelo nível de baixo, cadeia causal sem saltos (com a relação quantitativa quando houver), previsão dedutível e passagem ao nível seguinte de organização, tudo conferível em livro do ciclo básico; profundidade pelos elos, não por palavras. (3) Gerador em Opus, lotes de 10 (`nebli/explicacoes.py`, `--modelo` para trocar). (4) Pipeline: o executor gera os Tabs da aula no passo 5.3 e lê a sequência card+Tab; o “Codex gera depois” foi revogado (MEMORY §8, CLAUDE.md, GUIA-EXPLICACOES-TAB). Numerada -02 porque nebli-34 registrou -01 no mesmo dia.
+
+## F-20261113-CLAUDE-03 — revisão de cada deck contra as fontes, em especial resumo de veterano, prova e lâmina; aprofundar
+
+Davi, literal (13/11):
+
+> organiza para que cada deck seja revisado, comparado com as fontes, em especial resumo de veterano, prova e slide
+> quero que eles se aprofundem mais, para realemnte cobrir tudo da aula e ter cards das principais coisas
+
+Aplicação: complementa a F-20261113-CLAUDE-01 (MEMORY §8, “Revisão dos decks já entregues”). A auditoria de completude de cada deck passa pelas três fontes prioritárias, nesta ordem e por inteiro: (1) lâminas, uma a uma; (2) provas e banco, questão a questão, com o gabarito (o deck tem de deixar resolver cada uma); (3) resumos de veteranos da UC, ponto a ponto da seção da aula. Depois apostila, livro e lista. Aprofundar = cada processo principal com as etapas e o porquê na frente dos cards (não só o nome), e card para cada coisa principal que essas três fontes trazem. Registro por fonte em `revisao-pos-entrega.json` (lâminas, provas, resumos: coberto/criado/raso corrigido). Avisado a todas as sessões.
+
