@@ -1727,3 +1727,22 @@ Davi, literal (12/11):
 > o que for de apostila, banco ou outras coisas pode estar, na realidade, desde que seja um card que faz sentido com a aula
 
 Aplicação: profundidade do Tab já era regra permanente (F-20261112-CODEX-02, `config/explicacao-tab.md`); gerados todos os ausentes com `--pendentes` (preserva Tabs válidos). Fisiologia conferida deck a deck contra lâminas, apostila, provas e livro da aula, **contando as notas associadas de outras aulas** (`tag:NEBLI::<aula>`), não só o deck: corrida `arquivos-trabalho/revisao-fisiologia-2026-11-12` (plano.json, journal.jsonl). Fora da aula: suspenso com `NEBLI::retirado::fora-da-aula-<aula>`; nota compartilhada volta só para a aula dona (`NEBLI::retirado::de-<aula>`); nada apagado. Regra já escrita em F-20261112-CLAUDE-08 (MEMORY §2).
+
+## F-20261112-CLAUDE-10 — No fim, conferir que o deck cabe na aula (todos os já feitos)
+
+Davi, literal (12/11):
+
+> garante que o deck realmente cabe pra aula quando acabar. isso para todos os que já foram feitos. tem que ajudar pra aula e pro longo prazo
+
+Aplicação: depois de instalar, uma conferência final do deck vivo (notas da aula + associadas, `tag:NEBLI::<aula>`) contra as lâminas e a lista: (1) cada card liga a algo que a aula deu e ajuda a lembrar a aula; (2) cada card vale a pena guardar por anos (processo, mecanismo, princípio, não trivia de propaganda ou número solto); (3) nada que a aula deu ficou sem card. O que falha sai (suspenso com `NEBLI::retirado::<motivo>`, nada apagado) ou é corrigido; falta vira card. Regra em MEMORY §8 e EXECUCAO passo 5.4; aplicada aos decks UC19 01–03 (Claude) e pedida às sessões da UC01.
+
+## F-20261112-CLAUDE-10 — tudo o que apareceu em prova, apostila ou slide tem card; UC01 até o fim
+
+Davi, literal (12/11):
+
+> os que estão fazendo a uc01 devem rodar até terminarem a uc01
+> vai rodando mesmo, seguindo padrão de qualidade
+>
+> garante que sempre o que tiver aparecido em prova, na apostila ou no slide tenha card conforme forem fazendo, avisa todas as conversas que deve ser assim
+
+Aplicação: regra reescrita no MEMORY §2 (“Tudo o que apareceu em prova, apostila ou lâmina da aula tem card”). Já é mecanizada pelos gates 3 e 4 (lista com linha por lâmina, questão de prova/banco e ponto de apostila, congelada antes da busca; todo item termina em card; prova/exercício só sai por ser de outra aula). Avisado a todas as sessões da UC01 (pistas A, B, C, D). Divisão por matéria no ESTADO-ATUAL; cada pista roda a matéria inteira até a UC01 acabar.
