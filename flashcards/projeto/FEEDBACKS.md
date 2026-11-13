@@ -1829,3 +1829,12 @@ Davi, literal (13/11):
 
 Aplicação (MEMORY §1 “Davi está sempre no Anki”): escritas pequenas e espaçadas; uma sessão por vez (o lock já serializa) e, depois de cada janela de escrita, pelo menos ~10 min sem escrever; nada de laço que fique consultando o AnkiConnect (gates com Anki, buscas semânticas e preparações de formatação também pesam: agrupar e espaçar); sync só com Davi ocioso. Avisado a todas as sessões.
 
+## F-20261113-CLAUDE-09 — Bioquímica: completude e muito AnKing; nada de clínica ainda
+
+Davi, literal (13/11):
+
+> avisa para todas que bioquímica tem que ser prioridade completude e puxar mt coisa do anking
+> também que não é para ter clínica ainda
+
+Aplicação: MEMORY §2 e §4. Nos decks de Bioquímica (UC01 e seguintes), completude é a prioridade e o AnKing entra em volume: ler as seções inteiras do tema (First Aid Biochem, B&B, Bootcamp, Physeo, MCAT) e puxar todo card de mecanismo, enzima, regulação, número e comparação que serve à aula, mesmo LowYield. Clínica: nenhuma por enquanto (nem um card por condição): doença, deficiência enzimática, fármaco, antídoto, sinal e tratamento ficam fora; o que já entrou é retirado sem apagar (`NEBLI::retirado::clinica-uc01`). Avisado a todas as sessões.
+
