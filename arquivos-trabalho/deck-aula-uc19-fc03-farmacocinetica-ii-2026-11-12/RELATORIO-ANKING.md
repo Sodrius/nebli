@@ -72,3 +72,12 @@ Depois:
 ```html
 <img src="50c5a616a8bf0f52dfaeb2f05ef163b9.png" width="746"><br><br>Plicae (3×), villi (10×) and microvilli (20×) together give the small intestine its huge absorptive area
 ```
+
+## Revisão 13/11 (corrida `revisao-uc19-03-2026-11-13`)
+
+| Cópia | Fonte | Campo | Antes → depois | Motivo |
+|---|---|---|---|---|
+| ak-nitro-oral | 1472747837737 | Text | `{{c1::<u>large</u>}}`, `{{c2::<b>first pass metabolism</b>}}` → sem destaque dentro da lacuna | gate de forma; conteúdo igual |
+| ak-ic | 1489633589883 | Text | `{{c1::<b>Confidence intervals</b>}}` → sem negrito na lacuna | idem |
+| ak-estatina-cyp | 1472668562134 | Text | `{{c2::<b>pravastatin</b>}}`, `{{c1::<b>cytochrome p450</b>}}` → sem negrito na lacuna | idem |
+| ak-crossover | 1489633107993 | — | sem alteração | — |

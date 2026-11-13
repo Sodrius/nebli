@@ -1810,3 +1810,13 @@ Davi, literal (13/11):
 
 Aplicação: (1) Tabs ficam pendentes por enquanto em todas as sessões: não gerar Tab (nem --pendentes nem --refazer); o gate de Tab é conferido com `NEBLI_SEM_TAB=1` (gates.py: "Tab pendente por decisão de Davi"), e o relato diz que os Tabs ficaram pendentes. Suspende o passo 5.3 da F-20261113-CLAUDE-02 até Davi liberar. (2) Depois da revisão pós-entrega, cada sessão volta à sua pista e monta deck até a UC01 acabar, com qualidade máxima (F-01/03/04/05 valendo em todo deck novo). Avisado a todas as sessões.
 
+## F-20261113-CLAUDE-07 — UC19 03: mais fiel, AnKing amplos, completa, sem coisa fora; provas e questões direcionam
+
+Davi, literal (13/11):
+
+> revisa a aula de farmaco ii
+> quero que fique mais fiel ao conteúdo, que puxe uma gama de ankings que talvez nn tenha sido vista, fique completa e sem coisa fora
+
+> provas e questões tem que direcionar bem, mesmo que o deck não tenha que focar na parte matemátic
+
+Aplicação: regra já escrita (MEMORY §2 “tudo o que apareceu em prova… tem card”; §4 AnKing amplo pelas seções). Nuance nova reescrita no PLANO-FARMACO (Critérios): cada questão com gabarito tem de ser resolvível pela FRENTE dos cards, inclusive as de conta simples, com a conta posta como raciocínio (não só a fórmula). UC19 03 revista em `arquivos-trabalho/revisao-uc19-03-2026-11-13`.
