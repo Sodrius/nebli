@@ -15,6 +15,32 @@ Depois:
 <div><b>Gap junctions</b> contain <u>channel proteins</u> called {{c1::connexons}}, which allow communication between cells</div>
 ```
 
+## ak-jnm-1 — fonte 1497371909985
+
+**Text** — formatação tirada de dentro das lacunas e lacuna que entregava a resposta (muscle) retirada (MODELOS B3 e C1); sentido igual
+
+Antes:
+```html
+<div><div>The <u>first step</u> of <b>muscle contraction</b> occurs when the {{c1::<b>somatic motor</b>}} neuron <i>depolarizes</i>, <u>opens</u> {{c2::Ca<sup>2+</sup>}} channels and {{c3::<b>ACh}}</b> is released into the <b>motor end plate</b></div></div>
+```
+Depois:
+```html
+<div>The <u>first step</u> of <b>muscle contraction</b> occurs when the {{c1::somatic motor}} neuron <i>depolarizes</i>, <u>opens</u> {{c2::Ca<sup>2+</sup>}} channels and {{c3::ACh}} is released into the motor end plate</div>
+```
+
+## ak-jnm-2 — fonte 1497373274959
+
+**Text** — formatação tirada de dentro das lacunas e lacuna que entregava a resposta (muscle) retirada (MODELOS B3 e C1); sentido igual
+
+Antes:
+```html
+The <u>second step</u> of <b>muscle contraction</b> occurs after {{c1::<b>ACh</b>}} has been released by the motor neuron and binds to {{c2::<b>nicotinic cholinergic</b>}} receptors, <i>depolarizing</i> the {{c3::<b>muscle</b>}} cell
+```
+Depois:
+```html
+The <u>second step</u> of <b>muscle contraction</b> occurs after {{c1::ACh}} has been released by the motor neuron and binds to {{c2::nicotinic cholinergic}} receptors, <i>depolarizing</i> the postsynaptic fiber
+```
+
 ## ak-botulinica — fonte 1506178501999
 
 **Text** — formatação tirada de dentro das lacunas e lacuna encurtada para acetylcholine (MODELOS B4 e C1); sentido igual
@@ -26,6 +52,56 @@ Antes:
 Depois:
 ```html
 {{c1::Botulinum toxin}} is an exotoxin from <i>Clostridium botulinum</i> that cleaves {{c2::SNARE}} proteins required for {{c2::acetylcholine}} release
+```
+
+## ak-gaba-glut — fonte 1483845072442
+
+**Text** — formatação tirada de dentro das lacunas e sigla CNS por extenso (MODELOS B7 e C1); sentido igual
+
+Antes:
+```html
+<div>{{c1::<b>γ-aminobutyric acid </b>(GABA)}} is a <u>neurotransmitter</u> derived from the <u>amino acid</u> {{c2::<b>glutamate</b>}}</div>
+```
+Depois:
+```html
+<div>{{c1::γ-aminobutyric acid}} (GABA) is a <u>neurotransmitter</u> derived from the <u>amino acid</u> {{c2::glutamate}}</div>
+```
+
+## ak-glut-exc — fonte 1483845089232
+
+**Text** — formatação tirada de dentro das lacunas e sigla CNS por extenso (MODELOS B7 e C1); sentido igual
+
+Antes:
+```html
+<div>{{c1::<b>Glutamate</b>}} is the main {{c2::<u>excitatory</u>}} <b>neurotransmitter</b> of the <b>CNS</b></div>
+```
+Depois:
+```html
+<div>{{c1::Glutamate}} is the main {{c2::excitatory}} <b>neurotransmitter</b> of the central nervous system</div>
+```
+
+## ak-gaba-inib — fonte 1483845069696
+
+**Text** — formatação tirada de dentro das lacunas e sigla CNS por extenso (MODELOS B7 e C1); sentido igual
+
+Antes:
+```html
+<div>{{c1::<b>GABA</b>}} is the main {{c2::<u>inhibitory</u>}} <b>neurotransmitter</b> of the <b>CNS</b></div>
+```
+Depois:
+```html
+<div>{{c1::GABA}} (γ-aminobutyric acid) is the main {{c2::inhibitory}} <b>neurotransmitter</b> of the central nervous system</div>
+```
+
+**Extra** — créditos de imagem/fonte tirados do fim do Extra (MEMORY §5); conteúdo igual
+
+Antes:
+```html
+vs. <b>glycine </b>which<b> </b>is the main inhibitory transmitter of the <b>spinal cord</b><br><br><img alt="An illustration of a GABA-gated chloride channel in a cell membrane shows  receptor sites for barbiturate, benzodiazepine, GABA, alcohol, and neurosteroids, as well as three negatively-charged chloride ions passing through the channel. Each drug type has a specific shape, such as triangular, rectangular or square, which corresponds to a similarly shaped receptor spot." src="911639beb5d525b2c181e5a04444613d.webp" width="500"><br><i><span style="font-size: 10pt;"><i><i><i>Photo credit: <a href="https://openstax.org/books/psychology-2e/pages/4-5-substance-use-and-abuse">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i></i></i></span></i>
+```
+Depois:
+```html
+vs. <b>glycine </b>which<b> </b>is the main inhibitory transmitter of the <b>spinal cord</b><br><br><img alt="An illustration of a GABA-gated chloride channel in a cell membrane shows  receptor sites for barbiturate, benzodiazepine, GABA, alcohol, and neurosteroids, as well as three negatively-charged chloride ions passing through the channel. Each drug type has a specific shape, such as triangular, rectangular or square, which corresponds to a similarly shaped receptor spot." src="911639beb5d525b2c181e5a04444613d.webp" width="500">
 ```
 
 ## ak-dag — fonte 1461857387477

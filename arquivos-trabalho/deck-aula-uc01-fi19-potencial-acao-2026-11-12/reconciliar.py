@@ -12,7 +12,14 @@ rec = json.loads((HERE / "receipt.json").read_text()); nid = {x["key"]: x["nid"]
 ent = {e["key"]: e for e in plan["entries"]}
 jr = (HERE / "journal.jsonl").open("a")
 log = lambda **k: jr.write(json.dumps({**k, "at": datetime.now(timezone.utc).isoformat()}, ensure_ascii=False) + "\n")
-tela = set(em_tela(A) or [])
+import time
+for _i in range(60):
+    try:
+        tela = set(em_tela(A) or []); break
+    except RuntimeError:
+        time.sleep(15)
+else:
+    raise SystemExit("Anki ocupado por 15 min; nada escrito")
 with escrita(A, "uc01-fi19 reconciliar"):
     for name, rel in plan["media"].items():
         if not A("retrieveMediaFile", filename=name):

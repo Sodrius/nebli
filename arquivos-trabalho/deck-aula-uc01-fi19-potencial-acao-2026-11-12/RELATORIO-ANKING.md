@@ -2,6 +2,19 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
+## ak-nos-na — fonte 1479430512463
+
+**Text** — negrito tirado de dentro da lacuna (MODELOS C1); texto igual
+
+Antes:
+```html
+<div>At the <b>nodes of Ranvier</b>, there is a <u>high</u> concentration of {{c1::<b>Na<sup>+</sup></b>}}<b> channels</b></div>
+```
+Depois:
+```html
+<div>At the <b>nodes of Ranvier</b>, there is a <u>high</u> concentration of {{c1::Na<sup>+</sup>}} channels</div>
+```
+
 ## sh-1794499375684 — fonte 1484950518844
 
 **Text** — nota NEBLI viva de outra aula; esta corrida não a altera
