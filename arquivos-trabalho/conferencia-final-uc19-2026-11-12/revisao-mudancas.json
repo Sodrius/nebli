@@ -1,0 +1,93 @@
+{
+ "1794499361707": {
+  "ok": true,
+  "porque": "Lâmina 20 e objetivo 1 dizem exatamente isso; ADME já está no Extra original, a troca elimina a repetição. Inglês limpo, Extra final cerca de 38 palavras."
+ },
+ "1794508484458": {
+  "ok": true,
+  "porque": "Consequência correta (fármaco de eliminação renal pede dose de manutenção menor quando o clearance de creatinina cai). O 32% saiu, mas está só em Denucci cap.1; a troca é aceitável. Extra curto."
+ },
+ "1791668521464": {
+  "ok": true,
+  "porque": "Lâmina 19: clavulanato é β-lactâmico, inibidor de β-lactamase, 'não eficaz por si só como antibiótico'. Correto em farmacologia. Extra final 19 palavras."
+ },
+ "1794499363508": {
+  "ok": true,
+  "porque": "Lâmina 28: náusea/vômito mais intensos com cisplatina, alopecia da doxorrubicina, cardiotoxicidade como efeito principal da doxorrubicina. Correto. Extra final 27 palavras, sem travessão."
+ },
+ "1794499363008": {
+  "ok": true,
+  "porque": "Lâmina 27 lista cisplatina e doxorrubicina (antraciclina) como antineoplásicos que atuam no DNA. Verdadeiro (a doxorrubicina intercala no DNA). Extra de 20 palavras."
+ },
+ "1794499363758": {
+  "ok": true,
+  "porque": "Lâminas 29-30: NO ativa guanilato ciclase e eleva GMPc, causando vasodilatação e alívio da angina. Correto; o Extra não entrega a lacuna da frente (o NO já é a resposta no verso)."
+ },
+ "1794499368489": {
+  "ok": true,
+  "porque": "Resumo p.6 (agonista pleno, exemplos ACh, dopamina, norepinefrina, GABA). Correto em termos de exemplos de mediadores endógenos que agem como agonistas plenos. Extra final 32 palavras."
+ },
+ "1794499374639": {
+  "ok": true,
+  "porque": "Lâmina 60: digoxina, varfarina e lítio com IT baixo; paracetamol e AAS com IT alto. Fiel à aula. Extra final 23 palavras."
+ },
+ "1794499365533": {
+  "ok": true,
+  "porque": "Lâmina 34: insuficiência renal é a causa mais comum, rins excretam 90-95% do K⁺. Correto. Extra final 33 palavras."
+ },
+ "1794508483883": {
+  "ok": false,
+  "texto_corrigido": "NÃO ACRESCENTAR (deixar o Extra original como está).",
+  "porque": "O Extra AnKing já tem 77 palavras, então qualquer acréscimo passa de 51 e o original deve ser preservado. O 120 mL/min (lâmina 116, correto) já vai no Extra do novo card c-drc-estagios."
+ },
+ "1794508487582": {
+  "ok": true,
+  "porque": "Apostila: secreção tubular proximal por transportador de ânions de baixa especificidade, com competição entre fármacos; lâmina 135 mostra probenecida reduzindo o clearance renal da amoxicilina. Correto. Extra final 22 palavras."
+ },
+ "1794508490283": {
+  "ok": true,
+  "porque": "Lâmina 126 (tabela: fenitoína, salicilato, varfarina com ligação diminuída na IRC) e lâmina 151 (varfarina-fenilbutazona). Correto; extra final 34 palavras."
+ },
+ "1794508491382": {
+  "ok": true,
+  "porque": "UGT = glicuronosiltransferases, fase II; CYP450 oxida na fase I (questão orientadora 21). Correto. Extra final 45 palavras, dentro do limite. Aviso: a fonte é a q21, que lista UGT como alternativa errada."
+ },
+ "1794530055097": {
+  "ok": false,
+  "texto_corrigido": "Right after a meal gastric pH rises to about 5 and jejunal pH falls to 4.5-5.5.",
+  "porque": "Lâmina 103 (Tabela de Dressman): gástrico 5.0 só 0-0.1 h depois de comer e jejuno 4.5-5.5 só 0-1 h depois; sem 'right after' o texto sugere estado fixo, o que é incorreto (o pH gástrico volta a cair). Extra final 28 palavras."
+ },
+ "c-fases-clinicas": {
+  "ok": false,
+  "texto_corrigido": "Text: A new drug is tested first in {{c1::preclinical}} studies and then in clinical phases 1 to {{c2::5}}\nExtra: The lecture counts five clinical phases; most textbooks stop at phase 4, post-marketing surveillance.<br>Today drugs are rationally designed, with known structure and function, and made in certified sites.",
+  "porque": "A frente diz 'Before reaching patients ... phases 1 to 5', o que é falso em farmacologia: as fases 3 a 5 envolvem pacientes e a fase 4 ocorre após o registro. A lâmina 16 e o resumo dão 1 a 5, então o 5 é mantido, mas com a ressalva no verso. Extra final 34 palavras."
+ },
+ "c-canais": {
+  "ok": false,
+  "texto_corrigido": "Text: Ion channels as drug targets:<br><br>- GABA<sub>A</sub> and nicotinic receptor channels: {{c1::ligand-gated}}<br>- Na⁺ and Ca²⁺ channels of excitable membranes: {{c1::voltage-gated}}\nExtra: Benzodiazepines modulate a ligand-gated Cl⁻ channel.<br>Lidocaine blocks voltage-gated Na⁺ channels; dihydropyridines block voltage-gated Ca²⁺ channels.",
+  "porque": "Na frente original a linha 'a ligand binds ... ligand-gated' entrega a lacuna pela própria frase, e 'membrane potential changes' quase entrega 'voltage-gated'. Fidelidade às lâminas 25 e 67 e correção estão certas; só muda o critério para exemplos que não repetem a resposta."
+ },
+ "c-nkcc2": {
+  "ok": true,
+  "porque": "Lâmina 66: diuréticos de alça bloqueiam o cotransportador Na⁺/K⁺/2Cl⁻ na alça de Henle (a lâmina escreve Na2+, erro de digitação). Correto (NKCC2). Lacuna longa, mas é um termo único; extra cita tricíclicos, cocaína e probenecida da mesma lâmina."
+ },
+ "c-especificidade": {
+  "ok": false,
+  "texto_corrigido": "Text: Conventional drugs are small molecules, whereas {{c1::biopharmaceuticals}} such as monoclonal antibodies are large proteins\nExtra: A drug's specificity for its target comes from the structure-function relationship: molecular mass, shape and chemical nature.<br>The same features also shape absorption and distribution.",
+  "porque": "Objetivo 3 é fiel, mas a lacuna 'structure-function' não é única (o termo comum é structure-activity) e testa um rótulo vago, não o que deve ser sabido. O contraste convencional x biofármaco do mesmo objetivo dá lacuna única; o verso mantém o texto original de especificidade."
+ },
+ "c-vasoconstritor": {
+  "ok": true,
+  "porque": "Lâmina 59 diz exatamente isso (antagonismo farmacocinético desejado, menos toxicidade sistêmica, efeito local mais longo). Terminologia da aula, aceitável. Lacunas 'pharmacokinetic' e 'toxicity' são deduzíveis em parte pelo contexto, mas c1 testa o termo da aula e o verso é curto."
+ },
+ "c-drc-estagios": {
+  "ok": false,
+  "texto_corrigido": "Text: (manter o Text original)\nExtra: Normal creatinine clearance is about 120 mL/min.<br>The lower the GFR, the more a renally cleared drug accumulates.",
+  "porque": "Tabela da lâmina 117 (estágios e faixas de TFG) confere linha a linha e o organizador está bem formado (2+3 lacunas). Só o Extra tinha a frase torta 'the lower the stage's GFR'."
+ },
+ "c-permeabilidade": {
+  "ok": false,
+  "texto_corrigido": "Text: The passage of a drug through a biological barrier rises with lower {{c1::molecular weight}}, higher {{c1::lipophilicity}}, no {{c2::charge}} and a thinner {{c2::membrane}}\nExtra: Most drugs cross by passive diffusion; carrier-mediated transport mainly serves drugs that resemble natural metabolites.",
+  "porque": "Lâminas 101-102 listam peso molecular, lipofilicidade, carga e espessura da membrana. Na frente original 'membrane' aparece em 'crosses a membrane' e entrega a lacuna 'thinner membrane'; trocar por 'biological barrier'. No verso, 'carriers serve only drugs...' é forte demais (há transportadores de vários fármacos); trocar por 'mainly'."
+ }
+}

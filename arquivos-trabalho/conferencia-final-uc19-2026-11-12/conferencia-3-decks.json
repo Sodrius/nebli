@@ -1,0 +1,74 @@
+{
+ "regras": [
+  "F-20261112-CLAUDE-11",
+  "F-20261112-CLAUDE-12",
+  "F-20261112-CLAUDE-13"
+ ],
+ "decks": [
+  "UC19 01",
+  "UC19 02",
+  "UC19 03"
+ ],
+ "vereditos": {
+  "01": {
+   "cabe": 59
+  },
+  "02": {
+   "cabe": 82,
+   "fraco": 4,
+   "fora": 1
+  },
+  "03": {
+   "cabe": 40,
+   "fraco": 1
+  }
+ },
+ "lacunas_apontadas": {
+  "01": 14,
+  "02": 9,
+  "03": 3
+ },
+ "aplicado": {
+  "retiradas": 3,
+  "versos_trocados": 2,
+  "versos_reforcados": 11,
+  "cards_novos": 7
+ },
+ "lacunas_nao_aplicadas": {
+  "01": "organofosforado (Emer e5 não localizado nas fontes; AnKing de atropina já cobre)",
+  "02": "enalapril pró-fármaco e Cockcroft-Gault (só livro, não lâmina); cirrose/conjugação (verso já no limite; biodisponibilidade de alta extração já no verso); creatinina 120 no AnKing (vai no card novo)"
+ },
+ "mantidos_apesar_de_fraco": {
+  "1794508493309": "ritonavir está na lista de inibidores da lâmina; inibidor de CYP3A4 vale a longo prazo",
+  "1794530054501": "nano-fenofibrato: lâmina 94 da aula, elo nanoformulação × alimento"
+ },
+ "contagem_viva": {
+  "01": {
+   "notas_com_tag": 64,
+   "cards_ativos": 84,
+   "cores": {
+    "azul": 23,
+    "verde": 58,
+    "rosa": 3
+   }
+  },
+  "02": {
+   "notas_com_tag": 89,
+   "cards_ativos": 109,
+   "cores": {
+    "azul": 43,
+    "verde": 60,
+    "rosa": 6
+   }
+  },
+  "03": {
+   "notas_com_tag": 42,
+   "cards_ativos": 57,
+   "cores": {
+    "verde": 20,
+    "azul": 34,
+    "rosa": 3
+   }
+  }
+ }
+}

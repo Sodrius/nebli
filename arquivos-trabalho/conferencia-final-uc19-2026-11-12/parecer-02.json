@@ -1,0 +1,401 @@
+{
+ "aula": "02",
+ "notas": {
+  "1792241003542": {
+   "veredito": "cabe",
+   "motivo": "AnKing de principio: queda da TFG no idoso reduz clearance renal; aula usa idade e clearance (L118/L180)"
+  },
+  "1794499361707": {
+   "veredito": "cabe",
+   "motivo": "PK x PD e ADME (Banco p38q7); associada da aula 01 mas serve de moldura"
+  },
+  "1794499373940": {
+   "veredito": "cabe",
+   "motivo": "barbituricos indutores (L149); principio de inducao"
+  },
+  "1794508471559": {
+   "veredito": "cabe",
+   "motivo": "curva exponencial = primeira ordem (L2-L10)"
+  },
+  "1794508471809": {
+   "veredito": "cabe",
+   "motivo": "fracao constante por tempo e C=C0e^-kt (L4, q32)"
+  },
+  "1794508472125": {
+   "veredito": "cabe",
+   "motivo": "ln C x t: intercepto C0, inclinacao -k (L10, q32)"
+  },
+  "1794508472484": {
+   "veredito": "cabe",
+   "motivo": "t1/2=0,693/k (L14, q34)"
+  },
+  "1794508472732": {
+   "veredito": "cabe",
+   "motivo": "MRT=1/k em prova (Banco p80q6) e apostila; liga a t1/2=0,693/k"
+  },
+  "1794508472985": {
+   "veredito": "cabe",
+   "motivo": "fase de distribuicao x eliminacao apos bolus (L18, q31)"
+  },
+  "1794508473233": {
+   "veredito": "cabe",
+   "motivo": "VRG, musculo, gordura por fluxo (L19, q31)"
+  },
+  "1794508473584": {
+   "veredito": "cabe",
+   "motivo": "redistribuicao encerra efeito de dose unica (L19 principio)"
+  },
+  "1794508473935": {
+   "veredito": "cabe",
+   "motivo": "liberacao estendida muda absorcao, nao t1/2 (L20, q39)"
+  },
+  "1794508474255": {
+   "veredito": "cabe",
+   "motivo": "PEGilacao reduz clearance, aumenta t1/2 (L23, q39)"
+  },
+  "1794508474508": {
+   "veredito": "cabe",
+   "motivo": "insulinas: absorcao muda velocidade de acao (L25-L35, orientadora q40); denso mas todo da aula"
+  },
+  "1794508474859": {
+   "veredito": "cabe",
+   "motivo": "definicao de Vd (L38-L46)"
+  },
+  "1794508475112": {
+   "veredito": "cabe",
+   "motivo": "Vd baixo: grande/ligado a proteina (apostila AP-dist)"
+  },
+  "1794508475358": {
+   "veredito": "cabe",
+   "motivo": "Vd medio: hidrofilico pequeno (AP-dist)"
+  },
+  "1794508475610": {
+   "veredito": "cabe",
+   "motivo": "Vd alto: lipofilico (AP-dist, Banco p8q4)"
+  },
+  "1794508475860": {
+   "veredito": "cabe",
+   "motivo": "Vd=dose/C0 (L46, q8)"
+  },
+  "1794508476178": {
+   "veredito": "cabe",
+   "motivo": "4/14/42 L por tipo de farmaco (apostila)"
+  },
+  "1794508476433": {
+   "veredito": "cabe",
+   "motivo": "Vd alto prolonga t1/2 (apostila AP-vdt)"
+  },
+  "1794508476683": {
+   "veredito": "cabe",
+   "motivo": "dose de ataque=Css x Vd (L53, Banco p9q2)"
+  },
+  "1794508476940": {
+   "veredito": "cabe",
+   "motivo": "(1/2)^n e ~5 meias-vidas (L55, Banco p5q4)"
+  },
+  "1794508477282": {
+   "veredito": "cabe",
+   "motivo": "acumulo ate platô com doses repetidas (L60-L72)"
+  },
+  "1794508477632": {
+   "veredito": "cabe",
+   "motivo": "platô entre 1 e 2 doses (livro LV-ss, Banco p23q4)"
+  },
+  "1794508477882": {
+   "veredito": "cabe",
+   "motivo": "E=(Ca-Cv)/Ca e Cl=Fx E (L79-L83, q12)"
+  },
+  "1794508478285": {
+   "veredito": "cabe",
+   "motivo": "extracao baixa x alta e limitante de taxa (L89/L91); Ankisthesia ajuda a lembrar"
+  },
+  "1794508478533": {
+   "veredito": "cabe",
+   "motivo": "propranolol x lidocaina (L90)"
+  },
+  "1794508478784": {
+   "veredito": "cabe",
+   "motivo": "P-gp em intestino/rim/BHE (L92, Objetivo s3v)"
+  },
+  "1794508479585": {
+   "veredito": "cabe",
+   "motivo": "OATP1B1 e rifampicina IV x atorvastatina (L92, L173)"
+  },
+  "1794508479833": {
+   "veredito": "cabe",
+   "motivo": "Css=R0/Cl (L93, q1)"
+  },
+  "1794508480146": {
+   "veredito": "cabe",
+   "motivo": "dose de manutencao pelo clearance (L76)"
+  },
+  "1794508480409": {
+   "veredito": "cabe",
+   "motivo": "Cl=Vd x k (Orientadoras ClearanceII q8)"
+  },
+  "1794508480659": {
+   "veredito": "cabe",
+   "motivo": "t1/2=0,7Vd/Cl (Orientadoras ClearanceII q8)"
+  },
+  "1794508480911": {
+   "veredito": "cabe",
+   "motivo": "platô em 4-5 meias-vidas (L99, q1)"
+  },
+  "1794508481158": {
+   "veredito": "cabe",
+   "motivo": "bolus de ataque ate o platô (L99)"
+  },
+  "1794508481408": {
+   "veredito": "cabe",
+   "motivo": "Cl sistemico soma das vias (L102, q18)"
+  },
+  "1794508481662": {
+   "veredito": "cabe",
+   "motivo": "definicao de Cl renal (L111)"
+  },
+  "1794508482071": {
+   "veredito": "cabe",
+   "motivo": "Cl renal=UV/P (L105-L109, q36)"
+  },
+  "1794508482333": {
+   "veredito": "cabe",
+   "motivo": "vias de excrecao (Objetivo s5i)"
+  },
+  "1794508482683": {
+   "veredito": "cabe",
+   "motivo": "inulina mede a TFG (L112)"
+  },
+  "1794508483034": {
+   "veredito": "cabe",
+   "motivo": "Cx=TFG sem transporte liquido (L112)"
+  },
+  "1794508483284": {
+   "veredito": "cabe",
+   "motivo": "Cx<TFG reabsorcao (L113)"
+  },
+  "1794508483634": {
+   "veredito": "cabe",
+   "motivo": "filtracao-reabsorcao+secrecao (L113)"
+  },
+  "1794508483883": {
+   "veredito": "cabe",
+   "motivo": "creatinina estima a TFG (L114, q36)"
+  },
+  "1794508484202": {
+   "veredito": "cabe",
+   "motivo": "creatinina superestima por secrecao (L114)"
+  },
+  "1794508484458": {
+   "veredito": "fraco",
+   "motivo": "limiar de 25% e \"32% dos 200 mais prescritos\" e numero solto; so a ideia (renal quando fracao relevante sai inalterada) vale, o numero nao"
+  },
+  "1794508484709": {
+   "veredito": "cabe",
+   "motivo": "IRC: t1/2 sobe, reduzir dose/aumentar intervalo (L118, L121)"
+  },
+  "1794508485061": {
+   "veredito": "cabe",
+   "motivo": "prova/lamina 121; redundante com 48 e 50 (considerar fundir os tres), mas cobre a regra dose de manutencao"
+  },
+  "1794508485309": {
+   "veredito": "cabe",
+   "motivo": "lamina 121; redundante com 49 (par complementar de manutencao x ataque)"
+  },
+  "1794508485557": {
+   "veredito": "cabe",
+   "motivo": "peso molecular/lipofilicidade e permeabilidade (L128-L129)"
+  },
+  "1794508485809": {
+   "veredito": "cabe",
+   "motivo": "P-gp na BHE com fenitoina/fenobarbital (livro LV-pgp)"
+  },
+  "1794508486127": {
+   "veredito": "cabe",
+   "motivo": "liga a L129 (barreira hematoencefalica); explica por que lipofilicidade e P-gp importam"
+  },
+  "1794508486382": {
+   "veredito": "cabe",
+   "motivo": "AUC e Cl=dose/AUC (Banco p29q2, L130)"
+  },
+  "1794508486633": {
+   "veredito": "cabe",
+   "motivo": "ionizado e preso na urina (L131-L132)"
+  },
+  "1794508486885": {
+   "veredito": "cabe",
+   "motivo": "base fraca em urina acida (L131)"
+  },
+  "1794508487236": {
+   "veredito": "cabe",
+   "motivo": "acido fraco em urina alcalina (L132)"
+  },
+  "1794508487582": {
+   "veredito": "cabe",
+   "motivo": "probenecida x penicilina/amoxicilina (L135)"
+  },
+  "1794508487834": {
+   "veredito": "fraco",
+   "motivo": "\"teofilina e metabolizada por CYP\" sem mecanismo nem consequencia; lista mnemonica AnKing; a aula usa teofilina em fumo/inibidores (notas 60, 83)"
+  },
+  "1794508488150": {
+   "veredito": "cabe",
+   "motivo": "fumo induz CYP1A2 e teofilina (L137, q3)"
+  },
+  "1794508488409": {
+   "veredito": "cabe",
+   "motivo": "nortriptilina/CYP2D6 genetico (L140)"
+  },
+  "1794508488658": {
+   "veredito": "cabe",
+   "motivo": "CYP2C9 e da aula (L143); VKORC1 e farmacodinamica, parte extra inofensiva"
+  },
+  "1794508489011": {
+   "veredito": "cabe",
+   "motivo": "rifampicina induz CYP (L146, q3)"
+  },
+  "1794508489258": {
+   "veredito": "cabe",
+   "motivo": "inducao leva dias (L146, L149)"
+  },
+  "1794508489608": {
+   "veredito": "cabe",
+   "motivo": "CYP2D6 metoprolol e codeina (L147, livro LV-codeina)"
+  },
+  "1794508489957": {
+   "veredito": "cabe",
+   "motivo": "codeina e pro-farmaco (LV-codeina)"
+  },
+  "1794508490283": {
+   "veredito": "cabe",
+   "motivo": "so o livre age; deslocamento (L151, LV-fu)"
+  },
+  "1794508490634": {
+   "veredito": "cabe",
+   "motivo": "imipenem/cilastatina (L152, q9)"
+  },
+  "1794508490882": {
+   "veredito": "cabe",
+   "motivo": "fase I (q21)"
+  },
+  "1794508491136": {
+   "veredito": "cabe",
+   "motivo": "fase I produz metabolitos pouco polares (q21)"
+  },
+  "1794508491382": {
+   "veredito": "cabe",
+   "motivo": "fase II conjugacao (q21)"
+  },
+  "1794508491634": {
+   "veredito": "cabe",
+   "motivo": "fase II produz metabolitos muito polares (q21)"
+  },
+  "1794508491884": {
+   "veredito": "cabe",
+   "motivo": "CYP3A4/5 ~36% esta na orientadora q22 e na lamina 153; vale como ancora de interacoes (numero e secundario)"
+  },
+  "1794508492203": {
+   "veredito": "cabe",
+   "motivo": "lipofilico reabsorvido, figado torna polar (apostila AP-biot)"
+  },
+  "1794508492460": {
+   "veredito": "cabe",
+   "motivo": "clopidogrel/CYP2C19/omeprazol (L154-L159, q7)"
+  },
+  "1794508492709": {
+   "veredito": "cabe",
+   "motivo": "cetoconazol x terfenadina (L165)"
+  },
+  "1794508492958": {
+   "veredito": "cabe",
+   "motivo": "inibidores por isoforma (L158, L169-L170, q2)"
+  },
+  "1794508493309": {
+   "veredito": "fraco",
+   "motivo": "ritonavir esta so numa lista de inibidores nos slides; \"mais potente\" e afirmacao que a aula nao fez; trivia de marca"
+  },
+  "1794508493559": {
+   "veredito": "cabe",
+   "motivo": "carbamazepina indutora (L166)"
+  },
+  "1794508493909": {
+   "veredito": "fraco",
+   "motivo": "mais um exemplo de indutor (erva-de-sao-joao) que a aula nao deu; principio ja nas notas 63/64/80"
+  },
+  "1794508494231": {
+   "veredito": "fora",
+   "motivo": "alcool agudo inibe / cronico induz CYP nao foi dado na aula (so dissulfiram e alcoolismo como contexto de questao)"
+  },
+  "1794508494485": {
+   "veredito": "cabe",
+   "motivo": "claritromicina inibe CYP3A (L171)"
+  },
+  "1794508494734": {
+   "veredito": "cabe",
+   "motivo": "CYP2C19 mefenitoina (L174)"
+  },
+  "1794508494982": {
+   "veredito": "cabe",
+   "motivo": "NAT2 e isoniazida (L175, q4)"
+  },
+  "1794508495234": {
+   "veredito": "cabe",
+   "motivo": "acetiladores lentos acumulam (L175, q4)"
+  },
+  "1794508495485": {
+   "veredito": "cabe",
+   "motivo": "cirrose reduz clearance (L178, q29)"
+  },
+  "1794508495733": {
+   "veredito": "cabe",
+   "motivo": "idade e clearance (L180-L181, q6)"
+  }
+ },
+ "lacunas": [
+  {
+   "o_que": "Clearance de creatinina normal ~120 mL/min (conta com coleta de 24 h)",
+   "fonte": "slides.txt: 'Clearance da creatinina - III ... = 120 mL/min' (lamina 116); orientadora q36",
+   "sugestao_card": "Normal creatinine clearance (24-h urine) is about {{c1::120 mL/min}} | reforçar verso da nota 1794508483883"
+  },
+  {
+   "o_que": "Estagios da doenca renal cronica pela TFG (>=90, 60-89, 30-59, 15-29, <15)",
+   "fonte": "slides.txt: lamina 117 (Clearance I)",
+   "sugestao_card": "CKD stages by GFR (mL/min): G1 >=90, G2 60-89, G3 30-59, G4 15-29, G5 <15 (so a chave, sem subtipos)"
+  },
+  {
+   "o_que": "Secrecao tubular proximal: dois transportadores ativos (anions e cations), pouco especificos; farmacos competem",
+   "fonte": "apostila AP-renal (lista.json); lamina 135",
+   "sugestao_card": "reforçar verso da nota 1794508487582 (probenecid): a anion transporter in the proximal tubule is shared, so competing drugs slow each other's secretion"
+  },
+  {
+   "o_que": "Doenca renal cronica reduz a ligacao proteica de farmacos acidos e muda clearance nao renal",
+   "fonte": "slides.txt: lamina 126 (Clearance II)",
+   "sugestao_card": "reforçar verso da nota 1794508484709 ou 1794508490283: in CKD, acidic drugs bind albumin less, so the free fraction rises"
+  },
+  {
+   "o_que": "Fenilbutazona desloca varfarina da albumina (aumenta fracao livre) - exemplo concreto de deslocamento",
+   "fonte": "slides.txt: lamina 151",
+   "sugestao_card": "reforçar verso da nota 1794508490283: phenylbutazone displaces warfarin from albumin"
+  },
+  {
+   "o_que": "UGT como enzima da conjugacao (fase II) e CYP450 como principal enzima de fase I (alternativas da orientadora)",
+   "fonte": "Questoes orientadoras q21; livro LV-ugt",
+   "sugestao_card": "reforçar verso da nota 1794508491382: glucuronidation is done by UDP-glucuronosyltransferase (UGT)"
+  },
+  {
+   "o_que": "Pro-farmaco enalapril ativado em enalaprilato (esterificacao melhora absorcao)",
+   "fonte": "livro LV-enalapril (lista.json)",
+   "sugestao_card": "Enalapril is a prodrug: the ester is absorbed better and is hydrolyzed to {{c1::enalaprilat}} (baixa prioridade; so se Davi quiser pro-farmaco alem de clopidogrel/codeina)"
+  },
+  {
+   "o_que": "Cirrose reduz tambem a conjugacao (clordiazepoxido, meia-vida prolongada); alta extracao ganha biodisponibilidade oral",
+   "fonte": "slides.txt: laminas 182-183",
+   "sugestao_card": "reforçar verso da nota 1794508495485: conjugation enzymes also fall (chlordiazepoxide half-life longer)"
+  },
+  {
+   "o_que": "Estimativa de ClCr por Cockcroft-Gault (140-idade) x peso / creatinina",
+   "fonte": "livro LV-cg (lista.json); so livro, nao lamina",
+   "sugestao_card": "opcional, baixa prioridade: CrCl (Cockcroft-Gault) = (140 - age) x weight / (72 x serum creatinine)"
+  }
+ ],
+ "resumo": "87 notas conferidas (todas as vivas). Maioria cabe: o deck cobre a espinha da aula (bolus/k/t1/2, Vd, dose de ataque e manutencao, platô, extracao e clearance, renal/pH, CYP indutores/inibidores/polimorfismo/pro-farmacos, idade/cirrose) com ligacao direta a laminas/orientadoras/Banco. Fracos: 25% renal (numero), teofilina-P450 nua, ritonavir 'mais potente', erva-de-sao-joao. Fora: alcool agudo/cronico no CYP. Redundancia: notas 48/49/50 repetem a mesma regra (manutencao reduz, ataque igual); considerar fundir. Lacunas sao poucas e quase todas cabem em reforco de verso (creatinina 120, estagios DRC, transportadores de secrecao, UGT, ligacao proteica na DRC)."
+}

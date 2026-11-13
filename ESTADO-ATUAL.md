@@ -36,7 +36,7 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 | Claude (nebli-9d) | UC08 P2 · Função hepatobiliar (`deck-aula-uc08-fi12-figado-pancreas-2026-11-12`) | plano pronto |
 | Claude | UC07 AN06 Meninges, ventrículos e líquor | instalada, formalização pendente |
 | Claude (nebli-e9) | UC19 · 02 Farmacocinética I (`deck-aula-uc19-fc02-farmacocinetica-i-2026-11-12`) | instalada; 3 correções de formatação gravadas; 1 AnKing fora da aula retirado (12/11) |
-| Claude (nebli-e9) | **UC19 · 03 Farmacocinética II** (`deck-aula-uc19-fc03-farmacocinetica-ii-2026-11-12`) | **instalada** (12/11; 35 notas/45 cards + 6 associadas; formatação final 29/29 após recortar 2 imagens; 18/19 gates, falta só Tab do Codex). Próxima: UC19 04 |
+| Claude (nebli-e9) | **UC19 · 03 Farmacocinética II** (`deck-aula-uc19-fc03-farmacocinetica-ii-2026-11-12`) | **instalada** (12/11; 35 notas/45 cards + 6 associadas; formatação final 29/29 após recortar 2 imagens; 18/19 gates, falta só Tab do Codex). Conferência final 01–03 feita (12/11, F-12/F-13): 3 retirados da 02, 13 versos ajustados, 7 cards novos (`conferencia-final-uc19-2026-11-12`). Próxima: UC19 04 |
 | Codex | Todos os Tabs faltantes/pendentes; novo padrão permanente de profundidade | 12/11: concluído; 922 gerados, auditoria dos 7.812 cards sem pendências |
 
 ## Fila

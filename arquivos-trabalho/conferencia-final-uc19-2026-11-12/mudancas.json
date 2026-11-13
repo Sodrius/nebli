@@ -1,0 +1,180 @@
+{
+ "motivo": "F-20261112-CLAUDE-12 (conferência final: o deck cabe na aula e serve ao longo prazo) + F-20261112-CLAUDE-11 (o que apareceu em lâmina/prova/apostila tem card). Pareceres parecer-01/02/03.json; cada lacuna conferida na fonte antes de entrar.",
+ "retirar": [
+  {
+   "nid": 1794508494231,
+   "aula": "02",
+   "tag": "NEBLI::retirado::fora-da-aula-uc19-02",
+   "porque": "álcool agudo inibe/crônico induz CYP: a aula não deu"
+  },
+  {
+   "nid": 1794508493909,
+   "aula": "02",
+   "tag": "NEBLI::retirado::fora-da-aula-uc19-02",
+   "porque": "erva-de-são-joão: indutor que a aula não citou; o princípio da indução já está em 3 notas"
+  },
+  {
+   "nid": 1794508487834,
+   "aula": "02",
+   "tag": "NEBLI::retirado::repetido-uc19-02",
+   "porque": "teofilina metabolizada por CYP: repete o que as notas de teofilina da aula já dizem, sem mecanismo"
+  }
+ ],
+ "trocar_extra": [
+  {
+   "nid": 1794499361707,
+   "aula": "01",
+   "porque": "ADME repetido (linha NEBLI duplicava o original Ankisthesia); acrescenta o conceito de farmacologia médica (lâmina 20, objetivo 1)",
+   "de": "<br><br>Pharmacokinetics = ADME: absorption, distribution, metabolism, excretion.<br>Toxicology, the study of adverse effects, is a subarea of pharmacology.",
+   "para": "<br><br>Medical pharmacology studies drugs used to diagnose, prevent and treat disease.<br>Toxicology, the study of adverse effects, is a subarea of pharmacology."
+  },
+  {
+   "nid": 1794508484458,
+   "aula": "02",
+   "porque": "número solto (32% dos mais prescritos) trocado pela consequência que a aula usa",
+   "de": "About 32% of the 200 most prescribed drugs are eliminated by the kidney.",
+   "para": "For these drugs, a fall in creatinine clearance calls for a lower maintenance dose."
+  }
+ ],
+ "acrescentar_extra": [
+  {
+   "nid": 1791668521464,
+   "aula": "01",
+   "fonte": "lâmina 19; q8, q35",
+   "texto": "Clavulanate is itself a β-lactam but has no useful antibiotic effect on its own."
+  },
+  {
+   "nid": 1794499363508,
+   "aula": "01",
+   "fonte": "lâmina 28; q20",
+   "texto": "Cisplatin also gives the most intense nausea and vomiting; alopecia is typical of doxorubicin, whose main toxicity is cardiac."
+  },
+  {
+   "nid": 1794499363008,
+   "aula": "01",
+   "fonte": "lâmina 27",
+   "texto": "Doxorubicin, an anthracycline, is the other antineoplastic of the lecture that acts on DNA."
+  },
+  {
+   "nid": 1794499363758,
+   "aula": "01",
+   "fonte": "lâminas 29-30; q31",
+   "texto": "Nitroglycerin relieves angina by vasodilation: NO activates guanylyl cyclase and raises cGMP."
+  },
+  {
+   "nid": 1794499368489,
+   "aula": "01",
+   "fonte": "resumo p.6; objetivo 5",
+   "texto": "Full agonists mimic endogenous mediators such as ACh, norepinephrine, dopamine and GABA."
+  },
+  {
+   "nid": 1794499374639,
+   "aula": "01",
+   "fonte": "lâmina 60",
+   "texto": "High: paracetamol and aspirin. Low: digoxin, warfarin and lithium."
+  },
+  {
+   "nid": 1794499365533,
+   "aula": "01",
+   "fonte": "lâmina 34; q38",
+   "texto": "Renal failure is the commonest cause, because the kidneys excrete 90-95% of K⁺."
+  },
+  {
+   "nid": 1794508487582,
+   "aula": "02",
+   "fonte": "lâmina 135; apostila (secreção tubular)",
+   "texto": "Penicillins are secreted in the proximal tubule by a low-specificity weak-acid carrier; probenecid competes for it."
+  },
+  {
+   "nid": 1794508490283,
+   "aula": "02",
+   "fonte": "lâminas 126 e 151",
+   "texto": "In renal failure acidic drugs (phenytoin, warfarin, salicylate) bind albumin less; phenylbutazone displaces warfarin from albumin."
+  },
+  {
+   "nid": 1794508491382,
+   "aula": "02",
+   "fonte": "orientadora q21",
+   "texto": "Glucuronidation is carried out by UGT enzymes (phase II); CYP oxidation is phase I."
+  },
+  {
+   "nid": 1794530055097,
+   "aula": "03",
+   "fonte": "lâmina 103",
+   "texto": "Right after a meal gastric pH rises to about 5 and jejunal pH falls to 4.5-5.5."
+  }
+ ],
+ "novos": [
+  {
+   "key": "c-fases-clinicas",
+   "aula": "01",
+   "ordem": "u19fa01-03b",
+   "cor": "azul",
+   "objetivo": "A-farmaco",
+   "fonte": "lâmina 16; Emer e1",
+   "Text": "A new drug is tested first in {{c1::preclinical}} studies and then in clinical phases 1 to {{c2::5}}",
+   "Extra": "The lecture counts five clinical phases; most textbooks stop at phase 4, post-marketing surveillance.<br>Today drugs are rationally designed, with known structure and function, and made in certified sites."
+  },
+  {
+   "key": "c-canais",
+   "aula": "01",
+   "ordem": "u19fa01-08b",
+   "cor": "azul",
+   "objetivo": "C-alvos",
+   "fonte": "lâminas 25 e 67; q13",
+   "Text": "Ion channels as drug targets:<br><br>- GABA<sub>A</sub> and nicotinic receptor channels: {{c1::ligand-gated}}<br>- Na⁺ and Ca²⁺ channels of excitable membranes: {{c1::voltage-gated}}",
+   "Extra": "Benzodiazepines modulate a ligand-gated Cl⁻ channel.<br>Lidocaine blocks voltage-gated Na⁺ channels; dihydropyridines block voltage-gated Ca²⁺ channels."
+  },
+  {
+   "key": "c-nkcc2",
+   "aula": "01",
+   "ordem": "u19fa01-08c",
+   "cor": "azul",
+   "objetivo": "C-alvos",
+   "fonte": "lâmina 66; resumo p.3",
+   "Text": "Loop diuretics such as furosemide block the {{c1::Na⁺/K⁺/2Cl⁻ cotransporter}} in the loop of Henle",
+   "Extra": "A transporter is a drug target too: tricyclics and cocaine block the norepinephrine transporter, probenecid the renal weak-acid carrier."
+  },
+  {
+   "key": "c-especificidade",
+   "aula": "01",
+   "ordem": "u19fa01-07b",
+   "cor": "azul",
+   "objetivo": "E-especificidade",
+   "fonte": "objetivo 3",
+   "Text": "Conventional drugs are small molecules, whereas {{c1::biopharmaceuticals}} such as monoclonal antibodies are large proteins",
+   "Extra": "A drug's specificity for its target comes from the structure-function relationship: molecular mass, shape and chemical nature.<br>The same features also shape absorption and distribution."
+  },
+  {
+   "key": "c-vasoconstritor",
+   "aula": "01",
+   "ordem": "u19fa01-51b",
+   "cor": "rosa",
+   "objetivo": "I-antagonismo",
+   "fonte": "lâmina 59",
+   "Text": "Adding a vasoconstrictor to a local anesthetic is a desired {{c1::pharmacokinetic}} antagonism: less anesthetic reaches the blood, so systemic {{c2::toxicity}} falls and the local effect lasts longer",
+   "Extra": "Vasoconstriction slows absorption from the injection site."
+  },
+  {
+   "key": "c-drc-estagios",
+   "aula": "02",
+   "ordem": "u19fc02-46b",
+   "cor": "azul",
+   "objetivo": "B-irc",
+   "fonte": "lâminas 116-117",
+   "Text": "Chronic kidney disease stages by GFR (mL/min/1.73 m²):<br><br>- 1, kidney damage with normal GFR: {{c1::≥ 90}}<br>- 2, mild decrease: {{c1::60-89}}<br>- 3, moderate decrease: {{c2::30-59}}<br>- 4, severe decrease: {{c2::15-29}}<br>- 5, kidney failure: {{c2::< 15}}",
+   "Extra": "Normal creatinine clearance is about 120 mL/min.<br>The lower the GFR, the more a renally cleared drug accumulates."
+  },
+  {
+   "key": "c-permeabilidade",
+   "aula": "03",
+   "ordem": "u19fc03-32b",
+   "cor": "azul",
+   "objetivo": "B-perm",
+   "fonte": "lâminas 101-102; apostila AP-absorcao; banco p7q1, p53q19, p60q5, p62q10",
+   "Text": "The passage of a drug through a biological barrier rises with lower {{c1::molecular weight}}, higher {{c1::lipophilicity}}, no {{c2::charge}} and a thinner {{c2::membrane}}",
+   "Extra": "Most drugs cross by passive diffusion; carrier-mediated transport mainly serves drugs that resemble natural metabolites."
+  }
+ ],
+ "revisao": "revisao-mudancas.json (revisor independente): 12 ok; 7 corrigidos e incorporados aqui; 1794508483883 retirado do lote (Extra AnKing já com 77 palavras; 120 mL/min vai no c-drc-estagios)"
+}
