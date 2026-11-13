@@ -1756,3 +1756,13 @@ Davi, literal (12/11):
 > também formatação e indução boa
 
 Aplicação: regra reescrita no MEMORY §8 (“Completude reavaliada em três momentos”). (1) Fim de cada deck: conferência final (F-12) refaz a lista contra o deck vivo; item sem card vira card. (2) A cada 3 decks da mesma sessão: reler a lista e o deck vivo dos três (com as associadas) procurando o que ficou de fora e o que se sobrepõe entre eles; registrar em `conferencia-3-decks.json` na última corrida. (3) Fim da UC: passada única em todos os decks da UC. Em todas, prioridade segue o peso da aula (princípio > exemplo, começo da aula) e cada card passa no checklist de formatação e indução do MODELOS-AUTORAL. Avisado a todas as sessões.
+
+## F-20261113-CLAUDE-01 — decks rasos: revisar um a um, todos os gates, cobrir tudo da aula, antes de seguir
+
+Davi, literal (13/11):
+
+> fala para todos os chats que os decks tem ficado rasos, tem faltado coisa neles e é necesdsáirio revisa los antes de partir pros próximos
+> revisar um a um,a até passar por todos os gates, cobrir todo o conteúdo e realmente abordar tudo da aula
+
+Aplicação: regra reescrita no MEMORY §8 (“Revisão dos decks já entregues antes do próximo”). Cada sessão para de abrir aula nova e revisa, um a um, os decks que entregou: (1) gates v20 com Anki 16/16 (inclui Tab); (2) auditoria de completude independente contra TODAS as fontes da corrida (lâmina por lâmina e a fala, cada questão de prova/exercício com gabarito, cada ponto de apostila/resumo/livro), procurando item faltando, card raso (relação só no verso, tema citado sem o processo) e “o que um examinador ainda pediria?”; (3) cards novos ou corrigidos pela nebli.delta/escrita, nova formatação final, gates de novo; (4) registro em `revisao-pos-entrega.json` na corrida. Só depois de todos revisados volta a fila. Avisado a todas as sessões.
+
