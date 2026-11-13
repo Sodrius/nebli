@@ -189,9 +189,28 @@ def coletar(run: Path, uc: str, componente: str, aula: str, turma_componente=Non
     slide = next((a for a in slides if a["origem"] == "pessoal"), slides[0] if slides else None)
     if slide and slide.get("local"):
         src = run / slide["local"]
-        if src.suffix == ".pdf":
-            shutil.copy(src, run / "fontes" / "slides.pdf")
-            shutil.copy(run / slide["texto"], run / "fontes" / "slides.txt")
+        if src.suffix == ".pptx":  # 13/11 (BM24): lâminas só em .pptx eram tratadas como "aula sem lâmina"
+            soffice = shutil.which("soffice") or next((p for p in ("/Applications/LibreOffice.app/Contents/MacOS/soffice",
+                                                                   str(Path.home() / "homebrew/bin/soffice")) if Path(p).exists()), None)
+            if soffice:
+                import subprocess
+                tmp = run / "fontes" / "_pptx"
+                tmp.mkdir(exist_ok=True)
+                shutil.copy(src, tmp / "slides.pptx")
+                subprocess.run([soffice, "--headless", "--convert-to", "pdf", "--outdir", str(tmp), str(tmp / "slides.pptx")],
+                               capture_output=True, timeout=600)
+                if (tmp / "slides.pdf").exists():
+                    shutil.move(tmp / "slides.pdf", run / "fontes" / "slides.pdf")
+                    import fitz
+                    (run / "fontes" / "slides.txt").write_text("".join(
+                        f"\n===== página {i} =====\n" + (p.get_text() or "") for i, p in enumerate(fitz.open(run / "fontes" / "slides.pdf"), 1)),
+                        encoding="utf-8")
+                shutil.rmtree(tmp, ignore_errors=True)
+            src = run / "fontes" / "slides.pdf"
+        if src.suffix == ".pdf" and src.exists():
+            if src != run / "fontes" / "slides.pdf":
+                shutil.copy(src, run / "fontes" / "slides.pdf")
+                shutil.copy(run / slide["texto"], run / "fontes" / "slides.txt")
             import fitz
             (run / "visual").mkdir(exist_ok=True)
             for i, p in enumerate(fitz.open(run / "fontes" / "slides.pdf"), 1):
