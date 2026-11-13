@@ -122,7 +122,7 @@ CARDS = [
  sh(1792170502380, 'azul', A_, 'procarioto: DNA no nucleoide', 43, "lâmina 43 (NEBLI UC03 43)", itens=['L43']),
  sh(1791576675592, 'azul', A_, 'DNA eucariótico linear', 44, "exercício 8 (NEBLI UC03 26)", itens=['X8']),
  au('nucleo-1m', 'A human <b>nucleus</b> about 5 µm wide holds about {{c1::1.2 m}} of DNA, split among 46 chromosomes', 'A-aula', A_, '1,2 m de DNA no núcleo', 44, "lâmina 44; exercício 10",
-    extra='This needs about 100,000-fold packing, done by histones and other chromatin proteins.', itens=['L44', 'X10'], lacuna=LAC_),
+    extra='This needs about 100,000-fold packing, done by histones and other chromatin proteins.<br>Counting the whole diploid genome (6 billion base pairs) in a larger nucleus of about 10 µm gives about 2 m.', itens=['L44', 'X10'], lacuna=LAC_),
  au('cromatina', '<b>Chromatin</b>, DNA bound to histone and non-histone proteins, packs DNA into the nucleus and, by controlling access, regulates gene {{c1::expression}} and replication', 'A-aula', A_, 'cromatina e suas funções', 45, "lâmina 45",
     extra='It also strengthens DNA for cell division and protects it from damage.', itens=['L45'], lacuna=LAC_),
  sh(1791631342915, 'verde', A_, 'nucleossomo: DNA negativo em histonas positivas', 46, "lâminas 46-48 (NEBLI UC03 52)", itens=['L46', 'L47', 'L48']),
