@@ -1746,3 +1746,13 @@ Davi, literal (12/11):
 > garante que sempre o que tiver aparecido em prova, na apostila ou no slide tenha card conforme forem fazendo, avisa todas as conversas que deve ser assim
 
 Aplicação: regra reescrita no MEMORY §2 (“Tudo o que apareceu em prova, apostila ou lâmina da aula tem card”). Já é mecanizada pelos gates 3 e 4 (lista com linha por lâmina, questão de prova/banco e ponto de apostila, congelada antes da busca; todo item termina em card; prova/exercício só sai por ser de outra aula). Avisado a todas as sessões da UC01 (pistas A, B, C, D). Divisão por matéria no ESTADO-ATUAL; cada pista roda a matéria inteira até a UC01 acabar.
+
+## F-20261112-CLAUDE-13 — completude como foco, reavaliada no fim de cada deck, a cada 3 decks e no fim de tudo; formatação e indução boas
+
+Davi, literal (12/11):
+
+> avisa para todas que completude deve ser foco: que tudo das fontes esteja no deck, com prioridade sendo seguida
+> isso deve ser reavaliado a cada final de deck, de 3 decks e no fim de tudo, para não ficar fora coisa
+> também formatação e indução boa
+
+Aplicação: regra reescrita no MEMORY §8 (“Completude reavaliada em três momentos”). (1) Fim de cada deck: conferência final (F-12) refaz a lista contra o deck vivo; item sem card vira card. (2) A cada 3 decks da mesma sessão: reler a lista e o deck vivo dos três (com as associadas) procurando o que ficou de fora e o que se sobrepõe entre eles; registrar em `conferencia-3-decks.json` na última corrida. (3) Fim da UC: passada única em todos os decks da UC. Em todas, prioridade segue o peso da aula (princípio > exemplo, começo da aula) e cada card passa no checklist de formatação e indução do MODELOS-AUTORAL. Avisado a todas as sessões.
