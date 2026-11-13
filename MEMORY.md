@@ -74,7 +74,7 @@ Códigos de motivo: V-hy, V-pilar, V-prova, A-aula, A-step, R-detalhe, R-org (`s
 
 ## 8. Entrega e relato
 
-- **Conferência final: o deck cabe na aula** (F-20261112-CLAUDE-10: “garante que o deck realmente cabe pra aula quando acabar… tem que ajudar pra aula e pro longo prazo”). Depois de instalar, ler o deck vivo (com as associadas) contra lâminas e lista: todo card ajuda a lembrar a aula e vale guardar por anos; nada da aula sem card. Falhou → retirar sem apagar ou corrigir; falta → card. Vale também para os decks já feitos.
+- **Conferência final: o deck cabe na aula** (F-20261112-CLAUDE-12: “garante que o deck realmente cabe pra aula quando acabar… tem que ajudar pra aula e pro longo prazo”). Depois de instalar, ler o deck vivo (com as associadas) contra lâminas e lista: todo card ajuda a lembrar a aula e vale guardar por anos; nada da aula sem card. Falhou → retirar sem apagar ou corrigir; falta → card. Vale também para os decks já feitos.
 - Ao fim de cada deck: gates 100%, ESTADO-ATUAL, commit do que é seu, sync se Davi estiver ocioso. Pacote `.apkg` da UC e lâminas sobem ao Drive só quando Davi pedir. Tab: o Codex gera depois (sem prompt por deck).
 - **Relato curto em português:** deck e contagens lidas do Anki vivo (notas/cards, cores, AnKing/autoral, compartilhados, % clínica), o que entrou e o que ficou de fora com motivo, correções da revisão, perguntas com a suposição adotada.
 
