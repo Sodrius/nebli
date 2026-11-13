@@ -1736,7 +1736,7 @@ Davi, literal (12/11):
 
 Aplicação: depois de instalar, uma conferência final do deck vivo (notas da aula + associadas, `tag:NEBLI::<aula>`) contra as lâminas e a lista: (1) cada card liga a algo que a aula deu e ajuda a lembrar a aula; (2) cada card vale a pena guardar por anos (processo, mecanismo, princípio, não trivia de propaganda ou número solto); (3) nada que a aula deu ficou sem card. O que falha sai (suspenso com `NEBLI::retirado::<motivo>`, nada apagado) ou é corrigido; falta vira card. Regra em MEMORY §8 e EXECUCAO passo 5.4; aplicada aos decks UC19 01–03 (Claude) e pedida às sessões da UC01.
 
-## F-20261112-CLAUDE-10 — tudo o que apareceu em prova, apostila ou slide tem card; UC01 até o fim
+## F-20261112-CLAUDE-11 — tudo o que apareceu em prova, apostila ou slide tem card; UC01 até o fim
 
 Davi, literal (12/11):
 
