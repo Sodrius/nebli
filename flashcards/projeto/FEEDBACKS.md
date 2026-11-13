@@ -1800,3 +1800,13 @@ Davi, literal (13/11):
 
 Aplicação: reforça a F-20261113-CLAUDE-04 no MEMORY §4. Amplo = ler as seções inteiras do recurso que cobrem o tema da aula (First Aid, Costanzo/B&B/Pathoma, Sketchy, MCAT) e puxar todo card de mecanismo, definição, número ou comparação que corresponda a algo que a aula ensina ou que a prova/resumo cobra, inclusive os que parecem óbvios ou LowYield; sem fugir = card de doença, tratamento, fármaco, sinal clínico ou assunto de outra aula fica fora, mesmo sendo HY. Avisado a todas as sessões.
 
+## F-20261113-CLAUDE-06 — Tabs pendentes por enquanto; depois da revisão, cada sessão monta deck até acabar a UC01
+
+Davi, literal (13/11):
+
+> quando terminar a revisão, organiza para cada conversar continuar montando um deck até terminarmos a uc01 com qualidade máxima
+> vou gerar tab com o codex / avisa elas que codex gera tab
+> na verdade não, codex tá sem crédito, cada uma deixa os tabs pendentes mesmos por enquanto
+
+Aplicação: (1) Tabs ficam pendentes por enquanto em todas as sessões: não gerar Tab (nem --pendentes nem --refazer); o gate de Tab é conferido com `NEBLI_SEM_TAB=1` (gates.py: "Tab pendente por decisão de Davi"), e o relato diz que os Tabs ficaram pendentes. Suspende o passo 5.3 da F-20261113-CLAUDE-02 até Davi liberar. (2) Depois da revisão pós-entrega, cada sessão volta à sua pista e monta deck até a UC01 acabar, com qualidade máxima (F-01/03/04/05 valendo em todo deck novo). Avisado a todas as sessões.
+
