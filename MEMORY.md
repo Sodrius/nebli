@@ -11,6 +11,7 @@ Reescrita curta na reforma v20 (12/11/2026, F-20261112-CLAUDE-03: “simplificar
 - **Fila e decks antigos (F-20261112-CLAUDE-01):** primeiro fazer o deck de toda aula que falta; decks já existentes não se refazem agora. A revisão geral do fim sobe o nível **partindo do deck vivo**, nunca do zero. Deck anterior só muda por pedido de Davi ou comentário dele.
 - **Outros executores (Claude/Codex) em paralelo:** reivindicar a aula no ESTADO-ATUAL antes; não mexer no que outro reivindicou; reler antes de gravar.
 - **Davi está sempre no Anki:** nunca tocar a nota em tela nem seus irmãos; nenhuma janela na tela dele; preparar tudo fora e gravar numa única janela curta por `nebli.decks.escrita()`; sync só quando ele estiver ocioso. Nunca fazer nada que atrapalhe o progresso dele (agendamento, FSRS, suspensões pessoais, histórico).
+- **Anki livre boa parte do tempo** (F-20261113-CLAUDE-08: “não quero ele lento, pode fazer mudanças, mas prioridade para deixar boa parte do tempo livre”): escritas pequenas e espaçadas (≥ ~10 min sem escrever depois de cada janela), nada de laço consultando o AnkiConnect, gates com Anki e preparações agrupados.
 - **Gastar pouco token:** leitura curta e inteira; sem despejar buscas inteiras; sem polling; agentes em Sonnet; um revisor por deck.
 - **Não fabricar** leitura, busca, teste ou revisão. Gate aprovado não prova julgamento; “carregou” não prova que funciona na tela de Davi — dizer o que falta ele ver.
 

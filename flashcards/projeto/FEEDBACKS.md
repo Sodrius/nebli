@@ -1820,3 +1820,12 @@ Davi, literal (13/11):
 > provas e questões tem que direcionar bem, mesmo que o deck não tenha que focar na parte matemátic
 
 Aplicação: regra já escrita (MEMORY §2 “tudo o que apareceu em prova… tem card”; §4 AnKing amplo pelas seções). Nuance nova reescrita no PLANO-FARMACO (Critérios): cada questão com gabarito tem de ser resolvível pela FRENTE dos cards, inclusive as de conta simples, com a conta posta como raciocínio (não só a fórmula). UC19 03 revista em `arquivos-trabalho/revisao-uc19-03-2026-11-13`.
+
+## F-20261113-CLAUDE-08 — Davi vai usar o Anki: não deixar lento, Anki livre boa parte do tempo
+
+Davi, literal (13/11):
+
+> avisa para todas as sessões ativas que vou usar o anki e que não quero ele lento, pode fazer mudanças, mas prioridade para deixar boa parte do tempo livre
+
+Aplicação (MEMORY §1 “Davi está sempre no Anki”): escritas pequenas e espaçadas; uma sessão por vez (o lock já serializa) e, depois de cada janela de escrita, pelo menos ~10 min sem escrever; nada de laço que fique consultando o AnkiConnect (gates com Anki, buscas semânticas e preparações de formatação também pesam: agrupar e espaçar); sync só com Davi ocioso. Avisado a todas as sessões.
+
