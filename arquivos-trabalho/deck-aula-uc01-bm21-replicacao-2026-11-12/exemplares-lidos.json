@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Replicação tem lista PAE própria (Exercícios 2): Meselson-Stahl e telômeros entram mesmo sem lâmina porque são exercício desta aula e fazem sentido com ela.",
+   "A lâmina 30 traz polimerases eucarióticas a, b, g, d; fonte docente incompleta: usar α, δ, ε (núcleo) e γ (mitocôndria) e registrar a divergência."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Forquilha de replicação pede §T2 em ordem (helicase, SSB, primase, polimerase, Pol I, ligase), cada etapa com a enzima na lacuna e o que ela faz visível.",
+   "Pol I × Pol III é contraste §T3 pelo papel (preencher e tirar primer × sintetizar quase todo o DNA com processividade), com o mesmo índice."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O princípio da aula é a semidescontinuidade imposta pela síntese só 5'→3'; Okazaki, primers e ligase são consequência e devem aparecer encadeados.",
+   "Kornberg e a velocidade de cada polimerase são detalhes (rosa); o mecanismo de revisão 3'→5' é núcleo (verde)."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Na busca da UC, o termo 'oriC' casou com 'fosfórico' em várias provas: conferir o trecho antes de marcar como lido e descartar o falso achado com motivo.",
+   "As lâminas do Drive pessoal e da turma são as mesmas 30; uma fica como base e a outra lida e registrada como igual."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

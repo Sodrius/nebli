@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Tudo o que apareceu em prova, apostila ou lâmina da aula 14 vira linha da lista: a V/F de organelas da P1 2024 foi aberta afirmativa por afirmativa, e o que é de RE, Golgi e vesícula ficou marcado para as aulas 16 e 18.",
+   "Cromatina e heterocromatina já têm notas NEBLI na Biologia Molecular da UC03; aqui entram associadas pelas tags, e a Biologia Molecular 20 da UC01 (outra sessão) fica com o nucleossomo.",
+   "Na 14, endereçamento ao RE e tradução cotranslacional precisam das etapas (SRP, receptor, translocon).",
+   "Na 14, o Tab do peptídeo sinal deve prever o que acontece sem SRP.",
+   "F-03 na revisão de compartimentos I: ler a seção de compartimentos I nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em compartimentos I: varrer as seções AnKing do tema compartimentos I (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de compartimentos I não ensinou.",
+   "F-05 em compartimentos I: ler inteiras as seções AnKing de compartimentos I e puxar até os LowYield de mecanismo, definição ou número que a aula de compartimentos I ensina.",
+   "F-06 em compartimentos I: Tab de compartimentos I fica pendente; gates de compartimentos I com NEBLI_SEM_TAB=1 e o relato de compartimentos I diz que falta o Tab.",
+   "F-07 vale para bc14: cada questão de prova de bc14 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc14: Davi usa o Anki, então a gravação de bc14 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Na 14 a armadilha de prova é de natureza (sequência-sinal é de aminoácidos, não de nucleotídeos; proteína nuclear entra enovelada, a mitocondrial desenovelada): a lacuna fica nessa palavra, com o mecanismo visível na frase.",
+   "Organizador das partes da mitocôndria e das membranas das organelas segue §T4 com o traço observável por linha (porina, cristas, catalase) e linhas de no máximo 14 palavras."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto da 14 é a compartimentalização e o endereçamento de proteínas; núcleo, mitocôndria e peroxissomo entram pelo que ensinam disso (membranas, sinal, importação), e Zellweger é só o exemplo do bloco de peroxissomo.",
+   "O começo da aula (por que compartimentalizar, três vias, sequência-sinal) pesa mais e tem os cards verdes; a tabela de doenças do fim fica em um card."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Na 14 a busca da UC trouxe 566 trechos, quase todos ruído de termos curtos (TOM, Ran); a leitura foi feita só nas provas e resumos com o termo no contexto de organela, e cada arquivo ficou lido ou descartado com motivo.",
+   "A lâmina 48 atribui os sinais PTS ao PEX19; pela apostila e pelo Alberts quem lê PTS1/PTS2 são PEX5/PEX7, e o card usa a formulação correta com a diferença registrada no verso.",
+   "Na 14, as questões de compartimentos do banco são o teste da revisão.",
+   "Na 14, importação mitocondrial e peroxissomal com o sinal e o complexo em cada card."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Na 20 Enzimas I o deck nasce já com a auditoria de completude por lâmina, prova e resumo de veterano antes de instalar, não depois.",
+   "Enzimas I é aula de mecanismo e cinética: clínica quase zero, fármaco só se a lâmina usa como exemplo de inibição (isso é da 21)."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Cinética de Michaelis-Menten vira relação na frente (Km = [S] em metade da Vmax), lacuna no termo, nunca a equação inteira na lacuna.",
+   "Gráficos da aula (velocidade × [S], energia de ativação) entram como T6 com a figura real da lâmina no verso."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Na 20 o princípio é como a enzima acelera (energia de ativação, sítio ativo, estratégias de catálise) e a cinética; a quimotripsina é exemplo do mecanismo.",
+   "O começo da aula (espontaneidade × velocidade, catálise) pesa mais que os exemplos de enzimas específicas."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Na 20 a cópia pessoal das lâminas tem 61 páginas e a da turma 10: conferir qual o coletor escolheu antes do esqueleto.",
+   "Tabs pendentes (F-06): gates com NEBLI_SEM_TAB=1 e relato registra Tab pendente."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

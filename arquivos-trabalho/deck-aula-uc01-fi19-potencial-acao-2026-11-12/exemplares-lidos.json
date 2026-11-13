@@ -1,0 +1,38 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Aula 19 repete o circuito RC e λ da 17: essas lâminas entram associadas (sh) às notas da 17, sem card novo, e as da UC07 sobre mielina também.",
+   "Notas NEBLI fracas e suspensas de outra UC (UC07 'Potenciais de ação', lacuna só no nome) não são associadas: associado só conta se diz o que a aula ensina.",
+   "Na 19 a auditoria mostrou que fases do PA (overshoot, pico abaixo de ENa) estavam só no verso: viram frente com a causa (inativação e K+ lento).",
+   "F-05 na 19: lendo a seção inteira entrou o AnKing dos nós de Ranvier com muitos canais de Na+, LowYield mas da aula."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Sequência do canal (fechado, aberto, inativado) vira organizador §T2 com as etapas óbvias visíveis e lacuna só no que se decora (inativado, repolarização).",
+   "Quando a mesma resposta (Na+, inativação) aparece em vários cards, cada um precisa de ganho declarado ou trocar a lacuna para o termo próprio do card."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O princípio da aula é o canal dependente de voltagem regenerando o sinal; o platô cardíaco e os anestésicos são aplicações que as provas cobram e entram como um card cada.",
+   "Questões repetidas do banco com gabaritos diferentes viram um card com a física correta e vão para Perguntas, não para três cards.",
+   "F-07 na 19: as questões de cinética do canal (inativação rápida, bloqueio de K+) devem sair resolvidas pela frente, com a consequência no texto."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Correção depois de instalada: o apply recusa reaplicar e o nebli.delta valida fontes no formato v19; atualizar campos por updateNoteFields dentro de nebli.decks.escrita preserva IDs.",
+   "Figura retrato estreita com largura 700 obriga rolar; usar a lâmina inteira em paisagem em vez de largura fixa pequena (gate de figura).",
+   "Passo 5.3 na 19: Tabs gerados pela nebli-e9 para os decks de 12/11; conferir com nebli.explicacoes resumo antes dos gates com Anki.",
+   "F-06 na 19: parei a geração de Tabs que tinha iniciado; o gate de Tab fica para quando Davi liberar."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

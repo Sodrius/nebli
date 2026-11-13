@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "No deck entra só o que a aula deu e tudo o que ela deu; apostila, banco e livro entram quando aprofundam um item da aula de Membrana plasmática, nunca para trazer assunto novo.",
+   "UC01 é aula antiga: o deck entra suspenso, gravado numa janela curta; nota associada que só estava suspensa porque o deck de origem inteiro está suspenso fica onde está, associada por tag, sem ser puxada (nebli/puxar_suspensos.py).",
+   "Na 03, auditar se a assimetria da bicamada, a fluidez (colesterol, insaturação) e o glicocálix têm etapas nos cards, não só o nome.",
+   "Na 03, o Tab dos cards de fluidez precisa partir da interação das caudas e prever o efeito da temperatura.",
+   "F-03 na revisão de membrana: ler a seção de membrana nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em membrana: varrer as seções AnKing do tema membrana (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de membrana não ensinou.",
+   "F-05 em membrana: ler inteiras as seções AnKing de membrana e puxar até os LowYield de mecanismo, definição ou número que a aula de membrana ensina.",
+   "F-06 em membrana: Tab de membrana fica pendente; gates de membrana com NEBLI_SEM_TAB=1 e o relato de membrana diz que falta o Tab.",
+   "F-07 vale para bc03: cada questão de prova de bc03 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc03: Davi usa o Anki, então a gravação de bc03 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Para membrana, os cards de mecanismo (por que a bicamada se forma, por que o colesterol modula a fluidez) seguem §T1 com a cadeia visível e a lacuna no nome curto; contraste (integral × periférica) segue §T3 com critério visível em cada lado.",
+   "Negrito só no universo ou fragmento que separa as linhas, sublinhado no atributo que induz; verso de uma a três linhas com porquê ou vizinho que confunde, sem travessão nem ponto e vírgula."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto é o título (membrana plasmática): composição, organização e propriedades; o que o professor mostra como exemplo (uma doença, uma toxina) só entra pelo princípio que ilustra.",
+   "Cada lâmina de figura e cada gabarito de prova precisa de card próprio; a lição do intestino posterior da UC08 é que lâmina só de figura também é conteúdo."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A lista do que tem que ser sabido nasce de lâmina, fala, provas, exercícios, apostila e livro e é congelada antes de qualquer busca no AnKing; item congelado não some.",
+   "Cada card aponta itens da lista; autoral registra a lacuna de acervo e o modelo elogiado; um revisor único grava revisao.json com o hash final antes do apply e dos 12 gates.",
+   "Na 03, conferir as questões do banco de membrana uma a uma contra os cards.",
+   "Na 03, o teste da revisão é resolver cada questão de membrana só pelos cards, sem o verso."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

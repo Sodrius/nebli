@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Ao conferir um deck instalado, contar as notas associadas de outras aulas pela tag da aula; muito do que parece faltar já está lá (lição da revisão de fisiologia de hoje).",
+   "No deck só o que a aula deu e tudo o que ela deu: prova, exercício, apostila e livro entram quando aprofundam um ponto da lâmina; caso clínico de integração fica fora na UC01."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "A frente carrega o mecanismo e a lacuna o nome que ele induz; nesta aula, o critério (velocidade, conformação, ATP direto) deve induzir canal, transportador, primário ou secundário sem entregar por oposição.",
+   "Verso de uma a três linhas com porquê ou vizinho que confunde, terminando com dois <br>; organizador só onde a aula enumera (comportas, tipos de ATPase, uni/sim/antiporte)."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O começo da aula pesa mais: difusão simples e Fick abrem a aula e precisam de cards de princípio, não só a bomba Na+/K+.",
+   "Lâmina de exemplo (enterócito, túbulo proximal) ilustra o secundário; dela entra só o princípio do acoplamento, com o epitélio como contexto."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Lista congelada antes da busca no AnKing; cada card aponta os itens que faz lembrar, e questão de prova só fica fora por outra aula.",
+   "Um revisor único com lista, fontes e plano; corrigir e gravar a resolução e o plan_hash_final antes de instalar suspenso."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {}
+}

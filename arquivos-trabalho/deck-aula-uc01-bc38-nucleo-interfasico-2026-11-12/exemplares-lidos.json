@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Na 38 quase toda a cromatina já tem card na Biologia Molecular (BM20 da UC01 e BM52 da UC03) e o núcleo básico na 14: entram 22 associadas e só 18 autorais novos, com o combinado com a nebli-34 sobre a fronteira com a BM20.",
+   "A questão da P3 (micrografia com heterocromatina, nucléolo e eucromatina) e a de nucleossomo ficam cobertas por associadas que dizem a mesma relação; o que a aula acrescenta (constitutiva × facultativa, exportina, 45S) vira autoral.",
+   "Na 38, envelope nuclear, poro e cromatina precisam do mecanismo de transporte (Ran-GTP) nos cards.",
+   "Na 38, o Tab do poro deve ir do gradiente de Ran ao sentido da importação.",
+   "F-03 na revisão de núcleo interfásico: ler a seção de núcleo interfásico nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em núcleo interfásico: varrer as seções AnKing do tema núcleo interfásico (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de núcleo interfásico não ensinou.",
+   "F-05 em núcleo interfásico: ler inteiras as seções AnKing de núcleo interfásico e puxar até os LowYield de mecanismo, definição ou número que a aula de núcleo interfásico ensina.",
+   "F-06 em núcleo interfásico: Tab de núcleo interfásico fica pendente; gates de núcleo interfásico com NEBLI_SEM_TAB=1 e o relato de núcleo interfásico diz que falta o Tab.",
+   "F-07 vale para bc38: cada questão de prova de bc38 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc38: Davi usa o Anki, então a gravação de bc38 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Pares de transporte (importina × exportina, NLS × NES) e de cromatina (constitutiva × facultativa) seguem §T3/§T4 com o critério em cada linha.",
+   "Regiões do nucléolo viram organizador com o traço visto na ME por linha, figura real recortada da lâmina 43."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto da 38 é o núcleo interfásico como espaço organizado; laminopatias são só o exemplo da lâmina 12, um card rosa.",
+   "O começo (envelope, lâmina, poro) e a cromatina pesam mais que as estruturas sub-nucleares do fim."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "O banco não tem questão com o slug da 38; a q-0293 (micrografia) foi achada pela busca e é a mesma da P3 Biocel.",
+   "Os créditos vetoriais saem antes do recorte das figuras, como na 18.",
+   "Na 38, cada questão de núcleo do banco tem de ser resolvível pelos cards.",
+   "Na 38, heterocromatina × eucromatina com o critério e a consequência para a transcrição."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

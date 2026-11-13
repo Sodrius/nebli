@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Na 16 muito do que a aula dá já tem card na 03 (exocitose, LDL, pino e fagocitose, topologia das vesículas) e na 14 (três vias, sequência-sinal): entra associado pela tag, sem repetir, e a 16 fica com RE, SRP, Golgi, capas e lisossomo.",
+   "A lâmina 17 diz que as modificações no RE são da próxima aula: o item fica marcado para a 18 e a apostila de manose-6-fosfato também, para não duplicar.",
+   "Na 16, Golgi e glicosilação precisam do percurso cis→trans nos cards, não só o nome da organela.",
+   "Na 16, o Tab da manose-6-fosfato deve ir da marca ao receptor e ao pH.",
+   "F-03 na revisão de compartimentos II (Golgi, lisossomo): ler a seção de compartimentos II (Golgi, lisossomo) nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em Golgi e lisossomo: varrer as seções AnKing do tema Golgi e lisossomo (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de Golgi e lisossomo não ensinou.",
+   "F-05 em Golgi e lisossomo: ler inteiras as seções AnKing de Golgi e lisossomo e puxar até os LowYield de mecanismo, definição ou número que a aula de Golgi e lisossomo ensina.",
+   "F-06 em Golgi e lisossomo: Tab de Golgi e lisossomo fica pendente; gates de Golgi e lisossomo com NEBLI_SEM_TAB=1 e o relato de Golgi e lisossomo diz que falta o Tab.",
+   "F-07 vale para bc16: cada questão de prova de bc16 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc16: Davi usa o Anki, então a gravação de bc16 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Os componentes da importação cotraducional (SRP, receptor, translocador) viram organizador §T4 com a ação de cada um na linha, porque em frase corrida as três lacunas reprovam e induzem mal.",
+   "Pares de face e de forma (cis × trans, rugoso × liso) só funcionam com o critério observável escrito em cada lado, senão a segunda lacuna sai por oposição."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto da 16 é o caminho da proteína do ribossomo ao destino pela via secretória e o caminho inverso pela endocitose; insulina e plasmócito são só exemplos associados.",
+   "O começo (RE e importação cotraducional) tem mais peso e os cards verdes; lisossomo fecha a aula com rotas e pH."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A V/F de vesículas aparece em duas provas (P1 2021 com respostas e P1 2024) e foi aberta afirmativa por afirmativa, separando o que é desta aula do que é da 18.",
+   "O spec lê o receipt da aula 14 para associar as notas dela pelo nid real, já que as duas aulas foram feitas na mesma sessão.",
+   "Na 16, cada questão de Golgi/lisossomo do banco precisa ser resolvível pelos cards.",
+   "Na 16, vesículas (COPII, COPI, clatrina) com o sentido do transporte na frente."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

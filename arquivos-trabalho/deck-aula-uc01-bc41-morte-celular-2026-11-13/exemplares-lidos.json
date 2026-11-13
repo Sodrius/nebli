@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "A 41 é a aula de morte celular da Ortis (90 lâminas); as lâminas 4–10 repetem sinais extracelulares e checkpoints da 40 e entram como associadas da 40, não como cards novos.",
+   "As questões de prova de morte (doxorrubicina e pico sub-G1, venetoclax e BCL-2) foram marcadas na 40 como 'outra aula: 41' e precisam de card aqui.",
+   "Na 41, apoptose intrínseca e extrínseca precisam das etapas (citocromo c, apoptossomo, caspases) nos cards.",
+   "Na 41, o Tab da necrose × apoptose deve prever a inflamação a partir da membrana.",
+   "F-03 na revisão de morte celular: ler a seção de morte celular nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em morte celular: varrer as seções AnKing do tema morte celular (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de morte celular não ensinou.",
+   "F-05 em morte celular: ler inteiras as seções AnKing de morte celular e puxar até os LowYield de mecanismo, definição ou número que a aula de morte celular ensina.",
+   "F-06 em morte celular: Tab de morte celular fica pendente; gates de morte celular com NEBLI_SEM_TAB=1 e o relato de morte celular diz que falta o Tab.",
+   "F-07 vale para bc41: cada questão de prova de bc41 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc41: Davi usa o Anki, então a gravação de bc41 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Apoptose × necrose e via extrínseca × intrínseca seguem §T3 com o critério (membrana, inflamação; quem dá a ordem) em cada lado.",
+   "A cascata de caspases e a via intrínseca são §T2: etapas reais visíveis, a lacuna no agente (Apaf-1, citocromo c, Bax/Bak)."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O peso está na apoptose (morfologia, fosfatidilserina, caspases, duas vias, Bcl-2, IAPs); autofagia e necrose regulada têm o essencial, e a lista de nomes da lâmina 86 só onde a aula explica.",
+   "Linfoma folicular e venetoclax entram como exemplo, porque a prova cobrou."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "O banco não tem questão com o slug da 41; as duas questões de morte da P3 vêm do banco da 40 e são acrescentadas ao banco-questoes.txt da corrida com a origem dita.",
+   "A apostila tem versão completa e enxuta; li a enxuta e conferi a completa nos pontos de prova.",
+   "Na 41, cada questão de morte celular do banco é teste da revisão.",
+   "Na 41, autofagia e necroptose só entram se a lâmina deu."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

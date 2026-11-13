@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Associar o que já existe de outra aula sem puxar para o deck novo: sh() de card suspenso pela fase do deck tira a nota do deck de origem, e é preciso devolver.",
+   "Gabarito de banco que diverge do cálculo fica registrado como pergunta para Davi, com suposição, e não vira card."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Card de cálculo vira relação: a lacuna fica no valor ou no termo que o mecanismo induz (média ponderada pelas condutâncias), nunca na conta inteira.",
+   "Organizador com contraste complementar usa um índice só; resposta que repete outro card precisa de ganho declarado."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Nesta aula o princípio é a média ponderada dos potenciais de equilíbrio e o circuito; os números (−80, +62, −65) são fatos-chave situados, não o carro-chefe.",
+   "Questões do banco de outra aula (PA, sinapse) saem como outra aula, não como card desta."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Fontes amplas: a lista de exercícios da aula e a de Biofísica I são a mesma; decidir uma e descartar a outra com motivo.",
+   "Gates de forma acusam símbolo sem definição: definir cada letra (D, S, g, E) no próprio card ou no verso."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {}
+}

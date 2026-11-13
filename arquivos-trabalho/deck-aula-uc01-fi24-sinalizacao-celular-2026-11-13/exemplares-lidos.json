@@ -1,0 +1,44 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "A 24 junta Sinalização I e II num deck só, porque o slide é um arquivo único; as 38 questões do banco e as das P2/P3 de Fisiologia são o eixo do que cai.",
+   "Toxinas da cólera e pertussis, cAMP permeável, glutamato metabotrópico e PDE caíram várias vezes: cada uma tem card próprio, mesmo sem lâmina dedicada.",
+   "Na 24, cada via (Gs, Gi, Gq, tirosina-cinase, receptor nuclear) precisa das etapas até o efeito, não só o nome.",
+   "Na 24, o Tab do AMPc deve ir do receptor à PKA e prever o efeito da toxina.",
+   "F-03 na revisão de sinalização celular: ler a seção de sinalização celular nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em sinalização celular: varrer as seções AnKing do tema sinalização celular (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de sinalização celular não ensinou.",
+   "F-05 em sinalização celular: ler inteiras as seções AnKing de sinalização celular e puxar até os LowYield de mecanismo, definição ou número que a aula de sinalização celular ensina.",
+   "F-06 em sinalização celular: Tab de sinalização celular fica pendente; gates de sinalização celular com NEBLI_SEM_TAB=1 e o relato de sinalização celular diz que falta o Tab.",
+   "F-07 vale para fi24: cada questão de prova de fi24 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em fi24: Davi usa o Anki, então a gravação de fi24 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Vias Gs, Gi e Gq viram organizador §T4 com a proteína G como critério e o mensageiro como resposta.",
+   "Ionotrópico × metabotrópico e hidrossolúvel × lipossolúvel seguem §T3 com o critério (velocidade, onde fica o receptor) dito em cada lado."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto é a lógica da sinalização (classes de comunicação e de receptor, segundos mensageiros, término); hormônios e catecolaminas são exemplos.",
+   "Febre (q-0407) é homeostase, outra aula.",
+   "As toxinas e os subtipos de receptor entram porque a prova cobra, sempre ligados ao mecanismo da proteína G, não como microbiologia ou farmacologia."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "O banco tem dois slugs (fisio-07 e fisio-08); a questão da Sinalização II foi acrescentada ao banco-questoes.txt da corrida.",
+   "As provas de Fisiologia repetem as mesmas questões; o que não está no banco (PKA cessa por PDE e fosfatases, GPCR inibitório abre K+, fontes de Ca2+) entra como item próprio.",
+   "Na 24, as perguntas pendentes (q-0023) seguem a fisiologia; conferir os cards contra elas.",
+   "Na 24, amplificação e término do sinal precisam de card próprio."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

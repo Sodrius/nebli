@@ -1,0 +1,34 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Na 25 a UC01 é fundamento: glicoproteínas e ABO entram como reconhecimento por açúcar terminal; intolerância à lactose e doenças do glicogênio da lâmina 2 ficam fora (clínica).",
+   "Resumo de veterano P2 tem a seção inteira de carboidratos; cada ponto dele (D/L pelo C5, mutarrotação, nomenclatura da ligação) precisa de card na frente.",
+   "F-08 (13/11): Davi vai usar o Anki; a instalação da 25 sai numa janela curta só, depois ≥10 min sem escrever, e build/gates com Anki agrupados, sem laço de consulta."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Contrastes estruturais da 25 (α × β, amilose × amilopectina × glicogênio, celulose × amido) viram organizador em pé com critério visível e um índice.",
+   "Cards de estrutura química pedem figura real da lâmina (Fischer, Haworth, ligação); sem figura o card fica abstrato."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "A aula de carboidratos tem 98 lâminas com blocos repetidos (séries de aldoses/cetoses em várias versões): o peso vai para o princípio (classificação, ciclização, ligação), não para cada açúcar da série.",
+   "As lâminas 'NotebookLM' do fim reorganizam o mesmo conteúdo (matéria, energia, informação): princípio já coberto, entram associadas aos mesmos cards."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Na busca da UC, livros inteiros (Marzzoco, Liao) inflam os trechos: tirar os livros e ler a seção do capítulo como referência.",
+   "Antes de instalar, revisor único e auditoria de completude contra lâmina, prova e resumo de veterano (F-13/11-01/03)."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

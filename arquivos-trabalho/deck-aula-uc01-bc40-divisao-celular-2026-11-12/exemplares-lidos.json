@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "A 40 tem duas professoras (Cella e Ortis, slides 1–78); a morte celular dos slides 79–147 da Ortis fica para a 41, para cada deck caber na sua aula.",
+   "As oito questões de ciclo da P3 (cromátides em G1 e metáfase, citometria, ciclina-Cdk, Ki67, p14ARF/MDM2, HPV, anel contrátil) precisam de card mesmo quando a lâmina só mostra a figura.",
+   "Na 40, ciclo celular e mitose/meiose precisam das etapas e dos pontos de checagem nos cards, das duas partes (Cella e Ortis).",
+   "Na 40, o Tab da ciclina-CDK deve prever o que acontece sem degradação da ciclina.",
+   "F-03 na revisão de divisão celular: ler a seção de divisão celular nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em divisão celular: varrer as seções AnKing do tema divisão celular (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de divisão celular não ensinou.",
+   "F-05 em divisão celular: ler inteiras as seções AnKing de divisão celular e puxar até os LowYield de mecanismo, definição ou número que a aula de divisão celular ensina.",
+   "F-06 em divisão celular: Tab de divisão celular fica pendente; gates de divisão celular com NEBLI_SEM_TAB=1 e o relato de divisão celular diz que falta o Tab.",
+   "F-07 vale para bc40: cada questão de prova de bc40 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc40: Davi usa o Anki, então a gravação de bc40 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "O mapa ciclina-Cdk por fase vira organizador §T4 com o critério (fase) em cada linha e a dupla ciclina + Cdk como resposta.",
+   "Pares fáceis de trocar (coesina × condensina, Wee1 × Cdc25, INK4 × Cip/Kip, mitógeno × fator de crescimento) seguem §T3 com o critério dito em cada lado."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto é o controle do ciclo: o motor ciclina-Cdk, os freios e os pontos de checagem pesam mais que a descrição das fases da mitose.",
+   "Câncer (HPV, Li-Fraumeni, quimioterápicos) entra só onde a prova ou a lâmina cobram, como exemplo do princípio."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Duas lâminas de professores diferentes foram juntadas num slides.pdf único (Cella 1–73, Ortis 74–151) para a lista ter uma numeração só.",
+   "As questões de morte (doxorrubicina sub-G1, venetoclax) ficam fora como 'outra aula: 41'.",
+   "Na 40, cada questão de divisão do banco é teste da revisão.",
+   "Na 40, conferir as lâminas 74–151 (Ortis) com o mesmo cuidado das primeiras."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

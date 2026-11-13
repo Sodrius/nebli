@@ -1,0 +1,35 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Ácidos nucleicos é base que a UC03 já usou (recombinação, vírus): o que já tem card NEBLI vivo entra por sh() associado, sem puxar nem repetir.",
+   "Todo card desta aula aponta um item que a aula deu; estrutura química do DNA sem a lâmina correspondente não entra só porque o AnKing tem.",
+   "Completude reavaliada no fim do deck, a cada três decks e no fim da UC: as Fisio 02, 07 e 15 já fecham um bloco de três e pedem conferencia-3-decks.json."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Estrutura molecular vira relação: a frente carrega o porquê (pontes de H, empilhamento, carga do fosfato) e a lacuna o nome que ele induz, como no HDAC.",
+   "Pares que se confundem (purina × pirimidina, DNA × RNA, sulco maior × menor, forma A × B × Z) pedem organizador §T3/§T4 com critério visível e classificação da fonte."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O começo da aula (nucleotídeo, ligação fosfodiéster, dupla hélice) pesa mais que as curiosidades históricas do fim; experimentos históricos só entram no que definem.",
+   "Desnaturação/hibridização, se a aula der, são princípio e precisam da curva real (Tm, hipercromicidade) como figura."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Fontes desta aula: Drive pessoal Biologia Molecular, provas P3 da UC01 e banco com slug biomol-20; cada arquivo lido ou descartado com motivo antes da lista.",
+   "Fronteira com Núcleo interfásico (nebli-1c): cromatina e nucleossomo ficam lá se a aula 20 não os ensinar; combinar antes de montar.",
+   "Passo 5.4 novo: depois de instalar, conferência final do deck vivo com as associadas, gravada em conferencia-final.json, antes do relato."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

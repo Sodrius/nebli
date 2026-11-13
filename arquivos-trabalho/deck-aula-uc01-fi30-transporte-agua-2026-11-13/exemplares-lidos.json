@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "As lâminas da 30 tratam do transporte epitelial no intestino; a água (osmose, aquaporinas, tonicidade, volume celular) vem da apostila, do banco e das questões que a Fisiologia 02 marcou para esta aula.",
+   "Muito do transporte já está na Fisiologia 07 e na UC08; entra associado e o autoral fica com o que é do epitélio e da água.",
+   "Na 30, transcelular × paracelular e a água seguindo o soluto precisam das etapas com o transportador de cada membrana.",
+   "Na 30, o Tab da RVI deve prever o efeito da furosemida pelo NKCC.",
+   "F-03 na revisão de transporte de água: ler a seção de transporte de água nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em transporte de água: varrer as seções AnKing do tema transporte de água (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de transporte de água não ensinou.",
+   "F-05 em transporte de água: ler inteiras as seções AnKing de transporte de água e puxar até os LowYield de mecanismo, definição ou número que a aula de transporte de água ensina.",
+   "F-06 em transporte de água: Tab de transporte de água fica pendente; gates de transporte de água com NEBLI_SEM_TAB=1 e o relato de transporte de água diz que falta o Tab.",
+   "F-07 vale para fi30: cada questão de prova de fi30 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em fi30: Davi usa o Anki, então a gravação de fi30 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Transcelular × paracelular e leaky × tight seguem §T3 com o critério (atravessa a célula ou não; onde no intestino) dito em cada lado.",
+   "O epitélio secretor de NaCl da prova vira §T6 com o esquema de transportadores por membrana."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O princípio é 'a água segue o soluto'; reidratação oral é exemplo, um card rosa.",
+   "Contradições do banco (q-0138) vão para Davi; o card segue a fisiologia."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Questões que outra corrida marcou com 'outra aula: 30' foram trazidas para o banco-questoes.txt desta.",
+   "Berne e Levy cap. 1 é a referência declarada, lido nos Conceitos-chave e em Tonicidade.",
+   "Na 30, cada questão trazida da Fisiologia 02 é teste da revisão.",
+   "Na 30, coeficiente de reflexão e tonicidade com o caso da ureia."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

@@ -1,0 +1,38 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Na UC01 aula sem lâmina não é feita; deck de aula antiga entra suspenso e na ordem das lâminas pela tag NEBLI::ordem.",
+   "Bioquímica de pH: o princípio (Henderson-Hasselbalch, pKa, capacidade tamponante) pesa mais que o exemplo clínico de acidose; clínica fica ≤ 5%.",
+   "Completude reavaliada no fim de cada deck, a cada 3 decks da sessão (conferencia-3-decks.json) e no fim da UC; prioridade pelo peso da aula.",
+   "Na 04, a revisão acrescenta etapas de compensação (quimiorreceptor, ventilação, deslocamento do equilíbrio) na frente, não só no verso.",
+   "Na 04 os cálculos de prova (razão 4:1, pH 7,1, HCO3- 9,4) ficam como raciocínio na frente, conforme a F-07; Tab fica pendente (F-06)."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Card de cálculo ou equação vira relação: a lacuna fica na grandeza que o mecanismo induz (pH = pKa quando ácido e base conjugada são iguais), nunca na conta inteira.",
+   "Sigla nunca sozinha: pKa, Ka e HH precisam de nome ou definição no próprio card ou no verso; verso curto com o porquê."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto é o equilíbrio ácido-base e o tampão como princípio; os sistemas fisiológicos (bicarbonato, fosfato, proteínas) são aplicação do princípio, com peso menor que o núcleo conceitual.",
+   "Cada lâmina de gráfico (curva de titulação) precisa de card próprio, com a figura real da aula."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Fontes amplas com o Drive pessoal primeiro: na pasta pessoal a numeração das aulas de Bioquímica difere da turma; conferir antes de declarar ausente.",
+   "A lista é congelada antes da busca de AnKing; questões do banco de outra aula saem marcadas como outra aula, não como card.",
+   "Depois do gate 12 vem a conferência final do deck vivo com as associadas contra lâminas e lista, registrada em conferencia-final.json.",
+   "Na 04, Tabs gerados por --pendentes só depois de instalar os cards rpe-, para não gerar Tab de card que ainda vai mudar."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

@@ -1,0 +1,38 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Na 23 muitos AnKing de sinapse já têm cópia NEBLI viva em outras aulas (UC07, UC19, UC03, UC08): entram por sh(), nunca como cópia nova.",
+   "Questões de sinalização (PKA, PKC, fosfodiesterase) que caem nas provas de sinapse vão para a aula 24 quando o slide da 23 só introduz a via.",
+   "Na 23 o resumo de veterano P2 trouxe autorreceptores, síntese de ACh e GABA, cainato e depressão por depleção: viram cards, cada um com o mecanismo na frente.",
+   "F-05 na 23: a seção B&B Neurotransmitters deu glutamato excitatório, GABA inibitório e GABA vindo do glutamato; os de doença e fármaco ficaram fora mesmo HY."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Contrastes da aula (elétrica × química, ionotrópico × metabotrópico, espacial × temporal) viram organizador §T3/§T4 em pé, mesmo índice, critério visível por linha.",
+   "Lacuna no termo-processo (potencial de inversão, inibição pré-sináptica) e não no verbo; o verso traz o porquê e o vizinho."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Junção neuromuscular é exemplo do princípio (sinapse química com margem de segurança); entra como um card de princípio, não como bloco de clínica.",
+   "O fim da aula (integração e codificação) retoma 17 e 19: lâminas cobertas por associadas, cards novos só para o que é próprio da sinapse.",
+   "F-07 na 23: questões de bloqueio da junção neuromuscular devem ser resolvíveis pela frente: onde age cada droga e o que a ACh aplicada mostra."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Conferir a linha de resumo do build a cada mudança: um _FIX apontando para card retirado faz o build falhar em silêncio e o plano fica velho.",
+   "Depois de instalado, mudança de plano exige reconciliar (campos, notas novas, retiradas) dentro de escrita(), não reaplicar.",
+   "Correções pós-entrega na 23 entram por reconciliação dentro de escrita(), mantendo os nids instalados; Tab vem pelo gerador do passo 5.3.",
+   "F-06 na 23: os 52 Tabs que faltavam continuam pendentes; nada de gerar em lote até nova ordem."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

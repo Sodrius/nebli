@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Regulação gênica já tem muitos cards na UC03 (Óperon 29, Expressão em eucariotos 46 e 52, RNAs não codificadores 54): associar quase tudo e autorar só o que a aula da UC01 dá de próprio (constitutivos × regulados, temporal × espacial, ferritina).",
+   "As lâminas desta aula vieram em .pptx e o extrator não as reconheceu; converti para PDF e registrei a origem, porque aula com lâmina tem de ser feita."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Lac × Trp é contraste §T3 pelo critério da lâmina 14 (induzível, catabólico × repressível, anabólico), com o efetor que liga ou desliga o repressor visível.",
+   "Situações da q-0109 (glicose, lactose, as duas) pedem organizador §T4 com a condição visível e o estado do óperon na lacuna."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O princípio é que a expressão é controlada em vários níveis, sobretudo na iniciação da transcrição; óperons e cromatina são os dois exemplos centrais, a ferritina é exemplo de controle da tradução.",
+   "Exemplos de gene regulado (β-globina em eritrócitos, mielina, miosina) entram como exemplo do princípio, não como card de doença."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Termos curtos ('lac', 'repressor') geram centenas de falsos achados na busca da UC; filtrar por óperon, indutor e ferritina antes de marcar arquivos.",
+   "A questão do hGH sob o óperon lac só é desta aula na parte da indução; cDNA e vacina recombinante ficam fora por não terem sido dados."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

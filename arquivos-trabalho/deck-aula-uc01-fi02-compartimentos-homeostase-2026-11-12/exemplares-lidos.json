@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Davi quer o deck completo da aula com as fontes decidindo o que entra; na UC01, base do ciclo básico, clínica bem menos (≤ 5% fora de aula clínica) e AnKing só quando serve a um item da aula.",
+   "Aula antiga entra suspensa, na árvore NEBLI::UC01::P1::Fisiologia::NN Aula e na ordem das lâminas; Davi está no Anki: uma janela curta de escrita, nunca a nota em tela."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Autoral é filho de um Modelo elogiado do mesmo tipo (T1 mecanismo, T2 processo, T3 contraste, T4 organizador, T5 fato situado, T6 figura, T7 clínica) e cita trechos literais do modelo e do anti.",
+   "Indução: a frente carrega o mecanismo e a lacuna o nome curto que esse mecanismo induz; negrito só no fragmento que discrimina, verso de 1–3 linhas com o porquê."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto do deck é o título da aula (compartimentos e homeostase), e o começo da aula pesa mais; exemplo do professor é exemplo, não princípio.",
+   "Na E7 a auditoria é nos dois sentidos: cada relação da aula aponta o card que a faz recuperar, e cada card aponta a relação da aula que ensina."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Pipeline v20: fontes amplas pelo nebli.fontes com o Drive pessoal primeiro, busca da aula em todas as provas da UC, depois a lista congelada antes de qualquer busca no AnKing.",
+   "Todo card aponta itens da lista (itens=[…]); autoral leva lacuna registrada; um revisor único grava revisao.json com o hash final do plano antes do apply."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {}
+}

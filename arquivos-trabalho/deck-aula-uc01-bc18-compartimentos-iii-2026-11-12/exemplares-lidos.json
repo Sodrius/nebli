@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "A 18 repete estrutura de proteínas (Bioquímica 08, pista A) e tradução no RE (16): as lâminas ficam marcadas com a aula dona e entram associadas, sem card novo; o combinado com a nebli-8f está registrado.",
+   "Doenças e marcadores da apostila (peptídeo C clínico, pancreatite, doença das células I) ficam fora por não estarem nas lâminas; o que a prova cobra (Q4, Q7, Q8 da P1 2024) entra afirmativa por afirmativa.",
+   "Na 18, endocitose, lisossomo e autofagia precisam das etapas encadeadas nos cards.",
+   "Na 18, o Tab da endocitose mediada por receptor deve prever o efeito de perder a clatrina.",
+   "F-03 na revisão de compartimentos III (endocitose): ler a seção de compartimentos III (endocitose) nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em endocitose: varrer as seções AnKing do tema endocitose (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de endocitose não ensinou.",
+   "F-05 em endocitose: ler inteiras as seções AnKing de endocitose e puxar até os LowYield de mecanismo, definição ou número que a aula de endocitose ensina.",
+   "F-06 em endocitose: Tab de endocitose fica pendente; gates de endocitose com NEBLI_SEM_TAB=1 e o relato de endocitose diz que falta o Tab.",
+   "F-07 vale para bc18: cada questão de prova de bc18 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc18: Davi usa o Anki, então a gravação de bc18 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Hsp70 × Hsp60 e N × O-glicosilação são pares que se confundem: §T3 com o critério visível (momento e local) nos dois lados.",
+   "Processos de etapas (insulina, ERAD) seguem §T2 com o substrato ou o destino na lacuna, nunca o verbo."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto da 18 é o que se faz com a proteína depois da tradução para que ela funcione e saia da célula; insulina e mucina são exemplos que aplicam os princípios.",
+   "O começo (modificações no RE, chaperonas, glicosilação como marca do enovelamento) pesa mais que a parte final de glândulas."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Os recortes de figura agora apagam os créditos vetoriais do slide antes de renderizar, o defeito que mais reprovou a formatação da 14.",
+   "As notas das aulas 03 e 16 entram por sh() com o nid lido do receipt de cada corrida.",
+   "Na 18, cada questão de endocitose do banco é teste da revisão.",
+   "Na 18, conferir as associadas com Bioquímica e Fisiologia antes de criar card."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

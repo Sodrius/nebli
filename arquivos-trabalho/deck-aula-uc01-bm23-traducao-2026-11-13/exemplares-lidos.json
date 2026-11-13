@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Tradução cruza com a UC03 (antibióticos que inibem ribossomo, óperon) e com Biologia Celular (sinal de endereçamento ao RE): associar e não puxar antibiótico, que é clínica de outra aula.",
+   "Modificações pós-traducionais: a aula lista vários tipos; entra o princípio e um card por tipo que a lâmina explica, sem doenças."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Fases da tradução pedem §T2 com os fatores na lacuna (IF, EF-Tu, EF-G, RF) e o que cada um faz visível, mesmo índice por fase.",
+   "Código genético: propriedades (triplete, sem sobreposição, degenerado, sem vírgula) são contraste §T3/§T4 com critério da lâmina 3, não lista de códons."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O núcleo da aula é a fidelidade: a sintetase escolhe o aminoácido e o ribossomo só confere códon-anticódon (q-0307, Chapeville).",
+   "O exercício da tarde da lâmina 38 (processamento da insulina) é da aula 22 e já tem card lá: associar, não repetir."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A tabela do código (lâminas 5 e 6) vem como OCR sujo; conferir códons pelo livro antes de pôr qualquer número em card.",
+   "Exercícios 1 q15–q17 da lista PAE são de tradução: ler peptídeo de um mRNA, degeneração e efeito de mutação de um nucleotídeo."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

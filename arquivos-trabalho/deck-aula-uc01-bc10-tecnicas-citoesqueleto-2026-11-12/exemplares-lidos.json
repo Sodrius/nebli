@@ -1,0 +1,44 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Tudo o que apareceu em prova, apostila ou lâmina da aula 10 vira linha da lista e termina em card próprio ou associado (F-20261112-CLAUDE-11); a apostila NEBLI aprofunda as lâminas, e o que ela traz de clínica (progéria, gota, discinesia ciliar) fica fora por não ter sido dado.",
+   "Ao fim do deck, conferir o deck vivo com as associadas contra lâminas e lista (F-20261112-CLAUDE-12) e registrar em conferencia-final.json; isso vale também para a 03 Membrana já entregue.",
+   "Completude é reavaliada no fim de cada deck, a cada 3 decks da sessão (03, 10 e 14 formam o primeiro trio: conferencia-3-decks.json na corrida da 14) e no fim da UC, com prioridade pelo peso da aula e checklist de formatação e indução.",
+   "Na 10, conferir se técnicas (microscopia, fracionamento) e os três filamentos do citoesqueleto têm o processo de montagem nos cards.",
+   "Na 10, o Tab da instabilidade dinâmica deve ir do GTP-tubulina à catástrofe.",
+   "F-03 na revisão de citoesqueleto: ler a seção de citoesqueleto nos RESUMO_UC01 de veterano ponto a ponto, depois de lâminas e provas, e criar card para cada coisa principal ali.",
+   "F-04 em citoesqueleto: varrer as seções AnKing do tema citoesqueleto (B&B, First Aid, MCAT) e retirar com clinica-uc01 toda doença que a lâmina ou prova de citoesqueleto não ensinou.",
+   "F-05 em citoesqueleto: ler inteiras as seções AnKing de citoesqueleto e puxar até os LowYield de mecanismo, definição ou número que a aula de citoesqueleto ensina.",
+   "F-06 em citoesqueleto: Tab de citoesqueleto fica pendente; gates de citoesqueleto com NEBLI_SEM_TAB=1 e o relato de citoesqueleto diz que falta o Tab.",
+   "F-07 vale para bc10: cada questão de prova de bc10 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
+   "F-08 em bc10: Davi usa o Anki, então a gravação de bc10 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Citoesqueleto tem muito par que se confunde (cinesina × dineína, GTP na tubulina × ATP na actina, lamelipódio × filopódio, miosina I × II): esses seguem §T3 com o critério visível nos dois lados e o mesmo índice, para não acertar por oposição.",
+   "Os três filamentos e os tipos de filamento intermediário são conjunto que a fonte enumera (tabela da lâmina 28): organizador §T4 em pé, com o critério concreto por linha e no máximo 4 lacunas por índice, dividido em c1/c2."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O assunto é o título: ferramentas da biologia celular e citoesqueleto; faloidina, GFP, epidermólise e taxol são exemplos que ilustram princípios (sonda por afinidade, gene repórter, resistência mecânica, dinâmica do fuso).",
+   "O começo de cada parte pesa mais: estrutura e dinâmica de cada filamento antes de doença e droga; lâmina só de figura (axonema, sarcômero, migração) também precisa de card."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Lista congelada antes de qualquer busca: 72 lâminas, a Q6 de V/F de 2024 afirmativa por afirmativa, o resumo dos veteranos, a apostila e as questões do cap. 17 do Alberts; nada some depois.",
+   "AnKing só quando aponta item da lista; autoral com lacuna registrada e modelo do tipo; um revisor Sonnet, revisao.json com plan_hash_final, gates sem Anki antes do apply e o gate 12 depois.",
+   "Na 10, cada questão de técnica do banco tem de ser resolvível pelos cards.",
+   "Na 10, motores (cinesina, dineína, miosina) precisam do sentido do movimento na frente."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-08",
+ "guias_aprendizados": {},
+ "leitura_sha256": {
+  "MEMORY.md": "760f83985242d01c74d3515cdf2b60aad07736ba873a02ad2861685e85eeb695",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

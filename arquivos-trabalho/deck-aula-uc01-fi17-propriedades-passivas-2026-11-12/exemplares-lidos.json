@@ -1,0 +1,39 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Aula de física da membrana: o deck mede-se por quantos processos (carga do capacitor, vazamento por Rm, decaimento com a distância) Davi reconstrói, não por HY do AnKing, que quase não cobre esta aula.",
+   "Mielina aparece em quase toda prova da aula 17, mas a condução saltatória com canais nos nós é da aula 19: aqui entra só o efeito passivo (Rm maior, C menor), o resto fica para a 19.",
+   "Conferência final (F-12): depois de instalar, ler o deck vivo com as associadas contra lâminas e lista e registrar em conferencia-final.json; a cada 3 decks, conferencia-3-decks.json na última corrida.",
+   "Revisão pós-entrega (F-13/11-01, 03): comparar o deck vivo com lâmina, prova e resumo de veterano, nessa ordem; processo com etapas e porquê na frente, não só no verso.",
+   "F-05 na 17: a seção do SketchyPhysiology de fisiologia celular não tem card de cabo/capacitância além dos de mielina já associados; autorais seguem justificados."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Contraste por critério comum (§T3) serve para Rm maior × Rm menor e diâmetro maior × menor: os dois lados na mesma frente, critério visível, mesma lacuna de índice.",
+   "Para equação (λ = √(Rm/Ri), τ = RmC) a lacuna fica no termo que o mecanismo induz, e o verso diz o porquê físico (vazamento, carga a acumular), sem símbolo sem nome."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "A aula tem dois blocos de princípio declarados pelo próprio slide (Excitação da membrana; Propagação da excitação): os dois pesam igual, e as lâminas t=0…t=5 são um só processo, não seis cards.",
+   "Gabarito de banco errado (q-0084 diz que a mielina aumenta a resistência axial) não vira card: segue a física da aula e vai para Perguntas.",
+   "F-07 na 17: a conta das 41 sinapses (q-0067, Cassola) precisa estar na frente como raciocínio, não só a fórmula de λ no verso."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Busca da UC com termos curtos (Rm, diâmetro) acha a UC inteira: refazer a leitura dirigida com expressões da aula e marcar cada arquivo com motivo concreto.",
+   "Referência da aula: Berne e Levy cap. 5 (condução eletrotônica) está no cache da UC; extrair só as páginas da seção para a corrida.",
+   "Passo 5.3 novo: o executor gera os Tabs da aula com nebli.explicacoes --pendentes (grande profundidade) e lê card+Tab antes dos gates.",
+   "F-06 na 17: Tabs ficam pendentes por decisão de Davi; gates com NEBLI_SEM_TAB=1 e o relato diz que faltam os Tabs."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "leitura_sha256": {
+  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
+  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}
