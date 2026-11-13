@@ -1766,3 +1766,11 @@ Davi, literal (13/11):
 
 Aplicação: regra reescrita no MEMORY §8 (“Revisão dos decks já entregues antes do próximo”). Cada sessão para de abrir aula nova e revisa, um a um, os decks que entregou: (1) gates v20 com Anki 16/16 (inclui Tab); (2) auditoria de completude independente contra TODAS as fontes da corrida (lâmina por lâmina e a fala, cada questão de prova/exercício com gabarito, cada ponto de apostila/resumo/livro), procurando item faltando, card raso (relação só no verso, tema citado sem o processo) e “o que um examinador ainda pediria?”; (3) cards novos ou corrigidos pela nebli.delta/escrita, nova formatação final, gates de novo; (4) registro em `revisao-pos-entrega.json` na corrida. Só depois de todos revisados volta a fila. Avisado a todas as sessões.
 
+
+## F-20261113-CLAUDE-02 — todos os Tabs novos com grande profundidade; subir um nível no pipeline
+
+Davi, literal (13/11):
+
+> roda tods os tabs novos com grande profundidade, coloca no pipelien para subir um nível da explicação dos tabs
+
+Aplicação: (1) gerados os Tabs dos 731 cards NEBLI sem Tab (decks UC01 entregues em 12–13/11 e UC19 01–03), com `--pendentes`, preservando os existentes. (2) `config/explicacao-tab.md` ganhou o nível acima do de 12/11: fundamento pelo nível de baixo, cadeia causal sem saltos (com a relação quantitativa quando houver), previsão dedutível e passagem ao nível seguinte de organização, tudo conferível em livro do ciclo básico; profundidade pelos elos, não por palavras. (3) Gerador em Opus, lotes de 10 (`nebli/explicacoes.py`, `--modelo` para trocar). (4) Pipeline: o executor gera os Tabs da aula no passo 5.3 e lê a sequência card+Tab; o “Codex gera depois” foi revogado (MEMORY §8, CLAUDE.md, GUIA-EXPLICACOES-TAB). Numerada -02 porque nebli-34 registrou -01 no mesmo dia.

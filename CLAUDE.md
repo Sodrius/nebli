@@ -6,7 +6,7 @@
 
 ## Pedido curto
 
-“Faz a aula X”, “continua”, `/deck-aula X` ou só o nome da aula = pipeline inteiro até o deck instalado (sem Tab; o Codex gera depois) e relatado (MEMORY §8), sem plano para aprovar, sem parar no meio. Aulas em sequência até Davi pedir para parar; feedback que chegar vale para o deck seguinte. **Fila atual:** UC01 inteira (plano `flashcards/projeto/PLANO-GERACAO-UC01-UC02-2026-11-12.md`).
+“Faz a aula X”, “continua”, `/deck-aula X` ou só o nome da aula = pipeline inteiro até o deck instalado (com os Tabs da aula, no padrão de grande profundidade) e relatado (MEMORY §8), sem plano para aprovar, sem parar no meio. Aulas em sequência até Davi pedir para parar; feedback que chegar vale para o deck seguinte. **Fila atual:** UC01 inteira (plano `flashcards/projeto/PLANO-GERACAO-UC01-UC02-2026-11-12.md`).
 
 ## Limites que não mudam
 

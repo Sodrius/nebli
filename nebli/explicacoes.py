@@ -51,8 +51,8 @@ from nebli.rotulos import canonical
 
 ROOT = Path(__file__).resolve().parents[1]
 STYLE = ROOT / "config" / "explicacao-tab.md"
-BATCH = 25
-MODEL = "sonnet"
+BATCH = 10  # F-20261113-CLAUDE-02: lotes menores, mais atenção por card
+MODEL = "opus"  # F-20261113-CLAUDE-02: grande profundidade
 NOISE = ("Reveal Next", "Toggle All")
 
 
@@ -284,7 +284,7 @@ def drop_empty_link(text):
 
 
 def generate(call, query, limit=None, redo=False, simulate=False, db=None, backend="auto",
-             workers=1, batch_size=BATCH, pending_only=False):
+             workers=1, batch_size=BATCH, pending_only=False, redo_since=None):
     db = db or open_store()
     system = STYLE.read_text(encoding="utf-8")
     version = style_version(system)
@@ -309,21 +309,42 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
                "falta e use o terceiro parágrafo para aprofundar a versão cientificamente rigorosa, como "
                "no exemplo positivo de Emax versus Vmax. Use 'revisar' apenas quando não for possível "
                "identificar com segurança nem o assunto ou o alvo que deveria ser explicado.")
-    have = {cid: (h, style, status) for cid, h, style, status in
-            db.execute("select card_id, hash, estilo, status from explicacoes")}
+    have = {cid: (h, style, status, stamp) for cid, h, style, status, stamp in
+            db.execute("select card_id, hash, estilo, status, gerado_em from explicacoes")}
     todo = []
     cards = collect(call, query, limit)
+    # Regeneração completa: evitar milhares de consultas HTTP individuais.
+    # As referências continuam sendo cards reais estudados, deste recorte.
+    note_ids = sorted({c['note'] for c in cards})
+    notes_by_id = {}
+    for start in range(0, len(note_ids), 500):
+        notes_by_id.update({n['noteId']: n for n in call('notesInfo', notes=note_ids[start:start+500]) if n})
+    cards_by_id = {c['cardId']: c for c in cards}
+    studied = [(c['cardId'], c['note'], card_text(c)[1].casefold()) for c in cards if c.get('reps', 0) > 0]
+    def payload_call(action, **params):
+        if action == 'notesInfo':
+            return [notes_by_id.get(n) for n in params['notes']]
+        if action == 'cardsInfo':
+            return [cards_by_id[n] for n in params['cards'] if n in cards_by_id]
+        if action == 'findCards':
+            match = re.search(r'prop:reps>0 "(.*?)" -nid:(\d+)', params['query'], re.S)
+            if match:
+                term, excluded = match.group(1).casefold(), int(match.group(2))
+                return [cid for cid, nid, text in studied if nid != excluded and term in text][:4]
+        raise ValueError(f'consulta não prevista na preparação do Tab: {action}')
     from nebli.contexto_tab import index as contexto_index
     contexto = contexto_index()
     print(f"Conferindo {len(cards)} cards e explicações já salvas…", flush=True)
     for index, card in enumerate(cards, 1):
         ordered = [f["value"] for f in sorted(card["fields"].values(), key=lambda f: f["order"])]
         saved = have.get(card["cardId"])
+        if redo_since and saved and (saved[3] or '') >= redo_since and saved[:2] == (card_hash(ordered, card['ord']), version) and saved[2] == 'ok':
+            continue
         if pending_only and saved and saved[0] == card_hash(ordered, card["ord"]) and saved[2] == "ok":
             continue
-        if not redo and saved and saved[:2] == (card_hash(ordered, card["ord"]), version) and not str(saved[2]).startswith("revisar"):
+        if not redo and not redo_since and saved and saved[:2] == (card_hash(ordered, card["ord"]), version) and not str(saved[2]).startswith("revisar"):
             continue
-        todo.append(item(call, card, contexto=contexto))
+        todo.append(item(payload_call, card, contexto=contexto))
         if len(todo) % 50 == 0:
             print(f"  contexto preparado: {index}/{len(cards)}", flush=True)
     print(f"{len(todo)} cards a explicar (estilo {version}).", flush=True)
@@ -535,8 +556,10 @@ def main():
     gen.add_argument("busca")
     gen.add_argument("--limite", type=int)
     gen.add_argument("--refazer", action="store_true")
+    gen.add_argument("--refazer-desde", help="retoma regeneração: preserva somente Tabs válidos gerados desde esta data ISO")
     gen.add_argument("--simular", action="store_true")
     gen.add_argument("--backend", choices=("auto", "claude", "codex"), default="auto")
+    gen.add_argument("--modelo", default=None, help="modelo do Claude (padrão: %s)" % MODEL)
     gen.add_argument("--workers", type=int, default=1)
     gen.add_argument("--lote", type=int, default=BATCH)
     gen.add_argument("--pendentes", action="store_true", help="gera apenas ausentes, alterados ou marcados revisar; preserva estilo antigo válido")
@@ -551,8 +574,10 @@ def main():
     if args.cmd == "instalar":
         install()
     elif args.cmd == "gerar":
-        generate(Anki(), args.busca, args.limite, args.refazer, args.simular,
-                 backend=args.backend, workers=args.workers, batch_size=args.lote,
+        if args.modelo:
+            globals()["MODEL"] = args.modelo
+        generate(Anki(), args.busca, args.limite, args.refazer or bool(args.refazer_desde), args.simular,
+                 backend=args.backend, workers=args.workers, batch_size=args.lote, redo_since=args.refazer_desde,
                  pending_only=args.pendentes)
     elif args.cmd == "mostrar":
         show(args.ids)
