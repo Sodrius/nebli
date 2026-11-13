@@ -1784,3 +1784,11 @@ Davi, literal (13/11):
 
 Aplicação: complementa a F-20261113-CLAUDE-01 (MEMORY §8, “Revisão dos decks já entregues”). A auditoria de completude de cada deck passa pelas três fontes prioritárias, nesta ordem e por inteiro: (1) lâminas, uma a uma; (2) provas e banco, questão a questão, com o gabarito (o deck tem de deixar resolver cada uma); (3) resumos de veteranos da UC, ponto a ponto da seção da aula. Depois apostila, livro e lista. Aprofundar = cada processo principal com as etapas e o porquê na frente dos cards (não só o nome), e card para cada coisa principal que essas três fontes trazem. Registro por fonte em `revisao-pos-entrega.json` (lâminas, provas, resumos: coberto/criado/raso corrigido). Avisado a todas as sessões.
 
+## F-20261113-CLAUDE-04 — procurar bem o AnKing do tema; excesso de clínica na UC01; ajustar em tudo
+
+Davi, literal (13/11):
+
+> também sinto que tá faltando procurar bem o anking para card do tema e que tá com excesso de clínica na uc01, ajusta isso em tudo
+
+Aplicação: MEMORY §4 e §2 reescritos. (1) Busca AnKing do TEMA da aula, não só por palavra de item: percorrer as seções do recurso que cobrem o tema (First Aid/B&B/Pathoma/MCAT da bioquímica, fisiologia ou biologia celular correspondente) com `nebli.semantica secoes|buscar` e palavra-chave com sinônimos, ler os candidatos e puxar todo card de MECANISMO/base que serve a um item da aula; autoral só depois de provar que o AnKing não tem. (2) UC01 é ciclo básico de fundamentos: clínica fica quase zero (doença só se a lâmina/prova da aula a ensina, e mesmo assim como mecanismo); antídoto, tratamento, sinal clínico, causa de morte, epidemiologia, diagnóstico e associação de doença que a aula não deu saem (retirar sem apagar: suspender com `NEBLI::retirado::clinica-uc01`). Vale para todos os decks UC01 já feitos (revisão pós-entrega) e os próximos. Avisado a todas as sessões.
+
