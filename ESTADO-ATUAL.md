@@ -25,8 +25,9 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 | Executor | Trabalho | Estado |
 |---|---|---|
-| Claude (nebli-34) | **UC01 Pista B · 07 e 15** | ENTREGUES 12/11 (suspensos). Próxima da pista B: 17 Propriedades passivas (livre). Pista A livre; pista C com outra sessão. |
+| Claude (nebli-34) | **UC01 Pista B · 07 e 15** | ENTREGUES 12/11 (suspensos). Pista B segue com nebli-b2 (17, 19, 23). Pista A livre; pista C com outra sessão. |
 | Claude (pista A) | **Com Claude: UC01 Pista A · 04 pH e tampões → 05 Estrutura de lipídeos → 06 Aminoácidos** | em andamento 12/11 (uma de cada vez, em sequência) |
+| Claude (pista B, nebli-b2) | **Com Claude: UC01 Pista B · 17 Propriedades passivas → 19 Potencial de ação → 23 Transmissão sináptica** | em andamento 12/11 (uma de cada vez, em sequência) |
 | Claude (pista C, nebli-1c) | **UC01 Pista C · 10 Técnicas e citoesqueleto → 14 Compartimentos I → 16 Compartimentos II** (nesta ordem; 03 entregue) | **Com Claude (12/11)**: 10 em andamento; 14 e 16 reivindicadas. 03: entregue, bandeiras gravadas 60/60. |
 | Claude (nebli-34) | **UC01 Pista B · 02 Compartimentos e homeostase** (`arquivos-trabalho/deck-aula-uc01-fi02-compartimentos-homeostase-2026-11-12`) | **ENTREGUE e parado (Davi).** 15/16 gates v20 (falta só Tab, Codex).  |
 | Claude (nebli-34) | Reforma v20 do pipeline | aplicada 12/11 (ver Retomar aqui) |
