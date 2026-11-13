@@ -144,6 +144,50 @@ for _c in CARDS:
         _c["text"], _c["extra"] = CORRECOES[_c["key"]]
         _c["cores"] = {}
 
+# Revisão pós-entrega (F-20261113-CLAUDE-01/03/04/05): auditoria de completude independente
+RPE_ = "revisão pós-entrega: " + LAC_ + ". Busca de 13/11 por significado em todos os acervos (u1u2u5, branch, lariat, onepol, jacob, utr, capfunc, rnapol, spacing, caat-gc, rhoind-ordem, tfiid, nucleo-vantagem, monocistronic) e seções First Aid/B&B/Bootcamp/OME de transcrição e processamento: nenhum card diz esta relação"
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+CARDS += [
+ sh(1791664580289, 'azul', A_, 'mRNA bacteriano policistrônico', 27, "nota NEBLI viva (Biologia Molecular 20/24): contraste com o mRNA maduro monocistrônico da lâmina 27; resumo P3 §2.1", itens=['L27', 'L2']),
+ au('rpe-monocistronico', 'A mature <b>eukaryotic mRNA</b> carries the code for a single protein, so it is called {{c1::monocistronic}}', 'A-aula', A_, 'mRNA maduro monocistrônico', 27, "lâmina 27; q-0110, q-0306; resumo P3 §2.1",
+    extra='Bacterial mRNAs are often polycistronic, one mRNA for several proteins.<br>Their genes are continuous, so there is nothing to splice.', itens=['L27', 'Q0110', 'Q0306', 'E7-1'], lacuna=RPE_),
+ ak('rpe-utr', 1467833390571, 'A-aula', A_, 'UTR 5\' e 3\'', 28, "lâmina 28 (figura com 5' e 3' UTR no gene e no mRNA maduro); q-0110, q-0306; Exercícios 7 q1", itens=['L28', 'Q0110', 'Q0306', 'E7-1'],
+    extra_add='The mature mRNA keeps both UTRs around its coding region, between the cap and the poly(A) tail.'),
+ au('rpe-uma-pol', '<b>Bacteria</b> make all their RNAs with a single RNA polymerase of about 500 kDa, whereas eukaryotes use {{c1::three}}', 'A-aula', A_, 'uma RNA pol × três', 7, "lâmina 7",
+    extra='In eukaryotes, pol I makes rRNA, pol II makes mRNA and pol III makes tRNA.<br>The bacterial enzyme changes its σ subunit instead.', itens=['L7'], lacuna=RPE_),
+ au('rpe-jacob-monod', 'As Jacob and Monod predicted in 1961, <b>mRNA</b> has a base composition that mirrors the {{c1::DNA}} and associates with {{c2::ribosomes}} to be read', 'R-detalhe', A_, 'propriedades previstas do mRNA', 6, "lâmina 6",
+    extra='They also predicted varied sizes and fast synthesis and breakdown.<br>A short life lets the cell change its proteins quickly.', itens=['L6'], lacuna=RPE_),
+ ak('rpe-le-3-5', 1467771862566, 'A-aula', A_, 'DNA e RNA pol leem 3\'→5\'', 10, "q-0108 b (sentido de síntese das duas polimerases); lâmina 10", itens=['Q0108', 'R5', 'L10']),
+ ak('rpe-baixa-fidelidade', 1467771938275, 'A-aula', A_, 'RNA de baixa fidelidade × DNA', 20, "q-0108 b (correção de erros: RNA pol × DNA pol); lâmina 20", itens=['Q0108', 'L20', 'R5']),
+ au('rpe-espacamento', 'In a strong <b>bacterial promoter</b>, the −35 and −10 boxes are separated by about {{c1::17}} base pairs', 'R-detalhe', A_, 'espaçamento ideal −35/−10', 15, "Exercícios 6 q1; lâmina 15",
+    extra='Closeness to the consensus and this spacing both let σ bind well, so transcription starts more often.', itens=['E6-1', 'L15'], lacuna=RPE_,
+    duplicacao_ok="ganho: 17 pb de espaçamento entre as caixas (Exercícios 6 q1); o 17 do ciclo é a bolha aberta, outro fato"),
+ au('rpe-tata-funcao', 'In a <b>eukaryotic promoter</b>, the box that fixes where transcription starts is the {{c1::TATA}} box, while the upstream CAAT and GC boxes are <u>activating</u> sequences', 'A-aula', A_, 'TATA posiciona, CAAT e GC ativam', 14, "lâminas 13 e 14; Exercícios 6 q4",
+    extra='The TATA box lies about 25 base pairs before the start site.<br>CAAT and GC boxes raise how often RNA polymerase II begins there.', itens=['L13', 'L14', 'E6-4'], lacuna=RPE_,
+    duplicacao_ok="ganho: função de cada caixa (posição do início × ativação); o card do AnKing só lista as caixas"),
+ au('rpe-iniciacao-euk', ORGD('<b>Eukaryotic transcription start</b>, in order:<br><br>- binds the TATA box first: {{c1::transcription factor IID}}<br>- the other general transcription factors assemble<br>- the enzyme joins last and makes the RNA: {{c1::RNA polymerase II}}'), 'A-aula', A_, 'iniciação eucariótica em ordem', 12, "Exercícios 6 q4; lâminas 12 a 14",
+    extra='Transcription factor IID grips the TATA box through its TATA-binding protein.<br>Pol II cannot find the promoter alone, so these factors do what σ does in bacteria.', itens=['E6-4', 'L12', 'L13'], organizador=True, lacuna=RPE_,
+    duplicacao_ok="ganho: ordem da montagem na lâmina 12 e Exercícios 6 q4; os cards do promotor não pedem a sequência"),
+ au('rpe-rho-indep-ordem', ORGD('<b>Rho-independent termination</b>, in order:<br><br>- the new RNA folds into a GC-rich {{c1::hairpin}} and the polymerase pauses<br>- the weak A-U pairs behind it let the RNA-DNA {{c1::hybrid}} fall apart<br>- the RNA and the polymerase are released and the DNA helix re-forms'), 'A-aula', A_, 'terminação rho-independente em ordem', 23, "lâminas 23 a 25; Exercícios 6 q6",
+    extra='No protein is needed: the RNA sequence alone stops transcription.<br>In rho-dependent termination, rho uses ATP to reach the paused polymerase.', itens=['L23', 'L22', 'E6-6'], organizador=True, lacuna=RPE_,
+    duplicacao_ok="ganho: a cadeia causal da terminação em ordem; os avulsos só nomeiam o grampo e o trecho A-U"),
+ au('rpe-cap-polya-funcao', 'Both the <b>5\' cap</b> and the <b>poly(A) tail</b> shield the mRNA ends from {{c1::exonucleases}}, so the mRNA lasts longer in the cytoplasm', 'V-prova', A_, 'para que servem cap e poli(A)', 29, "lâminas 29 e 32; Exercícios 7 q2; q-0317; mapa mental",
+    extra='Both also help export from the nucleus and the start of translation.<br>Without them, the mRNA is quickly degraded.', itens=['L29', 'L32', 'E7-2', 'Q0317', 'MM1'], lacuna=RPE_),
+ au('rpe-snrnp-sitios', ORGD('<b>Spliceosome snRNPs</b> by where they bind:<br><br>- the 5\' splice site: {{c1::U1}}<br>- the branch point: {{c1::U2}}<br>- the 3\' splice site: {{c1::U5}}'), 'A-aula', A_, 'U1, U2 e U5 em seus sítios', 40, "lâminas 37 e 40; Alberts cap. 6",
+    extra='Bound together, they bring the two ends of the intron close so the exons can be joined.<br>snRNP = small nuclear ribonucleoprotein.<br><br>' + IMG(37), itens=['L40', 'L37', 'BL1'], organizador=True, lacuna=RPE_,
+    duplicacao_ok="ganho: os três pares snRNP-sítio da lâmina 40; o card do splicing em ordem entrega U1 e U2 na frente"),
+ au('rpe-ramificacao', 'The <b>branch point</b> adenosine of an intron lies {{c1::18 to 40}} nucleotides upstream of the <u>3\' splice site</u>', 'A-aula', A_, 'distância do ponto de ramificação', 36, "lâmina 36",
+    extra='This adenosine attacks the 5\' end of the intron and closes the lariat.<br>Without the branch point, splicing cannot happen.', itens=['L36', 'L39'], lacuna=RPE_),
+ au('rpe-laco-destino', 'After splicing, the released <b>lariat</b> is short-lived: its {{c1::2\'-5\'}} branch bond is cut and the intron is degraded in the nucleus', 'A-aula', A_, 'destino do laço', 39, "lâmina 39; q-0317",
+    extra='Opening the branch turns the intron into a linear RNA that nucleases digest.<br>Only the joined exons go on to the cytoplasm.', itens=['L39', 'Q0317'], lacuna=RPE_,
+    duplicacao_ok="ganho: o destino do laço (lâmina 39); o card do ponto de ramificação só cita a ligação"),
+]
+REESCRITA_MOTIVOS.update({k: {"Extra": _MOT} for k in ("rpe-le-3-5", "rpe-baixa-fidelidade")})
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original"} for k in ("rpe-utr",)})
+
+_FIG_RPE = {"rpe-tata-funcao": 14, "rpe-espacamento": 15}
+for _c in CARDS:
+    if _c["key"] in _FIG_RPE: _c["extra"] = _c.get("extra", "") + "<br><br>" + IMG(_FIG_RPE[_c["key"]])
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -156,4 +200,6 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
 ESCOPO = {"objetivo": "como o DNA é lido em RNA e o RNA é processado", "centrais": [["transcrição","regulacao","reacao","fita-molde","fita-codificadora"],["RNA pol","subunidades"],["início","ciclo","fases"],["terminação","terminacao"],["processamento","gene-mrna","processamento","cap5","polya"],["splicing","gu-ag","splicing-ordem","alternativo"]], "exemplos": [], "outras_aulas": ["DNA recombinante (q-0354)", "23 Tradução (cap e ribossomo)"]}
+ESCOPO["centrais"].append(["revisão pós-entrega", "rpe-cap-polya-funcao"])
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+REESCRITA_MOTIVOS["sh-1791664580289"] = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}

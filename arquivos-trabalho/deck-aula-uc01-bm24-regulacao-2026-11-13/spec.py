@@ -91,6 +91,40 @@ for _c in CARDS:
         _c["text"], _c["extra"] = CORRECOES[_c["key"]]
         _c["cores"] = {}
 
+# Revisão pós-entrega (F-20261113-CLAUDE-01/03/04/05): auditoria de completude independente
+RPE_ = "revisão pós-entrega: " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+CARDS += [
+ sh(1791664585971, 'azul', A_, 'glicose alta sem lactose: nada', 14, "revisão pós-entrega: q-0305 e q-0109, situação só glicose (NEBLI UC03 29, AnKing 1467772044746)", itens=['Q0109', 'Q0305']),
+ sh(1791664585345, 'azul', A_, 'expressão basal deixa entrar a primeira lactose', 9, "revisão pós-entrega: lâmina 9; q-0305 (NEBLI UC03 29)", itens=['L9', 'Q0305']),
+ sh(1791664588070, 'azul', A_, 'CAP recruta a RNA polimerase ao promotor fraco', 14, "revisão pós-entrega: Alberts cap. 7; q-0305 (NEBLI UC03 29)", itens=['BL1', 'Q0109']),
+ au('rpe-diauxia', 'In a medium with <b>glucose and lactose</b>, E. coli uses the glucose first and switches on the lac operon only after it runs out, a two-phase growth called {{c1::diauxic}} growth', 'A-aula', A_, 'crescimento diáuxico', 14, "q-0305 (explicação); lâminas 14 e 15",
+    extra='While glucose lasts, cAMP stays low and CAP cannot help RNA polymerase.<br>When glucose runs out, cAMP rises and lac turns on after a short lag.', itens=['Q0305', 'Q0109'], lacuna=RPE_),
+ au('rpe-ordem-lac', ORGD('<b>lac operon</b> in the order RNA polymerase reads it, 5\'→3\':<br><br>- after the promoter: the operator<br>- first structural gene: {{c1::lacZ}}<br>- second structural gene: {{c1::lacY}}<br>- third structural gene: {{c1::lacA}}'), 'A-aula', A_, 'ordem e sentido do óperon lac', 7, "lâmina 7; q-0305",
+    extra='The operator overlaps the promoter, so a bound repressor stops the polymerase before lacZ.<br>lacI lies upstream, outside the operon, with its own promoter.', itens=['L7', 'Q0305'], organizador=True, lacuna=RPE_,
+    duplicacao_ok='ganho: a q-0305 pede a ordem e o sentido; os cards de lacZ, lacY e lacA cobram o produto de cada gene'),
+ au('rpe-lac-trp', ORGD('<b>Lac × trp</b>, what the small molecule does to its repressor:<br><br>- allolactose on the lac repressor: {{c1::inactivates}}<br>- tryptophan on the trp repressor: {{c1::activates}}'), 'V-pilar', A_, 'lógica oposta lac × trp', 14, "gabarito P3 bioquímica v2 p3; q-0318; lâmina 14",
+    extra='Lac is inducible: its enzymes break down lactose, so the sugar turns them on.<br>Trp is repressible: its enzymes make tryptophan, so the product turns them off.', itens=['R1', 'Q0318', 'L14', 'R2'], organizador=True, lacuna=RPE_,
+    duplicacao_ok='ganho: comparação lado a lado que o gabarito da P3 cobra; os avulsos tratam lac e trp separados'),
+ au('rpe-trp-baixo', 'When <b>tryptophan</b> is scarce, the trp repressor protein alone, called the {{c1::aporepressor}}, cannot bind the operator, so the synthesis enzymes are made', 'A-aula', A_, 'triptofano baixo: aporrepressor', 13, "lâminas 12 e 13",
+    extra='Tryptophan is the co-repressor: only the repressor carrying it fits the operator.<br><br>' + IMG(12), itens=['L12', 'L13'], lacuna=RPE_),
+ au('rpe-ferro-alto', 'When cellular <b>iron</b> rises, iron binds the IRE-binding protein, which lets go of its target mRNA, and translation of {{c1::ferritin}} increases', 'A-aula', A_, 'ferro alto: ferritina traduzida', 21, "lâmina 21; Alberts cap. 7",
+    extra='Ferritin stores iron, so the cell makes more of it when iron is plentiful.<br>IRE = iron-responsive element, a hairpin near the 5\' end of the mRNA.', itens=['L21', 'BL3'], lacuna=RPE_),
+ au('rpe-iptg-clone', 'Bacteria carrying a <b>human gene</b> cloned after the lac promoter and operator are switched on by adding lactose or the analog {{c1::IPTG}}', 'A-aula', A_, 'induzir gene clonado sob a região lac', 15, "P2 2008 q5 c; caderno P1 p51",
+    extra='Both inactivate the lac repressor, so RNA polymerase reads the cloned gene.<br>IPTG (isopropyl thiogalactoside) is not broken down by β-galactosidase, so the inducer level stays constant.', itens=['P1', 'P3'], lacuna=RPE_),
+ sh(1791664577626, 'azul', A_, 'estabilidade do mRNA como nível', 4, "revisão pós-entrega: lâmina 4; q-0309 (NEBLI UC03 29)", itens=['L4', 'Q0309']),
+ au('rpe-estado-estavel', 'A protein is made and destroyed all the time, so its <b>concentration</b> is a {{c1::steady state}} that the cell can shift by changing how long the mRNA or the protein lasts', 'A-aula', A_, 'concentração em equilíbrio: síntese × degradação', 4, "lâmina 4; q-0309",
+    extra='So mRNA stability and protein degradation are control levels too, not only transcription.<br>Faster degradation lowers the level even if synthesis does not change.', itens=['L4', 'Q0309'], lacuna=RPE_),
+ sh(1791664577501, 'azul', A_, 'bactérias regulam na iniciação da transcrição', 15, "revisão pós-entrega: q-0309, comparação com procariotos; lâmina 15 (NEBLI UC03 29)", itens=['Q0309', 'L15']),
+ au('rpe-sem-nucleo', 'Bacteria can rely almost only on <b>transcription</b> control because, lacking a {{c1::nucleus}}, their ribosomes translate the mRNA while it is still being made', 'A-aula', A_, 'procariotos regulam na transcrição: sem núcleo', 15, "q-0309; lâminas 15 e 17",
+    extra='Eukaryotes gain extra control points, such as processing and export, because the nuclear envelope separates the two steps.', itens=['Q0309', 'L15', 'L17'], lacuna=RPE_),
+ sh(1792240377169, 'azul', A_, 'hormônio ligado ao receptor: dímero', 20, "revisão pós-entrega: lâmina 20, receptor nuclear com ligante (NEBLI UC03 Bioquímica 10, AnKing 1461867864150)", itens=['L20']),
+ au('rpe-receptor-coativador', 'Once a <b>steroid hormone</b> binds its nuclear receptor, the receptor sits on DNA and recruits {{c1::coactivators}}, which switch the target gene on', 'A-aula', A_, 'receptor com ligante recruta coativadores', 20, "lâmina 20; Alberts cap. 7",
+    extra='Without the hormone the receptor stays inactive, so the gene responds only while the hormone is present.<br>Coactivators do not bind DNA themselves but loosen chromatin and help assemble the machinery.', itens=['L20', 'BL2'], lacuna=RPE_),
+ sh(1792786395783, 'rosa', A_, 'atenuação do trp (um card, pelo gabarito q-0318)', 13, "revisão pós-entrega: gabarito q-0318 (atenuação como segundo nível do trp; não está nas lâminas) (NEBLI UC03 54)", itens=['Q0318']),
+]
+REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado" and c["key"] not in REESCRITA_MOTIVOS})
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -102,5 +136,5 @@ for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "como a célula controla quando e onde cada gene é expresso", "centrais": [["princípio","temporal-espacial","niveis","iniciacao"],["óperons","lac-partes"],["tradução","ferritina"]], "exemplos": [], "outras_aulas": ["DNA recombinante (P2 2008 q5 a, b, d)", "22 Transcrição (Exercícios 7 q5)"]}
+ESCOPO = {"objetivo": "como a célula controla quando e onde cada gene é expresso", "centrais": [["princípio","temporal-espacial","niveis","iniciacao"],["óperons","lac-partes"],["tradução","ferritina"],["revisão pós-entrega","rpe-lac-trp"]], "exemplos": [], "outras_aulas": ["DNA recombinante (P2 2008 q5 a, b, d)", "22 Transcrição (Exercícios 7 q5)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

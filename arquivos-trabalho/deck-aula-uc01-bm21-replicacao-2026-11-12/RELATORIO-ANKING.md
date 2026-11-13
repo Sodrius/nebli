@@ -34,6 +34,32 @@ Sem alteração nos campos de conteúdo.
 
 Sem alteração nos campos de conteúdo.
 
+## rpe-topo1 — fonte 1509287492122
+
+**Extra** — revisão pós-entrega: figura da lâmina 25 acrescentada ao Extra sem apagar o original (item visual)
+
+Antes:
+```html
+<div>Relieves <u>negative</u> supercoiling</div>
+```
+Depois:
+```html
+<div>Relieves <u>negative</u> supercoiling</div><br><br><img src="bm21-s25.png" style="width:100%;max-width:700px;height:auto">
+```
+
+## rpe-topo2 — fonte 1509287387245
+
+**Extra** — revisão pós-entrega: figura da lâmina 25 acrescentada ao Extra sem apagar o original (item visual)
+
+Antes:
+```html
+vs. <b>topoisomerase I</b> induces breaks in single strands of DNA
+```
+Depois:
+```html
+vs. <b>topoisomerase I</b> induces breaks in single strands of DNA<br><br><img src="bm21-s25.png" style="width:100%;max-width:700px;height:auto">
+```
+
 ## sh-1792695024015 — fonte 1467771853847
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera

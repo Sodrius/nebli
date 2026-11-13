@@ -121,6 +121,68 @@ for _c in CARDS:
         _c["text"], _c["extra"] = CORRECOES[_c["key"]]
         _c["cores"] = {}
 
+# Revisão pós-entrega (F-20261113-CLAUDE-01/03/04/05): auditoria de completude independente (auditoria-completude.json, 19 itens)
+RPE_ = ("revisão pós-entrega: " + LAC_ + ". Releitura de 13/11 das seções AnKing Bootcamp tRNA Structure e DNA Translation, B&B Translation, "
+        "Physeo Translation e First Aid Genetic code features (busca/secoes) e da palavra-chave (busca/anking.txt): nenhum card cobra esta relação com a lacuna aqui")
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+MEDIA["bm23-s7.png"] = "img/bm23-s7.png"
+IMG7 = '<img src="bm23-s7.png" style="width:100%;max-width:500px;height:auto">'
+CARDS += [
+ # B2 tRNA (lâmina 7)
+ sh(1794532898762, 'azul', A_, "aminoácido na ponta 3' do tRNA", 7, "nota NEBLI viva de outra aula: a haste aceptora 3' da lâmina 7, onde se liga o aminoácido", itens=['L7']),
+ ak('rpe-braco-t', 1467927222859, 'R-detalhe', A_, 'bases modificadas: ribotimidina e pseudouridina', 7, "lâmina 7 (bases modificadas na figura do tRNA); seção Bootcamp tRNA Structure", itens=['L7'],
+    fields_override={'Text': '<div><div>The {{c1::T-arm}} of <b>tRNA</b> contains the <u><b>TΨC</b> </u><u><b>sequence</b></u> (<b>ribothymidine</b>, <b>pseudouridine</b>, <b>cytidine</b>) necessary for tRNA-ribosome binding</div></div>', 'Extra': '<img src="b9eb3177fed9ce0a729ca2905983c837.webp" style="width:100%;max-width:700px;height:auto">'}),
+ ak('rpe-braco-d', 1467927236628, 'R-detalhe', A_, 'bases modificadas: di-hidrouridina', 7, "lâmina 7 (di-hidrouridina na figura do tRNA); seção Bootcamp tRNA Structure", itens=['L7'],
+    fields_override={'Text': '<div><div>The {{c1::D-arm}} of <b>tRNA</b> contains <u>dihydrouridine</u> residues necessary for tRNA recognition by the correct aminoacyl-tRNA synthetase</div></div>', 'Extra': '<b>D</b>-arm allows <b>D</b>etection of the tRNA by aminoacyl-tRNA synthetase<br><br><img src="b9eb3177fed9ce0a729ca2905983c837.webp" style="width:100%;max-width:700px;height:auto">'}),
+ au('rpe-inosina', 'In the <b>anticodon</b>, the modified base at the wobble position that lets one tRNA pair with codons ending in uracil, cytosine or adenine is {{c1::inosine}}', 'R-detalhe', A_, 'inosina no anticódon', 7, "lâmina 7 (inosina no anticódon da figura); Alberts cap. 6",
+    extra='Inosine comes from an adenine changed after transcription.<br>So the cell needs fewer tRNAs than the 61 sense codons.<br><br>' + IMG7, itens=['L7', 'L5'], lacuna=RPE_),
+ au('rpe-ativacao-amp', 'Charging a tRNA: amino acid + tRNA + ATP → aminoacyl-tRNA + pyrophosphate + {{c1::AMP}}, catalyzed by an <b>aminoacyl-tRNA synthetase</b> specific for each amino acid', 'A-aula', A_, 'equação da ativação', 8, "lâmina 8; q-0111 a; Alberts cap. 6",
+    extra='AMP is adenosine monophosphate, so two high-energy bonds of ATP are spent per amino acid.<br>Each of the at least 20 synthetases recognizes both its amino acid and its tRNA.', itens=['L8', 'Q0111', 'BL1'], lacuna=RPE_),
+ # B1 código (lâminas 3, 5 e 6; Exercícios 1 q14, q16, q17)
+ ak('rpe-frameshift', 1467771998020, 'A-aula', A_, 'frameshift', 3, "Alberts cap. 6 (quadro de leitura fixo); lâmina 3; tag de mutações do First Aid", itens=['BL3', 'L3'],
+    fields_override={'Text': '<div>A(n) {{c1::frameshift}}<b> mutation</b> occurs when there is a <u>deletion</u> or <u>insertion</u> of a number of nucleotides <b>not divisible by </b>{{c2::3}}, resulting in misreading of all nucleotides downstream</div>'}),
+ au('rpe-isoleucina', '<b>Third-base degeneracy</b>: the only amino acid read by three of the four third bases (AUU, AUC and AUA) is {{c1::isoleucine}}', 'R-detalhe', A_, 'Ile, três de quatro', 5, "lâmina 5 (quadro de degeneração da terceira base)",
+    extra='The fourth, AUG, is methionine.<br>Two-codon amino acids end in two purines (A or G) or two pyrimidines (U or C), and 8 four-codon families ignore the third base.<br><br>' + IMG(5), itens=['L5'], lacuna=RPE_),
+ au('rpe-serina', 'Besides the UCU, UCC, UCA and UCG block, the codons AGU and AGC, in another column of the <b>codon table</b>, also code for {{c1::serine}}', 'A-aula', A_, 'serina em dois blocos', 6, "lâminas 5 e 6; Exercícios 1 q16",
+    extra='That is how this amino acid reaches six codons, like leucine and arginine.<br>AGA and AGG, right next to them, are arginine.', itens=['L6', 'E1-16'], lacuna=RPE_),
+ au('rpe-q14', "The DNA strand 5'-AGGTTACCTAGTTGC-3' is the <b>coding strand</b>, so the mRNA is 5'-AGGUUACCUAGUUGC-3' and its triplets AGG UUA CCU AGU UGC give the peptide {{c1::Arg-Leu-Pro-Ser-Cys}}", 'A-aula', A_, 'ler o peptídeo a partir do DNA', 6, "Exercícios 1 q14 (PAE)",
+    extra="The mRNA is copied from the template strand, so it has the coding-strand sequence with U in place of T.<br>Arg is the N-terminus because the 5' end is read first.<br><br>" + IMG(5), itens=['E1-14c', 'L2', 'L10'], lacuna=RPE_),
+ au('rpe-anticodon-codon', "Pairing is <b>antiparallel</b>, so a tRNA with the <b>anticodon</b> 5'-ACU-3' reads the mRNA codon 5'-{{c1::AGU}}-3', a serine codon", 'A-aula', A_, 'códon a partir do anticódon', 7, "Exercícios 1 q16 d (PAE); lâmina 7",
+    extra="Write the complement of the anticodon and reverse it to read 5' to 3'.<br>The first base of the anticodon pairs with the third base of the codon.", itens=['E1-16'], lacuna=RPE_),
+ au('rpe-ser-asn', 'Changing the mRNA codon AGU to AAU, a single <b>second-base</b> change, replaces serine with {{c1::asparagine}}', 'A-aula', A_, 'Ser → Asn', 6, "Exercícios 1 q16 b e c (PAE)",
+    extra='This is a missense mutation.<br>AGU to AGC would change nothing, a silent mutation, because of third-base degeneracy.', itens=['E1-16'], lacuna=RPE_),
+ au('rpe-glu-asp', "In the <b>β-globin</b> exercise, changing the template triplet 5'-TTC-3' to 5'-ATC-3' turns codon GAA into GAU, so glutamate becomes {{c1::aspartate}}", 'A-aula', A_, 'Glu → Asp, troca conservativa', 6, "Exercícios 1 q17 c (PAE)",
+    extra="The 5' base of the template pairs with the third base of the codon.<br>Both residues are acidic, so this conservative change probably barely alters the protein.", itens=['E1-17'], lacuna=RPE_),
+ au('rpe-glu-val-carga', 'In <b>β-globin</b>, the Glu → Val change swaps a negatively charged side chain for a {{c1::hydrophobic}} one', 'A-aula', A_, 'Glu → Val muda a carga', 6, "Exercícios 1 q17 b (PAE)",
+    extra='A hydrophobic residue on the protein surface changes how the protein folds and binds its neighbors.<br>So one base change can alter the behavior of the whole protein.', itens=['E1-17'], lacuna=RPE_),
+ # B3 iniciação
+ sh(1791576676015, 'azul', A_, 'ribossomo bacteriano 30S + 50S = 70S', 11, "nota NEBLI viva de outra aula: as subunidades bacterianas da lâmina 11", itens=['L11']),
+ sh(1791557941506, 'azul', A_, 'ribossomo eucarioto 40S + 60S = 80S', 13, "nota NEBLI viva de outra aula: as subunidades eucarióticas (lâminas 10 e 13; seção B&B Translation)", itens=['L13']),
+ au('rpe-gug', 'In <b>bacteria</b>, a start codon other than AUG, most often {{c1::GUG}}, still brings in the initiator fMet-tRNA', 'R-detalhe', A_, 'códon de início alternativo', 14, "lâmina 14 (AUG, raramente GUG ou UUG)",
+    extra='UUG is rarer still.<br>The Shine-Dalgarno sequence just upstream marks the true start, whatever the codon.', itens=['L14'], lacuna=RPE_),
+ au('rpe-inicio-pro-euc', ORGD('<b>Finding the start AUG</b>:<br><br>- <b>bacteria</b>: 16S rRNA pairs with a sequence just upstream: {{c1::Shine-Dalgarno}}<br>- <b>eukaryotes</b>: 40S binds the cap, then moves to the first AUG: {{c1::scanning}}'), 'V-pilar', A_, 'Shine-Dalgarno × cap e varredura', 14, "q-0111 b e q-0307 b (caderno P3); lâmina 14",
+    extra='The 40S moves 5\' to 3\' and stops at an AUG within a Kozak sequence.<br>Bacteria use fMet-tRNA and the 30S subunit, eukaryotes Met-tRNA and the 40S, and in both the large subunit joins last.', itens=['Q0111', 'Q0307', 'R1', 'R2', 'L14'], organizador=True, contraste_complementar=True, lacuna=RPE_),
+ # B4 alongamento
+ ak('rpe-p-inicio', 1468090041618, 'A-aula', A_, 'iniciador no sítio P', 18, "lâminas 16 a 18 (o fMet-tRNA começa no P, os seguintes entram no A); seções B&B e Physeo Translation", itens=['L18', 'L16']),
+ ak('rpe-a-alongamento', 1468090071594, 'A-aula', A_, 'aminoacil-tRNA entra no A', 18, "lâmina 18 (todos os aminoacil-tRNAs seguintes entram no sítio A); seções Bootcamp e B&B Translation", itens=['L18', 'L19']),
+ au('rpe-ligacao-peptidica', 'In <b>peptide bond formation</b>, the growing chain leaves the P-site tRNA and is joined to the {{c1::amino group}} of the amino acid on the A-site tRNA', 'V-prova', A_, 'ligação peptídica: P para o amino do A', 21, "lâminas 19 e 21; q-0111 c e q-0307 c",
+    extra='The carboxyl end of the chain makes the bond, so the protein grows toward its C-terminus.<br>The P-site tRNA is left empty and the chain now sits in the A site.', itens=['L19', 'L21', 'Q0111', 'Q0307'], lacuna=RPE_),
+ au('rpe-translocacao-3nt', "Each <b>translocation</b> moves the ribosome {{c1::three}} nucleotides toward the 3' end of the mRNA, leaving the A site empty for the next aminoacyl-tRNA", 'A-aula', A_, 'translocação anda um códon', 19, "lâminas 18 e 19; q-0111 c e q-0307 c. AnKing 1468090100922 diz o mesmo com a lacuna em 'translocation', resposta que o card descarregado já cobra",
+    extra='The peptidyl-tRNA moves from A to P and the empty tRNA from P to E.<br>The cycle repeats once per codon until a stop codon reaches the A site.', itens=['L19', 'L18', 'Q0111', 'Q0307'], lacuna=RPE_),
+ # B5 término
+ au('rpe-termino-sitio-a', "<b>Termination</b> starts when a stop codon reaches the ribosome's {{c1::A site}}, which no tRNA can fill", 'A-aula', A_, 'parada no sítio A', 23, "lâmina 23",
+    extra='UAA, UAG and UGA have no matching tRNA.<br>A release factor binds there instead and makes peptidyl transferase use water.', itens=['L23'], lacuna=RPE_),
+ # B6 e B7
+ au('rpe-dissulfeto', 'Once the C-peptide is cut out of <b>proinsulin</b>, the two insulin chains stay joined by {{c1::disulfide bonds}}', 'A-aula', A_, 'cadeias A e B por pontes dissulfeto', 30, "lâmina 30",
+    extra='The bonds form in the ER between cysteines of the two chains, before the cut.<br>Insulin is first made as preproinsulin, whose signal peptide is removed in the ER.', itens=['L30'], lacuna=RPE_),
+ au('rpe-translocases', 'In <b>protein targeting</b>, the proteins that move a chain across a membrane, powered by ATP, GTP or ion gradients, are called {{c1::translocases}}', 'R-detalhe', A_, 'translocases', 36, "lâmina 36",
+    extra='Crossing a membrane is uphill, so it needs energy.<br>At the ER the translocon is the channel the new chain passes through.', itens=['L36'], lacuna=RPE_),
+]
+REESCRITA_MOTIVOS.update({c["key"]: {"Extra": _MOT} for c in CARDS if c["kind"] == "text" and c["key"].startswith("rpe-")})
+REESCRITA_MOTIVOS.update({k: {"Extra": _MOT + "; figura tirada do recuo (blockquote) para ocupar a largura a 390 px", "Text": "negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual"} for k in ("rpe-braco-t", "rpe-braco-d")})
+REESCRITA_MOTIVOS["rpe-frameshift"] = {"Extra": _MOT, "Text": "negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual"}
+REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado" and c["nid"] in (1794532898762, 1791576676015, 1791557941506)})
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -130,7 +192,7 @@ for c in CARDS:
 DUPLICACAO = {}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
+IMAGENS_VISTAS = {"bm23-s7.png": "lâmina 7 recortada: tRNA em trevo com o aminoácido na ponta 3', as bases modificadas (di-hidrouridina, pseudouridina, ribotimidina) e a inosina no anticódon pareando com o códon"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "como o mRNA vira proteína e o que acontece com ela depois", "centrais": [["código","por-que-trinca","propriedades","aug","codons"],["fidelidade","sintetase","chapeville"],["ribossomo","sitios","fases-traducao"],["alongamento","eftu-efg","peptidil-transferase"],["término","rf-hidrolase"]], "exemplos": [], "outras_aulas": ["22 Transcrição (exercício da lâmina 38)"]}
+ESCOPO = {"objetivo": "como o mRNA vira proteína e o que acontece com ela depois", "centrais": [["código","por-que-trinca","propriedades","aug","codons"],["fidelidade","sintetase","chapeville"],["ribossomo","sitios","fases-traducao"],["alongamento","eftu-efg","peptidil-transferase"],["término","rf-hidrolase"],["revisão pós-entrega","rpe-inicio-pro-euc","rpe-ligacao-peptidica"]], "exemplos": [], "outras_aulas": ["22 Transcrição (exercício da lâmina 38)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

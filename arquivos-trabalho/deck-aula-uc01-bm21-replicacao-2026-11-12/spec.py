@@ -129,6 +129,64 @@ for _c in CARDS:
         _c["text"], _c["extra"] = CORRECOES[_c["key"]]
         _c["cores"] = {}
 
+# Revisão pós-entrega (F-20261113-CLAUDE-01/03/04/05): auditoria de completude independente
+RPE_ = "revisão pós-entrega: " + LAC_ + ". Busca de 13/11 por significado em todos os acervos (rpe-*) e seções B&B/Bootcamp/FirstAid/OME/Sketchy de replicação: nenhum card diz esta relação."
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+# topoisomerase II deixa de ser excluída: a auditoria pede distinguir I × II (lâmina 3; Exercícios 2 q5)
+EXCLUIDOS[:] = [e for e in EXCLUIDOS if e[0] != 1509287387245]
+CARDS += [
+ au('rpe-lider', "The new strand whose template runs <b>3'→5'</b> in the direction the <b>fork moves</b> is the {{c1::leading}} strand", 'V-pilar', A_, 'por que uma fita é líder', 9, "lâminas 5 e 9; Exercícios 2 q2; resumo P3 p19 e p22; apostila Pio p12",
+    extra="It grows 5'→3' along with the fork, so one primer at the start is enough.<br>The other template forces a new primer for every Okazaki fragment.<br><br>" + IMG(9), itens=['L9', 'L5', 'BL3'], lacuna=RPE_),
+ au('rpe-alca', "On the <b>lagging strand</b>, the template folds into a {{c1::loop}} so that one <b>dimeric DNA polymerase III</b> copies both strands while moving with the fork", 'A-aula', A_, 'alça da fita tardia', 9, "lâmina 9 (figura b) e lâmina 28; apostila Pio p12",
+    extra="The loop lets both catalytic cores read their templates in the same physical direction.<br>When a fragment ends, the loop is released and a new one forms nearer the fork.<br><br>" + IMG(28), itens=['L9', 'L28'], lacuna=RPE_),
+ au('rpe-nick', "In vitro, with only <b>DNA polymerase I</b> and dNTPs, a single-strand gap is filled but the last {{c1::nick}} stays open, so the strand remains in two pieces", 'A-aula', A_, 'sem ligase o nick fica', 16, "Exercícios 2 q3 (item c); lâminas 12 e 24",
+    extra="Polymerase only adds to a 3'-OH and cannot join two existing chain ends.<br>Closing that last phosphodiester bond needs DNA ligase.", itens=['X3', 'L24'], lacuna=RPE_),
+ au('rpe-telo-fim', "On a <b>linear chromosome</b>, once the last RNA primer of the lagging strand is removed there is no upstream {{c1::3'-OH}} for DNA polymerase to extend, so the end <b>shortens</b> each round", 'V-pilar', A_, 'problema da extremidade', 30, "Exercícios 2 q7; apostila Pio p15; resumo P3 p22",
+    extra="Telomeres are TTAGGG repeats at the ends that absorb this loss.<br>Circular bacterial chromosomes have no ends, so they never face this problem.", itens=['X7', 'L30'], lacuna=RPE_),
+ au('rpe-meselson2', "In the <b>Meselson-Stahl</b> experiment, after <b>two generations</b> in 14N medium half the DNA was hybrid and half light, which ruled out {{c1::dispersive}} replication", 'A-aula', A_, 'Meselson-Stahl 2ª geração', 4, "Exercícios 2 q1; lâmina 4; resumo P3 p18",
+    extra="Dispersive copying would give one band that gets lighter each generation.<br>DNA was separated by density in a cesium chloride (CsCl) gradient.", itens=['X1', 'L4'], lacuna=RPE_),
+ au('rpe-ligase-passos', ORGD("<b>DNA ligase</b> seals a nick in three steps:<br><br>- the enzyme takes AMP from NAD+, releasing {{c1::nicotinamide mononucleotide}}<br>- the AMP is passed to the nick's {{c1::5'-phosphate}}<br>- the 3'-OH attacks that activated phosphate, forming the bond and releasing AMP"), 'R-detalhe', A_, 'passos da ligase', 29, "lâmina 29 (figura NMN/PPi); lâmina 24",
+    extra="In eukaryotes the AMP comes from ATP, releasing pyrophosphate instead.<br>Activating the 5'-phosphate is what pays for the new bond.<br><br>" + IMG(29), itens=['L29'], organizador=True, lacuna=RPE_),
+ au('rpe-euk-pol', ORGD("<b>Eukaryotic nuclear DNA polymerases</b> by job:<br><br>- starts each fragment with its primase: polymerase {{c1::α}}<br>- makes the <b>lagging</b> strand: polymerase {{c1::δ}}<br>- makes the <b>leading</b> strand: polymerase {{c1::ε}}"), 'A-aula', A_, 'α, δ e ε por função', 30, "lâmina 30; resumo P3 p19; apostila Pio p14",
+    extra="δ and ε do the job of bacterial Pol III.<br>β works in repair and γ copies mitochondrial DNA.", itens=['R3', 'L30'], organizador=True, lacuna=RPE_,
+    duplicacao_ok="ganho: papel de cada polimerase nuclear eucariótica pela frente; euk-polimerases só pede a mitocondrial (γ)"),
+ ak('rpe-topo1', 1509287492122, 'A-aula', A_, 'topoisomerase I corta uma fita', 25, "lâmina 3 (topoisomerases I e II); Exercícios 2 q5; apostila Pio p5-6", itens=['L3', 'X5', 'L25']),
+ ak('rpe-topo2', 1509287387245, 'A-aula', A_, 'topoisomerase II corta as duas fitas', 25, "lâmina 3 (topoisomerases I e II, girase); Exercícios 2 q5; apostila Pio p5-6", itens=['L3', 'X5', 'L25']),
+ au('rpe-clamp-loader', "The <b>clamp loader</b> spends {{c1::ATP}} to open the β sliding clamp and close it around the DNA", 'A-aula', A_, 'montador do grampo', 22, "lâminas 22 e 28; resumo P3 p22",
+    extra="Without the clamp in place, DNA polymerase III falls off after a few hundred nucleotides.", itens=['R7', 'L22', 'L28'], lacuna=RPE_,
+    duplicacao_ok="ganho: ATP do montador do grampo; helicase-atp cobra o ATP da helicase"),
+ au('rpe-pol1-processividade', "<b>DNA polymerase I</b> often detaches from the template after adding a few nucleotides, so unlike Pol III it has low {{c1::processivity}}", 'A-aula', A_, 'Pol I pouco processiva', 21, "lâmina 21; apostila Pio p8",
+    extra="That suits its job of filling short gaps, such as those left by removed primers.<br>Pol III stays on because the β clamp holds it.", itens=['L21', 'L11'], lacuna=RPE_,
+    duplicacao_ok="ganho: a baixa processividade da Pol I; grampo cobra a alta processividade da Pol III pelo grampo β"),
+ au('rpe-epsilon', "In <b>DNA polymerase III</b>, the 3'→5' exonuclease that proofreads sits in the {{c1::ε}} subunit, while the α subunit adds nucleotides", 'R-detalhe', A_, 'subunidade ε revisa', 21, "lâminas 21 e 28; apostila Pio p10-11",
+    extra="The α-ε-θ core appears twice in the dimer, one for each strand.", itens=['L21', 'L28'], lacuna=RPE_,
+    duplicacao_ok="ganho: subunidade ε da Pol III bacteriana, não a polimerase ε eucariótica de rpe-euk-pol"),
+ au('rpe-pcna', "In <b>eukaryotes</b>, the sliding clamp that keeps polymerases δ and ε on the template is {{c1::PCNA}}, the counterpart of the bacterial β clamp", 'A-aula', A_, 'PCNA', 30, "apostila Pio p14-15; lâmina 30; resumo P3 p19",
+    extra="PCNA = proliferating cell nuclear antigen, a ring of three subunits around the DNA.<br>It gives δ and ε the processivity to copy chromosomes tens of megabases long.", itens=['R3', 'L30'], lacuna=RPE_),
+ au('rpe-okazaki-ciclo', ORGD("<b>Each Okazaki fragment</b>, in order:<br><br>- lays a short RNA primer on the lagging template: {{c1::primase}}<br>- extends it until reaching the <b>previous primer</b>: {{c1::Pol III}}<br>- replaces that older primer with DNA: Pol I<br>- seals the remaining nick: ligase"), 'V-pilar', A_, 'ciclo de cada fragmento', 24, "q-0398; lâmina 24; resumo P3 p22; apostila Pio p12",
+    extra="Each fragment needs its own primer because Pol III can only extend an existing 3'-OH.", itens=['Q0398', 'R6', 'L24'], organizador=True, lacuna=RPE_,
+    duplicacao_ok="ganho: o ciclo inteiro de um fragmento na ordem (q-0398); enzimas e polimerases dão a função isolada e okazaki-juntar só os dois últimos passos"),
+ au('rpe-fidelidade', "Before any <b>proofreading</b>, DNA polymerase already rejects most wrong nucleotides, because its active site only fits a dNTP that forms a correct {{c1::base pair}} with the template", 'A-aula', A_, 'seleção do nucleotídeo', 8, "resumo P3 p21; apostila Pio p17; Alberts cap. 5",
+    extra="The 3'→5' exonuclease then removes most errors that slip through.<br>The two layers together make replication highly accurate.", itens=['BL2', 'L16'], lacuna=RPE_),
+ au('rpe-telomerase-mec', "<b>Telomerase</b> extends the 3' end of a chromosome by copying a template made of {{c1::RNA}} that it carries itself; primase and polymerase then fill in the complementary strand", 'A-aula', A_, 'como a telomerase estende', 30, "resumo P3 p22; apostila Pio p15; Exercícios 2 q7",
+    extra="The longer 3' strand leaves room for one more primer, so the lagging strand loses no sequence.", itens=['X7'], lacuna=RPE_),
+ au('rpe-origem-uma-vez', "In <b>eukaryotes</b>, each replication origin can fire only {{c1::once}} per cell cycle", 'A-aula', A_, 'origem dispara uma vez', 30, "resumo P3 p18; lâmina 30",
+    extra="This keeps the genome to a single copy per S phase, and neighboring bubbles merge.<br>A bacterial origin, by contrast, can start a new round before the previous one ends.", itens=['L30', 'R1'], lacuna=RPE_),
+ au('rpe-pol1-nterm', "In <b>DNA polymerase I</b>, the 5'→3' exonuclease lies in the {{c1::N-terminal}} domain, apart from the polymerase and the 3'→5' proofreading site", 'R-detalhe', A_, 'exo 5\'→3\' no N-terminal', 15, "resumo P3 p18; lâmina 15; Exercícios 2 q4",
+    extra="The polymerase and 3'→5' exonuclease share the larger C-terminal part.<br>That is why mutants without polymerase activity can keep the 5'→3' exonuclease.", itens=['L15', 'X4'], lacuna=RPE_),
+]
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original"} for k in ()})
+
+_FIG_RPE = {"rpe-epsilon": 28, "rpe-clamp-loader": 28, "rpe-topo1": 25, "rpe-topo2": 25}
+_DUP_RPE = {"helicase-atp": "ganho: ATP move a helicase; no rpe-clamp-loader abre o grampo β", "rpe-clamp-loader": "ganho: o ATP aqui abre o grampo β; no helicase-atp é o que move a helicase", "rpe-telomerase-mec": "ganho: RNA molde próprio da telomerase; no rnapol-primer é o primer de RNA"}
+for _c in CARDS:
+    if _c["key"] in _FIG_RPE:
+        if _c["kind"] == "text":
+            _c["extra_add"] = (_c.get("extra_add", "") + "<br><br>" if _c.get("extra_add") else "") + IMG(_FIG_RPE[_c["key"]])
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = "revisão pós-entrega: figura da lâmina 25 acrescentada ao Extra sem apagar o original (item visual)"
+        else:
+            _c["extra"] = _c.get("extra", "") + "<br><br>" + IMG(_FIG_RPE[_c["key"]])
+    if _c["key"] in _DUP_RPE: _c["duplicacao_ok"] = _DUP_RPE[_c["key"]]
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -141,4 +199,5 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
 ESCOPO = {"objetivo": "como o DNA é copiado: semiconservativa, bidirecional, semidescontínua, e o papel de cada enzima", "centrais": [["princípios", "meselson"], ["enzimas", "polimerases", "enzimas"], ["síntese e revisão", "revisao-pol1", "por-que-5-3"], ["processividade", "grampo"], ["eucariotos", "euk-origens"]], "exemplos": [], "outras_aulas": ["reparo de DNA (Exercícios 3): não dado na aula"]}
+ESCOPO["centrais"].append(["revisão pós-entrega", "rpe-lider", "rpe-telo-fim", "rpe-okazaki-ciclo"])
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

@@ -15,7 +15,7 @@ Depois:
 <div>Electrons from <b>coenzyme Q</b> (ubiquinone) of the <u>ETC</u> are transferred to <b>complex</b> {{c1::III}}, also known as {{c2::cytochrome b/c<sub>1</sub>}}</div>
 ```
 
-**Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — créditos de imagem tirados do fim (MEMORY §5); revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original, agora com o caminho certo do complexo III (QH2 → Fe-S → c1 → c e o outro elétron ao citocromo b; lâmina 30, Marzzoco p. 155)
 
 Antes:
 ```html
@@ -23,7 +23,7 @@ AKA <b>cytochrome c reductase</b><div><br><img src="def4667a08abbef990c0c3d6d079
 ```
 Depois:
 ```html
-AKA <b>cytochrome c reductase</b><div><br><img src="def4667a08abbef990c0c3d6d07999b6.webp" style="width: 838px;"><br><br>Inside complex III: cytochrome b → Fe-S (Rieske) → cytochrome c1 → cytochrome c.
+AKA <b>cytochrome c reductase</b><div><br><img src="def4667a08abbef990c0c3d6d07999b6.webp" style="width: 838px;"><br><br>Inside complex III: QH2 gives one electron to Fe-S (Rieske) → cytochrome c1 → cytochrome c and the other to cytochrome b (Q cycle).
 ```
 
 ## complexo-IV — fonte 1474253482925
@@ -409,6 +409,10 @@ Depois:
 ```
 
 ## sh-1792117370072 — fonte 1487470255062
+
+Sem alteração nos campos de conteúdo.
+
+## sh-1791780361432 — fonte 1487642722079
 
 Sem alteração nos campos de conteúdo.
 

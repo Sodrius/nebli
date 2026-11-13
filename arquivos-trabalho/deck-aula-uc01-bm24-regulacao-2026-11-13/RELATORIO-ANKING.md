@@ -141,6 +141,19 @@ Depois:
 When&nbsp;<b>lactose is available</b>, the inducer (allolactose) binds to the repressor and the repressor detaches from the DNA.<br><br>When&nbsp;<u>glucose is low</u>, the activator,&nbsp;<i>catabolite activator protein</i>&nbsp;(CAP), binds to the DNA.<br><img src="fdadd55ff4a7046ff3f0454159bc86e9.jpeg" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto"><br><br>- Lactose removes the repressor; low glucose lets CAP–cAMP recruit RNA polymerase
 ```
 
+## sh-1791664585971 — fonte 1467772044746
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img alt="undefined" src="13d6c71ca54847874596a98e4db82f9e.webp" width="862"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Lac_operon-2010-21-01.png">G3pro</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0,</a> via Wikipedia Commons</span></i>
+```
+Depois:
+```html
+<img alt="undefined" src="13d6c71ca54847874596a98e4db82f9e.webp" width="862"><br><br>- Without lactose the repressor stays on the operator
+```
+
 ## sh-1791627547302 — fonte 1467682246440
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -165,4 +178,17 @@ Antes:
 Depois:
 ```html
 <img src="f0f2ffb2388be27dee8795397b4524e7.jpg"><br><br>- Coactivators join and switch transcription on
+```
+
+## sh-1792240377169 — fonte 1461867864150
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img src="f0f2ffb2388be27dee8795397b4524e7.jpg"><br><span style="font-size: 10pt;"><em>Photo credit: frontiersin [<a href="https://www.frontiersin.org/articles/10.3389/fonc.2021.620214/full">Frontiers | Steroid Hormone Receptors: Links With Cell Cycle Machinery and Breast Cancer Progression (frontiersin.org)</a>]</em></span>
+```
+Depois:
+```html
+<img src="f0f2ffb2388be27dee8795397b4524e7.jpg"><br><br>- The dimer then binds DNA
 ```

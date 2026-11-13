@@ -28,6 +28,19 @@ Depois:
 AKA the sense strand<br><br><img style="width:100%;max-width:700px;height:auto" src="19c962147822b57d1ebdef756d8fc1dd.jpg">
 ```
 
+## rpe-le-3-5 — fonte 1467771862566
+
+**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
+
+Antes:
+```html
+<div><img alt="Illustration shows RNA synthesis by RNA polymerase. The RNA strand is synthesized in the 5' to 3' direction." src="c22ee8bbd629946002099277c665e850.webp"></div><div><div class="centeredbox"><div class="leftalign"><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/concepts-biology/pages/9-3-transcription">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div></div></div>
+```
+Depois:
+```html
+<div><img style="width:100%;max-width:700px;height:auto" alt="Illustration shows RNA synthesis by RNA polymerase. The RNA strand is synthesized in the 5' to 3' direction." src="c22ee8bbd629946002099277c665e850.webp"></div>
+```
+
 ## primer-promoter — fonte 1467833327674
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual
@@ -39,6 +52,23 @@ Antes:
 Depois:
 ```html
 <div>While <b>DNA polymerase</b> binds to a {{c1::primer::primer/promoter}}, <b>RNA polymerase</b> binds to a {{c1::promoter::primer/promoter}}</div>
+```
+
+## rpe-baixa-fidelidade — fonte 1467771938275
+
+Sem alteração nos campos de conteúdo.
+
+## rpe-utr — fonte 1467833390571
+
+**Extra** — revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+<div><div>Every RNA contains a <b>5' </b>and <b>3' UTR</b></div></div><br><div><img src="8cbbe1774dd7133fc3069cdad8df704f.jpg"></div><div><span style="font-size: 10pt;"><i>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:MRNA_structure.svg">Daylite</a>, Public domain, via Wikimedia Commons</i></span></div>
+```
+Depois:
+```html
+<div><div>Every RNA contains a <b>5' </b>and <b>3' UTR</b></div></div><br><div><img style="width:100%;max-width:700px;height:auto" src="8cbbe1774dd7133fc3069cdad8df704f.jpg"></div><br><br>The mature mRNA keeps both UTRs around its coding region, between the cap and the poly(A) tail.
 ```
 
 ## cap5 — fonte 1467927076561
@@ -209,4 +239,17 @@ Also called <b>hairpin loop</b> or <b>hairpin<br></b><br><img src="82d703231c170
 Depois:
 ```html
 Also called <b>hairpin loop</b> or <b>hairpin<br></b><br><img src="82d703231c170be8755e4b7085e6de81.webp" style="display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto"><br><br>In attenuation this hairpin sits in the leader RNA, and with high tryptophan it ends transcription before the trp genes.
+```
+
+## sh-1791664580289 — fonte 1520972924816
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+Example is bacterial lac operon (<i>E. coli</i> lactose metabolism machinery)
+```
+Depois:
+```html
+Example is bacterial lac operon (<i>E. coli</i> lactose metabolism machinery)<br><br>- Each coding region has its own start and stop codons
 ```
