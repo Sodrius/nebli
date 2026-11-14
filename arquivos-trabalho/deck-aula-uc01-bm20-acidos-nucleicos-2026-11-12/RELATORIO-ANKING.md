@@ -28,6 +28,32 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="153ec860a9014aaa4ed89d79e46bc59e.webp">
 ```
 
+## rpe-5p — fonte 1467683837488
+
+**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
+
+Antes:
+```html
+While the 3' end has a hydroxyl group attached<br><br><img src="5334f27ba64a29202f839b1b6e14a4c3.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+While the 3' end has a hydroxyl group attached<br><br><img style="width:100%;max-width:700px;height:auto" src="5334f27ba64a29202f839b1b6e14a4c3.webp">
+```
+
+## rpe-3oh — fonte 1467683840789
+
+**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
+
+Antes:
+```html
+While 5' end is a phosphate group<br><br><img src="5334f27ba64a29202f839b1b6e14a4c3.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+While 5' end is a phosphate group<br><br><img style="width:100%;max-width:700px;height:auto" src="5334f27ba64a29202f839b1b6e14a4c3.webp">
+```
+
 ## trna-trevo — fonte 1467927195193
 
 **Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
@@ -39,6 +65,54 @@ Antes:
 Depois:
 ```html
 <img style="width:100%;max-width:700px;height:auto" src="71adb4aea8fca2e0cb381be822ac6668.webp"><br><br>Its loops: acceptor stem (CCA end), D loop (dihydrouridine), TΨC loop (ribothymidine, pseudouridine, cytidine) and anticodon loop.<br><br><img src="bm20-s36.png" style="width:100%;max-width:700px;height:auto">
+```
+
+## rpe-braco-d — fonte 1467927236628
+
+**Text** — negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual
+
+Antes:
+```html
+<div><div>The {{c1::<b>D-arm</b>}} of <b>tRNA</b> contains <u>dihydrouridine</u> residues necessary for tRNA recognition by the correct aminoacyl-tRNA synthetase</div></div>
+```
+Depois:
+```html
+<div><div>The {{c1::D-arm}} of <b>tRNA</b> contains <u>dihydrouridine</u> residues necessary for tRNA recognition by the correct aminoacyl-tRNA synthetase</div></div>
+```
+
+**Extra** — revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original; figura tirada do recuo (blockquote) para ocupar a largura; crédito fora do card (MEMORY §5)
+
+Antes:
+```html
+<b>D</b>-arm allows <b>D</b>etection of the tRNA by aminoacyl-tRNA synthetase<br><br><blockquote><img src="b9eb3177fed9ce0a729ca2905983c837.webp" width="452"><br></blockquote><blockquote><i><span style="font-size: 10pt;"><a href="https://commons.wikimedia.org/wiki/File:TRNA-Phe_yeast_en.svg">Yikrazuul</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i><br></blockquote>
+```
+Depois:
+```html
+<b>D</b>-arm allows <b>D</b>etection of the tRNA by aminoacyl-tRNA synthetase<br>The tRNA folds into four short double helices: three end in loops (D, anticodon and TΨC) and the acceptor stem stays open.<br><br><img style="width:100%;max-width:700px;height:auto" src="b9eb3177fed9ce0a729ca2905983c837.webp">
+```
+
+## rpe-braco-t — fonte 1467927222859
+
+**Text** — negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual
+
+Antes:
+```html
+<div><div>The {{c1::<b>T-arm</b>}} of <b>tRNA</b> contains the <u><b>TΨC</b> </u><u><b>sequence</b></u> (<b>ribothymidine</b>, <b>pseudouridine</b>, <b>cytidine</b>) necessary for tRNA-ribosome binding</div></div>
+```
+Depois:
+```html
+<div><div>The {{c1::T-arm}} of <b>tRNA</b> contains the <u><b>TΨC</b> </u><u><b>sequence</b></u> (<b>ribothymidine</b>, <b>pseudouridine</b>, <b>cytidine</b>) necessary for tRNA-ribosome binding</div></div>
+```
+
+**Extra** — revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original; figura tirada do recuo (blockquote) para ocupar a largura; crédito fora do card (MEMORY §5)
+
+Antes:
+```html
+<blockquote><img src="b9eb3177fed9ce0a729ca2905983c837.webp" width="501"><br></blockquote><blockquote><i><span style="font-size: 10pt;"><a href="https://commons.wikimedia.org/wiki/File:TRNA-Phe_yeast_en.svg">Yikrazuul</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i><br></blockquote>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="b9eb3177fed9ce0a729ca2905983c837.webp">
 ```
 
 ## trna-cca — fonte 1467927212415
@@ -89,6 +163,10 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="71adb4aea8fca2e0cb381be822ac6668.webp">
 ```
 
+## rpe-rrna-abundante — fonte 1467927169487
+
+Sem alteração nos campos de conteúdo.
+
 ## octamero — fonte 1467682132293
 
 **Text** — lacuna movida de nucleosome para twice: nucleosome já é a resposta da nota associada 1791631342915 (conferência final F-12)
@@ -124,6 +202,32 @@ G-C pairs form three hydrogen bonds, compared to two in A-T, which leads to grea
 Depois:
 ```html
 G-C pairs form three hydrogen bonds, compared to two in A-T, which leads to greater stability and a higher melting point<br><br>G≡C pairs have three hydrogen bonds and stack more strongly than A=T pairs.<br><br><img src="bm20-s56.png" style="width:100%;max-width:700px;height:auto">
+```
+
+## sh-1794542260875 — fonte 1467833332774
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+AKA antisense strand<br><br><img src="19c962147822b57d1ebdef756d8fc1dd.jpg"><br><div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Gene_structure_eukaryote_2_annotated.svg">Thomas Shafee</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</em></span></div>
+```
+Depois:
+```html
+AKA antisense strand<br><br><img style="width:100%;max-width:700px;height:auto" src="19c962147822b57d1ebdef756d8fc1dd.jpg">
+```
+
+## sh-1794542261125 — fonte 1467833342686
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+AKA the sense strand<br><br><img src="19c962147822b57d1ebdef756d8fc1dd.jpg"><br><div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Gene_structure_eukaryote_2_annotated.svg">Thomas Shafee</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</em></span></div>
+```
+Depois:
+```html
+AKA the sense strand<br><br><img style="width:100%;max-width:700px;height:auto" src="19c962147822b57d1ebdef756d8fc1dd.jpg">
 ```
 
 ## sh-1791664580289 — fonte 1520972924816
@@ -206,6 +310,64 @@ Antes:
 Depois:
 ```html
 Lysine and arginine side chains are positively charged at physiological pH and interact with the negatively charged DNA phosphate backbone. This helps explain sequence-independent DNA packaging.
+```
+
+## sh-1791631345867 — fonte 1467682168594
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img alt="File:Heterochromatic versus euchromatic nuclei.jpg" src="0f03222957ff68fca9d37e063e6f3543.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/User:Mikael_H%C3%A4ggstr%C3%B6m">Mikael Häggström, MD</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a>, via Wikimedia Commons<br></span></i>
+
+<br><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><i><span style="font-size: 10pt;"><em>Photo credit: </em><a href="https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>
+```
+Depois:
+```html
+<img alt="File:Heterochromatic versus euchromatic nuclei.jpg" src="0f03222957ff68fca9d37e063e6f3543.webp"><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- Clusters near the nucleolus and nuclear envelope
+```
+
+## sh-1791631345990 — fonte 1467682176839
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img alt="File:Heterochromatic versus euchromatic nuclei.jpg" src="0f03222957ff68fca9d37e063e6f3543.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/User:Mikael_H%C3%A4ggstr%C3%B6m">Mikael Häggström, MD</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a>, via Wikimedia Commons<br></span></i>
+
+<br><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><i><span style="font-size: 10pt;"><em>Photo credit: </em><a href="https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>
+```
+Depois:
+```html
+<img alt="File:Heterochromatic versus euchromatic nuclei.jpg" src="0f03222957ff68fca9d37e063e6f3543.webp"><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- Most interphase chromatin is euchromatin
+```
+
+## sh-1791627547178 — fonte 1467682184880
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/10-1-cell-division">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
+
+<br><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><i><span style="font-size: 10pt;"><em>Photo credit: </em><a href="https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>
+```
+Depois:
+```html
+<div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- Chromatin packing limits access of the transcription machinery
+```
+
+## sh-1791631343217 — fonte 1467682119151
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><img src="a1a70b474ec0841319c383dbb9019bc7.webp" width="620"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/10-1-cell-division">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
+```
+Depois:
+```html
+<div><img src="a1a70b474ec0841319c383dbb9019bc7.webp" width="620"><br></div><br><br>- An H3–H4 tetramer plus two H2A–H2B dimers
 ```
 
 ## sh-1791631343342 — fonte 1467682112238

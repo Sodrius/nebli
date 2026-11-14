@@ -178,6 +178,85 @@ for _c in CARDS:
         _c["text"], _c["extra"] = CORRECOES[_c["key"]]
         _c["cores"] = {}
 
+# Revisão pós-entrega (F-20261113-CLAUDE-01/03/04/05): auditoria de completude independente
+RPE_ = "revisão pós-entrega: " + LAC_ + ". Busca de 13/11 nas seções FirstAid/B&B/Bootcamp/OME do tema (busca/secoes), por palavra (busca/anking.txt, AnKing e MCAT) e nos decks NEBLI vivos (BC 38, BM 22, BM 23): nenhum card diz esta relação"
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+MEDIA["bm20-s40.png"] = "img/bm20-s40.png"
+# deixam de ser excluídos: a auditoria pede a relação na frente (alças do tRNA, extremidades 5'/3', rRNA mais abundante)
+EXCLUIDOS[:] = [e for e in EXCLUIDOS if e[0] not in (1467927222859, 1467927236628, 1467683837488, 1467683840789, 1467927169487)]
+CARDS += [
+ # B3 nucleotídeos
+ au('rpe-fosfato-c5', "In a <b>nucleotide</b>, the phosphate is joined by an ester bond to carbon {{c1::5'}} of the sugar", 'A-aula', A_, "fosfato no C5'", 16, "lâmina 16; resumo P3 p14",
+    extra="The base sits on carbon 1' and the chain continues through the 3'-OH.<br>One, two or three phosphates there give the NMP, NDP and NTP.", itens=['L16', 'R1'], lacuna=RPE_),
+ au('rpe-dtmp', "<b>Thymine</b> occurs only in DNA, so its nucleotide exists only as {{c1::dTMP}}, while uracil, found only in RNA, forms UMP", 'A-aula', A_, 'dTMP × UMP e o prefixo d', 18, "lâmina 18 (tabela de nomenclatura)",
+    extra="The lowercase d marks deoxyribose, as in dAMP, dGMP and dCMP.<br>The nucleotides are also named as acids: adenylic, guanylic, cytidylic, thymidylic and uridylic acid.", itens=['L18'], lacuna=RPE_),
+ au('rpe-atp-fosforilacao', "<b>ATP</b> is built from AMP by two successive {{c1::phosphorylations}}, the first one giving ADP", 'R-detalhe', A_, 'AMP → ADP → ATP', 19, "lâmina 19",
+    extra="Each step adds one phosphate through a phosphoanhydride bond.<br>Those bonds are the ones that store the energy ATP carries.", itens=['L19'], lacuna=RPE_),
+ # B4 polinucleotídeos
+ ak('rpe-5p', 1467683837488, 'A-aula', A_, "extremidade 5' com fosfato", 21, "lâminas 21 e 24: extremidades 5'-P e 3'-OH", itens=['L21', 'L24']),
+ ak('rpe-3oh', 1467683840789, 'A-aula', A_, "extremidade 3' com hidroxila", 21, "lâminas 21 e 24: extremidades 5'-P e 3'-OH", itens=['L21', 'L24']),
+ sh(1794542260875, 'azul', A_, 'fita molde (antissenso)', 24, "q-0304 a); Exercícios 1 q13; resumo P3 p15 (NEBLI UC01 22)", itens=['L24', 'X3']),
+ sh(1794542261125, 'azul', A_, 'fita codificadora (senso)', 24, "q-0304 a); Exercícios 1 q13; resumo P3 p15 (NEBLI UC01 22)", itens=['L24', 'X3']),
+ # B5 dupla hélice
+ au('rpe-autores', ORGD("<b>Double helix of DNA</b>, who contributed what:<br><br>- X-ray diffraction data: {{c1::Rosalind Franklin}}<br>- knew DNA was a helix: {{c1::Crick}}<br>- proposed hydrogen-bonded base pairs: {{c1::Watson}}"), 'R-detalhe', A_, 'Franklin, Crick e Watson', 26, "lâmina 26",
+    extra="Base pairing by hydrogen bonds explains how the two strands hold together and how each can serve as a template for the other.", itens=['L26'], organizador=True, lacuna=RPE_),
+ au('rpe-chargaff-conta', "In double-stranded DNA with <b>20% adenine</b>, thymine is also 20%, so guanine and cytosine split the remaining 60% and each is {{c1::30%}}", 'A-aula', A_, 'conta de Chargaff', 27, "Exercícios 1 q3 e q4; resumo P3 p14",
+    extra="A = T and G = C, so purines always equal pyrimidines.<br>The rule holds only for double-stranded DNA.", itens=['X3', 'R2', 'X4'], lacuna=RPE_),
+ au('rpe-pareamento', "Apart from one bond between ring nitrogens, the hydrogen bonds of a <b>base pair</b> join a {{c1::carbonyl}} group on one base to an {{c1::amino}} group on the other", 'A-aula', A_, 'C=O com NH2 no pareamento', 29, "lâminas 10 e 29; resumo P3 p14-15",
+    extra="Adenine carries only an amino group, while guanine has both a carbonyl and an amino group.<br>This complementarity fixes adenine with thymine and guanine with cytosine.", itens=['L10', 'L29'], lacuna=RPE_),
+ # B6 RNAs
+ au('rpe-ncrna', "Among cellular RNAs only {{c1::mRNA}} codes for protein, so tRNA, rRNA, snRNA, snoRNA and small RNAs such as siRNA are grouped as <b>non-coding RNAs</b>", 'A-aula', A_, 'codificador × não codificadores', 32, "lâmina 32; Exercícios 1 q12; resumo P3 p16",
+    extra="siRNA (small interfering RNA) and other small RNAs regulate the translation and stability of mRNAs.<br>snRNA (small nuclear) works in splicing, and snoRNA (small nucleolar) in rRNA and tRNA maturation.", itens=['L32', 'X12'], lacuna=RPE_,
+    duplicacao_ok="ganho: divisão codificador × não codificadores da lâmina 32; classes-rna pede a função de cada RNA"),
+ ak('rpe-rrna-abundante', 1467927169487, 'A-aula', A_, 'rRNA o mais abundante', 39, "Exercícios 1 q12 (abundância dos RNAs); lâmina 39", itens=['X12', 'L39']),
+ au('rpe-mrna-escasso', "Of the three main cellular RNAs, <b>mRNA</b> is the {{c1::least abundant}}, and its length varies with the gene it copies", 'A-aula', A_, 'mRNA pouco abundante e variado', 33, "Exercícios 1 q12; lâmina 33",
+    extra="rRNA is the most abundant and tRNA the smallest.<br>Each mRNA is a short-lived copy, made and degraded as the cell needs the protein.", itens=['X12', 'L33'], lacuna=RPE_),
+ sh(1794542264775, 'azul', A_, 'pré-mRNA → splicing, cap e poli-A → mRNA', 34, "lâmina 34 (hnRNA, splicing por snRNPs, poli-A) (NEBLI UC01 22)", itens=['L34', 'X9']),
+ au('rpe-trna-tamanho', "<b>tRNA</b> molecules are short chains of only {{c1::73 to 94}} nucleotides, and every amino acid has at least one tRNA of its own", 'R-detalhe', A_, 'tRNA de 73-94 nucleotídeos', 35, "lâmina 35",
+    extra="Many of its bases are methylated or otherwise modified.<br>Like rRNA, tRNAs are encoded in DNA.", itens=['L35'], lacuna=RPE_),
+ ak('rpe-braco-d', 1467927236628, 'A-aula', A_, 'alça D com di-hidrouridina', 36, "lâminas 35 e 36: alças do tRNA", itens=['L36', 'L35'],
+    fields_override={'Text': '<div><div>The {{c1::D-arm}} of <b>tRNA</b> contains <u>dihydrouridine</u> residues necessary for tRNA recognition by the correct aminoacyl-tRNA synthetase</div></div>',
+                     'Extra': '<b>D</b>-arm allows <b>D</b>etection of the tRNA by aminoacyl-tRNA synthetase<br>The tRNA folds into four short double helices: three end in loops (D, anticodon and TΨC) and the acceptor stem stays open.<br><br><img src="b9eb3177fed9ce0a729ca2905983c837.webp">'}),
+ ak('rpe-braco-t', 1467927222859, 'A-aula', A_, 'alça TΨC', 36, "lâminas 36 e 38: alças do tRNA", itens=['L36', 'L38'],
+    fields_override={'Text': '<div><div>The {{c1::T-arm}} of <b>tRNA</b> contains the <u><b>TΨC</b> </u><u><b>sequence</b></u> (<b>ribothymidine</b>, <b>pseudouridine</b>, <b>cytidine</b>) necessary for tRNA-ribosome binding</div></div>',
+                     'Extra': '<img src="b9eb3177fed9ce0a729ca2905983c837.webp">'}),
+ au('rpe-rrna', ORGD("<b>rRNAs</b> of each ribosomal subunit:<br><br>- bacterial 30S: {{c1::16S}}<br>- bacterial 50S: {{c1::23S}} and 5S<br>- eukaryotic 40S: {{c1::18S}}<br>- eukaryotic 60S: {{c1::28S}}, 5.8S and 5S"), 'A-aula', A_, 'rRNA de cada subunidade', 40, "lâmina 40 (tabela dos ribossomos)",
+    extra="Each subunit also carries proteins: 21 and 31 in bacteria, 33 and 49 in eukaryotes.<br>Svedberg (S) values do not add up, because sedimentation depends on shape as well as mass.<br><br>" + IMG(40), itens=['L40', 'L39'], organizador=True, lacuna=RPE_,
+    duplicacao_ok="ganho: composição de rRNA de cada subunidade (tabela da lâmina 40); os cards da aula 23 cobram a função do 16S e do 23S"),
+ # B7 cromatina, núcleo
+ au('rpe-cromatina-funcoes', "The four functions of <b>chromatin</b> are to pack DNA into the nucleus, to {{c1::strengthen}} DNA for cell division, to {{c1::protect}} it from damage, and to control gene expression and replication", 'A-aula', A_, 'quatro funções da cromatina', 45, "lâmina 45",
+    extra="Chromatin is DNA with histone and non-histone proteins.<br>Packing also hides DNA until a gene is needed.", itens=['L45'], lacuna=RPE_),
+ au('rpe-histona-conservada', "The <b>core histones</b>, especially H3 and H4, are among the most highly {{c1::conserved}} proteins known, because nearly all their residues are needed to bind DNA and each other", 'A-aula', A_, 'histonas muito conservadas', 46, "Exercícios 1 q11; lâmina 46; Alberts cap. 4",
+    extra="Histones are also small and basic, rich in lysine and arginine.<br>Histone H4 from peas and cows differs at only 2 of its 102 amino acids.", itens=['X11', 'L46'], lacuna=RPE_),
+ sh(1791631343217, 'azul', A_, 'octâmero: H2A, H2B, H3, H4 em pares', 47, "lâmina 47; q-0302; Exercícios 1 q11 (NEBLI UC03 52)", itens=['L47', 'Q0302', 'X11']),
+ au('rpe-fatores', "<b>Nucleosomes</b> as beads on a string shorten DNA about {{c1::6}}-fold, and coiling them into the 30 nm solenoid brings it to about {{c2::40}}-fold", 'A-aula', A_, 'fatores 6 e 40', 48, "lâmina 48; Exercícios 1 q10",
+    extra="Loops on a protein scaffold and further folding bring the total to about 100,000-fold in the condensed chromosome.<br><br>" + IMG(49), itens=['L48', 'X10'], lacuna=RPE_),
+ sh(1791631345867, 'azul', A_, 'heterocromatina escura na ME', 46, "q-0293 (micrografia: heterocromatina, eucromatina, nucléolo); q-0302 C/D (NEBLI UC01 BC 38)", itens=['Q0302', 'L45']),
+ sh(1791631345990, 'azul', A_, 'eucromatina clara na ME', 46, "q-0293 (micrografia) (NEBLI UC01 BC 38)", itens=['Q0302', 'L45']),
+ sh(1791627547178, 'azul', A_, 'heterocromatina inativa e inacessível', 46, "q-0293; q-0302 C/D; resumo P2 p48 (NEBLI UC01 BC 14)", itens=['Q0302', 'L45']),
+ sh(1794533836532, 'azul', A_, 'nucléolo: síntese de rRNA', 46, "q-0293 (nucléolo na micrografia); rRNA codificado no DNA (NEBLI UC01 BC 38)", itens=['L39']),
+ sh(1794533837032, 'azul', A_, 'nucléolo maior em célula ativa', 46, "q-0293; rRNA e ribossomos (NEBLI UC01 BC 38)", itens=['L39']),
+ # B8 funções dos nucleotídeos
+ au('rpe-ciclicos', "<b>Cyclic nucleotides</b>, whose single phosphate bridges the 3' and 5' carbons of the ribose, act as intracellular {{c1::signals::role}} that regulate metabolism", 'A-aula', A_, 'nucleotídeos cíclicos sinalizam', 53, "lâmina 53",
+    extra="Examples are cAMP and cGMP (cyclic AMP and GMP).<br>Nucleoside triphosphates, by contrast, are the energy carriers, with ATP central.", itens=['L53'], lacuna=RPE_),
+ # B9 sulcos, desnaturação
+ au('rpe-proteinas-dna', "<b>DNA-binding proteins</b> that recognize a particular base sequence mostly control {{c1::transcription}}, while those that bind any sequence, such as histones, mainly stabilize DNA", 'A-aula', A_, 'proteínas inespecíficas × sequência-específicas', 54, "resumo P3 p16-17; lâmina 54",
+    extra="Both contact the bases through hydrogen bonds in the grooves, without opening the helix.", itens=['R4', 'L54'], lacuna=RPE_,
+    duplicacao_ok="ganho: proteínas sequência-específicas × inespecíficas (resumo P3 p16-17); dogma pede o nome da etapa do fluxo"),
+ au('rpe-ph', "In <b>acid</b>, the rings of adenine, guanine and cytosine become {{c1::protonated}}, putting charges inside the double helix so the bases can no longer pair", 'A-aula', A_, 'desnaturação por pH', 55, "resumo P3 p15; Exercícios 1 q5",
+    extra="In base, guanine and thymine lose protons instead, with the same effect.<br>Like heat, pH breaks only hydrogen bonds, never the covalent backbone.", itens=['X5'], lacuna=RPE_),
+ au('rpe-at-abre', "When <b>DNA is heated</b>, the segments that open first are those rich in {{c1::A-T}} pairs", 'A-aula', A_, 'regiões A-T abrem primeiro', 56, "Exercícios 1 q6; lâminas 30 e 56",
+    extra="Each A-T pair has two hydrogen bonds and stacks more weakly than G-C.<br>So the segment that denatures last is the one richest in G-C.<br><br>" + IMG(56), itens=['X6', 'L30', 'L56'], lacuna=RPE_),
+ au('rpe-uv-gc', "When different DNAs are heated, at any one temperature the DNA richer in <b>guanine and cytosine</b> shows the {{c1::lower}} absorbance at 260 nm", 'A-aula', A_, 'mais G+C, menor absorção', 57, "lâmina 57",
+    extra="More of it is still double-stranded, and stacked bases absorb less UV.<br>Its melting curve sits at higher temperatures.<br><br>" + IMG(57), itens=['L57', 'X6'], lacuna=RPE_),
+ # B10 DNA × RNA
+ au('rpe-hidrolise', "In <b>alkali</b>, the 2'-OH of RNA attacks the neighboring phosphate, closing a {{c1::2',3'-cyclic}} phosphate that breaks the chain", 'A-aula', A_, "mecanismo da hidrólise pelo 2'-OH", 59, "lâmina 59; q-0402; apostila Etapas 1-3 p13-14",
+    extra="DNA has no 2'-OH, so alkali only separates its strands.<br>That is why DNA stores information and RNA is the disposable copy.", itens=['L59', 'X14', 'Q0402'], lacuna=RPE_),
+]
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão pós-entrega: linha da aula acrescentada ao Extra sem apagar o original; figura tirada do recuo (blockquote) para ocupar a largura; crédito fora do card (MEMORY §5)", "Text": "negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual"} for k in ('rpe-braco-d', 'rpe-braco-t')})
+REESCRITA_MOTIVOS.update({k: {"Extra": _MOT} for k in ('rpe-5p', 'rpe-3oh')})
+REESCRITA_MOTIVOS.update({f"sh-{n}": {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"} for n in (1794542260875, 1794542261125, 1794542264775, 1791631343217, 1791631345867, 1791631345990, 1791627547178, 1794533836532, 1794533837032)})
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)

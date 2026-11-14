@@ -225,8 +225,8 @@ CARDS += [
     extra='All the ATP of NADH is lost because it is not reoxidized.<br>In practice NADH builds up and slows the Krebs cycle, so the real yield is even lower.', itens=['Q0289', 'F47-1'], lacuna=RPE_,
     duplicacao_ok='ganho: o 7 aqui é o saldo de ATP com amital (q-0289 c); no card do E0\' é o pH padrão, sem relação'),
  # (2) radicais livres (lista do Fred, introdução e questões 17 a 22)
- au('rpe-reperfusao', 'In <b>ischemia</b> the chain carriers stay full of electrons, so when <b>reperfusion</b> brings O2 back they hand it single electrons, making a burst of {{c1::superoxide}}', 'A-aula', A_, 'isquemia e reperfusão', 37, "lista do Fred introdução B e texto p. 39",
-    extra='FMN in complex I and the semiquinone of coenzyme Q in complex III are the leak points.<br>This is why restoring flow can worsen the injury.', itens=['F5-14'], lacuna=RPE_),
+ au('rpe-reperfusao', 'When <b>O2 returns</b> to a respiratory chain whose carriers are fully reduced, they hand it single electrons, making a burst of {{c1::superoxide}}', 'A-aula', A_, 'isquemia e reperfusão', 37, "lista do Fred introdução B e texto p. 39",
+    extra='FMN in complex I and the semiquinone of coenzyme Q in complex III are the leak points.<br>Electrons pile up on these carriers when O2 is missing.', itens=['F5-14'], lacuna=RPE_),
  au('rpe-dismutacao', 'When <b>two superoxide radicals</b> react, one is oxidized to O2 and the other reduced to H2O2, a reaction between two identical radicals called {{c1::dismutation}}', 'A-aula', A_, 'dismutação', 37, "lista do Fred introdução A e texto p. 40; Marzzoco p. 158",
     extra='Superoxide dismutase catalyzes it and is found in all aerobic cells.<br>Mice that lack it die as fetuses.', itens=['F5-16'], lacuna=RPE_),
  au('rpe-fontes-ros', 'Besides the <b>mitochondrial chain</b>, their largest source, reactive oxygen species are also made in {{c1::peroxisomes}} and the endoplasmic reticulum', 'A-aula', A_, 'fontes de ROS', 37, "lista do Fred q17 e texto p. 40; Marzzoco p. 157",
