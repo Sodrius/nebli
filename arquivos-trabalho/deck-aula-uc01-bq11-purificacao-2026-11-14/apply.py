@@ -13,6 +13,15 @@ RANK = {3: 3, 4: 2, 5: 1}  # verde > azul > rosa
 FLAG = {"verde": 3, "azul": 4, "rosa": 5}
 
 _RECUSADOS = []
+_FLAGS_PEND = []  # editor aberto no Anki recusa setSpecificValueOfCard: guardar no recibo e regravar depois (fix_flags)
+
+
+def set_flag(A, card, flag):
+    try:
+        A("setSpecificValueOfCard", card=card, keys=["flags"], newValues=[flag], warning_check=True)
+    except RuntimeError as err:
+        if "affected editor" not in str(err): raise
+        _FLAGS_PEND.append({"card": card, "flag": flag})
 
 
 def set_due(A, card, due):
@@ -21,7 +30,7 @@ def set_due(A, card, due):
     try:
         A("setSpecificValueOfCard", card=card, keys=["due"], newValues=[due], warning_check=True)
     except RuntimeError as err:
-        if "protected state" not in str(err): raise
+        if "protected state" not in str(err) and "affected editor" not in str(err): raise
         _RECUSADOS.append((due, card))
 
 
@@ -29,9 +38,10 @@ def pedir_reposicao(deck):
     if not _RECUSADOS:
         return None
     pedido = Path(__file__).resolve().parents[2] / "arquivos-trabalho" / "anki-acao-pedido.json"
-    if pedido.exists():
-        raise SystemExit(f"Já há um pedido pendente para o add-on ({pedido}); repetir depois que ele for consumido")
     ordem = sorted(_RECUSADOS)
+    if pedido.exists():  # outro pedido ainda não consumido: guardar este na corrida e entregar ao add-on depois (não abortar com notas já criadas)
+        (HERE / "reposicao-pendente.json").write_text(json.dumps({"acao": "reposicionar", "deck": deck, "inicio": ordem[0][0], "cards": [c for _, c in ordem]}))
+        return f"pendente: {len(ordem)} cards em reposicao-pendente.json"
     pedido.write_text(json.dumps({"acao": "reposicionar", "deck": deck, "inicio": ordem[0][0], "cards": [c for _, c in ordem]}))
     return len(ordem)
 
@@ -118,7 +128,7 @@ def main():
             if ords != want: raise RuntimeError(f"{e['key']}: ords {ords} != {want}")
             for c in cards:
                 flag = next(x["flag"] for x in e["cards"] if x["ord"] == c["ord"])
-                A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[flag], warning_check=True)
+                set_flag(A, c["cardId"], flag)
             for c in cards:  # fila de novos na ordem dos slides
                 set_due(A, c["cardId"], BASE + e["order"] * 10 + c["ord"])
             results.append({"key": e["key"], "nid": nid})
@@ -130,7 +140,7 @@ def main():
             A("addTags", notes=[n["noteId"]], tags=f"{LESSON_TAG} NEBLI::compartilhado::{plan['short']} NEBLI::cor::{LESSON}::{s['cor']} {s['ordem_tag']}")
             for c in A("cardsInfo", cards=n["cards"]):
                 if c["flags"] in RANK and RANK[FLAG[s["cor"]]] > RANK[c["flags"]]:
-                    A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[FLAG[s["cor"]]], warning_check=True)
+                    set_flag(A, c["cardId"], FLAG[s["cor"]])
                     log(op="flag-compartilhado", card=c["cardId"], de=c["flags"], para=FLAG[s["cor"]])
             log(op="addTags-compartilhado", nid=n["noteId"], cor=s["cor"], ordem=s["ordem_tag"])
         # F-20261101-CLAUDE-03: compartilhado que Davi suspendeu em outra aula vem para esta, dessuspenso, para ele reavaliar
@@ -148,7 +158,7 @@ def main():
             ci = A("cardsInfo", cards=n["cards"])
             for c in ci:
                 exp = next(x["flag"] for x in e["cards"] if x["ord"] == c["ord"])
-                if c["flags"] != exp: problems.append(f"flag {e['key']}")
+                if c["flags"] != exp and c["cardId"] not in {x["card"] for x in _FLAGS_PEND}: problems.append(f"flag {e['key']}")
                 if canon(c["deckName"]) != DECK: problems.append(f"deck {e['key']}")
                 if c["queue"] == -1: problems.append(f"suspenso {e['key']}")
             r["cards"] = {str(c["cardId"]): {"ord": c["ord"], "flag": c["flags"]} for c in ci}
@@ -162,7 +172,7 @@ def main():
                "cards_tag_aula": len(A("findCards", query=f'"tag:{LESSON_TAG}"')),
                "cards_new_lesson": len(flags), "expected": plan["totais"]["cards"],
                "green": flags.count(3), "blue": flags.count(4), "pink": flags.count(5),
-               "compartilhados_tag": shared_ids, "problems": problems, "at": datetime.now(timezone.utc).isoformat()}
+               "compartilhados_tag": shared_ids, "problems": problems, "flags_pendentes": _FLAGS_PEND, "at": datetime.now(timezone.utc).isoformat()}
         rec["reposicao_pedida"] = pedir_reposicao(DECK)
         (HERE / "receipt.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
         print(json.dumps({k: rec[k] for k in ("cards_new_lesson", "expected", "green", "blue", "pink", "cards_tag_aula", "problems")}, ensure_ascii=False))
