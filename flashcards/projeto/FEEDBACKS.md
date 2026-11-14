@@ -1838,3 +1838,16 @@ Davi, literal (13/11):
 
 Aplicação: MEMORY §2 e §4. Nos decks de Bioquímica (UC01 e seguintes), completude é a prioridade e o AnKing entra em volume: ler as seções inteiras do tema (First Aid Biochem, B&B, Bootcamp, Physeo, MCAT) e puxar todo card de mecanismo, enzima, regulação, número e comparação que serve à aula, mesmo LowYield. Clínica: nenhuma por enquanto (nem um card por condição): doença, deficiência enzimática, fármaco, antídoto, sinal e tratamento ficam fora; o que já entrou é retirado sem apagar (`NEBLI::retirado::clinica-uc01`). Avisado a todas as sessões.
 
+
+## F-20261114-CLAUDE-01 — Bioquímica da UC01 em altíssima qualidade: revisão por agentes Opus
+
+Davi, literal (14/11):
+
+> bioquímica como um todo, a ser analisada por agentes opus, para determinar aonde podemos puxar anking para substituir autoral, aonde cabe organizador para organizar ideias e o uqe mais cabe ter card ou o que deve ser retirado
+> prioridade para material extra de veterano, material de prova antiga e material não autoral, tipo apostila
+> também pode puxar alguns hy que vão valer a pena
+> bioquímica da uc01 tem que ter altíssim qualidade
+> quero que alguém que faça todos os decks consiga se dar mt bem tanto nas provas quanto para compreender
+> também várias coisas podem entrar como comentário, para dar abrangência ao deck: o comentário acrescenta uma informação que não seria tratada, para conseguir realmente ser mais ampla a passagem do conteúdo
+
+Aplicação: MEMORY §2 e §4. Revisão da Bioquímica inteira da UC01 por agentes Opus, deck a deck: (1) AnKing que diz o mesmo que um autoral substitui o autoral; (2) card organizador onde várias ideias soltas precisam de um quadro (comparação, sequência, regulação de uma via); (3) o que falta ter card, com prioridade para resumo/material de veterano, provas antigas e material não autoral (apostila, lista), e AnKing high-yield que valha a pena mesmo um pouco além da lâmina, sem clínica (F-09); (4) o que deve sair. Abrangência pelo verso: informação útil que não vira card entra no Extra como complemento curto (não no NEBLI_Comentario, que é de Davi). Meta: quem fizer todos os decks vai bem na prova e entende a matéria.
