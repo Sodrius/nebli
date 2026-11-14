@@ -363,6 +363,10 @@ UC1F_NOVOS = [
     'A-aula', A_, 'o ATP da gliconeogênese vem dos ácidos graxos', 30, "Marzzoco 14.3 (lista LIV-4)",
     extra='In fasting, lipolysis supplies this fuel to the liver.<br>Its acetyl-CoA also activates pyruvate carboxylase and inhibits pyruvate dehydrogenase.',
     itens=['LIV-4'], lacuna=UC1F_),
+ au('uc1f-jejum-cetonicos', 'In <b>prolonged fasting</b> the liver drains oxaloacetate into gluconeogenesis, so acetyl-CoA from fatty acids cannot enter the Krebs cycle and becomes {{c1::ketone bodies}}',
+    'A-aula', A_, 'jejum: oxaloacetato para a gliconeogênese, acetil-CoA para corpos cetônicos', 6, "lâmina 6 (fases da glicose) e lista bq17 F1-3; Davi confirmou que a aula 16 ensina (14/11)",
+    extra='Acetyl-CoA needs oxaloacetate to form citrate.<br>The brain then uses ketone bodies and spares glucose, as in the last phases of glucose homeostasis.<br><br>' + IMG(6),
+    itens=['L6'], lacuna=UC1F_),
 ]
 for _c in CARDS:
     if _c["key"] in UC1F_TEXTO:
