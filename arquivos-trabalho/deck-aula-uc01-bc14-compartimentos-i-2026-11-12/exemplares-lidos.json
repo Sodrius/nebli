@@ -11,7 +11,8 @@
    "F-06 em compartimentos I: Tab de compartimentos I fica pendente; gates de compartimentos I com NEBLI_SEM_TAB=1 e o relato de compartimentos I diz que falta o Tab.",
    "F-07 vale para bc14: cada questão de prova de bc14 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
    "F-08 em bc14: Davi usa o Anki, então a gravação de bc14 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect.",
-   "F-09 lido na revisão de bc14: completude acima de tudo e nenhum card clínico; o que for doença em bc14 sai suspenso com clinica-uc01."
+   "F-09 lido na revisão de bc14: completude acima de tudo e nenhum card clínico; o que for doença em bc14 sai suspenso com clinica-uc01.",
+   "Releitura de 14/11 (F-20261114-CLAUDE-01): na Bioquímica o AnKing que diz o mesmo substitui o autoral e o Extra leva complemento curto; na UC01 doença só como mecanismo quando a lâmina ou a prova da aula a ensina."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "Na 14 a armadilha de prova é de natureza (sequência-sinal é de aminoácidos, não de nucleotídeos; proteína nuclear entra enovelada, a mitocondrial desenovelada): a lacuna fica nessa palavra, com o mecanismo visível na frase.",
@@ -25,16 +26,17 @@
    "Na 14 a busca da UC trouxe 566 trechos, quase todos ruído de termos curtos (TOM, Ran); a leitura foi feita só nas provas e resumos com o termo no contexto de organela, e cada arquivo ficou lido ou descartado com motivo.",
    "A lâmina 48 atribui os sinais PTS ao PEX19; pela apostila e pelo Alberts quem lê PTS1/PTS2 são PEX5/PEX7, e o card usa a formulação correta com a diferença registrada no verso.",
    "Na 14, as questões de compartimentos do banco são o teste da revisão.",
-   "Na 14, importação mitocondrial e peroxissomal com o sinal e o complexo em cada card."
+   "Na 14, importação mitocondrial e peroxissomal com o sinal e o complexo em cada card.",
+   "Releitura de 14/11: conferência final e de fim de UC leem o deck vivo com associadas; troca de associada por nota própria de mesma pergunta entra pela delta, sem apagar nada."
   ]
  },
- "feedbacks_lidos_ate": "F-20261113-CLAUDE-09",
+ "feedbacks_lidos_ate": "F-20261114-CLAUDE-01",
  "guias_aprendizados": {},
  "leitura_sha256": {
-  "MEMORY.md": "f9146b1365bb6cf0331ae2cf140a72ec2f7274b4e3c7b6f39638e532f0db9f21",
+  "MEMORY.md": "e379edda496d7b7fa9cdd549299b2d1716d934b6226da8778c6125f60b811257",
   "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
   "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "625bfe7000e64ca1dfe20eb2d17b672d3f3b517dfbce02d2f00e32eb43a923f3"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",

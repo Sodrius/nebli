@@ -11,7 +11,8 @@
    "F-06 em divisão celular: Tab de divisão celular fica pendente; gates de divisão celular com NEBLI_SEM_TAB=1 e o relato de divisão celular diz que falta o Tab.",
    "F-07 vale para bc40: cada questão de prova de bc40 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
    "F-08 em bc40: Davi usa o Anki, então a gravação de bc40 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect.",
-   "F-09 lido na revisão de bc40: completude acima de tudo e nenhum card clínico; o que for doença em bc40 sai suspenso com clinica-uc01."
+   "F-09 lido na revisão de bc40: completude acima de tudo e nenhum card clínico; o que for doença em bc40 sai suspenso com clinica-uc01.",
+   "MEMORY §2 relido em 14/11: na Divisão celular a doença fica só onde a prova cobra (HPV E6/E7, CDKN2A, Ki-67) e como mecanismo do ciclo."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "O mapa ciclina-Cdk por fase vira organizador §T4 com o critério (fase) em cada linha e a dupla ciclina + Cdk como resposta.",
@@ -25,15 +26,16 @@
    "Duas lâminas de professores diferentes foram juntadas num slides.pdf único (Cella 1–73, Ortis 74–151) para a lista ter uma numeração só.",
    "As questões de morte (doxorrubicina sub-G1, venetoclax) ficam fora como 'outra aula: 41'.",
    "Na 40, cada questão de divisão do banco é teste da revisão.",
-   "Na 40, conferir as lâminas 74–151 (Ortis) com o mesmo cuidado das primeiras."
+   "Na 40, conferir as lâminas 74–151 (Ortis) com o mesmo cuidado das primeiras.",
+   "Na Divisão celular a conferência de fim de UC tirou síndromes do verso do AnKing de p53 (>50%), e HPV, CDKN2A e Ki-67 ficam porque a prova da aula cobra."
   ]
  },
- "feedbacks_lidos_ate": "F-20261113-CLAUDE-09",
+ "feedbacks_lidos_ate": "F-20261114-CLAUDE-01",
  "leitura_sha256": {
-  "MEMORY.md": "f9146b1365bb6cf0331ae2cf140a72ec2f7274b4e3c7b6f39638e532f0db9f21",
+  "MEMORY.md": "e379edda496d7b7fa9cdd549299b2d1716d934b6226da8778c6125f60b811257",
   "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
   "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "625bfe7000e64ca1dfe20eb2d17b672d3f3b517dfbce02d2f00e32eb43a923f3"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",

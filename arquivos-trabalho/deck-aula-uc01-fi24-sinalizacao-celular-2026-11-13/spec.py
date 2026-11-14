@@ -315,3 +315,11 @@ for _c in CARDS:
         if _novo != _base:
             _c["extra"] = _novo
             REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]
+
+# formatação final (revisor independente, 14/11)
+FMT_FIMUC = {"rpe-ciclo-g": ["<div data-nebli-organizacao=\"true\"><b>G-protein cycle</b>, in order:<br><br>- activated receptor makes the alpha subunit trade GDP for: {{c1::GTP}}<br>- active alpha-GTP separates from the: {{c1::beta-gamma}} pair and acts on an effector<br>- after seconds, the alpha subunit switches itself off with its intrinsic: {{c1::GTPase}} activity</div>", "A slow GTPase is a built-in timer: while the alpha subunit stays GTP-bound, the effector stays on.<br>RGS proteins speed up the hydrolysis, so the signal ends sooner."], "fimuc-g-monomerica": ["<b>Ras</b> is a small {{c1::monomeric}} GTP-binding protein that acts downstream of growth factor receptors and regulates gene expression and the cell cycle", "Ras and its relatives are small GTPases, active with GTP and off with GDP.<br>The GTP-binding proteins coupled to seven-pass receptors are trimeric instead."]}
+for _c in CARDS:
+    if _c["key"] in FMT_FIMUC:
+        _t, _x = FMT_FIMUC[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x: _c["extra"] = _x

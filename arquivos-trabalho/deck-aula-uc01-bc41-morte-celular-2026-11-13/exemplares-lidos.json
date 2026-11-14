@@ -11,7 +11,8 @@
    "F-06 em morte celular: Tab de morte celular fica pendente; gates de morte celular com NEBLI_SEM_TAB=1 e o relato de morte celular diz que falta o Tab.",
    "F-07 vale para bc41: cada questão de prova de bc41 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
    "F-08 em bc41: Davi usa o Anki, então a gravação de bc41 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect.",
-   "F-09 lido na revisão de bc41: completude acima de tudo e nenhum card clínico; o que for doença em bc41 sai suspenso com clinica-uc01."
+   "F-09 lido na revisão de bc41: completude acima de tudo e nenhum card clínico; o que for doença em bc41 sai suspenso com clinica-uc01.",
+   "MEMORY §2 relido em 14/11: na Morte celular venetoclax e isquemia ficam por virem de prova e lâmina da aula; o resto da clínica sai do verso."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "Apoptose × necrose e via extrínseca × intrínseca seguem §T3 com o critério (membrana, inflamação; quem dá a ordem) em cada lado.",
@@ -25,15 +26,16 @@
    "O banco não tem questão com o slug da 41; as duas questões de morte da P3 vêm do banco da 40 e são acrescentadas ao banco-questoes.txt da corrida com a origem dita.",
    "A apostila tem versão completa e enxuta; li a enxuta e conferi a completa nos pontos de prova.",
    "Na 41, cada questão de morte celular do banco é teste da revisão.",
-   "Na 41, autofagia e necroptose só entram se a lâmina deu."
+   "Na 41, autofagia e necroptose só entram se a lâmina deu.",
+   "Na Morte celular a nota da UC03 de p53 com frente idêntica saiu e entrou a nota própria da bc40; o receptor armadilha (lâmina 45) ganhou card ao lado do FLIP."
   ]
  },
- "feedbacks_lidos_ate": "F-20261113-CLAUDE-09",
+ "feedbacks_lidos_ate": "F-20261114-CLAUDE-01",
  "leitura_sha256": {
-  "MEMORY.md": "f9146b1365bb6cf0331ae2cf140a72ec2f7274b4e3c7b6f39638e532f0db9f21",
+  "MEMORY.md": "e379edda496d7b7fa9cdd549299b2d1716d934b6226da8778c6125f60b811257",
   "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
   "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "625bfe7000e64ca1dfe20eb2d17b672d3f3b517dfbce02d2f00e32eb43a923f3"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",

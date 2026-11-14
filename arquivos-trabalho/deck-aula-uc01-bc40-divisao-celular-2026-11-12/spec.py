@@ -339,3 +339,11 @@ for _c in CARDS:
                 _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
             _c["extra"] = _novo
             REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]
+
+# formatação final (revisor independente, 14/11)
+FMT_FIMUC = {"re-replicacao": [None, "Origins that fire twice leave extra copies of that stretch of DNA.<br>A defective pre-replicative complex leaves broken, abnormal chromosomes, as in the right panel.<br><br><img src=\"bc40-s47.png\" style=\"width:100%;max-width:700px;height:auto\">"]}
+for _c in CARDS:
+    if _c["key"] in FMT_FIMUC:
+        _t, _x = FMT_FIMUC[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x: _c["extra"] = _x

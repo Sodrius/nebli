@@ -11,7 +11,8 @@
    "F-06 em sinalização celular: Tab de sinalização celular fica pendente; gates de sinalização celular com NEBLI_SEM_TAB=1 e o relato de sinalização celular diz que falta o Tab.",
    "F-07 vale para fi24: cada questão de prova de fi24 tem de sair pela frente dos cards, com a conta como raciocínio quando houver.",
    "F-08 em fi24: Davi usa o Anki, então a gravação de fi24 vai numa janela curta e espaçada, sem laço consultando o AnkiConnect.",
-   "F-09 lido na revisão de fi24: completude acima de tudo e nenhum card clínico; o que for doença em fi24 sai suspenso com clinica-uc01."
+   "F-09 lido na revisão de fi24: completude acima de tudo e nenhum card clínico; o que for doença em fi24 sai suspenso com clinica-uc01.",
+   "MEMORY §2 relido em 14/11: na Sinalização o uso terapêutico (riociguat) sai do verso, e a cólera fica só como mecanismo da toxina sobre a proteína G."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "Vias Gs, Gi e Gq viram organizador §T4 com a proteína G como critério e o mensageiro como resposta.",
@@ -26,15 +27,16 @@
    "O banco tem dois slugs (fisio-07 e fisio-08); a questão da Sinalização II foi acrescentada ao banco-questoes.txt da corrida.",
    "As provas de Fisiologia repetem as mesmas questões; o que não está no banco (PKA cessa por PDE e fosfatases, GPCR inibitório abre K+, fontes de Ca2+) entra como item próprio.",
    "Na 24, as perguntas pendentes (q-0023) seguem a fisiologia; conferir os cards contra elas.",
-   "Na 24, amplificação e término do sinal precisam de card próprio."
+   "Na 24, amplificação e término do sinal precisam de card próprio.",
+   "Na Sinalização a falta BL2 virou card de Ras como proteína monomérica que liga GTP, e o riociguat saiu do verso do NO por ser tratamento."
   ]
  },
- "feedbacks_lidos_ate": "F-20261113-CLAUDE-09",
+ "feedbacks_lidos_ate": "F-20261114-CLAUDE-01",
  "leitura_sha256": {
-  "MEMORY.md": "f9146b1365bb6cf0331ae2cf140a72ec2f7274b4e3c7b6f39638e532f0db9f21",
+  "MEMORY.md": "e379edda496d7b7fa9cdd549299b2d1716d934b6226da8778c6125f60b811257",
   "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
   "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "625bfe7000e64ca1dfe20eb2d17b672d3f3b517dfbce02d2f00e32eb43a923f3"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",

@@ -211,3 +211,11 @@ IMAGENS_VISTAS = {}
 REVISAO = {}
 ESCOPO = ESCOPO_
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# formatação final (revisor independente, 14/11)
+FMT_FIMUC = {"peroxissomo": [None, "H2O2 is toxic, so making and destroying it inside one membrane keeps it away from the cytosol.<br>Urate oxidase is another of its oxidative enzymes.<br><br><img src=\"bc14-s44.png\" style=\"width:100%;max-width:700px;height:auto\">"]}
+for _c in CARDS:
+    if _c["key"] in FMT_FIMUC:
+        _t, _x = FMT_FIMUC[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x: _c["extra"] = _x
