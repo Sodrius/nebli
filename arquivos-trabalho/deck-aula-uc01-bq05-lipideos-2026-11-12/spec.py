@@ -147,15 +147,45 @@ CARDS += [
     extra='Cholera toxin binds the ganglioside GM1 on intestinal cells in the same way.', itens=['L41', 'F3-8'], lacuna=LAC_),
 ]
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): propostas em arquivos-trabalho/revisao-bioquimica-uc01-2026-11-14/bq05.json,
+# decisões em aplicado-bq05.json. Retirar = sair do spec (o instalador suspende com NEBLI::retirado::<retirado-motivos.json>).
+BQR_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+BQR_RETIRAR = {"rpe-tag-def", "rpe-omega3-efeito", "omega3", "rpe-grupos", "rpe-cardiolipina", "cerebrosideo", "rpe-tag-reserva", "rpe-funcoes",
+               "tay-sachs", "rpe-tay-acumulo"}  # os dois de Tay-Sachs já estão suspensos no Anki (clinica-uc01, F-09): o spec passa a refletir isso
+CARDS = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += [
+ au('bqr-org-esfingo', ORGD('<b>Sphingolipids</b>, by the group attached to ceramide:<br><br>- phosphocholine: {{c1::sphingomyelin}}<br>- a single sugar (glucose or galactose): {{c1::cerebroside}}<br>- an oligosaccharide with sialic acid: {{c1::ganglioside}}'),
+    'A-aula', A_, 'tipos de esfingolipídio pelo grupo ligado à ceramida', 29, "lâminas 28-29; resumo de veterano P1, Lipídios §5 (esfingomielinas, cerebrosídios, gangliosídios pela porção polar)",
+    extra='Ceramide is sphingosine with a fatty acid joined by an amide bond.<br>Sphingomyelin carries phosphate, so it is also a phospholipid, abundant in myelin.<br>Cerebrosides and gangliosides are glycolipids.',
+    itens=['L29', 'L28', 'LV5'], organizador=True, lacuna=BQR_),
+ ak('bqr-saponificacao', 1554266766185, 'A-aula', A_, 'saponificação = hidrólise alcalina do TAG', 18, "resumo de veterano P1, Lipídios §3: hidrólise em meio alcalino com base forte dá sais de ácidos graxos (sabões); liga a ligação éster do TAG à micela", origin='AnKing-MCAT', itens=['L18'],
+    text='{{c1::Saponification}} is the {{c2::ester hydrolysis}} of <u>triacylglycerols</u> using a {{c3::strong base}} such as NaOH or KOH.',
+    extra_add='It releases glycerol and fatty acid salts (soaps), which are one-tailed and form micelles in water.'),
+]
+_BQR_EXTRA_ADD = {'rpe-tag-apolar': 'With no polar head, triacylglycerols gather into oil droplets, not bilayers.'}
+_BQR_EXTRA = {
+ 'lipoproteinas': 'VLDL, LDL and HDL are very low, low and high density lipoproteins.<br>Losing triacylglycerol makes the particle denser, so VLDL becomes LDL.<br>The more lipid relative to protein, the lower the density: chylomicrons are the lightest and HDL the densest.',
+ 'colesterol': 'Only animals make it, mainly in the liver.<br>It is 5 to 35% of membrane lipids.<br>Plants make other sterols (phytosterols) instead of cholesterol.<br><br>' + IMG('bq05-colesterol.png'),
+ 'rpe-agua-formas': 'Only the phospholipid shape fits a closed membrane.<br>The one-tailed fatty acid is cone shaped and the triacylglycerol is too apolar to face water.<br>Soaps are one-tailed too, which is why they form micelles and dissolve grease.',
+}
+for _c in CARDS:
+    if _c["key"] in _BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + _BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in _BQR_EXTRA:
+        _c["extra"] = _BQR_EXTRA[_c["key"]]
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra sem apagar o original"} for k in list(_BQR_EXTRA_ADD) + ['bqr-saponificacao']})
+REESCRITA_MOTIVOS['bqr-saponificacao']['Text'] = "lacuna longa “strong base like NaOH or KOH” reduzida a “strong base” e triacylglycerols visível como contexto (MODELOS B4); sentido igual"
+
 finalizar(CARDS, HERE, BUSCA)
 
 _RPE_T = {'rpe-tag-reserva': '{{c1::Triacylglycerols}} are the {{c2::storage}} form of <b>fatty acids</b>.', 'rpe-gpl-tag': '{{c1::Glycerophospholipids}} are the same as {{c2::triacylglycerols}}&nbsp;except that one fatty acid is replaced with a {{c3::phosphate}} group.', 'rpe-tag-apolar': '<b>Triglycerides</b> hide the polar groups of glycerol and fatty acids in ester bonds, so they are {{c1::nonpolar}}'}
 _RPE_E = {'rpe-esfingosina': 'Many sphingolipids are also phospholipids, joined to their head by a phosphodiester bond.', 'rpe-glicoesfingo': 'Example: a cerebroside, which carries one sugar.', 'rpe-gpl-tag': 'The phosphate head makes it amphipathic, unlike the neutral triacylglycerol.', 'rpe-ag-livre': 'Free fatty acids travel bound to albumin.'}
 _RPE_M = {'rpe-tag-reserva': {'Text': 'formatação tirada de dentro da lacuna (MODELOS C1); sentido igual', 'Extra': 'limpeza do build (crédito/link); conteúdo igual'}, 'rpe-gpl-tag': {'Text': 'lacuna longa reduzida a “phosphate” (MODELOS B4); sentido igual', 'Extra': 'figura com crédito embaixo trocada por uma linha de texto (MEMORY §5)'}, 'rpe-tag-apolar': {'Text': 'pergunta “polar or non-polar?” (alternativa na frente) virou frase com o porquê (MODELOS B3, B5); sentido igual'}, 'rpe-esfingosina': {'Extra': 'figura de largura fixa (421 px) e lista longa trocadas por uma linha da própria nota (MEMORY §5)'}, 'rpe-glicoesfingo': {'Extra': 'figura de 206 px, ilegível no celular, e crédito retirados; ficou o exemplo do cerebrosídeo (MEMORY §5)'}, 'rpe-ag-livre': {'Extra': 'figura com crédito embaixo trocada por uma linha de texto (MEMORY §5)'}}
 for _k, _v in _RPE_T.items():
-    next(c for c in CARDS if c['key'] == _k)['text'] = _v
+    next((c for c in CARDS if c['key'] == _k), {})['text'] = _v
 for _k, _v in _RPE_E.items():
-    next(c for c in CARDS if c['key'] == _k)['extra'] = _v
+    next((c for c in CARDS if c['key'] == _k), {})['extra'] = _v
 for _k, _v in _RPE_M.items():
     REESCRITA_MOTIVOS.setdefault(_k, {}).update(_v)
 _FIXT = {'cerebrosideo': '<div>A <b>ceramide</b> attached to a <b>sugar</b> (e.g., glucose, galactose) is known as a(n) {{c1::cerebroside}}</div>'}
@@ -163,11 +193,11 @@ _FIXT['tay-sachs'] = '<div>The enzyme {{c1::hexosaminidase A}} is <u>deficient</
 _FIXT.update({'nomenclatura': '<div><div><u>Fatty Acid Nomenclature</u>: </div><br><div><b>C18:2 (9,12)</b> is a(n) {{c1::18}}-carbon fatty acid with {{c1::two}} double bonds </div></div>', 'essenciais': '<div><div>The two <b>fatty acids</b> <i>essential</i> in humans are {{c1::linoleic}} acid (omega-6) and {{c1::linolenic}} acid (omega-3)</div></div>', 'cis-natural': '<div>In <i>naturally</i> occurring <u>fatty acids</u>, <b>double bonds</b> are in the {{c1::cis}} configuration</div>', 'trans-fluidez': '<div>When membrane phospholipids are in the {{c1::trans}} configuration, they cause <u>decreased</u> <b>membrane fluidity</b></div>'})
 _MOT2 = {'tay-sachs': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'nomenclatura': 'sublinhado tirado de dentro da lacuna (MODELOS C1); sentido igual', 'essenciais': 'pergunta virou frase com lacunas de uma palavra cada (MODELOS B4: lacuna longa); sentido igual', 'cis-natural': 'itálico tirado da lacuna e dica de alternativa “cis or trans” removida (MODELOS C1, B5); sentido igual', 'trans-fluidez': 'itálico tirado da lacuna e dica de alternativa removida (MODELOS C1, B5); sentido igual'}
 for _k, _v in _FIXT.items():
-    next(c for c in CARDS if c['key'] == _k)['text'] = _v
+    next((c for c in CARDS if c['key'] == _k), {})['text'] = _v
     REESCRITA_MOTIVOS.setdefault(_k, {})['Text'] = _MOT2.get(_k, 'negrito tirado de dentro da lacuna (MODELOS C1); sentido igual')
 _FIXX = {'ester': '<img src="688dbbd7eb18cd48c138052a6df40d54.webp" style="width:100%;max-width:700px;height:auto">', 'colesterol-precursor': 'Cholesterol also supplies membranes, and it is esterified for storage or export.'}
 for _k, _v in _FIXX.items():
-    next(c for c in CARDS if c['key'] == _k)['extra'] = _v
+    next((c for c in CARDS if c['key'] == _k), {})['extra'] = _v
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
 for c in CARDS:
@@ -175,8 +205,8 @@ for c in CARDS:
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
 DUPLICACAO = {"c1-c2": "ganho: aqui é a posição do ácido graxo insaturado no glicerol (C2); na calorimetria é a leitura da curva"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
-    next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
+    next((c for c in CARDS if c["key"] == _k), {})["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq05-calorimetria.png": "lâmina 13: curvas de absorção de calor de três membranas (C a ~20 °C, A a ~50 °C, B a ~75 °C), transição gel-fluido", "bq05-colesterol.png": "lâmina 37: estrutura do colesterol com núcleo esteroide de 4 anéis (A-D), OH polar e cadeia lateral"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "estrutura de cada classe de lipídio explica sua função: ácidos graxos e empacotamento, TAG como reserva, lipoproteínas, lipídios de membrana, colesterol e agregados", "centrais": [["definição", "definicao", "rpe-hidrofobico", "rpe-ag-def"], ["ácidos graxos", "numeracao", "ponto-fusao"], ["TAG", "tag-reserva", "lipoproteinas"], ["membrana", "ceramida", "rpe-agua-formas"]], "exemplos": ["tay-sachs"], "outras_aulas": ["SDR e surfactante (integração básico-clínica, fora)", "membrana plasmática e fluidez (Biologia Celular 03)", "metabolismo de lipídios e lipoproteínas (UC02)"]}
+ESCOPO = {"objetivo": "estrutura de cada classe de lipídio explica sua função: ácidos graxos e empacotamento, TAG como reserva, lipoproteínas, lipídios de membrana, colesterol e agregados", "centrais": [["definição", "definicao", "rpe-hidrofobico", "rpe-ag-def"], ["ácidos graxos", "numeracao", "ponto-fusao"], ["TAG", "tag-reserva", "lipoproteinas"], ["membrana", "ceramida", "rpe-agua-formas"]], "exemplos": [], "outras_aulas": ["SDR e surfactante (integração básico-clínica, fora)", "membrana plasmática e fluidez (Biologia Celular 03)", "metabolismo de lipídios e lipoproteínas (UC02)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

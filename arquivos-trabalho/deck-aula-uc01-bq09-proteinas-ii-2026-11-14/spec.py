@@ -146,6 +146,43 @@ CARDS = [
  au('fibrosas-estrutura', ORG('<b>Fibrous proteins</b> by structure:<br><br>- two α-helices wound into a coiled coil: {{c1::α-keratin}}<br>- three chains braided into a triple helix: {{c1::collagen}}<br>- extended chains packed in β-sheets: {{c1::silk fibroin}}'), 'A-aula', A_, 'fibrosas por estrutura', 5, "Lehninger Tab. 4-3; banco q-0347", extra='Each is built from one repeated secondary structure.<br>That is why all fibrous proteins are insoluble.', itens=['F10-3', 'L5', 'L6'], lacuna=LAC_, organizador=True),
 ]
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): propostas em arquivos-trabalho/revisao-bioquimica-uc01-2026-11-14/bq09.json,
+# decisões em aplicado-bq09.json. Retirar = sair do spec (o instalador suspende com NEBLI::retirado::<retirado-motivos.json>);
+# associada de outra aula só perde o sh() daqui (1793875230349 vitamina C da UC03; 1794621412385 HbS da BM23, trocada pela cópia da 13, aula dona).
+BQR_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+BQR_RETIRAR = {"desnaturacao", "tm-pontes", "tm-20", "chaperona-evita", "sinucleina", "sh-1793875230349", "sh-1794621412385"}
+CARDS = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += [
+ ak('bqr-desnaturacao', 1554076667219, 'V-pilar', A_, 'desnaturar = perder 4ª, 3ª e 2ª sem romper a peptídica', 9, "lâmina 9; resumo de veterano P1 (só as não covalentes caem, as peptídicas ficam); apostila", origin='AnKing-MCAT', itens=['L9', 'F10-1', 'F1-1'],
+    text='{{c1::Denaturation}} is when a protein (or nucleic acid) <b>loses</b> its 4°, 3° and 2° structures due to breaking of {{c2::non-covalent}} interactions.',
+    extra_add='Peptide bonds stay intact, so the primary structure is kept.<br>Boiling an egg unfolds albumin without cutting it.'),
+ au('bqr-org-agregados', ORGD('<b>Protein aggregates</b> by how the chains stick:<br><br>- unfolded chains stuck by exposed hydrophobic patches (cooked egg white): {{c1::amorphous}} aggregate<br>- non-native chains stacked as <i>β-sheets</i>, growing at the ends: {{c1::amyloid}} fiber<br>- Val6 of one deoxygenated molecule in a pocket of the next: {{c1::HbS}} fiber'),
+    'A-aula', A_, 'tipos de agregado: amorfo × amiloide × HbS', 29, "lâminas 10, 21 e 28-29; P1 2024 Q18 (a agregação da HbS não forma fibra amiloide)",
+    extra='All three are noncovalent, yet hard to undo.<br>Only amyloid is a β-sheet fiber, so sickle hemoglobin fibers are not amyloid.',
+    itens=['L10', 'L29', 'L21', 'F15-2'], organizador=True, lacuna=BQR_),
+ ak('bqr-colageno-glicosilacao', 1468250327871, 'A-aula', A_, 'glicosilação da hidroxilisina', 8, "lâmina 8 (figura da síntese: O-Gal-Glc no RE e Golgi); única etapa da via sem card", itens=['L8'],
+    text='<u>Collagen Synthesis</u>: Following hydroxylation of proline and lysine, there is {{c1::glycosylation}} of pro-α-chain {{c2::hydroxylysine}} residues'),
+ sh(1794631767182, 'azul', A_, 'HbS: Glu hidrofílico por Val hidrofóbica', 21, "nota NEBLI viva (Bioquímica 13 Hemoglobina II, aula dona da HbS): a troca da lâmina 21", itens=['L21']),
+]
+_BQR_EXTRA = {
+ 'colageno-helice': 'The α-helix is right-handed with 3.6 residues per turn.<br>Hydrogen bonds between chains hold the three strands in the triple helix.<br>Heating breaks the triple helix, and the loose chains form gelatin.<br><br>' + IMG(6),
+ 'agentes': 'All four act on noncovalent interactions, never on the peptide bond.<br>Ethanol and other organic solvents also denature, by lowering the dielectric constant and disturbing the hydrophobic core.',
+ 'patologias': 'In each case a protein loses its native shape and sticks to itself.<br>Most form β-sheet fibrils called amyloid.<br>In Parkinson disease the α-synuclein inclusions are called Lewy bodies.',
+}
+_BQR_ITENS = {'patologias': ['L33']}  # item do card retirado sinucleina
+for _c in CARDS:
+    if _c["key"] in _BQR_EXTRA:
+        _c["extra"] = _BQR_EXTRA[_c["key"]]
+    if _c["key"] in _BQR_ITENS:
+        _c["itens"] = list(_c.get("itens", [])) + [i for i in _BQR_ITENS[_c["key"]] if i not in _c.get("itens", [])]
+REESCRITA_MOTIVOS['bqr-desnaturacao'] = {"Text": "negrito tirado de dentro da lacuna e lacunas longas reduzidas: os níveis 4ª, 3ª e 2ª ficam visíveis e “breaking of non-covalent interactions” vira “non-covalent” (MODELOS B4, C1); sentido igual",
+                                         "Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): o porquê do autoral substituído (peptídicas intactas, ovo cozido) acrescentado ao Extra sem apagar o original"}
+REESCRITA_MOTIVOS['bqr-colageno-glicosilacao'] = {"Text": "negrito tirado de dentro das lacunas (MODELOS C1); sentido igual"}
+REESCRITA_MOTIVOS_BQR = {k: REESCRITA_MOTIVOS[k]['Text'] for k in ('bqr-desnaturacao', 'bqr-colageno-glicosilacao')}
+for _c in CARDS:
+    if _c['key'] in REESCRITA_MOTIVOS_BQR: _c['_bqr_text'] = _c['text']
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -154,10 +191,10 @@ for c in CARDS:
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
 DUPLICACAO = {"prion-replica": "ganho: a conversão da PrP normal pela patológica, não a seda", "fibroina": "ganho: por que a seda não estica, não o príon"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
-    next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
+    next((c for c in CARDS if c["key"] == _k), {})["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq09-s2b.png": "lâmina 2: hélice, feixe e barril β na membrana (crédito do canto apagado na conferência de fim de UC)", "bq09-s5.png": "lâmina 5: queratina de hélice a cabelo", "bq09-s6.png": "lâmina 6: tripla hélice e fibrilas do colágeno", "bq09-s10.png": "lâmina 10: desnaturação e agregação (clara de ovo)", "bq09-s16.png": "lâmina 16: colapso hidrofóbico, molten globule, nativa", "bq09-s19.png": "lâmina 19: Hsp70 e GroEL/GroES", "bq09-s29.png": "lâmina 29: nativa, oligômero e fibra amiloide"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "proteínas de membrana e fibrosas, desnaturação, dobramento, chaperonas e o mecanismo das doenças por agregação", "centrais": [["proteinas-ii", "sintese-colageno", "desnaturacao", "agregacao-irreversivel", "anfinsen", "chaperona-evita", "prion-replica", "amiloide-organizado", "colageno-glicina-centro", "escorbuto", "dissulfeto-nao-desnatura", "placas-emaranhados"]], "exemplos": ["queratina-dissulfeto", "fibroina", "incubacao", "hbs-bolso", "sinucleina"], "outras_aulas": ["forças e níveis (08 Proteínas I)", "hemoglobina (12/13)", "SDS-PAGE (11 Purificação)", "chaperonas no RE (Biologia Celular 18)"]}
+ESCOPO = {"objetivo": "proteínas de membrana e fibrosas, desnaturação, dobramento, chaperonas e o mecanismo das doenças por agregação", "centrais": [["proteinas-ii", "sintese-colageno", "bqr-desnaturacao", "agregacao-irreversivel", "anfinsen", "prion-replica", "amiloide-organizado", "colageno-glicina-centro", "escorbuto", "dissulfeto-nao-desnatura", "placas-emaranhados"]], "exemplos": ["queratina-dissulfeto", "fibroina", "incubacao", "hbs-bolso", "sinucleina"], "outras_aulas": ["forças e níveis (08 Proteínas I)", "hemoglobina (12/13)", "SDS-PAGE (11 Purificação)", "chaperonas no RE (Biologia Celular 18)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 from nebli.spec_lib import _call as _ac
 _srcs = {c["src"]: c for c in CARDS if c["kind"] == "text"}
@@ -200,3 +237,13 @@ for _c in CARDS:
                 _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
             _c["extra"] = _novo
             REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]
+
+# Revisão Bioquímica UC01 (F-20261114-CLAUDE-01): o texto das cópias AnKing novas (bqr-) vale sobre a limpeza genérica acima
+_BQR_TXT = {c["key"]: c["_bqr_text"] for c in CARDS if c.get("_bqr_text")}
+for _c in CARDS:
+    if _c["key"] in _BQR_TXT:
+        _c["text"] = _BQR_TXT[_c["key"]]
+        REESCRITA_MOTIVOS[_c["key"]]["Text"] = REESCRITA_MOTIVOS_BQR[_c["key"]]
+for _c in CARDS:
+    if _c["key"] == "bqr-desnaturacao":
+        _c["flags"] = {n: f for n, f in _c["flags"].items() if n in (1, 2)}  # a lacuna c2 da fonte (níveis) ficou visível; c3 virou c2

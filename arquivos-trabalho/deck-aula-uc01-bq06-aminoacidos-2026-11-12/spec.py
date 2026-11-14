@@ -138,13 +138,47 @@ CARDS += [
     extra='In the cell the ribosome catalyzes this step.<br>The new carbon-nitrogen bond is partly double, so it cannot rotate.<br>The chain turns only at the α carbons.', itens=['L16', 'F5-5'], lacuna=LAC_),
 ]
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): propostas em arquivos-trabalho/revisao-bioquimica-uc01-2026-11-14/bq06.json,
+# decisões em aplicado-bq06.json. Retirar = sair do spec (o instalador suspende com NEBLI::retirado::<retirado-motivos.json>).
+BQR_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+BQR_RETIRAR = {"rpe-etapas-peptidica", "rpe-fracoes", "rpe-meia-ionizacao", "rpe-alanina-pi", "rpe-glicina-aquiral"}
+CARDS = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += [
+ sh(1794532249760, 'azul', A_, 'pH = pKa: metade ionizada', 10, "nota NEBLI viva (04 pH e tampões, aula dona do pH = pKa): cada zona plana da curva do aminoácido centra num pKa", itens=['L10']),
+ ak('bqr-catecolaminas', 1472426367341, 'A-aula', A_, 'Phe e Tyr precursores de catecolaminas', 8, "lâmina 8 (outras funções: dopamina, tiroxina derivada da Tyr)", itens=['L8'],
+    extra_add='Dopamine, norepinephrine and epinephrine are catecholamines.<br>Tyrosine also gives the thyroid hormones.'),
+ ak('bqr-triptofano', 1472426371617, 'A-aula', A_, 'Trp precursor de serotonina e niacina', 8, "lâmina 8 (aminoácido como precursor de neurotransmissor); AnKing HY1 um pouco além da lâmina (F-20261114-CLAUDE-01)", itens=['L8'],
+    fields_override={'Extra': 'Serotonin synthesis from tryptophan needs the cofactor tetrahydrobiopterin (BH<sub>4</sub>).'}),
+ ak('bqr-essenciais', 1472426412384, 'A-aula', A_, 'os aminoácidos essenciais', 3, "HY além da lâmina (F-20261114-CLAUDE-01: “pode puxar alguns hy que vão valer a pena”): a aula apresenta os 20 aminoácidos (lâmina 3, lista q1) e os essenciais voltam na dieta e no metabolismo", itens=['L3']),
+]
+_BQR_EXTRA_ADD = {
+ 'gaba': 'Glutamate decarboxylase, which needs vitamin B6, removes the α-carboxyl of glutamate.<br>GABA comes from glutamate, not glutamine.',
+ 'rpe-apolar-interior': 'It is the main force behind the compact fold of a protein: an effect of the water around it, not an attraction between nonpolar groups.',
+}
+_BQR_EXTRA = {
+ 'pi-peptideo': "Both Cys are in a disulfide, so they do not ionize.<br>Asp's α-carboxyl (1.99) sits in a peptide bond and does not count.<br>pI ≈ (2.35 + 3.90)/2 ≈ 3.1 and the net charge at pH 5 is −1.",
+ 'rpe-pka-proteina': 'In a protein the shifted pKa of a side chain, like histidine, can fall near pH 7.4.<br>Typical ranges in proteins: His 6.0 to 7.4, Asp and Glu 4.0 to 5.5, C-terminal COOH 3.5 to 4.0, N-terminal NH3+ 7.6 to 9.0.',
+ 'pi-def': '<div>The charges cancel out to make a neutral molecule.</div><br>Strictly, the pI is the pH of zero average net charge, where the zwitterion predominates.',
+}
+_BQR_TEXT = {'nt-diretos': 'Among the <b>amino acids</b>, {{c1::glycine}} and {{c1::glutamate}} act as neurotransmitters without modification'}
+for _c in CARDS:
+    if _c["key"] in _BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + _BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in _BQR_EXTRA:
+        _c["extra"] = _BQR_EXTRA[_c["key"]]
+    if _c["key"] in _BQR_TEXT:
+        _c["text"] = _BQR_TEXT[_c["key"]]
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra sem apagar o original"} for k in list(_BQR_EXTRA_ADD) + ['bqr-catecolaminas']})
+REESCRITA_MOTIVOS.setdefault('bqr-triptofano', {})['Extra'] = "F-20261113-CLAUDE-09: clínica tirada do Extra (pacientes com deficiência de di-hidrobiopterina redutase); fica só o cofator BH4 da síntese"
+REESCRITA_MOTIVOS.setdefault('pi-def', {})['Extra'] = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): nota sobre uma figura que não está na nota tirada; definição estrita do pI (carga líquida média zero, lâmina 12) acrescentada"
+
 finalizar(CARDS, HERE, BUSCA)
-next(c for c in CARDS if c['key'] == 'rpe-glicina-aquiral')['extra'] = 'Its side chain is a hydrogen, so the α carbon carries two identical groups.'
+next((c for c in CARDS if c['key'] == 'rpe-glicina-aquiral'), {})['extra'] = 'Its side chain is a hydrogen, so the α carbon carries two identical groups.'
 
 _FIX = {'basicos': '<div>The amino acids {{c1::lysine}} and {{c1::arginine}} are <u>positively</u> charged at body pH (<i>basic</i>) </div>', 'acidos': '<div>The amino acids {{c1::aspartate}} and {{c1::glutamate}} are <u>negatively</u> charged at body pH (<i>acidic</i>)</div>', 'gaba': '<div>{{c1::γ-aminobutyric acid}} (GABA) is a <u>neurotransmitter</u> derived from the <b>amino acid</b> {{c2::glutamate}}</div>', 'ph-baixo': 'A {{c2::low}}&nbsp;<b>pH</b> will cause amino acids to be {{c1::fully protonated}}.', 'pi-def': '{{c1::Isoelectric point}} (pI) is the&nbsp;<i>pH</i>&nbsp;at which an amino acid is in {{c2::zwitterion}}&nbsp;form.'}
 _FIXM = {'basicos': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'acidos': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'gaba': 'formatação e sigla tiradas de dentro da lacuna (MODELOS C1, B4); sentido igual', 'ph-baixo': 'formatação tirada de dentro das lacunas (MODELOS C1); sentido igual', 'pi-def': 'sigla tirada de dentro da lacuna e formatação fora (MODELOS B4, C1); sentido igual'}
 for _k, _v in _FIX.items():
-    next(c for c in CARDS if c['key'] == _k)['text'] = _v
+    next((c for c in CARDS if c['key'] == _k), {})['text'] = _v
     REESCRITA_MOTIVOS.setdefault(_k, {})['Text'] = _FIXM[_k]
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -153,8 +187,8 @@ for c in CARDS:
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
 DUPLICACAO = {"rpe-imidazol": "ganho: aqui a His tampona pelo imidazol; em histamina ela é precursora", "rpe-pi-tampona-mal": "ganho: aqui o pI é onde o tampão falha; em curva-glicina é o ponto de virada da curva", }  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
-    next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
+    next((c for c in CARDS if c["key"] == _k), {})["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq06-glutamato.png": "lâmina 11: curva de titulação do glutamato em três estágios (pK1 2,19, pKR 4,25, pK2 9,67) com as formas iônicas", "bq06-glicina.png": "lâmina 10: curva de titulação da glicina com pK1 2,34, pK2 9,60, pI 5,97 e as zonas de tampão", "bq06-histidina.png": "lâmina 11: curva de titulação da histidina em três estágios (pK 1,82, 6,0 e 9,17)", "bq06-eletroforese.png": "lâmina 15: fita de eletroforese de proteínas séricas com albumina perto do polo + e globulinas até o polo −"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "aminoácido: estrutura, classes pelo R, ionização, curvas, pI e ligação peptídica", "centrais": [["estrutura", "estrutura-geral", "classes", "met-pro", "propriedades"], ["ionização", "zwitterion", "pka-alfa", "curva-glicina"], ["pI", "pi-def", "calculo-pi", "rpe-pi-basico", "rpe-meia-ionizacao", "rpe-etapas-titulacao", "rpe-imidazol", "migracao", "pi-peptideo"], ["peptídica", "ligacao-peptidica"]], "exemplos": ["eletroforese"], "outras_aulas": ["níveis de estrutura e ponte S-S (08 Proteínas I)", "cromatografia (11 Purificação)", "Hb e efeito Bohr (12-13)"]}
+ESCOPO = {"objetivo": "aminoácido: estrutura, classes pelo R, ionização, curvas, pI e ligação peptídica", "centrais": [["estrutura", "estrutura-geral", "classes", "met-pro", "propriedades"], ["ionização", "zwitterion", "pka-alfa", "curva-glicina"], ["pI", "pi-def", "calculo-pi", "rpe-pi-basico", "rpe-etapas-titulacao", "rpe-imidazol", "migracao", "pi-peptideo"], ["peptídica", "ligacao-peptidica"]], "exemplos": ["eletroforese"], "outras_aulas": ["níveis de estrutura e ponte S-S (08 Proteínas I)", "cromatografia (11 Purificação)", "Hb e efeito Bohr (12-13)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

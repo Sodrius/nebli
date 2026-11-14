@@ -142,6 +142,27 @@ CARDS = [
  au('helice-100', 'In an <b>α-helix</b> each residue advances the turn by about {{c1::100}}° from the previous one', 'R-detalhe', A_, '100° por resíduo', 24, "lâmina 24", extra='360° divided by 100° gives 3.6 residues per turn.<br>Each turn rises about 5.4 Å along the axis.', itens=['L24'], lacuna=LAC_),
 ]
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): propostas em arquivos-trabalho/revisao-bioquimica-uc01-2026-11-14/bq08.json,
+# decisões em aplicado-bq08.json. Retirar = sair do spec (o instalador suspende com NEBLI::retirado::<retirado-motivos.json>);
+# associada de outra aula retirada lá (1794562118735, condensação, dona: 06) só perde o sh() daqui.
+BQR_RETIRAR = {"hidrofobico-principal", "compactacao", "quaternaria-ligacoes", "sh-1794562118735"}
+CARDS = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+_BQR_EXTRA_ADD = {'quaternaria': 'Deoxyhemoglobin is a tetramer of two α and two β globins held together by noncovalent contacts.<br><br>' + IMG(32)}
+_BQR_EXTRA = {
+ 'forma-nativa': 'Folding is guided by the sequence itself, so the information for the shape is already in the primary structure.<br>Stretched out, the 585 residues of serum albumin would span about 2,000 Å, yet the folded protein measures about 100 × 60 Å.<br><br>' + IMG(8),
+ 'volta-beta': 'A hydrogen bond links the first residue to the fourth.<br>Glycine is small and flexible, and proline takes the cis form easily, so both fit the tight bend.<br>Turns connect antiparallel strands, but longer irregular loops can join strands too.<br><br>',
+ 'dominio': 'Domains can move relative to each other, as in the cleft between the two domains of an enzyme.<br>Each domain often has its own job, such as binding the substrate or a regulator.<br><br>',
+}
+_BQR_ITENS = {'forma-nativa': ['L9'], 'quaternaria': ['F10-4']}  # itens dos cards retirados (compactacao, quaternaria-ligacoes)
+for _c in CARDS:
+    if _c["key"] in _BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + _BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in _BQR_EXTRA:
+        _c["extra"] = _BQR_EXTRA[_c["key"]]
+    if _c["key"] in _BQR_ITENS:
+        _c["itens"] = list(_c.get("itens", [])) + [i for i in _BQR_ITENS[_c["key"]] if i not in _c.get("itens", [])]
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): conteúdo do card retirado quaternaria-ligacoes (Hb α2β2, ligações não covalentes, figura da lâmina 32) acrescentado ao Extra sem apagar o original"} for k in _BQR_EXTRA_ADD})
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -150,10 +171,10 @@ for c in CARDS:
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
 DUPLICACAO = {"dissulfeto-onde": "ganho: onde o dissulfeto existe (citosol redutor × secretadas), não o anel da oxitocina", "prolina-porque": "ganho: por que a prolina quebra a hélice, não o que mantém a 2ª"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
-    next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
+    next((c for c in CARDS if c["key"] == _k), {})["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq08-s8.png": "lâmina 8: níveis 1ª a 4ª, legível", "bq08-s11.png": "lâmina 11: grupo peptídico trans × cis", "bq08-s24.png": "lâmina 24: α-hélice com pontes H n→n+4 e R para fora", "bq08-s26.png": "lâmina 26: folha β antiparalela, vista de cima", "bq08-s30.png": "lâmina 30: interações da terciária entre radicais", "bq08-s32.png": "lâmina 32: desoxi-hemoglobina, quatro cadeias"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "estrutura de proteínas: ligação peptídica, forma nativa, forças, estruturas 2ª, 3ª e 4ª", "centrais": [["estrutura", "forma-nativa", "forcas", "terciaria-radicais", "esqueleto", "dissulfeto-covalente", "hidrofobico-principal", "secundaria-esqueleto", "helice-n4", "helice-r-fora", "fita-anfipatica", "niveis", "dobramento-duas-regras"]], "exemplos": ["hormonios-peptidicos", "oxitocina-vasopressina", "tamanho-proteinas", "raios-x"], "outras_aulas": ["colágeno, desnaturação, chaperonas (09 Proteínas II)", "pI (06 Aminoácidos)", "hemoglobina (12/13)"]}
+ESCOPO = {"objetivo": "estrutura de proteínas: ligação peptídica, forma nativa, forças, estruturas 2ª, 3ª e 4ª", "centrais": [["estrutura", "forma-nativa", "forcas", "terciaria-radicais", "esqueleto", "dissulfeto-covalente", "terciaria-hidrofobica", "secundaria-esqueleto", "helice-n4", "helice-r-fora", "fita-anfipatica", "niveis", "dobramento-duas-regras"]], "exemplos": ["hormonios-peptidicos", "oxitocina-vasopressina", "tamanho-proteinas", "raios-x"], "outras_aulas": ["colágeno, desnaturação, chaperonas (09 Proteínas II)", "pI (06 Aminoácidos)", "hemoglobina (12/13)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 for _c in CARDS:
     if _c["kind"] == "compartilhado":

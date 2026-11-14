@@ -152,6 +152,30 @@ Depois:
 
 ```
 
+## bqr-colageno-glicosilacao — fonte 1468250327871
+
+**Text** — negrito tirado de dentro das lacunas (MODELOS C1); sentido igual
+
+Antes:
+```html
+<div><div><div><div><u>Collagen Synthesis</u>: Following hydroxylation of proline and lysine, there is {{c1::<b>glycosylation</b>}} of pro-α-chain {{c2::<b>hydroxylysine</b>}} residues </div></div></div></div>
+```
+Depois:
+```html
+<u>Collagen Synthesis</u>: Following hydroxylation of proline and lysine, there is {{c1::glycosylation}} of pro-α-chain {{c2::hydroxylysine}} residues
+```
+
+**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+
+Antes:
+```html
+<img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
+```
+Depois:
+```html
+<img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854">
+```
+
 ## hbs-cadeia-beta — fonte 1478915921340
 
 Sem alteração nos campos de conteúdo.
@@ -232,28 +256,28 @@ Depois:
 
 Sem alteração nos campos de conteúdo.
 
-## sh-1793875230349 — fonte 1476583833764
+## sh-1794631767182 — fonte 1478915927092
 
 **Text** — nota NEBLI viva de outra aula, esta corrida não a altera
 
 Antes:
 ```html
-<div><div><div><b>Vitamin </b>{{c2::<b>C</b>}} is necessary for {{c1::<u>hydroxylation</u>}} of <b>proline</b> and <b>lysine</b> in collagen synthesis</div></div></div>
+<div><b>Sickle cell anemia</b> occurs due to a <u>point mutation</u> that substitutes {{c1::<b>glutamic acid</b>}} (hydrophilic) with {{c1::<b>valine</b>}} (hydrophobic) </div>
 ```
 Depois:
 ```html
-<div><div><div><b>Vitamin </b>{{c2::C}} is necessary for {{c1::hydroxylation}} of <b>proline</b> and <b>lysine</b> in collagen synthesis</div></div></div>
+<div><b>Sickle cell anemia</b> occurs due to a <u>point mutation</u> that substitutes {{c1::glutamic acid}} (hydrophilic) with {{c1::valine}} (hydrophobic) </div>
 ```
 
 **Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
 
 Antes:
 ```html
-Via prolyl &amp; lysyl hydroxylases (vitamin C dependent)<br><br><img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
+<b>Glutamic acid</b> (HbA) is <u>negatively</u> charged; <b>valine</b> (HbS) is <u>neutral</u><br><br><img src="c90c27ad75edb2deffa7d7056144e203.webp" width="574"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://www.flickr.com/photos/euthman/5610746554">Ed Uthman</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Flickr; the supplementary image with overlays of the relevant areas was adapted from the image mentioned previously (© AnkiHub, LLC)<br></span></i><br><img src="82a25df46bf59fc8911e61782e7a85b6.webp" width="805"><br><br><img src="484adf2aec0098e649abe50564cbd6ae.webp" width="888">
 ```
 Depois:
 ```html
-Via prolyl &amp; lysyl hydroxylases (vitamin C dependent)<br><br><img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854"><br><br>Vitamin C deficiency, or scurvy, weakens the collagen and so delays wound healing.<br>Zinc deficiency also delays healing, since collagenase needs zinc to swap type III for type I collagen.
+<b>Glutamic acid</b> (HbA) is <u>negatively</u> charged; <b>valine</b> (HbS) is <u>neutral</u><br><br><img src="c90c27ad75edb2deffa7d7056144e203.webp" width="574"><img src="82a25df46bf59fc8911e61782e7a85b6.webp" width="805"><br><br><img src="484adf2aec0098e649abe50564cbd6ae.webp" width="888">
 ```
 
 ## sh-1792240578270 — fonte 1487550555569

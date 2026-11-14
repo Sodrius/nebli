@@ -68,31 +68,6 @@ Depois:
 <div>When membrane phospholipids are in the {{c1::trans}} configuration, they cause <u>decreased</u> <b>membrane fluidity</b></div>
 ```
 
-## rpe-tag-reserva — fonte 1554265570354
-
-**Text** — formatação tirada de dentro da lacuna (MODELOS C1); sentido igual
-
-Antes:
-```html
-{{c1::Triacylglycerols}} are the {{c2::<b>storage</b>}}<b>&nbsp;form&nbsp;of fatty acids</b>.
-```
-Depois:
-```html
-{{c1::Triacylglycerols}} are the {{c2::storage}} form of <b>fatty acids</b>.
-```
-
-**Extra** — limpeza do build (crédito/link); conteúdo igual
-
-Antes:
-```html
-<div>Also known as&nbsp;<u>triglycerides</u><br></div><br><div><i>When energy is needed:&nbsp;</i></div><div>Fatty acids are hydrolyzed and can undergo beta-oxidation to produce acetyl-CoA.&nbsp;</div><div>Glycerol backbone is metabolized to produce DHAP which can continue through glycolysis and produce acetyl-CoA.</div><br><div><img src="91fb5dfff223d5415c4cb55595ca6912.png"></div><span style="font-size: 10pt;"><i>Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:Triglyceride-with-oleic-acid.gif">Bermoda.hossein.m</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>
-<br><br><div><a href="https://www.khanacademy.org/science/biology/macromolecules/lipids/v/molecular-structure-of-triglycerides-fats">Khan Academy Link</a></div>
-```
-Depois:
-```html
-<div>Also known as&nbsp;<u>triglycerides</u><br></div><br><div><i>When energy is needed:&nbsp;</i></div><div>Fatty acids are hydrolyzed and can undergo beta-oxidation to produce acetyl-CoA.&nbsp;</div><div>Glycerol backbone is metabolized to produce DHAP which can continue through glycolysis and produce acetyl-CoA.</div><br><div><img src="91fb5dfff223d5415c4cb55595ca6912.png"></div>
-```
-
 ## ester — fonte 1475896650810
 
 **Extra** — crédito da foto (Wikimedia) tirado de baixo da imagem e largura responsiva (MEMORY §5); figura igual
@@ -117,6 +92,17 @@ Antes:
 Depois:
 ```html
 <b>Triglycerides</b> hide the polar groups of glycerol and fatty acids in ester bonds, so they are {{c1::nonpolar}}
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+<div><b>Ester bonds</b> are <b><u>non</u>-polar</b> and thus <b><u>an</u>hydrous</b> (more space efficient)</div>
+```
+Depois:
+```html
+<div><b>Ester bonds</b> are <b><u>non</u>-polar</b> and thus <b><u>an</u>hydrous</b> (more space efficient)</div><br><br>With no polar head, triacylglycerols gather into oil droplets, not bilayers.
 ```
 
 ## rpe-gpl-tag — fonte 1556476401025
@@ -157,30 +143,6 @@ Depois:
 Many sphingolipids are also phospholipids, joined to their head by a phosphodiester bond.
 ```
 
-## cerebrosideo — fonte 1476154217912
-
-**Text** — negrito tirado de dentro da lacuna (MODELOS C1); sentido igual
-
-Antes:
-```html
-<div>A <b>ceramide</b> attached to a <b>sugar</b> (e.g., glucose, galactose, etc.) is known as a(n) {{c1::<b>cerebroside</b>}}</div>
-```
-Depois:
-```html
-<div>A <b>ceramide</b> attached to a <b>sugar</b> (e.g., glucose, galactose) is known as a(n) {{c1::cerebroside}}</div>
-```
-
-**Extra** — quebra de linha final removida pela limpeza do build; conteúdo igual
-
-Antes:
-```html
-<div>Synthesis of sphingolipids<br></div><br>- Sphingosine + fatty acyl-CoA → ceramide<br>- Ceramide + phosphatidylcholine → sphingomyelin<br>- <u><b>Ceramide + galactose or glucose → cerebroside</b></u><br>- Ceramide + sugar chains → ganglioside<br><br><img src="239e19e4b06901ca8e3eb0eac5326b75.webp" width="997"><br>
-```
-Depois:
-```html
-<div>Synthesis of sphingolipids<br></div><br>- Sphingosine + fatty acyl-CoA → ceramide<br>- Ceramide + phosphatidylcholine → sphingomyelin<br>- <u><b>Ceramide + galactose or glucose → cerebroside</b></u><br>- Ceramide + sugar chains → ganglioside<br><br><img src="239e19e4b06901ca8e3eb0eac5326b75.webp" width="997">
-```
-
 ## rpe-glicoesfingo — fonte 1554251037722
 
 **Extra** — figura de 206 px, ilegível no celular, e crédito retirados; ficou o exemplo do cerebrosídeo (MEMORY §5)
@@ -192,19 +154,6 @@ Antes:
 Depois:
 ```html
 Example: a cerebroside, which carries one sugar.
-```
-
-## tay-sachs — fonte 1476154248876
-
-**Text** — formatação tirada de dentro das lacunas (MODELOS C1); sentido igual
-
-Antes:
-```html
-<div>The enzyme {{c1::<b><i>hexosaminidase A</i></b>}} is <u>deficient</u> in {{c2::<b>Tay-Sachs</b>}} <b>disease</b></div>
-```
-Depois:
-```html
-<div>The enzyme {{c1::hexosaminidase A}} is <u>deficient</u> in {{c2::Tay-Sachs}} <b>disease</b></div>
 ```
 
 ## colesterol-precursor — fonte 1475982717457

@@ -173,6 +173,17 @@ Depois:
 <div>The pKa of the <b>bicarbonate</b> buffer (HCO<sub>3</sub><sup>-</sup>/CO<sub>2</sub>) is {{c1::6.1}}</div>
 ```
 
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): mecanismo/abrangência acrescentado ao Extra sem apagar o original
+
+Antes:
+```html
+- \(pH = pKa + log(\frac{\left[ A^{-} \right]}{\left[ HA \right]}) \)<br><br> - \(pH = 6.1 + log(\frac{\left[ HCO_{3}^{-} \right]}{0.03\cdot P_{CO_{2}}})\)
+```
+Depois:
+```html
+- \(pH = pKa + log(\frac{\left[ A^{-} \right]}{\left[ HA \right]}) \)<br><br> - \(pH = 6.1 + log(\frac{\left[ HCO_{3}^{-} \right]}{0.03\cdot P_{CO_{2}}})\)<br><br>Carbonic acid itself has a pKa near 3.6.<br>6.1 is the apparent pKa that counts dissolved CO2 as the acid, since dissolved CO2 outnumbers H2CO3 by hundreds to one.
+```
+
 ## bicarb-ha — fonte 1475178170007
 
 Sem alteração nos campos de conteúdo.
@@ -203,10 +214,6 @@ Depois:
 <div><img src="6eb9e77e211d33aa9aee0db0dba4ac18.jpg"></div>
 ```
 
-## rpe-bicarb-base — fonte 1475178159080
-
-Sem alteração nos campos de conteúdo.
-
 ## hh-bicarb — fonte 1475178177038
 
 **Text** — lacuna da equação inteira reduzida à PCO2 do denominador e negrito só em “bicarbonate” (MODELOS B4, C1); equação igual
@@ -219,6 +226,10 @@ Depois:
 ```html
 <div>The Henderson-Hasselbalch equation for the <b>bicarbonate</b> buffer (HCO<sub>3</sub><sup>-</sup>/CO<sub>2</sub>) states that:</div><br><div>{{c2::pH}} = 6.1 + log ([HCO<sub>3</sub><sup>-</sup>] / (0.03 × {{c1::P<sub>CO2</sub>}}))</div>
 ```
+
+## bqr-hco3-normal — fonte 1475200506347
+
+Sem alteração nos campos de conteúdo.
 
 ## macid-prim — fonte 1475203888674
 
@@ -244,6 +255,17 @@ Antes:
 Depois:
 ```html
 <div><u>Low</u> arterial pH (metabolic acidosis) causes <i>compensatory</i> {{c1::hyper}}<b>ventilation</b> with consequent {{c1::decreased}} <b>P<sub>CO2</sub></b></div>
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): mecanismo/abrangência acrescentado ao Extra sem apagar o original
+
+Antes:
+```html
+<img src="0e7e633ce068dc739fda90e4ffddcd3f.webp" width="950px">
+```
+Depois:
+```html
+<img src="0e7e633ce068dc739fda90e4ffddcd3f.webp" width="950px"><br><br>Less CO2 pulls CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3- to the left, so less H+ forms and pH rises toward normal.
 ```
 
 ## racid-prim — fonte 1475203952057
@@ -298,6 +320,17 @@ Depois:
 <div>The <i>primary disturbance</i> in <b>metabolic alkalosis</b> is a(n) {{c2::increase}} in {{c1::HCO<sub>3</sub><sup>-</sup>}} OR a(n) {{c2::decrease}} in {{c1::H<sup>+</sup>}}</div>
 ```
 
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra (causas de alcalose metabólica por cloreto urinário: vômito, diuréticos, fibrose cística, Bartter, Gitelman etc.); figura AnKing igual
+
+Antes:
+```html
+<i> </i><div>When separated by urinary chloride levels:</div><br><div><u>Chloride responsive (low = &lt;10 mEq/L)</u></div><div>- <b>Vomiting</b></div><div>- Contraction alkalosis (e.g., diuretics)</div><div>- Cystic fibrosis (resembles loop diuretics)</div><div>- Milk-Alkali syndrome</div><br><div><u>Chloride resistant (high = &gt;20 mEq/L)</u></div><div>- Hypokalemia</div><div>- Hyperaldosteronism / Liddle / SAME</div><div>- Bartter and Gitelman syndromes</div><br><div><img src="0e7e633ce068dc739fda90e4ffddcd3f.webp" width="950px"><br></div>
+```
+Depois:
+```html
+<div><img src="0e7e633ce068dc739fda90e4ffddcd3f.webp" width="950px"><br></div>
+```
+
 ## malk-comp — fonte 1475203917075
 
 **Text** — “Increased” arterial pH trocado por “High”, que não entrega “increased” (MODELOS B3); negrito fora da lacuna; sentido igual
@@ -311,30 +344,15 @@ Depois:
 <div><u>High</u> arterial pH (metabolic alkalosis) causes <i>compensatory</i> {{c1::hypo}}<b>ventilation</b> with consequent {{c1::increased}} <b>P<sub>CO2</sub></b></div>
 ```
 
-## rpe-co2-sobe — fonte 1475204000469
-
-**Text** — formatação tirada de dentro das lacunas (MODELOS C1); sentido igual
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): mecanismo/abrangência acrescentado ao Extra sem apagar o original
 
 Antes:
 ```html
-<div><div><div><u>Increased</u> CO<sub>2</sub> causes a(n) {{c1::<u>decrease</u>}} in <b>arterial</b> <b>pH</b> </div></div></div>
+<img src="0e7e633ce068dc739fda90e4ffddcd3f.webp" width="950px">
 ```
 Depois:
 ```html
-<div><div><div><u>Increased</u> CO<sub>2</sub> causes a(n) {{c1::decrease}} in <b>arterial pH</b> </div></div></div>
-```
-
-## rpe-co2-cai — fonte 1475204021869
-
-**Text** — formatação tirada de dentro das lacunas (MODELOS C1); sentido igual
-
-Antes:
-```html
-<div><div><div><u>Decreased</u> CO<sub>2</sub>, secondary to hyperventilation, causes a(n) {{c1::<u>increase</u>}} in <b>arterial</b> <b>pH</b> </div></div></div>
-```
-Depois:
-```html
-<div><div><div><u>Decreased</u> CO<sub>2</sub>, secondary to hyperventilation, causes a(n) {{c1::increase}} in <b>arterial pH</b> </div></div></div>
+<img src="0e7e633ce068dc739fda90e4ffddcd3f.webp" width="950px"><br><br>Retained CO2 pushes the equilibrium to the right, forming H+ and bringing pH back down.
 ```
 
 ## rpe-quimiorreceptor — fonte 1473462274943
