@@ -56,7 +56,40 @@ Sem alteração nos campos de conteúdo.
 
 ## nkcc-secundario — fonte 1475023217098
 
-Sem alteração nos campos de conteúdo.
+**Extra** — erro corrigido: o cotransportador não é bomba, é carregador movido pelo gradiente de Na+ (auditoria pós-entrega A25)
+
+Antes:
+```html
+Pump powered by Na<sup>+</sup> traveling down its electrochemical gradient
+```
+Depois:
+```html
+Carrier powered by Na<sup>+</sup> moving down its electrochemical gradient, using no ATP itself
+```
+
+## rpe-oncotica-puxa — fonte 1555812417469
+
+**Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+{{c1::<b>Oncotic&nbsp;pressure</b>::... pressure}} moves fluid {{c2::<i>into</i>::<i>into or out of</i>}}<i>&nbsp;the blood vessel</i>.
+```
+Depois:
+```html
+{{c1::Oncotic&nbsp;pressure::... pressure}} moves fluid {{c2::into::into or out of}}<i>&nbsp;the blood vessel</i>.
+```
+
+**Extra** — crédito/formatação da imagem retirados de baixo da figura (MODELOS C5); conteúdo igual
+
+Antes:
+```html
+<div>&nbsp;<img src="2bd7963a90aa0440c615b2744b4ac5f5.webp">&nbsp;</div><i><span style="font-size: 10pt;"><div><em><span style="font-size: 10pt;">Photo credit:<a href="https://commons.wikimedia.org/wiki/File:Onc_Pressure.png">GreyCanary21</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</span></em></div></span></i><div><br><div>Osmotic pressure is the pressure that needs to be applied to prevent the flow of water from a solution with a LOWER SOLUTE concentration to a solution with a HIGHER SOLUTE concentration.</div><div><br>Oncotic pressure is a TYPE of osmotic pressure, referring to the pressure exerted by proteins in the blood to draw fluid into the blood vessel.<br><br><a href="https://www.geeksforgeeks.org/difference-between-osmotic-pressure-and-oncotic-pressure/">Osmotic vs Oncotic Pressure</a><br></div></div><br><div><a href="https://www.youtube.com/watch?v=B658Yn3INYc">YouTube Link</a><br></div>
+```
+Depois:
+```html
+<div>&nbsp;<img src="2bd7963a90aa0440c615b2744b4ac5f5.webp">&nbsp;</div>
+```
 
 ## sh-1791023296918 — fonte 1702224810842
 
@@ -178,4 +211,17 @@ Antes:
 Depois:
 ```html
 - Albumin provides most of it; losing albumin lets water leave the vessels
+```
+
+## sh-1794507375566 — fonte 1474746813236
+
+**Text** — nota NEBLI viva de outra aula, esta corrida não a altera
+
+Antes:
+```html
+<div><b>Plasma</b> contains {{c1::<u>more</u>}} <i>proteins</i> than <b>interstitial fluid</b> </div>
+```
+Depois:
+```html
+<div><b>Plasma</b> contains {{c1::more}} <i>proteins</i> than <b>interstitial fluid</b> </div>
 ```

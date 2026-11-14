@@ -195,4 +195,9 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {"bm23-s7.png": "lâmina 7 recortada: tRNA em trevo com o aminoácido na ponta 3', as bases modificadas (di-hidrouridina, pseudouridina, ribotimidina) e a inosina no anticódon pareando com o códon"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
 ESCOPO = {"objetivo": "como o mRNA vira proteína e o que acontece com ela depois", "centrais": [["código","por-que-trinca","propriedades","aug","codons"],["fidelidade","sintetase","chapeville"],["ribossomo","sitios","fases-traducao"],["alongamento","eftu-efg","peptidil-transferase"],["término","rf-hidrolase"],["revisão pós-entrega","rpe-inicio-pro-euc","rpe-ligacao-peptidica"]], "exemplos": [], "outras_aulas": ["22 Transcrição (exercício da lâmina 38)"]}
+FORMATACAO_FINAL_14 = {"rpe-q14": ["The DNA strand 5'-AGGTTACCTAGTTGC-3' is the <b>coding strand</b>, so the mRNA is 5'-AGGUUACCUAGUUGC-3' and its triplets AGG UUA CCU AGU UGC give the peptide Arg-Leu-{{c1::Pro-Ser-Cys}}", "The mRNA is copied from the template strand, so it has the coding-strand sequence with U in place of T.<br>Arg is the N-terminus because the 5' end is read first.<br><br><img src=\"bm23-s5.png\" style=\"width:100%;max-width:700px;height:auto\">"]}
+for _c in CARDS:  # formatação final independente (14/11) prevalece
+    if _c["key"] in FORMATACAO_FINAL_14:
+        _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
+
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

@@ -106,6 +106,30 @@ Depois:
 <div>Therefore resulting in an increase in intracellular Ca<sup>2+</sup> concentration<br></div><br><img src="76195176c7b8fe4b74369b8fb170f654.jpg"><img src="0659475fc2c5617c08097d5ea6c77acf.webp" width="664"><i><span style="font-size: 10pt;"><br></span></i>
 ```
 
+## sh-1794534419008 — fonte 1461857387477
+
+**Text** — nota NEBLI viva de outra aula, esta corrida não a altera
+
+Antes:
+```html
+<div>In the <u>phospholipase C</u> mechanism of cellular signaling, <b>{{c1::Ca<sup>2+</sup>}}</b> and <b>{{c1::diacylglycerol </b>(DAG)<b>}}</b> activate <b>{{c2::protein kinase C </b>(PKC)<b>}}</b>, which phosphorylates specific proteins to produce physiologic actions</div>
+```
+Depois:
+```html
+<div>In the <u>phospholipase-C</u> mechanism of cellular signaling, {{c1::Ca<sup>2+</sup>}} and {{c1::diacylglycerol}} (DAG) activate {{c2::protein kinase C}} (PKC), which phosphorylates specific proteins to produce physiologic actions</div>
+```
+
+**Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
+
+Antes:
+```html
+<div>Ca<sup>2+ </sup>is released by IP<sub>3</sub></div><div><br></div><div><img src="76195176c7b8fe4b74369b8fb170f654.jpg"><br></div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Activation_protein_kinase_C.svg">Yikrazuul</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span>
+```
+Depois:
+```html
+<div>Ca<sup>2+ </sup>is released by IP<sub>3</sub></div><div><br></div><div><img src="76195176c7b8fe4b74369b8fb170f654.jpg"><br></div>
+```
+
 ## sh-1791780357418 — fonte 1487642586907
 
 Sem alteração nos campos de conteúdo.

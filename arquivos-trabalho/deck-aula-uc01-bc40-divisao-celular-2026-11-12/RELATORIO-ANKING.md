@@ -63,6 +63,19 @@ Depois:
 - *<u>Induces p21</u>, which inhibits CDK complexes important for release of E2F from RB<br><br>- Facilitates NER, BER, mismatch repair, dsDNA repair pathways<br><br><img src="edd4ce28ec93c49d2939c863f8c6bef0.png" width="509">
 ```
 
+## rpe-p53-apoptose — fonte 1496161914384
+
+**Extra** — crédito/formatação da imagem retirados de baixo da figura (MODELOS C5); conteúdo igual
+
+Antes:
+```html
+<img src="0b0189b1f5388a010e24133eb7e50763.webp"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/10-4-cancer-and-the-cell-cycle">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+<img src="0b0189b1f5388a010e24133eb7e50763.webp">
+```
+
 ## p53-50 — fonte 1496162073167
 
 **Extra** — crédito da imagem retirado de baixo da figura (MODELOS C5); conteúdo igual

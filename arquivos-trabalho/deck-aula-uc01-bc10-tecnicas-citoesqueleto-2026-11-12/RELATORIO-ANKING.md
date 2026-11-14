@@ -249,6 +249,30 @@ Depois:
 <span style="font-size: 10pt;"></span><br><br>Built like a centriole, it is the organizing center from which the axoneme grows.<br><br><img src="bc10-s52.png" style="width:100%;max-width:700px;height:auto">
 ```
 
+## rpe-fibra-multinucleada — fonte 1559489248211
+
+**Text** — formatação tirada de dentro da lacuna e exemplos (e.g.) postos fora dela para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+{{c2::<u>Skeletal</u>}}&nbsp;muscle is {{c1::multinucleated::nucleation}}.
+```
+Depois:
+```html
+{{c2::Skeletal}}&nbsp;muscle is {{c1::multinucleated::nucleation}}.
+```
+
+**Extra** — crédito da imagem retirado de baixo da figura (MODELOS C5: sem fonte embaixo); conteúdo igual
+
+Antes:
+```html
+<div><div>This is because skeletal muscle is formed as individual cells fuse into long rods during development!<br><div><table style="border-collapse: collapse;" border="1"><colgroup><col><col><col></colgroup><tbody><tr><td><b>Skeletal</b></td><td><b>Cardiac</b></td><td><b>Smooth</b></td></tr><tr><td>voluntary</td><td>involuntary</td><td>involuntary</td></tr><tr><td>striated</td><td>striated</td><td>non-striated</td></tr><tr><td>multi-nucleated</td><td>single</td><td>single</td></tr><tr><td>non-branched</td><td>branched</td><td>tapered</td></tr></tbody></table><div><br><br><img src="a814ffda4021f2b25e519e6718901bf1.jpg"><br>1)Skeletal muscle cells<br>-striations (3), multiple nuclei (4), cell membrane (5)&nbsp;<br><br>&nbsp;2) Smooth muscle cells<br>-spindle shaped (6), single nucleus (7)<br><br>3)cardiac muscle acts<br>-junctions between adjacent cells (9), single nucleus (10)<br><br><span style="font-size: 10pt;"><i>Photo credit:&nbsp;<a href="https://commons.wikimedia.org/wiki/File:Muscle_Tissue_(1).svg">Mdunning13</a>,&nbsp;<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</i></span></div><div>&nbsp;</div></div></div><div>&nbsp;</div></div>
+```
+Depois:
+```html
+<div><div>This is because skeletal muscle is formed as individual cells fuse into long rods during development!<br><div><table style="border-collapse: collapse;" border="1"><colgroup><col><col><col></colgroup><tbody><tr><td><b>Skeletal</b></td><td><b>Cardiac</b></td><td><b>Smooth</b></td></tr><tr><td>voluntary</td><td>involuntary</td><td>involuntary</td></tr><tr><td>striated</td><td>striated</td><td>non-striated</td></tr><tr><td>multi-nucleated</td><td>single</td><td>single</td></tr><tr><td>non-branched</td><td>branched</td><td>tapered</td></tr></tbody></table><div><br><br><img src="a814ffda4021f2b25e519e6718901bf1.jpg"><br>1)Skeletal muscle cells<br>-striations (3), multiple nuclei (4), cell membrane (5)&nbsp;<br><br>&nbsp;2) Smooth muscle cells<br>-spindle shaped (6), single nucleus (7)<br><br>3)cardiac muscle acts<br>-junctions between adjacent cells (9), single nucleus (10)
+```
+
 ## golpe-forca — fonte 1497374668330
 
 **Text** — formatação tirada de dentro da lacuna e exemplos (e.g.) postos fora dela para a lacuna ficar curta (gate 7); texto igual
@@ -263,6 +287,23 @@ In <b>muscle contraction</b>, after the <b>myosin</b> head <i>binds</i> to <b>ac
 ```
 
 ## taxol-metafase — fonte 1509289938145
+
+Sem alteração nos campos de conteúdo.
+
+## rpe-miosina-solta — fonte 1497375666132
+
+**Text** — formatação tirada de dentro da lacuna e exemplos (e.g.) postos fora dela para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+After the power stroke in <b>muscle contraction</b>, binding of a new {{c1::<b>ATP</b>}} molecule causes {{c2::<u>detachment</u>}} of the {{c3::<b>myosin head</b>}} from the actin filament
+```
+Depois:
+```html
+After the power stroke in <b>muscle contraction</b>, binding of a new {{c1::ATP}} molecule causes {{c2::detachment}} of the {{c3::myosin head}} from the actin filament
+```
+
+## rpe-miosina-arma — fonte 1497375793588
 
 Sem alteração nos campos de conteúdo.
 

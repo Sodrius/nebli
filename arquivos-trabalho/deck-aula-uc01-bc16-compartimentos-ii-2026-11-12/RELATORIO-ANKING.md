@@ -2,6 +2,30 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
+## rpe-sinal-n-terminal — fonte 1468180458898
+
+**Text** — formatação tirada de dentro da lacuna e exemplos (e.g.) postos fora dela para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+<div><div>On the <b>N terminal side</b> of <i>newly synthesized protein</i>, a stretch of 10-15 <b>hydrophobic</b> <b>amino acids</b> forms the {{c1::<b>N-terminal signal</b>}} <b>sequence</b></div></div>
+```
+Depois:
+```html
+<div><div>On the <b>N terminal side</b> of <i>newly synthesized protein</i>, a stretch of 10-15 <b>hydrophobic</b> <b>amino acids</b> forms the {{c1::N-terminal signal}} <b>sequence</b></div></div>
+```
+
+**Extra** — crédito e formatação de imagem retirados de baixo da figura (MODELOS C5); conteúdo igual
+
+Antes:
+```html
+<img alt="In the cytosol, the m R N A and Ribosome complex have a signal peptide that bonds with a signal recognition particle. Once combined, they interact with a translocation complex and signal recognition particle receptor protein in the E R Lumen.  The protein is then removed from the ribosome complex and go across the E R Membrane into the E R Lumen." src="476af3cbff98cc302054d4ba3f2143dc.webp" width="670"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+<img alt="In the cytosol, the m R N A and Ribosome complex have a signal peptide that bonds with a signal recognition particle. Once combined, they interact with a translocation complex and signal recognition particle receptor protein in the E R Lumen.  The protein is then removed from the ribosome complex and go across the E R Membrane into the E R Lumen." src="476af3cbff98cc302054d4ba3f2143dc.webp" width="670">
+```
+
 ## rer-secretoras — fonte 1468101766794
 
 **Extra** — acrescentada a micrografia de ribossomos no RE (lâmina 8)
@@ -26,6 +50,19 @@ Liver hepatocytes and steroid hormone-producing cells of the adrenal cortex and 
 Depois:
 ```html
 Liver hepatocytes and steroid hormone-producing cells of the adrenal cortex and gonads are rich in SER<br><br><img src="1f160393e881f8b10d0e843aa5e06960.webp">
+```
+
+## rpe-pro-hormonio — fonte 1473609524821
+
+**Text** — formatação tirada de dentro da lacuna e exemplos (e.g.) postos fora dela para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+<div>In the <b>Golgi apparatus</b>, peptide sequences are cleaved from the <u>prohormone</u> to form the {{c1::<b>hormone</b>}}, which is <u>stored</u> in {{c2::<b>secretory vesicles</b>}} for later release</div>
+```
+Depois:
+```html
+<div>In the <b>Golgi apparatus</b>, peptide sequences are cleaved from the <u>prohormone</u> to form the {{c1::hormone}}, which is <u>stored</u> in {{c2::secretory vesicles}} for later release</div>
 ```
 
 ## copii — fonte 1468180554504

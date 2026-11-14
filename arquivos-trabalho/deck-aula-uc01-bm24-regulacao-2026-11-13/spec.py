@@ -137,4 +137,12 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
 ESCOPO = {"objetivo": "como a célula controla quando e onde cada gene é expresso", "centrais": [["princípio","temporal-espacial","niveis","iniciacao"],["óperons","lac-partes"],["tradução","ferritina"],["revisão pós-entrega","rpe-lac-trp"]], "exemplos": [], "outras_aulas": ["DNA recombinante (P2 2008 q5 a, b, d)", "22 Transcrição (Exercícios 7 q5)"]}
+FORMATACAO_FINAL_14 = {"rpe-trp-baixo": ["When <b>tryptophan</b> is scarce, the trp repressor protein alone, called the {{c1::aporepressor}}, cannot bind the operator, so the synthesis enzymes are made", "Tryptophan is the co-repressor: only the repressor carrying it fits the operator.<br><br>"], "rpe-diauxia": ["In a medium with <b>glucose and lactose</b>, E. coli uses the glucose first and switches on the lac operon only after it runs out, a two-phase growth called {{c1::diauxic}} growth", "While glucose lasts, cyclic AMP stays low and the catabolite activator protein (CAP) cannot help RNA polymerase.<br>When glucose runs out, cyclic AMP rises and lac turns on after a short lag.<br><br>"], "rpe-lac-trp": ["<div data-nebli-organizacao=\"true\"><b>Lac × trp</b>, role of the small molecule:<br><br>- allolactose on the lac repressor: {{c1::inducer}}<br>- tryptophan on the trp repressor: {{c1::co-repressor}}</div>", "Allolactose inactivates the lac repressor, so the enzymes that break down lactose are made.<br>Tryptophan activates the trp repressor, so the enzymes that make tryptophan are shut off.<br><br>"]}
+for _c in CARDS:  # formatação final independente (14/11) prevalece
+    if _c["key"] in FORMATACAO_FINAL_14:
+        _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
+
+for _c in CARDS:  # figura retirada pela formatação final: itens visuais ficam com o card trp-alto (figura da lâmina 12)
+    if _c['key'] == 'rpe-trp-baixo': _c['itens'] = [x for x in _c.get('itens', []) if x not in ('L12', 'L13')] or ['Q0318']
+
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

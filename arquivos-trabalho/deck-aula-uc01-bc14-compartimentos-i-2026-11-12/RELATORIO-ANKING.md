@@ -102,6 +102,19 @@ Depois:
 Peroxisomes don't form, resulting in pathology due to the accumulation of what they were supposed to metabolize / lack of what they were supposed to synthesize<br><br>Rhizomelic chondrodysplasia punctata (PEX7) blocks plasmalogen synthesis.
 ```
 
+## sh-1794542269025 — fonte 1467927153960
+
+**Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
+
+Antes:
+```html
+<div>Allows for <b>multiple, different proteins</b> to be generated from a <b>single gene</b></div><div><b> </b></div><div><img src="8b6307722287a1c6b0854f8539e98433.webp" width="772"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://en.wikipedia.org/wiki/File:DNA_alternative_splicing.gif">National Human Genome Research Institute</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons</span></i><br></div>
+```
+Depois:
+```html
+<div>Allows for <b>multiple, different proteins</b> to be generated from a <b>single gene</b></div><div><b> </b></div><div><img style="width:100%;max-width:700px;height:auto" src="8b6307722287a1c6b0854f8539e98433.webp"><br><br>α-tropomyosin differs between striated and smooth muscle.
+```
+
 ## sh-1791627547178 — fonte 1467682184880
 
 **Extra** — nota NEBLI viva de outra aula, esta corrida não a altera

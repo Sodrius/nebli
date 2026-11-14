@@ -105,5 +105,5 @@ Thus in cancer, malignant cells with high mitotic activity have a large # of act
 ```
 Depois:
 ```html
-Thus in cancer, malignant cells with high mitotic activity have a large # of active rRNA and <b>prominent nucleoli<br></b><br><div><img src="3f082ac2c28309ab5ea6cf368b74d98d.jpg" alt="File:OSC Microbio 03 04 ER.jpg" width="714">
+Thus in cancer, malignant cells with high mitotic activity have a large # of active rRNA and <b>prominent nucleoli<br></b><br><div><img src="3f082ac2c28309ab5ea6cf368b74d98d.jpg" alt="File:OSC Microbio 03 04 ER.jpg" width="714"></div>
 ```

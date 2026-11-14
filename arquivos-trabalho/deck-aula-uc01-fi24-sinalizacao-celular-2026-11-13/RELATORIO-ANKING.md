@@ -2,6 +2,31 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
+## rpe-autocrina — fonte 1554063916591
+
+**Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+{{c1::Autocrine signaling}} is when the cell secretes a hormone or chemical messenger that {{c2::binds to a receptor <u>on itself</u>}}.
+```
+Depois:
+```html
+{{c1::Autocrine signaling}} is when the cell secretes a hormone or chemical messenger that binds to a receptor on {{c2::itself}}.
+```
+
+**Extra** — crédito da imagem retirado de baixo da figura (MODELOS C5); conteúdo igual
+
+Antes:
+```html
+<div><img src="abb2ece243c1b32891e928cd02d09a1c" alt="The illustration shows four forms of chemical signaling. In autocrine signaling, a cell targets itself. In signaling across a gap junction, a cell targets a cell connected via gap junctions. In paracrine signaling, a cell targets a nearby cell. In endocrine signaling, a cell targets a distant cell via the bloodstream"><br></div><div><div><span style="font-size: 10pt;"><i>Photo credit: <a href="https://openstax.org/books/biology/pages/9-1-signaling-molecules-and-cellular-receptors">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i></span></div><br>
+<a href="https://www.khanacademy.org/science/biology/cell-signaling/mechanisms-of-cell-signaling/v/overview-of-cell-signaling">Khan Academy Link</a></div>
+```
+Depois:
+```html
+<div><img src="abb2ece243c1b32891e928cd02d09a1c" alt="The illustration shows four forms of chemical signaling. In autocrine signaling, a cell targets itself. In signaling across a gap junction, a cell targets a cell connected via gap junctions. In paracrine signaling, a cell targets a nearby cell. In endocrine signaling, a cell targets a distant cell via the bloodstream"><br></div>
+```
+
 ## galpha-gtpase — fonte 1461857079603
 
 **Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
@@ -22,6 +47,19 @@ Sem alteração nos campos de conteúdo.
 ## pertussis-ak — fonte 1506206677398
 
 Sem alteração nos campos de conteúdo.
+
+## rpe-pla2 — fonte 1487640059152
+
+**Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+<div>{{c1::<b>Arachidonic acid</b>}} is released from the <u>phospholipid cell membrane</u> by the enzyme {{c2::<i><b>phospholipase A<sub>2</sub></b></i>}}</div>
+```
+Depois:
+```html
+<div>{{c1::Arachidonic acid}} is released from the <u>phospholipid cell membrane</u> by the enzyme {{c2::phospholipase A<sub>2</sub>}}</div>
+```
 
 ## rtk-dimero — fonte 1461866979051
 
@@ -62,6 +100,45 @@ Antes:
 Depois:
 ```html
 <div>Newly synthesized <b>cGMP</b> (<i>from guanylyl cyclase activity</i>) activates {{c1::protein kinase G}}, which <i>phosphorylates</i> specific proteins responsible for physiologic actions</div>
+```
+
+## rpe-ras-gtp — fonte 1496160340047
+
+**Extra** — figura de 164 px retirada (ilegível a 390 px, gate 8); texto igual
+
+Antes:
+```html
+Growth factor binds receptor  → Receptor autophosphorylates → Adaptor proteins bind (SOS) → GDP is replaced with GTP (activating Ras) → Ras activates MAPK cascade → MAPK enters nucleus to influence gene transcription of target genes for cell growth and proliferation<br><div><br><div><div><img src="55572d790456ccf51c8b487ac945cd41.jpg"></div><div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:MAPKpathway_diagram.svg">Fred the Oyster iThe source code of this SVG is valid.  This vector image was created with Adobe Illustrator.</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</em></span></div></div></div>
+```
+Depois:
+```html
+Growth factor binds receptor  → Receptor autophosphorylates → Adaptor proteins bind (SOS) → GDP is replaced with GTP (activating Ras) → Ras activates MAPK cascade → MAPK enters nucleus to influence gene transcription of target genes for cell growth and proliferation<br><div><br><div><div></div>
+```
+
+## rpe-jak — fonte 1461866913033
+
+**Text** — negrito reduzido ao termo discriminante JAK (gate 7); texto igual
+
+Antes:
+```html
+<div>{{c1::Nonreceptor tyrosine kinases}} do <u>not</u> have <i>intrinsic</i> kinase activity, but rather <b><i>associate</i> non-covalently with proteins that do</b> (e.g., JAK)</div>
+```
+Depois:
+```html
+{{c1::Nonreceptor tyrosine kinases}} do not have intrinsic kinase activity, but rather associate non-covalently with proteins that do (e.g., <b>JAK</b>)
+```
+
+## rpe-stat — fonte 1461867008556
+
+**Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
+
+Antes:
+```html
+<u>Targets</u> of <b>JAK</b> (non-receptor tyrosine kinase pathway) include {{c1::<b>STATs</b>}}, which cause transcription of new mRNAs and new protein synthesis
+```
+Depois:
+```html
+<u>Targets</u> of <b>JAK</b> (non-receptor tyrosine kinase pathway) include {{c1::STATs}}, which cause transcription of new mRNAs and new protein synthesis
 ```
 
 ## sh-1791743348682 — fonte 1554064102112

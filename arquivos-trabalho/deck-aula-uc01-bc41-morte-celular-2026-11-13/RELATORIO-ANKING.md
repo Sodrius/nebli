@@ -2,6 +2,14 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
+## rpe-inchaco-reversivel — fonte 1487463887140
+
+Sem alteração nos campos de conteúdo.
+
+## rpe-membrana-irreversivel — fonte 1487463907439
+
+Sem alteração nos campos de conteúdo.
+
 ## laddering — fonte 1487470222716
 
 **Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
@@ -23,31 +31,7 @@ Antes:
 ```
 Depois:
 ```html
-<a href="https://upload.wikimedia.org/wikipedia/commons/7/75/Apoptotic_DNA_Laddering.png"></a>
-```
-
-## t14-18 — fonte 1481335336072
-
-**Text** — formatação tirada de dentro da lacuna para a lacuna ficar curta (gate 7); texto igual
-
-Antes:
-```html
-<div>The <b>t(</b>{{c3::<b>14</b>}}<b>;</b>{{c3::<b>18</b>}}<b>) translocation</b> results in <u>overexpression</u> of {{c1::<b>BCL-2</b>}}, resulting in <b>inhibition of</b> {{c2::<b>apoptosis</b>}} </div>
-```
-Depois:
-```html
-<div>The <b>t(</b>{{c3::14}}<b>;</b>{{c3::18}}<b>) translocation</b> results in <u>overexpression</u> of {{c1::BCL-2}}, resulting in <b>inhibition of</b> {{c2::apoptosis}} </div>
-```
-
-**Extra** — crédito da imagem retirado de baixo da figura (MODELOS C5); conteúdo igual
-
-Antes:
-```html
-BCL-2 gene is constitutively active (follicular lymphoma)<br><br><img src="bf0c5001dbc1ccda470a18610dd48fae.webp" width="983"><br><br><em><img src="21ce8e6acff555f5b144986230967940.jpg" width="678"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Follicular_lymphoma,_H%26E_1.jpg">User:Patho</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i><br><img src="0575f3848d180ca672a74d05cb90ff86.webp" width="600"><i><span style="font-size: 10pt;"><i><i><div><em>Photo credit: </em><a href="https://www.flickr.com/photos/jian-hua_qiao_md/20659834674/in/album-72157658002217128/"><em>© Dr. Jian-Hua Qiao</em></a><em>, all rights reserved, via Flickr (used with permission)</em></div></i></i></span></i></em>
-```
-Depois:
-```html
-BCL-2 gene is constitutively active (follicular lymphoma)<br><br><img src="bf0c5001dbc1ccda470a18610dd48fae.webp" width="983"><br><br><em><img src="21ce8e6acff555f5b144986230967940.jpg" width="678">
+<a href="https://upload.wikimedia.org/wikipedia/commons/7/75/Apoptotic_DNA_Laddering.png"></a><br><br>Nucleosomes protect the DNA they wrap, so endonucleases cut only the linker between them and the fragments run as a ladder on a gel.
 ```
 
 ## sh-1792117373322 — fonte 1487470119549

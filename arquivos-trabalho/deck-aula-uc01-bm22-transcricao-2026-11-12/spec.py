@@ -201,5 +201,14 @@ IMAGENS_VISTAS = {}  # arquivo: "o que mostra e por que ensina" (toda imagem for
 REVISAO = {}
 ESCOPO = {"objetivo": "como o DNA é lido em RNA e o RNA é processado", "centrais": [["transcrição","regulacao","reacao","fita-molde","fita-codificadora"],["RNA pol","subunidades"],["início","ciclo","fases"],["terminação","terminacao"],["processamento","gene-mrna","processamento","cap5","polya"],["splicing","gu-ag","splicing-ordem","alternativo"]], "exemplos": [], "outras_aulas": ["DNA recombinante (q-0354)", "23 Tradução (cap e ribossomo)"]}
 ESCOPO["centrais"].append(["revisão pós-entrega", "rpe-cap-polya-funcao"])
+FORMATACAO_FINAL_14 = {"rpe-espacamento": ["In a strong <b>bacterial promoter</b>, the −35 and −10 boxes are separated by about {{c1::17}} base pairs", "Closeness to the consensus and this spacing both let σ bind well, so transcription starts more often.<br><br>"]}
+for _c in CARDS:  # formatação final independente (14/11) prevalece
+    if _c["key"] in FORMATACAO_FINAL_14:
+        _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
+
+_SEM_T6 = {'rpe-espacamento': ['L15', 'L14']}
+for _c in CARDS:  # figura retirada pela formatação final: o item visual fica com o card que tem a figura
+    if _c['key'] in _SEM_T6: _c['itens'] = [x for x in _c.get('itens', []) if x not in _SEM_T6[_c['key']]]
+
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 REESCRITA_MOTIVOS["sh-1791664580289"] = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
