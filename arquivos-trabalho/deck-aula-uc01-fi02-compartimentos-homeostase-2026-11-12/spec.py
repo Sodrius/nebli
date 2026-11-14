@@ -39,7 +39,7 @@ CARDS = [
  ak('ecf-20', 1474746750596, 'V-pilar', A_, 'extracelular 20% do peso', 7, "regra 60-40-20; 1/3 da água (14 L)", itens=['L7', 'BL1', 'F13-3']),
  ak('ecf-75-25', 1474746760064, 'V-pilar', A_, 'interstício 3/4, plasma 1/4', 7, "divisão do extracelular da lâmina 7 (10,3 e 3,5 L)", itens=['L4', 'L7', 'BL4', 'F13-3']),
  ak('transcelular', 1474746765591, 'R-detalhe', A_, 'fluido transcelular', 7, "o 1% transcelular da lâmina 7", itens=['L7']),
- ak('ecf-inulina', 1474746837185, 'A-aula', A_, 'marcador do extracelular', 7, "volume por diluição de marcador (P1 2021 Q2, caderno P3)", itens=['F13-2', 'F59-11']),
+# fora (revisão 319e7bb: reserva/aula dona): ak('ecf-inulina', 1474746837185, 'A-aula', A_, 'marcador do extracelular', 7, "volume por diluição de marcador (P1 2021 Q2, caderno P3)", itens=['F13-2', 'F59-11']),
  au('diluicao-volume', 'A <b>marker</b> that stays in one compartment, injected in a known amount, gives that compartment\'s volume as the amount divided by its {{c1::plasma concentration}}', 'A-aula', A_, 'volume = quantidade ÷ concentração', 7, "prova cobra o cálculo (P1 2021 Q2)",
     extra='An extracellular marker such as inulin gives about 14 liters in a 70-kg adult.', itens=['F13-2', 'F59-11'], lacuna=LAC_),
  # ── B3 barreiras (lâminas 8–11)
@@ -53,7 +53,7 @@ CARDS = [
  ak('pi-ivmrt', 1554150225745, 'A-aula', A_, 'π = iMRT', 14, "fórmula da lâmina 14 (Van't Hoff)", origin='AnKing-MCAT', itens=['L14']),
  au('nacl-i2', 'A <b>150 mM NaCl</b> solution (150 mmol per liter) has an osmolarity of about {{c1::300}} mOsm per liter, because each NaCl gives two particles in water', 'V-prova', A_, 'NaCl 150 mM = 300 mOsm/L (i = 2)', 14, "prova cobra i = 2 (q-0134)",
     extra='So the pressure needed to stop water entering it from pure water is about 7.6 atm.<br>Glucose gives one particle (i = 1).', itens=['L14', 'Q0134', 'Q0176'], lacuna=LAC_),
- ak('osm-290', 1474758510704, 'V-pilar', A_, 'osmolalidade normal ~290', 14, "valor de referência das lâminas 14, 27 e 38", itens=['L14', 'L27']),
+# fora (revisão 319e7bb: reserva/aula dona): ak('osm-290', 1474758510704, 'V-pilar', A_, 'osmolalidade normal ~290', 14, "valor de referência das lâminas 14, 27 e 38", itens=['L14', 'L27']),
  au('equilibrio-osmotico', 'Water moves by <b>osmosis</b> toward the more concentrated side and stops when both sides reach the same {{c1::osmolarity}}', 'A-aula', A_, 'equilíbrio osmótico: Δπ = 0', 16, "item da aula sem card de acervo",
     extra='At that point the osmotic pressure difference is zero (osmotic equilibrium).', itens=['L15', 'L16'], lacuna=LAC_),
  ak('ultrafiltrado', 1474746809538, 'A-aula', A_, 'interstício = ultrafiltrado do plasma', 17, "ultrafiltração da lâmina 17", itens=['L17']),
@@ -103,11 +103,11 @@ CARDS = [
  au('nervoso-x-endocrino', '<b>Distance regulation</b>: the nervous system acts on organs through {{c1::nerves}}, and the endocrine system through {{c1::hormones}} carried in the plasma', 'A-aula', A_, 'regulação nervosa × endócrina', 29, "lâminas 28–30",
     extra='Both sense the internal environment; the nervous system also commands the endocrine glands.', itens=['L28', 'L29', 'L30'], lacuna=LAC_),
  # ── B9 exemplos (lâminas 31–38)
- sh(1791729316389, 'azul', A_, 'insulina guarda glicose como glicogênio', 32, "nota NEBLI viva que diz o item da aula", itens=['L31', 'L32']),
+# fora (revisão 319e7bb: reserva/aula dona): sh(1791729316389, 'azul', A_, 'insulina guarda glicose como glicogênio', 32, "nota NEBLI viva que diz o item da aula", itens=['L31', 'L32']),
  au('temperatura-vasodilatacao', 'When <b>body temperature</b> rises, negative feedback makes skin vessels {{c1::dilate}}, so the body loses heat', 'A-aula', A_, 'calor → vasodilatação', 34, "prova (q-0183) e exemplo das lâminas 33–34",
     extra='High temperature with vasoconstriction would push the variable further away: a broken loop.<br>Thyroid hormone and adipose tissue produce heat.', itens=['Q0183', 'L33', 'L34'], lacuna=LAC_),
- sh(1792346400518, 'azul', A_, 'hipotálamo anterior sente o calor', 34, "nota NEBLI viva que diz o item da aula", itens=['L33', 'L34']),
- sh(1792240376670, 'azul', A_, 'tireoide aumenta o metabolismo e o calor', 34, "nota NEBLI viva que diz o item da aula", itens=['L34']),
+# fora (revisão 319e7bb: reserva/aula dona): sh(1792346400518, 'azul', A_, 'hipotálamo anterior sente o calor', 34, "nota NEBLI viva que diz o item da aula", itens=['L33', 'L34']),
+# fora (revisão 319e7bb: reserva/aula dona): sh(1792240376670, 'azul', A_, 'tireoide aumenta o metabolismo e o calor', 34, "nota NEBLI viva que diz o item da aula", itens=['L34']),
  au('o2-difusao', '<b>O2</b> reaches cells by <b>simple diffusion</b> efficiently because capillaries lie {{c1::close}} to the cells, and blood renewal plus cell consumption keep the gradient', 'A-aula', A_, 'por que a difusão do O2 basta', 35, "exercício 4",
     extra='Diffusion is slow over long distances, so the short distance is what makes it work.', itens=['X4'], lacuna=LAC_),
  ak('adh-osmolaridade', 1461884779583, 'V-pilar', A_, 'osmolaridade alta → ADH', 38, "homeostase da osmolaridade (lâminas 37–38)", itens=['L37', 'L38']),
@@ -175,7 +175,7 @@ for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"fi02-s18.png": "gráfico da lâmina 18: ΔPh cai do lado arterial ao venoso e cruza Δπ; embaixo o capilar com setas de filtração e reabsorção — é a figura que a aula usa para Starling", "fi02-s20.png": "lâmina 20: hemácia em solução iso, hipo e hiperosmótica com setas de água — mostra o volume celular"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "compartimentos, barreiras e forças que fixam o volume de cada um; homeostase por retroalimentação negativa", "centrais": [["volumes", "volumes-litros", "variaveis-referencia"], ["compartimentos e barreiras", "compartimentos-barreiras", "membrana-x-capilar"], ["forças: osmose e Starling", "rpe-pressao-para", "rpe-starling-valores", "nacl-i2", "osm-290", "starling-grafico", "osmotico-x-starling"], ["volume celular", "volume-celular", "hipotonica-veia"], ["homeostase e retroalimentação", "homeostase-def", "alca-org", "oscilacao-ganho"]], "exemplos": ["glicose-glicogenio", "temperatura-vasodilatacao", "o2-respiracao"], "outras_aulas": ["proteínas de membrana (Biocel 03)", "regulação de volume e coeficiente de reflexão (Transporte de água 30)", "potencial de repouso (15)"]}
+ESCOPO = {"objetivo": "compartimentos, barreiras e forças que fixam o volume de cada um; homeostase por retroalimentação negativa", "centrais": [["volumes", "volumes-litros", "variaveis-referencia"], ["compartimentos e barreiras", "compartimentos-barreiras", "membrana-x-capilar"], ["forças: osmose e Starling", "rpe-pressao-para", "rpe-starling-valores", "nacl-i2", "starling-grafico", "osmotico-x-starling"], ["volume celular", "volume-celular", "hipotonica-veia"], ["homeostase e retroalimentação", "homeostase-def", "alca-org", "oscilacao-ganho"]], "exemplos": ["glicose-glicogenio", "temperatura-vasodilatacao", "o2-respiracao"], "outras_aulas": ["proteínas de membrana (Biocel 03)", "regulação de volume e coeficiente de reflexão (Transporte de água 30)", "potencial de repouso (15)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 
 # ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): clínica (F-20261113-CLAUDE-04/09)
