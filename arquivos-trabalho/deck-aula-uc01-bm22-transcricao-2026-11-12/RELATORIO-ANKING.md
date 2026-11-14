@@ -41,19 +41,6 @@ Depois:
 <div><img style="width:100%;max-width:700px;height:auto" alt="Illustration shows RNA synthesis by RNA polymerase. The RNA strand is synthesized in the 5' to 3' direction." src="c22ee8bbd629946002099277c665e850.webp"></div>
 ```
 
-## primer-promoter — fonte 1467833327674
-
-**Text** — negrito/sublinhado tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual
-
-Antes:
-```html
-<div>While <b>DNA polymerase</b> binds to a {{c1::<b>primer</b>::primer/promoter}}, <b>RNA polymerase</b> binds to a {{c1::<b>promoter</b>::primer/promoter}}</div>
-```
-Depois:
-```html
-<div>While <b>DNA polymerase</b> binds to a {{c1::primer::primer/promoter}}, <b>RNA polymerase</b> binds to a {{c1::promoter::primer/promoter}}</div>
-```
-
 ## rpe-baixa-fidelidade — fonte 1467771938275
 
 Sem alteração nos campos de conteúdo.
@@ -121,7 +108,7 @@ Depois:
 
 ## aauaaa — fonte 1467927099760
 
-**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
+**Extra** — conferência de fim de UC01: tamanho da cauda alinhado à lâmina 32 (100 a 200 A, o AnKing dizia ~50-250); linha solta 'Telomeres are TTAGGG' tirada
 
 Antes:
 ```html
@@ -129,12 +116,21 @@ This sequence is recognized by endonucleases, which leads to cleavage of RNA at 
 ```
 Depois:
 ```html
-This sequence is recognized by endonucleases, which leads to cleavage of RNA at that site; Poly(A) polymerase then binds to this cleavage site and adds ~50-250 nucleotides<br><br>Telomeres are TTAGGG<br><br><img src="bm22-s33.png" style="width:100%;max-width:700px;height:auto">
+This sequence is recognized by endonucleases, which leads to cleavage of RNA at that site; Poly(A) polymerase then binds to this cleavage site and adds 100 to 200 adenines<br><br><img src="bm22-s33.png" style="width:100%;max-width:700px;height:auto">
 ```
 
 ## polya-semmolde — fonte 1467927092663
 
-Sem alteração nos campos de conteúdo.
+**Extra** — conferência de fim de UC01: tamanho da cauda alinhado à lâmina 32 (100 a 200 A, o AnKing dizia ~50-250); linha solta 'Telomeres are TTAGGG' tirada
+
+Antes:
+```html
+Instead, polyadenylation signal (AAUAAA) is recognized by endonucleases, which leads to cleavage of RNA at that site; Poly(A) polymerase then binds to this cleavage site and adds ~50-250 nucleotides
+```
+Depois:
+```html
+Instead, polyadenylation signal (AAUAAA) is recognized by endonucleases, which leads to cleavage of RNA at that site; Poly(A) polymerase then binds to this cleavage site and adds 100 to 200 adenines
+```
 
 ## doador-aceptor — fonte 1467927145086
 

@@ -334,3 +334,43 @@ for _c in CARDS:
     if _c['key'] == 'pfk2-inibida': _c['duplicacao_ok'] = 'ganho: resposta igual em eixo diferente (PFK-2 inibida por fosforilação × FBPase hidrolisa)'
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (conferencia-uc01-nebli34.json, 14/11/2026): faltas, sobreposições, contradições e clínica
+# (F-20261113-CLAUDE-04/09). Retirar = sair do plano: o instalador suspende com tag de retirado, sem apagar; sh() sai só deste deck.
+# Convenção de ATP: os números de ATP deste deck (6 equivalentes, 2 do Cori, 1 do glicerol) são fosforilação no substrato e não
+# dependem da conta de NADH; a associada da hemácia (1794547301056, 19 glicoses) é corrigida na corrida dona (BQ18).
+UC1F_ = "conferência de fim de UC01: " + LAC_
+UC1F_RETIRAR = {
+ "oaa-malato": "sobreposição: AnKing curto com duas lacunas c2 iguais; etanol-substrato (1794626753598) explica o mecanismo inteiro (q-0280, L49, L50)",
+ "sh-1794623062852": "sobreposição: o mesmo fato (acetil-CoA sem oxaloacetato líquido) mora no BQ17 (1794625914087); ficam aqui marcacao-14c e a PDH irreversível do BQ17",
+ "sh-1794623063977": "sobreposição: PDH irreversível já no BQ17 (1794625900566), com ΔG°' e a PDH como porta",
+ "sh-1791054011246": "clínica: verso fala do diabetes (glucagon sem oposição); associada de outra aula, sai só deste deck",
+ "sh-1794624649401": "clínica: verso fala de resistência à insulina; associada de outra aula, sai só deste deck",
+ "sh-1792240576817": "clínica: verso fala de acúmulo de gordura (esteatose pelo etanol); associada de outra aula, sai só deste deck",
+}
+UC1F_TEXTO = {
+ "g6p-acumula": ['<b>Glucose 6-phosphate</b> that is not dephosphorylated cannot leave the hepatocyte, so it goes into glycolysis, ending as {{c1::lactate}}, and into the {{c2::pentose phosphate}} pathway',
+                 'Only free glucose crosses the plasma membrane, by GLUT2.<br>The extra ribose 5-phosphate feeds purine synthesis.'],
+ "g6pase-translocase": ['<b>Glucose 6-phosphatase</b> has its active site inside the {{c1::lumen}} of the endoplasmic reticulum, so glucose 6-phosphate must first enter through a translocase',
+                        'So the last step needs both the carrier and the enzyme.<br>Glucose and Pi then return to the cytosol.'],
+}
+UC1F_NOVOS = [
+ au('uc1f-equacao-global', '<b>Gluconeogenesis</b> overall: 2 pyruvate + {{c1::4}} ATP + {{c1::2}} GTP + 2 NADH + 4 H2O → glucose',
+    'A-aula', A_, 'equação global a partir de piruvato', 30, "lâmina 30 (tabela 20-2)",
+    extra='ATP is spent at pyruvate carboxylase and phosphoglycerate kinase, GTP at phosphoenolpyruvate carboxykinase, two of each because two 3-carbon precursors make one glucose.<br>The products also include 4 ADP, 2 GDP, 6 Pi and 2 NAD+.',
+    itens=['L30', 'F43-3'], lacuna=UC1F_, duplicacao_ok='ganho: equação global da lâmina 30 com ATP e GTP separados; soma-piruvato dá só o total (6 equivalentes e 2 NADH)'),
+ au('uc1f-atp-acidos-graxos', 'The ATP that <b>liver and kidney</b> spend on gluconeogenesis comes mainly from the oxidation of {{c1::fatty acids}}',
+    'A-aula', A_, 'o ATP da gliconeogênese vem dos ácidos graxos', 30, "Marzzoco 14.3 (lista LIV-4)",
+    extra='In fasting, lipolysis supplies this fuel to the liver.<br>Its acetyl-CoA also activates pyruvate carboxylase and inhibits pyruvate dehydrogenase.',
+    itens=['LIV-4'], lacuna=UC1F_),
+]
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

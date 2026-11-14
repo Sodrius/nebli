@@ -39,6 +39,7 @@ def main(argv=None):
                 if "operation is active" not in str(err): raise
                 time.sleep(10)
         raise SystemExit("Anki ocupado por 10 min")
+    mp = run / "retirado-motivos.json"; motivos = json.loads(mp.read_text()) if mp.exists() else {}
     DECK = plan["deck"]; LESSON = plan["lesson_id"]; TAG = f"NEBLI::{LESSON}"
     inst = {n["key"]: n["nid"] for n in rec["notes"]}
     ent = {e["key"]: e for e in plan["entries"]}
@@ -123,8 +124,9 @@ def main(argv=None):
             if nid in tela:
                 problems.append(f"{k} em tela, não retirado"); continue
             n = A("notesInfo", notes=[nid])[0]
-            A("suspend", cards=n["cards"]); A("addTags", notes=[nid], tags=f"NEBLI::retirado::{a.retirado}")
-            log(op="rpe-retirado", key=k, nid=nid, tag=f"NEBLI::retirado::{a.retirado}")
+            motivo = motivos.get(str(nid), a.retirado)  # retirado-motivos.json da corrida: motivo por nota (ex.: clinica-uc01)
+            A("suspend", cards=n["cards"]); A("addTags", notes=[nid], tags=f"NEBLI::retirado::{motivo}")
+            log(op="rpe-retirado", key=k, nid=nid, tag=f"NEBLI::retirado::{motivo}")
         for nid in sh_novos:
             s = sh_plan[nid]
             A("addTags", notes=[nid], tags=f"{TAG} NEBLI::compartilhado::{plan['short']} NEBLI::cor::{LESSON}::{s['cor']} {s['ordem_tag']}")

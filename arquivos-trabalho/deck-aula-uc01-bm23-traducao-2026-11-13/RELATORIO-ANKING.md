@@ -15,7 +15,7 @@ Depois:
 <div>A(n) {{c1::frameshift}}<b> mutation</b> occurs when there is a <u>deletion</u> or <u>insertion</u> of a number of nucleotides <b>not divisible by </b>{{c2::3}}, resulting in misreading of all nucleotides downstream</div>
 ```
 
-**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
 
 Antes:
 ```html
@@ -23,7 +23,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>Protein may be shorter or longer, and its function may be disrupted or altered; examples include <b>Duchenne muscular dystrophy</b> and <b>Tay-Sachs disease</b></div><br><div><img style="width:100%;max-width:700px;height:auto" src="bd2dc2064d3349c145f89a36cac2a610.jpg" alt="File:Frameshift mutations (13080927393).jpg"></div>
+<div>Protein may be shorter or longer, and its function may be disrupted or altered</div><br><div><img style="width:100%;max-width:700px;height:auto" src="bd2dc2064d3349c145f89a36cac2a610.jpg" alt="File:Frameshift mutations (13080927393).jpg"></div>
 ```
 
 ## aug — fonte 1467771721122
@@ -50,54 +50,6 @@ Known as the wobble hypothesis <br>
 Depois:
 ```html
 Known as the wobble hypothesis<br><br><img src="bm23-s5.png" style="width:100%;max-width:700px;height:auto">
-```
-
-## rpe-braco-t — fonte 1467927222859
-
-**Text** — negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual
-
-Antes:
-```html
-<div><div>The {{c1::<b>T-arm</b>}} of <b>tRNA</b> contains the <u><b>TΨC</b> </u><u><b>sequence</b></u> (<b>ribothymidine</b>, <b>pseudouridine</b>, <b>cytidine</b>) necessary for tRNA-ribosome binding</div></div>
-```
-Depois:
-```html
-<div><div>The {{c1::T-arm}} of <b>tRNA</b> contains the <u><b>TΨC</b> </u><u><b>sequence</b></u> (<b>ribothymidine</b>, <b>pseudouridine</b>, <b>cytidine</b>) necessary for tRNA-ribosome binding</div></div>
-```
-
-**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original; figura tirada do recuo (blockquote) para ocupar a largura a 390 px
-
-Antes:
-```html
-<blockquote><img src="b9eb3177fed9ce0a729ca2905983c837.webp" width="501"><br></blockquote><blockquote><i><span style="font-size: 10pt;"><a href="https://commons.wikimedia.org/wiki/File:TRNA-Phe_yeast_en.svg">Yikrazuul</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i><br></blockquote>
-```
-Depois:
-```html
-<img src="b9eb3177fed9ce0a729ca2905983c837.webp" style="width:100%;max-width:700px;height:auto">
-```
-
-## rpe-braco-d — fonte 1467927236628
-
-**Text** — negrito tirado de dentro da lacuna (MODELOS-AUTORAL C1); texto igual
-
-Antes:
-```html
-<div><div>The {{c1::<b>D-arm</b>}} of <b>tRNA</b> contains <u>dihydrouridine</u> residues necessary for tRNA recognition by the correct aminoacyl-tRNA synthetase</div></div>
-```
-Depois:
-```html
-<div><div>The {{c1::D-arm}} of <b>tRNA</b> contains <u>dihydrouridine</u> residues necessary for tRNA recognition by the correct aminoacyl-tRNA synthetase</div></div>
-```
-
-**Extra** — Extra: créditos de imagem/fonte tirados do fim (MEMORY §5); figura com largura fixa < 500 px passa a responsiva (F-20261103-CODEX-03); quando há extra_add, uma linha da aula acrescentada sem apagar o original; figura tirada do recuo (blockquote) para ocupar a largura a 390 px
-
-Antes:
-```html
-<b>D</b>-arm allows <b>D</b>etection of the tRNA by aminoacyl-tRNA synthetase<br><br><blockquote><img src="b9eb3177fed9ce0a729ca2905983c837.webp" width="452"><br></blockquote><blockquote><i><span style="font-size: 10pt;"><a href="https://commons.wikimedia.org/wiki/File:TRNA-Phe_yeast_en.svg">Yikrazuul</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i><br></blockquote>
-```
-Depois:
-```html
-<b>D</b>-arm allows <b>D</b>etection of the tRNA by aminoacyl-tRNA synthetase<br><br><img src="b9eb3177fed9ce0a729ca2905983c837.webp" style="width:100%;max-width:700px;height:auto">
 ```
 
 ## sintetase — fonte 1467927248193
@@ -283,19 +235,6 @@ Depois:
 ## sh-1791576676015 — fonte 1500405985333
 
 Sem alteração nos campos de conteúdo.
-
-## sh-1791557941506 — fonte 1500406123742
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-- Plants, animals, protozoa, fungi<div><br><div>- Eukaryotes get <b><u>even</u></b></div></div>
-```
-Depois:
-```html
-- Plants, animals, protozoa, fungi<div><br><div>- Eukaryotes get <b><u>even</u></b></div></div><br><br>- Bacteria have 70S, which is why antibacterials spare fungi
-```
 
 ## sh-1794524869116 — fonte 1468180493048
 

@@ -136,11 +136,29 @@ Depois:
 
 ## isotonica-ecf — fonte 1474746983605
 
-Sem alteração nos campos de conteúdo.
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
+
+Antes:
+```html
+<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table>
+```
+Depois:
+```html
+<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px">
+```
 
 ## isotonica-icf — fonte 1474746988533
 
-Sem alteração nos campos de conteúdo.
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
+
+Antes:
+```html
+<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table>
+```
+Depois:
+```html
+<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px">
+```
 
 ## icf-cations — fonte 1474746774149
 
@@ -196,7 +214,7 @@ Depois:
 
 ## rpe-sal-osm — fonte 1474747022806
 
-**Extra** — revisão pós-entrega: uma linha da aula acrescentada ao Extra sem apagar o original, ligando o card ao item; créditos de imagem tirados
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
 
 Antes:
 ```html
@@ -204,7 +222,7 @@ Excess Na<sup>+</sup> and Cl<sup>-</sup> → increased ECF osmolarity → fluid 
 ```
 Depois:
 ```html
-Excess Na<sup>+</sup> and Cl<sup>-</sup> → increased ECF osmolarity → fluid shifts from ICF to ECF due to osmosis → ECF volume expansion, ICF volume contraction<br><br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table><br><br>Water leaves the cells toward the saltier extracellular fluid, so ICF shrinks and ECF grows.
+Excess Na<sup>+</sup> and Cl<sup>-</sup> → increased ECF osmolarity → fluid shifts from ICF to ECF due to osmosis → ECF volume expansion, ICF volume contraction<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px"><br><br>Water leaves the cells toward the saltier extracellular fluid, so ICF shrinks and ECF grows.
 ```
 
 ## nacl-fora — fonte 1474746866845
@@ -213,11 +231,29 @@ Sem alteração nos campos de conteúdo.
 
 ## nacl-icf — fonte 1474747019160
 
-Sem alteração nos campos de conteúdo.
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
+
+Antes:
+```html
+Net gain of <b>Na<sup>+</sup></b> in excess of <b>H<sub>2</sub>O → ICF flows into ECF to compensate for increased osmolarity<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table></b>
+```
+Depois:
+```html
+Net gain of <b>Na<sup>+</sup></b> in excess of <b>H<sub>2</sub>O</b> → ICF flows into ECF to compensate for increased osmolarity<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950">
+```
 
 ## nacl-ecf — fonte 1474747015054
 
-Sem alteração nos campos de conteúdo.
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
+
+Antes:
+```html
+Net gain of <b>Na<sup>+</sup></b> in excess of <b>H<sub>2</sub>O → ICF flows into ECF to compensate for increased osmolarity<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950"><br><br><table border="1" class="one"><tbody><tr><th> </th><th>Causes</th><th>Intracellular Fluid Volume</th><th>Extracellular Fluid Volume</th><th>Osmolarity</th><th>Hematocrit</th><th>Protein in Plasma</th></tr><tr><th>Isosmotic Volume Expansion</th><td>Isotonic NaCl, bolus or fluids</td><td>-</td><td>↑</td><td>-</td><td>↓</td><td>↓</td></tr><tr><th>Hyperosmotic Volume Expansion</th><td>High Salt Intake</td><td>↓</td><td>↑</td><td>↑</td><td>↓</td><td>↓</td></tr><tr><th>Hyposmotic Volume Expansion</th><td>SIADH</td><td>↑</td><td>↑</td><td>↓</td><td>-</td><td>↓</td></tr><tr><th>Isosmotic Volume Contraction</th><td>Burns, Diarrhea</td><td>-</td><td>↓</td><td>-</td><td>↑</td><td>↑</td></tr><tr><th>Hyperosmotic Volume Contraction</th><td>Diabetes insipidus, Excessive sweating</td><td>↓</td><td>↓</td><td>↑</td><td>-</td><td>↑</td></tr><tr><th>Hyposmotic Volume Contraction</th><td>Adrenal insufficiency</td><td>↑</td><td>↓</td><td>↓</td><td>↑</td><td>↑</td></tr></tbody></table></b>
+```
+Depois:
+```html
+Net gain of <b>Na<sup>+</sup></b> in excess of <b>H<sub>2</sub>O</b> → ICF flows into ECF to compensate for increased osmolarity<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950">
+```
 
 ## volume-soluto — fonte 1474746842357
 
@@ -243,6 +279,17 @@ Antes:
 Depois:
 ```html
 <div>Under normal physiologic conditions, the most important stimulus for <i>increasing</i> <b>antidiuretic hormone</b> (ADH) secretion is {{c1::increased plasma osmolarity}}</div>
+```
+
+**Extra** — F-20261113-CLAUDE-09: clínica tirada do Extra
+
+Antes:
+```html
+<div>- Sensed by osmoreceptors in the anterior hypothalamus</div><br><div>- In hypovolemia or hypervolemia, volume status overrides osmotic regulation to preserve circulatory stability<br></div><br><table border="1" class="one" style="border-collapse: collapse; width: 70%; height: 279px; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto;"><tbody><tr style="height: 28px;"><td style="width: 50%; height: 28px; text-align: center;"><strong>Stimulatory Factors</strong></td><td style="width: 50%; height: 28px; text-align: center;"><strong>Inhibitory Factors</strong></td></tr><tr style="height: 28px;"><td style="width: 50%; height: 28px;">↑ serum osmolarity</td><td style="width: 50%; height: 28px;">↓ serum osmolarity</td></tr><tr style="height: 27px;"><td style="width: 50%; height: 27px;">↓ ECF</td><td style="width: 50%;"><span dir="ltr">α-agonist</span></td></tr><tr style="height: 28px;"><td style="width: 50%; height: 28px;">↓ Glucose level</td><td style="width: 50%; height: 28px;">ANP</td></tr><tr style="height: 28px;"><td style="width: 50%; height: 28px;">Nicotine</td><td style="width: 50%; height: 28px;">Alcohol</td></tr><tr style="height: 28px;"><td style="width: 50%; height: 28px;">Opioids</td><td style="width: 50%; height: 28px;"> </td></tr><tr style="height: 28px;"><td style="width: 50%; height: 28px;">Pain</td><td style="width: 50%; height: 28px;"> </td></tr><tr style="height: 28px;"><td style="width: 50%; height: 28px;">Angiotensin II</td><td style="width: 50%; height: 28px;"> </td></tr></tbody></table>
+```
+Depois:
+```html
+<div>- Sensed by osmoreceptors in the anterior hypothalamus</div><br><div>- Large changes in blood volume override osmotic regulation to preserve circulation</div>
 ```
 
 ## sh-1791141192064 — fonte 1471466778315
@@ -282,19 +329,6 @@ Antes:
 Depois:
 ```html
 - Oncotic pressure pulls fluid back at the venous end
-```
-
-## sh-1791141191517 — fonte 1471466733838
-
-**Extra** — verso escrito numa aula anterior (UC03, edema); nota NEBLI viva, esta corrida não a altera
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Albumin provides most of it; losing albumin lets water leave the vessels
 ```
 
 ## sh-1791141193164 — fonte 1471466870844

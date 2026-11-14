@@ -52,7 +52,7 @@ AKA <b>cytochrome c oxidase<br></b><br><img style="width:100%;max-width:700px;he
 
 ## po-nadh — fonte 1474224759216
 
-**Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — conferência de fim de UC01: convenção de ATP acrescentada ao Extra (a frente do AnKing não muda), sem apagar o original
 
 Antes:
 ```html
@@ -60,12 +60,12 @@ Antes:
 ```
 Depois:
 ```html
-10 H+ pumped per NADH ÷ about 4 H+ per ATP delivered to the cytosol (3 through ATP synthase + 1 to import Pi).
+10 H+ pumped per NADH ÷ about 4 H+ per ATP delivered to the cytosol (3 through ATP synthase + 1 to import Pi).<br>Current count, NADH = 2.5; the classic count, still used in exam problems, takes NADH = 3.
 ```
 
 ## po-fadh2 — fonte 1474224761953
 
-**Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — conferência de fim de UC01: convenção de ATP acrescentada ao Extra (a frente do AnKing não muda), sem apagar o original
 
 Antes:
 ```html
@@ -73,7 +73,7 @@ Antes:
 ```
 Depois:
 ```html
-FADH2 skips complex I, so only 6 H+ are pumped.
+FADH2 skips complex I, so only 6 H+ are pumped.<br>Current count, FADH2 = 1.5; the classic count takes FADH2 = 2.
 ```
 
 ## inib-gradiente — fonte 1474253601690
@@ -98,19 +98,6 @@ e.g., rotenone, antimycin A, CO, CN, sodium azide<br><br><div><table border="1" 
 Depois:
 ```html
 e.g., rotenone, antimycin A, CO, CN, sodium azide<br><br><div><table border="1" class="one"><tbody><tr><td colspan="4"><b>Inhibitors of the TCA cycle and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div><br><br>Every pathway that needs the chain to reoxidize NADH and FADH2 also stops.
-```
-
-## barbituricos — fonte 1474253522718
-
-**Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
-
-Antes:
-```html
-<img src="2eed8664c632d4f203fb220ab9fd1521.webp" width="1099"><br><i style="max-width: 100%; font-family: Arial; font-size: 16px; background-color: rgb(54, 54, 54);"><span style="max-width: 100%; font-size: 10pt;">Image licensed by <a href="https://physeo.com/" style="max-width: 100%;">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up" style="max-width: 100%;">here</a>.</span></i>
-```
-Depois:
-```html
-<img style="width:100%;max-width:700px;height:auto" src="2eed8664c632d4f203fb220ab9fd1521.webp"><br><br>Amytal is the barbiturate shown in class.
 ```
 
 ## rotenona — fonte 1474253515312
@@ -248,6 +235,17 @@ Depois:
 <div><u>Aerobic metabolism</u> of glucose produces {{c1::32}}<b> net ATP</b> via the {{c2::malate-aspartate}}<b> shuttle</b> (heart and liver)</div>
 ```
 
+**Extra** — conferência de fim de UC01: convenção de ATP acrescentada ao Extra (a frente do AnKing não muda), sem apagar o original
+
+Antes:
+```html
+
+```
+Depois:
+```html
+Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.
+```
+
 ## saldo-30 — fonte 1476660861362
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); texto igual
@@ -259,6 +257,17 @@ Antes:
 Depois:
 ```html
 <div>In the <i>muscle</i>, <u>aerobic metabolism</u> of glucose produces {{c1::30}}<b> net ATP</b> via the {{c2::glycerol-3-phosphate}}<b> shuttle</b></div>
+```
+
+**Extra** — conferência de fim de UC01: convenção de ATP acrescentada ao Extra (a frente do AnKing não muda), sem apagar o original
+
+Antes:
+```html
+
+```
+Depois:
+```html
+Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 36.
 ```
 
 ## oligomicina — fonte 1474253567960
@@ -409,10 +418,6 @@ Depois:
 ```
 
 ## sh-1792117370072 — fonte 1487470255062
-
-Sem alteração nos campos de conteúdo.
-
-## sh-1791780361432 — fonte 1487642722079
 
 Sem alteração nos campos de conteúdo.
 

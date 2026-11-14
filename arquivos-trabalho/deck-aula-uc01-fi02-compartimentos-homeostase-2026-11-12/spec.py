@@ -177,3 +177,42 @@ IMAGENS_VISTAS = {"fi02-s18.png": "gráfico da lâmina 18: ΔPh cai do lado arte
 REVISAO = {}
 ESCOPO = {"objetivo": "compartimentos, barreiras e forças que fixam o volume de cada um; homeostase por retroalimentação negativa", "centrais": [["volumes", "volumes-litros", "variaveis-referencia"], ["compartimentos e barreiras", "compartimentos-barreiras", "membrana-x-capilar"], ["forças: osmose e Starling", "rpe-pressao-para", "rpe-starling-valores", "nacl-i2", "osm-290", "starling-grafico", "osmotico-x-starling"], ["volume celular", "volume-celular", "hipotonica-veia"], ["homeostase e retroalimentação", "homeostase-def", "alca-org", "oscilacao-ganho"]], "exemplos": ["glicose-glicogenio", "temperatura-vasodilatacao", "o2-respiracao"], "outras_aulas": ["proteínas de membrana (Biocel 03)", "regulação de volume e coeficiente de reflexão (Transporte de água 30)", "potencial de repouso (15)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): clínica (F-20261113-CLAUDE-04/09)
+UC1F_RETIRAR = {
+ "sh-1792240188069": "clínica: febre × hipertermia, citocinas, PGE2 e experimento do lagarto (sinal clínico); associada de outra aula, sai só deste deck",
+ "sh-1791141191517": "clínica: verso sugere hipoalbuminemia (perda de albumina tira água dos vasos); associada de outra aula, sai só deste deck",
+}
+UC1F_TEXTO = {
+ "rpe-edema": ['<b>Plasma hydrostatic pressure</b> is balanced by plasma protein osmotic pressure, and when this <b>balance fails</b>, fluid accumulates in the {{c1::interstitium}}',
+               'The heart makes plasma hydrostatic pressure higher than in the interstitium, pushing fluid out.<br>Plasma proteins pull it back, and the lymphatics return the excess.'],
+}
+_IMG_VOL = '<img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950px">'
+_SAL = 'Net gain of <b>Na<sup>+</sup></b> in excess of <b>H<sub>2</sub>O</b> → ICF flows into ECF to compensate for increased osmolarity<br><br><img src="2ae72a995cc6a24a59d2cddb14d2504f.webp" width="950">'
+UC1F_OVERRIDE = {  # tabela de causas (SIADH, queimadura, diarreia, diabetes insípido, insuficiência adrenal) e fatores do ADH (nicotina, álcool, opioides) tirados
+ "isotonica-ecf": {"Extra": _IMG_VOL},
+ "isotonica-icf": {"Extra": _IMG_VOL},
+ "nacl-icf": {"Extra": _SAL},
+ "nacl-ecf": {"Extra": _SAL},
+ "rpe-sal-osm": {"Extra": 'Excess Na<sup>+</sup> and Cl<sup>-</sup> → increased ECF osmolarity → fluid shifts from ICF to ECF due to osmosis → ECF volume expansion, ICF volume contraction<br><br>' + _IMG_VOL + '<br><br>Water leaves the cells toward the saltier extracellular fluid, so ICF shrinks and ECF grows.'},
+ "adh-osmolaridade": {"Extra": '<div>- Sensed by osmoreceptors in the anterior hypothalamus</div><br><div>- Large changes in blood volume override osmotic regulation to preserve circulation</div>'},
+}
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+    if _c["key"] in UC1F_OVERRIDE:
+        _c.setdefault("fields_override", {}).update(UC1F_OVERRIDE[_c["key"]]); _c.pop("extra_add", None)
+        REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = "F-20261113-CLAUDE-09: clínica tirada do Extra"
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+UC1F_ = "conferência de fim de UC01: " + LAC_
+CARDS += finalizar([
+ au('uc1f-set-point', 'A regulated variable that keeps oscillating around a <b>higher value</b> than before shows that the {{c1::set point}} itself was raised, not that regulation failed',
+    'A-aula', A_, 'set point deslocado (sem a febre como exemplo clínico)', 27, "composta 2024 Q12; lâmina 27",
+    extra='Negative feedback still works: it now defends the new reference value.<br>A failure of regulation would let the variable drift without oscillating around any value.',
+    itens=['F14-12', 'Q0141'], lacuna=UC1F_),
+], HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

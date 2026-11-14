@@ -183,3 +183,35 @@ for _c in CARDS:  # formatação final da revisão pós-entrega prevalece sobre 
     if _c["key"] in FORMATACAO_RPE:
         _c["text"], _c["extra"] = FORMATACAO_RPE[_c["key"]]
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): faltas, sobreposições, contradições e clínica
+# (F-20261113-CLAUDE-04/09). Retirar = sair do plano: o instalador suspende com tag de retirado, sem apagar.
+UC1F_RETIRAR = {
+ "rpe-filtro-na": "sobreposição: repete filtro-k (1794523236940), que já diz no verso que diâmetro e carbonilas teriam de mudar; ganho zero",
+ "rpe-separacao-carga": "sobreposição: o mesmo fato (poucos íons mudam Vm e param o fluxo) mora na 15 (k-sai-equilibrio, 1794524636286)",
+ "ouabaina": "clínica: frente do AnKing chama a ouabaína de glicosídeo cardíaco e o verso fala em parada cardíaca (F-20261113-CLAUDE-04); q-0004 segue coberta por bomba-ativa, rpe-ouabaina-ncx e rpe-nhe-ph",
+ "ncx": "clínica: frente do AnKing cita glicosídeos cardíacos (fármaco); q-0004/q-0335 seguem cobertas por rpe-ouabaina-ncx",
+}
+# Contradição da taxa dos canais: lâminas 23 e 25 dizem 10^7 a 10^9 íons/s (conferido na imagem da lâmina 23; a lista leu 10^8 por OCR).
+UC1F_TEXTO = {
+ "canal-x-transportador": ['<b>Ion channels</b> only open a gate and pass millions of ions per second, while <b>carriers</b> must change {{c1::conformation}} for each solute and are far slower',
+                           'Channels pass 10^7 to 10^9 ions per second, carriers about 10^2 to 10^4.<br>Channels are always passive, while carriers can be passive or active.'],
+ "rpe-sinais-rapidos": ['<b>Carriers</b> are too slow for fast electrical signals because each transport cycle needs a change of {{c1::shape}}',
+                        'Ion channels pass 10^7 to 10^9 ions per second.<br>Carriers and pumps pass 10^2 to 10^4.'],
+ "rpe-comporta": ['The <b>gate</b> of an ion channel sets the {{c1::probability}} that the channel is open, not the speed of ions through the open pore',
+                  'An open channel passes 10^7 to 10^9 ions per second, without a conformational change per ion.'],
+ # clínica (fármaco) tirada, mecanismo mantido
+ "abc-mdr": ['Some <b>ABC transporters</b> use ATP to pump toxins and other {{c1::foreign molecules}} out of the cell',
+             'ABC transporters are primary active: they hydrolyze ATP directly to move many kinds of molecules.'],
+ "atpases": ['<div data-nebli-organizacao="true"><b>Transport ATPases</b> by type:<br><br>- Na+/K+, H+/K+ and Ca2+ pumps: {{c1::P-type}}<br>- H+ pump of lysosomes and endosomes: {{c1::V-type}}</div>',
+             'P-type pumps are phosphorylated by ATP in each cycle, hence the P.<br>V-type pumps keep lysosomes and endosomes acidic.<br>ABC transporters also use ATP directly, to expel toxins and other foreign molecules.'],
+}
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

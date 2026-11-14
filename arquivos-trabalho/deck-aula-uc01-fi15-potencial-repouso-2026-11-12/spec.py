@@ -138,3 +138,30 @@ for _c in CARDS:  # formatação final independente (14/11) prevalece
         _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): faltas, sobreposições, contradições e clínica
+# (F-20261113-CLAUDE-04/09). Retirar = sair do plano: o instalador suspende com tag de retirado, sem apagar; sh() sai só deste deck.
+UC1F_ = "conferência de fim de UC01: " + LAC_
+UC1F_RETIRAR = {"sh-1794523238692": "clínica: ouabaína como glicosídeo cardíaco e parada cardíaca no verso (F-20261113-CLAUDE-04); associada da 07, sai só deste deck"}
+UC1F_TEXTO = {}
+UC1F_NOVOS = [
+ au('uc1f-despolariza-forca', 'Depolarizing a cell from −60 to −30 mV changes the <b>Na+ driving force</b> (Vm − ENa, with ENa = +62 mV) from −122 to {{c1::−92}} mV, so the push for Na+ to enter weakens',
+    'A-aula', A_, 'despolarizar encolhe a força motriz de entrada', 34, "q-0078 (lista da 07, devolvida a esta aula); lâminas 31 e 34",
+    extra='The driving force is zero at E and shrinks as Vm approaches it.<br>Ca2+, with E also far positive, behaves the same way, so the bank answer key of q-0078 ("increases") disagrees with this calculation.',
+    itens=['L31', 'L34', 'BL3'], lacuna=UC1F_),
+ au('uc1f-bomba-30', 'At rest the <b>Na+/K+ pump</b> consumes about {{c1::30}}% of the cell\'s ATP, because Na+ and K+ leak through channels all the time',
+    'A-aula', A_, 'a bomba gasta boa parte do ATP em repouso', 46, "q-0093 (enunciado: cerca de 30% do ATP em repouso)",
+    extra='It moves 3 Na+ out and 2 K+ in per ATP.<br>Without it the gradients would slowly run down and Vm would drift toward zero.',
+    itens=['Q0093', 'L47'], lacuna=UC1F_),
+]
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]
+CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

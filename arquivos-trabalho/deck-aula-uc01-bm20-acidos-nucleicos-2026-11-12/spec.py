@@ -275,3 +275,23 @@ for _c in CARDS:  # formatação final independente (14/11) prevalece
         _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): contradição e clínica (F-20261113-CLAUDE-04/09)
+UC1F_RETIRAR = {
+ "sh-1791557941506": "clínica: verso diz que os antibacterianos poupam os fungos (fármaco); associada de outra aula, sai só deste deck",
+}
+# Contradição 10 × 11 nm: a lâmina 49 dá 11 nm; as duas associadas da UC03 (1791631342915, 1791631343090) dizem 10 nm e não são
+# editáveis por esta corrida, então o verso de niveis concilia os dois números.
+UC1F_TEXTO = {
+ "niveis": ['<div data-nebli-organizacao="true"><b>DNA packing</b> levels, from thinnest to thickest:<br><br>- double helix: 2 nm<br>- nucleosomes as beads on a string: {{c1::11}} nm<br>- fiber compacted with histone H1: {{c1::30}} nm<br>- loops on a protein scaffold, then the {{c1::condensed chromosome}}</div>',
+            'The negative charge of DNA is neutralized by the positive histones, so it takes less space.<br>The beads-on-a-string fiber is often called the 10-nm fiber, but its measured width is about 11 nm.<br><br><img src="bm20-s49.png" style="width:100%;max-width:700px;height:auto">'],
+}
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

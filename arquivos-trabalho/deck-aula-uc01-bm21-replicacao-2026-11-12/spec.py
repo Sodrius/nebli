@@ -210,3 +210,29 @@ for _c in CARDS:  # figura retirada pela formatação final: o item visual fica 
     if _c['key'] in _SEM_T6: _c['itens'] = [x for x in _c.get('itens', []) if x not in _SEM_T6[_c['key']]]
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): clínica (F-20261113-CLAUDE-04/09)
+UC1F_RETIRAR = {
+ "sh-1791730463761": "clínica: verso cita fluoroquinolonas (fármaco); associada de outra aula, sai só deste deck",
+ "sh-1792240993866": "clínica: câncer e 'hallmark of cancer' (doença); associada de outra aula, sai só deste deck",
+}
+UC1F_TEXTO = {  # fármaco e tumor tirados, mecanismo mantido (exercício 9)
+ "quimio": ['Cells that {{c1::divide}} often are the most sensitive to a block of <b>DNA replication</b>, because each division requires copying the whole genome',
+            'Cells that rarely divide do not need to copy their DNA, so a replication block spares them.'],
+}
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+UC1F_ = "conferência de fim de UC01: " + LAC_
+CARDS += finalizar([
+ au('uc1f-senescencia', 'Without enough <b>telomerase</b>, telomeres shorten at every division until the cell stops dividing, a state called {{c1::replicative senescence}}',
+    'A-aula', A_, 'telômero curto para a divisão (sem o exemplo tumoral)', 30, "Exercícios 2 q8",
+    extra='Germ cells keep telomerase active, so their telomeres do not run down.<br>A cell that turns telomerase back on escapes this limit and can divide indefinitely.',
+    itens=['X8', 'X7'], lacuna=UC1F_),
+], HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

@@ -247,19 +247,6 @@ Example is bacterial lac operon (<i>E. coli</i> lactose metabolism machinery)<br
 
 Sem alteração nos campos de conteúdo.
 
-## sh-1791557941506 — fonte 1500406123742
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-- Plants, animals, protozoa, fungi<div><br><div>- Eukaryotes get <b><u>even</u></b></div></div>
-```
-Depois:
-```html
-- Plants, animals, protozoa, fungi<div><br><div>- Eukaryotes get <b><u>even</u></b></div></div><br><br>- Bacteria have 70S, which is why antibacterials spare fungi
-```
-
 ## sh-1792170502380 — fonte 1716930728791
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera

@@ -232,19 +232,6 @@ Depois:
 
 Sem alteração nos campos de conteúdo.
 
-## oaa-malato — fonte 1474254071028
-
-**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); texto igual
-
-Antes:
-```html
-<div><i>Increased</i><b> NADH/NAD<sup>+</sup></b> (e.g., due to ethanol) causes <u>increased</u> conversion of {{c2::<b>oxaloacetate</b>}} → {{c2::<b>malate</b>}}, thus <u>preventing</u> {{c1::<b>gluconeogenesis</b>}}</div>
-```
-Depois:
-```html
-<div><i>Increased</i><b> NADH/NAD<sup>+</sup></b> (e.g., due to ethanol) causes <u>increased</u> conversion of {{c2::oxaloacetate}} → {{c2::malate}}, thus <u>preventing</u> {{c1::gluconeogenesis}}</div>
-```
-
 ## sh-1791647354920 — fonte 1476502551897
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -303,19 +290,6 @@ Via the enzyme <b>glycerol kinase</b><br><br><img src="095374cac6d4d9c4ca8347d72
 Depois:
 ```html
 Glycerol enters as dihydroxyacetone phosphate<br><br><img src="095374cac6d4d9c4ca8347d72ac3b0ca.jpg">
-```
-
-## sh-1791054011246 — fonte 1462131802276
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-
-```
-Depois:
-```html
-In diabetes, unopposed glucagon keeps the liver releasing glucose despite hyperglycemia
 ```
 
 ## sh-1794624640503 — fonte 1556897148836
@@ -586,19 +560,6 @@ Depois:
 - Low fructose 2,6-bisphosphate releases the block on fructose 1,6-bisphosphatase
 ```
 
-## sh-1794624649401 — fonte 1462128231420
-
-**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-<div><b>Insulin</b> decreases <u>blood glucose concentration</u> by downregulating {{c1::<b>gluconeogenesis</b>}} via increased production of <i>fructose-2,6-bisphosphate</i></div>
-```
-Depois:
-```html
-<b>Insulin</b> lowers blood glucose by downregulating {{c1::gluconeogenesis}} through increased production of fructose 2,6-bisphosphate
-```
-
 ## sh-1791647347746 — fonte 1474164853411
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -657,17 +618,4 @@ Antes:
 Depois:
 ```html
 <img src="ff06a1d46437148c55cb193066739d6a.webp" width="1062"><img src="115291b7559767dad1b510d9b420364d.webp" width="954"><br><br>- Muscle sends amino groups to the liver as alanine
-```
-
-## sh-1792240576817 — fonte 1474254031118
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Excess NADH favors fatty acid synthesis and blocks their oxidation, so fat accumulates
 ```

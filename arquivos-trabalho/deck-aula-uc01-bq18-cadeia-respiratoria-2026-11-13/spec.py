@@ -335,3 +335,63 @@ for _c in CARDS:  # formatação final independente (14/11) prevalece
         _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): faltas, contradições e clínica
+# (F-20261113-CLAUDE-04/09). Retirar = sair do plano: o instalador suspende com tag de retirado, sem apagar; sh() sai só deste deck.
+# Convenção de ATP: todo card com rendimento que depende da conta de NADH diz a convenção na frente; cópia AnKing recebe no Extra.
+# Ficam sem rótulo os números de fosforilação no substrato (2 da hemácia/oligomicina, 4 do DNP, 6 e 1 do palmitato e do
+# β-hidroxibutirato com DNP), que não dependem da conta; po-classico já diz "classic ATP count" e a lacuna é o próprio 3.
+# Citocromo c: a escada (lâmina 45, figura do card) dá +0.235 V, coerente com o degrau de 0.19 V do complexo III (queda-potencial);
+# a tabela da lâmina 9 dá +0.254 V, dita no verso.
+UC1F_ = "conferência de fim de UC01: " + LAC_
+UC1F_RETIRAR = {
+ "sh-1791780361432": "clínica: verso fala da doença granulomatosa crônica; associada de outra aula, sai só deste deck",
+ "barbituricos": "clínica: frente do AnKing pergunta a classe de fármacos (barbitúricos); amital no complexo I segue em inibidores-sitio, rotenona e rpe-amital-glicose",
+}
+UC1F_TEXTO = {
+ "rpe-escada": ["On the <b>reduction potential (E0')</b> ladder, coenzyme Q sits near +0.05 V and cytochrome c near {{c1::+0.235}} V",
+                'Both lie between NADH (−0.32 V) and O2 (+0.82 V), so every transfer releases free energy.<br>The standard table lists cytochrome c at +0.254 V.<br><br><img src="bq18-s45.png" style="width:100%;max-width:700px;height:auto">'],
+ "hemacia": ['A <b>red blood cell</b>, with no mitochondria, gets only {{c1::2}} ATP per glucose, so it needs <u>19 glucose</u> to match one glucose fully oxidized in the liver (classic count, NADH = 3)',
+             'Liver with the malate-aspartate shuttle: 38 ATP (classic count), and 38 ÷ 2 = 19.<br>Neurons, unlike red blood cells, do oxidative phosphorylation.'],
+ "palmitato": ['<b>Palmitate</b> oxidation (131 ATP in the classic count, NADH = 3) yields {{c1::−2}} ATP without O2 or with oligomycin, and {{c2::6}} ATP with 2,4-dinitrophenol',
+               'Without the chain only the activation cost remains; with DNP only the 8 Krebs GTP minus that cost.<br>Ketone bodies likewise cannot be oxidized without O2.'],
+ "rpe-acetil-coa": ['One <b>acetyl-CoA</b> oxidized in the Krebs cycle gives about {{c1::10}} ATP (current count, NADH = 2.5)',
+                    '3 NADH × 2.5 + 1 FADH2 × 1.5 + 1 GTP = 10 ATP.<br>This is the unit for ketone bodies and fatty acids, which are oxidized as acetyl-CoA.'],
+ "rpe-bhb-aerobio": ['<b>β-Hydroxybutyrate</b> oxidized in the heart gives about {{c1::21.5}} ATP (current count, NADH = 2.5)',
+                     '1 NADH (2.5) + 2 acetyl-CoA × 10 − 1 to activate acetoacetate = 21.5.<br>Activation uses succinyl-CoA, so 1 GTP of the Krebs cycle is lost.<br>Without O2 it gives about 0, because NADH builds up and the Krebs cycle stops.'],
+ "rpe-conta-moderna": ['In the <b>current count</b> (NADH = 2.5, FADH2 = 1.5 ATP), one glucose gives about {{c1::32}} ATP, or {{c2::30}} with the <b>glycerol 3-phosphate shuttle</b>',
+                       '10 × 2.5 + 2 × 1.5 + 4 substrate-level ATP = 32.<br>With that shuttle the 2 cytosolic NADH count 1.5 each, so the total drops by 2.'],
+ "rpe-amital-glicose": ['With <b>amytal</b> at complex I (current count, NADH = 2.5), of all the coenzymes made from glucose only {{c1::FADH2}} can still be reoxidized by the chain',
+                        'That gives 2 ATP from glycolysis + 2 GTP + 2 × 1.5 = 7 ATP per glucose.<br>All the ATP of NADH is lost, and NADH builds up and slows the Krebs cycle, so the real yield is even lower.'],
+ "saldo-classico": ['<div data-nebli-organizacao="true"><b>Glucose fully oxidized</b> (classic count, NADH = 3, FADH2 = 2 ATP):<br><br>- liver, malate-aspartate shuttle: {{c1::38}} ATP<br>- muscle, glycerol 3-phosphate shuttle: {{c1::36}} ATP</div>',
+                    '10 NADH × 3 + 2 FADH2 × 2 + 4 from substrate-level phosphorylation = 38.<br>Glucose + 6 O2 → 6 CO2 + 6 H2O.'],
+}
+UC1F_EXTRA_ADD = {  # frente do AnKing não muda: a convenção vai ao Extra
+ "po-nadh": 'Current count, NADH = 2.5; the classic count, still used in exam problems, takes NADH = 3.',
+ "po-fadh2": 'Current count, FADH2 = 1.5; the classic count takes FADH2 = 2.',
+ "saldo-32": 'Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.',
+ "saldo-30": 'Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 36.',
+}
+UC1F_NOVOS = [
+ au('uc1f-respiracao-38', '<b>Aerobic respiration</b> of glucose (classic count, NADH = 3): C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + {{c1::38}} ATP',
+    'A-aula', A_, 'equação da respiração aeróbia com o saldo', 57, "lâmina 57",
+    extra='The 38 is 34 from oxidative phosphorylation plus 4 from substrate-level phosphorylation.<br>With the current count (NADH = 2.5, FADH2 = 1.5) it is about 32.',
+    itens=['L57'], lacuna=UC1F_, duplicacao_ok='ganho: a equação global da lâmina 57 com o saldo; saldo-classico e rpe-conta-classica dão a conta por coenzima e por lançadeira'),
+ au('uc1f-malato-reverso', 'The same reversible enzyme, {{c1::malate dehydrogenase}}, makes malate from oxaloacetate in the cytosol in the <b>malate-aspartate shuttle</b> and in the matrix in <b>gluconeogenesis</b>, so malate crosses the inner membrane in opposite directions',
+    'A-aula', A_, 'lançadeira malato-aspartato × rota do malato da gliconeogênese', 67, "lâmina 67; aula 16 lâminas 16, 22 e 23",
+    extra='Glycolysis sends cytosolic NADH electrons into the matrix as malate.<br>Gluconeogenesis needs NADH in the cytosol for glyceraldehyde 3-phosphate dehydrogenase, so malate comes out and is oxidized there.',
+    itens=['L67'], lacuna=UC1F_),
+]
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+    if _c["key"] in UC1F_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + UC1F_EXTRA_ADD[_c["key"]]
+        REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = "conferência de fim de UC01: convenção de ATP acrescentada ao Extra (a frente do AnKing não muda), sem apagar o original"
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

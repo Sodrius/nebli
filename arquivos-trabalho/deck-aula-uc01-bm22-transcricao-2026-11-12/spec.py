@@ -212,3 +212,32 @@ for _c in CARDS:  # figura retirada pela formatação final: o item visual fica 
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 REESCRITA_MOTIVOS["sh-1791664580289"] = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): sobreposição, contradições e clínica (F-20261113-CLAUDE-04/09)
+UC1F_RETIRAR = {
+ "primer-promoter": "sobreposição: escolha 'primer/promoter' com duas lacunas iguais; rnapol-primer (sh 1794534570706) e a associada 1792695024015 já cobrem cada lado (q-0108)",
+}
+UC1F_TEXTO = {
+ "fatores-splicing": ['<b>Neurons and glia</b> make different mRNAs from one gene because cell-specific {{c1::splicing factors}} steer the spliceosome toward different splice sites',
+                      'Same DNA and same pre-mRNA, but each cell type has its own regulatory proteins.<br>One neuronal gene, for example, gives a 2,400-nucleotide mRNA in neurons and a 2,900-nucleotide mRNA in glia.'],
+ # contradição CAAT: a lâmina 14 dá −110; a associada da UC03 (1791627548153) diz 70-80 e não é editável por esta corrida
+ "promotor-euk": ['<div data-nebli-organizacao="true"><b>Eukaryotic promoter</b> boxes, from far to near the start site:<br><br>- CAAT box: {{c1::−110}}<br>- GC box: {{c1::−40}}<br>- TATA box: {{c1::−25}}</div>',
+                  '+1 is the start site; the TATA box is the main promoter region.<br>Bacteria use −35 and −10 instead.<br>Other texts place the CAAT box at about −70 to −80, since its position varies between genes.<br><br><img src="bm22-s14.png" style="width:100%;max-width:700px;height:auto">'],
+}
+_POLYA = 'Poly(A) polymerase then binds to this cleavage site and adds 100 to 200 adenines'
+UC1F_OVERRIDE = {  # contradição poli(A): lâminas 32 e 33 dão 100 a 200 resíduos de A (o AnKing dizia ~50-250)
+ "aauaaa": {"Extra": 'This sequence is recognized by endonucleases, which leads to cleavage of RNA at that site; ' + _POLYA + '<br><br>' + IMG(33)},
+ "polya-semmolde": {"Extra": 'Instead, polyadenylation signal (AAUAAA) is recognized by endonucleases, which leads to cleavage of RNA at that site; ' + _POLYA},
+}
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+    if _c["key"] in UC1F_OVERRIDE:
+        _c.setdefault("fields_override", {}).update(UC1F_OVERRIDE[_c["key"]]); _c.pop("extra_add", None)
+        REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = "conferência de fim de UC01: tamanho da cauda alinhado à lâmina 32 (100 a 200 A, o AnKing dizia ~50-250); linha solta 'Telomeres are TTAGGG' tirada"
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

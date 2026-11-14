@@ -201,3 +201,29 @@ for _c in CARDS:  # formatação final independente (14/11) prevalece
         _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): falta, sobreposições e clínica (F-20261113-CLAUDE-04/09)
+UC1F_ = "conferência de fim de UC01: " + LAC_
+UC1F_RETIRAR = {
+ "rpe-braco-d": "sobreposição: idêntico ao braço D da aula 20 (1794624549753), dona do item da folha de trevo (lista bm20 L36)",
+ "rpe-braco-t": "sobreposição: idêntico ao braço T da aula 20 (1794624550164), dona do item da folha de trevo (lista bm20 L36)",
+ "sh-1791557941506": "clínica: verso diz que os antibacterianos poupam os fungos (fármaco); associada de outra aula, sai só deste deck",
+}
+UC1F_OVERRIDE = {  # Duchenne e Tay-Sachs tirados do verso; o resto do Extra do AnKing fica
+ "rpe-frameshift": {"Extra": '<div>Protein may be shorter or longer, and its function may be disrupted or altered</div><br><div><img style="width:100%;max-width:700px;height:auto" src="bd2dc2064d3349c145f89a36cac2a610.jpg" alt="File:Frameshift mutations (13080927393).jpg"></div>'},
+}
+UC1F_NOVOS = [
+ au('uc1f-oxidacao', 'A protein can be modified after synthesis not only by adding groups (phosphate, methyl, <b>alkyl</b>, glutathione, sugars) but also by {{c1::oxidation}} of its residues',
+    'A-aula', A_, 'oxidação e alquilação entre as modificações pós-traducionais', 25, "lâminas 25 e 29",
+    extra='Oxidation changes residues such as cysteine without adding a group, and it can switch protein activity like the others.<br>Proteolysis, cutting by proteases, is the other modification on this list.<br><br>' + IMG(29),
+    itens=['L25', 'L29'], lacuna=UC1F_),
+]
+for _c in CARDS:
+    if _c["key"] in UC1F_OVERRIDE:
+        _c.setdefault("fields_override", {}).update(UC1F_OVERRIDE[_c["key"]]); _c.pop("extra_add", None)
+        REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = "F-20261113-CLAUDE-09: clínica tirada do Extra"
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]

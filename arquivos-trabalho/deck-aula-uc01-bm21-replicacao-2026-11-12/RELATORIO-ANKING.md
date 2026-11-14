@@ -155,19 +155,6 @@ Depois:
 <div>This is the <b>lagging strand</b> and is synthesized in the direction <u>away</u> from the replication fork</div><div> </div><div><div><img alt="Diagram of DNA replication. A small inset at the top shows a double strand of DNA separated in the center forming a bubble; the DNA is double stranded on either side of the bubble. The origin of replication is in the midway point of the bubble. On the top strand a solid arrow points to the left from the origin; this is the leading strand. On the right of the origin of replication are short arrows pointing to the left; this is the lagging strand. On the bottom strand a solid arrow pointing to the right from the origin is labeled leading strand and short arrows pointing to the right on the other side of the origin are labeled lagging strands. A larger image shows just the left half of the bubble. The double stranded DNA is no the far left and is labeled 5’ for the top strand and 3’ for the bottom strand. An enzyme to the very far left I is labeled topoisomerase/gyrase. At the point where the double stranded regions splits is a triangle shape labeled helicase. Next to that are smaller shapes labeled single-stranded binding proteins. The top strand shows continuous synthesis of the leading strand; this is shown as a solid arrow under the top strand. The arrow has a 5’ at the right end and a 3’ at the left end. The template strand at the top has a 3’ at the right and a 5’ at the left. At the end of the arrow (near where the DNA is newly being separated by the helicase) is DNA polymerase 3 and a sliding clamp that span both strands. The bottom strand of DNA has more components. Just after the single stranded binding proteins is RNA primase which attaches RNA primer (shown as a green arrow). Further down the lagging strand template is an existing RNA primer with DNA polymerase III and a sliding clamp spanning primer and the template strand. The polymerase is building a new strand of DNA from the left side (5’) to the right side (3’). Further to the right is a long piece made of RNA primer, then new DNA, then RNA primer, then new DNA all connected. Each of the DNA/RNA combinations are okazaki fragments made in the discontinuous synthesis of the lagging strand. DNA polymerase I is attached to the RNA primer in the center and is replacing it with DNA nucleotides. DNA ligase then binds the individual strands of new DNA together. This is shown in a close-up as two double helices that have all the correct letters in place, but one is missing a connection between two of the nucleotides (this is called a single-stranded gap). DNA ligase forms this last bond and the gap is sealed." src="2e377116cbbfce5fcc1d43b4e8911c64.webp" width="722"></div></div>
 ```
 
-## sh-1791730463761 — fonte 1467771810893
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Fluoroquinolones inhibit gyrase and topoisomerase IV
-```
-
 ## sh-1791730463633 — fonte 1467771801123
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -218,17 +205,4 @@ Endogenously expressed in cells that need to divide regularly (e.g., <b>germ cel
 Depois:
 ```html
 Endogenously expressed in cells that need to divide regularly (e.g., <b>germ cells, </b>certain adult <b>stem cells</b>), allowing them to proliferate indefinitely in a controlled manner<br><br><div><img alt="Diagram of telomerase. The top image shows a long strand of DNA with 5’ on the left and 3’ on the right. The complementary strand is much shorter and shows 3’ on the left and 5’ on the right. A circle labeled telomerase contains a complementary strand that matches the 3’ end of the upper strand and also extends past the 3’ end of the top strand. Caption: Telomerase has an associated RNA that complements the 3’ overhang at the end of the chromosome. Next, the top strand of DNA replicates using the overhang of the strand within the telomerase. Caption: The RNA template is used to synthesize the complementary strand. Next, the telomerase moves to the new 3’ end of the top strand. Caption: Telomerase shifts and the process repeats. Finally, The top DNA strand has multiple extensions. RNA primer binds near the 3’ end and builds a new strand of DNA towards the left until it meets up with the existing strand. Caption: Primase and DNA polymerase synthesize the complementary strand." src="eec9a2f7be2a7a4f15f134b82eddba31.webp" width="633"></div><br><br>- It carries its own RNA template
-```
-
-## sh-1792240993866 — fonte 1496163026982
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-<div>- Normally, telomeres shorten with serial cell divisions, eventually resulting in cellular <u>senescence</u></div><br><div>- This embodies the "limitless replicative potential" hallmark of cancer</div><br><div><img src="c9c34e6118823c1f212e7ca0cdb2b2ae.jpg"></div><div><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Synthesis_of_chromosome_ends_by_telomerase.svg">David O Morgan</a>, Attribution, via Wikimedia Commons</em></span></div>
-```
-Depois:
-```html
-<div>- Normally, telomeres shorten with serial cell divisions, eventually resulting in cellular <u>senescence</u></div><br><div>- This embodies the "limitless replicative potential" hallmark of cancer</div><br><div><img src="c9c34e6118823c1f212e7ca0cdb2b2ae.jpg"></div><br><br>- Replicative immortality, not resistance to injury
 ```

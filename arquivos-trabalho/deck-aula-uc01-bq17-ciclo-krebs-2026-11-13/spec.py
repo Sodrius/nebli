@@ -319,3 +319,39 @@ for _c in CARDS:  # formatação final independente (14/11) prevalece
         _c["text"], _c["extra"] = FORMATACAO_FINAL_14[_c["key"]]
 
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Conferência de fim de UC01 (bq16/conferencia-uc01-nebli34.json, 14/11/2026): falta, sobreposição, contradições e clínica
+# (F-20261113-CLAUDE-04/09). Retirar = sair do plano: o instalador suspende com tag de retirado, sem apagar.
+# Convenção de ATP: trecho-atp passa a dizer a conta na frente; as associadas do BQ18 (38/32/2,5/1,5/10) são corrigidas na corrida dona.
+# PDH: a lâmina 42 dá AMP, CoA, NAD+ e Ca2+ como ativadores; a associada AnKing da UC03 (1791647345394) diz ADP e não é editável aqui,
+# então o verso de pdh-inibicao concilia (ADP também ativa, por inibir a quinase da PDH).
+UC1F_ = "conferência de fim de UC01: " + LAC_
+UC1F_RETIRAR = {
+ "sdh-2h": "sobreposição: terceiro card do mesmo fato (complexo II = succinato desidrogenase, FAD, CoQ), com lacunas c1/c3 sem relação; ficam 1794547290009 e sdh-prostetico",
+}
+UC1F_TEXTO = {
+ "trecho-atp": ['When one <b>α-ketoglutarate</b> is converted to oxaloacetate, the cycle yields 2 NADH, 1 FADH2 and 1 GTP, about {{c1::7.5}} ATP (current count, NADH = 2.5), and with 2,4-dinitrophenol only {{c2::1}} ATP',
+                'With the uncoupler only the GTP from succinyl-CoA synthetase is left.<br>With the classic 3 and 2 ATP per coenzyme the count is 9.'],
+ "pdh-inibicao": ['<b>Pyruvate dehydrogenase</b> is inhibited allosterically by its own products, {{c1::acetyl-CoA}} and {{c1::NADH}}, and by ATP',
+                  'AMP, CoA, NAD+ and Ca2+ activate it, and ADP too, by inhibiting its kinase.<br>Fatty acid oxidation raises acetyl-CoA and NADH, so pyruvate is spared in fasting.<br><br><img src="bq17-s42.png" style="width:100%;max-width:700px;height:auto">'],
+ "aerobio": ['Mitochondria given <b>14C-acetyl-CoA</b> release 14CO2 only with O2, because the Krebs cycle needs the {{c1::electron transport chain}} to reoxidize NADH and FADH2',
+             'Without O2, methylene blue, an artificial electron acceptor, restores the 14CO2 by taking the electrons instead of O2.<br>Glycolysis, unlike the cycle, runs without O2.'],
+ "fluorcitrato": ['<b>Fluoroacetate</b> becomes fluoroacetyl-CoA, citrate synthase condenses it with oxaloacetate into fluorocitrate, and fluorocitrate blocks {{c1::aconitase}}',
+                  'Citrate then builds up, and the cycle and cell respiration stop.<br>So the real inhibitor is fluorocitrate, made by the cell\'s own citrate synthase.'],
+}
+UC1F_NOVOS = [
+ au('uc1f-pepck-sentidos', 'The same enzyme, <b>phosphoenolpyruvate (PEP) carboxykinase</b>, makes PEP from oxaloacetate in liver gluconeogenesis and makes oxaloacetate from PEP as an {{c1::anaplerotic}} reaction in heart and muscle',
+    'A-aula', A_, 'PEPCK nos dois sentidos (fronteira com a gliconeogênese)', 40, "lâminas 38 e 40; aula 16 lâminas 18 e 19",
+    extra='Gluconeogenesis drains oxaloacetate from the Krebs cycle, while anaplerosis refills it.<br>GTP is spent in one direction and made in the other.',
+    itens=['L40', 'L38'], lacuna=UC1F_),
+]
+for _c in CARDS:
+    if _c["key"] in UC1F_TEXTO:
+        _c["text"], _c["extra"] = UC1F_TEXTO[_c["key"]]
+        _f = next(iter(_c["flags"].values()))
+        _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c["text"]))}
+CARDS[:] = [c for c in CARDS if c["key"] not in UC1F_RETIRAR]
+CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]
