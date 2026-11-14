@@ -118,9 +118,17 @@ def main():
             if ords != want: raise RuntimeError(f"{e['key']}: ords {ords} != {want}")
             for c in cards:
                 flag = next(x["flag"] for x in e["cards"] if x["ord"] == c["ord"])
-                A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[flag], warning_check=True)
+                try:
+                    A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[flag], warning_check=True)
+                except RuntimeError as err:  # editor aberto no Anki: guardar e seguir (bandeira pendente)
+                    if "affected editor" not in str(err): raise
+                    log(op="bandeira-pendente", card=c["cardId"], flag=flag)
             for c in cards:  # fila de novos na ordem dos slides
-                set_due(A, c["cardId"], BASE + e["order"] * 10 + c["ord"])
+                try:
+                    set_due(A, c["cardId"], BASE + e["order"] * 10 + c["ord"])
+                except RuntimeError as err:
+                    if "affected editor" not in str(err): raise
+                    log(op="ordem-pendente", card=c["cardId"])
             results.append({"key": e["key"], "nid": nid})
         # compartilhados: só tags (aula, cor e posição nesta aula); bandeira sobe apenas se a cor nova for maior e não houver marca pessoal
         for n in shared:
