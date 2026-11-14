@@ -1,0 +1,90 @@
+import json
+L={}
+def l(ns,b,s,t,fora=''):
+    for n in ns: L[n]=(b,s,t,fora)
+l([2],'B1','Roteiro: ligação peptídica e nomes das cadeias, estrutura 3D definida, forças, níveis de organização (colágeno e desnaturação ficam para Proteínas II)','T4')
+l([3,10],'B1','Ligação peptídica: condensação entre a carboxila de um aminoácido e a amina do seguinte, com saída de água; o que fica de cada aminoácido é um resíduo','T1')
+l([4],'B1','Peptídeo tem poucos aminoácidos (até ~50), proteína tem mais; a sequência se escreve da extremidade amino para a carboxila','T1')
+l([5,6],'B1','Muitos hormônios são peptídeos: vasopressina e oxitocina (9 resíduos), encefalinas (5), glucagon (29)','T5')
+l([7],'B1','Proteínas variam de ~100 a ~27.000 resíduos e podem ter uma ou várias cadeias (hemoglobina, 4)','T5')
+l([8],'B2','Cada proteína adota uma forma 3D característica, a forma nativa; a mesma sequência sempre se dobra do mesmo jeito','T1')
+l([9],'B2','A cadeia precisa ser extensamente dobrada para chegar à forma nativa compacta (estendida é muito mais longa)','T1')
+l([11],'B1','A ligação peptídica existe em trans ou cis; nas proteínas é quase sempre trans','T1')
+l([12],'B1','Esqueleto = N-Cα-C encadeados (sem os R); a cadeia dobra pela rotação nas ligações do Cα, ângulos φ (Cα-N) e ψ (Cα-C)','T2')
+l([13],'B2','Dobramento (enovelamento) = rotação das ligações do esqueleto até a forma que faz o máximo de interações favoráveis','T1')
+l([14],'B3','Forças que mantêm a estrutura: ligação de hidrogênio, iônica, hidrofóbica e van der Waals, todas não covalentes e fracas (ponte H ~20 kJ/mol × C-C 348)','T4')
+l([15],'B3','Ligação de hidrogênio: dipolo-dipolo entre H parcialmente positivo e O ou N parcialmente negativos; H ligado a C não faz','T1')
+l([16],'B3','No esqueleto, a ponte H une o O da carbonila de um grupo peptídico ao H da amida de outro','T1')
+l([17],'B3','Interação iônica (ponte salina, eletrostática): entre grupos de carga oposta, como Lys+ e Glu-','T1')
+l([18],'B3','Efeito hidrofóbico: grupos apolares se juntam para evitar contato com a água','T1')
+l([19],'B3','Van der Waals: atração entre dipolos momentâneos de moléculas apolares, fraca e de curto alcance','T1')
+l([20],'B3','Dissulfeto: ligação covalente entre os radicais de duas cisteínas; nem toda proteína tem','T1')
+l([21],'B3','O efeito hidrofóbico é o principal responsável pelo dobramento compacto (núcleo apolar, superfície polar)','T1')
+l([22],'B5','A estrutura da quimotripsina vista em arame e em preenchimento mostra uma proteína globular compacta','T5')
+l([23],'B4','Estruturas secundárias são regulares, repetitivas e mantidas por pontes H entre grupos peptídicos do esqueleto: α-hélice e folha β','T3')
+l([24,25],'B4','α-hélice: destra, 3,6 resíduos por volta, esqueleto compactado, R para fora, ponte H entre o resíduo n e o n+4','T2')
+l([26,27],'B4','Folha β: esqueleto estendido, R acima e abaixo da folha, pontes H entre segmentos distantes, paralela ou antiparalela','T3')
+l([28],'B4','Prolina em geral é incompatível com estrutura secundária (anel rígido, sem H na amida)','T1')
+l([29],'B5','Estrutura terciária = forma 3D da proteína inteira, combinação dos elementos secundários','T1')
+l([30],'B5','A terciária é mantida por interações entre radicais de aminoácidos que podem estar distantes na sequência','T1')
+l([31],'B5','Domínios: partes de uma cadeia que se enovelam de modo independente (fosfofrutoquinase: catalítico e regulador)','T1')
+l([32],'B6','Estrutura quaternária: proteína com mais de uma cadeia na forma funcional (desoxi-hemoglobina, 2α + 2β)','T1')
+l([34],'B5','Figura solta da toxina diftérica (receptor, endocitose, ADP-ribosilação do EF-2), sem texto','T5','outra aula: toxinas e tradução (a lâmina é só figura, sem explicação na aula)')
+sem={'1':'revisão da aula anterior (pI dos aminoácidos)','33':'link de tutoriais'}
+itens=[]
+for n in range(1,35):
+    if str(n) in sem: continue
+    b,s,t,fora=L[n]; itens.append(dict(id=f'L{n}',fonte='lamina',ref=str(n),bloco=b,saber=s,tipo=t,fora=fora))
+def it(i,f,ref,arq,b,s,t,fora=''): itens.append(dict(id=i,fonte=f,ref=ref,arquivo=arq,bloco=b,saber=s,tipo=t,fora=fora))
+it('Q0039','prova','q-0039','banco','B4','Estrutura secundária = pontes H entre C=O e N-H do esqueleto, não entre cadeias laterais (gabarito A)','T1')
+it('Q0075','prova','q-0075','banco','B4','Domínios transmembrana são α-hélices, não folhas β (alternativa A incorreta)','T1','outra aula: proteínas de membrana são da Biologia Celular 03')
+it('Q0148','prova','q-0148','banco','B3','Dobramento em água: máximo de pontes H e resíduos hidrofóbicos no interior (gabarito E)','T1')
+it('F13-1','prova','P1 2020/2021 (esqueleto)','F13','B1','O esqueleto de uma proteína é a sequência -N-Cα-C-N-Cα-C- (gabarito A)','T1')
+it('F13-2','prova','P1 2020/2021 (α-hélice)','F13','B4','Na α-hélice os grupos R ficam na parte externa da espiral (gabarito B)','T1')
+it('F13-3','prova','P1 2020/2021/2024 (KAELTLREYFDM)','F13','B4','Segmento com resíduos alternando polar/apolar forma folha β anfipática (R alternam lados); hélice anfipática teria periodicidade de 3-4 (gabarito C)','T2')
+it('F13-4','prova','P1 2020/2021 (desnaturante)','F13','B3','Romper dissulfeto sozinho em geral não desnatura, porque a estrutura é mantida pelas muitas interações fracas (gabarito C)','T1','outra aula: desnaturação é da Proteínas II (09)')
+it('F15-1','prova','P1 2024 q.15 (figura de interações)','F15','B5','As interações entre radicais distantes na sequência formam a terciária (impresso: verdadeiro)','T1')
+it('F15-2','prova','P1 2024 q.17 (troca de resíduo)','F15','B3','Trocar um resíduo hidrofóbico por outro hidrofóbico (Val) perturba menos a interação hidrofóbica','T1')
+it('F15-3','prova','P1 2024 q.16 (SDS)','F15','B3','O SDS desnatura rompendo principalmente as interações hidrofóbicas','T1','outra aula: desnaturação e detergentes são da Proteínas II (09)')
+it('F14-1','prova','P1 2021 item 8 (ponte H na hélice)','F14','B4','Na α-hélice, o resíduo n faz ponte H com o n+4 (3,6 resíduos por volta): resposta Lys','T1')
+it('F14-2','prova','P1 2021 item 12 (domínios, dissulfeto)','F14','B5','Domínios pertencem à terciária, não à secundária; dissulfeto não é obrigatório','T1')
+it('F14-3','prova','P1 2021 item 16 (pares de resíduos)','F14','B3','Leu-Val: hidrofóbica; Tyr-Thr: ponte H; Asp-Arg: iônica; Cys-Cys: dissulfeto','T4')
+it('F14-4','prova','P1 2021 item 15 (Ile-Glu-Asn)','F14','B1','Peptídeo se escreve da amina livre para a carboxila livre (Ile-Glu-Asn)','T1')
+it('F5-1','exercicio','lista P1: ligação peptídica e rotação','F5','B1','A ligação peptídica tem caráter parcial de dupla e não gira; só giram as ligações do Cα; Gly flexível e Pro rígida','T2')
+it('F5-2','exercicio','lista P1: tripeptídeo Ala-Lys-Ser','F5','B3','Num peptídeo, o tipo de interação de cada resíduo depende do radical: Lys iônica, Ser ponte H, Ala hidrofóbica','T2')
+it('F5-3','exercicio','lista P1: polipeptídeo com Pro e Cys','F5','B4','Pro favorece voltas (quebra hélice); Cys pode formar dissulfeto; resíduos ácidos ficam na superfície','T2')
+it('F17-1','prova','respostas: glutationa','F17','B1','Ligação peptídica é entre α-carboxila e α-amina; a glutationa usa o carboxila γ do Glu, então não é peptídica típica','T1')
+it('F17-2','prova','respostas: oxitocina e vasopressina','F17','B1','Oxitocina e vasopressina são nonapeptídeos com dissulfeto Cys1-Cys6; a atividade depende dos resíduos em posições específicas','T1')
+it('F10-1','resumo','resumo P1 aulas 3-6: ligação peptídica','F10','B1','A ligação peptídica é intermediária entre simples e dupla, o que impede a rotação em torno dela','T1')
+it('F10-2','resumo','resumo P1: terciária e iônicas','F10','B5','Grupos carregados ficam em geral na superfície, em contato com a água; iônicas ajudam o dobramento quando internas','T1')
+it('F10-3','resumo','resumo P1: dissulfeto','F10','B3','Dissulfeto se forma por oxidação de duas Cys e é típico de proteínas de superfície e extracelulares','T1')
+it('F10-4','resumo','resumo P1: quaternária','F10','B6','Quaternária = associação de cadeias iguais ou diferentes por ligações não covalentes','T1')
+it('F10-5','resumo','resumo P1: globular × fibrosa','F10','B5','Globulares são compactas e solúveis; fibrosas são alongadas e insolúveis','T3','outra aula: proteínas fibrosas e colágeno são da Proteínas II (09)')
+it('F70-1','livro','Marzzoco cap. 2: hélice e cargas','F70','B4','Muitos resíduos vizinhos de mesma carga impedem a hélice (polilisina em pH 7 não forma, em pH 12 forma)','T1')
+it('F70-2','livro','Marzzoco cap. 2: hidrofóbico','F70','B3','O efeito hidrofóbico não é atração entre apolares: é consequência do meio aquoso','T1')
+it('LV1','livro','Lehninger 4.1','F74','B3','A forma nativa é a de menor energia livre, mas só marginalmente estável (20 a 65 kJ/mol): muitas interações fracas somadas','T1')
+it('LV2','livro','Lehninger 4.1 efeito hidrofóbico','F74','B3','Ao enterrar apolares diminui a água ordenada em volta deles e a entropia da água sobe: é a principal força do dobramento','T2')
+it('LV3','livro','Lehninger 4.1 grupo peptídico','F74','B1','Os seis átomos do grupo peptídico ficam num plano rígido pela ressonância; só giram φ e ψ','T1')
+it('LV4','livro','Lehninger 4.2 Ramachandran','F74','B4','O diagrama de Ramachandran mostra os pares φ/ψ permitidos sem choque estérico; Gly tem região ampla, Pro restrita','T1')
+it('LV5','livro','Lehninger 4.2 volta β','F74','B4','Volta β: inversão de 180° em 4 resíduos, ponte H entre o 1º e o 4º; Gly e Pro são frequentes','T1')
+it('LV6','livro','Lehninger 4.3 motivos','F74','B5','Motivo (estrutura supersecundária) = arranjo recorrente de elementos secundários, como β-α-β','T1')
+it('F1-1','apostila','apostila Etapa 1 (forças)','F1','B3','Cada interação de van der Waals vale ~1 kJ/mol; só somadas aos milhares pesam (apostila NEBLI antiga, confirma)','T1')
+it('F4-1','exercicio','lista IQUSP: pI de proteínas','F4','B3','O pI de uma proteína vem dos grupos ionizáveis dos radicais e das extremidades','T1','outra aula: pI é da Aminoácidos (06)')
+it('F6-1','prova','compilado 2023 q.8 (variantes de hemoglobina)','F6','B6','Variantes de hemoglobina instáveis agregam','T1','outra aula: Hemoglobina (12/13)')
+it('F12-1','prova','caderno P1 q.19 (membrana)','F12','B4','Segmentos transmembrana são α-hélices','T1','outra aula: proteínas de membrana são da Biologia Celular 03')
+it('F62-1','lamina','lâminas antigas p.8 (raios X)','F62','B5','A difração de raios X permite elucidar a estrutura 3D das proteínas','T1')
+it('F62-2','lamina','lâminas antigas p.9 (ponte H direcional)','F62','B3','A ponte de hidrogênio é direcional: é mais forte com os três átomos alinhados','T1')
+it('F63-1','livro','Liao pp. 36-55','F63','B2','A forma 3D nativa é a única em que a proteína é ativa, e ela depende da interação entre as cadeias laterais','T1')
+d=dict(o_que_a_aula_ensina='Estrutura de proteínas: ligação peptídica (planar, trans, só giram φ e ψ), peptídeos e proteínas, forma nativa e dobramento, as forças que estabilizam (ponte H, iônica, hidrofóbica, van der Waals e dissulfeto covalente), estrutura secundária (α-hélice, folha β, prolina), terciária (interações entre radicais distantes, núcleo hidrofóbico, domínios) e quaternária.',
+ onde_se_encaixa='Segue Aminoácidos (pI, cadeias laterais) e prepara Proteínas II (fibrosas, colágeno, desnaturação), Purificação e Hemoglobina; base de enzimas e de proteínas de membrana.',
+ o_que_lembrar='Peptídica planar e trans; esqueleto N-Cα-C; φ e ψ; forças fracas, efeito hidrofóbico principal; dissulfeto covalente e opcional; α-hélice 3,6/volta, n→n+4, R para fora; folha β R acima e abaixo; Pro quebra; terciária = radicais distantes; domínio independente; quaternária = várias cadeias.',
+ clinica_e_tema=False, motivo_clinica='',
+ blocos=[dict(id='B1',laminas=[2,7],papel='principio',titulo='Ligação peptídica e peptídeos'),
+  dict(id='B2',laminas=[8,13],papel='principio',titulo='Forma nativa e dobramento'),
+  dict(id='B3',laminas=[14,21],papel='principio',titulo='Forças que estabilizam'),
+  dict(id='B4',laminas=[23,28],papel='principio',titulo='Estrutura secundária'),
+  dict(id='B5',laminas=[22,31],papel='principio',titulo='Estrutura terciária'),
+  dict(id='B6',laminas=[32,32],papel='principio',titulo='Estrutura quaternária')],
+ itens=itens, laminas_sem_conteudo=sem)
+json.dump(d,open('lista.json','w'),ensure_ascii=False,indent=1)
+print(len(itens))
