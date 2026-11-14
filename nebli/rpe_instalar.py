@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from nebli.decks import Anki, escrita, em_tela
-from nebli.rotulos import canonical
+from nebli.rotulos import arvore, canonical
 
 FLAG = {"verde": 3, "azul": 4, "rosa": 5}
 RANK = {3: 3, 4: 2, 5: 1}
@@ -40,7 +40,7 @@ def main(argv=None):
                 time.sleep(10)
         raise SystemExit("Anki ocupado por 10 min")
     mp = run / "retirado-motivos.json"; motivos = json.loads(mp.read_text()) if mp.exists() else {}
-    DECK = plan["deck"]; LESSON = plan["lesson_id"]; TAG = f"NEBLI::{LESSON}"
+    DECK = arvore(plan["deck"]); LESSON = plan["lesson_id"]; TAG = f"NEBLI::{LESSON}"
     inst = {n["key"]: n["nid"] for n in rec["notes"]}
     ent = {e["key"]: e for e in plan["entries"]}
     novas = [e for e in plan["entries"] if e["key"] not in inst]
@@ -124,6 +124,8 @@ def main(argv=None):
             if nid in tela:
                 problems.append(f"{k} em tela, não retirado"); continue
             n = A("notesInfo", notes=[nid])[0]
+            if not n or "cards" not in n:  # já apagada (retirada antes e apagada com backup): nada a fazer
+                log(op="rpe-retirado-ja-apagado", key=k, nid=nid); continue
             motivo = motivos.get(str(nid), a.retirado)  # retirado-motivos.json da corrida: motivo por nota (ex.: clinica-uc01)
             A("suspend", cards=n["cards"]); A("addTags", notes=[nid], tags=f"NEBLI::retirado::{motivo}")
             log(op="rpe-retirado", key=k, nid=nid, tag=f"NEBLI::retirado::{motivo}")
@@ -139,6 +141,7 @@ def main(argv=None):
             if velhas: log(op="rpe-ordem-compartilhado", nid=nid, tira=velhas, poe=sh_plan[nid]["ordem_tag"])
         for nid in sh_saidos:
             n = A("notesInfo", notes=[nid])[0]
+            if not n or "tags" not in n: continue  # associada já apagada
             tags = [t for t in n["tags"] if t == TAG or t == f"NEBLI::compartilhado::{plan['short']}" or t.startswith(f"NEBLI::cor::{LESSON}::")
                     or t.startswith(f"NEBLI::ordem::{plan['short']}-")]
             if tags: A("removeTags", notes=[nid], tags=" ".join(tags))
