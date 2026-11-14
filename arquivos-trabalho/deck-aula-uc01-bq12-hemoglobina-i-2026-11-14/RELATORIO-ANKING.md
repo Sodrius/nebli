@@ -41,6 +41,19 @@ Depois:
 <div>Myoglobin (in blue) and heme<br><img src="df3a005aeb442b6860ec5658db8d8eb8.jpg">
 ```
 
+## mb-um-o2 — fonte 1473384972708
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+<div>A(n) {{c2::<b>myo</b>}}<b>globin</b> <b>molecule</b> has the potential to bind {{c1::1}} O<sub>2</sub> molecule(s)</div>
+```
+Depois:
+```html
+<div>A(n) {{c2::myo}}<b>globin</b> <b>molecule</b> has the potential to bind {{c1::1}} O<sub>2</sub> molecule(s)</div>
+```
+
 ## heme-porfirina — fonte 1473375500147
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -89,19 +102,6 @@ Antes:
 Depois:
 ```html
 <div>If <u>hemoglobin</u> contains iron in the {{c1::ferric}} (Fe<sup>3+</sup>)<b> state</b>, it is called {{c2::methemoglobin}}</div>
-```
-
-## meta-nao-liga — fonte 1473375535170
-
-**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
-
-Antes:
-```html
-<div><b>Methemoglobin</b> (Fe<sup>3+</sup>) binds O<sub>2</sub> much {{c1::<u>less</u>::more/less}} readily than <b>hemoglobin</b> (Fe<sup>2+</sup>)</div>
-```
-Depois:
-```html
-<div><b>Methemoglobin</b> (Fe<sup>3+</sup>) binds O<sub>2</sub> much {{c1::less::more/less}} readily than <b>hemoglobin</b> (Fe<sup>2+</sup>)</div>
 ```
 
 ## o2-no-ferro — fonte 1555813508444
@@ -225,6 +225,10 @@ Depois:
 Hemoglobin is sigmoidal because once a single&nbsp;O<sub>2</sub>&nbsp;is bound,&nbsp;<i><b>the other 3 hemes quickly bind their own&nbsp;O<sub>2</sub>&nbsp;molecule<br></b></i><br><img src="1a6f16a5109071f73225497e04d9a34a.webp" width="775"><br><br><img src="3ca7cda87a827b0e2bcbad284fe24f89.webp" width="776"><br><br><div>When one O<sub>2</sub>&nbsp;molecule binds to ONE OF THE FOUR heme groups in a hemoglobin,&nbsp;<i>it becomes more&nbsp;likely</i>&nbsp;that the remaining sites will bind to O<sub>2</sub></div><div><sub>&nbsp;</sub></div><div>1)Myoglobin and hemoglobin are globular hemoproteins with a prosthetic heme group, which is a non-protein molecule essential to biological function.</div><div>2)Myoglobin is found in skeletal and cardiac muscle, where it serves as a reservoir for oxygen. Hemoglobin, on the other hand, is found in red blood cells and supplies the body's tissues with oxygen.<br>3)Both myoglobin and hemoglobin play critical roles in oxygen transport and storage within the body, and their unique structures and functions make them essential components of the circulatory system.</div><div>4)Myoglobin has higher affinity Responds to muscle O<sub>2 needs</sub></div>
 ```
 
+## rev-plana — fonte 1473384984006
+
+Sem alteração nos campos de conteúdo.
+
 ## cooperatividade — fonte 1473382505498
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -273,19 +277,6 @@ This causes a left shift in the oxygen dissociation curve and decreases tissue o
 Depois:
 ```html
 This causes a left shift in the oxygen dissociation curve and decreases tissue oxygenation
-```
-
-## sh-1791147085392 — fonte 1473385249608
-
-**Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
-
-Antes:
-```html
-CO poisoning can occur after exposure to <b>automobile exhaust</b> (especially in older cars without catalytic converters), <b>fire smoke</b>, or improperly vented <b>natural gas appliances</b>
-```
-Depois:
-```html
-CO poisoning can occur after exposure to <b>automobile exhaust</b> (especially in older cars without catalytic converters), <b>fire smoke</b>, or improperly vented <b>natural gas appliances</b><br><br>- CO comes from incomplete combustion (vehicles, biomass)
 ```
 
 ## sh-1791147086686 — fonte 1473385253436
