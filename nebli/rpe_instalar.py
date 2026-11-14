@@ -70,6 +70,15 @@ def main(argv=None):
     else:
         raise SystemExit("Anki ocupado por 10 min; nada escrito")
     problems = []
+    pend_flag = rec.setdefault("flags_pendentes", [])  # editor aberto no Anki recusa setSpecificValueOfCard: guardar e seguir
+
+    def flag_card(card, flag):
+        try:
+            A("setSpecificValueOfCard", card=card, keys=["flags"], newValues=[flag], warning_check=True)
+            return True
+        except RuntimeError as err:
+            if "affected editor" not in str(err): raise
+            pend_flag.append({"card": card, "flag": flag}); return False
     with escrita(A, f"{plan['short'].upper()} rpe {plan['run_id']}"):
         for name, rel in plan.get("media", {}).items():
             if not A("retrieveMediaFile", filename=name):
@@ -77,17 +86,18 @@ def main(argv=None):
                 A("storeMediaFile", filename=name, data=base64.b64encode((run / rel).read_bytes()).decode()); log(op="media", file=name)
         for e in novas:
             nid = A("addNote", note={"deckName": DECK, "modelName": e["model"], "fields": e["fields"], "tags": e["tags"], "options": {"allowDuplicate": True}})
+            rec["notes"].append({"key": e["key"], "nid": nid}); log(op="rpe-addNote-criada", key=e["key"], nid=nid)
             cards = A("cardsInfo", cards=A("findCards", query=f"nid:{nid}"))
             for c in cards:
                 flag = next(x["flag"] for x in e["cards"] if x["ord"] == c["ord"])
-                A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[flag], warning_check=True)
+                flag_card(c["cardId"], flag)
                 try:
                     A("setSpecificValueOfCard", card=c["cardId"], keys=["due"], newValues=[BASE + e["order"] * 10 + c["ord"]], warning_check=True)
                 except RuntimeError:
                     pass
             if suspenso:
                 A("suspend", cards=[c["cardId"] for c in cards])
-            rec["notes"].append({"key": e["key"], "nid": nid}); log(op="rpe-addNote", key=e["key"], nid=nid, suspenso=suspenso)
+            log(op="rpe-addNote", key=e["key"], nid=nid, suspenso=suspenso)
         for k in mudadas:
             e = ent[k]; nid = inst[k]
             if nid in tela:
@@ -106,8 +116,8 @@ def main(argv=None):
             if velhas or faltam: log(op="rpe-tags", key=k, nid=nid, tira=velhas, poe=faltam)
             for c in A("cardsInfo", cards=n["cards"]):
                 want = next((x["flag"] for x in e["cards"] if x["ord"] == c["ord"]), None)
-                if want and c["flags"] in RANK and c["flags"] != want:
-                    A("setSpecificValueOfCard", card=c["cardId"], keys=["flags"], newValues=[want], warning_check=True)
+                if want and (c["flags"] in RANK or (c["flags"] == 0 and c["reps"] == 0)) and c["flags"] != want:
+                    flag_card(c["cardId"], want)
         for k in saidas:
             nid = inst[k]
             if nid in tela:
@@ -141,6 +151,13 @@ def main(argv=None):
                 if canonical(c["deckName"]) != DECK: problems.append(f"deck {e['key']}")
         rec["notes"] = [n for n in rec["notes"] if n["key"] in ent] + [{"key": k, "nid": inst[k], "retirado": True} for k in saidas]
         rec["selection_hash"] = plan["selection_hash"]; rec["cards_new_lesson"] = sum(len(e["cards"]) for e in plan["entries"])
+        feitos = []
+        for x in list(pend_flag):  # segunda tentativa no fim da janela
+            if flag_card(x["card"], x["flag"]): feitos.append(x)
+        rec["flags_pendentes"] = [x for x in pend_flag if x not in feitos]
+        dedup = {(x["card"], x["flag"]) for x in rec["flags_pendentes"]}
+        rec["flags_pendentes"] = [{"card": c, "flag": f} for c, f in sorted(dedup)]
+        if rec["flags_pendentes"]: problems.append(f"{len(rec['flags_pendentes'])} bandeiras pendentes (editor aberto no Anki): rodar de novo depois")
         rec["expected"] = plan["totais"]["cards"]; rec["problems"] = problems; rec["rpe_at"] = datetime.now(timezone.utc).isoformat()
         (run / "receipt.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
         (run / "plan-aplicado.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1))
