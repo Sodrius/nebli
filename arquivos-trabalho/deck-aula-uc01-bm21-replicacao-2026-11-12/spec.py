@@ -217,7 +217,7 @@ UC1F_RETIRAR = {
  "sh-1792240993866": "clínica: câncer e 'hallmark of cancer' (doença); associada de outra aula, sai só deste deck",
 }
 UC1F_TEXTO = {  # fármaco e tumor tirados, mecanismo mantido (exercício 9)
- "quimio": ['Cells that {{c1::divide}} often are the most sensitive to a block of <b>DNA replication</b>, because each division requires copying the whole genome',
+ "quimio": ['A block of <b>DNA replication</b> hits hardest the {{c1::rapidly dividing}} cells, because every cell cycle requires copying the whole genome in S phase',
             'Cells that rarely divide do not need to copy their DNA, so a replication block spares them.'],
 }
 for _c in CARDS:

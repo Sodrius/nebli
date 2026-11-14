@@ -330,7 +330,7 @@ UC1F_RETIRAR = {
  "sdh-2h": "sobreposição: terceiro card do mesmo fato (complexo II = succinato desidrogenase, FAD, CoQ), com lacunas c1/c3 sem relação; ficam 1794547290009 e sdh-prostetico",
 }
 UC1F_TEXTO = {
- "trecho-atp": ['When one <b>α-ketoglutarate</b> is converted to oxaloacetate, the cycle yields 2 NADH, 1 FADH2 and 1 GTP, about {{c1::7.5}} ATP (current count, NADH = 2.5), and with 2,4-dinitrophenol only {{c2::1}} ATP',
+ "trecho-atp": ['When one <b>α-ketoglutarate</b> is converted to oxaloacetate, the cycle yields 2 NADH, 1 FADH2 and 1 GTP, about {{c1::7.5}} ATP (current count, NADH = 2.5, FADH2 = 1.5), and with 2,4-dinitrophenol only {{c2::1}} ATP',
                 'With the uncoupler only the GTP from succinyl-CoA synthetase is left.<br>With the classic 3 and 2 ATP per coenzyme the count is 9.'],
  "pdh-inibicao": ['<b>Pyruvate dehydrogenase</b> is inhibited allosterically by its own products, {{c1::acetyl-CoA}} and {{c1::NADH}}, and by ATP',
                   'AMP, CoA, NAD+ and Ca2+ activate it, and ADP too, by inhibiting its kinase.<br>Fatty acid oxidation raises acetyl-CoA and NADH, so pyruvate is spared in fasting.<br><br><img src="bq17-s42.png" style="width:100%;max-width:700px;height:auto">'],

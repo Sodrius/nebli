@@ -145,13 +145,13 @@ UC1F_ = "conferência de fim de UC01: " + LAC_
 UC1F_RETIRAR = {"sh-1794523238692": "clínica: ouabaína como glicosídeo cardíaco e parada cardíaca no verso (F-20261113-CLAUDE-04); associada da 07, sai só deste deck"}
 UC1F_TEXTO = {}
 UC1F_NOVOS = [
- au('uc1f-despolariza-forca', 'Depolarizing a cell from −60 to −30 mV changes the <b>Na+ driving force</b> (Vm − ENa, with ENa = +62 mV) from −122 to {{c1::−92}} mV, so the push for Na+ to enter weakens',
+ au('uc1f-despolariza-forca', 'Depolarizing a cell from −60 to −30 mV changes the <b>Na+ driving force</b> (Vm − ENa, membrane potential minus the Na+ equilibrium potential of +62 mV) from −122 to {{c1::−92}} mV, so the push for Na+ to enter weakens',
     'A-aula', A_, 'despolarizar encolhe a força motriz de entrada', 34, "q-0078 (lista da 07, devolvida a esta aula); lâminas 31 e 34",
-    extra='The driving force is zero at E and shrinks as Vm approaches it.<br>Ca2+, with E also far positive, behaves the same way, so the bank answer key of q-0078 ("increases") disagrees with this calculation.',
+    extra='The driving force is zero at the equilibrium potential and shrinks as Vm approaches it.<br>Ca2+, whose equilibrium potential is also far positive, behaves the same way, so the bank answer key of q-0078 ("increases") disagrees with this calculation.',
     itens=['L31', 'L34', 'BL3'], lacuna=UC1F_),
  au('uc1f-bomba-30', 'At rest the <b>Na+/K+ pump</b> consumes about {{c1::30}}% of the cell\'s ATP, because Na+ and K+ leak through channels all the time',
     'A-aula', A_, 'a bomba gasta boa parte do ATP em repouso', 46, "q-0093 (enunciado: cerca de 30% do ATP em repouso)",
-    extra='It moves 3 Na+ out and 2 K+ in per ATP.<br>Without it the gradients would slowly run down and Vm would drift toward zero.',
+    extra='It moves 3 Na+ out and 2 K+ in per ATP.<br>Without it the gradients would slowly run down and the membrane potential would drift toward 0 mV.',
     itens=['Q0093', 'L47'], lacuna=UC1F_),
 ]
 for _c in CARDS:

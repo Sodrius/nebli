@@ -221,8 +221,8 @@ UC1F_TEXTO = {
  "fatores-splicing": ['<b>Neurons and glia</b> make different mRNAs from one gene because cell-specific {{c1::splicing factors}} steer the spliceosome toward different splice sites',
                       'Same DNA and same pre-mRNA, but each cell type has its own regulatory proteins.<br>One neuronal gene, for example, gives a 2,400-nucleotide mRNA in neurons and a 2,900-nucleotide mRNA in glia.'],
  # contradição CAAT: a lâmina 14 dá −110; a associada da UC03 (1791627548153) diz 70-80 e não é editável por esta corrida
- "promotor-euk": ['<div data-nebli-organizacao="true"><b>Eukaryotic promoter</b> boxes, from far to near the start site:<br><br>- CAAT box: {{c1::−110}}<br>- GC box: {{c1::−40}}<br>- TATA box: {{c1::−25}}</div>',
-                  '+1 is the start site; the TATA box is the main promoter region.<br>Bacteria use −35 and −10 instead.<br>Other texts place the CAAT box at about −70 to −80, since its position varies between genes.<br><br><img src="bm22-s14.png" style="width:100%;max-width:700px;height:auto">'],
+ "promotor-euk": ['<div data-nebli-organizacao="true"><b>Eukaryotic promoter</b> boxes, position in base pairs from the start site (+1):<br><br>- CAAT box: {{c1::−110}}<br>- GC box: {{c1::−40}}<br>- TATA box: {{c1::−25}}</div>',
+                  'The TATA box, closest to the start site, is the main promoter region.<br>Bacteria use −35 and −10 instead.<br>Other texts place the CAAT box at about −70 to −80, since its position varies between genes.<br><br><img src="bm22-s14.png" style="width:100%;max-width:700px;height:auto">'],
 }
 _POLYA = 'Poly(A) polymerase then binds to this cleavage site and adds 100 to 200 adenines'
 UC1F_OVERRIDE = {  # contradição poli(A): lâminas 32 e 33 dão 100 a 200 resíduos de A (o AnKing dizia ~50-250)

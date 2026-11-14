@@ -195,16 +195,16 @@ UC1F_RETIRAR = {
 # Contradição da taxa dos canais: lâminas 23 e 25 dizem 10^7 a 10^9 íons/s (conferido na imagem da lâmina 23; a lista leu 10^8 por OCR).
 UC1F_TEXTO = {
  "canal-x-transportador": ['<b>Ion channels</b> only open a gate and pass millions of ions per second, while <b>carriers</b> must change {{c1::conformation}} for each solute and are far slower',
-                           'Channels pass 10^7 to 10^9 ions per second, carriers about 10^2 to 10^4.<br>Channels are always passive, while carriers can be passive or active.'],
+                           'Channels pass 10<sup>7</sup> to 10<sup>9</sup> ions per second, carriers about 10<sup>2</sup> to 10<sup>4</sup> molecules per second.<br>Channels are always passive, while carriers can be passive or active.'],
  "rpe-sinais-rapidos": ['<b>Carriers</b> are too slow for fast electrical signals because each transport cycle needs a change of {{c1::shape}}',
-                        'Ion channels pass 10^7 to 10^9 ions per second.<br>Carriers and pumps pass 10^2 to 10^4.'],
+                        'Ion channels pass 10<sup>7</sup> to 10<sup>9</sup> ions per second.<br>Carriers and pumps pass only 10<sup>2</sup> to 10<sup>4</sup> molecules per second.'],
  "rpe-comporta": ['The <b>gate</b> of an ion channel sets the {{c1::probability}} that the channel is open, not the speed of ions through the open pore',
-                  'An open channel passes 10^7 to 10^9 ions per second, without a conformational change per ion.'],
+                  'An open channel passes 10<sup>7</sup> to 10<sup>9</sup> ions per second, without a conformational change per ion.'],
  # clínica (fármaco) tirada, mecanismo mantido
- "abc-mdr": ['Some <b>ABC transporters</b> use ATP to pump toxins and other {{c1::foreign molecules}} out of the cell',
+ "abc-mdr": ['Some <b>ATP-binding cassette</b> (ABC) transporters use ATP to pump toxins and other {{c1::foreign molecules}} out of the cell',
              'ABC transporters are primary active: they hydrolyze ATP directly to move many kinds of molecules.'],
  "atpases": ['<div data-nebli-organizacao="true"><b>Transport ATPases</b> by type:<br><br>- Na+/K+, H+/K+ and Ca2+ pumps: {{c1::P-type}}<br>- H+ pump of lysosomes and endosomes: {{c1::V-type}}</div>',
-             'P-type pumps are phosphorylated by ATP in each cycle, hence the P.<br>V-type pumps keep lysosomes and endosomes acidic.<br>ABC transporters also use ATP directly, to expel toxins and other foreign molecules.'],
+             'P-type pumps are phosphorylated by ATP in each cycle, hence the P.<br>V-type pumps keep lysosomes and endosomes acidic.<br>ATP-binding cassette (ABC) transporters also use ATP directly, to expel toxins and other foreign molecules.'],
 }
 for _c in CARDS:
     if _c["key"] in UC1F_TEXTO:

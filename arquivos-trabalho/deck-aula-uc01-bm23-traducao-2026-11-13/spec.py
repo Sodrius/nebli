@@ -213,9 +213,9 @@ UC1F_OVERRIDE = {  # Duchenne e Tay-Sachs tirados do verso; o resto do Extra do 
  "rpe-frameshift": {"Extra": '<div>Protein may be shorter or longer, and its function may be disrupted or altered</div><br><div><img style="width:100%;max-width:700px;height:auto" src="bd2dc2064d3349c145f89a36cac2a610.jpg" alt="File:Frameshift mutations (13080927393).jpg"></div>'},
 }
 UC1F_NOVOS = [
- au('uc1f-oxidacao', 'A protein can be modified after synthesis not only by adding groups (phosphate, methyl, <b>alkyl</b>, glutathione, sugars) but also by {{c1::oxidation}} of its residues',
+ au('uc1f-oxidacao', 'A protein can be <b>modified after synthesis</b> by adding groups (phosphate, methyl, alkyl, glutathione, sugars) or, without adding any group, by {{c1::oxidation}} of side chains such as the cysteine thiol',
     'A-aula', A_, 'oxidação e alquilação entre as modificações pós-traducionais', 25, "lâminas 25 e 29",
-    extra='Oxidation changes residues such as cysteine without adding a group, and it can switch protein activity like the others.<br>Proteolysis, cutting by proteases, is the other modification on this list.<br><br>' + IMG(29),
+    extra='Like the added groups, oxidation can switch protein activity on or off.<br>Proteolysis, cutting by proteases, is the other modification on this list.<br><br>' + IMG(29),
     itens=['L25', 'L29'], lacuna=UC1F_),
 ]
 for _c in CARDS:
