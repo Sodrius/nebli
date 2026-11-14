@@ -10,10 +10,6 @@ Sem alteração nos campos de conteúdo.
 
 Sem alteração nos campos de conteúdo.
 
-## ak-citoplasma — fonte 1474164548629
-
-Sem alteração nos campos de conteúdo.
-
 ## ak-atp-passos — fonte 1474164858230
 
 **Text** — formatação tirada de dentro das lacunas e lacuna encurtada para até 3 palavras (MODELOS B3 e C1); sentido igual
@@ -325,30 +321,6 @@ Depois:
 - <b>Glucokinase</b> is inhibited by <u>fructose</u>-6-phosphate<br>- <b>Hexokinase</b> is inhibited by <u>glucose</u>-6-phosphate<br><br><img src="b8b5066021c0523b1b5b412377292ef5.jpg" style="width:100%;max-width:700px;height:auto">
 ```
 
-## ak-hk-vmax — fonte 1474164683962
-
-**Text** — formatação tirada de dentro das lacunas e lacuna encurtada para até 3 palavras (MODELOS B3 e C1); sentido igual
-
-Antes:
-```html
-<div><b>Hexokinase</b> is characterized by a(n) {{c1::<u>low</u>}} <b>V<sub>max</sub></b> relative to <b>glucokinase</b></div>
-```
-Depois:
-```html
-<b>Hexokinase</b> has a {{c1::low}} maximal velocity (Vmax) relative to glucokinase
-```
-
-**Extra** — largura fixa da figura trocada por largura fluida (legível a 390 px); texto igual
-
-Antes:
-```html
-<img src="caa30be6e81384f2dbcbfc23e338d1c0.webp" width="778">
-```
-Depois:
-```html
-<img src="caa30be6e81384f2dbcbfc23e338d1c0.webp" style="width:100%;max-width:700px;height:auto">
-```
-
 ## ak-f26bp-anula — fonte 1474209244126
 
 **Extra** — largura fixa da figura trocada por largura fluida (legível a 390 px); texto igual
@@ -360,19 +332,6 @@ Allows for glycolysis to continue in the <u>liver</u> following a high carbohydr
 Depois:
 ```html
 Allows for glycolysis to continue in the <u>liver</u> following a high carbohydrate meal<br><br><div><img src="b8b5066021c0523b1b5b412377292ef5.jpg" style="width:100%;max-width:700px;height:auto"></div>
-```
-
-## ak-1462128231420 — fonte 1462128231420
-
-**Text** — formatação tirada de dentro das lacunas e lacuna encurtada para até 3 palavras (MODELOS B3 e C1); sentido igual
-
-Antes:
-```html
-<div><b>Insulin</b> decreases <u>blood glucose concentration</u> by downregulating {{c1::<b>gluconeogenesis</b>}} via increased production of <i>fructose-2,6-bisphosphate</i></div>
-```
-Depois:
-```html
-<b>Insulin</b> lowers blood glucose by downregulating {{c1::gluconeogenesis}} through increased production of fructose 2,6-bisphosphate
 ```
 
 ## ak-1474164774907 — fonte 1474164774907
@@ -485,6 +444,19 @@ Depois:
 <b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin
 ```
 
+## sh-1794621309437 — fonte 1476583449997
+
+**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><div><div><div><div><b>Vitamin B<sub>3</sub></b> (niacin) is a<i> </i>constituent of {{c2::<b>NAD<sup>+</sup></b>}} and {{c2::<b>NADP<sup>+</sup></b>}}</div></div></div></div></div>
+```
+Depois:
+```html
+<b>Vitamin B<sub>3</sub></b> (niacin) is a constituent of {{c2::NAD+}} and {{c2::NADP+}}
+```
+
 ## sh-1791647351570 — fonte 1476660981762
 
 Sem alteração nos campos de conteúdo.
@@ -545,10 +517,6 @@ Depois:
 <b>Glucokinase</b> is characterized by a(n) {{c1::high}} <b>V<sub>max</sub></b> relative to <b>hexokinase</b>
 ```
 
-## sh-1791647346871 — fonte 1474164568985
-
-Sem alteração nos campos de conteúdo.
-
 ## sh-1791647346746 — fonte 1474164674426
 
 Sem alteração nos campos de conteúdo.
@@ -605,19 +573,6 @@ Depois:
 <img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800"><br><br>- AMPK activates PFK-2
 ```
 
-## sh-1791647348120 — fonte 1474253975760
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-<u>Opposite</u> of <b>phosphofructokinase-1</b>; thus there is <u>decreased conversion</u> of <b>alanine</b> and <b>other gluconeogenic</b> (e.g., glycerol) substances to <b>glucose</b><br><br><div><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span></div>
-```
-Depois:
-```html
-<u>Opposite</u> of <b>phosphofructokinase-1</b>; thus there is <u>decreased conversion</u> of <b>alanine</b> and <b>other gluconeogenic</b> (e.g., glycerol) substances to <b>glucose</b><br><br><div><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800"></div>
-```
-
 ## sh-1791647347621 — fonte 1474164831303
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -629,19 +584,6 @@ Antes:
 Depois:
 ```html
 <div><div>Fructose-2,6-bisphosphatase is also known as fructose bisphosphatase-2<br></div><br><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg">
-```
-
-## sh-1791729320461 — fonte 1462131823875
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Low fructose 2,6-bisphosphate releases the block on fructose 1,6-bisphosphatase
 ```
 
 ## sh-1791647347495 — fonte 1474164784750
@@ -668,17 +610,4 @@ Antes:
 Depois:
 ```html
 <div><div>Fructose-2,6-bisphosphatase is also known as fructose bisphosphatase-2<br></div><br><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg"></div></div>
-```
-
-## sh-1791647347746 — fonte 1474164853411
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-<div><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span></div></div>
-```
-Depois:
-```html
-<div><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg"><br><br>- Through more fructose 2,6-bisphosphate</div></div>
 ```

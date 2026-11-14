@@ -278,3 +278,119 @@ IMAGENS_VISTAS = {"bq27-s3.png": "lâmina 3: catabolismo × anabolismo ligados p
 REVISAO = {}
 ESCOPO = {"objetivo": "introdução ao metabolismo: catabolismo × anabolismo, termodinâmica (ΔG = ΔH − TΔS, ΔG°' × ΔG, K), acoplamento, ATP e compostos ricos em energia, fontes de energia do músculo, redox e coenzimas", "centrais": [["metabolismo", "catab-anab", "convergencia", "aberto-longe-equilibrio"], ["leis", "primeira-lei", "segunda-lei", "vida-segunda-lei", "espontaneo", "glicose-lenta"], ["gibbs", "ak-gibbs-eq", "ak-dg-menor", "dg-padrao-real", "ak-dg-q", "ak-dg-k", "enzima-nao-muda-dg", "sinais-dh-ds", "k-calculo", "q-calculo"], ["acoplamento", "acoplamento", "aditivo"], ["atp", "ciclo-atp", "atp-estrutura", "atp-por-que", "atp-estavel", "atp-meio", "fosfocreatina"], ["redox", "ak-redox", "ak-dg-nfe", "aceptores", "nad-hidreto"]], "exemplos": ["musculo-fontes", "tipos-reacao"], "outras_aulas": ["glicólise, Krebs e cadeia respiratória em detalhe: próximas aulas", "interconversão completa de nutrientes: gliconeogênese/integração"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# ── Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/APLICAR.md e aplicado-bq27.json).
+# Um card por fato: os MCAT soltos que o quadro já cobre (sistemas, ΔH/ΔS) saem; o assunto de outra aula fica na dona e entra
+# associado: enzima e estado de transição na BQ20, alta energia do PEP e sistemas energéticos do músculo na BQ28, cadeia na BQ18,
+# "sem ganho líquido de oxaloacetato" e "PDH irreversível" na BQ17 (decidido uma vez com a BQ17). Quadros novos: interconversão
+# dos nutrientes (P2 turma 93 q3 e Mapa II q3) e Q × K (P2 turma 93 q1). K da prova = 1,97 (imagem conferida): refeitos k e q.
+BQR_ = "revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+BQR_RETIRAR = {
+ "mapa-dieta": ("repeticao-bq-uc01", "mesmo fato da BQ17 sem-oaa-liquido (dona, associada aqui); o resto vai ao quadro bqr-interconversao"),
+ "rev27-17": ("repeticao-bq-uc01", "mesmo fato da BQ17 pdh-irreversivel (dona, associada aqui)"),
+ "rev27-15": ("organizador-uc01", "glicose → ácido graxo e glicose → proteína estão no quadro bqr-interconversao"),
+ "ak-1554177174744": ("organizador-uc01", "Q = K no equilíbrio: linha do quadro bqr-q-k"),
+ "ak-1557001365056": ("organizador-uc01", "K é o Q no equilíbrio: linha do quadro bqr-q-k"),
+ "ak-1554177120420": ("organizador-uc01", "Q < K anda para a direita: linha do quadro bqr-q-k, que traz também Q > K"),
+ "glicose-lenta": ("repeticao-bq-uc01", "repete quase palavra por palavra a BQ20 1794621312967, associada aqui"),
+ "enzima-nao-muda-dg": ("repeticao-bq-uc01", "o que a enzima muda e não muda mora na BQ20 (1794621314271 e 1794621315136, associadas)"),
+ "ak-1747086441094": ("repeticao-bq-uc01", "estado de transição no diagrama: BQ20 1794621314545, associada aqui"),
+ "ak-1744822068270": ("repeticao-bq-uc01", "catalisador baixa a energia de ativação: BQ20 1794621314271, já associada"),
+ "rev27-18": ("repeticao-bq-uc01", "efeito hidrofóbico e entropia da água: BQ06 1794562115924, já associada"),
+ "ak-1554159959654": ("organizador-uc01", "sistema fechado: linha do quadro sistemas"),
+ "ak-1554159751749": ("organizador-uc01", "sistema isolado: linha do quadro sistemas"),
+ "ak-gibbs-combina": ("repeticao-bq-uc01", "repete ak-gibbs-eq (ΔG = ΔH − TΔS)"),
+ "ak-hs-1": ("organizador-uc01", "linha do quadro sinais-dh-ds (P2 2024 q4)"),
+ "ak-hs-2": ("organizador-uc01", "linha do quadro sinais-dh-ds"),
+ "ak-hs-3": ("organizador-uc01", "linha do quadro sinais-dh-ds"),
+ "ak-hs-4": ("organizador-uc01", "linha do quadro sinais-dh-ds"),
+ "ak-1554161666305": ("repeticao-bq-uc01", "termo de química geral; celula-nao-usa-calor ensina o que importa (célula isotérmica usa G)"),
+ "ak-motor": ("repeticao-bq-uc01", "biologia celular; o uso de ATP no trabalho está em ciclo-atp"),
+ "rev27-07": ("repeticao-bq-uc01", "exemplos de compostos de alta energia: o quadro ricos-energia dá a escala"),
+ "pep": ("repeticao-bq-uc01", "tautomeria do PEP mora na BQ28 (pk-tautomero, associada aqui)"),
+ "bpg": ("repeticao-bq-uc01", "fosfato acila do 1,3-BPG mora na BQ28 (ligacoes e gapdh); a escala está em ricos-energia"),
+ "fosfocreatina": ("substituido-anking-uc01", "ak-creatina-mcat (creatina fosfato doa fosfato ao ADP) cobra o mesmo"),
+ "musculo-fontes": ("repeticao-bq-uc01", "sistemas energéticos do músculo moram na BQ28 (velocidade, associada aqui); as AnKing de tempo de exercício ficam"),
+ "rev27-08": ("repeticao-bq-uc01", "os números (2 s de ATP, 2-7 s de creatina fosfato) estão nas AnKing de tempo associadas"),
+ "carboidrato-anaerobio": ("repeticao-bq-uc01", "repete ak-glicolise-anaerobica (única via anaeróbia de ATP)"),
+ "ak-redox": ("repeticao-bq-uc01", "ak-oxidado e o par do reduzido cobram oxidado perde e reduzido ganha elétrons"),
+ "rev27-12": ("substituido-anking-uc01", "ak-dg-nfe (ΔG°' = −nFΔE°') cobra a mesma equação"),
+ "ak-pot-padrao": ("repeticao-bq-uc01", "repete ak-pot-reducao (tendência a ganhar elétrons)"),
+ "ak-1560030338601": ("repeticao-bq-uc01", "Nernst de química geral; a forma da aula está em nernst"),
+ "complexos": ("repeticao-bq-uc01", "complexos da cadeia moram na BQ18 (1794547288157, associada)"),
+ "sh-1794577993092": (None, "rpe-delta-e sai da BQ18 (mesma resposta de delta-g-220, que recebe a conta no verso); associa-se delta-g-220"),
+}
+BQR_SUCESSOR = {"mapa-dieta": "bqr-interconversao", "rev27-17": "sh-1794625900566", "rev27-15": "bqr-interconversao",
+                "ak-1554177174744": "bqr-q-k", "ak-1557001365056": "bqr-q-k", "ak-1554177120420": "bqr-q-k",
+                "glicose-lenta": "sh-1794621312967", "enzima-nao-muda-dg": "sh-1794621315136", "ak-1747086441094": "sh-1794621314545",
+                "ak-1744822068270": "sh-1794621314271", "rev27-18": "sh-1794562115924", "ak-1554159959654": "sistemas", "ak-1554159751749": "sistemas",
+                "ak-gibbs-combina": "ak-gibbs-eq", "ak-hs-1": "sinais-dh-ds", "ak-hs-2": "sinais-dh-ds", "ak-hs-3": "sinais-dh-ds", "ak-hs-4": "sinais-dh-ds",
+                "ak-1554161666305": "celula-nao-usa-calor", "ak-motor": "ciclo-atp", "rev27-07": "ricos-energia", "pep": "sh-1794624639802",
+                "bpg": "ricos-energia", "fosfocreatina": "ak-creatina-mcat", "musculo-fontes": "sh-1794624644402", "rev27-08": "sh-1791647351446",
+                "carboidrato-anaerobio": "ak-glicolise-anaerobica", "ak-redox": "ak-oxidado", "rev27-12": "ak-dg-nfe", "ak-pot-padrao": "ak-pot-reducao",
+                "ak-1560030338601": "nernst", "complexos": "sh-1794547288157", "sh-1794577993092": "sh-1794547287457"}
+def _bqr_antes_da_figura(extra, linha):
+    i = extra.find("<br><br><img")
+    return (extra[:i] + "<br>" + linha + extra[i:]) if i >= 0 else (extra + ("<br>" if extra else "") + linha)
+BQR_TEXTO = {
+ "k-calculo": ['For <b>fructose 6-phosphate</b> ⇌ glucose 6-phosphate with equilibrium constant (K) = 1.97, the standard free energy change (−RT ln K) is about {{c1::−1.7 kJ/mol}}, with gas constant (R) × absolute temperature (T) ≈ 2.58 kJ/mol at body temperature (310 K)',
+               'K above 1 gives a negative standard free energy change, so under standard conditions the reaction runs toward glucose 6-phosphate.<br>−2.58 × ln 1.97 = −2.58 × 0.68 ≈ −1.75 kJ/mol.'],
+ "q-calculo": ['In a <b>cell</b> with 1.5 mM fructose 6-phosphate and 0.5 mM glucose 6-phosphate, the reaction quotient (Q) = [G6P]/[F6P] is {{c1::below}} the equilibrium constant (K, 1.97), so the free energy change is about {{c2::−4.6 kJ/mol}}',
+               "ΔG = ΔG°' + RT ln Q = −1.75 + 2.58 × ln 0.33 = −1.75 − 2.83 ≈ −4.6 kJ/mol.<br>Q below K, so the reaction runs toward glucose 6-phosphate, more strongly than under standard conditions."],
+ "rev27-01": [None, 'That pathway is the Krebs cycle.'],
+ "celula-eletroquimica": [None, 'Example: Fe2+ + Cu2+ → Fe3+ + Cu+.'],
+}
+BQR_VERSO_MAIS = {
+ "convergencia": 'Acetyl-CoA is the first compound common to the breakdown of carbohydrates, fats and proteins.',
+ "combustao-lenta": 'The carbons leave as CO2 in the Krebs cycle and are exhaled; the hydrogens end in water.',
+ "sinais-dh-ds": 'When ΔH and ΔS have the same sign, temperature decides, because TΔS grows with T.',
+}
+BQR_NOVOS = [
+ au('bqr-interconversao', ORG('<b>Net conversion between fuels</b> in mammals:<br><br>- glucose → fatty acids: yes, through {{c1::acetyl-CoA}}<br>- fatty acids → glucose: no, only the {{c1::glycerol}} of fat gives glucose<br>- glucose → protein: only the {{c1::nonessential}} amino acids<br>- amino acids → glucose and fatty acids: yes, from their {{c1::carbon skeletons}}'),
+    'V-pilar', A_, 'interconversão dos nutrientes (o que vira o quê)', 4, "Exercícios III Mapa II q3; P2 turma 93 3ª questão (a-f); Marzzoco",
+    extra='Fatty acids give only acetyl-CoA, which cannot become pyruvate and brings no net oxaloacetate.<br>Essential amino acids and nitrogen must come from the diet.',
+    itens=[], organizador=True,
+    lacuna="quadro de comparação pedido pela revisão (F-20261114-CLAUDE-01): a prova pede as seis conversões com a via ou o motivo; AnKing só tem cards soltos de ácido graxo → glicose; " + LAC_,
+    duplicacao_ok='ganho: quadro das conversões entre nutrientes da questão da P2; os associados da BQ17 dão o porquê de cada impossibilidade'),
+ au('bqr-q-k', ORG('<b>Direction</b> of a reaction in the cell, comparing the reaction quotient (Q) with the equilibrium constant (K):<br><br>- Q < K: ΔG {{c1::negative}}, the reaction runs forward<br>- Q = K: ΔG zero, equilibrium<br>- Q > K: ΔG {{c1::positive}}, the reaction runs backward'),
+    'V-pilar', A_, 'Q × K decide o sentido', 31, "P2 turma 93 1ª questão (b, c); lâminas de ΔG × ΔG°'",
+    extra="ΔG = ΔG°' + RT ln Q and ΔG°' = −RT ln K, so ΔG = RT ln (Q/K).<br>Actual concentrations, not ΔG°', decide the direction in the cell.",
+    itens=[], organizador=True,
+    lacuna="quadro pedido pela revisão (F-20261114-CLAUDE-01): os MCAT dão só Q = K e Q < K, sem Q > K ('lista tem que ter tudo'); " + LAC_,
+    duplicacao_ok='ganho: os três casos de Q × K com o sinal de ΔG; k-calculo e q-calculo aplicam à questão da prova'),
+ sh(1794625914087, 'verde', A_, 'acetil-CoA sem oxaloacetato líquido (BQ17)', 4, "Mapa II q3; P2 turma 93 q3 (NEBLI UC01 BQ17, dona)", itens=['BL3', 'F4-7']),
+ sh(1794625900566, 'azul', A_, 'PDH irreversível (BQ17)', 4, "P2 turma 93 q3 (NEBLI UC01 BQ17, dona)", itens=[]),
+ sh(1791647352896, 'azul', A_, 'jejum prolongado: corpos cetônicos no cérebro', 66, "Exercícios III parte C q1e (NEBLI UC03 Integração I)", itens=[]),
+ sh(1794621312967, 'azul', A_, 'oxidação da glicose espontânea mas lenta (BQ20)', 26, "lâmina 26; q-0338 (NEBLI UC01 BQ20, dona)", itens=[]),
+ sh(1794621314545, 'azul', A_, 'estado de transição (BQ20)', 26, "NEBLI UC01 BQ20, dona", itens=[]),
+ sh(1794624639802, 'azul', A_, 'PEP: tautomeria enol → ceto (BQ28)', 59, "lâmina 59 (NEBLI UC01 BQ28, dona)", itens=[]),
+ sh(1794624644402, 'azul', A_, 'sistemas energéticos do músculo (BQ28)', 65, "Exercícios III C q1 (NEBLI UC01 BQ28, dona)", itens=[]),
+ sh(1794547287457, 'azul', A_, 'NADH → O2: −220 kJ/mol (BQ18)', 90, "nota NEBLI viva (BQ18, dona)", itens=[]),
+]
+for _c in BQR_NOVOS:
+    if _c["kind"] == "compartilhado":
+        REESCRITA_MOTIVOS.setdefault(_c["key"], {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"})
+_bqr_todos = {c["key"]: c for c in CARDS + BQR_NOVOS}
+for _k, _suc in BQR_SUCESSOR.items():
+    _alvo = _bqr_todos[_suc]
+    _alvo["itens"] = list(dict.fromkeys(list(_alvo.get("itens", [])) + list(_bqr_todos[_k].get("itens", []))))
+_bqr_todos["sh-1791647352896"]["itens"] = ["F4-8"]  # mesmo item da lista (Exercícios III, parte C q1) das associadas de jejum 1791647354421 e 1791647354671
+for _c in CARDS:
+    if _c["key"] in BQR_TEXTO:
+        _t, _e = BQR_TEXTO[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e
+    if _c["key"] in BQR_VERSO_MAIS:
+        _c["extra"] = _bqr_antes_da_figura(_c.get("extra", ""), BQR_VERSO_MAIS[_c["key"]])
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += finalizar(BQR_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in BQR_RETIRAR]
+ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-interconversao", "bqr-q-k"])
+for _c in CARDS:
+    if _c["key"] == "exemplos-sinal":
+        _c["duplicacao_ok"] = "ganho: sinal de ΔG°' de reações concretas (hidrólise, síntese acoplada ao ATP); bqr-q-k é o sinal de ΔG pela relação Q × K"

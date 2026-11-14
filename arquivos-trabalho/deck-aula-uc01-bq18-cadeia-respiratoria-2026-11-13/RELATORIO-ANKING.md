@@ -26,6 +26,30 @@ Depois:
 AKA <b>cytochrome c reductase</b><div><br><img src="def4667a08abbef990c0c3d6d07999b6.webp" style="width: 838px;"><br><br>Inside complex III: QH2 gives one electron to Fe-S (Rieske) → cytochrome c1 → cytochrome c and the other to cytochrome b (Q cycle).
 ```
 
+## bqr-antioxidantes — fonte 1476584071161
+
+**Text** — lacuna de 4 palavras dividida em três lacunas de uma letra no mesmo índice (MODELOS B4); dica '3' substituída pelo plural visível; sentido igual
+
+Antes:
+```html
+<div>What <u>vitamins</u> function as <b>antioxidants</b>?</div><br><div>{{c1::Vitamins A, C, and E::3}}</div>
+```
+Depois:
+```html
+<div>What <u>vitamins</u> function as <b>antioxidants</b>?</div><br><div>Vitamins {{c1::A}}, {{c1::C}} and {{c1::E}}</div>
+```
+
+**Extra** — revisão Bioquímica UC01: o verso do autoral substituído (Fred F5-16) no Extra vazio
+
+Antes:
+```html
+
+```
+Depois:
+```html
+They add to the enzyme defenses: superoxide dismutase, catalase and glutathione peroxidase.
+```
+
 ## complexo-IV — fonte 1474253482925
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); texto igual
@@ -89,7 +113,7 @@ Depois:
 <div><b>Electron transport inhibitors </b>cause a(n) {{c1::decreased}} <b>proton</b> <b>gradient</b> and <u>block</u> of <b>ATP synthesis</b> </div>
 ```
 
-**Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): título da tabela corrigido de 'Inhibitors of the TCA cycle' para 'Oxidative phosphorylation blockers' (são bloqueadores da cadeia, da ATP sintase e desacopladores, lâminas 40 e 61-62, não do ciclo de Krebs); resto do Extra igual
 
 Antes:
 ```html
@@ -97,7 +121,7 @@ e.g., rotenone, antimycin A, CO, CN, sodium azide<br><br><div><table border="1" 
 ```
 Depois:
 ```html
-e.g., rotenone, antimycin A, CO, CN, sodium azide<br><br><div><table border="1" class="one"><tbody><tr><td colspan="4"><b>Inhibitors of the TCA cycle and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div><br><br>Every pathway that needs the chain to reoxidize NADH and FADH2 also stops.
+e.g., rotenone, antimycin A, CO, CN, sodium azide<br><br><div><table border="1" class="one"><tbody><tr><td colspan="4"><b>Oxidative phosphorylation blockers and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div><br><br>Every pathway that needs the chain to reoxidize NADH and FADH2 also stops.
 ```
 
 ## rotenona — fonte 1474253515312
@@ -137,7 +161,7 @@ Depois:
 <div>{{c1::Antimycin A}} is an inhibitor of <b>complex</b> {{c2::III}} of the ETC</div>
 ```
 
-**Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -145,7 +169,7 @@ An-<b>3</b>-mycin A<br><br><img src="2eed8664c632d4f203fb220ab9fd1521.webp" widt
 ```
 Depois:
 ```html
-An-<b>3</b>-mycin A<br><br><img style="width:100%;max-width:700px;height:auto" src="2eed8664c632d4f203fb220ab9fd1521.webp">
+An-<b>3</b>-mycin A<br><br><img style="width:100%;max-width:700px;height:auto" src="2eed8664c632d4f203fb220ab9fd1521.webp"><br><br>With it, coenzyme Q and cytochrome b stay reduced, and cytochromes c1, c, a and a3 stay oxidized.
 ```
 
 ## cn-co — fonte 1474253531615
@@ -235,7 +259,7 @@ Depois:
 <div><u>Aerobic metabolism</u> of glucose produces {{c1::32}}<b> net ATP</b> via the {{c2::malate-aspartate}}<b> shuttle</b> (heart and liver)</div>
 ```
 
-**Extra** — conferência de fim de UC01: convenção de ATP acrescentada ao Extra (a frente do AnKing não muda), sem apagar o original
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -243,7 +267,7 @@ Antes:
 ```
 Depois:
 ```html
-Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.
+Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.<br>10 NADH × 2.5 + 2 FADH2 × 1.5 + 4 substrate-level ATP = 32.
 ```
 
 ## saldo-30 — fonte 1476660861362
@@ -268,6 +292,19 @@ Antes:
 Depois:
 ```html
 Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 36.
+```
+
+## bqr-dez-atp — fonte 1474224763902
+
+**Extra** — revisão Bioquímica UC01: convenção de ATP (critério 8) e o verso do autoral substituído acrescentados ao Extra, sem apagar o original
+
+Antes:
+```html
+<i>7.5 from 3x NADH, 1.5 from 1x FADH<sub>2</sub>, 1x GTP<br></i><br><img src="81a10c2936678be341c6d8fb60321f11.webp" width="806">
+```
+Depois:
+```html
+<i>7.5 from 3x NADH, 1.5 from 1x FADH<sub>2</sub>, 1x GTP<br></i><br><img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp"><br><br>Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3, FADH2 = 2) gives 12.<br>This is the unit for ketone bodies and fatty acids, which are oxidized as acetyl-CoA.
 ```
 
 ## oligomicina — fonte 1474253567960
@@ -307,6 +344,17 @@ Depois:
 <div><b>ATP synthase inhibitors</b> cause a(n) {{c1::increased}} <b>proton gradient</b> and a <u>block</u> of <b>ATP synthesis</b> </div>
 ```
 
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): título da tabela corrigido de 'Inhibitors of the TCA cycle' para 'Oxidative phosphorylation blockers' (são bloqueadores da cadeia, da ATP sintase e desacopladores, lâminas 40 e 61-62, não do ciclo de Krebs); resto do Extra igual
+
+Antes:
+```html
+e.g., oligomycin<br><br><div><i></i><table border="1" class="one"><tbody><tr><td colspan="4"><b>Inhibitors of the TCA cycle and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>
+```
+Depois:
+```html
+e.g., oligomycin<br><br><div><i></i><table border="1" class="one"><tbody><tr><td colspan="4"><b>Oxidative phosphorylation blockers and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>
+```
+
 ## dnp — fonte 1474253573607
 
 **Extra** — créditos de imagem tirados do fim (MEMORY §5); uma linha da aula (lâmina, lista do Fred ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
@@ -331,6 +379,17 @@ Antes:
 Depois:
 ```html
 <div><b>Uncoupling agents</b> cause a(n) {{c1::decreased}} <b>proton</b> <b>gradient</b> and a <u>block</u> of <b>ATP synthesis</b> </div>
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): título da tabela corrigido de 'Inhibitors of the TCA cycle' para 'Oxidative phosphorylation blockers' (são bloqueadores da cadeia, da ATP sintase e desacopladores, lâminas 40 e 61-62, não do ciclo de Krebs); resto do Extra igual
+
+Antes:
+```html
+With uncoupling agents, <b>electron transport</b> <u>continues</u><br><br><div><table border="1" class="one"><tbody><tr><td colspan="4"><b>Inhibitors of the TCA cycle and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>
+```
+Depois:
+```html
+With uncoupling agents, <b>electron transport</b> <u>continues</u><br><br><div><table border="1" class="one"><tbody><tr><td colspan="4"><b>Oxidative phosphorylation blockers and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>
 ```
 
 ## oligo-transporte — fonte 1474253636125

@@ -355,3 +355,66 @@ CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
 for _v in ESCOPO.values():
     for _g in (_v if isinstance(_v, list) else []):
         if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]
+
+# ── Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/APLICAR.md e aplicado-bq17.json).
+# Um card por fato; organizador da lâmina 42 no lugar das listas soltas; avulso cobrado literalmente (Fred F4-5/F4-7: reversiveis) fica.
+# BQ17 é dona de "sem ganho líquido de oxaloacetato" (sem-oaa-liquido) e de "PDH irreversível" (pdh-irreversivel): a BQ27 associa.
+# 10 ATP por volta: a cópia AnKing 1474224763902 entra na BQ18 (no lugar de rpe-acetil-coa); associar aqui quando a BQ18 for instalada.
+BQR_ = "revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+BQR_RETIRAR = {
+ "tres-reguladoras": ("organizador-uc01", "MCAT só lista as três enzimas; o quadro bqr-controle-krebs dá as três com o efetor de cada uma"),
+ "idh-atp-nadh": ("organizador-uc01", "ATP e NADH inibindo os três pontos estão no título do quadro; idh-limitante e idh-adp ficam"),
+ "oxida-acetil": ("repeticao-bq-uc01", "definição fraca com lacuna que sai do contexto; tres-estagios e o quadro saidas ensinam o mesmo com conteúdo"),
+ "acetil-mito": ("repeticao-bq-uc01", "trivial: piruvato-entra e krebs-mito já situam a PDH na matriz"),
+ "tpp-akgdh": ("repeticao-bq-uc01", "mesma resposta de akgdh-cofatores (mesmos 5 cofatores da PDH), mais completo"),
+ "gtp-etapa": ("repeticao-bq-uc01", "scs (Extra: 1 GTP) e o quadro saidas (GTP: succinil-CoA sintetase) cobram"),
+ "fumarase-h2o": ("repeticao-bq-uc01", "'requer H2O' sai do nome hidratação; fumarase e o quadro tipos-reacao-2 cobrem a reação"),
+ "sh-1794578006887": (None, "rpe-krebs-freio sai da BQ18 (regulação do Krebs mora aqui): o quadro bqr-controle-krebs cobre F4-12, q-0312 e L42"),
+}
+BQR_TEXTO = {
+ "aa-entradas": ['<div data-nebli-organizacao="true"><b>Amino acids</b> that enter the Krebs cycle as:<br><br>- phenylalanine and tyrosine: {{c1::fumarate}}<br>- isoleucine, methionine, threonine and valine: {{c1::succinyl-CoA}}<br>- aspartate and asparagine: {{c1::oxaloacetate}}</div>',
+                 'Glutamate, glutamine, proline, arginine and histidine enter as α-ketoglutarate.<br>Odd-chain fatty acids also give succinyl-CoA, through propionyl-CoA.'],
+}
+BQR_EXTRA_ADD = {
+ "pdh-co2-nadh": 'This is the first CO2 lost from glucose; the other four leave in the Krebs cycle, two per acetyl-CoA.',
+ "idh-co2": 'It is the first oxidative decarboxylation of the cycle and its main control point.',
+ "metilmalonil": 'This is how odd-chain fatty acids and valine, isoleucine, methionine and threonine feed carbon into the cycle as succinyl-CoA.',
+ "akgdh-regul": 'Blocking it raises its substrate α-ketoglutarate, not succinyl-CoA.',
+}
+BQR_ITENS = {"scs": ['L26', 'F13-1', 'Q0169'], "akgdh-cofatores": ['L14', 'F13-3'], "tres-estagios": ['L4', 'Q0320', 'F45-2'],
+             "pdh-co2-nadh": ['L6', 'L8', 'F45-3'], "fumarase": ['L31', 'Q0288']}
+BQR_NOVOS = [
+ au('bqr-controle-krebs', ORGD('<b>Krebs cycle</b> control points, all slowed by high ATP and NADH:<br><br>- also slowed by succinyl-CoA and by its own product: {{c1::citrate synthase}}<br>- activated by ADP and Ca2+, the main control point: {{c1::isocitrate dehydrogenase}}<br>- slowed by its own product succinyl-CoA, activated by Ca2+: {{c1::α-ketoglutarate dehydrogenase}}'),
+    'V-pilar', A_, 'pontos de controle do ciclo e seus efetores (lâmina 42)', 42, "lâmina 42 (Lehninger Fig. 16-19); P2 turma 93 (F45-7); Fred (F4-8, F4-12)",
+    extra='Pyruvate dehydrogenase, the gate into the cycle, is slowed the same way by ATP, NADH and acetyl-CoA.<br>Low NAD+/NADH also stops the cycle by starving its dehydrogenases of substrate.',
+    itens=['L42', 'F45-7', 'F4-8', 'F4-12', 'F69-1', 'Q0312'], organizador=True,
+    lacuna="quadro de comparação pedido pela revisão (F-20261114-CLAUDE-01): o AnKing traz cada efetor em card solto (MCAT das três enzimas sem efetor, IDH e α-KGDH separados) e nenhum põe os três pontos lado a lado como a lâmina 42; " + LAC_,
+    duplicacao_ok='ganho: quadro dos três pontos com o efetor de cada um; os avulsos cobram cada efetor no sentido enzima → efetor'),
+]
+# 10 ATP por volta: a BQ18 troca o autoral rpe-acetil-coa (associado aqui) pela cópia AnKing 1474224763902. Enquanto a cópia não
+# existir no Anki, fica a associada antiga; depois de instalar a BQ18, rodar o build desta corrida de novo troca a associação sozinho.
+from nebli.spec_lib import _call as _bqr_call
+_bqr_copia = _bqr_call("findNotes", query='"tag:NEBLI::source::nid-1474224763902" -"tag:NEBLI::retirado::*"')
+if _bqr_copia:
+    BQR_RETIRAR["sh-1794578005040"] = (None, "rpe-acetil-coa sai da BQ18 (substituído pela cópia AnKing 1474224763902), associada aqui no lugar")
+    BQR_NOVOS.append(sh(_bqr_copia[0], 'verde', A_, '10 ATP por acetil-CoA (AnKing, BQ18)', 35, "lâmina 35 (NEBLI UC01 BQ18)", itens=['L35', 'F45-8']))
+    REESCRITA_MOTIVOS["sh-%d" % _bqr_copia[0]] = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
+for _k in BQR_EXTRA_ADD: REESCRITA_MOTIVOS.setdefault(_k, {})["Extra"] = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original"
+for _c in CARDS:
+    if _c["key"] in BQR_TEXTO:
+        _t, _e = BQR_TEXTO[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e
+    if _c["key"] in BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in BQR_ITENS:
+        _c["itens"] = list(dict.fromkeys(list(_c.get("itens", [])) + BQR_ITENS[_c["key"]]))
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += finalizar(BQR_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in BQR_RETIRAR]
+ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-controle-krebs"])

@@ -2,19 +2,6 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
-## acetil-mito — fonte 1474252425783
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
-
-Antes:
-```html
-<img src="ff06a1d46437148c55cb193066739d6a.webp" width="753"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
-```
-Depois:
-```html
-<img style="width:100%;max-width:700px;height:auto" src="ff06a1d46437148c55cb193066739d6a.webp">
-```
-
 ## krebs-mito — fonte 1474224747825
 
 **Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
@@ -65,6 +52,17 @@ Depois:
 <div>Conversion of <b>pyruvate</b> into <b>acetyl-CoA</b> releases a molecule of {{c1::CO<sub>2</sub>}}<b> </b>and {{c1::NADH}} </div>
 ```
 
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
+
+Antes:
+```html
+
+```
+Depois:
+```html
+This is the first CO2 lost from glucose; the other four leave in the Krebs cycle, two per acetyl-CoA.
+```
+
 ## carreadores-acila — fonte 1476660894240
 
 Sem alteração nos campos de conteúdo.
@@ -104,30 +102,6 @@ Antes:
 Depois:
 ```html
 <div></div>"<u><b>T</b></u>ender <u><b>L</b></u>oving <u><b>C</b></u>are <u><b>F</b></u>or <u><b>N</b></u>ancy" enzyme:<div>-<b> <u>T</u></b>hiamine pyrophosphate (vitamin B<sub>1</sub>)</div><div>-<b> <u>L</u></b>ipoic acid</div><div>-<b> <u>C</u></b>oenzyme A (vitamin B<sub>5</sub>, pantothenic acid)</div><div>-<b> <u>F</u></b>AD (vitamin B<sub>2</sub>, riboflavin)</div><div>-<b> <u>N</u></b>AD (vitamin B<sub>3</sub>, niacin)</div><br><br>Pyruvate dehydrogenase is not a glycolytic enzyme: it links glycolysis to the Krebs cycle in the matrix, so lack of TPP does not slow glycolysis itself.
-```
-
-## tpp-akgdh — fonte 1476583287550
-
-**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); texto igual
-
-Antes:
-```html
-<div><div><div><div><b>Thiamine pyrophosphate</b> (B<sub>1</sub>) is a <u>cofactor</u> for the enzyme {{c1::<i>α-ketoglutarate dehydrogenase</i>}} (TCA cycle)<b> </b></div></div></div></div>
-```
-Depois:
-```html
-<div><div><div><div><b>Thiamine pyrophosphate</b> (B<sub>1</sub>) is a <u>cofactor</u> for the enzyme {{c1::α-ketoglutarate dehydrogenase}} (TCA cycle)<b> </b></div></div></div></div>
-```
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
-
-Antes:
-```html
-<div></div>"<b>T</b>ender <b>L</b>oving <b>C</b>are <b>F</b>or <b>N</b>ancy" enzyme<div><b>T</b>hiamine pyrophosphate (B<sub>1</sub>) </div><div><b>L</b>ipoic acid</div><div><b>C</b>oenzyme A (B<sub>5</sub>, pantothenic acid)</div><div><b>F</b>AD (B<sub>2</sub>, riboflavin)</div><div><b>N</b>AD (B<sub>3</sub>, niacin) </div><br><img src="81a10c2936678be341c6d8fb60321f11.webp" width="806"><br>
-```
-Depois:
-```html
-<div></div>"<b>T</b>ender <b>L</b>oving <b>C</b>are <b>F</b>or <b>N</b>ancy" enzyme<div><b>T</b>hiamine pyrophosphate (B<sub>1</sub>) </div><div><b>L</b>ipoic acid</div><div><b>C</b>oenzyme A (B<sub>5</sub>, pantothenic acid)</div><div><b>F</b>AD (B<sub>2</sub>, riboflavin)</div><div><b>N</b>AD (B<sub>3</sub>, niacin) </div><br><img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp">
 ```
 
 ## cs — fonte 1474224620340
@@ -215,7 +189,7 @@ Depois:
 <div>Conversion of <b>isocitrate</b> into <b>α-ketoglutarate </b>releases a molecule of {{c1::CO<sub>2</sub>}} and {{c1::NADH}} </div>
 ```
 
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -223,7 +197,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp">
+<img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp"><br><br>It is the first oxidative decarboxylation of the cycle and its main control point.
 ```
 
 ## akgdh — fonte 1474224661689
@@ -309,19 +283,6 @@ Antes:
 Depois:
 ```html
 - <b>C</b>itrate <b>I</b>s <b>K</b>rebs' <b>S</b>tarting <b>S</b>ubstrate <b>F</b>or <b>M</b>aking <b>O</b>xaloacetate<br><br>- Yields <b>1 GTP</b> and <b>CoA</b><br><br><img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp">
-```
-
-## gtp-etapa — fonte 1474224692780
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
-
-Antes:
-```html
-Reaction catalyzed by <b>succinyl-CoA synthetase</b><br><br><img src="81a10c2936678be341c6d8fb60321f11.webp" width="806">
-```
-Depois:
-```html
-Reaction catalyzed by <b>succinyl-CoA synthetase</b><br><br><img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp">
 ```
 
 ## sdh — fonte 1474224711167
@@ -452,7 +413,7 @@ Depois:
 <div><b>Methylmalonyl-CoA</b> may be converted to {{c1::succinyl-CoA}} via the enzyme {{c2::methylmalonyl-CoA mutase}}<i> </i>(with {{c3::vitamin B<sub>12</sub>}} as a cofactor)</div>
 ```
 
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -460,7 +421,7 @@ Odd chain fatty acid metabolism<div><br><div><img src="7281ff98d9e8f70bf04a7c531
 ```
 Depois:
 ```html
-Odd chain fatty acid metabolism<div><br><div><img style="width:100%;max-width:700px;height:auto" src="7281ff98d9e8f70bf04a7c53158023da.jpg"></div>
+Odd chain fatty acid metabolism<div><br><div><img style="width:100%;max-width:700px;height:auto" src="7281ff98d9e8f70bf04a7c53158023da.jpg"></div><br><br>This is how odd-chain fatty acids and valine, isoleucine, methionine and threonine feed carbon into the cycle as succinyl-CoA.
 ```
 
 ## pc — fonte 1474253918609
@@ -541,7 +502,7 @@ Depois:
 <b><i>α-ketoglutarate dehydrogenase</i></b> is regulated via <u>negative feedback</u> by {{c1::succinyl-CoA}}, <b>ATP</b>, and <b>NADH</b>
 ```
 
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina, lista do Fred, prova ou Marzzoco) acrescentada ao Extra sem apagar o original, para ligar o card ao item da aula
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -549,7 +510,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp">
+<img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp"><br><br>Blocking it raises its substrate α-ketoglutarate, not succinyl-CoA.
 ```
 
 ## sh-1794623062254 — fonte 1556906750109
@@ -622,7 +583,7 @@ Antes:
 ```
 Depois:
 ```html
-10 H+ pumped per NADH ÷ about 4 H+ per ATP delivered to the cytosol (3 through ATP synthase + 1 to import Pi).
+10 H+ pumped per NADH ÷ about 4 H+ per ATP delivered to the cytosol (3 through ATP synthase + 1 to import Pi).<br>Current count, NADH = 2.5; the classic count, still used in exam problems, takes NADH = 3.
 ```
 
 ## sh-1794547293808 — fonte 1474224761953
@@ -635,7 +596,7 @@ Antes:
 ```
 Depois:
 ```html
-FADH2 skips complex I, so only 6 H+ are pumped.
+FADH2 skips complex I, so only 6 H+ are pumped.<br>Current count, FADH2 = 1.5; the classic count takes FADH2 = 2.
 ```
 
 ## sh-1794547301308 — fonte 1476660857495
@@ -649,6 +610,17 @@ Antes:
 Depois:
 ```html
 <div><u>Aerobic metabolism</u> of glucose produces {{c1::32}}<b> net ATP</b> via the {{c2::malate-aspartate}}<b> shuttle</b> (heart and liver)</div>
+```
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+
+```
+Depois:
+```html
+Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.
 ```
 
 ## sh-1791729318607 — fonte 1475896551561

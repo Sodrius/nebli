@@ -378,3 +378,77 @@ CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
 for _v in ESCOPO.values():
     for _g in (_v if isinstance(_v, list) else []):
         if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]
+
+# ── Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/APLICAR.md e aplicado-bq16.json).
+# Critérios: um card por fato (AnKing equivalente fica, o porquê do autoral vai ao Extra da cópia); repetição entre aulas fica
+# na aula dona e entra associada na outra; organizador só onde há comparação; Extra de abrangência curto; erros corrigidos.
+# F2,6BP (bq16 × bq28, decidido uma vez): a glicólise (bq28) é dona da ativação da PFK-1 e do F2,6BP como sinal; aqui ficam o
+# lado da gliconeogênese (FBPase-1, curvas das lâminas 39-40, inibidor de PFK-2 da prova) e as AnKing da UC03 do interruptor
+# hormonal. Saem só as associações que repetiam outro card deste deck. Hemácia 19 glicoses: dona é a bq28 (P2).
+BQR_ = "revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+BQR_RETIRAR = {  # chave: (motivo da tag NEBLI::retirado, por quê); sh: só sai a associação deste deck
+ "uc1f-atp-acidos-graxos": ("substituido-anking-uc01", "AnKing 1474253997005 diz o mesmo (β-oxidação paga a gliconeogênese); o verso passa ao Extra da cópia"),
+ "amp-reciproco": ("substituido-anking-uc01", "as AnKing associadas 1791647347996 e 1791647348120 cobram AMP e F2,6BP nas duas enzimas; a carga energética vai ao Extra de fbpase-ativadores"),
+ "reguladoras-gng": ("organizador-uc01", "o quadro bqr-controle-gng diz como cada enzima da via é controlada"),
+ "alt-gng": ("repeticao-bq-uc01", "terceiro card de ALT: alt-figado (alanina → piruvato + glutamato no fígado) e a associada 1791647348620 cobrem"),
+ "pc-biotina": ("repeticao-bq-uc01", "biotina da piruvato carboxilase já na associada 1794625916974 (BQ17) e no mecanismo pc-reacao"),
+ "aa-glicog-def": ("repeticao-bq-uc01", "definição com lacuna dedutível; aa-piruvato-akg, aa-ambos e 1791729322363 ensinam os aminoácidos glicogênicos"),
+ "pepck-hormonios": ("erro-uc01", "chama de 'positive feedback' a indução gênica; a PEPCK não tem efetor alostérico (Marzzoco 20.2); genes-gng e o quadro cobrem certo"),
+ "sh-1791729320461": (None, "glucagon ↑ gliconeogênese via ↓F2,6BP: lacuna óbvia; pfk2-inibida, 1791647347621 e glicogenio-nao-oxidado cobrem"),
+ "sh-1794624645002": (None, "três passos irreversíveis da glicólise (dona BQ28): aqui 1791647347245 já diz o controle nas enzimas irreversíveis das duas vias"),
+ "sh-1794624648803": (None, "F2,6BP ativa PFK-1 e inibe FBPase-1 (dona BQ28): repete o par AnKing 1791647347996/1791647348120 deste deck"),
+ "sh-1794624648601": (None, "F2,6BP não é intermediário (dona BQ28): lado da glicólise; aqui 1792241690195 diz que a PFK-2 o faz"),
+ "sh-1791647347746": (None, "PFK-2 ↑ estimula a glicólise: espelho de pfk2-inibida (V/F da prova), que fica"),
+ "sh-1794624648207": (None, "F2,6BP supera a inibição da PFK-1 por ATP (dona BQ28): pfk1-curva traz a mesma relação no gráfico da lâmina 39"),
+ "sh-1794547301056": (None, "hemácia 19 glicoses: a BQ18 retira a dela; associa-se a da BQ28 (1794624642703), dona da questão da P2"),
+}
+BQR_TEXTO = {  # autoral: [frente, verso] (None = mantém)
+ "fases-glicose": ['After a meal, <b>blood glucose</b> comes first from the gut, then from liver glycogen, and from about 16 hours of fasting mainly from {{c1::gluconeogenesis}}',
+                   'From the second day of fasting gluconeogenesis is the only source.<br>In long fasting the brain shifts part of its fuel to ketone bodies.<br><br>' + IMG(5)],
+ "g6pase-figado": ['<b>Liver and kidney</b> release free glucose into the blood because they express {{c1::glucose 6-phosphatase}}, the last step of glycogenolysis and gluconeogenesis',
+                   'Glucose 6-phosphate cannot cross the plasma membrane, so free glucose leaves by GLUT2.<br>Small-intestine epithelium also has the enzyme, while muscle and brain do not.'],
+ "glicogenio-nao-oxidado": [None, 'In the heart, adrenaline acting through cAMP raises fructose 2,6-bisphosphate instead, so cardiac muscle burns its own glycogen.'],
+}
+BQR_EXTRA_ADD = {  # cópia AnKing: linha acrescentada ao Extra, sem apagar o original
+ "fbpase-ativadores": 'So a high ATP/ADP ratio (little AMP) favors gluconeogenesis, and a low ratio favors glycolysis.',
+ "pepck-gtp": 'With the ATP spent by pyruvate carboxylase, making one phosphoenolpyruvate from pyruvate costs 2 high-energy phosphates, while pyruvate kinase makes only 1 ATP.',
+ "fbpase-limitante": 'It mirrors phosphofructokinase-1, the rate-limiting step of glycolysis, and fructose 2,6-bisphosphate sets both in opposite directions.',
+ "nad-limitante": 'So the liver oxidizes ethanol only as fast as it reoxidizes NADH, and that high NADH/NAD+ ratio is what blocks gluconeogenesis.',
+ "aa-ambos": 'Their carbon skeletons split into a glucogenic part (pyruvate or a Krebs intermediate) and a ketogenic part (acetyl-CoA or acetoacetate).',
+}
+BQR_ITENS = {"fbpase-ativadores": ['L34', 'L35'], "pc-pepck-pk": ['L13'], "sh-1791647348120": ['F47-2', 'F66-2', 'L41', 'L42'],
+             "sh-1792241690195": ['L41', 'F66-2'], "pfk2-inibida": ['L38'], "pfk1-curva": ['F46-1', 'L39']}
+BQR_NOVOS = [
+ ak('bqr-atp-beta-oxidacao', 1474253997005, 'A-aula', A_, 'o ATP da gliconeogênese vem da β-oxidação', 30, "Marzzoco 14.3 (lista LIV-4); substitui o autoral uc1f-atp-acidos-graxos (critério 1)",
+    itens=['LIV-4'], extra_add='In fasting, lipolysis supplies this fuel to the liver.<br>Its acetyl-CoA also activates pyruvate carboxylase and inhibits pyruvate dehydrogenase.',
+    text='<div>Where does the <u>energy</u> to <i>power</i> <b>gluconeogenesis</b> come from in a starvation state? </div><br><div>{{c1::β-oxidation}} of fatty acids</div>'),
+ au('bqr-controle-gng', ORG('<b>Gluconeogenic enzymes</b> by how each is controlled:<br><br>- activated by <i>acetyl-CoA</i>: {{c1::pyruvate carboxylase}}<br>- inhibited by <i>fructose 2,6-bisphosphate</i> and AMP: {{c1::fructose 1,6-bisphosphatase}}<br>- no allosteric effector, more enzyme made under <i>glucagon</i>: {{c1::phosphoenolpyruvate carboxykinase}}<br>- no allosteric effector, rate follows <i>its substrate</i> supply: {{c1::glucose 6-phosphatase}}'),
+    'A-aula', A_, 'como cada enzima da gliconeogênese é controlada', 36, "lâminas 34-42; Marzzoco 20.2.1 (LIV-6/7/8); P2 turma 93 Q2",
+    extra='Glucagon and cortisol induce the genes of all four, and insulin represses them.<br>On the glycolytic side, hepatic pyruvate kinase is turned off by alanine and by protein kinase A.',
+    itens=['L34', 'L36', 'L13', 'L26', 'LIV-6', 'LIV-8', 'F45-1', 'F62-4'], organizador=True,
+    lacuna="quadro de comparação pedido pela revisão (F-20261114-CLAUDE-01): o AnKing traz cada efetor em card solto (1791729318263, 1791647348120, 1474253956755 com 'positive feedback' errado) e nenhum compara as quatro enzimas; " + LAC_,
+    duplicacao_ok='ganho: quadro do controle das quatro enzimas; os avulsos cobram cada efetor no sentido enzima → efetor'),
+ sh(1794624642703, 'azul', A_, 'hemácia: 19 glicoses', 30, "q-0394 (NEBLI UC01 BQ28, dona da questão)", itens=['Q0394']),
+]
+EXCLUIDOS[:] = [x for x in EXCLUIDOS if x[0] != 1474253997005]
+for _k in BQR_EXTRA_ADD: REESCRITA_MOTIVOS.setdefault(_k, {})["Extra"] = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original"
+REESCRITA_MOTIVOS["bqr-atp-beta-oxidacao"] = {"Text": "lacuna encurtada de 4 para 1 palavra (MODELOS B4: até 3 palavras); sentido igual", "Extra": "revisão Bioquímica UC01: o verso do autoral substituído (uc1f-atp-acidos-graxos) acrescentado ao Extra, sem apagar o original"}
+for _c in CARDS:
+    if _c["key"] in BQR_TEXTO:
+        _t, _e = BQR_TEXTO[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e
+    if _c["key"] in BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in BQR_ITENS:
+        _c["itens"] = list(dict.fromkeys(list(_c.get("itens", [])) + BQR_ITENS[_c["key"]]))
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += finalizar(BQR_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in BQR_RETIRAR]
+MEDIA["bq16g-s6.png"] = "img/bq16g-s6.png"  # figura de uc1f-jejum-cetonicos (lâmina 6) não estava na lista de mídia: o instalador não a enviaria
+IMAGENS_VISTAS["bq16g-s6.png"] = "lâmina 6 (Devlin, fases de Ruderman/Cahill): curva da origem da glicose em horas e dias e tabela da fonte de glicose e do combustível do cérebro por fase"

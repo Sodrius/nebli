@@ -2,30 +2,6 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
-## pc-biotina — fonte 1476583642059
-
-**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); texto igual
-
-Antes:
-```html
-<div><div><div><div><b>Vitamin B<sub>7</sub></b> (biotin) is a cofactor for the enzyme {{c1::<i>pyruvate carboxylase</i>}} (gluconeogenesis) </div></div></div></div>
-```
-Depois:
-```html
-<div><div><div><div><b>Vitamin B<sub>7</sub></b> (biotin) is a cofactor for the enzyme {{c1::pyruvate carboxylase}} (gluconeogenesis) </div></div></div></div>
-```
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina ou Marzzoco) acrescentada ao Extra sem apagar o original
-
-Antes:
-```html
-Pyruvate (3C) → oxaloacetate (4C)<br><br><div><img src="8401eb05161886266ec7acaad7f17901.jpg"></div><div style="text-align: center;"><i><span style="font-size: 10pt;">Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" target="_blank" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" target="_blank" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</span></i></div>
-```
-Depois:
-```html
-Pyruvate (3C) → oxaloacetate (4C)<br><br><div><img style="width:100%;max-width:700px;height:auto" src="8401eb05161886266ec7acaad7f17901.jpg"></div>
-```
-
 ## pepck — fonte 1474253948494
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); texto igual
@@ -52,7 +28,7 @@ Depois:
 
 ## pepck-gtp — fonte 1474253953162
 
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina ou Marzzoco) acrescentada ao Extra sem apagar o original
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -60,7 +36,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg">
+<img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"><br><br>With the ATP spent by pyruvate carboxylase, making one phosphoenolpyruvate from pyruvate costs 2 high-energy phosphates, while pyruvate kinase makes only 1 ATP.
 ```
 
 ## fbpase — fonte 1474253964425
@@ -89,7 +65,7 @@ Depois:
 
 ## fbpase-limitante — fonte 1474253986881
 
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina ou Marzzoco) acrescentada ao Extra sem apagar o original
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -97,29 +73,23 @@ Antes:
 ```
 Depois:
 ```html
-<span style="font-size: 10pt;"><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"></span>
+<span style="font-size: 10pt;"><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"></span><br><br>It mirrors phosphofructokinase-1, the rate-limiting step of glycolysis, and fructose 2,6-bisphosphate sets both in opposite directions.
 ```
 
-## aa-ambos — fonte 1472426435478
+## bqr-atp-beta-oxidacao — fonte 1474253997005
 
-Sem alteração nos campos de conteúdo.
-
-## fbpase-ativadores — fonte 1474253969171
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina ou Marzzoco) acrescentada ao Extra sem apagar o original
+**Text** — lacuna encurtada de 4 para 1 palavra (MODELOS B4: até 3 palavras); sentido igual
 
 Antes:
 ```html
-Opposite of phosphofructokinase-1<br><br><div><img src="d49bfd1081ec2cb613076a8ee75648dc.jpg" width="800"><br><i><span style="font-size: 10pt;">Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</span></i></div>
+<div>Where does the <u>energy</u> to <i>power</i> <b>gluconeogenesis</b> come from in a starvation state? </div><br><div>{{c1::β-oxidation of fatty acids}}</div>
 ```
 Depois:
 ```html
-Opposite of phosphofructokinase-1<br><br><div><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg">
+<div>Where does the <u>energy</u> to <i>power</i> <b>gluconeogenesis</b> come from in a starvation state? </div><br><div>{{c1::β-oxidation}} of fatty acids</div>
 ```
 
-## pepck-hormonios — fonte 1474253956755
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina ou Marzzoco) acrescentada ao Extra sem apagar o original
+**Extra** — revisão Bioquímica UC01: o verso do autoral substituído (uc1f-atp-acidos-graxos) acrescentado ao Extra, sem apagar o original
 
 Antes:
 ```html
@@ -127,7 +97,33 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg">
+<img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"><br><br>In fasting, lipolysis supplies this fuel to the liver.<br>Its acetyl-CoA also activates pyruvate carboxylase and inhibits pyruvate dehydrogenase.
+```
+
+## aa-ambos — fonte 1472426435478
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
+
+Antes:
+```html
+Note that Tyrosine is not an essential amino acid
+```
+Depois:
+```html
+Note that Tyrosine is not an essential amino acid<br><br>Their carbon skeletons split into a glucogenic part (pyruvate or a Krebs intermediate) and a ketogenic part (acetyl-CoA or acetoacetate).
+```
+
+## fbpase-ativadores — fonte 1474253969171
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
+
+Antes:
+```html
+Opposite of phosphofructokinase-1<br><br><div><img src="d49bfd1081ec2cb613076a8ee75648dc.jpg" width="800"><br><i><span style="font-size: 10pt;">Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</span></i></div>
+```
+Depois:
+```html
+Opposite of phosphofructokinase-1<br><br><div><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"><br><br>So a high ATP/ADP ratio (little AMP) favors gluconeogenesis, and a low ratio favors glycolysis.
 ```
 
 ## cahill-nad — fonte 1476661005707
@@ -165,19 +161,6 @@ Antes:
 Depois:
 ```html
 <div>This reaction occurs via the enzyme <b>alanine aminotransferase</b> (ALT) </div><br><div><img style="width:100%;max-width:700px;height:auto" src="115291b7559767dad1b510d9b420364d.webp"><br></div>
-```
-
-## alt-gng — fonte 1502928885651
-
-**Extra** — créditos de imagem tirados do fim e largura responsiva (MEMORY §5); quando há, uma linha da aula (lâmina ou Marzzoco) acrescentada ao Extra sem apagar o original
-
-Antes:
-```html
-<span style="font-style: italic;">Alanine, glutamine, lactate, and G3P are the major substrates for </span><b>gluconeogenesis<br></b><br><img src="d49bfd1081ec2cb613076a8ee75648dc.jpg" width="800"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span> <br><br><div><img src="115291b7559767dad1b510d9b420364d.webp" width="954"><br></div>
-```
-Depois:
-```html
-<span style="font-style: italic;">Alanine, glutamine, lactate, and G3P are the major substrates for </span><b>gluconeogenesis<br></b><br><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"><img style="width:100%;max-width:700px;height:auto" src="115291b7559767dad1b510d9b420364d.webp"><br></div>
 ```
 
 ## adh — fonte 1474254005138
@@ -230,7 +213,16 @@ Depois:
 
 ## nad-limitante — fonte 1474254035323
 
-Sem alteração nos campos de conteúdo.
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha de abrangência acrescentada ao Extra, sem apagar o original
+
+Antes:
+```html
+
+```
+Depois:
+```html
+So the liver oxidizes ethanol only as fast as it reoxidizes NADH, and that high NADH/NAD+ ratio is what blocks gluconeogenesis.
+```
 
 ## sh-1791647354920 — fonte 1476502551897
 
@@ -352,7 +344,7 @@ Antes:
 ```
 Depois:
 ```html
-<i>"ABC carboxylase"<br><br><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg">
+<i>"ABC carboxylase"<br><br><img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg"></i>
 ```
 
 ## sh-1791729318263 — fonte 1474253931216
@@ -532,45 +524,6 @@ Antes:
 Depois:
 ```html
 <div><div>Fructose-2,6-bisphosphatase is also known as fructose bisphosphatase-2<br></div><br><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg"></div></div>
-```
-
-## sh-1794624648207 — fonte 1474209244126
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-Allows for glycolysis to continue in the <u>liver</u> following a high carbohydrate meal<br><br><div><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800" style="width: 800px;"></div><div><i><span style="font-size: 10pt;">Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</span></i></div>
-```
-Depois:
-```html
-Allows for glycolysis to continue in the <u>liver</u> following a high carbohydrate meal<br><br><div><img src="b8b5066021c0523b1b5b412377292ef5.jpg" style="width:100%;max-width:700px;height:auto"></div>
-```
-
-## sh-1791729320461 — fonte 1462131823875
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-
-```
-Depois:
-```html
-- Low fructose 2,6-bisphosphate releases the block on fructose 1,6-bisphosphatase
-```
-
-## sh-1791647347746 — fonte 1474164853411
-
-**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
-
-Antes:
-```html
-<div><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span></div></div>
-```
-Depois:
-```html
-<div><div><img src="9c8f7beb95e01403b1eb130cda322992.jpg"><br><br>- Through more fructose 2,6-bisphosphate</div></div>
 ```
 
 ## sh-1794624650579 — fonte 1474164928483

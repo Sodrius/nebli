@@ -274,3 +274,113 @@ CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 _F09 = {'hemacia-pep': ('A compound that degrades <b>phosphoenolpyruvate</b> wipes out the ATP made by {{c1::pyruvate kinase}}, and red blood cells, with no mitochondria, depend only on glycolysis', 'Pyruvate kinase makes half of the 4 ATP of glycolysis.<br>Without ATP the red cell cannot keep its membrane pumps working.')}
 for _k, (_t, _e) in _F09.items():
     _c = next(c for c in CARDS if c['key'] == _k); _c['text'] = _t; _c['extra'] = _e
+
+# ── Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/APLICAR.md e aplicado-bq28.json).
+# Um card por fato: AnKing equivalente fica (o porquê do autoral vai ao Extra da cópia); AnKing com ângulo próprio (figura da
+# reação para identificar a enzima) fica; os MCAT "requires ATP/produces ADP" que repetem a mesma figura saem. Quadro dos pontos
+# de controle no lugar das listas soltas de moduladores (resumo de veterano P2, aula 14). Entre aulas: a BQ28 é dona da hemácia
+# 19 glicoses, do efeito Pasteur e do lado glicolítico do F2,6BP (ativa a PFK-1); o lado da FBPase-1 mora na BQ16; escala de
+# energia de hidrólise e NAD+/FAD na BQ27; niacina na BQ20; retroinibição e curva alostérica na BQ21.
+BQR_ = "revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+BQR_RETIRAR = {
+ "ak-tres-reguladoras": ("organizador-uc01", "MCAT só nomeia as três enzimas; o quadro bqr-pontos-controle dá as três com seus moduladores"),
+ "pfk-reg": ("organizador-uc01", "mesmos moduladores do par AnKing associado 1791647347871/1791647347996 e da linha da PFK-1 do quadro"),
+ "ak-pfk-inib-mcat": ("organizador-uc01", "repete a AnKing associada 1791647347871 (ATP e citrato inibem a PFK-1) e o quadro"),
+ "ak-pfk-ativ-mcat": ("organizador-uc01", "repete a AnKing associada 1791647347996 (AMP e F2,6BP ativam a PFK-1) e o quadro"),
+ "ak-pk-atp-mcat": ("organizador-uc01", "repete ak-pk-atp (ATP e alanina) e o quadro"),
+ "ak-pk-f16-mcat": ("organizador-uc01", "repete ak-pk-f16 (frutose 1,6-bisfosfato) e o quadro"),
+ "ak-hk-g6p-mcat": ("organizador-uc01", "repete ak-hk-g6p (G6P inibe a hexocinase) e o quadro"),
+ "ak-1556597012755": ("repeticao-bq-uc01", "MCAT de imagem 'requires ATP' da hexocinase: mesma figura de ak-r-hk; o gasto de ATP está em ak-atp-passos"),
+ "ak-1556597547054": ("repeticao-bq-uc01", "MCAT de imagem 'requires ATP' da PFK-1: mesma figura de ak-r-pfk; o gasto de ATP está em ak-atp-passos"),
+ "ak-1556597569744": ("repeticao-bq-uc01", "MCAT de imagem 'produces ATP' da fosfoglicerato quinase: ak-atp-produzido e ak-pgk cobrem"),
+ "ak-1556597641771": ("repeticao-bq-uc01", "MCAT de imagem 'produces ATP' da piruvato quinase: mesma figura de ak-r-pk; ak-atp-produzido cobre"),
+ "ak-1556597863887": ("repeticao-bq-uc01", "MCAT de imagem 'requires Pi and NAD+' da GAPDH: mesma figura de ak-r-gapdh; ak-gapdh-nadh e gapdh cobrem"),
+ "ak-c6-c3": ("repeticao-bq-uc01", "6 e 3 carbonos saem de 'uma glicose → dois piruvatos' (ak-glicolise-def)"),
+ "trinta-reacoes": ("repeticao-bq-uc01", "trívia (10 × 30 reações) sem processo; as 10 reações estão nos quadros passos-preparacao e passos-pagamento"),
+ "ak-citoplasma": ("repeticao-bq-uc01", "ak-citoplasma-mcat dá o compartimento de todas as vias (lista IV q1)"),
+ "equacao": ("substituido-anking-uc01", "ak-equacao-mcat cobra a mesma equação; o porquê vai ao Extra da cópia"),
+ "fases": ("substituido-anking-uc01", "ak-2-4-atp (2 gastos, 4 feitos) e os quadros das duas fases cobrem"),
+ "lactato-equacao": ("substituido-anking-uc01", "ak-anaer-2atp e ak-anaer-0nadh cobram o saldo da glicólise anaeróbia"),
+ "rev28-14": ("repeticao-bq-uc01", "mesma conta de rendimento em kcal; vai ao verso de rendimento"),
+ "g6p-encruzilhada": ("substituido-anking-uc01", "ak-g6p-pentoses (AnKing) cobra a G6P como ponto de ramificação; o glicogênio vai ao Extra da cópia"),
+ "quem-fermenta": ("repeticao-bq-uc01", "fibras, cerebro-glicose e as associadas da LDH ensinam onde há fermentação lática"),
+ "ak-piruvato-tres": ("repeticao-bq-uc01", "o quadro destinos-piruvato dá os três destinos com a condição de cada um"),
+ "ak-etanol": ("repeticao-bq-uc01", "fermentacao-alcoolica dá as duas etapas (descarboxilação e redução a etanol)"),
+ "rev28-01": ("repeticao-bq-uc01", "produtos da digestão: AnKing da sacarase e lactase moram na BQ25; Extra com metatexto"),
+ "ak-glut2": ("repeticao-bq-uc01", "repete a AnKing associada do GLUT2 (baixa afinidade, alta capacidade) e o quadro glut"),
+ "ak-glut4": ("erro-uc01", "diz 'alta afinidade' para o GLUT4, que na tabela da aula tem Km intermediário; o quadro glut e a associada do GLUT4 cobrem"),
+ "rev28-03": ("repeticao-bq-uc01", "Mg-ATP nas quinases: hk-mg (Extra) aqui e a BQ27 (dona) cobrem"),
+ "pfk-c1": ("substituido-anking-uc01", "ak-pfk-comprometido cobra a etapa comprometida; o mecanismo vai ao Extra da cópia"),
+ "rev28-04": ("repeticao-bq-uc01", "escala de energia de hidrólise mora na BQ27 (1794623081828), associada aqui"),
+ "rev28-13": ("repeticao-bq-uc01", "niacina → NAD+: AnKing 1794621309437 (BQ20) associada aqui"),
+ "nad-fad": ("repeticao-bq-uc01", "NAD+ recebe hidreto e FAD dois átomos de H: BQ27 (1794623086903) associada aqui"),
+ "retroinibicao": ("repeticao-bq-uc01", "retroinibição da treonina desidratase mora na BQ21 (1794659932723), associada aqui"),
+ "alosterica": ("repeticao-bq-uc01", "modulador positivo baixa o K0,5 mora na BQ21 (1794659933574), associada aqui"),
+ "ak-hk-vmax": ("repeticao-bq-uc01", "espelho da associada 1794621331111 (glicocinase com Vmax alta): saber uma dá a outra"),
+ "ak-1462128231420": ("repeticao-bq-uc01", "insulina ↑F2,6BP repete a AnKing associada 1791729318014; o Extra era clínico (resistência à insulina)"),
+ "sh-1791647346871": (None, "bq10n-38 (hexocinase Km baixo): decisão fixa, só desassociar onde repete (espelho de 1791647346746)"),
+ "sh-1791647347746": (None, "PFK-2 ↑ estimula a glicólise: f26bp-duas já diz que o mesmo sinal liga a glicólise e desliga a gliconeogênese"),
+ "sh-1791729320461": (None, "glucagon ↑ gliconeogênese via ↓F2,6BP: lado da gliconeogênese; aqui glucagon-f26bp cobre a lâmina 84"),
+ "sh-1791647348120": (None, "F2,6BP inibe a FBPase-1: lado da gliconeogênese (BQ16); aqui f26bp-duas cobre a q-0395"),
+}
+def _bqr_antes_da_figura(extra, linha):
+    i = extra.find("<br><br><img")
+    return (extra[:i] + "<br>" + linha + extra[i:]) if i >= 0 else (extra + ("<br>" if extra else "") + linha)
+BQR_TEXTO = {
+ "rendimento": [None, '2 ATP × 31 kJ = 62 kJ out of 196 kJ.<br>In kcal: 2 × 8 = 16 of 47 kcal, about 34%.'],
+ "acidose": [None, 'Most of the H+ come from ATP hydrolysis; lactate formation itself consumes H+.'],
+ "hemacia-pep": [None, 'Pyruvate kinase makes 2 of the 4 ATP, so phosphoglycerate kinase alone only repays the 2 spent: net zero.<br>Without ATP the red cell cannot keep its membrane pumps working.'],
+}
+BQR_VERSO_MAIS = {
+ "pfk-atp-curva": 'So the rate against ATP first rises, while ATP acts as substrate, then falls as ATP fills the inhibitory site.',
+ "destinos-piruvato": 'With O2, pyruvate dehydrogenase makes acetyl-CoA and is switched off by phosphorylation and by acetyl-CoA, NADH and ATP.',
+}
+BQR_EXTRA_ADD = {
+ "ak-equacao-mcat": 'Net gain per glucose: 2 ATP and 2 NADH, and the NADH must be reoxidized for the pathway to continue.',
+ "ak-g6p-pentoses": 'Glucose 6-phosphate is a branch point: it can also go to glycogen synthesis, depending on the tissue.',
+ "ak-pfk-comprometido": 'It phosphorylates C1 of fructose 6-phosphate with Mg-ATP, like hexokinase, and is the main allosteric control point.',
+}
+BQR_ITENS = {"ak-equacao-mcat": ['Q0168', 'F48-1', 'F73-1', 'L1'], "ak-2-4-atp": ['L32', 'F44-1'], "ak-anaer-2atp": ['L48'],
+             "rendimento": ['F44-4', 'F4-4'], "ak-g6p-pentoses": ['L7'], "fibras": ['L47'], "destinos-piruvato": ['L20'],
+             "fermentacao-alcoolica": ['L51'], "glut": ['L11'], "hk-mg": ['L21', 'L22', 'L23'], "ak-pfk-comprometido": ['L26'],
+             "ak-glicolise-def": ['L5'], "passos-preparacao": ['L8', 'L4'], "ak-citoplasma-mcat": ['L9', 'L13'], "ak-sigmoide": ['L65', 'L69', 'L70'],
+             "ak-hk-g6p": ['L74'], "ak-pk-atp": ['L94'], "ak-pk-f16": ['L94'], "f26bp-duas": ['Q0395'], "glucagon-f26bp": ['L84']}
+BQR_NOVOS = [
+ au('bqr-pontos-controle', ORG('<b>Glycolysis control points</b> by their modulators:<br><br>- inhibited by its own product, glucose 6-phosphate: {{c1::hexokinase}}<br>- inhibited by ATP and citrate, activated by AMP and fructose 2,6-bisphosphate: {{c1::phosphofructokinase-1}}<br>- activated by fructose 1,6-bisphosphate, inhibited by ATP and alanine: {{c1::pyruvate kinase}}'),
+    'V-pilar', A_, 'pontos de controle da glicólise e moduladores', 63, "resumo de veterano P2 (aula 14); lâminas 63, 74, 79-80 e 94; Exercícios IV q1 e q6; q-0279",
+    extra='All three catalyze the irreversible steps, with large negative ΔG in the cell.<br>In the fasting liver, protein kinase A phosphorylation also turns pyruvate kinase off.<br><br>' + IMG(80),
+    itens=['L63', 'L74', 'L80', 'L79', 'L93', 'L77', 'L94', 'Q0279'], organizador=True,
+    lacuna="quadro de comparação pedido pela revisão (F-20261114-CLAUDE-01): o AnKing traz cada modulador em card solto (cinco cards só da PFK-1) e nenhum põe as três enzimas lado a lado como o resumo de veterano; " + LAC_,
+    duplicacao_ok='ganho: quadro modulador → enzima das três etapas; as AnKing avulsas cobram enzima → modulador'),
+ sh(1794623081828, 'azul', A_, 'escala de energia de hidrólise (BQ27)', 33, "lâmina 33 (NEBLI UC01 BQ27, dona)", itens=['L33']),
+ sh(1794621309437, 'azul', A_, 'niacina → NAD+ (BQ20)', 34, "Fred seção Glicólise q3 (NEBLI UC01 BQ20)", itens=['L34']),
+ sh(1794623086903, 'azul', A_, 'NAD+ recebe hidreto (BQ27)', 44, "resumo P2 (NEBLI UC01 BQ27, dona)", itens=['F44-2']),
+ sh(1794659932723, 'azul', A_, 'retroinibição (BQ21)', 67, "lâmina 67 (NEBLI UC01 BQ21, dona)", itens=['L67']),
+ sh(1794659933574, 'azul', A_, 'modulador positivo baixa K0,5 (BQ21)', 69, "lâminas 65 e 68-70 (NEBLI UC01 BQ21, dona)", itens=['L69', 'L65', 'L68', 'L70']),
+ sh(1794626750549, 'azul', A_, 'glucagon fosforila e inativa a piruvato quinase (BQ16)', 94, "Exercícios IV q6 (NEBLI UC01 BQ16)", itens=['L94', 'L90']),
+ sh(1794547306856, 'azul', A_, 'lançadeiras de NADH por tecido (BQ18)', 48, "caderno P2 q8 (NEBLI UC01 BQ18, dona)", itens=['Q0321']),
+]
+for _k in BQR_EXTRA_ADD: REESCRITA_MOTIVOS.setdefault(_k, {})["Extra"] = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): o porquê do autoral retirado acrescentado ao Extra, sem apagar o original"
+for _c in CARDS:
+    if _c["key"] in BQR_TEXTO:
+        _t, _e = BQR_TEXTO[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e
+    if _c["key"] in BQR_VERSO_MAIS:
+        _c["extra"] = _bqr_antes_da_figura(_c.get("extra", ""), BQR_VERSO_MAIS[_c["key"]])
+    if _c["key"] in BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in BQR_ITENS:
+        _c["itens"] = list(dict.fromkeys(list(_c.get("itens", [])) + BQR_ITENS[_c["key"]]))
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += finalizar(BQR_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in BQR_RETIRAR]
+ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-pontos-controle"])
+for _c in BQR_NOVOS:
+    if _c["kind"] == "compartilhado":
+        REESCRITA_MOTIVOS.setdefault(_c["key"], {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"})

@@ -197,6 +197,19 @@ Sem alteração nos campos de conteúdo.
 
 Sem alteração nos campos de conteúdo.
 
+## sh-1791647352896 — fonte 1476502674112
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- Ketone bodies cross the blood-brain barrier
+```
+
 ## sh-1794621309437 — fonte 1476583449997
 
 **Text** — nota NEBLI viva de outra aula; esta corrida não a altera

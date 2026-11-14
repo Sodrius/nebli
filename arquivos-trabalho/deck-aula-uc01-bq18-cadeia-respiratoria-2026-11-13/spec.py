@@ -395,3 +395,90 @@ CARDS += finalizar(UC1F_NOVOS, HERE, BUSCA)
 for _v in ESCOPO.values():
     for _g in (_v if isinstance(_v, list) else []):
         if isinstance(_g, list): _g[:] = [x for x in _g if x not in UC1F_RETIRAR]
+
+# ── Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/APLICAR.md e aplicado-bq18.json).
+# Um card por fato (AnKing equivalente fica e recebe no Extra o porquê do autoral); quadro da oximetria; repetições da revisão
+# pós-entrega retiradas com a conta passada ao Extra do card que fica. Entre aulas: hemácia 19 glicoses e efeito Pasteur moram
+# na BQ28 (P2, lâmina 52 e caderno P2 q8) e entram aqui associados; regulação do Krebs mora na BQ17.
+# Citocromo c: um valor só, +0.235 V, o da escada da lâmina 45 (figura do card, coerente com o degrau de 0,19 V do complexo III).
+BQR_ = "revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+BQR_RETIRAR = {
+ "rpe-acetil-coa": ("substituido-anking-uc01", "AnKing 1474224763902 (10 ATP equivalentes por volta) cobra o mesmo; a conta vai ao Extra da cópia"),
+ "radical": ("substituido-anking-uc01", "AnKing-MCAT 1553876113909 define radical livre pelo elétron não pareado; o verso vai ao Extra da cópia"),
+ "antioxidantes": ("substituido-anking-uc01", "AnKing 1476584071161 (vitaminas A, C e E) cobre e é mais completo; o verso vai ao Extra da cópia"),
+ "desacoplador-calor": ("substituido-anking-uc01", "desacoplador-transporte (AnKing, Extra: mais calor) e a associada da termogenina 1791647352594 ensinam o mesmo"),
+ "rpe-conta-moderna": ("substituido-anking-uc01", "o par AnKing saldo-32/saldo-30 cobra os mesmos 32/30; a conta vai ao Extra de saldo-32"),
+ "rpe-succinato-nao": ("organizador-uc01", "o quadro bqr-oximetria (linha 1 e Extra) e rotenona-succinato cobrem"),
+ "rpe-conta-classica": ("repeticao-bq-uc01", "terceiro card com a resposta 38: saldo-classico e uc1f-respiracao-38 cobram"),
+ "rpe-delta-e": ("repeticao-bq-uc01", "mesma resposta (−220 kJ/mol) de delta-g-220; a conta vai ao verso dele"),
+ "rpe-ciclo-q-voltas": ("repeticao-bq-uc01", "mesma resposta (semiquinona) de coq-estados; o ciclo Q fica com ciclo-q e ciclo-q-saldo"),
+ "rpe-complexo-III-caminho": ("repeticao-bq-uc01", "quinto card de complexo III; o trajeto Fe-S → c1 → c está no Extra de complexo-III e no ciclo-q"),
+ "rpe-malato-trocas": ("repeticao-bq-uc01", "repete o Extra de malato-aspartato (trocas malato/α-cetoglutarato e aspartato/glutamato)"),
+ "rpe-krebs-freio": ("repeticao-bq-uc01", "regulação do Krebs mora na BQ17 (quadro bqr-controle-krebs); aqui carga-energetica cobre"),
+ "rpe-sem-potencial": ("repeticao-bq-uc01", "desacoplador-o2, desacoplador-transporte e rpe-dnp-sem-adp dizem o mesmo"),
+ "rpe-oligo-dnp": ("repeticao-bq-uc01", "mesma resposta (6 ATP) de palmitato; 'com ou sem oligomicina' vai ao verso dele"),
+ "hemacia": ("repeticao-bq-uc01", "repete hemacia-19 da BQ28 (dona da questão da P2), que entra associada"),
+ "pasteur": ("repeticao-bq-uc01", "repete pasteur da BQ28 (lâmina 52, dona do efeito Pasteur), que entra associado"),
+}
+BQR_TEXTO = {
+ "rpe-escada": [None, 'Both lie between NADH (−0.32 V) and O2 (+0.82 V), so every transfer releases free energy.<br><br>' + IMG(45)],
+ "delta-g-220": [None, "ΔE0' = 0.82 − (−0.32) = 1.14 V, so ΔG0' = −2 × 96.5 × 1.14 ≈ −220 kJ/mol.<br>Released all at once this energy would be heat, but split along the chain each drop pumps protons.<br><br>" + IMG(45)],
+ "palmitato": [None, 'Without the chain only the activation cost remains; with DNP only the 8 Krebs GTP minus that cost.<br>Adding oligomycin to DNP changes nothing, since H+ already return through DNP.<br>Ketone bodies likewise cannot be oxidized without O2.'],
+}
+BQR_EXTRA_ADD = {
+ "saldo-32": '10 NADH × 2.5 + 2 FADH2 × 1.5 + 4 substrate-level ATP = 32.',
+ "antimicina": 'With it, coenzyme Q and cytochrome b stay reduced, and cytochromes c1, c, a and a3 stay oxidized.',
+}
+_TAB_ERRADA = "Inhibitors of the TCA cycle and their effect on the proton gradient"
+_TAB_CERTA = "Oxidative phosphorylation blockers and their effect on the proton gradient"
+from nebli.spec_lib import _call as _bqr_call
+BQR_TABELA = {c["key"]: c["src"] for c in CARDS if c["key"] in ("inib-gradiente", "oligo-gradiente", "desacoplador-gradiente")}
+for _k, _src in BQR_TABELA.items():
+    _orig = _bqr_call("notesInfo", notes=[_src])[0]["fields"]["Extra"]["value"]
+    assert _TAB_ERRADA in _orig, _k
+    BQR_TEXTO[_k] = [None, _orig.replace(_TAB_ERRADA, _TAB_CERTA)]
+    REESCRITA_MOTIVOS.setdefault(_k, {})["Extra"] = ("revisão Bioquímica UC01 (F-20261114-CLAUDE-01): título da tabela corrigido de 'Inhibitors of the TCA cycle' para "
+        "'Oxidative phosphorylation blockers' (são bloqueadores da cadeia, da ATP sintase e desacopladores, lâminas 40 e 61-62, não do ciclo de Krebs); resto do Extra igual")
+BQR_ITENS = {"saldo-32": ['F71-1'], "delta-g-220": ['L8', 'L10'], "palmitato": ['F5-18'], "rotenona-succinato": ['F5-4'],
+             "desacoplador-transporte": ['L62', 'F71-3'], "desacoplador-o2": ['F5-5'], "complexo-III": ['L30', 'L36'], "ciclo-q": ['L31', 'L33', 'L36'],
+             "malato-aspartato": ['L67'], "carga-energetica": ['L56'], "saldo-classico": ['L54', 'Q0399', 'F49-1']}
+BQR_NOVOS = [
+ ak('bqr-dez-atp', 1474224763902, 'A-aula', A_, '10 ATP por acetil-CoA (volta do ciclo)', 55, "lâmina 55; q-0281; substitui rpe-acetil-coa (critério 1)", itens=['Q0281', 'L55'],
+    extra_add='Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3, FADH2 = 2) gives 12.<br>This is the unit for ketone bodies and fatty acids, which are oxidized as acetyl-CoA.'),
+ ak('bqr-radical', 1553876113909, 'A-aula', A_, 'radical livre: elétron não pareado', 34, "Fred F5-15; substitui o autoral radical (critério 1)", origin='AnKing-MCAT', itens=['F5-15'],
+    extra_add='Unstable and highly reactive, it starts chain reactions.<br>Superoxide and hydroxyl radical are radicals; hydrogen peroxide is not, but can form hydroxyl radical.'),
+ ak('bqr-antioxidantes', 1476584071161, 'A-aula', A_, 'vitaminas antioxidantes', 34, "Fred F5-16; substitui o autoral antioxidantes (critério 1)", itens=['F5-16'],
+    text='<div>What <u>vitamins</u> function as <b>antioxidants</b>?</div><br><div>Vitamins {{c1::A}}, {{c1::C}} and {{c1::E}}</div>',
+    extra_add='They add to the enzyme defenses: superoxide dismutase, catalase and glutathione peroxidase.'),
+ au('bqr-oximetria', ORGD('<b>O2 consumption</b> of respiring mitochondria (oxygen electrode), reading the blocker:<br><br>- O2 use stops and <u>succinate</u> restores it: inhibitor of {{c1::complex I}}<br>- O2 use stops and <u>2,4-dinitrophenol</u> restores it: inhibitor of {{c1::ATP synthase}}<br>- O2 use <u>rises</u> but no ATP is made: {{c1::uncoupler}}'),
+    'V-pilar', A_, 'leitura do oxígrafo: onde age o bloqueador', 64, "lâminas 64-65; q-0315, q-0323, q-0400, q-0284; Fred F5-4, F5-9; resumo P3 F58-3",
+    extra='Rotenone and amytal act at complex I, oligomycin at ATP synthase.<br>After antimycin A or cyanide neither succinate nor an uncoupler restores O2 use, since they block beyond coenzyme Q.<br><br>' + IMG(65),
+    itens=['L64', 'L65', 'Q0315', 'Q0323', 'Q0400', 'Q0284', 'F5-4', 'F5-9', 'F58-3'], organizador=True,
+    lacuna="quadro de comparação pedido pela revisão (F-20261114-CLAUDE-01): o AnKing traz cada inibidor em card solto e nenhum ensina a ler o consumo de O2 com succinato, desacoplador e oligomicina lado a lado (a questão de toda P3); " + LAC_,
+    duplicacao_ok='ganho: quadro do raciocínio do oxígrafo; rotenona-succinato e teste-dnp ensinam o porquê de cada linha'),
+ sh(1794624642703, 'azul', A_, 'hemácia: 19 glicoses (BQ28)', 57, "Fred F5-12; caderno P2 q8 (NEBLI UC01 BQ28, dona)", itens=['F5-12', 'F49-1', 'F60-1']),
+ sh(1794624643704, 'azul', A_, 'efeito Pasteur (BQ28)', 57, "Fred F5-20; lâmina 52 da BQ28 (NEBLI UC01 BQ28, dona)", itens=['F5-20', 'F48-1', 'F60-3']),
+]
+for _k in BQR_EXTRA_ADD: REESCRITA_MOTIVOS.setdefault(_k, {})["Extra"] = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha acrescentada ao Extra, sem apagar o original"
+REESCRITA_MOTIVOS["bqr-dez-atp"] = {"Extra": "revisão Bioquímica UC01: convenção de ATP (critério 8) e o verso do autoral substituído acrescentados ao Extra, sem apagar o original"}
+REESCRITA_MOTIVOS["bqr-radical"] = {"Extra": "revisão Bioquímica UC01: o verso do autoral substituído (Fred F5-15) acrescentado ao Extra, sem apagar o original"}
+REESCRITA_MOTIVOS["bqr-antioxidantes"] = {"Text": "lacuna de 4 palavras dividida em três lacunas de uma letra no mesmo índice (MODELOS B4); dica '3' substituída pelo plural visível; sentido igual",
+                                          "Extra": "revisão Bioquímica UC01: o verso do autoral substituído (Fred F5-16) no Extra vazio"}
+for _c in CARDS:
+    if _c["key"] in BQR_TEXTO:
+        _t, _e = BQR_TEXTO[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e
+    if _c["key"] in BQR_EXTRA_ADD:
+        _c["extra_add"] = (_c["extra_add"] + "<br>" if _c.get("extra_add") else "") + BQR_EXTRA_ADD[_c["key"]]
+    if _c["key"] in BQR_ITENS:
+        _c["itens"] = list(dict.fromkeys(list(_c.get("itens", [])) + BQR_ITENS[_c["key"]]))
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += finalizar(BQR_NOVOS, HERE, BUSCA)
+for _v in ESCOPO.values():
+    for _g in (_v if isinstance(_v, list) else []):
+        if isinstance(_g, list): _g[:] = [x for x in _g if x not in BQR_RETIRAR]
+ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-oximetria"])
