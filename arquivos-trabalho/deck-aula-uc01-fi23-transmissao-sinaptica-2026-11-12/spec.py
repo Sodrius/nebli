@@ -244,3 +244,10 @@ IMAGENS_VISTAS = {"fi23-s4.png": "lâmina 4: sinapse elétrica (junções gap, b
 REVISAO = {}
 ESCOPO = {"objetivo": "transmissão sináptica: elétrica × química, liberação por Ca2+, PEPS e PIPS, NMDA e LTP, ionotrópico × metabotrópico, inibição pré-sináptica, somação e integração", "centrais": [["tipos", "eletrica-quimica"], ["liberacao", "sequencia-quimica", "pa-ate-resposta"], ["pos", "ampa-peps", "pips"], ["nmda", "nmda-mg", "ltp"], ["receptores", "iono-metabo"], ["modulacao", "inibicao-pre"], ["integracao", "somacao-tipos", "integracao"]], "exemplos": [["jnm", "jnm"]], "outras_aulas": ["vias de sinalização em detalhe (aula 24)", "condução eletrotônica e τ (aula 17)", "segmento inicial e código de frequência (aula 19)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# F-20261113-CLAUDE-09 (14/11): conferência de fim de UC — redação sem fármaco nem doença, mecanismo igual
+_F09 = {'bloqueio-pre': ('An agent that blocks <b>neuromuscular transmission</b> while action potentials and the response to applied acetylcholine stay normal must act {{c1::presynaptically}}, e.g. blocking Ca2+ channels (conotoxin)', 'Blocking the nicotinic receptors instead would make applied acetylcholine fail.<br>Blocking choline uptake also starves the terminal of acetylcholine.'), 'ache-inibidor': ('With fewer <b>nicotinic receptors</b>, blocking {{c1::acetylcholinesterase}} still lets the end plate respond, because acetylcholine stays longer and at higher concentration', 'More acetylcholine in the cleft compensates for fewer receptors.')}
+for _k, (_t, _e) in _F09.items():
+    _c = next(c for c in CARDS if c['key'] == _k); _c['text'] = _t; _c['extra'] = _e
+_c = next(c for c in CARDS if c['key'] == 'ak-jnm-2')  # a fonte AnKing ganhou c3 numa atualização; o texto da aula mantém c1-c2
+_f = next(iter(_c['flags'].values())); _c['flags'] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _c['text']))}

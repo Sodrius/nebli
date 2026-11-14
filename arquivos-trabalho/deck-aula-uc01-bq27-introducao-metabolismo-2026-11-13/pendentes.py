@@ -9,7 +9,7 @@ A = Anki(); plan = AP.plan
 order = {e["key"]: e for e in plan["entries"]}
 pend = [json.loads(l) for l in (HERE / "journal.jsonl").read_text().splitlines() if '"pendente-editor"' in l]
 feitos = {json.loads(l)["card"] for l in (HERE / "journal.jsonl").read_text().splitlines() if '"pendente-feito"' in l}
-falta = [p for p in pend if p["card"] not in feitos]
+falta = [p for p in pend if p["card"] not in feitos and p["key"] in order]
 ok = erro = 0
 with escrita(A, f"{plan['short'].upper()} pendentes"):
     for p in falta:
