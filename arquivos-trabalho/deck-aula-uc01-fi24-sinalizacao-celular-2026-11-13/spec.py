@@ -270,6 +270,8 @@ ESCOPO_ = {"objetivo": "sinalização celular: comunicação, famílias de recep
 for _c in CARDS:  # organizador: conjunto no mesmo índice (gate de indução, v8+)
     if _c.get('organizador'):
         _c['text'] = _re.sub(r'\{\{c\d+::', '{{c1::', _c['text'])
+CARDS.append(au('fimuc-g-monomerica', '<b>Ras</b> is a small {{c1::monomeric}} GTP-binding protein that acts downstream of growth factor receptors and regulate gene expression and the cell cycle', 'A-aula', A_, 'proteínas G monoméricas', 46, "lâmina 46 (bloco BL2)",
+    extra='They are small GTPases, active with GTP and off with GDP.<br>The GTP-binding proteins coupled to seven-pass receptors are trimeric instead.', itens=['BL2'], lacuna=LAC_))
 finalizar(CARDS, HERE, BUSCA)
 
 from nebli.spec_lib import _call as _ac
@@ -301,3 +303,15 @@ for _c in CARDS:
     if _c["key"] == "rpe-autocrina": _c["text"] = "{{c1::Autocrine signaling}} is when the cell secretes a hormone or chemical messenger that binds to a receptor on {{c2::itself}}."
     if _c["key"] == "rpe-jak": _c["text"] = "{{c1::Nonreceptor tyrosine kinases}} do not have intrinsic kinase activity, but rather associate non-covalently with proteins that do (e.g., <b>JAK</b>)"
 REESCRITA_MOTIVOS.setdefault("rpe-autocrina", {})["Extra"] = "crédito da imagem retirado de baixo da figura (MODELOS C5); conteúdo igual"
+
+# bloco anexado ao spec: tira do Extra de cópias AnKing as linhas clínicas/erradas apontadas na conferência de fim de UC (F-09)
+LIMPA_EXTRA = {"no-gc": [["(<br>)*\\s*- Agents that mimic nitric oxide \\(e\\.g\\., riociguat\\) are useful in treating pulmonary arterial hypertension"], "uso terapêutico retirado do verso na conferência de fim de UC (sem clínica na UC01); resto igual"]}
+for _c in CARDS:
+    if _c["key"] in LIMPA_EXTRA and _c["kind"] == "text":
+        _base = _ac("notesInfo", notes=[_c["src"]])[0]["fields"].get("Extra", {}).get("value", "")
+        _novo = _base
+        for _pad in LIMPA_EXTRA[_c["key"]][0]:
+            _novo = _re.sub(_pad, "", _novo, flags=_re.S | _re.I)
+        if _novo != _base:
+            _c["extra"] = _novo
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]

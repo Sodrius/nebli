@@ -164,7 +164,7 @@ CARDS = [
     'A-aula', A_, 'razão Bax/Bcl-2', 58, "lâminas 58–59",
     extra='IAPs dominate in flies, while Bcl2 proteins dominate in mammals.', itens=['L58', 'L59'], lacuna=LAC_),
  # ── B12 p53 (lâmina 61)
- sh(1792117387647, 'azul', A_, 'p53 induz apoptose', 61, "nota NEBLI viva (UC03 Patologia 09)", itens=['L61', 'L17']),
+ sh(1794625149527, 'azul', A_, 'p53 induz apoptose', 61, "nota NEBLI viva (Biologia Celular 40): troca da nota da UC03 de frente idêntica (conferência de fim de UC)", itens=['L61', 'L17']),
  sh(1792117386797, 'azul', A_, 'p53 ativa Bax e Bak', 61, "nota NEBLI viva (UC03 Patologia 09)", itens=['L61']),
  sh(1794544527041, 'azul', A_, 'p53 → p21', 61, "nota NEBLI viva (40 Divisão celular)", itens=['L61']),
  # ── B13 autofagia (lâminas 63–71)
@@ -245,6 +245,10 @@ ESCOPO_ = {"objetivo": "morte celular regulada: sobrevivência e homeostase, tip
 for _c in CARDS:  # organizador: conjunto no mesmo índice (gate de indução, v8+)
     if _c.get('organizador'):
         _c['text'] = _re.sub(r'\{\{c\d+::', '{{c1::', _c['text'])
+CARDS.append(au('fimuc-decoy', 'A <b>decoy receptor</b> binds the death ligand but lacks a {{c1::death domain}}, so the extrinsic pathway is not triggered', 'A-aula', A_, 'receptor armadilha', 45, "lâmina 45",
+    extra='Decoy receptors act outside the cell, before the ligand reaches a working receptor.<br>FLIP acts inside, at the DISC.', itens=['L45'], lacuna=LAC_))
+for _c in CARDS:
+    if _c['key'] == 'flip': _c['extra'] = 'FLIP is FLICE-inhibitory protein, and FLICE is an old name for caspase 8.<br>It is a brake on the extrinsic pathway, acting inside the cell.'
 finalizar(CARDS, HERE, BUSCA)
 
 from nebli.spec_lib import _call as _ac

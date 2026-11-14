@@ -162,7 +162,7 @@ Depois:
 <div>Thus, inactivation (apoptosis) allows release of cytochrome c, which then <b>activates</b> <b>caspases</b></div><br><div><div><img src="960480b81ac40d202919e31f20468c23.webp" width="819"></div></div>
 ```
 
-## sh-1792117387647 — fonte 1496161914384
+## sh-1794625149527 — fonte 1496161914384
 
 **Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
 
@@ -172,7 +172,7 @@ Antes:
 ```
 Depois:
 ```html
-<img src="0b0189b1f5388a010e24133eb7e50763.webp"><br><br>- This keeps mutated cells from dividing, protecting against cancer
+<img src="0b0189b1f5388a010e24133eb7e50763.webp">
 ```
 
 ## sh-1792117386797 — fonte 1496161930377

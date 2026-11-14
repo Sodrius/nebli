@@ -78,7 +78,7 @@ Depois:
 
 ## p53-50 — fonte 1496162073167
 
-**Extra** — crédito da imagem retirado de baixo da figura (MODELOS C5); conteúdo igual
+**Extra** — exemplos de doença retirados do verso na conferência de fim de UC (sem clínica na UC01); resto igual
 
 Antes:
 ```html
@@ -86,7 +86,7 @@ e.g., in sporadic endometrial carcinoma, <b>Li-Fraumeni syndrome, etc.</b><br><b
 ```
 Depois:
 ```html
-e.g., in sporadic endometrial carcinoma, <b>Li-Fraumeni syndrome, etc.</b><br><br><img src="0b0189b1f5388a010e24133eb7e50763.webp" width="661">
+
 ```
 
 ## rb-mutada — fonte 1496162289144

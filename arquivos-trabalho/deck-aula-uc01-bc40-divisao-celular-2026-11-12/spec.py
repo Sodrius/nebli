@@ -324,3 +324,18 @@ IMAGENS_VISTAS = {}
 REVISAO = {}
 ESCOPO = ESCOPO_
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# bloco anexado ao spec: tira do Extra de cópias AnKing as linhas clínicas/erradas apontadas na conferência de fim de UC (F-09)
+LIMPA_EXTRA = {"p53-50": [["e\\.g\\., in sporadic endometrial carcinoma, <b>Li-Fraumeni syndrome, etc\\.</b>(<br>)*"], "exemplos de doença retirados do verso na conferência de fim de UC (sem clínica na UC01); resto igual"]}
+for _c in CARDS:
+    if _c["key"] in LIMPA_EXTRA and _c["kind"] == "text":
+        _base = _ac("notesInfo", notes=[_c["src"]])[0]["fields"].get("Extra", {}).get("value", "")
+        _novo = _base
+        for _pad in LIMPA_EXTRA[_c["key"]][0]:
+            _novo = _re.sub(_pad, "", _novo, flags=_re.S | _re.I)
+        if _novo != _base:
+            _novo = _re.sub(r"(?:<br>\s*)*<(?:i|em)[^>]*>(?:(?!</(?:i|em)>).)*?(?:licensed|[Cc]redit)(?:(?!</(?:i|em)>).)*?</(?:i|em)>(?:</span>|</i>)*", "", _novo, flags=_re.S)
+            for _f in STRIP_IMG.get(_c["key"], []):
+                _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
+            _c["extra"] = _novo
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]

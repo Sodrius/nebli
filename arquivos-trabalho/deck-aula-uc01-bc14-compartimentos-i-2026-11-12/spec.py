@@ -98,7 +98,7 @@ CARDS = [
     'A-aula', A_, 'cromatina sempre existe', 30, "lâminas 20, 30–31, roteiro Q1 e apostila",
     extra='Heterochromatin stays condensed and silent near the nuclear lamina, euchromatin is open and transcribed.<br><br>' + IMG(30), itens=['L30', 'L31', 'L20', 'F3-1', 'F1-9'], lacuna=LAC_),
  sh(1794532900709, 'azul', A_, 'cromatina = DNA + proteínas', 30, "nota NEBLI viva (Biologia Molecular 20, UC01) que diz a cromatina da lâmina 30", itens=['L30', 'L20']),
- sh(1791627547178, 'azul', A_, 'heterocromatina inativa', 30, "nota NEBLI viva (UC03 Biologia Molecular 46) que diz a heterocromatina da lâmina 30 e da P3", itens=['L30', 'F7-1', 'F1-9']),
+ sh(1794623200028, 'azul', A_, 'heterocromatina inativa', 30, "nota NEBLI viva (Biologia Celular 38): troca da nota da UC03 de mesma pergunta e resposta (conferência de fim de UC)", itens=['L30', 'F7-1', 'F1-9']),
  sh(1791631345867, 'azul', A_, 'heterocromatina escura na ME', 30, "nota NEBLI viva (UC03 Biologia Molecular 52) para a figura da lâmina 30", itens=['L30', 'F7-1']),
  sh(1791631345990, 'azul', A_, 'eucromatina clara na ME', 30, "nota NEBLI viva (UC03 Biologia Molecular 52) para a figura da lâmina 30", itens=['L30', 'F7-1']),
  # ── B4 mitocôndrias (lâminas 33–38)

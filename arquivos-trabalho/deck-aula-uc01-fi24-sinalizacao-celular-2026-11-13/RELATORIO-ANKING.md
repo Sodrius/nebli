@@ -87,7 +87,16 @@ Depois:
 
 ## no-gc — fonte 1461865849072
 
-Sem alteração nos campos de conteúdo.
+**Extra** — uso terapêutico retirado do verso na conferência de fim de UC (sem clínica na UC01); resto igual
+
+Antes:
+```html
+- cGMP then acts to relax smooth muscle; same mechanism as ANP but with a <b>soluble guanylyl cyclase</b> receptor<br><br>- Agents that mimic nitric oxide (e.g., riociguat) are useful in treating pulmonary arterial hypertension
+```
+Depois:
+```html
+- cGMP then acts to relax smooth muscle; same mechanism as ANP but with a <b>soluble guanylyl cyclase</b> receptor
+```
 
 ## cgmp-pkg — fonte 1461865801747
 

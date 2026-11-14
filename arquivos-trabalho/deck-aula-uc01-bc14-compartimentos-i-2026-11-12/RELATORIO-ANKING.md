@@ -115,21 +115,6 @@ Depois:
 <div>Allows for <b>multiple, different proteins</b> to be generated from a <b>single gene</b></div><div><b> </b></div><div><img style="width:100%;max-width:700px;height:auto" src="8b6307722287a1c6b0854f8539e98433.webp"><br><br>α-tropomyosin differs between striated and smooth muscle.
 ```
 
-## sh-1791627547178 — fonte 1467682184880
-
-**Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
-
-Antes:
-```html
-<div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><div><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-2e/pages/10-1-cell-division">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i><br></div>
-
-<br><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><i><span style="font-size: 10pt;"><em>Photo credit: </em><a href="https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>
-```
-Depois:
-```html
-<div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- Chromatin packing limits access of the transcription machinery
-```
-
 ## sh-1791631345867 — fonte 1467682168594
 
 **Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
