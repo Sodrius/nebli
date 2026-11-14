@@ -1,0 +1,876 @@
+{
+ "data": "2026-11-14",
+ "executor": "Claude nebli-1c",
+ "regra": "MEMORY §8 / F-20261112-CLAUDE-13: conferência de fim de UC, lista e deck vivo de todos os decks da sessão, com associadas: falta e sobreposição; F-09 sem clínica",
+ "decks": [
+  "bc03",
+  "bc10",
+  "bc14",
+  "bc16",
+  "bc18",
+  "bc38",
+  "bc40",
+  "bc41",
+  "fi24",
+  "fi30",
+  "bq08",
+  "bq09",
+  "bq11",
+  "bq12",
+  "bq13"
+ ],
+ "metodo": "deck vivo de cada aula exportado do Anki (com associadas) e lista congelada lidos por dois agentes Sonnet independentes (Biologia Celular; Bioquímica + Fisiologia); achados conferidos e aplicados pelo executor",
+ "auditorias": {
+  "biologia_celular": {
+   "faltas": [
+    {
+     "aula": "bc41",
+     "item": "L45",
+     "saber": "Inibição da via extrínseca: receptores armadilha (decoy) e FLIP",
+     "proposta": "FRENTE: A decoy receptor binds Fas ligand but lacks a {{c1::death domain}}, so the extrinsic pathway is not triggered | VERSO: FLIP blocks inside the DISC; decoy receptors block outside the cell, before the ligand reaches Fas. (Existing card 466187 covers only FLIP.)"
+    },
+    {
+     "aula": "bc03",
+     "item": "L92",
+     "saber": "GM1 da superfície é o receptor da toxina colérica: glicolipídeo exposto na face externa",
+     "proposta": "FRENTE: The surface ganglioside {{c1::GM1}} is the receptor that cholera toxin binds | VERSO: Gangliosides are glycolipids on the outer leaflet, so their sugars are exposed to bind ligands. (Today the fact is only in the extra of 860987; borderline clinical, optional.)"
+    }
+   ],
+   "sobreposicoes": [
+    {
+     "nids": [
+      "1794533838133",
+      "1794562423937",
+      "1794544521242"
+     ],
+     "aulas": [
+      "bc10",
+      "bc14",
+      "bc40"
+     ],
+     "o_que": "Fosforilação das laminas no início da mitose (envelope se desmonta): u1bc14-22 pergunta exatamente isso; u1bc10-25 repete com 'phosphorylation... as nuclear lamins do at mitosis'; u1bc40-39 inclui o mesmo lamins/pore phosphorylation como lacuna. Reescrever u1bc10-25 para cobrar só a fosforilação como regulador geral dos filamentos intermediários (sem citar lamina) e deixar a lamina com u1bc14-22; u1bc40-39 pode ficar (cobra M-Cdk, outras lacunas).",
+     "manter": "1794533838133"
+    },
+    {
+     "nids": [
+      "1791627547178",
+      "1794623200028"
+     ],
+     "aulas": [
+      "bc14",
+      "bc38"
+     ],
+     "o_que": "Heterocromatina: condensada/inacessível às polimerases, transcricionalmente inativa (bm20-67 e u1bc38-33 são a mesma pergunta e resposta).",
+     "manter": "1794623200028"
+    },
+    {
+     "nids": [
+      "1794625149527",
+      "1792117387647"
+     ],
+     "aulas": [
+      "bc40",
+      "bc41"
+     ],
+     "o_que": "Frentes idênticas: 'If DNA repair is not possible, p53 induces {{apoptosis}}'. Suspender uma das duas.",
+     "manter": "1794625149527"
+    },
+    {
+     "nids": [
+      "1794533838885",
+      "1794611122750",
+      "1794623197954"
+     ],
+     "aulas": [
+      "bc14",
+      "bc38"
+     ],
+     "o_que": "Ran-GTP no núcleo solta a carga da importina (u1bc14-27, u1bc14-28) e u1bc38-24 cobra o mesmo mais exportina; três cards para o mesmo mecanismo.",
+     "manter": "1794623197954"
+    },
+    {
+     "nids": [
+      "1794541907453",
+      "1794623196925"
+     ],
+     "aulas": [
+      "bc14",
+      "bc38"
+     ],
+     "o_que": "Repetições FG das nucleoporinas como filtro/ponto de apoio do receptor no poro (u1bc14-24 e u1bc38-19: mesma resposta 'FG repeats').",
+     "manter": "1794541907453"
+    },
+    {
+     "nids": [
+      "1794621794359",
+      "1794541905625"
+     ],
+     "aulas": [
+      "bc16",
+      "bc38"
+     ],
+     "o_que": "Espaço perinuclear contínuo com o lúmen do RE: u1bc16-11 e u1bc38-03 têm a mesma pergunta e resposta.",
+     "manter": "1794541905625"
+    },
+    {
+     "nids": [
+      "1794535365403",
+      "1792240365568",
+      "1792240366169"
+     ],
+     "aulas": [
+      "bc16",
+      "bc18"
+     ],
+     "o_que": "Processamento da insulina (peptídeo-sinal cortado no RE dá pró-insulina; peptídeo C cortado no Golgi/grânulo dá insulina): bm23-60 já cobre as duas etapas; bq10n-23 e bm23-61 repetem cada metade.",
+     "manter": "1794535365403"
+    },
+    {
+     "nids": [
+      "1791780343873",
+      "1794545472461",
+      "1794625866599"
+     ],
+     "aulas": [
+      "bc41"
+     ],
+     "o_que": "Piroptose = caspase 1 (inflamassoma/gasdermina): im08-47 (imunologia) é redundante com u1bc41-71 e u1bc41-74. Manter os da UC01; im08-47 pode seguir na aula de Inflamação, só sem associação a bc41.",
+     "manter": "1794625866599"
+    },
+    {
+     "nids": [
+      "1794524872887",
+      "1794621801438",
+      "1794535366001"
+     ],
+     "aulas": [
+      "bc03",
+      "bc16",
+      "bc18"
+     ],
+     "o_que": "Exocitose constitutiva (contínua, todas as células) × regulada (espera sinal/Ca2+): bc03-93, u1bc16-26 e u1bc18-52 cobram a mesma dicotomia por ângulos muito próximos (sobreposição baixa, aceitável se a ideia é revisitar).",
+     "manter": "1794524872887"
+    },
+    {
+     "nids": [
+      "1794524868709",
+      "1794535359003"
+     ],
+     "aulas": [
+      "bc03",
+      "bc18"
+     ],
+     "o_que": "Âncora GPI prende a proteína na face externa (bc03-49 e u1bc18-01 lacuna 'GPI anchor'). Sobreposição baixa.",
+     "manter": "1794524868709"
+    },
+    {
+     "nids": [
+      "1794524869116",
+      "1794535364653",
+      "1794535361852"
+     ],
+     "aulas": [
+      "bc03",
+      "bc18"
+     ],
+     "o_que": "N-glicosilação no RE, bloco pré-formado em asparagina: bc03-50, u1bc18-36 e u1bc18-19. bc03-50 (AnKing, mnemônico) é o mais raso; baixa.",
+     "manter": "1794535361852"
+    }
+   ],
+   "contradicoes": [
+    {
+     "nids": [
+      "1794543746693",
+      "1794621791170"
+     ],
+     "o_que": "Peptídeo-sinal do RE: bm23-66 diz 16 a 26 aa com 7 a 13 hidrofóbicos; u1bc16-03 diz 'stretch of 10-15 hydrophobic aa'; a lista (F1-2 de bc16) diz 15-30 aa. Três faixas diferentes; uniformizar (sugestão: hidrofóbico central ~10-15 dentro de 15-30 aa e remover o número de bm23-66 ou de u1bc16-03)."
+    },
+    {
+     "nids": [
+      "1794532901462",
+      "1791631343090"
+     ],
+     "o_que": "Fibra de nucleossomos em colar de contas: bm20-76 diz 11 nm; bm20-74 (verso) e a lista (L28) dizem 10 nm."
+    },
+    {
+     "nids": [
+      "1794625860899",
+      "1794544523419"
+     ],
+     "o_que": "Frequência de p53 mutado: u1bc41-59 diz 'about half'; u1bc40-55 diz '> 50%'. Alinhar (a lista diz metade dos cânceres)."
+    },
+    {
+     "nids": [
+      "1794545464614",
+      "1794545465110"
+     ],
+     "o_que": "Anexina/PI: u1bc41-31 classifica PI+ isolado como necrose, mas u1bc41-33 diz que a célula necrótica também expõe fosfatidilserina (portanto seria anexina+/PI+, que u1bc41-31 chama de apoptose tardia). Explicar no verso de um dos dois que anexina+/PI+ in vitro não separa apoptose tardia de necrose."
+    },
+    {
+     "nids": [
+      "1794535359254",
+      "1794535364653"
+     ],
+     "o_que": "u1bc18-02 diz O-glicanos em proteínas nucleares e citoplasmáticas (resíduo único), enquanto u1bc18-36 e a lista (L40) tratam a O-glicosilação como do Golgi em Ser/Thr (mucinas, proteoglicanos). Dois cenários sem ponte clara; deixar a distinção explícita ou trocar o exemplo de u1bc18-02."
+    }
+   ],
+   "clinica": [
+    {
+     "nid": "1794532771612",
+     "aula": "bc10",
+     "o_que": "u1bc10-36: epidermólise bolhosa simples (doença) como frente do card; é diagnóstico/doença"
+    },
+    {
+     "nid": "1794532771858",
+     "aula": "bc10",
+     "o_que": "u1bc10-37: verso lista distrofia muscular e neurodegeneração por mutação de plectina"
+    },
+    {
+     "nid": "1794532782859",
+     "aula": "bc10",
+     "o_que": "u1bc10-83: taxol 'is used against cancer' (tratamento) no verso e fármacos como frente"
+    },
+    {
+     "nid": "1794532783359",
+     "aula": "bc10",
+     "o_que": "u1bc10-84: paclitaxel (taxanos), AnKing de fármaco/mecanismo terapêutico"
+    },
+    {
+     "nid": "1794532774613",
+     "aula": "bc10",
+     "o_que": "u1bc10-49: verso cita toxina tetânica, poliovírus, raiva, HSV usando o transporte retrógrado"
+    },
+    {
+     "nid": "1794532769785",
+     "aula": "bc10",
+     "o_que": "u1bc10-29: verso 'IHC stains for tumors of epithelial cells' (diagnóstico); idem u1bc10-30 770104, u1bc10-31 770361, u1bc10-32 770612, u1bc10-33 770863 (verso sobre tumores/neuroblastoma/schwannoma)"
+    },
+    {
+     "nid": "1794533843132",
+     "aula": "bc14",
+     "o_que": "u1bc14-50: verso adrenoleucodistrofia (VLCFA acumulam)"
+    },
+    {
+     "nid": "1794533844733",
+     "aula": "bc14",
+     "o_que": "u1bc14-56: síndrome de Zellweger e verso sobre condrodisplasia rizomélica (PEX7), doença como frente"
+    },
+    {
+     "nid": "1794533837285",
+     "aula": "bc14",
+     "o_que": "u1bc14-19: verso 'in cancer, malignant cells... prominent nucleoli'"
+    },
+    {
+     "nid": "1794541906701",
+     "aula": "bc38",
+     "o_que": "u1bc38-14: distrofia de Emery-Dreifuss e Charcot-Marie-Tooth (laminopatias) como frente"
+    },
+    {
+     "nid": "1792695028840",
+     "aula": "bc40",
+     "o_que": "mb58w-35: HPV de alto risco E7 destrói Rb (virologia/oncologia clínica)"
+    },
+    {
+     "nid": "1792695029189",
+     "aula": "bc40",
+     "o_que": "mb58w-36: HPV de alto risco E6 destrói p53"
+    },
+    {
+     "nid": "1794544523984",
+     "aula": "bc40",
+     "o_que": "u1bc40-59: tumores induzidos por HPV, E7/Rb/p16"
+    },
+    {
+     "nid": "1794625137179",
+     "aula": "bc40",
+     "o_que": "u1bc40-08: Ki-67 e resposta a tratamento (marcador diagnóstico/terapêutico); mesmo tema em u1bc40-11 515588"
+    },
+    {
+     "nid": "1794544523419",
+     "aula": "bc40",
+     "o_que": "u1bc40-55: verso cita carcinoma endometrial esporádico e síndrome de Li-Fraumeni; frente é epidemiologia ('>50% of cancers')"
+    },
+    {
+     "nid": "1794544517667",
+     "aula": "bc40",
+     "o_que": "u1bc40-21: verso: mutação CDKN2A em melanoma, síndrome do nevo displásico e câncer de pâncreas"
+    },
+    {
+     "nid": "1794544523169",
+     "aula": "bc40",
+     "o_que": "u1bc40-54: 'A tumor with normal p53 can still ignore DNA damage' (raciocínio de tumor resistente)"
+    },
+    {
+     "nid": "1794544524491",
+     "aula": "bc40",
+     "o_que": "u1bc40-61: 'tumor that keeps dividing is checked for p53, MDM2, p16 and cyclins' (investigação clínica)"
+    },
+    {
+     "nid": "1794545467949",
+     "aula": "bc41",
+     "o_que": "u1bc41-49: venetoclax (fármaco), leucemia com p53 mutado"
+    },
+    {
+     "nid": "1794545467439",
+     "aula": "bc41",
+     "o_que": "u1bc41-43 (t(14;18)): linfoma folicular, translocação diagnóstica"
+    },
+    {
+     "nid": "1794625846651",
+     "aula": "bc41",
+     "o_que": "u1bc41-17: hallmark of reversible injury (swelling): patologia geral clínica; idem u1bc41-19 847302 (vazamento de enzimas no soro = marcador diagnóstico)"
+    },
+    {
+     "nid": "1792117387896",
+     "aula": "bc41",
+     "o_que": "pt09-101: pouca apoptose favorece câncer e autoimunidade; muita, neurodegenerativas (Alzheimer no verso)"
+    },
+    {
+     "nid": "1794545466187",
+     "aula": "bc41",
+     "o_que": "u1bc41-42: verso 'Some tumors use these brakes to escape killer lymphocytes'"
+    },
+    {
+     "nid": "1794545471387",
+     "aula": "bc41",
+     "o_que": "u1bc41-67: isquemia, neurônios e cardiomiócitos como vítimas (fisiopatologia clínica)"
+    },
+    {
+     "nid": "1794534369134",
+     "aula": "bc03",
+     "o_que": "bc03-92 (associada de bc16): verso 'brings in LDL cholesterol, iron, vitamin B12 and opioids'; leve"
+    },
+    {
+     "nid": "1794524860987",
+     "aula": "bc03",
+     "o_que": "bc03-20: verso 'GM1 ... receptor that cholera toxin binds' (agente infeccioso/toxina); leve"
+    }
+   ],
+   "resumo": "8 decks lidos inteiros (bc03 99 notas, bc10 87, bc14 56, bc16 48, bc18 58, bc38 57, bc40 85, bc41 76) e as 8 listas. FALTA: 2 itens apenas (decoy receptors em bc41 L45; GM1/toxina colérica em bc03 L92, que só está no verso e é limítrofe clínico). Cobertura da lista é praticamente total, com cards bem alinhados item a item. SOBREPOSICAO: 11 grupos; os fortes são 149527/387647 (frente idêntica de p53→apoptose), bm20-67 x u1bc38-33 (heterocromatina inacessível), u1bc16-11 x u1bc38-03 (espaço perinuclear), Ran-GTP (3 cards) e lamina fosforilada (3); o resto é sobreposição baixa. CONTRADICAO: 5 (peptídeo-sinal 10-15/16-26/15-30 aa; fibra 11 nm x 10 nm; p53 'metade' x '>50%'; anexina/necrose; O-glicanos). CLINICA: 26 entradas; as mais claras são HPV E6/E7 (3), Ki-67 e tratamento (2), venetoclax, t(14;18), taxol/paclitaxel (2), Zellweger, EBS, laminopatias, ALD, Li-Fraumeni/CDKN2A nos versos, IHC de tumores nos versos da cadeia de filamentos intermediários (5 cards). Muitos desses estão na lista congelada (L12, L29, L50, Q0296-Q0301, F1-7), então se Davi quer zero clínica, a lista também precisa ser revista. Nenhuma contagem usou o Anki."
+  },
+  "bioquimica_fisiologia": {
+   "faltas": [
+    {
+     "aula": "bq13",
+     "item": "L6a",
+     "saber": "Além de H+, BPG e CO2, o NO também modula a afinidade da Hb por O2 (modulador alostérico heterotrópico)",
+     "proposta": "A minor heterotropic modulator of hemoglobin, besides H+, 2,3-BPG and CO2, is {{c1::nitric oxide}} | Verso: It binds the β-chain Cys93 and, like the others, does not bind the heme iron. (hoje só aparece no verso do bq13-01 nid 1794631755757, nenhuma frente cobra)"
+    },
+    {
+     "aula": "fi24",
+     "item": "BL2",
+     "saber": "Proteínas G monoméricas (Ras e afins) regulam expressão gênica, citoesqueleto e ciclo celular; GPCRs também regulam fosfodiesterases de AMPc/GMPc e fosfolipases",
+     "proposta": "Besides trimeric G proteins, small {{c1::monomeric}} G proteins such as Ras regulate gene expression, cytoskeleton and cell cycle | Verso: Ras is the one already met in the RTK-MAP kinase branch. (a parte dos GPCR regulando PDE está só no verso do u1fi24-33; baixa prioridade)"
+    }
+   ],
+   "sobreposicoes": [
+    {
+     "nids": [
+      "1794629474535",
+      "1794629474887",
+      "1794631767681",
+      "1794631767931"
+     ],
+     "aulas": [
+      "bq09",
+      "bq13"
+     ],
+     "o_que": "Mecanismo da polimerização da HbS (só a desoxi/T agrega; Val6 de uma molécula encaixa no bolso hidrofóbico de outra) cobrado em 4 cards: bq09-51 e bq09-52 (Proteínas II) e bq13-51 e bq13-52 (Hb II). bq09-51 e bq09-52 perguntam o mesmo; bq13-51 repete a causa (relaxado não tem o bolso) com ângulo de condições; bq13-52 é o contraste com amiloide e é distinto.",
+     "manter": "1794629474887 (bq09-52)"
+    },
+    {
+     "nids": [
+      "1794631767182",
+      "1794621412385",
+      "1794629474284"
+     ],
+     "aulas": [
+      "bq09",
+      "bq13"
+     ],
+     "o_que": "Glu6→Val da HbS (hidrofílico→hidrofóbico, na cadeia β): bq13-46 e bm23-20 pedem a mesma resposta pela mesma pergunta; bq09-50 só pede 'cadeia β'. Proteínas II não tem card próprio de Glu→Val (depende do associado bm23-20).",
+     "manter": "1794631767182 (bq13-46)"
+    },
+    {
+     "nids": [
+      "1794630167986",
+      "1794631768507"
+     ],
+     "aulas": [
+      "bq11",
+      "bq13"
+     ],
+     "o_que": "Troca Glu→Val retira carga negativa e muda pI/migração em eletroforese: bq11-35 (princípio geral, com Val→Glu e Lys→Asn) e bq13-54 (HbS, 'duas cargas a menos'). Resposta quase igual; o verso de bq13-54 ainda cita Hb Milwaukee, que não está na lista.",
+     "manter": "1794630167986 (bq11-35)"
+    },
+    {
+     "nids": [
+      "1794631080158",
+      "1794631765659"
+     ],
+     "aulas": [
+      "bq12",
+      "bq13"
+     ],
+     "o_que": "A composição da HbF (α2γ2) está no verso de bq12-03 (lista HbA1/HbA2/HbF) e é a pergunta do bq13-40: o verso de Hb I entrega a resposta de Hb II. Cortar a linha HbF do verso de bq12-03.",
+     "manter": "1794631765659 (bq13-40)"
+    },
+    {
+     "nids": [
+      "1794524867762",
+      "1794629463138"
+     ],
+     "aulas": [
+      "bq09"
+     ],
+     "o_que": "Por que o transmembrana é hélice α ou barril β (pontes H do esqueleto satisfeitas dentro da bicamada): mesma pergunta e mesma razão em bc03-45 (Membrana) e bq09-03.",
+     "manter": "1794524867762 (bc03-45)"
+    },
+    {
+     "nids": [
+      "1794602619729",
+      "1794629463887",
+      "1794629463638"
+     ],
+     "aulas": [
+      "bq09"
+     ],
+     "o_que": "Resíduos voltados para a gordura da bicamada são apolares: bc03-42 e bq09-07 (aquaporina) têm a mesma resposta; bq09-06 repete com os 20 resíduos.",
+     "manter": "1794629463887 (bq09-07)"
+    },
+    {
+     "nids": [
+      "1794535361103",
+      "1794629473663"
+     ],
+     "aulas": [
+      "bq09"
+     ],
+     "o_que": "Hsp70 na cadeia nascente × Hsp60/GroEL em câmara: mesma pergunta nos dois (bq09-46 vem do deck 18). Ainda se contradizem de leve: 46 diz que a câmara dobra a proteína 'terminada', 47 diz parcialmente dobrada.",
+     "manter": "1794629473663 (bq09-47)"
+    },
+    {
+     "nids": [
+      "1794622457738",
+      "1794629473160"
+     ],
+     "aulas": [
+      "bq09"
+     ],
+     "o_que": "Chaperona liga trechos hidrofóbicos expostos e evita agregação: bq09-42 (deck 18) e bq09-44 são o mesmo fato.",
+     "manter": "1794622457738 (bq09-42)"
+    },
+    {
+     "nids": [
+      "1794629473912",
+      "1792240578270",
+      "1794629477211"
+     ],
+     "aulas": [
+      "bq09"
+     ],
+     "o_que": "Alzheimer = β-amiloide (placas) cobrado em bq09-48 (tabela doença-proteína), bq09-60 (AnKing do deck 11) e bq09-61 (com tau). bq09-48 e bq09-62 também repetem Parkinson/α-sinucleína.",
+     "manter": "1794629473912 (bq09-48)"
+    },
+    {
+     "nids": [
+      "1794629466587",
+      "1793875230349",
+      "1794629466935"
+     ],
+     "aulas": [
+      "bq09"
+     ],
+     "o_que": "Vitamina C é necessária para hidroxilar Pro/Lys no colágeno: 18 e 19 são a mesma pergunta; 20 dá o porquê (Fe reduzido). 19 é do deck 65 (Reparo) e traz clínica no verso.",
+     "manter": "1794629466935 (bq09-20)"
+    },
+    {
+     "nids": [
+      "1792240370519",
+      "1794547847527"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "Receptor de insulina/RTK é dímero e autofosforila: mesma resposta 'dimerize'. u1fi24-62 já cobre EGF.",
+     "manter": "1792240370519 (bq10n-58)"
+    },
+    {
+     "nids": [
+      "1791647352346",
+      "1794547841505",
+      "1792240364620"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "Fim do sinal de AMPc pela fosfodiesterase: bq25-61 (deck 25), u1fi24-33 (também fosfatases) e bq10n-18 (cAMP→5'-AMP).",
+     "manter": "1794547841505 (u1fi24-33)"
+    },
+    {
+     "nids": [
+      "1792240363094",
+      "1794547849352",
+      "1794547849603"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "Esteroides derivam do colesterol: bq10n-07 e a primeira linha 'cortisol e estradiol' de u1fi24-80 têm a mesma resposta; u1fi24-79 (pregnenolona) é distinto.",
+     "manter": "1794547849603 (u1fi24-80)"
+    },
+    {
+     "nids": [
+      "1791627550527",
+      "1794626573274",
+      "1794547849104"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "Receptor de glicocorticoide fica no citoplasma, vai ao núcleo e se liga ao elemento de resposta: bm46-36 (deck 46) × u1fi24-83 × u1fi24-77 (cortisol vs tireoide).",
+     "manter": "1794626573274 (u1fi24-83)"
+    },
+    {
+     "nids": [
+      "1792240363594",
+      "1794547838479"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "Peptídeo age em minutos, esteroide em horas: bq10n-14 e a tabela de prazos u1fi24-10 (também u1fi24-70 verso).",
+     "manter": "1794547838479 (u1fi24-10)"
+    },
+    {
+     "nids": [
+      "1791743348861",
+      "1791743348682",
+      "1794547837654"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "Endócrina/parácrina definidas em bq10n-08 e bq10n-09 (deck 37) e na tabela u1fi24-04.",
+     "manter": "1794547837654 (u1fi24-04)"
+    },
+    {
+     "nids": [
+      "1790999272607",
+      "1794626563623",
+      "1794534419357",
+      "1794547843079"
+     ],
+     "aulas": [
+      "fi24"
+     ],
+     "o_que": "IP3 libera Ca2+ do RE via PLC/Gq: bc03-10, u1fi24-46, fi23-59 (mGluR) e u1fi24-43 (metabotrópico) giram em torno do mesmo fato; respostas diferentes, mas 4 cards na mesma cadeia.",
+     "manter": "1794626563623 (u1fi24-46)"
+    },
+    {
+     "nids": [
+      "1791141191517",
+      "1794507375566",
+      "1794627255667",
+      "1794627255149"
+     ],
+     "aulas": [
+      "fi30"
+     ],
+     "o_que": "Pressão oncótica = osmótica das proteínas do plasma: fi02-33 (deck 02) e u1fi30-56 pedem a mesma coisa; fi02-17 e u1fi30-55 são vizinhos.",
+     "manter": "1791141191517 (fi02-33)"
+    },
+    {
+     "nids": [
+      "1794523242542",
+      "1791000310976",
+      "1794548183249"
+     ],
+     "aulas": [
+      "fi30"
+     ],
+     "o_que": "Enterócito: bomba Na/K basolateral mantém Na baixo, SGLT1 luminal, GLUT2 basolateral: u1fi30-23 é a cadeia inteira; bc03-05 (SGLT1) e fi05-47 (bomba) repetem peças.",
+     "manter": "1794548183249 (u1fi30-23)"
+    },
+    {
+     "nids": [
+      "1791000310852",
+      "1794548184329"
+     ],
+     "aulas": [
+      "fi30"
+     ],
+     "o_que": "Água no intestino só por osmose, seguindo o soluto: fi05-46 (passiva) e u1fi30-28 (osmose + aquaporinas).",
+     "manter": "1794548184329 (u1fi30-28)"
+    },
+    {
+     "nids": [
+      "1791023296918",
+      "1794548181676"
+     ],
+     "aulas": [
+      "fi30"
+     ],
+     "o_que": "Superfície de absorção ~200 m² e ampliação por pregas/vilos/microvilos: bt04-28 e u1fi30-05.",
+     "manter": "1794548181676 (u1fi30-05)"
+    },
+    {
+     "nids": [
+      "1794631766072",
+      "1794660112120",
+      "1794631766330",
+      "1794631766681"
+     ],
+     "aulas": [
+      "bq13"
+     ],
+     "o_que": "HbF tem mais afinidade porque γ tem Ser no lugar da His e liga menos BPG: quatro cards da mesma cadeia (43 e 44 idênticos no fato; 41 e 42 só o resultado).",
+     "manter": "1794631766681 (bq13-44)"
+    },
+    {
+     "nids": [
+      "1794660110651",
+      "1794631760101",
+      "1794631760357",
+      "1794631760604"
+     ],
+     "aulas": [
+      "bq13"
+     ],
+     "o_que": "Altitude/hipóxia → mais BPG → curva à direita: quatro cards; 19 é o completo, 16-18 AnKing curtos.",
+     "manter": "1794631760604 (bq13-19)"
+    },
+    {
+     "nids": [
+      "1794631762150",
+      "1794660111348",
+      "1794631765404"
+     ],
+     "aulas": [
+      "bq13"
+     ],
+     "o_que": "Hb desoxi é o tampão de H+ na hemácia: bq13-25, 33 e 39.",
+     "manter": "1794631765404 (bq13-39)"
+    },
+    {
+     "nids": [
+      "1794630161334",
+      "1794630161682",
+      "1794630162142"
+     ],
+     "aulas": [
+      "bq11"
+     ],
+     "o_que": "Filtração em gel: grande sai primeiro; os três têm a mesma resposta.",
+     "manter": "1794630162142 (bq11-13)"
+    },
+    {
+     "nids": [
+      "1794630162384",
+      "1794630162734",
+      "1794630163210"
+     ],
+     "aulas": [
+      "bq11"
+     ],
+     "o_que": "Troca aniônica/catiônica: resina e ordem de eluição; 15 e 16 são espelho de 14.",
+     "manter": "1794630162384 (bq11-14)"
+    },
+    {
+     "nids": [
+      "1794631088100",
+      "1794631088358",
+      "1794631088707",
+      "1794631089059",
+      "1794631089310",
+      "1794631091612"
+     ],
+     "aulas": [
+      "bq12"
+     ],
+     "o_que": "Formas T/R da Hb, afinidade e onde ocorrem: seis cards em cadeia; 47 resume 34-36 e 37-38.",
+     "manter": "1794631091612 (bq12-47)"
+    },
+    {
+     "nids": [
+      "1794628703989",
+      "1794628705043",
+      "1794628711841",
+      "1794628716966",
+      "1794628718443"
+     ],
+     "aulas": [
+      "bq08"
+     ],
+     "o_que": "O que estabiliza cada nível de estrutura: 10, 36, 51 e 56 (AnKing) são cada linha do resumo bq08-13.",
+     "manter": "1794628705043 (bq08-13)"
+    },
+    {
+     "nids": [
+      "1794548184827",
+      "1794548185079",
+      "1794627253469"
+     ],
+     "aulas": [
+      "fi30"
+     ],
+     "o_que": "ADH insere aquaporina na apical do ducto coletor: 31, 32 e 50 (50 acrescenta o equilíbrio osmótico).",
+     "manter": "1794548184827 (u1fi30-31)"
+    }
+   ],
+   "contradicoes": [
+    {
+     "nids": [
+      "1794631086781",
+      "1794631091107"
+     ],
+     "o_que": "Quanto a Hb entrega entre pulmão e tecido: bq12-29 diz ~66% do O2 que pode carregar (Mb 7%), bq12-45 diz ~1/3 (saturação 96%→64%, 6,5 mL/100 mL). Escolher uma e explicar a outra (66% vem da curva pura de laboratório; 1/3 é repouso)."
+    },
+    {
+     "nids": [
+      "1794631761608",
+      "1794631762150",
+      "1794631764555"
+     ],
+     "o_que": "pKa: bq13-23 diz His146 6,5 (R) e 8 (T); bq13-25 diz oxi 6,7 e desoxi 7,9; a lista (F70-1) diz que cai a ~6 em R; bq13-35 diz pKa da His 'perto de 6'. Padronizar (6,5/8 da lâmina) e marcar que bq13-25 é da molécula inteira."
+    },
+    {
+     "nids": [
+      "1791147086686",
+      "1794631084957"
+     ],
+     "o_que": "Afinidade do CO: bq12-21 diz 200-250× maior que O2; bq12-22 diz ~200× na globina (20.000× no heme livre). Padronizar em ~200×."
+    },
+    {
+     "nids": [
+      "1794631758706",
+      "1794631760101"
+     ],
+     "o_que": "Fato duvidoso: o verso diz que acidose estimula a BPG mutase e por isso a hipóxia eleva o BPG; na bioquímica da hemácia o pH ácido inibe a mutase. A lista só pede 'hipóxia/altitude → BPG sobe'; tirar o mecanismo da acidose (verificar na fonte antes)."
+    },
+    {
+     "nids": [
+      "1794631091359",
+      "1794631758456"
+     ],
+     "o_que": "bq12-46: T existe com O2 ligado (equilíbrio); bq13-10 (verso AnKing) diz que o BPG só liga a Hb sem nenhum dos quatro O2. Atenuar o verso do 13-10 para 'liga a forma T'."
+    },
+    {
+     "nids": [
+      "1794535361103",
+      "1794629473663"
+     ],
+     "o_que": "Hsp60 dobra proteína 'terminada' (46) × parcialmente dobrada (47): padronizar em parcialmente dobrada."
+    },
+    {
+     "nids": [
+      "1794507374469"
+     ],
+     "o_que": "Espaço extracelular medido por inulina: fi02-09 diz ~14 L; a lista de fi30 (Q0032) diz ~15 L. Padronizar."
+    },
+    {
+     "nids": [
+      "1794548186602",
+      "1794627254417"
+     ],
+     "o_que": "Osmolaridade normal: 290 mOsm/L (u1fi30-38) × 300 mOsm/L (u1fi30-52, u1fi30-35). Padronizar em ~300 ou explicar."
+    },
+    {
+     "nids": [
+      "1791023296918",
+      "1794548181676"
+     ],
+     "o_que": "Área de absorção: bt04-28 'cerca de 200 m²' × u1fi30-05 '200 a 500 m²'."
+    }
+   ],
+   "clinica": [
+    {
+     "nid": "1794629467186",
+     "aula": "bq09",
+     "o_que": "bq09-21: osteogênese imperfeita no verso (diagnóstico/doença fora da lista)"
+    },
+    {
+     "nid": "1794629467937",
+     "aula": "bq09",
+     "o_que": "bq09-24: Ehlers-Danlos no verso"
+    },
+    {
+     "nid": "1794629468386",
+     "aula": "bq09",
+     "o_que": "bq09-25: doença de Menkes no verso"
+    },
+    {
+     "nid": "1794629468737",
+     "aula": "bq09",
+     "o_que": "bq09-26: doença de Menkes (deficiência de cobre) no verso"
+    },
+    {
+     "nid": "1793875230349",
+     "aula": "bq09",
+     "o_que": "bq09-19: AnKing de Reparo tecidual: escorbuto atrasa cicatrização e deficiência de zinco atrasa cicatrização no verso"
+    },
+    {
+     "nid": "1794629474535",
+     "aula": "bq09",
+     "o_que": "bq09-51: verso lista gatilhos de crise (altitude, acidose, infecção, desidratação); anemia falciforme deve ficar só em mecanismo molecular"
+    },
+    {
+     "nid": "1794629477211",
+     "aula": "bq09",
+     "o_que": "bq09-61: 'amiloide começa a se acumular antes dos sintomas cognitivos' (clínica leve); tau fica na lista, o trecho de sintomas não"
+    },
+    {
+     "nid": "1794659453251",
+     "aula": "bq12",
+     "o_que": "bq12-58: 'In carbon monoxide poisoning... saturação capada em 50%': intoxicação por CO é clínica fora da lista (F2-2), e o número de 50% é duvidoso; reescrever só como mecanismo de COHb"
+    },
+    {
+     "nid": "1791147086686",
+     "aula": "bq12",
+     "o_que": "bq12-21: AnKing do deck 24 (Patologia ambiental): 'mesmo CO baixo causa hipóxia tecidual'; manter só a afinidade"
+    },
+    {
+     "nid": "1794631764805",
+     "aula": "bq13",
+     "o_que": "bq13-36: Hb Cowtown 'hipóxia relativa eleva eritropoetina': consequência fisiológica/clínica fora da lista"
+    },
+    {
+     "nid": "1794547848607",
+     "aula": "fi24",
+     "o_que": "u1fi24-73: verso: riociguat no tratamento da hipertensão arterial pulmonar (tratamento)"
+    },
+    {
+     "nid": "1792240364620",
+     "aula": "fi24",
+     "o_que": "bq10n-18: verso: fosfodiesterase inibida por metilxantinas (cafeína) (farmacologia, leve)"
+    },
+    {
+     "nid": "1794547840655",
+     "aula": "fi24",
+     "o_que": "u1fi24-29: verso: no intestino AMPc alto abre canais de Cl- e a água segue (diarreia da cólera, leve; mecanismo da toxina está na lista)"
+    },
+    {
+     "nid": "1794630166982",
+     "aula": "bq11",
+     "o_que": "bq11-31: 'doença que muda uma fração muda o padrão' (uso diagnóstico da eletroforese de soro, leve; igual no bq06-42)"
+    }
+   ],
+   "resumo": "Sete decks lidos inteiros (lista e vivo). Faltas: 2 (ambas leves: NO como modulador da Hb em bq13, só no verso; proteínas G monoméricas/BL2 em fi24). bq08, bq09, bq11, bq12 e fi30 cobrem toda a lista sem 'fora'. Sobreposições: 29 grupos (mais pesado: HbS Hb II × Proteínas II e Glu→Val; eletroforese de variantes bq11-35 × bq13-54; verso de bq12-03 entregando bq13-40; Membrana plasmática × Proteínas II em transmembrana; dentro de fi24 várias duplas com bq10n e bq25; fi30 com fi02/fi05/bt04). Contradições: 9 (as 4 mais importantes: 66% × 1/3 de entrega de O2 no bq12; pKa da His146/Hb em bq13; CO 200-250× × ~200×; mecanismo 'acidose estimula BPG mutase' duvidoso). Clínica em card ativo: 14 (síndromes de colágeno e Menkes no verso de bq09, gatilhos de crise e escorbuto/zinco, CO e EPO, riociguat/PAH em fi24). Observação: a própria lista de bq13 tem números conflitantes (H+ 30% × 40%; CO2 13% × 15-20%); os cards seguem a lâmina (30% e 13%) e são coerentes entre si."
+  }
+ },
+ "aplicado": [
+  "bq08/09/11/12/13: 12 versos/frentes reescritos pelo revisor independente de formatação; clínica tirada de versos AnKing (osteogênese imperfeita, Ehlers-Danlos, Menkes, gatilhos da falciforme, intoxicação por CO); afirmação errada \"acidose estimula a BPG mutase\" retirada de 2 versos; Hb entrega 2/3 em exercício × 1/3 em repouso conciliados; figura da 09 sem crédito; card novo do NO (falta L6a); 8 AnKing das seções de hemoglobina",
+  "bc14: associada da UC03 (heterocromatina, mesma pergunta) trocada pela nota própria da bc38",
+  "bc41: associada da UC03 (p53 apoptose, frente idêntica) trocada pela nota própria da bc40; card novo do receptor armadilha (falta L45); verso do FLIP sem \"tumores\"",
+  "bc40: síndromes tiradas do verso do AnKing p53 >50%",
+  "fi24: card novo de Ras como G monomérica (falta BL2); riociguat tirado do verso"
+ ],
+ "mantido_com_motivo": [
+  "clínica em cards de Biologia Celular ligada a lâmina ou questão de prova da aula (epidermólise bolhosa, plectina, taxol, Zellweger, adrenoleucodistrofia, laminopatias, HPV E6/E7, Ki-67, CDKN2A, venetoclax, isquemia): pela MEMORY §4 a clínica entra quando a aula ou a prova cobra aquela doença; lista congelada não muda",
+  "Hb II: eritropoetina na Hb Cowtown e \"amiloide antes dos sintomas\" no Alzheimer saem de questões de prova (P1 2024 Q19C e Q10)",
+  "sobreposições entre aulas com ângulos diferentes (RE × envelope nuclear, receptor × filtro FG, Ran-GTP, laminas fosforiladas): ficam, cada uma serve à sua aula",
+  "contradições em notas de outras sessões (nucleossomo 10 × 11 nm, peptídeo-sinal 16-26 aa da bm23): não mexi nas notas donas (combinado com nebli-34); AnKing com números próprios (CO 200-250×, pKa 6,7/7,9 da Hb inteira) preservados",
+  "GM1 receptor da toxina colérica (bc03 L92): fica no verso, sem card de frente, por ser toxina (clínica leve)"
+ ],
+ "instalacao": "deltas por nebli.rpe_instalar, uma aula a cada 10 min (F-08); bandeiras de cor gravadas às 08:54 com o editor fechado"
+}
