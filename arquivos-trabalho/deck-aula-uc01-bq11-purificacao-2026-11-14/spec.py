@@ -157,18 +157,43 @@ for _c in CARDS:
         _c['extra'] = _v
         if _org: _c['organizador'] = True
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/aplicado-bq11.json): chaves bqr-
+BQR_RETIRAR = {"gelfilt-porque", "rev-q2", "pequena-rapida", "sds-dtt", "rev-fator"}  # motivos em retirado-motivos.json
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+RPE_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+CARDS += [
+ au('bqr-sai-primeiro', ORGD('<b>Purification columns</b>: which protein comes out <u>first</u><br><br>- gel filtration: the {{c1::largest}} one<br>- ion exchange with rising salt: the {{c1::least charged}} bound protein<br>- affinity chromatography: the proteins that {{c1::do not bind}} the ligand'), 'A-aula', A_, 'quem sai primeiro em cada coluna', 2, "lâmina 2; P1 2020 Q14 e Q15; caderno P1 q.108; compilado 2023 Q1",
+    extra='Proteins with the same charge as the resin are not retained and pass straight through.<br>The target leaves the affinity column last, displaced by free ligand.', itens=['L2b', 'L2c', 'L2d', 'F13-2', 'F13-3'], lacuna=RPE_, organizador=True),
+]
+for _c in CARDS:
+    if _c["key"] == "gelfilt-primeiro":
+        _c["extra_add"] = "Charge and pI do not matter here, so only the mass sets the order.<br><br>" + IMG('2b')
+    if _c["key"] == "nativa-cadeia":
+        _c["itens"] = list(dict.fromkeys(_c["itens"] + ['F12-1', 'F17-1']))
+    if _c["key"] == "troca-pi":
+        _c["extra"] = 'At pH 6, proteins with pI 4 are negative and pass straight through, while those with pI 7 and 9 bind.<br>On a positive resin the rule is reversed.<br>Gel filtration would order these proteins by mass instead, largest first.<br><br>' + IMG('2c')
+        _c["itens"] = list(dict.fromkeys(_c["itens"] + ['F16-1', 'F17-1']))
+    if _c["key"] == "resinas":
+        _c["extra"] += "<br>Q-Sepharose (positive) and S-Sepharose (negative) are newer resins that work the same way."
+    if _c["key"] == "abundante":
+        _c["extra"] += "<br>Today many proteins are made from their cloned gene in fast-growing cells, which gives a rich starting material."
+    if _c["key"] == "rev-ief-polos":
+        _c["extra"] = "The cathode end is basic (about pH 10) and the anode end acidic (about pH 3).<br>A protein starting anywhere moves until the pH equals its pI."
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original"} for k in ("gelfilt-primeiro",)})
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
-DUPLICACAO = {"sds-massa": "ganho: regra do SDS-PAGE (AnKing), não a ordem da permeação em gel da Q14", "rev-q14": "ganho: aplicação da Q14 com as quatro proteínas, não a regra geral do SDS-PAGE", "ief": "ganho: AnKing da focalização (para no pI), não a solubilidade mínima", "rev-fator": "ganho: fator de purificação calculado sobre o extrato bruto, não como se obtém o extrato", "troca-eluicao": "ganho: o sal solta a proteína da resina de troca iônica, não tira sal da amostra", "bidim-resolve": "ganho: por que o gel 2D separa mais que um SDS sozinho", "pura": "ganho: critério de pureza pela atividade específica, não solubilidade"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
+DUPLICACAO = {"sds-massa": "ganho: regra do SDS-PAGE (AnKing), não a ordem da permeação em gel da Q14", "rev-q14": "ganho: aplicação da Q14 com as quatro proteínas, não a regra geral do SDS-PAGE", "ief": "ganho: AnKing da focalização (para no pI), não a solubilidade mínima", "troca-eluicao": "ganho: o sal solta a proteína da resina de troca iônica, não tira sal da amostra", "bidim-resolve": "ganho: por que o gel 2D separa mais que um SDS sozinho", "pura": "ganho: critério de pureza pela atividade específica, não solubilidade"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq11-s1d.png": "lâmina 1: curva de solubilidade × sal (salting in e out) e agregação pelo sulfato de amônio", "bq11-s2b.png": "lâmina 2: coluna de filtração em gel, esferas porosas e grandes saindo primeiro", "bq11-s2c.png": "lâmina 2: coluna de troca iônica com esferas negativas e proteínas por carga", "bq11-s2d.png": "lâmina 2: coluna de afinidade, ligante na esfera e eluição", "bq11-s3a.png": "lâmina 3: eletroforese do soro, frações e traçado normal × patológico", "bq11-s3b.png": "lâmina 3: focalização isoelétrica, proteínas parando no seu pI ao longo do tempo", "bq11-s3d.png": "lâmina 3: SDS cobre a cadeia com carga negativa e as pequenas correm mais", "bq11-s4.png": "lâmina 4: gel 2D, focalização na fita e SDS-PAGE perpendicular"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
-ESCOPO = {"objetivo": "purificar uma proteína explorando solubilidade, tamanho, carga e afinidade; analisar por eletroforese (carga, pI, massa, 2D) e acompanhar pela atividade específica", "centrais": [["purificacao", "rev-q14", "rev-q15", "rev-q2", "propriedades", "salting-out", "gelfilt-porque", "troca-pi", "troca-ordem-sal", "ief-mutante", "variante-pi", "sds-porque", "sds-dtt", "nativa-cadeia", "bidimensional", "atividade-especifica"]], "exemplos": ["abundante", "resinas", "afinidade-ligantes", "solventes"], "outras_aulas": ["pI e carga dos aminoácidos (06 Aminoácidos, 08 Proteínas I)", "desnaturação por detergente (09 Proteínas II)", "variantes de hemoglobina (12/13)"]}
+ESCOPO = {"objetivo": "purificar uma proteína explorando solubilidade, tamanho, carga e afinidade; analisar por eletroforese (carga, pI, massa, 2D) e acompanhar pela atividade específica", "centrais": [["purificacao", "rev-q14", "rev-q15", "propriedades", "salting-out", "troca-pi", "troca-ordem-sal", "ief-mutante", "variante-pi", "sds-porque", "nativa-cadeia", "bidimensional", "atividade-especifica"]], "exemplos": ["abundante", "resinas", "afinidade-ligantes", "solventes"], "outras_aulas": ["pI e carga dos aminoácidos (06 Aminoácidos, 08 Proteínas I)", "desnaturação por detergente (09 Proteínas II)", "variantes de hemoglobina (12/13)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
 from nebli.spec_lib import _call as _ac
 _srcs = {c["src"]: c for c in CARDS if c["kind"] == "text"}
@@ -188,7 +213,7 @@ for _c in CARDS:
         REESCRITA_MOTIVOS[_c["key"]].setdefault("Text", "formatação tirada de dentro da lacuna (gate 7); texto igual")
 
 # conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
-FIMUC = {"rev-q15": [None, "A positive resin holds negative proteins, and the more negative one binds harder.<br>At pH 6 every bound protein is negative, so its pI is below 6.<br>So the pI falls from the first protein out to the last (exam P1 2020, question 15)."], "rev-q2": [None, "A pI 4 protein is negative at pH 6 and passes straight through.<br>A pI 7 protein is weakly positive and needs little salt, while pI 9 is strongly positive and holds on longest.<br>Gel filtration would order the same proteins by mass, not by charge."], "soro-albumina": [None, "Albumin runs farthest because it has the lowest pI of the serum proteins.<br>The γ globulins barely move."]}
+FIMUC = {"rev-q15": [None, "A positive resin holds negative proteins, and the more negative one binds harder.<br>At pH 6 every bound protein is negative, so its pI is below 6.<br>So the pI falls from the first protein out to the last."], "rev-q2": [None, "A pI 4 protein is negative at pH 6 and passes straight through.<br>A pI 7 protein is weakly positive and needs little salt, while pI 9 is strongly positive and holds on longest.<br>Gel filtration would order the same proteins by mass, not by charge."], "soro-albumina": [None, "Albumin runs farthest because it has the lowest pI of the serum proteins.<br>The γ globulins barely move."]}
 for _c in CARDS:
     if _c["key"] in FIMUC:
         _t, _x = FIMUC[_c["key"]]

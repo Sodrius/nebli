@@ -39,7 +39,7 @@ Depois:
 In {{c2::size-exclusion}}<u>&nbsp;chromatography</u>, large molecules will elute {{c1::first::first or last}}.
 ```
 
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
 
 Antes:
 ```html
@@ -47,7 +47,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>- <b>Larger molecules</b>&nbsp;do not fit in the pores so they&nbsp;<b>elute faster</b></div><div>-&nbsp;<i>Smaller</i>&nbsp;molecules enter the porous gel beads causing them to&nbsp;<i>elute later</i></div><br><div><br></div>
+<div>- <b>Larger molecules</b>&nbsp;do not fit in the pores so they&nbsp;<b>elute faster</b></div><div>-&nbsp;<i>Smaller</i>&nbsp;molecules enter the porous gel beads causing them to&nbsp;<i>elute later</i></div><br><div><br></div><br><br>Charge and pI do not matter here, so only the mass sets the order.<br><br><img src="bq11-s2b.png" style="width:100%;max-width:700px;height:auto">
 ```
 
 ## troca-carga — fonte 1560340506414
@@ -159,19 +159,6 @@ At the pI, the protein has a <u>neutral charge</u>, so it will no longer be attr
 Depois:
 ```html
 At the pI, the protein has a <u>neutral charge</u>, so it will no longer be attracted to the anode or the cathode and it will stop migrating.<br><div>&nbsp;</div><div></div>
-```
-
-## pequena-rapida — fonte 1560434370076
-
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
-
-Antes:
-```html
-<div><img src="37620bf8e64bf753dd00fd4c0d51fbb3.jpg"><br></div><div><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Gel_Electrophoresis_in_DNA_Fingerprinting.svg">Jennifer0328</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons&nbsp;</span></em></div><div>&nbsp;</div><div><a href="https://www.khanacademy.org/science/biology/biotech-dna-technology/dna-sequencing-pcr-electrophoresis/v/gel-electrophoresis-dna">Khan Academy Link</a></div>
-```
-Depois:
-```html
-<div><img src="37620bf8e64bf753dd00fd4c0d51fbb3.jpg"><br></div>
 ```
 
 ## poliacrilamida — fonte 1560434958406

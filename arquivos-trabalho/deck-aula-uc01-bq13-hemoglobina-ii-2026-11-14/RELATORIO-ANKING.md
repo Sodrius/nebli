@@ -69,19 +69,6 @@ Depois:
 This step does <u>NOT</u> produce ATP, thus causing <b>no net gain in ATP from glycolysis<br></b><br><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="638">
 ```
 
-## bpg-libera — fonte 1555816032943
-
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
-
-Antes:
-```html
-<div>Creates a&nbsp;<u>right&nbsp;shift</u> just like a low pH would</div><br><div><img src="1a6f16a5109071f73225497e04d9a34a.webp" width="650"><br></div><br><div>&nbsp;</div><div>2,3 BPG is an isomer of an intermediate in glycolysis (1,3-BPG) with two phosphate groups (note it's negative and when we exercise, a lot will be produced). So it can only bind to a hemoglobin without any of the four oxygen, it connects to two positive groups (remember 2,3 BPG is negative) and causes a conformational change that, when bound, causes hemoglobin to have a much lower affinity for oxygen.</div><div>&nbsp;</div><div><a href="https://www.youtube.com/watch?v=vYyIdE_BlQc" style="vertical-align: sub;">YouTube Link</a></div>
-```
-Depois:
-```html
-<div>Creates a&nbsp;<u>right&nbsp;shift</u> just like a low pH would</div><br><div><img src="1a6f16a5109071f73225497e04d9a34a.webp" width="650"><br></div><br><div>&nbsp;</div><div>2,3 BPG is an isomer of an intermediate in glycolysis (1,3-BPG) with two phosphate groups (note it's negative and when we exercise, a lot will be produced). So it can only bind to a hemoglobin without any of the four oxygen, it connects to two positive groups (remember 2,3 BPG is negative) and causes a conformational change that, when bound, causes hemoglobin to have a much lower affinity for oxygen.</div><div>&nbsp;</div><div></div>
-```
-
 ## bpg-direita — fonte 1473385107205
 
 **Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
@@ -119,30 +106,6 @@ Depois:
 <div><b>2,3-BPG</b> <u>decreases</u> the<b> affinity</b> of hemoglobin for O<sub>2</sub> by binding to hemoglobin {{c2::β}} <b>chains</b> </div>
 ```
 
-## rpe-altitude-direita — fonte 1473385135804
-
-**Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
-
-Antes:
-```html
-<div><b>High altitudes</b> <i>indirectly</i> cause the <b>O<sub>2</sub>-hemoglobin dissociation curve</b> to shift to the {{c2::<u>right</u>}}</div>
-```
-Depois:
-```html
-<div><b>High altitudes</b> <i>indirectly</i> cause the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::right}}</div>
-```
-
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
-
-Antes:
-```html
-<div>Occurs in response to increased 2,3-BPG as compensation for high altitude</div><br><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776"><br>
-```
-Depois:
-```html
-<div>Occurs in response to increased 2,3-BPG as compensation for high altitude</div><br><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776">
-```
-
 ## bpg-hipoxia — fonte 1473385132024
 
 **Extra** — afirmação errada retirada na conferência de fim de UC: acidose INIBE a BPG mutase; o resto igual
@@ -154,19 +117,6 @@ This is because hypoxic conditions will lead to acidosis which stimulates bispho
 Depois:
 ```html
 <img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775">
-```
-
-## bpg-mais-o2 — fonte 1555816149006
-
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
-
-Antes:
-```html
-<div><b>2,3-BPG causes heme to release its O<sub>2</sub></b>. If your body is low on O<sub>2</sub>, then 2,3-BPG is used to raise the O<sub>2</sub>&nbsp;levels back to normal</div><br><div><div><img src="1a6f16a5109071f73225497e04d9a34a.webp" width="775"><br></div><br><div><a style="vertical-align: sub;" href="https://www.youtube.com/watch?v=vYyIdE_BlQc">YouTube Link</a></div></div>
-```
-Depois:
-```html
-<div><b>2,3-BPG causes heme to release its O<sub>2</sub></b>. If your body is low on O<sub>2</sub>, then 2,3-BPG is used to raise the O<sub>2</sub>&nbsp;levels back to normal</div><br><div><div><img src="1a6f16a5109071f73225497e04d9a34a.webp" width="775"><br></div><br><div></div></div>
 ```
 
 ## co2-globina — fonte 1473388363119
@@ -212,32 +162,6 @@ Depois:
 <div><b>CO<sub>2</sub> </b>combines with <b>H<sub>2</sub>O </b>to form the <i>weak acid</i> <b>H<sub>2</sub>CO<sub>3</sub></b> via the enzyme {{c1::carbonic anhydrase}}</div>
 ```
 
-## rpe-haldane-desoxi — fonte 1473388366794
-
-**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
-
-Antes:
-```html
-<div>{{c1::<u>Decreased</u>}} <b>O<sub>2</sub></b> binding to hemoglobin causes {{c2::<u>increased</u>}} affinity for <b>CO<sub>2</sub> </b>and <b>H<sup>+</sup> </b>(<b>Haldane</b> <b>effect</b>)</div>
-```
-Depois:
-```html
-<div>{{c1::Decreased}} <b>O<sub>2</sub></b> binding to hemoglobin causes {{c2::increased}} affinity for <b>CO<sub>2</sub> </b>and <b>H<sup>+</sup> </b>(<b>Haldane</b> <b>effect</b>)</div>
-```
-
-## rpe-h-desoxi — fonte 1473388394383
-
-**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
-
-Antes:
-```html
-<div>The {{c2::<b>H<sup>+</sup></b>}} in <u>red blood cells</u> (from H<sub>2</sub>CO<sub>3</sub>) is <b>buffered</b> by {{c1::<b>deoxyhemoglobin</b>}}</div>
-```
-Depois:
-```html
-<div>The {{c2::H<sup>+</sup>}} in <u>red blood cells</u> (from H<sub>2</sub>CO<sub>3</sub>) is <b>buffered</b> by {{c1::deoxyhemoglobin}}</div>
-```
-
 ## haldane — fonte 1473388374224
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -251,17 +175,39 @@ Depois:
 <div>{{c1::Increased}} <b>O<sub>2</sub></b> binding to hemoglobin causes {{c2::decreased}} affinity for <b>CO<sub>2</sub> </b>({{c3::Haldane}} <b>effect</b>)</div>
 ```
 
-## rpe-frio-esquerda — fonte 1473385216220
-
-**Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
 
 Antes:
 ```html
-<div><div>A(n) <u>decrease</u> in <b>body</b> <b>temperature</b> causes the <b>O<sub>2</sub>-hemoglobin dissociation curve</b> to shift to the {{c2::<u>left</u>}}</div></div>
+- e.g., at the lungs<br><br>- The reverse is true as well; decreased binding of O<sub>2</sub> causes increased affinity for CO<sub>2</sub> (e.g., at peripheral tissues)
 ```
 Depois:
 ```html
-<div><div>A(n) <u>decrease</u> in <b>body</b> <b>temperature</b> causes the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::left}}</div></div>
+- e.g., at the lungs<br><br>- The reverse is true as well; decreased binding of O<sub>2</sub> causes increased affinity for CO<sub>2</sub> (e.g., at peripheral tissues)<br><br>Oxygenation also lowers the affinity for H+, so hemoglobin releases protons in the lungs.
+```
+
+## bqr-cloreto — fonte 1473388399336
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+The {{c2::<b>HCO<sub>3</sub><sup>-</sup></b>}} in <u>red blood cells</u> (from H<sub>2</sub>CO<sub>3</sub>) is transported into the <b>plasma</b> in <b>exchange</b> for {{c1::<b>Cl<sup>-</sup></b>}}
+```
+Depois:
+```html
+The {{c2::HCO<sub>3</sub><sup>-</sup>}} in <u>red blood cells</u> (from H<sub>2</sub>CO<sub>3</sub>) is transported into the <b>plasma</b> in <b>exchange</b> for {{c1::Cl<sup>-</sup>}}
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+- AKA "<b>chloride shift</b>" <br><br>- This ultimately results in a low Cl<sup>-</sup> content in <u>venous</u> blood, but a high Cl<sup>-</sup> content inside RBC's
+```
+Depois:
+```html
+- AKA "<b>chloride shift</b>" <br><br>- This ultimately results in a low Cl<sup>-</sup> content in <u>venous</u> blood, but a high Cl<sup>-</sup> content inside RBC's<br><br>The H+ left inside is buffered by deoxyhemoglobin.<br>In the lungs the path reverses and bicarbonate leaves as CO2.<br><br><img src="bq13-s8d.png" style="width:100%;max-width:700px;height:auto">
 ```
 
 ## hbf-a2g2 — fonte 1478834430466
@@ -288,19 +234,6 @@ Antes:
 Depois:
 ```html
 <div><b>Fetal hemoglobin</b> (HbF) has a much {{c1::higher}} binding affinity for O<sub>2</sub> than <b>adult hemoglobin</b> (HbA)</div>
-```
-
-## rpe-hbf-esquerda — fonte 1473385231162
-
-**Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
-
-Antes:
-```html
-A(n) {{c1::<u>increase</u>::increase or decrease}} in <b>hemoglobin F</b> causes the <b>O<sub>2</sub>-hemoglobin dissociation curve</b> to shift to the {{c2::<u>left</u>}}
-```
-Depois:
-```html
-A(n) {{c1::increase::increase or decrease}} in <b>hemoglobin F</b> causes the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::left}}
 ```
 
 ## hbf-bpg — fonte 1473375660370
@@ -361,7 +294,7 @@ Antes:
 ```
 Depois:
 ```html
-- e.g., deoxygenation, high altitude, acidosis, infection; dehydration does as well; these are conditions that favor <b>oxygen unloading</b><br><br><div>- The taut form exposes a hydrophobic patch, causing HbS molecules to aggregate (polymerize) and form long-chain polymers</div><br><div>- Formation of long-chain polymers of HbS precipitates and causes sickling</div><br><div> </div><div><img src="1abbdf074f661edffc33db74776caefb.jpg" alt="File:Sickle cell anemia smear.jpg"></div><img src="82a25df46bf59fc8911e61782e7a85b6.webp" width="805"><em style="font-size: 10pt; text-align: center;"><br></em></div><br><div><img src="aee103139885b48f1dfc6cc6571a4dc9.webp" width="636"></div>
+<div>- The taut form exposes a hydrophobic patch, causing HbS molecules to aggregate (polymerize) and form long-chain polymers</div><br><div>- Formation of long-chain polymers of HbS precipitates and causes sickling</div><br><div> </div><div></div><div><em style="font-size: 10pt; text-align: center;"><br></em></div><div><img src="82a25df46bf59fc8911e61782e7a85b6.webp" width="805"><em style="font-size: 10pt; text-align: center;"><br></em></div><br><div><img src="aee103139885b48f1dfc6cc6571a4dc9.webp" width="636"></div>
 ```
 
 ## sh-1794629474284 — fonte 1478915921340

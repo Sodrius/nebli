@@ -2,30 +2,6 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
-## rc-semelhante — fonte 1472426609949
-
-Sem alteração nos campos de conteúdo.
-
-## ic-semelhante — fonte 1472426614133
-
-Sem alteração nos campos de conteúdo.
-
-## rc-supera — fonte 1472426619514
-
-Sem alteração nos campos de conteúdo.
-
-## ic-supera — fonte 1472426621969
-
-Sem alteração nos campos de conteúdo.
-
-## rc-sitio — fonte 1472426626716
-
-Sem alteração nos campos de conteúdo.
-
-## ic-sitio — fonte 1472426629660
-
-Sem alteração nos campos de conteúdo.
-
 ## comp-vmax — fonte 1472426576894
 
 **Text** — formatação retirada de dentro da lacuna e lacuna longa encurtada para o termo; conteúdo igual
@@ -73,18 +49,6 @@ Depois:
 ```html
 <img src="b9b0d69a2fa2ea0d0d8efdc3f9cb251a.webp" style="width:100%;max-width:700px;height:auto"> <br><br><img src="c5f7510919d6ed56a5e37d7e87d1ded9.webp" style="width:100%;max-width:700px;height:auto"><br><br><img src="49c7d1c48ce9f69932aea49da20451d7.jpg" style="width:100%;max-width:700px;height:auto"><br><img src="53d0ee7f9df3ca4375e7b1fe95004d57.jpg" style="width:100%;max-width:700px;height:auto">
 ```
-
-## nc-semelhante — fonte 1472426616871
-
-Sem alteração nos campos de conteúdo.
-
-## nc-supera — fonte 1472426624361
-
-Sem alteração nos campos de conteúdo.
-
-## nc-sitio — fonte 1472426631686
-
-Sem alteração nos campos de conteúdo.
 
 ## sh-1794621334313 — fonte 1472426549510
 
@@ -184,10 +148,6 @@ Depois:
 ```html
 Zymogens protect the pancreas from digesting itself
 ```
-
-## sh-1791000307427 — fonte 1482115490061
-
-Sem alteração nos campos de conteúdo.
 
 ## sh-1794500225735 — fonte 1482115492876
 

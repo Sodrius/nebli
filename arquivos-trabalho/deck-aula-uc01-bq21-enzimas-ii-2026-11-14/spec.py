@@ -202,6 +202,33 @@ for _k, _nid in (('comp-vmax', 1472426576894), ('ncomp-vmax', 1472426585896)):
     _cr2 = _re.compile(r"(?:\s*<br\s*/?>\s*)*<(em|i|span)\b[^>]*>(?:(?!</\1>)[\s\S])*?(?:Wikimedia Commons|Public domain|CC BY)(?:(?!</\1>)[\s\S])*?</\1>", _re.I)
     _x = _re.sub(r"(?:\s*<br\s*/?>\s*)+$", "", _cr2.sub("", _cr.sub("", _x))).strip()
     next(c for c in CARDS if c["key"] == _k)["extra"] = _re.sub(r'\swidth="\d+"', ' style="width:100%;max-width:700px;height:auto"', _x)
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/aplicado-bq21.json): chaves bqr-
+BQR_YESNO = {"rc-semelhante", "ic-semelhante", "nc-semelhante", "rc-supera", "ic-supera", "nc-supera", "rc-sitio", "ic-sitio", "nc-sitio"}
+BQR_RETIRAR = BQR_YESNO | {"irreversivel", "tab-comp", "tab-ncomp", "nao-comp-puro", "cooperativa", "fosforilacao", "zimogenio-mcat",
+                           "sh-1791647344393", "sh-1791000307427"}  # sh: só sai a associação (nota de outra aula, não se suspende); motivos em retirado-motivos.json
+_it = {c["key"]: c.get("itens", []) for c in CARDS}
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+RPE_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+CARDS += [
+ au('bqr-inibidores-sitio', ORGD('<b>Reversible inhibitors</b> by where they bind:<br><br>- free enzyme at the active site, displaced by more substrate: {{c1::competitive}}<br>- only the enzyme-substrate complex: {{c1::uncompetitive}}<br>- free enzyme and complex equally, away from the active site: {{c1::noncompetitive}}<br>- free enzyme and complex unequally, away from the active site: {{c1::mixed}}'), 'V-pilar', A_, 'os quatro reversíveis pelo local de ligação', 19, "lâminas 10, 14, 15, 17 e 19; lâmina 4 da turma; resumo de veterano P2 (Aula 9, §3); Lehninger 6.3",
+    extra='Only the competitive inhibitor resembles the substrate, and only it is overcome by raising [S].<br>Irreversible inhibitors bind covalently and are not removed by dialysis.',
+    itens=list(dict.fromkeys(['L10', 'L14', 'L15', 'L17', 'L19'] + [i for k in sorted(BQR_YESNO) for i in _it[k]])), lacuna=RPE_, organizador=True),
+]
+for _c in CARDS:
+    if _c["key"] == "irrev-alvos":
+        _c["text"] = ORG('<b>Irreversible inhibitors</b> and the enzyme each one blocks:<br><br>- organophosphate DFP: {{c1::acetylcholinesterase}}<br>- aspirin, by acetylation: {{c1::cyclooxygenase}}<br>- penicillin, by acylation: bacterial {{c1::transpeptidase}}')
+        _c["extra"] = 'Each one binds covalently, so activity returns only when new enzyme is made.<br>The lecture also lists cyanide as irreversible, but it binds the heme iron of cytochrome oxidase tightly and reversibly.'
+    if _c["key"] == "k05":
+        _c["extra"] = _c["extra"].replace("The sigmoid shape reflects cooperation between subunits.", "The sigmoid shape reflects cooperation between subunits.<br>A Hill coefficient above 1 measures this positive cooperativity.")
+    if _c["key"] == "metanol":
+        _c["extra"] += "<br>Formaldehyde is the toxic product, so competition keeps methanol unchanged long enough to be excreted."
+    if _c["key"] == "zimogenio":
+        _c["extra"] += "<br>Because cleavage cannot be undone, active proteases are switched off by inhibitor proteins, such as pancreatic trypsin inhibitor."
+for _g in ESCOPO["centrais"]:
+    _g[:] = [k for k in _g if k not in BQR_RETIRAR]
+ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-inibidores-sitio"])
+
 finalizar(CARDS, HERE, BUSCA)
 for _c in CARDS:
     for _n in _c.get('uncloze', []):

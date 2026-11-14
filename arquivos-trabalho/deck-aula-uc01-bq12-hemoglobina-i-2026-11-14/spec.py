@@ -35,7 +35,6 @@ EXCLUIDOS = [
  (1555818537486, "Mb hiperbólica com um heme (MCAT): o porquê entra pelo autoral comunicacao"),
  (1555817822853, "P50 (MCAT): lacuna longa; entra pelo autoral p50"),
  (1473384994044, "Mb não é sigmoide (AnKing): resposta longa; entra pelo autoral comunicacao"),
- (1473384976677, "P50 (AnKing): excesso de negrito no texto; o P50 entra pelo autoral p50"),
  (1473385257949, "CO desloca a curva à esquerda (AnKing): excesso de negrito; a relação entra pelos cards co-subunidades e co-paradoxo"),
  (1478834033818, "heme = ferro + protoporfirina (AnKing 5-LowYield): repete o AnKing 1473375500147"),
  (1473375621493, "parâmetros da metemoglobinemia (AnKing): clínica (F-09)"),
@@ -167,6 +166,34 @@ for _c in CARDS:
         _c['extra'] = _v
         if _org: _c['organizador'] = True
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/aplicado-bq12.json): chaves bqr-
+BQR_RETIRAR = {"p50", "mb-um-heme", "relaxed-alta", "relaxed-pulmao", "rpe-co-entrega", "rev-hill-mm", "sh-1794628718842"}  # sh-1794628718842: nota retirada na 08 (aplicador bq04–09); só sai a associação  # motivos em retirado-motivos.json
+_it = {c["key"]: c.get("itens", []) for c in CARDS}
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+RPE_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+CARDS += [
+ ak('bqr-p50', 1473384976677, 'A-aula', A_, 'P50', 3, "lâmina 3; compilado 2023 Q7", itens=_it["p50"],
+    extra_add="It is the gas version of Kd, so a lower P50 means higher affinity.<br>Myoglobin has a P50 of only about 0.26 kPa (about 2 mmHg)."),
+ au('bqr-coop-passos', ORGD('<b>Cooperativity in hemoglobin</b>: how one bound O2 raises the affinity of the other hemes, in order:<br><br>- the iron moves into the {{c1::heme plane}}<br>- it pulls the {{c1::proximal histidine}} and its helix<br>- ion pairs at the {{c1::α1β2}} contact break<br>- the other subunits shift to the {{c1::relaxed}} state'), 'A-aula', A_, 'a cadeia da cooperatividade em ordem', 5, "lâmina 5; resumo de veterano (Aula 7); Marzzoco cap. 3; compilado 2023 Q4",
+    extra='Myoglobin has no subunit contact to pass the signal, so its curve stays hyperbolic.', itens=list(dict.fromkeys(_it["fe-plano"] + ['L5b'])), lacuna=RPE_, organizador=True,
+    duplicacao_ok='ganho: o quadro junta em ordem os passos que fe-plano, histidinas, dimeros e quarta-ligacao ensinam soltos'),
+]
+for _c in CARDS:
+    if _c["key"] == "hill":
+        _c["itens"] = list(dict.fromkeys(_c["itens"] + _it["rev-hill-mm"]))
+    if _c["key"] == "taut-baixa":
+        _c["extra_add"] = "The relaxed state binds O2 about 300 times more tightly."
+    if _c["key"] == "prostetico":
+        _c["extra"] = _c["extra"].replace("Only the holoprotein can bind O2.<br>", "Only the holoprotein can bind O2.<br>So hemoglobin is a conjugated protein, and a metalloprotein because heme holds Fe2+.<br>")
+    if _c["key"] == "co-paradoxo":
+        _c["extra"] += "<br>The curve of the remaining hemoglobin therefore shifts to the left."
+    if _c["key"] == "quarta-ligacao":
+        _c["extra"] = _c["extra"].replace("By the last one, the molecule is already in the relaxed state.", "By the last one, the molecule is already in the relaxed state.<br>The fourth O2 binds about 300 times more readily than the first.")
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original"} for k in ("bqr-p50", "taut-baixa")})
+next(c for c in CARDS if c["key"] == "bqr-p50")["text"] = 'The {{c1::P<sub>50</sub>}} of the <u>oxygen-Hb dissociation curve</u> is the <b>Po<sub>2</sub></b> at which hemoglobin is 50% saturated'
+REESCRITA_MOTIVOS["bqr-p50"]["Text"] = "negrito tirado de volta da lacuna e da frase inteira, deixado só em Po2 (gate 7, MODELOS C1); texto igual"
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -207,7 +234,7 @@ for _n in _ac("notesInfo", notes=[1473375503319, 1473375506777]):
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = "lacuna encurtada para o nome (ferrous/ferric), com o íon entre parênteses fora dela (gate 7); conteúdo igual"
 
 # conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
-FIMUC = {"rev-interfaces": [None, "Hydrogen bonds and ion pairs also help.<br>Contacts between different chains, such as α with β, are far more numerous than between like chains."], "theta": [None, "θ, the fraction of sites occupied, equals [L] / ([L] + Kd), a hyperbola that approaches 1.<br>For 90% of the sites to be full, [L] must be nine times the Kd.<br><br><img src=\"bq12-s3c.png\" style=\"width:100%;max-width:700px;height:auto\">"], "p50": [None, "The fraction of sites occupied is θ = pO2 / (pO2 + P50).<br>A lower P50 means higher affinity, and myoglobin has a P50 of only about 0.26 kPa."], "mb-transportador": [None, "Between the lungs and exercising muscle, hemoglobin can deliver about two thirds of the O2 it carries, and myoglobin only about 7%.<br>So myoglobin stores O2 in muscle instead.<br><br><img src=\"bq12-s3d.png\" style=\"width:100%;max-width:700px;height:auto\">"]}
+FIMUC = {"rev-interfaces": [None, "Hydrogen bonds and ion pairs also help.<br>Contacts between different chains, such as α with β, are far more numerous than between like chains."], "theta": [None, "θ, the fraction of sites occupied, equals [L] / ([L] + Kd), a hyperbola that approaches 1.<br>For 90% of the sites to be full, [L] must be nine times the Kd.<br><br><img src=\"bq12-s3c.png\" style=\"width:100%;max-width:700px;height:auto\">"], "p50": [None, "The fraction of sites occupied is θ = pO2 / (pO2 + P50).<br>A lower P50 means higher affinity, and myoglobin has a P50 of only about 0.26 kPa."], "mb-transportador": [None, "From the lungs (100 torr) to an active tissue (20 torr), hemoglobin delivers about two thirds of its O2 and myoglobin only about 7%.<br>At rest, tissue pO2 is higher and hemoglobin releases about one third.<br>So myoglobin stores O2 in muscle instead.<br><br><img src=\"bq12-s3d.png\" style=\"width:100%;max-width:700px;height:auto\">"]}
 for _c in CARDS:
     if _c["key"] in FIMUC:
         _t, _x = FIMUC[_c["key"]]

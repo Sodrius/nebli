@@ -28,19 +28,6 @@ Depois:
 <div><div>Most <b>adult</b> <b>hemoglobin</b> is composed of 2 {{c1::α}} and 2 {{c1::β}} subunits; known as {{c2::HbA}}</div></div>
 ```
 
-## mb-um-heme — fonte 1558621775129
-
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
-
-Antes:
-```html
-<div>Myoglobin (in blue) and heme<br><img src="df3a005aeb442b6860ec5658db8d8eb8.jpg"><br><span style="font-size: 10pt;"><i>Photo credit:&nbsp;<a href="https://commons.wikimedia.org/wiki/File:Myoglobin_and_heme.png">Thomas Splettstoesser</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</i></span></div>
-```
-Depois:
-```html
-<div>Myoglobin (in blue) and heme<br><img src="df3a005aeb442b6860ec5658db8d8eb8.jpg">
-```
-
 ## mb-um-o2 — fonte 1473384972708
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -178,6 +165,30 @@ Depois:
 <div><div>This&nbsp;means it can <b>bind more securely to the oxygen</b>&nbsp;compared to hemoglobin.</div></div><br><div><div><img src="3ca7cda87a827b0e2bcbad284fe24f89.webp" width="776"><br></div><br><div></div></div>
 ```
 
+## bqr-p50 — fonte 1473384976677
+
+**Text** — negrito tirado de volta da lacuna e da frase inteira, deixado só em Po2 (gate 7, MODELOS C1); texto igual
+
+Antes:
+```html
+<div><div>The <b>{{c1::P<sub>50</sub>}} </b>of the <u>oxygen-Hb dissociation curve</u> is the <b>Po<sub>2</sub> at which hemoglobin is 50% saturated</b> </div></div>
+```
+Depois:
+```html
+The {{c1::P<sub>50</sub>}} of the <u>oxygen-Hb dissociation curve</u> is the <b>Po<sub>2</sub></b> at which hemoglobin is 50% saturated
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+<div>Thus factors that shift the oxygen hemoglobin curve to the right (Hb affinity for O<sub>2</sub> decreases) necessarily increases the P<sub>50</sub> (higher Po<sub>2</sub> required to maintain 50% saturation)</div><br><div><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776"><br></div>
+```
+Depois:
+```html
+<div>Thus factors that shift the oxygen hemoglobin curve to the right (Hb affinity for O<sub>2</sub> decreases) necessarily increases the P<sub>50</sub> (higher Po<sub>2</sub> required to maintain 50% saturation)</div><br><div><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776"><br></div><br><br>It is the gas version of Kd, so a lower P50 means higher affinity.<br>Myoglobin has a P50 of only about 0.26 kPa (about 2 mmHg).
+```
+
 ## taut-relaxed — fonte 1473375666330
 
 Sem alteração nos campos de conteúdo.
@@ -195,35 +206,20 @@ Depois:
 The {{c2::taut}} form of hemoglobin has a(n) {{c1::low}} affinity for O<sub>2</sub>
 ```
 
-## relaxed-alta — fonte 1473375678641
-
-**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
 
 Antes:
 ```html
-The {{c2::<b>relaxed</b>}} form of hemoglobin has a(n) {{c1::<u>high</u>}} affinity for O<sub>2</sub>
+Promotes release / unloading of O<sub>2</sub>
 ```
 Depois:
 ```html
-The {{c2::relaxed}} form of hemoglobin has a(n) {{c1::high}} affinity for O<sub>2</sub>
+Promotes release / unloading of O<sub>2</sub><br><br>The relaxed state binds O2 about 300 times more tightly.
 ```
 
 ## taut-tecidos — fonte 1473375704144
 
 Sem alteração nos campos de conteúdo.
-
-## relaxed-pulmao — fonte 1473375731135
-
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
-
-Antes:
-```html
-<span style="font-weight: bolder;"><u>T</u></span>aut in <span style="font-weight: bolder;"><u>T</u></span>issues, <span style="font-weight: bolder;"><u>R</u></span>elaxed in <u><span style="font-weight: bolder;">R</span></u>espiratory (lungs)<br><br>
-```
-Depois:
-```html
-<span style="font-weight: bolder;"><u>T</u></span>aut in <span style="font-weight: bolder;"><u>T</u></span>issues, <span style="font-weight: bolder;"><u>R</u></span>elaxed in <u><span style="font-weight: bolder;">R</span></u>espiratory (lungs)
-```
 
 ## sigmoide-hiperbole — fonte 1558623792338
 
@@ -266,30 +262,6 @@ Antes:
 Depois:
 ```html
 <div>BPG works by binding in the space <b>between</b> <b>the subunits in hemoglobin</b>. Myoglobin has just ONE monomer, so BPG does not affect it.</div><br><img src="3ca7cda87a827b0e2bcbad284fe24f89.webp" width="776"><br><br><div><br></div>
-```
-
-## rpe-co-entrega — fonte 1473385273967
-
-**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
-
-Antes:
-```html
-<div><b>Carboxyhemoglobin</b> causes {{c2::<u>decreased</u>}} <b>unloading</b> of O<sub>2</sub> at tissues</div>
-```
-Depois:
-```html
-<div><b>Carboxyhemoglobin</b> causes {{c2::decreased}} <b>unloading</b> of O<sub>2</sub> at tissues</div>
-```
-
-**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
-
-Antes:
-```html
-<div>- i.e., increased O<sub>2</sub> affinity</div><br><div>- In carbon monoxide poisoning, the Hb saturation by O<sub>2</sub> (%) of carbon monoxide is capped at 50%, while normal oxygen Hb saturation approaches 100%<br></div>
-```
-Depois:
-```html
-<div>- i.e., increased O<sub>2</sub> affinity</div>
 ```
 
 ## rpe-co-capacidade — fonte 1473385280374

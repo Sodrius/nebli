@@ -127,7 +127,16 @@ If <b>ΔG</b> for a reaction is {{c1::greater}} than zero, <b>energy must be add
 
 ## baixa-ea — fonte 1472426485090
 
-Sem alteração nos campos de conteúdo.
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+This does not affect ΔG
+```
+Depois:
+```html
+This does not affect ΔG<br><br>A catalyst opens a new path, as when H+ binds the oxygen of an ester and makes its carbon easier for water to attack.
+```
 
 ## primeira-ordem — fonte 1472426521266
 
@@ -142,9 +151,57 @@ Depois:
 In {{c1::first}} <b>order kinetics</b>, the <u>rate of reaction</u> is directly proportional to the substrate (drug) concentration
 ```
 
+## bqr-ordem-zero — fonte 1472426529103
+
+**Text** — formatação (negrito) retirada de dentro da lacuna; conteúdo igual
+
+Antes:
+```html
+<div><div>In {{c1::<b>zero</b>}}<b> order kinetics</b>, the <u>rate of reaction</u> is constant </div></div>
+```
+Depois:
+```html
+In {{c1::zero}} <b>order kinetics</b>, the <u>rate of reaction</u> is constant
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+<div>i.e. the amount of enzyme is the limiting reagent (saturation)  </div><br><div>In <b>first</b><b> order kinetics</b>, the <u>rate of reaction</u> is directly proportional to the substrate (drug) concentration<br></div>
+```
+Depois:
+```html
+<div>i.e. the amount of enzyme is the limiting reagent (saturation)  </div><br><div>In <b>first</b><b> order kinetics</b>, the <u>rate of reaction</u> is directly proportional to the substrate (drug) concentration<br></div><br><br>For a Michaelis-Menten enzyme this holds when [S] is far above Km.
+```
+
 ## vmax-enzima — fonte 1472426513341
 
 Sem alteração nos campos de conteúdo.
+
+## bqr-mais-enzima — fonte 1472426537468
+
+**Text** — 'doubles' tirado da frente (resposta visível, gate 7): 'amount of enzyme doubles' virou 'rises twofold'; conteúdo igual
+
+Antes:
+```html
+<div><div>If the <b>amount of enzyme doubles</b>, the V<sub>max</sub> {{c1::doubles}}, while K<sub>m</sub> {{c1::remains constant}}</div></div>
+```
+Depois:
+```html
+If the <b>amount of enzyme</b> rises twofold, V<sub>max</sub> {{c1::doubles}}, while K<sub>m</sub> {{c1::remains constant}}
+```
+
+**Extra** — revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original
+
+Antes:
+```html
+<img src="caa30be6e81384f2dbcbfc23e338d1c0.webp" width="778"><br><br><img src="b9b0d69a2fa2ea0d0d8efdc3f9cb251a.webp" width="899"> <br><br><img src="c5f7510919d6ed56a5e37d7e87d1ded9.webp" width="785">
+```
+Depois:
+```html
+<img src="caa30be6e81384f2dbcbfc23e338d1c0.webp" width="778"><br><br><img src="b9b0d69a2fa2ea0d0d8efdc3f9cb251a.webp" width="899"> <br><br><img src="c5f7510919d6ed56a5e37d7e87d1ded9.webp" width="785"><br><br>So fourfold more penicillinase gives four times the Vmax with the same Km.<br>Half of a larger Vmax still falls at the same substrate concentration, which is Km.
+```
 
 ## km-def — fonte 1472426494725
 
@@ -188,19 +245,6 @@ Depois:
 ## adh-ordem-zero — fonte 1474254039590
 
 Sem alteração nos campos de conteúdo.
-
-## lb-x — fonte 1472426541101
-
-**Text** — a resposta era a letra solta X/Y; a lacuna passou para o valor do intercepto (mesmo fato)
-
-Antes:
-```html
-<div>The {{c1::<b>X</b>}}<b>-intercept</b> of a <u>Lineweaver-Burk plot</u> represents \(\dfrac{1}{-K_m}\)</div>
-```
-Depois:
-```html
-The <b>x-intercept</b> of a <u>Lineweaver-Burk plot</u> represents {{c1::−1/Km}}
-```
 
 ## lb-y — fonte 1472426549510
 

@@ -2,10 +2,6 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
-## ak-trealose — fonte 1482115437677
-
-Sem alteração nos campos de conteúdo.
-
 ## ak-o-glicosilacao — fonte 1468180496024
 
 **Text** — formatação tirada de dentro das lacunas, lacuna encurtada para até 3 palavras e figura fluida (MODELOS B3 e C1); sentido igual

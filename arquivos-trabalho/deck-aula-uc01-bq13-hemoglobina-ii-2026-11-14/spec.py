@@ -28,7 +28,6 @@ EXCLUIDOS = [
  (1473375657305, "por que HbF precisa de mais afinidade (AnKing): lacuna longa; entra pelo verso de hbf-serina"),
  (1473388346421, "maior parte do CO2 como bicarbonato (AnKing): lacuna longa; entra pelo organizador co2-formas"),
  (1715807805615, "o que desloca a curva à esquerda (MCAT): enumeração de 4 fatores numa frase; os fatores entram um a um pelo AnKing e no organizador desloca"),
- (1715807990149, "o que desloca a curva à direita (MCAT): enumeração; idem"),
  (1478915969327, "três condições que precipitam a falcização (AnKing): clínica (F-09)"),
  (1478915948370, "doença falciforme > 90% HbS (AnKing): clínica e genética de doença"),
  (1478916072876, "traço falciforme < 50% HbS (AnKing): clínica"),
@@ -150,6 +149,26 @@ for _c in CARDS:
         _c['extra'] = _v
         if _org: _c['organizador'] = True
 
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/aplicado-bq13.json): chaves bqr-
+BQR_RETIRAR = {"cloreto", "bpg-libera", "rpe-altitude-direita", "bpg-mais-o2", "rev-estocado", "rpe-haldane-desoxi", "rpe-h-desoxi",
+               "rpe-frio-esquerda", "rev-tampao-bohr", "rpe-hbf-esquerda"}  # motivos em retirado-motivos.json
+_it = {c["key"]: c.get("itens", []) for c in CARDS}
+_orfaos = [i for k in BQR_RETIRAR for i in _it.get(k, [])]
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+CARDS += [
+ ak('bqr-cloreto', 1473388399336, 'A-aula', A_, 'troca HCO3-/Cl- (chloride shift)', 8, "lâmina 8; compilado 2023 q.3", itens=_it["cloreto"],
+    extra_add="The H+ left inside is buffered by deoxyhemoglobin.<br>In the lungs the path reverses and bicarbonate leaves as CO2.<br><br>" + IMG('8d')),
+ ak('bqr-desvio-direita', 1715807990149, 'A-aula', A_, 'os quatro fatores do desvio à direita', 8, "lâminas 6-8; P1 2020 q.17; P1 2024 q.14", origin='AnKing-MCAT',
+    itens=list(dict.fromkeys(_it["rpe-frio-esquerda"] + _it["rpe-altitude-direita"])), extra_add="All four mark a working tissue, where O2 must be released.",
+    duplicacao_ok="ganho: os quatro fatores do desvio numa frente (quadro), não um fator por card"),
+]
+_vivos = {i for c in CARDS for i in c.get("itens", [])}
+print("BQR itens sem card depois da retirada:", [i for i in dict.fromkeys(_orfaos) if i not in _vivos])
+for _c in CARDS:
+    if _c["key"] == "haldane":
+        _c["extra_add"] = "Oxygenation also lowers the affinity for H+, so hemoglobin releases protons in the lungs."
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original"} for k in ("bqr-cloreto", "bqr-desvio-direita", "haldane")})
+
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de verso)
@@ -158,6 +177,7 @@ for c in CARDS:
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
 DUPLICACAO = {"rpe-hbf-esquerda": "ganho: HbF desloca a curva, não o pH", "altitude": "ganho: BPG sobe na altitude e devolve a entrega, não a origem do BPG", "rev-estocado": "ganho: sangue estocado perde BPG, não a origem do BPG", "rev-providence": "ganho: variante que liga menos BPG", "rev-tampao-bohr": "ganho: Bohr e tampão são o mesmo mecanismo da His146", "temp-direita": "ganho: o calor desloca a curva, não o BPG"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
+    if _k in BQR_RETIRAR: continue
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq13-s6b.png": "lâmina 6: curvas em pH 7,2, 7,4 e 7,6 e a pergunta se H+ e O2 competem", "bq13-s6c.png": "lâmina 6: interações iônicas (His HC3, Asp FG1, Lys C5) que estabilizam T", "bq13-s7a.png": "lâmina 7: BPG na cavidade entre as β em T, que fecha em R", "bq13-s7b.png": "lâmina 7: curvas com BPG 0, 5 e 8 mM", "bq13-s7d.png": "lâmina 7: CO2 vira carbamato no amino terminal, nova carga negativa", "bq13-s8a.png": "lâmina 8: curvas a 37 e 41 graus", "bq13-s8b.png": "lâmina 8: pulmão × tecido, troca de O2 e H+ pela Hb", "bq13-s8c.png": "lâmina 8: His146 em T e R, pKa 8,0 × 6,5", "bq13-s8d.png": "lâmina 8: hemácia nos tecidos e no pulmão, anidrase carbônica e troca HCO3-/Cl-"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
@@ -214,3 +234,12 @@ for _c in CARDS:
                 _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
             _c["extra"] = _novo
             REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]
+
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01): Extras e escopo depois das correções acima
+for _c in CARDS:
+    if _c["key"] == "variantes":
+        _c["extra"] += "<br>Hb Philly breaks a hydrogen bond at the α1β1 contact and tends to fall apart into dimers."
+    if _c["key"] == "co2-formas":
+        _c["extra"] = _c["extra"].replace("The slide gives about 13% bound to hemoglobin.", "About 13% travels bound to hemoglobin.")
+for _g in ESCOPO["centrais"]:
+    _g[:] = [k for k in _g if k not in BQR_RETIRAR]

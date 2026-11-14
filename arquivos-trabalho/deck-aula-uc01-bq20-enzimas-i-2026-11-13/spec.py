@@ -30,7 +30,7 @@ LAC_ = ("busquei em AnKing e AnKing-MCAT (palavra: enzyme, Michaelis, Vmax, acti
         "mais 19 consultas por significado em todos os acervos com notas NEBLI vivas (busca/semantica.jsonl); nenhum card cobra esta relação do item")
 EXCLUIDOS = [(1472426576894, "inibição competitiva: aula 21 Enzimas II"), (1472426585896, "inibição: aula 21"), (1472426600174, "inibição: aula 21"),
              (1472426609949, "inibição: aula 21"), (1472426633744, "cinética alostérica sigmoide: aula 21 (regulação)"), (1554090838792, "inibição: aula 21"),
-             (1554091909204, "inibição: aula 21"), (1554092060280, "Lineweaver-Burk: o AnKing 1472426541101/1472426549510 cobre com uma lacuna por card"),
+             (1554091909204, "inibição: aula 21"),
              (1554088813742, "Km: AnKing 1472426494725 já cobre (mesma resposta)"), (1554089291465, "equação inteira na lacuna (MODELOS-AUTORAL: relação na frente, nunca a equação inteira)"), (1554090318485, "ajuste induzido: autoral com a figura da hexoquinase da lâmina 25 (mesma resposta)"),
              (1554077571849, "grupo prostético de proteína conjugada em geral; autoral holo-apo traz a definição da lâmina 15"), (1747086441094, "estado de transição: autoral ea-def tem a mesma resposta com a definição da lâmina 22"),
              (1468090084627, "peptidil transferase: aula de tradução (Biologia Molecular 23)"),
@@ -210,6 +210,51 @@ CARDS = [
     extra='Defined conditions means fixed pH, temperature and substrate in excess.', itens=['L61', 'F44-4'], lacuna=LAC_), au('atividade-especifica', '<b>Specific activity</b> is the number of enzyme units per {{c1::mg of protein}}, so it rises as the enzyme is purified', 'A-aula', A_, 'atividade específica', 61, "lâmina 61",
     extra='One unit forms 1 µmol of product per minute under defined conditions.', itens=['L61'], lacuna=LAC_),
 ]
+
+# Revisão da Bioquímica UC01 (F-20261114-CLAUDE-01; revisao-bioquimica-uc01-2026-11-14/aplicado-bq20.json): chaves bqr-
+BQR_RETIRAR = {"mais-enzima", "lb-inclinacao", "lb-x", "km-pequeno", "constante-velocidade", "ida-volta"}  # motivos em retirado-motivos.json
+_it = {c["key"]: c.get("itens", []) for c in CARDS}
+CARDS[:] = [c for c in CARDS if c["key"] not in BQR_RETIRAR]
+RPE_ = "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): " + LAC_
+ORGD = lambda x: '<div data-nebli-organizacao="true">' + x + '</div>'
+CARDS += [
+ au('bqr-enzima-muda', ORGD('What an <b>enzyme</b> does to the reaction it catalyzes:<br><br>- <u>changes</u>: transition-state energy, activation energy and the {{c1::rate constant}}<br>- <u>does not change</u>: ΔG, reversibility and the {{c1::equilibrium constant}}'), 'V-pilar', A_, 'o que a enzima muda e o que não muda', 23, "prova: P2 2024 q6; compilado 2023 q9; P1 2021 6d; P2 turma 113",
+    extra='The barrier drops equally in both directions, so forward and reverse rates rise together and equilibrium is reached sooner, not moved.<br>The free energies of S and P stay the same.<br>In a pathway, the step with the highest activation energy is rate-limiting.<br><br>' + IMG('bq20-energia-catalise.png'),
+    itens=list(dict.fromkeys(_it["constante-velocidade"] + _it["ida-volta"] + ['L23'])), lacuna=RPE_, organizador=True),
+ au('bqr-parametros-mm', ORGD('<b>Michaelis-Menten parameters</b>:<br><br>- substrate concentration giving half the maximal rate, low if affinity is high: {{c1::Km}}<br>- maximal rate, reached when all enzyme is bound to substrate: {{c1::Vmax}}<br>- molecules converted per active site per second: {{c1::kcat}}<br>- turnover and affinity together, the catalytic efficiency: {{c1::kcat/Km}}'), 'A-aula', A_, 'Km, Vmax, kcat e kcat/Km lado a lado', 57, "lâminas 55-57; resumo de veterano P2 (Aula 8, §11)",
+    extra='kcat = Vmax/[Et], so it is a constant of the enzyme, while Vmax rises with the amount of enzyme.<br>A high kcat/Km means fast turnover (high kcat) and tight binding (low Km).',
+    itens=['L55', 'L57', 'F45-2'], lacuna=RPE_, organizador=True, duplicacao_ok='ganho: as quatro grandezas lado a lado (resumo de veterano), que km-def, vmax-k2, kcat e eficiencia ensinam soltas'),
+ au('bqr-classes-ec', ORGD('<b>Enzyme classes</b> by the first digit of the Enzyme Commission (EC) number:<br><br>1 · electron transfer: {{c1::oxidoreductases}}<br>2 · group transfer: {{c1::transferases}}<br>3 · bond cleavage by water: {{c1::hydrolases}}<br>4 · cleavage without water or redox, leaving a double bond: {{c1::lyases}}<br>5 · rearrangement within one molecule: {{c1::isomerases}}<br>6 · joining two molecules, paid by ATP: {{c1::ligases}}'), 'A-aula', A_, 'as seis classes pela ordem do número EC', 7, "lâminas 7-8",
+    extra='Carboxypeptidase A is EC 3.4.17.1, a hydrolase, and hexokinase is EC 2.7.1.1, a transferase.',
+    itens=['L7', 'L8'], lacuna=RPE_, organizador=True, duplicacao_ok='ganho: a ordem 1–6 do número EC, que os seis cards MCAT de cada classe não dão'),
+ ak('bqr-mais-enzima', 1472426537468, 'A-aula', A_, 'mais enzima: Vmax sobe, Km igual', 52, "prova: Exercícios II penicilinase d; dúvida da aula", itens=_it["mais-enzima"],
+    extra_add="So fourfold more penicillinase gives four times the Vmax with the same Km.<br>Half of a larger Vmax still falls at the same substrate concentration, which is Km."),
+ ak('bqr-lb-grafico', 1554092060280, 'V-pilar', A_, 'interceptos e inclinação do duplo-recíproco', 59, "lâminas 58-59; lista ENZIMAS", origin="AnKing-MCAT",
+    itens=list(dict.fromkeys(_it["lb-inclinacao"] + _it["lb-x"])), extra_add="1/v0 = (Km/Vmax)(1/[S]) + 1/Vmax, so the straight line gives Km and Vmax more precisely than the hyperbola."),
+ ak('bqr-ordem-zero', 1472426529103, 'A-aula', A_, 'ordem zero na saturação', 47, "lâmina 47; resumo de veterano P2 (Aula 8, §8)", itens=['L47', 'F44-3'],
+    text='In {{c1::zero}} <b>order kinetics</b>, the <u>rate of reaction</u> is constant', extra_add="For a Michaelis-Menten enzyme this holds when [S] is far above Km."),
+]
+for _c in CARDS:
+    if _c["key"] == "isoenzimas":
+        _c["extra"] += "<br>LDH is another case, as the heart form (LDH1) binds lactate more tightly and pyruvate less tightly than the muscle form (LDH5)."
+    if _c["key"] == "baixa-ea":
+        _c["extra_add"] = "A catalyst opens a new path, as when H+ binds the oxygen of an ester and makes its carbon easier for water to attack."
+    if _c["key"] == "temperatura":
+        _c["extra"] += "<br>Heat makes collisions more frequent and gives more molecules the activation energy, so the rate rises until the fold is lost."
+    if _c["key"] == "v-inicial":
+        _c["extra"] += "<br>Later the rate falls, because substrate is used up and product feeds the reverse reaction."
+REESCRITA_MOTIVOS.update({k: {"Extra": "revisão Bioquímica UC01 (F-20261114-CLAUDE-01): linha da aula acrescentada ao Extra sem apagar o original"} for k in ("bqr-mais-enzima", "bqr-lb-grafico", "bqr-ordem-zero", "baixa-ea")})
+REESCRITA_MOTIVOS["bqr-ordem-zero"]["Text"] = "formatação (negrito) retirada de dentro da lacuna; conteúdo igual"
+from nebli.spec_lib import _call as _bqr_ac
+_lb = _bqr_ac("notesInfo", notes=[1554092060280])[0]["fields"]["Text"]["value"]
+next(c for c in CARDS if c["key"] == "bqr-lb-grafico")["text"] = _re.sub(r"\{\{c(\d+)::(.*?)\}\}", lambda m: "{{c" + m.group(1) + "::" + _re.sub(r"</?sub>", "", m.group(2)) + "}}", _lb)
+REESCRITA_MOTIVOS["bqr-lb-grafico"]["Text"] = "subscrito retirado de dentro das lacunas (Km, Vmax); conteúdo igual"
+next(c for c in CARDS if c["key"] == "bqr-mais-enzima")["text"] = 'If the <b>amount of enzyme</b> rises twofold, V<sub>max</sub> {{c1::doubles}}, while K<sub>m</sub> {{c1::remains constant}}'
+REESCRITA_MOTIVOS["bqr-mais-enzima"]["Text"] = "'doubles' tirado da frente (resposta visível, gate 7): 'amount of enzyme doubles' virou 'rises twofold'; conteúdo igual"
+next(c for c in CARDS if c["key"] == "adh-ordem-zero")["duplicacao_ok"] = "ganho: o etanol na ADH como exemplo de ordem zero (P1 2020), não a definição de ordem zero"
+for _g in ESCOPO["centrais"]:
+    _g[:] = [k for k in _g if k not in BQR_RETIRAR]
+ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-enzima-muda", "bqr-lb-grafico"])
 
 finalizar(CARDS, HERE, BUSCA)
 for _c in CARDS:  # cloze transformado em texto (uncloze): o card dele sai do plano
