@@ -186,3 +186,13 @@ for _c in CARDS:
     if _c["kind"] == "text":
         REESCRITA_MOTIVOS.setdefault(_c["key"], {}).setdefault("Extra", "crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual")
         REESCRITA_MOTIVOS[_c["key"]].setdefault("Text", "formatação tirada de dentro da lacuna (gate 7); texto igual")
+
+# conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
+FIMUC = {"rev-q15": [None, "A positive resin holds negative proteins, and the more negative one binds harder.<br>At pH 6 every bound protein is negative, so its pI is below 6.<br>So the pI falls from the first protein out to the last (exam P1 2020, question 15)."], "rev-q2": [None, "A pI 4 protein is negative at pH 6 and passes straight through.<br>A pI 7 protein is weakly positive and needs little salt, while pI 9 is strongly positive and holds on longest.<br>Gel filtration would order the same proteins by mass, not by charge."], "soro-albumina": [None, "Albumin runs farthest because it has the lowest pI of the serum proteins.<br>The γ globulins barely move."]}
+for _c in CARDS:
+    if _c["key"] in FIMUC:
+        _t, _x = FIMUC[_c["key"]]
+        if _t:
+            _c["text"] = ORG(_t[4:]) if _t.startswith("ORG:") else _t
+            if _t.startswith("ORG:"): _c["organizador"] = True
+        if _x is not None: _c["extra"] = _x

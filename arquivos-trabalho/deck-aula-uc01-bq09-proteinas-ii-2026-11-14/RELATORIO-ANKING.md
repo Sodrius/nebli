@@ -54,7 +54,7 @@ Depois:
 <div><div><div><div><u>Collagen Synthesis</u>: After <i>hydroxylation</i> and <i>glycosylation</i>, <b><u>hydrogen</u></b> and <b><u>disulfide</u></b> <b>bonds</b> help form a(n) {{c1::triple helix}} of <b>collagen α chains</b> (<b>procollagen</b>) </div></div></div></div>
 ```
 
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
 
 Antes:
 ```html
@@ -62,7 +62,7 @@ Antes:
 ```
 Depois:
 ```html
-- Problems forming the triple helix may be indicative of <b>osteogenesis imperfecta</b><br><br>- Glycine is swapped out with a bulkier amino acid causing steric hindrance that makes a faulty triple helix structure for type I collagen<br><br><img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854">
+- Glycine is swapped out with a bulkier amino acid causing steric hindrance that makes a faulty triple helix structure for type I collagen
 ```
 
 ## colageno-re — fonte 1468250370572
@@ -104,7 +104,7 @@ Depois:
 <div><div><div><div><u>Collagen Synthesis</u>: Once in the extracellular space, <u>cleavage</u> of disulfide-rich terminal regions of <b>procollagen</b> by {{c2::procollagen peptidase}} forms the <i>insoluble</i> {{c1::tropocollagen}} </div></div></div></div>
 ```
 
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
 
 Antes:
 ```html
@@ -112,12 +112,12 @@ Antes:
 ```
 Depois:
 ```html
-<div>- These are individual triple helix alpha chain molecules that haven't been crosslinked at this point </div><br><div>- Problems with cleavage of procollagen to tropocollagen due to defects in procollagen peptidase result in <b>Ehlers-Danlos</b></div><br><img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854">
+<div>- These are individual triple helix alpha chain molecules that haven't been crosslinked at this point </div>
 ```
 
 ## colageno-ligacoes — fonte 1468250383192
 
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
 
 Antes:
 ```html
@@ -125,7 +125,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>- This step is catalyzed by lysyl oxidase and is <b>deficient in Menkes disease</b></div><b><br>- Collagen fibrils</b> self assemble to form <b>collagen fibers<br><br><img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854">
+<div>- This step is catalyzed by lysyl oxidase</div><b><br>- Collagen fibrils</b> self assemble to form <b>collagen fibers</b>
 ```
 
 ## colageno-lisil — fonte 1468250390306
@@ -141,7 +141,7 @@ Depois:
 <div>Formation of <b>lysine-hydroxylysine cross-linkages</b> (collagen synthesis) requires both {{c1::copper::cofactor}} and the enzyme {{c1::lysyl oxidase}}</div>
 ```
 
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
 
 Antes:
 ```html
@@ -149,7 +149,7 @@ Copper deficiency leads to <b>Menkes</b> <b>disease</b><br><br><img src="536cae3
 ```
 Depois:
 ```html
-Copper deficiency leads to <b>Menkes</b> <b>disease</b><br><br><img src="536cae39cf98d97e758c9dde4d0ba3e2.webp" width="854">
+
 ```
 
 ## hbs-cadeia-beta — fonte 1478915921340
@@ -169,7 +169,7 @@ Depois:
 <div>When exposed to conditions that favor the {{c2::deoxygenated (taut)::deoxygenated/oxygenated}} form of hemoglobin, <b>HbS</b> {{c1::polymerizes}} and forms needle-like structures ("sickle cells")</div>
 ```
 
-**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
 
 Antes:
 ```html
@@ -177,7 +177,7 @@ Antes:
 ```
 Depois:
 ```html
-- e.g., deoxygenation, high altitude, acidosis, infection; dehydration does as well; these are conditions that favor <b>oxygen unloading</b><br><br><div>- The taut form exposes a hydrophobic patch, causing HbS molecules to aggregate (polymerize) and form long-chain polymers</div><br><div>- Formation of long-chain polymers of HbS precipitates and causes sickling</div><br><div> </div><div><img src="1abbdf074f661edffc33db74776caefb.jpg" alt="File:Sickle cell anemia smear.jpg"></div><img src="82a25df46bf59fc8911e61782e7a85b6.webp" width="805"><em style="font-size: 10pt; text-align: center;"><br></em></div><br><div><img src="aee103139885b48f1dfc6cc6571a4dc9.webp" width="636"></div>
+<div>- The taut form exposes a hydrophobic patch, causing HbS molecules to aggregate (polymerize) and form long-chain polymers</div><br><div>- Formation of long-chain polymers of HbS precipitates and causes sickling</div><br><div> </div><div></div><div><em style="font-size: 10pt; text-align: center;"><br></em></div><div><img src="82a25df46bf59fc8911e61782e7a85b6.webp" width="805"><em style="font-size: 10pt; text-align: center;"><br></em></div><br><div><img src="aee103139885b48f1dfc6cc6571a4dc9.webp" width="636"></div>
 ```
 
 ## prion-c — fonte 1481934292871

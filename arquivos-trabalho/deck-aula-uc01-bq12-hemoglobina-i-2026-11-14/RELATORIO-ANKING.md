@@ -104,6 +104,19 @@ Depois:
 <div>If <u>hemoglobin</u> contains iron in the {{c1::ferric}} (Fe<sup>3+</sup>)<b> state</b>, it is called {{c2::methemoglobin}}</div>
 ```
 
+## rpe-98 — fonte 1473369344215
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+<b>O<sub>2</sub></b> is carried in blood in <u>two</u> forms: {{c2::<b>dissolved</b>}} (2%) or {{c1::<b>bound to hemoglobin</b>}} (98%)
+```
+Depois:
+```html
+<b>O<sub>2</sub></b> is carried in blood in <u>two</u> forms: {{c2::dissolved}} (2%) or {{c1::bound to hemoglobin}} (98%)
+```
+
 ## o2-no-ferro — fonte 1555813508444
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -253,6 +266,43 @@ Antes:
 Depois:
 ```html
 <div>BPG works by binding in the space <b>between</b> <b>the subunits in hemoglobin</b>. Myoglobin has just ONE monomer, so BPG does not affect it.</div><br><img src="3ca7cda87a827b0e2bcbad284fe24f89.webp" width="776"><br><br><div><br></div>
+```
+
+## rpe-co-entrega — fonte 1473385273967
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+<div><b>Carboxyhemoglobin</b> causes {{c2::<u>decreased</u>}} <b>unloading</b> of O<sub>2</sub> at tissues</div>
+```
+Depois:
+```html
+<div><b>Carboxyhemoglobin</b> causes {{c2::decreased}} <b>unloading</b> of O<sub>2</sub> at tissues</div>
+```
+
+**Extra** — linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual
+
+Antes:
+```html
+<div>- i.e., increased O<sub>2</sub> affinity</div><br><div>- In carbon monoxide poisoning, the Hb saturation by O<sub>2</sub> (%) of carbon monoxide is capped at 50%, while normal oxygen Hb saturation approaches 100%<br></div>
+```
+Depois:
+```html
+<div>- i.e., increased O<sub>2</sub> affinity</div>
+```
+
+## rpe-co-capacidade — fonte 1473385280374
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+<div><b>Carboxyhemoglobin</b> causes {{c1::<u>decreased</u>}} <b>O<sub>2</sub>-binding capacity</b></div>
+```
+Depois:
+```html
+<div><b>Carboxyhemoglobin</b> causes {{c1::decreased}} <b>O<sub>2</sub>-binding capacity</b></div>
 ```
 
 ## co-subunidades — fonte 1473385267297

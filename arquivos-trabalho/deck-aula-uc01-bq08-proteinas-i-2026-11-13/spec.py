@@ -167,3 +167,13 @@ for _n in _ac("notesInfo", notes=list(_srcs)):
         _c = _srcs[_n["noteId"]]
         _c["text"] = _novo
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = "formatação tirada de dentro da lacuna (gate 7); texto igual"
+
+# conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
+FIMUC = {"dobramento": [None, "Each fold is a set of rotations of the backbone bonds.<br>Rotating them is what compacts the chain, and the lowest-energy shape is the native one."], "raios-x": [None, "A crystal of the protein scatters X-rays into a pattern, and the pattern gives the position of each atom.<br>The same data can be drawn as wireframe or space-filling models, which show how compact the folded chain is."]}
+for _c in CARDS:
+    if _c["key"] in FIMUC:
+        _t, _x = FIMUC[_c["key"]]
+        if _t:
+            _c["text"] = ORG(_t[4:]) if _t.startswith("ORG:") else _t
+            if _t.startswith("ORG:"): _c["organizador"] = True
+        if _x is not None: _c["extra"] = _x

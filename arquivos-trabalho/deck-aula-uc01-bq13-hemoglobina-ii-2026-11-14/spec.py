@@ -52,6 +52,8 @@ CARDS = [
  # B1 moduladores e Bohr (folhetos 6 e 8)
  au('moduladores', ORG('<b>Hemoglobin</b>: molecules other than O2 that lower its O2 affinity by stabilizing the tense state:<br><br>- protons, in the Bohr effect: {{c1::H+}}<br>- glycolytic by-product bound between the β chains: {{c1::2,3-BPG}}<br>- gas bound to the amino ends of the chains: {{c1::CO2}}'), 'V-pilar', A_, 'moduladores heterotrópicos', 6, "lâmina 6; Liao; Lehninger 5.1",
     extra='They are heterotropic allosteric modulators, because each is a molecule different from O2.<br>None of them binds the heme iron.', itens=['L6a', 'F64-1'], lacuna=LAC_, organizador=True),
+ au('fimuc-no', 'Besides H+, 2,3-BPG and CO2, a minor <b>heterotropic modulator</b> of hemoglobin listed on the slide is {{c1::nitric oxide}}', 'R-detalhe', A_, 'NO como modulador', 6, "lâmina 6",
+    extra='It is listed in gray on the slide, as a modulator of smaller weight.<br>Like the others, it is a molecule different from O2.', itens=['L6a'], lacuna=LAC_),
  ak('bohr', 1473385014843, 'A-aula', A_, 'efeito Bohr', 6, "lâmina 6", itens=['L6b']),
  ak('direita-afinidade', 1473385001562, 'V-pilar', A_, 'direita = menos afinidade', 6, "lâmina 6", itens=['L6b', 'F16-1']),
  ak('direita-entrega', 1473385008578, 'A-aula', A_, 'direita = mais entrega', 6, "lâmina 6", itens=['L6b']),
@@ -80,6 +82,7 @@ CARDS = [
     extra='There is a single central cavity between the two β chains.<br>BPG binds far from the hemes, so it acts allosterically.', itens=['F70-3'], lacuna=LAC_),
  au('sem-bpg', 'Without <b>2,3-BPG</b>, hemoglobin binds O2 so tightly that its curve looks almost {{c1::hyperbolic}} and it releases little O2 in the tissues', 'V-prova', A_, 'sem BPG', 7, "lâmina 7; compostas q1; resumo da turma",
     extra='This is why stored blood, which loses BPG, delivers less O2 at first.<br>Normal blood has about 5 mM BPG.<br><br>' + IMG('7b'), itens=['L7b', 'F17-1', 'F63-2'], lacuna=LAC_),
+ ak('rpe-altitude-direita', 1473385135804, 'A-aula', A_, 'altitude desloca à direita', 7, "lâmina 7 (seção First Aid curva)", itens=['L7c']),
  ak('bpg-hipoxia', 1473385132024, 'A-aula', A_, 'BPG sobe na hipóxia', 7, "lâmina 7", itens=['L7c', 'F63-1', 'F5-1']),
  ak('bpg-mais-o2', 1555816149006, 'A-aula', A_, 'precisa de mais O2: BPG sobe', 7, "lâmina 7", itens=['L7c']),
  au('altitude', 'At <b>high altitude</b>, O2 delivery to the tissues first falls, and after a few hours the rise in 2,3-BPG lowers hemoglobin affinity and restores the delivered fraction to about {{c1::40%}}', 'A-aula', A_, 'altitude e BPG', 7, "lâmina 7; Lehninger 5.1; Marzzoco",
@@ -96,10 +99,13 @@ CARDS = [
     extra='Carbonic anhydrase in the red cell turns CO2 and water into H+ and bicarbonate.<br>The H+ stays on deoxyhemoglobin while the bicarbonate travels in the plasma.<br><br>' + IMG('8d'), itens=['L8d', 'F70-6'], lacuna=LAC_),
  au('co2-formas', ORG('<b>CO2 in blood</b> by form:<br><br>- most of it, in the plasma: {{c1::bicarbonate}}<br>- a smaller part, bound to globin amino ends: {{c1::carbaminohemoglobin}}<br>- the least, free in solution: {{c1::dissolved CO2}}'), 'V-pilar', A_, 'formas do CO2 no sangue', 8, "lâmina 8; P1 2021; Lehninger 5.1",
     extra='Carbonic acid itself is not a transport form, because it quickly splits into H+ and bicarbonate.<br>The slide gives about 13% bound to hemoglobin.', itens=['F15-2', 'F14-1', 'F2-1', 'L8d'], lacuna=LAC_, organizador=True),
+ ak('rpe-haldane-desoxi', 1473388366794, 'R-detalhe', A_, 'Haldane: desoxi-Hb liga mais CO2 e H+', 8, "lâmina 8 (seção Bootcamp Hemoglobin)", itens=['L8b']),
+ ak('rpe-h-desoxi', 1473388394383, 'A-aula', A_, 'H+ da hemácia tamponado pela desoxi-Hb', 8, "lâmina 8 (seção Bootcamp Hemoglobin)", itens=['L8d']),
  ak('haldane', 1473388374224, 'R-detalhe', A_, 'efeito Haldane', 8, "lâmina 8", itens=['L8b']),
  # B4 Variantes (folheto 9)
  ak('hbf-a2g2', 1478834430466, 'A-aula', A_, 'HbF = α2γ2', 9, "lâmina 9", itens=['L9a']),
  ak('hbf-afinidade', 1473375653665, 'A-aula', A_, 'HbF tem mais afinidade', 9, "lâmina 9", itens=['L9a', 'F17-1']),
+ ak('rpe-hbf-esquerda', 1473385231162, 'A-aula', A_, 'mais HbF desloca à esquerda', 9, "lâmina 9 (seção First Aid curva)", itens=['L9a']),
  ak('hbf-bpg', 1473375660370, 'A-aula', A_, 'HbF liga menos BPG', 9, "lâmina 9; banco q-0343", itens=['Q0343', 'F11-1']),
  au('hbf-serina', '<b>Fetal hemoglobin</b> binds less 2,3-BPG because its γ chains carry a neutral {{c1::serine}} where the β chains have a positive histidine (143) in the BPG cavity', 'V-prova', A_, 'Ser143 da γ', 9, "lâmina 9; banco q-0343; Aoyama",
     extra='Fewer positive charges hold the negative BPG less well.<br>Higher affinity lets the fetus take O2 across the placenta.<br>So the tense state is less stabilized and fetal hemoglobin takes O2 from maternal hemoglobin.', itens=['Q0343', 'F11-1'], lacuna=LAC_),
@@ -125,6 +131,7 @@ CARDS = [
     extra='His has a pKa near 6, so it carries a positive charge at pH 6.0 and none at pH 8.6.<br>Leu is neutral at any pH, so the charge difference appears only in acid.', itens=['F16-2'], lacuna=LAC_),
  au('rev-cowtown-epo', 'A hemoglobin with very high O2 affinity, such as <b>Hb Cowtown</b>, delivers less O2 to the tissues, and the relative hypoxia raises {{c1::erythropoietin}}', 'R-detalhe', A_, 'afinidade alta e eritropoetina', 8, "lâmina 8; P1 2024 Q19C",
     extra='Higher affinity means less unloading in the tissues.<br>More erythropoietin makes more red cells.', itens=['F16-2'], lacuna=LAC_),
+ ak('rpe-frio-esquerda', 1473385216220, 'A-aula', A_, 'frio desloca à esquerda', 8, "lâmina 8 (seção First Aid curva)", itens=['L8a']),
  au('rev-musculo', 'In <b>working muscle</b>, lactic acid acts on hemoglobin through the {{c1::Bohr}} effect and the high CO2 through {{c2::carbamate}} formation, so the curve moves to the right', 'A-aula', A_, 'músculo em exercício', 8, "lâmina 8; Marzzoco; lista P1",
     extra='Both stabilize the tense state, and heat adds to the shift.<br>So the muscle gets more O2 where demand is highest.', itens=['F71-1', 'L8a'], lacuna=LAC_),
  au('rev-estocado', '<b>Stored blood</b> loses {{c1::2,3-BPG}}, so its hemoglobin binds O2 too tightly and delivers less of it to the tissues at first', 'A-aula', A_, 'sangue estocado', 7, "lâmina 7; resumo da turma",
@@ -149,7 +156,7 @@ VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de vers
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
-DUPLICACAO = {"altitude": "ganho: BPG sobe na altitude e devolve a entrega, não a origem do BPG", "rev-estocado": "ganho: sangue estocado perde BPG, não a origem do BPG", "rev-providence": "ganho: variante que liga menos BPG", "rev-tampao-bohr": "ganho: Bohr e tampão são o mesmo mecanismo da His146", "temp-direita": "ganho: o calor desloca a curva, não o BPG"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
+DUPLICACAO = {"rpe-hbf-esquerda": "ganho: HbF desloca a curva, não o pH", "altitude": "ganho: BPG sobe na altitude e devolve a entrega, não a origem do BPG", "rev-estocado": "ganho: sangue estocado perde BPG, não a origem do BPG", "rev-providence": "ganho: variante que liga menos BPG", "rev-tampao-bohr": "ganho: Bohr e tampão são o mesmo mecanismo da His146", "temp-direita": "ganho: o calor desloca a curva, não o BPG"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq13-s6b.png": "lâmina 6: curvas em pH 7,2, 7,4 e 7,6 e a pergunta se H+ e O2 competem", "bq13-s6c.png": "lâmina 6: interações iônicas (His HC3, Asp FG1, Lys C5) que estabilizam T", "bq13-s7a.png": "lâmina 7: BPG na cavidade entre as β em T, que fecha em R", "bq13-s7b.png": "lâmina 7: curvas com BPG 0, 5 e 8 mM", "bq13-s7d.png": "lâmina 7: CO2 vira carbamato no amino terminal, nova carga negativa", "bq13-s8a.png": "lâmina 8: curvas a 37 e 41 graus", "bq13-s8b.png": "lâmina 8: pulmão × tecido, troca de O2 e H+ pela Hb", "bq13-s8c.png": "lâmina 8: His146 em T e R, pKa 8,0 × 6,5", "bq13-s8d.png": "lâmina 8: hemácia nos tecidos e no pulmão, anidrase carbônica e troca HCO3-/Cl-"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
@@ -182,3 +189,28 @@ for _n in _ac("notesInfo", notes=_ids):
     if _novo != _t:
         _c["text"] = _novo
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = "negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual"
+
+# conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
+FIMUC = {"cloreto": [None, "The H+ stays inside, buffered by deoxyhemoglobin.<br>In the lungs the path reverses: bicarbonate enters, joins the H+ released by hemoglobin and leaves as CO2."]}
+for _c in CARDS:
+    if _c["key"] in FIMUC:
+        _t, _x = FIMUC[_c["key"]]
+        if _t:
+            _c["text"] = ORG(_t[4:]) if _t.startswith("ORG:") else _t
+            if _t.startswith("ORG:"): _c["organizador"] = True
+        if _x is not None: _c["extra"] = _x
+
+# bloco anexado ao spec: tira do Extra de cópias AnKing as linhas clínicas/erradas apontadas na conferência de fim de UC (F-09)
+LIMPA_EXTRA = {"bpg-direita": [["- <b>Local acidosis</b> \\(e\\.g\\., hypoxic tissue\\) <u>stimulates</u> <b>bisphosphoglycerate mutase</b>, which pulls 1,3-BPG from glycolysis to make 2,3-BPG<br><br>"], "afirmação errada retirada na conferência de fim de UC: acidose INIBE a BPG mutase; o resto igual"], "bpg-hipoxia": [["This is because hypoxic conditions will lead to acidosis which stimulates bisphosphoglycerate mutase<br><br>"], "afirmação errada retirada na conferência de fim de UC: acidose INIBE a BPG mutase; o resto igual"]}
+for _c in CARDS:
+    if _c["key"] in LIMPA_EXTRA and _c["kind"] == "text":
+        _base = _ac("notesInfo", notes=[_c["src"]])[0]["fields"].get("Extra", {}).get("value", "")
+        _novo = _base
+        for _pad in LIMPA_EXTRA[_c["key"]][0]:
+            _novo = _re.sub(_pad, "", _novo, flags=_re.S | _re.I)
+        if _novo != _base:
+            _novo = _re.sub(r"(?:<br>\s*)*<(?:i|em)[^>]*>(?:(?!</(?:i|em)>).)*?(?:licensed|[Cc]redit)(?:(?!</(?:i|em)>).)*?</(?:i|em)>(?:</span>|</i>)*", "", _novo, flags=_re.S)
+            for _f in STRIP_IMG.get(_c["key"], []):
+                _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
+            _c["extra"] = _novo
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]

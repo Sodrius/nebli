@@ -66,6 +66,7 @@ CARDS = [
  ak('heme-porfirina', 1473375500147, 'A-aula', A_, 'heme = porfirina com ferro', 2, "lâmina 2", itens=['L2c']),
  ak('fe-ferroso', 1473375503319, 'V-pilar', A_, 'Fe2+ na Hb', 2, "lâmina 2", itens=['L2c']),
  ak('metemoglobina', 1473375506777, 'A-aula', A_, 'Fe3+ = metemoglobina', 2, "lâmina 2; apostila", itens=['L2c', 'F1-3']),
+ ak('rpe-98', 1473369344215, 'R-detalhe', A_, '98% do O2 vai ligado à Hb', 2, "lâmina 2; Lehninger 5.1 (seção First Aid Hemoglobin)", itens=['F70-1']),
  au('heme-porque', 'Oxygen is carried by <b>iron</b> held in heme because no amino acid side chain binds O2 reversibly, and free iron would form {{c1::reactive radicals}}', 'A-aula', A_, 'por que ferro preso no heme', 2, "lâmina 2; Lehninger 5.1",
     extra='O2 is poorly soluble in plasma, so a carrier is needed.<br>Inside the heme pocket the iron is shielded from damaging reactions.', itens=['F70-1'], lacuna=LAC_),
  au('cavidade-apolar', 'The <b>heme</b> sits in a pocket lined by {{c1::nonpolar}} residues, which lets its Fe2+ bind O2 without being oxidized to Fe3+', 'A-aula', A_, 'cavidade hidrofóbica protege o Fe2+', 2, "lâmina 2; resumo da turma; Marzzoco",
@@ -128,6 +129,8 @@ CARDS = [
     extra='It is always smaller than the number of sites, four in hemoglobin.<br>A value below 1 means negative cooperativity.', itens=['F70-8'], lacuna=LAC_),
  au('modelos', ORG('<b>Models of cooperativity</b>:<br><br>- the whole molecule switches between tense and relaxed at once: {{c1::concerted}}<br>- each subunit changes in turn and induces its neighbor: {{c1::sequential}}'), 'R-detalhe', A_, 'concertado × sequencial', 5, "lâmina 5; Lehninger 5.1; resumo da turma",
     extra='The concerted model is also called the MWC model.<br>The two are not exclusive, and the concerted one is the all-or-none limit of the sequential one.', itens=['F70-9'], lacuna=LAC_, organizador=True),
+ ak('rpe-co-entrega', 1473385273967, 'A-aula', A_, 'CO diminui a entrega', 5, "lâmina 5; lista P1 q3 (seção B&B Hemoglobin)", itens=['F6-3']),
+ ak('rpe-co-capacidade', 1473385280374, 'A-aula', A_, 'CO diminui a capacidade de ligar O2', 5, "lâmina 5; lista P1 q3 (seção First Aid Hemoglobin)", itens=['F6-3']),
  ak('co-subunidades', 1473385267297, 'A-aula', A_, 'CO aumenta a afinidade das outras', 5, "lâmina 5; lista P1 q3", itens=['F6-3', 'F2-1']),
  au('co-paradoxo', '<b>CO</b> bound to one or two hemes is worse than losing half the hemoglobin, because it locks the remaining subunits in the {{c1::relaxed state}}, so they load O2 in the lungs and barely release it', 'V-prova', A_, 'paradoxo do CO', 5, "lâmina 5; lista P1 q3",
     extra='A person with half the normal hemoglobin still delivers O2 normally per molecule.<br>With CO, the rest of each tetramer holds on to its O2.', itens=['F6-3', 'F2-1'], lacuna=LAC_),
@@ -170,7 +173,7 @@ VERSO = {}  # chave: "- linha curta" para nota de acervo sem Extra (gate de vers
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
         c["extra_add"] = VERSO[c["key"]] + ("<br>" + c["extra_add"] if c.get("extra_add") else "")
-DUPLICACAO = {"mb-afinidade": "ganho: Mb × Hb, não a leitura do Kd", "rev-10a4": "ganho: a pergunta da lista com pO2 de 10 a 4 kPa, não a definição do Kd", "rev-t-para-r": "ganho: o O2 induz a passagem de tense para relaxed, não a forma da curva", "quarta-ligacao": "ganho: afinidade crescente dentro da Hb (cooperatividade), não Mb × Hb", "co-paradoxo": "ganho: o CO trava as subunidades restantes em R, não a forma da curva"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
+DUPLICACAO = {"rpe-co-capacidade": "ganho: CO tira capacidade de ligar O2, não a entrega", "mb-afinidade": "ganho: Mb × Hb, não a leitura do Kd", "rev-10a4": "ganho: a pergunta da lista com pO2 de 10 a 4 kPa, não a definição do Kd", "rev-t-para-r": "ganho: o O2 induz a passagem de tense para relaxed, não a forma da curva", "quarta-ligacao": "ganho: afinidade crescente dentro da Hb (cooperatividade), não Mb × Hb", "co-paradoxo": "ganho: o CO trava as subunidades restantes em R, não a forma da curva"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"bq12-s1b.png": "lâmina 1: Hb α2β2 com as hélices A a H e os quatro hemes", "bq12-s2c.png": "lâmina 2: protoporfirina IX com Fe2+ e o aviso de que Fe3+ não liga O2", "bq12-s2d.png": "lâmina 2: vizinhança do heme com His F8 proximal, His E7 distal, Val E11 e Phe CD1", "bq12-s3a.png": "lâmina 3: O2 liga o Fe inclinado e CO em linha reta", "bq12-s3c.png": "lâmina 3: curva hiperbólica de θ com Kd na meia saturação", "bq12-s3d.png": "lâmina 3: Mb como transportador, pouca entrega entre pulmão e tecido", "bq12-s4a.png": "lâmina 4: transportador ideal passando de baixa a alta afinidade", "bq12-s4c.png": "lâmina 4: curva da Hb entre as curvas dos estados T e R", "bq12-s5a.png": "lâmina 5: Fe entra no plano e puxa His F8 e a hélice F (T para R)", "bq12-s5b.png": "lâmina 5: comportamento alostérico, cada O2 facilita o seguinte"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
@@ -202,3 +205,28 @@ for _n in _ac("notesInfo", notes=[1473375503319, 1473375506777]):
     if _novo != _t:
         _c["text"] = _novo
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = "lacuna encurtada para o nome (ferrous/ferric), com o íon entre parênteses fora dela (gate 7); conteúdo igual"
+
+# conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
+FIMUC = {"rev-interfaces": [None, "Hydrogen bonds and ion pairs also help.<br>Contacts between different chains, such as α with β, are far more numerous than between like chains."], "theta": [None, "θ, the fraction of sites occupied, equals [L] / ([L] + Kd), a hyperbola that approaches 1.<br>For 90% of the sites to be full, [L] must be nine times the Kd.<br><br><img src=\"bq12-s3c.png\" style=\"width:100%;max-width:700px;height:auto\">"], "p50": [None, "The fraction of sites occupied is θ = pO2 / (pO2 + P50).<br>A lower P50 means higher affinity, and myoglobin has a P50 of only about 0.26 kPa."], "mb-transportador": [None, "Between the lungs and exercising muscle, hemoglobin can deliver about two thirds of the O2 it carries, and myoglobin only about 7%.<br>So myoglobin stores O2 in muscle instead.<br><br><img src=\"bq12-s3d.png\" style=\"width:100%;max-width:700px;height:auto\">"]}
+for _c in CARDS:
+    if _c["key"] in FIMUC:
+        _t, _x = FIMUC[_c["key"]]
+        if _t:
+            _c["text"] = ORG(_t[4:]) if _t.startswith("ORG:") else _t
+            if _t.startswith("ORG:"): _c["organizador"] = True
+        if _x is not None: _c["extra"] = _x
+
+# bloco anexado ao spec: tira do Extra de cópias AnKing as linhas clínicas/erradas apontadas na conferência de fim de UC (F-09)
+LIMPA_EXTRA = {"rpe-co-entrega": [["<br><div>- In carbon monoxide poisoning.*?</div>"], "linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual"]}
+for _c in CARDS:
+    if _c["key"] in LIMPA_EXTRA and _c["kind"] == "text":
+        _base = _ac("notesInfo", notes=[_c["src"]])[0]["fields"].get("Extra", {}).get("value", "")
+        _novo = _base
+        for _pad in LIMPA_EXTRA[_c["key"]][0]:
+            _novo = _re.sub(_pad, "", _novo, flags=_re.S | _re.I)
+        if _novo != _base:
+            _novo = _re.sub(r"(?:<br>\s*)*<(?:i|em)[^>]*>(?:(?!</(?:i|em)>).)*?(?:licensed|[Cc]redit)(?:(?!</(?:i|em)>).)*?</(?:i|em)>(?:</span>|</i>)*", "", _novo, flags=_re.S)
+            for _f in STRIP_IMG.get(_c["key"], []):
+                _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
+            _c["extra"] = _novo
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]

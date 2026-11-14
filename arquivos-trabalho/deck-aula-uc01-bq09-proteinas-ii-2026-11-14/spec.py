@@ -18,7 +18,7 @@ SHORT = "bq09"
 LESSON = "2026-uc01-bioquimica-09-proteinas-ii"
 DECK = "NEBLI::UC01::P1::Bioquímica::09 Proteínas II"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 14/11/2026"
-MEDIA = {f"bq09-s{n}.png": f"img/bq09-s{n}.png" for n in (2, 5, 6, 10, 16, 19, 29)}
+MEDIA = {f"bq09-s{n}.png": f"img/bq09-s{n}.png" for n in ("2b", 5, 6, 10, 16, 19, 29)}
 IMG = lambda n: f'<img src="bq09-s{n}.png" style="width:100%;max-width:700px;height:auto">'
 BUSCA = ("Três caminhos (14/11/2026): seções de recurso do AnKing (busca/secoes); palavra-chave em AnKing e Referências Externas (busca/anking.txt); "
          "significado em todos os acervos (busca/semantica.jsonl). ")
@@ -47,7 +47,7 @@ LAC_ = ("busquei em AnKing, AnKing-MCAT e Referências Externas por palavra (col
 CARDS = [
  # B1 Proteínas de membrana
  au('membrana-modos', ORG('<b>Membrane proteins</b> cross the bilayer as:<br><br>- a single segment, as in glycophorin: {{c1::α-helix}}<br>- several segments packed side by side: {{c1::helical bundle}}<br>- a closed sheet, as in porins: {{c1::β-barrel}}'), 'A-aula', A_, 'modos de atravessar a membrana', 2, "lâmina 2; Marzzoco cap. 2",
-    extra='Most are α-helical, and β-barrels occur mainly in porins of bacteria and mitochondria.<br>In every case the surface facing the lipid tails is nonpolar.<br><br>' + IMG(2), itens=['L2', 'L1'], lacuna=LAC_, organizador=True),
+    extra='Most are α-helical, and β-barrels occur mainly in porins of bacteria and mitochondria.<br>In every case the surface facing the lipid tails is nonpolar.<br><br>' + IMG('2b'), itens=['L2', 'L1'], lacuna=LAC_, organizador=True),
  sh(1794524867762, 'azul', A_, 'a cadeia cruza como α-hélice', 2, "nota NEBLI viva (Biologia Celular 03): por que o segmento transmembrana é hélice", itens=['L2']),
  au('glicoforina', '<b>Red cell membrane</b> protein that crosses the bilayer once, as a single α-helix, so it forms no pore: {{c1::glycophorin}}', 'A-aula', A_, 'glicoforina: uma passagem', 3, "lâmina 3; Lehninger 11; Alberts 10-39",
     extra='Its helix is about 20 mostly nonpolar residues.<br>A pore needs several segments lined up around a channel.', itens=['L3'], lacuna=LAC_),
@@ -155,7 +155,7 @@ for c in CARDS:
 DUPLICACAO = {"prion-replica": "ganho: a conversão da PrP normal pela patológica, não a seda", "fibroina": "ganho: por que a seda não estica, não o príon"}  # chave autoral: "ganho: ..." quando a resposta coincide com outro card
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {"bq09-s2.png": "lâmina 2: hélice, feixe e barril β na membrana", "bq09-s5.png": "lâmina 5: queratina de hélice a cabelo", "bq09-s6.png": "lâmina 6: tripla hélice e fibrilas do colágeno", "bq09-s10.png": "lâmina 10: desnaturação e agregação (clara de ovo)", "bq09-s16.png": "lâmina 16: colapso hidrofóbico, molten globule, nativa", "bq09-s19.png": "lâmina 19: Hsp70 e GroEL/GroES", "bq09-s29.png": "lâmina 29: nativa, oligômero e fibra amiloide"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
+IMAGENS_VISTAS = {"bq09-s2b.png": "lâmina 2: hélice, feixe e barril β na membrana (crédito do canto apagado na conferência de fim de UC)", "bq09-s5.png": "lâmina 5: queratina de hélice a cabelo", "bq09-s6.png": "lâmina 6: tripla hélice e fibrilas do colágeno", "bq09-s10.png": "lâmina 10: desnaturação e agregação (clara de ovo)", "bq09-s16.png": "lâmina 16: colapso hidrofóbico, molten globule, nativa", "bq09-s19.png": "lâmina 19: Hsp70 e GroEL/GroES", "bq09-s29.png": "lâmina 29: nativa, oligômero e fibra amiloide"}  # arquivo: "o que mostra e por que ensina" (toda imagem fora do AnKing, depois de ver)
 REVISAO = {}
 ESCOPO = {"objetivo": "proteínas de membrana e fibrosas, desnaturação, dobramento, chaperonas e o mecanismo das doenças por agregação", "centrais": [["proteinas-ii", "sintese-colageno", "desnaturacao", "agregacao-irreversivel", "anfinsen", "chaperona-evita", "prion-replica", "amiloide-organizado", "colageno-glicina-centro", "escorbuto", "dissulfeto-nao-desnatura", "placas-emaranhados"]], "exemplos": ["queratina-dissulfeto", "fibroina", "incubacao", "hbs-bolso", "sinucleina"], "outras_aulas": ["forças e níveis (08 Proteínas I)", "hemoglobina (12/13)", "SDS-PAGE (11 Purificação)", "chaperonas no RE (Biologia Celular 18)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
@@ -175,3 +175,28 @@ for _c in CARDS:
     if _c["kind"] == "text":
         REESCRITA_MOTIVOS.setdefault(_c["key"], {}).setdefault("Extra", "crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual")
         REESCRITA_MOTIVOS[_c["key"]].setdefault("Text", "formatação tirada de dentro da lacuna (gate 7); texto igual")
+
+# conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
+FIMUC = {"agregacao-naocovalente": ["<b>Denatured</b> chains that aggregate, mostly at high concentration, are held by {{c1::noncovalent}} contacts between their exposed hydrophobic patches", "Aggregates form when exposed hydrophobic patches of different chains meet.<br>No covalent bond is needed, yet the clump does not come apart."], "groel": ["ORG:<b>Chaperone families</b>:<br><br>- takes the chain as it leaves the ribosome, using ATP: {{c1::Hsp70}}<br>- encloses a partly folded protein in a chamber with a lid: {{c1::GroEL}}", None]}
+for _c in CARDS:
+    if _c["key"] in FIMUC:
+        _t, _x = FIMUC[_c["key"]]
+        if _t:
+            _c["text"] = ORG(_t[4:]) if _t.startswith("ORG:") else _t
+            if _t.startswith("ORG:"): _c["organizador"] = True
+        if _x is not None: _c["extra"] = _x
+
+# bloco anexado ao spec: tira do Extra de cópias AnKing as linhas clínicas/erradas apontadas na conferência de fim de UC (F-09)
+LIMPA_EXTRA = {"colageno-tripla": [["- Problems forming the triple helix may be indicative of <b>osteogenesis imperfecta</b><br><br>"], "linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual"], "colageno-peptidase": [["<br><div>- Problems with cleavage of procollagen to tropocollagen due to defects in procollagen peptidase result in <b>Ehlers-Danlos</b></div>"], "linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual"], "colageno-ligacoes": [[" and is <b>deficient in Menkes disease</b>"], "linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual"], "colageno-lisil": [["Copper deficiency leads to <b>Menkes</b> <b>disease</b><br><br>"], "linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual"], "hbs-desoxi": [["- e\\.g\\., deoxygenation, high altitude, acidosis, infection; dehydration does as well; these are conditions that favor <b>oxygen unloading</b><br><br>"], "linha clínica do verso retirada na conferência de fim de UC (F-20261113-CLAUDE-09: sem clínica na UC01); resto igual"]}
+for _c in CARDS:
+    if _c["key"] in LIMPA_EXTRA and _c["kind"] == "text":
+        _base = _ac("notesInfo", notes=[_c["src"]])[0]["fields"].get("Extra", {}).get("value", "")
+        _novo = _base
+        for _pad in LIMPA_EXTRA[_c["key"]][0]:
+            _novo = _re.sub(_pad, "", _novo, flags=_re.S | _re.I)
+        if _novo != _base:
+            _novo = _re.sub(r"(?:<br>\s*)*<(?:i|em)[^>]*>(?:(?!</(?:i|em)>).)*?(?:licensed|[Cc]redit)(?:(?!</(?:i|em)>).)*?</(?:i|em)>(?:</span>|</i>)*", "", _novo, flags=_re.S)
+            for _f in STRIP_IMG.get(_c["key"], []):
+                _novo = _re.sub(r'<img[^>]*src="%s"[^>]*>' % _re.escape(_f), "", _novo)
+            _c["extra"] = _novo
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = LIMPA_EXTRA[_c["key"]][1]

@@ -95,6 +95,17 @@ Depois:
 <div>A(n) {{c1::increase}} in <b>2,3-BPG</b> causes the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::right}}</div>
 ```
 
+**Extra** — afirmação errada retirada na conferência de fim de UC: acidose INIBE a BPG mutase; o resto igual
+
+Antes:
+```html
+- <b>Local acidosis</b> (e.g., hypoxic tissue) <u>stimulates</u> <b>bisphosphoglycerate mutase</b>, which pulls 1,3-BPG from glycolysis to make 2,3-BPG<br><br><div>- <b>2,3-BPG</b> <u>stabilizes</u> <b>hemoglobin</b> to the <b>taut form</b></div><br><div><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776"><br></div>
+```
+Depois:
+```html
+<div>- <b>2,3-BPG</b> <u>stabilizes</u> <b>hemoglobin</b> to the <b>taut form</b></div><br><div><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776"><br></div>
+```
+
 ## bpg-beta — fonte 1473385120151
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -108,9 +119,42 @@ Depois:
 <div><b>2,3-BPG</b> <u>decreases</u> the<b> affinity</b> of hemoglobin for O<sub>2</sub> by binding to hemoglobin {{c2::β}} <b>chains</b> </div>
 ```
 
+## rpe-altitude-direita — fonte 1473385135804
+
+**Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
+
+Antes:
+```html
+<div><b>High altitudes</b> <i>indirectly</i> cause the <b>O<sub>2</sub>-hemoglobin dissociation curve</b> to shift to the {{c2::<u>right</u>}}</div>
+```
+Depois:
+```html
+<div><b>High altitudes</b> <i>indirectly</i> cause the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::right}}</div>
+```
+
+**Extra** — crédito ou figura pequena retirados de baixo da figura (MODELOS C5, gate 8); conteúdo igual
+
+Antes:
+```html
+<div>Occurs in response to increased 2,3-BPG as compensation for high altitude</div><br><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776"><br>
+```
+Depois:
+```html
+<div>Occurs in response to increased 2,3-BPG as compensation for high altitude</div><br><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775"><br><br><img src="de3a1ed2ce962548b8b44b820d59f792.webp" width="776">
+```
+
 ## bpg-hipoxia — fonte 1473385132024
 
-Sem alteração nos campos de conteúdo.
+**Extra** — afirmação errada retirada na conferência de fim de UC: acidose INIBE a BPG mutase; o resto igual
+
+Antes:
+```html
+This is because hypoxic conditions will lead to acidosis which stimulates bisphosphoglycerate mutase<br><br><img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775">
+```
+Depois:
+```html
+<img src="b46c3c219986c596dd42b2deb1d25b5f.webp" width="775">
+```
 
 ## bpg-mais-o2 — fonte 1555816149006
 
@@ -168,6 +212,32 @@ Depois:
 <div><b>CO<sub>2</sub> </b>combines with <b>H<sub>2</sub>O </b>to form the <i>weak acid</i> <b>H<sub>2</sub>CO<sub>3</sub></b> via the enzyme {{c1::carbonic anhydrase}}</div>
 ```
 
+## rpe-haldane-desoxi — fonte 1473388366794
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+<div>{{c1::<u>Decreased</u>}} <b>O<sub>2</sub></b> binding to hemoglobin causes {{c2::<u>increased</u>}} affinity for <b>CO<sub>2</sub> </b>and <b>H<sup>+</sup> </b>(<b>Haldane</b> <b>effect</b>)</div>
+```
+Depois:
+```html
+<div>{{c1::Decreased}} <b>O<sub>2</sub></b> binding to hemoglobin causes {{c2::increased}} affinity for <b>CO<sub>2</sub> </b>and <b>H<sup>+</sup> </b>(<b>Haldane</b> <b>effect</b>)</div>
+```
+
+## rpe-h-desoxi — fonte 1473388394383
+
+**Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
+
+Antes:
+```html
+<div>The {{c2::<b>H<sup>+</sup></b>}} in <u>red blood cells</u> (from H<sub>2</sub>CO<sub>3</sub>) is <b>buffered</b> by {{c1::<b>deoxyhemoglobin</b>}}</div>
+```
+Depois:
+```html
+<div>The {{c2::H<sup>+</sup>}} in <u>red blood cells</u> (from H<sub>2</sub>CO<sub>3</sub>) is <b>buffered</b> by {{c1::deoxyhemoglobin}}</div>
+```
+
 ## haldane — fonte 1473388374224
 
 **Text** — formatação tirada de dentro da lacuna (gate 7); texto igual
@@ -179,6 +249,19 @@ Antes:
 Depois:
 ```html
 <div>{{c1::Increased}} <b>O<sub>2</sub></b> binding to hemoglobin causes {{c2::decreased}} affinity for <b>CO<sub>2</sub> </b>({{c3::Haldane}} <b>effect</b>)</div>
+```
+
+## rpe-frio-esquerda — fonte 1473385216220
+
+**Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
+
+Antes:
+```html
+<div><div>A(n) <u>decrease</u> in <b>body</b> <b>temperature</b> causes the <b>O<sub>2</sub>-hemoglobin dissociation curve</b> to shift to the {{c2::<u>left</u>}}</div></div>
+```
+Depois:
+```html
+<div><div>A(n) <u>decrease</u> in <b>body</b> <b>temperature</b> causes the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::left}}</div></div>
 ```
 
 ## hbf-a2g2 — fonte 1478834430466
@@ -205,6 +288,19 @@ Antes:
 Depois:
 ```html
 <div><b>Fetal hemoglobin</b> (HbF) has a much {{c1::higher}} binding affinity for O<sub>2</sub> than <b>adult hemoglobin</b> (HbA)</div>
+```
+
+## rpe-hbf-esquerda — fonte 1473385231162
+
+**Text** — negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual
+
+Antes:
+```html
+A(n) {{c1::<u>increase</u>::increase or decrease}} in <b>hemoglobin F</b> causes the <b>O<sub>2</sub>-hemoglobin dissociation curve</b> to shift to the {{c2::<u>left</u>}}
+```
+Depois:
+```html
+A(n) {{c1::increase::increase or decrease}} in <b>hemoglobin F</b> causes the O<sub>2</sub>-hemoglobin dissociation curve to shift to the {{c2::left}}
 ```
 
 ## hbf-bpg — fonte 1473375660370
