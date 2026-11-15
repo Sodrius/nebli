@@ -224,9 +224,12 @@ CARDS += [
  au('bqr-parametros-mm', ORGD('<b>Michaelis-Menten parameters</b>:<br><br>- substrate concentration giving half the maximal rate, low if affinity is high: {{c1::Km}}<br>- maximal rate, reached when all enzyme is bound to substrate: {{c1::Vmax}}<br>- molecules converted per active site per second: {{c1::kcat}}<br>- turnover and affinity together, the catalytic efficiency: {{c1::kcat/Km}}'), 'A-aula', A_, 'Km, Vmax, kcat e kcat/Km lado a lado', 57, "lâminas 55-57; resumo de veterano P2 (Aula 8, §11)",
     extra='kcat = Vmax/[Et], so it is a constant of the enzyme, while Vmax rises with the amount of enzyme.<br>A high kcat/Km means fast turnover (high kcat) and tight binding (low Km).',
     itens=['L55', 'L57', 'F45-2'], lacuna=RPE_, organizador=True, duplicacao_ok='ganho: as quatro grandezas lado a lado (resumo de veterano), que km-def, vmax-k2, kcat e eficiencia ensinam soltas'),
- au('bqr-classes-ec', ORGD('<b>Enzyme classes</b> by the first digit of the Enzyme Commission (EC) number:<br><br>1 · electron transfer: {{c1::oxidoreductases}}<br>2 · group transfer: {{c1::transferases}}<br>3 · bond cleavage by water: {{c1::hydrolases}}<br>4 · cleavage without water or redox, leaving a double bond: {{c1::lyases}}<br>5 · rearrangement within one molecule: {{c1::isomerases}}<br>6 · joining two molecules, paid by ATP: {{c1::ligases}}'), 'A-aula', A_, 'as seis classes pela ordem do número EC', 7, "lâminas 7-8",
-    extra='Carboxypeptidase A is EC 3.4.17.1, a hydrolase, and hexokinase is EC 2.7.1.1, a transferase.',
-    itens=['L7', 'L8'], lacuna=RPE_, organizador=True, duplicacao_ok='ganho: a ordem 1–6 do número EC, que os seis cards MCAT de cada classe não dão'),
+ au('bqr-classes-ec-1', ORGD('<b>Enzyme classes</b> 1 to 3, by the first digit of the Enzyme Commission (EC) number:<br><br>1 · electron transfer: {{c1::oxidoreductases}}<br>2 · group transfer: {{c1::transferases}}<br>3 · bond cleavage by water: {{c1::hydrolases}}'), 'A-aula', A_, 'classes EC 1 a 3', 7, "lâminas 7-8",
+    extra='Hexokinase is EC 2.7.1.1, a transferase, and carboxypeptidase A is EC 3.4.17.1, a hydrolase.',
+    itens=['L7', 'L8'], lacuna=RPE_, organizador=True, duplicacao_ok='ganho: a ordem 1–3 do número EC, que os cards MCAT de cada classe não dão (F-20261115-CLAUDE-01: organizador de 6 linhas vira dois)'),
+ au('bqr-classes-ec-2', ORGD('<b>Enzyme classes</b> 4 to 6, by the first digit of the Enzyme Commission (EC) number:<br><br>4 · cleavage without water or redox, leaving a double bond: {{c1::lyases}}<br>5 · rearrangement within one molecule: {{c1::isomerases}}<br>6 · joining two molecules, paid by ATP: {{c1::ligases}}'), 'A-aula', A_, 'classes EC 4 a 6', 7, "lâminas 7-8",
+    extra='Lyases often add or remove water or CO2 across a double bond, and ligases are also called synthetases.',
+    itens=['L7', 'L8'], lacuna=RPE_, organizador=True, duplicacao_ok='ganho: a ordem 4–6 do número EC (F-20261115-CLAUDE-01: organizador de 6 linhas vira dois)'),
  ak('bqr-mais-enzima', 1472426537468, 'A-aula', A_, 'mais enzima: Vmax sobe, Km igual', 52, "prova: Exercícios II penicilinase d; dúvida da aula", itens=_it["mais-enzima"],
     extra_add="So fourfold more penicillinase gives four times the Vmax with the same Km.<br>Half of a larger Vmax still falls at the same substrate concentration, which is Km."),
  ak('bqr-lb-grafico', 1554092060280, 'V-pilar', A_, 'interceptos e inclinação do duplo-recíproco', 59, "lâminas 58-59; lista ENZIMAS", origin="AnKing-MCAT",
@@ -256,8 +259,6 @@ for _g in ESCOPO["centrais"]:
     _g[:] = [k for k in _g if k not in BQR_RETIRAR]
 ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-enzima-muda", "bqr-lb-grafico"])
 # formatação final independente (14/11, gate 12): seis lacunas em um índice só dividem-se em dois grupos de três (MODELOS C4)
-next(c for c in CARDS if c["key"] == "bqr-classes-ec")["text"] = ORGD('<b>Enzyme classes</b> by the first digit of the Enzyme Commission (EC) number:<br><br>1 · electron transfer: {{c1::oxidoreductases}}<br>2 · group transfer: {{c1::transferases}}<br>3 · bond cleavage by water: {{c1::hydrolases}}<br>4 · cleavage without water or redox, leaving a double bond: {{c2::lyases}}<br>5 · rearrangement within one molecule: {{c2::isomerases}}<br>6 · joining two molecules, paid by ATP: {{c2::ligases}}')
-REESCRITA_MOTIVOS.setdefault("bqr-classes-ec", {})["Text"] = "formatação final (gate 12): seis lacunas divididas em c1 (classes 1-3) e c2 (4-6); conteúdo igual"
 
 finalizar(CARDS, HERE, BUSCA)
 for _c in CARDS:  # cloze transformado em texto (uncloze): o card dele sai do plano
