@@ -110,7 +110,7 @@ def main(argv=None):
                     problems.append(f"{k} tem revisão: campos não alterados")
                 else:
                     A("updateNoteFields", note={"id": nid, "fields": difs}); log(op="rpe-updateFields", key=k, nid=nid, campos=sorted(difs))
-            velhas = [t for t in n["tags"] if (t.startswith("NEBLI::ordem::") or t.startswith(f"NEBLI::cor::{LESSON}::")) and t not in e["tags"]]
+            velhas = [t for t in n["tags"] if (t.startswith(f"NEBLI::ordem::{plan['short']}-") or t.startswith(f"NEBLI::cor::{LESSON}::")) and t not in e["tags"]]  # só a ordem DESTA aula: a nota pode ser associada em outra (15/11)
             faltam = [t for t in e["tags"] if t not in n["tags"]]
             if velhas: A("removeTags", notes=[nid], tags=" ".join(velhas))
             if faltam: A("addTags", notes=[nid], tags=" ".join(faltam))
