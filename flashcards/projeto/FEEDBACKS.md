@@ -1914,3 +1914,28 @@ Davi, literal (15–16/11):
 > tudo que já deixei comentado tem que ser pego pelos revisores, tem que ser como se eu tivessse analisando os cards
 
 Aplicação: (1) organizador e avulso convivem (rubrica §14 corrigida). (2) Revisor passa a julgar o card inteiro — frente, verso, negrito no HTML e toda figura aberta — com duas lentes (checklist binário com evidência + simulação de Davi), gravidade grave/leve em vez de organizador cortando, e entrada medida por `nebli.revisor_entrada` (lint, figura repetida, 4 vizinhos de `config/revisor-casos.json`). (3) Medido e registrado em `arquivos-trabalho/calibracao-revisor-2026-11-15/RELATORIO.md`: **a meta de 80% / 10% não foi atingida**; prova final de texto 80% dos defeitos com 35% de alarme, ou 44% com 5%; card vivo 73% dos marcados. Faltam rótulos de Davi para "este eu aprovo" e para o motivo de cada comando de imagem/comentário; com eles a calibração continua.
+
+## F-20261115-CLAUDE-04 — UC02 começa pela Anatomia: Kenhub IO de toda estrutura, AnKing, cloze do slide por último; imagens sem repetir
+
+Davi, literal (15/11):
+
+> quero começar a uc02 planejando-a
+> vamos fazer primeiros os decks de anato
+> para eles, quero que sigamos na seguinte linha: se possível, não repetir imagens, para dar variedade
+> cobrir cadáver quando for útil
+> prioridade para kenhub (tem que ter IO de todas as estruturas que estão na aula)
+> em segundo lugar, anking (pode ter também um pouco de clínica e uma boa quantidade de coisas que conseguir puxar diretamente relacionadas)
+> em último, cloze do slide
+> imagem do slide, quando útil, pode entrar como organizadora?
+> quero completude também em todos os decks e que vc nn crie autoral para algo que é anking puxável
+
+Aplicação: plano proposto a Davi na mesma conversa (ordem 01 → 06, suspensos); regra no MEMORY §5 a reescrever depois da resposta dele sobre os pontos abertos (o que conta como imagem repetida no IO; teto da clínica; imagem do slide como organizadora).
+
+Davi, literal (15/11, resposta aos pontos abertos):
+
+> não, mas gosto quando vc adapta uma imagem para ela ter vários destaques, digo, várias setas que apontam para coisas diferentes, para assim podermos realmente dar sentido às coisas de uma vez
+> nesse sentido, cria um deck do kenhub em referência externa com as imagens do kenhub que já tem esse sistema de vária setas https://www.kenhub.com/pt/dashboard para poder puxar. vai ser útil para de vez em quando entrar no verso de um card
+> clínica pode ser um pouco mais, desde que jseja algo extremamente central e associado à aula e não uma coisa específica de uma doença um pouco relacionada
+> pode criar o deck do kenhub, garantir que puxou essas imagens faltantes, garantir que sairá bom e começar
+
+Aplicação: (1) mesma ilustração de base com destaque diferente não conta como imagem repetida; (2) figura com várias setas/rótulos é desejada (dá sentido ao conjunto de uma vez) e pode entrar no verso de card; (3) deck de referência das figuras de atlas do Kenhub com vários rótulos em Referência externa, para puxar; (4) clínica em anatomia da UC02: um pouco acima de 5%, só o que é central e ligado à aula, nunca detalhe de doença apenas relacionada; (5) começar a UC02 Anatomia pela aula 01.
