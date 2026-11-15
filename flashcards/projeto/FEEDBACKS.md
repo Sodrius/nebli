@@ -1851,3 +1851,14 @@ Davi, literal (14/11):
 > também várias coisas podem entrar como comentário, para dar abrangência ao deck: o comentário acrescenta uma informação que não seria tratada, para conseguir realmente ser mais ampla a passagem do conteúdo
 
 Aplicação: MEMORY §2 e §4. Revisão da Bioquímica inteira da UC01 por agentes Opus, deck a deck: (1) AnKing que diz o mesmo que um autoral substitui o autoral; (2) card organizador onde várias ideias soltas precisam de um quadro (comparação, sequência, regulação de uma via); (3) o que falta ter card, com prioridade para resumo/material de veterano, provas antigas e material não autoral (apostila, lista), e AnKing high-yield que valha a pena mesmo um pouco além da lâmina, sem clínica (F-09); (4) o que deve sair. Abrangência pelo verso: informação útil que não vira card entra no Extra como complemento curto (não no NEBLI_Comentario, que é de Davi). Meta: quem fizer todos os decks vai bem na prova e entende a matéria.
+
+## F-20261114-CLAUDE-02 — Anatomia: variar a imagem (Kenhub + cadáver dos acervos + lâmina da aula) nos cards teóricos
+
+Davi, literal (14/11):
+
+> dá para colocar, nos cards teóricos, imagem do kenhub + imagem de cadáver dos decks de referência + imagem do próprio slide
+> assim, há variância na forma de ver a estrutura, melhorando o deck
+> aplica essa forma como padrão: ir variando conforme houverem imagens boas para cards de referência (alguns IOs pode variar também)
+> isso para agora e outros decks de anato, vamos fazer esse teste
+
+Aplicação (MEMORY §5 e MODELOS-AUTORAL C5): em deck de anatomia, o card teórico (autoral ou AnKing traduzido) de uma estrutura leva figura no verso, e a **origem da figura varia** entre as três formas de ver a mesma estrutura — esquema do Kenhub, foto de cadáver dos acervos de referência (BlueLink, AnatoKing, prancha de atlas) e a figura/foto da peça da própria lâmina. Um card por forma, não três figuras no mesmo card: a variância está no deck, não no verso. Escolher sempre a figura boa (focal, legível a 390 px, sem crédito embaixo); quando só existe uma forma, usa-se essa, sem forçar. Vale também para alguns IO, que podem alternar entre a figura do Kenhub e a peça da aula. Começa no deck UC08 an13 (peritônio) e vale para os próximos decks de anatomia, como teste combinado com Davi.
