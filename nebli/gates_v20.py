@@ -178,6 +178,10 @@ def g7_forma(run, plan):
     for e in plan.get("entries", []):
         pend += [f"{e['key']}: {p[:60]}" for p in (forma_das_lacunas(e, e.get("origin") == "Autoral") or [])]
     pend += [lab for lab, ok in inducao_clozes(plan) + cores_rubrica(plan) if ok is not True]
+    from nebli.qualidade_comentarios import verso_com_hifen  # F-20261116-CLAUDE-01
+    for e in plan.get("entries", []):
+        if e.get("origin") == "Autoral" and verso_com_hifen((e.get("fields") or {}).get("Extra", "")):
+            pend.append(f"{e['key']}: verso com hífen no início da linha")
     return ("[7] forma: lacuna curta e única, sem inicial, negrito fora da lacuna, sigla com nome, verso curto, cor pela rubrica" + (f": {pend[:5]}" if pend else ""), not pend)
 
 

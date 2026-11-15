@@ -162,3 +162,35 @@ A pergunta de todo card: **"isso agrega algo no conhecimento ou está só para f
 - Card de processo diz o que a estrutura é e de onde vem, numa frase só; o verso dá a exceção (herpes: membrana nuclear). Exemplo: 'Before budding, viral envelope {{c1::glycoproteins}} are inserted…' → 'The envelope of a budding virus is a patch of host {{c1::membrane}} carrying viral glycoproteins'.
 - A figura mostra exatamente o que a lacuna cobra: título = maior diluição que ainda aglutina, lido na tabela de diluições, não numa foto da placa. Exemplo: mb60-ha.png (placa) → mb60-titulo-ha-slide44-20261101.png (diluições 1/2 a 1/1024 e título por paciente).
 - Card de achado diagnóstico como o de Davi: contexto 'diagnostic finding of <doença>' visível, lacuna no nome do achado, sinônimos no verso com a figura. Exemplo: 1791628675571: 'The diagnostic finding of chromoblastomycosis is brown, thick-walled {{c1::sclerotic bodies}}' + 'muriform cells or copper pennies'.
+
+
+## Rodada de comentários 15–16/11 (F-20261116-CLAUDE-01)
+- Todo IO (NEBLI e Kenhub) leva uma linha AnKing de função ou relação embaixo: 4–12 palavras, um negrito no termo-chave, sem repetir o nome (`nebli.io_comentario`). Exemplo: corpo caloso → Largest <b>commissure</b>: links the two cerebral hemispheres.
+- Verso sem hífen no início da linha (`qualidade_comentarios.verso_com_hifen`, gate 7). Exemplo: 1790974689756.
+- Negrito na palavra que carrega a relação; linha de organizador com o critério inteiro em negrito reprova (`excesso_negrito`). Exemplo: 1792677737476.
+- Em IO, comando de escrita = trocar pela figura e máscara do Kenhub. Exemplo: 1792328884293.
+- No deck, cada card com figura diferente; card de percurso com figura de atlas que nomeia cada estrutura citada. Exemplo: seios da aula 06.
+- Card com número: o verso explica o mecanismo que produz o número. Exemplo: 1792753611767.
+
+### Indicações da rodada 15–16/11
+- Toda relação espacial, curva ou estrutura sai com figura real recortada no alvo (lâmina da aula > AnKing original > atlas Kenhub), conferida a 390 px.
+- Linhas do verso sem hífen (C3).
+- Recortar o painel que mostra o alvo (pelve feminina).
+- Abrir cada figura antes de entrar; recortar sem título nem logotipo; alvo do card visível e nomeado.
+- Pares que se confundem ganham card de contraste (§T3).
+- Pendência de Imunologia entregue à conversa que cuida desses decks; esta rodada não grava neles.
+- Verso de 1–3 linhas com o porquê ou a consequência que a frente não diz; número na frente pede o mecanismo do número (exemplar 1792753611767).
+- Pedido de organizador em comentário cria nota nova e preserva a anterior.
+- Verso profundo mas pequeno: uma linha causal e, se preciso, uma de vizinho; ressalva lateral vai ao Tab.
+- A frente carrega o mecanismo; a lacuna, o nome que ele induz (A1).
+- Critério que só a resposta cumpre (B2).
+- Duas respostas viram organizador com um critério por linha.
+- Conferir a ponta da seta no próprio tecido; sem figura certa, retirar o IO.
+- No deck, cada card leva figura diferente; variar com atlas rotulado do Kenhub, cadáver e lâmina.
+- Todo IO tem uma linha AnKing de função ou relação embaixo (MODELOS C3b).
+- Negrito só na palavra que separa a linha (C1).
+- Sem ponto e vírgula (B6); topografia com o ponto de vista na frente.
+- Conferir a estrutura destacada e o rótulo antes de usar figura do Kenhub em card teórico.
+- Lacuna no nome que se decora (B1, B3).
+- Edição de Davi vira Modelo (C1).
+- Negrito na palavra que carrega a relação (edições de Davi 1793784423639 e 1794245993191).

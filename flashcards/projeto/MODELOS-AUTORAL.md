@@ -238,7 +238,10 @@ Verso: `All three are inhaled and start in the lung. / Histoplasma comes from <b
 **Anti 1791014714525 — negrito na lacuna.** ✗ `{{c1::<b>gastric</b>}}` → ✓ `During the {{c1::gastric}} phase, <b>stomach distension and nutrients</b> stimulate <b>acid secretion</b>…`.
 **Anti 1792695036313 — negrito só no título.** ✓ distribuir pelo contexto de cada item.
 
-Regra prática: 1–2 destaques por frase (até 1 por linha no organizador); negrito = onde estou / quem age; sublinhado ou itálico = o atributo que leva à resposta; nunca dentro de `{{c::}}`; nunca a frase inteira. Na tradução de AnKing, o destaque da fonte é preservado (gate `destaque_anking`).
+**Exemplar 1793784423639 (edição de Davi, 16/11: “NEGRITO ZUADO: melhorei”).** Antes: `<b>Vasodilation and leakage</b>: {{c1::histamine}}` (critério inteiro em negrito em cada linha). Depois, feito por ele: `<b>Mast-cell:</b><br><br>{{c2::<b>Vasodilation</b>}} and leakage: {{c1::<b>histamine</b>}}<br>{{c2::<b>Bronchoconstricting</b>}} lipids: {{c1::<b>leukotrienes</b>}}` → negrito só na palavra que diferencia a linha, e essa palavra virou lacuna c2: o organizador passa a ser cobrado nos dois sentidos (efeito → mediador e mediador → efeito).
+**Exemplar 1794245993191 (edição de Davi: “olha como negrito tá ruim, vou arrumar”).** Antes: `Lesão do <b>cerebelo</b> {{c2::medial}} causa déficit motor {{c1::bilateral}} do <b>tronco</b> e da <b>musculatura proximal</b>`. Depois: `Lesão do <u>cerebelo</u> {{c2::<b>medial</b>}} causa déficit motor {{c1::<b>bilateral</b>}} do tronco e da musculatura proximal` → o negrito saiu das palavras de contexto e foi para as duas que carregam a relação (medial → bilateral).
+
+Regra prática: 1–2 destaques por frase (até 1 por linha no organizador); negrito = a palavra que carrega a relação ou que separa uma linha da outra; sublinhado ou itálico = o atributo que leva à resposta; nunca a frase ou o critério inteiro (gate `excesso_negrito`, que desde 16/11 reprova também a linha de organizador com ≥ 3 palavras e ≥ 80% em negrito: 1792677737476, Davi: “EXCESSO DE NEGRITO, COLOCA GATE CONTRA ISSO”). Negrito dentro da lacuna, só como nas duas edições de Davi acima: na palavra discriminante que é a própria resposta, nunca para enfeitar uma lacuna genérica (Anti 1791014714525). Na tradução de AnKing, o destaque da fonte é preservado (gate `destaque_anking`).
 
 ## C2. Sublinhado e itálico: o atributo que induz
 
@@ -258,7 +261,18 @@ Tamanho: **1 a 3 linhas curtas** (até ~40 palavras; acima de 51 reprova no lint
 - **ordem pedida** em linhas (contínuo → fenestrado → sinusoide);
 - **o exemplo concreto** que Davi associa (morcego no Histoplasma; RSV na proteína F).
 
-Forma: frases diretas, uma por linha (`<br>`); tópicos quando é lista; sem travessão, sem “Aplicação:”, sem excesso de “;” e “:”; texto acima da imagem, nunca embaixo; dois `<br>` de espaço depois da última linha.
+Forma: frases diretas, uma por linha (`<br>`); lista em linhas, **sem hífen nem marcador no início** (1790974689756, Davi, 16/11: “tirar esse - dos comentários sempre”; gate `verso_com_hifen`); sem travessão, sem “Aplicação:”, sem excesso de “;” e “:”; texto acima da imagem, nunca embaixo; dois `<br>` de espaço depois da última linha.
+
+**Exemplar pedido por Davi 1792753611767 (16/11: “poderia agregar um conhecimento melhor no comentário, explica o porquê… para mts cards isso seria útil, coloca como exemplar”).** Frente: `About {{c1::90}}% of adults infected with HBV clear it in an acute infection lasting about 6 months`. ✗ verso que só ressalvava (“Persistence of HBsAg beyond six months defines chronic infection; an acute episode does not have to last six months”). ✓ verso que explica por que o número é esse: `Adults mount a strong CD8 T-cell response that kills infected hepatocytes, so most clear the virus, with acute hepatitis as the cost<br>Newborns are immunotolerant, so about 90% of perinatal infections become chronic`. Lição: card com número pede no verso o mecanismo que produz o número e o contraste que o faz durar.
+
+**Exemplar 1793984255474 (Davi: “card ficou bom, explica processo e lembra nome importante para a aula!!!”; e “comentário tem que explicar o porquê”).** O verso que só descrevia virou o porquê: `Dead tissue keeps inflammation going and blocks cell migration, so it must be removed before repair can start<br>Granulation tissue is red and granular because of its many new capillary loops`.
+
+## C3b. Comentário embaixo de todo IO (identificação de estrutura)
+
+Davi (15–16/11): “TODOS OS IO TEM QUE TER COMENTÁRIO EMBAIXO, FAZER PARA OS QUE JÁ ESTÃO NO NEBLI E PARA OS QUE SÃO KENHUB AINDA” (1792446946966); “esse tipo de card pode ter um comentário sobre a funcionalidade daquela estrutura, umas 5 palavras embaixo, coisa pouca, agregaria; coloca para todos os do kenhub com IO, na formatação anking” (1792572870645); “OS COMENTÁRIOS DOS IOS TEM QUE SER PADRÃO ANKING, EM FORMATAÇÃO E CONTEÚDO” (1792572870701); “mencionando alguma relação importante da estrutura” (1792351073200).
+Forma: uma linha em inglês, 4 a 12 palavras, a função ou a relação principal, um negrito no termo que carrega a função, sem repetir o nome, sem ponto final, sem negação nem ressalva; figura antiga fica embaixo. Gerador e gate: `python3 -m nebli.io_comentario gerar|aplicar|verificar`.
+✗ `The corpus callosum is a major commissural white-matter bundle joining the cerebral hemispheres. Its arch is a key landmark in midsagittal views.`
+✓ `Largest <b>commissure</b>: links the two cerebral hemispheres` · `Brings <b>spinal proprioception</b> into the ipsilateral cerebellum` · `Joins superior sagittal and straight sinuses, then drains to the <b>transverse sinuses</b>`
 
 **Exemplar 1791625434983.** verso: `Without B7, APCs cannot activate effector T cells` (consequência em uma linha).
 **Exemplar 1792695019413.** verso: `Receptors are ordinary host molecules (CD4, ICAM-1, CD21, sialic acid)<br>No receptor, no infection, even if the cell is permissive`.
@@ -309,6 +323,10 @@ Davi: “uma boa imagem tem pouca informação, mas direcionada em específico p
 **Anti 1793199677071.** ✗ 380 px fixos + `<small>Aula MB60, slide 22</small>` embaixo → ✓ painel do slide 22, `width:100%;max-width:850px;height:auto`, fonte só no registro da corrida.
 **Anti — esquema desenhado.** ✗ `influenza-ha-na-20261031.png` (desenho do executor) → ✓ `mb58-na-slide134` (painel real).
 **Anti 1793472242503** (Davi: “imagem péssima, CARD ESTRANHO”): captura de quatro parágrafos de texto no lugar de uma curva.
+**Anti 1794495621569 — figura repetida** (Davi, 16/11: “trocar imagem, para não ficar repetindo entre cards”): o mesmo esquema dos seios em seis cards da aula 06. ✓ cada card de percurso com uma figura diferente: vista sagital do Kenhub (sagital inferior → veia cerebral magna → reto), vista superior (confluência → transversos), corte do seio sigmoide, veia jugular interna.
+**Exemplar de pedido 1792351070557 — percurso com figura que nomeia tudo** (Davi: “nesses cards que fala de percurso, dá para colocar imagem do kenhub indicando cada nome de cada estrutura que aparece no card e no comentário, para eu me guiar; faz isso para todos do deck”): figura de atlas com vários rótulos (`Referências::…::Kenhub::Atlas rotulado`) em que cada nome da frente e do verso aparece.
+**Regra de comando em IO (1792328884293):** Davi, 16/11: “PARA IO, O ‘E’, DE ESCRITA RUIM, SIGNIFICA TROCAR PRO KENHUB”. IO com figura de livro ou desenho e comando de escrita → a figura do Kenhub da mesma estrutura, com a máscara do Kenhub.
+**Anti 1792696996782 — imagem errada** (Davi: “IMAGEM ERRADA”): card da fossa romboide com a figura do bulbo superior destacado. ✓ figura em que a fossa romboide aparece nomeada (atlas do tronco encefálico, vista posterior).
 
 ## C6. Idioma
 
@@ -331,6 +349,7 @@ Operação: lembrar qual agente/ação produz qual efeito e por quê. Herdar: ca
 **Modelo 1793984252802** (“BOA IMAGEM”). `In a healing wound, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it`
 **Modelo 1791575691218** (“é isso que espero”). `Hyphae grow by elongating at their {{c1::tips}}, and a hyphal fragment can start a new colony`
 **Modelo 1791762420550** (“exemplo de bom card”). `{{c1::Partial opioid}} agonists can cause {{c2::opioid withdrawal}} symptoms if the patient is also taking a full opioid agonist`
+**Modelo 1793984255474** (“card ficou bom, explica processo e lembra nome importante para a aula!!!”). `A <b>necrotic wound</b> is debrided until a red, moist bed appears, the {{c1::granulation tissue}} that shows healing is progressing` · verso: o porquê do desbridamento e da cor.
 Anti do tipo: **Anti 1792695019665** (gp120/gp41: “explicação ruim do mecanismo”); **Anti 1791631345113** (acerto por contexto); **Anti 1791628675323** (localização sem porquê).
 
 ## §T2. Processo ou formação em ordem
@@ -371,6 +390,7 @@ Operação: recuperar os itens de um eixo que a aula/fonte define e o papel de c
 **Modelo 1793986738340** (“melhorei”). `Platelet aggregation: / Pro-aggregation - {{c2::TXA2}} - released by platelets / Anti-aggregation - {{c1::PGI2}} and {{c1::NO}} - released by endothelial cells`
 **Modelo 1792659588301** (“melhorei o negrito”). `Mesentery of the stomach: / - <b>ventral</b> mesogastrium gives the {{c1::lesser omentum}} / - <b>dorsal</b> mesogastrium gives the {{c1::greater omentum}}`
 **Modelo 1792787420154** (“deixa como exemplar, muito melhor desse jeito”). padrões de infecção viral, uma linha por padrão com o critério temporal visível.
+**Modelo 1793784423639** (edição de Davi, “NEGRITO ZUADO: melhorei”). `<b>Mast-cell:</b><br><br>{{c2::<b>Vasodilation</b>}} and leakage: {{c1::<b>histamine</b>}}<br>{{c2::<b>Bronchoconstricting</b>}} lipids: {{c1::<b>leukotrienes</b>}}<br>Late {{c2::<b>inflammatory</b>}} proteins: {{c1::<b>cytokines</b>}}` → organizador nos dois sentidos: a palavra que discrimina cada linha é negrito e lacuna c2.
 Anti do tipo: **Anti 1793784421465** (cloze no detalhe secundário); **Anti 1792677734151** (rótulos sem relação); **Anti 1792175889534** (excesso de clozes); **Anti 1791984889849** (deitado); **Anti 1792787428653** (rótulos genéricos, indução fraca); **Anti 1792624477502** (lista incompleta); **Anti 1792756972610** (excesso de negrito).
 
 ## §T5. Fato-chave situado
@@ -412,7 +432,103 @@ Anti do tipo: **Anti 1792166988890** (clínica antes da base); **Anti 1792175049
 4. Uma resposta só; sem “x ou y”; dica de categoria só se ambíguo; sem iniciais (B2, B5).
 5. Tapei a lacuna: não dá para acertar por contexto, oposição, sigla, termo repetido ou linha vizinha (B3).
 6. Frase simples, ordem natural, sem “;”, sem jargão vago, sem absoluto falso (B6, A5); sigla com nome (B7).
-7. Negrito em 1–2 trechos de contexto/ação fora da lacuna, só o fragmento que discrimina; sublinhado/itálico no atributo que induz; nada dentro do cloze; nada de linha inteira em negrito (C1, C2).
-8. Verso de 1–3 linhas com porquê / consequência / vizinho / termo explicado, sem repetir a frente, sem travessão, texto acima da imagem, dois `<br>` no fim (C3).
+7. Negrito em 1–2 palavras que carregam a relação ou separam a linha, só o fragmento que discrimina; sublinhado/itálico no atributo que induz; dentro da lacuna só na palavra discriminante (edições de Davi 1793784423639, 1794245993191); nada de critério ou linha inteira em negrito (C1, C2; gate `excesso_negrito`).
+8. Verso de 1–3 linhas com porquê / consequência / vizinho / termo explicado, sem repetir a frente, sem travessão nem hífen no início da linha, texto acima da imagem, dois `<br>` no fim (C3). IO: uma linha de função/relação embaixo (C3b).
 9. Organizador: título com o eixo, linha vazia, critério visível por linha, cloze no essencial, classificação com fonte, índices pelo que se recupera junto (C4).
 10. Conceito visual com figura real recortada no alvo, legível no celular, sem fonte embaixo (C5); inglês (anatomia: frente PT, verso EN) (C6).
+
+---
+
+# PARTE E — EXEMPLARES AMPLIADOS (15/11): o que Davi marcou com X, elogiou ou reprovou desde 08/11
+
+Davi (15/11, F-20261115-CLAUDE-07): “sinto que poucos exemplares tem sido lidos no pipeline também, engorda esse arquivo com vários feedbacks que já dei para vc e deixei no anki, de coisas que gostei, não gostei / tanto para o deck como um todo quanto para o card individual / […] ainda generoso”. Fonte: 124 cards com X (“gostei”, registro do complemento `tab-log.jsonl`) que ainda não estavam aqui e os comentários de 08–15/11. As Partes A–D continuam valendo; aqui ficam mais pares por defeito, para o executor achar um caso parecido com o que está escrevendo. Deck como um todo: GUIA-4 §2–§3.
+
+## E1. Explicar e pôr a lacuna, não puxar uma frase e pôr cloze
+
+Davi (mucosas, 15/11): “OS CARDS DESSE DECK FICARAM RUINS, PODERAIM EXPLICAR E PÔR CLOZE, AO INVÉS DE PUXAR UMA FRASE E POR ISSO PÔR CLOZE” (1794313585558); “AO INVÉS DE ESTATAR UM FATO, SERIA MELHOR EXPLICAR COM UM CLOZE DE QUALIDADE” (1794313585305); “card não fica claro, tem que ser mais explicativo, tá saindo zuado” (1794313587358); “não ficou claor” (1791780605649); “não ficou nada claro aqui” (1794313587889). Antes (08–12/11): “card meia boca O QUE ESSE CARD QUER ENSINAR? volta na aula, pensa e reensina” (1792787430076); “cards do kenhub não estão ensinando, só colocando fatos” (1792697132505); “MANTÉM CONTEÚDO, MELHORA CARD” (1793984247875).
+
+O teste: a frente diz **o que acontece e por quê** com palavras do processo, e a lacuna cai no nome que esse processo produz. Frase de lâmina com uma palavra apagada não passa.
+
+**Anti 1794313585305 — fato estatado.** ✗ `The <b>gut immune system</b> stays <b>tolerant</b> to {{c1::food}} antigens and {{c1::bacteria}} while still responding to pathogens` (a frente só repete a lâmina; as lacunas saem do próprio enunciado). ✓ `Gut immunity tolerates food and commensals by default and switches to defense only when a microbe {{c1::crosses the epithelium}}` · verso com o porquê (comida é essencial, comensal protege; por isso o receptor fica abaixo da superfície apical e o neutrófilo só chega depois da invasão).
+**Anti 1794313585558 — frase puxada.** ✗ `<b>Gut dendritic cells</b> become <b>tolerogenic</b> under {{c1::retinoic acid}}, a vitamin A derivative made by epithelium and dendritic cells` ✓ o que a célula faz de diferente e o que isso causa: `Gut dendritic cells make little IL-12 or IL-4 and mostly {{c1::TGF-β}}, so the T cells they activate lean toward regulation` · verso: o programa “soft” vem do microambiente (ácido retinoico).
+**Anti 1794313587358 — organizador que não explica.** ✗ `Naive CD4 T cells in gut TGF-β: / - TGF-β alone, no IL-12: {{c1::Th3}} and other Tregs / - plus IL-6: {{c1::Th17}}` ✓ a mudança contada como processo: `In the TGF-β-rich gut, naive CD4 T cells stay regulatory; when infection adds {{c1::IL-6}} from activated macrophages and dendritic cells, they become Th17 cells`.
+**Anti 1791780605649 — sequência sem o elo.** ✗ `In the Peyer's patch follicle, antigen-presenting cells such as {{c1::dendritic cells}} receive antigens sampled by M cells` ✓ a ordem do transporte, com o que cada célula faz: `Over a Peyer patch, {{c1::M cells}} carry luminal antigen across the epithelium and hand it to dendritic cells in their basal pocket` + figura da célula M (Junqueira 14-13d).
+
+**Exemplar 1791625421906 (X).** `The <b>same pathogen</b> can cause localized or disseminated disease depending on which {{c1::<b>T helper subset</b>}} dominates the response` · verso: `TB: granuloma (Th1) × miliar / Leishmaniasis: cutaneous × visceral` → um princípio que explica duas doenças; a lacuna é o agente que decide.
+**Exemplar 1791716432998 (X).** `Necrosis of macrophages infected by <i><b>M. tuberculosis</b></i> releases {{c1::<b>bacilli</b>}} that can infect new cells` · verso: `The same immune response that contains bacilli can damage host tissue.`
+**Exemplar 1793301690845 (X).** `In a <b>lytic viral infection</b>, the host machinery is diverted to viral genomes and proteins, so the cell usually stops {{c1::dividing::cell activity}}` · verso: `Synthesis is not switched off, it is redirected to viral proteins.<br>Transforming viruses do the opposite and push the cell into the cycle.` → causa visível, efeito na lacuna, vizinho que confunde no verso.
+**Exemplar 1792659588552 (X, depois de “IMAGEM”).** `<b>Rotation of the stomach</b> in the embryo pulls the dorsal mesogastrium left, opening the {{c1::<b>omental bursa</b>}} behind it` → movimento → consequência → nome.
+**Exemplar 1792713404505 (X).** `Após passar atrás da primeira parte do duodeno, o <b>colédoco</b> percorre um sulco na {{c1::cabeça do pâncreas}}.` · verso: `That is why a tumor in the pancreatic head blocks bile flow` → o fato de posição ganha a consequência que o faz durar.
+**Exemplar 1792713405305 (X).** `A <b>prega espiral</b> ajuda a manter o ducto cístico {{c1::aberto}}, permitindo a passagem da bile.` · verso: `Also called the Heister valves<br>It also resists sudden emptying when abdominal pressure rises, as in coughing`.
+**Exemplar 1791575024195 (X).** `A <b>slow wave</b> that reaches only the {{c1::<b>contractile</b>}} threshold, with no spike potentials, still causes a weak contraction` · verso compara os dois limiares (Ca²⁺ pequeno → contração fraca; spikes → forte).
+**Exemplar 1791557940956 (X).** `Unlike plant (cellulose) and bacterial (peptidoglycan) walls, the <b>fungal cell wall</b> is built of {{c1::<b>chitin</b>}} and β-glucans` → o contraste com os vizinhos na própria frente torna a resposta única.
+
+## E2. Card normal, organizador, IO: escolher pelo que a aula pede
+
+Davi: “não precisa ser organizador, só um car dnormal para explicar o mecanismo serviria perfeitamente” (1794313584255); “TODOS ESSES CARDS DESSA FAMÍLIA PODEM SER SÓ 1 ORGANIZADOR” (1792697136205); “isso aqui fica melhor como IO vários IO, um por impressão, cria e mantém o organizador” (1792713394868); “falta um organizador de crispr” (1791630174794); “falta um organizador passo a passo de crispr” (1792786398983); “falta um organizador de cerebelo” (1792697440304); “colocar cloze nos três e deixar como lista, tipo em tópicos, padrão melhorar para isso” (1793875231200); “gostei dos cards organizadores, mas pode ter mais cloze por card” (1792588686961).
+
+Regra que sai daí: **mecanismo com duas condições e um desfecho** (saudável × infectado; com × sem IL-6) é card normal que conta o processo; **família de fatos paralelos** (vários números, várias partes, vários passos de uma técnica) é um organizador; **estruturas numa figura** são IO, um por estrutura, e o organizador fica ao lado.
+
+**Anti 1794313584255.** ✗ `<b>Physiological inflammation</b> of the gut lamina propria: / - <b>healthy gut</b>: lymphocytes and {{c1::plasma cells}}, no damage / - <b>pathogen invasion</b>: rapid influx of {{c1::neutrophils}}` ✓ `The healthy gut lamina propria is full of lymphocytes and plasma cells yet causes no damage: a regulated, {{c1::physiological}} inflammation against food and commensals` + um card próprio para o neutrófilo que chega quando o patógeno cruza o epitélio.
+**Exemplar 1792166969765 (X).** `How the <b>immune system</b> fails:<br><br>1. Too weak a response: {{c1::<b>immunodeficiency</b>}}<br>2. Adaptive response against self: {{c1::<b>autoimmunity</b>}}<br>3. Innate inflammation with no trigger: {{c1::<b>autoinflammatory</b>}} disease` · verso: o vizinho (hipersensibilidade) e a aula onde ele mora.
+**Exemplar 1792166970767 (X).** `<b>Peripheral tolerance</b> of mature T cells:<br><br>1. {{c1::<b>Anergy</b>}} (antigen without costimulation)<br>2. Suppression by {{c1::<b>regulatory T</b>}} cells<br>3. {{c1::<b>Deletion</b>}} by apoptosis` · verso: `Each mechanism has a single-gene disease when it fails: FOXP3 (IPEX) for Treg, FAS (ALPS) for deletion`.
+**Exemplar 1794421451623 (X).** `<b>Diencéfalo</b>, partes:<br><br><b>Acima</b> do sulco da parede do III ventrículo: {{c1::tálamo}}<br><b>Abaixo</b> desse sulco: {{c1::hipotálamo}}<br><b>Atrás</b>: {{c1::epitálamo}}<br><b>Lateral</b>, invisível na vista medial: {{c1::subtálamo}}` → critério espacial em negrito, uma palavra por linha.
+**Exemplar 1792081475762 (X).** causas de inflamação granulomatosa em três grupos da fonte (infecção, corpo estranho, causa desconhecida), c1/c2 alternados dentro de cada grupo.
+**Exemplar 1790974689880 (X).** `Three external features distinguish the <b>large intestine</b> from the small intestine` com c1/c2/c3 um por traço · verso: `The rectum has none of them` → o vizinho que falta vira uma linha.
+**Exemplar 1792713409954 (X).** `Principais regiões de <b>anastomoses portossistêmicas</b>:` com quatro linhas · verso: cada região → a variz que ela produz, uma por linha com o gancho em negrito.
+**Exemplar 1792787433932 (X).** `<b>What viral virulence factors permit</b>` com o efeito em negrito e o nome na lacuna (`<b>Access to a host niche</b>: {{c1::colonization}}`).
+
+## E3. Verso: o porquê, o vizinho, o exemplo que Davi pediu
+
+Davi: “PENSA E ENTENDE PORQUE O COMENTÁRIO TÁ RUIM” (1791557942932); “PODERIA ter tb o porquê no verso” (1791630910143); “poderia aprofundar um pouco mais no comentário” (1791983682407); “comentário pode ter o vírus que dá isso” (1793199690258); “coloca no comentário o principal hormônio que estimula isso” (1792659602475); “coloca no comentário o papel como célula produtora de colágeno também” (1792659605303); “coloca no comentário como teria dna no citoplasma para ser transcrito” (1792695031916); “COMENTÁRIO TEM QUE EXPLICAR SUCINTAMENTE ESSE PROCESSO COM BASE NA DIFERENÇA DELE PRO NORMAL” (1791625425478); “COMENTÁRIO TEM QUE EXPLICAR O QUE O COMPLEXO FAZ” (1792082068909); “falta comentário explorando mais essa bactéria ou outro card que explorasse outro aspecto dela” (1792175891859); “NÃO FICA CLARO PORQUE É PDGF E NÃO TGF B” (1791983683760); mucosas: comando de comentário em 8 notas (versos que repetiam a frente ou citavam fármaco).
+
+Padrão dos pedidos: o verso responde à pergunta que o card deixa no ar — **por que esse número, por que esse e não o vizinho, o que esse complexo faz, qual o exemplo clássico, qual o hormônio que dispara.** Duas linhas bastam.
+
+**Exemplar 1793199690258 (X depois do pedido).** `Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production? {{c1::F (fusion) protein}}` · verso: `Respiratory syncytial virus (RSV) is the classic respiratory example: its F protein promotes fusion of infected cells` → o exemplo que Davi pediu, numa linha.
+**Exemplar 1793301694840 (X).** `<b>CMV</b> infects white blood cells and blocks expression of {{c1::MHC I}}, <u>inhibiting cytotoxic T-cell killing</u>` · verso: `Hiding MHC I escapes CD8 T cells but removes the brake on NK cells.` → a consequência que liga a outra aula.
+**Exemplar 1793986746609 (X).** `<b>Bleeding time</b> is normally between {{c1::2}} and {{c1::7}} minutes` · verso: `A prolonged bleeding time points to a platelet problem, that is, primary hemostasis.` → o número ganha o uso.
+**Exemplar 1794245981390 (X).** `Lesão do <b>nervo</b> {{c2::<b>facial</b>}} pode abolir a {{c1::<b>gustação</b>}} dos dois terços anteriores da língua` · verso: `Taste fibers leave with the chorda tympani.` → o porquê anatômico em seis palavras.
+**Exemplar 1794245962340 (X).** `Regra dos 4: lesão do tronco que atinge <b>núcleos ou nervos cranianos motores</b> causa perda {{c1::ipsilateral}} do nervo atingido` · verso: `Cranial nerve signs point to the side of the lesion; long-tract signs point to the other side.`
+**Exemplar 1791625424957 (X).** `What protein is associated with <b>MHC I</b>? {{c1::β2-microglobulin}}` · verso: `Whereas <b>MHC II</b> is associated with <b>invariant chain</b>` → o par que confunde.
+**Exemplar 1792677742577 (X).** `Which type of viral genome is <b>not infectious by itself</b>? {{c1::(-) RNA::dsDNA, (+) RNA, (-) RNA}}` · verso explica por que cada alternativa errada é infecciosa ((+) RNA vai ao ribossomo; dsDNA é transcrito).
+**Exemplar 1792166978741 (X).** `{{c1::B}}-cell deficiencies cause recurrent bacterial infections / {{c1::T}}-cell deficiencies produce fungal and viral infections` · verso: `<b><u>B</u></b>-cell deficiency = <b><u>B</u></b>acterial` → mnemônico curto no verso é bem-vindo.
+**Anti 1794323899219 (mucosas, comando de comentário).** ✗ verso `Blocking this adhesion (natalizumab, vedolizumab) keeps effectors out of the gut` (fármaco numa aula de processo) ✓ `MAdCAM-1 is the addressin of gut venules, so only cells imprinted with α4β7 leave the blood there`.
+**Anti 1791780353019 (comando de comentário).** ✗ `They are the effector cells of parasitic infections and some hypersensitivity reactions` (genérico) ✓ o mecanismo: Th2 → IL-5 recruta; o eosinófilo solta proteína básica principal sobre o verme grande demais para fagocitar.
+
+## E4. Específico, não geralzão
+
+Davi: “COMENTÁRIO PODERIA EXPLICAR MAIS FALTOU CARD MAIS ESPECÍFICO DE MEMÓRIA IMUNE, ESSE TÁ MT GERALZÃO” (1791625427783); “pode ser mais específico e me ensinar mais sobre a candida fazer algo semi clínico: explicar a clínica pela fisiopatologia associada Às características microscópicas” (1791630907168); “pode ser mais específico, do como isso ocorre” (1791910088199); “PODERIA SER MAIS ESPECÍFICO” (1793875228027).
+
+**Anti 1791625427783.** ✗ `T cells that survive the contraction become long-lived {{c1::memory}} cells that respond faster to the same antigen` (vale para qualquer coisa) ✓ o que muda na célula de memória e por que responde mais rápido (mais precursores, limiar de ativação menor, receptores de migração próprios), em card próprio.
+**Anti 1791910088199.** ✗ `In tuberculous granulomas, macrophage-mediated immune injury contributes to central {{c1::necrosis}}` ✓ dizer **como**: macrófagos ativados por IFN-γ liberam enzimas e radicais; a hipóxia do centro completa a necrose caseosa.
+**Anti 1793875228027.** ✗ `Matrix proteoglycans bind and store {{c1::growth factors}}` ✓ nomear o fator e o efeito (heparan sulfato guarda FGF-2, que é liberado quando a matriz é degradada na ferida).
+**Anti 1791630907168.** ✗ `Candida attaches to host cells through surface {{c1::adhesins}}` ✓ a clínica explicada pela morfologia (hifa invade o epitélio → placa que não sai ao raspar; levedura comensal × hifa invasora).
+
+## E5. Negrito: ruim, bom, e o que Davi marcou
+
+Davi: “negrito ruim / / bom conteúdo” (1794313586606); “negrito ruim” (1794495618774); “negrito” (1792697443254); “mt negrito zuado” (mucosas, 15/11). Ver C1 (edições de Davi 1793784423639 e 1794245993191).
+
+**Anti 1794313586606.** ✗ `<b>Secretory IgA</b> protects mucosae mainly by {{c1::neutralization}}, blocking microbial adhesion and toxins without complement or inflammation` (negrito só no sujeito; o que separa a IgA dos outros anticorpos, proteger sem inflamar, fica apagado) ✓ `<b>Secretory IgA</b> protects mucosae by {{c1::neutralization}}: it blocks microbial adhesion and toxins <u>without complement or inflammation</u>`.
+**Exemplar 1790980916029 (X).** `<u>Straight crypts</u>, abundant goblet cells and <u>no villi</u> identify this H&E section as {{c1::<b>colon</b>}}` → sublinhado nos dois traços que decidem.
+**Exemplar 1790981516405 (X).** `The {{c1::<b>gastroduodenal</b>}}<b> artery</b> gives rise to the <u>anterior superior</u> and <u>posterior superior</u><b> pancreaticoduodenal arteries</b>` → negrito no objeto, sublinhado no que separa os ramos.
+**Exemplar 1791625426108 (X).** `{{c1::<b>Lepromatous</b>}}<b> leprosy</b> is associated with a strong {{c2::<b>Th<sub>2</sub></b>}}<b>-cell</b> response, allowing for {{c2::<u>humoral</u>}}<u> immunity</u>`.
+
+## E6. Imagem: pequena, repetida, errada de vista
+
+Davi: “IMAGEM EPQUEAN OLHA TODAS QUE HÁ E CORRIGE / quando clico no q pode ser por imagem pequena tb se ela for pequena, provavelmente e por isso” (1793199676008); “TAMANHO DAS IMAGENS TEM QUE SER AVALIADO COM GATE” (1792170504428); “TAMANHO DA IMAGEM EM CADA CARD TEM QUE SER GATE: TÁ SENDO MT PEQUENO” (1793986752415); “imagem pequena, todas do deck” (1793889229414); “VISAO AQUI DA IMAGEM DEVERIA SER POSTERIOR, NÃO CRANIO CAUDAL” (1792713388228); “CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor” (1792697134942); “imagem pode melhorar: para decks de anato, variedade de imagens ajuda” (1792697439955).
+
+**Anti mucosas (comando de imagem em 1794313583756, 1794313584807, 1791147098269).** ✗ o mesmo esquema do GALT com os círculos do slide em três cards; foto de linfócitos intraepiteliais com as setas cortadas na borda; card dos cílios sem figura. ✓ uma região diferente da figura de base para cada card, sem marcação do slide (vilosidade com IEL; linfático até o linfonodo mesentérico); a célula M do Junqueira (14-13d) só no card da célula M; o epitélio respiratório com o muco subindo no card do escalador mucociliar.
+**Exemplar 1793199695176 (X).** figura do coilócito na frente, a pergunta sobre o que a figura mostra, verso com como se reconhece (`clear halo around a wrinkled nucleus`).
+**Exemplar 1793875229774 (X).** granulação com a figura do tecido vermelho e granular, verso com o que atrasa a fase (vitamina C, cobre).
+
+## E7. Coerência entre cards do mesmo deck
+
+Davi: “esse card não faz sentido com o outro card que vem falar que o lado mais lateral afeta o mais ipsilateral / imagens poderiam melhorar, mt repetidas” (1794245991415); “tem um outro card mt parecido com esse, deixar os dois diferentes” (A3). Mucosas (15/11): dois cards de muco caliciforme, dois de resistência à colonização, dois de hipótese da higiene, dois de fumaça e cílio no mesmo deck.
+
+Antes de fechar o deck, ler as frentes na ordem e perguntar: algum card contradiz, repete ou é o mesmo fato com outra frase? Repetido sai do deck da aula (fica na aula de origem, se for associado) ou vira linha de verso; contradição se resolve na fonte.
+
+## E8. Precisão e nome certo
+
+Davi: “ISSO TÁ CORRETO? conferir com várias fontes” (1792713407379); “NÃO SERIA DUCTO HEPÁTICO COMUM” (1792713402378); “NOME GENÉRICO!!!! VÁRIOS CARDS DO KENHUB O NOME ESTÁ ERRADO” (1792264996814); “quando é assim, pde ser só fissura mediana anterior” (1792697131149); “aqui é só sulco anterolateral... roda esse ajuste para todo o deck de neuroanato” (1792697131903).
+
+Conferir em duas fontes todo nome e toda relação anatômica antes de instalar; o nome é o mínimo inequívoco na figura (sem “da medula espinal” quando a figura já é da medula).

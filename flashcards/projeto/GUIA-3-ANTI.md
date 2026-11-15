@@ -1,5 +1,606 @@
 # GUIA 3 — Anti-exemplares: os erros que Davi já apontou e não podem voltar
 
+## Rodada12/11 — pedidos, antes e proposta conferida
+
+### 1790979869136
+
+Davi: Comando: comando:imagem
+
+Antes: Mucous neck cells secrete a mucin different from that of the surface cells, with {{c1:: antibiotic }} properties
+
+Depois: Mucous neck cells secrete a mucin different from that of the surface cells, with {{c1:: antibiotic }} properties
+
+Análise: A micrografia mostra a célula mucosa entre parietais; manter a seta e ampliar responsivamente, retirando limite fixo de altura. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: st-mucneck.jpg
+
+### 1790999836655
+
+Davi: falta completar o resto das coisas que estimulam os hormônios quando eu pedir pra criar um organizador num comentário é importante que vc crie outro card ao invés de só escrever por cima, para eu não perder o card anterior
+
+Antes: GI hormones: release stimuli Peptides and distension in the stomach : {{c1::gastrin}} Acid in the duodenum: {{c1::secretin}} Fat and amino acids in the duodenum: {{c1::CCK}}
+
+Depois: GI hormones: release stimuli Peptides and distension in the stomach : {{c1::gastrin}} Acid in the duodenum: {{c1::secretin}} Fat and amino acids in the duodenum: {{c1::CCK}}
+
+Análise: Preservar a nota atual como pedido. Um organizador novo completa os estímulos, sem sobrescrever o original. Exemplar de operação: 1793476864632. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1791743349160
+
+Davi: CARDS DO DECK FICARAM TRADUZIDOS: RESOLVER ISSO TIRANDO ANATO, CARD EM INGLÊS EM TODOS OS DECKS REPASSA O DECK PARA VER
+
+Antes: IL-10 e TGF-β {{c1::favorecem a resolução}} da inflamação aguda.
+
+Depois: Anti-inflammatory cytokines that suppress macrophage activation include {{c1::IL-10}} and {{c1::TGF-β}}.
+
+Análise: A frente estava em português e escondia uma ação genérica. Recupera os nomes decoráveis a partir da função, em inglês. Exemplar de operação: 1791625434983. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1791983682407
+
+Davi: Comando: comando:comentario,imagem
+
+Antes: M2 macrophages drive repair and fibrosis mainly by secreting {{c1::growth factors}} and {{c1:: TGF-β }}
+
+Depois: M2 macrophages drive repair and fibrosis mainly by secreting {{c1::growth factors}} and {{c1:: TGF-β }}
+
+Análise: Trocar verso longo por ativação→mediador→saldo de matriz, com figura que distingue M1 e M2. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: im65-m1m2.png
+
+### 1792240568095
+
+Davi: Comando: comando:imagem
+
+Antes: What type of tissue is comprised of cells that can re-enter the cell cycle to regenerate tissue when necessary ? {{c1::Stable (quiescent)}}
+
+Depois: What type of tissue is comprised of cells that can re-enter the cell cycle to regenerate tissue when necessary ? {{c1::Stable (quiescent)}}
+
+Análise: O ciclo celular mostra a saída de G0 e sustenta a relação regeneração–reentrada, no lugar de figura inespecífica. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: im65-ciclo.png
+
+### 1792258845028
+
+Davi: arrumar esse, troca pela imagem do kenhub
+
+Antes: Tubérculo anterior do tálamo
+
+Depois: Tubérculo anterior
+
+Análise: Trocar efetivamente o Netter pela vista superior Kenhub, com seta local no polo anterior; não confundir tubérculo de superfície com núcleo anterior. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792265021996
+
+Davi: Comando: comando:imagem
+
+Antes: Os corpos dos neurônios sensitivos primários ficam nos {{c1::gânglios espinais}}.
+
+Depois: Os corpos dos neurônios sensitivos primários ficam nos {{c1::gânglios espinais}}.
+
+Análise: Gânglio da raiz posterior aparece como dilatação fora da medula no Kenhub; imagem ampliada e o verso distingue gânglio sensitivo de raiz motora. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-ganglion-spinale.jpg
+
+### 1792328884293
+
+Davi: Comando: comando:escrita
+
+Antes: Aracnoide
+
+Depois: Aracnoide
+
+Análise: Escrita do IO ganha contexto discriminante na frente; nome mínimo Aracnoide e a figura Machado solicitada permanecem. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792328914296
+
+Davi: Comando: comando:imagem
+
+Antes: Segmentos da medula espinal Intumescência cervical : {{c1::C5–T1}} Corno lateral simpático: {{c1::T1–L2}} Intumescência lombossacral : {{c1::L2–S3}}
+
+Depois: Segmentos da medula espinal Intumescência cervical : {{c1::C5–T1}} Corno lateral simpático: {{c1::T1–L2}} Intumescência lombossacral : {{c1::L2–S3}}
+
+Análise: Retirar legendas órfãs dos quatro cortes e conservar o panorama longitudinal pertinente à distribuição dos segmentos. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-cap-1099.jpg
+
+### 1792588686955
+
+Davi: Comando: comando:imagem
+
+Antes: Há {{c1::8}} pares de nervos espinais cervicais, {{c1::12}} torácicos, {{c1::5}} lombares, {{c1::5}} sacrais e {{c1::1}} coccígeo
+
+Depois: Há {{c1::8}} pares de nervos espinais cervicais, {{c1::12}} torácicos, {{c1::5}} lombares, {{c1::5}} sacrais e {{c1::1}} coccígeo
+
+Análise: A figura agora mostra C1–C8, T1–T12, L1–L5, S1–S5 e nervo coccígeo; o nervo coccígeo isolado não sustentava 31 pares. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-cap-1099.jpg
+
+### 1792588686967
+
+Davi: Comando: comando:escrita
+
+Antes: Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}
+
+Depois: Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}
+
+Análise: Critério é posição do soma na cadeia de dois neurônios; encurtar negrito e manter alvo espacial. Exemplar de operação: 1792588686964. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792659591802
+
+Davi: Comando: comando:comentario,imagem
+
+Antes: Primary loop of the midgut : {{c3:: Cephalic }}&nbsp;limb forms {{c2:: jejunum }} and {{c2:: ileum }} {{c3:: Caudal }}&nbsp;limb forms {{c1:: cecum }} and {{c2:: ascending colon }}
+
+Depois: Primary loop of the midgut : {{c3:: Cephalic }}&nbsp;limb forms {{c2:: jejunum }} and {{c2:: ileum }} {{c3:: Caudal }}&nbsp;limb forms {{c1:: cecum }} and {{c2:: ascending colon }}
+
+Análise: Substituir rotação do estômago pelo diagrama AnKing real da alça do intestino médio em torno da AMS, com ramos cranial e caudal. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 26576a7f229ba7b0ac81de714c6c9182.png
+
+### 1792677737476
+
+Davi: Comando: comando:escrita
+
+Antes: A viral genome in separate nucleic-acid molecules is {{c2::segmented}}; one with two complementary strands is {{c2::double-stranded}}.
+
+Depois: Viral genome organization Separate nucleic-acid molecules : {{c2::segmented}} Two complementary strands per molecule : {{c2::double-stranded}}
+
+Análise: Preservar contraste aprovado, separando as duas propriedades em linhas e retirando ponto e vírgula. Exemplar de operação: 1792677737476. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792696994059
+
+Davi: Comando: comando:escrita
+
+Antes: A fissura mediana anterior divide o bulbo ventral em metades simétricas, ladeada pelas {{c1::pirâmides}}
+
+Depois: Na face anterior do bulbo , as elevações junto à fissura mediana são as {{c1::pirâmides}}.
+
+Análise: Kenhub destaca as duas pirâmides no bulbo ventral, sem o panorama de letras minúsculas. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792696996582
+
+Davi: Comando: comando:escrita
+
+Antes: O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior
+
+Depois: O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.
+
+Análise: Vista sagital Kenhub mostra o IV ventrículo entre ponte/bulbo e cerebelo; fossa romboide isolada só mostrava o assoalho. Exemplar de operação: 1792697136054. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792696998455
+
+Davi: Comando: comando:comentario
+
+Antes: A tela corioide , que forma o plexo corioide, é a união do epitélio {{c1::ependimário}} com a {{c1::pia-máter}}
+
+Depois: A tela corioide , que forma o plexo corioide, é a união do epitélio {{c1::ependimário}} com a {{c1::pia-máter}}
+
+Análise: Explicar a ligação vascular–epitelial e o papel das junções, além de dizer produz líquor. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792696998605
+
+Davi: Comando: comando:comentario
+
+Antes: A ponte começa no sulco {{c1::bulbopontino}} e termina nos {{c2::pedúnculos cerebrais}}
+
+Depois: O limite caudal da ponte é o sulco {{c1::bulbopontino}}; rostralmente, ela continua com o {{c2::mesencéfalo}}.
+
+Análise: Corrigir pedúnculos cerebrais usados como limite nominal da ponte, preservando os dois irmãos. Exemplar de operação: 1792697136054. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792696998756
+
+Davi: Comando: comando:imagem
+
+Antes: A artéria basilar , alojada no sulco basilar, forma-se pela união das duas artérias {{c1::vertebrais}}
+
+Depois: A artéria basilar , alojada no sulco basilar, forma-se pela união das duas artérias {{c1::vertebrais}}
+
+Análise: Substituir sulco basilar pela própria artéria basilar no Kenhub; estrutura vizinha não é equivalente ao alvo. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-arteria-basilaris.jpg
+
+### 1792696998973
+
+Davi: Comando: comando:comentario,escrita,imagem
+
+Antes: As estrias transversais da ponte convergem de cada lado e formam o pedúnculo cerebelar {{c1::médio}}
+
+Depois: As fibras transversais da ponte entram no cerebelo pelo pedúnculo {{c1::médio}}.
+
+Análise: Pedúnculo médio aparece bilateralmente em continuidade com a ponte; relacionar a fibra transversal ao destino no verso. Exemplar de operação: 1792713404156. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-middle-cerebellar-peduncle.jpg
+
+### 1792696999879
+
+Davi: Comando: comando:escrita
+
+Antes: Não confundir: o pedúnculo {{c1::cerebral}} é a parte ventral do mesencéfalo; os pedúnculos {{c1::cerebelares}} ligam o tronco ao cerebelo
+
+Depois: Pedúnculos — estruturas diferentes Feixe ventral do mesencéfalo : pedúnculo {{c1::cerebral}} Conexões entre tronco e cerebelo : pedúnculos {{c1::cerebelares}}
+
+Análise: Duas vistas Kenhub mostram as estruturas que o quadro contrasta: feixe cerebral ventral e conexão cerebelar com a ponte. Exemplar de operação: 1792697136054. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792697000282
+
+Davi: Comando: comando:comentario,escrita,imagem,multiplos
+
+Antes: Os pedúnculos cerebelares superior , médio e inferior conectam o cerebelo ao mesencéfalo, à ponte e ao {{c1::bulbo}}, respectivamente
+
+Depois: Pedúnculos cerebelares — conexões principais Superior : {{c1::mesencéfalo}} Médio : {{c1::ponte}} Inferior : {{c1::bulbo}}
+
+Análise: Conferidos os três pedúnculos em figuras Kenhub próprias; a imagem antiga mostrava só o superior e não sustentava as três linhas. Exemplar de operação: 1792588686971. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-pedunculus-cerebellaris-superior.jpg, kh-middle-cerebellar-peduncle.jpg, kh-inferior-cerebellar-peduncle.jpg
+
+### 1792697000580
+
+Davi: Comando: comando:comentario,imagem
+
+Antes: O pedúnculo cerebral divide-se em {{c1::tegmento}} (dorsal) e {{c1::base}} (ventral), separados pela {{c3::substância negra}}
+
+Depois: No mesencéfalo , a {{c3::substância negra}} separa o {{c1::tegmento}}, dorsal, da {{c1::base}} do pedúnculo, ventral.
+
+Análise: Diagrama compartimental distingue base e tegmento; a segunda vista situa a substância negra entre eles. Exemplar de operação: 1792697136054. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-cap-3490.jpg, kh-substantia-nigra.jpg
+
+### 1792697135096
+
+Davi: Comando: comando:imagem
+
+Antes: No reflexo de retirada , circuitos da {{c1::medula}} podem ativar músculos antes da percepção consciente da dor.
+
+Depois: No reflexo de retirada , circuitos da {{c1::medula}} podem ativar músculos antes da percepção consciente da dor.
+
+Análise: Arco de retirada real com estímulo doloroso, neurônio sensitivo, interneurônio medular e músculo; raiz anterior isolada não mostrava o circuito. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 755339a3d01c11c1d48372dfa571e5f2.jpg
+
+### 1792697136054
+
+Davi: Comando: comando:escrita
+
+Antes: O forame {{c1::intervertebral}}, lateral, dá saída ao nervo espinal; o forame {{c2::vertebral}}, central, aloja a medula
+
+Depois: O nervo espinal sai pelo forame {{c1::intervertebral}}; a medula ocupa o canal formado pelos forames {{c2::vertebrais}}.
+
+Análise: Preservar o contraste elogiado e corrigir a ideia de um forame individual alojar toda a medula. Exemplar de operação: 1792697136054. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792697136754
+
+Davi: Comando: comando:escrita
+
+Antes: Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra
+
+Depois: Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.
+
+Análise: Machado fig4.4 compara segmentos medulares e vértebras/processos espinhosos; sustenta a regra aproximada +2 e as correspondências terminais. Exemplar de operação: 1791023354943. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792697136972
+
+Davi: Comando: comando:escrita,imagem
+
+Antes: A vértebra T11–T12 corresponde aos segmentos lombares; L1 , aos {{c2::sacrais}}; L2 , ao {{c2::coccígeo}}
+
+Depois: Regra topográfica aproximada — fim da medula Vértebras T11–T12 : segmentos lombares Vértebra L1 : segmentos {{c2::sacrais}} Vértebra L2 : segmento {{c2::coccígeo}}
+
+Análise: Machado fig4.4 compara segmentos medulares e vértebras/processos espinhosos; sustenta a regra aproximada +2 e as correspondências terminais. Exemplar de operação: 1792588686971. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: nebli-1211-topografia-vertebromedular.png
+
+### 1792697137127
+
+Davi: observa todo o deck da uc07 para ver se as figuras dos comenta´rios batem com o card kenhub first, mas pensado
+
+Antes: No adulto, as raízes deixam a medula em trajeto {{c1::oblíquo}} até o forame intervertebral do seu nível
+
+Depois: No adulto, as raízes deixam a medula em trajeto {{c1::oblíquo}} até o forame intervertebral do seu nível
+
+Análise: Auditoria das402relações Extra–figura da UC07 concluída em51folhas. Este panorama Kenhub mostra raízes progressivamente oblíquas e a cauda equina; substituições da família registradas no inventário de decisões. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-cap-1099.jpg
+
+### 1792697439755
+
+Davi: Comando: comando:imagem
+
+Antes: No cerebelo , o córtex externo é formado por substância {{c2::cinzenta}}, enquanto o corpo medular interno é de substância {{c2::branca}}.
+
+Depois: No cerebelo , o córtex externo é formado por substância {{c2::cinzenta}}, enquanto o corpo medular interno é de substância {{c2::branca}}.
+
+Análise: Corte real mostra córtex cinzento periférico e substância branca profunda; mapa funcional não mostrava a organização interna. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: kh-white-matter-of-cerebellum.jpg
+
+### 1792697441328
+
+Davi: AQUI, POR EXEMPLO, AO INVÉS DE SUBSTÂNCIA BRANCA DO CEREBELO, O CLOZE DEVERIA SER "SUBSTÂNCIA BRANCA"
+
+Antes: Substância branca do cerebelo
+
+Depois: Substância branca
+
+Análise: Nome mínimo Substância branca no campo e no rótulo da imagem, preservando cerebelo como contexto visual e o nome completo nos sinônimos. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792697442230
+
+Davi: Comando: comando:comentario
+
+Antes: Qual é o alvo das células de Purkinje ? {{c1::Núcleos profundos do cerebelo}}
+
+Depois: Qual é o alvo das células de Purkinje ? {{c1::Núcleos profundos do cerebelo}}
+
+Análise: Verso focal na saída inibitória e na exceção vestibular; retirar digressão sobre célula granular. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792713388228
+
+Davi: VISAO AQUI DA IMAGEM DEVERIA SER POSTERIOR, NÃO CRANIO CAUDAL
+
+Antes: Lobos anatômicos do fígado : {{c1::Direito}} {{c1::Esquerdo}} {{c1::Caudado}} {{c1::Quadrado}}
+
+Depois: Lobos anatômicos do fígado : {{c1::Direito}} {{c1::Esquerdo}} {{c1::Caudado}} {{c1::Quadrado}}
+
+Análise: Vista posterior Kenhub mostra lobos caudado e quadrado em relação ao sulco da veia cava e à porta hepática, conforme solicitado. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1792713412056
+
+Davi: faltou especificar contexto do fígado quando for fazer o card daqui muuuito tempo
+
+Antes: O segmento IV pertence à metade funcional {{c1::esquerda}}, embora fique à direita do ligamento falciforme.
+
+Depois: No fígado , o segmento IV pertence à metade funcional {{c1::esquerda}}, apesar de ficar à direita do ligamento falciforme.
+
+Análise: Incluir o órgão para que o contexto permaneça inequívoco fora do deck. Exemplar de operação: 1792659604802. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875226722
+
+Davi: TEM QUE TER UM ORGANIZADOR DE PERMANENTE, QUIESCENTE E LÁBIL ALÉM DOS 3 CARDS QUE JÁ HÁ, UM PARA CADA, UM QUARTO PARA OS 3
+
+Antes: What type of tissue lacks significant regenerative potential ? {{c1::Permanent}}
+
+Depois: What type of tissue lacks significant regenerative potential ? {{c1::Permanent}}
+
+Análise: Criar o quarto card solicitado e manter os avulsos de permanentes, estáveis e lábeis. Exemplar de operação: 1792065031181. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875227225
+
+Davi: Comando: comando:comentario
+
+Antes: What cell type enters G 1 from G 0 when stimulated? {{c1::Stable (quiescent)}}
+
+Depois: What cell type enters G 1 from G 0 when stimulated? {{c1::Stable (quiescent)}}
+
+Análise: Eliminar duas listas repetidas. Estado G0→entrada em G1 explica a capacidade de regenerar. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875227723
+
+Davi: Comando: comando:comentario
+
+Antes: After partial hepatectomy the remaining liver regrows to near its original size, but not its shape, by {{c1::compensatory growth::process}}
+
+Depois: After partial hepatectomy the remaining liver regrows to near its original size, but not its shape, by {{c1::compensatory growth::process}}
+
+Análise: Explicar o mecanismo sem taxar toda regeneração hepática de falsa ou desviar para transplante. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875228027
+
+Davi: PODERIA SER MAIS ESPECÍFICO
+
+Antes: Matrix proteoglycans bind and store {{c1::growth factors}}, giving the tissue its signaling microenvironment
+
+Depois: Matrix heparan sulfate binds {{c1::FGF-2}}, keeping this growth factor near its target cells.
+
+Análise: Pedido de especificidade: trocar a categoria growth factors pelo exemplo heparan-sulfato→FGF2 sustentado na bibliografia. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875228525
+
+Davi: Comando: comando:comentario
+
+Antes: Wound healing phases by time and event: -&nbsp; platelet plug and fibrin: {{c1::hemostasis}} - neutrophils then macrophages: {{c1::inflammatory}} - fibroblasts , collagen and new capillaries: {{c1::proliferative}} - collagen remodeling : {{c1::maturation}}
+
+Depois: Wound healing phases by time and event: -&nbsp; platelet plug and fibrin: {{c1::hemostasis}} - neutrophils then macrophages: {{c1::inflammatory}} - fibroblasts , collagen and new capillaries: {{c1::proliferative}} - collagen remodeling : {{c1::maturation}}
+
+Análise: O verso listava discrepâncias de datas sem explicar a passagem de uma fase à outra. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875229024
+
+Davi: Comando: comando:imagem
+
+Antes: In an immunosuppressed patient the wound heals slowly because the {{c1::inflammatory}} phase is not properly triggered
+
+Depois: In an immunosuppressed patient the wound heals slowly because the {{c1::inflammatory}} phase is not properly triggered
+
+Análise: Imagem e elo macrófago→fibroblasto sustentam por que a imunossupressão atrasa o reparo. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: im65-macrofago.png
+
+### 1793875229272
+
+Davi: Comando: comando:imagem
+
+Antes: Secondary hemostasis stabilizes the platelet plug with {{c1::fibrin}}
+
+Depois: Secondary hemostasis stabilizes the platelet plug with {{c1::fibrin}}
+
+Análise: Figura da cascata mostra geração de fibrina, além de explicar como reforça o tampão. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 418ffd4d4537e6103300138b4c87da2c.webp
+
+### 1793875229525
+
+Davi: Comando: comando:comentario
+
+Antes: Wound macrophages by function: - {{c1::M1}}: kills microbes , clears debris, makes TNF and IL-1 - {{c1::M2}}: clears apoptotic cells , makes IL-10 and TGF-β
+
+Depois: Wound macrophages by function: - {{c1::M1}}: kills microbes , clears debris, makes TNF and IL-1 - {{c1::M2}}: clears apoptotic cells , makes IL-10 and TGF-β
+
+Análise: Retirar cronologia M1→M2 absoluta e explicar estímulo e consequência de cada programa. Exemplar de operação: 1792166970014. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793875232776
+
+Davi: FALTOU COBRIR TUDO DA IMAGME NOS ESCOLHIDOS E COLOCAR 2 CARDS DE 3 CLOZES POR CARD
+
+Antes: Macrophage mediators by role in wound repair: - debridement : phagocytosis, collagenase and elastase - antimicrobial defense : {{c1::nitric oxide}} and ROS - angiogenesis : {{c1::VEGF}} and FGF-2
+
+Depois: Macrophages in wound repair — effectors Debridement : {{c1::phagocytosis}}, collagenase and elastase Microbial killing : {{c1::nitric oxide}} and ROS Fibroblast recruitment and growth : {{c1::PDGF}}, TGF-β, TNF, IL-1 and KGF Endothelial growth : {{c2::VEGF}}, FGF-2 and PDGF Matrix deposition : {{c2::TGF-β}}, PDGF, TNF, osteopontin and IL-1 Matrix remodeling : collagenase and {{c2::MMPs}}
+
+Análise: Cobrir os cinco papéis da figura, separando deposição de remodelamento para seis alvos em c1/c2, três por card. Listas visíveis mantêm todos os mediadores sem fingir que um fator é exclusivo de uma função. Exemplar de operação: 1793199677933. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793984247575
+
+Davi: Comando: comando:escrita
+
+Antes: What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}
+
+Depois: FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.
+
+Análise: Trocar pergunta de função primária artificial por efeito e células-alvo, sem dica negativa inventada. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793984254825
+
+Davi: CARD TEM QUE EXPLICAR E DAÍ COLOCAR CLOZE
+
+Antes: In the wound matrix synthesis graph, the adhesive glycoprotein made with type III collagen in the first days is {{c1::fibronectin}}
+
+Depois: Fibroblasts migrate through the early wound matrix along an adhesive glycoprotein called {{c1::fibronectin}}.
+
+Análise: Explicar função antes de pedir o nome, em vez de depender da curva não mostrada na frente. Exemplar de operação: 1792659604802. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793984256124
+
+Davi: Comando: comando:comentario,imagem
+
+Antes: Scars are often paler than the skin around them because, during reepithelialization , {{c1::melanocytes}} proliferate less than basal cells
+
+Depois: Scars are often paler than the skin around them because, during reepithelialization , {{c1::melanocytes}} proliferate less than basal cells
+
+Análise: Foto clínica da própria aula compara ferida rosada e cicatriz mais pálida; cronograma de fases não mostrava a aparência cobrada. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: nebli-1211-cicatriz-maturacao.png
+
+### 1793986735312
+
+Davi: Comando: comando:imagem
+
+Antes: Thromboxane A 2 promotes platelet {{c1::aggregation}}
+
+Depois: Thromboxane A 2 promotes platelet {{c1::aggregation}}
+
+Análise: Figura real da síntese de eicosanoides dá o mecanismo e sua relação com aspirina. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 6c4b329864adb2b4c6aca3e931fde848.webp
+
+### 1793986744264
+
+Davi: Comando: comando:comentario
+
+Antes: Normal {{c1::fibrinolysis::process}} removes a thrombus after a damaged vessel heals
+
+Depois: Normal {{c1::fibrinolysis::process}} removes a thrombus after a damaged vessel heals
+
+Análise: Nomear enzima, substrato e efeito, em vez de balance phase genérico. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793986749439
+
+Davi: Comando: comando:comentario
+
+Antes: A(n) {{c1::hypercoagulable}} state is due to excessive procoagulant proteins or defective anticoagulant proteins
+
+Depois: A(n) {{c1::hypercoagulable}} state is due to excessive procoagulant proteins or defective anticoagulant proteins
+
+Análise: Inherited/acquired só repetia categorias; exemplos mostram ganho pró-coagulante e perda de freio. Exemplar de operação: 1791000313954. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1793986756890
+
+Davi: Comando: comando:imagem
+
+Antes: Air emboli can occur due to bubbling of {{c1::nitrogen gas}} out of blood after {{c2::rapid ascent}} by a diver
+
+Depois: Air emboli can occur due to bubbling of {{c1::nitrogen gas}} out of blood after {{c2::rapid ascent}} by a diver
+
+Análise: Figura técnica NASA de circulação de bolhas após descompressão; fonte de mecanismo real, sem usar radiografia de pneumomediastino como prova de bolha intravascular. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: nebli-1211-embolia-gasosa-nasa.png
+
+### 1793986757716
+
+Davi: Comando: comando:imagem
+
+Antes: {{c4::Fat}} embolism is characterized by a triad of: {{c1::Hypox}}emia {{c1::Neurological}} abnormalities {{c1::Petechial rash}} overlying the chest
+
+Depois: {{c4::Fat}} embolism is characterized by a triad of: {{c1::Hypox}}emia {{c1::Neurological}} abnormalities {{c1::Petechial rash}} overlying the chest
+
+Análise: Histologia da própria aula mostra tecido adiposo/medula óssea no vaso pulmonar; o verso conserva a tríade clínica e o atraso de1–3dias. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: nebli-1211-embolia-gordurosa.png
+
+### 1793986758866
+
+Davi: Comando: comando:comentario
+
+Antes: One less common cause of myocardial infarction is coronary artery {{c1::vasospasm}} (e.g., Prinzmetal angina, cocaine use)
+
+Depois: One less common cause of myocardial infarction is coronary artery {{c1::vasospasm}} (e.g., Prinzmetal angina, cocaine use)
+
+Análise: Distinguir vasoespasmo transitório de infarto e explicar por que a duração da obstrução importa. Exemplar de operação: 1791631347467. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1794225825492
+
+Davi: tá certo? é realmente isso que a imagem motra?
+
+Antes: Espaço subaracnóideo espinal
+
+Depois: Espaço subaracnóideo espinal
+
+Análise: Composição conferida: ponta da seta no espaço verde do detalhe espinal, entre aracnoide e pia. Manter figura correta e explicar a delimitação, sem trocar por estrutura vizinha. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+### 1794245976840
+
+Davi: Comando: comando:imagem
+
+Antes: Lesão do {{c2:: V3 }} desvia a mandíbula {{c1::para o lado}} da lesão
+
+Depois: Lesão do {{c2:: V3 }} desvia a mandíbula {{c1::para o lado}} da lesão
+
+Análise: Figura AnKing de músculos da mastigação situa o pterigóideo lateral e sua tração; explica desvio para o lado fraco. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 06ac30113b9a0983a256bf4c8caaf0f5.jpg
+
+### 1794245977904
+
+Davi: Comando: comando:imagem
+
+Antes: O V1 (aferente) e o VII (eferente) medeiam os reflexos {{c1::corneano}} e {{c1::lacrimal}}
+
+Depois: O V1 (aferente) e o VII (eferente) medeiam os reflexos {{c1::corneano}} e {{c1::lacrimal}}
+
+Análise: Diagrama corneano mostra V1→núcleos→VII e músculo orbicular; a segunda figura localiza a glândula lacrimal, outro efetor do VII. Exemplar de operação: 1790981521328. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 4891a2c3a43b296187f3f45a6a2d186d.webp, kh-lacrimal-gland.jpg
+
+### 1794245989906
+
+Davi: Comando: comando:imagem
+
+Antes: A zona {{c1:: intermédia }} do hemisfério cerebelar controla a musculatura distal
+
+Depois: A zona {{c1:: intermédia }} do hemisfério cerebelar controla a musculatura distal
+
+Análise: Conservar o mapa de zonas no card intermediário: a própria figura associa intermediate hemisphere à execução motora. Exemplar de operação: 1792166970014. Correção do executor, ainda sem aprovação nova de Davi.
+
+Figura: 5d90723e8e826e4db047e3bdda703af9.webp
+
+### 1794245991415
+
+Davi: esse card não faz sentido com o outro card que vem falar que o lado mais lateral afeta o mais ipsilateral imagens poderiam melhorar, mt repetidas
+
+Antes: Lesão do cerebelo {{c3::lateral}} atinge sobretudo as {{c2:: extremidades }} do lado {{c1::ipsilateral}}
+
+Depois: A zona lateral do cerebelo participa do {{c3::planejamento}} de movimentos das {{c2::extremidades}}, com sinais de lesão predominantemente {{c1::ipsilaterais}}.
+
+Análise: Usar circuito córtico-ponto-cerebelo-tálamo-cortical no card lateral, variando a figura e mostrando o laço com córtex que explica planejamento; o intermediário conserva o mapa zonal. Exemplar de operação: 1792166970014. Correção do executor, ainda sem aprovação nova de Davi.
+
+
 ## Antiexemplares da rodada10/11
 
 Antes/depois integrais e similares medidos na corrida. Alteração preparada não é aprovação nova de Davi.
@@ -2816,3 +3417,122 @@ Davi: "o cloze obstrui minha visualização da estrutura"; "seta para o local er
 Davi: “deck todo do kenhub faltando negrito, traduções do anking também”. Restauração de45 traduções a partir das fontes AnKing, com contexto visível fora da lacuna. Não destacar automaticamente a pergunta genérica de uma identificação visual. Antes/depois e similares em comentarios-2026-11-10.
 
 - **1793984250726 (hemostasia, vasoconstrição; comentário de Davi 10/11: "escrita zuada… cloze quer dizer algo complexo, falta imagem e o comentário é zuado").** Antes: "The first step of primary hemostasis is {{c1::transient vasoconstriction}}…; which is mediated by {{c2::reflex neural}} stimulation and {{c3::endothelin-1}} release". Erro: ordem invertida e ponto e vírgula, lacunas de duas palavras com adjetivo que muda o sentido, sem figura e verso genérico. Depois: "Right after a vessel is injured, the first step of hemostasis is a brief {{c1::vasoconstriction}}, triggered by a {{c3::neural}} reflex and by {{c2::endothelin}} from the endothelium", figura da lâmina 3 e verso com o porquê (CORRIGIDO 11/11).
+
+
+## Rodada de comentários 15–16/11 (F-20261116-CLAUDE-01)
+
+- **1790972070958** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1790974689756** (verso-hifen) — Davi: “tirar esse - dos comentários sempre imagem ruim tb” · causa: Verso escrito em tópicos com hífen e com figura que não mostrava a relação. · 1790974689756: - Fixed to the posterior abdominal wall → They lost their mesentery…; ~1,4 mil versos autorais corrigidos.
+- **1790974695755** (imagem-ruim) — Davi: “comando: comando:imagem” · causa: Figura de corte mediano masculino e feminino com dezenas de rótulos em português; o alvo é só a escavação retouterina. · Moore 6.27 inteira → só o painel B (pelve feminina).
+- **1791014715800** (card-pedido) — Davi: “FALTA UM CARD QUE SEPARA H1 E H2” · causa: Faltava card de contraste entre vizinhos que se confundem (H1 × H2). · 1791014715800 → card novo H1 × H2.
+- **1791627551127** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1791628675571** (verso-sem-porque) — Davi: “comentário tem que falar o tipo de exame para achar isso” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1791630174794** (organizador-pedido) — Davi: “falta um organizador de crispr” · causa: O deck tinha os avulsos, mas não o card que junta o conjunto ou o passo a passo. · CRISPR: avulsos de guide RNA e template → organizadores de componentes e de passos.
+- **1791630179020** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1791630907168** (card-generico) — Davi: “pode ser mais específico e me ensinar mais sobre a candida fazer algo semi clínico: explicar a clínica pela fisiopatologia associada Às características microscópicas” · causa: O card cobrava um termo genérico sem o mecanismo que o situa. · 1791910088199: macrophage-mediated injury → Th1/IFN-γ ativa o macrófago e os produtos matam a célula: necrose caseosa.
+- **1791744812782** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1791910088199** (card-generico) — Davi: “pode ser mais específico, do como isso ocorre” · causa: O card cobrava um termo genérico sem o mecanismo que o situa. · 1791910088199: macrophage-mediated injury → Th1/IFN-γ ativa o macrófago e os produtos matam a célula: necrose caseosa.
+- **1791983683760** (duas-respostas) — Davi: “NÃO FICA CLARO PORQUE É PDGF E NÃO TGF B” · causa: A frente cabia TGF-β tanto quanto PDGF: o critério visível não era exclusivo. · 1791983683760: stimulates fibroblast growth → released by platelets, attracts and multiplies fibroblasts.
+- **1792082068909** (verso-sem-porque) — Davi: “COMENTÁRIO TEM QUE EXPLICAR O QUE O COMPLEXO FAZ” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1792173500395** (imagem-ruim) — Davi: “comando: comando:imagem” · causa: Figura escolhida por nome ou por ser da aula, sem conferir se mostra o alvo e se é legível (título do slide, recorte cortado, foto genérica). · 1792173500395: lâmina com título e duas fotos → só a foto do Rhizopus com hifa vegetativa e esporangióforo.
+- **1792175891859** (verso-sem-porque) — Davi: “falta comentário explorando mais essa bactéria ou outro card que explorasse outro aspecto dela” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1792176897656** (lacuna-longa) — Davi: “comando: comando:escrita” · causa: Lacuna com duas respostas e dica numérica. · 1792176897656: {{c1::coccidioidomycosis and cryptococcosis::2}} → organizador por achado.
+- **1792328884293** (io-trocar-kenhub) — Davi: “TROCAR POR IMAGEM KENHUB: PARA IO, O "E", DE ESCRITA RUIM SIGNFIICA TORCAR PRO KENHUB” · causa: IO feito com figura de livro e pergunta escrita, havendo figura do Kenhub da mesma estrutura. · 1792328884293: figura do Machado com pergunta → kh-arachnoidea-mater-spinalis com máscara u7.
+- **1792345989291** (io-seta-errada) — Davi: “SETA ERRADA” · causa: A seta do IO não aponta o grupo nuclear mediano; faltou conferência visual da ponta da seta. · 1792345989291 retirado (suspenso, NEBLI::retirado::seta-errada).
+- **1792351070557** (imagem-repetida) — Davi: “nesses cards que fala de percurso, d´para colocar imagem do kenhub indicando cada nome de cada estrutura que aparece no card e no comentário, para eu me guiar faz isso para todos do deck” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1792351073200** (io-comentario) — Davi: “faltou IO desssas estruturas tá faltando comentário também nos decks IO, no geral mencionando alguma realação imrpotante da estrutura seria bom que tivesse em todos do neblie e do kenhub” · causa: Os IO do Kenhub foram instalados só com figura e nome; o pipeline UC07 não tinha comentário no verso do IO. · Corpo caloso: frase longa com landmark → Largest <b>commissure</b>: links the two cerebral hemispheres.
+- **1792446946966** (io-comentario) — Davi: “TODOS OS IO TEM QUE TER COMENTÁRIO EMBAIXO, FAZER PARA OS QUE JÁ ESTÃO NO NEBLI E PARA OS QUE SÃO KENHUB AINDA” · causa: Os IO do Kenhub foram instalados só com figura e nome; o pipeline UC07 não tinha comentário no verso do IO. · Corpo caloso: frase longa com landmark → Largest <b>commissure</b>: links the two cerebral hemispheres.
+- **1792572870645** (io-comentario) — Davi: “esse tipo de card pode ter um comentário sobre a funcionalidade daquela estrutura umas 5 palavras embaixo, coisa pouca, agregaria coloca para todos os do kenhub com IO, na formatação anking” · causa: Os IO do Kenhub foram instalados só com figura e nome; o pipeline UC07 não tinha comentário no verso do IO. · Corpo caloso: frase longa com landmark → Largest <b>commissure</b>: links the two cerebral hemispheres.
+- **1792572870701** (io-comentario) — Davi: “OS COMENTÁRIOS DOS IOS TEM QUE SER PADRÃO ANKING, EM FORMATAÇÃO E CONTEÚDO” · causa: Os IO do Kenhub foram instalados só com figura e nome; o pipeline UC07 não tinha comentário no verso do IO. · Corpo caloso: frase longa com landmark → Largest <b>commissure</b>: links the two cerebral hemispheres.
+- **1792588686957** (imagem-ruim) — Davi: “comando: comando:imagem” · causa: Figura escolhida por nome ou por ser da aula, sem conferir se mostra o alvo e se é legível (título do slide, recorte cortado, foto genérica). · 1792173500395: lâmina com título e duas fotos → só a foto do Rhizopus com hifa vegetativa e esporangióforo.
+- **1792588687027** (imagem-ruim) — Davi: “comando: comando:imagem” · causa: Figura escolhida por nome ou por ser da aula, sem conferir se mostra o alvo e se é legível (título do slide, recorte cortado, foto genérica). · 1792173500395: lâmina com título e duas fotos → só a foto do Rhizopus com hifa vegetativa e esporangióforo.
+- **1792588687033** (imagem-ruim) — Davi: “comando: comando:imagem” · causa: Figura escolhida por nome ou por ser da aula, sem conferir se mostra o alvo e se é legível (título do slide, recorte cortado, foto genérica). · 1792173500395: lâmina com título e duas fotos → só a foto do Rhizopus com hifa vegetativa e esporangióforo.
+- **1792588687081** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1792677737476** (negrito-excesso) — Davi: “EXCESSO DE NEGRITO COLOCA GAATE CONTRA ISSO” · causa: Organizador com o critério inteiro em negrito em cada linha. · 1792677737476: <b>Separate nucleic-acid molecules</b> → Genome split into <b>separate</b> molecules.
+- **1792677741378** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1792695032839** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1792695035712** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1792696994059** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1792696995730** (escrita-ponto-e-virgula) — Davi: “comando: comando:escrita” · causa: Duas informações coladas por ponto e vírgula, sem dizer de que vista se fala. · 1792696998605: limite caudal…; rostralmente… → Na vista anterior do tronco, a ponte é separada do bulbo e do mesencéfalo pelos sulcos.
+- **1792696996782** (imagem-errada) — Davi: “IMAGEM ERRADA” · causa: Figura do Kenhub escolhida pelo nome do arquivo, sem olhar a estrutura destacada. · 1792696996782: bulbo superior destacado → atlas do tronco com a fossa romboide nomeada.
+- **1792696998455** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1792696998605** (escrita-ponto-e-virgula) — Davi: “não fica claro onde fica esse limite tem ponto e vírgula escrita estranha poderia ser um card melhor para me ajudar a compreender topografia da ponte” · causa: Duas informações coladas por ponto e vírgula, sem dizer de que vista se fala. · 1792696998605: limite caudal…; rostralmente… → Na vista anterior do tronco, a ponte é separada do bulbo e do mesencéfalo pelos sulcos.
+- **1792697000580** (imagem-repetida) — Davi: “comando: comando:comentario,imagem” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1792697133929** (imagem-repetida) — Davi: “comando: comando:imagem” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1792697440153** (imagem-ruim) — Davi: “comando: comando:escrita,imagem” · causa: Figura escolhida por nome ou por ser da aula, sem conferir se mostra o alvo e se é legível (título do slide, recorte cortado, foto genérica). · 1792173500395: lâmina com título e duas fotos → só a foto do Rhizopus com hifa vegetativa e esporangióforo.
+- **1792697440304** (organizador-pedido) — Davi: “falta um organizador de cerebelo” · causa: O deck tinha os avulsos, mas não o card que junta o conjunto ou o passo a passo. · CRISPR: avulsos de guide RNA e template → organizadores de componentes e de passos.
+- **1792697443254** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1792713400453** (imagem-repetida) — Davi: “comando: comando:imagem” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1792753605043** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1792753608341** (lacuna-inferivel) — Davi: “comando: comando:comentario,escrita” · causa: A lacuna era um verbo ou palavra que o resto da frase entrega. · 1792753608341: can be {{c1::reactivated}} → the infection is {{c1::latent}}.
+- **1792753611767** (verso-sem-porque) — Davi: “poderia agregar um conhecimento melhor no comentário, explica o porquê, por exemplo para mts cards isso seria útil (coloca como exemplar” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1792786398382** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1792786398983** (organizador-pedido) — Davi: “falta um organizador passo a passo de crispr” · causa: O deck tinha os avulsos, mas não o card que junta o conjunto ou o passo a passo. · CRISPR: avulsos de guide RNA e template → organizadores de componentes e de passos.
+- **1793199675757** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1793199687733** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1793875228027** (card-generico) — Davi: “comando: comando:escrita,imagem,multiplos” · causa: O card cobrava um termo genérico sem o mecanismo que o situa. · 1791910088199: macrophage-mediated injury → Th1/IFN-γ ativa o macrófago e os produtos matam a célula: necrose caseosa.
+- **1793875228525** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1793875231200** (organizador-pedido) — Davi: “colocar cloze nos três e deixar como lista, tipo em tópicos, padrão melhorar para isso” · causa: O deck tinha os avulsos, mas não o card que junta o conjunto ou o passo a passo. · CRISPR: avulsos de guide RNA e template → organizadores de componentes e de passos.
+- **1793875233025** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1793887450836** (imagem-ausente) — Davi: “comando: comando:comentario,imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1793889229408** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1793889229414** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1793984247575** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1793984247875** (lacuna-inferivel) — Davi: “MANTÉM CONTEÚDO, MELHORA CARD” · causa: A lacuna era um verbo ou palavra que o resto da frase entrega. · 1792753608341: can be {{c1::reactivated}} → the infection is {{c1::latent}}.
+- **1793984253099** (imagem-ruim) — Davi: “comando: comando:comentario,imagem” · causa: Figura escolhida por nome ou por ser da aula, sem conferir se mostra o alvo e se é legível (título do slide, recorte cortado, foto genérica). · 1792173500395: lâmina com título e duas fotos → só a foto do Rhizopus com hifa vegetativa e esporangióforo.
+- **1793984254825** (card-generico) — Davi: “comando: comando:comentario,escrita” · causa: O card cobrava um termo genérico sem o mecanismo que o situa. · 1791910088199: macrophage-mediated injury → Th1/IFN-γ ativa o macrófago e os produtos matam a célula: necrose caseosa.
+- **1793984255474** (verso-sem-porque) — Davi: “comentário tem que explicar o porqê card ficou bom, explica processo e lembra nome importante para a aula!!!” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1793986733589** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1793986744264** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1793986748414** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1793986749439** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1793986755117** (imagem-ausente) — Davi: “comando: comando:comentario,imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1793986758866** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1793986759614** (verso-longo) — Davi: “comando: comando:comentario,imagem” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1794225826280** (imagem-repetida) — Davi: “comando: comando:imagem” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1794245991415** (verso-longo) — Davi: “comando: comando:comentario” · causa: Verso com 3–5 frases de ressalva (generally, not, rather than), sem o elo causal principal; precisão defensiva no lugar do que ensina. · 1791630179020: PKR/OAS/eIF2α em 45 palavras → dsRNA parece replicação viral, PKR para a tradução; por isso siRNA curto.
+- **1794421451623** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1794421451624** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1794421451625** (verso-sem-porque) — Davi: “comando: comando:comentario,imagem” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1794421451627** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1794421451770** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1794421451771** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1794495618774** (negrito-ruim) — Davi: “negrito ruim” · causa: Negrito no universo genérico (dura-máter) em vez do fragmento que carrega a relação. · 1794495618774: <b>dura-máter</b> → <b>camadas periosteal e meníngea</b> … <u>se separam</u>.
+- **1794495621231** (imagem-repetida) — Davi: “comando: comando:imagem” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1794495621569** (imagem-repetida) — Davi: “trocar imagem, para não ficar repetindo entre cards” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1794495621720** (imagem-repetida) — Davi: “comando: comando:imagem” · causa: O mesmo esquema foi reaproveitado em vários cards da aula por ser o primeiro achado; não havia conferência de repetição por deck. · 4c4240…jpg em 6 cards da aula 06 → 3030 sagital, 516 superior, 169 corte, VJI, 648 vista superior.
+- **1794495622445** (imagem-ausente) — Davi: “comando: comando:imagem” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1794495623519** (verso-sem-porque) — Davi: “comando: comando:comentario” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1794495624668** (imagem-ausente) — Davi: “comando: comando:imagem, bandeira-vermelha” · causa: Card de conceito visual entrou sem figura; a busca não olhou a lâmina da aula nem o AnKing original. · 1793986733589 vWF: sem figura → lâmina 9 da aula recortada na adesão GpIb–vWF–colágeno.
+- **1794495625017** (escrita-longa) — Davi: “comando: comando:escrita,imagem” · causa: Critérios longos demais em cada linha do organizador. · 1794495625017: onde sangra a artéria meníngea média, num trauma do ptério → Artéria meníngea média.
+- **1794495628993** (verso-sem-porque) — Davi: “tá faltando vários IOs nesse deck, de coisas qeu estão em apostila de veterano, tipo vasculzariação ajusta o deck como um todo para cobrir bem raelmente tudo, dando especial preferência para kenhub com IO de qualidade” · causa: O verso foi escrito como descrição ou ressalva e não como o mecanismo que explica a frente; faltou perguntar por que é assim e o que causa. · 1792753611767: ressalva sobre HBsAg → resposta T CD8 forte no adulto × tolerância no recém-nascido.
+- **1791014715374** — imagem pendente: figura atual é recorte de lâmina com texto; falta diagrama limpo da retroalimentação ácido → célula D
+- **1791014719199** — imagem pendente: figura atual é recorte cortado de lâmina; falta esquema limpo de barreira/LPS
+- **1791023298718** — imagem pendente: figura atual não mostra o lácteo; falta histologia de vilosidade com lácteo
+- **1791023352198** — imagem pendente: figura atual 380 px sem rótulo; falta figura legível das papilas valadas
+- **1791023355944** — imagem pendente: falta histologia de ácino com células mioepiteliais
+- **1791023357394** — imagem pendente: figura atual é esquema geral da parede; falta histologia da serosa com mesotélio
+- **1791625422408** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:escrita”
+- **1791625425478** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “COMENTÁRIO TEM QUE EXPLICAR SUCINTAMENTE ESSE PROCESSO COM BASE NA DIFERENÇA DELE PRO NORMAL”
+- **1791625426108** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:imagem”
+- **1791625427783** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “COMENTÁRIO PODERIA EXPLICAR MAIS FALTOU CARD MAIS ESPECÍFICO DE MEMÓRIA IMUNE, ESSE TÁ MT GERALZÃO”
+- **1791625427907** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:comentario”
+- **1791625433908** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:comentario”
+- **1791629593971** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:imagem”
+- **1792659607326** — imagem pendente: falta figura do ácino hepático; o card também tem erro de conteúdo a revisar ("drained by a bile duct")
+- **1792713400703** — imagem pendente: figura atual pequena (341 px); falta figura maior do ligamento esplenorrenal
+- **1792713402127** — imagem pendente: figura atual não mostra a 9ª cartilagem costal; falta figura de anatomia de superfície
+- **1792753635966** — imagem pendente: figura atual já mostra o alvo (camadas suprabasais); conferir com Davi o que faltou
+- **1793199689805** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “falta um card de ativação de linfócitos que fale de citocinas, que é outro deck, mas pensei nisso agora”
+- **1793784423639** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “NEGRITO ZUADO: melhorei”
+- **1793784427166** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:comentario”
+- **1793784428840** — Imunologia: fica com a outra conversa (Davi, 16/11). Fala: “comando:imagem”
+- **1793986756890** — imagem pendente: sem figura boa de embolia gasosa na aula nem no AnKing
+- **1793986759614** — imagem pendente: sem figura de circulação colateral na aula nem no AnKing (texto corrigido)
+- **1794495625017** — imagem pendente: figura comparando os três sangramentos: usar a do AnKing quando achada (texto corrigido)
+- **1791000315902** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
+- **1791147098269** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
+- **1791780353019** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
+- **1791780601643** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
+- **1791780602055** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
+- **1791780605649** — Imunologia 67: fica com a outra conversa (Davi, 16/11).

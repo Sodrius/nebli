@@ -1939,3 +1939,56 @@ Davi, literal (15/11, resposta aos pontos abertos):
 > pode criar o deck do kenhub, garantir que puxou essas imagens faltantes, garantir que sairá bom e começar
 
 Aplicação: (1) mesma ilustração de base com destaque diferente não conta como imagem repetida; (2) figura com várias setas/rótulos é desejada (dá sentido ao conjunto de uma vez) e pode entrar no verso de card; (3) deck de referência das figuras de atlas do Kenhub com vários rótulos em Referência externa, para puxar; (4) clínica em anatomia da UC02: um pouco acima de 5%, só o que é central e ligado à aula, nunca detalhe de doença apenas relacionada; (5) começar a UC02 Anatomia pela aula 01.
+
+## F-20261115-CLAUDE-05 — Calibrar negrito e imagem: variedade, e negrito que dá importância ao que importa
+
+Davi, literal (15/11, depois do resultado 50%/19% da calibração v7 e da oferta de uma página para ele rotular cards):
+
+> não, tenta calibrar negrito e imagem
+> é importante variedade e que dê importância para o que importa com negrito
+
+Aplicação feita e **descartada no mesmo dia** (ver abaixo): régua de negrito contra o AnKing e painel de variedade de figura no `nebli/revisor_entrada.py`, com regra no MODELOS-AUTORAL C1, no `config/revisor-calibrado.md` e no MEMORY.
+
+Davi, literal (15/11, ao ver o resultado):
+
+> tira isso do revisor, descarta, não ficou bom
+
+Aplicação: tudo revertido — `nebli/revisor_entrada.py`, `config/revisor-calibrado.md`, MODELOS-AUTORAL e MEMORY voltaram ao estado do commit `e3c69ce`; nenhum `revisor-painel.json` no pipeline. As medições ficam só como registro em `arquivos-trabalho/calibracao-revisor-2026-11-15/RELATORIO.md`, sem virar regra. Não reintroduzir régua de contagem de negrito nem painel de figura por deck sem pedido novo de Davi.
+
+## F-20261115-CLAUDE-06 — Anatomia: várias setas para relação, destaque individual para estrutura; Kenhub em IO antes de cloze do slide
+
+Davi, literal (15/11):
+
+> tem que avaliar quando é melhor várias setas (imagens do kenhub) e quando é melhor dar destaque numa estrutura
+> varia do objetivo pedagógico do card
+> para ensinar uma estrutura é melhor individual, para ensinar relação é melhor com várias setas
+> NÃO TÁ DANDO CERTO ENTRAR NO KENHUB
+> prefira cloze do kenhub em io do que cloze do slide, sempre
+
+Aplicação: MEMORY §5. (1) A figura segue o objetivo do card: identificar uma estrutura = figura com um destaque só (IO do Kenhub); ensinar relação, conjunto ou comparação = figura com várias setas (Atlas rotulado). (2) Onde o Kenhub tem a estrutura ou o termo, entra o card do Kenhub em IO, sempre, no lugar de cloze ou IO feito do slide; o slide só cobre o que o Kenhub não tem. (3) Login do Kenhub falhou na tentativa de Davi: diagnosticar o comando.
+
+
+## F-20261116-CLAUDE-01 — rodada de comentários de 15–16/11: IO com comentário AnKing, sem hífen no verso, negrito que discrimina, imagem sem repetir
+
+Davi, literal (pedido, 15/11): “roda corrigindo todos os comentários / Observa bem os exemplares anterior e cadastra esse como novos, o que for bom e ruim / quero qualidade / ajusta o que falei dos comentários no kenhub também, é importante”; (16/11) “os de imuno da p4 pode deixar, tem outra conversa arrumando”.
+
+Falas nos cards (todas literais em `arquivos-trabalho/comentarios-2026-11-15/RODADA.json`): “TODOS OS IO TEM QUE TER COMENTÁRIO EMBAIXO, FAZER PARA OS QUE JÁ ESTÃO NO NEBLI E PARA OS QUE SÃO KENHUB AINDA”; “esse tipo de card pode ter um comentário sobre a funcionalidade daquela estrutura, umas 5 palavras embaixo, coisa pouca, agregaria; coloca para todos os do kenhub com IO, na formatação anking”; “OS COMENTÁRIOS DOS IOS TEM QUE SER PADRÃO ANKING, EM FORMATAÇÃO E CONTEÚDO”; “TROCAR POR IMAGEM KENHUB: PARA IO, O ‘E’, DE ESCRITA RUIM, SIGNIFICA TROCAR PRO KENHUB”; “tirar esse - dos comentários sempre”; “EXCESSO DE NEGRITO, COLOCA GATE CONTRA ISSO”; “NEGRITO ZUADO: melhorei”; “trocar imagem, para não ficar repetindo entre cards”; “nesses cards que fala de percurso, dá para colocar imagem do kenhub indicando cada nome… faz isso para todos do deck”; “tá faltando vários IOs nesse deck, de coisas que estão em apostila de veterano, tipo vascularização”; “poderia agregar um conhecimento melhor no comentário, explica o porquê… coloca como exemplar”.
+
+Aplicação: MODELOS-AUTORAL C1 (negrito na palavra que discrimina, inclusive a lacuna como nas duas edições de Davi; gate `excesso_negrito` também por linha), C3 (verso sem hífen, gate `verso_com_hifen` no gate 7 do v20; exemplar do porquê do número), C3b novo (comentário embaixo de todo IO: `nebli/io_comentario.py` gera, aplica e verifica), C5 (imagem repetida, percurso com atlas rotulado, “E” em IO = Kenhub), §T1 e §T4 com Modelos novos. Deck UC07 aula 06 recebeu os IO do Kenhub que faltavam (seios e veias, cisternas, abertura lateral) e a ordem foi refeita.
+
+## F-20261115-CLAUDE-07 — mucosas raso; engordar os exemplares de card e de deck; revisar o deck inteiro contra as provas P3/P4
+
+Davi, literal (15/11):
+
+> deixei vários comentários no deck de imunidade das mucosas, que é um deck que sinto que ficou raso: faltou coisa nele, aprofundar alguns mecanismos, alguns assuntos laterais, puxar ankins e realmente abordar bem o que cai na prova
+> mt negrito zuado, imagem ruim, card superficial, comentário mal escrito também
+> revisa o deck inteiro e ajusta para subir a qualidade dele, fazendo-o ser mais completo, coerente, aprofundado como deck e com cards melhores individualmente
+> sinto que poucos exemplares tem sido lidos no pipeline também, engorda esse arquivo com vários feedbacks que já dei para vc e deixei no anki, de coisas que gostei, não gostei
+> tanto para o deck ocmo um todo quanto para o card individual
+> foco em engordar os exepmlares, deixar mais completa a indicação do que é um bom deck/card, como era antes, mas não tanto - ainda generoso.
+> depois arrumar o deck de imunidade das mucosas
+> olha todas as provas da p3 e p4 para compara também e adicionar coisa s que podem ser adicionadas
+
+Comentários dele no deck (literal): “deck ficou raso / faltou coisa no deck que cai na prova também, relações de livro/material de veterano/ prova / é essencial complementar” (1791780602055); “AO INVÉS DE ESTATAR UM FATO, SERIA MELHOR EXPLICAR COM UM CLOZE DE QUALIDADE” (1794313585305); “OS CARDS DESSE DECK FICARAM RUINS, PODERAIM EXPLICAR E PÔR CLOZE, AO INVÉS DE PUXAR UMA FRASE E POR ISSO PÔR CLOZE” (1794313585558); “não precisa ser organizador, só um car dnormal para explicar o mecanismo serviria perfeitamente” (1794313584255); “card não fica claro, tem que ser mais explicativo, tá saindo zuado” (1794313587358); “não ficou nada claro aqui” (1794313587889); “não ficou claor” (1791780605649); “negrito ruim / / bom conteúdo” (1794313586606); mais comandos de imagem, comentário e escrita em 14 notas.
+
+Aplicação: (1) MODELOS-AUTORAL engordado com os X e comentários ainda não registrados (Parte E: exemplares e anti-exemplares novos por defeito, com fala literal e nid) e GUIA-4 com exemplares e anti-exemplares de deck (mucosas raso como anti; cicatrização, embrio e anato UC08 e hipersensibilidade como modelos). (2) Deck 67 revisto inteiro a partir do vivo: todas as P3/P4 de UC03 (2015–2025) lidas; cinco questões de mucosa (2017 P3 1.4, 2018 P3 5.6, 2024 P3 1.7, 2025 P3 2.2 e 2.4/2.5) e o flashcard de veterano viram itens; cards que só estatavam fato reescritos com mecanismo + lacuna; duplicados retirados; figuras repetidas trocadas. Corrida `arquivos-trabalho/revisao-im67-mucosas-2026-11-15`.
