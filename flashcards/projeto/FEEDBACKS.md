@@ -1890,3 +1890,12 @@ Calibração medida, não declarada, em `arquivos-trabalho/calibracao-revisor-20
 **Leech (seção 14):** medir mostrou que formato não prevê leech — tamanho, nº de lacunas, imagem e negrito são iguais nos dois grupos. O que prevê é **cruzamento entidade × atributo**: deck que ensina muitas entidades e cobra o mesmo atributo de cada uma (onde replica, qual enzima, qual alvo) produz pares que se misturam, mesmo com discriminador. No deck 58 (14 leeches reais), o critério levou de 6 para **10 de 14** apontados. Organizador não imuniza o avulso: avulso que repete organizador vira linha de verso ou é suspenso. A saída útil é o organizador que absorve o cruzamento, não a lista de reprovações.
 
 O revisor único do pipeline (passo 5.1, `config/revisor-unico.md`) agora lê a rubrica calibrada antes de julgar e devolve também `risco_leech` priorizado e as métricas do deck.
+
+## F-20261115-CLAUDE-03 — rodar os Tabs que faltam, com mais profundidade que o padrão de 13/11
+
+Davi, literal (15/11):
+
+> roda os tabs que faltam
+> aprofunda bem, tem que ser mais do que tem sido
+
+Aplicação: (1) Revoga a F-20261113-CLAUDE-06 (Tabs pendentes): o executor volta a gerar os Tabs (passo 5.3) e os gates rodam sem `NEBLI_SEM_TAB`. (2) `config/explicacao-tab.md` ganha um nível acima do de 13/11: fundamento dois níveis abaixo (causa física/química/estrutural), nenhum elo implícito no segundo parágrafo e número de referência do livro quando houver, duas previsões opostas no terceiro (perturbação experimental/fisiológica antes de doença; UC01 sem clínica), o experimento clássico quando o livro o conta, e ligação com a matéria vizinha. O Tab pode crescer, mas só por elo, previsão ou ligação. (3) Gerados os Tabs faltantes (ausentes, alterados, marcados revisar) de `deck:NEBLI*` com `--pendentes --backend claude`, Opus, lotes de 10; Tabs válidos antigos preservados. MEMORY §5 e §8 reescritos.
