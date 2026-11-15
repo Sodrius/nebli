@@ -1992,3 +1992,23 @@ Davi, literal (15/11):
 Comentários dele no deck (literal): “deck ficou raso / faltou coisa no deck que cai na prova também, relações de livro/material de veterano/ prova / é essencial complementar” (1791780602055); “AO INVÉS DE ESTATAR UM FATO, SERIA MELHOR EXPLICAR COM UM CLOZE DE QUALIDADE” (1794313585305); “OS CARDS DESSE DECK FICARAM RUINS, PODERAIM EXPLICAR E PÔR CLOZE, AO INVÉS DE PUXAR UMA FRASE E POR ISSO PÔR CLOZE” (1794313585558); “não precisa ser organizador, só um car dnormal para explicar o mecanismo serviria perfeitamente” (1794313584255); “card não fica claro, tem que ser mais explicativo, tá saindo zuado” (1794313587358); “não ficou nada claro aqui” (1794313587889); “não ficou claor” (1791780605649); “negrito ruim / / bom conteúdo” (1794313586606); mais comandos de imagem, comentário e escrita em 14 notas.
 
 Aplicação: (1) MODELOS-AUTORAL engordado com os X e comentários ainda não registrados (Parte E: exemplares e anti-exemplares novos por defeito, com fala literal e nid) e GUIA-4 com exemplares e anti-exemplares de deck (mucosas raso como anti; cicatrização, embrio e anato UC08 e hipersensibilidade como modelos). (2) Deck 67 revisto inteiro a partir do vivo: todas as P3/P4 de UC03 (2015–2025) lidas; cinco questões de mucosa (2017 P3 1.4, 2018 P3 5.6, 2024 P3 1.7, 2025 P3 2.2 e 2.4/2.5) e o flashcard de veterano viram itens; cards que só estatavam fato reescritos com mecanismo + lacuna; duplicados retirados; figuras repetidas trocadas. Corrida `arquivos-trabalho/revisao-im67-mucosas-2026-11-15`.
+
+## F-20261116-CLAUDE-02 — UC07 para a prova: deck vasto, liberado = o que as fontes cobram; todo o Kenhub de neuro; organizador ≤ 3 lacunas; comentário PT em todo IO; IO cabe na tela
+
+Davi, literal (16/11):
+
+> quero ficar bem preparado para a prova da uc07
+> quero que façamos uma varredura em todo o material de veteranos + exercícios que achei e estão no drive + provas anteriores + imagens que deixei no drive de esturturas importantes
+> o que for mencionado nessas coisas quero que tenha card e esteja dessuspenso
+> quero que o deck da uc07 seja extremamente vasto em abragência e o nosso filtro do que estudar por enquanto, até a prova, seja o que está dessuspenso, que é isso desses materiais que devo aprender logo
+> o que for detalhe do detalhe dessas coisas deixaremos suspensos
+> para estruturas que preciso conhecer, sempre é bom que tenha elas como IO do kenhub, com o que vier do ankign e com o que mais for útil para aprender (até autoral para algumas, para compreender certas coisas mencionadas na aula/apostila)
+> uma das coisas é: tudo de neuroanato do kenhub tem que estar no nosso deck + aquilo do anking útil ocnforme a aula + autoral para o que mais sobre que é necessário para provas/exercícios/material de veterano
+> segue a lógica dsa bandeiras / verde - io / azul - anking / Rosa - autoral
+> organizador também vamos limitar para 3 clozes por card, mais que isso quebra em vários cnotasnotasards com quantidade similares de cards
+> também quero adicionar um comentário sobre algo não tratado em nenhum card do deck para cada IO do kenhub, assim aumentamos a área de conteúdo coberta por deck
+> manter comentário simples, padrão naking, de algo só
+
+Respostas às perguntas (16/11): escopo = tudo dado até agora + Sistemas neurovegetativos (SNA); Kenhub = figuras (IO) + frases dos quizzes, tudo no deck, liberado só o que as fontes cobram; comentário no Extra, em português (“para comentário no kenhub lembra de manter a formatação”); sem IO feito das figuras do Machado das mesas; sobre o comentário em inglês gravado em 15–16/11: “troca pra pt e ajusta a formatação para sempre aparecer sem eu ter que descer o card com mouse / quero só ver a imagem e o comentário na tela inteira o maior possível”.
+
+Aplicação: REGRAS-UC07 § “Preparação para a prova (16/11)”.

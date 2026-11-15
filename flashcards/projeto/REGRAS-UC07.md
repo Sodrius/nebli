@@ -2,6 +2,16 @@
 
 Texto integral movido do MEMORY na reforma v20 (12/11/2026), sem alteração de conteúdo. Vale junto do MEMORY, do MODELOS-AUTORAL e do pipeline.
 
+## Preparação para a prova (16/11, F-20261116-CLAUDE-02) — prevalece sobre as seleções anteriores
+
+- **Deck vasto, filtro pela suspensão.** Todo o Kenhub de neuroanatomia (IO e frases dos quizzes) entra na UC07, na aula/estrutura certa, migrado da Referência com histórico (uma identificação por estrutura). AnKing útil à aula e autoral só para o que prova/exercício/veterano/prática pede e o acervo não tem.
+- **Liberado = o que as fontes cobram:** provas anteriores, `Exercícios UC07`, material de veterano (Apostila Guia, manuscrito, GaKa, monitorias, resumos) e as fotos da prova prática (mesas com estruturas marcadas). Tudo que elas mencionam tem card e fica dessuspenso; o detalhe do detalhe fica suspenso dentro do deck. Escopo: aulas dadas até 16/11 + Sistemas neurovegetativos.
+- **Bandeiras:** IO verde, AnKing azul, autoral e frase do Kenhub rosa.
+- **Organizador: no máximo 3 lacunas por card**; acima disso, várias notas com número parecido de lacunas (a antiga fica suspensa, sem apagar).
+- **Comentário de todo IO da UC07: português**, padrão AnKing (uma linha, negrito só no que discrimina), com um fato que nenhum card do deck trata; substitui o comentário em inglês de 15–16/11 nos IO da UC07.
+- **IO cabe na tela:** verso mostra só a imagem, o maior possível, e o comentário à vista, sem rolar.
+- Não fazer IO das figuras do Machado das mesas.
+
 ## Aulas e cores
 
 7. **UC07: aulas do cronograma em Anatomia/Fisiologia, com subdecks por estrutura** (F-20261105-CODEX-01; F-20261109-CLAUDE-01; F-20261111-CODEX-01). Base completa: aulas/transcrições, apostilas/resumos de veteranos, bibliografia e provas, inclusive a nova leva de11/11. Kenhub IO primeiro, AnKing para teoria/clínica e poucos organizadores úteis; autorais antigos só entram após ajuste real de qualidade. Sem duplicar identificação da mesma estrutura; reusar IDs/histórico, comentários e associações. Frente/respostaPT, ExtraEN; traduzir com negrito de contexto. Toda a UC07 passada/futura: **IO verde, AnKing azul, demais rosa**; cores por origem, não prioridade. **Fila temporária de estudo:** dessuspender generosamente os alvos/relações cobrados em prova OU resumo de veterano (inclui a apostila de veteranos); suspender o restante sem excluir nem esvaziar o deck completo. Proteger tela/irmãos, usar backup e escrita em lote por `escrita()`. Corrigir lacunas com novos cards após cruzar fontes; não selecionar toda clínica por mera menção da estrutura. **Pedido atual:** entregar AN03 Medula/tronco/nervos/cerebelo, AN04 Diencéfalo/núcleos/telencéfalo/irrigação e AN06 Meninges/ventrículos/líquor antes de outras frentes. Davi permite terminar essas três antes da recura final pela nova leva. **Não gerar/regenerar Tabs até ele pedir. Revisão futura pendente:** nomes e clozes de todos os Kenhub, removendo rebarbas redundantes (“da medula espinal”), preservando qualificadores discriminantes e conferindo alvo da figura. As imagens boas não aprovam automaticamente a redação. Estado/recibos atuais em ESTADO-ATUAL; plano-base [UC07 por aula](flashcards/projeto/PLANO-UC07-POR-AULA-2026-11-05.md).
