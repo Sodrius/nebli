@@ -394,3 +394,43 @@ ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-interconversao", "b
 for _c in CARDS:
     if _c["key"] == "exemplos-sinal":
         _c["duplicacao_ok"] = "ganho: sinal de ΔG°' de reações concretas (hidrólise, síntese acoplada ao ATP); bqr-q-k é o sinal de ΔG pela relação Q × K"
+
+# Formatação final independente (gate 12, F-20261114-CLAUDE-01): correções de forma, uma por chave.
+FORMATACAO_FINAL_15 = {
+ "combustao-lenta": [
+  None,
+  "Unlike a flame, the cell releases it in many small enzymatic steps and captures part of it as ATP.<br>The carbons leave as CO2 in the Krebs cycle and are exhaled, and the hydrogens end in water."
+ ],
+ "catab-anab": [
+  "<div data-nebli-organizacao=\"true\"><b>Metabolism</b> has two faces:<br><br>- breaks nutrients down to CO2, H2O and NH3, making ATP and NADH: {{c1::catabolism}}<br>- builds macromolecules from precursors, spending ATP and NADPH: {{c1::anabolism}}</div>",
+  "ATP, NADH, NADPH and FADH2 are the shared currency that links the two.<br><br><img src=\"bq27-s3.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "entropia-glicose": [
+  "<b>Glucose oxidation</b> (glucose + 6 O2 → 6 CO2 + 6 H2O) turns 7 molecules, one of them a solid, into 12 molecules of gas and liquid, so {{c1::entropy}} increases",
+  "More molecules and freer states mean more disorder, so the entropy change (ΔS) is positive.<br><br><img src=\"bq27-s28.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "temperatura-kelvin": [
+  "In the <b>Gibbs equation</b> (ΔG = ΔH − TΔS), temperature must be in {{c1::kelvin}}, an absolute scale, because it measures the thermal energy that drives disorder",
+  "T = °C + 273, so 37 °C is 310 K."
+ ],
+ "atp-meio": [
+  "<b>ATP</b> receives phosphate from high-energy compounds such as phosphoenolpyruvate (PEP) and gives it to low-energy ones such as glucose because it sits in the {{c1::middle}} of the phosphate-transfer scale",
+  None
+ ],
+ "fad": [
+  None,
+  "FAD is flavin adenine dinucleotide and FMN is flavin mononucleotide, which is FAD without the AMP part.<br><br><img src=\"bq27-s76.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "aceptores": [
+  None,
+  "Reduced, they carry the electrons to the respiratory chain or to biosynthesis.<br>NAD+ is nicotinamide adenine dinucleotide, and FAD and FMN are flavin adenine dinucleotide and flavin mononucleotide."
+ ]
+}
+for _c in CARDS:
+    if _c["key"] in FORMATACAO_FINAL_15:
+        _t, _e = FORMATACAO_FINAL_15[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e

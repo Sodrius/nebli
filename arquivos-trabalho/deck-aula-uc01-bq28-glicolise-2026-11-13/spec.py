@@ -384,3 +384,59 @@ ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-pontos-controle"])
 for _c in BQR_NOVOS:
     if _c["kind"] == "compartilhado":
         REESCRITA_MOTIVOS.setdefault(_c["key"], {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"})
+
+# Formatação final independente (gate 12, F-20261114-CLAUDE-01): correções de forma, uma por chave.
+FORMATACAO_FINAL_15 = {
+ "cerebro-glicose": [
+  None,
+  "Red blood cells have no mitochondria, and the brain stores almost no fuel."
+ ],
+ "destinos-piruvato": [
+  None,
+  "The fermentations exist to regenerate NAD+, and with O2 the respiratory chain does it.<br>With O2, pyruvate dehydrogenase makes acetyl-CoA and is switched off by phosphorylation and by acetyl-CoA, NADH and ATP.<br><br><img src=\"bq28-s44.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "ligacoes": [
+  None,
+  "Both high-energy bonds phosphorylate ADP, but the ester does not.<br>ATP itself carries phosphoric anhydride bonds."
+ ],
+ "mutase-enolase": [
+  None,
+  "The mutase passes through 2,3-bisphosphoglycerate.<br>Fluoride inhibits enolase."
+ ],
+ "hemacia-19": [
+  None,
+  "38 / 2 = 19.<br>The liver uses the malate-aspartate shuttle."
+ ],
+ "acidose": [
+  None,
+  "Most of the H+ come from ATP hydrolysis.<br>Lactate formation itself consumes H+."
+ ],
+ "fermentacao-alcoolica": [
+  None,
+  "Yeast use it to make bread rise and drinks.<br>The decarboxylase uses thiamine pyrophosphate."
+ ],
+ "fibras": [
+  None,
+  "Chicken breast is white and explosive.<br>The flight muscle of migratory birds is dark and tireless."
+ ],
+ "rev28-12": [
+  None,
+  "At pH = pK, half of the group is deprotonated, and two pH units above, 99% is.<br>PFK-1 is stable from pH 2 to 9, so the curve rises like a sigmoid and stays on a plateau up to pH 9."
+ ],
+ "estrategias-reg": [
+  None,
+  "Changing enzyme amount is slow.<br>Changing activity is fast."
+ ],
+ "sglt": [
+  None,
+  "Secondary active transport: the Na+ gradient built by the Na+/K+ pump drives glucose uptake.<br>GLUT2 is a glucose transporter that carries glucose out by facilitated diffusion."
+ ]
+}
+for _c in CARDS:
+    if _c["key"] in FORMATACAO_FINAL_15:
+        _t, _e = FORMATACAO_FINAL_15[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e

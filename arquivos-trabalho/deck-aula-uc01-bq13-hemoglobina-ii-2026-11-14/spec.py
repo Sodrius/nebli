@@ -211,7 +211,7 @@ for _n in _ac("notesInfo", notes=_ids):
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = "negrito da frase 'curva de dissociação' retirado (gate 7: negrito só em palavra discriminante); texto igual"
 
 # conferência de fim de UC (14/11): correções de formatação do revisor independente e limpeza de clínica
-FIMUC = {"cloreto": [None, "The H+ stays inside, buffered by deoxyhemoglobin.<br>In the lungs the path reverses: bicarbonate enters, joins the H+ released by hemoglobin and leaves as CO2."]}
+FIMUC = {"fimuc-no": ["A minor <b>heterotropic modulator</b> of hemoglobin is the vasodilator gas {{c1::nitric oxide}}", "Like H+, 2,3-BPG and CO2, it is a molecule different from O2 that changes hemoglobin affinity.<br>Its effect is smaller than that of the other three."], "variantes": ["A <b>hemoglobin variant</b> changes little when the swap is on the surface and keeps size and charge, but changes function when it breaks a helix, buries a polar residue or removes a bond between opposite charges, an {{c1::ion pair}}", None], "cloreto": [None, "The H+ stays inside, buffered by deoxyhemoglobin.<br>In the lungs the path reverses: bicarbonate enters, joins the H+ released by hemoglobin and leaves as CO2."]}
 for _c in CARDS:
     if _c["key"] in FIMUC:
         _t, _x = FIMUC[_c["key"]]

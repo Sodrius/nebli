@@ -214,3 +214,11 @@ IMAGENS_VISTAS = {"bq04-titulacao.png": "lâmina 8 (cópia da turma): curva de t
 REVISAO = {}
 ESCOPO = {"objetivo": "como o tampão segura o pH: ácido fraco/base conjugada, Henderson-Hasselbalch, pKa ± 1, bicarbonato como sistema aberto e leitura de acidose/alcalose", "centrais": [["ácidos", "forca-acido", "pk-forte", "pka-org"], ["tampão", "tampao-def", "tampao-mecanismo", "rpe-oh-neutraliza", "rpe-esgotamento", "rpe-razao-4", "rpe-escolha", "hh", "ph-igual-pk", "faixa-1", "titulacao", "eficiencia"], ["fisiológicos", "compartimentos", "sistema-aberto", "razao-20", "rpe-bicarb-sangue", "rpe-cadeia"], ["distúrbios", "paciente-71", "tampao-calculo", "disturbio-regra", "macid-prim", "macid-comp", "malk-comp"], ["revisão Bioquímica UC01", "bqr-org-disturbios"]], "exemplos": ["vomito"], "outras_aulas": ["curva de titulação de aminoácidos e pI (06 Aminoácidos)", "efeito Bohr, transporte de CO2 e anidrase carbônica (12-13 Hemoglobina)", "pH × atividade enzimática (20 Enzimas I)", "compensação renal (fisiologia renal)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# formatação final independente (15/11, gate 12): correções do revisor de formatação (texto, extra); None = não mexe
+FMTFINAL = {"rpe-ph-compartimentos": ['<div data-nebli-organizacao="true"><b>Normal pH</b> by compartment:<br><br>- arterial plasma: 7.35 to 7.45<br>- venous plasma: {{c1::7.31}} to {{c1::7.41}}<br>- inside cells: {{c1::6.7}} to {{c1::7.1}}</div>', None]}  # 7.31 saía da conta com o 7.41 visível (MODELOS B3)
+for _c in CARDS:
+    if _c["key"] in FMTFINAL:
+        _t, _x = FMTFINAL[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x is not None: _c["extra"] = _x

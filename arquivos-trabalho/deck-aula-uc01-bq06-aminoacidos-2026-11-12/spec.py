@@ -192,3 +192,11 @@ IMAGENS_VISTAS = {"bq06-glutamato.png": "lâmina 11: curva de titulação do glu
 REVISAO = {}
 ESCOPO = {"objetivo": "aminoácido: estrutura, classes pelo R, ionização, curvas, pI e ligação peptídica", "centrais": [["estrutura", "estrutura-geral", "classes", "met-pro", "propriedades"], ["ionização", "zwitterion", "pka-alfa", "curva-glicina"], ["pI", "pi-def", "calculo-pi", "rpe-pi-basico", "rpe-etapas-titulacao", "rpe-imidazol", "migracao", "pi-peptideo"], ["peptídica", "ligacao-peptidica"]], "exemplos": ["eletroforese"], "outras_aulas": ["níveis de estrutura e ponte S-S (08 Proteínas I)", "cromatografia (11 Purificação)", "Hb e efeito Bohr (12-13)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
+
+# formatação final independente (15/11, gate 12): correções do revisor de formatação (texto, extra); None = não mexe
+FMTFINAL = {"nt-diretos": ["Of the protein amino acids, the main <b>excitatory</b> neurotransmitter is {{c1::glutamate}} and a major <b>inhibitory</b> one in the spinal cord is {{c1::glycine}}", "Both act as they are, with no conversion step.<br>GABA derives from glutamate and dopamine from tyrosine."]}  # glicina e glutamato juntos em c1 admitiam aspartato (MODELOS B2)
+for _c in CARDS:
+    if _c["key"] in FMTFINAL:
+        _t, _x = FMTFINAL[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x is not None: _c["extra"] = _x

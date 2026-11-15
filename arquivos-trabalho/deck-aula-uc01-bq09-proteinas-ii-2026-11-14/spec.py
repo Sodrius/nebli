@@ -247,3 +247,16 @@ for _c in CARDS:
 for _c in CARDS:
     if _c["key"] == "bqr-desnaturacao":
         _c["flags"] = {n: f for n, f in _c["flags"].items() if n in (1, 2)}  # a lacuna c2 da fonte (níveis) ficou visível; c3 virou c2
+
+# formatação final independente (15/11, gate 12): correções do revisor de formatação (texto, extra); None = não mexe
+FMTFINAL = {
+ "patologias": ['<div data-nebli-organizacao="true"><b>Diseases of protein aggregation</b> and the protein involved:<br><br>- Alzheimer, extracellular plaques: {{c1::β-amyloid}}<br>- Parkinson, intracellular inclusions: {{c1::α-synuclein}}<br>- scrapie, mad cow disease, kuru and Creutzfeldt-Jakob: {{c1::prion protein}}</div>', 'In each case a protein loses its native shape and sticks to itself.<br>Most form β-sheet fibrils called amyloid.<br>In Parkinson disease the α-synuclein inclusions are called Lewy bodies.<br>The prion protein is abbreviated PrP.'],  # PrP era sigla sem nome (MODELOS B7)
+ "bqr-org-agregados": ['<div data-nebli-organizacao="true"><b>Protein aggregates</b> by how the chains stick:<br><br>- unfolded chains stuck by exposed hydrophobic patches (cooked egg white): {{c1::amorphous}} aggregate<br>- non-native chains stacked as <i>β-sheets</i>, growing at the ends: {{c1::amyloid}} fiber<br>- Val6 of one deoxygenated molecule in a pocket of the next: {{c1::sickle hemoglobin}} fiber</div>', 'All three are noncovalent, yet hard to undo.<br>Only amyloid is a β-sheet fiber, so sickle hemoglobin (HbS) fibers are not amyloid.'],  # HbS na lacuna era sigla sem nome (MODELOS B7)
+}
+for _c in CARDS:
+    if _c["key"] in FMTFINAL:
+        _t, _x = FMTFINAL[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x is not None: _c["extra"] = _x
+    if _c["key"] == "groel" and "heat shock" not in _c["extra"]:
+        _c["extra"] = _c["extra"].replace("Hsp70 holds the chain", "Hsp70, a 70 kDa heat shock protein, holds the chain")  # sigla com nome (MODELOS B7)

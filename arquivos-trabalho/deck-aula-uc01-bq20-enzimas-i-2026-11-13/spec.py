@@ -255,6 +255,9 @@ next(c for c in CARDS if c["key"] == "adh-ordem-zero")["duplicacao_ok"] = "ganho
 for _g in ESCOPO["centrais"]:
     _g[:] = [k for k in _g if k not in BQR_RETIRAR]
 ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-enzima-muda", "bqr-lb-grafico"])
+# formatação final independente (14/11, gate 12): seis lacunas em um índice só dividem-se em dois grupos de três (MODELOS C4)
+next(c for c in CARDS if c["key"] == "bqr-classes-ec")["text"] = ORGD('<b>Enzyme classes</b> by the first digit of the Enzyme Commission (EC) number:<br><br>1 · electron transfer: {{c1::oxidoreductases}}<br>2 · group transfer: {{c1::transferases}}<br>3 · bond cleavage by water: {{c1::hydrolases}}<br>4 · cleavage without water or redox, leaving a double bond: {{c2::lyases}}<br>5 · rearrangement within one molecule: {{c2::isomerases}}<br>6 · joining two molecules, paid by ATP: {{c2::ligases}}')
+REESCRITA_MOTIVOS.setdefault("bqr-classes-ec", {})["Text"] = "formatação final (gate 12): seis lacunas divididas em c1 (classes 1-3) e c2 (4-6); conteúdo igual"
 
 finalizar(CARDS, HERE, BUSCA)
 for _c in CARDS:  # cloze transformado em texto (uncloze): o card dele sai do plano

@@ -221,3 +221,11 @@ for _c in CARDS:
             _c["text"] = ORG(_t[4:]) if _t.startswith("ORG:") else _t
             if _t.startswith("ORG:"): _c["organizador"] = True
         if _x is not None: _c["extra"] = _x
+
+# formatação final independente (15/11, gate 12): correções do revisor de formatação (texto, extra); None = não mexe
+FMTFINAL = {"soro-albumina": ["In <b>serum protein electrophoresis</b> at alkaline pH, the bands run from albumin at the anode through the α1, α2 and β globulins to the γ globulins, which {{c1::barely move}}", "Albumin runs farthest because it has the lowest pI of the serum proteins.<br>The γ globulins are the least negative at this pH, so the anode pulls them least."]}  # γ saía pela sequência α1, α2, β e o verso repetia a frente (MODELOS B3, C3)
+for _c in CARDS:
+    if _c["key"] in FMTFINAL:
+        _t, _x = FMTFINAL[_c["key"]]
+        if _t: _c["text"] = _t
+        if _x is not None: _c["extra"] = _x

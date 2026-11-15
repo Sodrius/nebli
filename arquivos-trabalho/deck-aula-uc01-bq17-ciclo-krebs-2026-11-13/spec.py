@@ -418,3 +418,19 @@ for _v in ESCOPO.values():
     for _g in (_v if isinstance(_v, list) else []):
         if isinstance(_g, list): _g[:] = [x for x in _g if x not in BQR_RETIRAR]
 ESCOPO["centrais"].append(["revisão Bioquímica UC01", "bqr-controle-krebs"])
+
+# Formatação final independente (gate 12, F-20261114-CLAUDE-01): correções de forma, uma por chave.
+FORMATACAO_FINAL_15 = {
+ "pdh-etapas": [
+  None,
+  "Lipoamide is lipoic acid bound to E2.<br>TPP is thiamine pyrophosphate, the coenzyme made from vitamin B1.<br><br>"
+ ]
+}
+for _c in CARDS:
+    if _c["key"] in FORMATACAO_FINAL_15:
+        _t, _e = FORMATACAO_FINAL_15[_c["key"]]
+        if _t:
+            _c["text"] = _t
+            _f = next(iter(_c["flags"].values()))
+            _c["flags"] = {int(n): _f for n in set(_re.findall(r"\{\{c(\d+)::", _t))}
+        if _e: _c["extra"] = _e
