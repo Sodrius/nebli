@@ -1,0 +1,1083 @@
+[
+ {
+  "nid": 1784308057250,
+  "veredito": "reprovado",
+  "padroes": [
+   "duas-respostas"
+  ],
+  "card": "Em disjunção , dis- indica {{c1::separação}} .",
+  "davi": "nesse tipo de card, é horrível que haja x ou y, o certo é que haja uma palavra só. duas palavras não aumentam o valor pedagógico, só atrapalham, porque dificultam a reter",
+  "depois": null
+ },
+ {
+  "nid": 1784308059839,
+  "veredito": "reprovado",
+  "padroes": [
+   "precisao"
+  ],
+  "card": "Em odinofagia , o elemento odino- indica {{c1::dor}} .",
+  "davi": "caard incoerente e incorret",
+  "depois": null
+ },
+ {
+  "nid": 1784308059925,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "Em eosinófilo , -filo indica {{c1::afinidade pela eosina}} ; eosinofilia indica {{c1::aumento de eosinófilos}} .",
+  "davi": "clozes com muitas palavras. conteúdo é importante, mas o card é ruim, vale reescrevê-lo",
+  "depois": "Em <b>eosinófilo</b>, -filo indica {{c1::<b>afinidade</b>}} pela eosina."
+ },
+ {
+  "nid": 1784308062198,
+  "veredito": "reprovado",
+  "padroes": [
+   "precisao"
+  ],
+  "card": "Em hipertrofia , -trofia indica {{c1::crescimento}} .",
+  "davi": "trofia é desenvolvimento, não crescimento, porque atrofia não é crescimento",
+  "depois": "Em <b>atrofia</b> e <b>hipertrofia</b>, -trofia indica {{c1::desenvolvimento}} do tecido."
+ },
+ {
+  "nid": 1790980910230,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+  "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+  "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}"
+ },
+ {
+  "nid": 1791023351944,
+  "veredito": "reprovado",
+  "padroes": [
+   "tamanho-card"
+  ],
+  "card": "The most numerous lingual papillae, conical and heavily keratinized, are the {{c1::filiform}} papillae",
+  "davi": "[nota original papilas-tipos, 03/10] card gigantesco, não dá poderia ter imagem",
+  "depois": "The most <u>numerous</u> lingual papillae, <u>conical</u> and keratinized, are the {{c1::<b>filiform</b>}} papillae"
+ },
+ {
+  "nid": 1791034105561,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+  "davi": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+  "depois": "The projection of the <b>terminal ileum</b> into the cecum, closing the ileal orifice with two lips, is the {{c1::<b>ileal papilla</b>}}"
+ },
+ {
+  "nid": 1791023296668,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+  "davi": "cloze mt grande, ruim de lembrar",
+  "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}"
+ },
+ {
+  "nid": 1790979866060,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
+  "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
+  "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}"
+ },
+ {
+  "nid": 1791014716874,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+  "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+  "depois": null
+ },
+ {
+  "nid": 1791023270891,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+  "davi": "tipo de card ruim, com ponto e vírgula",
+  "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}."
+ },
+ {
+  "nid": 1790999838053,
+  "veredito": "reprovado",
+  "padroes": [
+   "duas-respostas"
+  ],
+  "card": "{{c1::Mass movements}}, a few times a day, push feces from the colon into the rectum",
+  "davi": "cloze aqui poderia ter várias respostas não ficou um bom cloze, único",
+  "depois": "<b>Strong colonic contractions</b> that push contents toward the rectum only <u>a few times a day</u> are {{c1::<b>mass movements</b>}}"
+ },
+ {
+  "nid": 1791023819869,
+  "veredito": "reprovado",
+  "padroes": [
+   "resposta-visivel"
+  ],
+  "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+  "davi": "há a resposta por oposição aqui",
+  "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}."
+ },
+ {
+  "nid": 1790980913981,
+  "veredito": "reprovado",
+  "padroes": [
+   "precisao"
+  ],
+  "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+  "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+  "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid"
+ },
+ {
+  "nid": 1791023299366,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+  "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+  "depois": null
+ },
+ {
+  "nid": 1791023360217,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita",
+   "nao-ensina"
+  ],
+  "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+  "davi": "card estranho não ensina algo",
+  "depois": null
+ },
+ {
+  "nid": 1791557940633,
+  "veredito": "reprovado",
+  "padroes": [
+   "resposta-visivel"
+  ],
+  "card": "{{c1:: Yeasts::Yeasts/Molds }} form creamy, pasty colonies, whereas {{c1:: molds::ye asts/molds }} form cottony, velvety or powdery ones",
+  "davi": "card pode ter um só cloze e dica tipo yeast/mold no cloze antes de eu tentar acertar a dica guia assim o próprio card nn entrega a resposta tipo como deixei",
+  "depois": "<b>Creamy, pasty colonies</b> suggest {{c1::yeasts}}, whereas <b>cottony, velvety or powdery colonies</b> suggest {{c1::molds}}."
+ },
+ {
+  "nid": 1791625436408,
+  "veredito": "reprovado",
+  "padroes": [
+   "precisao"
+  ],
+  "card": "Type {{c2:: IV }} HSRs may occur via delayed-type hypersensitivity , which involves CD4 + T-cells",
+  "davi": "card do conteúdo errado",
+  "depois": null
+ },
+ {
+  "nid": 1791628672372,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Subcutaneous mycoses begin when saprobic fungi from soil or plants are {{c1::implanted}} through a skin wound",
+  "davi": "card com escrita estranha",
+  "depois": "Soil or plant fungi <u>implanted into the dermis and subcutis</u> by a <b>penetrating injury</b> cause {{c1::<b>subcutaneous</b>}} mycoses"
+ },
+ {
+  "nid": 1791664582151,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Bound Lac repressor lowers lac operon transcription about {{c1::1000}}-fold",
+  "davi": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+  "depois": null
+ },
+ {
+  "nid": 1791716425502,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+  "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+  "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}"
+ },
+ {
+  "nid": 1790999272782,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "RhoA activates {{c1::Rho kinase}}, which inhibits myosin light chain phosphatase and raises the Ca 2+ sensitivity of smooth muscle",
+  "davi": "card estranho, poderia ensinar melhor",
+  "depois": "In <b>smooth muscle</b>, {{c1::<b>Rho kinase</b>}} inhibits myosin light-chain phosphatase, so the same Ca 2+ produces more force"
+ },
+ {
+  "nid": 1791629590097,
+  "veredito": "reprovado",
+  "padroes": [
+   "contexto-sigla"
+  ],
+  "card": "B-1 cells are marked by surface {{c1::CD5}}",
+  "davi": "faltou explicar o que é B1",
+  "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}"
+ },
+ {
+  "nid": 1792065187180,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "Clinical forms of paracoccidioidomycosis : - {{c1:: chronic adult }} form: about 90%, mostly men, lungs and mucosa - {{c2:: acute juvenile }} form: 3–5%, most severe, lymph nodes, liver and spleenc",
+  "davi": "pode melhorar ser mais profundo, ter um cloze num local melhor...",
+  "depois": "Clinical forms of <b>paracoccidioidomycosis</b>: - chronic (adult): a latent focus in the {{c1::<b>lungs</b>}} reactivates and reaches the mucosa - acute (juvenile): spreads to the {{c2::<b>reticuloendothelial</b>}} system, nodes, liver and spleen"
+ },
+ {
+  "nid": 1792624465974,
+  "veredito": "reprovado",
+  "padroes": [
+   "contexto-sigla"
+  ],
+  "card": "The hepatic clearance of a drug with: - high E (lidocaine) depends on {{c1:: blood flow }} - low E (warfarin) depends on {{c2:: enzyme activity }}",
+  "davi": "um card tem que fazer sentido sozinho isso do E não faz sentido sozinho",
+  "depois": null
+ },
+ {
+  "nid": 1792657543181,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+  "davi": "card estranho",
+  "depois": null
+ },
+ {
+  "nid": 1792659586974,
+  "veredito": "reprovado",
+  "padroes": [
+   "contexto-sigla"
+  ],
+  "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+  "davi": "faltou falar que era sobre embrio",
+  "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}"
+ },
+ {
+  "nid": 1792697128629,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Plexos por região da medula: 1. cervical: plexo {{c1::cervical}} (pescoço) e plexo {{c2::braquial}} (membro superior) 2. lombossacral: plexo {{c3::lombossacral}} (membro inferior) 3. torácica: {{c4::n",
+  "davi": "escrita estranha AJUSTA PARA SER EM TÓPICOS",
+  "depois": "<b>Destino dos ramos anteriores</b>: <b>Pescoço</b>: plexo {{c1::cervical}} <b>Membro superior</b>: plexo {{c1::braquial}} <b>Membro inferior</b>: plexo {{c1::lombossacral}}"
+ },
+ {
+  "nid": 1792787428653,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "The pattern of a viral infection depends on: - the virus, its virulence and {{c1:: tropism ::t…}} - the {{c1:: route ::r…}} of transmission - the host {{c1:: immune response ::i…}}",
+  "davi": "CARD RUIM",
+  "depois": null
+ },
+ {
+  "nid": 1791627549652,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "In a LexA–Gal4 hybrid , LexA anchors the protein to DNA while the Gal4 {{c1:: activation }} domain turns on transcription",
+  "davi": "CARD RUIM",
+  "depois": null
+ },
+ {
+  "nid": 1791630173920,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Attenuation works only because bacterial transcription and {{c1:: translation }} are coupled",
+  "davi": "card estranho",
+  "depois": null
+ },
+ {
+  "nid": 1791630174545,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "In the lab, crRNA and tracrRNA are fused into one {{c1:: single-guide }} RNA",
+  "davi": "card ruim",
+  "depois": null
+ },
+ {
+  "nid": 1792657548581,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "Renal clearance has three processes: - {{c1:: filtration }} and {{c2:: secretion }} add drug to the urine - {{c3:: reabsorption }} takes drug back",
+  "davi": "card ruim",
+  "depois": null
+ },
+ {
+  "nid": 1792695027165,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Polyomavirus early genes encode the {{c1:: T antigens }}, while late genes encode the capsid proteins VP1–VP3",
+  "davi": "card mal escrito",
+  "depois": "In <b>polyomaviruses</b>, early genes encode {{c1::T antigens}} for replication; late genes encode {{c1::capsid proteins VP1–VP3}}."
+ },
+ {
+  "nid": 1792695027415,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "SV40 large T antigen binds the replication origin, unwinds it as a {{c1:: helicase }} and recruits the host DNA polymerase",
+  "davi": "CARD RUIM",
+  "depois": "At the <b>SV40 replication origin</b>, large T antigen {{c1::unwinds the DNA}} before host DNA polymerases copy it."
+ },
+ {
+  "nid": 1792695027916,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "In HPV , {{c1:: E2 }} binds sites flanking the origin and loads {{c2:: E1 }}, the helicase that recruits host DNA polymerase",
+  "davi": "card mal escrito",
+  "depois": "At the <b>HPV replication origin</b>, viral E2 recruits {{c1::E1}}, the helicase that opens DNA for host polymerases."
+ },
+ {
+  "nid": 1792695057693,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "An antiviral may block : - free {{c1:: virions }} - binding or {{c1:: entry }} - genome {{c2:: replication }} - viral protein function - {{c3:: assembly }} or release",
+  "davi": "card mal escrito quando coloco card mal escrito a ideia é boa, mas a aplicação é ruim",
+  "depois": "<b>Antiviral targets in the viral life cycle</b> Entry inhibitors block {{c1::entry}} into the host cell. Polymerase inhibitors block genome {{c1::replication}}. Protease inhibitors block virion {{c1::maturation}}."
+ },
+ {
+  "nid": 1792713410554,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
+  "davi": "card ruim",
+  "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa."
+ },
+ {
+  "nid": 1791575026669,
+  "veredito": "reprovado",
+  "padroes": [
+   "resposta-visivel"
+  ],
+  "card": "The upper esophageal sphincter {{c1:: relaxes }} ahead of the pharyngeal wave, then {{c2:: contracts }} once the bolus is in the esophagus",
+  "davi": "CARD QUE ACERTA PELO CONTEXTO",
+  "depois": "During swallowing, the <b>upper esophageal sphincter</b> {{c1::relaxes}} just before the pharyngeal peristaltic wave arrives, and its resting tone keeps {{c2::air}} out of the esophagus"
+ },
+ {
+  "nid": 1792695022241,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+  "davi": "cloze num lugar zuado",
+  "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes."
+ },
+ {
+  "nid": 1793199677933,
+  "veredito": "reprovado",
+  "padroes": [
+   "tamanho-card"
+  ],
+  "card": "Cytopathic effect includes: - {{c1::altered cell shape::a…}} - {{c1::loss of adhesion::l…}} - {{c1::lysis::l…}} - {{c2::membrane fusion::m…}} - {{c2::inclusion bodies::i…}} - {{c2::apoptosis::a…}}",
+  "davi": "excesso de clozes, seria melhor dividir / excesso de clozes, seria melhor dividir deixei bom agora, aprende",
+  "depois": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}"
+ },
+ {
+  "nid": 1792081423941,
+  "veredito": "reprovado",
+  "padroes": [
+   "contexto-sigla"
+  ],
+  "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+  "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+  "depois": null
+ },
+ {
+  "nid": 1792659590325,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "The midgut herniates into the umbilical cord because the abdomen is too small for the fast-growing loop and the {{c1:: liver }}",
+  "davi": "CLOZE NUM LUGAR RUIM",
+  "depois": "During <b>midgut development</b>, the intestine and liver outgrow the abdominal cavity, causing {{c1::physiological herniation}}."
+ },
+ {
+  "nid": 1793301691345,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+  "davi": "CLOZE NUM LUGAR RUIM",
+  "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally."
+ },
+ {
+  "nid": 1792081480814,
+  "veredito": "reprovado",
+  "padroes": [
+   "contexto-sigla"
+  ],
+  "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+  "davi": "faltou falar que o contexto é granuloma no texto",
+  "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}."
+ },
+ {
+  "nid": 1793472242503,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "{{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma",
+  "davi": "imagem péssima CARD ESTRANHO",
+  "depois": null
+ },
+ {
+  "nid": 1793476864207,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+  "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+  "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}"
+ },
+ {
+  "nid": 1792786396137,
+  "veredito": "reprovado",
+  "padroes": [
+   "tamanho-card"
+  ],
+  "card": "trp attenuation depends on coupled transcription and translation: in bacteria, a ribosome translates the leader while its RNA is still being {{c1::transcribed}}. A eukaryotic {{c2::nucleus}} separates",
+  "davi": "card mt longo faltou negrito comentário ruim sem imagem sem objetivo claro pdoe ser dividido em mais para me ajudar a realmente compreender esse processo e lembrar dele",
+  "depois": "<b>trp attenuation</b> depends on {{c1::coupled transcription/translation}}. <b>In eukaryotes</b>, the {{c2::nucleus}} separates these processes."
+ },
+ {
+  "nid": 1792695024689,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "Who copies viral DNA : - small (papilloma, polyoma, parvo): the {{c2:: host }} DNA polymerase - large (herpes, adeno, pox): a {{c2:: virus }} DNA polymerase",
+  "davi": "melhorei gate para clozes com mts palavras: evitar quando der",
+  "depois": null
+ },
+ {
+  "nid": 1792697127429,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "Até o {{c1::4º mês}} de vida intrauterina, a medula tem o comprimento da coluna; depois a coluna cresce {{c2::mais}}",
+  "davi": "cards do kenhub assim ficaram péssimos, olha onde está o cloze revisa todos os assim do kenhub, para ver se realmente estão de qualidade outro card ruim",
+  "depois": "Durante o <b>desenvolvimento</b>, a coluna cresce mais que a medula; as raízes lombossacrais se alongam e formam a {{c1::cauda equina}}."
+ },
+ {
+  "nid": 1792697134942,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+  "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+  "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}."
+ },
+ {
+  "nid": 1792713412056,
+  "veredito": "reprovado",
+  "padroes": [
+   "contexto-sigla"
+  ],
+  "card": "O segmento IV pertence à metade funcional {{c1::esquerda}}, embora fique à direita do ligamento falciforme.",
+  "davi": "faltou especificar contexto do fígado quando for fazer o card daqui muuuito tempo",
+  "depois": "No <b>fígado</b>, o segmento IV pertence à metade funcional {{c1::esquerda}}, apesar de ficar à direita do ligamento falciforme."
+ },
+ {
+  "nid": 1792588686967,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+  "davi": "Comando: comando:escrita",
+  "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}"
+ },
+ {
+  "nid": 1792677737476,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "A viral genome in separate nucleic-acid molecules is {{c2::segmented}}; one with two complementary strands is {{c2::double-stranded}}.",
+  "davi": "Comando: comando:escrita",
+  "depois": "Viral genome organization Separate nucleic-acid molecules : {{c2::segmented}} Two complementary strands per molecule : {{c2::double-stranded}}"
+ },
+ {
+  "nid": 1792696994059,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "A fissura mediana anterior divide o bulbo ventral em metades simétricas, ladeada pelas {{c1::pirâmides}}",
+  "davi": "Comando: comando:escrita",
+  "depois": "Na face anterior do bulbo , as elevações junto à fissura mediana são as {{c1::pirâmides}}."
+ },
+ {
+  "nid": 1792696996582,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+  "davi": "Comando: comando:escrita",
+  "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente."
+ },
+ {
+  "nid": 1792696999879,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Não confundir: o pedúnculo {{c1::cerebral}} é a parte ventral do mesencéfalo; os pedúnculos {{c1::cerebelares}} ligam o tronco ao cerebelo",
+  "davi": "Comando: comando:escrita",
+  "depois": "Pedúnculos — estruturas diferentes Feixe ventral do mesencéfalo : pedúnculo {{c1::cerebral}} Conexões entre tronco e cerebelo : pedúnculos {{c1::cerebelares}}"
+ },
+ {
+  "nid": 1792697136054,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "O forame {{c1::intervertebral}}, lateral, dá saída ao nervo espinal; o forame {{c2::vertebral}}, central, aloja a medula",
+  "davi": "Comando: comando:escrita",
+  "depois": "O nervo espinal sai pelo forame {{c1::intervertebral}}; a medula ocupa o canal formado pelos forames {{c2::vertebrais}}."
+ },
+ {
+  "nid": 1792697136754,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+  "davi": "Comando: comando:escrita",
+  "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular."
+ },
+ {
+  "nid": 1792697136972,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "A vértebra T11–T12 corresponde aos segmentos lombares; L1 , aos {{c2::sacrais}}; L2 , ao {{c2::coccígeo}}",
+  "davi": "Comando: comando:escrita,imagem",
+  "depois": "Regra topográfica aproximada — fim da medula Vértebras T11–T12 : segmentos lombares Vértebra L1 : segmentos {{c2::sacrais}} Vértebra L2 : segmento {{c2::coccígeo}}"
+ },
+ {
+  "nid": 1792697441328,
+  "veredito": "reprovado",
+  "padroes": [
+   "lacuna-ruim"
+  ],
+  "card": "Substância branca do cerebelo",
+  "davi": "AQUI, POR EXEMPLO, AO INVÉS DE SUBSTÂNCIA BRANCA DO CEREBELO, O CLOZE DEVERIA SER \"SUBSTÂNCIA BRANCA\"",
+  "depois": "Substância branca"
+ },
+ {
+  "nid": 1793984247575,
+  "veredito": "reprovado",
+  "padroes": [
+   "escrita"
+  ],
+  "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
+  "davi": "Comando: comando:escrita",
+  "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}."
+ },
+ {
+  "nid": 1791627549152,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "An activator has a DNA-binding domain and an {{c1::activation domain}} that recruits Mediator and RNA polymerase II",
+  "davi": "(MODELOS-AUTORAL §A1)",
+  "depois": null
+ },
+ {
+  "nid": 1791631346241,
+  "veredito": "reprovado",
+  "padroes": [
+   "nao-ensina"
+  ],
+  "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
+  "davi": "(MODELOS-AUTORAL §A1)",
+  "depois": null
+ },
+ {
+  "nid": 1790972069911,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1790974691657,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1790981519924,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1790981521328,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1790981524153,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791000313954,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Vitamin K deficiency</b> may occur in {{c1::<b>newborns</b>}} due to <u>lack</u> of {{c1::<b>colonic bacteria</b>}} that normally synthesize vitamin K",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791023354943,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791557942606,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Azoles</b> inhibit the conversion of {{c1::lanosterol}} to {{c1::ergosterol}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791557945582,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<i>{{c2::Dermatophytes::Which cutaneous fungi}}</i> contain {{c1::<b>keratinase</b>::enzyme}}, allowing them to subsist off <u>keratin</u>, a protein resistant to most organisms",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791575690369,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791575691218,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Hyphae</b> grow by elongating at their {{c1::<b>tips</b>}}, and a hyphal fragment can start a new colony",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791625427907,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791625431383,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<i><b>Class switching</b></i> of IgM is mediated by <b>CD40L</b> and <b>cytokines</b> from {{c1::T helper}} cells",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791625434333,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Which <u>interleukin</u> is <i>primarily</i> responsible for <b>stimulating IgE production</b>? {{c1::IL-4}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791625434983,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Tregs</b> constitutively express {{c1::<b>CTLA-4</b>}}, which strips B7 from antigen-presenting cells",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791627547602,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791628674574,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Sporothrix</b> appears as a <b>cigar-shaped budding cell in tissue</b>, the {{c1::yeast}} form, and grows as {{c1::mold}} in environmental culture.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791628675571,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791630904294,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Paracoccidioidomycosis</b> starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791630905768,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791631347467,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791716425974,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1791744812583,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "In <b>paracoccidioidomycosis</b>, conidia from the environmental {{c1::mold}} form are inhaled, and in tissue the fungus becomes a {{c1::yeast}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792065031181,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Antifungals</b> by target: - bind ergosterol: {{c1::<b>polyenes</b>}} - block ergosterol synthesis: {{c1::<b>azoles</b>}} - block β-glucan synthesis: {{c2::<b>echinocandins</b>}} - block nucleic acid synthesis: {{c2::<b>flucytosine</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792065182152,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Main <b>systemic mycoses</b>: - endemic, by dimorphic true pathogens: {{c1::<b>paracoccidioidomycosis</b>}} and {{c2::<b>histoplasmosis</b>}} - opportunistic, mainly in the immunocompromised: {{c2::<b>cryptococcosis</b>}}, {{c1::<b>candidiasis</b>}} and {{c2::<b>aspergillosis</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792081484462,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792166970014,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792170508078,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792175044587,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Which <u>polyene</u> can treat <b>oral</b> and <b>vaginal candidiasis</b>? {{c1::Nystatin}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792175047836,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Dermatophyte spores</b> coating the outside of the hair shaft form an {{c1::ectothrix}} infection, and spores inside it an {{c1::endothrix}} infection",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792588686955,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Há {{c1::8}} <b>pares</b> de nervos espinais cervicais, {{c1::12}} torácicos, {{c1::5}} lombares, {{c1::5}} sacrais e {{c1::1}} coccígeo",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792659588301,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Mesentery of the stomach: - <b>ventral</b> mesogastrium gives the {{c1::<b>lesser omentum</b>}} - <b>dorsal</b> mesogastrium gives the {{c1::<b>greater omentum</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792659604802,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792695018715,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792695019413,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792695019915,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Influenza</b> and sialic acid: {{c1::Hemagglutinin}}: <b>binds</b> it to {{c2::enter}} {{c1::Neuraminidase}}: <b>cleaves</b> it to {{c2::leave}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792697136054,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "O <b>nervo espinal</b> sai pelo forame {{c1::intervertebral}}; a <b>medula</b> ocupa o canal formado pelos forames {{c2::vertebrais}}.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792713403703,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Trajeto da bile</b>: Ductos hepáticos direito e esquerdo Ducto {{c1::hepático comum}} + ducto {{c1::cístico}} Ducto colédoco {{c1::Ampola}} hepatopancreática Papila duodenal maior",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792713404156,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "O <b>ducto </b>{{c2::colédoco}} resulta da união do ducto {{c1::<u>cístico</u>}} com o ducto {{c1::<u>hepático comum</u>}}.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792753605841,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Enteric viruses:</b> <b> </b>- <b>localized</b>: {{c1::rotavirus}}, {{c2::norovirus}} - <b>systemic</b>: {{c2::poliovirus}} (CNS), {{c1::hepatitis A}} (liver)",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792753624591,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<u>Antigenic variation</u> of <b style=\"font-weight: bold;\">influenza viruses </b>occurs with changes to viral {{c1::<b>hemagglutinin (HA)</b>}} and {{c1::<b>neuraminidase (NA)</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792786399910,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>siRNA silencing</b> Long <b>dsRNA cut</b> into siRNAs: {{c2::Dicer}} Target <b>mRNA cut</b> in RISC: {{c2::Argonaute}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792787231967,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Regulatory RNAs</b> act by: Folding into a ligand-sensitive shape: {{c1::riboswitch}} Base-pairing with a target RNA: {{c1::siRNA}} Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793199677933,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793301692166,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793476863707,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793476864632,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Systemic mycoses</b> - <i>Oval yeasts</i> in macrophages: {{c1::Histoplasma}} - Buds around a mother cell (<i>pilot wheel</i>): {{c1::Paracoccidioides}} - <i>Thick capsule</i> with India ink: {{c1::Cryptococcus}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793875228525,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793875231450,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Scar formation</b> results in {{c1::75%}} of <u>tensile strength</u> regained by {{c2::3}} months",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793889229410,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Na <b>neurulação</b>, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793984252802,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1793986738340,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1794245990215,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "O cerebelo recebe a <u>propriocepção</u> {{c3::<b>ipsilateral</b>}} da medula espinal pelo pedúnculo cerebelar {{c2::<b>inferior</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792695019413,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ },
+ {
+  "nid": 1792697136054,
+  "veredito": "aprovado",
+  "padroes": [],
+  "card": "O <b>nervo espinal</b> sai pelo forame {{c1::intervertebral}}; a <b>medula</b> ocupa o canal formado pelos forames {{c2::vertebrais}}.",
+  "davi": "elogiado por Davi (Modelo)",
+  "depois": null
+ }
+]

@@ -51,3 +51,69 @@ O que prevê: **cruzamento entidade × atributo**. Deck que ensina muitas entida
 ## Como recalibrar
 
 `python3 classificar.py` (padrões) → `montar_teste3.py` (conjuntos cegos) → revisor → `medir2.py`. O corpus de comentários cresce a cada rodada de comentários de Davi; refazer quando chegar leva nova.
+
+---
+
+# Segunda rodada — 15–16/11 (F-20261115-CLAUDE-03)
+
+Pedido: pegar mais defeitos, cruzar revisores (2 Sonnet + Opus, 3), simular o gosto de Davi; meta de 80% dos defeitos com 10% de alarme; prioridade para indução, negrito e imagem; “tudo que já deixei comentado tem que ser pego”.
+
+## Vícios do teste anterior, corrigidos
+
+1. **Vazamento:** os exemplos da rubrica vinham do mesmo corpus do teste. O revisor holístico, que parecia pegar 61%, pega 31–41% em cards que a rubrica nunca viu. Agora os dados se dividem por nid em três partes: ensina, ajuste, prova final.
+2. **Texto já corrigido como “defeituoso”:** parte dos comentários foi capturada depois do conserto. Só entram cards cujo texto ruim é certo: comentário anterior à correção (52), Antes/Depois do GUIA-3 (10), ✗ do MODELOS-AUTORAL (2). Total: **64**.
+3. **Positivos de estilo diferente:** os “bons” eram AnKing originais e os “ruins”, autorais. Agora os bons são autorais que Davi viu 5+ vezes sem errar nem comentar, mais os Modelos elogiados.
+4. **Negrito e imagem fora do teste:** o corpus foi salvo sem HTML. Criado o teste de card vivo: 76 notas que Davi marcou (comando de imagem/comentário/escrita ou comentário pendente) e ainda não foram consertadas, com frente, verso e figuras.
+
+## O que foi testado (texto)
+
+| técnica | resultado |
+|---|---|
+| revisor holístico só com a rubrica | 31–41% dos defeitos, 8% de alarme |
+| checklist binário (8 perguntas, evidência citada) | 59–72% → **85%** com vizinhos e antes/depois |
+| simulação de Davi (aluno / tempo / vizinho / comentário) | 60–85% |
+| caçador de escrita, não-ensina e contexto | 40–55%, alarme 8–18% (quando reprova, quase sempre acerta) |
+| 3 Sonnets, qualquer um reprova | 79–90% dos defeitos, 26–41% de alarme |
+| 3 Sonnets, maioria | 52–62%, 18–26% |
+| 2 ou 3 Sonnets + **Opus organizando** | 62–72% com 14–17% numa rodada; **65% com 21%** na seguinte — cortou 5 defeitos reais em 7 cortes |
+| gravidade no checklist (grave/leve) | só graves: 44–50% com 3–5% de alarme |
+| pares antes → depois + 4 vizinhos por card + lint | levou o checklist de ~60–72% para 85% no ajuste |
+
+## Prova final de texto (parte nunca usada para ajustar: 25 defeitos, 40 bons)
+
+| arranjo | defeitos | alarme | alarme em elogiados |
+|---|---|---|---|
+| checklist, só graves | 44% | 5% | 6% |
+| checklist E simulador | 56% | 15% | 12% |
+| simulador | 60% | 20% | 19% |
+| checklist, graves + leves | 76% | 30% | 38% |
+| checklist OU simulador | **80%** | 35% | 44% |
+
+**Meta de 80% / 10% não atingida.** Com 25 defeitos, cada número tem margem de ±15–20 pontos.
+
+## Card vivo inteiro (49 marcados e pendentes, 43 autorais não marcados)
+
+| especialista | pegou do seu tema | reprovou dos não marcados |
+|---|---|---|
+| imagem (abre toda figura) | 15/26 (58%) | 23% |
+| verso | 11/26 (42%) | 9% |
+| frente: escrita 2/6, negrito 1/2 | — | 14% |
+| os três juntos | 36/49 (73%) | 40% |
+
+Medidas simples não separam o que Davi marca: verso (mediana 24 palavras nos marcados × 14 nos não marcados), card sem figura (45% × 57%), figura repetida em 3+ notas (21% × 20%). Ele marca pelo conteúdo — “o verso explica o processo?”, “esta figura mostra o que a lacuna cobra?”.
+
+Imagem repetida, medida exata: **73 figuras em 4+ notas do mesmo deck, 503 notas** (uma em 35 cards de Hipersensibilidade, outra em 27 de Distúrbios do sistema imune).
+
+## Por que travou, e o que destrava
+
+- **Pouco rótulo certo:** 64 defeitos de texto com o texto ruim preservado; para imagem e verso, comandos sem a frase do porquê.
+- **“Bom” é rótulo fraco:** autoral nunca comentado não é autoral aprovado. Vários “alarmes falsos” têm defeito pelas regras do próprio Davi (lacuna em adjetivo, resposta que sai sozinha).
+- **O gosto tem exceções que regra não pega:** ele elogia card rápido que retoma várias coisas mesmo com defeito pequeno (nistatina, memória T).
+
+O que destrava é rótulo: ~60 cards julgados por Davi (aprovo / comentaria + motivo), escolhidos entre os que os revisores discordam.
+
+## O que ficou ligado
+
+`nebli/revisor_entrada.py` (lint, figura repetida, vizinhos) · `config/revisor-casos.json` (64 reprovados com frase e conserto, 55 elogiados) · `config/revisor-calibrado.md` (verso e imagem recalibrados; organizador + avulso convivem) · `config/revisor-unico.md` (duas lentes, card inteiro, gravidade).
+
+Fontes consultadas: Autorubric (arxiv.org/html/2603.00077), relato de checagem binária por critério (dev.to/ethanwritesai), guia de juiz LLM (futureagi.com), manual do Anki sobre leeches (docs.ankiweb.net/leeches.html), Anki Review-Finder (forums.ankiweb.net/t/71341).

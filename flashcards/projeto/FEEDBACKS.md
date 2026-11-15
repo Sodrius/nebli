@@ -1899,3 +1899,18 @@ Davi, literal (15/11):
 > aprofunda bem, tem que ser mais do que tem sido
 
 Aplicação: (1) Revoga a F-20261113-CLAUDE-06 (Tabs pendentes): o executor volta a gerar os Tabs (passo 5.3) e os gates rodam sem `NEBLI_SEM_TAB`. (2) `config/explicacao-tab.md` ganha um nível acima do de 13/11: fundamento dois níveis abaixo (causa física/química/estrutural), nenhum elo implícito no segundo parágrafo e número de referência do livro quando houver, duas previsões opostas no terceiro (perturbação experimental/fisiológica antes de doença; UC01 sem clínica), o experimento clássico quando o livro o conta, e ligação com a matéria vizinha. O Tab pode crescer, mas só por elo, previsão ou ligação. (3) Gerados os Tabs faltantes (ausentes, alterados, marcados revisar) de `deck:NEBLI*` com `--pendentes --backend claude`, Opus, lotes de 10; Tabs válidos antigos preservados. MEMORY §5 e §8 reescritos.
+
+## F-20261115-CLAUDE-03 — revisor: pegar mais defeitos, cruzar revisores, simular o gosto; prioridade indução, negrito e imagem
+
+Davi, literal (15–16/11):
+
+> pode manter organizador e avulso, isso não é tão ruim
+> confere com mais, para o agente ficar melhor / pesquisa no reddit e no github como fazer melhor / quero que aumente quantidade de defeitos pegos / testa cruzar dois revisores sonnet e um opus organiza / testa 3 / testa formas para relmente ser uma forma de revisar que simula o que gosto e deixa próximo aos dekcs que já elogiei
+
+> trabalha em melhorar eles, vai testando várias coisas que a internet diz que podem ajudar até chegar a uma boa configuração / pdoe tentar ensinar eles melhor, com mais exmeplo... sei lá / dá seus pulos para chegar em 80% dos defeitos e falso alarme só em 10%
+
+> principal que tem pegar: indução ruim, negrito zuado e imagem ruim (imagem repetida em mts cards, deixando de agregar, imagem ruim, faltando imagem...)
+
+> tudo que já deixei comentado tem que ser pego pelos revisores, tem que ser como se eu tivessse analisando os cards
+
+Aplicação: (1) organizador e avulso convivem (rubrica §14 corrigida). (2) Revisor passa a julgar o card inteiro — frente, verso, negrito no HTML e toda figura aberta — com duas lentes (checklist binário com evidência + simulação de Davi), gravidade grave/leve em vez de organizador cortando, e entrada medida por `nebli.revisor_entrada` (lint, figura repetida, 4 vizinhos de `config/revisor-casos.json`). (3) Medido e registrado em `arquivos-trabalho/calibracao-revisor-2026-11-15/RELATORIO.md`: **a meta de 80% / 10% não foi atingida**; prova final de texto 80% dos defeitos com 35% de alarme, ou 44% com 5%; card vivo 73% dos marcados. Faltam rótulos de Davi para "este eu aprovo" e para o motivo de cada comando de imagem/comentário; com eles a calibração continua.
