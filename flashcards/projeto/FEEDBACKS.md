@@ -1862,3 +1862,14 @@ Davi, literal (14/11):
 > isso para agora e outros decks de anato, vamos fazer esse teste
 
 Aplicação (MEMORY §5 e MODELOS-AUTORAL C5): em deck de anatomia, o card teórico (autoral ou AnKing traduzido) de uma estrutura leva figura no verso, e a **origem da figura varia** entre as três formas de ver a mesma estrutura — esquema do Kenhub, foto de cadáver dos acervos de referência (BlueLink, AnatoKing, prancha de atlas) e a figura/foto da peça da própria lâmina. Um card por forma, não três figuras no mesmo card: a variância está no deck, não no verso. Escolher sempre a figura boa (focal, legível a 390 px, sem crédito embaixo); quando só existe uma forma, usa-se essa, sem forçar. Vale também para alguns IO, que podem alternar entre a figura do Kenhub e a peça da aula. Começa no deck UC08 an13 (peritônio) e vale para os próximos decks de anatomia, como teste combinado com Davi.
+
+## F-20261115-CLAUDE-01 — cards grandes demais, imagem ruim e IO do Kenhub faltando na cobertura
+
+Davi, literal (15/11, sobre o deck UC08 an13 Peritônio):
+
+> achei uma média grande d ecards grandes, alguns com imagem zuada e faltando alguns io do kenhub, que deve ter uma cobertura abrangente das princiapsi esturturas nesse formato
+
+Aplicação (MEMORY §2, §4 e §5; MODELOS-AUTORAL A2 e C5):
+1. **Tamanho médio do card.** Não basta nenhum card estourar o limite: a média tem de ser baixa. Frente curta (o contexto mínimo que situa + a lacuna) e verso de uma a três linhas. Organizador com mais de cinco linhas vira dois. Antes de entregar, medir frente e verso de todo card próprio e encurtar os maiores, não só os reprovados.
+2. **Imagem conferida uma a uma, vendo a figura.** Recorte de lâmina que entra com título, texto do slide, moldura ou caixa de texto em vez da figura é imagem ruim e não entra: recortar a figura dentro da lâmina. Toda figura é aberta e olhada antes de ir para o card, inclusive as do próprio slide.
+3. **Cobertura abrangente de IO do Kenhub.** Em anatomia, toda estrutura principal da aula que exista no acervo Kenhub entra como identificação visual nesse formato, mesmo quando já há IO da peça da aula ou card de texto sobre ela; o IO do slide complementa o Kenhub, não o substitui. A regra de "uma identificação por estrutura" vale contra duplicar o mesmo formato, não contra ter o Kenhub e a peça da aula. Varrer o acervo Kenhub pelo tema inteiro (não só pelos nomes que a lâmina escreve) antes de fechar o deck.

@@ -28,7 +28,7 @@ Depois:
 The {{c1::retroperitoneal structures}} may be remembered with the mnemonic "<b>SAID</b> <b>PUCKER</b>": <div><div class="mnemonics"><br><div>{{c1::Suprarenal glands::S}}</div><div>{{c1::Aorta::A}} </div><div><div>{{c1::IVC::I}} (inferior vena cava)</div></div><div>{{c1::Duodenum::D}} (2nd through 4th part) </div><br><div>{{c1::Pancreas::P}} (except tail) </div><div>{{c1::Ureters::U}} </div><div>{{c1::Colon::C}} (ascending and descending) </div><div>{{c1::Kidneys::K}}</div><div>{{c1::Esophagus::E}} (thoracic portion) </div><div>{{c1::Rectum::R}} (partially) </div></div></div>
 ```
 
-**Extra** — crédito de imagem retirado do fim do Extra (regra de crédito fora do card); o texto explicativo e a figura ficam
+**Extra** — verso de 84 palavras cortado para duas linhas (F-20261115-CLAUDE-01: comentário profundo mas pequeno); crédito de imagem retirado e a figura mantida, agora com largura responsiva
 
 Antes:
 ```html
@@ -46,16 +46,7 @@ Structures become retroperitoneal in two ways:<br>
 ```
 Depois:
 ```html
-*Surgeons consider these <u>intraperitoneal</u><br><br>
-
-- Includes GI structures that <u>lack</u> a mesentery and non-GI structures<br><br>
-
-Structures become retroperitoneal in two ways:<br>
-- Develop without a posterior peritoneum against the posterior body wall and only have an anterior peritoneum<br><br>
-
-- Develop as an intraperitoneal organ with a mesentery, and then move / are pushed back (like the pancreas (except tail), the 2nd to 4th part of the duodenum, and the ascending/descending colon) against the posterior abdominal wall and fuse with the body wall (secondarily retroperitoneal)<br><br>
-
-<img src="6c9c7dd9a7aa4cf29a9b05abe0dd6b69.webp" width="1016">
+- GI structures without a mesentery, plus non-GI organs<br>- Secondarily retroperitoneal: started intraperitoneal and fused to the back wall (pancreas, duodenum 2-4, ascending and descending colon)<br><br><img src="6c9c7dd9a7aa4cf29a9b05abe0dd6b69.webp" style="width:100%;max-width:850px;height:auto">
 ```
 
 ## ak1486605766963 — fonte 1486605766963
