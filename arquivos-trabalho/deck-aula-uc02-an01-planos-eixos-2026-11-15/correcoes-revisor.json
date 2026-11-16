@@ -1,0 +1,122 @@
+{
+ "au-formas-1": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Anatomia</b>, formas de estudo do corpo:<br><br>- referências <u>palpadas na pele</u>: {{c1::de superfície}}<br>- uma <u>região</u> do corpo: {{c1::topográfica}} (regional)<br>- órgãos de <u>mesma função</u>: {{c2::sistêmica}}<br>- <u>cortes</u> do corpo: {{c2::seccional}}</div>",
+  "extra": "Topographic = regional. Systemic = descriptive.<br>Dividing the abdomen into quadrants is surface anatomy."
+ },
+ "au-sistemas-agrupados": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Anatomia sistêmica</b>, sistemas que se agrupam:<br><br>- aparelho <b>locomotor</b>: esquelético, {{c1::articular}} e {{c1::muscular}}<br>- sistema <b>circulatório</b>: cardiovascular e {{c2::linfático}}</div>",
+  "extra": "The locomotor apparatus joins bones, joints and muscles, the parts that make movement possible.<br>The circulatory system joins the heart and blood vessels with the lymphatic vessels."
+ },
+ "au-formas-2": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Anatomia</b>: formas de estudo ligadas à prática médica:<br><br>- <u>imagem e endoscopia</u> no vivo: {{c1::radiográfica}}<br>- alterações estruturais associadas a <u>doença</u>: {{c1::patológica}}<br>- <u>exame físico</u> do paciente: {{c2::clínica}}</div>",
+  "extra": "Clinical (applied) anatomy joins surface and topographic anatomy at the bedside.<br>Structural changes associated with disease belong to pathological anatomy, not to clinical anatomy."
+ },
+ "au-exame-fisico": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Técnicas do exame físico</b>:<br><br>- sentir pelo <u>toque</u>: {{c1::palpação}}<br>- <u>ouvir</u> com um instrumento: {{c1::ausculta}}<br>- <u>bater de leve</u> e ouvir o eco: {{c2::percussão}}</div>",
+  "extra": "Palpation reaches structures under the skin that can be felt.<br>The stethoscope is the instrument of auscultation."
+ },
+ "au-termo-descritivo": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Nomes anatômicos</b> descrevem a estrutura, e cada nome indica um <u>critério</u>:<br><br>- músculo <i>piriforme</i>: {{c1::formato}}<br>- <i>latíssimo</i> do dorso: {{c1::tamanho}}<br>- músculo <i>temporal</i>: {{c2::localização}}<br>- <i>adutor</i> magno: {{c2::função}}</div>",
+  "extra": "Piriform = pear-shaped. Latissimus = widest. Adductor names the movement (magnus also means large).<br>Terms are in Latin (Terminologia Anatomica) and translated into each language."
+ },
+ "au-abreviacao": {
+  "text": "Nas <b>abreviações anatômicas</b>, o plural se faz {{c1::dobrando a letra}} do singular.",
+  "extra": "m. = muscle, mm. = muscles<br>a./aa. arteries, v./vv. veins, n./nn. nerves, r./rr. branches, lig./ligg. ligaments"
+ },
+ "au-fatores": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Fatores de variação anatômica</b>:<br><br>- <u>ossos</u> mudam ao longo da vida: {{c1::idade}}<br>- ângulos da <u>pelve</u>: {{c1::sexo}}<br>- <u>cor da pele</u>, formato do rosto: {{c2::etnia}}<br>- <u>Australopithecus</u> a Homo sapiens: {{c2::evolução}}<br>- <u>constituição</u> corporal: {{c3::biotipo}}</div>",
+  "extra": "Evolution also shapes populations over time, for example a larger lung capacity at altitude.<br>The female pelvis has a wider subpubic angle and a rounder inlet."
+ },
+ "au-veias-variam": {
+  "text": "<u>De pessoa para pessoa</u>, as estruturas que <b>mais variam</b> são as {{c1::veias}} e as que <b>menos variam</b> são os {{c2::nervos}}.",
+  "extra": "Individual variation must be kept in mind in the physical exam and in procedures."
+ },
+ "au-biotipo-altura": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Biotipo pela altura</b>:<br><br>- <u>baixo</u> e atarracado, tórax profundo: {{c1::brevilíneo}}<br>- características <u>intermediárias</u>: {{c2::normolíneo}}<br>- <u>alto</u> e magro, tórax achatado: {{c1::longilíneo}}</div>",
+  "extra": "The short type has a deep chest (large anteroposterior diameter) and the tall type a flat chest.<br>The figure labels the middle type \"mediolíneo\": it is the normolíneo.<br><br><img src=\"nebli-uc02-an01-biotipo-altura.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-biotipo-composicao": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Biotipo pela composição corporal</b>:<br><br>- ossatura pequena, <u>dificuldade de ganhar músculo</u>: {{c1::ectomorfo}}<br>- ossatura grande, <u>musculoso</u>, cintura estreita: {{c1::mesomorfo}}<br>- <u>engorda com facilidade</u>, cintura larga: {{c2::endomorfo}}</div>",
+  "extra": "The ectomorph has a fast metabolism.<br><br><img src=\"nebli-uc02-an01-biotipo-composicao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-delimitacao": {
+  "text": "Os planos de <b>delimitação</b> são {{c1::seis}} e apenas <u>tangenciam</u> o corpo, e os planos de <b>secção</b> são {{c2::quatro}} e <u>atravessam</u> o corpo.",
+  "extra": "Delimitation: superior/cranial, inferior/caudal, anterior/ventral, posterior/dorsal, and the right and left lateral planes.<br>Section: median, sagittal, frontal (coronal) and transverse.<br><br><img src=\"nebli-uc02-an01-delimitacao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-planos": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Planos de secção</b>, pelo que separam:<br><br>- metades <u>iguais</u>, direita e esquerda: {{c1::mediano}}<br>- partes <u>anterior e posterior</u>: {{c1::frontal}} (coronal)<br>- partes <u>superior e inferior</u>: {{c2::transverso}}<br>- metades direita e esquerda <u>desiguais</u>: {{c2::sagital}}</div>",
+  "extra": "The median plane is the sagittal plane that passes through the midline; the other sagittal planes run parallel to it.<br>Frontal = coronal.<br><br><img src=\"khatlas-1252-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-sagital": {
+  "text": "Todo plano <u>vertical</u> <b>paralelo ao plano mediano</b>, perto ou longe dele, é um plano {{c1::sagital}}.",
+  "extra": "Near the median plane it is called paramedian; \"parasagittal\" is unnecessary.<br>The median line is where the median plane meets the body surface, not a synonym of it.<br><br><img src=\"nebli-uc02-an01-planos-seccao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-mao-pe": {
+  "text": "<b>Plano mediano</b>: na <u>mão</u> passa pelo dedo {{c1::médio}}, e no <u>pé</u> passa pelo {{c2::segundo}} dedo.",
+  "extra": "The middle finger is finger III and the second toe is toe II."
+ },
+ "au-caudal-rostral": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Direções</b> na cabeça e no tronco:<br><br>- rumo ao <u>rosto</u>: {{c1::rostral}}<br>- rumo aos <u>pés</u> ou ao cóccix: {{c1::caudal}}<br>- rumo à <u>cabeça</u>: {{c2::cranial}}</div>",
+  "extra": "Rostral is used mostly for the brain: the frontal lobe is rostral to the cerebellum, and the cerebellum is caudal to the parietal lobe."
+ },
+ "au-palmar-plantar": {
+  "text": "<b>Dorsal</b> tem como face oposta a {{c1::palmar}}, na <u>mão</u>, e a {{c2::plantar}}, no <u>pé</u>.",
+  "extra": "On the foot, plantar is the sole, the face that touches the ground.<br>Dorsum: the upper side of the foot, tongue and nose, and the back of the hand."
+ },
+ "au-eixos": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Eixos anatômicos</b>, pela <u>dimensão</u> que medem:<br><br>- altura: {{c1::longitudinal}} (vertical)<br>- profundidade: {{c1::ântero-posterior}} (sagital)<br>- largura: {{c2::látero-lateral}} (transversal)</div>",
+  "extra": "An axis is a line and a plane is a surface: the sagittal axis runs front to back and the transverse axis side to side.<br><br><img src=\"nebli-uc02-an01-eixos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-intermedio-medio": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Estrutura do meio</b>, nome pelo <u>critério</u>:<br><br>- camadas da <u>pele</u>: {{c1::intermédio}}<br>- distância ao <u>plano mediano</u>: {{c1::intermédio}}<br>- dentro ou fora da <u>cavidade</u>: {{c1::intermédio}}<br>- eixo <u>ântero-posterior</u> ou longitudinal: {{c2::médio}}<br>- <u>membros</u>: {{c2::médio}}</div>",
+  "extra": "Intermediate: between superficial and deep, lateral and medial, internal and external.<br>Middle: between anterior and posterior, superior and inferior, and proximal and distal in the limbs."
+ },
+ "au-camadas-perna": {
+  "text": "No <b>compartimento posterior da perna</b>, as camadas, da <u>pele</u> para a profundidade, são: gastrocnêmio, {{c1::sóleo}} e tibial posterior.",
+  "extra": "Gastrocnemius is the superficial layer, soleus the intermediate one and tibialis posterior the deep one.<br>Superficial and deep are measured from the skin, whatever the plane.<br><br><img src=\"nebli-uc02-an01-camadas-perna.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-serie": {
+  "text": "Nos <b>vastos</b> do quadríceps e nos <b>cuneiformes</b> do tarso, a estrutura entre a lateral e a medial se chama {{c1::intermédia}}, e não \"média\".",
+  "extra": "Named by their distance from the median plane: vastus lateralis, intermedius and medialis; lateral, intermediate and medial cuneiform.<br><br><img src=\"nebli-uc02-an01-serie-lateral-medial.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-medio-torax": {
+  "text": "No eixo <u>ântero-posterior</u>, entre a veia cava inferior (anterior) e a aorta (posterior), o <b>esôfago</b> ocupa a posição {{c1::média}}.",
+  "extra": "Middle is the term for the anteroposterior and longitudinal axes.<br><br><img src=\"nebli-uc02-an01-medio.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-proximal": {
+  "text": "Num <b>membro</b>, o que está mais <u>perto da raiz</u>, em direção ao tronco, é {{c1::proximal}}, e o mais <u>longe</u>, {{c1::distal}}.",
+  "extra": "The middle phalanx lies between the proximal and the distal one: in the limbs, \"middle\" is the in-between term."
+ },
+ "au-lateralidade": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Lateralidade</b>, em relação à linha mediana:<br><br>- <u>com par</u> do outro lado (pulmões): {{c1::bilateral}}<br>- <u>sem par</u> (estômago): {{c1::unilateral}}<br>- <u>mesmo lado</u>: {{c2::ipsilateral}}<br>- <u>lado oposto</u>: {{c2::contralateral}}</div>",
+  "extra": "The liver and the right kidney are ipsilateral; the spleen is contralateral to the right kidney.<br><br><img src=\"nebli-uc02-an01-lateralidade.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-regioes-mi": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Regiões do membro inferior</b>, pelo <u>nome anatômico</u>:<br><br>- coxa: região {{c1::femoral}}<br>- joelho: região {{c1::genicular}}<br>- perna: região {{c2::crural}}<br>- tornozelo: região {{c2::talocrural}}</div>",
+  "extra": "Numbers on the figure: 1 gluteal, 2 and 3 femoral, 4 and 5 genicular, 6 and 7 crural, 8 and 9 talocrural, 10 foot<br>Even numbers are anterior, odd numbers posterior. The posterior genicular region is the popliteal one<br><br><img src=\"nebli-uc02-an01-partes-corpo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-cav-funcao": {
+  "text": "Pela <b>paquimeria</b>, o corpo tem dois tubos: o <u>neural</u> contém a cavidade {{c1::dorsal}} e o <u>visceral</u>, a cavidade {{c1::ventral}}.",
+  "extra": "Dorsal: cranial cavity and vertebral canal (central nervous system). Ventral: thoracic and abdominopelvic cavities (viscera).<br>Cavities protect, separate and support the organs, and are bounded by bone, muscle and ligaments."
+ },
+ "au-dorsal-ventral": {
+  "text": "<b>Cavidade ventral</b>: é <u>descontínua</u> porque o músculo {{c1::diafragma}} a divide em torácica e {{c2::abdominopélvica}}, enquanto a dorsal é contínua.",
+  "extra": "The dorsal cavity shares meninges and cerebrospinal fluid along its whole length.<br><br><img src=\"nebli-uc02-an01-cavidades.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-toracica": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Cavidade torácica</b>, o que cada parte contém:<br><br>- <u>pulmões</u>: cavidades {{c1::pleurais}}<br>- <u>coração</u>: cavidade {{c1::do pericárdio}}<br>- grandes vasos, esôfago, traqueia e <u>timo</u>: {{c2::mediastino}}</div>",
+  "extra": "The pericardial cavity lies inside the mediastinum.<br><br><img src=\"khatlas-1989-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-caixa": {
+  "text": "<b>Caixa torácica</b>: <u>esterno</u>, costelas e {{c1::vértebras torácicas}}, fechada <u>embaixo</u> pelo músculo {{c2::diafragma}}.",
+  "extra": "The thoracic muscles complete the wall."
+ },
+ "au-abd-limites": {
+  "text": "<b>Cavidade abdominal</b>: é fechada na frente e dos lados pela musculatura abdominal <u>ântero-lateral</u> e <u>atrás</u> pela musculatura {{c1::profunda posterior}}.",
+  "extra": "The diaphragm is the roof, and the lumbar spine lies behind."
+ },
+ "au-abdominopelvica": {
+  "text": "<b>Cavidade abdominopélvica</b>: o <u>limite virtual</u> entre a cavidade abdominal e a pélvica passa pela {{c1::abertura superior}} da pelve óssea.",
+  "extra": "Below the inlet lies the true pelvis. The two parts are continuous, with no wall between them."
+ }
+}
