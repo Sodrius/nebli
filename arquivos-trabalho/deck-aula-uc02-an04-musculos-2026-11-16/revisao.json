@@ -1,0 +1,965 @@
+{
+ "revisor": {
+  "identidade": "Claude Sonnet 5.5 (claude-sonnet-5-5), revisor unico, agente independente, rubrica revisor-calibrado 15/11/2026 + MODELOS-AUTORAL 16/11 (C4: organizador <= 3 lacunas)",
+  "execucao": "revisor-unico/uc02-an04-musculos-2026-11-16/plan-213f0f2ee74c43b6"
+ },
+ "plan_hash_revisado": "943d0b1d6550244c",
+ "acervo": [
+  {
+   "key": "ak1559488983062",
+   "veredito": "sair",
+   "motivo": "MCAT: repete au-tipos (esqueletico = voluntario) e a L48 ja esta no compartilhado de inervacao somatica; a dica da lacuna lista as alternativas (voluntary or involuntary), padrao que Davi reprova; sem negrito."
+  },
+  {
+   "key": "ak1559498226377",
+   "veredito": "sair",
+   "motivo": "MCAT: bones e muscles na mesma lacuna c2, trocaveis (duas respostas); repete au-tendao-nao-fascia e au-conectores."
+  },
+  {
+   "key": "ak1559489537746",
+   "veredito": "sair",
+   "motivo": "MCAT: Antagonistic sai por oppose na propria frase; repete a linha antagonista de au-funcional e au-pares."
+  },
+  {
+   "key": "ak1471461090359",
+   "veredito": "fica",
+   "motivo": "AnKing: serve a L10 (esfincter pre-capilar, vasomotricidade) com figura; a raiz capillary e conhecimento da posicao."
+  },
+  {
+   "key": "ak1480391575478",
+   "veredito": "fica",
+   "motivo": "AnKing: orgao tendinoso de Golgi mede a tensao, serve a L21 e ao tendao."
+  }
+ ],
+ "completude": [
+  {
+   "item": "L37",
+   "veredito": "falta",
+   "o_que_falta": "Nome pela localizacao: so ha IO Kenhub (temporal, iliaco, subescapular, infraespinal, supraespinal); o manguito rotador como conjunto nao e cobrado por nenhum card. A lamina lista tres musculos; o manguito tem quatro (redondo menor).",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Manguito rotador</b>, músculos da escápula:<br><br>- <u>acima</u> da espinha da escápula: {{c1::supraespinal}}<br>- <u>abaixo</u> da espinha da escápula: {{c1::infraespinal}}<br>- na face <u>anterior</u> da escápula: {{c1::subescapular}}</div> | Verso: The teres minor is the fourth muscle of the rotator cuff<br>Together they hold the head of the humerus in the glenoid cavity | Fonte: lamina 37.",
+   "resolucao": "card novo au-manguito",
+   "segunda_passada": "ok: coberto por au-manguito."
+  },
+  {
+   "item": "L38",
+   "veredito": "falta",
+   "o_que_falta": "Flexor, extensor, abdutor e adutor (primeiras linhas da lamina 38) so aparecem num verso de au-acao-a; nenhum card cobra \"diminui/aumenta o angulo\" nem \"afasta da linha mediana\".",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pela ação na articulação:<br><br>- <u>diminui</u> o ângulo: {{c1::flexor}}<br>- <u>aumenta</u> o ângulo: {{c1::extensor}}<br>- <u>afasta</u> o osso da linha mediana: {{c1::abdutor}}</div> | Verso: Adductors do the opposite and bring the bone toward the midline | Fonte: lamina 38 (primeiras linhas da tabela).",
+   "resolucao": "card novo au-acao-c",
+   "segunda_passada": "ok: coberto por au-acao-c."
+  },
+  {
+   "item": "RP2",
+   "veredito": "falta",
+   "o_que_falta": "O roteiro pede identificar as aponeuroses epicraniana, palmar e plantar. So ha IO da epicraniana (e da fascia toracolombar); palmar e plantar nao tem card de identificacao, so aparecem na figura sem rotulo e no verso de au-aponeurose.",
+   "proposta": "Dois IO (Kenhub, nome em portugues): Aponeurose plantar, com linha embaixo: Plantar aponeurosis supports the <b>longitudinal arch</b> of the foot. Aponeurose palmar, com linha embaixo: Palmar aponeurosis anchors the <b>skin</b> of the palm and protects the flexor tendons. | Fonte: lamina 23, RP2.",
+   "resolucao": "sem IO de aponeurose palmar e plantar: o Kenhub local não tem essas notas (pendente para quando o login do Kenhub voltar); ficam o IO da epicraniana e a figura da lâmina 23 no verso de au-aponeurose",
+   "segunda_passada": "ainda falta (leve): aponeurose palmar e plantar continuam sem IO. Aceito que o Kenhub local nao tenha as notas; a lacuna fica registrada, com a figura da lamina 23 no verso de au-aponeurose como apoio. Se der, um IO proprio recortando as vistas palmar e plantar da lamina 23, nome em portugues."
+  },
+  {
+   "item": "M1",
+   "veredito": "falta",
+   "o_que_falta": "A segunda metade do item (musculo cardiaco: celulas unidas por discos intercalares, contracao ritmica, vigorosa e rapida) nao tem card; so a fibra esqueletica multinucleada (MCAT compartilhado) esta coberta.",
+   "proposta": "Frente: No <b>músculo cardíaco</b>, as células se unem pelos {{c1::discos intercalares}}, e a contração é rítmica, vigorosa e rápida. | Verso: Intercalated discs let the contraction spread from cell to cell<br>Skeletal fibers are multinucleated | Fonte: item M1 (monitoria), lamina 5.",
+   "resolucao": "card novo au-cardiaco",
+   "segunda_passada": "ok: coberto por au-cardiaco."
+  },
+  {
+   "item": "M2",
+   "veredito": "falta",
+   "o_que_falta": "A relacao tensao x resistencia (concentrica: maior; excentrica: menor; isometrica: igual) so existe como linha de verso em au-fasica; nenhuma lacuna a cobra.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\">Tensão do músculo em relação à resistência:<br><br>- <b>isométrica</b>: {{c1::igual}}<br>- <b>concêntrica</b>: {{c1::maior}}<br>- <b>excêntrica</b>: {{c1::menor}}</div> | Verso: Shortening needs more tension than the load, lengthening under load needs less | Fonte: item M2, lamina 52. (Se entrar, tirar a linha equivalente do verso de au-fasica.)",
+   "resolucao": "card novo au-tensao",
+   "segunda_passada": "ok: coberto por au-tensao (resta o ponto e virgula do verso); linha equivalente saiu do verso de au-fasica."
+  },
+  {
+   "item": "L35",
+   "veredito": "falta",
+   "o_que_falta": "A lamina 35 traz tambem os nomes por posicao (externo/interno, lateral/medial/intermedio, anterior/posterior, superior/inferior) que a lista omitiu; so reto, transverso e obliquo viraram card. Externo x interno sustenta o IO do obliquo externo (RP4).",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pela posição:<br><br>- <u>superficial</u>: {{c1::externo}}<br>- <u>profundo</u>: {{c1::interno}}<br>- entre o lateral e o medial: {{c1::intermédio}}</div> | Verso: In the abdominal wall the external oblique is the superficial one and the internal oblique lies deep to it | Fonte: lamina 35.",
+   "resolucao": "card novo au-posicao",
+   "segunda_passada": "ok: coberto por au-posicao."
+  },
+  {
+   "item": "L20",
+   "veredito": "falta",
+   "o_que_falta": "Coberto so de raspao: o card tem lacuna em \"adiposo\" (detalhe) e os tres nomes (endotoracica, endoabdominal, endopelvica) ficam no verso. Prioridade baixa (R-detalhe); se quiser reforcar, um organizador por cavidade com o nome do orgao ou membrana na linha (nao a cavidade, que entrega a raiz).",
+   "proposta": "Sem card novo obrigatorio. Se entrar: Frente: <div data-nebli-organizacao=\"true\"><b>Fáscia subserosa</b>, por cavidade:<br><br>- sob a <u>pleura</u>: {{c1::endotorácica}}<br>- sob o <u>peritônio</u> parietal do abdome: {{c1::endoabdominal}}<br>- sob o peritônio da <u>pelve</u>: {{c1::endopélvica}}</div> | Verso: It lies between the musculoskeletal wall and the serous membrane, with variable fat | Fonte: lamina 20.",
+   "resolucao": "sem card novo, aceito pelo revisor (au-subserosa cobre o item)",
+   "segunda_passada": "aceito: R-detalhe, nao entra."
+  },
+  {
+   "item": "L33",
+   "veredito": "falta",
+   "o_que_falta": "Serratil, trapezio e quadrado (serrilhado, trapezoide, quadrado) so tem IO Kenhub de identificacao; a relacao forma-nome so aparecia no verso de au-formato-c, que a correcao acima remove. Prioridade baixa.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo formato:<br><br>- em <u>dentes de serra</u>: {{c1::serrátil}}<br>- em <u>trapézio</u>: {{c1::trapézio}}<br>- <u>quadrangular</u>: {{c1::quadrado}}</div> | Verso: Serratus means saw-toothed, trapezius means trapezoid and quadratus means square | Fonte: lamina 33. (Raiz visivel em trapezio e quadrado: so vale como verso; alternativa e deixar so os IO.)",
+   "resolucao": "sem organizador novo (raiz visível), aceito pelo revisor; ficam os IO do Kenhub de serrátil, trapézio e quadrado",
+   "segunda_passada": "aceito: o verso de au-formato-c deixou de falar de serratil, trapezio e quadrado, e os IO do Kenhub cobrem a identificacao."
+  }
+ ],
+ "cards": [
+  {
+   "key": "au-miologia",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna c2 cobre so o 60% e deixa o 40 visivel: o limite inferior nunca e testado. Cobrir a faixa inteira (3 tokens). Verso aceitavel.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam {{c2::40 a 60%}} da <u>massa corporal</u>.",
+   "verso": "Myology is the study of muscles.<br>Most muscles come in pairs.",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-funcoes",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador em pe, tres lacunas, discriminante sublinhado, fiel as laminas 3 e 4. As respostas saem com algum esforco de vocabulario (posicao/postura), mas o item da lamina e justamente o nome da funcao; aceitavel.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-passivos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: relacao passivo x ativo do aparelho locomotor, verso liga osso=alavanca, articulacao=eixo, musculo=forca; verde justificado (Q0209).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-puxam",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Resposta por oposicao (B3): a frente diz \"nunca empurram\", e a lacuna \"puxam\" sai pelo antonimo visivel; o card nao cobra nada que se decore alem de antagonista. Reescrito: o fato \"so tracionam\" fica na frente e a lacuna cai em antagonista, que e o nome da aula (Q0210, MO1).",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "Um <b>músculo</b> só consegue <u>tracionar</u> o osso, e por isso desfazer um movimento exige um músculo {{c1::antagonista}}.",
+   "verso": "A muscle can only shorten and pull, so each direction of movement needs its own muscle<br>That is why muscles come in opposing pairs around joints",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-tipos",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Organizador correto e em pe. Duas ressalvas leves: \"nao estriado\" entrega \"liso\" (a propria lamina chama o liso de nao estriado) e o verso so repete o criterio (meta), sem acrescentar a localizacao, que e o terceiro criterio da lamina 5.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Tipos de músculo</b>, pelos três critérios:<br><br>- estriado, <u>voluntário</u>, somático: {{c1::esquelético}}<br>- estriado, <u>involuntário</u>, visceral: {{c1::cardíaco}}<br>- <u>não estriado</u>, involuntário, visceral: {{c1::liso}}</div>",
+   "verso": "Skeletal muscle: limbs and body wall, voluntary<br>Cardiac muscle: heart, involuntary<br>Smooth muscle: hollow organs and vessels, involuntary",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-liso-celula",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Duas ideias independentes no mesmo card (morfologia da celula e velocidade da contracao) e a lacuna \"um\" e um numero solto, adivinhado. Reduzir a uma lacuna (contracao lenta) e levar o nucleo para o verso, junto com a inervacao e o porque da contracao involuntaria.",
+   "padroes": [
+    "lacuna-ruim",
+    "tamanho"
+   ],
+   "frente": "<b>Músculo liso</b>: célula fusiforme, pequena e de núcleo <u>central</u>, com contração {{c1::lenta}} e fraca, rítmica ou tônica mantida.",
+   "verso": "One central nucleus per cell, unlike the multinucleated skeletal fiber<br>Sympathetic and parasympathetic innervation makes it involuntary",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-liso-tipos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato conferido na lamina 6 (visceral: vasos pequenos e visceras ocas; multiunitario: vias respiratorias, vasos grandes, olho). Verso explica a diferenca de contracao. Figura da lamina 6 (cortes multiunitario x visceral) seria bem-vinda, mas nao reprova.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-peristalse",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Mecanismo claro (duas camadas, longitudinal e circular), verso com os orgaos, figura focal com os dois rotulos legiveis e sem titulo de lamina.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-esfincter",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Duas relacoes uteis (circular; excecao esqueletica voluntaria), lacunas curtas e distintas, verso agrega funcao. Sem figura, mas ha os dois Kenhub do esfincter anal.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-vasos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Situa a camada (tunica media) e liga ao nome vasoconstricao; verso traz vasomotricidade da lamina 10. Cobertura do esfincter pre-capilar pelo AnKing.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-composicao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura com defeito: o recorte traz o titulo da lamina (\"Fixacao: musculo - osso (tendao)\") com o glifo de caixa e a metade direita (origem/insercao, setas amarelas) cortada na borda inferior. Para este card basta a metade esquerda (tendao nao contratil, ventre contratil), recortada sem titulo. A metade direita (origem proximal = ponto fixo, insercao distal = ponto movel) e a figura que falta em au-origem-insercao. Texto ok.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura refeita só com a metade esquerda (tendão e ventre)",
+   "segunda_passada": "ok: so a metade esquerda, sem titulo; resta um tracinho solto no canto inferior direito (cosmetico, apagar se for facil)."
+  },
+  {
+   "key": "au-origem-insercao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Conceito visual sem figura (a queixa no 1 de Davi). A metade direita da lamina 11 (origem/insercao proximal = ponto fixo; insercao distal = ponto movel; forca/tracao) e a figura certa: recortar sem o titulo e sem a metade esquerda. Texto ok.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura refeita: metade direita da lâmina 11 sem o resto do outro painel; o rótulo da inserção distal, que vem cortado na própria lâmina, foi reescrito inteiro; margem inferior acima da seta",
+   "segunda_passada": "ainda falta (grave): a figura nova origem.png tem rotulo cortado na borda esquerda (\"cao/Insercao distal\" sem o inicio), resto do titulo \"(tendao)\" e pedaco de osso no canto superior esquerdo, e a seta amarela cortada na base com bloco branco. Recortar de novo so a partir do x onde comeca \"Origem/Insercao proximal\", incluindo o rotulo distal inteiro, e subir a margem inferior ate acima da seta. Texto ok."
+  },
+  {
+   "key": "au-tendao-nao-fascia",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Pegadinha de prova bem coberta (Q0208, PV2): tendao ancora no periosteo, nao a fascia; lacunas curtas e distintas. Repete em parte o AnKing/MCAT de tendoes, que deve sair, nao este.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fascia-profunda",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fiel a lamina 12; figura em corte mostra fascia superficial x profunda com rotulos legiveis (so um resto de legenda cortado na margem inferior, ver figuras). Aceitavel.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fascia-funcoes",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Mecanismo (limita a expansao do ventre, ajuda o retorno venoso) bem escolhido para a lacuna; verso agrega as outras funcoes da lamina 14; figura mostra fascia profunda e periosteo, o que sustenta \"funde-se ao periosteo\".",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-envoltorios",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador em pe, uma linha por nivel (musculo, fasciculo, fibra), pegadinha PV1 coberta, mnemonico epi/peri/endo no verso, figura da lamina 16 legivel e focal.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-hierarquia",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Ordem da lamina 16 como lacunas em fascículo e sarcomero; verso lembra que as fibras sao paralelas. Simples e correto.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-septos",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna c2 \"compartimentos\" e inferida pelo proprio nome do septo e pela lamina; uma lacuna basta (fascia). A figura tem os titulos da lamina (\"compartimentalizacao...\", \"Sindrome Compartimental Tibial Anterior\") e nenhum rotulo: a lamina 18 (corte da perna com septos intermusculares, bainha neurovascular, fascia fundida ao periosteo, compartimentos anterior, lateral e posterior, todos rotulados) e a figura certa para este card; a metade direita da lamina 17 (sindrome compartimental) vai para au-compartimental, que esta sem figura.",
+   "padroes": [
+    "imagem",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Septos intermusculares</b> são espessamentos da {{c1::fáscia}} que dividem a musculatura em <u>compartimentos</u> funcionais.",
+   "verso": "The elastic sheath makes the pull of each muscle group more efficient<br>Pressure rising inside a closed compartment is the basis of compartment syndrome",
+   "resolucao": "texto aplicado; figura trocada pela lâmina 18 rotulada",
+   "segunda_passada": "ok: texto e lamina 18 rotulada (septos intermusculares, fascia fundida ao perioste, compartimentos) servem bem."
+  },
+  {
+   "key": "au-compartimental",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "A unica clinica do deck e e da lamina 17 (fasciotomia aparece na lamina); verso da o mecanismo (pressao comprime vasos e nervos). Sem excesso. Sugestao: usar a metade direita da figura da lamina 17 (tibial anterior).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-retinaculos",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Figura com defeito: o pe a esquerda tem cinco linhas de chamada vermelhas sem rotulo (alto e calcanhar). Ficar so com o painel direito (retinaculos dos extensores da mao, vista dorsal) ou trocar o do pe por recorte sem as linhas; ja ha dois Kenhub (flexores e extensores) que cobrem a identificacao. Texto ok.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura refeita só com a mão (retináculo dos extensores), sem as linhas sem rótulo do pé",
+   "segunda_passada": "ok: so a mao em vista dorsal, sem linhas soltas."
+  },
+  {
+   "key": "au-subserosa",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fiel a lamina 20; lacuna adiposo e de detalhe (cor rosa coerente) e o verso traz os tres nomes. Aceitavel como R-detalhe.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-tendao",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "(1) Figura com rotulo cortado: o painel esquerdo termina em \"Mu\" (de Muscle) na margem e mistura dois esquemas; recortar so o painel do orgao tendinoso de Golgi e a juncao osteotendinea sem o rotulo truncado. (2) Lacuna c2 \"vascular\" tem resposta alternativa (\"sanguineo\"): ligar a causa a cor, que e o que se decora.",
+   "padroes": [
+    "imagem",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouca irrigação, por isso são {{c2::brancos}}.",
+   "verso": "The tendon meets the muscle at the myotendinous junction and the bone at the osteotendinous junction.<br><br><img src=\"nebli-uc02-an04-tendao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; figura refeita só com o painel do órgão tendinoso de Golgi",
+   "segunda_passada": "ok: texto sem alternativa (brancos) e figura do orgao tendinoso de Golgi com todos os rotulos inteiros."
+  },
+  {
+   "key": "au-bainha",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Lacuna ruim: \"movimentacao\" (c2) e \"tubular\" (c1) sao palavras de enchimento com varias respostas validas (movimento, mobilidade); o nome que se decora, bainha sinovial, esta na frente. Inverter: a lacuna e o nome. Figura aceitavel mas com caixas de rotulo cortadas nas bordas e pe sem rotulo (leve).",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "Nos túneis <u>fibro-ósseos</u> das articulações de grande movimento, o tendão é envolvido por uma bolsa tubular, a {{c1::bainha sinovial}}.",
+   "verso": "It works like a lubricated sleeve that lets the tendon slide.<br><br><img src=\"nebli-uc02-an04-bainhas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; figura refeita só com a mão, onde a bainha tendínea sinovial está rotulada",
+   "segunda_passada": "ok: lacuna no nome (bainha sinovial), negrito em tendao fora da lacuna. Figura bainhas.png continua com caixas de rotulo cortadas nas bordas e o pe sem rotulo (leve, nao refeita)."
+  },
+  {
+   "key": "au-aponeurose",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "(1) Figura com defeito: a lista de palavras da lamina (caixa de texto), linhas de chamada sem rotulo no abdome e na planta, e a legenda \"vista anterior\" cortada embaixo; usar recortes por vista (abdominal, palmar, plantar, epicraniana) sem a caixa de texto. (2) RT1 pela metade: so a lamina esta no card; o tendao em corda nao aparece em lugar nenhum. Verso corrigido. Falta tambem o IO de aponeurose palmar e plantar (ver completude RP2).",
+   "padroes": [
+    "imagem",
+    "verso"
+   ],
+   "frente": "<b>Aponeuroses</b> são tendões em forma de {{c1::lâmina}}, que distribuem a <u>força</u> da contração e inserem o músculo em osso ou em outro músculo.",
+   "verso": "Examples: abdominal, thoracolumbar, epicranial, palmar and plantar aponeuroses<br>The tendon proper is cord-like; the aponeurosis is its flat, sheet-like version<br><br><img src=\"nebli-uc02-an04-aponeuroses.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; caixa de texto coberta e legendas de baixo cortadas; as linhas finas sem rótulo são da figura original da lâmina 23 e ficam (aceito como leve pelo revisor)",
+   "segunda_passada": "ainda falta (leve): caixa de texto e legendas cortadas sairam, mas as vistas abdominal, palmar e plantar continuam com linhas de chamada finas sem rotulo e a vista palmar/abdominal termina cortada na base. Se as linhas sao da figura original, usar so as vistas epicraniana e dorsal (sem linhas) ou aceitar como leve. Texto e verso (corda x lamina) ok."
+  },
+  {
+   "key": "au-mimica",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Relacao util (insere na pele, por isso produz expressao) com lacuna unica; verso retoma as demais fixacoes da lamina 4. Figura de musculos da face (lamina 24) seria bem-vinda.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-padroes",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Frente com 35 palavras (lint; corte 28). A lacuna \"triangular\" tem alternativa na propria lamina (\"Triangular/Convergente\") e a frente ja diz \"converge\". Encurtada, sem a raiz de convergente; a alternativa vai para o verso.",
+   "padroes": [
+    "tamanho",
+    "resposta-visivel"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Músculos</b>, padrão dos fascículos:<br><br>- ventre que se <u>afila</u> nas pontas: {{c1::fusiforme}}<br>- fibras em <u>anel</u> ao redor de um orifício: {{c1::circular}}<br>- fibras em <u>leque</u> até um tendão: {{c1::triangular}}</div>",
+   "verso": "Triangular is also called convergent<br>In the parallel pattern the fascicles follow the long axis and end in flat tendons<br><br><img src=\"nebli-uc02-an04-padroes.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-peniforme",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "As tres respostas (uni, bi, multi) saem pelos numeros da frente (um lado, dois lados, varios): e traducao de prefixo, nao conhecimento. O que a aula cobra (RP7) esta so no verso: extensor longo dos dedos unipenado, reto femoral bipenado, deltoide multipenado. Inverter: exemplos na frente, criterio no verso.",
+   "padroes": [
+    "resposta-visivel",
+    "nao-ensina"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Músculos peniformes</b>, exemplos da aula prática:<br><br>- <b>extensor longo dos dedos</b>: {{c1::unipenado}}<br>- <b>reto femoral</b>: {{c1::bipenado}}<br>- <b>deltoide</b>: {{c1::multipenado}}</div>",
+   "verso": "Uni- puts the fascicles on one side of the tendon, bi- on both sides, multi- around several tendons<br>Many short fascicles give more force and less range<br><br><img src=\"nebli-uc02-an04-peniforme.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: exemplos na frente, criterio no verso; sublinhado em vez de negrito aceito."
+  },
+  {
+   "key": "au-forca-amplitude",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Relacao central (area transversal = forca; comprimento das fibras = amplitude) com verso que liga ao peniforme; verde justificado.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-ventres",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Tabela da lamina 29 vira lacunas curtas; verso explica o tendao intermediario; figura com rotulos legiveis (digastrico anterior/posterior, tendao intermediario, reto abdominal).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-origens",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Resposta entregue: o parentese \"(insercao proximal)\" e o sinonimo de origem escrito ao lado da lacuna. Alem disso o card nao cobra o numero de cabecas (2, 3, 4), que e o que o nome diz. Reescrito sem o parentese; verso com as cabecas.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Nos nomes <b>bíceps</b>, <b>tríceps</b> e <b>quadríceps</b>, o prefixo conta os tendões de {{c1::origem}}: dois, três e quatro.",
+   "verso": "Biceps brachii: long and short heads<br>Triceps brachii: long, lateral and medial heads<br>Quadriceps femoris: rectus femoris plus the three vasti",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-insercoes",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Contraste origem x insercao bem ancorado (bicaudado x policaudado); verso da o exemplo; figura com rotulos. Observacao: o painel esquerdo da figura (flexores radial e ulnar do carpo) nao e exemplo do verso (dedos); e o que a lamina 31 mostra, entao fica.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-ecm",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Lacuna que a frase completa: \"origem e pela ___\" so admite insercao (par visivel). O que se decora e o que o nome codifica: esterno + cleido (clavicula) na origem, mastoide na insercao. Lacuna em clavicula, unica, ligada ao radical cleido- do nome.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel"
+   ],
+   "frente": "No nome <b>esternocleidomastóideo</b>, o músculo se origina no esterno e na {{c1::clavícula}} e se insere no processo <u>mastoide</u>.",
+   "verso": "Cleido- comes from the Greek for clavicle, so the name lists both origins and the insertion<br>It inserts on the mastoid process of the temporal bone",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-formato-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Tres pares forma-nome com sublinhado discriminante e verso com etimologia (delta, orbis); lacunas de uma palavra.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-formato-b",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Pente, pera, fino com etimologia no verso (pecten, pirum); fiel a lamina 33.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-formato-c",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "(1) \"roliço\" nao esta na lamina e entrega \"redondo\" (sinonimo). (2) O verso fala de serratil, trapezio e quadrado, que nao estao neste card: verso fora do assunto. Corrigido com a etimologia dos tres nomes do card.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo formato:<br><br>- <u>plano</u>, achatado: {{c1::platisma}}<br>- em <u>faixa</u>: {{c1::esplênio}}<br>- <u>espesso</u>: {{c1::redondo}}</div>",
+   "verso": "Platys is Greek for flat and splenium means bandage<br>Teres major and minor are the round muscles of the scapular region",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-tamanho-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Tres nomes de tamanho da lamina 34 com criterio visivel; verso com a raiz latus. Aceitavel.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-tamanho-b",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Magno, maximo, minimo com verso util para RP6 (gluteos e adutores).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-direcao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Reto, transverso, obliquo com criterio claro e verso na parede abdominal (RP4). Ver completude: externo/interno/intermedio nao entram.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-intrinseco",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Contraste intrinseco x extrinseco com verso (exemplo antebraco-mao) e figura da lamina 36 legivel.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-acao-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Tensor, constritor, levantador com criterio da lamina 38. Ressalva leve: eleva/levantador compartilham o radical, mas e a propria lamina; nao reprovo.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-acao-b",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Frente com 34 palavras (lint) e verso fora do assunto (abaixador nao esta no card). Supinador x pronador e o par que mais confunde: o verso deve fixar a ancora (palma para a frente = posicao anatomica = supinacao). Encurtado.",
+   "padroes": [
+    "tamanho",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pela ação:<br><br>- gira a mão, palma à <u>frente</u>: {{c1::supinador}}<br>- gira a mão, palma atrás: {{c1::pronador}}<br>- gira um osso em torno do <u>eixo</u>: {{c1::rotador}}</div>",
+   "verso": "Palm forward is the anatomical position, so supination<br>A depressor (abaixador) lowers a part of the body",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-cruzamento",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Termo ligado a um exemplo e o verso traz a regra do biarticular (acao depende da posicao da outra articulacao); figura com os tres tipos e rotulos. A frente e quase tautologica (dois nomes de articulacao = bi), mas o verso compensa.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-alavanca-def",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador em pe com os tres papeis (eixo, forca, carga) fiel a lamina 43; verde justificado (Q0209).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-conectores",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Cobre Q0209 (ligamentos entre ossos, tendoes musculo-osso) com duas lacunas curtas; repete em parte o verso de au-tendao-nao-fascia mas com pergunta diferente.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-classes",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Figura contradiz o card: o recorte da lamina 44 mostra a gangorra com o eixo (E) no meio nas tres situacoes, rotuladas 1a, 2a e 3a classe, enquanto o card diz que na 2a o meio e a carga e na 3a e a forca (correto, e e o que mostram as lamina 45 a 47). Trocar por um painel com os tres esquemas F-C-E das laminas 45, 46 e 47 (E no meio; C no meio; F no meio). Texto ok.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura nova: painel com os três esquemas força, carga e eixo das lâminas 45 a 47, como proposto",
+   "segunda_passada": "ainda falta (leve): sem figura o card visual perde apoio. Montar um painel com os tres esquemas F-C-E dos recortes das lâminas 45, 46 e 47 (E no meio; C no meio; F no meio), sem os titulos. Texto ok."
+  },
+  {
+   "key": "au-alavanca-1",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato conferido na lamina 45 (atlanto-occipital, suboccipitais, peso do cranio); verso traz a excecao da 1a classe (MM1); figura com F-C-E e rotulos. Observacao: o radical occipit- aparece em suboccipitais e em atlanto-occipital, mas e conhecimento, nao reprovo.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-alavanca-2",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato conferido na lamina 46 (ponta dos pes, triceps sural, metatarsofalangica, vantagem mecanica); verso traz eixo e a consequencia (mais forca, menos velocidade e amplitude); figura focal.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-alavanca-3",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Conferido na lamina 47 (mais comum, desvantagem mecanica, biceps na flexao do cotovelo); verso situa F entre eixo e carga; figura focal.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-velocidade",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Contradiz a lamina 47 e o verso: a frente diz que na desvantagem mecanica \"o musculo faz mais forca\", mas a lamina marca Forca para baixo na desvantagem e para cima na vantagem, e o verso diz que a vantagem e que tem \"mais forca\". \"Forca\" esta em dois sentidos (esforco do musculo x forca util) no mesmo par de cards. Reescrito com o sentido da lamina e o esforco no verso.",
+   "padroes": [
+    "precisao",
+    "nao-ensina"
+   ],
+   "frente": "Na <b>desvantagem mecânica</b>, como no cotovelo, a alavanca <u>perde</u> força e ganha {{c1::velocidade}} e {{c1::amplitude}} de movimento.",
+   "verso": "The muscle must pull harder than the load weighs, which is why the lever loses force<br>In mechanical advantage, such as rising on the toes, it is the opposite: more force, less speed and range",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-unidade-motora",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Figura com defeito: o recorte traz os dois titulos da lamina, e o painel direito e um esquema Tortora de fuso e orgao tendinoso (neuronios gama, fibras intrafusais) que nao e o assunto, com a linha de credito \"Figure 16.04 Tortora ... Copyright John Wiley & Sons\" embaixo. Ficar so com o painel esquerdo (Motor unit 1 e 2, neuronio motor, fibras, rotulos), sem o titulo \"Juncao Neuromuscular\". Texto ok.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura refeita só com o painel da medula, dos neurônios motores e das fibras, sem crédito",
+   "segunda_passada": "ok: so o painel da medula, sem titulos nem credito (resta a marca '(a)' no canto, irrelevante)."
+  },
+  {
+   "key": "au-reflexa",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Conceito (reflexo miotatico, diafragma) com verso que desfaz o paradoxo voluntario x automatico. Figura da lamina 49 seria bem-vinda.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-tonus",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Lacunas ruins: \"consciente\" so ganha sentido pelo card irmao (au-tonus-some) e \"movimento\" e a continuacao obvia de \"nao produz ___\"; o nome que se decora, tonus muscular, esta na frente. Lacuna passa para o nome, com a definicao inteira na frente.",
+   "padroes": [
+    "lacuna-ruim",
+    "nao-ensina"
+   ],
+   "frente": "Em uma pessoa <u>consciente</u>, a leve contração que não produz movimento, mas estabiliza as articulações e mantém a postura, é o {{c1::tônus muscular}}.",
+   "verso": "It keeps the muscle firm and ready to respond<br>Also called tonic contraction",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: lacuna agora no nome tonus muscular; o negrito em contracao esta fora da lacuna."
+  },
+  {
+   "key": "au-tonus-some",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Duas situacoes da lamina 50 e verso que explica o porque (tonus e estado ativo que depende do impulso nervoso). Bom exemplo de verso que agrega.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-tonias",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Par hipo x hiper com o traco que discrimina (flacidez x rigidez e reflexos); verso traz a origem e os dois nomes de paralisia.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fasica",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador em pe, tres tipos da lamina 52, figura focal (tres bracos) e verso com a relacao tensao x resistencia (M2).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-excentrica-quem",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "(1) Resposta por oposicao: \"concentrica\" esta escrito na frente e \"excentrica\" sai como o contrario. (2) Imprecisao: \"o antagonista relaxa aos poucos, numa contracao excentrica\" junta relaxar com contrair; a lamina 52 define a excentrica como forca no alongamento, para desacelerar, por gravidade ou pelo antagonista. (3) Repete a linha excentrica de au-fasica: se ficar, so com a condicao (desacelerar). Reescrito com a definicao da lamina.",
+   "padroes": [
+    "resposta-visivel",
+    "precisao",
+    "repeticao"
+   ],
+   "frente": "Ao <u>desacelerar</u> um movimento, o músculo produz força enquanto se alonga: é a contração {{c1::excêntrica}}.",
+   "verso": "The stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly<br>During the concentric phase the agonist shortens and the antagonist yields",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto corrigido (Ao desacelerar..., sem oposicao visivel, sem 'relaxa'). Resta a repeticao parcial com a linha excentrica de au-fasica, aceitavel porque este card traz a condicao (desacelerar) e a origem do alongamento."
+  },
+  {
+   "key": "au-hipertrofia",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura nao e focal: o painel direito e um esquema de miofibrila cheio de rotulos (Banda I, Linea Z, Invaginac. tubulos T, em espanhol) e a legenda da lamina; so o painel esquerdo (hipertrofia x atrofia) serve. Texto ok, verso agrega.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura refeita só com o painel hipertrofia × atrofia",
+   "segunda_passada": "ok: so o painel hipertrofia x atrofia, focal."
+  },
+  {
+   "key": "au-atrofia",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna c1 \"desnervacao\" admite alternativas (\"patologica, por ___\": lesao, doenca) e a lamina so da desnervacao como exemplo; o contraste que se decora e a reversibilidade do desuso. Reescrito com a lacuna em reversivel e o mecanismo no verso.",
+   "padroes": [
+    "lacuna-ruim",
+    "verso"
+   ],
+   "frente": "Na <b>atrofia muscular</b>, a forma por <u>desnervação</u> é degenerativa e patológica, e a forma por <u>desuso</u> é {{c1::reversível}}.",
+   "verso": "Atrophy is the reduction of fiber volume, the opposite of hypertrophy<br>Without nerve input the fibers degenerate, whereas a disused muscle recovers when training resumes",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-sarcopenia",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Nome ligado a definicao da lamina 55, etimologia no verso (sarx, penia). Simples e correto.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-funcional",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador de tres papeis (Q0210) com criterio visivel; verso traz a estabilizacao das articulacoes intermediarias; verde justificado.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fixador",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Papel do fixador conferido na lamina 56 (a contracao isometrica vem da monitoria, MO1, coerente); verso ensina que o mesmo musculo muda de papel (MO3).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-cotovelo",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Concordo em seguir a lamina 56 (biceps agonista, braquial sinergista): e o material da professora e a figura rotulada desta mesma lamina esta no verso. Mas a monitoria diz o inverso e a anatomia da razao as duas (o braquial flete o cotovelo em qualquer posicao do antebraco; o biceps age melhor supinado). Para o aluno nao errar se a prova seguir a monitoria, o verso registra a divergencia em uma linha. Nenhum card de aula ensina o inverso.",
+   "padroes": [
+    "verso",
+    "precisao"
+   ],
+   "frente": "Na <b>flexão do cotovelo</b>, o agonista é o {{c1::bíceps braquial}}, e o antagonista é o {{c1::tríceps braquial}}.",
+   "verso": "Lecture figure: brachialis is the synergist, shoulder muscles are the fixators<br>Some sources call the brachialis the agonist, since it flexes the elbow in any forearm position<br><br><img src=\"nebli-uc02-an04-funcional.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-pares",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "A lacuna \"opostos\" e o titulo da lamina e se adivinha; a regra que a lamina 57 ensina (flexores anteriores, extensores posteriores) nao e cobrada em lugar nenhum. Alem disso a regra falha no joelho (extensor anterior, flexores posteriores): o verso deve dizer, e a precisao pede o \"em geral\" ja presente.",
+   "padroes": [
+    "lacuna-ruim",
+    "precisao"
+   ],
+   "frente": "Nos pares de músculos <u>opostos</u> de uma articulação, em geral os <b>flexores</b> ficam {{c1::anteriores}} e os <b>extensores</b> {{c1::posteriores}}.",
+   "verso": "One of the pair contracts to produce the action and the other opposes it<br>The rule fails at the knee, where the quadriceps (extensor) is anterior and the hamstrings (flexors) are posterior<br><br><img src=\"nebli-uc02-an04-pares.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+  },
+  {
+   "key": "au-manguito",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: organizador em pe, tres lacunas, criterio espacial sublinhado (acima, abaixo, anterior), verso traz o redondo menor, o quarto musculo que a lamina nao lista. Fato conferido (fossas supra, infra e subescapular). Sem figura, mas ha IO Kenhub dos tres.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: card novo conferido no plan.json atual."
+  },
+  {
+   "key": "au-acao-c",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: tres acoes da lamina 38 com criterio visivel (diminui/aumenta o angulo; afasta da linha mediana), verso traz o adutor.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: card novo conferido no plan.json atual."
+  },
+  {
+   "key": "au-posicao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: externo, interno, intermedio com criterio de posicao, verso liga ao obliquo externo do abdome (RP4). Leve ressalva sem reprovar: \"entre o lateral e o medial\" quase define intermedio.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: card novo conferido no plan.json atual."
+  },
+  {
+   "key": "au-cardiaco",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: uma lacuna no nome (discos intercalares), relacao situada no musculo cardiaco, verso em duas linhas que liga ao esqueletico. Cobre M1.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
+   "segunda_passada": "ok: card novo conferido no plan.json atual."
+  },
+  {
+   "key": "au-tensao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso com ponto e virgula (\"...than the load; lengthening...\"), que Davi reprova. Resto ok: organizador em pe, tres lacunas, ancora nas tres contracoes. Atencao a leech leve: maior x menor ficam no mesmo indice; aceitavel porque au-fasica traz o criterio.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "",
+   "verso": "Shortening needs more tension than the load, and lengthening under load needs less.",
+   "resolucao": "verso da segunda passada aplicado (sem ponto e vírgula)",
+   "segunda_passada": ""
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "au-alavanca-3",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "um organizador unico das alavancas por classe: 1a, eixo no meio (atlanto-occipital); 2a, carga no meio, vantagem mecanica (ponta dos pes); 3a, forca no meio, desvantagem mecanica (cotovelo); au-alavanca-2, au-alavanca-3 e au-velocidade viram verso/linha desse organizador (classe x vantagem x forca/velocidade/amplitude e o cruzamento com mais pares da aula)",
+   "resolucao": ""
+  },
+  {
+   "key": "au-velocidade",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "o mesmo organizador das alavancas; manter so se a frase corrigida (perde forca, ganha velocidade e amplitude) tiver o par oposto no verso",
+   "resolucao": ""
+  },
+  {
+   "key": "au-acao-b",
+   "posicao": 3,
+   "criterio": "familia",
+   "organizador_que_absorve": "supinador x pronador e o par que mais se troca: organizador unico dos nomes por acao (au-acao-a, au-acao-b e o card proposto de flexor/extensor/abdutor) com a ancora palma-para-a-frente = supinacao",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fasica",
+   "posicao": 4,
+   "criterio": "composta",
+   "organizador_que_absorve": "fasica (isometrica, concentrica, excentrica) com o card proposto de tensao x resistencia (M2) e au-excentrica-quem formam a mesma familia: manter o organizador e reduzir au-excentrica-quem a uma linha de verso",
+   "resolucao": ""
+  },
+  {
+   "key": "au-excentrica-quem",
+   "posicao": 5,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "au-fasica (linha excentrica) ja cobre a resposta; fica so se mantiver a condicao desacelerar/alongar",
+   "resolucao": ""
+  },
+  {
+   "key": "au-tamanho-b",
+   "posicao": 6,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "maximo, minimo e magno sao pares nome-significado sem mecanismo; o organizador au-tamanho-a/b ja os agrupa, e o verso (gluteos e adutores) ancora; nao criar avulsos",
+   "resolucao": ""
+  },
+  {
+   "key": "au-origens",
+   "posicao": 7,
+   "criterio": "familia",
+   "organizador_que_absorve": "contagens no nome (di- e poli-gastrico, bi-, tri- e quadri-ceps, bi- e poli-caudado) formam uma familia de prefixos numericos que se mistura entre ventres, origens e insercoes: um organizador 'o que o numero conta': ventres, origens, insercoes, com um exemplo por linha",
+   "resolucao": ""
+  },
+  {
+   "key": "au-insercoes",
+   "posicao": 8,
+   "criterio": "familia",
+   "organizador_que_absorve": "o mesmo organizador 'o que o numero conta' (au-ventres, au-origens, au-insercoes)",
+   "resolucao": ""
+  },
+  {
+   "key": "au-formato-c",
+   "posicao": 9,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "nove nomes de formato em tres notas (a, b, c) mais os IO Kenhub: cruzamento nome x forma; manter as tres notas com tres lacunas e nao criar avulsos; platisma, esplenio e redondo sao os de menor ancora",
+   "resolucao": ""
+  },
+  {
+   "key": "au-envoltorios",
+   "posicao": 10,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "epimisio x perimisio x endomisio tem organizador (este) e tres IO Kenhub: convivem, mas os tres IO repetem a mesma troca de nomes que PV1 cobra; deixar o organizador como o card principal e os IO como identificacao",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 10.3,
+  "cards_com_figura": 92,
+  "autorais_com_figura": 25,
+  "autorais": 63,
+  "media_palavras_frente_autorais": 21.1
+ },
+ "plan_hash_final": "e33660ae2198f990"
+}

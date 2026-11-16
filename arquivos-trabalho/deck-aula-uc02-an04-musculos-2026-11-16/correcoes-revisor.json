@@ -1,0 +1,82 @@
+{
+ "au-miologia": {
+  "text": "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam {{c2::40 a 60%}} da <u>massa corporal</u>.",
+  "extra": "Myology is the study of muscles.<br>Most muscles come in pairs."
+ },
+ "au-puxam": {
+  "text": "Um <b>músculo</b> só consegue <u>tracionar</u> o osso, e por isso desfazer um movimento exige um músculo {{c1::antagonista}}.",
+  "extra": "A muscle can only shorten and pull, so each direction of movement needs its own muscle<br>That is why muscles come in opposing pairs around joints"
+ },
+ "au-tipos": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Tipos de músculo</b>, pelos três critérios:<br><br>- estriado, <u>voluntário</u>, somático: {{c1::esquelético}}<br>- estriado, <u>involuntário</u>, visceral: {{c1::cardíaco}}<br>- <u>não estriado</u>, involuntário, visceral: {{c1::liso}}</div>",
+  "extra": "Skeletal muscle: limbs and body wall, voluntary<br>Cardiac muscle: heart, involuntary<br>Smooth muscle: hollow organs and vessels, involuntary"
+ },
+ "au-liso-celula": {
+  "text": "<b>Músculo liso</b>: célula fusiforme, pequena e de núcleo <u>central</u>, com contração {{c1::lenta}} e fraca, rítmica ou tônica mantida.",
+  "extra": "One central nucleus per cell, unlike the multinucleated skeletal fiber<br>Sympathetic and parasympathetic innervation makes it involuntary"
+ },
+ "au-septos": {
+  "text": "<b>Septos intermusculares</b> são espessamentos da {{c1::fáscia}} que dividem a musculatura em <u>compartimentos</u> funcionais.",
+  "extra": "The elastic sheath makes the pull of each muscle group more efficient<br>Pressure rising inside a closed compartment is the basis of compartment syndrome"
+ },
+ "au-tendao": {
+  "text": "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouca irrigação, por isso são {{c2::brancos}}.",
+  "extra": "The tendon meets the muscle at the myotendinous junction and the bone at the osteotendinous junction.<br><br><img src=\"nebli-uc02-an04-tendao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-bainha": {
+  "text": "Nos túneis <u>fibro-ósseos</u> das articulações de grande movimento, o <b>tendão</b> é envolvido por uma bolsa tubular, a {{c1::bainha sinovial}}.",
+  "extra": "It works like a lubricated sleeve that lets the tendon slide.<br><br><img src=\"nebli-uc02-an04-bainhas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-aponeurose": {
+  "text": "<b>Aponeuroses</b> são tendões em forma de {{c1::lâmina}}, que distribuem a <u>força</u> da contração e inserem o músculo em osso ou em outro músculo.",
+  "extra": "Examples: abdominal, thoracolumbar, epicranial, palmar and plantar aponeuroses<br>The tendon proper is cord-like; the aponeurosis is its flat, sheet-like version<br><br><img src=\"nebli-uc02-an04-aponeuroses.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-padroes": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Músculos</b>, padrão dos fascículos:<br><br>- ventre que se <u>afila</u> nas pontas: {{c1::fusiforme}}<br>- fibras em <u>anel</u> ao redor de um orifício: {{c1::circular}}<br>- fibras em <u>leque</u> até um tendão: {{c1::triangular}}</div>",
+  "extra": "Triangular is also called convergent<br>In the parallel pattern the fascicles follow the long axis and end in flat tendons<br><br><img src=\"nebli-uc02-an04-padroes.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-peniforme": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Músculos peniformes</b>, exemplos da aula prática:<br><br>- <u>extensor longo dos dedos</u>: {{c1::unipenado}}<br>- <u>reto femoral</u>: {{c1::bipenado}}<br>- <u>deltoide</u>: {{c1::multipenado}}</div>",
+  "extra": "Uni- puts the fascicles on one side of the tendon, bi- on both sides, multi- around several tendons<br>Many short fascicles give more force and less range<br><br><img src=\"nebli-uc02-an04-peniforme.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-origens": {
+  "text": "Nos nomes <b>bíceps</b>, <b>tríceps</b> e <b>quadríceps</b>, o prefixo conta os tendões de {{c1::origem}}: dois, três e quatro.",
+  "extra": "Biceps brachii: long and short heads<br>Triceps brachii: long, lateral and medial heads<br>Quadriceps femoris: rectus femoris plus the three vasti"
+ },
+ "au-ecm": {
+  "text": "No nome <b>esternocleidomastóideo</b>, o músculo se origina no esterno e na {{c1::clavícula}} e se insere no processo <u>mastoide</u>.",
+  "extra": "Cleido- comes from the Greek for clavicle, so the name lists both origins and the insertion<br>It inserts on the mastoid process of the temporal bone"
+ },
+ "au-formato-c": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo formato:<br><br>- <u>plano</u>, achatado: {{c1::platisma}}<br>- em <u>faixa</u>: {{c1::esplênio}}<br>- <u>espesso</u>: {{c1::redondo}}</div>",
+  "extra": "Platys is Greek for flat and splenium means bandage<br>Teres major and minor are the round muscles of the scapular region"
+ },
+ "au-acao-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pela ação:<br><br>- gira a mão, palma à <u>frente</u>: {{c1::supinador}}<br>- gira a mão, palma atrás: {{c1::pronador}}<br>- gira um osso em torno do <u>eixo</u>: {{c1::rotador}}</div>",
+  "extra": "Palm forward is the anatomical position, so supination<br>A depressor (abaixador) lowers a part of the body"
+ },
+ "au-velocidade": {
+  "text": "Na <b>desvantagem mecânica</b>, como no cotovelo, a alavanca <u>perde</u> força e ganha {{c1::velocidade}} e {{c1::amplitude}} de movimento.",
+  "extra": "The muscle must pull harder than the load weighs, which is why the lever loses force<br>In mechanical advantage, such as rising on the toes, it is the opposite: more force, less speed and range"
+ },
+ "au-tonus": {
+  "text": "Em uma pessoa <u>consciente</u>, a leve <b>contração</b> que não produz movimento, mas estabiliza as articulações e mantém a postura, é o {{c1::tônus muscular}}.",
+  "extra": "It keeps the muscle firm and ready to respond<br>Also called tonic contraction"
+ },
+ "au-excentrica-quem": {
+  "text": "Ao <u>desacelerar</u> um movimento, o <b>músculo</b> produz força enquanto se alonga: é a contração {{c1::excêntrica}}.",
+  "extra": "The stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly<br>During the concentric phase the agonist shortens and the antagonist yields"
+ },
+ "au-atrofia": {
+  "text": "Na <b>atrofia muscular</b>, a forma por <u>desnervação</u> é degenerativa e patológica, e a forma por <u>desuso</u> é {{c1::reversível}}.",
+  "extra": "Atrophy is the reduction of fiber volume, the opposite of hypertrophy<br>Without nerve input the fibers degenerate, whereas a disused muscle recovers when training resumes"
+ },
+ "au-cotovelo": {
+  "text": "Na <b>flexão do cotovelo</b>, o agonista é o {{c1::bíceps braquial}}, e o antagonista é o {{c1::tríceps braquial}}.",
+  "extra": "Lecture figure: brachialis is the synergist, shoulder muscles are the fixators<br>Some sources call the brachialis the agonist, since it flexes the elbow in any forearm position<br><br><img src=\"nebli-uc02-an04-funcional.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-pares": {
+  "text": "Nos pares de músculos <u>opostos</u> de uma articulação, em geral os <b>flexores</b> ficam {{c1::anteriores}} e os <b>extensores</b> {{c1::posteriores}}.",
+  "extra": "One of the pair contracts to produce the action and the other opposes it<br>The rule fails at the knee, where the quadriceps (extensor) is anterior and the hamstrings (flexors) are posterior<br><br><img src=\"nebli-uc02-an04-pares.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ }
+}
