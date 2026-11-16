@@ -197,6 +197,7 @@ Davi: “palavras mt abstratas, difíceis de lembrar; para lembrar, simplicidade
 **Anti 1792787231967 — jargão.** ✗ Xist “scaffolding” → ✓ `Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}` (ação observável).
 **Anti 1791762418773.** ✗ `An antagonist occupies the receptor but has zero {{c1::efficacy}}` (ambíguo) → ✓ `Affinity is the ability to bind the target, whereas {{c1::intrinsic activity}} is the ability to activate it once bound` (1791762418025).
 **Anti 1791730463385.** ✗ `…compact {{c1::nucleoid}} through DNA interaction with the proteins HU and H-NS` → ✓ cortar o detalhe lateral.
+**Anti 1794508483284 — fórmula no lugar da frase** (Davi, 16/11: “parar de escrever como fórmula matemática, me ajuda a compreender”). ✗ `If C<sub>x</sub> {{c2::<}} GFR, there is net tubular {{c1::reabsorption}} of X` → ✓ `If the kidney clears a filtered substance {{c2::more slowly}} than it filters plasma (GFR), the tubules are taking part of it back: net tubular {{c1::reabsorption}}`.
 
 ## B7. Sigla nunca sozinha; termo obscuro explicado
 
@@ -307,6 +308,7 @@ Formato: título que diz o eixo → linha vazia → uma linha por item com o cri
 **Anti 1792175889534 — EXCESSO DE CLOZES.** ✗ cinco formas clínicas de esporotricose em c1 com iniciais.
 **Anti 1791984889849 — deitado.** ✗ `1) acute phase: …, 2) subacute…` → ✓ em pé.
 **Anti 1792787428653 — “CARD RUIM, indução fraca”.** ✗ `The pattern of a viral infection depends on: the virus… {{c1::tropism::t…}} / the {{c1::route::r…}} / the host {{c1::immune response::i…}}` (rótulos genéricos sem critério que induza).
+**Anti 1794508492958 — lacuna no que não importa** (Davi, 16/11: “reescreve o card para me ajudar a decorar os inibidores, somente, não o que eles inibem; é desimportante o que eles inibem, importante é quem são”). ✗ `ketoconazole, clarithromycin: {{c1::CYP3A4}}` → ✓ `- antifungal: {{c1::ketoconazole}}<br>- macrolide antibiotic: {{c1::clarithromycin}}` (a classe do fármaco é a pista; o nome é a lacuna).
 **Anti 1792624477502 — lista incompleta.** ✗ CYP450 com dois exemplos → ✓ “lista tem que ter tudo, se não atrapalha”: a lista da fonte inteira, em grupos.
 
 ## C5. Imagem: real, direcionada, legível, no verso acima do nada

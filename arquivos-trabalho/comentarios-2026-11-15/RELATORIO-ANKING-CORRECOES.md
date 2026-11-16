@@ -120,3 +120,8 @@
 - Antes: `Assim, os seios venosos da dura-máter acabam desembocando nas veias jugulares internas.<br><br><img src="4c4240e176397786adeee7e022be7839.jpg" width="532">`
 - Depois: `So all dural sinuses finally empty into the internal jugular veins<br><br><img src="kh-internal-jugular-vein.jpg" style="display:block;width:100%;max-width:850px;height:auto;margin:12px auto">`
 
+## 1794508483284 · Text
+- Motivo: Davi: parar de escrever como fórmula matemática
+- Antes: `If C<sub>x</sub> {{c2::<}} GFR, there is net tubular {{c1::reabsorption}} of X`
+- Depois: `If the kidney clears a filtered substance {{c2::more slowly}} than it filters plasma (GFR)… net tubular {{c1::reabsorption}}`
+

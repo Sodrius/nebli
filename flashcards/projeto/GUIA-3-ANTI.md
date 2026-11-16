@@ -3536,3 +3536,8 @@ Davi: “deck todo do kenhub faltando negrito, traduções do anking também”.
 - **1791780601643** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
 - **1791780602055** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
 - **1791780605649** — Imunologia 67: fica com a outra conversa (Davi, 16/11).
+- **1792487516918** (imagem-ausente) — Davi: “faltou imagem” · 1792487516918: sem figura → lâmina 29 (ativador recruta remodelador e HAT).
+- **1794508483284** (formula) — Davi: “parar de escrever como fórmula matemática, me ajuda a compreender” · 1794508483284: If Cx {{c2::<}} GFR → If the kidney clears a filtered substance {{c2::more slowly}} than it filters plasma (GFR)…
+- **1794508490283** (verso-longo) — Davi: “comando” · 1794508490283: Only the free drug acts…; with 99.9%… → With 99.9% binding, only 0.1% is {{c1::free}}, so displacing 0.1% {{c2::doubles}} the active fraction.
+- **1794508492958** (lacuna-no-que-importa) — Davi: “reescreve o card para me ajudar a decorar os inibidores, somente, não o que eles inibem; é desimportante o que eles inibem, importante é quem são” · 1794508492958: inibidor → isoforma → classe do fármaco: {{c1::ketoconazole}} …
+- **1791780613803** — Imunologia 67: fica com a outra conversa.

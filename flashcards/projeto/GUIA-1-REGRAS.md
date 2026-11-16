@@ -194,3 +194,5 @@ A pergunta de todo card: **"isso agrega algo no conhecimento ou está só para f
 - Lacuna no nome que se decora (B1, B3).
 - Edição de Davi vira Modelo (C1).
 - Negrito na palavra que carrega a relação (edições de Davi 1793784423639 e 1794245993191).
+- Relação quantitativa vai em palavras que explicam o que ela significa; símbolo só no verso (B6).
+- Lacuna no que Davi precisa reconhecer: os nomes; a categoria do fármaco vira a pista (A1, B5).
