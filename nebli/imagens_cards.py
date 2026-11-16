@@ -19,21 +19,22 @@ IMG = re.compile(r'<img[^>]*src="([^"]+)"')
 
 
 def imagens_legiveis(plan):
-    """Sinaliza largura fixa pequena em figuras de cards autorais novos.
+    """Sinaliza largura fixa pequena em figuras, inclusive de acervo adaptado.
 
     O teste estático não substitui a conferência do arquivo original e do render
     no celular; esses dois passos permanecem obrigatórios no parecer visual.
     """
     ruins = []
     for e in plan.get("entries", []):
-        if e.get("origin") != "Autoral":
-            continue
         fields = e.get("fields") or {}
         for field in ("Text", "Extra", "Header", "Back Extra"):
             for tag in re.findall(r"<img\b[^>]*>", fields.get(field, "") or "", re.I):
                 width = re.search(r'\bwidth=["\']?(\d+)', tag, re.I)
                 if width and int(width.group(1)) < 500:
                     ruins.append(f"{e['key']}:{field}:{width.group(1)}px")
+                for css in re.finditer(r"(?:^|[;\s\"\'])max-width\s*:\s*(\d+)px", tag, re.I):
+                    if int(css.group(1)) < 500:
+                        ruins.append(f"{e['key']}:{field}:CSS {css.group(1)}px")
     return ruins
 
 

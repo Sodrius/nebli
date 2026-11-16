@@ -126,6 +126,7 @@ def escrita(call, label, sync=True):
             raise SystemExit("Os decks NEBLI continuam com o total no nome: o add-on nebli_decks "
                              "não está rodando neste Anki. Nada foi escrito.")
         yield
+        arrumar_arvore(call)
     finally:
         LOCK.unlink(missing_ok=True)
     if sync:
@@ -135,6 +136,52 @@ def escrita(call, label, sync=True):
         else:
             call("sync")
             SYNC_PENDENTE.unlink(missing_ok=True)
+
+
+def arrumar_arvore(call):
+    """Árvore ano/semestre (Davi, 14/11): card que caiu em "NEBLI::UCxx::…" solto volta para o lugar.
+
+    Corridas abertas antes de 14/11 têm build/apply copiados que escrevem o caminho antigo.
+    Só age se a UC já existe na árvore nova (antes da migração não mexe em nada). Move
+    cards (IDs e histórico preservados), dá ao deck novo o preset do pai e apaga o ramo
+    solto vazio, do mais fundo ao mais raso. Cards de nota em tela ficam para a próxima escrita.
+    """
+    nomes = {rotulos.canonical(n) for n in call("deckNames")}
+    soltos = sorted((n for n in nomes if rotulos.arvore(n) != n
+                     and rotulos.arvore("::".join(n.split("::")[:2])) in nomes),
+                    key=lambda n: -n.count("::"))
+    if not soltos:
+        return []
+    tela = em_tela(call)
+    movidos = []
+    for n in soltos:
+        cards = call("findCards", query=f'{deck_query(n)} -{deck_query(n + "::*")}')
+        if tela and cards:
+            notas = call("cardsToNotes", cards=cards)
+            cards = [c for c, nid in zip(cards, notas) if nid not in tela] if len(notas) == len(cards) else []
+        if not cards:
+            continue
+        alvo = rotulos.arvore(n)
+        if alvo not in nomes:
+            pai = alvo.rsplit("::", 1)[0]
+            while pai not in nomes and "::" in pai:
+                pai = pai.rsplit("::", 1)[0]
+            call("createDeck", deck=alvo)
+            nomes.add(alvo)
+            conf = call("getDeckConfig", deck=pai)
+            if conf and conf.get("id"):
+                call("setDeckConfigId", decks=[alvo], configId=conf["id"])
+        call("changeDeck", cards=cards, deck=alvo)
+        movidos.append({"de": n, "para": alvo, "cards": len(cards)})
+    for n in soltos:
+        if not call("findCards", query=deck_query(n)):
+            call("deleteDecks", decks=[n], cardsToo=True)
+    if movidos:
+        OPS_DIR.mkdir(parents=True, exist_ok=True)
+        (OPS_DIR / f"arvore-{datetime.now():%Y%m%d-%H%M%S}.json").write_text(
+            json.dumps({"at": now(), "movidos": movidos}, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"Árvore ano/semestre: {sum(m['cards'] for m in movidos)} cards de UC solta movidos para o lugar.")
+    return movidos
 
 
 def em_tela(call):

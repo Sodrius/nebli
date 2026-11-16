@@ -67,19 +67,6 @@ Depois:
 <div><div>In addition to <u>ICF</u> and <u>ECF</u>, a<i> small</i> {{c1::transcellular}}<b> fluid compartment</b> consists of cerebrospinal, pleural, peritoneal, and digestive fluids</div></div>
 ```
 
-## ecf-inulina — fonte 1474746837185
-
-**Text** — formatação (negrito/itálico/sublinhado) tirada de dentro da lacuna; texto igual
-
-Antes:
-```html
-<div>{{c2::<b>Extracellular</b>}}<b> fluid volume</b> can be measured using {{c1::<b>inulin</b>}} or <b>mannitol</b></div>
-```
-Depois:
-```html
-<div>{{c2::Extracellular}}<b> fluid volume</b> can be measured using {{c1::inulin}} or <b>mannitol</b></div>
-```
-
 ## rpe-evans — fonte 1474746821687
 
 **Text** — formatação (negrito/itálico/sublinhado) tirada de dentro da lacuna; texto igual
@@ -116,10 +103,6 @@ Depois:
 ```html
 <div><b>Plasma</b> contains {{c1::more}} <i>proteins</i> than <b>interstitial fluid</b> </div>
 ```
-
-## osm-290 — fonte 1474758510704
-
-Sem alteração nos campos de conteúdo.
 
 ## ultrafiltrado — fonte 1474746809538
 
@@ -343,44 +326,3 @@ Depois:
 ```html
 Lymph also returns any filtered protein to the circulation<br><br><div><img alt="This image shows the lymph capillaries in the tissue spaces, and a magnified image shows the interstitial fluid and the lymph vessels. The major parts are labeled." src="e6418f212ae9e4f73c75b14bffef168c.webp" width="803"></div><br><br>- Whatever the veins do not reabsorb, the lymphatics take back<br><img src="nebli-pat05-refacao-s04.png">
 ```
-
-## sh-1791729316389 — fonte 1462128205014
-
-**Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
-
-Antes:
-```html
-<img src="8fd327716f84d568f7181ae0c50d4a9a.jpg" width="463"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Glycogen_phosphorylase_kinase_control.png">C. Muessig</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>
-```
-Depois:
-```html
-- Insulin is the hormone of storage<br>- It also stimulates fat and protein synthesis
-```
-
-## sh-1792346400518 — fonte 1481418800702
-
-**Text** — nota NEBLI viva de outra aula, esta corrida não a altera
-
-Antes:
-```html
-<div>The {{c1::<b>anterior</b>}} <b>hypothalamus</b> senses <u>elevated</u> body temperatures and mediates responses to <i>dissipate</i> heat</div>
-```
-Depois:
-```html
-O <b>hipotálamo</b> {{c1::<b>anterior</b>}} detecta <u>aumento</u> da temperatura corporal e medeia respostas para <i>dissipar</i> calor
-```
-
-**Extra** — nota NEBLI viva de outra aula, esta corrida não a altera
-
-Antes:
-```html
-A/C = Anterior Cooling
-```
-Depois:
-```html
-Mnemônico (inglês): A/C = Anterior Cooling (o anterior resfria).<br><br><img src="kh-cap-3000.jpg">
-```
-
-## sh-1792240376670 — fonte 1493668150043
-
-Sem alteração nos campos de conteúdo.

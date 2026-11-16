@@ -114,7 +114,16 @@ Depois:
 
 ## sh-1794621314271 — fonte 1472426485090
 
-Sem alteração nos campos de conteúdo.
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+This does not affect ΔG
+```
+Depois:
+```html
+This does not affect ΔG<br><br>A catalyst opens a new path, as when H+ binds the oxygen of an ester and makes its carbon easier for water to attack.
+```
 
 ## sh-1794562115924 — fonte 1554076676784
 
@@ -126,7 +135,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>When multiple <b>hydrophobic molecules</b> are in water, the molecules group together spontaneously.</div><div>&nbsp;</div><div>As the protein folds, it takes on an organized structure and, thus, its entropy decreases.</div><div>&nbsp;</div><div>The <u>combined</u> molecules have <u>less surface area</u> touching water, so fewer water molecules are needed to interact with the hydrophobic surface.</div><div>&nbsp;</div><div>This means <i>more water molecules can roam freely,</i> which is an <i>increase</i> in entropy, while for the molecule itself, there is less entropy since it becomes an ordered structure.</div><div><img src="ec7bef46c0d97c480651e5a338d99aa4.jpg" style="width: 608px;"></div>
+<div>When multiple <b>hydrophobic molecules</b> are in water, the molecules group together spontaneously.</div><div>&nbsp;</div><div>As the protein folds, it takes on an organized structure and, thus, its entropy decreases.</div><div>&nbsp;</div><div>The <u>combined</u> molecules have <u>less surface area</u> touching water, so fewer water molecules are needed to interact with the hydrophobic surface.</div><div>&nbsp;</div><div>This means <i>more water molecules can roam freely,</i> which is an <i>increase</i> in entropy, while for the molecule itself, there is less entropy since it becomes an ordered structure.</div><div><img src="ec7bef46c0d97c480651e5a338d99aa4.jpg" style="width: 608px;"></div><br><br>It is the main force behind the compact fold of a protein: an effect of the water around it, not an attraction between nonpolar groups.
 ```
 
 ## sh-1794621313826 — fonte 1472426481431

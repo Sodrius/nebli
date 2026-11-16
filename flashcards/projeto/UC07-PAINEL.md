@@ -1,6 +1,6 @@
 # UC07 — painel de sessão (gerado; não editar à mão)
 
-Gerado em 04/11/2026 16:49 por `./kenhub-deck --painel`. **Ler no início de toda sessão da UC07.**
+Gerado em 15/11/2026 11:55 por `./kenhub-deck --painel`. **Ler no início de toda sessão da UC07.**
 
 ## Onde estamos
 

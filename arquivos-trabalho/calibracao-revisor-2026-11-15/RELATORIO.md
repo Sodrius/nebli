@@ -117,3 +117,50 @@ O que destrava é rótulo: ~60 cards julgados por Davi (aprovo / comentaria + mo
 `nebli/revisor_entrada.py` (lint, figura repetida, vizinhos) · `config/revisor-casos.json` (64 reprovados com frase e conserto, 55 elogiados) · `config/revisor-calibrado.md` (verso e imagem recalibrados; organizador + avulso convivem) · `config/revisor-unico.md` (duas lentes, card inteiro, gravidade).
 
 Fontes consultadas: Autorubric (arxiv.org/html/2603.00077), relato de checagem binária por critério (dev.to/ethanwritesai), guia de juiz LLM (futureagi.com), manual do Anki sobre leeches (docs.ankiweb.net/leeches.html), Anki Review-Finder (forums.ankiweb.net/t/71341).
+
+## Rodada v7 (15/11, tarde) — card inteiro original, com negrito e figura
+
+**O que mudou no dado.** `originais.py` recuperou o HTML instalado de 10.305 notas (recibos e planos de 179 corridas). `dados7.py` + `dados7b.py` montam o conjunto: 130 cards que Davi comentou, na versão que ele viu (texto igual ao capturado com o comentário), com as figuras reais; 127 bons pareados por origem (vistos 5+ vezes sem erro, sem comentário, sem comando, texto igual ao instalado) mais os elogiados. Três partes por nota: ensina 34/37, ajuste 40/43, final 56/47.
+
+**Erro meu no meio, corrigido.** A primeira rodada do ajuste usou figuras trocadas em parte dos cards (sobra de uma execução anterior do script, que não sobrescrevia). Os revisores apontaram figuras "sem relação com o card". Figuras recopiadas; o resultado de imagem daquela rodada foi descartado (`v7-dev-img-INVALIDO-figuras-trocadas.json`) e das rodadas A e B só as checagens de texto foram usadas.
+
+**Ajuste (40 defeitos, 43 bons).**
+- Checklist completo de 13 checagens, só texto: 13/22 defeitos de texto, 14/43 alarme falso.
+- Por checagem (defeito/bom, revisor A e B): acertam `neg_ausente` 4/0 e 5/0, `ind_lacuna_errada` 4/1 e 2/1, `ind_varias_respostas` 2/1 e 1/0; erram mais do que acertam `ind_resposta_visivel` 0/4 e 1/7, `neg_zoado` 2/2 e 2/4, `ver_fraco` 2/4 e 3/5, `esc_estranha` 0/2 e 1/2.
+- Sinal mecânico: frente sem nenhum `<b>`/`<u>` em 19/74 comentados e 0/80 bons (ensina + ajuste); frente em lista com travessões 5/74 e 1/80.
+- Especialista de imagem (figuras corretas, uma por chamada): 10/21 defeitos de imagem, 9/43 alarme falso; com confiança ≥ 60: 4/21 e 2/43.
+- Revisor de texto v2 (`v7-rubrica-texto2.md`, 9 checagens): 12/22 defeitos de texto, 3/43 alarme falso.
+- Regra congelada antes de abrir a parte final: reprova se texto v2 marcar alguma checagem OU imagem ≥ 60 → 22/40 (55%), 4/43 (9%).
+
+**Final (56 defeitos, 47 bons), regra congelada: 28/56 (50%) com 9/47 (19%) de alarme falso.** Meta 80/10 não atingida.
+- Só texto 20/56 e 8/47; só imagem ≥ 60: 16/56 e 2/47.
+- Por tema de Davi: indução 11/15, ensino 3/3, imagem 13/24, organizador 2/6, negrito 2/7, verso 2/7, escrita 0/4.
+- Por origem: Autoral 14/28 e 5/29; AnKing 5/17 e 3/16; Histology 7/8 (sem bons dessa origem para comparar).
+- Checagens de texto no final (defeito/bom): `sem_destaque` 9/2, `lista` 8/2, `oposicao` 1/2, `lacuna_grande` 1/2; `denso` e `varias_respostas` não dispararam.
+- Rótulos errados achados depois de medir (não retirei da conta acima): 2 elogios classificados como defeito ("imagem top aqui", "bom tamanho da imagem") e 4 pedidos de organizador que são do deck, não do card. Sem esses 6: 28/50 (56%).
+
+**Leitura.**
+1. Com o card inteiro e bons pareados por origem, o número caiu em relação ao v6 de texto (lá, checklist E simulador 56%/15%). O teste ficou mais justo e mais difícil.
+2. O que pega bem é mecânico: sem destaque, lista com travessões, figura repetida no deck. As checagens de julgamento ou disparam demais (v1) ou quase não disparam (v2).
+3. "Imagem" é metade dos comentários de Davi e o revisor não a prevê pela figura: ele marca esquema limpo pedindo foto, e deixa passar prancha carregada. "Card estranho" (0/4) e "verso deveria dizer X" (2/7) também não são previstos.
+4. A margem de cada número é de ±13 a 15 pontos (56 e 47 casos).
+
+## Negrito e imagem (15/11, F-20261115-CLAUDE-05)
+
+Pedido de Davi: “tenta calibrar negrito e imagem; é importante variedade e que dê importância para o que importa com negrito”.
+
+**Negrito** (`negrito7.py`, medidas no HTML instalado de `originais.json`).
+- AnKing instalados (4.298): 2,0 destaques visíveis por 10 palavras (p25 1,33; p75 2,67); 62% combinam negrito com sublinhado/itálico; 4% sem destaque; negrito em 18% das palavras (p90 38%); trecho até 3 palavras (p90).
+- Autorais instalados (5.030): 0,62 por 10 palavras; 76% com um destaque só; 2% combinam; 7% sem destaque.
+- “Negrito dentro da lacuna” não é sinal: 83 de 126 cards bons têm, e 33% dos AnKing.
+- No card isolado a régua de contagem não separa: fora da régua 18/34 dos marcados por negrito e 10/21 dos elogiados.
+- Os exemplares do MODELOS-AUTORAL estão transcritos sem destaque (68 de 82).
+- Limite do dado: correção de negrito não muda o texto, então parte dos “originais” dos cards marcados pode já ser a versão corrigida; só 12 pares antes→depois confirmados (`negrito-pares.json`).
+
+**Imagem.**
+- Por deck (36 decks com 5+ notas comentadas): fração de comentários sobre imagem × fração de notas com figura usada em 4+ notas, correlação +0,40; × figuras distintas por nota, +0,07.
+- Por card, repetição não prevê: comentário de imagem em 47% das notas comentadas com figura única, 46% com figura em 2–3 notas, 43% em 4–7, 47% em 8+; 14% nas sem figura.
+- Fonte da figura (taxa de comentário de imagem entre comentadas): prancha Moore 71% (10/14), AnKing 41% (38/92), Kenhub 25% (2/8).
+- Tamanho: largura mediana 982 px nas marcadas, 1126 px nas boas; acima de 1400 px: 12% × 26%.
+
+**Produto.** `nebli/revisor_entrada.py`: `destaque()`, lint de negrito refeito (conta só o visível), `painel()` gravando `revisor-painel.json` (negrito do deck contra a régua AnKing; variedade, repetição, fontes e figuras pequenas). Regra no MODELOS-AUTORAL C1, `config/revisor-calibrado.md` §1 e §4, MEMORY.

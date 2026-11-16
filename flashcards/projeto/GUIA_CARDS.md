@@ -2793,13 +2793,13 @@ Gerado por `python3 -m nebli.exemplares` (F-20261023-CLAUDE-02/03). **Ler inteir
 
 Cada anti-exemplar abaixo pertence a uma família de erro; a lista diz o que fazer e quantas vezes Davi apontou o erro. Os exemplares mostram o certo: modelo de função + consequência (azol, HDAC), contraste no mesmo índice com dica (inata/adaptativa, ecto/endotrix), organizador em pé com índices deliberados (tolerância periférica, falhas do sistema imune), verso com o porquê (CTLA-4, GLUT-2) e figura que ensina o que o card cobra.
 
-- **imagem** (118 casos): Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
-- **estranho** (59 casos): Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
-- **elogio** (42 casos): Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
-- **negrito** (40 casos): Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7).
-- **outro** (37 casos): Comentário pontual de Davi; ler o literal e aplicar a correção específica.
-- **porque** (36 casos): Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas.
-- **organizador** (31 casos): Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
+- **imagem** (131 casos): Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **estranho** (64 casos): Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+- **elogio** (55 casos): Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+- **outro** (51 casos): Comentário pontual de Davi; ler o literal e aplicar a correção específica.
+- **negrito** (49 casos): Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7).
+- **porque** (45 casos): Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas.
+- **organizador** (41 casos): Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
 - **cloze_local** (24 casos): Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso.
 - **cloze_longo** (21 casos): Cloze com palavras demais: difícil de lembrar e de conferir. No máximo 3 palavras no cloze; o resto fica visível ou vai para o verso.
 - **aula** (15 casos): Card da aula errada, fora do escopo ou clínica demais. Cada assunto mora numa aula; clínica lateral ≤ 7%; o deck é o que a aula ensina.
@@ -2844,7 +2844,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 ### Exemplar · note 1791575024195 (2026-uc08-fisiologia-09-motilidade-ii; X em 2026-10-17)
 - **Elogio de Davi:** gostei (X em 2026-10-17).
 - **Card:** A slow wave that reaches only the {{c1::contractile}} threshold, with no spike potentials, still causes a weak contraction
-- **Verso:** - Contractile threshold: small Ca²⁺ rise, weak contraction / - Electrical threshold: spikes bring more Ca²⁺, strong contraction / / [IMG nebli-uc08-fi09-p03f.png]
+- **Verso:** - Contractile threshold: small Ca²⁺ rise, weak contraction / - Electrical threshold: spikes bring more Ca²⁺, strong contraction / / [IMG nebli-1011-ondas-lentas.jpg]
 - **Análise:** Explica um limiar (contrátil × elétrico) cobrando a palavra que distingue os dois; verso põe os dois lados lado a lado com a figura. Modelo de card de fisiologia que ensina o processo e não só o nome.
 
 ### Exemplar · note 1790979869860 (2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea; X em 2026-10-17)
@@ -2852,12 +2852,6 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Card:** Ghrelin is secreted by gastric cells and acts to {{c1::increase}} appetite
 - **Verso:** - Rises before meals and falls after eating
 - **Análise:** Simples e útil: hormônio → efeito (aumenta o apetite) e verso com o quando (sobe antes das refeições). Prova que card básico bem escrito tem lugar.
-
-### Exemplar · note 1791762418274 (2026-uc19-deck-prova-1-farmacodinamica; X em 2026-10-17)
-- **Elogio de Davi:** gostei (X em 2026-10-17).
-- **Card:** Vmax of a drug is indicative of {{c1::efficacy::potency or efficacy}}
-- **Verso:** Directly related (efficacious drugs have high Vmax) / [IMG caa30be6e81384f2dbcbfc23e338d1c0.webp] / / [IMG c5f7510919d6ed56a5e37d7e87d1ded9.webp] /
-- **Análise:** Pergunta curta com dica 'potency or efficacy' que desfaz a ambiguidade e figura das curvas no verso. Modelo de conceito de gráfico: cobrar a leitura, mostrar o gráfico atrás.
 
 ### Exemplar · note 1791630904844 (2026-uc03-microbiologia-50-micoses-sistemicas; X em 2026-10-17)
 - **Elogio de Davi:** gostei (X em 2026-10-17).
@@ -2873,7 +2867,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792166971544 (2026-uc03-imunologia-51-disturbios-sistema-imune; X em 2026-10-17)
 - **Elogio de Davi:** gostei (X em 2026-10-17).
-- **Card:** The PD1 receptor is normally involved in the maintenance of {{c1::peripheral}} immunologic tolerance
+- **Card:** The {{c2::PD1}} receptor is normally involved in the maintenance of {{c1::peripheral}} immunologic tolerance
 - **Verso:** This "checkpoint" system is another line of defense against autoreactive immune cells that have escaped central tolerance / [IMG 836cf8aa3fa2d15146315deb6d782cfe.jpg]
 - **Análise:** AnKing: função (tolerância periférica) de uma molécula com o verso situando no sistema (checkpoint além da tolerância central). Modelo de 'para que serve' com contexto.
 
@@ -2951,7 +2945,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1791983679330 (2026-uc03-patologia-62-inflamacao-cronica; X em 2026-10-20)
 - **Elogio de Davi:** gostei (X em 2026-10-20).
-- **Card:** The characteristic triad of chronic inflammation is: / 1. {{c2::scarring}} / 2. {{c2::mononuclear infiltrate}} / 3. {{c2::tissue destruction}}
+- **Card:** The characteristic triad of chronic inflammation is: / / 1. {{c2::scarring}} / 2. {{c2::mononuclear infiltrate}} / 3. {{c2::tissue destruction}}
 - **Comentário de Davi (2026-10-22):** “gostei desse, mas poderia estar em inglês”
 - **Análise:** Tríade em tópicos com índices escolhidos (o núcleo c1, os outros c2). Modelo de organizador de tríade: em pé, nomes curtos.
 
@@ -2962,12 +2956,6 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Comentário de Davi (2026-10-22):** “imagem aqui, decoro o nome de algo, mas o card falta storytelling”
 - **Análise:** Recrutamento sequencial (Swi5 abre, SBF entra) cobrando o segundo ativador; verso explica a ordem e por quê. Davi pediu imagem e storytelling: usar com figura e ligado ao princípio que ilustra.
 
-### Exemplar · note 1791762416971 (2026-uc19-deck-prova-1-farmacodinamica; X em 2026-10-20)
-- **Elogio de Davi:** gostei (X em 2026-10-20).
-- **Card:** Benzodiazepines exert their effects via binding to an allosteric site on the {{c1::GABAA}} receptor /
-- **Verso:** [IMG 911639beb5d525b2c181e5a04444613d.webp] / / - BZDs need GABA present; they do not open the channel alone
-- **Análise:** Fármaco → sítio de ligação, com o porquê no verso (BZD precisa de GABA). Modelo de farmacologia por mecanismo, não por lista.
-
 ### Exemplar · note 1791631347092 (2026-uc03-biologia-molecular-52-expressao-eucariotos-ii; X em 2026-10-20)
 - **Elogio de Davi:** gostei (X em 2026-10-20).
 - **Card:** After replication, a {{c1::maintenance DNA methyltransferase}} copies methylation onto the new strand
@@ -2976,7 +2964,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Comentário de Davi (2026-10-26):** “não ficou clara a diferença disso pro reader writer”
 - **Análise:** Enzima com nome completo no cloze, verso com o que ela reconhece (CpG hemimetilado). Davi reescreveu o cloze: o nome específico é o que se decora.
 
-### Exemplar · note 1792350094380 (?; X em 2026-10-20)
+### Exemplar · note 1792350094380 (2026-uc07-anatomia-04-diencefalo-telencefalo-irrigacao; X em 2026-10-20)
 - **Elogio de Davi:** gostei (X em 2026-10-20).
 - **Card:** [estrutura com seta] Artéria basilar
 - **Verso:** [IMG kh-arteria-basilaris.jpg]
@@ -2984,7 +2972,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792166969765 (2026-uc03-imunologia-51-disturbios-sistema-imune; X em 2026-10-20)
 - **Elogio de Davi:** gostei (X em 2026-10-20).
-- **Card:** How the immune system fails: / 1. Too weak a response: {{c1::immunodeficiency::i…}} / 2. Adaptive response against self: {{c1::autoimmunity::a…}} / 3. Innate inflammation with no trigger: {{c1::autoinflammatory::a…}} disease
+- **Card:** How the immune system fails: / / 1. Too weak a response: {{c1::immunodeficiency}} / 2. Adaptive response against self: {{c1::autoimmunity}} / 3. Innate inflammation with no trigger: {{c1::autoinflammatory}} disease
 - **Verso:** - Each group is a different failure: defense, self-tolerance, or the brake on inflammation / - An exaggerated response to a harmless foreign antigen is hypersensitivity (lesson 64)
 - **Análise:** Organizador das falhas do sistema imune com dica da 1ª letra e verso que distingue cada falha e aponta a aula vizinha. Modelo de mapa da aula em 3 linhas.
 
@@ -2993,12 +2981,6 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Card:** [estrutura com seta] Espaço epidural
 - **Verso:** [IMG kh-epidural-space.jpg]
 - **Análise:** Estrutura do Kenhub em português com figura e seta. Modelo de card de estrutura.
-
-### Exemplar · note 1791762418025 (2026-uc19-deck-prova-1-farmacodinamica; X em 2026-10-20)
-- **Elogio de Davi:** gostei (X em 2026-10-20).
-- **Card:** Affinity is the ability to bind the target, whereas {{c1::intrinsic activity}} (also called efficacy) is the ability to activate it once bound
-- **Verso:** - Antagonists have affinity but zero intrinsic activity
-- **Análise:** Contraste afinidade × atividade intrínseca com o termo no cloze e verso que aplica (antagonista: afinidade sem atividade). Alto custo-efetividade: define dois conceitos e uma classe de fármacos.
 
 ### Exemplar · note 1790974689880 (2026-uc08-anatomia-02-intestino-grosso-canal-anal; X em 2026-10-22)
 - **Elogio de Davi:** gostei (X em 2026-10-22).
@@ -3034,13 +3016,13 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792588686964 (2026-uc07-anatomia-01-construcao-morfofuncional; X em 2026-10-22)
 - **Elogio de Davi:** gostei (X em 2026-10-22).
-- **Card:** Nervo espinal, união das raízes: / Raiz {{c2::anterior}}: axônios {{c1::eferentes}} / Raiz {{c2::posterior}}: axônios {{c1::aferentes}}
-- **Verso:** The dorsal root carries sensory input and bears the sensory ganglion. The ventral root carries motor output; their union forms a mixed spinal nerve. / / [IMG nebli-u7an01-raizes.png]
+- **Card:** Raízes do nervo espinal / / {{c2::Anterior}}: axônios {{c1::eferentes}} (efetor) / / {{c2::Posterior}}: axônios {{c1::aferentes}} (sensitivo)
+- **Verso:** The dorsal root carries sensory input and contains the sensory ganglion. The ventral root carries motor output; together they form a mixed spinal nerve. / / [IMG nebli-0811-raizes-kenhub.jpg]
 - **Comentário de Davi (2026-10-22):** “card entrega a resposta em si mesmo completando a ideia ESSE comentário é mt ruim”
 - **Comentário de Davi (2026-10-30):** “imagem ruim”
 - **Análise:** Organizador das raízes do nervo espinal com o mesmo índice nos dois lados (anterior/eferente) depois da edição de Davi. Modelo: o par que se completa fica no mesmo índice.
 
-### Exemplar · note 1792572870692 (2026-uc07-cerebelo-cortex-cerebelar; X em 2026-10-23)
+### Exemplar · note 1792572870692 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-10-23)
 - **Elogio de Davi:** gostei (X em 2026-10-23).
 - **Card:** [estrutura com seta] Tenda do cerebelo
 - **Verso:** [IMG kh-tentorium-cerebelli.jpg]
@@ -3054,7 +3036,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1791631347467 (2026-uc03-biologia-molecular-52-expressao-eucariotos-ii; X em 2026-10-23)
 - **Elogio de Davi:** gostei (X em 2026-10-23).
-- **Card:** HDAC inhibitors prevent histones from being {{c1::deacetylated}} resulting in genes such as tumor suppressors being {{c2::transcribed}}
+- **Card:** HDAC inhibitors prevent histones from being {{c2::deacetylated}}, maintaining genes such as tumor suppressors being {{c2::transcribed}}
 - **Verso:** [IMG a4794dc612338ff62357e1a81d0dea71.jpg] / / - Approved for some lymphomas and multiple myeloma
 - **Comentário de Davi (2026-10-23):** “isso é um bom exemplo de card que poderia ser simples, mas ensina e ajuda a decorar com extrema eficácia: poderia ser só um card perguntando o que faz HDAC, mas já há informação sobre inibidores dessa enzima e o resultado do que acontece ao inibi-lo + um comentário que aprofunda ainda mais ótimo card”
 - **Análise:** Modelo de custo-efetividade citado por Davi: em vez de só 'o que faz HDAC', cobra o efeito de inibi-la e a consequência (supressores voltam a ser transcritos), com verso que aprofunda (uso em linfoma/mieloma). Usar: função + o que acontece se bloqueada + consequência, num card só.
@@ -3076,12 +3058,12 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 ### Exemplar · note 1792786398983 (2026-uc03-biologia-molecular-54-rnas-nao-codificadores; X em 2026-10-23)
 - **Elogio de Davi:** gostei (X em 2026-10-23).
 - **Card:** When using CRISPR/Cas9 to knock-in DNA, a(n) {{c1::repair template}} must be added to guide insertion of a construct
-- **Verso:** Ideally, you use a Cas9 variant that introduces a single stranded break that would allow Homology Directed Repair to utilize the provided repair template to incorporate the new sequence into the target cells genome / / [IMG fd83418325844d4377263dff87454648.jpg]
+- **Verso:** For homology-directed insertion, donor DNA carries the desired sequence between homologous flanks. Repair can copy it at the cut site; supplying a template does not guarantee precise insertion, and a nickase is not generally required. / / [IMG nebli-0511-cas9-reparo.png]
 - **Análise:** Template de reparo é requisito funcional para inserção dirigida; recupera o componente a partir do objetivo experimental. A recomendação do Extra sobre nickase depende do sistema e não fica validada pelo X.
 
 ### Exemplar · note 1792677737476 (2026-uc03-microbiologia-57-principios-gerais-virus; X em 2026-10-23)
 - **Elogio de Davi:** gostei (X em 2026-10-23).
-- **Card:** A viral genome in separate nucleic-acid molecules is {{c1::segmented}}; one with two complementary strands is {{c2::double-stranded}}.
+- **Card:** Viral genome organization / / Separate nucleic-acid molecules: {{c2::segmented}} / Two complementary strands per molecule: {{c2::double-stranded}}
 - **Verso:** Segmentation and strand number are independent. Genome topology, circular versus linear, is a third property.
 - **Comentário de Davi (2026-10-24):** “gostei fiz só um ajuste para melhorar, para não me confudir”
 - **Comentário de Davi (2026-10-27):** “INDUÇÃO RUIM, ACERTO POR CONTEXTO”
@@ -3105,16 +3087,10 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Verso:** [IMG 33aa7e15a29b4f57f931bf0ff0f2e5a3.webp] / / - Its large particle has outer and inner membranes and a core with the DNA and many enzymes
 - **Análise:** Associa família à morfologia distintiva com figura. Não transformar a palavra “only” em regra geral sem o recorte de virologia médica; formato e exatidão são eixos separados.
 
-### Exemplar · note 1791826286643 (2026-uc19-deck-prova-1-farmacodinamica; X em 2026-10-24)
-- **Elogio de Davi:** gostei (X em 2026-10-24).
-- **Card:** [IMG fa01-g-potencia.png] / Which drug is most potent? {{c1::A}}
-- **Verso:** - A has the lowest EC50, read at half of its own maximal response. / - Potency is read on the dose axis; the plateau height is another property, efficacy.
-- **Análise:** Pede interpretar gráfico e explica EC50 no verso, sem escrever a resposta na pergunta. Avaliação visual exige abrir a figura; texto sozinho não comprova a curva nem a resolução.
-
 ### Exemplar · note 1791625426108 (2026-uc03-imunologia-22-mecanismos-efetores; X em 2026-10-24)
 - **Elogio de Davi:** gostei (X em 2026-10-24).
 - **Card:** {{c1::Lepromatous}} leprosy is associated with a strong {{c2::Th2}}-cell response, allowing for {{c2::humoral}} immunity
-- **Verso:** - Also referred to as multibacillary leprosy / - Lack of Th1 / - Response results in lack of cell-mediated immunity and therefore lack of containment of the infection / / / [IMG nebli-0411-im22-63.png]
+- **Verso:** In the classic lepromatous pattern, poor effective Th1–macrophage control permits a high bacillary burden despite abundant antibodies. The micrograph shows bacilli within macrophages, illustrating failure of cellular containment. / / [IMG nebli-0811-im45-16.png]
 - **Análise:** Relaciona perfil imune à falha de controle celular, em vez de só nomear Th2. O contraste deve manter o foco de ciclo básico e evitar simplificação absoluta das respostas humanas.
 
 ### Exemplar · note 1790981515127 (2026-uc08-anatomia-07-vascularizacao-visceras; X em 2026-10-24)
@@ -3205,15 +3181,15 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792659591802 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas; X em 2026-10-25)
 - **Elogio de Davi:** gostei (X em 2026-10-25).
-- **Card:** Primary loop of the midgut: / Cephalic limb forms {{c2::jejunum}} and {{c2::ileum}} / Caudal limb forms {{c1::cecum}} and {{c2::ascending colon}}
-- **Verso:** The superior mesenteric artery runs along the axis of the loop. / [IMG langman-15-30.png]
+- **Card:** Primary loop of the midgut: / {{c3::Cephalic}} limb forms {{c2::jejunum}} and {{c2::ileum}} / {{c3::Caudal}} limb forms {{c1::cecum}} and {{c2::ascending colon}}
+- **Verso:** The cranial limb forms distal duodenum, jejunum and proximal ileum. The caudal limb forms distal ileum, cecum, appendix, ascending colon and proximal two-thirds of transverse colon. They rotate around the superior mesenteric artery, which stays at the axis of the loop. / / [IMG 26576a7f229ba7b0ac81de714c6c9182.png]
 - **Comentário de Davi (2026-10-24):** “IMAGEM”
 - **Comentário de Davi (2026-10-26):** “aumenta as imagens e dá um espaço entre comentário e imagem”
 - **Análise:** Organiza os destinos das alças do intestino médio por ramo e acrescenta o eixo da artéria mesentérica superior. A figura solicitada está no verso; conferir os índices dos irmãos ao imitar.
 
 ### Exemplar · note 1792166970767 (2026-uc03-imunologia-51-disturbios-sistema-imune; X em 2026-10-26)
 - **Elogio de Davi:** gostei (X em 2026-10-26).
-- **Card:** Peripheral tolerance of mature T cells: / 1. {{c1::Anergy::A…}} (antigen without costimulation) / 2. Suppression by {{c1::regulatory T::r…}} cells / 3. {{c1::Deletion::D…}} by apoptosis
+- **Card:** Peripheral tolerance of mature T cells: / / 1. {{c1::Anergy}} (antigen without costimulation) / 2. Suppression by {{c1::regulatory T}} cells / 3. {{c1::Deletion}} by apoptosis
 - **Verso:** - Each mechanism has a single-gene disease when it fails: FOXP3 (IPEX) for Treg, FAS (ALPS) for deletion
 - **Análise:** Organizador em pé, três mecanismos com dica da 1ª letra no mesmo índice e verso que liga cada mecanismo à doença monogênica. Modelo de organizador: conjunto + critério + consequência.
 
@@ -3249,33 +3225,17 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792713409954 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares; X em 2026-10-27)
 - **Elogio de Davi:** gostei (X em 2026-10-27).
-- **Card:** Principais regiões de anastomoses portossistêmicas: / {{c1::Gastroesofágica::G…}} / {{c1::Anorretal::A…}} / {{c1::Paraumbilical::P…}} / {{c1::Retroperitoneal::R…}}
+- **Card:** Principais regiões de anastomoses portossistêmicas: / / {{c1::Gastroesofágica}} / {{c1::Anorretal}} / {{c1::Paraumbilical}} / {{c1::Retroperitoneal}}
 - **Verso:** Gastroesophageal → esophageal varices / Anorectal → rectal varices / Paraumbilical → caput medusae / Retroperitoneal → posterior collaterals / [IMG an11-anastomoses-moore-recorte-20261027.png]
 - **Comentário de Davi (2026-10-27):** “ficou ruim a formatação tem que ter um agente que roda ao fim de cada pipeline para deixar como vou deixar agora”
 - **Análise:** Davi editou a frente em quatro linhas com uma pista inicial por região. O verso foi alinhado aos quatro itens em inglês e a figura real recortada; o elogio ao formato não dispensa conferir legibilidade móvel.
 
-### Exemplar · note 1792624465974 (2026-uc19-deck-prova-2-farmacocinetica; X em 2026-10-27)
-- **Elogio de Davi:** gostei (X em 2026-10-27).
-- **Card:** Clearance of a high-extraction drug by the liver is limited mainly by {{c1::hepatic blood flow}}
-- **Verso:** The liver removes almost all the drug that reaches it, so delivery is the bottleneck (lidocaine, morphine, propranolol). / For low-extraction drugs (warfarin, diazepam), the limits are enzyme activity and the free fraction instead.
-- **Comentário de Davi (2026-10-23):** “um card tem que fazer sentido sozinho isso do E não faz sentido sozinho”
-- **Comentário de Davi (2026-10-24):** “escrita estranha, é possível deixar mais claro”
-- **Comentário de Davi (2026-10-27):** “comentário grande”
-- **Análise:** Contrasta depuração hepática de alta extração, dependente do fluxo, com baixa extração, dependente da fração livre e capacidade intrínseca. A frente mantém contexto suficiente e o verso agora é curto.
-
-### Exemplar · note 1791826286795 (2026-uc19-deck-prova-1-farmacodinamica; X em 2026-10-27)
-- **Elogio de Davi:** gostei (X em 2026-10-27).
-- **Card:** Which drugs have the same maximal efficacy? {{c1::A and B}} / / [IMG fa01-g-potencia.png]
-- **Verso:** - A and B reach the same plateau. C reaches a lower maximum. / - Compare plateau height for efficacy and EC50 for potency.
-- **Comentário de Davi (2026-10-27):** “melhorei”
-- **Comentário de Davi (2026-11-03):** “VISTO, 01, 11, 26”
-- **Análise:** Davi escreveu melhorei e marcou X ao focar eficácia máxima no platô das curvas A e B. EC50 é potência e fica no verso.
-
 ### Exemplar · note 1792787420154 (2026-uc03-microbiologia-59-patogenese-viral; X em 2026-10-27)
 - **Elogio de Davi:** gostei (X em 2026-10-27).
-- **Card:** Viral infection patterns: / {{c1::Acute::A…}}: virus cleared / {{c1::Latent::L…}}: silent, reactivates / {{c1::Persistent::P…}}: steady replication / {{c1::Progressive::P…}}: rising until death
-- **Verso:** [IMG mb59-padroes.png]
+- **Card:** Viral infection patterns: / {{c1::Acute::A…}}: virus cleared / / {{c1::Latent::L…}}: silent, reactivates / {{c1::Persistent::P…}}: steady replication / {{c1::Progressive::P…}}: rising until death
+- **Verso:** / / [IMG nebli-0811-mb59-28.png]
 - **Comentário de Davi (2026-10-26):** “arrumei a formatação do card, deixa como exemplar pra outros muito melhor desse jeito do que como estava”
+- **Comentário de Davi (2026-11-08):** “imagem boa, mas tinha que ser maior”
 - **Análise:** Davi editou a formatação e elogiou o conjunto agudo, latente, persistente e progressivo. Modelo de organizador curto cujas categorias distinguem destinos da infecção.
 
 ### Exemplar · note 1792081475762 (2026-uc03-patologia-47-inflamacao-granulomatosa; X em 2026-10-27)
@@ -3285,10 +3245,11 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792659604802 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas; X em 2026-10-28)
 - **Elogio de Davi:** gostei (X em 2026-10-28).
-- **Card:** Hepatic sinusoids are {{c1::discontinuous}} capillaries, allowing plasma macromolecules to reach hepatocytes.
-- **Verso:** Increasing permeability: / 1. Continuous: uninterrupted endothelium. / 2. Fenestrated: endothelial pores. / 3. Sinusoidal: large gaps and discontinuous basement membrane. / Hepatic sinusoids are sinusoidal/discontinuous capillaries; their fenestrations face the space of Disse.
+- **Card:** Hepatic sinusoids are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.
+- **Verso:** - Continuous: endothelial cells form an uninterrupted lining; the basement membrane is continuous. / - Fenestrated: the endothelium has pores, but the basement membrane remains continuous. / - Sinusoidal: the lining is highly permeable and the basement membrane is discontinuous or absent. / In liver sinusoids, endothelial fenestrations and lack of a conventional basement membrane permit exchange with the space of Disse.
 - **Comentário de Davi (2026-10-26):** “colocar a ordem fenestrado, contínuo e sinusoide no verso”
 - **Comentário de Davi (2026-10-27):** “comentário tem que estar em tópicos aqui”
+- **Comentário de Davi (2026-11-10):** “coloca, no comentário, em termos de endotélio e membrana basal com furos”
 - **Análise:** Sinusoide hepático ligado à permeabilidade do capilar: o cloze recupera 'descontínuo' e o verso ordena contínuo, fenestrado e sinusoidal por permeabilidade crescente, como Davi pediu em 26/10. O comentário de 27/10 pede o verso em tópicos; o X confirma a ordem, não dispensa o formato em tópicos.
 
 ### Exemplar · note 1791625436032 (2026-uc03-imunologia-45-ativacao-linfocitos-t; X em 2026-10-28)
@@ -3313,7 +3274,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792787433932 (2026-uc03-microbiologia-59-patogenese-viral; X em 2026-10-30)
 - **Elogio de Davi:** gostei (X em 2026-10-30).
-- **Card:** Viral virulence factors help a virus: / - {{c1::replicate::r...}}- {{c1::colonize::c…}} / - {{c1::evade::e…}} immunity / - act as a toxin, like {{c1::NSP4::N…}}
+- **Card:** What viral virulence factors permit / / More infectious progeny: {{c1::replication}} / / Access to a host niche: {{c1::colonization}} / Reduced host defenses: immune {{c1::evasion}} / Direct secretory signal: {{c1::NSP4}}
 - **Verso:** Spread includes adhesion, entry and exit from cells and from the body.
 - **Análise:** O X marca preferência por agrupar funções de virulência com exemplos. Conservar a distinção entre replicar, espalhar e evadir; revisar a precisão de cada exemplo separadamente.
 
@@ -3327,7 +3288,9 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Elogio de Davi:** gostei (X em 2026-10-31).
 - **Card:** [estrutura com seta] Colo da vesícula biliar
 - **Verso:** [IMG khref-324c587268d58d618f6e-back.jpg]
-- **Análise:** X no card de identificação do colo da vesícula com seta e figura. O elogio se refere à identificação visual desta estrutura; conferir posição da seta antes de usar como modelo de outros alvos.
+- **Comentário de Davi (2026-11-10):** “esse deck de anato tem que virar referência para os próximos decks de anatomia”
+- **Comentário de Davi (2026-11-12):** “VISTO, 10, 11, 26”
+- **Análise:** Davi: esse deck de anato tem que virar referência para os próximos decks de anatomia. Referência de composição por IO de estrutura, relações teóricas e organizadores; conferir nomes e setas em cada nova fonte. Elogio do deck não aprova erros locais já apontados.
 
 ### Exemplar · note 1792659588552 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas; X em 2026-10-31)
 - **Elogio de Davi:** gostei (X em 2026-10-31).
@@ -3344,24 +3307,27 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792713407379 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares; X em 2026-11-01)
 - **Elogio de Davi:** gostei (X em 2026-11-01).
-- **Card:** O triângulo cisto-hepático é delimitado pelo {{c1::ducto cístico}}, pelo {{c1::ducto hepático comum}} e pela face inferior do fígado.
-- **Verso:** The hepatocystic triangle usually contains the cystic artery, which is identified before cholecystectomy. / [IMG paste-1416338480300033.jpg]
+- **Card:** O trígono cisto-hepático é delimitado pelo {{c1::ducto cístico}}, pelo {{c1::ducto hepático comum}} e pela face inferior do fígado.
+- **Verso:** The hepatocystic triangle is bounded by the cystic duct, common hepatic duct and inferior surface of the liver. The classic original triangle described by Calot uses the cystic artery as its superior border. Modern sources often call the hepatocystic triangle Calot’s triangle; this naming difference explains apparently conflicting descriptions. / / [IMG paste-1416338480300033.jpg]
 - **Comentário de Davi (2026-10-30):** “imagem ruim”
 - **Comentário de Davi (2026-10-31):** “imagem”
+- **Comentário de Davi (2026-11-10):** “ISSO TÁ CORRETO? conferir com várias fontes”
 - **Análise:** Limites de um espaço anatômico no mesmo índice, com a estrutura que ele contém e a relevância cirúrgica no verso. O X veio depois de dois pedidos de imagem: a aprovação depende de figura que mostre o triângulo.
 
 ### Exemplar · note 1793301692166 (2026-uc03-patologia-61-patologia-infeccao-viral; X em 2026-11-01)
 - **Elogio de Davi:** gostei (X em 2026-11-01).
-- **Card:** Multinucleated cells can form by two mechanisms: / - Viral fusion of infected cells creates a {{c1::syncytium}}. / - Macrophage fusion in a granuloma creates a {{c1::giant cell}}.
-- **Verso:** A syncytium can form in epithelium after viral fusion proteins join adjacent cells. A granuloma contains activated macrophages and a lymphocyte rim; necrosis is possible but not required. / / [IMG pt61-sincicio.png]
-- **Análise:** Contraste por mecanismo de formação: fusão viral dá sincício e fusão de macrófagos no granuloma dá célula gigante, cada linha com o critério visível. Modelo de organizador que separa dois achados parecidos pelo processo que os gera.
+- **Card:** Multinucleated cells can form by two mechanisms: / / - Viral fusion: {{c1::syncytium}}. / - Macrophage in a granuloma: {{c1::giant cell}}.
+- **Verso:** Viral fusion joins neighboring susceptible cells; macrophage fusion can form multinucleated giant cells in granulomas. The paired tissue images contrast these contexts without making multinucleation itself specific for a virus. / / [IMG pt61-sincicio.png][IMG nebli-0811-granuloma-gigante.png]
+- **Comentário de Davi (2026-11-08):** “MELHOREI, APRENDE”
+- **Análise:** Davi escreveu MELHOREI, APRENDE. Fusão viral versus macrófago granulomatoso induz dois nomes pela origem, em duas linhas curtas. O comando pede comentário e imagem; preservar a frente aprovada.
 
 ### Exemplar · note 1792695018715 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais; X em 2026-11-01)
 - **Elogio de Davi:** gostei (X em 2026-11-01).
-- **Card:** Steps of the viral cycle, in order: / - {{c1::adsorption}} / - {{c1::penetration}} / - {{c2::uncoating}} / - synthesis of proteins and genome / - {{c3::assembly}} and maturation / - {{c3::release}}
-- **Verso:** Attachment/entry → uncoating → synthesis → assembly/maturation → release. Antivirals target selected steps; the mechanisms vary by virus. / [IMG mb58-slide08-20261027.png]
+- **Card:** Viral cycle: / / - {{c1::adsorption}} / - {{c1::penetration}} / - {{c2::uncoating}} / - synthesis of proteins and genome / - {{c3::assembly}} and maturation / - {{c3::release}}
+- **Verso:** Attachment selects a receptor-bearing cell; entry and uncoating expose the genome. Synthesis supplies genomes and proteins, then assembly/maturation creates particles and release spreads them. / / [IMG nebli-0811-ciclo-viral.png]
 - **Comentário de Davi (2026-10-26):** “imagem pequena”
-- **Análise:** Organiza o ciclo viral na ordem temporal em linhas curtas e distribui as lacunas pelos passos. O X aprovou a frente; depois da crítica à imagem, o gráfico de influenza e um esquema próprio provisório foram substituídos pelo slide 8 original da aula.
+- **Comentário de Davi (2026-11-08):** “melhorei agora ajusta imagem e comentário”
+- **Análise:** X09/11 aprova sequência do ciclo viral, preservando etapas visíveis e índices escolhidos por Davi. Uma ordem biológica comum dá função à lista; não converter toda lista em índice único nem impor um cloze por linha.
 
 ### Exemplar · note 1790981526752 (2026-uc08-anatomia-07-vascularizacao-visceras; X em 2026-11-01)
 - **Elogio de Davi:** gostei (X em 2026-11-01).
@@ -3421,7 +3387,9 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Verso:** - This is also how influenza viruses are named / - Antigenic shifts: exchange of RNA segments between humans and animals → radically new HA or NA types → pandemics- Antigenic drifts: spontaneous mutations → slightly altered HA or NA types → epidemics / [IMG 350b8ed063c11cbc75773490116651b2.jpg] /
 - **Comentário de Davi (2026-11-03):** “ESSE FICOU TOP!!!!!!!!!!”
 - **Comentário de Davi (2026-11-04):** “VISTO, 03, 11, 26 (Codex)”
-- **Análise:** AnKing que liga dois antígenos de superfície à variação antigênica, com drift e shift no verso. Davi escreveu ESSE FICOU TOP: a frente curta com o conjunto num índice e o verso que distingue os dois mecanismos é o atributo aprovado.
+- **Comentário de Davi (2026-11-08):** “ÓTIMO CARD!!!!!!!!!!! ele ainda retoma mais coisa no comentário, com imagem top”
+- **Comentário de Davi (2026-11-09):** “VISTO, 08, 11, 26”
+- **Análise:** O elogio aprova retorno a HA/NA, drift/shift no comentário e figura correspondente. Usar o mesmo critério molecular na comparação, sem transformar simplificações históricas de pandemia numa lei.
 
 ### Exemplar · note 1792166977490 (2026-uc03-imunologia-51-disturbios-sistema-imune; X em 2026-11-02)
 - **Elogio de Davi:** gostei (X em 2026-11-02).
@@ -3470,11 +3438,15 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792787231967 (2026-uc03-biologia-molecular-54-rnas-nao-codificadores; X em 2026-11-03)
 - **Elogio de Davi:** gostei (X em 2026-11-03).
-- **Card:** Regulatory RNAs act by: / Folding into a ligand-sensitive shape: {{c1::riboswitch}} / Base-pairing with a target RNA: {{c1::siRNA}} / Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}
+- **Card:** Regulatory RNAs act by: / / Folding into a ligand-sensitive shape: {{c1::riboswitch}} / Base-pairing with a target RNA: {{c1::siRNA}} / Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}
 - **Verso:** A riboswitch changes shape when a molecule binds. siRNA guides Argonaute to complementary RNA. Xist coats the X chromosome that produces it and recruits proteins that establish repressive chromatin.
 - **Comentário de Davi (2026-10-31):** “O QUE SCAFFOLDING SIGNFICA DE FORMA PRÁTICA? existem palavras melhores”
 - **Comentário de Davi (2026-11-03):** “quero que apareça um like ao lado da bandeira nos cards que eu der gostei”
-- **Análise:** O X aprova organizar três modos de ação do RNA com um exemplo por linha. O comentário posterior reprova a palavra abstrata “scaffolding”: conservar a estrutura do organizador, mas escrever a ação observável — Xist recruta proteínas repressoras na cromatina.
+- **Comentário de Davi (2026-11-08):** “COMEÇA A POR ESSE ESPAÇO NOS ORGANIZADORES”
+- **Comentário de Davi (2026-11-09):** “VISTO, 08, 11, 26”
+- **Comentário de Davi (2026-11-10):** “EXEMPLO DE BOM ORGANIZDADOR”
+- **Comentário de Davi (2026-11-12):** “VISTO, 10, 11, 26”
+- **Análise:** Davi EXEMPLO DE BOM ORGANIZDADOR: três ações concretas de RNAs induzem nomes pelo mecanismo, não pelas iniciais. Um índice e título separado, negrito restrito ao contexto. Preservar o estado aprovado; não impor que todo RNA se encaixe só numa ação.
 
 ### Exemplar · note 1792695056243 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais; X em 2026-11-03)
 - **Elogio de Davi:** gostei (X em 2026-11-03).
@@ -3487,8 +3459,11 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792175888632 (2026-uc03-microbiologia-48-micoses-subcutaneas; X em 2026-11-03)
 - **Elogio de Davi:** gostei (X em 2026-11-03).
-- **Card:** Selected subcutaneous mycoses / Nodular lymphatic spread: {{c1::sporotrichosis::s…}} / Muriform bodies: {{c1::chromoblastomycosis::c…}} / Fungal grains: {{c1::eumycetoma::e…}} / Thick-walled yeasts in chains: {{c1::lobomycosis::l…}} / Pigmented tissue hyphae: {{c1::phaeohyphomycosis::p…}}
-- **Verso:** Selected examples, not an exhaustive classification. Tissue forms distinguish these infections; many follow traumatic inoculation. Sporotrichosis can also follow cat scratches or bites. Agents include Sporothrix, Fonsecaea, Madurella, the agent of Jorge Lobo disease and other dematiaceous molds, respectively. / / GroupSite or contextExamplesSuperficialOuter stratum corneum or hair surfacePityriasis versicolorCutaneousKeratinized skin, hair or nailsDermatophytosesSubcutaneousDermis/subcutis after inoculationSporotrichosis; chromoblastomycosis; eumycetoma; lobomycosisPrimary systemicDeep infection, often after inhalationHistoplasmosis; paracoccidioidomycosisOpportunisticImpaired host defenses favor invasionCandidiasis; aspergillosis; cryptococcosis / Depth and opportunism are different axes. Candida can cause mucocutaneous or invasive disease; cryptococcosis can also affect immunocompetent hosts. / / [IMG nebli-0511-subcut-comparacao.png]
+- **Card:** Selected subcutaneous mycoses / / Nodular lymphatic spread: {{c1::sporotrichosis}} / Muriform bodies: {{c1::chromoblastomycosis}} / Fungal grains: {{c1::eumycetoma}} / Thick-walled yeasts in chains: {{c1::lobomycosis}} / Pigmented tissue hyphae: {{c1::phaeohyphomycosis}}
+- **Verso:** Tissue morphology separates these infections. Many follow inoculation; Sporothrix may also enter through cat-associated injury. The overview table below classifies depth, not the diagnostic tissue forms. / / SuperficialOuter keratin or hair. Versicolor, piedra, tinea nigra.CutaneousKeratinized skin, hair and nails. Dermatophytes.SubcutaneousInoculated dermis/subcutis. Sporothrix, chromoblastomycosis, eumycetoma, lobomycosis.Primary systemicUsually inhaled. Histoplasma, Paracoccidioides, Coccidioides.OpportunisticHost-defense context. Candida, Aspergillus, Cryptococcus. / / / [IMG nebli-1011-subcut-painel-1.png] / [IMG nebli-1011-subcut-painel-2.png] / [IMG nebli-1011-subcut-painel-3.png] / [IMG nebli-1011-subcut-painel-4.png] / [IMG nebli-1011-subcut-painel-5.png]
+- **Comentário de Davi (2026-11-08):** “negrito imagem zuada, repete a tabela porém, card num bom caminho”
+- **Comentário de Davi (2026-11-08):** “tirar inicial”
+- **Comentário de Davi (2026-11-10):** “negrito”
 - **Análise:** Organizador de conjunto com dica da primeira letra e o agente entre parênteses em cada linha; o verso distingue o achado tecidual e a via comum de entrada. Modelo de lista da aula declarada como principais.
 
 ### Exemplar · note 1791630172795 (?; X em 2026-11-03)
@@ -3531,11 +3506,12 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1793784424989 (2026-uc03-imunologia-64-hipersensibilidade; X em 2026-11-04)
 - **Elogio de Davi:** gostei (X em 2026-11-04).
-- **Card:** Th2 cytokines in allergic airways and what each drives: / - IL-4: class switch to {{c1::IgE}} / - IL-5: recruits {{c1::eosinophils}} / - IL-13: {{c1::mucus}} production
-- **Verso:** Together these cytokines arm mast cells, bring eosinophils and fill the bronchi with mucus. / Leukotrienes add smooth muscle contraction.
+- **Card:** Th2 cytokines in allergic airways drives: / - IL-4: {{c1:: IgE}} / - IL-5: {{c1::eosinophils}} / - IL-13: {{c1::mucus}}
+- **Verso:** - IL-4: promotes B-cell class switching to IgE, which arms mast cells. / - IL-5: promotes eosinophil development, survival and activation. / - IL-13: increases airway mucus and contributes to airway hyperreactivity. / These effects cooperate; leukotriene-mediated bronchoconstriction is a separate downstream mechanism.
+- **Comentário de Davi (2026-11-10):** “deixa o comentário especificando em tópicos”
 - **Análise:** Organizador vertical que associa cada citocina Th2 ao seu efeito distintivo, e o Extra conecta os efeitos à resposta alérgica. Modelo de conjunto funcional, não de enumeração avulsa. As dicas de inicial deste exemplar histórico não revogam as restrições atuais da v15.
 
-### Exemplar · note 1792696993158 (2026-uc07; X em 2026-11-05)
+### Exemplar · note 1792696993158 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-05)
 - **Elogio de Davi:** gostei (X em 2026-11-05).
 - **Card:** O tronco encefálico tem seu limite inferior no plano do {{c1::forame magno}} e continua superiormente com o {{c2::diencéfalo}}.
 - **Verso:** The brainstem comprises medulla, pons and midbrain. It continues caudally as the spinal cord at the foramen magnum and rostrally toward the diencephalon. / / [IMG kh-cap-3490.jpg]
@@ -3546,7 +3522,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792487516279 (2026-uc03-imunologia-17-reconhecimento-adaptativo; X em 2026-11-05)
 - **Elogio de Davi:** gostei (X em 2026-11-05).
-- **Card:** B-cell maturation / Bone marrow / {{c1::Pro-B::P…}}: no complete μ chain or surface Ig / {{c1::Pre-B::P…}}: cytoplasmic μ and pre-BCR, no conventional light chain / {{c1::Immature B::I…}}: surface IgM, no IgD / Peripheral cells / {{c2::Mature naive B::M…}}: surface {{c3::IgM and IgD::I…}} / {{c2::Plasma cells::P…}}: antibody-secreting effectors / {{c2::Memory B cells::M…}}: persistent antigen-experienced B cells
+- **Card:** B-cell maturation / / Bone marrow / {{c1::Pro-B}}: no complete μ chain or surface Ig / {{c1::Pre-B}}: cytoplasmic μ and pre-BCR, no conventional light chain / {{c1::Immature B}}: surface IgM, no IgD / Peripheral cells / {{c2::Mature naive B}}: surface {{c3::IgM and IgD}} / {{c2::Plasma cells}}: antibody-secreting effectors / {{c2::Memory B cells}}: persistent antigen-experienced B cells
 - **Verso:** A productive μ chain forms the pre-BCR with a surrogate light chain; conventional light-chain rearrangement then produces surface IgM. Mature naive B cells coexpress IgM and IgD by alternative RNA processing. Plasma and memory cells are alternative antigen-experienced fates, not obligatory steps in one linear sequence.
 - **Comentário de Davi (2026-10-26):** “FALTA QUE ESSE CARD TENHA MAIS DETALHES DE CADA TIPO, PODE REALMENTE SER DIFERENTE + FALTA COMENTÁRIO QUE AGREGUE”
 - **Análise:** Organiza maturação de linfócitos B por local, estágio e receptor, e o Extra explica a sequência molecular. Plasma e memória são destinos alternativos, não passos obrigatórios sucessivos. Modelo de integrador de processo que preserva ordem causal e distingue ramificações reais.
@@ -3557,7 +3533,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Verso:** - Matrix metalloproteinases (MMPs) degrade extracellular matrix components, enabling collagen remodeling / / - Delayed with zinc deficiency
 - **Análise:** Recupera uma transição concreta da cicatriz: colágeno III é substituído por I. O mesmo índice exige lembrar os dois termos sem um entregar a resposta do outro. O Extra situa a remodelação pelas metaloproteinases; modelo de processo com consequência estrutural, sem adicionar uma ficha clínica inteira.
 
-### Exemplar · note 1792696993158 (2026-uc07; X em 2026-11-05)
+### Exemplar · note 1792696993158 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-05)
 - **Elogio de Davi:** gostei (X em 2026-11-05).
 - **Card:** O tronco encefálico tem seu limite inferior no plano do {{c1::forame magno}} e continua superiormente com o {{c2::diencéfalo}}.
 - **Verso:** The brainstem comprises medulla, pons and midbrain. It continues caudally as the spinal cord at the foramen magnum and rostrally toward the diencephalon. / / [IMG kh-cap-3490.jpg]
@@ -3580,7 +3556,7 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 
 ### Exemplar · note 1792170508430 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
 - **Elogio de Davi:** gostei (X em 2026-11-05).
-- **Card:** Main environmental factors that control fungal growth: / 1. {{c1::Temperature::T…}} / 2. Air {{c1::humidity::h…}} / 3. {{c1::pH::p…}}
+- **Card:** Main environmental factors that control fungal growth: / / 1. {{c1::Temperature}} / 2. Air {{c1::humidity}} / 3. {{c1::pH}}
 - **Verso:** - Below a water activity of about 0.65 fungi stop growing / - Optimal pH is about 6.5 (yeasts 2.5–8.5, molds 1.5–11)
 - **Análise:** O X aprova um conjunto natural do mesmo eixo: temperatura, umidade e pH como condições de crescimento fúngico. Recuperar em conjunto faz sentido pela relação, não apenas por haver três palavras. Valores e exceções do verso ainda precisam de fonte específica ao serem reutilizados.
 
@@ -3602,14 +3578,364 @@ O X aprova a versão vista naquele momento; o conteúdo atual pode ter mudado. E
 - **Verso:** - They are separate RNAs that find a different target
 - **Análise:** O X aprova contraste funcional cis/trans: um RNA separado reconhece outra molécula por pareamento. O alvo trans é induzido pelo mecanismo. Negrito histórico dentro do cloze não substitui a norma de contexto visível; ainda não houve revisão espaçada suficiente para avaliar retenção.
 
+### Exemplar · note 1791557940633 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Creamy, pasty colonies suggest {{c1::yeasts}}, whereas cottony, velvety or powdery colonies suggest {{c1::molds}}.
+- **Verso:** - Telling them apart is the first step in culture identification / / [IMG nebli-trabulsi-fig-64-1-3.png]
+- **Comentário de Davi (2026-10-13):** “card pode ter um só cloze e dica tipo yeast/mold no cloze antes de eu tentar acertar a dica guia assim o próprio card nn entrega a resposta tipo como deixei”
+- **Análise:** O X aprova contraste de aspecto macroscópico da colônia: cremoso/pastoso versus algodonoso/aveludado. O critério visual separa levedura de bolor no mesmo índice.
+
+### Exemplar · note 1791557940956 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Unlike plant (cellulose) and bacterial (peptidoglycan) walls, the fungal cell wall is built of {{c1::chitin}} and β-glucans
+- **Verso:** - Outer layer rich in mannoproteins
+- **Análise:** O X aprova contraste químico de parede fúngica, vegetal e bacteriana. Recuperar quitina situada em parede é mais duradouro que um termo isolado.
+
+### Exemplar · note 1791557941207 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** What do fungal plasma membranes contain that others lack? / {{c1::Ergosterol}}
+- **Verso:** - Takes the place of cholesterol, so it is the main antifungal target
+- **Análise:** O X aprova composição fúngica como alvo farmacológico: ergosterol fornece contraste útil com colesterol. A preferência não autoriza afirmar ausência absoluta em todos os outros organismos.
+
+### Exemplar · note 1791557941633 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Cryptococcus neoformans assumes a(n) {{c1::yeast}} form (with a polysaccharide capsule)
+- **Verso:** Exhibits "unequal, narrow-based budding" / [IMG 9d1788feb193de739c5a0e9be49e95f3.jpg] / / - The capsule is the target of India ink staining
+- **Análise:** O X aprova identificação situada: levedura encapsulada e brotamento como características de Cryptococcus. Usar morfologia discriminante, sem generalizar cápsula para todo fungo.
+
+### Exemplar · note 1791557942932 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Which antifungal can result in bone marrow suppression? / / {{c1::Flucytosine}}
+- **Verso:** Flucytosine is converted to fluorinated metabolites that interfere with nucleic-acid synthesis. Toxicity rises when renal clearance falls; dividing marrow cells are vulnerable, causing leukopenia and thrombocytopenia. / /
+- **Comentário de Davi (2026-11-08):** “PENSA E ENTENDE PORQUE O COMENTÁRIO TÁ RUIM”
+- **Análise:** O X aprova a associação antifúngico→toxicidade medular na frente; o comando e a crítica simultâneos reprovam o Extra que repete a resposta. Aprovar uma dimensão não aprova toda a nota.
+
+### Exemplar · note 1791557944155 (2026-uc03-grand-round-04-paracoccidioidomicose; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Histoplasma, Paracoccidioides and other endemic systemic fungi are found in the {{c1::mold}} form in soil and the {{c1::yeast}} form in the body
+- **Verso:** - Most endemic systemic fungi (Histoplasma, Paracoccidioides) are thermally dimorphic / - Cryptococcus and Candida are not
+- **Análise:** O X aprova dimorfismo por contexto: ambiente versus tecido, no mesmo índice. A versão já circunscrita preserva exceções como Coccidioides no conjunto da aula.
+
+### Exemplar · note 1791625421906 (2026-uc03-imunologia-22-mecanismos-efetores; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** The same pathogen can cause localized or disseminated disease depending on which {{c1::T helper subset}} dominates the response
+- **Verso:** - TB: granuloma (Th1) × miliar / - Leishmaniasis: cutaneous × visceral
+- **Análise:** O X aprova ligação padrão imune→localização/disseminação no mesmo patógeno. O resultado também depende de outros fatores do hospedeiro e do agente; o exemplo não é regra exclusiva.
+
+### Exemplar · note 1791557945582 (2026-uc03-microbiologia-44-micoses-cutaneas; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** {{c2::Dermatophytes::Which cutaneous fungi}} contain {{c1::keratinase::enzyme}}, allowing them to subsist off keratin, a protein resistant to most organisms
+- **Verso:** This is why dermatophytes are commonly found in the skin (tinea - "ringworm") and nails (onychomycosis)
+- **Comentário de Davi (2026-10-13):** “card no deck errado era para estar no deck de dermatoses cutâneas”
+- **Análise:** O X aprova dermatófito→queratinase→substrato queratina. Nome, ação enzimática e tropismo cutâneo se sustentam numa cadeia curta.
+
+### Exemplar · note 1791575691218 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Hyphae grow by elongating at their {{c1::tips}}, and a hyphal fragment can start a new colony
+- **Verso:** - Fragmentation is a simple form of asexual reproduction
+- **Comentário de Davi (2026-10-22):** “isso é um bom exemplo de card de mecanismo, me ajuda a compreender coisas básicas de vários tipos de fungos assim, para aula de aspectos gerais dos fungos, é isso que espero coisas que me ajudam a compreender o fenômeno como um todo, para depois aprofundar em detalhes e minúcias da exceções”
+- **Análise:** O X aprova um princípio geral curto: crescimento da hifa pela ponta e fragmento formando colônia. Serve para compreender o fenômeno antes das espécies.
+
+### Exemplar · note 1791625422657 (2026-uc03-imunologia-22-mecanismos-efetores; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** What class of helper T cell activates macrophages and cytotoxic T cells? / {{c1::Th1}}
+- **Verso:** - Macrophages secrete IL-12 causing differentiation to Th1 / - Th1 cells then secrete IFN-γ to stimulate macrophages
+- **Análise:** O X aprova helper por função e retorno causal IL-12→Th1→IFN-γ→macrófago. A lista de funções tem uma relação comum e o verso explica o circuito.
+
+### Exemplar · note 1791625423282 (2026-uc03-imunologia-20-mhc-apresentacao; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Which type of selection allows survival of T cells expressing TCRs capable of binding self-MHC on cortical epithelial cells? / {{c1::Positive selection}}
+- **Verso:** - Keeps only T cells able to see self-MHC (MHC restriction)
+- **Análise:** O X aprova indução por operação: reconhecer MHC próprio e sobreviver induz seleção positiva. Copiar a condição biológica que discrimina o nome, sem inicial.
+
+### Exemplar · note 1792175044587 (2026-uc03-microbiologia-44-micoses-cutaneas; X em 2026-11-05)
+- **Elogio de Davi:** gostei (X em 2026-11-05).
+- **Card:** Which polyene can treat oral and vaginal candidiasis? / / {{c1::Nystatin}}
+- **Verso:** Toxic for systemic use / / Nystatin uses: / - Oral candidiasis (thrush) / - Diaper rash (topical) / - Vaginal candidiasis (topical) / / - Too toxic for systemic use, nystatin is used only topically
+- **Comentário de Davi (2026-11-08):** “ÓTIMO CARD, JÁ RETOMA MTS COISAS DE UMA SÓ VEZ, COM COMENTÁRIO BOM E QUE SE MANTÉM NO MEU CAMPO DE VISÃO”
+- **Comentário de Davi (2026-11-09):** “VISTO, 08, 11, 26”
+- **Análise:** Elogio explícito e X aprovam alvo de classe+localização e retorno das utilizações no comentário visível. Preservar a versão elogiada; repetição histórica no Extra não vira norma obrigatória.
+
+### Exemplar · note 1791630176145 (?; X em 2026-11-06)
+- **Elogio de Davi:** gostei (X em 2026-11-06).
+- **Card:** When the guide pairs perfectly with an mRNA, the RISC protein {{c1::Argonaute}} cleaves it
+- **Verso:** - The mRNA is then degraded
+- **Análise:** O X aprova mecanismo por condição: pareamento completo do guia induz Argonaute e clivagem do mRNA. A condição visível diferencia clivagem de repressão sem corte.
+
+### Exemplar · note 1791631345113 (2026-uc03-biologia-molecular-52-expressao-eucariotos-ii; X em 2026-11-06)
+- **Elogio de Davi:** gostei (X em 2026-11-06).
+- **Card:** Activators recruit {{c1::chromatin-remodeling complexes}} to reposition nucleosomes and expose regulatory DNA.
+- **Verso:** ATP-dependent remodeling moves or restructures nucleosomes, exposing DNA-binding sites. HATs instead acetylate histones; one changes nucleosome arrangement, the other changes a chemical mark. / / [IMG nebli-0511-bm52-p29.png]
+- **Comentário de Davi (2026-10-26):** “indução ruim, acerto por contexto, não por saber”
+- **Análise:** O X aprova recrutamento de remodelador→nucleossomo reposicionado→DNA acessível, com figura correspondente. O comando no verso pede concisão e distinção de HAT, sem desfazer a cadeia da frente.
+
+### Exemplar · note 1790981519924 (2026-uc08-anatomia-07-vascularizacao-visceras; X em 2026-11-06)
+- **Elogio de Davi:** gostei (X em 2026-11-06).
+- **Card:** Intestinal lymph carrying chylomicrons enters the left venous angle through the {{c1::thoracic duct}}.
+- **Verso:** Lacteals drain through intestinal lymphatics and the cisterna chyli into the thoracic duct. It empties at the junction of the left internal jugular and subclavian veins. / / [IMG nebli-an07-ducto-toracico-slide9.png]
+- **Comentário de Davi (2026-10-13):** “card com cloze num lugar mt fácil o cloze cairia melhor em [thoracic duct]”
+- **Comentário de Davi (2026-11-05):** “várias respostas possíveis: fere o princípio da unicidade”
+- **Análise:** O X aprova trajeto situado: linfa intestinal com quilomícrons e desembocadura venosa esquerda tornam ducto torácico inequívoco. Localização sem origem admitiria outros vasos.
+
+### Exemplar · note 1791630904294 (2026-uc03-grand-round-04-paracoccidioidomicose; X em 2026-11-06)
+- **Elogio de Davi:** gostei (X em 2026-11-06).
+- **Card:** Paracoccidioidomycosis starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}
+- **Verso:** Inhaled propagules become yeast in tissue. T-cell-dependent macrophage activation helps contain them in granulomas; inadequate containment favors dissemination and mucocutaneous lesions. / /
+- **Comentário de Davi (2026-10-22):** “bom card”
+- **Análise:** O X aprova sequência entrada pulmonar→disseminação→granuloma. O comando simultâneo reprova o comentário tautológico; melhorar contenção macrofágica sem atribuir o novo verso a Davi.
+
+### Exemplar · note 1790981524902 (2026-uc08-anatomia-07-vascularizacao-visceras; X em 2026-11-06)
+- **Elogio de Davi:** gostei (X em 2026-11-06).
+- **Card:** The {{c1::marginal artery}} (of Drummond) runs along the mesenteric border of the colon and joins the SMA and IMA territories
+- **Verso:** Colic branches form a continuous arterial arcade near the colon. This collateral route can carry blood between SMA and IMA territories, but variable continuity makes watershed regions vulnerable to ischemia. / / [IMG nebli-moore-fig-5-54.png]
+- **Comentário de Davi (2026-10-13):** “linguagme estranha, que não induz”
+- **Análise:** O X aprova artéria marginal situada por borda do cólon e territórios comunicantes. O comando de comentário pede melhorar o mecanismo no verso, preservando a frente.
+
+### Exemplar · note 1792695028263 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais; X em 2026-11-06)
+- **Elogio de Davi:** gostei (X em 2026-11-06).
+- **Card:** Which layer of the epithelium does HPV infect? / / {{c1::Stratum basale}} /
+- **Verso:** Basal layer where new epithelial cells are replicating / [IMG 2b5e7156d2ac6df8a3aaf0a737822a1c.webp] /
+- **Análise:** O X aprova alvo anatômico preciso em contexto viral: HPV na camada basal. O verso explica que ali estão células proliferativas, sem coleção lateral de genótipos.
+
+### Exemplar · note 1793476863707 (2026-uc08-biologia-tecidual-03-estrutura-estomago; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** Gastric stem cells sit in the gland {{c1::isthmus::region}}: / / - daughters moving up become {{c1::surface mucous}} cells / / - daughters moving down become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells
+- **Verso:** In the gastric corpus, the isthmus contains an important stem/progenitor compartment. Upward progeny replenish the protective surface; downward differentiation supports gland lineages. Renewal rates differ, and chief cells can contribute during injury. / / [IMG nebli-0811-glandula-istmo.png]
+- **Análise:** X08/11 aprova istmo gástrico como origem e migração para cima/baixo como eixo de diferenciação. Comando de imagem permanece válido; preservar frente e melhorar legibilidade do compartimento no apoio.
+
+### Exemplar · note 1791627550403 (2026-uc03-biologia-molecular-46-expressao-eucariotos-i; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** When unbound, the glucocorticoid receptor is located in the {{c1::cytoplasm}} /
+- **Verso:** - Held in the cytoplasm by heat shock proteins / / [IMG nebli-1011-receptor-gr.png]
+- **Análise:** X08/11 aprova condição unbound→localização citoplasmática do receptorGR. Comando q pede apoio visual; figura da aula35 contrasta menos/mais cortisol. O X não aprova a figura nova antes de Davi vê-la.
+
+### Exemplar · note 1792753624343 (2026-uc03-microbiologia-59-patogenese-viral; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** Influenza viruses are named based on {{c1::hemagglutinin (HA)}} and {{c1::neuraminidase (NA)}} types (e.g., H1N1)
+- **Verso:** HA and NA are the targets of neutralizing antibodies.
+- **Análise:** X08/11 aprova nomenclatura de influenza pelos antígenos HA/NA com exemplo H1N1. O alvo é identificação dos antígenos; o Extra não autoriza generalizar neutralização equivalente entre HA e NA.
+
+### Exemplar · note 1793301698344 (2026-uc03-patologia-61-patologia-infeccao-viral; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** After chronic hepatocyte loss, fibrous septa rich in {{c1::collagen}} distort liver architecture.
+- **Verso:** Chronic injury activates matrix-producing cells, depositing fibrous septa that distort architecture. Reticulin is itself mainly type III collagen; fibrosis adds and reorganizes matrix rather than replacing a noncollagen material. / / [IMG nebli-0811-pt61-29.png]
+- **Comentário de Davi (2026-11-08):** “imagem pequena os comentários que tenho deixado com comando tem sido salvos? e acatados pelo codex quando vai ler os comentários todos, para entender mais o que é um bom card?”
+- **Análise:** X08/11 aprova perda hepatocitária crônica→septos de colágeno→arquitetura alterada. Verso distingue reticulina, também colágenoIII, da deposição/reorganização fibrosa; mecanismo curto não vira sinônimo impreciso.
+
+### Exemplar · note 1791630905768 (2026-uc03-microbiologia-50-micoses-sistemicas; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** {{c2::Histoplasma capsulatum::Which fungus}} characteristically presents on histology as {{c1::macrophages}} containing {{c1::oval}} bodies
+- **Verso:** - Small yeasts packed inside macrophages, smaller than a red blood cell / - Seen with Giemsa or Gomori-Grocott silver stain / / [IMG 7b3d0402fd492edfab022f362531dc53.jpg]
+- **Comentário de Davi (2026-10-22):** “cadê a foto card pouco específico também tem um card anking disso de demlhor qualidade se inspira e coloca nos anti exemplares”
+- **Comentário de Davi (2026-11-09):** “agora ese card está ótimo”
+- **Comentário de Davi (2026-11-12):** “VISTO, 10, 11, 26”
+- **Análise:** Davi agora ese card está ótimo e X08/11: histologia com leveduras ovais dentro de macrófagos induz Histoplasma. Figura mostra a morfologia pedida; preservar o estado elogiado, sem apresentar futura edição como aprovada.
+
+### Exemplar · note 1792588686971 (2026-uc07-anatomia-01-construcao-morfofuncional; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** Tronco encefálico, de rostral a caudal: / / {{c1::Mesencéfalo}} / {{c1::Ponte}} / {{c1::Bulbo}}
+- **Verso:** The midbrain lies above the pons, which lies above the medulla. The cerebellum attaches dorsally and is not a fourth part of the brainstem. / / [IMG nebli-u7an01-encefalo.png]
+- **Comentário de Davi (2026-10-22):** “pode ter mais de um cloze por card estilo tópico assim economizamos cards melhorei o card, mas agora tem que sempre excluir quando fica assim faltando um dos clozes porque apaguei na edição”
+- **Análise:** X08/11 aprova ordem rostral→caudal do tronco em três termos e um índice. Critério espacial e separação após o título dão sentido ao conjunto; não é autorização para listas sem eixo.
+
+### Exemplar · note 1793199690258 (2026-uc03-microbiologia-60-virologia-pratica; X em 2026-11-08)
+- **Elogio de Davi:** gostei (X em 2026-11-08).
+- **Card:** Which viral virulence factor causes respiratory cell fusion and multinucleated giant cell production? / / {{c1::F (fusion) protein}}
+- **Verso:** Respiratory syncytial virus (RSV) is the classic respiratory example: its F protein promotes fusion of infected cells with neighboring cells, forming syncytia. Parainfluenza and measles viruses also use fusion proteins; the mechanism is not unique to RSV.
+- **Comentário de Davi (2026-11-09):** “comentário pode ter o vírus que dá isso”
+- **Análise:** X08/11 aprova fator de virulência→fusão→sincício. Pedido literal requer acrescentar o exemplo RSV no verso; preservar frente e explicar que F também existe em outros vírus.
+
+### Exemplar · note 1792081484462 (2026-uc03-patologia-47-inflamacao-granulomatosa; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** Post-primary pulmonary TB favors the {{c1::apices}}, where oxygen tension is relatively high
+- **Verso:** Post-primary TB often involves the apical/posterior upper lobes. Their relatively high oxygen tension favors the aerobic bacillus, but oxygen is not the only determinant. Liquefied caseous material may drain into a bronchus, leaving a cavity and enabling bronchogenic spread. The arrows show a right upper-lobe cavity. / / [IMG nebli-0511-tb-merck.jpg]
+- **Análise:** X09/11 aprova localização pós-primária→ápices com radiografia correspondente. Comando simultâneo pede melhorar o comentário; aprovação de frente não equivale a aprovação do verso corrigido pelo executor.
+
+### Exemplar · note 1792786399910 (2026-uc03-biologia-molecular-54-rnas-nao-codificadores; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** siRNA silencing / / Long dsRNA cut into siRNAs: {{c2::Dicer}} / Target mRNA cut in RISC: {{c2::Argonaute}}
+- **Verso:** One guide strand directs the complex to complementary mRNA. Extensive pairing permits cleavage by a catalytically active Argonaute. / / [IMG nebli-bm54-sirna-via-p22-20261025.jpeg]
+- **Comentário de Davi (2026-10-24):** “IMAGEM de exemplos”
+- **Comentário de Davi (2026-11-04):** “(Codex)”
+- **Comentário de Davi (2026-11-08):** “grande”
+- **Comentário de Davi (2026-11-10):** “melhorei, anota como exepmlar”
+- **Comentário de Davi (2026-11-12):** “VISTO, 10, 11, 26”
+- **Análise:** Elogio literal melhorei, anota como exepmlar e X09/11: comparação do mesmo ato, corte, em dois substratos. Negrito em dsRNA cut/mRNA cut discrimina Dicer de Argonaute; mesmo índice recupera o contraste. Preservar edição exata.
+
+### Exemplar · note 1792695018715 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** Viral cycle: / / - {{c1::adsorption}} / - {{c1::penetration}} / - {{c2::uncoating}} / - synthesis of proteins and genome / - {{c3::assembly}} and maturation / - {{c3::release}}
+- **Verso:** Attachment selects a receptor-bearing cell; entry and uncoating expose the genome. Synthesis supplies genomes and proteins, then assembly/maturation creates particles and release spreads them. / / [IMG nebli-0811-ciclo-viral.png]
+- **Comentário de Davi (2026-10-26):** “imagem pequena”
+- **Comentário de Davi (2026-11-08):** “melhorei agora ajusta imagem e comentário”
+- **Análise:** X09/11 aprova sequência do ciclo viral, preservando etapas visíveis e índices escolhidos por Davi. Uma ordem biológica comum dá função à lista; não converter toda lista em índice único nem impor um cloze por linha.
+
+### Exemplar · note 1792170508078 (2026-uc03-microbiologia-43-biologia-fungos; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** In eukaryotes, {{c2::RNA polymerase II}} may be inhibited by {{c1::α-amanitin::toxin}}
+- **Verso:** - Absorbed into GI tract, amatoxins are transported to liver by portal circulation whereby active transport by organic anion transporting polypeptide (OATP) and sodium taurocholate cotransporter (NTCP) concentrate toxin within liver cells / / - Found in Amanita phalloides (death cap mushrooms); causes severe hepatotoxicity if ingested (6-24 hours post ingestion, abdominal pain, vomiting, and cholera-like diarrhea) / / Death cap mushroom: / [IMG e4072cb0eede4fb39553eac7bbffb872.webp] / / - Poisoning by eating a toxic mushroom is mycetism; by eating food with mold toxins, mycotoxicosis
+- **Análise:** X09/11 aprova ligação α-amanitina→RNA polimeraseII, com contexto e classe da toxina. O verso explica concentração hepática e toxicidade; não usar todo o comprimento do verso como requisito universal.
+
+### Exemplar · note 1791630909341 (2026-uc03-microbiologia-50-micoses-sistemicas; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** A positive germ tube test is strongly indicative of {{c1::Candida albicans::which fungus}}
+- **Verso:** - In a germ tube test, fungal spores are suspended in serum and examined microscopically for germ tubes; germ tubes are outgrowths produced by spores from fungi during germination / / - Recall that C. albicans forms germ tubes (true hyphae) at 37ºC, compared to pseudophyphae and budding yeast at lower temperatures / [IMG 7c033dcdd2defc0b48e3a815c4d7291f.webp] /
+- **Análise:** X09/11 aprova teste→agente provável: tubo germinativo positivo induz Candida albicans, com imagem. Aprovação da frente não atesta todo o Extra; tubo germinativo também pode ocorrer em C.dubliniensis e não é exclusivo de albicans.
+
+### Exemplar · note 1791625434333 (2026-uc03-imunologia-45-ativacao-linfocitos-t; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** Which interleukin is primarily responsible for stimulating IgE production? / / {{c1::IL-4}}
+- **Verso:** IL-13 also promotes IgE production by B cells
+- **Análise:** X09/11 aprova pergunta clínica/básica direta: estímulo da produção de IgE→IL-4. O contexto negritado está fora da lacuna e o verso distingue IL-13 em uma linha; concisão decorre do alvo, não de cortar mecanismo necessário.
+
+### Exemplar · note 1792659592552 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** Omphalocele is a persistent {{c2::herniation}} of bowel into the umbilical cord
+- **Verso:** [IMG 24c91b3cfb14e2d3cc4050d5e42f92e9.jpg][IMG 79dd7df4a1941743a07f656238a0b19f.webp][IMG 56d36adce8d00cb5889976e0487828fa.webp] / / - The herniated loop stays covered by a sac of peritoneum
+- **Análise:** X09/11 aprova enunciado natural que distingue onfalocele pela persistência de herniação no cordão; imagem e saco peritoneal apoiam o limite. Não copiar automaticamente imagens numerosas nem extrapolar para todos os defeitos de parede.
+
+### Exemplar · note 1792697136054 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-09)
+- **Elogio de Davi:** gostei (X em 2026-11-09).
+- **Card:** O nervo espinal sai pelo forame {{c1::intervertebral}}; a medula ocupa o canal formado pelos forames {{c2::vertebrais}}.
+- **Verso:** Two adjacent vertebrae delimit each intervertebral foramen. Successive vertebral foramina align into the vertebral canal, which contains the spinal cord, meninges and roots. / / [IMG khref-05cd002922bf5f89a6c6-back.jpg]
+- **Análise:** X09/11 aprova contraste espacial concreto: forame intervertebral lateral e passagem de nervo versus forame vertebral central e medula. Mesmo termo-base, duas funções, sem esconder descrição inteira; a figura dá vizinhança.
+
+### Exemplar · note 1794245981390 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-10)
+- **Elogio de Davi:** gostei (X em 2026-11-10).
+- **Card:** Lesão do nervo {{c2::facial}} pode abolir a {{c1::gustação}} dos dois terços anteriores da língua
+- **Verso:** Taste fibers leave with the chorda tympani. / / [IMG c79dc04a7a373818a507a232965923e4.webp]
+- **Análise:** X10/11 aprova relação nervo→modalidade→território: lesão do facial, gustação e dois terços anteriores. Duas lacunas curtas recuperam relações complementares; verso localiza a corda do tímpano. Não significa que todo card deva ter dois índices.
+
+### Exemplar · note 1792697134942 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-10)
+- **Elogio de Davi:** gostei (X em 2026-11-10).
+- **Card:** Os neurônios sensitivos do gânglio espinal são {{c1::pseudounipolares}}.
+- **Verso:** Both branches have axonal structure. The peripheral branch conducts from the receptor and the central branch enters the spinal cord; the soma lies off the main conduction path. This arrangement differs from a bipolar neuron with a distinct dendrite and axon. / / [IMG nebli-u7an01-morfologias.png]
+- **Comentário de Davi (2026-11-10):** “CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor”
+- **Análise:** X10/11 aprova a correção: gânglio espinal como contexto induz pseudounipolar; figura de morfologias e verso distinguem dois ramos axonais de dendrito/axônio. Elogio posterior supera a crítica anterior nessa dimensão, sem autorizar generalização para todo neurônio sensitivo.
+
+### Exemplar · note 1793966747224 (2026-uc07-anatomia-01-construcao-morfofuncional; X em 2026-11-10)
+- **Elogio de Davi:** gostei (X em 2026-11-10).
+- **Card:** Na via visual, neurônios bipolares são encontrados na {{c1::retina}}.
+- **Verso:** Bipolar neurons illustrate a sensory specialization. Primary sensory neurons in spinal ganglia are generally pseudounipolar, with two axonal branches and a soma beside the conduction route. / / [IMG nebli-u7an01-retina.png]
+- **Análise:** X10/11 aprova contexto via visual que localiza neurônio bipolar na retina, com apoio visual específico. Não afirma que toda célula da retina seja bipolar nem que bipolar exista só ali.
+
+### Exemplar · note 1792713403703 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares; X em 2026-11-10)
+- **Elogio de Davi:** gostei (X em 2026-11-10).
+- **Card:** Trajeto da bile: / / Ductos hepáticos direito e esquerdo / Ducto {{c1::hepático comum}} + ducto {{c1::cístico}} / Ducto colédoco / {{c1::Ampola}} hepatopancreática / Papila duodenal maior
+- **Verso:** - The gallbladder joins the path through the cystic duct, in both directions / [IMG khref-d4d4b7b98fd6cbb31541-back.jpg]
+- **Comentário de Davi (2026-11-10):** “lindo card”
+- **Comentário de Davi (2026-11-12):** “VISTO, 10, 11, 26”
+- **Análise:** Davi: lindo card. Aprova o trajeto biliar como cadeia espacial com origem, confluência e destino; preservar o estado vivo. Não implica transformar toda lista em sequência.
+
+### Exemplar · note 1792713410206 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares; X em 2026-11-10)
+- **Elogio de Davi:** gostei (X em 2026-11-10).
+- **Card:** Na hipertensão portal, {{c2::varizes gástricas}} podem envolver anastomoses no fundo gástrico entre {{c1::veias gástricas curtas}} e a veia {{c1::frênica inferior}}.
+- **Verso:** Short gastric veins drain the fundus into the splenic vein and portal system. Inferior phrenic veins provide systemic connections; drainage patterns vary, and gastric varices may also have gastrorenal shunts. Splenic vein obstruction can produce isolated gastric varices. / / [IMG 672067c83851454f4c30f9e6e8c2bbfa.jpg]
+- **Comentário de Davi (2026-11-05):** “negrito (gate-hard)”
+- **Análise:** X10/11 aprova anastomose situada no fundo gástrico e seus vasos. O Extra explica rotas e variação; não generalizar essa anatomia a toda variz gástrica nem tratar hipertensão portal como causa exclusiva.
+
+### Exemplar · note 1794245992290 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-10)
+- **Elogio de Davi:** gostei (X em 2026-11-10).
+- **Card:** Na lesão cerebelar lateral, a incapacidade de parar o movimento no ponto certo (dedo-nariz) é a {{c1::dismetria}}
+- **Verso:** Overshooting and undershooting the target. / / [IMG 5d90723e8e826e4db047e3bdda703af9.webp]
+- **Análise:** Parte de observação do dedo-nariz e chega ao nome dismetria; Extra distingue ultrapassar e não alcançar alvo. Modelo de nome induzido por comportamento observável, com lesão cerebelar como contexto.
+
+### Exemplar · note 1793875228525 (2026-uc03-patologia-65-reparo-tecidual; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** Wound healing phases by time and event: / / - platelet plug and fibrin: {{c1::hemostasis}} / - neutrophils then macrophages: {{c1::inflammatory}} / - fibroblasts, collagen and new capillaries: {{c1::proliferative}} / - collagen remodeling: {{c1::maturation}}
+- **Verso:** A platelet–fibrin clot limits bleeding. Neutrophils and macrophages clear debris and provide signals for fibroblast growth and angiogenesis. Later, matrix turnover replaces and reorganizes collagen, increasing strength. / / [IMG im65-fases.png]
+- **Análise:** Organizador reúne fases do reparo por evento dominante: tampão, leucócitos, fibroblastos/vasos e remodelação. O X aprova essa frente; o comando simultâneo de comentário exige explicar transições e sobreposição sem cronologia absoluta.
+
+### Exemplar · note 1793984252802 (2026-uc03-patologia-65-reparo-tecidual; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** In a healing wound, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it
+- **Verso:** Inflammatory cells and proliferating repair cells consume oxygen while local vessels are damaged. Hypoxia stabilizes HIF-1, increasing VEGF expression and promoting capillary growth. / / [IMG im65-celulas-tempo.png]
+- **Comentário de Davi (2026-11-12):** “BOA IMAGEM”
+- **Análise:** Elogio explícito à figura temporal: consumo de oxigênio, inflamação e reparo aparecem juntos. Preservar esse apoio; pedido simultâneo de comentário exige melhorar o mecanismo do verso.
+
+### Exemplar · note 1793875229774 (2026-uc03-patologia-65-reparo-tecidual; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** The initial "proliferative" phase of wound repair is characterized by deposition of {{c1::granulation}} tissue
+- **Verso:** Delayed in vitamin C and copper deficiency / / [IMG e2cadb596c1bdad2eafc53081f62d485.webp]
+- **Análise:** Diferencia tecido de granulação como produto inicial da fase proliferativa; a lacuna é o termo a lembrar e o contexto fornece o processo. O qualificativo inicial pertence à fase proliferativa, não a toda a cicatrização.
+
+### Exemplar · note 1793875227475 (2026-uc03-patologia-65-reparo-tecidual; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** What cell type never enters G0 and divides rapidly with a short G1? / {{c1::Labile::Labile, stable, or permanent?}}
+- **Verso:** Examples include bone marrow, gut epithelium, skin, hair follicles, and germ cells / / Cell Types Characteristics Examples Permanent cells Remain in G0 phase Regenerate via cell differentiation from stem cells Neurons Cardiac muscle cells Quiescent stable cells Can enter G1 phase from G0 phase when stimulated Hepatocytes Lymphocytes Labile cells Rapidly dividing cells Short G1 phase & never enter G0 phase Fast cell turnover, makes them vulnerable to chemotherapy Epithelial cells in mucous membranes, skin Hematopoietic tissue
+- **Análise:** O enunciado discrimina população lábil pelo ciclo rápido eG1curto; exemplos concretos no verso. Aprovação do alvo não valida automaticamente cada absoluto nem toda a tabela do Extra. Não copiar a afirmação de regeneração neuronal por células-tronco como regra universal.
+
+### Exemplar · note 1794245962340 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** Regra dos 4: lesão do tronco que atinge núcleos ou nervos cranianos motores causa perda {{c1::ipsilateral}} do nervo atingido
+- **Verso:** Cranial nerve signs point to the side of the lesion; long-tract signs point to the other side. / / [IMG 6a3d5f9e6da206c49b631837c2833e17.webp]
+- **Análise:** Regra clínica curta: núcleo/nervo craniano motor identifica o lado ipsilateral da lesão do tronco. O contraste com vias longas é útil no contexto, mas não generalizar contralateralidade a todos os tratos ou a nervos acima do núcleo.
+
+### Exemplar · note 1792696994405 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** As pirâmides do bulbo são formadas pelo trato {{c1::corticoespinal}}, que leva comandos motores do córtex à medula
+- **Verso:** - Ficam ao lado da fissura mediana anterior: achar a fissura é achar as pirâmides / / [IMG kh-medullary-pyramids.jpg]
+- **Análise:** A saliência das pirâmides é explicada pelo trato corticoespinal e sua função motora, com bulbo como contexto e fissura como marco visual. Bom modelo de anatomia que liga forma, conteúdo e função.
+
+### Exemplar · note 1793986748414 (2026-uc03-patologia-69-hemostasia-trombose; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** Endothelial cells prevent thrombosis by blocking exposure to {{c1::subendothelial collagen}} and {{c2::tissue factor}}
+- **Verso:** Endothelial cells prevent thrombosis through: / / - Thrombomodulin: redirects thrombin to activate protein C, inhibiting factors Va and VIIIa / - tPA: converts plasminogen to plasmin, promoting fibrinolysis / - Prostacyclin (PGI2): inhibits platelet aggregation and causes vasodilation / - Nitric oxide (NO): inhibits platelet adhesion and promotes vasodilation / - Heparan sulfate: enhances antithrombin III, inhibiting thrombin and factor Xa / - Barrier function: blocks exposure to subendothelial collagen and tissue factor
+- **Análise:** Barreira endotelial impede exposição de colágeno e fator tecidual, reunindo dois gatilhos pelo mesmo mecanismo. O verso acrescenta anticoagulação ativa e fibrinólise. Não é autorização para replicar toda a lista em cada card endotelial.
+
+### Exemplar · note 1793986742339 (2026-uc03-patologia-69-hemostasia-trombose; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** {{c1::Subendothelial collagen}} activates factor {{c2::XII}}, which initiates the {{c2::intrinsic}} pathway of the coagulation cascade
+- **Verso:** Whereas tissue factor activates factor VII, which initiates the extrinsic pathway of the coagulation cascade / / [IMG 418ffd4d4537e6103300138b4c87da2c.webp]
+- **Análise:** A versão clássica liga exposição subendotelial, fatorXII e via intrínseca, contraposta a fator tecidual/VII no Extra. X aprova a ligação didática, mas não transforma a ativação por contato de laboratório em descrição completa da hemostasia fisiológica.
+
+### Exemplar · note 1793889229414 (2026-uc07-anatomia-01-construcao-morfofuncional; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** No desenvolvimento encefálico, o {{c3::rombencéfalo}} origina {{c1::metencéfalo}} e {{c1::mielencéfalo}}.
+- **Verso:** The two hindbrain divisions form different adult structures. The metencephalon gives rise to pons and cerebellum, while the myelencephalon forms the medulla. / / / / [IMG nebli-1011-vesiculas-foco.png]
+- **Comentário de Davi (2026-11-10):** “imagem pequena, todas do deck”
+- **Análise:** Hierarquia embrionária explícita: rombencéfalo como origem comum, metencéfalo e mielencéfalo como destinos complementares. O Extra liga divisões embrionárias a ponte/cerebelo/bulbo; preservar os três índices deliberados.
+
+### Exemplar · note 1791630905518 (2026-uc03-microbiologia-50-micoses-sistemicas; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** Transmission of Histoplasma occurs through the {{c1::respiratory}} tract
+- **Verso:** Disturbing soil enriched with bat or bird droppings releases airborne microconidia, which reach the lungs when inhaled. Cave and roost exposure are environmental risks; the usual transmission is not a bat bite. / / [IMG b39abbbf00aa0b03a99911510c118e8c.webp]
+- **Comentário de Davi (2026-10-26):** “COMENTÁRIO PODERIA FALAR DO MORCEGO, NÃO ESSA BABOSEIRA”
+- **Análise:** Via respiratória de Histoplasma recebe causa concreta no verso: microconídios aerossolizados do solo e inalação. A exposição ambiental induz a via sem substituir mecanismo por lista epidemiológica.
+
+### Exemplar · note 1793476864632 (2026-uc03-microbiologia-50-micoses-sistemicas; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** Systemic mycoses / - Oval yeasts in macrophages: {{c1::Histoplasma}} / - Buds around a mother cell (pilot wheel): {{c1::Paracoccidioides}}- Thick capsule with India ink: {{c1::Cryptococcus}}
+- **Verso:** All three are inhaled and start in the lung. / / Histoplasma comes from bird and bat droppings and can mimic tuberculosis. / Paracoccidioides affects rural Latin America and causes mouth ulcers. / Cryptococcus comes from pigeon droppings and causes meningitis in AIDS. / / SuperficialOuter keratin or hair. Versicolor, piedra, tinea nigra.CutaneousKeratinized skin, hair and nails. Dermatophytes.SubcutaneousInoculated dermis/subcutis. Sporothrix, chromoblastomycosis, eumycetoma, lobomycosis.Primary systemicUsually inhaled. Histoplasma, Paracoccidioides, Coccidioides.OpportunisticHost-defense context. Candida, Aspergillus, Cryptococcus. / / [IMG b39abbbf00aa0b03a99911510c118e8c.webp][IMG nebli-0811-criptococo-capsula.png]
+- **Comentário de Davi (2026-11-08):** “melhorei muito deixa como bem exemplar agora quando me refiro a um bom integrado, isso é o que quero dizer, bom uso de negrito, de itálico e sublinho também tem poucas palavras, mas que induzem bem (faz uma pesquisa no reddit, academia e github para compreender o que é boa indução) comentário agrega, com negrito para direcionar o olhar é um card rápido, que lembra muita coisa e organiza minha cabeça: padrão para um integrador falta só a imagem com os 4 padrões lá, aquela do anking e a tabela com”
+- **Análise:** O X e o elogio literal aprovam integrador morfológico: uma linha por padrão discriminante, poucas palavras, itálico/sublinhado para dirigir o olhar, alvo no nome do fungo. Preservar a edição; completar imagem e tabela é correção do executor, ainda não aprovação nova.
+
+### Exemplar · note 1790974691657 (2026-uc08-anatomia-02-intestino-grosso-canal-anal; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** GI tract diverticula classically arise where the {{c1::vasa recta}} perforate the {{c2::muscularis externa}} (weak point in colonic wall)
+- **Verso:** [IMG c10c68eb7d24480c51c2f7cfe10a95f6.webp] / / Most common in the sigmoid, where intraluminal pressure is highest
+- **Análise:** Explica localização dos divertículos por ponto fraco onde vasos retos atravessam muscular externa. Dois alvos recuperam vaso e camada; Extra situa sigmoide e pressão. Modelo de estrutura atravessada→fraqueza→consequência, não mero nome isolado.
+
+### Exemplar · note 1793889229410 (2026-uc07-anatomia-01-construcao-morfofuncional; X em 2026-11-11)
+- **Elogio de Davi:** gostei (X em 2026-11-11).
+- **Card:** Na neurulação, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.
+- **Verso:** Closure encloses a lumen while the surrounding surface ectoderm separates. The tube develops into the brain and spinal cord. / / [IMG nebli_openstax_ap2e_28_13_neurulation.webp]
+- **Análise:** Relaciona fusão das pregas neurais ao tubo neural, com contexto de neurulação e dois índices curtos para origem e resultado. O verso explica fechamento do lúmen e destino encefalomedular. Modelo de transformação espacial, sem generalizar a toda embriologia.
+
 ## Gostei históricos sem card disponível
 
 O X está preservado no registro, mas a nota não foi encontrada na coleção atual. Sem o card, não há análise confiável para usá-lo como modelo.
 
+- **Gostei (X em 2026-10-27):** card 1791826286795, nota 1791826286795; conteúdo indisponível.
+- **Gostei (X em 2026-10-27):** card 1792624465975, nota 1792624465974; conteúdo indisponível.
 - **Gostei (X em 2026-10-24):** card 1792768347181, nota 1792768347181; conteúdo indisponível.
+- **Gostei (X em 2026-10-24):** card 1791826286643, nota 1791826286643; conteúdo indisponível.
 - **Gostei (X em 2026-10-21):** card 1792609526548, nota 1792609526547; conteúdo indisponível.
+- **Gostei (X em 2026-10-20):** card 1791762418025, nota 1791762418025; conteúdo indisponível.
+- **Gostei (X em 2026-10-20):** card 1791762416971, nota 1791762416971; conteúdo indisponível.
 - **Gostei (X em 2026-10-18):** card 1792242322071, nota 1792242322071; conteúdo indisponível.
 - **Gostei (X em 2026-10-18):** card 1792242322895, nota 1792242322894; conteúdo indisponível.
+- **Gostei (X em 2026-10-17):** card 1791762418274, nota 1791762418274; conteúdo indisponível.
 
 ## Exemplares elogiados por comentário
 
@@ -3620,6 +3946,12 @@ Elogio literal no comentário, sem X; a análise delimita o aspecto aprovado.
 - **Verso:** - Endemic agents infect healthy people in their region; opportunists need a weakened host
 - **Comentário de Davi:** “bom card organizador”
 - **Análise:** Davi elogiou explicitamente este organizador de micoses sistêmicas. A frente separa endêmicas e oportunistas, traz o critério do hospedeiro e agrupa agentes por categoria; o verso completa a diferença. Modelo para conjuntos com critério real, sem virar lista de nomes avulsos.
+
+### Exemplar · note 1792588686961 (2026-uc07-anatomia-01-construcao-morfofuncional; elogio em comentário)
+- **Card:** Organização autônoma nervosa: / {{c1::Simpático}} / {{c1::Parassimpático}} / {{c1::Entérico}}
+- **Verso:** Sympathetic and parasympathetic outputs control visceral effectors. Enteric circuits in the gut wall also integrate locally and interact with both divisions. / / [IMG nebli-u7an01-funcional.png]
+- **Comentário de Davi:** “gostei dos cards organizadores, mas pode ter mais cloze por card arrumei melhorei VISTO, 08, 11, 26”
+- **Análise:** Davi escreveu melhorei: três divisões autonômicas num conjunto curto e no mesmo índice, com separação do título. Preservar a redação e registrar a escolha, sem confundir elogio com aprovação de novas alterações.
 
 ## Anti-exemplares e histórico de feedback
 
@@ -4055,7 +4387,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 3 (2026-10-22):** “IMAGEM RUIM”
 - **Estado atual consultado (não implica aprovação):** The serosa is covered by a simple squamous epithelium called {{c1::mesothelium}}
   - **Verso depois:** The mesothelium is the thin outer epithelial sheet facing the peritoneal cavity; it secretes lubricating fluid. / / [IMG 7622bdccaa72d53bb3fae2ccf397d414.webp]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui:  Comando de imagem: retira limite herdado de altura e usa largura útil; conferir alvo e resolução no render. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791023362817 (2026-uc08-biologia-tecidual-03-estrutura-estomago)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Gastric stem cells sit in the {{c1::isthmus}}, between the pit and the gland
@@ -4213,7 +4545,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-13):** “imagem”
 - **Estado atual consultado (não implica aprovação):** Mucous neck cells secrete a mucin different from that of the surface cells, with {{c1::antibiotic}} properties
   - **Verso depois:** - Surface mucin protects against acid / / [IMG st-mucneck.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: A micrografia mostra a célula mucosa entre parietais; manter a seta e ampliar responsivamente, retirando limite fixo de altura. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1790979869985 (2026-uc08-biologia-tecidual-03-estrutura-estomago)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The gastric hormone that increases appetite is {{c1:: ghrelin }}
@@ -4306,8 +4638,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The {{c1:: marginal artery }} (of Drummond) runs along the mesenteric border of the colon and joins the SMA and IMA territories
 - **Davi, rodada 1 (2026-10-13):** “linguagme estranha, que não induz”
 - **Estado atual consultado (não implica aprovação):** The {{c1::marginal artery}} (of Drummond) runs along the mesenteric border of the colon and joins the SMA and IMA territories
-  - **Verso depois:** - Fed by the colic arteries; if one territory fails, the other can supply the colon / / [IMG nebli-moore-fig-5-54.png]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+  - **Verso depois:** Colic branches form a continuous arterial arcade near the colon. This collateral route can carry blood between SMA and IMA territories, but variable continuity makes watershed regions vulnerable to ischemia. / / [IMG nebli-moore-fig-5-54.png]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: O verso só dizia que uma artéria substitui a outra; explicitar arcada e limite da compensação. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1790981526502 (2026-uc08-anatomia-07-vascularizacao-visceras)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The middle rectal artery is a branch of the {{c1:: internal iliac }} artery
@@ -4369,7 +4701,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-13):** “faltou uma dica no cloze tipo: fase intestinal reescreve o card e vê como poderia ser”
 - **Estado atual consultado (não implica aprovação):** Of the three phases of gastric secretion, the {{c1::intestinal::phase}} phase accounts for only ~10% of gastric acid secretion and mostly brakes it
   - **Verso depois:** Cephalic ~30%, gastric ~60%, intestinal ~10%; the intestinal phase mostly brakes acid secretion / / [IMG nebli-uc08-fi06-p03f.png]
-- **Análise:** [dica] Falta dica no cloze quando a pergunta é ambígua (parte do duodeno, fase, ramo de qual artéria). Dica curta no próprio cloze, sem entregar.
+- **Análise:** [dica] Falta dica no cloze quando a pergunta é ambígua (parte do duodeno, fase, ramo de qual artéria). Dica curta no próprio cloze, sem entregar. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791014717050 (2026-uc08-fisiologia-06-secrecao-gastrica)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** In the duodenum, acid releases {{c1:: secretin }}, which also stimulates pepsinogen secretion by chief cells
@@ -4391,14 +4723,14 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 2 (2026-10-22):** “NEGRITO E ITÁLICO”
 - **Estado atual consultado (não implica aprovação):** Goblet cells of the large intestine become more numerous toward the {{c1::rectum}}
   - **Verso depois:** More mucus where feces are most solid / / / / [IMG bt04-colon-mucosa.png]
-- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7).
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Retirado também o contêiner de196px que limitava a imagem apesar do CSS responsivo. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791023353192 (2026-uc08-biologia-tecidual-03-estrutura-estomago)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The gingiva and hard palate have {{c1:: masticatory }} mucosa, with keratinized epithelium
 - **Davi, rodada 1 (2026-10-13):** “IMAGEM”
 - **Estado atual consultado (não implica aprovação):** The gingiva and hard palate have {{c1::masticatory}} mucosa, with keratinized epithelium
-  - **Verso depois:** - Bound to bone, resists abrasion
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+  - **Verso depois:** A keratinized surface and firm connective-tissue attachment resist chewing forces. Compare the mobile, mainly nonkeratinized lining of the cheek. / / [IMG nebli-0811-mucosa.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Faltava uma micrografia que mostrasse epitélio e camada superficial queratinizada. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791023354693 (2026-uc08-biologia-tecidual-03-estrutura-estomago)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The parotid gland has exclusively {{c1:: serous }} acini
@@ -4446,9 +4778,10 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791023357519 (2026-uc03-imunologia-07-organizacao-sistema-imune)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Lymphoid nodules and free immune cells in the gut mucosa and submucosa form the {{c1:: MALT }}
 - **Davi, rodada 1 (2026-10-13):** “imagem ruim + card com escrita estranha”
-- **Estado atual consultado (não implica aprovação):** Lymphoid nodules and free immune cells in the gut mucosa and submucosa form the {{c1::MALT}}
+- **Davi, rodada 2 (2026-11-10):** “negrito”
+- **Estado atual consultado (não implica aprovação):** Lymphoid nodules and free immune cells in the gut mucosa and submucosa form the {{c1::MALT}}.
   - **Verso depois:** - Example: Peyer patches in the ileum / / [IMG wl-malt.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui:  Contexto fora da lacuna recebe destaque; não limitar negrito à sigla-resposta. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791023357791 (2026-uc08-biologia-tecidual-03-estrutura-estomago)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The esophageal glands , which secrete lubricating mucus, lie in the {{c1:: submucosa }}
@@ -4510,8 +4843,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c1::Acetylcholine}} and stretch of the gut wall raise slow-wave amplitude , so more spike potentials ride on each wave
 - **Davi, rodada 1 (2026-10-13):** “FALTAM NEGRITOS voltar colocando negritos em todos os autorais que faltam, seguindo o padrão do anking em detalhes”
 - **Estado atual consultado (não implica aprovação):** {{c1::Acetylcholine}} and {{c1::stretch}} of the gut wall raise slow-wave amplitude, so more spike potentials ride on each wave
-  - **Verso depois:** Norepinephrine lowers slow-wave amplitude and spike frequency
-- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7).
+  - **Verso depois:** Acetylcholine and stretch depolarize the membrane toward threshold. More of each slow-wave crest can then support calcium-dependent spikes and stronger contraction; the pacemaker rhythm is not simply made faster. / / [IMG 8c95b6838315e860024bc9caae2bcae1.png]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Incluir curva elétrica real que liga despolarização, limiar e potenciais em espícula. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791575029793 (2026-uc08-fisiologia-09-motilidade-ii)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Acid and digested nutrients in the duodenum release hormones that slow gastric emptying by relaxing the {{c1::stomach}} and contracting the {{c2::pylorus}}
@@ -4633,22 +4966,19 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791762418521 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A drug whose curve is shifted right and has a lower plateau has lower potency and lower {{c1::efficacy}}
 - **Davi, rodada 1 (2026-10-13):** “card mal feito cobra mal relembrar conceito é quase um card perdido: só gasta meu tempo um bom card cobraria diferença de potência e eficácia, relação de mover para direita ou para esquerda ou pra cima e pra baixo, tentando deixar intuitivo essa pegada de car”
-- **Estado atual consultado (não implica aprovação):** On a dose-response curve, a shift to the right means lower {{c1::potency}}, whereas a lower plateau means lower {{c1::efficacy}}
-  - **Verso depois:** - Potency = dose needed for a given effect (EC50); efficacy = maximal effect (Emax) / [IMG nebli-fa01-antagonista-competitivo.png]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Cobra 'eficácia' numa curva sem ensinar a diferença potência × eficácia; o card bom pediria a relação (direita = menos potente, platô baixo = menos eficaz).
 
 ### Caso de feedback · note 1791762422573 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** What effect does a competitive antagonist have on efficacy ? {{c1::No change}}
 - **Davi, rodada 1 (2026-10-13):** “IMAGEM”
-- **Estado atual consultado (não implica aprovação):** What effect does a competitive antagonist have on efficacy? / {{c1::No change}}
-  - **Verso depois:** - Emax is reached with enough agonist / - Curve shifts right in parallel; same maximum / / [IMG nebli-rang-fig-2-5a.png]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
 
 ### Caso de feedback · note 1791762424650 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** In pharmacokinetic antagonism , one drug lowers the {{c1::concentration}} of another at its site of action
 - **Davi, rodada 1 (2026-10-13):** “card escrito de forma estranha”
-- **Estado atual consultado (não implica aprovação):** In pharmacokinetic antagonism, one drug weakens another by lowering its {{c1::concentration}} at the target, e.g. by inducing its metabolism
-  - **Verso depois:** - It can act through absorption, metabolism or excretion
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
 
 ### Caso de feedback · note 1791625431633 (2026-uc03-imunologia-45-ativacao-linfocitos-t)
@@ -4662,8 +4992,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Induced Tregs develop from naive CD4+ T cells exposed to TGF-β plus {{c1::retinoic acid}}
 - **Davi, rodada 1 (2026-10-15):** “um bom comentário explicaria o porquê ao invés de só falar que deriva”
 - **Estado atual consultado (não implica aprovação):** Induced Tregs develop from naive CD4+ T cells exposed to TGF-β plus {{c1::retinoic acid}}
-  - **Verso depois:** - Retinoic acid derives from vitamin A / - Gut dendritic cells make retinoic acid, so induced Tregs arise mainly in the intestine and keep tolerance to food and commensal bacteria
-- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas.
+  - **Verso depois:** Intestinal dendritic cells convert vitamin A derivatives into retinoic acid, which favors TGF-β-driven FOXP3 induction and gut-homing programs. Peripheral Tregs can also develop outside the intestine. / /
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Retirar mainly intestine sem base suficiente e explicar a cooperação molecular. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791626776253 (2026-uc03-microbiologia-44-micoses-cutaneas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Sites infected by each dermatophyte genus: Skin Hair Nails Trichophyton ✓ ✓ ✓ Microsporum ✓ {{c1::✓}} {{c1::✗}} Epidermophyton ✓ {{c2::✗}} {{c2::✓}}
@@ -4746,15 +5076,13 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791762420550 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c1:: Partial opioid }} agonists can cause {{c2::opioid withdrawal}} symptoms if the patient is also taking a full opioid agonist
 - **Davi, rodada 1 (2026-10-15):** “exemplo de bom card ele realmente ensina algo e tem um cloze”
-- **Estado atual consultado (não implica aprovação):** {{c1::Partial opioid}} agonists can cause {{c2::opioid withdrawal}} symptoms if the patient is also taking a full opioid agonist /
-  - **Verso depois:** - Due to competition for opioid receptors (partial agonists have high affinity and low efficacy) / / - e.g., buprenorphine, butorphanol, pentazocine
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
 
 ### Caso de feedback · note 1791762422450 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** What effect does a competitive antagonist have on potency ? {{c1::Decrease (curve shifts right)}}
 - **Davi, rodada 1 (2026-10-15):** “poderia ter uma imagem aqui”
-- **Estado atual consultado (não implica aprovação):** What effect does a competitive antagonist have on potency? / {{c1::Decrease (curve shifts right)}}
-  - **Verso depois:** - Higher agonist concentrations overcome the block / - A: agonist alone; B: agonist plus a competitive antagonist (same maximum, shifted right) / [IMG nebli-fa01-antagonista-competitivo.png]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
 
 ### Caso de feedback · note 1791983678232 (2026-uc03-patologia-62-inflamacao-cronica)
@@ -4797,7 +5125,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “card estranho, poderia ensinar melhor”
 - **Estado atual consultado (não implica aprovação):** In smooth muscle, {{c1::Rho kinase}} inhibits myosin light-chain phosphatase, so the same Ca2+ produces more force
   - **Verso depois:** - This is Ca2+ sensitization: myosin stays phosphorylated longer and keeps tone without more Ca2+ / - PKC does the same by phosphorylating CPI-17, an inhibitor of the phosphatase / [IMG nebli-uc08-fi08-p06f.png]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1790999833029 (2026-uc08-fisiologia-09-motilidade-ii)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Slow waves of the GI tract are produced via cyclic opening of {{c1:: Ca 2+ }} channels (depolarization), followed by opening of {{c1:: K + }} channels (repolarization)
@@ -4847,7 +5175,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 2 (2026-10-23):** “imagem zuada”
 - **Estado atual consultado (não implica aprovação):** In the pharyngeal phase, a peristaltic wave of the {{c1::pharyngeal constrictors}} pushes the bolus toward the esophagus
   - **Verso depois:** - The wave runs from the superior to the middle and inferior constrictors, which overlap like stacked cups / - The cricopharyngeal part then relaxes and lets the bolus into the esophagus / [IMG MSA-Muscles_of_Pharynx_342.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791575691218 (2026-uc03-microbiologia-43-biologia-fungos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Hyphae grow by elongating at their {{c1:: tips }}, and a hyphal fragment can start a new colony
@@ -4909,8 +5237,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c1:: Natural Tregs }} arise in the thymus, whereas induced Tregs develop from naive CD4+ T cells in the periphery
 - **Davi, rodada 1 (2026-10-22):** “negrito”
 - **Estado atual consultado (não implica aprovação):** {{c1::Natural}} Tregs arise in the thymus, whereas {{c1::induced}} Tregs develop from naive CD4+ T cells in the periphery
-  - **Verso depois:** Both populations express FOXP3; induced Tregs arise after peripheral antigen exposure in a tolerogenic cytokine environment.
-- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7).
+  - **Verso depois:** Thymic and peripheral Tregs both use FOXP3-dependent suppressive programs. Peripheral induction links local antigen exposure to tolerance; thymic generation establishes part of the self-reactive regulatory repertoire. / / [IMG nebli-0811-im45-61.png]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: A figura compara as duas origens do mesmo programa regulador. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791627546300 (2026-uc03-biologia-molecular-46-expressao-eucariotos-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Besides saving energy, regulating gene expression drives cell {{c1:: differentiation }} during development
@@ -4999,8 +5327,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “imagem no back”
 - **Davi, rodada 2 (2026-10-27):** “comentário deveria ser sobre sintomas”
 - **Estado atual consultado (não implica aprovação):** {{c1::Madurella grisea}}, an agent of eumycetoma in Brazil, forms black grains
-  - **Verso depois:** Eumycetoma causes chronic swelling, draining sinus tracts and grains in the discharge; dark grains help identify the agent. / [IMG mb48-micetoma-graos.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: O pedido era comentar sintomas: edema crônico, fístulas e grãos na secreção, com a cor como pista para o agente. A figura fica no verso e ilustra o quadro.
+  - **Verso depois:** Black grains are compact fungal colonies with pigmented hyphae. Eumycetoma produces subcutaneous swelling, sinus tracts and grains; grain color narrows the differential but does not identify one species. The organism historically called Madurella grisea is now Trematosphaeria grisea. / / [IMG mb48-micetoma-graos.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Explica grão e limite diagnóstico, mantendo o nome histórico da aula e indicando atualização taxonômica.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791628674574 (2026-uc03-microbiologia-48-micoses-subcutaneas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Sporothrix is a a cigar-shaped budding {{c1::yeast::yeast/mold}} in tissue and a {{c1::mold::yeast/mold}} on plants and soil
@@ -5028,7 +5356,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “imagem”
 - **Estado atual consultado (não implica aprovação):** Jorge Lobo disease produces {{c1::keloid}}-like skin nodules
   - **Verso depois:** - Often on the ear / [IMG mb48-lobomicose-queloide.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791629587272 (2026-uc03-imunologia-49-ativacao-celulas-b)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The {{c1:: immature }} B cell is characterized by surface IgM , but no surface IgD
@@ -5099,15 +5427,17 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Paracoccidioidomycosis starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}
 - **Davi, rodada 1 (2026-10-22):** “bom card”
 - **Estado atual consultado (não implica aprovação):** Paracoccidioidomycosis starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}
-  - **Verso depois:** "Granulomatous nature" to Paracoccidioidomycosis
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+  - **Verso depois:** Inhaled propagules become yeast in tissue. T-cell-dependent macrophage activation helps contain them in granulomas; inadequate containment favors dissemination and mucocutaneous lesions. / /
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Granulomatous nature repetia a frente; explicar contenção e disseminação. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791630905768 (2026-uc03-microbiologia-50-micoses-sistemicas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c2:: Histoplasma capsulatum ::Which fungus}} characteristically presents on histology as {{c1:: macrophages }} containing {{c1:: oval }} bodies
 - **Davi, rodada 1 (2026-10-22):** “cadê a foto card pouco específico também tem um card anking disso de demlhor qualidade se inspira e coloca nos anti exemplares”
+- **Davi, rodada 2 (2026-11-09):** “agora ese card está ótimo”
+- **Davi, rodada 3 (2026-11-12):** “VISTO, 10, 11, 26”
 - **Estado atual consultado (não implica aprovação):** {{c2::Histoplasma capsulatum::Which fungus}} characteristically presents on histology as {{c1::macrophages}} containing {{c1::oval}} bodies
-  - **Verso depois:** - Small yeasts (2–4 µm) packed inside macrophages, smaller than a red blood cell / - Seen with Giemsa or Gomori-Grocott silver stain / [IMG 7b3d0402fd492edfab022f362531dc53.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+  - **Verso depois:** - Small yeasts packed inside macrophages, smaller than a red blood cell / - Seen with Giemsa or Gomori-Grocott silver stain / / [IMG 7b3d0402fd492edfab022f362531dc53.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Elogio explícito; conservar frente e verso aprovados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791630906668 (2026-uc03-microbiologia-50-micoses-sistemicas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Because Histoplasma is hard to see on direct exam , diagnosis relies on fungal {{c1::culture}}
@@ -5128,7 +5458,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “tem que ter no comentário a tradução disso, que é outro nome (nanquim)”
 - **Estado atual consultado (não implica aprovação):** {{c1::India ink}} stain outlines the heavy capsule that surrounds {{c2::Cryptococci}} fungi, giving it a unique "{{c1::halo}}" appearance
   - **Verso depois:** [IMG 6844923e23e97a5afd182b9ea0b457d2.jpg][IMG 9d1788feb193de739c5a0e9be49e95f3.jpg][IMG f91dd421a8fdf654c5e3cfba6363525d.webp] / / - Used on CSF / - India ink is the same stain called nanquim (tinta da China) in Portuguese
-- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas.
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791630910843 (2026-uc03-microbiologia-50-micoses-sistemicas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which fungus is urease -positive? {{c1:: Cryptococcus neoformans }}
@@ -5230,92 +5560,80 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791762415623 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Antacids act without a drug target, by {{c1:: neutralizing }} gastric acid in the lumen
 - **Davi, rodada 1 (2026-10-22):** “melhorei o card para ficar mais atômico”
-- **Estado atual consultado (não implica aprovação):** Antacids relieve heartburn by neutralizing gastric acid in the lumen, so they act with no {{c1::drug target}}
-  - **Verso depois:** - A proton-pump inhibitor instead blocks new acid secretion at its target, the H+/K+ ATPase
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
 
 ### Caso de feedback · note 1791762418150 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Because of signal amplification and {{c1:: spare receptors }}, EC 50 need not equal the dissociation constant K d
 - **Davi, rodada 1 (2026-10-22):** “esse deck ficou com excesso de cards que cobram a mesma coisa”
-- **Estado atual consultado (não implica aprovação):** Because of signal amplification and {{c1::spare receptors}}, EC50 need not equal the dissociation constant Kd
-  - **Verso depois:** - With spare receptors, a maximal response needs only part of the receptors occupied
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [repetido] Card repetido ou muito parecido com outro: confunde e gasta revisão. Um fato, um card; o outro aspecto vai no verso ou em card com ganho próprio.
 
 ### Caso de feedback · note 1791762418773 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** An antagonist occupies the receptor but has zero {{c1:: efficacy }}, so it blocks the agonist without a response
 - **Davi, rodada 1 (2026-10-22):** “card de novo com padrão de usar uma expressão forte que fica estranha e ambígua quem não tem intrisic activity? receptor or antagonis”
-- **Estado atual consultado (não implica aprovação):** An antagonist occupies the receptor but has zero {{c1::efficacy}}, so it blocks the agonist without a response
-  - **Verso depois:** - It blocks the agonist by occupying the receptor
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Expressão forte e ambígua ('zero efficacy'): quem não tem atividade? Escrever o sujeito e o conceito com precisão.
 
 ### Caso de feedback · note 1791762419322 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Pharmacological agonism includes full, partial, {{c1:: inverse }} and biased agonists
 - **Davi, rodada 1 (2026-10-22):** “bom exemplo de card organizador de ideias”
-- **Estado atual consultado (não implica aprovação):** Pharmacological agonism includes full, partial, {{c1::inverse}} and biased agonists
-  - **Verso depois:** - They differ in the maximal response and in the pathway they favor
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
 
 ### Caso de feedback · note 1791762419700 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Many H1 antihistamines such as loratadine act as inverse agonists because the H1 receptor has {{c1:: constitutive }} activity
 - **Davi, rodada 1 (2026-10-22):** “card escrito de forma estranha”
-- **Estado atual consultado (não implica aprovação):** Loratadine acts as an {{c1::inverse agonist}} at H1 receptors, which signal even without histamine
-  - **Verso depois:** - An inverse agonist lowers the constitutive (ligand-free) activity of the receptor below baseline / - A neutral antagonist only blocks the agonist and leaves the baseline unchanged
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
 
 ### Caso de feedback · note 1791762419949 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A {{c1:: full agonist }} has enough efficacy to produce the maximal response of its receptor system
 - **Davi, rodada 1 (2026-10-22):** “card ruim”
-- **Estado atual consultado (não implica aprovação):** A {{c1::full agonist}} has enough efficacy to produce the maximal response of its receptor system
-  - **Verso depois:** It mimics an endogenous signaling molecule, but 'full' describes maximal efficacy in that system—not necessarily stronger binding affinity.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
 
 ### Caso de feedback · note 1791762421022 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A {{c1::biased agonist}} preferentially activates one signaling pathway, such as G protein over β-arrestin, through the same receptor
 - **Davi, rodada 1 (2026-10-22):** “cloze estava num local ruim”
-- **Estado atual consultado (não implica aprovação):** Through the same receptor, a {{c1::biased}} agonist favors one signaling pathway over another (for example, G protein over β-arrestin)
-  - **Verso depois:** - A receptor can signal through more than one pathway; a biased agonist selects one, which may separate the wanted effect from side effects / - β-arrestin also drives receptor desensitization and internalization
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [cloze_local] Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso.
 
 ### Caso de feedback · note 1791762422823 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Antagonism on the dose–response curve : 1. Competitive antagonist — {{c1:: increases EC50 }} without changing Emax 2. Noncompetitive antagonist — {{c2:: reduces Emax }}
 - **Davi, rodada 1 (2026-10-22):** “card estranho não compreendi”
 - **Davi, rodada 2 (2026-10-30):** “JÁ TINHA CARD PARA ISSO”
-- **Estado atual consultado (não implica aprovação):** Antagonism on the dose–response curve: / 1. Competitive antagonist — {{c1::increases EC50}} without changing Emax / 2. Noncompetitive antagonist — {{c2::reduces Emax}}
-  - **Verso depois:** A surmountable competitive antagonist shifts the curve right (lower apparent potency). Noncompetitive or irreversible blockade removes functional receptors and lowers maximal efficacy.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
 
 ### Caso de feedback · note 1791762425325 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Safer drugs generally have a {{c1:: higher therapeutic index }}
 - **Davi, rodada 1 (2026-10-22):** “comentário ruim sem imagem”
-- **Estado atual consultado (não implica aprovação):** Safer drugs generally have a {{c1::higher therapeutic index}}
-  - **Verso depois:** TI = TD₅₀/ED₅₀: a larger separation between toxic and effective doses gives a wider safety margin. / / [IMG Screen Shot 2022-06-26 at 12.49.57 PM.jpg]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
 
 ### Caso de feedback · note 1791762425949 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Quantal dose–response curves plot the percentage of individuals showing the therapeutic, toxic and {{c1:: lethal }} effect at each dose
 - **Davi, rodada 1 (2026-10-22):** “faltou imagem”
-- **Estado atual consultado (não implica aprovação):** Dose–response curves that plot the percentage of individuals responding at each dose are {{c1::quantal}} curves
-  - **Verso depois:** - They describe a population, not the intensity in one person / - They give the ED50, TD50 and LD50; TD50/ED50 is the therapeutic index / / [IMG nebli-goodman-fig-4-2.png]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
 
 ### Caso de feedback · note 1791826292220 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which type of antagonism is shown in the lower graph? {{c1:: Noncompetitive }}
 - **Davi, rodada 1 (2026-10-22):** “quando for assim, coloca só o gráfico que quiser cobrar, quebra ao meio a imagem assim fica mais atômico”
-- **Estado atual consultado (não implica aprovação):** [IMG fa01-g-antagonismo-nao-competitivo.png] / Which type of antagonism lowers the maximal response even at high agonist doses? {{c1::Noncompetitive}}
-  - **Verso depois:** - The antagonist removes functional receptors, so adding agonist cannot restore the maximum (Emax falls) / - A competitive antagonist instead shifts the curve to the right and the maximum is reached again
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
 
 ### Caso de feedback · note 1791826294319 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which curves determine the therapeutic index ? {{c1:: Therapeutic and toxic }}
 - **Davi, rodada 1 (2026-10-22):** “CARD mal feito, mal epensando”
-- **Estado atual consultado (não implica aprovação):** [IMG fa01-g-quantal.png] / On population dose curves, the therapeutic index is {{c1::TD50}} / {{c2::ED50}}
-  - **Verso depois:** - ED50: dose that gives the therapeutic effect in half of the individuals; TD50: dose that is toxic in half / - The farther apart the curves, the larger the index and the safer the drug
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
 
 ### Caso de feedback · note 1791983679330 (2026-uc03-patologia-62-inflamacao-cronica)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The characteristic triad of chronic inflammation is: 1. {{c2:: scarring }} 2. {{c1:: mononuclear infiltrate }} 3. {{c2:: tissue destruction }}
 - **Davi, rodada 1 (2026-10-22):** “gostei desse, mas poderia estar em inglês”
-- **Estado atual consultado (não implica aprovação):** The characteristic triad of chronic inflammation is: / 1. {{c2::scarring}} / 2. {{c2::mononuclear infiltrate}} / 3. {{c2::tissue destruction}}
+- **Estado atual consultado (não implica aprovação):** The characteristic triad of chronic inflammation is: / / 1. {{c2::scarring}} / 2. {{c2::mononuclear infiltrate}} / 3. {{c2::tissue destruction}}
 - **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
 
 ### Caso de feedback · note 1791983684707 (2026-uc03-patologia-62-inflamacao-cronica)
@@ -5323,7 +5641,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “mt info num card só”
 - **Estado atual consultado (não implica aprovação):** In chronic inflammation, activated macrophages secrete {{c1::IL-12}}, which drives T cells toward Th1
   - **Verso depois:** - Each cell keeps the other active, so immune-driven inflammation tends to be persistent and severe / [IMG pt62-macrofago-linfocito.png]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791984889849 (2026-uc03-patologia-61-patologia-infeccao-viral)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which defenses act in each phase of a viral infection ? 1) acute phase: {{c1:: NK cells }}, {{c1:: macrophages }}, complement and barriers 2) subacute and chronic phases: {{c2:: T cells }}, {{c2:: B c
@@ -5341,7 +5659,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792064698883 (2026-uc03-microbiologia-44-micoses-cutaneas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Superficial × cutaneous mycoses : 1. Superficial — limited to the {{c1:: stratum corneum }} or hair surface, with little inflammation 2. Cutaneous — fungi digest {{c1:: keratin }} in skin, hair or nai
 - **Davi, rodada 1 (2026-10-22):** “BOA IDEIa, mas mal aplicada”
-- **Estado atual consultado (não implica aprovação):** Superficial × cutaneous mycoses: / 1. Superficial — limited to the {{c1::stratum corneum}} or hair surface, with little inflammation / 2. Cutaneous — fungi digest {{c1::keratin}} in skin, hair or nails and provoke inflammation
+- **Estado atual consultado (não implica aprovação):** Superficial × cutaneous mycoses: / 1. Superficial — limited to the {{c1::stratum corneum}} or hair surface / 2. Cutaneous — fungi digest {{c1::keratin}}
   - **Verso depois:** Subcutaneous mycoses are implanted beneath the skin; systemic mycoses are usually acquired by inhalation.
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
 
@@ -5349,7 +5667,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Antifungals by target: - bind ergosterol: {{c1::polyenes}} - block ergosterol synthesis: {{c1::azoles}} - block β-glucan synthesis: {{c2::echinocandins}} - block nucleic acid synthesis: {{c2::flucytos
 - **Davi, rodada 1 (2026-10-22):** “BOM CARD!!!!! ajuda a organizra bem as ideias melhor tipo de card para conceitos mt juntos assim é esse, como deixei, vou até suspender os outros”
 - **Estado atual consultado (não implica aprovação):** Antifungals by target: / - bind ergosterol: {{c1::polyenes}} / - block ergosterol synthesis: {{c1::azoles}} / - block β-glucan synthesis: {{c2::echinocandins}} / - block nucleic acid synthesis: {{c2::flucytosine}}
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+  - **Verso depois:** Polyenes bind membrane ergosterol and disrupt permeability. Azoles inhibit 14α-demethylase, reducing ergosterol synthesis. Echinocandins inhibit β-1,3-glucan synthase in the wall. Fungal cytosine deaminase converts flucytosine to 5-FU metabolites that interfere with DNA and RNA synthesis.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Uma ação molecular por classe, na ordem da frente; explica em vez de duplicar lista.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792065182152 (2026-uc03-microbiologia-50-micoses-sistemicas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Main systemic mycoses : - endemic, by dimorphic true pathogens: {{c1::paracoccidioidomycosis}} and {{c2::histoplasmosis}} - opportunistic, mainly in the immunocompromised: {{c3::cryptococcosis}}, {{c4
@@ -5392,8 +5711,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** In paracoccidioidomycosis , protection depends on {{c1::cell-mediated}} immunity, while circulating antibodies are not protective
 - **Davi, rodada 1 (2026-10-22):** “terceira parte do card entrega o cloze não há explicação do porquê também: o bom card tem o porquê no comentário”
 - **Estado atual consultado (não implica aprovação):** In paracoccidioidomycosis, protection depends on {{c1::cell-mediated}} immunity
-  - **Verso depois:** - Th1 IFN-γ activates macrophages that form granulomas and kill the yeast; antibodies do not reach the fungus inside cells / - A weak Th1 response allows the severe juvenile form
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: A última parte da frase entrega o cloze; e o verso não explica por que a imunidade celular protege.
+  - **Verso depois:** Th1-derived IFN-γ activates macrophage fungicidal functions and supports granulomatous containment. Impaired cellular control favors dissemination; intracellular survival helps explain why antibodies alone do not provide adequate protection. / /
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Comando de verso recebido durante preparação: explicar controle celular sem afirmar ausência de função dos anticorpos ou uma causa única para a forma juvenil. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792117360419 (2026-uc03-patologia-09-lesao-celular)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The two MAIN mechanisms of cell death are {{c1:: necrosis }} and {{c2:: apoptosis }}
@@ -5429,7 +5748,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “FOTO”
 - **Estado atual consultado (não implica aprovação):** {{c2::Coccidioides immitis::Which fungus}} has a characteristic {{c3::mold}} form containing {{c1::barrel}}-shaped arthroconidia
   - **Verso depois:** - Inhaled arthroconidia become spherules full of endospores in the lung / [IMG e026c380fb9c3cc6a2c51fdeb7b23d4d.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792240186582 (2026-uc03-imunologia-08-reconhecimento-inato)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** LPS, bacterial flagellin, and viral nucleic acids are detected by the innate immune system via {{c1:: pattern-recognition }} receptors
@@ -5452,14 +5771,14 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
   - **Verso depois:** [IMG kh-nervus-vestibulocochlearis.jpg]
 - **Análise:** [cloze_local] Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso.
 
-### Caso de feedback · note 1792244819469 (?)
+### Caso de feedback · note 1792244819469 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-10-22):** “cloze me atrapalha de novo, não sei qual a estrutura que se trata”
 - **Estado atual consultado (não implica aprovação):** [estrutura com seta] Parte superior do bulbo
   - **Verso depois:** [IMG kh-superior-part-of-medulla-oblongata.jpg]
 - **Análise:** [io] Card de estrutura/oclusão mal feito: cloze cobrindo a estrutura, seta errada, informação demais. Basta seta na estrutura destacada e o nome no cloze ao lado.
 
-### Caso de feedback · note 1792244839896 (?)
+### Caso de feedback · note 1792244839896 (2026-uc07-anatomia-04-diencefalo-telencefalo-irrigacao)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-10-22):** “exemplo claro: o cloze obstrui minha visualização da estrutura. o próprio kenhub deixa-a destacada de verde, basta colocar a seta e o cloze próximos”
 - **Estado atual consultado (não implica aprovação):** [estrutura com seta] Glândula pineal
@@ -5485,7 +5804,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “num card assim, pode ter no comentário alguma informação dessa área, tipo o que é somestésica”
 - **Estado atual consultado (não implica aprovação):** O giro {{c1::pós}}-central é a área {{c2::somestésica}} primária (lobo parietal)
   - **Verso depois:** - Área somestésica: relativa à sensibilidade somática (tato, dor, temperatura e propriocepção); corresponde ao córtex somatossensitivo primário (áreas 3, 1 e 2 de Brodmann). / / [IMG e471a62e6fae4d390299a1d3bc903a36.png]
-- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas.
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792264998268 (2026-uc07-introducao-ao-sistema-nervoso-sistema-nervoso-periferico-nervos-ganglios-e-plexos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Qual estrutura a seta indica? {{c1::Raiz posterior}}
@@ -5512,7 +5831,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “mts palavras num só cloze”
 - **Estado atual consultado (não implica aprovação):** [estrutura com seta] Sulco mediano posterior
   - **Verso depois:** [IMG kh-posterior-median-sulcus-of-spinal-cord.jpg]
-- **Análise:** [cloze_longo] Cloze com palavras demais: difícil de lembrar e de conferir. No máximo 3 palavras no cloze; o resto fica visível ou vai para o verso.
+- **Análise:** [cloze_longo] Cloze com palavras demais: difícil de lembrar e de conferir. No máximo 3 palavras no cloze; o resto fica visível ou vai para o verso. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792328838620 (?)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Qual estrutura a seta indica? {{c1::Artérias vertebrais}}
@@ -5520,7 +5839,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Estado atual consultado (não implica aprovação):** Qual estrutura a seta indica? {{c1::Artérias vertebrais}}
 - **Análise:** [io] Card de estrutura/oclusão mal feito: cloze cobrindo a estrutura, seta errada, informação demais. Basta seta na estrutura destacada e o nome no cloze ao lado.
 
-### Caso de feedback · note 1792328894044 (?)
+### Caso de feedback · note 1792328894044 (2026-uc07-anatomia-01-construcao-morfofuncional)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-10-22):** “nova regra se há mais de 4 palavras no cloze tem que mostrar uma ou o tanto que for para o cloze ser de no máximo 3”
 - **Estado atual consultado (não implica aprovação):** [estrutura com seta] Ramo posterior
@@ -5604,12 +5923,13 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
   - **Verso depois:** [IMG kh-brainstem.jpg]
 - **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
 
-### Caso de feedback · note 1792338715108 (?)
+### Caso de feedback · note 1792338715108 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-10-22):** “seta errada”
-- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Núcleo espinal do nervo trigêmeo
-  - **Verso depois:** [IMG khref-fe49a5837befe3026e3b-front.jpg]
-- **Análise:** [io] Card de estrutura/oclusão mal feito: cloze cobrindo a estrutura, seta errada, informação demais. Basta seta na estrutura destacada e o nome no cloze ao lado.
+- **Davi, rodada 2 (2026-11-10):** “TÁ ERRADO”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Núcleo do trato espinal do trigêmeo
+  - **Verso depois:** The spinal trigeminal nucleus lies medial to the descending spinal trigeminal tract. It receives pain and temperature information from the face; the adjacent tract carries fibers down toward the levels where they synapse.
+- **Análise:** [io] Card de estrutura/oclusão mal feito: cloze cobrindo a estrutura, seta errada, informação demais. Basta seta na estrutura destacada e o nome no cloze ao lado. Aqui: Substituição pela figura do manual: núcleo medial ao trato, seta conferida pela linha-guia da figura15.3; resposta curta situada, sem confundir núcleo e trato.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792339386764 (2026-uc07-nervos-cranianos-nervo-olfatorio-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Qual é a função do nervo craniano I (olfatório)? {{c1::Olfato}}
@@ -5617,8 +5937,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** O nervo olfatório (I) chega ao bulbo olfatório atravessando a {{c1::lâmina crivosa}} do etmoide
 - **Davi, rodada 2 (2026-10-23):** “(Claude): card reescrito: em vez de perguntar a função (bobo), pergunta por onde o I sai e por que o trauma tira o olfato”
 - **Estado atual consultado (não implica aprovação):** O nervo olfatório (I) chega ao bulbo olfatório atravessando a {{c1::lâmina crivosa}} do etmoide
-  - **Verso depois:** - Por isso a fratura da lâmina crivosa no trauma de crânio rompe os filamentos e causa anosmia / / [IMG kh-nervus-olfactorius.jpg]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+  - **Verso depois:** - Por isso a fratura da lâmina crivosa no trauma de crânio rompe os filamentos e causa anosmia / / [IMG khref-c700715c75de0429e21b-back.jpg]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Lâmina cribriforme aparece destacada no Kenhub, em vez de só o bulbo olfatório. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1792344677325 (2026-uc07-cerebelo-cortex-cerebelar)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A camada molecular do córtex cerebelar contém células {{c1:: em cesto }} e {{c2:: estreladas }}
@@ -5627,7 +5947,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 2 (2026-10-23):** “(Claude): organizador criado (ce-camadas: as três camadas e as células de cada uma)”
 - **Estado atual consultado (não implica aprovação):** A camada molecular do córtex cerebelar contém células {{c1::em cesto}} e {{c1::estreladas}}
   - **Verso depois:** [IMG fdf0f05d2e06612ca1710806b8e40415.jpg]
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792572870665 (2026-uc07-introducao-ao-sistema-nervoso-sistema-nervoso-periferico-nervos-ganglios-e-plexos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
@@ -5636,21 +5956,24 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
   - **Verso depois:** The spinal ganglion contains primary sensory neuron somata outside the spinal cord. Central processes enter through the dorsal root.
 - **Análise:** [io] Card de estrutura/oclusão mal feito: cloze cobrindo a estrutura, seta errada, informação demais. Basta seta na estrutura destacada e o nome no cloze ao lado.
 
-### Caso de feedback · note 1792588686961 (2026-uc07)
+### Caso de feedback · note 1792588686961 (2026-uc07-anatomia-01-construcao-morfofuncional)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** O sistema nervoso autônomo subdivide-se em: 1. {{c1:: Simpático }} 2. Parassimpático 3. {{c1:: Entérico }}
 - **Davi, rodada 1 (2026-10-22):** “gostei dos cards organizadores, mas pode ter mais cloze por card arrumei”
-- **Estado atual consultado (não implica aprovação):** Organização autônoma, incluindo circuitos locais: / {{c1::Simpático}} / {{c1::Parassimpático}} / {{c1::Entérico}}
+- **Card na rodada 2:** Organização autônoma nervosa: {{c1::Simpático}} {{c1::Parassimpático}} {{c1::Entérico}}
+- **Davi, rodada 2 (2026-11-08):** “melhorei”
+- **Davi, rodada 3 (2026-11-09):** “VISTO, 08, 11, 26”
+- **Estado atual consultado (não implica aprovação):** Organização autônoma nervosa: / {{c1::Simpático}} / {{c1::Parassimpático}} / {{c1::Entérico}}
   - **Verso depois:** Sympathetic and parasympathetic outputs control visceral effectors. Enteric circuits in the gut wall also integrate locally and interact with both divisions. / / [IMG nebli-u7an01-funcional.png]
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui:  Similar da Anatomia01: mesma restrição de altura comprimia imagens mesmo comwidth100%; apoios passam a largura útil. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792588686964 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Cada nervo espinal forma-se pela união de: 1. Raiz {{c1:: anterior }} — axônios {{c1:: eferentes }} 2. Raiz {{c1:: posterior }} — axônios {{c1:: aferentes }}
 - **Davi, rodada 1 (2026-10-22):** “card entrega a resposta em si mesmo completando a ideia ESSE comentário é mt ruim”
 - **Card na rodada 2:** Cada nervo espinal forma-se pela união de: 1. Raiz {{c2:: anterior }}— axônios {{c1:: eferentes }} 2. Raiz {{c2:: posterior }} — axônios {{c1:: aferentes }}
 - **Davi, rodada 2 (2026-10-30):** “imagem ruim”
-- **Estado atual consultado (não implica aprovação):** Nervo espinal, união das raízes: / Raiz {{c2::anterior}}: axônios {{c1::eferentes}} / Raiz {{c2::posterior}}: axônios {{c1::aferentes}}
-  - **Verso depois:** The dorsal root carries sensory input and bears the sensory ganglion. The ventral root carries motor output; their union forms a mixed spinal nerve. / / [IMG nebli-u7an01-raizes.png]
-- **Análise:** [cloze_local] Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso. Aqui: A imagem antiga mostrava apenas a raiz anterior e não sustentava a comparação da frente. O verso agora inclui esquema de duas raízes, gânglio posterior e nervo espinal misto, com setas aferente/eferente. O arquivo foi visto em 960×410 e lido na resposta renderizada; o texto e os dois irmãos foram preservados.
+- **Estado atual consultado (não implica aprovação):** Raízes do nervo espinal / / {{c2::Anterior}}: axônios {{c1::eferentes}} (efetor) / / {{c2::Posterior}}: axônios {{c1::aferentes}} (sensitivo)
+  - **Verso depois:** The dorsal root carries sensory input and contains the sensory ganglion. The ventral root carries motor output; together they form a mixed spinal nerve. / / [IMG nebli-0811-raizes-kenhub.jpg]
+- **Análise:** [cloze_local] Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso. Aqui:  Similar da Anatomia01: mesma restrição de altura comprimia imagens mesmo comwidth100%; apoios passam a largura útil. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792588686965 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Os axônios aferentes entram na medula espinal pela raiz {{c1:: posterior }} do nervo espinal
@@ -5671,14 +5994,14 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-22):** “mesma coisa: pode ter mais coisa por card MELHOREI”
 - **Estado atual consultado (não implica aprovação):** Partes do encéfalo: / {{c1::Cérebro}} / {{c1::Cerebelo}} / {{c1::Tronco encefálico}}
   - **Verso depois:** These divisions have different cellular architectures and connections. The cerebral hemispheres belong to the cerebrum, while the brainstem continues into the spinal cord. / / [IMG nebli-u7an01-encefalo.png]
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Troca esquema autonômico por visão sagital que mostra cérebro, cerebelo e tronco encefálico no mesmo quadro.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui:  Similar da Anatomia01: mesma restrição de altura comprimia imagens mesmo comwidth100%; apoios passam a largura útil. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792588686971 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** O tronco encefálico é formado por: 1. {{c1:: Mesencéfalo }} 2. {{c1:: Ponte }} 3. {{c1:: Bulbo }}
 - **Davi, rodada 1 (2026-10-22):** “pode ter mais de um cloze por card estilo tópico assim economizamos cards melhorei o card, mas agora tem que sempre excluir quando fica assim faltando um dos clozes porque apaguei na edição”
-- **Estado atual consultado (não implica aprovação):** Tronco encefálico, de rostral a caudal: / {{c1::Mesencéfalo::M…}} / {{c1::Ponte::P…}} / {{c1::Bulbo::B…}}
+- **Estado atual consultado (não implica aprovação):** Tronco encefálico, de rostral a caudal: / / {{c1::Mesencéfalo}} / {{c1::Ponte}} / {{c1::Bulbo}}
   - **Verso depois:** The midbrain lies above the pons, which lies above the medulla. The cerebellum attaches dorsally and is not a fourth part of the brainstem. / / [IMG nebli-u7an01-encefalo.png]
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Troca esquema autonômico carregado por visão anatômica das três partes do tronco encefálico.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui:  Similar da Anatomia01: mesma restrição de altura comprimia imagens mesmo comwidth100%; apoios passam a largura útil. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792588686986 (?)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A dorsiflexão do tornozelo depende de L4 e {{c1::L5}}; a flexão plantar, de S1 e {{c2::S2}}
@@ -5702,13 +6025,15 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
   - **Verso depois:** [IMG kh-cerebellum.jpg]
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
 
-### Caso de feedback · note 1792588687019 (2026-uc07)
+### Caso de feedback · note 1792588687019 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** O córtex cerebelar tem três camadas: {{c1::molecular}} (externa), de {{c2::Purkinje}} (média) e {{c1::granulosa}} (interna)
 - **Davi, rodada 1 (2026-10-22):** “imagem ruim”
 - **Davi, rodada 2 (2026-10-23):** “(Claude): figura trocada pela das camadas do córtex cerebelar (AnKing)”
-- **Estado atual consultado (não implica aprovação):** O córtex cerebelar tem três camadas: {{c1::molecular}} (externa), de {{c2::Purkinje}} (média) e {{c1::granulosa}} (interna)
-  - **Verso depois:** [IMG 9aced0d1052fdbc0be7c61c29481b699.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Card na rodada 3:** Córtex cerebelar: de fora para dentro Camada externa : {{c1::molecular}} Camada intermediária : {{c1::Purkinje}} Camada interna : {{c1::granulosa}}
+- **Davi, rodada 3 (2026-11-10):** “NEGRITO”
+- **Estado atual consultado (não implica aprovação):** Córtex cerebelar: de fora para dentro / / Camada externa: {{c1::molecular}} / Camada intermediária: {{c1::Purkinje}} / Camada interna: {{c1::granulosa}}
+  - **Verso depois:** Purkinje cells provide the inhibitory output of the cerebellar cortex to deep nuclei and vestibular nuclei. Their dendritic arbors extend into the molecular layer, while numerous granule-cell bodies occupy the inner layer. / / [IMG 9aced0d1052fdbc0be7c61c29481b699.jpg]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Novo NEGRITO após marcador atribuído ao Claude não era coletado. Destaque explícito do critério externa/intermediária/interna, sem alterar lacunas. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792588687021 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** As estruturas de substância cinzenta do cerebelo são o córtex cerebelar e os núcleos {{c1::cerebelares}}
@@ -5740,15 +6065,14 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791631347467 (2026-uc03-biologia-molecular-52-expressao-eucariotos-ii)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** HDAC inhibitors prevent histones from being {{c1:: deacetylated }} resulting in genes such as tumor suppressors being {{c2:: transcribed }}
 - **Davi, rodada 1 (2026-10-23):** “isso é um bom exemplo de card que poderia ser simples, mas ensina e ajuda a decorar com extrema eficácia: poderia ser só um card perguntando o que faz HDAC, mas já há informação sobre inibidores dessa enzima e o resultado do que acontece ao inibi-lo + um comentário que aprofunda ainda mais ótimo card”
-- **Estado atual consultado (não implica aprovação):** HDAC inhibitors prevent histones from being {{c1::deacetylated}} resulting in genes such as tumor suppressors being {{c2::transcribed}}
+- **Estado atual consultado (não implica aprovação):** HDAC inhibitors prevent histones from being {{c2::deacetylated}}, maintaining genes such as tumor suppressors being {{c2::transcribed}}
   - **Verso depois:** [IMG a4794dc612338ff62357e1a81d0dea71.jpg] / / - Approved for some lymphomas and multiple myeloma
 - **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
 
 ### Caso de feedback · note 1791762424899 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Phenobarbital induces CYP enzymes and so {{c1:: reduces }} the anticoagulant effect of warfarin
 - **Davi, rodada 1 (2026-10-23):** “fazer uma lista dos inibidores e potenciadores da PCYP450, daí vira card conexão”
-- **Estado atual consultado (não implica aprovação):** Phenobarbital induces CYP enzymes and so {{c1::reduces}} the anticoagulant effect of warfarin
-  - **Verso depois:** - Phenytoin and carbamazepine are also potent inducers
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
 
 ### Caso de feedback · note 1792065187180 (2026-uc03-grand-round-04-paracoccidioidomicose)
@@ -5774,9 +6098,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 3 (2026-10-27):** “ajustar formatação comentário ruim imagem”
 - **Card na rodada 4:** Spinal cord levels in cross-section Sympathetic lateral horn: {{c1::T1–L2}} Cervical enlargement: {{c2::C5–T1}} Lumbosacral enlargement: {{c2::L2–S2}}
 - **Davi, rodada 4 (2026-11-05):** “negrito”
-- **Estado atual consultado (não implica aprovação):** Segmentos da medula espinal / Corno lateral simpático: {{c1::T1–L2}} / Intumescência cervical: {{c2::C5–T1}} / Intumescência lombossacral: {{c2::L2–S3}}
-  - **Verso depois:** The sympathetic lateral horn is prominent in the thoracolumbar cord. Enlargements contain more neurons serving the limbs; these are spinal-segment ranges, not vertebral levels. L2–S3 follows the course guide and the external spinal-cord anatomy reference. / / Cervical / [IMG nebli-0511-medula-cervical.png] / Thoracic, with lateral horn / [IMG nebli-0511-medula-thoracic.png] / Lumbar / [IMG nebli-0511-medula-lumbar.png] / Sacral / [IMG nebli-0511-medula-sacral.png] /
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Negrito em cada critério de comparação, não somente no título; sem confundir nível medular com vértebra. Fonte conferida distingue nível medular de vértebra e indica L2–S3; figura vertebral substituída por quatro cortes reais da medula.
+- **Estado atual consultado (não implica aprovação):** Segmentos da medula espinal / Intumescência cervical: {{c1::C5–T1}} / Corno lateral simpático: {{c1::T1–L2}} / Intumescência lombossacral: {{c1::L2–S3}}
+  - **Verso depois:** The sympathetic lateral horn lies mainly in thoracolumbar segments. Enlargements contain more neurons serving the limbs; these are spinal-segment ranges rather than vertebral levels. The course uses L2–S3 for the lumbosacral enlargement. / / [IMG kh-cap-1099.jpg]
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Retirar legendas órfãs dos quatro cortes e conservar o panorama longitudinal pertinente à distribuição dos segmentos. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1792328916159 (2026-uc07-medula-espinal-topografia-e-morfologia-da-medula-espinal)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Se o corno anterior é grande, o nível da medula espinal está entre {{c1::C5}} e {{c1::T1}} ou {{c1::L2}} e {{c1::S2}}
@@ -5788,16 +6112,16 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792572870673 (2026-uc07-medula-espinal-nervos-espinais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-10-23):** “poderia colocar a altura aqui no cloze entre parênteses”
-- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Intumescência cervical (C4–T1)
-  - **Verso depois:** [IMG kh-cervical-enlargement.jpg]
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Intumescência cervical
+  - **Verso depois:** The cervical enlargement contains expanded neuronal circuits for upper-limb innervation. It corresponds to a greater demand for limb motor and sensory connections.
 - **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
 
 ### Caso de feedback · note 1792588686967 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A sinapse entre os neurônios pré e pós-ganglionares ocorre no gânglio {{c1::autônomo}}, onde ficam os corpos dos neurônios pós-ganglionares
 - **Davi, rodada 1 (2026-10-23):** “PODE MELHORAR ESSE CARD”
-- **Estado atual consultado (não implica aprovação):** Via eferente visceral: / Pré-ganglionar: corpo no {{c1::sistema nervoso central}} / Sinapse no {{c1::gânglio autônomo}} / Pós-ganglionar: alcança o {{c1::órgão efetor}}
-  - **Verso depois:** The autonomic pathway uses a peripheral ganglionic relay. Visceral sensory afferents carry information inward and are distinct from this motor output. / / [IMG nebli-u7an01-funcional.png]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+- **Estado atual consultado (não implica aprovação):** Via eferente visceral — corpos celulares / / Antes do gânglio: neurônio no {{c1::SNC}} / Depois da sinapse ganglionar: neurônio no {{c1::gânglio autônomo}}
+  - **Verso depois:** The preganglionic axon leaves the CNS and synapses in an autonomic ganglion. The postganglionic axon then reaches smooth muscle, cardiac muscle or a gland. The ganglion contains the second neuron, not just a passing bundle of axons. / / [IMG nebli-0911-cadeia-autonoma.jpg]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Critério é posição do soma na cadeia de dois neurônios; encurtar negrito e manter alvo espacial. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1792588686980 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A cavidade do tubo neural origina o {{c1::aqueduto cerebral}}, o {{c2::quarto ventrículo}} e o {{c3::canal central}} da medula espinal
@@ -5815,8 +6139,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 2 (2026-10-24):** “escrita estranha, é possível deixar mais claro”
 - **Card na rodada 3:** Hepatic clearance depends on extraction ratio: high-extraction drugs are limited mainly by {{c1:: hepatic blood flow }}, whereas low-extraction drugs are limited by {{c1:: enzymes capacity }}
 - **Davi, rodada 3 (2026-10-27):** “comentário grande”
-- **Estado atual consultado (não implica aprovação):** Clearance of a high-extraction drug by the liver is limited mainly by {{c1::hepatic blood flow}}
-  - **Verso depois:** The liver removes almost all the drug that reaches it, so delivery is the bottleneck (lidocaine, morphine, propranolol). / For low-extraction drugs (warfarin, diazepam), the limits are enzyme activity and the free fraction instead.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Símbolo 'E' sem definição: card não faz sentido sozinho (gate v7: símbolo de uma letra).
 
 ### Caso de feedback · note 1792657543181 (2026-uc19-farmacologia-02-farmacocinetica-i)
@@ -5825,8 +6148,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** If an organ extracts all the drug delivered in one pass, its clearance equals its {{c1::blood flow}}.
 - **Davi, rodada 2 (2026-10-26):** “card busca ensinar o quê card mt ruim mesmo”
 - **Davi, rodada 3 (2026-10-27):** “comentários tem sido mt grandes”
-- **Estado atual consultado (não implica aprovação):** If an organ extracts all the drug delivered in one pass, its clearance equals its {{c1::blood flow}}.
-  - **Verso depois:** Clearance equals organ blood flow × extraction ratio. When extraction approaches 1, nearly all delivered drug is removed.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [cloze_longo] Cloze com palavras demais: difícil de lembrar e de conferir. No máximo 3 palavras no cloze; o resto fica visível ou vai para o verso. Aqui: Um comentário longo sobre razão de extração foi condensado à equação clearance = fluxo × extração e sua consequência quando E se aproxima de 1.
 
 ### Caso de feedback · note 1792659585105 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
@@ -5982,23 +6304,25 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-23):** “IMAGEM”
 - **Estado atual consultado (não implica aprovação):** O canal vertebral começa na articulação {{c1::atlantoccipital}}, entre o osso occipital e o {{c2::atlas}} (C1)
   - **Verso depois:** - É ali, no forame magno, que o bulbo continua como medula espinal / [IMG khref-abfdce9d7a55f0e8fa23-back.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
-### Caso de feedback · note 1792697128629 (2026-uc07)
+### Caso de feedback · note 1792697128629 (2026-uc07-anatomia-01-construcao-morfofuncional)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Plexos por região da medula: 1. cervical: plexo {{c1::cervical}} (pescoço) e plexo {{c2::braquial}} (membro superior) 2. lombossacral: plexo {{c3::lombossacral}} (membro inferior) 3. torácica: {{c4::n
 - **Davi, rodada 1 (2026-10-23):** “escrita estranha AJUSTA PARA SER EM TÓPICOS”
 - **Card na rodada 2:** Plexos por região da medula: - cervical: plexos {{c1::cervical}} (pescoço) e {{c1::braquial}} (membro superior) - lombossacral: plexo {{c1::lombossacral}} (membro inferior) - torácica: {{c1::nenhum}}
 - **Davi, rodada 2 (2026-10-31):** “CARD MT GRANDE”
-- **Estado atual consultado (não implica aprovação):** Destino dos ramos anteriores: / Pescoço: plexo {{c1::cervical::c…}} / Membro superior: plexo {{c1::braquial::b…}} / Membro inferior: plexo {{c1::lombossacral::l…}} / Parede torácica típica: nervos {{c1::intercostais::i…}}
-  - **Verso depois:** Most thoracic ventral rami continue as intercostal nerves. Plexuses redistribute fibers among named peripheral nerves; dorsal rami do not form these limb plexuses. / / [IMG nebli-u7an01-plexos.png]
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: O card de plexos tinha quatro regiões em linhas longas. A versão atual usa um mapa pescoço/membro superior/membro inferior/tórax, com termos curtos, mantendo a imagem e a suspensão se houver.
+- **Card na rodada 3:** Destino dos ramos anteriores : Pescoço : plexo {{c1::cervical}} Membro superior : plexo {{c1::braquial}} Membro inferior : plexo {{c1::lombossacral}}
+- **Davi, rodada 3 (2026-11-09):** “imagem de comentário também deve ser kenhub fisrt, podendo ter mais de uma”
+- **Estado atual consultado (não implica aprovação):** Destino dos ramos anteriores: / / Pescoço: plexo {{c1::cervical}} / Membro superior: plexo {{c1::braquial}} / Membro inferior: plexo {{c1::lombossacral}} / /
+  - **Verso depois:** Most thoracic ventral rami continue as intercostal nerves. Plexuses redistribute fibers among named peripheral nerves; dorsal rami do not form these limb plexuses. / / [IMG nebli-1011-cervical-plexus.jpg][IMG nebli-1011-brachial-plexus.jpg][IMG nebli-1011-lumbar-plexus.jpg][IMG nebli-1011-plexus-sacralis.jpg]
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Figura focal conferida; largura disponível no celular, sem limite fixo pequeno. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Similar da Anatomia01: mesma restrição de altura comprimia imagens mesmo comwidth100%; apoios passam a largura útil. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1790999834254 (2026-uc08-fisiologia-09-motilidade-ii)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The {{c1:: oral }} phase is the only voluntary phase of swallowing
 - **Davi, rodada 1 (2026-10-24):** “IMAGEM PEQUENA”
 - **Estado atual consultado (não implica aprovação):** The {{c1::oral}} phase is the only voluntary phase of swallowing
-  - **Verso depois:** Pharyngeal and esophageal phases are reflexes run by the brainstem / / [IMG nebli-uc08-fi09-p06f.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+  - **Verso depois:** Pharyngeal and esophageal phases are reflexes run by the brainstem / / [IMG nebli-1011-degluticao-oral.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Figura focal conferida; largura disponível no celular, sem limite fixo pequeno. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791625431258 (2026-uc03-imunologia-22-mecanismos-efetores)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The T-cell help signal that drives B-cell class switching is binding of B-cell {{c1:: CD40 }} to T-cell {{c1:: CD40L }}
@@ -6027,8 +6351,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** In type II CRISPR , {{c1::tracrRNA}} pairs with crRNA to form the Cas9 guide complex .
 - **Davi, rodada 2 (2026-10-26):** “CARD RUIM”
 - **Estado atual consultado (não implica aprovação):** In type II CRISPR, {{c1::tracrRNA}} pairs with crRNA to form the Cas9 guide complex.
-  - **Verso depois:** The crRNA contains the sequence complementary to the invading DNA. The trans-activating CRISPR RNA (tracrRNA) pairs with the repeat-derived part of crRNA and helps form the RNA scaffold recognized by Cas9. In genome editing, these two RNAs can be fused into a single-guide RNA. This two-RNA mechanism describes Cas9 systems, not every CRISPR family.
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+  - **Verso depois:** The crRNA pairs with the target DNA. tracrRNA pairs with crRNA and supplies the scaffold that binds Cas9. In genome editing, crRNA and tracrRNA can be joined into one single-guide RNA; the native Cas9 system uses two RNAs. / / [IMG nebli-1011-crispr-dual-foco.png]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Figura focal conferida; largura disponível no celular, sem limite fixo pequeno. Figura original AnKing1519849576725 do complexo Cas9/guia; conferir que discrimina crRNA e tracrRNA na ampliação. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Figura IDT fig1A conferida: dois RNAs com rótulos, não um sgRNA genérico. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791630176396 (?)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c2::siRNAs}} come from long exogenous dsRNA , whereas {{c2::miRNAs}} come from genome-encoded {{c1:: hairpin }} transcripts
@@ -6068,8 +6392,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792588687068 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** On the lateral surface of the cerebral hemisphere , the ascending ramus of the lateral sulcus enters the {{c1:: frontal lobe }}
 - **Davi, rodada 1 (2026-10-24):** “tem que deixar claro que é o cérebro card não fica claro pra eu só fazer do nada”
-- **Estado atual consultado (não implica aprovação):** On the lateral surface of the cerebral hemisphere, the ascending ramus of the lateral sulcus enters the {{c1::frontal lobe}}
-  - **Verso depois:** The ascending ramus (S″ in the figure) rises from the lateral sulcus into the inferior frontal gyrus. It separates pars triangularis anteriorly from pars opercularis posteriorly. / / [IMG nebli-uc07-ramo-ascendente-usf.gif]
+- **Estado atual consultado (não implica aprovação):** O ramo do sulco lateral entre as partes triangular e opercular é o {{c1::ascendente}}.
+  - **Verso depois:** The anterior and ascending rami divide the inferior frontal gyrus into orbital, triangular and opercular parts. / / [IMG nebli-uc07-ramo-ascendente-usf.gif]
 - **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
 
 ### Caso de feedback · note 1792659591802 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
@@ -6077,9 +6401,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-24):** “IMAGEM”
 - **Card na rodada 2:** Primary loop of the midgut : Cephalic limb forms {{c2:: jejunum }} and {{c2:: ileum }} Caudal limb forms {{c1:: cecum }} and {{c2:: ascending colon }}
 - **Davi, rodada 2 (2026-10-26):** “aumenta as imagens e dá um espaço entre comentário e imagem”
-- **Estado atual consultado (não implica aprovação):** Primary loop of the midgut: / Cephalic limb forms {{c2::jejunum}} and {{c2::ileum}} / Caudal limb forms {{c1::cecum}} and {{c2::ascending colon}}
-  - **Verso depois:** The superior mesenteric artery runs along the axis of the loop. / [IMG langman-15-30.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Estado atual consultado (não implica aprovação):** Primary loop of the midgut: / {{c3::Cephalic}} limb forms {{c2::jejunum}} and {{c2::ileum}} / {{c3::Caudal}} limb forms {{c1::cecum}} and {{c2::ascending colon}}
+  - **Verso depois:** The cranial limb forms distal duodenum, jejunum and proximal ileum. The caudal limb forms distal ileum, cecum, appendix, ascending colon and proximal two-thirds of transverse colon. They rotate around the superior mesenteric artery, which stays at the axis of the loop. / / [IMG 26576a7f229ba7b0ac81de714c6c9182.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Substituir rotação do estômago pelo diagrama AnKing real da alça do intestino médio em torno da AMS, com ramos cranial e caudal. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1792659597103 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which GI ligament is a derivative of ventral mesentery ? {{c1::Falciform ligament}}
@@ -6127,9 +6451,11 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792677734751 (2026-uc03-microbiologia-57-principios-gerais-virus)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Baltimore groups : - I: {{c1::dsDNA}} - II: {{c2:: ssDNA }} - III: {{c3:: dsRNA }} - IV: {{c1:: (+) ssRNA }} - V: {{c2:: (-) ssRNA }} - VI and VII: {{c3:: reverse transcriptase }}
 - **Davi, rodada 1 (2026-10-24):** “coloca as dusa imagens do sistema de baltimore que tem no slide melhorei o card tb”
-- **Estado atual consultado (não implica aprovação):** Baltimore groups: / - I: {{c1::dsDNA}} / - II: {{c2::ssDNA}} / - III: {{c3::dsRNA}} / - IV: {{c1::(+) ssRNA}} / - V: {{c2::(-) ssRNA}} / - VI and VII: {{c3::reverse transcriptase}}
-  - **Verso depois:** Group VI is an RNA virus (retrovirus); group VII is a DNA virus (hepatitis B). The two panels below connect genome type to the route toward mRNA. / [IMG mb57-baltimore.jpg]
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+- **Card na rodada 2:** Baltimore groups : - I: {{c1:: dsDNA }} - II: {{c2:: ssDNA }} - III: {{c1:: dsRNA }} - IV: {{c1:: (+) ssRNA }} - V: {{c2:: (-) ssRNA }} - VI and VII: {{c2:: reverse transcriptase }}
+- **Davi, rodada 2 (2026-11-10):** “tem que ter uma tabela com exemplos de vírus de cada classe tira o comentário, põe isso”
+- **Estado atual consultado (não implica aprovação):** Baltimore groups: / - I: {{c1::dsDNA}} / - II: {{c2::ssDNA}} / - III: {{c1::dsRNA}} / - IV: {{c1::(+) ssRNA}} / - V: {{c2::(-) ssRNA}} / - VI and VII: {{c2::reverse transcriptase}}
+  - **Verso depois:** GroupGenomeExamplesIdsDNAHerpes, adeno, papilloma, polyoma, poxIIssDNAParvovirusIIIdsRNARotavirusIV(+)ssRNAPicorna, flavi, coronaV(−)ssRNAInfluenza, rabies, measles, RSVVI(+)ssRNA → DNAHIVVIIDNA → RNA → DNAHBV
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Tabela com exemplos de todas as sete classes, substituindo a explicação anterior como pedido.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792677736804 (2026-uc03-microbiologia-57-principios-gerais-virus)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The viral genome plus its protein capsid forms the {{c1:: nucleocapsid }}, which is the whole virion in naked viruses
@@ -6142,9 +6468,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Viral genomes vary in: - strands: single or {{c1:: double }} - shape: linear or {{c1:: circular }} - pieces: one molecule or {{c2:: segmented }} - RNA polarity: {{c2:: positive }} or negative
 - **Davi, rodada 1 (2026-10-24):** “gostei fiz só um ajuste para melhorar, para não me confudir”
 - **Davi, rodada 2 (2026-10-27):** “INDUÇÃO RUIM, ACERTO POR CONTEXTO”
-- **Estado atual consultado (não implica aprovação):** A viral genome in separate nucleic-acid molecules is {{c1::segmented}}; one with two complementary strands is {{c2::double-stranded}}.
+- **Estado atual consultado (não implica aprovação):** Viral genome organization / / Separate nucleic-acid molecules: {{c2::segmented}} / Two complementary strands per molecule: {{c2::double-stranded}}
   - **Verso depois:** Segmentation and strand number are independent. Genome topology, circular versus linear, is a third property.
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Troca pares com alternativa visível por duas distinções que podem ser confundidas: segmentos e fitas.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Preservar contraste aprovado, separando as duas propriedades em linhas e retirando ponto e vírgula. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1792677738580 (2026-uc03-microbiologia-57-principios-gerais-virus)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Virion architecture combines capsid symmetry with an envelope : icosahedral, naked or {{c1:: enveloped }} helical, naked or {{c2:: enveloped }} {{c3:: complex }}, when neither pattern describes the wh
@@ -6216,9 +6542,11 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792713388840 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The liver occupies most of the right {{c1:: hypochondrium }} and the epigastrium, reaching the left hypochondrium
 - **Davi, rodada 1 (2026-10-24):** “negrito em todos desse deck faltando”
-- **Estado atual consultado (não implica aprovação):** O fígado ocupa principalmente o {{c1::hipocôndrio}} direito e o epigástrio, estendendo-se ao hipocôndrio esquerdo.
+- **Card na rodada 2:** O fígado ocupa principalmente o {{c1::hipocôndrio}} direito e o epigástrio, estendendo-se ao {{c1::hipocôndrio}} esquerdo.
+- **Davi, rodada 2 (2026-11-10):** “resposta tá na pergunta”
+- **Estado atual consultado (não implica aprovação):** O fígado ocupa principalmente o hipocôndrio {{c1::direito}} e o {{c1::epigástrio}}, podendo estender-se ao lado esquerdo.
   - **Verso depois:** - In quadrants it fills the right upper quadrant and crosses into the left upper one, under the ribs and diaphragm / [IMG khref-f4368fa202fa989409c8-back.jpg]
-- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7).
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui:  Retira a resposta repetida na própria pergunta; cloze em regiões distintas em vez da mesma palavra hipocôndrio duas vezes. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792713391778 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** On the visceral surface of the liver , the caudate lobe is bounded by the IVC groove on the right and the fissure for the {{c1:: ligamentum venosum }} on the left
@@ -6226,17 +6554,22 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** Na face visceral do fígado , o lobo caudado fica entre o sulco da veia cava inferior e a fissura do {{c1::ligamento venoso}}.
 - **Davi, rodada 2 (2026-10-26):** “IMAGEM”
 - **Estado atual consultado (não implica aprovação):** Na face visceral do fígado, o lobo caudado fica entre o sulco da veia cava inferior e a fissura do {{c1::ligamento venoso}}.
-  - **Verso depois:** On the visceral surface, the caudate lobe lies superior to the porta hepatis, between the inferior vena cava groove on its right and the ligamentum venosum fissure on its left. The highlighted region is the caudate lobe; the fissure along its left edge helps distinguish it from the quadrate lobe below the porta. / [IMG khref-e6aa7b8b516af689d66f-back.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+  - **Verso depois:** The caudate lobe lies posterior/superior to the porta hepatis, between the inferior vena cava groove and the ligamentum venosum fissure. It belongs to segment I and often drains directly into the inferior vena cava, helping explain its functional independence. / / [IMG khref-e6aa7b8b516af689d66f-back.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792786399910 (2026-uc03-biologia-molecular-54-rnas-nao-codificadores)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c1:: Dicer }} cuts dsRNA into ~21-bp siRNAs, and RISC uses one strand to guide {{c2:: Argonaute }} to cut the matching mRNA
 - **Davi, rodada 1 (2026-10-24):** “IMAGEM de exemplos”
 - **Card na rodada 2:** siRNA pathway dsRNA → {{c1::Dicer}} → siRNA guide guide + RISC/{{c2::Argonaute}} → matching mRNA cut guide stays → next target
 - **Davi, rodada 2 (2026-11-04):** “(Codex)”
-- **Estado atual consultado (não implica aprovação):** siRNA silencing pathway / Processing long dsRNA: {{c1::Dicer}} makes short duplexes. / Cleaving complementary target mRNA: catalytic {{c2::Argonaute}} acts within RISC. / The guide strand remains available for another target.
-  - **Verso depois:** RISC is the RNA-induced silencing complex. One strand of the duplex becomes its guide; extensive guide–target pairing supports cleavage by a catalytically active Argonaute. / / [IMG nebli-bm54-sirna-via-p22-20261025.jpeg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Retirada sequência ilegível guide guide; verbos distinguem processamento de clivagem e explicam reutilização.
+- **Card na rodada 3:** siRNA silencing pathway Processing long dsRNA : {{c1::Dicer}} makes short duplexes. Cleaving complementary target mRNA : catalytic {{c2::Argonaute}} acts within RISC. The guide strand remains availabl
+- **Davi, rodada 3 (2026-11-08):** “grande”
+- **Card na rodada 4:** siRNA silencing Long dsRNA cut into siRNAs: {{c2::Dicer}} Target mRNA cut in RISC: {{c2::Argonaute}}
+- **Davi, rodada 4 (2026-11-10):** “melhorei, anota como exepmlar”
+- **Davi, rodada 5 (2026-11-12):** “VISTO, 10, 11, 26”
+- **Estado atual consultado (não implica aprovação):** siRNA silencing / / Long dsRNA cut into siRNAs: {{c2::Dicer}} / Target mRNA cut in RISC: {{c2::Argonaute}}
+  - **Verso depois:** One guide strand directs the complex to complementary mRNA. Extensive pairing permits cleavage by a catalytically active Argonaute. / / [IMG nebli-bm54-sirna-via-p22-20261025.jpeg]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Elogio explícito; conservar frente e verso aprovados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792786400257 (2026-uc03-biologia-molecular-54-rnas-nao-codificadores)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Perfect pairing lets an siRNA-loaded RISC silence its target by {{c1:: Argonaute-mediated mRNA cleavage }}
@@ -6270,23 +6603,24 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791625422408 (2026-uc03-imunologia-45-ativacao-linfocitos-t)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Dendritic cells and macrophages promote Th1 differentiation and NK-cell IFN-γ production through {{c1::IL-12}}.
 - **Davi, rodada 1 (2026-10-26):** “tem um outro card mt parecido com esse, deixar os dois diferentes para realmente não terem a mesma resposta”
-- **Estado atual consultado (não implica aprovação):** Dendritic cells and macrophages promote Th1 differentiation and NK-cell IFN-γ production through {{c1::IL-12}}.
-  - **Verso depois:** IL-12 links recognition by innate cells to a response useful against intracellular microbes. IL-2 chiefly supports lymphocyte expansion; NK cells can respond to both, so merely asking which cytokine activates NK does not distinguish their roles.
-- **Análise:** [repetido] Card repetido ou muito parecido com outro: confunde e gasta revisão. Um fato, um card; o outro aspecto vai no verso ou em card com ganho próprio.
+- **Estado atual consultado (não implica aprovação):** APC-derived cytokine promoting Th1 differentiation and NK-cell IFN-γ: {{c1::IL-12}}.
+  - **Verso depois:** Microbe-activated dendritic cells and macrophages release IL-12. The resulting IFN-γ activates macrophage killing, reinforcing defense against intracellular microbes. IL-2 chiefly supports lymphocyte expansion. / /
+- **Análise:** [repetido] Card repetido ou muito parecido com outro: confunde e gasta revisão. Um fato, um card; o outro aspecto vai no verso ou em card com ganho próprio. Aqui: A frase longa misturava produtor, diferenciação e efeito; situar citocina por origem e função discriminante. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791625429033 (2026-uc03-imunologia-45-ativacao-linfocitos-t)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Activated T cells promote their own clonal expansion by secreting {{c1::IL-2}}.
 - **Davi, rodada 1 (2026-10-26):** “TEM UM CARD PARA IL2 E UM PARA IL12 QUE FICAM SE CONFUNDIDO, ALTERA OS DOIS PARA FAZEREM MAIS SENTIDO OS CARDS AUTORAIS PODEM IR MAIS PROFUNDOS TAMBÉM”
 - **Estado atual consultado (não implica aprovação):** Activated T cells promote their own clonal expansion by secreting {{c1::IL-2}}.
-  - **Verso depois:** IL-2 is a growth and survival signal for lymphocytes; activated T cells increase CD25, part of its high-affinity receptor. IL-12 instead comes mainly from antigen-presenting cells and favors Th1 differentiation and NK-cell IFN-γ production.
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares.
+  - **Verso depois:** Activated T cells increase CD25, forming high-affinity IL-2 receptors. IL-2 then supports expansion of the antigen-selected clones; Tregs also depend on this signal for survival. / /
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Explicar expansão autócrina e qualificar por que IL-2 também sustenta regulação. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791625430082 (2026-uc03-imunologia-20-mhc-apresentacao)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Activated T cells increase APC costimulation when their {{c1::CD40L}} binds {{c1::CD40}} on the APC.
 - **Davi, rodada 1 (2026-10-26):** “aqui o verso tá ruim também tem duas respostas possíveis para os clozes, o que me deixa na dúvida e desorganiz meu pensamento diferenciar b7 de cd40 e trocar par ainducação melhorar + imagem”
-- **Estado atual consultado (não implica aprovação):** Activated T cells increase APC costimulation when their {{c1::CD40L}} binds {{c1::CD40}} on the APC.
-  - **Verso depois:** This signal activates the APC, increasing B7 expression and cytokine production. B7 then binds CD28 on T cells: CD40 signaling strengthens the APC, whereas B7–CD28 directly costimulates the T cell. / [IMG nebli-cd40-macrofago-abbas-20261026.jpeg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Davi, rodada 2 (2026-11-08):** “VOLTA PRO QUE O CARD ERA NO INÍCIO”
+- **Estado atual consultado (não implica aprovação):** The macrophage-lymphocyte interaction during T-cell activation is also enhanced by interaction of T cell {{c1::CD40L}} with {{c1::CD40}} on macrophages
+  - **Verso depois:** - As this interaction causes the APC to express T-cell costimulatory signals (B7) / - Recall B7/CD28 interaction involved in T cell activation / - CD40/CD40L interaction also enhances MHC II expression on APC / - B7 also known as CD80/86 / / / [IMG nebli-cd40-macrofago-abbas-20261026.jpeg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Restauração literal da frente AnKing original 1520300810177, conforme pedido; preservar ID local e acrescentar figura pertinente. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791625431383 (2026-uc03-biologia-molecular-18-recombinacao)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Class switching of IgM is mediated by CD40L and cytokines from {{c1::T helper}} cells
@@ -6324,9 +6658,10 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791628675198 (2026-uc03-microbiologia-48-micoses-subcutaneas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Chromoblastomycosis is caused by pigmented (dematiaceous) molds , mainly {{c1:: Fonsecaea pedrosoi }} in Brazil
 - **Davi, rodada 1 (2026-10-26):** “COMENTÁRIO PODE AGREGAR ALGO SOBRE A DOENÇA REALMENTE”
+- **Davi, rodada 2 (2026-11-08):** “TAMANHO DAS TABELAS NESSES CARDS NÃO FICOU ADEQUADO, LETRA PODE FICAR MAIOR E TER MENOS ESPAÇO PRAS LATERAIS, SOBRE MT”
 - **Estado atual consultado (não implica aprovação):** Chromoblastomycosis is caused by pigmented (dematiaceous) molds, mainly {{c1::Fonsecaea pedrosoi}} in Brazil
-  - **Verso depois:** Traumatic implantation produces a chronic granulomatous lesion. Pigmented muriform cells in tissue distinguish chromoblastomycosis from phaeohyphomycosis, in which pigmented hyphae remain visible. / / GroupSite or contextExamplesSuperficialOuter stratum corneum or hair surfacePityriasis versicolorCutaneousKeratinized skin, hair or nailsDermatophytosesSubcutaneousDermis/subcutis after inoculationSporotrichosis; chromoblastomycosis; eumycetoma; lobomycosisPrimary systemicDeep infection, often after inhalationHistoplasmosis; paracoccidioidomycosisOpportunisticImpaired host defenses favor invasionCandidiasis; aspergillosis; cryptococcosis / Depth and opportunism are different axes. Candida can cause mucocutaneous or invasive disease; cryptococcosis can also affect immunocompetent hosts.
-- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Encurtado o verso mantendo causa e contraste morfológico, retirando repetição clínica.
+  - **Verso depois:** Traumatic inoculation causes chronic skin infection. Pigmented muriform cells distinguish chromoblastomycosis from pigmented tissue hyphae in phaeohyphomycosis. / / SuperficialOuter keratin or hair. Versicolor, piedra, tinea nigra.CutaneousKeratinized skin, hair and nails. Dermatophytes.SubcutaneousInoculated dermis/subcutis. Sporothrix, chromoblastomycosis, eumycetoma, lobomycosis.Primary systemicUsually inhaled. Histoplasma, Paracoccidioides, Coccidioides.OpportunisticHost-defense context. Candida, Aspergillus, Cryptococcus. / /
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Encurtar a explicação e substituir tabela de três colunas espremidas por quadro de duas colunas maior. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791629587148 (2026-uc03-imunologia-49-ativacao-celulas-b)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The {{c1:: precursor }} B cell is characterized by cytoplasmic μ
@@ -6353,8 +6688,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Activators recruit {{c1::chromatin-remodeling complexes}} to reposition nucleosomes and expose regulatory DNA.
 - **Davi, rodada 1 (2026-10-26):** “indução ruim, acerto por contexto, não por saber”
 - **Estado atual consultado (não implica aprovação):** Activators recruit {{c1::chromatin-remodeling complexes}} to reposition nucleosomes and expose regulatory DNA.
-  - **Verso depois:** These complexes use ATP to move or restructure nucleosomes. Histone acetyltransferases instead modify histone tails; both can make DNA more accessible, through different mechanisms. / / [IMG nebli-0511-bm52-p29.png]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: A figura real separa remodelador de cromatina e HAT e mostra recrutamento por ativadores.
+  - **Verso depois:** ATP-dependent remodeling moves or restructures nucleosomes, exposing DNA-binding sites. HATs instead acetylate histones; one changes nucleosome arrangement, the other changes a chemical mark. / / [IMG nebli-0511-bm52-p29.png]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Verso revisado pelo contraste de operações, preservando a figura e o mecanismo aprovados. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791716410077 (2026-uc03-imunologia-22-mecanismos-efetores)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Macrophages recruited to a granuloma can differentiate from circulating {{c1:: monocytes }}
@@ -6373,16 +6708,15 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1791762425575 (2026-uc19-farmacologia-01-introducao-mecanismos)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The concentration range between minimum effective and minimum toxic levels is the {{c1::therapeutic window}}.
 - **Davi, rodada 1 (2026-10-26):** “o que busca ensinar aqui?”
-- **Estado atual consultado (não implica aprovação):** The concentration range between minimum effective and minimum toxic levels is the {{c1::therapeutic window}}.
-  - **Verso depois:** Below the effective threshold, benefit is inadequate; above the toxic threshold, harmful effects become more likely. A narrow gap leaves little margin for concentration changes. The therapeutic index is a ratio, not this interval.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
 
 ### Caso de feedback · note 1792487516279 (2026-uc03-imunologia-17-reconhecimento-adaptativo)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** B-cell maturation Bone marrow {{c1::Pro-B::P…}}: no complete μ chain or surface Ig {{c1::Pre-B::P…}}: cytoplasmic μ and pre-BCR, no conventional light chain {{c1::Immature B::I…}}: surface IgM, no IgD
 - **Davi, rodada 1 (2026-10-26):** “FALTA QUE ESSE CARD TENHA MAIS DETALHES DE CADA TIPO, PODE REALMENTE SER DIFERENTE + FALTA COMENTÁRIO QUE AGREGUE”
-- **Estado atual consultado (não implica aprovação):** B-cell maturation / Bone marrow / {{c1::Pro-B::P…}}: no complete μ chain or surface Ig / {{c1::Pre-B::P…}}: cytoplasmic μ and pre-BCR, no conventional light chain / {{c1::Immature B::I…}}: surface IgM, no IgD / Peripheral cells / {{c2::Mature naive B::M…}}: surface {{c3::IgM and IgD::I…}} / {{c2::Plasma cells::P…}}: antibody-secreting effectors / {{c2::Memory B cells::M…}}: persistent antigen-experienced B cells
+- **Estado atual consultado (não implica aprovação):** B-cell maturation / / Bone marrow / {{c1::Pro-B}}: no complete μ chain or surface Ig / {{c1::Pre-B}}: cytoplasmic μ and pre-BCR, no conventional light chain / {{c1::Immature B}}: surface IgM, no IgD / Peripheral cells / {{c2::Mature naive B}}: surface {{c3::IgM and IgD}} / {{c2::Plasma cells}}: antibody-secreting effectors / {{c2::Memory B cells}}: persistent antigen-experienced B cells
   - **Verso depois:** A productive μ chain forms the pre-BCR with a surrogate light chain; conventional light-chain rearrangement then produces surface IgM. Mature naive B cells coexpress IgM and IgD by alternative RNA processing. Plasma and memory cells are alternative antigen-experienced fates, not obligatory steps in one linear sequence.
-- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Preservada organização editada por Davi; retiradas repetições sem apagar o mecanismo e a bifurcação de destinos.
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Similar inspecionado: iniciais automáticas no organizador da mesma aula, removidas segundo pedido global. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792588686981 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** No mesencéfalo , o {{c1::aqueduto cerebral}} separa o teto dorsal do tegmento ventral .
@@ -6394,8 +6728,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792624459224 (2026-uc19-farmacologia-02-farmacocinetica-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** After an IV bolus of a highly lipid-soluble drug , the brain receives drug rapidly because of its high {{c1::perfusion}}.
 - **Davi, rodada 1 (2026-10-26):** “essa classificação ficou meio arbitrária gate-hard: a organização dos gate-hards tem que vir de uma organização feita em alguma fonte usada para construir o deck”
-- **Estado atual consultado (não implica aprovação):** After an IV bolus of a highly lipid-soluble drug, the brain receives drug rapidly because of its high {{c1::perfusion}}.
-  - **Verso depois:** Blood flow delivers drug rapidly to vessel-rich organs. Muscle equilibrates more slowly but has a large capacity, while adipose tissue is poorly perfused and may accumulate lipid-soluble drugs over time. Redistribution can therefore end an early brain effect before elimination removes most of the dose. The timing depends on both perfusion and drug/tissue partitioning; it is not a universal three-step sequence for every drug.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova).
 
 ### Caso de feedback · note 1792659588301 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
@@ -6417,16 +6750,18 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Pancreas {{c1::divisum}} results from failure of {{c2::ductal fusion}} between the dorsal and ventral pancreatic buds.
 - **Davi, rodada 1 (2026-10-26):** “imagem”
 - **Estado atual consultado (não implica aprovação):** Pancreas {{c1::divisum}} results from failure of {{c2::ductal fusion}} between the dorsal and ventral pancreatic buds.
-  - **Verso depois:** Normally, the duct systems connect after the buds come together. In pancreas divisum, much of the gland drains through the dorsal system and the minor papilla. The image shows normal development for comparison; the defect is failure of the ductal connection. / [IMG langman-15-20.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+  - **Verso depois:** Failure of ductal fusion leaves most pancreatic secretion draining through the dorsal duct and minor papilla. The ventral system drains a smaller region through the major papilla. Many people are asymptomatic; divisum does not automatically imply pancreatitis. The normal-development panel is for comparison. / / [IMG nebli-1011-pancreas-fusao-normal.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792659604802 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Hepatic sinusoids are {{c1::discontinuous}} capillaries, allowing plasma macromolecules to reach hepatocytes.
 - **Davi, rodada 1 (2026-10-26):** “colocar a ordem fenestrado, contínuo e sinusoide no verso”
 - **Davi, rodada 2 (2026-10-27):** “comentário tem que estar em tópicos aqui”
-- **Estado atual consultado (não implica aprovação):** Hepatic sinusoids are {{c1::discontinuous}} capillaries, allowing plasma macromolecules to reach hepatocytes.
-  - **Verso depois:** Increasing permeability: / 1. Continuous: uninterrupted endothelium. / 2. Fenestrated: endothelial pores. / 3. Sinusoidal: large gaps and discontinuous basement membrane. / Hepatic sinusoids are sinusoidal/discontinuous capillaries; their fenestrations face the space of Disse.
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Ordena os três tipos de capilar em linhas curtas e explica por que o sinusoide permite maior troca.
+- **Card na rodada 3:** Hepatic sinusoids are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.
+- **Davi, rodada 3 (2026-11-10):** “coloca, no comentário, em termos de endotélio e membrana basal com furos”
+- **Estado atual consultado (não implica aprovação):** Hepatic sinusoids are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.
+  - **Verso depois:** - Continuous: endothelial cells form an uninterrupted lining; the basement membrane is continuous. / - Fenestrated: the endothelium has pores, but the basement membrane remains continuous. / - Sinusoidal: the lining is highly permeable and the basement membrane is discontinuous or absent. / In liver sinusoids, endothelial fenestrations and lack of a conventional basement membrane permit exchange with the space of Disse.
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792659606977 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Hepatocyte ER functions : Rough ER: synthesis of {{c1::secreted plasma proteins}} Smooth ER: drug modification that often increases {{c2::water solubility}}
@@ -6446,9 +6781,11 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792695018715 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Steps of the viral cycle , in order: - {{c1:: adsorption }} - {{c1:: penetration }} - {{c2:: uncoating }} - synthesis of proteins and genome - {{c3:: assembly }} and maturation - {{c3:: release }}
 - **Davi, rodada 1 (2026-10-26):** “imagem pequena”
-- **Estado atual consultado (não implica aprovação):** Steps of the viral cycle, in order: / - {{c1::adsorption}} / - {{c1::penetration}} / - {{c2::uncoating}} / - synthesis of proteins and genome / - {{c3::assembly}} and maturation / - {{c3::release}}
-  - **Verso depois:** Attachment/entry → uncoating → synthesis → assembly/maturation → release. Antivirals target selected steps; the mechanisms vary by virus. / [IMG mb58-slide08-20261027.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+- **Card na rodada 2:** Viral cycle : - {{c1:: adsorption }} - {{c1:: penetration }} - {{c2:: uncoating }} - synthesis of proteins and genome - {{c3:: assembly }} and maturation - {{c3:: release }}
+- **Davi, rodada 2 (2026-11-08):** “melhorei agora ajusta imagem e comentário”
+- **Estado atual consultado (não implica aprovação):** Viral cycle: / / - {{c1::adsorption}} / - {{c1::penetration}} / - {{c2::uncoating}} / - synthesis of proteins and genome / - {{c3::assembly}} and maturation / - {{c3::release}}
+  - **Verso depois:** Attachment selects a receptor-bearing cell; entry and uncoating expose the genome. Synthesis supplies genomes and proteins, then assembly/maturation creates particles and release spreads them. / / [IMG nebli-0811-ciclo-viral.png]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Preservar edição e índices de Davi; trocar captura da lista por figura do ciclo real. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792695024423 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Even the simplest DNA virus must make at least one viral protein, typically one that recognizes the replication {{c1:: origin }}
@@ -6504,8 +6841,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which viral genetic phenomenon can cause antigenic shift ? {{c1::Reassortment}}
 - **Davi, rodada 1 (2026-10-26):** “tab ruim demais”
 - **Estado atual consultado (não implica aprovação):** Which viral genetic phenomenon can cause antigenic shift? / / {{c1::Reassortment}}
-  - **Verso depois:** Reassortment occurs when viruses with segmented genomes coinfect one cell and progeny receive a new combination of whole segments. In influenza A, replacement of an HA or NA segment can produce a major antigenic change, called shift. This differs from drift, the gradual accumulation of mutations within segments. A new combination is not automatically fit for sustained transmission.
-- **Análise:** [tab] Comentário sobre o Tab (explicação do Codex): Tab vago, em lista ou sem o porquê. Vale para o Tab: do básico ao aprofundamento, em texto corrido.
+  - **Verso depois:** Coinfection by segmented viruses lets whole genome segments mix in progeny. A new influenza A HA or NA can produce shift; drift instead accumulates sequence mutations within segments. / /
+- **Análise:** [tab] Comentário sobre o Tab (explicação do Codex): Tab vago, em lista ou sem o porquê. Vale para o Tab: do básico ao aprofundamento, em texto corrido. Aqui: Verso longo reexplicava muitas ressalvas; focar unidade trocada e contraste mutação/segmento. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792695057292 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Why antivirals are few : - few obvious targets - each virus has its own proteins - {{c1:: latency }} escapes treatment - works only {{c2:: early }}
@@ -6515,9 +6852,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 3 (2026-10-30):** “card é bom de até 3 palavras, no máximo duas por vez”
 - **Card na rodada 4:** Why antivirals are limited : Host enzymes do the work: few {{c1::targets::t…}} Each family differs: narrow {{c1::spectrum::s…}} {{c2::Latent::L…}} virus: nothing to block Tissue injury builds fast: st
 - **Davi, rodada 4 (2026-11-04):** “(Codex)”
-- **Estado atual consultado (não implica aprovação):** Why antivirals are limited: / Host enzymes do the work: few {{c1::targets::t…}} / Each family differs: narrow {{c1::spectrum::s…}} / {{c2::Latent::L…}} virus: nothing to block / Tissue injury builds fast: start {{c2::early::e…}}
-  - **Verso depois:** So most antivirals act on one virus, as oseltamivir for influenza and acyclovir for herpes. / Oseltamivir helps most within 48 h of symptoms.
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: A segunda crítica chegou depois da correção de 27/10: a frente ainda era longa e pouco induzível. Reorganizado em design × tratamento, com duas respostas curtas por índice: poucos alvos seletivos/cobertura limitada; sem replicação ativa/benefício menos reversível. Cada linha mostra a causa concreta, e o verso limita latência às infecções em que ela existe.
+- **Estado atual consultado (não implica aprovação):** Limits of antiviral therapy / / Shared host machinery: {{c1::toxicity}} risk / / Different viral enzymes: narrow {{c1::spectrum}} / No productive replication: {{c2::latency}} / Replication precedes symptoms: {{c2::early}} treatment
+  - **Verso depois:** Selective drugs target viral enzymes or virus-specific steps. Latent genomes usually persist because suppressing productive replication does not eliminate every infected cell. Timing depends on the virus and disease. / /
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Evitar alvos genéricos e frases nothing to block/one virus absolutas; explicitar o mecanismo por critério. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792713392280 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** O ducto venoso fetal deixa como remanescente o {{c1::ligamento venoso}}.
@@ -6544,17 +6881,18 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792787420154 (2026-uc03-microbiologia-59-patogenese-viral)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Viral infection patterns: {{c1::Acute::A…}}: virus cleared {{c1::Latent::L…}}: silent, reactivates {{c1::Persistent::P…}}: steady replication {{c1::Progressive::P…}}: rising until death
 - **Davi, rodada 1 (2026-10-26):** “arrumei a formatação do card, deixa como exemplar pra outros muito melhor desse jeito do que como estava”
-- **Estado atual consultado (não implica aprovação):** Viral infection patterns: / {{c1::Acute::A…}}: virus cleared / {{c1::Latent::L…}}: silent, reactivates / {{c1::Persistent::P…}}: steady replication / {{c1::Progressive::P…}}: rising until death
-  - **Verso depois:** [IMG mb59-padroes.png]
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
+- **Davi, rodada 2 (2026-11-08):** “imagem boa, mas tinha que ser maior”
+- **Estado atual consultado (não implica aprovação):** Viral infection patterns: / {{c1::Acute::A…}}: virus cleared / / {{c1::Latent::L…}}: silent, reactivates / {{c1::Persistent::P…}}: steady replication / {{c1::Progressive::P…}}: rising until death
+  - **Verso depois:** / / [IMG nebli-0811-mb59-28.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Substituir figura ampla de cinco painéis por gráfico mais focado e responsivo da aula. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792787428653 (2026-uc03-microbiologia-59-patogenese-viral)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The pattern of a viral infection depends on: - the virus, its virulence and {{c1:: tropism ::t…}} - the {{c1:: route ::r…}} of transmission - the host {{c1:: immune response ::i…}}
 - **Davi, rodada 1 (2026-10-26):** “CARD RUIM”
 - **Davi, rodada 2 (2026-10-28):** “card ruim, indução fraca”
-- **Estado atual consultado (não implica aprovação):** The pattern of a viral infection depends on: / - the virus, its virulence and {{c1::tropism::t…}} / - the {{c1::route::r…}} of transmission / - the host {{c1::immune response::i…}}
+- **Estado atual consultado (não implica aprovação):** The pattern of a viral infection depends on: / / - the virus, its virulence and {{c1::tropism}} / - the {{c1::route}} of transmission / - the host {{c1::immune response}}
   - **Verso depois:** HBV by needle in adults: mostly acute. / HBV from mother to child: mostly chronic.
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: O organizador de fatores do padrão viral estava marcado como duplicado, mas ainda ativo. O card 1792787420154 organiza os padrões clínicos e foi editado/elogiado por Davi. Em 01/11 a nota duplicada voltou a ficar suspensa, com histórico preservado; a indução fraca permanece anti-exemplo.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Similar inspecionado: iniciais automáticas no organizador da mesma aula, removidas segundo pedido global. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792787433622 (2026-uc03-microbiologia-59-patogenese-viral)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A viral variant that causes more severe disease under comparable conditions has greater {{c1::virulence}}.
@@ -6573,8 +6911,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792624458027 (2026-uc19-farmacologia-02-farmacocinetica-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** In {{c1:: first }} order kinetics , the rate of reaction is directly proportional to the substrate (drug) concentration
 - **Davi, rodada 1 (2026-10-27):** “IMAGEM DO GRÁFICO”
-- **Estado atual consultado (não implica aprovação):** In {{c1::first}} order kinetics, the rate of reaction is directly proportional to the substrate (drug) concentration
-  - **Verso depois:** First order removes a constant fraction: ln[concentration] declines linearly. Zero order removes a constant amount: concentration declines linearly. / [IMG 6f3683a2c81bd73b21e1e49ee1cfc83e.jpeg][IMG 8099e49f127df6b8d2ef1c6cf1629557.jpeg]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Os gráficos originais do AnKing foram mantidos com eixos distintos: primeira ordem lineariza ln[concentração], ordem zero lineariza concentração. O verso breve explica fração constante versus quantidade constante.
 
 ### Caso de feedback · note 1792695030040 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
@@ -6587,9 +6924,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792713409954 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Principais regiões de anastomoses portossistêmicas : {{c1::Gastroesofágica::G…}} {{c1::Anorretal::A…}} {{c1::Paraumbilical::P…}} {{c1::Retroperitoneal::R…}}
 - **Davi, rodada 1 (2026-10-27):** “ficou ruim a formatação tem que ter um agente que roda ao fim de cada pipeline para deixar como vou deixar agora”
-- **Estado atual consultado (não implica aprovação):** Principais regiões de anastomoses portossistêmicas: / {{c1::Gastroesofágica::G…}} / {{c1::Anorretal::A…}} / {{c1::Paraumbilical::P…}} / {{c1::Retroperitoneal::R…}}
+- **Estado atual consultado (não implica aprovação):** Principais regiões de anastomoses portossistêmicas: / / {{c1::Gastroesofágica}} / {{c1::Anorretal}} / {{c1::Paraumbilical}} / {{c1::Retroperitoneal}}
   - **Verso depois:** Gastroesophageal → esophageal varices / Anorectal → rectal varices / Paraumbilical → caput medusae / Retroperitoneal → posterior collaterals / [IMG an11-anastomoses-moore-recorte-20261027.png]
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: A frente em português foi mantida como Davi a editou. O verso organiza quatro anastomoses em inglês, preservando preferência do deck, e a figura de Moore foi recortada para ler melhor no celular.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Similar inspecionado: iniciais automáticas no organizador da mesma aula, removidas segundo pedido global. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1790974690103 (2026-uc08-anatomia-02-intestino-grosso-canal-anal)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
@@ -6638,8 +6975,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which drugs have the same maximal efficacy ? {{c1:: A and B }}
 - **Davi, rodada 1 (2026-10-27):** “melhorei”
 - **Davi, rodada 2 (2026-11-03):** “VISTO, 01, 11, 26”
-- **Estado atual consultado (não implica aprovação):** Which drugs have the same maximal efficacy? {{c1::A and B}} / / [IMG fa01-g-potencia.png]
-  - **Verso depois:** - A and B reach the same plateau. C reaches a lower maximum. / - Compare plateau height for efficacy and EC50 for potency.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
 
 ### Caso de feedback · note 1791983680358 (2026-uc03-patologia-47-inflamacao-granulomatosa)
@@ -6652,8 +6988,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792624457762 (2026-uc19-farmacologia-02-farmacocinetica-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** What drug elimination is characterized by an exponential curve ? {{c1::First-order elimination}}
 - **Davi, rodada 1 (2026-10-27):** “imagem”
-- **Estado atual consultado (não implica aprovação):** What drug elimination is characterized by an exponential curve? / {{c1::First-order elimination}}
-  - **Verso depois:** A constant fraction is removed per unit time, so concentration falls exponentially. On a semilog plot, the same data form a straight line. / [IMG nebli-first-order-20261027.svg]
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: O gráfico de concentração versus tempo mostra a queda exponencial real e as metades sucessivas; o gráfico semilogarítmico antigo não responderia a esta frente.
 
 ### Caso de feedback · note 1792624477502 (2026-uc19-deck-prova-2-farmacocinetica)
@@ -6664,15 +6999,13 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 3 (2026-10-30):** “lista tem que ter tudo, se não atrapalha”
 - **Card na rodada 4:** CYP450 interactions , drugs that change how other drugs are metabolized: - inducers, lower the other drug's level: {{c1::rifampin, rifabutin, phenytoin, carbamazepine, barbiturates, griseofulvin, St.
 - **Davi, rodada 4 (2026-10-31):** “VOLTAR PRO QUE ERA ANTES”
-- **Estado atual consultado (não implica aprovação):** CYP450 interactions — common examples / Inducers: {{c1::rifampin, phenytoin, phenobarbital}} / Inhibitors: {{c1::clarithromycin, erythromycin}}
-  - **Verso depois:** Induction can lower exposure to an active substrate; inhibition can raise it. The effect depends on the enzyme, drug and time course; these lists are examples, not every CYP isoform.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Uma lista ampla só é útil se estiver completa, legível e ancorada no princípio indutor versus inibidor. Como Davi pediu para voltar à versão anterior, não substituir por nova lista por inferência: recuperar a versão aprovada da fonte e só então reaplicar.
 
 ### Caso de feedback · note 1792657548581 (2026-uc19-farmacologia-02-farmacocinetica-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Renal clearance has three processes: - {{c1:: filtration }} and {{c2:: secretion }} add drug to the urine - {{c3:: reabsorption }} takes drug back
 - **Davi, rodada 1 (2026-10-27):** “card ruim”
-- **Estado atual consultado (não implica aprovação):** Renal drug clearance: urinary excretion reflects glomerular {{c1::filtration}} + tubular {{c1::secretion}} − tubular {{c1::reabsorption}}.
-  - **Verso depois:** Filtration and secretion move drug toward urine; reabsorption returns it to blood. Only unbound drug is freely filtered.
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Uma equação funcional reúne os três processos e evita três lacunas em palavras entregues pela frase.
 
 ### Caso de feedback · note 1792695027165 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
@@ -6718,7 +7051,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** A artéria cística geralmente nasce da artéria {{c1::hepática direita}}, no triângulo cisto-hepático.
 - **Davi, rodada 1 (2026-10-27):** “IMAGEM”
 - **Davi, rodada 2 (2026-10-28):** “imagem ruim”
-- **Estado atual consultado (não implica aprovação):** A artéria cística geralmente nasce da artéria {{c1::hepática direita}}, no triângulo cisto-hepático.
+- **Estado atual consultado (não implica aprovação):** A artéria cística geralmente nasce da artéria {{c1::hepática direita}}, no trígono cisto-hepático.
   - **Verso depois:** The cystic artery usually branches from the right hepatic artery within the hepatocystic triangle. Variants require identification before ligation. / [IMG paste-1416338480300033.jpg]
 - **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: A figura simplificada anterior foi rejeitada. O verso agora usa a figura anatômica AnKing já presente na coleção: artéria hepática direita, artéria cística e vias biliares estão identificadas. O arquivo foi visto antes da troca e a resposta renderizada contém a figura; o texto qualifica que a origem é usual e admite variantes.
 
@@ -6760,22 +7093,22 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-28):** “tem um card outro igual a esse, que cobra a mesma coisa, o que indica que o sistema de identificar para que ter mais card não funcionou”
 - **Estado atual consultado (não implica aprovação):** What microscopy finding is characteristic of Candida? / / {{c1::Pseudohyphae}} ± {{c1::budding yeast}}
   - **Verso depois:** Pseudohyphae, not segmented hyphae / / [IMG 7824504ec138a35c7f05b9b5eeeaeb8d.jpg][IMG 188de5a0760e84a786b16fbe80430dd4.webp] / / - Pseudohyphae help Candida invade tissue
-- **Análise:** [dica] Falta dica no cloze quando a pergunta é ambígua (parte do duodeno, fase, ramo de qual artéria). Dica curta no próprio cloze, sem entregar.
+- **Análise:** [dica] Falta dica no cloze quando a pergunta é ambígua (parte do duodeno, fase, ramo de qual artéria). Dica curta no próprio cloze, sem entregar. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792588686955 (2026-uc07)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Há {{c1::8}} pares de nervos espinais cervicais, {{c1::12}} torácicos, {{c1::5}} lombares, {{c1::5}} sacrais e {{c1::1}} coccígeo
 - **Davi, rodada 1 (2026-10-28):** “melhorei”
 - **Davi, rodada 2 (2026-11-03):** “VISTO, 01, 11, 26”
 - **Estado atual consultado (não implica aprovação):** Há {{c1::8}} pares de nervos espinais cervicais, {{c1::12}} torácicos, {{c1::5}} lombares, {{c1::5}} sacrais e {{c1::1}} coccígeo
-  - **Verso depois:** [IMG kh-coccygeal-nerve.jpg]
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+  - **Verso depois:** / / [IMG kh-cap-1099.jpg]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: A figura agora mostra C1–C8, T1–T12, L1–L5, S1–S5 e nervo coccígeo; o nervo coccígeo isolado não sustentava 31 pares. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1790999271207 (2026-uc08-fisiologia-08-motilidade-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The pylorus relaxes ahead of each antral peristaltic wave, but chyme arriving in the duodenum makes it {{c1:: contract }}
 - **Davi, rodada 1 (2026-10-30):** “a bandeira não é igual o comando bandeira está em 1234 comando em qwer comando tem que deixar um comentário a bandeira tem que deixar a bandiera para eu me guiar a mensagem que aparece embaixo tem relação com o comando: é o que deve aparecer quando eu clico no comando como aparece quando eu clico no x ou no v não é para aparecer o que a bandeira indica é para aparecer e sumir, o comando é uma forma de eu deixar um comentário rápido sobre o card”
 - **Estado atual consultado (não implica aprovação):** The pylorus relaxes ahead of each antral peristaltic wave, but chyme arriving in the duodenum makes it {{c1::contract}}
   - **Verso depois:** Antral wave opens the pylorus; acid or fat in the duodenum closes it / / [IMG nebli-uc08-fi08-p04f.png]
-- **Análise:** [dica] Falta dica no cloze quando a pergunta é ambígua (parte do duodeno, fase, ramo de qual artéria). Dica curta no próprio cloze, sem entregar.
+- **Análise:** [dica] Falta dica no cloze quando a pergunta é ambígua (parte do duodeno, fase, ramo de qual artéria). Dica curta no próprio cloze, sem entregar. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1791575026669 (2026-uc08-fisiologia-09-motilidade-ii)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** The upper esophageal sphincter {{c1:: relaxes }} ahead of the pharyngeal wave, then {{c2:: contracts }} once the bolus is in the esophagus
@@ -6801,15 +7134,14 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1792175889534 (2026-uc03-microbiologia-48-micoses-subcutaneas)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Clinical forms of sporotrichosis : 1. {{c1:: Lymphocutaneous ::L…}}, the most common 2. {{c1:: Fixed cutaneous ::F…}} 3. {{c1:: Extracutaneous ::E…}} 4. {{c1:: Pulmonary ::P…}}, after inhalation 5. {{
 - **Davi, rodada 1 (2026-10-30):** “EXCESSO DE CLOZES”
-- **Estado atual consultado (não implica aprovação):** Clinical forms of sporotrichosis: / - from a skin wound: {{c1::lymphocutaneous::L…}} (most common) and {{c1::fixed cutaneous::F…}} / - beyond the skin: {{c2::pulmonary::P…}} after inhalation and {{c2::disseminated::D…}} in the immunocompromised
+- **Estado atual consultado (não implica aprovação):** Clinical forms of sporotrichosis: / / - from a skin wound: {{c1::lymphocutaneous}} (most common) and {{c1::fixed cutaneous}} / - beyond the skin: {{c2::pulmonary}} after inhalation and {{c2::disseminated}} in the immunocompromised
   - **Verso depois:** Lymphocutaneous: ulcer at the wound and nodules climbing the lymphatics. Fixed: the lesion stays at the inoculation site. / [IMG mb48-esporotricose-linfocutanea.png]
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792624462025 (2026-uc19-farmacologia-02-farmacocinetica-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** What formula is used to estimate volume of distribution (V d )? {{c1::\(V_{d} = \frac{F\cdot dose}{C_{p0} }\)}}
 - **Davi, rodada 1 (2026-10-30):** “tem que tirar esse ngc preto embaixo”
-- **Estado atual consultado (não implica aprovação):** What formula is used to estimate volume of distribution (Vd)? / {{c1::\(V_{d} = \frac{F\cdot dose}{C_{p0} }\)}}
-  - **Verso depois:** Vd = amount of drug in the body / plasma drug concentration / / F = bioavailabilityCp0 = plasma concentration at time 0
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
 
 ### Caso de feedback · note 1792695019915 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
@@ -6827,9 +7159,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-30):** “cloze num lugar zuado”
 - **Card na rodada 2:** Viruses with an early/late gene program : Early mRNAs: {{c1::polymerase::p…}}, copies the genome Late mRNAs: {{c1::capsid::c…}} proteins, package it
 - **Davi, rodada 2 (2026-11-04):** “(Codex)”
-- **Estado atual consultado (não implica aprovação):** Viral early/late gene programs / Before genome replication: early {{c1::polymerase::p…}} expression supplies copying enzymes. / After genome replication: late {{c1::capsid::c…}} proteins package the progeny genomes.
+- **Estado atual consultado (não implica aprovação):** Viral early/late gene programs / / Before genome replication: early {{c1::polymerase}} expression supplies copying enzymes. / After genome replication: late {{c1::capsid}} proteins package the progeny genomes.
   - **Verso depois:** This timing separates preparation for genome replication from particle assembly. The details vary among virus families; RNA viruses do not all express every gene simultaneously.
-- **Análise:** [cloze_local] Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso. Aqui: Negrito destaca ordem e função; retirado absoluto incorreto sobre todos os vírus RNA.
+- **Análise:** [cloze_local] Cloze no lugar errado: esconde palavra genérica ou o que se entende, não o que se decora, ou o resto da frase entrega a resposta. Antes de escrever, perguntar 'o que Davi tem de guardar desta frase?' e esconder só isso. Aqui: Similar inspecionado: iniciais automáticas no organizador da mesma aula, removidas segundo pedido global. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792695054792 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Viral inclusion bodies by location: - intranuclear: {{c1:: herpes }}, {{c1:: adeno }}, {{c1:: parvo }} - intracytoplasmic: {{c2:: pox }}, {{c2:: reo }}, {{c2:: paramyxo }}, {{c2:: rabies }}
@@ -6852,9 +7184,11 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** O triângulo cisto-hepático é delimitado pelo {{c1::ducto cístico}}, pelo {{c1::ducto hepático comum}} e pela face inferior do fígado.
 - **Davi, rodada 1 (2026-10-30):** “imagem ruim”
 - **Davi, rodada 2 (2026-10-31):** “imagem”
-- **Estado atual consultado (não implica aprovação):** O triângulo cisto-hepático é delimitado pelo {{c1::ducto cístico}}, pelo {{c1::ducto hepático comum}} e pela face inferior do fígado.
-  - **Verso depois:** The hepatocystic triangle usually contains the cystic artery, which is identified before cholecystectomy. / [IMG paste-1416338480300033.jpg]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: A figura antiga só apontava a artéria cística e não mostrava os três limites cobrados. Foi trocada por diagrama anatômico já presente no AnKing, com fígado, ducto cístico e hepático comum identificados e a região triangular hachurada; o verso renderizado referencia apenas a figura nova.
+- **Card na rodada 3:** O trígono cisto-hepático é delimitado pelo {{c1::ducto cístico}}, pelo {{c1::ducto hepático comum}} e pela face inferior do fígado.
+- **Davi, rodada 3 (2026-11-10):** “ISSO TÁ CORRETO? conferir com várias fontes”
+- **Estado atual consultado (não implica aprovação):** O trígono cisto-hepático é delimitado pelo {{c1::ducto cístico}}, pelo {{c1::ducto hepático comum}} e pela face inferior do fígado.
+  - **Verso depois:** The hepatocystic triangle is bounded by the cystic duct, common hepatic duct and inferior surface of the liver. The classic original triangle described by Calot uses the cystic artery as its superior border. Modern sources often call the hepatocystic triangle Calot’s triangle; this naming difference explains apparently conflicting descriptions. / / [IMG paste-1416338480300033.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792788316281 (2026-uc03-biologia-molecular-46-expressao-eucariotos-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Eukaryotic repressors act by - {{c1:: competing ::c…}} with the activator for the site - {{c1:: masking ::m…}} the activation domain - {{c1:: allosteric ::a…}} change of the machinery
@@ -6863,8 +7197,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 2 (2026-11-03):** “FAZ UMA ANÁLISE PARA APRENDER COMO USAR NEGRITO E SUBLINHADO, ONDE FICA BOM E COMO O AGENTE REVISOR TEM QUE APONTAR ESSE TIPO DE COISA NA FORMAÇÃO DO DECK”
 - **Davi, rodada 3 (2026-11-04):** “VISTO, 03, 11, 26 (Codex)”
 - **Estado atual consultado (não implica aprovação):** A eukaryotic repressor beside an activator can cover its activation domain and prevent recruitment of {{c1::coactivators}}.
-  - **Verso depois:** This blocks activation without removing the activator from DNA. Competition for the DNA site is a different mechanism. / / [IMG nebli-0511-repressor-mascaramento.png]
-- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Painel real da aula mostra repressor cobrindo superfície do ativador sem removê-lo do DNA; separado de competição por sítio.
+  - **Verso depois:** This blocks activation without removing the activator from DNA. Competition for the DNA site is a different mechanism. / / [IMG nebli-1011-mascaramento.jpg]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Figura focal conferida; largura disponível no celular, sem limite fixo pequeno. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1793199677933 (2026-uc03-microbiologia-60-virologia-pratica)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Cytopathic effect includes: - {{c1::altered cell shape::a…}} - {{c1::loss of adhesion::l…}} - {{c1::lysis::l…}} - {{c2::membrane fusion::m…}} - {{c2::inclusion bodies::i…}} - {{c2::apoptosis::a…}}
@@ -6872,9 +7206,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** Cytopathic effect includes altered: - {{c1::shape::s…}} - {{c1::adhesion::a…}} - {{c1::lysis::l…}} - {{c2::membrane fusion::m…}} - {{c2::inclusion bodies::i…}} - {{c2::apoptosis::a…}}
 - **Davi, rodada 2 (2026-10-31):** “deixei bom agora, aprende”
 - **Davi, rodada 3 (2026-11-03):** “VISTO, 01, 11, 26”
-- **Estado atual consultado (não implica aprovação):** Cytopathic effect includes altered: / - {{c1::shape::s…}} / - {{c1::adhesion::a…}} / - {{c1::lysis::l…}} / - {{c2::membrane fusion::m…}} / - {{c2::inclusion bodies::i…}} / - {{c2::apoptosis::a…}}
-  - **Verso depois:** Lysis and apoptosis kill the cell, fusion makes syncytia, and inclusion bodies are often where virions are assembled. / Each virus favors some of these, so the pattern points to a group.
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: A própria edição de Davi corrige o padrão: não comprimir seis efeitos citopáticos em duas lacunas. Separar alterações morfológicas, morte celular e fusão/inclusões quando cada grupo sustenta uma recuperação distinta, preservando a versão editada por ele.
+- **Estado atual consultado (não implica aprovação):** Cytopathic effect includes altered: / / - {{c1::shape}} / - {{c1::adhesion}} / - {{c1::lysis}} / - {{c2::membrane fusion}} / - {{c2::inclusion bodies}} / - {{c2::apoptosis}}
+  - **Verso depois:** Cytopathic effect is a visible change caused by infection in cultured cells. Examples include rounding and detachment, lysis, syncytia from membrane fusion, and intracellular inclusions. The pattern can suggest a virus but usually requires specific confirmation. Inclusion bodies may contain viral components or altered host material; they are not invariably virion-assembly sites.
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Corrige inclusões como locais obrigatórios de montagem e esclarece valor sugestivo, não diagnóstico exclusivo.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792081423941 (2026-uc03-patologia-47-inflamacao-granulomatosa)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}
@@ -6917,9 +7251,13 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 1 (2026-10-31):** “O QUE SCAFFOLDING SIGNFICA DE FORMA PRÁTICA? existem palavras melhores”
 - **Card na rodada 2:** Regulatory RNAs act by: Folding into a ligand-sensitive shape: {{c1::riboswitch}} Base-pairing with a target RNA: {{c1::siRNA}} Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}
 - **Davi, rodada 2 (2026-11-03):** “quero que apareça um like ao lado da bandeira nos cards que eu der gostei”
-- **Estado atual consultado (não implica aprovação):** Regulatory RNAs act by: / Folding into a ligand-sensitive shape: {{c1::riboswitch}} / Base-pairing with a target RNA: {{c1::siRNA}} / Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}
+- **Davi, rodada 3 (2026-11-08):** “COMEÇA A POR ESSE ESPAÇO NOS ORGANIZADORES”
+- **Davi, rodada 4 (2026-11-09):** “VISTO, 08, 11, 26”
+- **Davi, rodada 5 (2026-11-10):** “EXEMPLO DE BOM ORGANIZDADOR”
+- **Davi, rodada 6 (2026-11-12):** “VISTO, 10, 11, 26”
+- **Estado atual consultado (não implica aprovação):** Regulatory RNAs act by: / / Folding into a ligand-sensitive shape: {{c1::riboswitch}} / Base-pairing with a target RNA: {{c1::siRNA}} / Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}
   - **Verso depois:** A riboswitch changes shape when a molecule binds. siRNA guides Argonaute to complementary RNA. Xist coats the X chromosome that produces it and recruits proteins that establish repressive chromatin.
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: O seletor antigo não encontrava #_flag nativo e a alternativa sobrepunha o coração à bandeira. Com bandeira oculta, o retângulo zero levava o coração para fora da tela. Conferência Qt real após corrigir o seletor e a posição alternativa: quatro estados visíveis,12px com bandeira; oito combinações de layout passaram no teste.
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Elogio explícito; conservar frente e verso aprovados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792695021189 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Uncoating releases the genome directly in the cytoplasm, after {{c1:: endosome acidification }}, or at the {{c2:: nuclear pore }}
@@ -6945,9 +7283,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1793199675757 (2026-uc03-microbiologia-60-virologia-pratica)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Obligate intracellular parasites , viruses are isolated only in living hosts: 1. {{c1::cultures::C…}} 2. {{c1::eggs::E…}} 3. {{c1::Laboratory animals::A...}
 - **Davi, rodada 1 (2026-10-31):** “esse tá zuado”
-- **Estado atual consultado (não implica aprovação):** Where to cultivate viruses? {{c1::culture::C…}} / {{c1::eggs::E…}} / {{c1::animals::A…}}
+- **Estado atual consultado (não implica aprovação):** Where to cultivate viruses? {{c1::culture}} / {{c1::eggs}} / {{c1::animals}}
   - **Verso depois:** Viruses cannot multiply in cell-free culture medium. Eggs and animal inoculation remain useful for selected viruses; cell culture is the usual laboratory system.
-- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: A frase quebrada com enumeração numerada foi substituída por organizador em pé dos três sistemas que oferecem células vivas para isolamento viral. O verso explica a necessidade de hospedeiro vivo sem repetir a lista.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Similar inspecionado: iniciais automáticas no organizador da mesma aula, removidas segundo pedido global. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792713404156 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** O ducto {{c2::colédoco}} resulta da união do ducto {{c1::cístico}} com o ducto {{c1::hepático comum}}.
@@ -6967,8 +7305,7 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1793472242503 (2026-uc19-deck-prova-3-farmacocinetica-quantitativa)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma
 - **Davi, rodada 1 (2026-10-31):** “imagem péssima CARD ESTRANHO”
-- **Estado atual consultado (não implica aprovação):** {{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. / {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma to fall by 50% after an infusion. /
-  - **Verso depois:** NOT ALWAYS PROPORTIONAL. Elimination half-life is a measure of metabolism and elimination. / CSHT depends on plasma clearance and drug redistribution. CSHT decreased by fast plasma clearance and slow redistribution.[IMG paste-ab1fe31810f535c3b8f8f6228e11440150723366.jpg] /
+- **Estado atual consultado (não implica aprovação):** (nota apagada)
 - **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: A captura de quatro parágrafos foi rejeitada como figura e o card comprimira duas meias-vidas num índice. O executor da UC19 conferiu a fonte do deck-prova 3, considerou o detalhe de anestesia fora do recorte e retirou a nota do deck-prova em 31/10, preservando suspensão, ID e comentário. O gate de imagem continua recusando a captura se um plano antigo tentar reinstalá-la. Anti-exemplo: não usar captura de texto como substituto de curva/figura.
 
 ### Caso de feedback · note 1792695055212 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
@@ -6978,15 +7315,17 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Davi, rodada 2 (2026-11-03):** “IMAGEM RUIM”
 - **Estado atual consultado (não implica aprovação):** Viral exit and spread: / Free naked virions usually leave by {{c1::lysis}}. / Enveloped virions acquire membrane by {{c1::budding}}. / Direct cell-to-cell fusion may form {{c2::syncytia}}.
   - **Verso depois:** Cell fusion spreads infection directly, without free virions. Naked virions usually leave by lysis, with exceptions. / The figure shows an enveloped capsid acquiring membrane with viral envelope proteins as it buds. / [IMG mb58-brotamento-slide239-20261101.png]
-- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: 'Ways new virions leave the cell' misturava liberação de partículas (lise/brotamento) com transmissão direta entre células e formação de sincício. A frente agora separa os eixos, liga envelope ao modo usual de saída e preserva os dois irmãos; o verso qualifica exceções e a figura mostra brotamento.
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Similar: limite fixo menor que500px substituído por largura responsiva; arquivo e render conferidos separadamente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792713394868 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Impressões da face visceral do fígado: {{c1::Gástrica}} {{c1::Duodenal}} {{c2::Cólica}} {{c2::Renal}} {{c2::Suprarrenal}}
 - **Davi, rodada 1 (2026-10-31):** “melhorei”
 - **Davi, rodada 2 (2026-11-03):** “VISTO, 01, 11, 26”
+- **Davi, rodada 3 (2026-11-10):** “isso aqui fica melhor como IO vários IO, um por impressão”
+- **Davi, rodada 4 (2026-11-10):** “, cria e mantém o organizador”
 - **Estado atual consultado (não implica aprovação):** Impressões da face visceral do fígado: / {{c1::Gástrica}} / {{c1::Duodenal}} / {{c2::Cólica}} / {{c2::Renal}}{{c2::Suprarrenal}}
   - **Verso depois:** - The soft liver takes the shape of the organs that touch it / [IMG an11-impressoes.png]
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Davi editou as impressões viscerais do fígado em linhas curtas e agrupou os nomes em c1/c2; o elogio é à forma que ele produziu. Antes de copiar como exemplar, conferir figura e critério anatômico de agrupamento para não inventar uma classificação.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Davi acrescentou cria e mantém o organizador: preservar o organizador original, criar cinco IOs separados com as impressões e não converter sua nota. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1790999836655 (2026-uc08-fisiologia-05-digestao-absorcao-nutrientes)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Cholecystokinin secretion is stimulated by {{c2:: fatty acids }} and {{c2:: amino acids }}
@@ -6994,9 +7333,13 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** GI hormone release by digestive signals: - Stomach distension and nutrients → {{c1::gastrin::G…}} - Duodenal acid → {{c1::secretin::S…}} - Duodenal fat and amino acids → {{c2::cholecystokinin (CCK)::C
 - **Davi, rodada 2 (2026-11-04):** “(Codex)”
 - **Davi, rodada 3 (2026-11-05):** “indução ruim”
-- **Estado atual consultado (não implica aprovação):** GI hormones released by digestive signals / Antral peptides and stomach distension → {{c1::gastrin}} / Acid entering the duodenum → {{c1::secretin}} / Duodenal fat and amino acids → {{c2::cholecystokinin (CCK)}}
+- **Card na rodada 4:** GI hormones released by digestive signals Antral peptides and stomach distension → {{c1::gastrin}} Acid entering the duodenum → {{c1::secretin}} Duodenal fat and amino acids → {{c2::cholecystokinin (C
+- **Davi, rodada 4 (2026-11-10):** “mal escrito”
+- **Card na rodada 5:** GI hormones: release stimuli Peptides and distension in the stomach : {{c1::gastrin}} Acid in the duodenum: {{c1::secretin}} Fat and amino acids in the duodenum: {{c1::CCK}}
+- **Davi, rodada 5 (2026-11-12):** “falta completar o resto das coisas que estimulam os hormônios quando eu pedir pra criar um organizador num comentário é importante que vc crie outro card ao invés de só escrever por cima, para eu não perder o card anterior”
+- **Estado atual consultado (não implica aprovação):** GI hormones: release stimuli / / Peptides and distension in the stomach: {{c1::gastrin}} / Acid in the duodenum: {{c1::secretin}} / Fat and amino acids in the duodenum: {{c1::CCK}}
   - **Verso depois:** G cells release gastrin, which promotes gastric acid secretion. Duodenal S cells release secretin to promote bicarbonate secretion; I cells release CCK to promote pancreatic enzymes and gallbladder contraction.
-- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: A pista distingue estímulo, célula e função sem esconder adjetivo genérico nem induzir pela inicial.
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Preservar a nota atual como pedido. Um organizador novo completa os estímulos, sem sobrescrever o original. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
 
 ### Caso de feedback · note 1791014714525 (2026-uc08-fisiologia-06-secrecao-gastrica)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** During the {{c1:: gastric }} phase, stomach distension and nutrients stimulate acid secretion through neural reflexes and gastrin.
@@ -7058,41 +7401,48 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (+) RNA virus cycle , in the cytoplasm: - genome translated as one {{c1::polyprotein::p…}} - viral {{c1::protease::p…}} frees the RNA-dependent RNA polymerase - polymerase copies a {{c1::negative::n…}
 - **Davi, rodada 1 (2026-11-03):** “MAIS CLOZES POR VEZ”
 - **Davi, rodada 2 (2026-11-04):** “(Codex)”
-- **Estado atual consultado (não implica aprovação):** (+)RNA viruses that express a polyprotein / Genome translation produces a {{c1::polyprotein::p…}}. / Cleavage by viral {{c1::protease::p…}} frees functional proteins. / Genome copying uses a {{c1::negative::n…}} RNA intermediate.
+- **Card na rodada 3:** (+)RNA viruses that express a polyprotein Genome translation produces a {{c1::polyprotein::p…}}. Cleavage by viral {{c1::protease::p…}} frees functional proteins. Genome copying uses a {{c1::negative:
+- **Davi, rodada 3 (2026-11-08):** “negrito pode tirar as iniciais”
+- **Estado atual consultado (não implica aprovação):** (+)RNA viruses that express a polyprotein / / Genome translation produces a {{c1::polyprotein}}. / Cleavage by viral {{c1::protease}} frees functional proteins. / Genome copying uses a {{c1::negative}} RNA intermediate.
   - **Verso depois:** The positive-sense genome can serve as mRNA. Processing releases replication proteins; the negative-sense intermediate then templates new positive-sense genomes. Other positive-sense RNA viruses also use subgenomic RNAs or additional expression strategies.
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Limitada a afirmação ao grupo que expressa poliproteína; eixo único tradução→processamento→cópia.
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Manter o negrito discriminante já visível e retirar todas as iniciais solicitadas. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792713393203 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-11-03):** “não está errado?”
 - **Davi, rodada 2 (2026-11-04):** “(Codex)”
+- **Davi, rodada 3 (2026-11-10):** “olha o nome e garante que tá batendo”
 - **Estado atual consultado (não implica aprovação):** [estrutura com seta] Artéria hepática própria
-  - **Verso depois:** [IMG khref-21c8acaecff7faa486bf-back.jpg]
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
+  - **Verso depois:** [IMG nebli-1011-netter-283-back.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui:  Nome confrontado com figura e gabarito do Netter. Substitui imagem Kenhub cuja seta/realce não sustentavam claramente o nome; anatomia verificada pela linha-guia do manual. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792713402378 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
 - **Davi, rodada 1 (2026-11-03):** “NÃO SERIA DUCTO HEPÁTICO COMUM ∑”
 - **Davi, rodada 2 (2026-11-04):** “(Codex)”
+- **Davi, rodada 3 (2026-11-10):** “olha e garante para ver”
 - **Estado atual consultado (não implica aprovação):** [estrutura com seta] Ducto hepático direito
-  - **Verso depois:** [IMG khref-2083cace6f7446dfee4c-back.jpg]
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
+  - **Verso depois:** [IMG nebli-1011-netter-280-back.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui:  Nome confrontado com figura e gabarito do Netter. Substitui imagem Kenhub cuja seta/realce não sustentavam claramente o nome; anatomia verificada pela linha-guia do manual. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792713410955 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c2::Varizes do cólon descendente}} podem envolver anastomoses entre a {{c1::veia cólica esquerda}} e veias {{c1::retroperitoneais}} sistêmicas.
 - **Davi, rodada 1 (2026-11-03):** “puxou todos os cards desse de variz do tgi do anking?”
 - **Davi, rodada 2 (2026-11-04):** “VISTO, 03, 11, 26 (Codex)”
+- **Davi, rodada 3 (2026-11-10):** “coloca outra uma imagem desse tipo de variz tb”
 - **Estado atual consultado (não implica aprovação):** {{c2::Varizes do cólon descendente}} podem envolver anastomoses entre a {{c1::veia cólica esquerda}} e veias {{c1::retroperitoneais}} sistêmicas.
-  - **Verso depois:** - The left colic vein → inferior mesenteric → portal, retroperitoneal veins branches → common iliac → IVC / / - Can be seen in portal hypertension (THESE ARE RARE) / - Can result in hematochezia / [IMG 672067c83851454f4c30f9e6e8c2bbfa.jpg] / / - Colic veins on the bare posterior colon meet retroperitoneal veins of the abdominal wall
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica.
+  - **Verso depois:** Colonic varices are dilated submucosal veins and are a rare source of lower-GI bleeding. Retroperitoneal portosystemic connections may enlarge in portal hypertension, but idiopathic cases also exist. The endoscopic image shows rectosigmoid colonic varices, not esophageal varices; the source case extended to the distal descending colon. / / [IMG 672067c83851454f4c30f9e6e8c2bbfa.jpg] / / [IMG nebli-1011-varizes-colon.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
 
 ### Caso de feedback · note 1792753624591 (2026-uc03-microbiologia-59-patogenese-viral)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Antigenic variation of influenza viruses occurs with changes to viral {{c1:: hemagglutinin (HA) }} and {{c1:: neuraminidase (NA) }}
 - **Davi, rodada 1 (2026-11-03):** “ESSE FICOU TOP!!!!!!!!!!”
 - **Davi, rodada 2 (2026-11-04):** “VISTO, 03, 11, 26 (Codex)”
+- **Davi, rodada 3 (2026-11-08):** “ÓTIMO CARD!!!!!!!!!!! ele ainda retoma mais coisa no comentário, com imagem top”
+- **Davi, rodada 4 (2026-11-09):** “VISTO, 08, 11, 26”
 - **Estado atual consultado (não implica aprovação):** Antigenic variation of influenza viruses occurs with changes to viral {{c1::hemagglutinin (HA)}} and {{c1::neuraminidase (NA)}}
   - **Verso depois:** - This is also how influenza viruses are named / - Antigenic shifts: exchange of RNA segments between humans and animals → radically new HA or NA types → pandemics- Antigenic drifts: spontaneous mutations → slightly altered HA or NA types → epidemics / [IMG 350b8ed063c11cbc75773490116651b2.jpg] /
-- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Elogio explícito ao contraste, à figura e ao comentário; preservar a edição aprovada. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792788314452 (2026-uc03-biologia-molecular-46-expressao-eucariotos-i)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Eukaryotic activators bound at distant enhancers reach RNA polymerase II mainly through the {{c1::Mediator}} complex, brought close by DNA looping
@@ -7115,8 +7465,8 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Cowdry bodies are located in the {{c1::nucleus::what part of the cell?}}
 - **Davi, rodada 1 (2026-11-04):** “(Codex)”
 - **Estado atual consultado (não implica aprovação):** Cowdry bodies are located in the {{c1::nucleus::what part of the cell?}}
-  - **Verso depois:** Cowdry inclusions are intranuclear. Type A has an eosinophilic inclusion with a clear halo; type B gives a ground-glass nuclear appearance. The image illustrates herpesvirus-associated multinucleation and nuclear change. / / [IMG 5f639bb53c2df0930748949e84df6dcb.webp]
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Comentário distingue padrões sem simplesmente repetir núcleo; retirada legenda redundante abaixo da figura.
+  - **Verso depois:** Cowdry type A inclusions are eosinophilic intranuclear inclusions with chromatin margination and a clear halo, classically in herpes infection. Location plus morphology is more useful than the name alone. / / [IMG 5f639bb53c2df0930748949e84df6dcb.webp]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Verso misturava subtipos e não focava achado da figura; manter inclusão nuclear e aparência característica. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1792695020938 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which envelope protein of Influenza facilitates viral endocytosis into cells? {{c1::Hemagglutinin (HA)}}
@@ -7141,9 +7491,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 - **Card na rodada 2:** Hypersensitivity types by the effector that causes tissue injury: - I · mast-cell activation: {{c1::IgE::I…}} - II · antibody against a fixed cell or matrix antigen: {{c1::IgG/IgM::I…}} - III · deposi
 - **Davi, rodada 2 (2026-11-05):** “(Codex)”
 - **Davi, rodada 3 (2026-11-05):** “mt grande, pensar como deixar bem melhor”
-- **Estado atual consultado (não implica aprovação):** Hypersensitivity, key effectors: / I · mast-cell activation: {{c1::IgE}} / II · cell/matrix antibodies: {{c1::IgG/IgM}} / III · tissue deposition: {{c1::immune complexes}} / IV · cell-mediated injury: {{c1::T cells}}
-  - **Verso depois:** Types I–III involve antibodies. Type II targets fixed antigens; type III deposits soluble antigen–antibody complexes. / Type IV acts through T-cell cytokines or direct cytotoxicity. / / [IMG im64-gell-slide2.png]
-- **Análise:** [cloze_longo] Cloze com palavras demais: difícil de lembrar e de conferir. No máximo 3 palavras no cloze; o resto fica visível ou vai para o verso. Aqui: A frase introdutória e qualificadores longos competem com o eixo efetor→tipo; iniciais I… em IgE/IgG estreitam demais siglas curtas. Preservar os quatro efetores que Davi pediu para induzir.
+- **Estado atual consultado (não implica aprovação):** Hypersensitivity, key effectors: / / I · mast-cell activation: {{c1::IgE}} / II · cell/matrix antibodies: {{c1::IgG/IgM}} / III · tissue deposition: {{c1::immune complexes}} / IV · cell-mediated injury: {{c1::T cells}}
+  - **Verso depois:** Types I–III involve antibodies. Type II targets fixed antigens; type III deposits soluble antigen–antibody complexes. / Type IV acts through T-cell cytokines or direct cytotoxicity. / / / / [IMG nebli-0811-hipersensibilidades.png]
+- **Análise:** [cloze_longo] Cloze com palavras demais: difícil de lembrar e de conferir. No máximo 3 palavras no cloze; o resto fica visível ou vai para o verso. Aqui: Dividir prancha estreita em pares legíveis I/II e III/IV mantendo a figura real. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1791625424233 (2026-uc03-imunologia-45-ativacao-linfocitos-t)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Severe combined immunodeficiency (SCID) may be caused by MHC class {{c1:: II }} deficiency
@@ -7176,9 +7526,9 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
 ### Caso de feedback · note 1793784423639 (2026-uc03-imunologia-64-hipersensibilidade)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Mast-cell mediators and their effect: - {{c1::histamine::h…}}: vasodilation, leaky vessels - {{c1::leukotrienes::l…}}: bronchoconstriction - {{c1::cytokines::c…}}: late-phase inflammation - {{c1::tryp
 - **Davi, rodada 1 (2026-11-05):** “tirar iniciais nesse caso”
-- **Estado atual consultado (não implica aprovação):** Mast-cell mediators: / Vasodilation and leakage: {{c1::histamine}} / Bronchoconstricting lipids: {{c1::leukotrienes}} / Late inflammatory proteins: {{c1::cytokines}} / Granule protease measured after anaphylaxis: {{c1::tryptase}}
-  - **Verso depois:** Histamine and proteases are stored in granules; leukotrienes are synthesized rapidly after activation. / Cytokines recruit inflammatory cells later. Tryptase contributes to tissue injury and provides a marker of mast-cell activation. / / [IMG im64-mediadores-slide70.png]
-- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: O pedido literal é retirar iniciais. Há também indução não exclusiva: dano tissular sozinho cabe a vários mediadores/proteases. A proposta preserva efeito e torna a triptase discriminável pelo papel de marcador.
+- **Estado atual consultado (não implica aprovação):** Mast-cell mediators: / / Vasodilation and leakage: {{c1::histamine}} / Bronchoconstricting lipids: {{c1::leukotrienes}} / Late inflammatory proteins: {{c1::cytokines}} / Granule protease measured after anaphylaxis: {{c1::tryptase}}
+  - **Verso depois:** Histamine and proteases are stored in granules; leukotrienes are synthesized rapidly after activation. / Cytokines recruit inflammatory cells later. Tryptase contributes to tissue injury and provides a marker of mast-cell activation. / / / / [IMG nebli-0811-mastocito-efeitos.png]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Recortar diagrama dos mediadores sem moldura azul nem texto lateral, preservando vias e efeitos. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
 
 ### Caso de feedback · note 1793803583523 (2026-uc03-radiologia-56-contrastes)
 - **Registro histórico disponível (pode estar truncado; não é um diff completo):** Intracavitary contrast by method: - X-ray: air, barium or iodine - CT: iodine or {{c1::water}}, barium only in special dilute forms - MRI: the body's own {{c1::fluid}}, with no injection
@@ -7194,15 +7544,539 @@ As críticas mostram o estado que precisa ser evitado e o processo de correção
   - **Verso depois:** - Trying to minimize contrast induced ATN (contrast-induced nephropathy) / - AMBOSS lists certain antimicrobials, chemotherapeutic agents, NSAIDs, etc. as nephrotoxic medications / / Fluids dilute the iodine in the tubule; metformin is not nephrotoxic but accumulates in renal failure, with lactic acidosis.
 - **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Conduta pericontraste com metformina é Step2-only e foi explicitamente retirada por Davi; suspender sem apagar ou alterar histórico.
 
+### Caso de feedback · note 1791557941758 (2026-uc03-microbiologia-43-biologia-fungos)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** The repeating polysaccharide capsular antigens of the Cryptococci capsule are the main virulence factor of the fungus, making it {{c1::anti-phagocytic}}
+- **Davi, rodada 1 (2026-11-08):** “BELO USO DA TABELA”
+- **Estado atual consultado (não implica aprovação):** The repeating polysaccharide capsular antigens of the Cryptococci capsule are the main virulence factor of the fungus, making it {{c1::anti-phagocytic}}
+  - **Verso depois:** The capsule impairs phagocytosis. India ink outlines it as a clear halo. The table compares depth of infection; opportunism is a separate host-defense axis. / / SuperficialOuter keratin or hair. Versicolor, piedra, tinea nigra.CutaneousKeratinized skin, hair and nails. Dermatophytes.SubcutaneousInoculated dermis/subcutis. Sporothrix, chromoblastomycosis, eumycetoma, lobomycosis.Primary systemicUsually inhaled. Histoplasma, Paracoccidioides, Coccidioides.OpportunisticHost-defense context. Candida, Aspergillus, Cryptococcus. / / [IMG nebli-0811-criptococo-capsula.png]
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Elogio à tabela preservado; trocar lâmina com cultura por recorte da cápsula solicitada. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792175888632 (2026-uc03-microbiologia-48-micoses-subcutaneas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Selected subcutaneous mycoses Nodular lymphatic spread : {{c1::sporotrichosis::s…}} Muriform bodies : {{c1::chromoblastomycosis::c…}} Fungal grains : {{c1::eumycetoma::e…}} Thick-walled yeasts in chai
+- **Davi, rodada 1 (2026-11-08):** “negrito imagem zuada, repete a tabela porém, card num bom caminho”
+- **Davi, rodada 2 (2026-11-08):** “tirar inicial”
+- **Card na rodada 3:** Selected subcutaneous mycoses Nodular lymphatic spread : {{c1::sporotrichosis}} Muriform bodies : {{c1::chromoblastomycosis}} Fungal grains : {{c1::eumycetoma}} Thick-walled yeasts in chains : {{c1::l
+- **Davi, rodada 3 (2026-11-10):** “negrito”
+- **Estado atual consultado (não implica aprovação):** Selected subcutaneous mycoses / / Nodular lymphatic spread: {{c1::sporotrichosis}} / Muriform bodies: {{c1::chromoblastomycosis}} / Fungal grains: {{c1::eumycetoma}} / Thick-walled yeasts in chains: {{c1::lobomycosis}} / Pigmented tissue hyphae: {{c1::phaeohyphomycosis}}
+  - **Verso depois:** Tissue morphology separates these infections. Many follow inoculation; Sporothrix may also enter through cat-associated injury. The overview table below classifies depth, not the diagnostic tissue forms. / / SuperficialOuter keratin or hair. Versicolor, piedra, tinea nigra.CutaneousKeratinized skin, hair and nails. Dermatophytes.SubcutaneousInoculated dermis/subcutis. Sporothrix, chromoblastomycosis, eumycetoma, lobomycosis.Primary systemicUsually inhaled. Histoplasma, Paracoccidioides, Coccidioides.OpportunisticHost-defense context. Candida, Aspergillus, Cryptococcus. / / / [IMG nebli-1011-subcut-painel-1.png] / [IMG nebli-1011-subcut-painel-2.png] / [IMG nebli-1011-subcut-painel-3.png] / [IMG nebli-1011-subcut-painel-4.png] / [IMG nebli-1011-subcut-painel-5.png]
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Negrito apenas no discriminante de cada padrão; não na linha inteira.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792756972610 (2026-uc03-microbiologia-59-patogenese-viral)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Rotavirus: mechanisms of diarrhea NSP4-driven chloride secretion produces {{c1::secretory}} diarrhea. Villus injury with unabsorbed lactose produces {{c1::osmotic}} diarrhea.
+- **Davi, rodada 1 (2026-11-08):** “indução ruim, mas caminho bom sempre que peço um ajuste, pensa como manter o conteúdo, mas cobrar de forma a induzir melhor, como fazem os organizadores que elogio”
+- **Card na rodada 2:** Rotavirus diarrhea NSP4 raises enterocyte Ca²⁺ : {{c1::secretory}} Lactase loss leaves luminal lactose : {{c1::osmotic}}
+- **Davi, rodada 2 (2026-11-09):** “EXCESSO DE NEGRITO”
+- **Estado atual consultado (não implica aprovação):** Rotavirus diarrhea / / Water follows epithelial electrolyte release: {{c1::secretory}} / Water follows unabsorbed luminal lactose: {{c1::osmotic}}
+  - **Verso depois:** Calcium-dependent secretory signaling moves electrolytes and water into the lumen. Unabsorbed lactose retains water after villus injury; both mechanisms can act together. / /
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Preserva contraste e tira negrito de frases completas.  Pista pela localização do soluto e movimento de água, evitando secretion→secretory e semnegritar a linha inteira. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792787430076 (2026-uc03-microbiologia-59-patogenese-viral)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Viral injury : routes to host damage Replication in the infected cell: {{c1::cell destruction::c…}} or dysfunction. Host immune response: {{c1::inflammation::i…}}. Signals affecting neighboring cells
+- **Davi, rodada 1 (2026-11-08):** “card meia boca O QUE ESSE CARD QUER ENSINAR? volta na aula, pensa e reensina”
+- **Estado atual consultado (não implica aprovação):** Viral tissue injury: mechanism / / Virus damages the infected cell: {{c1::cytopathic injury}} / Immune response injures tissue: {{c1::immunopathology}} / Released mediators act on neighboring cells: {{c1::paracrine effects}} / Cell growth control is lost: {{c1::transformation}}
+  - **Verso depois:** Infection and disease are different. Viral replication, soluble signals and host defenses can each contribute to dysfunction; persistent growth deregulation is a different route from immediate cell death. / /
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Quatro mecanismos por agente/processo concreto; elimina disabled e deregulated vagos.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1791557942932 (2026-uc03-microbiologia-43-biologia-fungos)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which antifungal can result in bone marrow suppression ? {{c1::Flucytosine}}
+- **Davi, rodada 1 (2026-11-08):** “PENSA E ENTENDE PORQUE O COMENTÁRIO TÁ RUIM”
+- **Estado atual consultado (não implica aprovação):** Which antifungal can result in bone marrow suppression? / / {{c1::Flucytosine}}
+  - **Verso depois:** Flucytosine is converted to fluorinated metabolites that interfere with nucleic-acid synthesis. Toxicity rises when renal clearance falls; dividing marrow cells are vulnerable, causing leukopenia and thrombocytopenia. / /
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Repetia literalmente supressão medular; mecanismo e acúmulo renal explicam a toxicidade. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1791630910143 (2026-uc03-microbiologia-50-micoses-sistemicas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c2:: Cryptococcus }} is the most common cause of fungal {{c1:: meningitis }}
+- **Davi, rodada 1 (2026-11-08):** “PODERIA ter tb o porquê no verso”
+- **Estado atual consultado (não implica aprovação):** {{c2::Cryptococcus}} is the most common cause of fungal {{c1::meningitis}}
+  - **Verso depois:** After pulmonary entry, yeast can spread in blood and cross the blood–brain barrier, directly or within phagocytes. CNS nutrients such as inositol support this tropism; impaired T-cell defense favors high fungal burden. / /
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Responder o porquê do SNC sem apresentar rigidez de nuca como achado obrigatório. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792064618158 (2026-uc03-microbiologia-44-micoses-cutaneas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Main superficial mycoses (agent): - {{c1::pityriasis versicolor::p…}} (Malassezia) - {{c1::black piedra::b…}} (Piedraia hortae) - {{c1::white piedra::w…}} (Trichosporon) - {{c1::tinea nigra::t…}} (Hor
+- **Davi, rodada 1 (2026-11-08):** “PODE TIRAR INICIAIS TIRA ISSO DE PÔR INNICAL DO PIPELINE TB, MESMO QUANDO É MAIS D E3 CLOZES”
+- **Estado atual consultado (não implica aprovação):** Main superficial mycoses (agent): / - {{c1::pityriasis versicolor}} (Malassezia) / - {{c1::black piedra}} (Piedraia hortae) / - {{c1::white piedra}} (Trichosporon) / - {{c1::tinea nigra}} (Hortaea werneckii)
+  - **Verso depois:** - All stay in dead keratin, so they are mainly cosmetic
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Remover iniciais conforme pedido global, mantendo agentes, conteúdo e índice único. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792175044587 (2026-uc03-microbiologia-44-micoses-cutaneas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which polyene can treat oral and vaginal candidiasis ? {{c1::Nystatin}}
+- **Davi, rodada 1 (2026-11-08):** “ÓTIMO CARD, JÁ RETOMA MTS COISAS DE UMA SÓ VEZ, COM COMENTÁRIO BOM E QUE SE MANTÉM NO MEU CAMPO DE VISÃO”
+- **Davi, rodada 2 (2026-11-09):** “VISTO, 08, 11, 26”
+- **Estado atual consultado (não implica aprovação):** Which polyene can treat oral and vaginal candidiasis? / / {{c1::Nystatin}}
+  - **Verso depois:** Toxic for systemic use / / Nystatin uses: / - Oral candidiasis (thrush) / - Diaper rash (topical) / - Vaginal candidiasis (topical) / / - Too toxic for systemic use, nystatin is used only topically
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Elogio explícito à recuperação contextual e ao verso visível; preservar conteúdo aprovado. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792572870667 (2026-uc07-anatomia-01-construcao-morfofuncional)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-08):** “TINHA QUE TER AFERENTE OU EFERENTE TB”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Neurônio sensitivo (aferente)
+  - **Verso depois:** A sensory neuron is afferent: it carries information from a receptor toward the CNS. An efferent neuron carries commands away from the CNS toward an effector. / /
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Pedido explícito de aferente/eferente incorporado ao nome junto da seta e ao verso. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792695035363 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (-) ssRNA virus cycle : - virion {{c1:: RdRp }} transcribes mRNAs - new RdRp makes a full-length {{c2:: (+) }} copy - that copy templates new (-) genomes
+- **Davi, rodada 1 (2026-11-08):** “mais clozes juntos”
+- **Estado atual consultado (não implica aprovação):** Negative-sense RNA replication / / Packaged {{c1::RdRp}} makes {{c1::mRNAs}} / / Genome replication: a full-length {{c2::(+) antigenome}} templates new {{c2::(-) genomes}}
+  - **Verso depois:** The negative genome cannot be directly translated. Packaged polymerase supplies the first mRNAs; a full-length positive antigenome then templates progeny genomes. Influenza replicates in the nucleus, but segmentation alone does not predict replication site. / /
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Agrupar duas recuperações em cada irmão, preservando ambos os IDs; nomear antigenoma e retirar falsa regra segmented=nucleus. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792713400703 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O ligamento esplenorrenal contém a {{c1::artéria e veia esplênicas}} e a {{c2::cauda do pâncreas}}.
+- **Davi, rodada 1 (2026-11-08):** “imagem pequena”
+- **Estado atual consultado (não implica aprovação):** O ligamento esplenorrenal contém a {{c1::artéria e veia esplênicas}} e a {{c2::cauda do pâncreas}}.
+  - **Verso depois:** - So the tail of the pancreas reaches the splenic hilum with the splenic vessels / / [IMG 67b38361dac283741647b3565f25f20f.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Figura focal conferida; largura disponível no celular, sem limite fixo pequeno. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792753605841 (2026-uc03-microbiologia-59-patogenese-viral)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Enteric viruses: - localized : {{c1::rotavirus}}, {{c2::norovirus}} - systemic : {{c2::poliovirus}} (CNS), {{c1::hepatitis A}} (liver)
+- **Davi, rodada 1 (2026-11-08):** “melhorei, aprende”
+- **Davi, rodada 2 (2026-11-09):** “VISTO, 08, 11, 26”
+- **Estado atual consultado (não implica aprovação):** Enteric viruses: / - localized: {{c1::rotavirus}}, {{c2::norovirus}}- systemic: {{c2::poliovirus}} (CNS), {{c1::hepatitis A}} (liver)
+  - **Verso depois:** Both start in the intestinal epithelium, but only systemic ones go on to viremia.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Edição explícita de Davi aprovada como exemplar de local×sistêmico; preservar índices e texto. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1792786396137 (2026-uc03-biologia-molecular-54-rnas-nao-codificadores)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** trp attenuation depends on coupled transcription and translation: in bacteria, a ribosome translates the leader while its RNA is still being {{c1::transcribed}}. A eukaryotic {{c2::nucleus}} separates
+- **Davi, rodada 1 (2026-11-08):** “card mt longo faltou negrito comentário ruim sem imagem sem objetivo claro pdoe ser dividido em mais para me ajudar a realmente compreender esse processo e lembrar dele”
+- **Estado atual consultado (não implica aprovação):** trp attenuation depends on {{c1::coupled transcription/translation}}. / In eukaryotes, the {{c2::nucleus}} separates these processes.
+  - **Verso depois:** A ribosome translating the nascent leader RNA changes which RNA segments can pair. This controls terminator formation while RNA polymerase is still transcribing. The restriction concerns this coupled mechanism, not every form of attenuation. / / [IMG nebli-0511-trp-comparacao.png]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Dois alvos claros e curtos preservam os dois irmãos; o mecanismo detalhado fica no verso com figura dos estados. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1793199675147 (2026-uc03-microbiologia-60-virologia-pratica)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Laboratory diagnosis of viral infection is grouped as: 1. {{c1::Classical::C…}} (culture, isolation, serology) 2. {{c1::Rapid::R…}} 3. {{c1::Molecular::M…}}
+- **Davi, rodada 1 (2026-11-08):** “NADA DIDATICO”
+- **Card na rodada 2:** What viral diagnostic methods detect Growth in cells : {{c1::culture}} Viral components by immunoassay : {{c1::antigen}} Host response by serology : {{c1::antibody}} Genome by PCR : {{c1::nucleic acid
+- **Davi, rodada 2 (2026-11-09):** “EXCESSO DE NEGRITO esse card não faz sentido, não o compreendo pega a ideia original e volta vamos melhorar esse deck de prática da virologia para ele ser completo e organizado”
+- **Estado atual consultado (não implica aprovação):** Viral diagnosis: direct vs indirect / / Detects the virus or its components: {{c1::direct}} / Detects the host’s antibodies: {{c1::indirect}}
+  - **Verso depois:** Direct methods include culture, antigen detection and nucleic-acid amplification. Serology is indirect because it detects the immune response. Antibodies may appear after the acute phase, so a negative early serology does not exclude infection. Method choice depends on specimen and timing.
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Retoma classificação direta/indireta do slide3 em vez de quatro linhas que confundiam alvo e método; versão original literal não foi recuperada, reconstrução declarada. Reconstrução fiel ao slide3 e fases de coleta6–8; não chamar de restauração literal.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793301692166 (2026-uc03-patologia-61-patologia-infeccao-viral)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Multinucleated cells can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.
+- **Davi, rodada 1 (2026-11-08):** “MELHOREI, APRENDE”
+- **Estado atual consultado (não implica aprovação):** Multinucleated cells can form by two mechanisms: / / - Viral fusion: {{c1::syncytium}}. / - Macrophage in a granuloma: {{c1::giant cell}}.
+  - **Verso depois:** Viral fusion joins neighboring susceptible cells; macrophage fusion can form multinucleated giant cells in granulomas. The paired tissue images contrast these contexts without making multinucleation itself specific for a virus. / / [IMG pt61-sincicio.png][IMG nebli-0811-granuloma-gigante.png]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Preservar a frente editada e aprovada; acrescentar comparação real de células gigantes granulomatosas. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1793301698344 (2026-uc03-patologia-61-patologia-infeccao-viral)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** When cell loss outpaces regeneration, the collapsed reticulin is replaced by thick {{c1::collagen}} that forms septa
+- **Davi, rodada 1 (2026-11-08):** “imagem pequena os comentários que tenho deixado com comando tem sido salvos? e acatados pelo codex quando vai ler os comentários todos, para entender mais o que é um bom card?”
+- **Estado atual consultado (não implica aprovação):** After chronic hepatocyte loss, fibrous septa rich in {{c1::collagen}} distort liver architecture.
+  - **Verso depois:** Chronic injury activates matrix-producing cells, depositing fibrous septa that distort architecture. Reticulin is itself mainly type III collagen; fibrosis adds and reorganizes matrix rather than replacing a noncollagen material. / / [IMG nebli-0811-pt61-29.png]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Imagem ampliada de colágeno em azul demonstra septos; corrigir contraste reticulina versus colágeno. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1793476864632 (2026-uc03-microbiologia-50-micoses-sistemicas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Systemic mycoses - Oval yeasts in macrophages: {{c1::Histoplasma}} - Buds around a mother cell ( pilot wheel ): {{c1::Paracoccidioides}} - Thick capsule with India ink: {{c1::Cryptococcus}}
+- **Davi, rodada 1 (2026-11-08):** “melhorei muito deixa como bem exemplar agora quando me refiro a um bom integrado, isso é o que quero dizer, bom uso de negrito, de itálico e sublinho também tem poucas palavras, mas que induzem bem (faz uma pesquisa no reddit, academia e github para compreender o que é boa indução) comentário agrega, com negrito para direcionar o olhar é um card rápido, que lembra muita coisa e organiza minha cabeça: padrão para um integrador falta só a imagem com os 4 padrões lá, aquela do anking e a tabela com todas as micoses”
+- **Estado atual consultado (não implica aprovação):** Systemic mycoses / - Oval yeasts in macrophages: {{c1::Histoplasma}} / - Buds around a mother cell (pilot wheel): {{c1::Paracoccidioides}}- Thick capsule with India ink: {{c1::Cryptococcus}}
+  - **Verso depois:** All three are inhaled and start in the lung. / / Histoplasma comes from bird and bat droppings and can mimic tuberculosis. / Paracoccidioides affects rural Latin America and causes mouth ulcers. / Cryptococcus comes from pigeon droppings and causes meningitis in AIDS. / / SuperficialOuter keratin or hair. Versicolor, piedra, tinea nigra.CutaneousKeratinized skin, hair and nails. Dermatophytes.SubcutaneousInoculated dermis/subcutis. Sporothrix, chromoblastomycosis, eumycetoma, lobomycosis.Primary systemicUsually inhaled. Histoplasma, Paracoccidioides, Coccidioides.OpportunisticHost-defense context. Candida, Aspergillus, Cryptococcus. / / [IMG b39abbbf00aa0b03a99911510c118e8c.webp][IMG nebli-0811-criptococo-capsula.png]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Preservar edição elogiada; adicionar comparador AnKing de quatro padrões e cápsula, sem fingir que o comparador contém Cryptococcus. Estado e antes/depois integral na rodada08/11; correção não equivale a aprovação do estudante.
+
+### Caso de feedback · note 1793875226223 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** How injured tissue is restored , by tissue and type of injury: - renewing tissue (skin, gut) with scaffold intact: {{c1::regeneration::r…}} - liver after partial removal: compensatory growth - deep wo
+- **Davi, rodada 1 (2026-11-08):** “boa idea, escrita ruim”
+- **Card na rodada 2:** Outcomes of tissue injury Cells replaced on intact matrix : {{c1::regeneration}} Remaining liver enlarges : compensatory growth Deep wound filled with collagen : {{c1::scar}} Persistent matrix accumul
+- **Davi, rodada 2 (2026-11-10):** “ainda tá mal escrito”
+- **Estado atual consultado (não implica aprovação):** Repair after tissue injury / / Functional cells are replaced: {{c1::regeneration}} / A wound is filled with collagen: {{c1::scar}} / Persistent injury causes diffuse matrix deposition: {{c1::fibrosis}}
+  - **Verso depois:** Regeneration replaces lost cells when surviving cells or progenitors can proliferate and the supporting framework is adequate. After partial hepatectomy, remaining liver tissue grows to restore mass rather than rebuilding the excised lobes. Scar formation fills a focal defect; persistent injury can instead drive extensive fibrosis. / / [IMG im65-destinos.png]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Critérios paralelos para três destinos; crescimento compensatório continua no Extra, sem linha avulsa que quebra comparação. Preserva crescimento compensatório como explicação sem cobrar linha solta na frente.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792170504428 (2026-uc03-grand-round-04-paracoccidioidomicose)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c1:: Azoles }} are a class of antifungals that inhibit the enzyme {{c2:: 14α-demethylase }}
+- **Davi, rodada 1 (2026-11-09):** “TAMANHO DAS IMAGENS TEM QUE SER AVALIADO COM GATE”
+- **Estado atual consultado (não implica aprovação):** {{c1::Azoles}} are a class of antifungals that inhibit the enzyme {{c2::14α-demethylase}}
+  - **Verso depois:** Required for making ergosterol / / / - Without 14α-demethylase, lanosterol is not turned into ergosterol and the membrane fails / / [IMG nebli-1011-azol-alvo.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Recorte do setor ergosterol/14α-desmetilase em vez do panorama comprimido com todos os alvos.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792695024689 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Who copies viral DNA : - small (papilloma, polyoma, parvo): the {{c2:: host }} DNA polymerase - large (herpes, adeno, pox): a {{c2:: virus }} DNA polymerase
+- **Davi, rodada 1 (2026-11-09):** “melhorei gate para clozes com mts palavras: evitar quando der”
+- **Estado atual consultado (não implica aprovação):** Who copies viral DNA: / - small (papilloma, polyoma, parvo): the {{c2::host}} DNA polymerase / - large (herpes, adeno, pox): a {{c2::virus}} DNA polymerase
+  - **Verso depois:** Small DNA viruses rely on cellular DNA polymerase and therefore favor cells with available DNA-synthesis machinery. Herpesviruses, adenoviruses and poxviruses encode a viral DNA polymerase; poxviruses also encode transcription machinery because their cycle occurs in the cytoplasm.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Conserva reescrita aprovada host/virus; acrescenta dependência e exceção útil.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793199676008 (2026-uc03-microbiologia-60-virologia-pratica)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Before a plaque assay , the virus stock is {{c1::serially diluted}} so single plaques can be counted
+- **Davi, rodada 1 (2026-11-09):** “IMAGEM EPQUEAN OLHA TODAS QUE HÁ E CORRIGE”
+- **Davi, rodada 2 (2026-11-10):** “quando clico no q pode ser por imagem pequena tb se ela for pequena, provavelmente e por isso”
+- **Estado atual consultado (não implica aprovação):** Before a plaque assay, the virus stock is {{c1::serially diluted}} so single plaques can be counted
+  - **Verso depois:** Each tube is more dilute than the previous one, so few infectious particles reach each plate. / Each particle then makes a separate plaque that can be counted. / / [IMG mb60-diluicao.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Figura focal conferida; largura disponível no celular, sem limite fixo pequeno. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793199690258 (2026-uc03-microbiologia-60-virologia-pratica)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Which viral virulence factor causes respiratory cell fusion and multinucleated giant cell production? {{c1::F (fusion) protein}}
+- **Davi, rodada 1 (2026-11-09):** “comentário pode ter o vírus que dá isso”
+- **Estado atual consultado (não implica aprovação):** Which viral virulence factor causes respiratory cell fusion and multinucleated giant cell production? / / {{c1::F (fusion) protein}}
+  - **Verso depois:** Respiratory syncytial virus (RSV) is the classic respiratory example: its F protein promotes fusion of infected cells with neighboring cells, forming syncytia. Parainfluenza and measles viruses also use fusion proteins; the mechanism is not unique to RSV.
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Pedido explícito de exemplo do vírus atendido, com limite para não tornar F exclusiva do RSV.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793301692919 (2026-uc03-patologia-61-patologia-infeccao-viral)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** In acute viral infections , {{c1::NK cells}} are central innate killers, a role neutrophils play in bacterial infections
+- **Davi, rodada 1 (2026-11-09):** “TEM MTS COMENTÁRIOS VINDO ZUADOS ESTUDA OS DO ANKING, ENTENDA O PADRÃO E COLOCA ISSO BEM ANALISADO NOS EXEMPLARES E NOS QUE GOSTEI, porque tá mts zuados vindo nos autorais”
+- **Estado atual consultado (não implica aprovação):** In acute viral infections, {{c1::NK cells}} are central innate killers, a role neutrophils play in bacterial infections
+  - **Verso depois:** Reduced MHC I removes an inhibitory signal to NK cells. When activating signals prevail, NK cells release perforin and granzymes to induce target-cell apoptosis. This gives early cytotoxic defense before expansion of antigen-specific CD8 T cells; NK cells can also release IFN-γ.
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Verso estudado contra AnKing1518053116398 e1487117295752: sinal→desinibição→efeito, sem digressão sobre bactérias.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793986752415 (2026-uc03-patologia-69-hemostasia-trombose)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Thrombosis is characterized by {{c1::lines of Zahn}}, which are alternating layers of {{c2::platelets/fibrin}} and {{c3::RBCs}}
+- **Davi, rodada 1 (2026-11-09):** “TAMANHO DA IMAGEM EM CADA CARD TEM QUE SER GATE: TÁ SENDO MT PEQUENO”
+- **Estado atual consultado (não implica aprovação):** Thrombosis is characterized by {{c1::lines of Zahn}}, which are alternating layers of {{c2::platelets/fibrin}} and {{c3::RBCs}}
+  - **Verso depois:** Distinguishing feature of thrombus from a post-mortem clot / </div / / [IMG nebli-1011-zahn-lamina34.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Lâmina34 real da aula, painel histológico ampliado com laminações; retira montagem com texto minúsculo.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1791625427907 (2026-uc03-imunologia-45-ativacao-linfocitos-t)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Memory {{c2::T-cell}} trafficking Lymph-node homing: {{c1::central memory}} Peripheral-tissue surveillance: {{c1::effector memory}}
+- **Davi, rodada 1 (2026-11-10):** “MELHOREI O NEGRITO”
+- **Estado atual consultado (não implica aprovação):** Memory {{c2::T-cell}} trafficking / / Lymph-node homing: {{c1::central memory}} / Peripheral-tissue surveillance: {{c1::effector memory}}
+  - **Verso depois:** Central memory cells generally retain CCR7 and CD62L, favoring lymph-node recirculation. Effector memory cells generally lack CCR7 and respond rapidly at peripheral sites; tissue-resident memory is a distinct compartment. / / [IMG nebli-0811-memoria-t.png]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Preserva negrito editado por Davi; separa legenda pequena da figura na próxima conferência a390px. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1791983682407 (2026-uc03-patologia-62-inflamacao-cronica)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** M2 macrophages drive repair and fibrosis mainly by secreting {{c1::growth factors}} and {{c1:: TGF-β }}
+- **Davi, rodada 1 (2026-11-10):** “poderia aprofundar um pouco mais no comentário”
+- **Estado atual consultado (não implica aprovação):** M2 macrophages drive repair and fibrosis mainly by secreting {{c1::growth factors}} and {{c1::TGF-β}}
+  - **Verso depois:** IL-4 and IL-13 favor alternative macrophage activation. TGF-β stimulates fibroblast collagen synthesis and limits matrix breakdown, so persistent repair signaling can produce fibrosis. / / [IMG im65-m1m2.png]
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Trocar verso longo por ativação→mediador→saldo de matriz, com figura que distingue M1 e M2. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792264996814 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “NOME GENÉRICO!!!! VÁRIOS CARDS DO KENHUB O NOME ESTÁ ERRADO”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Nervo espinal (misto)
+  - **Verso depois:** The short spinal nerve contains both sensory and motor fibers. It forms after dorsal and ventral roots join and then divides into posterior and anterior rami; each ramus remains mixed.
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Imagem mostra o curto nervo misto, não uma raiz isolada; contexto discrimina o alvo da família. Rótulo desenhado atualizado junto com o campo. Mesmo alvo Kenhub e mesma figura de identificação; manter maior histórico e associar a outra aula, sem excluir notas.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792328812516 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “TÁ ERRADO”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Nervos sacrais (S1–S5)
+  - **Verso depois:** The green structures belong to the five sacral spinal-nerve pairs, S1–S5. Their roots descend in the cauda equina before exiting through sacral foramina; the cauda equina also includes lumbar and coccygeal roots, so it is not the same group.
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Distingue conjunto sacral da cauda equina inteira; seta conferida em ramo sacral verde. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792328884293 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “TROCAR POR IMAGEM DE LIVRO OU ORGANIZADOR”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Aracnoide
+  - **Verso depois:** The arachnoid lies deep to dura. Its trabeculae cross the CSF-filled subarachnoid space toward pia, which adheres to the spinal cord.
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Escrita do IO ganha contexto discriminante na frente; nome mínimo Aracnoide e a figura Machado solicitada permanecem. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792338896538 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “NOMES ESTÃO GENÉRICOS, tá cert?”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Núcleo espinal do acessório
+  - **Verso depois:** [IMG kh-nucleus-nervi-accessorii.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792342683551 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “exemplo de cloze que poderia ser mt diferente, poderia ser só gânglio inferior do nervo {{c1::glossofaríngeo}} aplica isso pra todos os que podem ser assim, não quero ter que ficar com 5 palavras por cloze”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Gânglio inferior do nervo glossofaríngeo
+  - **Verso depois:** [IMG kh-ganglion-inferius-nervi-glossopharyngei.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697127429 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Até o {{c1::4º mês}} de vida intrauterina, a medula tem o comprimento da coluna; depois a coluna cresce {{c2::mais}}
+- **Davi, rodada 1 (2026-11-10):** “cards do kenhub assim ficaram péssimos, olha onde está o cloze revisa todos os assim do kenhub, para ver se realmente estão de qualidade outro card ruim”
+- **Estado atual consultado (não implica aprovação):** Durante o desenvolvimento, a coluna cresce mais que a medula; as raízes lombossacrais se alongam e formam a {{c1::cauda equina}}.
+  - **Verso depois:** Differential growth leaves the adult spinal cord ending near L1–L2, while lower roots must descend to their exit foramina. Lumbar puncture therefore targets the lumbar cistern below the cord, usually at L3–L4 or L4–L5. / / [IMG kh-conus-medullaris.jpg]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Mecanismo→consequência anatômica útil; retirar quatro meses e mais como alvos isolados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697131149 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “quando é assim, pde ser só fissura mediana anterior”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Fissura mediana anterior
+  - **Verso depois:** [IMG kh-anterior-median-fissure-of-medulla.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697131903 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “aqui é só sulco anterolateral... roda esse ajuste para todo o deck de neuroanato”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Sulco anterolateral
+  - **Verso depois:** [IMG kh-anterolateral-sulcus-of-spinal-cord.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697132505 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O sulco {{c1::intermédio posterior}} existe apenas nos níveis cervical e torácico superior
+- **Davi, rodada 1 (2026-11-10):** “cards do kenhub não estão ensinando, só colocando fatos, arruma todos todos os cards qeu não são io desse deck estão zuados, tirando os ankings autorais mt ruins”
+- **Estado atual consultado (não implica aprovação):** Acima de aproximadamente T6, o fascículo {{c1::cuneiforme}} ocupa a parte lateral do funículo posterior, ao lado do grácil.
+  - **Verso depois:** The gracile fasciculus carries information from the lower trunk and limb. Fibers from the upper trunk and limb join laterally as the cuneate fasciculus, creating a posterior intermediate sulcus between the two surface territories. / / [IMG nebli-0911-fasciculos-machado.png]
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Cobrar o componente decorável e explicar por que aparece o sulco; não lacunar só palavras intermediário posterior do nome. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697132916 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “para todos esses "da medula espinal", pode tirar aqui deveria ser só funículo anterior”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Funículo anterior
+  - **Verso depois:** [IMG kh-anterior-funiculus-of-spinal-cord.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697134942 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula
+- **Davi, rodada 1 (2026-11-10):** “CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor”
+- **Estado atual consultado (não implica aprovação):** Os neurônios sensitivos do gânglio espinal são {{c1::pseudounipolares}}.
+  - **Verso depois:** Both branches have axonal structure. The peripheral branch conducts from the receptor and the central branch enters the spinal cord; the soma lies off the main conduction path. This arrangement differs from a bipolar neuron with a distinct dendrite and axon. / / [IMG nebli-u7an01-morfologias.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Cobrar a morfologia essencial em uma palavra; ramos periférico e central explicados com figura correspondente. Comando q inclui tamanho: largura responsiva conferida também quando a imagem já existia.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697136205 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Há {{c1::8}} pares de nervos cervicais para 7 vértebras porque o 1º par sai {{c2::acima}} do atlas, entre ele e o occipital
+- **Davi, rodada 1 (2026-11-10):** “TODOS ESSES CARDS DESSA FAMÍLIA PODEM SER SÓ 1 ORGANIZADOR”
+- **Estado atual consultado (não implica aprovação):** Saída dos nervos espinais / / C1–C7: {{c1::acima}} da vértebra de mesmo número / C8: entre {{c1::C7 e T1}} / T1 em diante: {{c1::abaixo}} da vértebra de mesmo número
+  - **Verso depois:** Seven cervical vertebrae accommodate eight cervical nerve pairs: C1 emerges between the occiput and atlas, and C8 between C7 and T1. From the thoracic region onward, each spinal nerve exits below its corresponding vertebra. / / [IMG kh-cap-1099.jpg]
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Um eixo, relação nervo/vértebra, recuperado num organizador único; substitui quatro enunciados repetidos.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793984252425 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** In the wound cell time course , the first cell to peak , within the first two days, is the {{c1::neutrophil}}
+- **Davi, rodada 1 (2026-11-10):** “colocar ordem de forma sucinta no comentário”
+- **Estado atual consultado (não implica aprovação):** In the wound cell time course, the first cell to peak, within the first two days, is the {{c1::neutrophil}}
+  - **Verso depois:** Sequence: platelets immediately → neutrophils first → monocytes/macrophages → fibroblasts and endothelial cells. These populations overlap; the graph shows successive predominance, not separate nonoverlapping phases. / / [IMG im65-celulas-tempo.png]
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Ordem concisa solicitada, distinguindo pico de primeira chegada.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792328827371 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “trocar por um organizador entre essas camadas essa imagem é terrível”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Dura-máter da medula espinal
+  - **Verso depois:** [IMG kh-dura-mater-of-spinal-cord.jpg]
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui:  Substituir o IO de dura-máter pela comparação das três camadas em1794225825248, conforme pedido; nota/ID/histórico originais preservados em retirada. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792338888267 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “estranho”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Núcleo motor do nervo facial
+  - **Verso depois:** The facial motor nucleus lies in the caudal pons and supplies muscles of facial expression. Its axons loop around the abducens nucleus before exiting; this loop contributes to the facial colliculus. The green oval identifies the nucleus, not the peripheral facial nerve.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Distingue núcleo pontino de nervo periférico e torna explícito o alvo do oval verde. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792341829129 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “card estranho”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Ramo digástrico do nervo facial
+  - **Verso depois:** The digastric branch of the facial nerve supplies the posterior belly of digastric. The anterior belly instead receives the mylohyoid branch of V3. The green branch ends on the posterior belly; it is not the nearby stylohyoid branch.
+- **Análise:** [estranho] Card estranho que não ensina: frase abstrata, sem processo, decora um nome solto. Custo-efetividade baixa. Reescrever para carregar um processo compreensível (o que acontece, por quê, e a consequência), como os exemplares. Aqui: Nome mínimo inequívoco; qualificador regional redundante retirado; novo rótulo e seta gerados.  Diferencia ramo digástrico do estilo-hióideo e informa ventreposterior versusanterior noExtra; seta conferida no inset da figura. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792659602475 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** The ductal cells modify the initial pancreatic secretion via {{c1::secretion::absorption/secretion}} of HCO 3 -
+- **Davi, rodada 1 (2026-11-10):** “coloca no comentário o principal hormônio que estimula isso”
+- **Estado atual consultado (não implica aprovação):** The ductal cells modify the initial pancreatic secretion via {{c1::secretion::absorption/secretion}} of HCO3-
+  - **Verso depois:** Secretin is the main hormonal stimulus for pancreatic ductal bicarbonate secretion. Acid entering the duodenum stimulates S cells to release secretin; duct cells then deliver alkaline fluid that neutralizes gastric acid. CCK primarily promotes acinar enzyme secretion. / / [IMG bb27ac6c7b99423e8b4410199fc1dee8.png]
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792659605303 (2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Within the space of Disse are {{c2:: stellate ( Ito )}} cells , which store {{c1:: vitamin A }} when quiescent
+- **Davi, rodada 1 (2026-11-10):** “coloca no comentário o papel como célula produtora de colágeno também”
+- **Estado atual consultado (não implica aprovação):** Within the space of Disse are {{c2::stellate (Ito)}} cells, which store {{c1::vitamin A}} when quiescent
+  - **Verso depois:** Quiescent hepatic stellate cells store vitamin A in lipid droplets. After chronic injury, they activate into myofibroblast-like cells and produce collagen and other extracellular-matrix proteins. Persistent activation is a major driver of hepatic fibrosis. / / [IMG ec11a021716f4a67bec7a88ac05b7b2a.webp]
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui:  Verso reescrito atendendo à fala e mantendo a relação causal e os apoios corretos. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792695031916 (2026-uc03-microbiologia-58-multiplicacao-viral-antivirais)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** {{c2::Poxvirus}} has its own {{c1:: DNA-dependent RNA polymerase }} which allows it to replicate in the cytoplasm
+- **Davi, rodada 1 (2026-11-10):** “coloca no comentário como teria dna no citoplasma para ser transcrito”
+- **Estado atual consultado (não implica aprovação):** {{c2::Poxvirus}} has its own {{c1::DNA-dependent RNA polymerase}} which allows it to replicate in the cytoplasm
+  - **Verso depois:** Entry releases the poxvirus core into the cytoplasm. Its packaged RNA polymerase transcribes early mRNAs inside the core; the mRNAs leave for translation by host ribosomes. Early proteins then permit further uncoating, releasing viral DNA into cytoplasmic factories for replication and later transcription.
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Responde como DNA chegou ao citoplasma e por que a polimerase vem no vírion; fonte ICTV.  Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697439955 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O cerebelo é construído em torno de um vérmis central, ladeado por um {{c1::hemisfério}} cerebelar de cada lado
+- **Davi, rodada 1 (2026-11-10):** “imagem pode melhorar: para decks de anato, variedade de imagens ajuda quando tiver card teórico, vale colocar imagens de outras fontes também, ir variando”
+- **Estado atual consultado (não implica aprovação):** O cerebelo é construído em torno de um vérmis central, ladeado por um {{c1::hemisfério}} cerebelar de cada lado
+  - **Verso depois:** The vermis forms the median part of the cerebellum; the two hemispheres lie laterally. The dorsal view from Machado shows the same relation in a different anatomical source. / / [IMG nebli-1011-cerebelo-vista-dorsal-machado.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Pedido literal de variar fontes: troca o realce isolado do Kenhub por vista dorsal do Machado, fig5.6/p51; rótulos de vérmis e hemisférios visíveis. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792697443254 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Divisão funcional do cerebelo Floculonodular : {{c1::vestibulocerebelo}} Vérmis + zona intermédia : {{c1::espinocerebelo}} Zona lateral : {{c1::cerebrocerebelo}}
+- **Davi, rodada 1 (2026-11-10):** “negrito”
+- **Estado atual consultado (não implica aprovação):** Divisão funcional do cerebelo / / Floculonodular: {{c1::vestibulocerebelo}} / Vérmis + zona intermédia: {{c1::espinocerebelo}} / Zona lateral: {{c1::cerebrocerebelo}}
+  - **Verso depois:** These territories chiefly support balance and eye movements, axial/limb coordination, and motor planning, respectively. The lecture uses a phylogenetic explanation. Modern anatomical terminology favors the functional division over arqui-, paleo- and neocerebellum; the historical schemes are not exact anatomical equivalents. / / [IMG 5d90723e8e826e4db047e3bdda703af9.webp]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Reduz destaque ao eixo espacial discriminante, preservando índice e relação funcional aprovados. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792713403703 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Trajeto da bile : Ductos hepáticos direito e esquerdo Ducto {{c1::hepático comum}} + ducto {{c1::cístico}} Ducto colédoco {{c1::Ampola}} hepatopancreática Papila duodenal maior
+- **Davi, rodada 1 (2026-11-10):** “lindo card”
+- **Davi, rodada 2 (2026-11-12):** “VISTO, 10, 11, 26”
+- **Estado atual consultado (não implica aprovação):** Trajeto da bile: / / Ductos hepáticos direito e esquerdo / Ducto {{c1::hepático comum}} + ducto {{c1::cístico}} / Ducto colédoco / {{c1::Ampola}} hepatopancreática / Papila duodenal maior
+  - **Verso depois:** - The gallbladder joins the path through the cystic duct, in both directions / [IMG khref-d4d4b7b98fd6cbb31541-back.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui:  Elogio explícito: preservar o estado aprovado e registrar referência de trajeto e de identificação anatômica. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1792713406304 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-10):** “esse deck de anato tem que virar referência para os próximos decks de anatomia”
+- **Davi, rodada 2 (2026-11-12):** “VISTO, 10, 11, 26”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Colo da vesícula biliar
+  - **Verso depois:** [IMG khref-324c587268d58d618f6e-back.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui:  Elogio explícito: preservar o estado aprovado e registrar referência de trajeto e de identificação anatômica. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793784424989 (2026-uc03-imunologia-64-hipersensibilidade)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Th2 cytokines in allergic airways drives: - IL-4: {{c1:: IgE}} - IL-5: {{c1::eosinophils}} - IL-13: {{c1::mucus}}
+- **Davi, rodada 1 (2026-11-10):** “deixa o comentário especificando em tópicos”
+- **Estado atual consultado (não implica aprovação):** Th2 cytokines in allergic airways drives: / - IL-4: {{c1:: IgE}} / - IL-5: {{c1::eosinophils}} / - IL-13: {{c1::mucus}}
+  - **Verso depois:** - IL-4: promotes B-cell class switching to IgE, which arms mast cells. / - IL-5: promotes eosinophil development, survival and activation. / - IL-13: increases airway mucus and contributes to airway hyperreactivity. / These effects cooperate; leukotriene-mediated bronchoconstriction is a separate downstream mechanism.
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui:  Pedido literal atendido em tópicos, uma ação por citocina na mesma ordem da frente. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1793889229414 (2026-uc07-anatomia-01-construcao-morfofuncional)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** No desenvolvimento encefálico , o {{c3::rombencéfalo}} origina {{c1::metencéfalo}} e {{c1::mielencéfalo}}.
+- **Davi, rodada 1 (2026-11-10):** “imagem pequena, todas do deck”
+- **Estado atual consultado (não implica aprovação):** No desenvolvimento encefálico, o {{c3::rombencéfalo}} origina {{c1::metencéfalo}} e {{c1::mielencéfalo}}.
+  - **Verso depois:** The two hindbrain divisions form different adult structures. The metencephalon gives rise to pons and cerebellum, while the myelencephalon forms the medulla. / / / / [IMG nebli-1011-vesiculas-foco.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui:  Comando de imagem: retira limite herdado de altura e usa largura útil; conferir alvo e resolução no render. Painel do alvo recortado, retirando estruturas laterais que comprimiam o objeto principal. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1794245986715 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** A {{c3::escápula alada}} lateral resulta de lesão do nervo {{c4::acessório}}, que enfraquece o {{c5::trapézio}}
+- **Davi, rodada 1 (2026-11-10):** “outro exemplo de negrito que deveria se manter”
+- **Estado atual consultado (não implica aprovação):** A {{c3::escápula alada}} lateral resulta de lesão do nervo {{c4::acessório}}, que enfraquece o {{c5::trapézio}}
+  - **Verso depois:** Medial winging is the long thoracic nerve (serratus anterior). / / [IMG 7df8a7ab3a0d2cf936439e4c89da9f6f.jpg]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui:  Tradução comparada ao AnKing original: restaura destaques nos termos e sinais clínicos; não muda palavras, clozes ou índices. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1794245993191 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Lesão do cerebelo {{c2::medial}} causa déficit motor {{c1::bilateral}} do tronco e da musculatura proximal
+- **Davi, rodada 1 (2026-11-10):** “negrito quando traduz também deve se manter”
+- **Estado atual consultado (não implica aprovação):** Lesão do cerebelo {{c2::medial}} causa déficit motor {{c1::bilateral}} do tronco e da musculatura proximal
+  - **Verso depois:** The vermis controls axial muscles of both sides (truncal ataxia). / / [IMG 5d90723e8e826e4db047e3bdda703af9.webp]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui:  Tradução comparada ao AnKing original: restaura destaques nos termos e sinais clínicos; não muda palavras, clozes ou índices. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1791743349160 (2026-uc03-imunologia-37-inflamacao-inicio-resolucao)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** IL-10 e TGF-β {{c1::favorecem a resolução}} da inflamação aguda.
+- **Davi, rodada 1 (2026-11-12):** “CARDS DO DECK FICARAM TRADUZIDOS: RESOLVER ISSO TIRANDO ANATO, CARD EM INGLÊS EM TODOS OS DECKS REPASSA O DECK PARA VER”
+- **Estado atual consultado (não implica aprovação):** Anti-inflammatory cytokines that suppress macrophage activation include {{c1::IL-10}} and {{c1::TGF-β}}.
+  - **Verso depois:** IL-10 suppresses inflammatory cytokine production. TGF-β restrains immune activation while promoting matrix deposition, linking resolution to repair. / / [IMG im65-m1m2.png]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: A frente estava em português e escondia uma ação genérica. Recupera os nomes decoráveis a partir da função, em inglês. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792258845028 (2026-uc07-anatomia-04-diencefalo-telencefalo-irrigacao)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-12):** “arrumar esse, troca pela imagem do kenhub”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Tubérculo anterior
+  - **Verso depois:** The anterior end of the thalamus lies beside the interventricular foramen. The posterior enlargement is the pulvinar; an anterior nucleus is a deeper nuclear group, not the surface tubercle.
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Trocar efetivamente o Netter pela vista superior Kenhub, com seta local no polo anterior; não confundir tubérculo de superfície com núcleo anterior. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792697137127 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** No adulto, as raízes deixam a medula em trajeto {{c1::oblíquo}} até o forame intervertebral do seu nível
+- **Davi, rodada 1 (2026-11-12):** “observa todo o deck da uc07 para ver se as figuras dos comenta´rios batem com o card kenhub first, mas pensado”
+- **Estado atual consultado (não implica aprovação):** No adulto, as raízes deixam a medula em trajeto {{c1::oblíquo}} até o forame intervertebral do seu nível
+  - **Verso depois:** - O forame ‘levou o nervo consigo’ quando a coluna cresceu; quanto mais baixo, mais longa a raiz / / [IMG kh-cap-1099.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Auditoria das402relações Extra–figura da UC07 concluída em51folhas. Este panorama Kenhub mostra raízes progressivamente oblíquas e a cauda equina; substituições da família registradas no inventário de decisões. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792697441328 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-12):** “AQUI, POR EXEMPLO, AO INVÉS DE SUBSTÂNCIA BRANCA DO CEREBELO, O CLOZE DEVERIA SER "SUBSTÂNCIA BRANCA"”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Substância branca
+  - **Verso depois:** [IMG kh-white-matter-of-cerebellum.jpg]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Nome mínimo Substância branca no campo e no rótulo da imagem, preservando cerebelo como contexto visual e o nome completo nos sinônimos. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792713388228 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Lobos anatômicos do fígado : {{c1::Direito}} {{c1::Esquerdo}} {{c1::Caudado}} {{c1::Quadrado}}
+- **Davi, rodada 1 (2026-11-12):** “VISAO AQUI DA IMAGEM DEVERIA SER POSTERIOR, NÃO CRANIO CAUDAL”
+- **Estado atual consultado (não implica aprovação):** Lobos anatômicos do fígado: / / {{c1::Direito}} / {{c1::Esquerdo}} / {{c1::Caudado}} / {{c1::Quadrado}}
+  - **Verso depois:** - Caudate and quadrate are seen on the visceral surface and belong to the right anatomical lobe / / [IMG kenhub-figado-posterior.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Vista posterior Kenhub mostra lobos caudado e quadrado em relação ao sulco da veia cava e à porta hepática, conforme solicitado. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792713391529 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Na face visceral do fígado, o lobo quadrado fica entre a fossa da {{c1::vesícula biliar}} e a fissura do {{c1::ligamento redondo}}.
+- **Davi, rodada 1 (2026-11-12):** “negrito mal posicionado vou melhorar”
+- **Estado atual consultado (não implica aprovação):** Na face visceral do fígado, o lobo quadrado fica entre a fossa da {{c1::vesícula biliar}} e a fissura do {{c1::ligamento redondo}}.
+  - **Verso depois:** - It is the anterior part of the right anatomical lobe, in front of the porta hepatis / / / [IMG khref-481cc2455cd20ac72af0-back.jpg]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui: Preservar o negrito e as lacunas editados pelo estudante; a edição é exemplar local, não uma mudança a refazer. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1792713412056 (2026-uc08-anatomia-11-figado-pancreas-vias-biliares)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O segmento IV pertence à metade funcional {{c1::esquerda}}, embora fique à direita do ligamento falciforme.
+- **Davi, rodada 1 (2026-11-12):** “faltou especificar contexto do fígado quando for fazer o card daqui muuuito tempo”
+- **Estado atual consultado (não implica aprovação):** No fígado, o segmento IV pertence à metade funcional {{c1::esquerda}}, apesar de ficar à direita do ligamento falciforme.
+  - **Verso depois:** - The falciform ligament marks the lobes; the portal branches mark the functional parts / [IMG an11-segmentacao-moore.png]
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Incluir o órgão para que o contexto permaneça inequívoco fora do deck. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793199692880 (2026-uc03-microbiologia-60-virologia-pratica)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Warthin-Finkeldey giant cells result from measles virus {{c2::surface F (fusion)}} proteins acting on {{c1:: lymphocytes ::cell type}}
+- **Davi, rodada 1 (2026-11-12):** “bom tamanhpo da imagem”
+- **Estado atual consultado (não implica aprovação):** Warthin-Finkeldey giant cells result from measles virus {{c2::surface F (fusion)}} proteins acting on {{c1::lymphocytes::cell type}}
+  - **Verso depois:** Measles F protein promotes fusion of neighboring lymphoid cells, producing multinucleated Warthin–Finkeldey giant cells in lymphoid tissue. These differ from the epithelial syncytia also produced by measles and other enveloped viruses. / / [IMG b51d80296c3a83681a4794dd8dd0dbe1.webp]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Imagem histológica focal de células gigantes em tecido linfoide ocupa largura útil; preservar o tamanho elogiado. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793875226722 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** What type of tissue lacks significant regenerative potential ? {{c1::Permanent}}
+- **Davi, rodada 1 (2026-11-12):** “TEM QUE TER UM ORGANIZADOR DE PERMANENTE, QUIESCENTE E LÁBIL ALÉM DOS 3 CARDS QUE JÁ HÁ, UM PARA CADA, UM QUARTO PARA OS 3”
+- **Estado atual consultado (não implica aprovação):** What type of tissue lacks significant regenerative potential? / {{c1::Permanent}}
+  - **Verso depois:** e.g., myocardium, skeletal muscle, neurons
+- **Análise:** [organizador] Falta organizador ou organizador mal feito (deitado, numerado em linha). Quando a aula compara ou enumera, um organizador em pé, uma linha por item, com índices deliberados (gate v7: 3+ itens em frase reprova). Aqui: Criar o quarto card solicitado e manter os avulsos de permanentes, estáveis e lábeis. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793875228027 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Matrix proteoglycans bind and store {{c1::growth factors}}, giving the tissue its signaling microenvironment
+- **Davi, rodada 1 (2026-11-12):** “PODERIA SER MAIS ESPECÍFICO”
+- **Estado atual consultado (não implica aprovação):** Matrix heparan sulfate binds {{c1::FGF-2}}, keeping this growth factor near its target cells.
+  - **Verso depois:** Heparan sulfate chains on proteoglycans bind FGF-2 and help present it to FGF receptors. Matrix remodeling changes growth-factor availability, linking tissue injury to local repair.
+- **Análise:** [outro] Comentário pontual de Davi; ler o literal e aplicar a correção específica. Aqui: Pedido de especificidade: trocar a categoria growth factors pelo exemplo heparan-sulfato→FGF2 sustentado na bibliografia. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793875231450 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Scar formation results in {{c1::75%}} of tensile strength regained by {{c2::3}} months
+- **Davi, rodada 1 (2026-11-12):** “MELHOREI O CARD, APRENDE”
+- **Estado atual consultado (não implica aprovação):** Scar formation results in {{c1::75%}} of tensile strength regained by {{c2::3}} months
+  - **Verso depois:** Minimal additional tensile strength will be regained afterwards / / / / [IMG im65-forca.png]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Davi agrupou resistência e prazo em dois índices curtos. Preservar sua edição sem uniformizar os índices. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793875232776 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Macrophage mediators by role in wound repair: - debridement : phagocytosis, collagenase and elastase - antimicrobial defense : {{c1::nitric oxide}} and ROS - angiogenesis : {{c1::VEGF}} and FGF-2
+- **Davi, rodada 1 (2026-11-12):** “FALTOU COBRIR TUDO DA IMAGME NOS ESCOLHIDOS E COLOCAR 2 CARDS DE 3 CLOZES POR CARD”
+- **Estado atual consultado (não implica aprovação):** Macrophages in wound repair — effectors / / Debridement: {{c1::phagocytosis}}, collagenase and elastase / Microbial killing: {{c1::nitric oxide}} and ROS / Fibroblast recruitment and growth: {{c1::PDGF}}, TGF-β, TNF, IL-1 and KGF / Endothelial growth: {{c2::VEGF}}, FGF-2 and PDGF / Matrix deposition: {{c2::TGF-β}}, PDGF, TNF, osteopontin and IL-1 / Matrix remodeling: collagenase and {{c2::MMPs}}
+  - **Verso depois:** Nitric oxide and reactive oxygen species support microbial killing. Growth factors recruit and expand stromal cells and vessels, while matrix synthesis competes with collagenase and metalloproteinase activity. The slide labels KGF (FGF-7); its “nitric acid” label is corrected to nitric oxide. / / [IMG im65-macrofago.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Cobrir os cinco papéis da figura, separando deposição de remodelamento para seis alvos em c1/c2, três por card. Listas visíveis mantêm todos os mediadores sem fingir que um fator é exclusivo de uma função. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793984250726 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Right after a vessel is injured, the first step of hemostasis is a brief {{c1::vasoconstriction}}, triggered by a {{c3::neural}} reflex and by {{c2::endothelin}} from the endothelium
+- **Davi, rodada 1 (2026-11-12):** “escrita zuada: parece que as palavras não são tão claras, o cloze quer dizer algo complexo, falta imagem e o coment´rio é zuado”
+- **Estado atual consultado (não implica aprovação):** Right after a vessel is injured, the first step of hemostasis is a brief {{c1::vasoconstriction}}, triggered by a {{c3::neural}} reflex and by {{c2::endothelin}} from the endothelium
+  - **Verso depois:** The narrowed vessel bleeds less for a few seconds to minutes, buying time for platelets to adhere. / It also makes flow turbulent, pushing platelets toward the exposed collagen. / / [IMG im69-vasoconstricao.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7).
+
+### Caso de feedback · note 1793984252802 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** In a healing wound , oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it
+- **Davi, rodada 1 (2026-11-12):** “BOA IMAGEM”
+- **Estado atual consultado (não implica aprovação):** In a healing wound, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it
+  - **Verso depois:** Inflammatory cells and proliferating repair cells consume oxygen while local vessels are damaged. Hypoxia stabilizes HIF-1, increasing VEGF expression and promoting capillary growth. / / [IMG im65-celulas-tempo.png]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Boa figura preservada; o verso passa do consumo/dano vascular à resposta HIF–VEGF. Elogio da figura não aprova o verso. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793984254825 (2026-uc03-patologia-65-reparo-tecidual)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** In the wound matrix synthesis graph, the adhesive glycoprotein made with type III collagen in the first days is {{c1::fibronectin}}
+- **Davi, rodada 1 (2026-11-12):** “CARD TEM QUE EXPLICAR E DAÍ COLOCAR CLOZE”
+- **Estado atual consultado (não implica aprovação):** Fibroblasts migrate through the early wound matrix along an adhesive glycoprotein called {{c1::fibronectin}}.
+  - **Verso depois:** Fibronectin links cells to matrix components through integrins, helping fibroblasts move into the wound. Its early scaffold is remodeled as collagen accumulates and tensile strength increases. / / [IMG im65-matriz.png]
+- **Análise:** [porque] Verso que não explica: repete a frente ou falta o porquê. Todo verso traz a razão, a consequência ou o contraste, em 1–2 linhas. Aqui: Explicar função antes de pedir o nome, em vez de depender da curva não mostrada na frente. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1793986738340 (2026-uc03-patologia-69-hemostasia-trombose)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Platelet aggregation: Pro-aggregation - {{c2::TXA 2 }} - released by platelets Anti-aggregation - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells
+- **Davi, rodada 1 (2026-11-12):** “melhorei”
+- **Estado atual consultado (não implica aprovação):** Platelet aggregation: / / Pro-aggregation - {{c2::TXA2}} - released by plateletsAnti-aggregation - {{c1::PGI2}} and {{c1::NO}} - released by endothelial cells
+  - **Verso depois:** The balance tips toward aggregation where the endothelium is injured and toward fluid blood where it is intact.
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo). Aqui: Davi contrapôs produto plaquetário e produtos endoteliais em linhas curtas. Preservar seu texto e índices. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1794225825492 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** (sem texto: estrutura/imagem)
+- **Davi, rodada 1 (2026-11-12):** “tá certo? é realmente isso que a imagem motra?”
+- **Estado atual consultado (não implica aprovação):** [estrutura com seta] Espaço subaracnóideo espinal
+  - **Verso depois:** The highlighted green sleeve in the magnified spinal inset is CSF-filled subarachnoid space around the spinal cord. It lies between arachnoid and pia; it is not the epidural space outside dura.
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Composição conferida: ponta da seta no espaço verde do detalhe espinal, entre aracnoide e pia. Manter figura correta e explicar a delimitação, sem trocar por estrutura vizinha. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
+### Caso de feedback · note 1794245990215 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O cerebelo recebe a propriocepção {{c3:: ipsilateral }} da medula espinal pelo pedúnculo cerebelar {{c2:: inferior }}
+- **Davi, rodada 1 (2026-11-12):** “MELHOREI, APRENDE VISTO, 10, 11, 26”
+- **Estado atual consultado (não implica aprovação):** O cerebelo recebe a propriocepção {{c3::ipsilateral}} da medula espinal pelo pedúnculo cerebelar {{c2::inferior}}
+  - **Verso depois:** Spinocerebellar input keeps the cerebellum on the same side as the body it controls. / / [IMG d2bfcc8bce7867067d0463a0d5dc3d17.jpg]
+- **Análise:** [elogio] Na verdade é elogio ou correção feita por Davi: usar a versão atual como modelo (o que Davi mudou mostra o padrão certo).
+
+### Caso de feedback · note 1794245990717 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** O sinal característico da disfunção {{c2::cerebelar}} é o tremor {{c1:: de intenção }}, sem paralisia
+- **Davi, rodada 1 (2026-11-12):** “deck todo do kenhub faltando negrito, traduções do anking também”
+- **Estado atual consultado (não implica aprovação):** O sinal característico da disfunção {{c2::cerebelar}} é o tremor {{c1::de intenção}}, sem paralisia
+  - **Verso depois:** The cerebellum coordinates but does not generate force. / / [IMG 4e1b36630388d58308c83408afe65984.webp]
+- **Análise:** [negrito] Autoral sem negrito de contexto. AnKing negrita 1–2 termos que situam a frase fora do cloze; gate duro desde 23/10 (lint v7). Aqui:  Tradução comparada ao AnKing original: restaura destaques nos termos e sinais clínicos; não muda palavras, clozes ou índices. Pedido global de negrito já coberto pela restauração de45 traduções; inventário de similares em sem-destaque-uc07.json distingue identificação visual de card teórico. Correção do executor, sem elogio novo; antes/depois em comentarios-2026-11-10/propostas.json.
+
+### Caso de feedback · note 1794245991415 (2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo)
+- **Registro histórico disponível (pode estar truncado; não é um diff completo):** Lesão do cerebelo {{c3::lateral}} atinge sobretudo as {{c2:: extremidades }} do lado {{c1::ipsilateral}}
+- **Davi, rodada 1 (2026-11-12):** “esse card não faz sentido com o outro card que vem falar que o lado mais lateral afeta o mais ipsilateral imagens poderiam melhorar, mt repetidas”
+- **Estado atual consultado (não implica aprovação):** A zona lateral do cerebelo participa do {{c3::planejamento}} de movimentos das {{c2::extremidades}}, com sinais de lesão predominantemente {{c1::ipsilaterais}}.
+  - **Verso depois:** The intermediate zone adjusts ongoing distal-limb movements using sensory feedback. The lateral hemisphere interacts with premotor and association cortex to plan skilled sequences. Both can affect the ipsilateral limb, so laterality does not distinguish the two zones. / / [IMG d2bfcc8bce7867067d0463a0d5dc3d17.jpg]
+- **Análise:** [imagem] Imagem ausente, genérica, com informação demais ou fora do contexto do card. A figura tem de mostrar exatamente o que o card cobra, pequena e direcionada; em aula visual (anatomia, histologia, embriologia) todo card leva figura real (gate v7). Aqui: Usar circuito córtico-ponto-cerebelo-tálamo-cortical no card lateral, variando a figura e mostrando o laço com córtex que explica planejamento; o intermediário conserva o mapa zonal. Correção do executor; não implica aprovação de Davi. Antes/depois integral em comentarios-2026-11-12/propostas.json.
+
 ## Cards suspensos após estudo (autoria da suspensão não inferida)
 
 Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga ou outra decisão. Usar comentário explícito para interpretar qualidade.
 
-### 2026-uc03-biologia-molecular-18-recombinacao — 4 suspensos
+### 2026-uc03-biologia-molecular-18-recombinacao — 3 suspensos
 - (acervo) note 1791629589372: The enzymes responsible for gene recombination in heavy and light chains are encoded by the genes {{c1::RAG1}} and {{c1::RAG2}}
 - (acervo) note 1791629589497: Antigen-independent antibody diversity in {{c1::heavy}} chains is generated by {{c2::V(D)J}} gene recombination
 - (acervo) note 1791629589797: Antigen-independent antibody diversity in {{c1::light}} chains is generated by {{c2::VJ}} gene recombination
-- (acervo) note 1791629594773: Class switching to Ig{{c2::A}} is promoted by {{c1::IL-5}} and {{c1::TGF-β}}
 
 ### 2026-uc03-biologia-molecular-29-operon-procariotos — 5 suspensos
 - (autoral) note 1791664577750: Some bacteria switch fimbriae on and off by {{c1::inverting}} their promoter through recombination
@@ -7239,12 +8113,15 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1792082177137: Proteins with a {{c1::bromodomain}} read acetylated histone lysines and help open chromatin
 - (autoral) note 1792082183634: Histone-mark propagation after replication: / Recognizes a parental histone mark: {{c1::reader}} / Adds the mark to nearby new histones: {{c1::writer}}
 
-### 2026-uc03-biologia-molecular-54-rnas-nao-codificadores — 3 suspensos
-- (autoral) note 1792786398632: After a Cas9 cut, repair by NHEJ can insert or delete bases ({{c1::indels}}). A coding indel that shifts the reading frame may cause {{c2::loss of function}}.
+### 2026-uc03-biologia-molecular-54-rnas-nao-codificadores — 6 suspensos
+- (autoral) note 1792786396137: trp attenuation depends on {{c1::coupled transcription/translation}}. / In eukaryotes, the {{c2::nucleus}} separates these processes.
+- (autoral) note 1792786398632: Cas9 breaks repaired by NHEJ can generate {{c1::indels}}, which may cause coding {{c2::frameshifts}}.
+- (autoral) note 1792786399910: siRNA silencing / / Long dsRNA cut into siRNAs: {{c2::Dicer}} / Target mRNA cut in RISC: {{c2::Argonaute}}
 - (autoral) note 1792786404307: A female embryo cell silences one X-chromosome {{c1::at random}} and passes it on, so females are {{c2::mosaics}}
+- (autoral) note 1792786405574: Xist stays on the X chromosome that produces it and recruits {{c1::Polycomb}} complexes, contributing to silencing of that chromosome.
 - (acervo) note 1792786406533: What form of chromatin do Barr bodies exist as? / {{c1::Heterochromatin}}
 
-### 2026-uc03-bioquimica-10-acao-hormonal — 11 suspensos
+### 2026-uc03-bioquimica-10-acao-hormonal — 9 suspensos
 - (acervo) note 1791054008921: What peptide is packaged with insulin and may be used to monitor β cell function in patients receiving exogenous insulin? / {{c1::C-peptide (connecting peptide)}}
 - (acervo) note 1791054010097: In a nonmedical setting, severe hypoglycemia is ideally treated with intramuscular {{c1::glucagon}}
 - (acervo) note 1791054011246: Glucagon increases blood glucose concentration by increasing {{c1::glycogenolysis}} and gluconeogenesis, while simultaneously inhibiting {{c1::glycogen}} formation from glucose
@@ -7254,8 +8131,6 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791054014447: GLP-1 stimulates {{c1::insulin}} secretion and inhibits {{c1::glucagon}} secretion.
 - (autoral) note 1791627550027: Steroid and thyroid hormones cross the membrane and bind {{c1::nuclear}} receptors, which then act as transcription factors
 - (acervo) note 1791647354044: The major factor that stimulates glucagon secretion is {{c1::hypoglycemia}}
-- (acervo) note 1791762411098: {{c1::Receptor tyrosine kinases}} have intrinsic tyrosine kinase activity within the receptor molecule
-- (acervo) note 1791762417900: The hormone sensitivity (responsiveness) of a target tissue may be changed in two ways: / / 1. Change the {{c1::number}} of receptors 2. Change the {{c1::affinity}} of receptors
 
 ### 2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea — 6 suspensos
 - (acervo) note 1791054012719: Chronic hyperinsulinemia can {{c1::downregulate}} insulin receptors.
@@ -7282,9 +8157,13 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791054013895: Metformin modulates enzyme function to decrease hepatic {{c1::gluconeogenesis}} /
 - (acervo) note 1791054014020: Thiazolidinediones (glitazones) cause increased insulin {{c1::sensitivity}}, therefore enhancing glucose uptake in peripheral tissues
 
-### 2026-uc03-grand-round-03-espondilodiscite-tuberculosa — 4 suspensos
+### 2026-uc03-grand-round-01-esquizofrenia — 1 suspensos
+- (autoral) note 1792141769157: MethodExogenous contrastCT{{c1::iodinated}} (IV), also oral or rectal iodine or bariumMRI{{c2::gadolinium}} (IV)Ultrasound{{c3::microbubbles}}
+
+### 2026-uc03-grand-round-03-espondilodiscite-tuberculosa — 5 suspensos
 - (acervo) note 1791054020796: What mode of imaging is the best for detecting acute osteomyelitis? / {{c1::MRI}}
 - (autoral) note 1791054020921: In osteomyelitis, the infected marrow is {{c1::hyperintense}} on fat-suppressed T2 MRI
+- (autoral) note 1791716426943: Granulomas in the same lung may differ in their degree of necrosis and {{c1::fibrosis}}
 - (autoral) note 1791716431615: The absence of caseous necrosis on one biopsy does {{c1::not}} exclude tuberculosis
 - (autoral) note 1791716448950: A granuloma is a {{c1::dynamic}} cell network, not an impermeable wall
 
@@ -7295,7 +8174,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791630905219: Systemic (disseminated) infections of paracoccidioidomycosis are treated with {{c1::amphotericin B}}
 - (acervo) note 1792170505829: Which antifungal inhibits fungal DNA and RNA / protein synthesis? / / {{c1::Flucytosine}}
 
-### 2026-uc03-grand-round-21-diabetes — 65 suspensos
+### 2026-uc03-grand-round-21-diabetes — 64 suspensos
 - (acervo) note 1791054007644: Polyuria, polydipsia and unexplained weight loss suggest {{c1::DM1}}.
 - (acervo) note 1791054007769: With classic hyperglycemic symptoms, random plasma glucose ≥ {{c1::200}} mg/dL establishes diabetes.
 - (acervo) note 1791054007900: What is the typical serum potassium level in a patient with T1DM in diabetic ketoacidosis? / / {{c1::Increased::Increased or Decreased}}
@@ -7354,7 +8233,6 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791054019271: Tight blood glucose control in patients with diabetes is most likely to decrease risk of {{c1::micro}}vascular complications
 - (autoral) note 1791054019396: Early diabetic nephropathy shows {{c1::enlarged}} kidneys on ultrasound
 - (autoral) note 1791054019520: End-stage diabetic nephropathy shows small kidneys with a thin {{c1::hyperechoic}} cortex on ultrasound
-- (acervo) note 1791054019772: Myocardial infarction is often due to rupture of an atherosclerotic plaque with thrombosis and {{c2::complete}} occlusion of a coronary artery
 - (autoral) note 1791054019897: The coronary calcium score on non-contrast CT is calculated by the {{c1::Agatston}} method
 - (acervo) note 1791054020395: Unperceived joint damage due to diabetic neuropathy may lead to formation of {{c1::charcot joint (neurogenic arthropathy)}}, which is managed with casting and orthotic footwear
 - (acervo) note 1791054020545: What is the likely diagnosis in a patient with diabetes who has a severely deformed foot? X-ray shows bony destruction, decreased bone mass, osteophytes, and loss of joint spaces / / {{c1::Charcot joint}}
@@ -7362,8 +8240,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791054021044: Osteomyelitis may be seen on X-ray as a(n) {{c1::lytic}} focus (sequestrum) surrounded by sclerosis (involucrum)
 - (autoral) note 1791482469941: HbA1c reflects about 3 months of glycemia because glycated hemoglobin lasts as long as the {{c1::red blood cell}} that carries it
 
-### 2026-uc03-imunologia-07-organizacao-sistema-imune — 4 suspensos
-- (acervo) note 1791023357519: Lymphoid nodules and free immune cells in the gut mucosa and submucosa form the {{c1::MALT}}
+### 2026-uc03-imunologia-07-organizacao-sistema-imune — 3 suspensos
 - (autoral) note 1791625428033: After a primary infection, the number of antigen-specific T cells peaks about {{c1::1–2 weeks}} later
 - (autoral) note 1791629597796: Compared with the primary response, the secondary antibody response has a shorter lag and a {{c1::higher}} peak
 - (autoral) note 1792166970267: Self-tolerance induced in the thymus or bone marrow is {{c1::central}}, and in tissues is {{c1::peripheral}}
@@ -7372,7 +8249,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1791629588997: Unlike antibodies, the T-cell receptor is never {{c1::secreted}}
 - (acervo) note 1791629591146: The signal transduction region of B lymphocytes includes a heterodimer of {{c1::Ig-α}} and {{c1::Ig-β}}
 - (acervo) note 1792241813320: Does IgA cross the placenta? / {{c1::No}}
-- (autoral) note 1792487516279: B-cell maturation / Bone marrow / {{c1::Pro-B::P…}}: no complete μ chain or surface Ig / {{c1::Pre-B::P…}}: cytoplasmic μ and pre-BCR, no conventional light chain / {{c1::Immature B::I…}}: surface IgM, no IgD / Periphera
+- (autoral) note 1792487516279: B-cell maturation / / Bone marrow / {{c1::Pro-B}}: no complete μ chain or surface Ig / {{c1::Pre-B}}: cytoplasmic μ and pre-BCR, no conventional light chain / {{c1::Immature B}}: surface IgM, no IgD / Peripheral cells /
 
 ### 2026-uc03-imunologia-20-mhc-apresentacao — 1 suspensos
 - (acervo) note 1792241984143: Which MHC class is formed by 1 long chain and 1 short chain? / {{c1::MHC I}}
@@ -7394,10 +8271,10 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1791625428283: In the immunological synapse, TCR–MHC contacts gather at the center, ringed by adhesion between {{c1::LFA-1}} and ICAM-1
 - (autoral) note 1791625429158: IL-2 acts mainly on the same T cell that secretes it, an {{c1::autocrine}} action
 - (autoral) note 1791625431633: A committed Th1 cell keeps the IL-4 gene silent by packing it into closed {{c1::chromatin}}
-- (autoral) note 1791625433083: Induced Tregs develop from naive CD4+ T cells exposed to TGF-β plus {{c1::retinoic acid}}
 - (autoral) note 1791625435406: Treg-derived {{c1::IL-10}} inhibits antigen-presenting cells and macrophages
+- (autoral) note 1791625436156: {{c1::IL-23}} from dendritic cells and macrophages sustains differentiated Th17 cells
 
-### 2026-uc03-imunologia-49-ativacao-celulas-b — 8 suspensos
+### 2026-uc03-imunologia-49-ativacao-celulas-b — 9 suspensos
 - (autoral) note 1791629587772: Deletion of strongly self-reactive immature B cells in the bone marrow is {{c1::negative selection}}.
 - (autoral) note 1791629590097: B-1 cells are marked by surface {{c1::CD5}}
 - (autoral) note 1791629590347: Conventional B-2 cells are continuously replenished from the {{c1::bone marrow}}
@@ -7405,10 +8282,11 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1791629591272: {{c1::CD19}} is the signaling chain of the B-cell coreceptor, together with CD21 and CD81
 - (autoral) note 1791629591522: {{c1::CD22}} is an inhibitory B-cell coreceptor that recruits the phosphatase SHP-1
 - (autoral) note 1791629592872: Cytokines such as {{c1::BAFF}} let some thymus-independent antigens induce class switching
+- (autoral) note 1791629593546: {{c2::CD40}} is constitutive on {{c1::B cells}}, whereas {{c2::CD40L}} is {{c1::induced}} on helper T cells after activation
 - (autoral) note 1791629597672: IgA in colostrum is about {{c1::2000}} times more concentrated than in saliva
 
-### 2026-uc03-imunologia-51-disturbios-sistema-imune — 23 suspensos
-- (autoral) note 1792166969765: How the immune system fails: / 1. Too weak a response: {{c1::immunodeficiency::i…}} / 2. Adaptive response against self: {{c1::autoimmunity::a…}} / 3. Innate inflammation with no trigger: {{c1::autoinflammatory::a…}} dis
+### 2026-uc03-imunologia-51-disturbios-sistema-imune — 24 suspensos
+- (autoral) note 1792166969765: How the immune system fails: / / 1. Too weak a response: {{c1::immunodeficiency}} / 2. Adaptive response against self: {{c1::autoimmunity}} / 3. Innate inflammation with no trigger: {{c1::autoinflammatory}} disease
 - (acervo) note 1792166972289: Defects in CD{{c1::25}} on regulatory T cells are associated with multiple sclerosis and type I diabetes mellitus
 - (acervo) note 1792166972544: What HLA subtype is associated with seronegative spondyloarthritis? / {{c1::HLA-B27}}
 - (acervo) note 1792166972789: What HLA subtypes are associated with Addison disease? / {{c1::DR3}} and {{c1::DR4}}
@@ -7421,6 +8299,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1792166976092: Autoimmune diseases are {{c1::organ-specific}} when one organ is attacked (Graves, type 1 diabetes) and {{c1::systemic}} when many are (SLE)
 - (acervo) note 1792166977241: Which antibodies are specific, but not sensitive for SLE? / {{c1::anti-dsDNA and anti-Smith antibodies::2}}
 - (autoral) note 1792166977992: Immunodeficiencies are {{c1::primary}} when due to an inborn defect (inherited or de novo), and {{c1::secondary}} when caused by acquired conditions such as HIV infection, malnutrition or chemotherapy.
+- (acervo) note 1792166981941: In adenosine deaminase (ADA) deficiency, {{c1::deoxyadenosine triphosphate (dATP)}} accumulates to toxic levels in lymphocytes
 - (acervo) note 1792166982191: {{c1::Adenosine deaminase}} deficiency results in buildup of dATP, which is toxic to lymphocytes; causes SCID
 - (acervo) note 1792166985287: {{c2::X-linked (Bruton) agammaglobulinemia}} is caused by a defect in the {{c1::Bruton tyrosine kinase (BTK)}} gene
 - (acervo) note 1792166986642: Which immunodeficiencies are characterized by absent / scanty lymph nodes and tonsils? / / {{c1::X-linked (Bruton) agammaglobulinemia}} and {{c1::severe combined immunodeficiency (SCID)}}
@@ -7432,8 +8311,13 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1792166997066: Serum amyloid A (SAA) is an acute phase reactant that is increased in chronic inflammatory states, malignancy, and {{c1::familial Mediterranean fever (FMF)::inherited condition}}
 - (acervo) note 1792166997364: Familial Mediterranean fever is characterized by {{c1::AA amyloid (secondary)}} deposits in tissues during attacks
 
-### 2026-uc03-imunologia-64-hipersensibilidade — 1 suspensos
+### 2026-uc03-imunologia-64-hipersensibilidade — 3 suspensos
+- (autoral) note 1793784421465: Hypersensitivity, key effectors: / / I · mast-cell activation: {{c1::IgE}} / II · cell/matrix antibodies: {{c1::IgG/IgM}} / III · tissue deposition: {{c1::immune complexes}} / IV · cell-mediated injury: {{c1::T cells}}
 - (autoral) note 1793784422963: Free IgE lasts only 2–3 days in serum, but IgE bound to the mast-cell FcεRI lasts {{c1::weeks}}
+- (acervo) note 1793802205308: In Sjögren syndrome, lymphocytes infiltrate and destroy the {{c1::salivary}} and lacrimal glands
+
+### 2026-uc03-imunologia-67-imunidade-mucosas — 1 suspensos
+- (acervo) note 1791023302370: The large-intestine lamina propria is rich in lymphoid {{c1::nodules}}, often reaching the submucosa
 
 ### 2026-uc03-microbiologia-26-morfologia-estrutura-bacteriana — 23 suspensos
 - (autoral) note 1791163022242: Woese defined the three domains of life (Bacteria, Archaea, Eukarya) by comparing {{c1::ribosomal RNA}} sequences
@@ -7494,7 +8378,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1792170506078: Which enzyme converts flucytosine to 5-fluorouracil? / / {{c1::Cytosine deaminase}}
 - (acervo) note 1792170507325: Candida albicans is {{c1::dimorphic*}}, meaning it assumes different forms depending on the temperature of its environment
 
-### 2026-uc03-microbiologia-44-micoses-cutaneas — 14 suspensos
+### 2026-uc03-microbiologia-44-micoses-cutaneas — 15 suspensos
 - (autoral) note 1791626776427: Besides keratinases, dermatophytes secrete {{c1::elastases}}, collagenase and DNase
 - (acervo) note 1791626776929: What demographic of adults are at risk for tinea (ringworm) infections? / / {{c1::Athletes}}
 - (acervo) note 1791626777304: Tinea corporis affects the {{c1::body}}
@@ -7503,6 +8387,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791626781776: {{c2::Hyphae}} of tinea lesions due to {{c3::dermatophytes}} are seen with {{c1::KOH}} prep of {{c1::skin}} scrapings
 - (acervo) note 1791626782030: Suspected onychomycosis is confirmed with {{c1::KOH prep::next step}} / / [IMG d7b654a19e4bd1601589487b7856e40e.jpg] /
 - (acervo) note 1791626783828: {{c1::Lipid}} degradation produces acid that damages {{c1::melanocytes}} in {{c2::pityriasis versicolor::what M. furfur manifestation}} (results in hypopigmentation)
+- (autoral) note 1792064618158: Main superficial mycoses (agent): / - {{c1::pityriasis versicolor}} (Malassezia) / - {{c1::black piedra}} (Piedraia hortae) / - {{c1::white piedra}} (Trichosporon) / - {{c1::tinea nigra}} (Hortaea werneckii)
 - (acervo) note 1792175038340: What is the first-line treatment for localized tinea infections? / / {{c1::Topical antifungals (e.g., clotrimazole, terbinafine)}}
 - (acervo) note 1792175038837: The oral antifungal drug {{c1::terbinafine}} is used to treat {{c2::onychomycosis (dermatophyte infection of nails) and tinea capitis::which two dermatophyte infections}}
 - (acervo) note 1792175041738: Griseofulvin is used to treat superficial {{c1::dermatophyte}} infections
@@ -7518,9 +8403,9 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1791628675824: A mycetoma is defined by: / 1. Tumor-like {{c1::swelling}} / 2. Draining {{c2::sinuses}} / 3. {{c1::Grains}}
 - (acervo) note 1791628676247: What is the oxygen dependency of Nocardia spp.? / / {{c1::Obligate aerobe}}
 - (autoral) note 1791628676373: Jorge Lobo disease (lobomycosis) is caused by the fungus {{c1::Lacazia loboi}}
-- (autoral) note 1792175889534: Clinical forms of sporotrichosis: / - from a skin wound: {{c1::lymphocutaneous::L…}} (most common) and {{c1::fixed cutaneous::F…}} / - beyond the skin: {{c2::pulmonary::P…}} after inhalation and {{c2::disseminated::D…}}
+- (autoral) note 1792175889534: Clinical forms of sporotrichosis: / / - from a skin wound: {{c1::lymphocutaneous}} (most common) and {{c1::fixed cutaneous}} / - beyond the skin: {{c2::pulmonary}} after inhalation and {{c2::disseminated}} in the immunoc
 
-### 2026-uc03-microbiologia-50-micoses-sistemicas — 9 suspensos
+### 2026-uc03-microbiologia-50-micoses-sistemicas — 10 suspensos
 - (autoral) note 1791630903393: The {{c1::armadillo}} is a suspected natural reservoir of Paracoccidioides
 - (autoral) note 1791630904844: The yeast wall of Paracoccidioides is rich in {{c1::α-glucan}}, whereas the mold wall has mostly {{c1::β-glucan}}
 - (autoral) note 1791630906243: At 25ºC, Histoplasma forms thick-walled {{c1::tuberculate}} macroconidia
@@ -7528,6 +8413,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1791630908043: Cryptococcus gattii (serotypes B and C) is linked to {{c1::eucalyptus}} trees
 - (autoral) note 1791744812082: The mold phase of Paracoccidioides is rich in immunogenic {{c1::galactomannan}}, which the yeast phase largely lacks
 - (autoral) note 1792065183130: Endemic systemic dimorphic fungi usually initiate infection when airborne environmental propagules enter through {{c1::inhalation}}.
+- (acervo) note 1792176893033: Which fungus causes histoplasmosis? / / {{c1::Histoplasma capsulatum}}
 - (acervo) note 1792176897909: Candida albicans that extends from the mouth to the esophagus is known as {{c1::candidal esophagitis}}, which is a(n) {{c2::AIDS-defining}} illness
 - (acervo) note 1792176903305: {{c1::Pneumocystis jirovecii}} is a fungus responsible for causing Pneumocystic {{c2::pneumonia}}
 
@@ -7539,10 +8425,12 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1792677737120: The viral genome encodes how to: / - replicate and {{c1::transcribe}} itself / - {{c1::package}} itself into virions / - alter the {{c2::structure}} of the host cell
 - (acervo) note 1792677742080: Alcohol disrupts the {{c1::envelope}} of viruses
 
-### 2026-uc03-microbiologia-58-multiplicacao-viral-antivirais — 17 suspensos
+### 2026-uc03-microbiologia-58-multiplicacao-viral-antivirais — 26 suspensos
 - (autoral) note 1792695020261: Crossing the cell membrane, a virus enters by: / receptor-mediated {{c1::endocytosis}} / direct {{c1::translocation}} / envelope–membrane {{c2::fusion}}
 - (acervo) note 1792695020938: Which envelope protein of Influenza facilitates viral endocytosis into cells? / / {{c1::Hemagglutinin (HA)}}
+- (autoral) note 1792695022241: Viral early/late gene programs / / Before genome replication: early {{c1::polymerase}} expression supplies copying enzymes. / After genome replication: late {{c1::capsid}} proteins package the progeny genomes.
 - (autoral) note 1792695022663: Viral envelope glycoproteins are made on the {{c1::rough ER}} and processed in the Golgi, unlike proteins on free ribosomes
+- (autoral) note 1792695026715: DNA viruses preserve the ends of a linear genome by avoiding or replacing the last RNA primer: / circular DNA: {{c1::polyoma/papilloma}} / protein primer: {{c1::adenovirus}} / rolling circle: {{c2::herpesvirus}} / hairpi
 - (autoral) note 1792695027165: In polyomaviruses, early genes encode {{c1::T antigens}} for replication; late genes encode {{c1::capsid proteins VP1–VP3}}.
 - (autoral) note 1792695027415: At the SV40 replication origin, large T antigen {{c1::unwinds the DNA}} before host DNA polymerases copy it.
 - (autoral) note 1792695027663: As T antigen keeps unwinding the circular genome, host {{c1::topoisomerases}} cut strands to relieve the supercoiling
@@ -7551,21 +8439,35 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1792695030288: Adenovirus DNA synthesis starts at both ends from a terminal protein primer linked to {{c1::dCMP}}, by {{c2::strand displacement}}
 - (autoral) note 1792695032265: Purified vaccinia DNA is not {{c1::infectious}}, because the first mRNAs need the RNA polymerase packed in the virion
 - (autoral) note 1792695032585: Parvoviruses replicate only in {{c1::dividing}} cells, because they rely entirely on host enzymes active in S phase
+- (autoral) note 1792695033836: (+)RNA viruses that express a polyprotein / / Genome translation produces a {{c1::polyprotein}}. / Cleavage by viral {{c1::protease}} frees functional proteins. / Genome copying uses a {{c1::negative}} RNA intermediate.
+- (autoral) note 1792695035363: Negative-sense RNA replication / / Packaged {{c1::RdRp}} makes {{c1::mRNAs}} / / Genome replication: a full-length {{c2::(+) antigenome}} templates new {{c2::(-) genomes}}
+- (autoral) note 1792695036313: Retroviral gene expression / Reverse transcription starts from a host {{c1::tRNA}} primer. / After integration, host {{c1::RNA polymerase II}} transcribes the provirus.
+- (autoral) note 1792695052637: During viral replication, a virus makes {{c1::mRNA}} for proteins and full-length {{c1::genome copies}} for new particles.
+- (acervo) note 1792695056243: In influenza, {{c1::neuraminidase (NA)}} cleaves sialic acid so newly formed virions detach from the infected cell.
 - (autoral) note 1792695056542: HTLV-1 passes directly from infected to uninfected T cells through a {{c1::virological synapse}}
+- (autoral) note 1792695057292: Limits of antiviral therapy / / Shared host machinery: {{c1::toxicity}} risk / / Different viral enzymes: narrow {{c1::spectrum}} / No productive replication: {{c2::latency}} / Replication precedes symptoms: {{c2::early}
 - (autoral) note 1792695057693: Antiviral targets in the viral life cycle / Entry inhibitors block {{c1::entry}} into the host cell. / Polymerase inhibitors block genome {{c1::replication}}. / Protease inhibitors block virion {{c1::maturation}}.
 - (acervo) note 1792695058643: Maraviroc inhibits {{c1::gp120}} of HIV binding to the chemokine receptor {{c1::CCR5 (macrophages and T-cells)}}
+- (autoral) note 1792695059312: Papilloma- and polyomaviruses lack a viral DNA {{c1::polymerase}} target for selective inhibition.
 - (acervo) note 1792695060243: Acyclovir is converted to acyclovir monophosphate by {{c1::thymidine kinase}} in {{c2::virus-infected}} cells
 - (acervo) note 1792695060966: What drug is a pyrophosphate analog that directly inhibits viral DNA polymerase? / / {{c1::Foscarnet}}
 - (acervo) note 1792695062693: Which two anti-influenza drugs inhibit virion release? / / {{c1::Zanamivir, oseltamivir}}
 
-### 2026-uc03-microbiologia-59-patogenese-viral — 5 suspensos
+### 2026-uc03-microbiologia-59-patogenese-viral — 11 suspensos
 - (autoral) note 1792753603220: Because viruses are obligate intracellular parasites, inside an organism they are obligate parasites of {{c1::tissues}}
+- (autoral) note 1792753604793: Many viral receptors are cell {{c1::adhesion}} molecules, such as ICAM-1 and the CAR tight-junction protein
+- (autoral) note 1792753606720: A systemic viral infection may have a longer incubation because the virus must {{c1::disseminate}} before causing symptoms.
+- (autoral) note 1792753609593: Herpes reactivations reach lower viral loads than the primary infection because {{c1::immune memory}} already exists
 - (acervo) note 1792753612336: What does the presence of anti-HBs and anti-HBe or anti-HBc Ab indicate? / / {{c1::Recovery from hepatitis B}}
 - (acervo) note 1792753612942: What does the presence of persistent (> 6 months) HBsAg and HBV DNA indicate? / / {{c1::Chronic HBV infection}}
+- (autoral) note 1792753616942: Host immune responses that injure tissue during viral infection cause {{c1::immunopathology}}.
 - (autoral) note 1792753617940: A mosquito bite bypasses the intact skin barrier, giving yellow fever virus {{c1::access}} to target cells.
+- (autoral) note 1792753628995: Influenza variants able to infect the {{c1::lower}} airway may cause severe pneumonia; disease severity also depends on the host and other viral properties.
 - (autoral) note 1792753635466: Viruses injected into blood by needles or insects bypass {{c1::epithelial}} barriers, a passive evasion by route
+- (autoral) note 1792787430076: Viral tissue injury: mechanism / / Virus damages the infected cell: {{c1::cytopathic injury}} / Immune response injures tissue: {{c1::immunopathology}} / Released mediators act on neighboring cells: {{c1::paracrine effec
 
-### 2026-uc03-microbiologia-60-virologia-pratica — 3 suspensos
+### 2026-uc03-microbiologia-60-virologia-pratica — 4 suspensos
+- (autoral) note 1793199675147: Viral diagnosis: direct vs indirect / / Detects the virus or its components: {{c1::direct}} / Detects the host’s antibodies: {{c1::indirect}}
 - (autoral) note 1793199688480: In the practical, small round cells with a pyknotic nucleus and rapid lysis in 2 to 7 days point to {{c1::poliovirus}}
 - (autoral) note 1793199688730: In the practical, enlarged cells in 'bunches of grapes' with a basophilic nuclear inclusion point to {{c1::adenovirus}}
 - (acervo) note 1793199690507: A(n) {{c2::Tzanck}} smear showing {{c3::multinucleated giant}} cells is characteristic of infections with VZV, HSV, and CMV
@@ -7573,9 +8475,6 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 ### 2026-uc03-patologia-11-acumulos-adaptacao — 2 suspensos
 - (acervo) note 1791022171771: Which form of alcoholic liver disease may be reversible with abstinence? / {{c1::Hepatic steatosis}}
 - (acervo) note 1792240576568: Kwashiorkor may present as liver malfunction with fatty change due to decreased {{c1::apolipoprotein}} synthesis
-
-### 2026-uc03-patologia-13-envelhecimento — 1 suspensos
-- (acervo) note 1792240993866: Cancers may increase expression of {{c1::telomerase}} to prevent chromosome shortening and cell death
 
 ### 2026-uc03-patologia-14-declaracao-obito — 1 suspensos
 - (acervo) note 1791022175426: Esophageal {{c2::varices}} are a common cause of death in patients with {{c1::cirrhosis}}
@@ -7609,41 +8508,126 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1792081482263: Granulomas in the same lung may differ in their degree of necrosis and {{c1::fibrosis}}
 
 ### 2026-uc03-patologia-61-patologia-infeccao-viral — 5 suspensos
-- (autoral) note 1793301690594: Direct viral effects on the cell lead to: / - cell lysis: {{c1::acute inflammation::a…}} / - transformation: {{c1::neoplasia::n…}} / - blocked synthesis, syncytia, cytoskeleton, arrested cycle: {{c1::cytopathic effect::c
+- (autoral) note 1793301690594: Direct viral effects on the cell lead to: / / - cell lysis: {{c1::acute inflammation}} / - transformation: {{c1::neoplasia}} / - blocked synthesis, syncytia, cytoskeleton, arrested cycle: {{c1::cytopathic effect}}
 - (autoral) note 1793301691345: In virion assembly, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.
 - (autoral) note 1793301691594: In infected neurons, rabies forms only {{c1::cytoplasmic}} inclusions, whereas measles can also form {{c1::intranuclear}} ones
 - (autoral) note 1793301696267: On immunohistochemistry, hepatitis B surface antigen stays in the cytoplasm, whereas core antigen appears in the {{c1::nucleus}}
 - (autoral) note 1793301697769: In chronic viral hepatitis, inflammation breaking through the {{c1::limiting plate}} shows ongoing cell destruction, a sign of active disease
 
-### 2026-uc03-patologia-62-inflamacao-cronica — 4 suspensos
+### 2026-uc03-patologia-62-inflamacao-cronica — 6 suspensos
+- (acervo) note 1791983678732: What is the most common cause of chronic inflammation? / {{c1::Persistent infection}}
+- (autoral) note 1791983679330: The characteristic triad of chronic inflammation is: / / 1. {{c2::scarring}} / 2. {{c2::mononuclear infiltrate}} / 3. {{c2::tissue destruction}}
 - (autoral) note 1791983680855: Blood monocytes live about {{c1::1 day}}, whereas tissue macrophages survive for {{c1::months}}
 - (autoral) note 1791983682157: M1 macrophages kill ingested microbes using reactive oxygen species and {{c1::nitric oxide}}
-- (autoral) note 1791983685881: Unlike tertiary follicles induced by inflammation, {{c1::MALT}} is constitutive lymphoid tissue beneath mucosal surfaces
+- (autoral) note 1791985037727: Main causes of chronic inflammation: / / - persistent {{c1::infections}} / - prolonged exposure to {{c1::toxic}} agents / - {{c1::immune-mediated}} diseases (autoimmunity, allergy)
 - (autoral) note 1792081125765: Cells of the monocyte/macrophage lineage can fuse into bone-resorbing {{c1::osteoclasts}}.
 
-### 2026-uc03-patologia-radiologia-19-correlacao-2 — 9 suspensos
+### 2026-uc03-patologia-radiologia-19-correlacao-2 — 7 suspensos
 - (acervo) note 1791022169576: Hepatic hemangiomas, hepatic adenomas, and focal nodular hyperplasias are most common in {{c1::reproductive-age women}}
 - (autoral) note 1791022169697: An incidental, well-defined hyperechoic liver nodule in a young asymptomatic woman is most likely a {{c1::hemangioma}}
-- (acervo) note 1791022170427: {{c1::Blood::Blood or Bile}} flows from the portal triad towards the central vein
 - (acervo) note 1791022172150: Alcoholic {{c2::hepatitis}} is characterized by {{c1::swelling}} of hepatocytes with necrosis and neutrophilic infiltration
-- (acervo) note 1791022173097: Within the space of Disse are {{c2::stellate (Ito)}} cells, which produce {{c1::extracellular matrix}} when activated
 - (acervo) note 1791022173674: All patients with cirrhosis should have a screening ultrasound every {{c1::6 months::duration}} ± alpha-fetoprotein
 - (acervo) note 1791022174254: Cirrhosis is often complicated by {{c1::portal}} hypertension
 - (autoral) note 1791022174376: On CT, portal hypertension shows a nodular liver, ascites, collateral veins and an enlarged {{c1::spleen}}
 - (acervo) note 1791022174502: Portal hypertension can lead to {{c1::ascites}}, which is fluid in the peritoneal cavity
 
+### 2026-uc03-radiologia-02-diagnostico-radiologico — 1 suspensos
+- (autoral) note 1792141766909: Digital angiography images vessels through a catheter and can also treat them, as part of {{c1::interventional radiology}}
+
 ### 2026-uc03-radiologia-04-radiografia-ultrassom — 1 suspensos
 - (acervo) note 1792238912652: What is the appearance of calcium kidney stones on X-ray and CT? / {{c1::Radiopaque}}
 
-### 2026-uc03-radiologia-56-contrastes — 1 suspensos
+### 2026-uc03-radiologia-56-contrastes — 14 suspensos
+- (autoral) note 1793803583523: Cavity imaging by method / CT neutral enteric contrast may use {{c1::water}}. / T2-weighted MR hydrography depicts the patient’s own {{c1::fluid}} without cavity injection.
+- (autoral) note 1793803583777: In intracavitary studies, barium and iodine are {{c1::positive}} contrast because they raise attenuation, while air and CO2 are {{c1::negative}}
+- (autoral) note 1793803584848: The upper GI series follows swallowed contrast to the {{c1::duodenum}}, while a rectal barium enema outlines the {{c1::colon}}.
+- (acervo) note 1793803585596: The diagnostic test for biliary strictures is magnetic resonance {{c1::cholangiopancreatography}}
+- (acervo) note 1793803586672: In female infertility testing, a hysterosalpingogram (HSG) is primarily used to determine {{c1::fallopian tube patency}}
+- (autoral) note 1793803588238: Severe reactions to modern contrast media, such as laryngeal edema or anaphylaxis with shock, follow fewer than {{c1::1%}} of injections
+- (acervo) note 1793803588750: In anaphylaxis, including laryngeal edema after contrast, the first treatment is intramuscular {{c1::epinephrine}}
 - (acervo) note 1793803589251: What is the likely diagnosis in a patient who develops a spike in creatinine 1 - 2 days after having a CT with IV contrast? / / {{c1::Contrast-induced nephropathy}}
+- (acervo) note 1793803589499: The patients at greatest risk of contrast-induced kidney injury have preexisting {{c1::renal}} damage, as in diabetes
+- (autoral) note 1793803590574: CT is first acquired {{c1::without contrast}}, because stones, calcifications and fresh blood are already dense and iodine would mask them
+- (autoral) note 1793803591076: Immediate contrast reactions usually begin within {{c1::1 hour}}; delayed reactions are most often {{c2::cutaneous}}.
+- (acervo) note 1793803591426: Mast-cell degranulation can be triggered by IgE cross-linking or {{c1::non-IgE mechanisms}}.
+- (acervo) note 1793803591674: Unlike an anaphylactoid reaction, true anaphylaxis is not {{c1::dose}}-dependent
+- (acervo) note 1793803591922: The {{c1::Jod-Basedow}} phenomenon is {{c3::thyrotoxicosis}} in an iodine-deficient patient who is made iodine replete
 
 ### 2026-uc07-anatomia-01-construcao-morfofuncional — 5 suspensos
 - (acervo) note 1792244863368: [estrutura com seta] Bulbo aberto
 - (acervo) note 1792244863743: [estrutura com seta] Ponte rostral
 - (acervo) note 1792244864867: [estrutura com seta] Mesencéfalo rostral
-- (acervo) note 1792265021996: Os corpos dos neurônios sensitivos primários ficam nos {{c1::gânglios espinais}}.
-- (acervo) note 1792588686967: Via eferente visceral: / Pré-ganglionar: corpo no {{c1::sistema nervoso central}} / Sinapse no {{c1::gânglio autônomo}} / Pós-ganglionar: alcança o {{c1::órgão efetor}}
+- (acervo) note 1792328894044: [estrutura com seta] Ramo posterior
+- (acervo) note 1793889229461: O transporte axonal utiliza {{c1::microtúbulos}} como trilhos intracelulares.
+
+### 2026-uc07-anatomia-03-medula-tronco-nervos-cerebelo — 63 suspensos
+- (acervo) note 1792244778141: [estrutura com seta] Sulco ponto-mesencefálico
+- (acervo) note 1792244784243: [estrutura com seta] Substância perfurada posterior
+- (acervo) note 1792244815518: [estrutura com seta] Óbex
+- (acervo) note 1792244816712: [estrutura com seta] Abertura do canal central da medula espinal
+- (acervo) note 1792244863022: [estrutura com seta] Porção fechada do bulbo (metade caudal)
+- (acervo) note 1792244864518: [estrutura com seta] Mesencéfalo (metade caudal)
+- (acervo) note 1792258811404: [estrutura com seta] Tubérculo do trigêmeo
+- (acervo) note 1792328829718: [estrutura com seta] Raízes posteriores dos nervos espinais
+- (acervo) note 1792328835248: [estrutura com seta] Artéria radicular posterior
+- (acervo) note 1792328906278: [estrutura com seta] Ramo comunicante branco do nervo espinal
+- (acervo) note 1792329727487: [estrutura com seta] Lâmina II de Rexed
+- (acervo) note 1792338706934: [estrutura com seta] Núcleo do nervo hipoglosso
+- (acervo) note 1792338715108: [estrutura com seta] Núcleo do trato espinal do trigêmeo
+- (acervo) note 1792338737784: [estrutura com seta] Núcleo olivar inferior
+- (acervo) note 1792338868693: [estrutura com seta] Núcleos vestibulares
+- (acervo) note 1792338878331: [estrutura com seta] Núcleo do nervo oculomotor
+- (acervo) note 1792338888267: [estrutura com seta] Núcleo motor do nervo facial
+- (acervo) note 1792338896538: [estrutura com seta] Núcleo espinal do acessório
+- (acervo) note 1792341119056: [estrutura com seta] Ramo do nervo oculomotor para o gânglio ciliar
+- (acervo) note 1792341519007: [estrutura com seta] Nervos palatinos
+- (acervo) note 1792341676005: [estrutura com seta] Artéria meníngea média
+- (acervo) note 1792341829129: [estrutura com seta] Ramo digástrico do nervo facial
+- (acervo) note 1792342683551: [estrutura com seta] Gânglio inferior do nervo glossofaríngeo
+- (acervo) note 1792343122675: [estrutura com seta] Ramo interno do nervo laríngeo superior
+- (acervo) note 1792344597296: [estrutura com seta] Incisura cerebelar anterior
+- (acervo) note 1792344644897: [estrutura com seta] Lóbulo semilunar inferior
+- (acervo) note 1792446946966: [estrutura com seta] Plexo venoso coronal
+- (acervo) note 1792572870692: [estrutura com seta] Tenda do cerebelo
+- (acervo) note 1792588687019: Córtex cerebelar: de fora para dentro / / Camada externa: {{c1::molecular}} / Camada intermediária: {{c1::Purkinje}} / Camada interna: {{c1::granulosa}}
+- (acervo) note 1792588687020: Cada flóculo fica posterior ao pedúnculo cerebelar {{c1::médio}}
+- (autoral) note 1792696993857: O bulbo (medula oblonga) vai do {{c1::forame magno}} ao sulco {{c1::bulbopontino}}
+- (autoral) note 1792696996582: O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.
+- (autoral) note 1792696997355: O quarto ventrículo continua para cima com o {{c1::aqueduto cerebral}} (até o III ventrículo) e para baixo com o {{c1::canal central}} do bulbo e da medula
+- (autoral) note 1792696998455: A tela corioide, que forma o plexo corioide, é a união do epitélio {{c1::ependimário}} com a {{c1::pia-máter}}
+- (autoral) note 1792697125350: O cérebro é só uma parte do encéfalo: divide-se em {{c1::telencéfalo}} (maior) e {{c1::diencéfalo}} (menor)
+- (autoral) note 1792697129730: Num corte, a substância cinzenta mostra {{c1::cornos}}; ao longo da medula, os mesmos cornos formam {{c2::colunas}}
+- (acervo) note 1792697133528: [estrutura com seta] Filamentos radiculares do nervo espinal
+- (autoral) note 1792697137127: No adulto, as raízes deixam a medula em trajeto {{c1::oblíquo}} até o forame intervertebral do seu nível
+- (acervo) note 1792697440505: [estrutura com seta] Flóculos
+- (acervo) note 1792697440703: [estrutura com seta] Tonsila do cerebelo
+- (autoral) note 1792697440914: A tonsila (amígdala) cerebelar é a parte mais {{c1::inferior}} do cerebelo, em contato com o {{c2::bulbo}}
+- (acervo) note 1792697441128: Na herniação tonsilar, as tonsilas cerebelares descem para o {{c1::forame magno}}
+- (acervo) note 1792697442230: Qual é o alvo das células de Purkinje? {{c1::Núcleos profundos do cerebelo}}
+- (acervo) note 1792697442429: Duas aferências excitatórias chegam ao cerebelo: as fibras {{c1::trepadeiras}} e as fibras {{c1::musgosas}}
+- (autoral) note 1792697443254: Divisão funcional do cerebelo / / Floculonodular: {{c1::vestibulocerebelo}} / Vérmis + zona intermédia: {{c1::espinocerebelo}} / Zona lateral: {{c1::cerebrocerebelo}}
+- (acervo) note 1792697443655: O lobo floculonodular é formado pelo nódulo do vérmis e pelos dois {{c1::flóculos}}
+- (acervo) note 1792697443853: O {{c1::lobo floculonodular}} do cerebelo controla o equilíbrio e os movimentos oculares
+- (autoral) note 1792697444204: Além do controle motor, circuitos cerebelares participam de funções {{c1::cognitivas}} e afetivas.
+- (acervo) note 1794225827079: [estrutura com seta] Artéria espinal anterior
+- (acervo) note 1794225834947: Na lesão do nervo {{c2::hipoglosso (XII)}}, a língua protraída desvia para o lado {{c1::da lesão}}
+- (acervo) note 1794245951993: O trato da coluna dorsal–{{c5::lemnisco medial}} leva {{c1::pressão}}, {{c2::vibração}}, {{c3::tato fino}} e {{c4::propriocepção}}
+- (acervo) note 1794245961466: Lesão do tronco que atinge o {{c1::lemnisco medial}} causa perda {{c2::contralateral}} da vibração e da propriocepção
+- (acervo) note 1794245963039: Lesão do tronco que atinge o {{c1::trato espinotalâmico}} lateral altera dor e temperatura do braço e da perna do lado {{c2::contralateral}}
+- (acervo) note 1794245963441: Lesão do tronco que atinge o {{c1::núcleo espinal}} do trigêmeo altera dor e temperatura da face do lado {{c2::ipsilateral}}
+- (acervo) note 1794245974565: Compressão do nervo oculomotor (aneurisma) atinge primeiro as fibras {{c1::parassimpáticas}}
+- (acervo) note 1794245976440: O músculo {{c1::pterigoideo lateral}}, inervado por V3, {{c2::abre}} a mandíbula
+- (acervo) note 1794245976840: Lesão do {{c2::V3}} desvia a mandíbula {{c1::para o lado}} da lesão
+- (acervo) note 1794245979216: O nervo {{c2::facial}} inerva o músculo {{c1::estapédio}}, que modula o volume do som
+- (acervo) note 1794245981390: Lesão do nervo {{c2::facial}} pode abolir a {{c1::gustação}} dos dois terços anteriores da língua
+- (acervo) note 1794245982865: Lesão da parte coclear do nervo VIII ou dos núcleos cocleares causa surdez neurossensorial {{c1::unilateral}}
+- (acervo) note 1794245986715: A {{c3::escápula alada}} lateral resulta de lesão do nervo {{c4::acessório}}, que enfraquece o {{c5::trapézio}}
+- (acervo) note 1794245990215: O cerebelo recebe a propriocepção {{c3::ipsilateral}} da medula espinal pelo pedúnculo cerebelar {{c2::inferior}}
+- (acervo) note 1794245992890: Na lesão cerebelar, a fala dividida em sílabas é a {{c1::disartria escandida}}
+
+### 2026-uc07-anatomia-04-diencefalo-telencefalo-irrigacao — 2 suspensos
+- (acervo) note 1792346792089: [estrutura com seta] Parte tuberal
+- (acervo) note 1792588687099: A artéria do sulco central é ramo da artéria cerebral {{c1::média}}
 
 ### 2026-uc08-anatomia-01-esofago-estomago-delgado — 40 suspensos
 - (autoral) note 1790972063767: The esophagus is a muscular tube about {{c1::25}} cm long that runs from the pharynx to the stomach
@@ -7659,12 +8643,11 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1790972068261:
 - (acervo) note 1790972068360:
 - (acervo) note 1790972068462:
-- (acervo) note 1790972068706: On an abdominal CT scan, the pancreas can be identified by: / / - Its head in close association with the {{c1::2nd}} part of the duodenum- Its body overlying the {{c1::abdominal aorta::vasculature}}
-- (acervo) note 1790972069210: The main pancreatic duct drains into the {{c1::major}} duodenal papilla
 - (autoral) note 1790972070012: The {{c1::mesentery}} is the fold of peritoneum that attaches the jejunum and ileum to the posterior abdominal wall
 - (acervo) note 1790972070110:
 - (acervo) note 1790972070210:
 - (acervo) note 1790972070410:
+- (autoral) note 1790972070511: Most of the jejunum lies in the {{c1::left upper}} quadrant, while most of the ileum lies in the {{c1::right lower}} quadrant
 - (acervo) note 1790973209810:
 - (acervo) note 1790973209933:
 - (acervo) note 1790973210057:
@@ -7675,6 +8658,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1790973212607:
 - (acervo) note 1790973213781:
 - (acervo) note 1790973214157:
+- (acervo) note 1790973215509:
 - (acervo) note 1790973215632:
 - (acervo) note 1790973215757:
 - (acervo) note 1790973218132:
@@ -7687,7 +8671,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1790973408105:
 - (acervo) note 1790973408235:
 
-### 2026-uc08-anatomia-02-intestino-grosso-canal-anal — 21 suspensos
+### 2026-uc08-anatomia-02-intestino-grosso-canal-anal — 20 suspensos
 - (acervo) note 1790974688878:
 - (acervo) note 1790974689130:
 - (acervo) note 1790974689253:
@@ -7702,7 +8686,6 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1790974696004:
 - (acervo) note 1790974696629:
 - (acervo) note 1790974697004:
-- (acervo) note 1790974698404: Which lymph nodes drain the rectum below the pectinate line? / {{c1::Superficial inguinal nodes}}
 - (acervo) note 1790974698531: {{c1::External}} hemorrhoids receive somatic innervation from the {{c2::pudendal}} nerve
 - (acervo) note 1790974699729:
 - (autoral) note 1790978722492: The rectum has {{c1::three}} transverse folds (superior, middle and inferior) that help support the fecal mass
@@ -7725,19 +8708,20 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1790981527427: Lymph from the upper rectum follows the superior rectal vessels to the {{c1::inferior mesenteric}} lymph nodes
 
 ### 2026-uc08-anatomia-11-figado-pancreas-vias-biliares — 8 suspensos
-- (acervo) note 1792659589565: Which GI ligament connects the liver to the lesser curvature of the stomach? / {{c1::Gastrohepatic ligament}}
-- (acervo) note 1792659597350: Which GI ligament connects the liver to the anterior abdominal wall? / {{c1::Falciform ligament}}
-- (acervo) note 1792659597673: The remnant of the umbilical vein is the {{c1::ligamentum teres hepatis}}, which is contained in the {{c2::falciform ligament}}
-- (acervo) note 1792713393203: [estrutura com seta] Artéria hepática própria
+- (acervo) note 1792713389103: [estrutura com seta] Lobo direito
 - (autoral) note 1792713397381: O omento menor une o fígado à curvatura menor do estômago e à porção proximal do {{c1::duodeno}}.
+- (autoral) note 1792713403703: Trajeto da bile: / / Ductos hepáticos direito e esquerdo / Ducto {{c1::hepático comum}} + ducto {{c1::cístico}} / Ducto colédoco / {{c1::Ampola}} hepatopancreática / Papila duodenal maior
+- (acervo) note 1792713405556: [estrutura com seta] Vesícula biliar
 - (acervo) note 1792713407129: A bile auxilia a digestão e a absorção de {{c1::lipídios}}.
+- (autoral) note 1792713411304: Cada metade funcional do fígado tem ramos próprios da veia porta, da artéria hepática e do {{c1::ducto hepático}}.
 - (acervo) note 1792713413876:
 - (acervo) note 1792713414377:
 
-### 2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas — 10 suspensos
+### 2026-uc08-biocel-10-embriologia-digestorio-figado-pancreas — 11 suspensos
 - (autoral) note 1792659587805: The 90° turn of the stomach brings the left vagus to its {{c1::anterior}} wall and the right to the {{c1::posterior}}
-- (autoral) note 1792659591802: Primary loop of the midgut: / Cephalic limb forms {{c2::jejunum}} and {{c2::ileum}} / Caudal limb forms {{c1::cecum}} and {{c2::ascending colon}}
+- (autoral) note 1792659591802: Primary loop of the midgut: / {{c3::Cephalic}} limb forms {{c2::jejunum}} and {{c2::ileum}} / {{c3::Caudal}} limb forms {{c1::cecum}} and {{c2::ascending colon}}
 - (acervo) note 1792659593053: Congenital {{c1::umbilical hernia}} is a failure of umbilical ring to close after physiologic herniation of the intestines
+- (acervo) note 1792659594927: What is the most common presentation of Meckel diverticulum? / / {{c1::Clinically silent (asymptomatic)}}
 - (autoral) note 1792659596102: In the embryo, the foregut endoderm buds out the {{c1::liver}} and the {{c1::pancreas}}
 - (autoral) note 1792659596852: The liver grew inside the ventral mesentery, so the lesser omentum and the falciform ligament are the {{c1::remnants}} around it
 - (autoral) note 1792659601722: Pancreatic acinar cells store enzymes in apical {{c1::zymogen}} granules
@@ -7746,7 +8730,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1792659606725: Bile canaliculi are grooves between neighboring {{c1::hepatocytes}} and get their own wall only in the portal space
 - (autoral) note 1792659606977: Hepatocyte ER functions: / Rough ER → {{c1::protein synthesis}} / Smooth ER → {{c1::drug metabolism}}
 
-### 2026-uc08-biologia-tecidual-03-estrutura-estomago — 40 suspensos
+### 2026-uc08-biologia-tecidual-03-estrutura-estomago — 43 suspensos
 - (acervo) note 1790979862409: The mucosa of the gut wall consists of three layers: a(n) {{c1::epithelium}}, {{c2::lamina propria}}, and {{c3::muscularis mucosa}}
 - (acervo) note 1790979862760: External to the submucosal layer of the gut wall is the {{c1::muscularis externa}}
 - (acervo) note 1790979863534:
@@ -7757,7 +8741,9 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1790979867059: The gastric {{c1::glands}} of the stomach body contain the mucous cells, chief cells, and parietal cells
 - (acervo) note 1790979867308:
 - (acervo) note 1790979867432:
+- (autoral) note 1790979868887: During parietal cell stimulation, proton pump-containing tubulovesicles fuse with the {{c1::canalicular membrane}}
 - (autoral) note 1790980013307: In rodents, the gastric glands grow and the mucosa completes its maturation around {{c1::weaning}}, in the third postnatal week
+- (acervo) note 1791023352068: On the tongue, papillae scattered among the filiform ones, with taste buds on their upper surface, are the {{c1::fungiform}} papillae
 - (acervo) note 1791023352328: Parallel ridges on the lateral tongue, rudimentary in adults, are the {{c1::foliate}} papillae
 - (acervo) note 1791023352694: Taste buds lie within the epithelium of the lingual {{c1::papillae}}
 - (acervo) note 1791023353068: The oral cavity is lined by {{c1::stratified squamous}} epithelium, keratinized or not depending on the site
@@ -7779,6 +8765,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791023362067: Surface mucous cells coat the gastric mucosa with a thick, bicarbonate-rich {{c1::mucus layer}}
 - (acervo) note 1791023362817: Gastric stem cells sit in the {{c1::isthmus}}, between the pit and the gland
 - (acervo) note 1791023362943: Progenitor cells that move upward replace the surface mucous cells every {{c1::4–7}} days
+- (acervo) note 1791023363069: In gastric glands, progenitor cells migrating toward the base become {{c1::secretory cells}}.
 - (acervo) note 1791023364242: Parietal cells lie among {{c1::mucous neck}} cells and in the deeper part of the gland
 - (acervo) note 1791023364492: The deep, microvilli-lined channel that runs inside the parietal cell and receives its H⁺ is the {{c1::intracellular canaliculus}}
 - (acervo) note 1791023365216: In the neck of gastric glands, scattered among parietal cells, {{c1::mucous neck}} cells secrete a less alkaline mucus
@@ -7788,7 +8775,7 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791023366868: Gastrointestinal enterochromaffin (EC) cells release {{c1::serotonin}}.
 - (autoral) note 1793476864207: Enteroendocrine hormones: / L · incretin that slows gastric emptying: {{c1::GLP-1}} / I · enzymes and gallbladder contraction: {{c1::CCK}} / K · nutrient-triggered incretin: {{c1::GIP}} / EC · peristaltic reflex: {{c1::s
 
-### 2026-uc08-biologia-tecidual-04-intestinos — 28 suspensos
+### 2026-uc08-biologia-tecidual-04-intestinos — 26 suspensos
 - (acervo) note 1790980909855:
 - (acervo) note 1790980909978:
 - (acervo) note 1790980910107: All three parts of the small intestine contain {{c1::villi}} and {{c1::microvilli}}, which increase absorptive surface area
@@ -7809,16 +8796,15 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (acervo) note 1791023295067: Short tubular glands that open between the villi are the {{c1::crypts of Lieberkühn}}
 - (acervo) note 1791023296668: Dense microvilli on the apical surface of enterocytes form the {{c1::brush border}}
 - (acervo) note 1791023296918: Microvilli enlarge the intestinal surface about {{c1::20}}-fold, villi 10-fold and plicae 3-fold
-- (acervo) note 1791023297666: Goblet cells secrete glycoprotein {{c1::mucins}}, which hydrate into protective mucus
 - (acervo) note 1791023298092: Open-type enteroendocrine cells reach the lumen and carry {{c1::chemoreceptors}} that sense nutrients
 - (acervo) note 1791023298593: Inside the enterocyte, absorbed lipids are rebuilt into triglycerides in the {{c1::smooth ER}}
 - (acervo) note 1791023298992: Smooth muscle fibers in the villus core come from the {{c1::muscularis mucosae}}
 - (acervo) note 1791023299245: Paneth cells sit at the {{c1::base}} of the intestinal crypts
 - (acervo) note 1791023302244: The large intestine absorbs water and electrolytes and turns {{c1::indigestible}} material into feces
-- (acervo) note 1791023302370: The large-intestine lamina propria is rich in lymphoid {{c1::nodules}}, often reaching the submucosa
 - (acervo) note 1791023303318: Colonocytes have short irregular {{c1::microvilli}}, reflecting fluid absorption
 
-### 2026-uc08-fisiologia-05-digestao-absorcao-nutrientes — 13 suspensos
+### 2026-uc08-fisiologia-05-digestao-absorcao-nutrientes — 14 suspensos
+- (acervo) note 1791000306002: {{c1::Sucrose}} is converted into {{c2::fructose}} and {{c2::glucose}} by the enzyme {{c1::sucrase}}
 - (acervo) note 1791000306302: Glucose and galactose are transported from the intestinal lumen into the cells by {{c1::Na+-dependent cotransport (SGLT1)}}
 - (acervo) note 1791000307927: {{c1::Chymotrypsinogen}} (inactive) is activated to chymotrypsin (active) via trypsin
 - (acervo) note 1791000308052: {{c1::Proelastase}} (inactive) is activated to elastase (active) via trypsin
@@ -7852,74 +8838,6 @@ Suspensão sozinha não indica reprovação: pode refletir fase da prova, carga 
 - (autoral) note 1791575026669: During swallowing, the upper esophageal sphincter {{c1::relaxes}} just before the pharyngeal peristaltic wave arrives, and its resting tone keeps {{c2::air}} out of the esophagus
 - (autoral) note 1791575030295: Transit time is about {{c1::2–4 h}} in the small intestine and up to {{c2::48 h}} in the colon
 - (acervo) note 1791575032019: Conditions that cause {{c1::vomiting}} include infection, medication, vestibular dysfunction and chemoradiation
-
-### 2026-uc19-deck-prova-1-farmacodinamica — 36 suspensos
-- (acervo) note 1791762408125: Phase {{c1::I}} of clinical trials assesses safety, toxicity, pharmacokinetics, and pharmacodynamics
-- (acervo) note 1791762408250: Phase {{c1::II}} of clinical trials assesses optimal dosing, treatment efficacy, and adverse effects
-- (acervo) note 1791762409424: {{c1::Pharmacokinetics}} describes what the body does to the drug. / {{c1::Pharmacodynamics}} describes what the drug does to the body. /
-- (autoral) note 1791762409798: Before an oral drug can be absorbed, the tablet must disintegrate and dissolve, the {{c1::biopharmaceutical}} phase
-- (acervo) note 1791762410174: {{c2::Ionotropic}} receptors operate via {{c1::direct::direct or indirect}} neurotransmitter action.
-- (acervo) note 1791762411223: The GABAA receptor is a ligand-gated {{c1::Cl-}} channel /
-- (acervo) note 1791762412275: Patients on nitrates have a nitrate-free interval every day to prevent {{c1::tolerance}} /
-- (acervo) note 1791762412401: {{c1::Tolerance}} is when the body becomes used to a drug so it needs more of it to achieve the same effect.
-- (acervo) note 1791762412899: Once nitric oxide diffuses into muscle cells, it activates soluble (cytosolic) guanylyl cyclase, which converts GTP to {{c1::cGMP}}
-- (acervo) note 1791762413301: {{c3::PDE-5}} inhibitors such as {{c1::sildenafil}} cause decreased {{c2::cGMP}} breakdown, thus maintaining an erection
-- (acervo) note 1791762415273: {{c2::Mannitol}} is a(n) {{c1::osmotic}} diuretic that acts at the proximal tubule and descending limb (of Henle)
-- (autoral) note 1791762415623: Antacids relieve heartburn by neutralizing gastric acid in the lumen, so they act with no {{c1::drug target}}
-- (autoral) note 1791762416798: The site where the endogenous ligand binds is the {{c1::orthosteric}} site, and other binding sites are allosteric
-- (acervo) note 1791762416971: Benzodiazepines exert their effects via binding to an allosteric site on the {{c1::GABAA}} receptor /
-- (acervo) note 1791762417525: {{c1::Efficacy}} is the maximal effect a drug can produce
-- (acervo) note 1791762417648: {{c1::Potency}} refers to the amount of drug needed for a given effect
-- (autoral) note 1791762418025: Affinity is the ability to bind the target, whereas {{c1::intrinsic activity}} (also called efficacy) is the ability to activate it once bound
-- (acervo) note 1791762418274: Vmax of a drug is indicative of {{c1::efficacy::potency or efficacy}}
-- (autoral) note 1791762419072: A drug that stabilizes the inactive receptor and lowers constitutive activity below baseline is an {{c1::inverse agonist}}
-- (autoral) note 1791762419199: A drug that blocks the agonist but leaves constitutive receptor activity unchanged is a {{c1::neutral::type of}} antagonist
-- (acervo) note 1791762420075: What effect does a partial agonist have on efficacy? / {{c1::Decrease (curve shifts down)}}
-- (acervo) note 1791762420550: {{c1::Partial opioid}} agonists can cause {{c2::opioid withdrawal}} symptoms if the patient is also taking a full opioid agonist /
-- (autoral) note 1791762421022: Through the same receptor, a {{c1::biased}} agonist favors one signaling pathway over another (for example, G protein over β-arrestin)
-- (acervo) note 1791762421146: Prolonged binding and activation of a receptor leads to {{c1::desensitization}} of the receptor.
-- (acervo) note 1791762421272: Tachyphylaxis is a variant of {{c1::acute::chronic or acute}} tolerance.
-- (acervo) note 1791762421398: Benzodiazepines can cause {{c1::tolerance}} by downregulating GABAA receptors /
-- (acervo) note 1791762422275: Organophosphate toxicity may be treated with {{c1::atropine}}, which is a competitive inhibitor at {{c2::muscarinic}} receptors only /
-- (acervo) note 1791762422450: What effect does a competitive antagonist have on potency? / {{c1::Decrease (curve shifts right)}}
-- (acervo) note 1791762422573: What effect does a competitive antagonist have on efficacy? / {{c1::No change}}
-- (acervo) note 1791762422700: What effect does a non-competitive antagonist have on efficacy? / {{c1::Decrease (curve shifts down)}}
-- (acervo) note 1791762425195: The therapeutic index is calculated by {{c1::TD50}}/{{c1::ED50}}
-- (acervo) note 1791762425325: Safer drugs generally have a {{c1::higher therapeutic index}}
-- (autoral) note 1791762425949: Dose–response curves that plot the percentage of individuals responding at each dose are {{c1::quantal}} curves
-- (acervo) note 1791762428200: Local anesthetics exert their actions by blocking {{c1::Na+}} channels (via binding to specific receptors on the inner portion of the channel)
-- (autoral) note 1791826286643: [IMG fa01-g-potencia.png] / Which drug is most potent? {{c1::A}}
-- (autoral) note 1791826286795: Which drugs have the same maximal efficacy? {{c1::A and B}} / / [IMG fa01-g-potencia.png]
-
-### 2026-uc19-deck-prova-2-farmacocinetica — 19 suspensos
-- (autoral) note 1792624459224: After an IV bolus of a highly lipid-soluble drug, the brain receives drug rapidly because of its high {{c1::perfusion}}.
-- (acervo) note 1792624461779: What is the relative volume of distribution (Vd) of a small lipophilic molecule, especially if it can bind to tissue protein? / {{c1::High}}
-- (acervo) note 1792624462025: What formula is used to estimate volume of distribution (Vd)? / {{c1::\(V_{d} = \frac{F\cdot dose}{C_{p0} }\)}}
-- (acervo) note 1792624462275: What compartment is the majority of a drug with low Vd found in? / {{c1::Intravascular (e.g., plasma)}}
-- (acervo) note 1792624462523: What compartment is the majority of a drug with medium Vd found in? / {{c1::Extracellular fluid}}
-- (acervo) note 1792624462776: What compartment is the majority of a drug with high Vd found in? / {{c1::All tissues including fat}}
-- (acervo) note 1792624464352: How should maintenance dose be adjusted in patients with renal or liver disease? / {{c1::Decreased}}
-- (autoral) note 1792624465974: Clearance of a high-extraction drug by the liver is limited mainly by {{c1::hepatic blood flow}}
-- (acervo) note 1792624469813: At {{c1::high (alkaline)}} urine pH, the B form of a weak base exists, thus {{c3::decreasing}} excretion
-- (acervo) note 1792624470173: Which type of drug, ionized or uncharged, is cleared more quickly? / {{c1::Ionized (trapped in urine)}}
-- (acervo) note 1792624474623: Imipenem is rapidly degraded by renal {{c1::dehydropeptidase I}}
-- (acervo) note 1792624475227: What phase of drug metabolism includes reduction, oxidation, and hydrolysis? / {{c1::Phase I}}
-- (acervo) note 1792624475471: Phase {{c1::I}} drug metabolism usually yields slightly polar, water-soluble metabolites (often still active)
-- (autoral) note 1792624476548: Clopidogrel is a prodrug activated by {{c1::CYP2C19}}, a step that omeprazole {{c2::inhibits}}
-- (acervo) note 1792624477502: CYP450 interactions — common examples / Inducers: {{c1::rifampin, phenytoin, phenobarbital}} / Inhibitors: {{c1::clarithromycin, erythromycin}}
-- (acervo) note 1792624478400: Patients who are slow {{c1::acetylators}} have increased side effects from certain drugs due to decreased rate of metabolism
-- (acervo) note 1792624478650: Slow-{{c1::acetylators}} have an increased risk of side effects from isoniazid (INH)
-- (autoral) note 1792657542582: The extraction fraction E of an organ is calculated from the arterial and venous concentrations as {{c1::(Ca − Cv) / Ca}}
-- (acervo) note 1793274288592: Oral nitrate preparations require {{c1::large}} dosing due to {{c2::first pass metabolism}} /
-
-### 2026-uc19-deck-prova-3-farmacocinetica-quantitativa — 7 suspensos
-- (acervo) note 1792624457762: What drug elimination is characterized by an exponential curve? / {{c1::First-order elimination}}
-- (acervo) note 1792624458027: In {{c1::first}} order kinetics, the rate of reaction is directly proportional to the substrate (drug) concentration
-- (acervo) note 1792624458975: What formula is used to calculate half-life in first-order elimination kinetics? / {{c1::\(t_{1/2} = \frac{0.7(V_{d})}{CL}\)}}
-- (acervo) note 1792624463844: In first-order kinetics, a drug infused at a constant rate takes {{c1::4}} - {{c1::5}} half-lives to reach steady state
-- (autoral) note 1792657537231: A larger volume of distribution {{c1::lengthens}} the half-life, because less drug is in the plasma to be cleared
-- (autoral) note 1792657541958: Loading dose fills the space, maintenance dose replaces the losses: / - loading depends on {{c1::Vd}} / - maintenance depends on {{c1::clearance}}
-- (acervo) note 1793472248432: While most enzymatic reactions follow a hyperbolic curve (Michaelis-Menten kinetics), {{c2::allosteric}} kinetics follow a(n) {{c1::sigmoidal}} curve
 
 ### ? — 6 suspensos
 - (acervo) note 1784308059664: Em pluripotente, pluri- indica {{c1::vários}}.

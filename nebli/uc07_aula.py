@@ -144,9 +144,9 @@ def _anki():
 
 
 def _deck_da_aula(A, aula):
-    from nebli.rotulos import canonical
+    from nebli.rotulos import arvore, canonical
     nomes = {canonical(d) for d in A("deckNames")}
-    alvo = [d for d in nomes if d.startswith("NEBLI::UC07::P1::Neuroanatomia::" + aula["prefixo"])]
+    alvo = [d for d in nomes if d.startswith(arvore("NEBLI::UC07::P1::Neuroanatomia::") + aula["prefixo"])]
     if len(alvo) != 1:
         raise SystemExit(f"deck da aula {aula['prefixo']} não encontrado sem ambiguidade: {alvo}")
     return alvo[0]

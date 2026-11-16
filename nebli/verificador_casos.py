@@ -94,7 +94,7 @@ _FORMAT_NO_CLOZE = re.compile(r"\{\{c\d+::\s*<(b|u|i)>", re.I)
 def forma_das_lacunas(e, autoral=None):
     """Rodada 01/11 (F-20261101-CLAUDE-04): os erros de escrita que mais voltaram, conferidos em todo card (AnKing também).
     Devolve a lista de problemas do card."""
-    from nebli.qualidade_comentarios import preferencia_sem_iniciais, sigla_curta
+    from nebli.qualidade_comentarios import preferencia_sem_iniciais, sigla_curta, excesso_negrito
     f = e.get("fields") or {}
     texto = f.get("Text") or ""
     extra = f.get("Extra") or f.get("Back Extra") or ""
@@ -102,6 +102,8 @@ def forma_das_lacunas(e, autoral=None):
     if autoral is None:
         autoral = e.get("origin") == "Autoral"
     probs = []
+    if excesso_negrito(texto):
+        probs.append('excesso de negrito: reduzir a palavras discriminantes, sem frases inteiras')
     por_indice = {}
     for n, corpo in re.findall(r"\{\{c(\d+)::((?:(?!\}\}).)*?)\}\}", texto, re.S):
         resp = _txt(corpo.split("::")[0], False)
@@ -112,12 +114,7 @@ def forma_das_lacunas(e, autoral=None):
         if org and len(partes) > 1 and sigla_curta(resp) and re.fullmatch(r"[A-Z]…", partes[1].strip(), re.I):
             probs.append(f"pista revela inicial de sigla curta ({resp})")
     for n, rs in por_indice.items():
-        # organizadores aprovados por Davi têm 4–5 itens no mesmo índice (1792713409954, 1792787420154, 1792588686955), sempre
-        # com dica da 1ª letra; o tamanho certo do grupo fica com o verificador (esporotricose 1792175889534: "EXCESSO DE CLOZES")
-        dicas = re.findall(r"\{\{c" + n + r"::(?:(?!\}\}).)*?::[^}]*…\}\}", texto)
-        precisam_dica = [r for r in rs if not sigla_curta(r)]
-        if len(precisam_dica) > 3 and len(dicas) < len(precisam_dica) and not preferencia_sem_iniciais(e):
-            probs.append(f"{len(rs)} lacunas no índice c{n} sem a dica da 1ª letra em cada uma")
+        # F-20261108-CODEX-01: a pista vem do critério, sem obrigação de iniciais.
         if len(rs) > 2 and not org and autoral:  # par no mesmo índice é contraste aprovado (GUIA-2 B; colédoco 1792713404156)
             probs.append(f"{len(rs)} respostas no índice c{n} fora de organizador")
     if org:

@@ -7,6 +7,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+from nebli.nomes_anatomicos import nome_minimo
 from PIL import Image, ImageDraw
 
 from nebli.kenhub import mascara
@@ -64,7 +65,7 @@ def build() -> dict:
             image=src.parent/item["arquivo"]
             try:
                 region=mascara.regiao(str(image)); base=Image.open(image).convert("RGB")
-                rec={"unit":unit["slug"],"structure":item["slug"],"name":item.get("nome_pt") or item["nome_en"],
+                rec={"unit":unit["slug"],"structure":item["slug"],"name":nome_minimo(item.get("nome_pt") or item["nome_en"]),
                      "name_en":item["nome_en"],"source_sha256":hashlib.sha256(image.read_bytes()).hexdigest(),"themes":{}}
                 for theme in cfg["visual_themes"]:
                     front,back,meta=mascara.overlays(base.size,region,rec["name"],cobrir=False,tema=theme)

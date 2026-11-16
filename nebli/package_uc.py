@@ -18,7 +18,7 @@ from contextlib import closing
 from pathlib import Path
 
 from nebli.preflight import ReadOnlyAnki, deck_query
-from nebli.rotulos import canonical
+from nebli.rotulos import arvore, canonical
 
 KENHUB_TAG = "NEBLI::fonte::kenhub"
 
@@ -154,7 +154,7 @@ def export_uc(uc, output, endpoint="http://127.0.0.1:8765"):
     call = ReadOnlyAnki(endpoint)
     profile = call("getActiveProfile")  # se ausente, falhar; confirmar por outro caminho antes de usar
     # O nome vivo pode trazer o total de cards ("UC03 (1161)"); a identidade é o canônico.
-    live = [name for name in call("deckNames") if canonical(name) == "NEBLI::" + uc]
+    live = [name for name in call("deckNames") if canonical(name) == arvore("NEBLI::" + uc)]
     if len(live) != 1:
         raise ValueError(f"Esperado um deck NEBLI::{uc}; encontrados: {live}")
     deck = live[0]

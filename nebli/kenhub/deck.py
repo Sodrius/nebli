@@ -114,7 +114,8 @@ def _chave_txt(t):
 
 
 def nome_pt(cur, i):
-    return cur.get("nome_pt", {}).get(i["slug"], i["nome_pt"])
+    from nebli.nomes_anatomicos import nome_minimo
+    return nome_minimo(cur.get("nome_pt", {}).get(i["slug"], i["nome_pt"]))
 
 
 # ----------------------------------------------------------------------------------------------------------- plano
@@ -442,7 +443,8 @@ def _montar(e, cur, base, gerados, media, A):
         arq = base / i["arquivo"]
         m = mascara.regiao(str(arq))
         # F-20261018-CLAUDE-04: sem IO nas estruturas — o Kenhub já destaca a estrutura em verde; basta a seta (frente) e o nome na ponta (verso)
-        q, r, meta = mascara.overlays(Image.open(arq).size, m, nome_pt(cur, i), cobrir=False)
+        from nebli.kenhub.alvos_manuais import parametros
+        q, r, meta = mascara.overlays(Image.open(arq).size, m, nome_pt(cur, i), cobrir=False, **parametros(s, arq))
         meta["ponta_fundo"] = _ponta_no_fundo(str(arq), meta["ponta"])
         nq, nr = _overlay_arquivos(e, gerados, q, r, meta)
         img = f"kh-{s}.jpg"

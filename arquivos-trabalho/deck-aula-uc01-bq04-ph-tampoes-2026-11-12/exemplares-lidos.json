@@ -5,34 +5,42 @@
    "Bioquímica de pH: o princípio (Henderson-Hasselbalch, pKa, capacidade tamponante) pesa mais que o exemplo clínico de acidose; clínica fica ≤ 5%.",
    "Completude reavaliada no fim de cada deck, a cada 3 decks da sessão (conferencia-3-decks.json) e no fim da UC; prioridade pelo peso da aula.",
    "Na 04, a revisão acrescenta etapas de compensação (quimiorreceptor, ventilação, deslocamento do equilíbrio) na frente, não só no verso.",
-   "Na 04 os cálculos de prova (razão 4:1, pH 7,1, HCO3- 9,4) ficam como raciocínio na frente, conforme a F-07; Tab fica pendente (F-06)."
+   "Na 04 os cálculos de prova (razão 4:1, pH 7,1, HCO3- 9,4) ficam como raciocínio na frente, conforme a F-07; Tab fica pendente (F-06).",
+   "Revisão Opus da Bioquímica UC01 (F-20261114-CLAUDE-01) na bq04 pH e tampões: AnKing equivalente substitui o autoral e o porquê do autoral sobe ao Extra da cópia, com motivo no REESCRITA_MOTIVOS.",
+   "Na bq04 pH e tampões, retirar card é tirá-lo do spec com motivo em retirado-motivos.json; associada de outra aula só perde o sh(), nunca é suspensa por este deck."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "Card de cálculo ou equação vira relação: a lacuna fica na grandeza que o mecanismo induz (pH = pKa quando ácido e base conjugada são iguais), nunca na conta inteira.",
-   "Sigla nunca sozinha: pKa, Ka e HH precisam de nome ou definição no próprio card ou no verso; verso curto com o porquê."
+   "Sigla nunca sozinha: pKa, Ka e HH precisam de nome ou definição no próprio card ou no verso; verso curto com o porquê.",
+   "Na bq04 pH e tampões, o organizador novo segue o §T4: título que nomeia o eixo da fonte, linha vazia, critério concreto por linha e lacunas distintas, sem negrito em linha inteira.",
+   "Extra de abrangência na bq04 pH e tampões é uma ou duas linhas que a frente não tem (porquê, vizinho, número), mantendo o verso abaixo de 51 palavras e sem travessão."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
    "O assunto é o equilíbrio ácido-base e o tampão como princípio; os sistemas fisiológicos (bicarbonato, fosfato, proteínas) são aplicação do princípio, com peso menor que o núcleo conceitual.",
-   "Cada lâmina de gráfico (curva de titulação) precisa de card próprio, com a figura real da aula."
+   "Cada lâmina de gráfico (curva de titulação) precisa de card próprio, com a figura real da aula.",
+   "Na bq04 pH e tampões, cada fato mora na aula dona do tema; repetição entre decks de Bioquímica se resolve uma vez, ficando o card na aula que tem a lâmina e a outra só associa.",
+   "Na bq04 pH e tampões, o quadro que a lâmina mostra (comparação ou sequência) vira organizador próprio quando nenhum card pede o quadro inteiro, mesmo havendo avulsos."
   ],
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
    "Fontes amplas com o Drive pessoal primeiro: na pasta pessoal a numeração das aulas de Bioquímica difere da turma; conferir antes de declarar ausente.",
    "A lista é congelada antes da busca de AnKing; questões do banco de outra aula saem marcadas como outra aula, não como card.",
    "Depois do gate 12 vem a conferência final do deck vivo com as associadas contra lâminas e lista, registrada em conferencia-final.json.",
-   "Na 04, Tabs gerados por --pendentes só depois de instalar os cards rpe-, para não gerar Tab de card que ainda vai mudar."
+   "Na 04, Tabs gerados por --pendentes só depois de instalar os cards rpe-, para não gerar Tab de card que ainda vai mudar.",
+   "Na revisão da bq04 pH e tampões, o ciclo é spec → build → registrar bqr- → build → layout_imagens quando muda Extra com figura → gates sem Anki até 15/16.",
+   "Na bq04 pH e tampões nada é escrito no Anki: só leitura do AnkiConnect para conferir cópias vivas; a instalação espaçada fica com o nebli-34."
   ]
  },
- "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "feedbacks_lidos_ate": "F-20261115-CLAUDE-01",
  "guias_aprendizados": {},
  "leitura_sha256": {
-  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "MEMORY.md": "dc6f072dd8a18376e2370e89700a52931ab8e6ab52333b7f5bf63b41ce9d6d55",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "0b7c13f7a0af285918405f91d2b9270a0de5a23a062583f03c38c3dced95df86",
   "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "625bfe7000e64ca1dfe20eb2d17b672d3f3b517dfbce02d2f00e32eb43a923f3"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
-  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+  "MODELOS-AUTORAL.md": "0b7c13f7a0af285918405f91d2b9270a0de5a23a062583f03c38c3dced95df86"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
 }

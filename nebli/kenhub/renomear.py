@@ -25,7 +25,7 @@ def _base_ref(id_hidden: str) -> Path:
     if not m:
         raise ValueError(f"ID da referência sem unidade/estrutura: {id_hidden!r}")
     unidade, estrutura = m.groups()
-    for itens in REF.glob("anatomia/**/itens.json"):
+    for itens in REF.glob("**/itens.json"):
         d = json.loads(itens.read_text())
         if d.get("unidade") != unidade:
             continue
@@ -44,8 +44,10 @@ def _compor(base: Image.Image, overlay_png: bytes) -> Image.Image:
     return out.convert("RGB")
 
 
-def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = None):
+def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = None, alvo: dict | None = None):
     """campos: campos atuais da nota (valores HTML). destino: pasta local onde gravar as figuras novas."""
+    from nebli.nomes_anatomicos import nome_minimo
+    nome = nome_minimo(nome)
     destino.mkdir(parents=True, exist_ok=True)
     h = hashlib.sha1(nome.encode()).hexdigest()[:8]
     novos, midia = {"Nome PT": nome}, {}
@@ -58,7 +60,7 @@ def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = No
     if "Imagem Verso" in campos:  # Referência
         base_arq = _base_ref(campos.get("ID (hidden)", ""))
         base = Image.open(base_arq).convert("RGB")
-        frente, verso, _ = mascara.overlays(base.size, mascara.regiao(str(base_arq)), nome, cobrir=False, tema="ciano")
+        frente, verso, _ = mascara.overlays(base.size, mascara.regiao(str(base_arq)), nome, cobrir=False, tema="ciano", **(alvo or {}))
         for campo, dado, lado in (("Imagem Frente", frente, "front"), ("Imagem Verso", verso, "back")):
             arq = f"khref-{base_arq.stem[:20]}-{h}-{lado}.jpg"
             _compor(base, dado).save(destino / arq, quality=90)
@@ -66,7 +68,7 @@ def renomear(campos: dict, nome: str, destino: Path, midia_dir: Path | None = No
     elif img("MascaraR"):  # IO da neuro
         base_arq = (midia_dir or Path()) / img("Imagem")[0]
         tam = Image.open(base_arq).size
-        q, r, _ = mascara.overlays(tam, mascara.regiao(str(base_arq)), nome, cobrir=False)
+        q, r, _ = mascara.overlays(tam, mascara.regiao(str(base_arq)), nome, cobrir=False, **(alvo or {}))
         for campo, dado, lado in (("MascaraP", q, "Q"), ("MascaraR", r, "R")):
             arq = f"u7-{Path(base_arq).stem}-{lado}-{h}.png"
             (destino / arq).write_bytes(dado)

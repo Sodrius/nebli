@@ -16,6 +16,32 @@ def canonical(name):
     return "::".join(_LABEL.sub("", part) for part in name.split("::"))
 
 
+# Árvore por ano e semestre (Davi, 14/11/2026): NEBLI::Primeiro ano::<semestre>::UCxx::...
+# Spec e plano antigos ainda escrevem "NEBLI::UCxx::..."; arvore() traduz e é idempotente.
+SEMESTRE = {
+    "UC01": "Primeiro ano::Primeiro semestre",
+    "UC02": "Primeiro ano::Primeiro semestre",
+    "UC03": "Primeiro ano::Segundo semestre",
+    "UC07": "Primeiro ano::Segundo semestre",
+    "UC08": "Primeiro ano::Segundo semestre",
+    "UC19": "Primeiro ano::Segundo semestre",
+}
+
+
+def arvore(deck):
+    """"NEBLI::UC01::P1::..." -> "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::..."."""
+    parts = canonical(deck).split("::")
+    if len(parts) >= 2 and parts[0] == ROOT and parts[1] in SEMESTRE:
+        return "::".join([ROOT, SEMESTRE[parts[1]], *parts[1:]])
+    return canonical(deck)
+
+
+def uc_de(deck):
+    """UC do deck ("UC01") em qualquer das duas formas do caminho; None fora das UCs."""
+    parts = arvore(deck).split("::")
+    return next((p for p in parts[1:] if re.fullmatch(r"UC\d+", p)), None) if parts[0] == ROOT else None
+
+
 def in_tree(name):
     """Árvore NEBLI e os filtrados de liberação no nível de cima ("NEBLI · Microbiologia: ...")."""
     top = canonical(name).split("::")[0]

@@ -620,7 +620,20 @@ Antes:
 ```
 Depois:
 ```html
-Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.
+Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3) gives 38.<br>10 NADH × 2.5 + 2 FADH2 × 1.5 + 4 substrate-level ATP = 32.
+```
+
+## sh-1794689229532 — fonte 1474224763902
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<i>7.5 from 3x NADH, 1.5 from 1x FADH<sub>2</sub>, 1x GTP<br></i><br><img src="81a10c2936678be341c6d8fb60321f11.webp" width="806">
+```
+Depois:
+```html
+<i>7.5 from 3x NADH, 1.5 from 1x FADH<sub>2</sub>, 1x GTP<br></i><br><img style="width:100%;max-width:700px;height:auto" src="81a10c2936678be341c6d8fb60321f11.webp"><br><br>Current count, NADH = 2.5 and FADH2 = 1.5; the classic count (NADH = 3, FADH2 = 2) gives 12.<br>This is the unit for ketone bodies and fatty acids, which are oxidized as acetyl-CoA.
 ```
 
 ## sh-1791729318607 — fonte 1475896551561

@@ -86,9 +86,11 @@ def _oficial(n: str, aula: str, livros: dict) -> bool:
 
 def conferir(nomes, corpus_aula, livros=None):
     """nomes: [(chave, nome_no_deck, [sinônimos])]. Devolve a lista de reprovações (vazia = ok)."""
+    from nebli.nomes_anatomicos import problemas
+    nomes = list(nomes)
     aula = _corpo(corpus_aula)
     livros = _livros() if livros is None else {k: _corpo([v]) for k, v in livros.items()}
-    probs = []
+    probs = problemas((key, name) for key, name, _ in nomes)
     for chave, nome, sinonimos in nomes:
         n = norm(nome)
         if not n:

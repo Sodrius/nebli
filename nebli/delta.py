@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from nebli.decks import Anki, escrita
+from nebli.rotulos import arvore
 
 
 
@@ -84,7 +85,7 @@ def main(argv=None):
     from nebli.reconcilia import aplicar_correcoes, conflitos
     aplicar_correcoes(run, plan)
     old = json.loads((run / a.recibo).read_text())
-    DECK, LESSON_TAG, SHORT = plan["deck"], f'NEBLI::{plan["lesson_id"]}', plan["short"]
+    DECK, LESSON_TAG, SHORT = arvore(plan["deck"]), f'NEBLI::{plan["lesson_id"]}', plan["short"]
     BASE = base_of(run, SHORT)
     nid = {n["key"]: n["nid"] for n in old["notes"]}
     old_flag = {(n["key"], v["ord"]): v["flag"] for n in old["notes"] for v in n.get("cards", {}).values()}

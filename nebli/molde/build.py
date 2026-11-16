@@ -6,6 +6,7 @@ sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parents[1]))
 import spec
 from nebli import ordem
 from nebli.decks import Anki
+from nebli.rotulos import arvore
 
 A = Anki()
 M_TEXT = "NEBLI AnKing independente - v3"
@@ -181,7 +182,9 @@ def build():
     origens = sorted({e["origin"] for e in entries})
     scope_file = next((HERE / name for name in ("fontes.json", "fontes-decl.json") if (HERE / name).exists()), None)
     source_scope = json.loads(scope_file.read_text()).get("escopo", "cards") if scope_file else "cards"
-    plan = {"pipeline": getattr(spec, "PIPELINE", ""), "pipeline_versao": getattr(spec, "PIPELINE_VERSAO", 1), "modo": getattr(spec, "MODO", "aula"), "escopo": getattr(spec, "ESCOPO", None), "autoral_excecao": getattr(spec, "AUTORAL_EXCECAO", ""), "secoes_da_aula": list(getattr(spec, "SECOES_DA_AULA", [])), "secoes_motivo": getattr(spec, "SECOES_MOTIVO", ""), "run_id": spec.RUN_ID, "short": spec.SHORT, "lesson_id": spec.LESSON, "deck": spec.DECK, "criterios": spec.CRITERIOS,
+    if spec.DECK.startswith("NEBLI::") and not arvore(spec.DECK).startswith("NEBLI::Primeiro ano::"):
+        raise SystemExit(f"DECK fora da árvore ano/semestre: {spec.DECK!r}; acrescentar a UC em nebli/rotulos.py SEMESTRE")
+    plan = {"pipeline": getattr(spec, "PIPELINE", ""), "pipeline_versao": getattr(spec, "PIPELINE_VERSAO", 1), "modo": getattr(spec, "MODO", "aula"), "escopo": getattr(spec, "ESCOPO", None), "autoral_excecao": getattr(spec, "AUTORAL_EXCECAO", ""), "secoes_da_aula": list(getattr(spec, "SECOES_DA_AULA", [])), "secoes_motivo": getattr(spec, "SECOES_MOTIVO", ""), "run_id": spec.RUN_ID, "short": spec.SHORT, "lesson_id": spec.LESSON, "deck": arvore(spec.DECK), "criterios": spec.CRITERIOS,
             "E1": "solicitada junto ao deck" if source_scope == "e1+cards" else "não solicitada nesta corrida", "entries": entries, "compartilhados": shared,
             "excluidos": [{"nid": n, "motivo": m} for n, m in spec.EXCLUIDOS], "fora_do_recorte": spec.FORA_DO_RECORTE, "media": spec.MEDIA,
             "clones": CLONES, "busca_externos": "busca/ext.txt",

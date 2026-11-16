@@ -5,10 +5,10 @@ from pathlib import Path
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parents[1]))
 from nebli.decks import Anki, escrita
-from nebli.rotulos import canonical
+from nebli.rotulos import arvore, canonical
 
 A = Anki(); plan = json.loads((HERE / "plan.json").read_text())
-DECK, LESSON, LESSON_TAG = plan["deck"], plan["lesson_id"], f'NEBLI::{plan["lesson_id"]}'
+DECK, LESSON, LESSON_TAG = arvore(plan["deck"]), plan["lesson_id"], f'NEBLI::{plan["lesson_id"]}'
 RANK = {3: 3, 4: 2, 5: 1}  # verde > azul > rosa
 FLAG = {"verde": 3, "azul": 4, "rosa": 5}
 

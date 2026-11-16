@@ -122,7 +122,7 @@ def collect(call, catalog=False):
             entry["unmapped_cards"] = len(set(ids) - covered)
         report["corpora"].append(entry)
     # Nome vivo pode trazer o total de cards ("UC03 (1161)"); casar pelo canônico.
-    uc_decks = [d for d in decks if re.fullmatch(r"NEBLI::UC[^:]*", canonical(d))]
+    uc_decks = [d for d in decks if re.fullmatch(r"NEBLI(::[^:]+)*::UC\d+", canonical(d))]
     medical_query = "(" + " or ".join(deck_query(d) for d in uc_decks) + ")" if uc_decks else None
     medical_ids = call("findCards", query=medical_query) if medical_query else []
     cards = [c for batch in chunks(medical_ids) for c in call("cardsInfo", cards=batch)]

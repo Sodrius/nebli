@@ -4,33 +4,41 @@
    "Aula 06 usa pH e tampões da 04: o card de His que tampona a Hb já existe na 04 e entra associado, não repetido.",
    "Questão de purificação (cromatografia) e de ponte S-S em hormônio saem marcadas com a aula dona, não viram card aqui.",
    "Na 06, a revisão põe na frente as etapas da titulação (carboxila, pI, amina) e o pI de aminoácido básico, que só estavam no verso.",
-   "Na 06 o pI de peptídeo, da glutationa e do aminoácido básico vão como raciocínio na frente, sem os pKas que entregam a média; Tab pendente (F-06)."
+   "Na 06 o pI de peptídeo, da glutationa e do aminoácido básico vão como raciocínio na frente, sem os pKas que entregam a média; Tab pendente (F-06).",
+   "Revisão Opus da Bioquímica UC01 (F-20261114-CLAUDE-01) na bq06 Aminoácidos: AnKing equivalente substitui o autoral e o porquê do autoral sobe ao Extra da cópia, com motivo no REESCRITA_MOTIVOS.",
+   "Na bq06 Aminoácidos, retirar card é tirá-lo do spec com motivo em retirado-motivos.json; associada de outra aula só perde o sh(), nunca é suspensa por este deck."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "Classificação pelo R vira organizador com a lista de membros visível e a classe na lacuna, um índice só, como os antifúngicos por alvo.",
-   "Cards de figura (curva da glicina, eletroforese) perguntam o que a figura mostra e põem a figura real no verso, sem desenho próprio."
+   "Cards de figura (curva da glicina, eletroforese) perguntam o que a figura mostra e põem a figura real no verso, sem desenho próprio.",
+   "Na bq06 Aminoácidos, o organizador novo segue o §T4: título que nomeia o eixo da fonte, linha vazia, critério concreto por linha e lacunas distintas, sem negrito em linha inteira.",
+   "Extra de abrangência na bq06 Aminoácidos é uma ou duas linhas que a frente não tem (porquê, vizinho, número), mantendo o verso abaixo de 51 palavras e sem travessão."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
    "O princípio da aula é ionização e pI; a eletroforese diagnóstica é aplicação do pI, com peso menor que a curva e o cálculo.",
-   "Exercícios do professor (associação de propriedades a aminoácidos) entram como organizadores que cobrem a lista inteira."
+   "Exercícios do professor (associação de propriedades a aminoácidos) entram como organizadores que cobrem a lista inteira.",
+   "Na bq06 Aminoácidos, cada fato mora na aula dona do tema; repetição entre decks de Bioquímica se resolve uma vez, ficando o card na aula que tem a lâmina e a outra só associa.",
+   "Na bq06 Aminoácidos, o quadro que a lâmina mostra (comparação ou sequência) vira organizador próprio quando nenhum card pede o quadro inteiro, mesmo havendo avulsos."
   ],
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
    "A busca por significado depende do Anki livre; com operação de coleção ativa, esperar e repetir, sem pular a rota.",
    "Gate 6 exige trecho literal de Modelo e Anti do MODELOS-AUTORAL, copiado do arquivo vigente.",
-   "Na 06, conferir com explicacoes resumo que os cards novos do pI e da His recebem Tab antes do gate 12."
+   "Na 06, conferir com explicacoes resumo que os cards novos do pI e da His recebem Tab antes do gate 12.",
+   "Na revisão da bq06 Aminoácidos, o ciclo é spec → build → registrar bqr- → build → layout_imagens quando muda Extra com figura → gates sem Anki até 15/16.",
+   "Na bq06 Aminoácidos nada é escrito no Anki: só leitura do AnkiConnect para conferir cópias vivas; a instalação espaçada fica com o nebli-34."
   ]
  },
- "feedbacks_lidos_ate": "F-20261113-CLAUDE-07",
+ "feedbacks_lidos_ate": "F-20261115-CLAUDE-01",
  "guias_aprendizados": {},
  "leitura_sha256": {
-  "MEMORY.md": "37c6237097bce6def362d8f786ff8558d5ee9e23844f2bbae2e723cc47a46518",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106",
+  "MEMORY.md": "dc6f072dd8a18376e2370e89700a52931ab8e6ab52333b7f5bf63b41ce9d6d55",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "0b7c13f7a0af285918405f91d2b9270a0de5a23a062583f03c38c3dced95df86",
   "flashcards/projeto/GUIA-4-AULA.md": "ebe6f2e5e1b229bb4e3f72ce6119c0bff33d3819f0d5a86af25f703f734dbcbc",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "aef23fc42370b9df42727a160df58ed8d3046eba4721f4c3d879876b2c6752e5"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "625bfe7000e64ca1dfe20eb2d17b672d3f3b517dfbce02d2f00e32eb43a923f3"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "25f940717f550dd847c2e084a210adfcb5dec7cfbedc126e7cd6ea8b045845c1",
-  "MODELOS-AUTORAL.md": "6dc7f8d52996bb6bc07afb9503856828a5b077f93004d0f543b53891fcbd8106"
+  "MODELOS-AUTORAL.md": "0b7c13f7a0af285918405f91d2b9270a0de5a23a062583f03c38c3dced95df86"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
 }

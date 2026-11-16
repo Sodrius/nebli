@@ -13,6 +13,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
+from nebli.nomes_anatomicos import nome_minimo
 from PIL import Image, ImageDraw, ImageFont
 
 from nebli.kenhub import mascara
@@ -194,7 +195,7 @@ def build(catalog: Path) -> dict:
             try:
                 base = Image.open(image).convert("RGB")
                 region = mascara.regiao(str(image))
-                name = item.get("nome_pt") or item["nome_en"]
+                name = nome_minimo(item.get("nome_pt") or item["nome_en"])
                 try:
                     front, back, meta = mascara.overlays(base.size, region, name, cobrir=False, tema="ciano")
                 except ValueError as exc:
@@ -214,7 +215,7 @@ def build(catalog: Path) -> dict:
             except ValueError as exc:
                 if "sem marcação verde" in str(exc):
                     try:
-                        base = Image.open(image).convert("RGB"); name = item.get("nome_pt") or item["nome_en"]
+                        base = Image.open(image).convert("RGB"); name = nome_minimo(item.get("nome_pt") or item["nome_en"])
                         front, back, meta = _whole_image_overlays(base.size, name)
                         dest = out / f"{unit['module_order']:02d}-{unit['module_slug']}" / f"{unit['unit_order']:02d}-{unit['slug']}"
                         dest.mkdir(parents=True, exist_ok=True); stem = hashlib.sha256(stable.encode()).hexdigest()[:20]
