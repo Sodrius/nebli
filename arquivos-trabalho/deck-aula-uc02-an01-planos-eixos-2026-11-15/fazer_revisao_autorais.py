@@ -78,6 +78,8 @@ C = [  # chave, modelo, anti, semelhança, adaptação
 ]
 linhas = ["# Revisão dos autorais — 2026-uc02-anatomia-01-planos-eixos", "",
           "Cada autoral é filho de um Modelo elogiado do seu tipo (MODELOS-AUTORAL, Parte D), com o Anti que ele evita.", ""]
+DIV = {"au-formas-1", "au-termo-descritivo", "au-fatores", "au-principios", "au-planos", "au-intermedio-medio", "au-lateralidade", "au-regioes-mi"}
+C = [x2 for x in C for x2 in ([(x[0] + "-a",) + x[1:], (x[0] + "-b",) + x[1:]] if x[0] in DIV else [x])]
 for k, m, a, sem, ada in C:
     t, nid, tr = M[m]; an, at = A[a]
     linhas.append(f'- {k} — par: §{t} — tipo: {t} — MODELO {nid} — ANTI {an} — modelo: "{tr}" — anti: "{at}" — semelhança: {sem} — adaptação: {ada}')

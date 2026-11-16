@@ -34,7 +34,7 @@ LESSON = "2026-uc02-anatomia-02-ossos"
 DECK = "NEBLI::UC02::P2::Anatomia::08 Generalidades dos ossos"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL (com Parte E) + GUIA-4 + pipeline v20, 15/11/2026 (F-20261115-CLAUDE-04 e -06)"
 _FIGS = ["ossif-intramembranosa", "ossif-endocondral", "craniofacial", "feto", "osteon", "superficies", "aposicional", "idade-ossea",
-         "sesamoides", "sutural", "nutricio", "vascularizacao", "tendao-ligamento", "cingulos"]
+         "sesamoides", "sutural", "nutricio", "cingulos"]
 MEDIA = {f"nebli-uc02-an02-{n}.png": f"img/nebli-uc02-an02-{n}.png" for n in _FIGS}
 BUSCA = ("Três caminhos (15/11): Kenhub da Referência Externa pelas unidades do tema (sistema esquelético, histologia do osso, ossos do crânio, "
          "da mão e do pé) e por nome de cada osso e estrutura; palavra-chave em AnKing e Referências Externas (busca/anking.txt: endochondral, "
@@ -347,6 +347,24 @@ _COR = _json.loads((HERE / "correcoes-revisor.json").read_text())  # frente e ve
 for _c in CARDS:
     if _c["key"] in _COR:
         _c["text"], _c["extra"] = _COR[_c["key"]]["text"], _COR[_c["key"]]["extra"]
+def _dividir(cards, chave, n):
+    """Organizador com mais de 3 lacunas vira duas notas com o mesmo título (MODELOS-AUTORAL C4, 16/11): as n primeiras linhas e o resto."""
+    i = next(k for k, c in enumerate(cards) if c["key"] == chave)
+    c = cards[i]; m = _re.match(r'(<div data-nebli-organizacao="true">)(.*?<br><br>)(.*)(</div>)$', c["text"], _re.S); assert m, chave
+    linhas = m.group(3).split("<br>"); partes = [linhas[:n], linhas[n:]]; novos = []
+    for suf, ls in zip("ab", partes):
+        d = dict(c); d["key"] = f"{chave}-{suf}"; d["itens"] = list(c["itens"]); d["espelhos"] = list(c.get("espelhos", []))
+        d["text"] = m.group(1) + m.group(2) + _re.sub(r"\{\{c\d+::", "{{c1::", "<br>".join(ls)) + m.group(4)
+        if suf == "b": d["extra"] = _re.sub(r"(<br>)*<img[^>]+>", "", c["extra"])
+        novos.append(d)
+    cards[i:i + 1] = novos
+for _k, _n in (("au-morfologia", 2), ("au-tipos-exemplos", 2), ("au-localizacao", 2), ("au-processos-articulares", 2), ("au-processos-fixacao", 2),
+               ("au-processos-lineares", 2), ("au-carpo", 1), ("au-coluna", 3)):
+    _dividir(CARDS, _k, _n)
+_COR2 = _json.loads((HERE / "correcoes-divisao.json").read_text())  # ajustes do revisor nas metades dos organizadores divididos
+for _c in CARDS:
+    if _c["key"] in _COR2:
+        _c["text"], _c["extra"] = _COR2[_c["key"]]["text"], _COR2[_c["key"]]["extra"]
 for _c in CARDS:
     if _c.get("src") in _OV:
         _c["fields_override"] = {"Extra": _OV[_c["src"]].replace("%s", 'style="width:100%;max-width:850px;height:auto"')}
@@ -395,8 +413,6 @@ IMAGENS_VISTAS = {
  "nebli-uc02-an02-sesamoides.png": "lâmina 36: patela no tendão do quadríceps e sesamoides do hálux",
  "nebli-uc02-an02-sutural.png": "lâmina 42: vista posterior do crânio com um osso sutural dentro da sutura",
  "nebli-uc02-an02-nutricio.png": "lâmina 44: osso longo em corte com forame nutrício e artéria nutrícia entrando na diáfise",
- "nebli-uc02-an02-vascularizacao.png": "lâmina 47: rede de vasos do osso longo com os grupos epifisial, metafisial, periosteal e nutrício",
- "nebli-uc02-an02-tendao-ligamento.png": "lâmina 49: joelho com ligamento (osso-osso) e tendão do calcâneo (músculo-osso)",
  "nebli-uc02-an02-cingulos.png": "lâmina 55: esqueleto com os cíngulos escapular e pélvico destacados",
  "khatlas-3469-en.jpg": "figura de atlas do Kenhub com as partes do osso longo (fêmur) apontadas de uma vez, sem marca d'água",
  "khatlas-301-en.jpg": "figura de atlas do Kenhub com os ossos do punho e da mão rotulados, sem marca d'água",
@@ -408,7 +424,7 @@ ESCOPO = {"objetivo": "O osso como órgão e o esqueleto como sistema: funções
                        ("ossificação", "au-endocondral-centros"),
                        ("cortical × esponjoso", "kh-osso-compacto", "kh-osso-esponjoso", "au-cortical-esponjoso"),
                        ("superfícies e periósteo", "au-superficies", "kh-periosteo", "au-periosteo-funcoes"),
-                       ("tipos de ossos e osso longo", "au-morfologia", "au-osso-longo-partes"),
+                       ("tipos de ossos e osso longo", "au-morfologia-a", "au-morfologia-b", "au-osso-longo-partes"),
                        ("vascularização", "au-nutricia"), ("esqueleto apendicular e cíngulos", "au-apendicular", "au-cingulos")],
           "exemplos": ["osteopenia, osteoporose e osteopetrose como sentido do grau de mineralização"],
           "outras_aulas": ["histologia fina do tecido ósseo e zonas da cartilagem epifisial: Histologia 07", "hormônios do osso (material complementar): fora"]}

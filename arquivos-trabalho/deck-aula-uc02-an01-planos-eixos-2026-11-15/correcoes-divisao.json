@@ -1,0 +1,34 @@
+{
+ "au-fatores-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Fatores de variação anatômica</b>:<br><br>- <u>ossos</u> mudam ao longo da vida: {{c1::idade}}<br>- ângulos da <u>pelve</u>: {{c1::sexo}}<br>- <u>cor da pele</u>, formato do rosto: {{c2::etnia}}</div>",
+  "extra": "The female pelvis has a wider subpubic angle and a rounder inlet.<br>Skin color and face shape are the classic examples of ethnicity."
+ },
+ "au-fatores-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Fatores de variação anatômica</b>:<br><br>- <u>Australopithecus</u> a Homo sapiens: {{c1::evolução}}<br>- <u>constituição</u> corporal: {{c2::biotipo}}</div>",
+  "extra": "Evolution also shapes populations over time, for example a larger lung capacity at altitude.<br>Body type (biotipo) is classified by height and by body composition."
+ },
+ "au-principios-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Construção do corpo</b>, princípios:<br><br>- <u>tubo</u> dorsal neural e tubo ventral visceral: {{c1::paquimeria}}<br>- <u>camadas</u> da superfície à profundidade: {{c1::estratimeria}}</div>",
+  "extra": "Pachymery gives the two cavities: the neural tube holds the dorsal cavity and the visceral tube the ventral one.<br>Layers from the surface: skin, subcutaneous tissue, muscular fascia, muscle and bone."
+ },
+ "au-planos-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Planos de secção</b>, pelo que separam:<br><br>- partes <u>superior e inferior</u>: {{c1::transverso}}<br>- metades direita e esquerda <u>desiguais</u>: {{c1::sagital}}</div>",
+  "extra": "Sagittal planes run parallel to the median plane, so their right and left parts are unequal.<br>In radiology the transverse plane is also called axial.<br><br><img src=\"khatlas-1252-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-intermedio-medio-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Estrutura do meio</b>, nome pelo <u>critério</u>:<br><br>- camadas da <u>pele</u>: {{c1::intermédio}}<br>- distância ao <u>plano mediano</u>: {{c1::intermédio}}<br>- dentro ou fora da <u>cavidade</u>: {{c1::intermédio}}</div>",
+  "extra": "Intermediate: between superficial and deep, lateral and medial, internal and external.<br>Middle: between anterior and posterior, superior and inferior, and proximal and distal in the limbs."
+ },
+ "au-intermedio-medio-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Estrutura do meio</b>, nome pelo <u>critério</u>:<br><br>- eixo <u>ântero-posterior</u>: {{c1::médio}}<br>- eixo <u>longitudinal</u>, superior e inferior: {{c1::médio}}<br>- <u>membros</u>, da raiz à ponta: {{c1::médio}}</div>",
+  "extra": "Intermediate: between superficial and deep, lateral and medial, internal and external.<br>Middle: between anterior and posterior, superior and inferior, and proximal and distal in the limbs."
+ },
+ "au-regioes-mi-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Regiões do membro inferior</b>, pelo <u>nome anatômico</u>:<br><br>- perna: região {{c1::crural}}<br>- tornozelo: região {{c1::talocrural}}</div>",
+  "extra": "Each has an anterior and a posterior region.<br>The foot is its own region."
+ },
+ "au-lateralidade-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Lateralidade</b>, em relação à linha mediana:<br><br>- <u>mesmo lado</u>: {{c1::ipsilateral}}<br>- <u>lado oposto</u>: {{c1::contralateral}}</div>",
+  "extra": "The liver and the right kidney are ipsilateral; the spleen is contralateral to the right kidney.<br><br><img src=\"nebli-uc02-an01-lateralidade.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ }
+}

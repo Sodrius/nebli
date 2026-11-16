@@ -1,0 +1,26 @@
+{
+ "au-tipos-exemplos-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Tipos de ossos</b>, exemplos:<br><br>- <u>esterno</u>, costelas e escápula: {{c1::planos}}<br>- <u>metacarpais</u> e falanges: {{c1::longos}}</div>",
+  "extra": "A phalanx is small but still a long bone, because it has a shaft and two ends<br>Flat bones protect: scapula, sternum and frontal bone"
+ },
+ "au-localizacao-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos fora do padrão</b>:<br><br>- <u>dentro de um tendão</u>: {{c1::sesamoide}}<br>- <u>tecido mole</u> que ossificou: {{c1::heterotópico}}</div>",
+  "extra": "Sesamoid bones grow inside tendons and protect them from friction<br>Heterotopic bone appears when soft tissue ossifies, as in a long-standing muscle injury"
+ },
+ "au-localizacao-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos fora do padrão</b>:<br><br>- centro de ossificação extra, <u>sem fusão</u>: {{c1::acessório}}<br>- <u>entre os ossos</u> da calvária: {{c1::sutural}}</div>",
+  "extra": "Accessory = supernumerary. Sutural = Wormian<br>These bones can raise the total above 206<br><br><img src=\"nebli-uc02-an02-sutural.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-processos-articulares-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Saliências que articulam</b>:<br><br>- cabeça articular <u>pequena</u> e redonda: {{c1::capítulo}}<br>- face <u>plana e lisa</u>: {{c1::fóvea}}</div>",
+  "extra": "Femoral condyles, humeral head and the capitulum of the humerus are examples<br>Articular surfaces are smooth because cartilage covers them"
+ },
+ "au-processos-fixacao-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, saliências de fixação:<br><br>- superfície <u>rugosa</u>: {{c1::tuberosidade}}<br>- <u>arredondado</u>: {{c1::tubérculo}}</div>",
+  "extra": "Radial tuberosity and the greater tubercle of the humerus are examples<br>Rough surfaces mark where tendons and ligaments pull on the bone"
+ },
+ "au-carpo-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos do carpo</b>, de lateral para medial:<br><br>- fileira <u>distal</u>: trapézio, {{c1::trapezoide}}, capitato e {{c1::hamato}}</div>",
+  "extra": "Four short bones in the distal row<br>Mnemonic from medial to lateral: Here Comes The Thumb (hamate, capitate, trapezoid, trapezium)<br><br><img src=\"khatlas-301-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ }
+}

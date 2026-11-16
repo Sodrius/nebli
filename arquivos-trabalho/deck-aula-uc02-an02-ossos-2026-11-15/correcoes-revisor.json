@@ -4,11 +4,11 @@
   "extra": "Calcium and phosphate are stored together as hydroxyapatite crystals in the bone matrix<br>When blood calcium falls, bone releases some of it"
  },
  "au-medula-adulto": {
-  "text": "No adulto, o canal medular da <b>diáfise</b> dos ossos longos contém medula {{c1::amarela}}, e a medula {{c2::vermelha}} fica nas <u>epífises</u> e em ossos como esterno, costelas, vértebras e quadril.",
+  "text": "No adulto, o canal medular da <b>diáfise</b> dos ossos longos contém medula {{c1::amarela}}, e a medula {{c1::vermelha}} fica nas <u>epífises</u> e em ossos como esterno, costelas, vértebras e quadril.",
   "extra": "Yellow marrow is mostly fat, a store of triglycerides<br>At birth all marrow is red and active in making blood cells"
  },
  "au-axial-apendicular-numeros": {
-  "text": "Dos 206 ossos do adulto, o esqueleto <b>axial</b> (cabeça, pescoço e tronco) tem {{c1::80}} e o <b>apendicular</b> (membros e cíngulos), {{c2::126}}.",
+  "text": "Dos 206 ossos do adulto, o esqueleto <b>axial</b> (cabeça, pescoço e tronco) tem {{c1::80}} e o <b>apendicular</b> (membros e cíngulos), {{c1::126}}.",
   "extra": "Children have more bones, which fuse with age<br>Sesamoid, accessory and sutural bones can raise the count"
  },
  "au-origem": {
@@ -28,11 +28,11 @@
   "extra": "Bone mass is the balance between formation and resorption<br>Osteoporosis: resorption outpaces formation. Osteopetrosis: osteoclasts fail to resorb, so bone stays dense"
  },
  "au-osteon": {
-  "text": "<b>Ósteon</b>: o canal {{c1::central}} (de Havers) segue o <u>eixo longo</u> do osso, e os canais {{c2::perfurantes}} (de Volkmann) correm <u>transversalmente</u> e ligam canais centrais vizinhos.",
+  "text": "<b>Ósteon</b>: o canal {{c1::central}} (de Havers) segue o <u>eixo longo</u> do osso, e os canais {{c1::perfurantes}} (de Volkmann) correm <u>transversalmente</u> e ligam ósteons vizinhos.",
   "extra": "Lamellae are laid down in concentric rings around the central canal<br>Osteocytes sit in lacunae between the lamellae and reach each other through canaliculi<br><br><img src=\"nebli-uc02-an02-osteon.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-cortical-esponjoso": {
-  "text": "Na <b>diáfise</b> de um osso longo predomina o osso {{c1::cortical}}, em volta do canal medular, e o osso <u>esponjoso</u> fica nas {{c2::epífises}}.",
+  "text": "Na <b>diáfise</b> de um osso longo predomina o osso {{c1::cortical}}, em volta do canal medular, e o osso {{c1::esponjoso}} fica nas <u>epífises</u>.",
   "extra": "Cortical bone resists bending along the shaft<br>Spongy bone in the ends spreads load toward the joint"
  },
  "au-superficies": {
@@ -64,16 +64,16 @@
   "extra": "Accessory = supernumerary. Sutural = Wormian<br>These bones can raise the total above 206<br><br><img src=\"nebli-uc02-an02-sutural.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-nutricia": {
-  "text": "A <b>artéria nutrícia</b> entra no osso longo por um forame, o forame {{c1::nutrício}}, localizado na {{c2::diáfise}}.",
-  "extra": "It supplies the marrow and the inner part of the compact bone<br><br><img src=\"nebli-uc02-an02-nutricio.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "text": "<b>Osso longo</b>: o principal vaso entra por um forame da {{c1::diáfise}} e se chama artéria {{c2::nutrícia}}.",
+  "extra": "It enters through the nutrient foramen and supplies the marrow and the inner part of the compact bone.<br><br><img src=\"nebli-uc02-an02-nutricio.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-vasos": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Osso longo</b>, vasos e nervos por região:<br><br>- <u>diáfise</u>, por um forame: {{c1::nutrícios}}<br>- <u>extremidades</u>: {{c1::epifisiais}} e {{c1::metafisiais}}<br>- <u>superfície</u> externa: {{c2::periosteais}}</div>",
-  "extra": "Artery, vein and nerve travel together in each group<br><br><img src=\"nebli-uc02-an02-vascularizacao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "text": "<div data-nebli-organizacao=\"true\"><b>Osso longo</b>, vasos e nervos por região:<br><br>- <u>diáfise</u>, por um forame: {{c1::nutrícios}}<br>- <u>extremidades</u>: {{c1::epifisiais}} e metafisiais<br>- <u>superfície</u> externa: {{c2::periosteais}}</div>",
+  "extra": "Artery, vein and nerve travel together in each group"
  },
  "au-acidentes-def": {
   "text": "<b>Acidentes ósseos</b> surgem onde o osso responde a forças e recebe a fixação de {{c1::tendões}} (<u>músculo a osso</u>) e {{c2::ligamentos}} (<u>osso a osso</u>).",
-  "extra": "They are more marked in adults, because they respond to load<br><br><img src=\"nebli-uc02-an02-tendao-ligamento.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "extra": "They are more marked in adults, because they respond to load"
  },
  "au-orificios": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, orifícios:<br><br>- <u>abertura</u> que atravessa o osso: {{c1::forame}}<br>- <u>fenda</u> estreita entre ossos: {{c1::fissura}}<br>- orifício em forma de <u>tubo</u>: {{c2::meato}}</div>",
@@ -116,7 +116,7 @@
   "extra": "Eight short bones in two rows of four<br>Lunate = semilunar, triquetrum = piramidal. Mnemonic from medial in the distal row: Here Comes The Thumb<br><br><img src=\"khatlas-301-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-crista-neural": {
-  "text": "No <b>crânio</b>, o <b>viscerocrânio</b> e o osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c2::mesoderma}}.",
+  "text": "No <b>crânio</b>, o <b>viscerocrânio</b> e o osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c1::mesoderma}}.",
   "extra": "Neural crest mesenchyme builds the face and the front of the vault; the rest of the vault comes from mesoderm<br><br><img src=\"nebli-uc02-an02-craniofacial.png\" style=\"width:100%;max-width:850px;height:auto\">"
  }
 }

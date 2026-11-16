@@ -1,0 +1,613 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-an01-rodada5-final-20261116T025220"
+ },
+ "cards": {
+  "au-anatomia-etimologia": {
+   "nid": 1794772736889,
+   "sha256": "03235bbb66f665561d89a7a74a3c3d2eea4b5d40fbb98237f3654154c506278a",
+   "cards": [
+    1794772736890,
+    1794772736891
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 25 palavras, negrito só no assunto fora das lacunas, itálico nos étimos; verso de 2 linhas curtas."
+  },
+  "au-subdisciplinas": {
+   "nid": 1794772737234,
+   "sha256": "a209a7175818f379875de514009368bd3128ce6c788b534ea28c087e96c77bb6",
+   "cards": [
+    1794772737235,
+    1794772737236
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 20 palavras, sublinhado em 'microscópicos' fora da lacuna; verso de 1 linha (10 palavras)."
+  },
+  "au-sistemas-agrupados": {
+   "nid": 1794772738057,
+   "sha256": "9ba6144d5b46b400fc0b8ceaa1c3483d1408d8485c14345db48cffa05f18e001",
+   "cards": [
+    1794772738057,
+    1794772738058
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador em pé, negrito só no nome do sistema por linha (fragmento que separa as linhas), lacunas de 1 palavra; verso 2 linhas, 27 palavras."
+  },
+  "au-formas-2": {
+   "nid": 1794772738407,
+   "sha256": "71a09279cac14565764c1111a6fb3dcdb2f621882e1a697187c548ca527732c8",
+   "cards": [
+    1794772738407,
+    1794772738408
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador bem formado, um sublinhado por linha, lacunas de 1 palavra; frente 30 palavras, verso 2 linhas."
+  },
+  "au-exame-fisico": {
+   "nid": 1794772738758,
+   "sha256": "4125d7a4a9be5cfd864ae8763dcac71425040fa14162ede0b4394eae43e843b8",
+   "cards": [
+    1794772738758,
+    1794772738759
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador com 3 linhas e critério visível antes da lacuna, sublinhado por linha; verso 2 linhas."
+  },
+  "au-eponimo": {
+   "nid": 1794772739560,
+   "sha256": "3718704f9db06b9a27c8848342829760642be6ca400a1247e8a4e889a3b67165",
+   "cards": [
+    1794772739560,
+    1794772739561
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Lacunas c1 (1 palavra) e c2 (2 palavras), negrito/itálico fora das lacunas; verso 2 linhas, 24 palavras."
+  },
+  "au-abreviacao": {
+   "nid": 1794772739908,
+   "sha256": "734547e803d979ac7d87d7b6475b9090446b3c558a157c533e8d1830c90d3d74",
+   "cards": [
+    1794772739908
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Releitura: verso agora todo em inglês ('m. = muscle, mm. = muscles' e a linha de abreviações), 2 linhas curtas, sem hífen nem travessão; frente com lacuna de 3 palavras, 13 palavras, HTML bem formado."
+  },
+  "au-posicao": {
+   "nid": 1794772740411,
+   "sha256": "ac41964c28c6629d69d6a4ed8c352d678b5ee0f77adc2de71c1ccd2493bc34dc",
+   "cards": [
+    1794772740411,
+    1794772740412
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Sublinhados em 'palmas' e 'pés' fora das lacunas, negrito no assunto; verso 2 linhas."
+  },
+  "au-polegar": {
+   "nid": 1794772740757,
+   "sha256": "da904352f5877cf71bc85e37a92fb549266c6a8fd78f94525e02a0132c556db9",
+   "cards": [
+    1794772740757
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Sublinhado na premissa e negrito em 'polegar' e 'dedo mínimo' (sujeitos, fora da lacuna); verso 2 linhas, 21 palavras."
+  },
+  "au-normal": {
+   "nid": 1794772742607,
+   "sha256": "99a7c7fba363636d2ed9bbec433a09678bc753ee097f5897394b73350952f811",
+   "cards": [
+    1794772742607,
+    1794772742608
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 15 palavras, verso 1 linha. Ajuste leve não reprovatório: o sublinhado cai em 'critério', palavra genérica, e não em 'puramente'."
+  },
+  "au-conceitos": {
+   "nid": 1794772742958,
+   "sha256": "3318a16371f59d2f90a69ed6d4ebe3cfc9b505873acc338aa66c0ec86959c968",
+   "cards": [
+    1794772742958,
+    1794772742959
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador com critério sublinhado em cada linha, lacunas de 1 palavra em c1/c2; verso 2 linhas curtas."
+  },
+  "au-veias-variam": {
+   "nid": 1794772743908,
+   "sha256": "17fbf137b70b641a840a0bb1321612c6c63ccf12a7fee2f5f88e73e37a2294ba",
+   "cards": [
+    1794772743908,
+    1794772743909
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Negrito em 'mais variam'/'menos variam' (carrega a relação), sublinhado no contexto; verso 1 linha."
+  },
+  "au-pelve-sexo": {
+   "nid": 1794772744260,
+   "sha256": "9ef16a0fa1e94f759f86f75575009e41feafe3d71ebd5aa30bd00ff72ef7d580",
+   "cards": [
+    1794772744260
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: duas pelves (feminina e masculina) com ângulos subpúbicos 80-85° e 50-60°, abertura circular e em coração, legendas em inglês, inteira e legível (baixa resolução mas sem corte, sem crédito). Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-biotipo-altura": {
+   "nid": 1794772744508,
+   "sha256": "aa75d87dfd3883bbdce2aba56a98aad63376f3294abe02237bafbc29cf8d53ac",
+   "cards": [
+    1794772744508,
+    1794772744509
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: três figuras masculinas de frente (Brevilíneo, Mediolíneo, Longilíneo), inteira; mão do longilíneo na borda e rótulo 'Mediolíneo' são aceitos e o verso já explica o rótulo. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-biotipo-composicao": {
+   "nid": 1794772744882,
+   "sha256": "d534cf93a032e7b0d86194680a79bc3345ee6b270a93c985792ba1eb702ebd8b",
+   "cards": [
+    1794772744883,
+    1794772744884
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: ecto/meso/endomorfo, homem e mulher; legenda cobre os pés (limite aceito da imagem original), sem outro corte. Verso de 1 linha (6 palavras), enxuto mas dentro da regra. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-estratos": {
+   "nid": 1794772745683,
+   "sha256": "9651d2e397a7dcb464dc2a8d736a22dbd916a6d48d3bcfbf6d1277ba03f1cd95",
+   "cards": [
+    1794772745683
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: corte transversal de membro com osso, músculo, fáscia muscular, tela subcutânea (tecido adiposo, vasos e nervos) e pele, rótulos inteiros e legíveis, sem crédito. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-delimitacao": {
+   "nid": 1794772745931,
+   "sha256": "a948b13d1112dc558a1b5b85567d14de5d2dda23624bde12331c3da46199e1e6",
+   "cards": [
+    1794772745932,
+    1794772745933
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: seis planos de delimitação (superior/cranial, inferior/caudal, laterais direita e esquerda, anterior/ventral, posterior/dorsal) em caixas, inteira, texto não cortado. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-intermediarias": {
+   "nid": 1794772746283,
+   "sha256": "6cd96b5d6e93f32e9423cdf128036607a6af6e72d2e194db81a260cf4bf509b4",
+   "cards": [
+    1794772746283
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: joelho com agulhas Supero-lateral, Infero-lateral e Infero-medial; moldura preta, sem corte nem crédito, legível. Frente 18 palavras. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-sagital": {
+   "nid": 1794772747488,
+   "sha256": "f462667529c9e360c7560ff5ea176efd2f19f7caa2dbf76acccf4da02d307150",
+   "cards": [
+    1794772747488
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: quatro planos em corpo feminino com 'Plano mediano' e 'Plano sagital', linha mediana e anotações, inteira e legível (pequeno retalho branco sem importância na base do plano azul). Verso 2 linhas, 28 palavras. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-axial": {
+   "nid": 1794772748234,
+   "sha256": "c23b16164fb69e3904f2b14f658bf47453ef737144ea5b90cd3ca89e457eb842",
+   "cards": [
+    1794772748234
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 12 palavras, verso 1 linha mínima (3 palavras) em inglês, bem formado; sem figura (card de terminologia)."
+  },
+  "au-cortes": {
+   "nid": 1794772748483,
+   "sha256": "a806f0ab477e5be76ee153c0f76dcac73295b270000a4706de55fde6cee16189",
+   "cards": [
+    1794772748483,
+    1794772748484
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: três cortes de osso e de tubo (longitudinal, transverso, oblíquo) com rótulos em português, inteira e legível. Organizador com 3 linhas. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-mao-pe": {
+   "nid": 1794772748834,
+   "sha256": "60aa5f99b13c50bb15ea83f7b91fbf4951e29a8873411e89a120839c0ae32961",
+   "cards": [
+    1794772748834,
+    1794772748835
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 16 palavras, negrito no assunto, sublinhados em mão/pé; verso de 1 linha."
+  },
+  "au-corte-pe": {
+   "nid": 1794772749184,
+   "sha256": "80ccd36cdbc27304dec7fd2ef1ffc867f4ed81d1b0878d9025d21cee31e0d999",
+   "cards": [
+    1794772749184
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 18 palavras, sublinhado na premissa e negrito em 'transverso'; verso 2 linhas, 25 palavras."
+  },
+  "au-caudal-rostral": {
+   "nid": 1794772752386,
+   "sha256": "f19f02d12a0067bae4389a933c41099836531e303f96a7c1821a7ca64a8de979",
+   "cards": [
+    1794772752386,
+    1794772752387
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador com 3 linhas e sublinhado por linha; verso 1 linha longa (24 palavras) em inglês."
+  },
+  "au-palmar-plantar": {
+   "nid": 1794772753856,
+   "sha256": "70ff1421b469ecb9de755472cc71f6ffa0a7913fe3e4a28a8dfef32e7cf92d69",
+   "cards": [
+    1794772753857,
+    1794772753858
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 16 palavras, negrito em 'Dorsal' fora das lacunas; verso 2 linhas, 29 palavras."
+  },
+  "au-eixos": {
+   "nid": 1794772754207,
+   "sha256": "a8cfefad7940930283d8b112c55e807bf24c90ea171c68c017a8e4c566242857",
+   "cards": [
+    1794772754207,
+    1794772754208
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: três eixos (longitudinal, ântero-posterior, látero-lateral) em corpo humano com setas e caixas anterior/posterior, direita/esquerda; a caixa 'esquerda' encosta na borda direita mas o texto está inteiro. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-camadas-perna": {
+   "nid": 1794772756257,
+   "sha256": "42b9efdde20a96cc098164029e49a337dabc1bddc83324a270799eabc771b284",
+   "cards": [
+    1794772756258
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: corte transverso da perna com compartimento posterior tracejado e gastrocnêmio (superficial), sóleo (intermédia), tibial posterior (profunda); moldura arredondada cortada nos cantos superiores mas sem texto perdido, legível. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-serie": {
+   "nid": 1794772756507,
+   "sha256": "92dcd87c98249148cbe655d9641ee302a46dea53d036cf6f581e35ebc3bcd030",
+   "cards": [
+    1794772756508
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura reaberta: agora só o painel do quadríceps (vasto lateral/intermédio/medial com rótulos Vastus lateralis, intermedius, medialis, setas lateral/medial), sem o rótulo cortado nem traços soltos; moldura arredondada cortada nos cantos mas sem texto perdido. Verso 1 linha em inglês cita também os cuneiformes. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem."
+  },
+  "au-medio-torax": {
+   "nid": 1794772757258,
+   "sha256": "7d0220b93744ac077168a5f0f7b01bbd8bb52ec701ffca777bf42c47047fec5d",
+   "cards": [
+    1794772757258
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura reaberta: só o painel do tórax, com v. cava inferior (anterior), esôfago (médio), a. aorta (posterior) agora com o parêntese de fechamento, seta ântero-posterior, inteiro e legível, sem crédito; ainda há traços finos soltos de rótulos apagados no corte, ruído leve aceito. Campos de texto inalterados (mesmo sha256): frente com lacuna de 1 palavra, verso de 1 linha em inglês, texto acima da imagem, img com width:100%;max-width:850px."
+  },
+  "au-proximal": {
+   "nid": 1794772757633,
+   "sha256": "4c19a1e344c1a97a4d5b89f96cc299a1b8bf2f69305bde57da46c82cd4ded5e5",
+   "cards": [
+    1794772757633
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 23 palavras, sublinhados em 'perto da raiz' e 'longe', negrito em 'membro'; verso 1 linha longa em inglês."
+  },
+  "au-planos-cortes": {
+   "nid": 1794772758235,
+   "sha256": "295c8f3b8e4448bc668a2000cd57b013fb1ba72b7c1dda09805e21fd3df94683",
+   "cards": [
+    1794772758235
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura reaberta: sem os '(3)' repetidos; agora 'Plano frontal', 'Plano transverso' e 'Plano mediano' sem número, com cortes longitudinal/transverso/longitudinal-sagital legíveis e inteiros (rótulo 'superior' encosta no topo mas está inteiro). Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem."
+  },
+  "au-partes": {
+   "nid": 1794772758482,
+   "sha256": "4e219c4a1d66da6ca8b1df841f809856673ea840277615d9f02ea1d69975272e",
+   "cards": [
+    1794772758483
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura khatlas-2960 vista: Kenhub de corpo inteiro (frente e costas) com rótulos Head, Neck, Thoracic region, Back, Abdomen, Pelvis, Trunk etc., inteira; marca KENHUB aceita. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-cav-funcao": {
+   "nid": 1794772764382,
+   "sha256": "b0fd7dc2b63179eeccddba28978c6da6e29d47539c879887a75d3dcf159b3fff",
+   "cards": [
+    1794772764382
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 21 palavras, sublinhados em 'neural'/'visceral' e negrito em 'paquimeria'; verso 2 linhas, 30 palavras."
+  },
+  "au-dorsal-conteudo": {
+   "nid": 1794772765502,
+   "sha256": "1e41a8d9be67ec2632f83965f62d2c8c235e5597607870fd3c64f4cf9756c98f",
+   "cards": [
+    1794772765502
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 17 palavras, sublinhados em 'cavidade craniana' e 'canal vertebral' fora das lacunas; verso 1 linha."
+  },
+  "au-dorsal-ventral": {
+   "nid": 1794772766358,
+   "sha256": "39888cf3c9d1dc461be7573676a1c7378756692bbd170c09f5bbc25c844b5f48",
+   "cards": [
+    1794772766358,
+    1794772766359
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: perfil com cavidade dorsal (craniana, canal vertebral) e ventral (torácica, abdominopélvica), diafragma como faixa laranja, rótulos inteiros em português, borda superior com fio cinza leve sem texto perdido. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-toracica": {
+   "nid": 1794772767659,
+   "sha256": "a42c99ff2ee3a0642c966a08251c8aea50ae29c2d1f134269c55a8663f6c5f9d",
+   "cards": [
+    1794772767659,
+    1794772767660
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura khatlas-1989 vista: Kenhub com cavidades pleural e pericárdica e mediastinos, rótulos em inglês inteiros; marca KENHUB aceita. Organizador de 3 linhas. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+  },
+  "au-caixa": {
+   "nid": 1794772768008,
+   "sha256": "5bf2fab72ad0b462eb868b75eeb43110f1e07d90af7b8653e4a39717f711bcf6",
+   "cards": [
+    1794772768009,
+    1794772768010
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 14 palavras, sublinhados em 'esterno' e 'embaixo', verso 1 linha curta."
+  },
+  "au-diafragma-niveis": {
+   "nid": 1794772769958,
+   "sha256": "7cd4b3fbe402ae5c257cc2c59651e1afdb7f07e832a6299497d207461589bd71",
+   "cards": [
+    1794772769959,
+    1794772769960
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura reaberta: o rótulo agora está 'Hiato aórtico', ao lado de Forame da veia cava, Hiato esofágico e Centro tendíneo, tudo inteiro e legível; fonte do rótulo corrigido um pouco diferente das demais, sem prejuízo. Verso com mnemônico em inglês. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem."
+  },
+  "au-pelvica-conteudo": {
+   "nid": 1794772772359,
+   "sha256": "9d0b5e98cf2c5fbae7bb270a67c2bf6d8b459a8c859d85af05c4da50fc9bd0b6",
+   "cards": [
+    1794772772359,
+    1794772772360
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 17 palavras, sublinhados em 'intestino grosso' e 'internos', verso 1 linha com vizinho (cavidade abdominal)."
+  },
+  "au-abd-limites": {
+   "nid": 1794772772707,
+   "sha256": "9b198de09d7e82add6cb472f92299df569ea3f774abf3cce89b2a2d72683a066",
+   "cards": [
+    1794772772707
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 20 palavras, sublinhados em 'ântero-lateral' e 'atrás'; verso 1 linha curta."
+  },
+  "au-pelve-limite": {
+   "nid": 1794772772960,
+   "sha256": "c20504f2fae6932cab8f6505b3b51f309f44b0ad3c03c639b46688e4bd270e39",
+   "cards": [
+    1794772772960
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 11 palavras, sublinhado em 'inferiormente'; verso 1 linha curta."
+  },
+  "au-abdominopelvica": {
+   "nid": 1794772773208,
+   "sha256": "7a879283663b1897bf00bbcd7d37892be09ff2bdfdda624bcca6c0a29497993a",
+   "cards": [
+    1794772773208
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 20 palavras, sublinhado em 'limite virtual'; verso 2 frases curtas na mesma linha."
+  },
+  "au-formas-1-a": {
+   "nid": 1794807851829,
+   "sha256": "8342e8a1b8d2c574217779ffbe186c6ffb3b1d7dcfad9c64b3f8df860ced82c6",
+   "cards": [
+    1794807851829
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas, frente ~20 palavras; 'de superfície' e 'topográfica' vêm de critérios distintos (o par sistêmica/seccional está na outra nota), sem exclusão possível."
+  },
+  "au-formas-1-b": {
+   "nid": 1794807852133,
+   "sha256": "61b45853b155f9a773aae7cbdca4de7f19982537764ec791672926acde74f7d8",
+   "cards": [
+    1794807852133
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (sistêmica, seccional), frente ~18 palavras; critérios 'mesma função' e 'cortes' são distintos e não se deduzem um do outro."
+  },
+  "au-termo-descritivo-a": {
+   "nid": 1794807853704,
+   "sha256": "b42a3a9290b4e056bc7553e8c33755f5db88de6bf333d157a48726be6ce2c884",
+   "cards": [
+    1794807853704
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (formato, tamanho), itálico nos exemplos; frente ~22 palavras; o verso traz os significados em inglês."
+  },
+  "au-termo-descritivo-b": {
+   "nid": 1794807854006,
+   "sha256": "2fc170e346801d73b220065d8c2e8fccf151bbd1f6dc512ab23a21187f247897",
+   "cards": [
+    1794807854006
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (localização, função), itálico nos exemplos; as respostas dependem do significado do nome (temporal, adutor), não de oposição."
+  },
+  "au-fatores-a": {
+   "nid": 1794807859281,
+   "sha256": "dc0975722be16dabfb63145e0a1376c7ddf6fd4d937d5e7c5b192ccbafcf27d2",
+   "cards": [
+    1794807859281,
+    1794807859282
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 3 lacunas em c1/c2 (idade, sexo, etnia), 2 cards; frente ~24 palavras; verso 2 linhas."
+  },
+  "au-fatores-b": {
+   "nid": 1794807859680,
+   "sha256": "495d731d88d5718500a91334b58f0e9bfebc5d5d4c58ae77503806c9bf4083ca",
+   "cards": [
+    1794807859680,
+    1794807859681
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (evolução, biotipo) em c1/c2; frente ~17 palavras; verso 2 linhas (o termo biotipo aparece só no verso, depois de virar)."
+  },
+  "au-principios-a": {
+   "nid": 1794807861704,
+   "sha256": "904b9ae50858dd695cba016a867f4f774ca48c2dca2b703d4a6cc388e62915e9",
+   "cards": [
+    1794807861704
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura aberta: antimeria, metameria e paquimeria com rótulos coloridos (antímero direito/esquerdo, metâmeros, paquímero visceral/neuronal), inteira e legível, sem crédito. 2 lacunas (antimeria, metameria). Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+  },
+  "au-principios-b": {
+   "nid": 1794807862006,
+   "sha256": "04a8a5a63486c1a4ef28e98ab2e123015758f8c6a2b49038e6ec4fd137625de5",
+   "cards": [
+    1794807862006
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (paquimeria, estratimeria), 1 card c1; critérios 'tubo' e 'camadas' distintos; verso 2 linhas em inglês, sem figura (a estratimeria tem figura no card au-estratos)."
+  },
+  "au-planos-a": {
+   "nid": 1794807863480,
+   "sha256": "1060d3c78b2361e960ca5d5aa70659d4fbd07ab0546a54bcebb2c729c903e82c",
+   "cards": [
+    1794807863480
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura khatlas-1252 aberta: Kenhub com planos sagital, coronal, transverso e mediano, rótulos em inglês inteiros; marca KENHUB aceita. 2 lacunas (mediano, frontal), cada uma por critério próprio; verso 2 linhas. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+  },
+  "au-planos-b": {
+   "nid": 1794807863783,
+   "sha256": "cf73c792568881e6e656b5b4fc6a97fb9acbfffd4dba5118185496bdb0f00fb9",
+   "cards": [
+    1794807863784
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura khatlas-1252 aberta (a mesma, legível; marca KENHUB aceita). 2 lacunas (transverso, sagital) por critérios distintos (superior/inferior; direita/esquerda desiguais); verso 2 linhas em inglês. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+  },
+  "au-intermedio-medio-a": {
+   "nid": 1794807875281,
+   "sha256": "314886226456438f64ed03532ce518b8aaad3496e05b394607b0f0eb16ee5cff",
+   "cards": [
+    1794807875281
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Releitura: organizador com título em negrito, <br><br>, 3 linhas com um sublinhado cada e 3 lacunas c1 de 1 palavra, todas 'intermédio' (pele, plano mediano, cavidade); frente ~26 palavras; verso 2 linhas em inglês sem hífen nem travessão que cobrem os seis critérios; HTML bem formado. Uma única resposta por nota, logo sem exclusão por oposição."
+  },
+  "au-intermedio-medio-b": {
+   "nid": 1794807875578,
+   "sha256": "860ea71378a80331fe4c6ed80f58e41ed40bda0e26e779e2df055c9264e10db5",
+   "cards": [
+    1794807875579
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Releitura: mesmo formato, 3 lacunas c1 de 1 palavra, todas 'médio' (ântero-posterior, longitudinal, membros), um sublinhado por linha; frente ~24 palavras; verso 2 linhas em inglês; HTML bem formado. Resposta única por nota, sem oposição; fecha a divisão 3+3 dos seis critérios."
+  },
+  "au-lateralidade-a": {
+   "nid": 1794807878828,
+   "sha256": "ddcf71c51b678c9cf2c9a40aa1a8fe959e4c977f0ff8607955c0144635426806",
+   "cards": [
+    1794807878829
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura aberta: Bilaterais (pulmões), Unilateral (coração, estômago), Ipsilateral e Contralateral, rótulos inteiros e legíveis. 2 lacunas (bilateral, unilateral) definidas por 'com par'/'sem par', lexicalmente distintas, sem dedução por oposição. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+  },
+  "au-lateralidade-b": {
+   "nid": 1794807879134,
+   "sha256": "fc6a4783bb09aecd05ed41aefd8e0f0ca9266b6204c8f8f49849b154422f67a3",
+   "cards": [
+    1794807879134
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura aberta (a mesma, inteira). 2 lacunas (ipsilateral, contralateral) definidas por 'mesmo lado'/'lado oposto', cada uma pelo seu próprio critério. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+  },
+  "au-regioes-mi-a": {
+   "nid": 1794807884904,
+   "sha256": "7a47abb294d7f6f56511e61218aa70b03c114d5a41f8d5d194d0bcdbb0d3dc32",
+   "cards": [
+    1794807884904
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura partes-corpo aberta: números 1 a 10 nas regiões do membro inferior; a chave no verso bate (2 e 3 femoral, 4 e 5 genicular, pares anteriores). 2 lacunas (femoral, genicular); verso 2 linhas. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+  },
+  "au-regioes-mi-b": {
+   "nid": 1794807885204,
+   "sha256": "8bf288167bd42885c1137e70f0e20518170e80abd0158f9909cb61848171aacd",
+   "cards": [
+    1794807885204
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (crural, talocrural) por critérios próprios (perna, tornozelo); verso 2 linhas curtas, sem figura (a chave de números está na -a)."
+  }
+ }
+}

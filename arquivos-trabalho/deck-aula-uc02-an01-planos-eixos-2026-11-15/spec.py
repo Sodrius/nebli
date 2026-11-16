@@ -384,6 +384,28 @@ _COR = _json.loads((HERE / "correcoes-revisor.json").read_text())  # frente e ve
 for _c in CARDS:
     if _c["key"] in _COR:
         _c["text"], _c["extra"] = _COR[_c["key"]]["text"], _COR[_c["key"]]["extra"]
+def _dividir(cards, chave, n, ordem=None):
+    """Organizador com mais de 3 lacunas vira duas notas com o mesmo título (MODELOS-AUTORAL C4, 16/11): as n primeiras linhas e o resto."""
+    i = next(k for k, c in enumerate(cards) if c["key"] == chave)
+    c = cards[i]; m = _re.match(r'(<div data-nebli-organizacao="true">)(.*?<br><br>)(.*)(</div>)$', c["text"], _re.S); assert m, chave
+    linhas = m.group(3).split("<br>")
+    if ordem: linhas = [linhas[k] for k in ordem]
+    novos = []
+    for suf, ls in zip("ab", (linhas[:n], linhas[n:])):
+        d = dict(c); d["key"] = f"{chave}-{suf}"; d["itens"] = list(c["itens"]); d["espelhos"] = list(c.get("espelhos", []))
+        idx = {}; corpo = "<br>".join(ls)
+        corpo = _re.sub(r"\{\{c(\d+)::", lambda x: "{{c%d::" % idx.setdefault(x.group(1), len(idx) + 1), corpo)
+        d["text"] = m.group(1) + m.group(2) + corpo + m.group(4)
+        if suf == "b": d["extra"] = _re.sub(r"(<br>)*<img[^>]+>", "", c["extra"])
+        novos.append(d)
+    cards[i:i + 1] = novos
+for _k, _n, _o in (("au-formas-1", 2, None), ("au-termo-descritivo", 2, None), ("au-fatores", 3, None), ("au-principios", 2, None), ("au-planos", 2, None),
+                   ("au-intermedio-medio", 3, [0, 1, 3, 2, 4]), ("au-lateralidade", 2, None), ("au-regioes-mi", 2, None)):
+    _dividir(CARDS, _k, _n, _o)
+_COR2 = _json.loads((HERE / "correcoes-divisao.json").read_text())  # ajustes do revisor nas metades dos organizadores divididos
+for _c in CARDS:
+    if _c["key"] in _COR2:
+        _c["text"], _c["extra"] = _COR2[_c["key"]]["text"], _COR2[_c["key"]]["extra"]
 _IO = [c for c in CARDS if c["kind"] == "slideio"]  # IO da lâmina já traz cor e motivo; entra depois do finalizar
 CARDS[:] = [c for c in CARDS if c["kind"] != "slideio"]
 finalizar(CARDS, HERE, BUSCA)
@@ -428,11 +450,11 @@ IMAGENS_VISTAS = {
 REVISAO = {}
 ESCOPO = {"objetivo": "A linguagem da anatomia: posição anatômica, planos, eixos, direções, termos de relação e lateralidade, conceitos de variação, princípios de construção e cavidades do corpo.",
           "centrais": [("posição anatômica", "kh-posicao-anatomica", "au-posicao"),
-                       ("variação, anomalia e monstruosidade", "au-conceitos"), ("princípios de construção do corpo", "au-principios"),
-                       ("planos de secção", "au-planos", "kh-plano-mediano", "kh-plano-sagital", "kh-txt-coronal", "kh-plano-transverso"),
+                       ("variação, anomalia e monstruosidade", "au-conceitos"), ("princípios de construção do corpo", "au-principios-a", "au-principios-b"),
+                       ("planos de secção", "au-planos-a", "au-planos-b", "kh-plano-mediano", "kh-plano-sagital", "kh-txt-coronal", "kh-plano-transverso"),
                        ("eixos", "au-eixos", "kh-eixo-longitudinal", "kh-eixo-sagital", "kh-eixo-transversal"),
                        ("medial e lateral, proximal e distal", "kh-medial", "kh-lateral", "kh-proximal", "kh-distal"),
-                       ("intermédio × médio", "au-intermedio-medio"), ("lateralidade", "au-lateralidade"),
+                       ("intermédio × médio", "au-intermedio-medio-a", "au-intermedio-medio-b"), ("lateralidade", "au-lateralidade-a", "au-lateralidade-b"),
                        ("cavidade dorsal × ventral e suas divisões", "kh-cav-dorsal", "kh-cav-ventral", "au-dorsal-ventral", "kh-diafragma", "au-toracica", "au-abdominopelvica")],
           "exemplos": ["músculos e ossos usados como exemplo de termo (sóleo, vastos, cuneiformes)"],
           "outras_aulas": ["termos de movimento: Anatomia 03 Articulações", "subdivisões do mediastino: tórax"]}
