@@ -373,8 +373,20 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
 
     executor = ThreadPoolExecutor(max_workers=max(1, workers))
     futures = [executor.submit(produce, entry) for entry in chunks]
+    falhas_seguidas = 0
     for future in as_completed(futures):
-        start, chunk, result, spent, producer = future.result()
+        try:
+            start, chunk, result, spent, producer = future.result()
+        except Exception as error:  # lote perdido fica pendente para a próxima rodada
+            falhas_seguidas += 1
+            print(f"  lote falhou ({str(error)[:200]}); segue", flush=True)
+            if falhas_seguidas >= 8:  # cota esgotada: parar sem queimar os lotes restantes
+                for f in futures:
+                    f.cancel()
+                print("  8 lotes seguidos falharam: parando (provável limite de uso).", flush=True)
+                break
+            continue
+        falhas_seguidas = 0
         used.add(producer)
         cost += spent or 0
         for payload, digest, note_id in chunk:
