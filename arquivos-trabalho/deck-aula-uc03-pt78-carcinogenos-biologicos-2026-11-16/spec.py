@@ -473,6 +473,76 @@ for _c in CARDS:
     if _par and _par[0] in _c.get("text", ""):
         _c["text"] = _c["text"].replace(*_par)
 
+# ---- consertos da formatação final (agente independente, formatacao-final-parecer.json, 16/11) ----
+_fmt_text = {
+ "drivers-humanos": ("Genes first found in <b>acute retroviruses</b> drive human cancers: <b>MYC</b> by amplification or raised transcription, <b>RAS</b>, <b>RAF</b> and <b>EGFR</b> by {{c1::activating mutations}}",
+   "Genes first found in <b>acute retroviruses</b> drive human cancers: MYC by amplification or raised transcription, RAS, RAF and EGFR by {{c1::activating mutations}}"),
+ "maioria-nunca-adoece": ("{{c1::most}} infected people never develop the tumour, and those who do take years",
+   "most infected people never develop the tumour, and those who do take {{c1::decades}}"),
+ "retrovirus-complexos": ("Retroviruses with an extra 3' region, beyond <i>gag</i>, <i>pol</i> and <i>env</i>, that codes regulatory proteins, such as <b>HIV</b> and <b>HTLV-1</b>, are called {{c1::complex}} retroviruses",
+   "Retroviruses with an <b>extra 3' region</b>, beyond <i>gag</i>, <i>pol</i> and <i>env</i>, that codes regulatory proteins, such as HIV and HTLV-1, are called {{c1::complex}} retroviruses"),
+ "hallmarks-virais": ("The classic list of <b>cancer traits</b>, from sustained proliferation to immune evasion, is the {{c1::hallmarks of cancer}}, and viral oncoproteins such as HPV E5, E6 and E7 reach almost all of them",
+   "The classic list of <b>traits</b> a cell acquires on the way to cancer, from sustained proliferation to immune evasion, is called the {{c1::hallmarks}} of cancer, and viral oncoproteins such as HPV E5, E6 and E7 reach almost all of them"),
+ "kshv-abortivo": ("In HIV infection, inflammation reactivates <b>KSHV</b> into an abortive lytic cycle: with no {{c1::lysis}}, the viral proteins that drive the cell cycle stay inside and transform it",
+   "In HIV infection, inflammation reactivates <b>KSHV</b> into an {{c1::abortive}} lytic cycle: the cell does not burst, so the viral proteins that drive the cell cycle stay inside and transform it"),
+ "paises-em-desenvolvimento": ("About {{c1::80}}% of <b>cervical cancers</b>, all linked to HPV, are diagnosed in <b>developing countries</b>, where <u>screening</u> fails to find them early",
+   "About {{c1::80}}% of <b>cervical cancers</b>, all linked to HPV, are diagnosed in developing countries, where <u>screening</u> fails to find them early"),
+ "intervencao": ("Unlike most cancers, an <b>infection-related tumour</b> has a known cause, so it can be prevented by acting on the {{c1::infectious agent}}",
+   "Unlike most cancers, an <b>infection-related tumour</b> has a known cause and appears only {{c1::years}} after the infection, which leaves a long window for prevention"),
+}
+_fmt_extra = {
+ "sem-caracteristica-unica": ("The other three families: Papillomaviridae (HPV), Retroviridae (HIV-1, HTLV-1) and Polyomaviridae (MCPyV).",
+   "The other three families: Papillomaviridae (HPV), Retroviridae (HIV-1 and HTLV-1, human T-lymphotropic virus 1) and Polyomaviridae (MCPyV, Merkel cell polyomavirus)."),
+ "oncogene-proprio": ("HPV, EBV, HTLV-1 and MCPyV work this way.",
+   "HPV, EBV, HTLV-1 (human T-lymphotropic virus 1) and MCPyV (Merkel cell polyomavirus) work this way."),
+ "insercional-humanos": ("HIV and HTLV-1 integrate obligatorily",
+   "HIV and HTLV-1 (human T-lymphotropic virus 1) integrate obligatorily"),
+ "indiretos-org": ("HIV and HTLV-1 by the second.",
+   "HIV and HTLV-1 (human T-lymphotropic virus 1) by the second."),
+ "fracao-atribuivel": ("Hepatitis B virus accounts",
+   "HTLV-1 is the human T-lymphotropic virus 1.<br>Hepatitis B virus accounts"),
+ "iarc-grupo1-familias-2": ("HPV types 16 and 18 are the best known of the high-risk ones.",
+   "HPV types 16 and 18 are the best known of the high-risk ones.<br>HTLV-1: human T-lymphotropic virus 1."),
+ "e6-e7-pleiotropicas": ("E6 degrades p53 and E7 degrades pRb, the two brakes of the cell cycle.",
+   "E6 degrades p53 and E7 degrades pRb (the retinoblastoma protein), the two brakes of the cell cycle."),
+ "kshv-ciclina-vflip": ("LANA, another of its proteins, inactivates p53 and pRb.",
+   "LANA, another of its proteins, inactivates p53 and pRb (the retinoblastoma protein)."),
+ "hbv-sem-oncoproteina": ("HBx and the HCV core protein",
+   "HBx (the hepatitis B virus X protein) and the HCV core protein"),
+ "nfkb-hepatocito": ("HBx adds a direct push from the virus itself.",
+   "HBx (the hepatitis B virus X protein) adds a direct push from the virus itself."),
+ "ebv-lmp1-ebna2": ("The viral EBNA-2 acts the same way as an active Notch receptor.",
+   "The viral EBNA-2 (Epstein-Barr nuclear antigen 2) acts the same way as an active Notch receptor."),
+ "risco-relativo": ("put these viruses in IARC group 1.",
+   "put these viruses in group 1 of the IARC (International Agency for Research on Cancer)."),
+ "convergencia-p53-prb": ("HPV uses E6 and E7, EBV LMP-1, HBV HBx, KSHV LANA, HCV core and NS5.",
+   "HPV uses E6 and E7, EBV LMP-1 (latent membrane protein 1), HBV HBx, KSHV (Kaposi sarcoma herpesvirus) LANA, HCV core and NS5.<br>pRb is the retinoblastoma protein."),
+ "iarc-grupo1-org": ("High-risk HPV types complete the list.",
+   "HBV and HCV are the hepatitis B and C viruses, EBV the Epstein-Barr virus and KSHV the Kaposi sarcoma herpesvirus; IARC is the International Agency for Research on Cancer.<br>High-risk HPV types complete the list."),
+ "hallmarks-virais2": ("KSHV does the same with LANA, vGPCR, vFLIP and vIRF-1.",
+   "KSHV (Kaposi sarcoma herpesvirus) does the same with LANA, vGPCR, vFLIP and vIRF-1."),
+ "kshv-abortivo2": ("Lysis and cancer are incompatible",
+   "KSHV is the Kaposi sarcoma herpesvirus.<br>Lysis and cancer are incompatible"),
+ "retrovirus-complexos2": ("Tax of HTLV-1, for example, switches on transcription from the viral LTR.",
+   "Tax of HTLV-1 (human T-lymphotropic virus 1), for example, switches on transcription from the viral promoter, the LTR (long terminal repeat)."),
+}
+for _c in CARDS:
+    _k = _c.get("key")
+    for _alvo, _par in ((_k, _fmt_text.get(_k)), (_k, None)):
+        pass
+    _par = _fmt_text.get(_k)
+    if _par and _par[0] in _c.get("text", ""):
+        _c["text"] = _c["text"].replace(*_par)
+    for _kk in (_k, str(_k) + "2"):
+        _pe = _fmt_extra.get(_kk)
+        if _pe and _pe[0] in _c.get("extra", ""):
+            _c["extra"] = _c["extra"].replace(*_pe)
+_fig_troca = {"transducao-aguda": ("pt78-transducao-genomas.png", "pt78-rsv-src-genomas.png")}
+for _c in CARDS:
+    _t = _fig_troca.get(_c.get("key"))
+    if _t and _t[0] in _c.get("extra", ""):
+        _c["extra"] = _c["extra"].replace(*_t)
+
 for _c in CARDS:
     if _c["kind"] == "text" and "text" not in _c:
         _novo = _sem_destaque_na_lacuna(_c["src"])
