@@ -2026,3 +2026,11 @@ Davi, 16/11, com as aulas 01 a 05 de Anatomia da UC02 instaladas e a 06 em monta
 
 Aplicação: MODELOS-AUTORAL §C4b (índice único por padrão na frase de duas lacunas); MEMORY §5 (imagem em card de anatomia, Kenhub primeiro) e §3 (toda estrutura do slide, do material guia e da prova de anatomia tem card); gate funcional `nebli.estruturas` (estrutura do Kenhub citada nas fontes da aula e ausente do deck reprova, salvo motivo declarado). Vale para a aula 06 antes de instalar e, em seguida, para as aulas 01 a 05 já instaladas.
 
+
+## F-20261116-CLAUDE-04 — deck de peritônio não cobriu tudo do slide, das notas e do material extra
+
+Davi, literal (16/11):
+
+> ajusta o deck de peritônio, que não abordou tudo do slide + notas + material extra
+
+Aplicação: revisão pós-entrega do deck UC08 Anatomia 13 (Cavidade abdominal e peritônio) partindo do deck vivo, pela regra já escrita (MEMORY §8 e F-20261113-CLAUDE-01/03): reler lâmina a lâmina o slide da aula, as perguntas orientadoras e o roteiro (as "notas" da aula), o material extra (Prática de Anatomia II e Moore) e cobrir o que ficou de fora, com o gate `nebli.estruturas` (F-20261116-CLAUDE-03) rodado na corrida de revisão. Nada de regra nova: o que faltou foi cumprir a cobertura por fonte que o pipeline já exige; o caso entra no GUIA-4 §3 como anti-exemplar de deck de anatomia com fonte lida por alto.
