@@ -554,6 +554,19 @@ for _c in CARDS:
     _pe = _fmt_extra2.get(_c.get("key"))
     if _pe and _pe[0] in _c.get("extra", ""):
         _c["extra"] = _c["extra"].replace(*_pe)
+
+_fmt_extra3 = {
+ "retrovirus-complexos": ("Tax of HTLV-1, for example, switches on transcription from the viral promoter, the LTR.",
+   "Tax of HTLV-1 (human T-lymphotropic virus 1), for example, switches on transcription from the viral promoter, the LTR (long terminal repeat)."),
+ "hbv-sem-oncoproteina": ("HBx inactivates p53, alters DNA repair",
+   "HBx (hepatitis B virus X protein) inactivates p53, alters DNA repair"),
+ "nfkb-hepatocito": ("HBx adds a direct push from hepatitis B virus itself.",
+   "HBx (hepatitis B virus X protein) adds a direct push from hepatitis B virus itself."),
+}
+for _c in CARDS:
+    _pe = _fmt_extra3.get(_c.get("key"))
+    if _pe and _pe[0] in _c.get("extra", ""):
+        _c["extra"] = _c["extra"].replace(*_pe)
 _fig_troca = {"transducao-aguda": ("pt78-transducao-genomas.png", "pt78-rsv-src-genomas.png")}
 for _c in CARDS:
     _t = _fig_troca.get(_c.get("key"))
