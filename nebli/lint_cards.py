@@ -118,8 +118,8 @@ def check(key, text_html, extra_html="", version=8, front_language="en"):
 
 
 # F-20261023-CLAUDE-01 (comentários de 23/10): regras que valem a partir do PIPELINE_VERSAO 7.
-SIMBOLO = re.compile(r"(?<![\w/-])(?!(?:A|I)\b)([A-Z])(?![\w+.'’/-])(?!\s*(?:cells?|lymphocytes?|antigens?|phase|ring|wave|waves|=))")
-SIMBOLO_OK = re.compile(r"(?:vitamin|type|hepatitis|influenza|group|complex|phase|latency|class|factor|chain|zone|protein|band|line|segment|HLA|lane|coenzyme|\d)\s*$", re.I)  # coenzyme Q é nome; letra depois de número é unidade (0.82 V, 1 M)
+SIMBOLO = re.compile(r"(?<![\w/-])(?!(?:A|I|O|E)\b)([A-Z])(?![\w+.'’/-])(?!\s*(?:cells?|lymphocytes?|antigens?|phase|ring|wave|waves|=))")
+SIMBOLO_OK = re.compile(r"(?:vitamin|type|hepatitis|influenza|group|complex|phase|latency|class|factor|chain|zone|protein|band|line|segment|HLA|lane|coenzyme|tipo|grupo|classe|camada|camadas|layer|proteína|fase|vitamina|complexo|fator|cadeia|zona|faixa|linha|segmento|\d)\s*$", re.I)  # 16/11: equivalentes em PT (UC07 frente PT); O/E são artigo e conjunção em PT  # coenzyme Q é nome; letra depois de número é unidade (0.82 V, 1 M)
 
 
 def check_v7(text_html):

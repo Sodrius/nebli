@@ -3,7 +3,7 @@
 # Pedido de Davi (15/11): fisiologia, não anatomia; completude e AnKing primeiro. Idioma: inglês (MEMORY §5, aula de fisiologia).
 import pathlib as _pl, re as _re, sys as _sys
 HERE = _pl.Path(__file__).parent
-_sys.path.insert(0, str(HERE.parents[1]))
+_sys.path.insert(0, str(HERE.parents[1])); _sys.path.insert(0, str(HERE))
 from nebli.spec_lib import ak, au, sh, ORG, finalizar, acervo  # todos os irmãos, cor pela rubrica
 
 PIPELINE_VERSAO = 20  # reforma 12/11: 5 passos, 12 gates (nebli/gates_v20.py)
@@ -127,21 +127,21 @@ CARDS = [
  AK(1479351960541, "A-aula", 2, "somático: N_M", "lâmina 2 (o asterisco do nicotínico: muscular × ganglionar)", ["L2", "L2c"]),
  AK(1479351910097, "A-aula", 2, "pós parassimpática libera ACh", "lâmina 2", ["L2c", "R-COLINADR"]),
  AK(1479351914338, "A-aula", 2, "ACh pós em receptor M", "lâmina 2", ["L2c"]),
- AK(1479351919381, "A-aula", 2, "pós simpática libera NE", "lâmina 2; vesículas no verso (apostila p33)", ["L2c", "R-COLINADR", "A-VESIC"]),
- AK(1479351933870, "V-prova", 2, "sudorípara: pós simpática colinérgica", "apostila p34; asterisco do receptor adrenérgico na lâmina 2", ["A-COLIN", "R-COLINADR", "P2023Q15"]),
+ AK(1479351919381, "A-aula", 2, "pós simpática libera NE", "lâmina 2", ["L2c", "R-COLINADR"]),
+ SH(1794791913841, "rosa", 2, "vesículas granulares (PT)", "card PT vivo da prova (apostila p33)", ["A-VESIC"]),
+ SH(1794791912794, "azul", 2, "sudorípara colinérgica", "card PT vivo da sessão da prova UC07 (16/11) com o mesmo AnKing; associado em vez de duplicar", ["A-COLIN", "R-COLINADR", "P2023Q15"]),
  au("eps-ganglio", 'In an <b>autonomic ganglion</b>, acetylcholine gives a <u>fast</u> excitatory postsynaptic potential through {{c1::nicotinic}} receptors and a <u>slow</u> one through {{c1::muscarinic}} receptors',
     "R-detalhe", A_, "EPSP rápido e lento no gânglio", 2, "apostila p35 e Bear p497", itens=["A-NICMUSC"], lacuna=LAC_EPS,
     extra="Nicotinic receptors are ion channels, so the fast potential usually fires the postganglionic neuron.<br>Muscarinic receptors work through G proteins, so the slow potential appears with repeated firing and tunes excitability.<br><br>"),
- AK(1479351947244, "A-aula", 3, "simpático: pré curta, pós longa", "apostila p33", ["A-FIBRAS"]),
- AK(1479351943301, "A-aula", 3, "parassimpático: pré longa, pós curta", "apostila p33", ["A-FIBRAS"]),
+ SH(1794791913690, "azul", 3, "pré curta/longa", "card PT vivo da sessão da prova UC07 (16/11) com o mesmo AnKing; associado em vez de duplicar", ["A-FIBRAS"]),
  AK(1479351989406, "A-aula", 3, "gânglios paravertebrais", "lâmina 3 (cadeia simpática)", ["L3"]),
  AK(1479351996457, "A-aula", 3, "pré-vertebrais pelos esplâncnicos", "lâmina 3 (gânglios celíaco e mesentéricos)", ["L3"]),
  AK(1479351731008, "A-aula", 3, "cromafim = pós-ganglionar modificado", "lâmina 3 (medula adrenal) e apostila p35", ["L3", "A-SUPRARRENAL"]),
  AK(1479351938750, "A-aula", 3, "medula adrenal: neuro-humoral", "apostila p35, Bear p497", ["A-SUPRARRENAL", "L3"]),
  AK(1479351978082, "V-prova", 3, "nervos cranianos parassimpáticos", "lâmina 3; exercício q10", ["L3b", "E10"]),
  AK(1479351982427, "V-prova", 3, "parassimpático sacral S2–S4", "lâmina 3; exercício q10", ["L3b", "E10"]),
- AK(1479351986466, "V-pilar", 4, "simpático toracolombar", "lâmina 4; exercício q10", ["L4", "E10"]),
- AK(1479351974903, "V-pilar", 4, "parassimpático craniossacral", "lâmina 4; exercício q10", ["L4", "E10"]),
+ SH(1792447783666, "azul", 4, "simpático toracolombar", "card PT vivo da sessão da prova UC07 (16/11) com o mesmo AnKing; associado em vez de duplicar", ["L4", "E10"]),
+ SH(1792447781790, "azul", 4, "parassimpático craniossacral", "card PT vivo da sessão da prova UC07 (16/11) com o mesmo AnKing; associado em vez de duplicar", ["L4", "E10"]),
  SH(1792328914296, "azul", 4, "corno lateral T1–L2", "nota NEBLI viva da UC07 Anatomia 03; monitoria e exercício q10", ["R-CORNO", "E10", "L4"]),
  au("nucleos-parassimp", ORG('<b>Brainstem parasympathetic</b> nuclei and their nerves:<br><br>- Edinger-Westphal nucleus: oculomotor nerve<br>- <b>superior</b> salivatory nucleus: {{c1::facial}} nerve<br>- <b>inferior</b> salivatory nucleus: {{c1::glossopharyngeal}} nerve<br>- dorsal motor nucleus: vagus nerve'),
     "A-aula", A_, "núcleo → nervo craniano", 4, "lâmina 4 (coluna da esquerda)", itens=["L4b"], lacuna=LAC_NUC,
@@ -227,7 +227,8 @@ CARDS = [
  AK(1470929480095, "A-aula", 16, "simpático ↑condução", "lâmina 16 (dromotropismo)", ["L16"]),
  AK(1470929487277, "A-aula", 16, "parassimpático ↓condução", "lâmina 16", ["L16"]),
  AK(1471224590406, "A-aula", 16, "M2 ↓contratilidade atrial", "lâmina 16", ["L16"]),
- AK(1471378707376, "V-pilar", 17, "barorreceptores: seio carotídeo e arco", "lâmina 17; apostila p36", ["L17", "A-BARO"]),
+ SH(1794791913093, "azul", 17, "barorreceptores", "card PT vivo da sessão da prova UC07 (16/11) com o mesmo AnKing; associado em vez de duplicar", ["L17", "A-BARO"]),
+ SH(1794791913241, "azul", 17, "seio carotídeo → NTS pelo IX (PT)", "card PT vivo da prova; o AnKing 1471378716219 tem cópia em inglês na Anatomia 03", ["L17", "A-NTS"]),
  AK(1471378716219, "A-aula", 17, "seio carotídeo → NTS pelo IX", "lâmina 17; apostila p37", ["L17", "A-NTS"]),
  AK(1471378723785, "A-aula", 17, "arco aórtico → NTS pelo X", "lâmina 17; apostila p37", ["L17", "A-NTS"]),
  AK(1471378736900, "V-pilar", 17, "↓disparo → ↑simpático", "apostila p36", ["A-BARO", "L17"]),
@@ -265,7 +266,7 @@ CARDS = [
  AK(1582766763910, "A-aula", 23, "esfíncter interno: α1", "lâmina 23", ["L23"]),
  AK(1582766838962, "A-aula", 23, "esfíncter externo: nicotínico", "lâmina 23", ["L23"]),
  AK(1525227915557, "A-aula", 24, "centro sacral contrai a bexiga", "lâmina 24", ["L24"]),
- AK(1525227953851, "V-pilar", 24, "centro pontino coordena a micção", "lâmina 24", ["L24"]),
+ SH(1794791912944, "azul", 24, "centro pontino da micção", "card PT vivo da sessão da prova UC07 (16/11) com o mesmo AnKing; associado em vez de duplicar", ["L24"]),
  AK(1525228058802, "A-aula", 24, "córtex regula os centros", "lâmina 24 (córtex inibe)", ["L24"]),
  au("bexiga-fases", ORG('<b>Bladder</b> nerves by phase:<br><br>- <b>filling</b>: the pontine storage center keeps the {{c1::hypogastric}} and pudendal nerves active<br>- <b>voiding</b>: the pontine micturition center drives the {{c2::pelvic}} nerve'),
     "V-pilar", A_, "enchimento × esvaziamento", 24, "lâmina 24; apostila p36", itens=["L24", "L23"], lacuna=LAC_BEX,
@@ -283,6 +284,11 @@ CARDS = [
  AK(1584389618617, "R-detalhe", 26, "disautonomia: hipotensão ortostática", "lâmina 26 (disautonomia); única associação clínica", ["L26"]),
 ]
 
+from traducao_pt import TRAD as _TRAD  # Davi 16/11: "Tudo em PT" (REGRAS-UC07: frente PT, verso EN)
+from traducao_aut_pt import AUT as _AUT
+for _c in CARDS:
+    if _c["key"] in _TRAD: _c.setdefault("fields_override", {})["Text"] = _TRAD[_c["key"]]
+    if _c["key"] in _AUT: _c["text"] = _AUT[_c["key"]]
 finalizar(CARDS, HERE, BUSCA)
 
 VERSO = {
@@ -292,7 +298,7 @@ VERSO = {
 "ak1479351960541": "The neuromuscular junction (NMJ) receptor is a different nicotinic subtype from the ganglionic N<sub>N</sub>.",
 "ak1479351910097": "Parasympathetic ACh acts locally on muscarinic receptors of the target.",
 "ak1479351914338": "Muscarinic receptors are G protein-coupled, so the response is slower and can excite or inhibit.",
-"ak1479351919381": "Its terminals store norepinephrine in small granular (dense-core) vesicles; parasympathetic terminals store acetylcholine in agranular vesicles.<br>Epinephrine from the adrenal medulla also reaches β2 receptors through the blood.",
+"ak1479351919381": "Epinephrine from the adrenal medulla also reaches β2 receptors through the blood.",
 "ak1479351933870": "The pathway is anatomically sympathetic; only the transmitter at the gland is ACh (muscarinic).",
 "ak1689819600891": "Nicotinic receptors are ion channels; muscarinic receptors are G protein-coupled.",
 "ak1479351947244": "Sympathetic ganglia lie beside the spine, far from the organs.",
@@ -333,7 +339,6 @@ DUPLICACAO = {
  "ak1482030303363": "ganho: simpático também aumenta a saliva, exceção ao antagonismo (Machado p128); par do parassimpático",
  "ak1480876192896": "ganho: tríade de Horner (exercício q11), resposta 'sympathetic' em outro contexto",
  "ak1470929429000": "ganho: M2 diminui e β1 aumenta a mesma corrente; par simétrico do AnKing",
- "ak1479351943301": "ganho: par simétrico do AnKing (parassimpático × simpático), cada um com o sujeito próprio; o comprimento das fibras é o que a apostila cobra",
  "ak1477011522197": "ganho: mesma resposta 'increased', mas efeito diferente do β1 (renina × FC)",
  "ak1477011534590": "ganho: mesma resposta de direção, efeito diferente do β2 (vasos × brônquio)",
  "ak1477011463650": "ganho: mesma direção 'decreased', alvo diferente do α2 (insulina × AMPc)",

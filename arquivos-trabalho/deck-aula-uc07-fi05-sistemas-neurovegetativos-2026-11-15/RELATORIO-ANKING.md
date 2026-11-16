@@ -4,7 +4,7 @@ Comparação com a fonte capturada no build. IDs de origem preservados.
 
 ## ak1479351952248 — fonte 1479351952248
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -12,7 +12,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <b>somatic nervous system</b> reaches its target via {{c1::one::#}} neuron(s)</div>
+O <b>sistema nervoso somático</b> chega ao órgão-alvo por {{c1::um::#}} neurônio
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -28,7 +28,7 @@ Its cell body sits in the ventral horn or brainstem and its axon reaches the ske
 
 ## ak1479351886706 — fonte 1479351886706
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -36,12 +36,12 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <b>autonomic nervous system</b> usually reaches its target via {{c1::two::#}} neuron(s)</div>
+O <b>sistema nervoso autônomo</b> geralmente chega ao órgão-alvo por {{c1::dois::#}} neurônios
 ```
 
 ## ak1479351891401 — fonte 1479351891401
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -49,12 +49,12 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <u>pre-ganglionic</u> neurons of the <b>ANS</b> have cell bodies in the {{c1::central}}<b> nervous system</b>*</div>
+Os neurônios <u>pré-ganglionares</u> do <b>SNA</b> (sistema nervoso autônomo) têm o corpo celular no sistema nervoso {{c1::central}}
 ```
 
 ## ak1479351896609 — fonte 1479351896609
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -62,10 +62,21 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <u>post-ganglionic</u> neurons of the <b>ANS</b> have cell bodies in the {{c1::peripheral}}<b> nervous system</b>*</div>
+Os neurônios <u>pós-ganglionares</u> do <b>SNA</b> (sistema nervoso autônomo) têm o corpo celular no sistema nervoso {{c1::periférico}}
 ```
 
 ## ak1479351901077 — fonte 1479351901077
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><b>All</b> <u>pre-ganglionic</u> neurons utilize {{c1::acetylcholine}} as their neurotransmitter</div>
+```
+Depois:
+```html
+<b>Todos</b> os neurônios <u>pré-ganglionares</u> usam {{c1::acetilcolina}} como neurotransmissor
+```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
 
@@ -80,7 +91,7 @@ That is why nicotinic blockers at the ganglion shut down sympathetic and parasym
 
 ## ak1479351905395 — fonte 1479351905395
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -88,7 +99,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <b>acetylcholine</b> from <u><i>pre</i>-ganglionic neurons</u> of the ANS binds to {{c1::neural nicotinic}} (N<sub>N</sub>) receptors</div>
+A <b>acetilcolina</b> dos neurônios <u>pré-ganglionares</u> do SNA age em receptores {{c1::nicotínicos neuronais}} (N<sub>N</sub>)
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -104,7 +115,7 @@ N<sub>N</sub> is a ligand-gated cation channel, so it gives a fast excitatory po
 
 ## ak1479351960541 — fonte 1479351960541
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -112,7 +123,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <b>acetylcholine</b> from the <u>somatic nervous system</u> binds to {{c1::muscle nicotinic}} (N<sub>M</sub>) receptors in the NMJ of skeletal muscle</div>
+A <b>acetilcolina</b> do <u>sistema nervoso somático</u> age em receptores {{c1::nicotínicos musculares}} (N<sub>M</sub>) da junção neuromuscular
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -128,7 +139,7 @@ The neuromuscular junction (NMJ) receptor is a different nicotinic subtype from 
 
 ## ak1479351910097 — fonte 1479351910097
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -136,7 +147,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><b>All</b> <u>post-ganglionic</u> {{c2::parasympathetic}}<b> neurons</b> utilize {{c1::acetylcholine}} as their neurotransmitter</div>
+<b>Todos</b> os neurônios <u>pós-ganglionares</u> {{c2::parassimpáticos}} usam {{c1::acetilcolina}} como neurotransmissor
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -152,6 +163,17 @@ Parasympathetic ACh acts locally on muscarinic receptors of the target.<br><br>
 
 ## ak1479351914338 — fonte 1479351914338
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>The <b>acetylcholine</b> from <u><i>post</i>-ganglionic neurons</u> of the ANS binds to {{c1::muscarinic (M)}} receptors</div>
+```
+Depois:
+```html
+A <b>acetilcolina</b> dos neurônios <u>pós-ganglionares</u> do SNA age em receptores {{c1::muscarínicos}} (M)
+```
+
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
 
 Antes:
@@ -165,7 +187,7 @@ Muscarinic receptors are G protein-coupled, so the response is slower and can ex
 
 ## ak1479351919381 — fonte 1479351919381
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -173,7 +195,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Post-ganglionic</u> <b>sympathetic</b> <b>neurons</b> may utilize {{c1::norepinephrine}} as a neurotransmitter, which binds to α<sub>1</sub>, α<sub>2</sub>, and β<sub>1</sub> receptors</div>
+Os neurônios <u>pós-ganglionares</u> <b>simpáticos</b> podem usar {{c1::noradrenalina}}, que age em receptores α<sub>1</sub>, α<sub>2</sub> e β<sub>1</sub>
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -184,84 +206,12 @@ Antes:
 ```
 Depois:
 ```html
-Its terminals store norepinephrine in small granular (dense-core) vesicles; parasympathetic terminals store acetylcholine in agranular vesicles.<br>Epinephrine from the adrenal medulla also reaches β2 receptors through the blood.<br><br>
-```
-
-## ak1479351933870 — fonte 1479351933870
-
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
-
-Antes:
-```html
-<div><u>Post-ganglionic</u> <b>sympathetic</b> <b>neurons</b> utilize {{c1::<b>acetylcholine</b>}} as a neurotransmitter in {{c2::<b>sweat</b>}}<b> glands</b></div>
-```
-Depois:
-```html
-<div><u>Post-ganglionic</u> <b>sympathetic</b> <b>neurons</b> utilize {{c1::acetylcholine}} as a neurotransmitter in {{c2::sweat}}<b> glands</b></div>
-```
-
-**Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
-
-Antes:
-```html
-
-```
-Depois:
-```html
-The pathway is anatomically sympathetic; only the transmitter at the gland is ACh (muscarinic).<br><br>
-```
-
-## ak1479351947244 — fonte 1479351947244
-
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
-
-Antes:
-```html
-<b>Sympathetic</b> neurons have {{c1::<u>short</u>::<u>long/short</u>}} <b>pre-ganglionic</b> and {{c1::<u>long</u>::<u>long/short</u>}} <b>post-ganglionic</b> neurons
-```
-Depois:
-```html
-<b>Sympathetic</b> neurons have {{c1::short::long/short}} <b>pre-ganglionic</b> and {{c1::long::long/short}} <b>post-ganglionic</b> neurons
-```
-
-**Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
-
-Antes:
-```html
-<img src="e42114a61375e4c6d399d000c064a2f3.webp" width="700"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/26-4-the-peripheral-nervous-system">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
-```
-Depois:
-```html
-<img src="e42114a61375e4c6d399d000c064a2f3.webp" style="width:100%;max-width:700px;height:auto"><br><br>Sympathetic ganglia lie beside the spine, far from the organs.<br><br>
-```
-
-## ak1479351943301 — fonte 1479351943301
-
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
-
-Antes:
-```html
-<b>Parasympathetic</b> neurons have {{c1::<u>long</u>::<u>long/short</u>}} <b>pre-ganglionic</b> and {{c1::<u>short</u>::<u>long/short</u>}} <b>post-ganglionic</b> neurons
-```
-Depois:
-```html
-<b>Parasympathetic</b> neurons have {{c1::long::long/short}} <b>pre-ganglionic</b> and {{c1::short::long/short}} <b>post-ganglionic</b> neurons
-```
-
-**Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
-
-Antes:
-```html
-<img src="e42114a61375e4c6d399d000c064a2f3.webp"><i><span style="font-size: 10pt;"><br>Photo credit: <a href="https://openstax.org/books/biology-ap-courses/pages/26-4-the-peripheral-nervous-system">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
-```
-Depois:
-```html
-<img src="e42114a61375e4c6d399d000c064a2f3.webp"><i><span style="font-size: 10pt;"><br><br>Parasympathetic ganglia lie on or in the target organ.<br><br>
+Epinephrine from the adrenal medulla also reaches β2 receptors through the blood.<br><br>
 ```
 
 ## ak1479351996457 — fonte 1479351996457
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -269,7 +219,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><b>Pre-ganglionic sympathetic neurons</b> from {{c2::T5}} - {{c2::L2}} can <u>bypass synapsing in the sympathetic chain</u> and synapse in {{c1::prevertebral (pre-aortic)}}<b> ganglia</b> (splanchnic nerves)</div>
+<b>Neurônios pré-ganglionares simpáticos</b> de {{c2::T5}} a {{c2::L2}} podem <u>passar pela cadeia sem fazer sinapse</u> e fazer sinapse nos gânglios {{c1::pré-vertebrais}} (nervos esplâncnicos)
 ```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
@@ -285,7 +235,7 @@ Depois:
 
 ## ak1479351731008 — fonte 1479351731008
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -293,7 +243,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>{{c2::Chromaffin}} <b>cells</b> migrate into the <u>adrenal medulla</u> to form {{c1::post}}<i>-ganglionic</i> {{c3::sympathetic}} <b>neurons</b></div>
+As <b>células</b> {{c2::cromafins}} migram para a <u>medula da suprarrenal</u> e formam neurônios {{c1::pós}}-ganglionares {{c3::simpáticos}} modificados
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -309,7 +259,7 @@ So the adrenal medulla works like a sympathetic ganglion that releases its produ
 
 ## ak1479351938750 — fonte 1479351938750
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -317,7 +267,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <b>adrenal medulla</b> exerts its <u>post-ganglionic</u> sympathetic effects via {{c1::neurohumoral}} <b>transmission</b></div>
+A <b>medula da suprarrenal</b> exerce seu efeito simpático <u>pós-ganglionar</u> por transmissão {{c1::neuro-humoral}}
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -333,7 +283,7 @@ Epinephrine travels in the blood, spreading the sympathetic response to the whol
 
 ## ak1479351978082 — fonte 1479351978082
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -341,64 +291,25 @@ Antes:
 ```
 Depois:
 ```html
-<div>Which <u>cranial nerves</u> carry <b>parasympathetics</b>? </div><br><div>{{c1::III}}, {{c1::VII}}, {{c1::IX}} and {{c1::X}}</div>
+<u>Nervos cranianos</u> que levam fibras <b>parassimpáticas</b>:<br><br>{{c1::III}}, {{c1::VII}}, {{c1::IX}} e {{c1::X}}
 ```
 
 ## ak1479351982427 — fonte 1479351982427
 
-Sem alteração nos campos de conteúdo.
-
-## ak1479351986466 — fonte 1479351986466
-
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
-<div>The <u>sympathetic nervous system</u> (SNS) is characterized by a(n) {{c1::<b>thoracolumbar</b>}}<b> distribution</b> of sympathetic neurons</div>
+<div><div>Which <u>sacral nerves</u> carry <b>parasympathetics</b>? </div><br><div>{{c1::S2 - S4}}</div></div>
 ```
 Depois:
 ```html
-<div>The <u>sympathetic nervous system</u> (SNS) is characterized by a(n) {{c1::thoracolumbar}}<b> distribution</b> of sympathetic neurons</div>
-```
-
-**Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
-
-Antes:
-```html
-
-```
-Depois:
-```html
-Preganglionic cell bodies lie in the lateral horn of T1 to L2.<br><br>
-```
-
-## ak1479351974903 — fonte 1479351974903
-
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
-
-Antes:
-```html
-<div>The <u>parasympathetic nervous system</u> (PNS) is characterized by a(n) {{c1::<b>craniosacral</b>}}<b> distribution</b> of parasympathetic neurons</div>
-```
-Depois:
-```html
-<div>The <u>parasympathetic nervous system</u> (PNS) is characterized by a(n) {{c1::craniosacral}}<b> distribution</b> of parasympathetic neurons</div>
-```
-
-**Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
-
-Antes:
-```html
-
-```
-Depois:
-```html
-Cranial nerves III, VII, IX and X plus the sacral segments S2 to S4.<br><br>
+<u>Segmentos sacrais</u> que levam fibras <b>parassimpáticas</b>:<br><br>{{c1::S2 a S4}}
 ```
 
 ## ak1477011377426 — fonte 1477011377426
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -406,7 +317,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>The {{c1::α<sub>2</sub>}} <b>adrenergic</b> <b>receptor</b> is coupled to {{c2::G<sub>i</sub>}}<br></div>
+O receptor <b>adrenérgico</b> {{c1::α<sub>2</sub>}} é acoplado à proteína {{c2::G<sub>i</sub>}}
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -422,6 +333,17 @@ G<sub>i</sub> inhibits adenylyl cyclase and lowers cAMP.<br><br>
 
 ## ak1475114975445 — fonte 1475114975445
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>What <b>G-protein</b> is the <b>M<sub>1</sub></b> muscarinic receptor coupled to?<br></div><br><div>{{c1::G<sub>q</sub>}}</div>
+```
+Depois:
+```html
+A que <b>proteína G</b> o receptor muscarínico <b>M<sub>1</sub></b> é acoplado?<br><br>{{c1::G<sub>q</sub>}}
+```
+
 **Extra** — linha acrescentada ao verso (Extra preservado): ligação com a lâmina da aula ou figura da própria lâmina
 
 Antes:
@@ -434,6 +356,17 @@ Works via induction of PLC to cleave PIP<sub>2</sub> to IP<sub>3</sub> and DAG t
 ```
 
 ## ak1475114980575 — fonte 1475114980575
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>What <b>G-protein</b> is the <b>M<sub>2</sub></b> muscarinic receptor coupled to?<br></div><div><br><div>{{c1::G<sub>i</sub>}}</div></div>
+```
+Depois:
+```html
+A que <b>proteína G</b> o receptor muscarínico <b>M<sub>2</sub></b> é acoplado?<br><br>{{c1::G<sub>i</sub>}}
+```
 
 **Extra** — linha acrescentada ao verso (Extra preservado): ligação com a lâmina da aula ou figura da própria lâmina
 
@@ -448,7 +381,7 @@ This works via inhibition of adenylyl cyclase, leading to reduction in intracell
 
 ## ak1477005434793 — fonte 1477005434793
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -456,12 +389,12 @@ Antes:
 ```
 Depois:
 ```html
-<div>The {{c1::α<sub>1</sub>}} <b>adrenergic</b> <b>receptor</b> is coupled to {{c2::G<sub>q</sub>}}</div>
+O receptor <b>adrenérgico</b> {{c1::α<sub>1</sub>}} é acoplado à proteína {{c2::G<sub>q</sub>}}
 ```
 
 ## ak1477011384108 — fonte 1477011384108
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -469,7 +402,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>The {{c1::β<sub>1</sub>}},<b> </b>{{c1::β<sub>2</sub>}},<b> </b>and {{c1::β<sub>3</sub>}}<b> adrenergic receptors</b> are coupled to {{c2::G<sub>s</sub>}}</div>
+Os receptores <b>adrenérgicos</b> {{c1::β<sub>1</sub>}}, {{c1::β<sub>2</sub>}} e {{c1::β<sub>3</sub>}} são acoplados à proteína {{c2::G<sub>s</sub>}}
 ```
 
 **Extra** — linha acrescentada ao verso (Extra preservado): ligação com a lâmina da aula ou figura da própria lâmina
@@ -485,7 +418,7 @@ Depois:
 
 ## ak1461857325591 — fonte 1461857325591
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -493,7 +426,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>In the <u>phospholipase C</u> mechanism of cellular signaling, the {{c3::α<sub>q</sub>-GTP}}<b> complex</b> activates <b>phospholipase C</b>, which then catalyzes {{c2::PIP<sub>2</sub>}} <u>cleavage</u> into<b> </b>{{c1::DAG}} and {{c1::IP<sub>3</sub>}} </div>
+Na via da <u>fosfolipase C</u>, o complexo {{c3::α<sub>q</sub>-GTP}} ativa a <b>fosfolipase C</b>, que cliva o {{c2::PIP<sub>2</sub>}} em {{c1::DAG}} e {{c1::IP<sub>3</sub>}}
 ```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
@@ -509,7 +442,7 @@ Depois:
 
 ## ak1477011451449 — fonte 1477011451449
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -517,7 +450,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of the {{c2::α<sub>2</sub>}} adrenergic receptor causes {{c1::decreased}} levels of intracellular <b>cAMP</b><br></div>
+A <u>ativação</u> do receptor adrenérgico {{c2::α<sub>2</sub>}} {{c1::diminui}} o <b>AMPc</b> intracelular
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -533,7 +466,7 @@ On the presynaptic terminal this lowers norepinephrine release (negative feedbac
 
 ## ak1477011505650 — fonte 1477011505650
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -541,7 +474,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of {{c2::β<sub>1</sub>}} adrenergic receptors on the <i>SA node</i> causes {{c1::increased}} <b>heart rate</b><br></div>
+A <u>ativação</u> de receptores {{c2::β<sub>1</sub>}} no <i>nó sinoatrial</i> {{c1::aumenta}} a <b>frequência cardíaca</b>
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -557,7 +490,7 @@ Depois:
 
 ## ak1477011522197 — fonte 1477011522197
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -565,7 +498,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of {{c2::β<sub>1</sub>}} adrenergic receptors on the <i>juxtaglomerular cells</i> causes {{c1::increased}} <b>renin release</b><br></div>
+A <u>ativação</u> de receptores {{c2::β<sub>1</sub>}} nas <i>células justaglomerulares</i> {{c1::aumenta}} a <b>liberação de renina</b>
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -581,7 +514,7 @@ Renin starts angiotensin II formation, so sympathetic activity also raises blood
 
 ## ak1477011528602 — fonte 1477011528602
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -589,7 +522,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of {{c2::β<sub>2</sub>}} adrenergic receptors causes <b>broncho</b>{{c1::dilation}}<br></div>
+A <u>ativação</u> de receptores {{c2::β<sub>2</sub>}} causa {{c1::dilatação}} dos <b>brônquios</b>
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -605,7 +538,7 @@ Depois:
 
 ## ak1477011534590 — fonte 1477011534590
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -613,7 +546,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of {{c2::β<sub>2</sub>}} adrenergic receptors causes <u>coronary</u> and <u>skeletal muscle</u> <b>vaso</b>{{c1::dilation}}<br></div>
+A <u>ativação</u> de receptores {{c2::β<sub>2</sub>}} causa {{c1::dilatação}} dos <b>vasos</b> <u>coronários</u> e do <u>músculo esquelético</u>
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -629,6 +562,17 @@ That is why skeletal muscle vessels open during the fight-or-flight response.<br
 
 ## ak1520718315885 — fonte 1520718315885
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+Activation of which sympathetic receptor leads to <u>increased lipolysis</u>, <u>increased thermogenesis</u> in skeletal muscle, and <u>increased bladder relaxation</u>?<br><br><div>{{c1::β<sub>3</sub>}}</div>
+```
+Depois:
+```html
+Que receptor simpático causa <u>lipólise</u>, <u>termogênese</u> no músculo esquelético e <u>relaxamento da bexiga</u>?<br><br>{{c1::β<sub>3</sub>}}
+```
+
 **Extra** — limpeza mecânica do build (espaço/quebra final); conteúdo preservado
 
 Antes:
@@ -642,7 +586,7 @@ This is a G<sub>s</sub> linked receptor
 
 ## ak1477011456345 — fonte 1477011456345
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -650,7 +594,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of the <i>presynaptic</i> {{c2::α<sub>2</sub>}} adrenergic receptors can <u>inhibit</u> {{c1::neurotransmitter}} release</div>
+A <u>ativação</u> de receptores {{c2::α<sub>2</sub>}} <i>pré-sinápticos</i> <u>inibe</u> a liberação de {{c1::neurotransmissor}}
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -666,7 +610,7 @@ An autoreceptor: norepinephrine released into the synapse limits its own further
 
 ## ak1477011463650 — fonte 1477011463650
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -674,7 +618,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of {{c2::α<sub>2</sub>}} adrenergic receptors on <i>pancreatic islet cells</i> causes {{c1::decreased}} <b>insulin release</b><br></div>
+A <u>ativação</u> de receptores {{c2::α<sub>2</sub>}} nas <i>ilhotas pancreáticas</i> {{c1::diminui}} a <b>liberação de insulina</b>
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -690,6 +634,17 @@ In stress, sympathetic activity keeps glucose high by holding insulin back.<br><
 
 ## ak1482030295480 — fonte 1482030295480
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>What is the effect of <u>parasympathetic</u> innervation on <b>salivary secretion</b>? </div><br><div>{{c1::Increased secretion}}</div>
+```
+Depois:
+```html
+Efeito da inervação <u>parassimpática</u> sobre a <b>secreção salivar</b>:<br><br>{{c1::aumenta a secreção}}
+```
+
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
 
 Antes:
@@ -702,6 +657,17 @@ Depois:
 ```
 
 ## ak1482030303363 — fonte 1482030303363
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div>What is the effect of <u>sympathetic</u> innervation on <b>salivary secretion</b>? </div><br><div>{{c1::Increased secretion}}</div></div>
+```
+Depois:
+```html
+Efeito da inervação <u>simpática</u> sobre a <b>secreção salivar</b>:<br><br>{{c1::aumenta a secreção}}
+```
 
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
 
@@ -716,7 +682,7 @@ Depois:
 
 ## ak1463080277746 — fonte 1463080277746
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -724,12 +690,12 @@ The {{c1::<b>parasympathetic</b>}}<b> nervous system</b> is responsible for the 
 ```
 Depois:
 ```html
-The {{c1::parasympathetic}}<b> nervous system</b> is responsible for the male <b>erection</b> (tumescence) via the {{c2::pelvic splanchnic (S2-S4)::root}}<b> nerve</b>
+O sistema nervoso {{c1::parassimpático}} é responsável pela <b>ereção</b> pelos nervos {{c2::esplâncnicos pélvicos (S2–S4)::raiz}}
 ```
 
 ## ak1463081017996 — fonte 1463081017996
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -737,10 +703,21 @@ Antes:
 ```
 Depois:
 ```html
-<div>The <b>{{c1::sympathetic}} nervous system</b> is responsible for sperm {{c3::emission}} (testes to prostatic urethra) via the <b>{{c2::hypogastric (T11-L2)::root}} nerve</b> </div>
+O sistema nervoso {{c1::simpático}} é responsável pela {{c3::emissão}} do sêmen (testículo até a uretra prostática) pelo <b>nervo</b> {{c2::hipogástrico (T11–L2)::raiz}}
 ```
 
 ## ak1481244501720 — fonte 1481244501720
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div><div><div>What is the <u>predominant autonomic receptor</u> on the <b>pupillary dilator muscle</b>? </div><br><div>{{c1::α<sub>1</sub>}} </div></div></div></div>
+```
+Depois:
+```html
+<u>Receptor autonômico predominante</u> no <b>músculo dilatador da pupila</b>:<br><br>{{c1::α<sub>1</sub>}}
+```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
 
@@ -755,9 +732,29 @@ Stimulation causes mydriasis; inhibition cause miosis<br><br>The dilator is unde
 
 ## ak1481244494057 — fonte 1481244494057
 
-Sem alteração nos campos de conteúdo.
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div><div>What is the <u>predominant autonomic receptor</u> on the <b>pupillary sphincter muscle</b>? </div><br><div>{{c1::M<sub>3</sub>}} </div></div></div>
+```
+Depois:
+```html
+<u>Receptor autonômico predominante</u> no <b>músculo esfíncter da pupila</b>:<br><br>{{c1::M<sub>3</sub>}}
+```
 
 ## ak1481244516688 — fonte 1481244516688
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div><u>Light reflex</u>: Light in either retina sends a signal via<b> CN II</b> to the <b>{{c1::pretectal}} nuclei</b></div></div>
+```
+Depois:
+```html
+<u>Reflexo fotomotor</u>: a luz em qualquer retina envia sinal pelo <b>nervo óptico (II)</b> aos núcleos {{c1::pré-tectais}}
+```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
 
@@ -772,6 +769,17 @@ Depois:
 
 ## ak1481244521151 — fonte 1481244521151
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div><u>Light reflex</u>: Cells in the <b>pretectal area</b> send axons to the <b>{{c1::Edinger-Westphal}} nucleus</b>, <i>bilaterally</i></div></div>
+```
+Depois:
+```html
+<u>Reflexo fotomotor</u>: a <b>área pré-tectal</b> projeta para o núcleo de {{c1::Edinger-Westphal}} dos <i>dois lados</i>
+```
+
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
 
 Antes:
@@ -784,6 +792,17 @@ Because each pretectal nucleus reaches both Edinger-Westphal nuclei, light in on
 ```
 
 ## ak1481244526955 — fonte 1481244526955
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div><u>Light reflex</u>: The <b>Edinger-Westphal nuclei</b> send <i>pre-ganglionic</i> <u>parasympathetic</u> neurons to the <b>{{c1::ciliary}} ganglia</b> via CN III</div></div>
+```
+Depois:
+```html
+<u>Reflexo fotomotor</u>: os <b>núcleos de Edinger-Westphal</b> mandam fibras <u>pré-ganglionares parassimpáticas</u> pelo nervo oculomotor (III) ao gânglio {{c1::ciliar}}
+```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
 
@@ -798,7 +817,7 @@ Depois:
 
 ## ak1481244568032 — fonte 1481244568032
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -806,7 +825,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><div>The <u>first neuron</u> involved in <b>mydriasis</b> projects from the <b>{{c2::hypothalamus}}</b> to the <b>ciliospinal {{c1::center of Budge}}</b> (C8 - T2)</div></div>
+O <u>primeiro neurônio</u> da via da <b>midríase</b> vai do {{c2::hipotálamo}} ao {{c1::centro cilioespinal}} de Budge (C8–T2)
 ```
 
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
@@ -822,6 +841,17 @@ Depois:
 
 ## ak1481244590462 — fonte 1481244590462
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div>Axons from the <b>ciliospinal center of Budge</b> exit at <u>T1</u> and synapse on the <b>{{c1::superior cervical}} ganglion</b> </div></div>
+```
+Depois:
+```html
+Os axônios do <b>centro cilioespinal</b> saem em <u>T1</u> e fazem sinapse no gânglio {{c1::cervical superior}}
+```
+
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
 
 Antes:
@@ -834,6 +864,17 @@ Travels along cervical sympathetic chain, near lung apex and subclavian vessels<
 ```
 
 ## ak1481244602969 — fonte 1481244602969
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div>The <u>sympathetic fibers</u> of the <b>superior cervical ganglion</b> travel with the <b>{{c1::internal carotid}} artery</b> through the <b>{{c2::cavernous sinus}}</b> en route to the orbit</div></div>
+```
+Depois:
+```html
+As <u>fibras simpáticas</u> do <b>gânglio cervical superior</b> seguem a artéria {{c1::carótida interna}} pelo {{c2::seio cavernoso}} até a órbita
+```
 
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
 
@@ -848,6 +889,17 @@ Depois:
 
 ## ak1480876192896 — fonte 1480876192896
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><b>Horner syndrome</b> is a triad of <u>ptosis</u>, <u>miosis</u>, and <u>anhidrosis</u> due to {{c1::sympathetic}} denervation of the face </div>
+```
+Depois:
+```html
+A <b>síndrome de Horner</b> (ptose, miose e anidrose) resulta de desnervação {{c1::simpática}} da face
+```
+
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
 
 Antes:
@@ -861,7 +913,7 @@ Damage to hypothalamospinal tract:<div><br><div>- 1° lesion: Pontine hemorrhage
 
 ## ak1470929422314 — fonte 1470929422314
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -869,7 +921,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><div>Through what<b> receptor</b> does the parasympathetic nervous system <u>decrease</u> <b>heart</b> <b>rate</b>?</div><br><div>{{c1::M<sub>2</sub>::specific}} muscarinic receptor</div></div>
+Por que <b>receptor</b> o parassimpático <u>reduz</u> a <b>frequência cardíaca</b>?<br><br>{{c1::M<sub>2</sub>::específico}} muscarínico
 ```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
@@ -885,6 +937,17 @@ M<sub>2</sub> (G<sub>i</sub>) lowers cAMP and opens K<sup>+</sup> channels in th
 
 ## ak1470880383058 — fonte 1470880383058
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>The rate of <b>phase {{c1::4}}</b> in the <b>SA node</b> action potential cycle determines <b>{{c2::heart rate}}</b> </div>
+```
+Depois:
+```html
+A velocidade da <b>fase {{c1::4}}</b> do potencial de ação do <b>nó sinoatrial</b> determina a {{c2::frequência cardíaca}}
+```
+
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
 
 Antes:
@@ -898,7 +961,7 @@ Depois:
 
 ## ak1470929377630 — fonte 1470929377630
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -906,7 +969,7 @@ Activation of <b>β<sub>1</sub> receptors</b> in the <u>SA node</u> produces an 
 ```
 Depois:
 ```html
-Activation of <b>β<sub>1</sub> receptors</b> in the <u>SA node</u> produces an <u>increase</u> in {{c1::funny current}} (I<sub>f</sub>) channel activity, which increases the rate of phase 4 depolarization and thus heart rate
+A ativação de <b>receptores β<sub>1</sub></b> no <u>nó sinoatrial</u> <u>aumenta</u> a {{c1::corrente funny}} (I<sub>f</sub>), acelerando a despolarização da fase 4 e a frequência cardíaca
 ```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
@@ -930,7 +993,7 @@ Depois:
 
 ## ak1470929429000 — fonte 1470929429000
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -938,7 +1001,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>Activation of <b>M<sub>2</sub> receptors</b> in the <u>SA node</u> produces a <u>decrease</u> in {{c1::funny current}} (I<sub>f</sub>) channel activity, which <u>decreases</u> the <i>rate</i> of <b>phase 4 </b>depolarization and thus heart rate</div>
+A ativação de <b>receptores M<sub>2</sub></b> no <u>nó sinoatrial</u> <u>reduz</u> a {{c1::corrente funny}} (I<sub>f</sub>), tornando mais lenta a <b>fase 4</b> e a frequência cardíaca
 ```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
@@ -954,6 +1017,17 @@ Depois:
 
 ## ak1471224519538 — fonte 1471224519538
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><b>Sympathetic stimulation</b> <u>increases</u> myocardial contractility via <b>{{c1::β<sub>1</sub>}}</b> <b>receptors</b></div>
+```
+Depois:
+```html
+A <b>estimulação simpática</b> <u>aumenta</u> a contratilidade do miocárdio por receptores {{c1::β<sub>1</sub>}}
+```
+
 **Extra** — linha acrescentada ao verso (Extra preservado): ligação com a lâmina da aula ou figura da própria lâmina
 
 Antes:
@@ -967,15 +1041,33 @@ Depois:
 
 ## ak1470929480095 — fonte 1470929480095
 
-Sem alteração nos campos de conteúdo.
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div>What is the result of <b>sympathetic stimulation</b> on <b>conduction velocity</b>?</div><br><div>{{c1::Increased}}</div></div>
+```
+Depois:
+```html
+Efeito da <b>estimulação simpática</b> sobre a <b>velocidade de condução</b> cardíaca:<br><br>{{c1::aumenta}}
+```
 
 ## ak1470929487277 — fonte 1470929487277
 
-Sem alteração nos campos de conteúdo.
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div><div><div>What is the result of <b>parasympathetic stimulation</b> on <b>conduction velocity</b>?</div><br><div>{{c1::Decreased}}</div></div></div>
+```
+Depois:
+```html
+Efeito da <b>estimulação parassimpática</b> sobre a <b>velocidade de condução</b> cardíaca:<br><br>{{c1::diminui}}
+```
 
 ## ak1471224590406 — fonte 1471224590406
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -983,36 +1075,12 @@ Antes:
 ```
 Depois:
 ```html
-<div><b>Parasympathetic stimulation</b> <u>decreases</u> {{c2::atrial}}</i> contractility via {{c1::M<sub>2</sub>}} <b>receptors</b> </div>
-```
-
-## ak1471378707376 — fonte 1471378707376
-
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
-
-Antes:
-```html
-<div><b>Baroreceptors</b> are <u>stretch</u> mechanoreceptors located within the {{c1::carotid <i>sinus</i>}} and the {{c1::aortic arch}}</div>
-```
-Depois:
-```html
-<div><b>Baroreceptors</b> are <u>stretch</u> mechanoreceptors located within the {{c1::carotid sinus}} and the {{c1::aortic arch}}</div>
-```
-
-**Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
-
-Antes:
-```html
-- <b>Baroreceptors </b>= carotid sinus and aortic arch<br>- <b>Peripheral chemoreceptors </b>= carotid body and aortic body <br><br><img src="ef5190f4f70d271412b9ea1ad3f53b5e.webp" width="806">
-```
-Depois:
-```html
-- <b>Baroreceptors </b>= carotid sinus and aortic arch<br>- <b>Peripheral chemoreceptors </b>= carotid body and aortic body <br><br><img src="ef5190f4f70d271412b9ea1ad3f53b5e.webp" style="width:100%;max-width:700px;height:auto">
+A <b>estimulação parassimpática</b> <u>reduz</u> a contratilidade {{c2::atrial}} por receptores {{c1::M<sub>2</sub>}}
 ```
 
 ## ak1471378736900 — fonte 1471378736900
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -1020,7 +1088,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>In response to <u>decreased afferent baroreceptor firing</u>, there is {{c1::increased}} <b>efferent sympathetic firing</b> (baroreceptor reflex)</div>
+Quando os <u>barorreceptores disparam menos</u>, o <b>disparo eferente simpático</b> {{c1::aumenta}} (barorreflexo)
 ```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
@@ -1036,11 +1104,20 @@ Depois:
 
 ## ak1480875939846 — fonte 1480875939846
 
-Sem alteração nos campos de conteúdo.
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>The <b>nucleus {{c1::solitarius}}</b> <i>receives</i> <b>visceral sensory information</b> (e.g., taste, baroreceptors, gut distension)</div>
+```
+Depois:
+```html
+O <b>núcleo do trato {{c1::solitário}}</b> recebe <b>informação sensorial visceral</b> (gustação, barorreceptores, distensão do intestino)
+```
 
 ## ak1477011431858 — fonte 1477011431858
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -1048,7 +1125,7 @@ Antes:
 ```
 Depois:
 ```html
-<div><u>Activation</u> of the {{c2::α<sub>1</sub>}} adrenergic receptor causes {{c1::contraction}} of the <b>intestinal</b> and <b>bladder <i>sphincter</i> muscles</b><br></div>
+A <u>ativação</u> do receptor {{c2::α<sub>1</sub>}} causa {{c1::contração}} dos <b>esfíncteres</b> do intestino e da bexiga
 ```
 
 **Extra** — crédito/licença da figura retirado do verso (MODELOS-AUTORAL C5: sem fonte embaixo da imagem); conteúdo preservado
@@ -1064,7 +1141,7 @@ Depois:
 
 ## ak1582766850369 — fonte 1582766850369
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -1072,7 +1149,7 @@ The <b>detrusor muscle</b> predominantly expresses {{c1::M<sub>3</sub> and β<su
 ```
 Depois:
 ```html
-The <b>detrusor muscle</b> predominantly expresses {{c1::M<sub>3</sub>}} and {{c1::β<sub>3</sub>}} receptors
+O <b>músculo detrusor</b> expressa principalmente receptores {{c1::M<sub>3</sub>}} e {{c1::β<sub>3</sub>}}
 ```
 
 **Extra** — linha acrescentada ao verso (Extra preservado): ligação com a lâmina da aula ou figura da própria lâmina
@@ -1088,6 +1165,17 @@ Depois:
 
 ## ak1582766763910 — fonte 1582766763910
 
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+The <b>internal urethral sphincter</b> predominantly expresses {{c1::α<sub>1</sub>}} receptors
+```
+Depois:
+```html
+O <b>esfíncter interno da uretra</b> expressa principalmente receptores {{c1::α<sub>1</sub>}}
+```
+
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
 
 Antes:
@@ -1100,6 +1188,17 @@ Sympathetic (hypogastric) firing closes the bladder outlet during filling.<br><b
 ```
 
 ## ak1582766838962 — fonte 1582766838962
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+The <b>external urethral sphincter</b> predominantly expresses {{c1::nicotinic}} receptors
+```
+Depois:
+```html
+O <b>esfíncter externo da uretra</b> expressa principalmente receptores {{c1::nicotínicos}}
+```
 
 **Extra** — linha acrescentada ao verso com o porquê (Extra preservado) ou figura da própria lâmina
 
@@ -1114,13 +1213,29 @@ It is skeletal muscle, under voluntary control through the pudendal nerve.<br><b
 
 ## ak1525227915557 — fonte 1525227915557
 
-Sem alteração nos campos de conteúdo.
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
-## ak1525227953851 — fonte 1525227953851
-
-Sem alteração nos campos de conteúdo.
+Antes:
+```html
+The <b>sacral</b> <b>micturition center</b> is responsible for {{c1::bladder contraction}} during the initiation of urination
+```
+Depois:
+```html
+O <b>centro sacral da micção</b> é responsável pela {{c1::contração da bexiga}} no início da micção
+```
 
 ## ak1525228058802 — fonte 1525228058802
+
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<div>The {{c1::medial frontal micturition}} <b>center</b> in the <u>cerebral cortex</u> regulates the pontine and sacral micturition centers</div>
+```
+Depois:
+```html
+O centro {{c1::frontal medial}} da micção, no <u>córtex cerebral</u>, regula os centros pontino e sacral
+```
 
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
 
@@ -1137,7 +1252,7 @@ The <b>medial frontal micturition center </b>may be damaged by ACA strokes, whic
 
 ## ak1480550174321 — fonte 1480550174321
 
-**Text** — formatação (negrito/itálico) tirada de dentro da lacuna e qualificador/parêntese posto fora da lacuna (gate 7: lacuna curta, sem formatação); conteúdo igual
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
 
 Antes:
 ```html
@@ -1145,7 +1260,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>{{c2::Spastic}}<b> bladder</b> results from lesions {{c1::above::above, at, or below}} the <b>sacral spinal</b> <b>cord</b> levels </div>
+Bexiga {{c2::espástica}} resulta de lesões {{c1::acima::acima, no nível ou abaixo}} da <b>medula sacral</b>
 ```
 
 **Extra** — figura com largura fixa menor que 500 px passou a responsiva (100%, até 700 px), gate 8 de legibilidade a 390 px
@@ -1161,7 +1276,16 @@ Detrusor muscle responds to a minimum amount of stretch, causing urge incontinen
 
 ## ak1584389618617 — fonte 1584389618617
 
-Sem alteração nos campos de conteúdo.
+**Text** — frente traduzida para o português com as mesmas lacunas e índices (REGRAS-UC07: frente PT, verso EN; Davi 16/11 'Tudo em PT'); qualificador fora da lacuna e formatação fora do cloze (gate 7)
+
+Antes:
+```html
+<b>Diabetic autonomic neuropathy</b> may present with {{c1::syncope::symptom}} due to <u>orthostatic hypotension</u> and {{c1::erectile}} dysfunction in <u>men</u>
+```
+Depois:
+```html
+A <b>neuropatia autonômica diabética</b> pode causar {{c1::síncope::sintoma}} por <u>hipotensão ortostática</u> e disfunção {{c1::erétil}} em homens
+```
 
 ## sh-1793966747225 — fonte 1701788951760
 

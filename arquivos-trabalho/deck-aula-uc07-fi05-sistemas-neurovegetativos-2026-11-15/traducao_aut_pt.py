@@ -1,0 +1,23 @@
+ORG = lambda s: f'<div data-nebli-organizacao="true">{s}</div>'
+AUT = {
+"fibras-bc": "Os axônios autonômicos <b>pré-ganglionares</b> são fibras pouco mielinizadas do tipo {{c1::B}}, e os <b>pós-ganglionares</b>, fibras amielínicas do tipo {{c1::C}}",
+"sinapses-org": ORG("<b>Transmissor e receptor</b> em cada sinapse autonômica:<br><br>- gânglio, <b>nas duas</b> divisões: acetilcolina em receptores {{c1::nicotínicos}}<br>- alvo <b>parassimpático</b>: acetilcolina em receptores {{c1::muscarínicos}}<br>- maioria dos alvos <b>simpáticos</b>: {{c2::noradrenalina}} em receptores adrenérgicos"),
+"eps-ganglio": "No <b>gânglio autonômico</b>, a acetilcolina gera um potencial pós-sináptico excitatório <u>rápido</u> por receptores {{c1::nicotínicos}} e um <u>lento</u> por receptores {{c1::muscarínicos}}",
+"nucleos-parassimp": ORG("<b>Núcleos parassimpáticos</b> do tronco encefálico e seus nervos:<br><br>- núcleo de Edinger-Westphal: nervo oculomotor<br>- núcleo salivatório <b>superior</b>: nervo {{c1::facial}}<br>- núcleo salivatório <b>inferior</b>: nervo {{c1::glossofaríngeo}}<br>- núcleo dorsal do vago: nervo vago"),
+"ganglios-olho-lacrimal": ORG("<b>Gânglios parassimpáticos cranianos</b>, olho e lágrima:<br><br>- <b>esfíncter da pupila</b> (nervo oculomotor): gânglio {{c1::ciliar}}<br>- <b>glândula lacrimal</b> (nervo facial): gânglio {{c1::pterigopalatino}}"),
+"ganglios-saliva": ORG("<b>Gânglios parassimpáticos cranianos</b> da saliva:<br><br>- glândulas sob a <b>mandíbula e a língua</b> (nervo facial): gânglio {{c1::submandibular}}<br>- <b>glândula parótida</b> (nervo glossofaríngeo): gânglio {{c1::ótico}}"),
+"receptores-g": ORG("<b>Receptores autonômicos</b> pela proteína-G acoplada:<br><br>- α<sub>1</sub> e muscarínicos M1, M3: {{c1::Gq}}<br>- α<sub>2</sub> e muscarínico M2: {{c1::Gi}}<br>- β<sub>1</sub>, β<sub>2</sub> e β<sub>3</sub>: {{c1::Gs}}"),
+"glicogenolise-b2": "No <b>fígado</b>, a adrenalina age em receptores β<sub>2</sub> e inicia a {{c1::glicogenólise}}, e a luta ou fuga lança glicose no sangue",
+"insulina-m3": "Na <b>célula β</b> do pâncreas, a acetilcolina <u>vagal</u> aumenta a liberação de insulina por receptores muscarínicos {{c1::M3}}",
+"difuso-localizado": "Um neurônio pré-ganglionar que <b>diverge</b> para muitos pós-ganglionares longe dos órgãos torna difusos os efeitos {{c1::simpáticos}}, e gânglios <b>junto ao órgão</b> mantêm locais os efeitos {{c1::parassimpáticos}}",
+"so-simpatico": "As <b>glândulas sudoríparas</b> e os músculos eretores do pelo recebem só inervação {{c1::simpática}}",
+"pupila-tonica": "As duas aferências autonômicas da <b>pupila</b> estão <u>sempre ativas</u> (ação tônica), então cortar a via simpática deixa o esfíncter sem oposição e causa {{c1::miose}}",
+"tonus-vagal": "Em repouso, a atividade <b>vagal</b> tônica mantém a frequência cardíaca perto de {{c1::70}} bpm, abaixo da frequência intrínseca do nó sinoatrial, cerca de {{c2::100}} bpm",
+"intestino-ach-epi": "No <b>músculo liso intestinal</b>, a acetilcolina despolariza a membrana, disparam mais {{c1::potenciais em ponta}} e a tensão sobe; a adrenalina hiperpolariza e a tensão cai",
+"peristaltico": "No <b>reflexo peristáltico</b>, a distensão faz o intestino contrair do lado {{c1::oral}} do bolo e relaxar do lado {{c1::anal}}",
+"enterico-sensorial": "Os gânglios <b>simpáticos e parassimpáticos</b> são relés feitos só de neurônios motores {{c1::pós-ganglionares}}, enquanto os gânglios <b>entéricos</b> também têm neurônios sensoriais e interneurônios",
+"centro-defecacao": "O <b>cólon distal</b> e o reto recebem fibras parassimpáticas pela via pélvica, a partir do centro lombossacral da {{c1::defecação}}",
+"bexiga-fases": ORG("<b>Nervos da bexiga</b> por fase:<br><br>- <b>enchimento</b>: centro pontino de armazenamento ativa os nervos {{c1::hipogástrico}} e pudendo<br>- <b>esvaziamento</b>: centro pontino da micção ativa o nervo {{c2::pélvico}}"),
+"arco-autonomico": "Nos <b>reflexos autonômicos</b>, o {{c1::hipotálamo}} é o principal regulador central dos <u>neurônios pré-ganglionares</u>",
+"disautonomia": "Na <b>disautonomia</b> (falha do controle autonômico), ficar de pé causa {{c1::hipotensão ortostática}} porque a vasoconstrição simpática reflexa falha",
+}

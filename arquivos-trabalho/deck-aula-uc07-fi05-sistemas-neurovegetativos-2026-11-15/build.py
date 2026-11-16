@@ -9,7 +9,7 @@ from nebli.decks import Anki
 from nebli.rotulos import arvore
 
 A = Anki()
-M_TEXT = "NEBLI AnKing independente - v3"
+M_TEXT = "NEBLI UC07 AnKing v1"  # UC07: tipo AnKing com frente PT (REGRAS-UC07; Davi 16/11 "Tudo em PT")
 # Clones v2: iguais aos v1 já curados, com NEBLI_Comentario ao fim (os v1 não têm o campo; criar clone evita mudar esquema de tipo existente).
 CLONES = {"NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
           "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
