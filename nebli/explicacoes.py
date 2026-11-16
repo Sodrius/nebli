@@ -359,8 +359,8 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
 
     def produce(entry):
         start, chunk = entry
-        choices = ("claude", "codex") if backend == "auto" else (
-            (backend, "claude" if backend == "codex" else "codex"))
+        # backend explícito não cai no outro (15/11: Codex sem crédito gastava tentativa e travava o lote)
+        choices = ("claude", "codex") if backend == "auto" else (backend,)
         errors = []
         for producer in choices:
             try:
