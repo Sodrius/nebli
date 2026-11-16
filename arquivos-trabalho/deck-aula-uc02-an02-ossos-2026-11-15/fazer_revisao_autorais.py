@@ -49,9 +49,7 @@ C = [
  ("au-morfologia", "antif", "virion", "título com o eixo, critério de forma por linha e lacuna no tipo", "os cinco tipos da aula, em três índices"),
  ("au-tipos-exemplos", "antif", "padrao", "uma linha por item, exemplo visível e lacuna no nome", "o inverso do organizador anterior: do exemplo para o tipo"),
  ("au-osso-longo-partes", "ima", "lista", "partes enumeradas com parte visível", "as partes do osso longo com a contagem de cada uma"),
- ("au-longo-membranas", "sinus", "contexto", "universo em negrito e os dois nomes que a prova pede", "a frase da questão q-0203, com as lacunas no que ela manda completar"),
  ("au-idade-ossea", "tb", "contexto", "leitura de imagem com o porquê visível", "a faixa da lâmina epifisial na radiografia e o tecido que a explica"),
- ("au-diploe", "sinus", "contexto", "estrutura situada e nome que se decora no fim", "o osso esponjoso entre as lâminas do osso plano do crânio"),
  ("au-sesamoide", "dermat", "decora", "o que a estrutura tem e o que isso permite", "onde o sesamoide nasce, para que serve e o exemplo maior"),
  ("au-pneumaticos", "ima", "lista", "lista da fonte com parte visível", "os quatro ossos com seios paranasais"),
  ("au-localizacao", "antif", "virion", "título com o eixo, critério de origem por linha e lacuna no nome", "os quatro tipos de osso pela localização, da aula"),
@@ -72,6 +70,8 @@ C = [
  ("au-carpo", "meso", "lista", "duas linhas opostas com uma palavra destacada", "as duas fileiras do carpo, com a lista inteira"),
  ("au-falanges", "jejuno", "decora", "número curto que dá o vizinho de graça", "duas falanges no polegar e no hálux, três nos demais"),
  ("au-tarso", "ima", "lista", "lista da fonte com parte visível", "os sete ossos do tarso"),
+ ("au-crista-neural", "forame", "oposicao", "dois grupos com o critério de cada um visível", "os ossos de cada origem embrionária da lâmina 14, com a figura do crânio colorido"),
+ ("au-clavicula", "sinus", "decora", "estrutura em negrito com o atributo que a distingue na lacuna", "a clavícula como exceção entre os ossos longos, ponto do gabarito da P3"),
 ]
 linhas = ["# Revisão dos autorais — 2026-uc02-anatomia-02-ossos", "", "Cada autoral é filho de um Modelo elogiado do seu tipo (MODELOS-AUTORAL, Parte D), com o Anti que ele evita.", ""]
 for k, m, a, sem, ada in C:
