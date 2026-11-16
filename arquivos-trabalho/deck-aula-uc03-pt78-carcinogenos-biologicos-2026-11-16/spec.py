@@ -537,6 +537,23 @@ for _c in CARDS:
         _pe = _fmt_extra.get(_kk)
         if _pe and _pe[0] in _c.get("extra", ""):
             _c["extra"] = _c["extra"].replace(*_pe)
+
+_fmt_extra2 = {
+ "retrovirus-complexos": ("Tax of HTLV-1, for example, switches on transcription from the viral LTR.",
+   "Tax of HTLV-1 (human T-lymphotropic virus 1), for example, switches on transcription from the viral promoter, the LTR (long terminal repeat)."),
+ "hallmarks-virais": ("They all converge on the same targets: p53, pRb and the interferon response.",
+   "They all converge on the same targets: p53, pRb (retinoblastoma protein) and the interferon response."),
+ "convergencia-p53-prb": ("HBV HBx, KSHV (Kaposi sarcoma herpesvirus) LANA",
+   "HBV HBx (hepatitis B virus X protein), KSHV (Kaposi sarcoma herpesvirus) LANA"),
+ "hbv-sem-oncoproteina": ("HBx (the hepatitis B virus X protein) and the HCV core protein",
+   "HBx (hepatitis B virus X protein) and the HCV core protein"),
+ "nfkb-hepatocito": ("HBx (the hepatitis B virus X protein) adds a direct push from the virus itself.",
+   "HBx (hepatitis B virus X protein) adds a direct push from hepatitis B virus itself."),
+}
+for _c in CARDS:
+    _pe = _fmt_extra2.get(_c.get("key"))
+    if _pe and _pe[0] in _c.get("extra", ""):
+        _c["extra"] = _c["extra"].replace(*_pe)
 _fig_troca = {"transducao-aguda": ("pt78-transducao-genomas.png", "pt78-rsv-src-genomas.png")}
 for _c in CARDS:
     _t = _fig_troca.get(_c.get("key"))
