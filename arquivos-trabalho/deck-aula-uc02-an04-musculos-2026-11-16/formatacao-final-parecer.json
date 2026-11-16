@@ -1,0 +1,702 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-an04-rodada2-2026-11-16T08:54:56-03:00"
+ },
+ "cards": {
+  "au-miologia": {
+   "nid": 1794828599523,
+   "sha256": "4d7da7aa0946f78429a0f2a7c0486bc0a28f400e395a1c0d6e9efb8ade8c0991",
+   "cards": [
+    1794828599523,
+    1794828599524
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-funcoes": {
+   "nid": 1794828599873,
+   "sha256": "e0bcd69d9dc4d1fa4619d9287e48f4ac4fd67056e9d3186d32800fb629e30cfb",
+   "cards": [
+    1794828599873
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-passivos": {
+   "nid": 1794828600124,
+   "sha256": "176841f23cc66fed5d1c7871275cd54e49860c747725d86cb4ea26609dc85efd",
+   "cards": [
+    1794828600124
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-puxam": {
+   "nid": 1794828600450,
+   "sha256": "f010e5047d37eb0ac63182119def28c8f23fa840f968f7a7528493c8a4fe0bef",
+   "cards": [
+    1794828600450
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 26 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tipos": {
+   "nid": 1794828600701,
+   "sha256": "b73d48a15c59d0aaa98e736b03c8d9c556c0c66f27ba42449c419727635ac752",
+   "cards": [
+    1794828600701
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 18 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-cardiaco": {
+   "nid": 1794828601700,
+   "sha256": "27f010714fbff05d5a9fd8c6f0d87bb3eaf8b52d00381d95c7dae0a8aeb3f5d8",
+   "cards": [
+    1794828601700
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-liso-celula": {
+   "nid": 1794828601951,
+   "sha256": "84cdd3edd1895cdaef18d21c6f313b23ca41007a9a80eb06434103dc8da5d6c0",
+   "cards": [
+    1794828601951
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-liso-tipos": {
+   "nid": 1794828602267,
+   "sha256": "2d6cf7fe7e0f04bf78d88e8c08cd895c8191227dc0536e72d705e6be3edfe30f",
+   "cards": [
+    1794828602267
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-peristalse": {
+   "nid": 1794828602525,
+   "sha256": "31989969872084e5a2ad273874469c6e418cec47ba55988846408724cdacfe2d",
+   "cards": [
+    1794828602525
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 15 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura peristalse aberta: legivel, inteira, sem credito."
+  },
+  "au-esfincter": {
+   "nid": 1794828602775,
+   "sha256": "93ae75ec7db67bfa4c58e7be7387e8c865c0c98aeef8af4d4494d22f4e1cf4de",
+   "cards": [
+    1794828602776,
+    1794828602777
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-vasos": {
+   "nid": 1794828604123,
+   "sha256": "2f92164c2d6a6853e639f267c0e08332c37ee35670757de09323bfaa533885f0",
+   "cards": [
+    1794828604123
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-composicao": {
+   "nid": 1794828604698,
+   "sha256": "638200fe370b137b1322800481ed29ef7eeb01601fb8be42ca4a6e6e05182cbf",
+   "cards": [
+    1794828604698
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura composicao aberta: legivel, inteira, sem credito."
+  },
+  "au-origem-insercao": {
+   "nid": 1794828604949,
+   "sha256": "0a8cdd9ee68beea17c6545dd318d2420ce2c3716f1462cabff33d33c1a2d3900",
+   "cards": [
+    1794828604949
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura origem aberta: legivel, inteira, sem credito."
+  },
+  "au-tendao-nao-fascia": {
+   "nid": 1794828605198,
+   "sha256": "9dcacbe7b0aecae7bf819a81df0c87fe6ba6134fa29009e9fec00f6ddd46140e",
+   "cards": [
+    1794828605198,
+    1794828605199
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 10 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-fascia-profunda": {
+   "nid": 1794828606049,
+   "sha256": "329ad6bf9288c7d69a76dbfe6b82a78c43e77d87625e2e1cbca2dadd04489eeb",
+   "cards": [
+    1794828606049,
+    1794828606050
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura fascia-camadas aberta: legivel, inteira, sem credito."
+  },
+  "au-fascia-funcoes": {
+   "nid": 1794828606974,
+   "sha256": "e4fc1b8a2625b2f6d30b19b5080b6c936e3a8c9118d1090736bb1a337ec1047a",
+   "cards": [
+    1794828606974
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura fascia-funcoes aberta: legivel, inteira, sem credito. Figura mostra fascia profunda envolvendo o musculo e o periosteo, apoia a linha do verso sobre o periosteo; nao mostra retorno venoso, defeito leve aceito."
+  },
+  "au-envoltorios": {
+   "nid": 1794828607223,
+   "sha256": "f7db95ae29a0b9092b6610827cc5f5c14f9b0fac536be86f5244edb661cb897c",
+   "cards": [
+    1794828607224
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura envoltorios aberta: legivel, inteira, sem credito."
+  },
+  "au-hierarquia": {
+   "nid": 1794828608290,
+   "sha256": "6aee15a5db4b7e7299abcff87f51d7aaab0b771e775b65a8d09b4559a96c9d0a",
+   "cards": [
+    1794828608290,
+    1794828608291
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 8 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-septos": {
+   "nid": 1794828608649,
+   "sha256": "226942f5cd90002bfaf7d13c06cf3a66cea3999748fdb0d79b91ce3bc843884f",
+   "cards": [
+    1794828608649
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 24 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-compartimental": {
+   "nid": 1794828608898,
+   "sha256": "392507a9cd38146ce4ee91d575e5861291cd4219354f7f5c21c6c5359e728cda",
+   "cards": [
+    1794828608898
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-retinaculos": {
+   "nid": 1794828609152,
+   "sha256": "41e82d77a4052b5d3a8e30336100e88ff53f4e5bbce4650b79521ae150840b6d",
+   "cards": [
+    1794828609153,
+    1794828609154
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura retinaculos aberta: legivel, inteira, sem credito."
+  },
+  "au-subserosa": {
+   "nid": 1794828610001,
+   "sha256": "8d688f2480202dca48763f8434fe08a4eb29619e432c18c2abbd8a0de474e4d7",
+   "cards": [
+    1794828610001
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tendao": {
+   "nid": 1794828610322,
+   "sha256": "a6f5a56190572830a3fc6172712cf9947a2692e20192613446c74d98a93be5d3",
+   "cards": [
+    1794828610322,
+    1794828610323
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura tendao aberta: legivel, inteira, sem credito."
+  },
+  "au-bainha": {
+   "nid": 1794828611025,
+   "sha256": "ecae60fb6ebf4b8f43f50cf774c985cabb74283e922f8a1a3f077c0a905f2f4a",
+   "cards": [
+    1794828611025
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura bainhas aberta: legivel, inteira, sem credito. Rotulos pequenos mas legiveis (bainha tendinosa sinovial); ruido no fundo e leve; aceita."
+  },
+  "au-aponeurose": {
+   "nid": 1794828611276,
+   "sha256": "08612d59498d8a8bf047460f9cdab1cfc71c78668b1bafd89f22be6a5dc8633d",
+   "cards": [
+    1794828611276
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 20 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura aponeuroses aberta: legivel, inteira, sem credito."
+  },
+  "au-mimica": {
+   "nid": 1794828612027,
+   "sha256": "d3b8e88259ea662051b19149a4088c45fccc514a7131af83fff91b144d915f5f",
+   "cards": [
+    1794828612028
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-padroes": {
+   "nid": 1794828612347,
+   "sha256": "ca5184cce99fc6b71ee3872eb124b08343a0b6728f09f595cb3015721bf4779e",
+   "cards": [
+    1794828612348
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 20 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura padroes aberta: legivel, inteira, sem credito."
+  },
+  "au-peniforme": {
+   "nid": 1794828612600,
+   "sha256": "0c641beabd8b0b45670b3a71ffaccc17fa4508e0d6bf8e1767f6f187b468e369",
+   "cards": [
+    1794828612600
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 27 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura peniforme aberta: legivel, inteira, sem credito. Figura sem rotulos mas com os tres padroes na ordem uni, bi, multi, legivel e coerente com o verso; aceita."
+  },
+  "au-forca-amplitude": {
+   "nid": 1794828612851,
+   "sha256": "99cfbe7a0871ccdef0d2bf97122cafb1dc77afb865b982765949c6ce210d4c1f",
+   "cards": [
+    1794828612851,
+    1794828612852
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-ventres": {
+   "nid": 1794828613200,
+   "sha256": "f798bd7ed8881b47a71d7cf0d5587694bc6819992c1749486b23fa760dbe6196",
+   "cards": [
+    1794828613200
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura ventres aberta: legivel, inteira, sem credito."
+  },
+  "au-origens": {
+   "nid": 1794828614271,
+   "sha256": "965a81cacf58898de588d9436026bf215bcdd7ad6a4f0d4c2dd89fccc19ed419",
+   "cards": [
+    1794828614271
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 21 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-insercoes": {
+   "nid": 1794828615524,
+   "sha256": "be6ceb6c6cd36e9f6abf6ddcc84f7f7e87034205e70d631829c03a6210bb2634",
+   "cards": [
+    1794828615524
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura insercoes aberta: legivel, inteira, sem credito. Figura da aula mostra extensor longo dos dedos com varios tendoes (policaudado); nao mostra bicaudado, defeito leve aceito."
+  },
+  "au-ecm": {
+   "nid": 1794828616673,
+   "sha256": "4d4869d4748f43f4faa3dfe8e3d2fc9179384279a76a78dccd939c5bd8d35fc2",
+   "cards": [
+    1794828616673
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 26 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Nome decodificado de proposito (cleido- vs clavicula nao compartilha raiz ortografica, e o verso explica); aceito."
+  },
+  "au-formato-a": {
+   "nid": 1794828617175,
+   "sha256": "ac518135d2be85d98ea35d968201e2b0a3660f23c1d6735818e0d821f8b231a0",
+   "cards": [
+    1794828617175
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-formato-b": {
+   "nid": 1794828617426,
+   "sha256": "c0282503ccb3239bc62af3e8a2ce4de0c4b900844dba0e042fae62e615267ff5",
+   "cards": [
+    1794828617426
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-formato-c": {
+   "nid": 1794828617676,
+   "sha256": "dadbc8619b2ec0f5d322dd79532b1bc28256e6a2f5c66a5cab5bcc05b4b80aa0",
+   "cards": [
+    1794828617676
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 21 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tamanho-a": {
+   "nid": 1794828622437,
+   "sha256": "156c3bcdc5a6668713f171f82334913244f0e378eed6d9b6abde8e1e3432c48b",
+   "cards": [
+    1794828622437
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 5 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tamanho-b": {
+   "nid": 1794828622807,
+   "sha256": "064d44f75e2939f22ff07feaa45584909e750138c20fe191904609f900ec340e",
+   "cards": [
+    1794828622807
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador relido: sublinhado agora em grande, maior e menor, que discriminam os itens; 'grupo' sem destaque; 3 lacunas c1 de 1 palavra, itens com '- ', sem ';', verso em ingles de 11 palavras sem hifen inicial."
+  },
+  "au-direcao": {
+   "nid": 1794829517048,
+   "sha256": "4e752be4fe890409474d31558a2cb80b41a8490812468c6412d2b40faeec2f73",
+   "cards": [
+    1794829517048
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-posicao": {
+   "nid": 1794829517796,
+   "sha256": "096df6d4799d3cf2906c425786202ff6d0ff0e71ec787af1e798f0603b9cf0e7",
+   "cards": [
+    1794829517796
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-intrinseco": {
+   "nid": 1794829518046,
+   "sha256": "73627eaafe1653e9a43d7b3501191a246c5099e2a39a794b0faa4b93f96b44ac",
+   "cards": [
+    1794829518046
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura intrinseca aberta: legivel, inteira, sem credito."
+  },
+  "au-manguito": {
+   "nid": 1794829519646,
+   "sha256": "ec0060e3f23862e5145db8306389ec79542581f8aac60047d40464bcdb9c8ea5",
+   "cards": [
+    1794829519646
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 23 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Prefixos supra/infra/sub sao o alvo; 'espinha' e 'escapula' visiveis so cuidam do eixo, nao entregam o prefixo; aceito."
+  },
+  "au-acao-a": {
+   "nid": 1794829519898,
+   "sha256": "4e72776f35e7ec6de1866d84ccc60432c4d66c0d34d5b5d7c4b99ed2039c4578",
+   "cards": [
+    1794829519898
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador relido: 'eleva' virou 'ergue', sem raiz comum com 'levantador'; enrijece/reduz/ergue sublinhados, 3 lacunas de 1 palavra, itens com '- ', verso em ingles de 9 palavras, HTML balanceado."
+  },
+  "au-acao-b": {
+   "nid": 1794829520248,
+   "sha256": "e15c2eafa4a59ed6c0fac4b4cac4bb880524237a6e095b13cf49cead9bab1f9c",
+   "cards": [
+    1794829520248
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-acao-c": {
+   "nid": 1794829521499,
+   "sha256": "fd63c00b156a5fe06bceefaeb0ea4dba7d24c704b2dedbe2657d29dec0ac6ee1",
+   "cards": [
+    1794829521499
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-cruzamento": {
+   "nid": 1794829521748,
+   "sha256": "dbd1e6bcfff0840fe2b365132b0195452ad3e8e90a4b1779f612a87e615a4c47",
+   "cards": [
+    1794829521748
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura biarticular aberta: legivel, inteira, sem credito."
+  },
+  "au-alavanca-def": {
+   "nid": 1794829522571,
+   "sha256": "b9a7cc99ac966f647d0db443f40d222063dc4c1f4fabd64d4cb6683a7662e2ac",
+   "cards": [
+    1794829522571
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-conectores": {
+   "nid": 1794829522820,
+   "sha256": "456ff6954e9715ffba1067ee6637476514c8e01fd0b4e6ac87af9db6c5c1a2a1",
+   "cards": [
+    1794829522820
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 5 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-classes": {
+   "nid": 1794829523073,
+   "sha256": "a2a78db770b21a62fdd4083a6a5b42f0270dc4244e5d7a641eff25ed75a5b823",
+   "cards": [
+    1794829523073
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 8 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura classes aberta: legivel, inteira, sem credito."
+  },
+  "au-alavanca-1": {
+   "nid": 1794829523322,
+   "sha256": "bf0a11b4d34d8cc43f5e7685622c0c0a3aa33736555838c54cd658990912e776",
+   "cards": [
+    1794829523322,
+    1794829523323
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente relida: 'suboccipitais' trocado por 'músculos da nuca', sem raiz de 'occipital' vazando a c1 (atlanto-occipital); c2 crânio com 1 palavra, 2 lacunas, sublinhado em nuca fora das lacunas; verso em ingles com imagem em formato correto. Figura alavanca-1.png reaberta: legivel, inteira, sem credito."
+  },
+  "au-alavanca-2": {
+   "nid": 1794829524502,
+   "sha256": "22a3e2d20d160d208a87541e1722f286254bb696806bb27b242fbfda27a9876e",
+   "cards": [
+    1794829524502,
+    1794829524503
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura alavanca-2 aberta: legivel, inteira, sem credito."
+  },
+  "au-alavanca-3": {
+   "nid": 1794829524908,
+   "sha256": "6011d28c46e2c4180758cc27fae1310c410b72b54997666b62c31c8af9c10b71",
+   "cards": [
+    1794829524908,
+    1794829524909
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 15 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura alavanca-3 aberta: legivel, inteira, sem credito."
+  },
+  "au-velocidade": {
+   "nid": 1794829525253,
+   "sha256": "64f43fb999fa090b77789cf9eed21197136b6b2ee43f2a787f0e1eb88f55c8f1",
+   "cards": [
+    1794829525253
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 35 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-unidade-motora": {
+   "nid": 1794829525523,
+   "sha256": "af7f455b97fe8c7f3d4e9a855cdf2db7c89d9bbd22646a31b5f86ec6798cb823",
+   "cards": [
+    1794829525524,
+    1794829525525
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 18 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura unidade-motora aberta: legivel, inteira, sem credito."
+  },
+  "au-reflexa": {
+   "nid": 1794829525874,
+   "sha256": "4544cd5daca77783b11edc2e6daef4ed3d3c3a5c1d068b0e8209ec915101de48",
+   "cards": [
+    1794829525874,
+    1794829525875
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 15 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tonus": {
+   "nid": 1794829526355,
+   "sha256": "7bcb002752bf81d1cf7d7466f67cd2702d456dddca746188513b8a5f74254a29",
+   "cards": [
+    1794829526356
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tonus-some": {
+   "nid": 1794829526596,
+   "sha256": "09df51f23638a7b250fe1f019373dc3037caa959a43306f82ba5940b5fe92b11",
+   "cards": [
+    1794829526597,
+    1794829526598
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tonias": {
+   "nid": 1794829526946,
+   "sha256": "f39a0d940ce1349a0a360fb1c05b0b6de713ff1611a6daf907309ac193925339",
+   "cards": [
+    1794829526946
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-fasica": {
+   "nid": 1794829527221,
+   "sha256": "ea3e09fd2e23b8bb24542b4e2a06c62dde88f9914fa5d6a39c8d23048eb21cf8",
+   "cards": [
+    1794829527221
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 10 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura contracoes aberta: legivel, inteira, sem credito."
+  },
+  "au-excentrica-quem": {
+   "nid": 1794829527497,
+   "sha256": "c2e25d75dc33bdbad99f5f0adaabd28c1aeabe03a6a71b4e68405f35ce1b11df",
+   "cards": [
+    1794829527498
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 28 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-tensao": {
+   "nid": 1794829527747,
+   "sha256": "0691f1f473d57642de003ba4ee89a7e79f32f1e2317e7515105ccca36aa1e747",
+   "cards": [
+    1794829527747
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-hipertrofia": {
+   "nid": 1794829528004,
+   "sha256": "2141334eef0216142b47e28f5130c1d6b0c488aad5ad816e45ee35e193c5866e",
+   "cards": [
+    1794829528004
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura hipertrofia aberta: legivel, inteira, sem credito."
+  },
+  "au-atrofia": {
+   "nid": 1794829528339,
+   "sha256": "3042da7d35a9965fe263828fb7138caff43a4513edf7a2737b5cab63284a2961",
+   "cards": [
+    1794829528340
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 25 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-sarcopenia": {
+   "nid": 1794829528598,
+   "sha256": "49ef5d04224740cf488a7aae32900a4d36ad0770aae8aa32a13af775c6a6ab42",
+   "cards": [
+    1794829528598
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 7 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-funcional": {
+   "nid": 1794829528847,
+   "sha256": "0e2a77be3b973fe766c1a3621093acca5e202a305dab0b64ed9532d39d42f42c",
+   "cards": [
+    1794829528848
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-fixador": {
+   "nid": 1794829529097,
+   "sha256": "2043b77d6fcdea2d971c7038753e833f80bfc1fdeaf2f4079f36f00a0ee5a4e9",
+   "cards": [
+    1794829529097
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+  },
+  "au-cotovelo": {
+   "nid": 1794829529348,
+   "sha256": "7e276c1d7a8ccd6ac480bff0a9a4dac849fe2293e1f29176946c176ef38bf63b",
+   "cards": [
+    1794829529348
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 27 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura funcional aberta: legivel, inteira, sem credito."
+  },
+  "au-pares": {
+   "nid": 1794829529848,
+   "sha256": "fa989ab951097e5d1975b4c807350b642668c33b23627a7515c069c2f7a24493",
+   "cards": [
+    1794829529848
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 32 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura pares aberta: legivel, inteira, sem credito."
+  }
+ }
+}

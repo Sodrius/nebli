@@ -1,0 +1,30 @@
+{
+ "data": "2026-11-16",
+ "executor": "Claude (sessão UC02 Anatomia)",
+ "deck_vivo": {
+  "notas_da_corrida": 136,
+  "cards_novos": 151,
+  "associadas": 5,
+  "cards_com_tag_da_aula": 157,
+  "suspensos": 157
+ },
+ "lista": {
+  "itens": 70,
+  "sem_card": [],
+  "fora": [
+   "Q0207",
+   "M4"
+  ]
+ },
+ "leitura": "os 68 clozes autorais foram relidos nos campos vivos pelo conferente independente de formatação (68/68 em duas rodadas) e pelo revisor único em duas passadas; cada card serve a um item da aula; organizadores com no máximo 3 lacunas; sem contradição entre cards",
+ "instalacao": "parou no meio por uma janela de edição aberta no Anki (trava do complemento) e foi retomada pelo diário, sem apagar nota (retomar.py); recibo 151/151",
+ "divergencias": [
+  "a monitoria dá o braquial como agonista da flexão do cotovelo; a lâmina 56 dá o bíceps; o card segue a lâmina e o verso registra as duas leituras"
+ ],
+ "pendente": [
+  "IO de aponeurose palmar e plantar (o Kenhub local não tem as notas)",
+  "Tabs da aula (a geração de outra sessão ocupa o gerador)",
+  "sync",
+  "1 card estava em tela na hora de suspender e foi adiado: conferir a suspensão"
+ ]
+}

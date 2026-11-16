@@ -961,5 +961,15 @@
   "autorais": 63,
   "media_palavras_frente_autorais": 21.1
  },
- "plan_hash_final": "e33660ae2198f990"
+ "plan_hash_final": "eff93ce791f54902",
+ "pos_instalacao": [
+  {
+   "origem": "formatação final independente, rodada 1",
+   "correcoes": {
+    "au-tamanho-b": "sublinhado passa para maior e menor",
+    "au-acao-a": "'eleva' trocado por 'ergue' (raiz de levantador)",
+    "au-alavanca-1": "'suboccipitais' trocado por 'da nuca' (raiz de occipital)"
+   }
+  }
+ ]
 }
