@@ -18,3 +18,6 @@ Próximos passos:
 7. Template do `NEBLI Kenhub IO v1`: verso só imagem grande + comentário, sem rolar.
 8. Revisor, render, gates, escrita em janelas curtas por `escrita()`, relatório fonte→card.
 Atenção: outra sessão roda `io_comentario aplicar --escopo kenhub` e Tabs em massa; não escrever em paralelo.
+
+## Feito em 16/11 (segunda parte)
+Passos 1–7 aplicados (ver ESTADO-ATUAL). Falta: bandeira dos 6 cards flag:0 (AnKing independente 1794491811142/239/342/343 azul; 594/643 rosa), sync, Tabs dos 28 novos e dos 47 organizadores (`nebli.explicacoes gerar 'tag:NEBLI::uc07::novo-2026-11-16' --pendentes` e `tag:NEBLI::uc07::organizador-dividido-2026-11-16`), busca por significado (`nebli.semantica`) como conferência depois da reindexação.
