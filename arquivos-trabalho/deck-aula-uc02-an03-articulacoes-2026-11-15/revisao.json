@@ -848,11 +848,19 @@
   "media_palavras": 18.4,
   "cards_com_figura": 119
  },
- "plan_hash_final": "37242d0e1e63c448",
+ "plan_hash_final": "7278c4252aa06321",
  "pos_revisao": [
   {
    "origem": "busca por significado (índice refeito em 16/11), lida depois da revisão",
    "mudanca": "nenhuma no deck: o único candidato (AnKing 1544202436089, sprain × strain) é Only_Step_2 e ficou em EXCLUIDOS"
+  }
+ ],
+ "pos_instalacao": [
+  {
+   "origem": "formatação final independente, rodada 1",
+   "correcoes": {
+    "au-estrutural": "linha da cartilagínea reescrita sem a raiz da resposta (tecido hialino ou disco resistente)"
+   }
   }
  ]
 }

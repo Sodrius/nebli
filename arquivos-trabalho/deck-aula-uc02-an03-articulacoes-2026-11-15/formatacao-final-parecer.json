@@ -1,0 +1,637 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-an03-rodada2-2026-11-16T03:36:14"
+ },
+ "cards": {
+  "au-mv-planos": {
+   "nid": 1794810576670,
+   "sha256": "516fbc8c7d82baf2105ca7eac567ccacdee9648aeab987a9ae537b123f95dbd6",
+   "cards": [
+    1794810576670
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas c1 (sagital, frontal, transverso), título com o eixo 'Movimentos', itens com sublinhado no movimento; nenhuma resposta visível; verso em inglês de 1 linha, sem repetir a frente."
+  },
+  "au-mv-eixos": {
+   "nid": 1794810576922,
+   "sha256": "625e5b39b020000b6d563bdf3756bdd3155695554f45f7d6d244e5799135133b",
+   "cards": [
+    1794810576922
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas, cada linha com o eixo sublinhado e o movimento oculto; sem raiz exposta; verso explica a perpendicularidade eixo-plano em 1 frase, sem hífen inicial."
+  },
+  "au-flexao": {
+   "nid": 1794810577174,
+   "sha256": "a9bb73a0b28c27f2f9c835c3a74e2590041961de77782c4fefe0e0c3f8e0acab",
+   "cards": [
+    1794810577174
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de 1 palavra (flexão, extensão), 'diminui' e 'aumenta' sublinhados fora das lacunas; verso sobre dorsiflexão e flexão plantar acrescenta, não repete."
+  },
+  "au-abducao": {
+   "nid": 1794810577420,
+   "sha256": "0b05e0e06daff0832c4b58673be9b867fd5ed1a1440bb35deaa89464bfa5dbe7",
+   "cards": [
+    1794810577421
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Abdução/adução em lacunas simples; 'afasta' e 'aproxima' sublinhados discriminam; verso traz a referência do dedo médio e do segundo artelho, diferente da frente."
+  },
+  "au-pe": {
+   "nid": 1794810577673,
+   "sha256": "0865ff3c2be09a9fa92e62494ca7735499ae2b28005c214f38add9f27320c064",
+   "cards": [
+    1794810577673
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Eversão/inversão com 'fora' e 'dentro' sublinhados; resposta não aparece na frente; verso curto liga a abdução e adução do pé."
+  },
+  "au-rotacao": {
+   "nid": 1794810577919,
+   "sha256": "84208b1e3778a73a91d24c70bf0534f2880a03b96217207be416435b1924ff3b",
+   "cards": [
+    1794810577919
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas lateral/medial de 1 palavra, 'anterior' sublinhado; verso dá os sinônimos externa e interna sem repetir a frente."
+  },
+  "au-supinacao": {
+   "nid": 1794810578176,
+   "sha256": "f36977249e558735a5741e9e866b7a8ac2ebcad611b42c939e82d11fef9ffc3f",
+   "cards": [
+    1794810578176
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Supinação e pronação em 1 palavra cada; 'frente' sublinhado discrimina e 'antebraço' em negrito dá contexto; verso fala da posição anatômica e do rádio sobre a ulna."
+  },
+  "au-circunducao": {
+   "nid": 1794810578497,
+   "sha256": "bb45f13e08691215861dfe78154cac5113f3cd95e00106dc944cd19aa8151a1a",
+   "cards": [
+    1794810578497
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna ('cone'), frase com 1 lacuna, negrito em circundução fora da lacuna; verso sobre articulações biaxiais e esferóideas acrescenta informação."
+  },
+  "au-oposicao": {
+   "nid": 1794810578745,
+   "sha256": "847c6ad47d9e8e62858edb86fec6fbff43d3d11ea5b4824766622159dbe29dab",
+   "cards": [
+    1794810578745
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'oposição', 'outros dedos' sublinhado, 'polegar' em negrito; verso traz a reposição como movimento de retorno."
+  },
+  "au-pelve": {
+   "nid": 1794810578997,
+   "sha256": "6ddaa2030a0a2f266e69fe7ec2835ef79081a8cde3f7df27e26f45903b7a7ea1",
+   "cards": [
+    1794810578997
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Anteversão/retroversão em lacunas simples, 'frente' sublinhado; verso explica o efeito na curva lombar, sem repetir a frente."
+  },
+  "au-artrologia": {
+   "nid": 1794810590096,
+   "sha256": "be0b4d127f7b067138c294c0d9f155f2f689a7721c2ad3720668d88eae53a194",
+   "cards": [
+    1794810590096,
+    1794810590097
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (artrologia c1, cinesiologia c2); 'movimento' sublinhado separa as duas; sem oposição que entregue a outra; verso dá as raízes arthro- e kinesio-."
+  },
+  "au-mobilidade": {
+   "nid": 1794810590518,
+   "sha256": "f16d80740ed362173f420aecd55c6c219f215a3536c953270484ffaa7b4cd13d",
+   "cards": [
+    1794810590518,
+    1794810590519
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 'conjuntivo' e c2 'estabilidade', 'mobilidade' sublinhada; nada vazado por raiz; verso curto sobre massa sólida ou cavidade lubrificada."
+  },
+  "au-360": {
+   "nid": 1794810590876,
+   "sha256": "458cef82e7b04832a3e1002a2fa3479ee23c3ff8893d16196ba730da16f142dc",
+   "cards": [
+    1794810590876
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única numérica '360', 206 ossos visível sem entregar; 'articulações' sublinhado; verso explica por que há mais articulações que ossos."
+  },
+  "au-estrutural": {
+   "nid": 1794810591120,
+   "sha256": "cd4a6dcede80e50eb3051cb2a64f47261c381d48d088597a8595f73194078f89",
+   "cards": [
+    1794810591120
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Reconferido na entrada nova: a linha 2 agora diz 'peça de tecido hialino ou disco resistente', sem 'cartilagem' nem 'fibro-' visíveis, então nenhuma raiz das três respostas (fibrosa, cartilagínea, sinovial) aparece; 3 lacunas c1, sublinhados fora das lacunas, título com o eixo, sem ponto e vírgula; verso em inglês de 1 linha."
+  },
+  "au-funcional": {
+   "nid": 1794810591372,
+   "sha256": "e92758a6a6890bd29ade834056c7f3510ef46418c76e0ffe7c16dcf3ce8732b0",
+   "cards": [
+    1794810591372
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas (sinartrose, anfiartrose, diartrose), com sublinhado no grau de movimento; sem raiz exposta; verso em 2 linhas dá as raízes syn-, amphi-, dia- e exemplos."
+  },
+  "au-mapa-fibrosas": {
+   "nid": 1794810591621,
+   "sha256": "8595134a636961a8b17487d29386d2de9f81be06ebb292f5d81b04c1e5fab519",
+   "cards": [
+    1794810591621
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas (sutura, sindesmose, gonfose); figura fibrosas.png aberta: mostra sutura no crânio e sindesmose rádio-ulnar com membrana interóssea, nítida, sem título; boa para o verso."
+  },
+  "au-mapa-cartilagineas": {
+   "nid": 1794810591876,
+   "sha256": "e91f9feed5963115ac35a1f31658a3f5004247eef16d0226c5f751c05199fd39",
+   "cards": [
+    1794810591876
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frase com 2 lacunas (sincondrose, sínfise), 'hialina' e 'fibrocartilagem' sublinhados; as respostas não vazam; verso em 2 linhas contrasta imóvel e na linha mediana."
+  },
+  "au-fibras-comprimento": {
+   "nid": 1794810592121,
+   "sha256": "4478a64b8d8c38084ef481a3572bb16bbcfad3f8f07ef29b3f7dc2404bb8dc02",
+   "cards": [
+    1794810592121
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'comprimento', 'fibras' sublinhado, 'articulações fibrosas' em negrito; verso com exemplos de fibras curtas e longas."
+  },
+  "au-sinostose": {
+   "nid": 1794810592443,
+   "sha256": "40519a8050d6e963855ec8b1097b1e696a4e54da66fde28510b6a5001f6c34ce",
+   "cards": [
+    1794810592443
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'sinostose'; 'ossifica' sublinhado, 'suturas' em negrito; verso dá a etimologia e a lâmina epifisial no adulto."
+  },
+  "au-sutura-local": {
+   "nid": 1794810592697,
+   "sha256": "60e98c18807fb783363fa5c86706753a54388d71a462e677cc9cc9082b67bba5",
+   "cards": [
+    1794810592697,
+    1794810592698
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (crânio e face c1, denso não modelado c2), 2 a 3 palavras; sem oposição vazada; verso curto sobre osso suturário."
+  },
+  "au-suturas-forma-a": {
+   "nid": 1794810593047,
+   "sha256": "98762cf00e8f04fc0261439b6db8b3610a3d757a16192d23df97ad6b5d4c3c85",
+   "cards": [
+    1794810593047
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas (plana, escamosa); figura escamosa.png aberta: crânio lateral com seta na sutura escamosa temporal-parietal, inteira e legível, sem título; verso lista exemplos de sutura plana e escamosa."
+  },
+  "au-suturas-forma-b": {
+   "nid": 1794810593546,
+   "sha256": "4305322f672a0cf25af18259c6f025ff98b37117c49ba88b3c56a921b52b4907",
+   "cards": [
+    1794810593546
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas (serreada, esquindilese); figura esquindilese.png aberta: vista inferior do crânio com seta no vômer e no esfenoide, nítida e sem rótulos; verso lista coronal, sagital e lambdóidea."
+  },
+  "au-fontanelas": {
+   "nid": 1794810594621,
+   "sha256": "4bfd110404eb7bc75f312dd86f0b61ef52ceeddd4315fe923891e11bc4247934",
+   "cards": [
+    1794810594621
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única '8 e 18' (3 palavras), 'fibrosas' sublinhado; figura fontanelas.png aberta: crânio do recém-nascido com fontículos e suturas rotulados em português, legível; verso explica a função."
+  },
+  "au-craniossinostose": {
+   "nid": 1794810594873,
+   "sha256": "dcb546b41a7e5260225f54364a2b188e553968ba0e684961ce7889049158865d",
+   "cards": [
+    1794810594873
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'craniossinostose', 'prematuro' sublinhado, 'lactente' em negrito; a raiz 'sinostose' aparece só no verso/outras notas, não na frente; verso explica a forma do crânio."
+  },
+  "au-metopica": {
+   "nid": 1794810595122,
+   "sha256": "ab6a4cd4a9148d35f1713dcf1bde8a28043ad0241194e8e8affc1360f140923e",
+   "cards": [
+    1794810595122,
+    1794810595123
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (8 c1, metópica c2); 'sutura frontal' em negrito; sem oposição que entregue; verso sobre o fechamento das suturas até os 80 anos."
+  },
+  "au-sindesmose": {
+   "nid": 1794810595473,
+   "sha256": "d18e69105a9c2cf7d9de43363309c8cfd753e216dd444f6076c5564113bdf894",
+   "cards": [
+    1794810595473
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (feixes, lâmina), 'interóssea' sublinhado discrimina; figura sindesmose.png aberta: rádio-ulnar e tíbia-fibular com ligamentos, rótulos legíveis, sem crédito."
+  },
+  "au-sindesmose-classe": {
+   "nid": 1794810595971,
+   "sha256": "25bfce6ae879ea5a314104e2698cd23297afb323b80f8738abaf859191bfd853",
+   "cards": [
+    1794810595972
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas (anfiartrose, sinartrose), 'radioulnar' e 'tibiofibular' sublinhados; verso explica a diferença de rigidez, sem repetir a frente."
+  },
+  "au-gonfose": {
+   "nid": 1794810596289,
+   "sha256": "649a0137d901d005642146a2505ffdfee7ebe80ef5be113752fe094cb9c8661f",
+   "cards": [
+    1794810596289
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'sinartrose', sem raiz exposta; figura gonfose.png aberta: dente no alvéolo com ligamento periodontal rotulado, legível; verso traz a etimologia e a vascularização."
+  },
+  "au-sincondrose": {
+   "nid": 1794810597297,
+   "sha256": "1b299ff17b2f0a3eaf676a010aaae6a3a1dc752aa37803f93ee219884a7e106d",
+   "cards": [
+    1794810597297,
+    1794810597298
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (sinartrose c1, ossifica c2), 'hialina' e 'imóvel' sublinhados; figura sincondrose.png aberta: lâmina epifisial e articulações costais, legível e coerente com a aula."
+  },
+  "au-sincondrose-ex": {
+   "nid": 1794810597645,
+   "sha256": "fa737d6e9706db1bd48418f4e1ae67b4b416e08f89009545be4a83460889b244",
+   "cards": [
+    1794810597645
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas (lâmina epifisial, costocondral, esternocostal); figura sincondrose.png aberta: mostra exatamente os três exemplos rotulados, legível, sem título de lâmina; verso lembra que as outras esternocostais são sinoviais."
+  },
+  "au-idade-funcional": {
+   "nid": 1794810598146,
+   "sha256": "d8a6a0d687334418e1458660248e0acc6d463bc53b31db94966c2acb2b51bd0a",
+   "cards": [
+    1794810598146
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'sinartrose', 'ossifica' sublinhado e 'idade' em negrito; verso diferencia classe funcional e origem estrutural."
+  },
+  "au-sinfise": {
+   "nid": 1794810598466,
+   "sha256": "f4e53bf7620480f176e937c61b63a472d4f65c23962b5e51e7675527ddc64a28",
+   "cards": [
+    1794810598466,
+    1794810598467
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (ligeiramente móveis c1, mediana c2); figura sinfise.png aberta: sínfise púbica, manubrioesternal e xifoesternal, legível, sem crédito."
+  },
+  "au-corpo-vertebral": {
+   "nid": 1794810600386,
+   "sha256": "20f3b77d8dbe4041d71bf5ed0d7f992713878b1430ccd5d28df37681f2e4faa6",
+   "cards": [
+    1794810600386,
+    1794810600387
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas (epífise anular c1, trabecular c2); figura vertebra.png aberta: corte do corpo vertebral com osso cortical, trabecular, cartilagem articular (epífise anular), nítida e em português."
+  },
+  "au-avasculares": {
+   "nid": 1794810600746,
+   "sha256": "a5d61caa50b70f7d9ce19b140fe92f59de02cd153ed21701b0531541f12d9424",
+   "cards": [
+    1794810600747,
+    1794810600748
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (difusão, periósteo), 'avasculares' sublinhado; figura avascular.png aberta: capilares das placas terminais e disco, em português, legível, coerente com o verso."
+  },
+  "au-excecoes": {
+   "nid": 1794810601095,
+   "sha256": "4575bcd4249dd601c131bad0e9177b9fd08c0ee56069fb1cc3a956e8085b8d7a",
+   "cards": [
+    1794810601096
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (suturas, gonfose), 'exceções' sublinhado; verso explica a irrigação do ligamento periodontal."
+  },
+  "au-hilton": {
+   "nid": 1794810601345,
+   "sha256": "a41898635384fc0f04ffd1e2731df932a2ca45031d59ae0c1f06d50d4c7c25b3",
+   "cards": [
+    1794810601345
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'Hilton', 'articulação' sublinhado, 'Músculos' em negrito; verso explica o mesmo nervo e os segmentos medulares."
+  },
+  "au-propriocepcao": {
+   "nid": 1794810601596,
+   "sha256": "cad3aa83604293a81f84c053d22a72fc0bd4aee7a6ffc23ac92dde26c7d53bed",
+   "cards": [
+    1794810601596
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'propriocepção' definida pela 'posição' sublinhada; verso lembra a dor da membrana fibrosa e dos ligamentos."
+  },
+  "au-eixos-a": {
+   "nid": 1794810601846,
+   "sha256": "eb3a2b8075289e924af066783cc7bb39b95e7464b3621d2aeca027da4938de35",
+   "cards": [
+    1794810601847,
+    1794810601848
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com plana c1 e gínglimo/trocóidea c2, índices distintos sem oposição vazada; figura tipos-icones.png aberta: seis ícones rotulados, legível, com 'gínglimo/dobradiça' quebrado em duas linhas mas inteiro."
+  },
+  "au-eixos-b": {
+   "nid": 1794810602198,
+   "sha256": "f20c691dbb34eddfc4266679bd0b98c6d44f484acf6e17c2593c4da8be827b3c",
+   "cards": [
+    1794810602198,
+    1794810602199
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com elipsóidea e selar c1, esferóidea c2, 3 lacunas; figura tipos-icones.png aberta: ícones com setas de eixos, adequada ao verso, legível."
+  },
+  "au-acessorios": {
+   "nid": 1794810604122,
+   "sha256": "60aaf02fdd086a3d0d84c0c684f571d36ffd2c59c3e403990d09f25122f48ee6",
+   "cards": [
+    1794810604122
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas (ligamento, disco, lábio), 'limita', 'divide' e 'margem' sublinhados; verso cita meniscos e bolsas, sem repetir a frente."
+  },
+  "au-capsula": {
+   "nid": 1794810606044,
+   "sha256": "00ba98f3b50a5b9bdb52ef486424668ec1f850d93df0beb54fa586ddafea6c51",
+   "cards": [
+    1794810606044
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'fibrosa', 'externa' sublinhado; figura sinovial-partes.png aberta: membrana fibrosa e sinovial, cavidade e cartilagem rotuladas, legível, sem título."
+  },
+  "au-espaco-potencial": {
+   "nid": 1794810607125,
+   "sha256": "47f105462651cca0ade05edc500eeae9fbe1d2d6612081bd45183592a0b0301c",
+   "cards": [
+    1794810607125
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'espaço potencial' (2 palavras), 'líquido sinovial' sublinhado; verso explica o filme de líquido sem cavidade aberta."
+  },
+  "au-vasc-sinovial": {
+   "nid": 1794810607369,
+   "sha256": "ff2b5bf6acf635d4e124ed392ff0ba73032691c3bc068479f93f2f76f7745030",
+   "cards": [
+    1794810607369,
+    1794810607370
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas com índices c1 (sinovial, cápsula) e c2 (cartilagem); graus alto/moderado/ausente sublinhados; sem vazamento; verso explica o plexo periarticular."
+  },
+  "au-cartilagem-difusao": {
+   "nid": 1794810607726,
+   "sha256": "2f02a7225e06474e15f410b007a4ff2c4726992d850408b23b0514dfe700c5fb",
+   "cards": [
+    1794810607726,
+    1794810607727
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (nervos c1, líquido sinovial c2), 'difusão' sublinhado; figura cart-avascular.png aberta: vaso e nervo só na cápsula, cartilagem sem eles, legível em inglês."
+  },
+  "au-ligamentos": {
+   "nid": 1794810608070,
+   "sha256": "5f6b3abd3f9da24d1de10197670ca3807ae2351bcf2931041aac33737ec6d744",
+   "cards": [
+    1794810608070
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (osso a osso, músculo a osso), 'limitam' sublinhado; verso sobre ligamentos não contráteis e alavanca anatômica."
+  },
+  "au-intra-extra": {
+   "nid": 1794810608896,
+   "sha256": "413eb4d4c98feedc5ab40a876bf96c7d65d7b83ae1585d27790eb37aacf894f0",
+   "cards": [
+    1794810608896
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (intracapsulares, extracapsular), 'medial' sublinhado; figura ligamentos.png aberta: joelho com cruzados e colateral medial rotulados, legível; rótulos entregam a resposta só no verso, o que é aceito."
+  },
+  "au-disco": {
+   "nid": 1794810609897,
+   "sha256": "52023013903db7d0d6df0f686e17aac75bb4cf40efe87413478de857eb038341",
+   "cards": [
+    1794810609897,
+    1794810609898
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas (fibrocartilagem c1, duas c2), 'esternoclavicular' sublinhado; figura discos.png aberta: articulação temporomandibular e esternoclavicular com disco articular rotulado, legível."
+  },
+  "au-menisco": {
+   "nid": 1794810611319,
+   "sha256": "cefd4101183c9f2265b579344bb186463e4613e426c19d0202c4aa8be5440ec9",
+   "cards": [
+    1794810611319,
+    1794810611320
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas (incompletos c1, joelho c2), 'meia-lua' sublinhado; figura meniscos.png aberta: meniscos medial e lateral em vista superior e joelho, legível."
+  },
+  "au-amortecem": {
+   "nid": 1794810612175,
+   "sha256": "4977574a68ff52795e3cc1d181512abb467c0aa8639afbfa26f70803656aecf6",
+   "cards": [
+    1794810612176
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'amortecem o impacto' (3 palavras), 'encaixe' sublinhado; verso explica o menisco como disco incompleto."
+  },
+  "au-labio": {
+   "nid": 1794810612493,
+   "sha256": "ba6364f34380bc84cfac2d5a666636311372b81121ffa27c0e20623f2c19cc87",
+   "cards": [
+    1794810612493
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (glenoidal, acetabular), 'margem' sublinhado; figura labio.png aberta: ombro e quadril com lábio rotulado, rótulos pequenos mas os principais em fonte grande, legível."
+  },
+  "au-plana": {
+   "nid": 1794810613499,
+   "sha256": "e49b254b6227d0a600864cd53d68b22786528356c86296a83609408e6e8f8140",
+   "cards": [
+    1794810613499,
+    1794810613500
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (deslizamento c1, não axial c2), 'planas' sublinhado; verso lista exemplos sem repetir a frente (o verso tem 2 linhas, até 51 palavras)."
+  },
+  "au-ginglimo": {
+   "nid": 1794810615172,
+   "sha256": "8c8ebf7d87fff6f1590c32c76be29455c87cd6ef8cdbbf8acdd5b5a71df65a20",
+   "cards": [
+    1794810615172
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'látero-lateral'; 'Gínglimo' em negrito; verso explica o encaixe convexo-côncavo no tornozelo e cápsula frouxa."
+  },
+  "au-exemplos-tipos": {
+   "nid": 1794810615419,
+   "sha256": "e7f29d8af6c1bfdf725f684b2686e97bf4f42f5d97d1c9e48f03359b5bf9e94f",
+   "cards": [
+    1794810615420
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas, cada uma com exemplo sublinhado e tipo oculto; sem raiz vazada; verso lembra a temporomandibular."
+  },
+  "au-trocoidea": {
+   "nid": 1794810616998,
+   "sha256": "734936a06e0f76377c9d195f1800d71ddf42895a243df5d4829051bcb0efba1b",
+   "cards": [
+    1794810616998,
+    1794810616999
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (ligamento c1, longitudinal c2); figura trocoidea.png aberta: atlas e áxis com dente e eixo de rotação rotulados em inglês, legível, com apenas um '(c)' de painel."
+  },
+  "au-costovertebrais": {
+   "nid": 1794810617846,
+   "sha256": "237871792292becc1889ead62b7653cd94306e4d5054564301abd555660773d8",
+   "cards": [
+    1794810617846
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (trocóideas, planas), contexto 'Costovertebrais' em negrito; verso explica alça de bomba e de balde."
+  },
+  "au-radioulnares": {
+   "nid": 1794810618417,
+   "sha256": "0a3447d183fdeab54baa43ead5c3b14be82bbd6a5fd3e159f255f249b8d6c864",
+   "cards": [
+    1794810618417,
+    1794810618418
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (trocóideas c1, supinação e pronação c2); figura radioulnar.png aberta: antebraço em supinação e pronação com articulações radioulnares rotuladas, legível."
+  },
+  "au-elipsoidea": {
+   "nid": 1794810618770,
+   "sha256": "b3992ec2e857ca349cde53efd699ae9b9ceabe951aa06313325ee61bc8c14bb4",
+   "cards": [
+    1794810618770,
+    1794810618771
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas (biaxial c1, abdução e adução c2), 'oval' sublinhado; verso cita o punho e outras articulações elipsóideas."
+  },
+  "au-selar": {
+   "nid": 1794810619872,
+   "sha256": "4ca865d8a9cebf5831178c0940b0db083fa0bf1d338f1e869bbe89c47ee36c4a",
+   "cards": [
+    1794810619873
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'trapézio', 'polegar' sublinhado; verso explica o encaixe selar e os planos invertidos."
+  },
+  "au-polegar-planos": {
+   "nid": 1794810620441,
+   "sha256": "0c291e39ae8fd7b64520197edbbcc1c6efad8688c24d92db42dd971b5a7780a1",
+   "cards": [
+    1794810620442
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (frontal, sagital), frase de 2 lacunas; figura polegar.png aberta: mão com plano frontal e sagital do polegar, legível, rótulos coerentes com o card."
+  },
+  "au-esferoidea": {
+   "nid": 1794810620694,
+   "sha256": "965165e3d6d4d53b84caa9dd0493d275fa75de3c8768e5dc3b124201c7cf7d8d",
+   "cards": [
+    1794810620694,
+    1794810620695
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de índices distintos (triaxial c1, quadril c2), 'taça' sublinhado; figura esferoidea.png aberta: ombro e quadril com ícone de eixos, legível."
+  },
+  "au-entorse": {
+   "nid": 1794810621544,
+   "sha256": "c2ea4d8b48f9c16a913852562581cc479cd8fbc2a56ab0485a86ead31048a59c",
+   "cards": [
+    1794810621544
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'entorse', 'estira ou rompe' sublinhado, 'ligamentos' em negrito; verso lista estruturas vizinhas lesadas."
+  }
+ }
+}
