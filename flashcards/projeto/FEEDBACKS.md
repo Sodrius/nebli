@@ -2012,3 +2012,17 @@ Davi, literal (16/11):
 Respostas às perguntas (16/11): escopo = tudo dado até agora + Sistemas neurovegetativos (SNA); Kenhub = figuras (IO) + frases dos quizzes, tudo no deck, liberado só o que as fontes cobram; comentário no Extra, em português (“para comentário no kenhub lembra de manter a formatação”); sem IO feito das figuras do Machado das mesas; sobre o comentário em inglês gravado em 15–16/11: “troca pra pt e ajusta a formatação para sempre aparecer sem eu ter que descer o card com mouse / quero só ver a imagem e o comentário na tela inteira o maior possível”.
 
 Aplicação: REGRAS-UC07 § “Preparação para a prova (16/11)”.
+
+## F-20261116-CLAUDE-03 — UC02 Anatomia: fundir clozes (c1 + c1), imagem do Kenhub nos cards, cobrir tudo do slide, do material guia e da prova (com gate)
+
+Davi, 16/11, com as aulas 01 a 05 de Anatomia da UC02 instaladas e a 06 em montagem (literal):
+
+> para a uc2, ainda sinto que mts clozes poderiam sre alocados de forma mais esperta, para que possamos ter a mesma quantidade de informação com menos cards, deixando menos tempo.
+> portanto, duas coisas principais para os cards da uc02: que funda alguns clozes (c1 + c1 ao invés de c1 + c2), nos casos que cabe
+> alguns cards faltam imanges, coloca em vários card de anatomia alguma imagem, de preferência kenhub, de acordo com o que o card precisa
+> também acho que faltou algumas estrututras em certos decks, o material guia além do slide e o slide devem ter tudo que está ali + tudo que há na prova de anato coberto
+> o kenhub cobre tudo, mas às vezes o deck não aborda realmente tudo desses materiais (tem que ter gate contra isso)
+> continua até o fim o que estava fazendo e adereça isso
+
+Aplicação: MODELOS-AUTORAL §C4b (índice único por padrão na frase de duas lacunas); MEMORY §5 (imagem em card de anatomia, Kenhub primeiro) e §3 (toda estrutura do slide, do material guia e da prova de anatomia tem card); gate funcional `nebli.estruturas` (estrutura do Kenhub citada nas fontes da aula e ausente do deck reprova, salvo motivo declarado). Vale para a aula 06 antes de instalar e, em seguida, para as aulas 01 a 05 já instaladas.
+
