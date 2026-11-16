@@ -1,0 +1,579 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-an05-rodada3-2026-11-16T09:39:21"
+ },
+ "cards": {
+  "au-funcoes": {
+   "nid": 1794831487422,
+   "sha256": "c21b914c9932e791ea21a8e6322ebd55023e72baa6011c843eb345ee84be2070",
+   "cards": [
+    1794831487422
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com título em negrito, linha vazia e três itens com \"- \"; 3 lacunas c1 de uma palavra; verso de uma linha em inglês sem repetir a frente. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-componentes": {
+   "nid": 1794831487668,
+   "sha256": "2ad242b105ad695b53bcc1e222fd2253f901a976b8fbef7611baf05516ef439c",
+   "cards": [
+    1794831487668
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frase com 2 lacunas de uma palavra (baço, fígado), sem ponto e vírgula; negrito no termo de contexto; verso em duas linhas inglesas curtas (22 palavras). Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-sistemas": {
+   "nid": 1794831487922,
+   "sha256": "15fc9e7fc62ca5a5a630ce34ec65a65820cd9e58f3a9a39d26dc9f45c1d056d1",
+   "cards": [
+    1794831487922
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com 2 itens e 2 lacunas; sublinhado nos discriminantes cardiovascular e linfático fora das lacunas; verso em uma linha em inglês. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-fechado": {
+   "nid": 1794831488237,
+   "sha256": "e944dc988d55fdc39528e12a71949a67f7c82b4e966d0653eca17a3f5a2f0628",
+   "cards": [
+    1794831488238,
+    1794831488239
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas (fechado, capilares) de uma palavra; as outras palavras visíveis (artérias, veias) não entregam a resposta; verso curto em inglês. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-pulmonar-inverso": {
+   "nid": 1794831489296,
+   "sha256": "c7312676ae9395f026f54e859cfb992a1dce77b8656a1b2946df772fe783b3b0",
+   "cards": [
+    1794831489296
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (desoxigenado, oxigenado) sem destaque dentro; sublinhado em artéria e veia como discriminantes; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-sequencia": {
+   "nid": 1794831489544,
+   "sha256": "3928607695797b1bdace219fb6b1df781c67b8c7fbacb6cf9714a7a6651378b9",
+   "cards": [
+    1794831489544
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (capilar) de uma palavra; a ordem artéria, arteríola, vênula e veia não entrega a resposta; verso em duas linhas curtas em inglês. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-tunicas": {
+   "nid": 1794831489795,
+   "sha256": "c2ee62f477171e0c1423249a468080e225d811dcfc7e26fdc3aef3b74ecf4f77",
+   "cards": [
+    1794831489795
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens e 3 lacunas; abri a figura das túnicas: inteira, legível, com rótulos completos, capilar mostrado como o verso diz; sem título de lâmina. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-arterias-tipos": {
+   "nid": 1794831490866,
+   "sha256": "764392f239cfe598ae728e82c3d036e43bfbd1953a1b87f3ada3df6a1bea259e",
+   "cards": [
+    1794831490866
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens com sublinhado em condução, distribuidoras e resistência; lacunas de uma palavra; verso em duas linhas inglesas sem hífen inicial. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-capilares": {
+   "nid": 1794831492818,
+   "sha256": "4912e40191f953f1d9f13ed8d0331e65bdf7eaa43d292d33fd3f69e8eb587b1c",
+   "cards": [
+    1794831492818
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens com sublinhado em sem poros, poros e incompleta; abri a figura dos três tipos de capilar: legível e com rótulos inteiros. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-capilares-troca": {
+   "nid": 1794831493319,
+   "sha256": "6308cf08a7ce25cd5c416e4710133b0ecc054336f5b6a03dd696262e494c4506",
+   "cards": [
+    1794831493320
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (cartilagem) de uma palavra; negrito em Capilares; verso inglês de uma linha com o porquê da troca; sem ponto e vírgula. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-comunicacoes": {
+   "nid": 1794831493817,
+   "sha256": "7ed3401fc24a6127bd422161166a63e5fab89b4720830a8ced85ef69f62891ad",
+   "cards": [
+    1794831493817
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (veia); definição da circulação porta sem citar a resposta; verso em duas linhas curtas em inglês (22 palavras), sem hífen inicial. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-comunicacoes-tipos": {
+   "nid": 1794831494080,
+   "sha256": "673c8883636a8d4ec9e0ebb2e93ae50857388baf6fe3784976446d94dd3354c1",
+   "cards": [
+    1794831494080
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens e 3 lacunas de uma palavra; sublinhado nos verbos discriminantes (desvia, filtra, liga); verso inglês curto. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-microcirculacao": {
+   "nid": 1794831494390,
+   "sha256": "fdc2f93ef240f13a7448c49decc7817c4f7c71b2b2597770b5dfb74715458f21",
+   "cards": [
+    1794831494391
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (metarteríola); a palavra arteríola visível não é a raiz do que se pede, e o sublinhado em pós-capilar fica fora da lacuna; verso inglês curto. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-vasomotricidade": {
+   "nid": 1794831494646,
+   "sha256": "0cce10798f12a660fcf3ce50757b744b728eb7528b25ced1372df5ad873647e0",
+   "cards": [
+    1794831494646
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (pré-capilares) sem destaque dentro; abri a figura dos esfíncteres relaxados e contraídos: legível, rótulos inteiros, a legenda do verso bate com ela. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-anastomoses": {
+   "nid": 1794831494897,
+   "sha256": "44788f0f0f074a520556759553db1157e6a9bdae9701e78480559711ccb182a4",
+   "cards": [
+    1794831494897
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (temperatura); negrito no contexto; verso em duas linhas inglesas curtas, sem repetir a frente. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-veias-tipos": {
+   "nid": 1794831495148,
+   "sha256": "ff66d5b1a573717fd58dbd5c37957696c78941d536b824d8083ee41b86793c3f",
+   "cards": [
+    1794831495149
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens e 3 lacunas; sublinhado em capilares, válvulas e coração; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-bomba-muscular": {
+   "nid": 1794831495646,
+   "sha256": "c2e9027cd07c19a6e1da1467a1f02576ef801dc577915335fa0f35ba6115c43e",
+   "cards": [
+    1794831495647
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (tríceps sural), sublinhado em válvulas fora dela; abri a figura da bomba muscular: legível, válvulas aberta e fechada rotuladas, sem crédito. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-perfurantes": {
+   "nid": 1794831495897,
+   "sha256": "484e5a674d5871705df1bceb1975fc7e3695da0ae34952e6b4f286dc3909b160",
+   "cards": [
+    1794831495897
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Reabri a figura recortada: a linha solta da borda esquerda sumiu, os rótulos Superficial vein, Perforating vein e Fascia layer ficam inteiros e legíveis, sem título de lâmina nem crédito; mostra o fluxo das superficiais para as profundas. Frente com uma lacuna (fáscia), sublinhado em superficiais, verso curto em inglês. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-acompanhantes": {
+   "nid": 1794831496215,
+   "sha256": "70303d5b87dd60401b1504cc17f7eed2ec97e074334e45ec4659cda1e40d3ab7",
+   "cards": [
+    1794831496215
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (mesmo nome); negrito no termo de contexto; verso inglês de uma linha com a bomba arteriovenosa. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-volume": {
+   "nid": 1794831496468,
+   "sha256": "74efd6c85e0c24199a4152c31faec710269d754befb378b0584339e529c7f7d8",
+   "cards": [
+    1794831496468
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (64%); frase curta, sem ponto e vírgula; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-lados": {
+   "nid": 1794831496720,
+   "sha256": "3b035cc3f47166d7adff9e10825542c1c94951ce34820a60c6d23158f72cb595",
+   "cards": [
+    1794831496720
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (direito, esquerdo) com sublinhado em pulmonar e sistêmica; verso em duas linhas curtas em inglês. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-localizacao": {
+   "nid": 1794831496972,
+   "sha256": "455e0952b5fd17c0c08fc09bbf00a71bac8717e776f2f13b429efc7a5140a8af",
+   "cards": [
+    1794831496972,
+    1794831496973
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (médio) e c2 (um terço) separadas; abri a figura do mediastino: legível, rótulos inteiros, vista lateral coerente com o card. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-base-apice": {
+   "nid": 1794831497572,
+   "sha256": "a5758e260a7c2b22ec705d01f0ea8a05656a52d137e5c5506a3b8c7fad9718c8",
+   "cards": [
+    1794831497572,
+    1794831497573
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (superior) e c2 (esquerdo) de uma palavra; as duas não se denunciam entre si; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-faces-a": {
+   "nid": 1794831498495,
+   "sha256": "075821e6ea39bf89ed250e07b25118dfafb8681bacc823b149227a6a34de4dc5",
+   "cards": [
+    1794831498495
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 itens, lacunas direito e dois; abri a figura das faces: legível e com rótulos de face e câmaras completos. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-faces-b": {
+   "nid": 1794831498747,
+   "sha256": "f70e018c24ef7bffd199d54996a5a0c4ef242e0bb58b1eebedda1cd920150c24",
+   "cards": [
+    1794831498747
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Abri a figura nova (faces-pulmonares.png): só o coração com as faces e câmaras, sem tórax, rótulos inteiros e legíveis, sem título de lâmina nem crédito, e é um recorte próprio, diferente do usado em au-faces-a. Organizador de 2 itens e 2 lacunas, sublinhado em direita e esquerda, verso inglês de duas linhas sem hífen."
+  },
+  "au-pericardio": {
+   "nid": 1794831498997,
+   "sha256": "8345f676cbfca17aae285f7bf6f6bec81cbfc8857fb94711bed801c40ab05b69",
+   "cards": [
+    1794831498997
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Verso novo relido: duas linhas inglesas curtas que dão o papel de cada camada (fixar e permitir movimento), sem repetir a resposta fibrosserosa; frente com uma lacuna de uma palavra, sem raiz visível, sem ponto e vírgula."
+  },
+  "au-pericardio-fibroso": {
+   "nid": 1794831499497,
+   "sha256": "aaae69504e00d1d2d58189242ecc108b045f3a97d4569fd6bac796271e3ff226",
+   "cards": [
+    1794831499497,
+    1794831499498
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente relida: lacunas c1 inelástica e c2 adventícia, uma palavra cada, sem cobrar o diafragma, o que resolve a duplicação com au-pericardicofrenico; verso de duas linhas inglesas curtas sem hífen, com tecido conjuntivo denso irregular e o ligamento."
+  },
+  "au-pericardicofrenico": {
+   "nid": 1794831500097,
+   "sha256": "d922fe4c4a54c52c6686a3ec4f8948fef9e989797b74467686427bd3ebbfdd9b",
+   "cards": [
+    1794831500097
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente nova relida: negrito no ligamento, sublinhado em diafragma fora da lacuna, uma lacuna de duas palavras (centro tendíneo) sem raiz visível; verso inglês de uma linha sem hífen. Sem figura. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-pericardio-seroso": {
+   "nid": 1794831500418,
+   "sha256": "fca60c2d30e2314885d0c8bc12d44d6ef75b1d6f53ad6966e2f70d677c905820",
+   "cards": [
+    1794831500418,
+    1794831500419
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens com lacunas c1 e c2; abri a figura do pericárdio: rótulos completos e legíveis; setas sem rótulo são da lâmina original, já aceitas como defeito leve. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-tamponamento": {
+   "nid": 1794831500772,
+   "sha256": "d8bc6ef8d06ff364748f7c590db0df9e29151f3db414e3dc019b87e47dbd7477",
+   "cards": [
+    1794831500772
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (fibrosa); a frase explica o mecanismo sem entregar a resposta; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-camadas": {
+   "nid": 1794831501020,
+   "sha256": "ab6f46e5942bceebd931f017fb519e70e3da8ac3f4a9c93b5d0a16d379d2defe",
+   "cards": [
+    1794831501020
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens e 3 lacunas, sublinhado em interna, média e externa; abri a figura das camadas do coração: legível, rótulos inteiros, sem título de lâmina. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-sulcos": {
+   "nid": 1794831501521,
+   "sha256": "c822a64db5559cbee3e3133a3cb6ef0f288f7b1c52cc2f96086d7832d978c3fa",
+   "cards": [
+    1794831501521
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (átrios); frase de uma só ideia; abri a figura externa do coração: siglas SC, SIVA e SIVP legíveis e explicadas no verso. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-camaras": {
+   "nid": 1794831505495,
+   "sha256": "3be0260b41e384f72516298d511aa982c4f418fa5d12832a9690a48adbb9f87e",
+   "cards": [
+    1794831505495
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (receptoras, bombeamento) de uma palavra; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-pectineos": {
+   "nid": 1794831626921,
+   "sha256": "0a7ddb83e2bb409e077f67a10a7ad6f307f4acc875c9c69a3dae6af8819e8ce5",
+   "cards": [
+    1794831626921
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Reabri a figura: o título de lâmina foi cortado, sobra só o coração aberto com as cristas pectíneas na aurícula e no átrio, inteira e nítida. Frente com uma lacuna (pectíneos), verso inglês curto sem hífen, imagem depois de dois br. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-ventriculo": {
+   "nid": 1794831627421,
+   "sha256": "3819096c5cb062d1398e1ee64ad4af8aec371be33a16aa23c25d1b9ca53570a9",
+   "cards": [
+    1794831627421
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens com lacunas de 1 a 2 palavras; abri a figura do ventrículo: numeração 1, 2 e 3 legível e explicada no verso. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-valvas-funcao": {
+   "nid": 1794831628237,
+   "sha256": "2987f24628d1a8aae0d14d64159d20c7ab7d8706e1e9d63627d3e91f47d7bb13",
+   "cards": [
+    1794831628238
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (aórtica, pulmonar) sem destaque dentro; verso inglês de uma linha com as valvas atrioventriculares. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-valva-mecanismo": {
+   "nid": 1794831628495,
+   "sha256": "2adfe808648ccc14a31d2dc6d703562ef7cf1c18920d9118ae3d42851c5c5266",
+   "cards": [
+    1794831628495,
+    1794831628496
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (cordas tendíneas) e c2 (eversão); abri a figura da valva aberta e fechada: legível, com siglas CT e PM explicadas no verso; círculo sem rótulo é detalhe da lâmina, aceito. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-cuspides": {
+   "nid": 1794831629444,
+   "sha256": "5493f0a37515defdc24738804f2cb5cc4392d9156ec06ef1126992cf44864686",
+   "cards": [
+    1794831629445
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (septal); negrito na valva; verso em duas linhas inglesas curtas (23 palavras). Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-coronarias": {
+   "nid": 1794831630793,
+   "sha256": "f29fb618c10951b30b211e9ff09b9011e07d318fef3dbce46f7f35ef9aaf5bb9",
+   "cards": [
+    1794831630793
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 itens com lacunas aorta e direito; sublinhado em artérias e retorno venoso; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-sistole": {
+   "nid": 1794831631393,
+   "sha256": "7942b04ea227701b3eb970584a69269a6ffd1952135dd778665abab9dbe49eff",
+   "cards": [
+    1794831631393
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (semilunares); abri a figura de sístole e diástole em vista superior: legível, legendas completas, coerente com o verso. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-pulmonar-superior": {
+   "nid": 1794831631649,
+   "sha256": "9bcbd58922c485bd90b4bd5af2de8cb83671b77e3cd44b061c45eb2a881c6988",
+   "cards": [
+    1794831631649
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (pulmonar); frase curta com a posição da valva; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-esqueleto": {
+   "nid": 1794831631896,
+   "sha256": "a44924dadb38da57dd5fe6fee79a94f9a78f7568676338fc519f6871ec54b3e8",
+   "cards": [
+    1794831631896
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Figura retirada, ficou só o texto: uma lacuna de duas palavras (esqueleto fibroso) sem destaque dentro, negrito no contexto, verso inglês de uma linha com o papel de isolamento elétrico dos anéis; sem figura não há mais defeito de imagem. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-linfa-funcoes": {
+   "nid": 1794831632721,
+   "sha256": "90bc027513f33f802c354d2591028c32cc266869b7c4ab8359eaa3c5b8f82fa7",
+   "cards": [
+    1794831632721
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens e 3 lacunas de uma palavra; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-circulacao-linfatica": {
+   "nid": 1794831632972,
+   "sha256": "69e9edd37e66d167d4278b8eccd979b36d165ee84ff77f40d5d88dfc199cf2a0",
+   "cards": [
+    1794831632972
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (linfonodos, ductos); abri a figura da circulação linfática: fluxograma legível e rótulos completos; fragmento verde minúsculo no canto não atrapalha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-capilar-linfatico": {
+   "nid": 1794831633225,
+   "sha256": "24aae072fa1f1c911779d7638248c89f770cd6c1e0814e3ca5bb7ddb536fde84",
+   "cards": [
+    1794831633225,
+    1794831633226
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (cego) e c2 (basal) em índices separados; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-vasos-linfaticos": {
+   "nid": 1794831633571,
+   "sha256": "2c19ff63bb83fe2042387791ab599f62bb148a21b46547f8f1390b3e40c8b58c",
+   "cards": [
+    1794831633571
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (válvulas); sublinhado em descontínua fora da lacuna; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-transporte-linfa": {
+   "nid": 1794831634069,
+   "sha256": "5def0cf7abbef146f7392bc5c1a03e8c41fa44156287c058d5e990a8764be4ff",
+   "cards": [
+    1794831634069
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens e 3 lacunas de uma palavra, título em negrito e linha vazia; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-sem-linfaticos": {
+   "nid": 1794831634392,
+   "sha256": "b601c02d8c2e0c8487d0c68dace434eb27df1b3b391f623938f0f940bf15a3be",
+   "cards": [
+    1794831634392,
+    1794831634393
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (central) e c2 (dentes) de uma palavra; lista longa mas com só 2 lacunas; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-troncos-a": {
+   "nid": 1794831634747,
+   "sha256": "96dce8575f6b5ac932ff3c51d5a804b7767484877dea069c5e4f3209ed95ed4c",
+   "cards": [
+    1794831634747
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 itens com sublinhado em cabeça, membros superiores e pulmões; abri a figura dos troncos: troncos destacados em verde, legível no celular. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-troncos-b": {
+   "nid": 1794831634996,
+   "sha256": "924cacd7ede19377224405e06a93a6ebb36c7f977710c21874d5d8bedc2cb000",
+   "cards": [
+    1794831634996
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 itens e 2 lacunas (intestinal, lombares); sublinhado em vísceras e membros inferiores; verso em duas linhas inglesas. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-cisterna": {
+   "nid": 1794831635995,
+   "sha256": "51239e2f19753ba09efc34bdef922d4401c01814f558491aef870288feebe7ad",
+   "cards": [
+    1794831635995,
+    1794831635996
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (torácico) e c2 (intestinal) em índices separados; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-ducto-toracico": {
+   "nid": 1794831637420,
+   "sha256": "3cdbd097f5e312b8ee2b739965c13f3d615dc0a509c7dc109e9431310ff48c9b",
+   "cards": [
+    1794831637420,
+    1794831637421
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (esquerdo) e c2 (jugular interna, duas palavras); verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-primarios": {
+   "nid": 1794831637770,
+   "sha256": "1a65055a3c86ba6d6434897ad0aa6218b9dfb4023f34159bfc4c5bb7a650ae9f",
+   "cards": [
+    1794831637770
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna de duas palavras (medula óssea), sublinhado em timo fora dela; verso em duas linhas inglesas (27 palavras). Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-secundarios": {
+   "nid": 1794831638596,
+   "sha256": "12bb464aa56a730d0f20805ab703b4e0e5b680762e2b3e2c82e6ef43fa837ca2",
+   "cards": [
+    1794831638596
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Uma lacuna (baço); frase curta; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-nodulo-linfonodo": {
+   "nid": 1794831639848,
+   "sha256": "09226e9a0e8667b8dd9bd0aabb96ade29008b60b4407525462f9d3b7edcf936e",
+   "cards": [
+    1794831639848,
+    1794831639849
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacunas c1 (mucosas) e c2 (apêndice); verso em duas linhas inglesas (26 palavras), sem hífen inicial. Reconferido com as partes C e E lidas inteiras."
+  },
+  "au-tonsilas": {
+   "nid": 1794831641072,
+   "sha256": "667ae01891b166eb106aba279bf8ca5c88315423f3a5ae942d1c4602e9b92f29",
+   "cards": [
+    1794831641073
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (tubária, lingual) de uma palavra; verso em duas linhas inglesas (32 palavras). Reconferido com as partes C e E lidas inteiras."
+  }
+ }
+}

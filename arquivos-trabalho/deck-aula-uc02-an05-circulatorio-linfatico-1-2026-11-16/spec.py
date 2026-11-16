@@ -22,7 +22,7 @@ LESSON = "2026-uc02-anatomia-05-circulatorio-linfatico-1"
 DECK = "NEBLI::UC02::P3::Anatomia::17 Sistemas circulatório e linfático I"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL (com Parte E e C4 de 16/11) + GUIA-4 + pipeline v20, 16/11/2026 (F-20261115-CLAUDE-04 e -06, F-20261116-CLAUDE-01 e -02)"
 _FIGS = ["tunicas", "microcirculacao", "bomba-muscular", "perfurantes", "mediastino", "faces", "pericardio-seroso", "camadas", "externa", "ventriculo", "valva-mecanismo",
-         "valvas-superior", "esqueleto", "circulacao-linfatica", "troncos", "capilares", "pectineos"]
+         "valvas-superior", "esqueleto", "circulacao-linfatica", "troncos", "capilares", "pectineos", "faces-pulmonares"]
 MEDIA = {f"nebli-uc02-an05-{n}.png": f"img/nebli-uc02-an05-{n}.png" for n in _FIGS}
 BUSCA = ("Três caminhos (16/11): Kenhub da Referência Externa por nome de cada estrutura do coração, dos vasos e do sistema linfático (busca/kenhub-inventario.txt); "
          "palavra-chave em AnKing e Referências Externas (busca/anking.txt: arteries/veins, tunica, elastic/muscular arteries, capillaries, precapillary sphincter, venous valves, "
@@ -343,6 +343,7 @@ IMAGENS_VISTAS = {
  "nebli-uc02-an05-perfurantes.png": "lâmina 18: veias superficial, perfurante e profunda atravessando a fáscia",
  "nebli-uc02-an05-mediastino.png": "lâmina 23: tórax em vista lateral com o mediastino superior e o inferior (anterior, médio e posterior)",
  "nebli-uc02-an05-faces.png": "lâmina 25: coração no tórax com as faces esternocostal, diafragmática e pulmonares e as câmaras de cada uma",
+ "nebli-uc02-an05-faces-pulmonares.png": "lâmina 25: só o coração com as faces pulmonares direita e esquerda e as câmaras de cada uma",
  "nebli-uc02-an05-pericardio-seroso.png": "lâmina 30: corte com pericárdio fibroso, seroso parietal, cavidade pericárdica e seroso visceral (epicárdio)",
  "nebli-uc02-an05-camadas.png": "lâmina 32: bloco da parede do coração com pericárdio parietal, epicárdio, miocárdio e endocárdio",
  "nebli-uc02-an05-externa.png": "lâmina 33: coração em vista anterior e posterior com câmaras, grandes vasos e sulcos em siglas",

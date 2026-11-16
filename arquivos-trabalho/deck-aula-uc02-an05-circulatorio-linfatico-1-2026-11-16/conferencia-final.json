@@ -1,0 +1,26 @@
+{
+ "data": "2026-11-16",
+ "executor": "Claude (sessão UC02 Anatomia)",
+ "deck_vivo": {
+  "notas_da_corrida": 125,
+  "cards_novos": 141,
+  "associadas": 7,
+  "cards_com_tag_da_aula": 148,
+  "suspensos": 145
+ },
+ "lista": {
+  "itens": 67,
+  "sem_card": [],
+  "fora": []
+ },
+ "leitura": "os 56 clozes autorais foram relidos nos campos vivos pelo conferente independente de formatação (56/56 em três rodadas, a segunda com as partes C e E da rubrica lidas inteiras) e pelo revisor único em duas passadas; cada card serve a um item da aula; organizadores com no máximo 3 lacunas",
+ "instalacao": "notas gravadas na primeira passada; o recibo só foi gravado na segunda (retomar.py), porque havia um pedido pendente para o complemento; nenhuma nota apagada; um </div> solto no verso de ak1470839351508 é removido pelo Anki a cada gravação",
+ "observacoes": [
+  "na rodada 1 da formatação o conferente teve uma gravação negada pelo classificador de permissões e gravou o parecer por script próprio; relatado a Davi",
+  "os ductos linfáticos ficaram sem figura da lâmina (rótulos em espanhol cortados); têm IO do Kenhub"
+ ],
+ "pendente": [
+  "Tabs da aula (a geração de outra sessão ocupa o gerador)",
+  "sync"
+ ]
+}

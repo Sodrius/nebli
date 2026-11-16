@@ -894,8 +894,27 @@
   "verdes_rebaixar": "Rebaixar para azul: os 8 cards verdes de acervo que ficam (ak1555801443821, ak1555802687389, ak1470839351508, ak1555796233474), au-secundarios (2) e au-linfa-funcoes (1). Saem 3 verdes de acervo (ak1470850165637, ak1555796223998) e caem 2 por cloze único (au-bomba-muscular, au-vasomotricidade). De 51 verdes (33%) sobram cerca de 35 (23%).",
   "segunda_passada": "36 verdes de 146 (25%): ainda rebaixar para azul as cópias vivas de Peyer (2 cards) e dos órgãos secundários, e o au-ducto-direito sai (2 verdes). Resultam cerca de 31."
  },
- "plan_hash_final": "638abb9dd7c65f67",
+ "plan_hash_final": "784dfd78b3c1fb0e",
  "decisoes_executor": [
   "verdes: as cópias vivas de Peyer e de órgãos secundários são notas de outras aulas associadas; a cor delas vem do rótulo HighYield do AnKing e não foi mexida aqui; total 34 verdes de 141"
+ ],
+ "pos_instalacao": [
+  {
+   "origem": "formatação final independente, rodada 1",
+   "correcoes": {
+    "au-perfurantes": "figura recortada sem a linha solta da borda esquerda",
+    "au-pectineos": "figura sem o título da lâmina",
+    "au-esqueleto": "figura retirada (não marcava o esqueleto fibroso); os anéis têm IO do Kenhub",
+    "au-pericardicofrenico": "lacuna passa para 'centro tendíneo', para a resposta não sair pela raiz"
+   }
+  },
+  {
+   "origem": "formatação final independente, rodada 2 (rubrica C e E lida inteira)",
+   "correcoes": {
+    "au-faces-b": "figura própria, só com as faces pulmonares, para não repetir a de au-faces-a",
+    "au-pericardio": "verso novo, com o papel de cada camada",
+    "au-pericardio-fibroso": "lacuna passa para 'adventícia', para não cobrar o mesmo fato de au-pericardicofrenico"
+   }
+  }
  ]
 }

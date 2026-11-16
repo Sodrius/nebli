@@ -49,11 +49,11 @@
  },
  "au-faces-b": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Coração</b>, câmara de cada face:<br><br>- pulmonar <u>direita</u>: {{c1::átrio}} direito<br>- pulmonar <u>esquerda</u>: {{c1::ventrículo}} esquerdo</div>",
-  "extra": "The left pulmonary surface lies along the left border, not the inferior one<br>The inferior border belongs to the diaphragmatic surface<br><br><img src=\"nebli-uc02-an05-faces.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "extra": "The left pulmonary surface lies along the left border, not the inferior one<br>The inferior border belongs to the diaphragmatic surface<br><br><img src=\"nebli-uc02-an05-faces-pulmonares.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-pericardio": {
   "text": "<b>Pericárdio</b>: membrana {{c1::fibrosserosa}} que envolve o coração e a origem dos grandes vasos, fixa sua posição no mediastino e permite o movimento.",
-  "extra": "It has a fibrous part and a serous part"
+  "extra": "The fibrous layer anchors the heart in the mediastinum<br>The serous layer lets it move with little friction"
  },
  "au-pericardio-seroso": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Pericárdio seroso</b>, lâminas:<br><br>- <u>externa</u>, fundida ao pericárdio fibroso: {{c1::parietal}}<br>- <u>interna</u>, sobre o coração: {{c1::visceral}}<br>- outro nome da lâmina interna: {{c2::epicárdio}}</div>",
@@ -93,7 +93,7 @@
  },
  "au-esqueleto": {
   "text": "<b>Tecido conjuntivo denso</b> que fixa as valvas e evita a dilatação excessiva dos óstios forma o {{c1::esqueleto fibroso}} do coração.",
-  "extra": "Its four fibrous rings also insulate the atria electrically from the ventricles<br><br><img src=\"nebli-uc02-an05-esqueleto.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "extra": "Its four fibrous rings also insulate the atria electrically from the ventricles"
  },
  "au-linfa-funcoes": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Sistema linfático</b>, funções:<br><br>- drena o excesso de líquido {{c1::intersticial}}<br>- transporta os {{c1::lipídios}} absorvidos no intestino<br>- participa da {{c1::defesa}} do organismo</div>",
@@ -138,5 +138,13 @@
  "au-tonsilas": {
   "text": "<b>Anel linfático da faringe</b>: tonsilas faríngea, palatinas, {{c1::tubária}} e {{c1::lingual}}.",
   "extra": "The tubal tonsil lies near the opening of the auditory tube and the lingual tonsil at the root of the tongue<br>Together they form a ring around the entrance of the pharynx"
+ },
+ "au-pericardicofrenico": {
+  "text": "<b>Ligamento pericardicofrênico</b>: prende o pericárdio fibroso ao {{c1::centro tendíneo}} do <u>diafragma</u>.",
+  "extra": null
+ },
+ "au-pericardio-fibroso": {
+  "text": "<b>Pericárdio fibroso</b>: camada superficial, resistente e {{c1::inelástica}}, contínua com a {{c2::adventícia}} dos grandes vasos.",
+  "extra": "Below, a ligament anchors it to the diaphragm<br>It is dense irregular connective tissue"
  }
 }
