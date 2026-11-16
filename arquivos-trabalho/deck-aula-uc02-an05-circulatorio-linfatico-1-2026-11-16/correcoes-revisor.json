@@ -1,0 +1,142 @@
+{
+ "au-componentes": {
+  "text": "<b>Órgãos hematopoiéticos</b>, que formam as células do sangue: medula óssea, {{c1::baço}} e {{c1::fígado}}.",
+  "extra": "In the adult, the red bone marrow is the main site of blood-cell formation<br>The liver and spleen contribute mostly before birth"
+ },
+ "au-pulmonar-inverso": {
+  "text": "Na <b>circulação pulmonar</b>, a <u>artéria</u> leva aos pulmões sangue {{c1::desoxigenado}}, e a <u>veia</u> traz de volta ao coração sangue {{c1::oxigenado}}.",
+  "extra": "Artery and vein are defined by the direction of flow, not by the oxygen content"
+ },
+ "au-sequencia": {
+  "text": "<b>Vasos sanguíneos</b>, na ordem do fluxo: artéria, arteríola, {{c1::capilar}}, vênula e veia.",
+  "extra": "Arteries branch and carry blood away to irrigate<br>Veins merge as tributaries and drain the tissues"
+ },
+ "au-capilares": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Capilares sanguíneos</b>, tipos:<br><br>- parede <u>sem poros</u>: {{c1::contínuo}}<br>- endotélio com <u>poros</u>: {{c1::fenestrado}}<br>- membrana basal <u>incompleta</u> e grandes fendas: {{c1::sinusoide}}</div>",
+  "extra": "Permeability rises from continuous to sinusoidal capillaries<br><br><img src=\"nebli-uc02-an05-capilares.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-comunicacoes": {
+  "text": "<b>Circulação porta</b>: uma {{c1::veia}} liga uma rede capilar a outra rede capilar, sem passar pelo coração.",
+  "extra": "Example: the hepatic portal vein links gut capillaries to the liver sinusoids<br>Other arteriovenous communications: capillary bed, arteriovenous anastomoses and renal glomerulus"
+ },
+ "au-vasomotricidade": {
+  "text": "<b>Vasomotricidade</b>: a contração e o relaxamento dos esfíncteres {{c1::pré-capilares}} regulam o fluxo de sangue na rede onde ocorre a troca com os tecidos.",
+  "extra": "When they contract, blood bypasses the bed through the thoroughfare channel<br><br><img src=\"nebli-uc02-an05-microcirculacao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-anastomoses": {
+  "text": "<b>Anastomoses arteriovenosas</b>: desviam o sangue do leito capilar e regulam a {{c1::temperatura}} corporal, nas extremidades e mucosas.",
+  "extra": "They open to release heat and close to save it<br>The shunt skips the capillary bed"
+ },
+ "au-bomba-muscular": {
+  "text": "<b>Bomba muscular esquelética</b>: a contração do {{c1::tríceps sural}} comprime as veias médias da perna e empurra o sangue para cima, e as <u>válvulas</u> impedem o refluxo.",
+  "extra": "It is called the second heart<br>Venous return, like lymph flow, is helped by muscle contraction<br><br><img src=\"nebli-uc02-an05-bomba-muscular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-perfurantes": {
+  "text": "<b>Veias perfurantes</b> atravessam a {{c1::fáscia}} muscular e levam o sangue das veias <u>superficiais</u> para as profundas.",
+  "extra": "They are also called communicating veins<br>Their valves keep the flow one-way, from superficial to deep<br><br><img src=\"nebli-uc02-an05-perfurantes.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-acompanhantes": {
+  "text": "<b>Veias acompanhantes</b>: nos membros, correm junto da artéria, levam o {{c1::mesmo nome}} dela e são, em geral, duas ou mais.",
+  "extra": "The pulse of the artery helps push venous blood: the arteriovenous pump"
+ },
+ "au-lados": {
+  "text": "<b>Coração</b>: o lado {{c1::direito}} bombeia para a circulação <u>pulmonar</u> (pequena), e o lado {{c1::esquerdo}} bombeia para a circulação <u>sistêmica</u> (grande).",
+  "extra": "The right side receives deoxygenated blood from the body<br>The left side receives oxygenated blood from the lungs"
+ },
+ "au-base-apice": {
+  "text": "<b>Coração</b>: a base, onde chegam e saem os grandes vasos, é {{c1::superior}}, e o ápice é formado pelo ventrículo {{c2::esquerdo}}.",
+  "extra": "The base lies behind the sternum at the level of the third costal cartilage<br>The apex points down and to the left"
+ },
+ "au-faces-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Coração</b>, câmara de cada face:<br><br>- pulmonar <u>direita</u>: {{c1::átrio}} direito<br>- pulmonar <u>esquerda</u>: {{c1::ventrículo}} esquerdo</div>",
+  "extra": "The left pulmonary surface lies along the left border, not the inferior one<br>The inferior border belongs to the diaphragmatic surface<br><br><img src=\"nebli-uc02-an05-faces.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-pericardio": {
+  "text": "<b>Pericárdio</b>: membrana {{c1::fibrosserosa}} que envolve o coração e a origem dos grandes vasos, fixa sua posição no mediastino e permite o movimento.",
+  "extra": "It has a fibrous part and a serous part"
+ },
+ "au-pericardio-seroso": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Pericárdio seroso</b>, lâminas:<br><br>- <u>externa</u>, fundida ao pericárdio fibroso: {{c1::parietal}}<br>- <u>interna</u>, sobre o coração: {{c1::visceral}}<br>- outro nome da lâmina interna: {{c2::epicárdio}}</div>",
+  "extra": "The pericardial cavity, with pericardial fluid, lies between the two layers<br><br><img src=\"nebli-uc02-an05-pericardio-seroso.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-tamponamento": {
+  "text": "No <b>tamponamento cardíaco</b>, o líquido acumulado na cavidade entre as lâminas do pericárdio comprime o coração, porque a camada {{c1::fibrosa}} externa não se distende.",
+  "extra": "The heart cannot fill properly during diastole<br>Even a small, fast effusion is enough because the fibrous layer cannot stretch"
+ },
+ "au-sulcos": {
+  "text": "<b>Sulco coronário</b>: separa os {{c1::átrios}} dos ventrículos, e os sulcos interventriculares anterior e posterior marcam por fora o septo entre os ventrículos.",
+  "extra": "The coronary arteries run in these grooves<br>In the figure, SC is the coronary sulcus, SIVA and SIVP are the anterior and posterior interventricular grooves<br><br><img src=\"nebli-uc02-an05-externa.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-ventriculo": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ventrículos</b>, parede interna:<br><br>- cristas de <u>miocárdio</u>: {{c1::trabéculas cárneas}}<br>- cones que <u>puxam</u> a valva: {{c1::músculos papilares}}<br>- fios de <u>conjuntivo</u> até o cone: {{c1::cordas tendíneas}}</div>",
+  "extra": "In the figure, 1 is the trabeculae carneae, 2 the papillary muscles and 3 the tendinous cords<br>Trabeculae and papillary muscles are myocardium, the cords are connective tissue<br><br><img src=\"nebli-uc02-an05-ventriculo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-valvas-funcao": {
+  "text": "<b>Valvas semilunares</b>, a {{c1::aórtica}} e a {{c1::pulmonar}}, impedem que o sangue das artérias volte para os ventrículos.",
+  "extra": "The atrioventricular valves, tricuspid and mitral, stop blood from flowing back from the ventricles to the atria"
+ },
+ "au-valva-mecanismo": {
+  "text": "Quando o <b>ventrículo</b> contrai, os músculos papilares também contraem e puxam as {{c1::cordas tendíneas}}, o que impede a {{c2::eversão}} da valva para o átrio.",
+  "extra": "The valve opens when atrial pressure exceeds ventricular pressure and the papillary muscles are relaxed<br>In the figure, CT is the tendinous cords and PM the papillary muscles<br><br><img src=\"nebli-uc02-an05-valva-mecanismo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-cuspides": {
+  "text": "<b>Valva atrioventricular direita</b> (tricúspide): tem as válvulas anterior, posterior e {{c1::septal}}.",
+  "extra": "The left valve, the mitral, has only two cusps, anterior and posterior, hence bicuspid<br>Semilunar valves have three cusps and no tendinous cords"
+ },
+ "au-coronarias": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Circulação do próprio coração</b>:<br><br>- <u>artérias</u> coronárias: primeiros ramos da {{c1::aorta}}<br>- <u>retorno venoso</u>, seio coronário: abre-se no átrio {{c1::direito}}</div>",
+  "extra": "Their openings lie above the right and left cusps of the aortic valve"
+ },
+ "au-sistole": {
+  "text": "Na <b>sístole ventricular</b>, a pressão no ventrículo supera a das artérias e abre as valvas {{c1::semilunares}}.",
+  "extra": "In diastole it is the reverse, with the atrioventricular valves open and the semilunar valves closed<br>The pulmonary and aortic valves open and blood goes to the lungs and the aorta<br><br><img src=\"nebli-uc02-an05-valvas-superior.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-esqueleto": {
+  "text": "<b>Tecido conjuntivo denso</b> que fixa as valvas e evita a dilatação excessiva dos óstios forma o {{c1::esqueleto fibroso}} do coração.",
+  "extra": "Its four fibrous rings also insulate the atria electrically from the ventricles<br><br><img src=\"nebli-uc02-an05-esqueleto.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-linfa-funcoes": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Sistema linfático</b>, funções:<br><br>- drena o excesso de líquido {{c1::intersticial}}<br>- transporta os {{c1::lipídios}} absorvidos no intestino<br>- participa da {{c1::defesa}} do organismo</div>",
+  "extra": "About 3 liters of fluid a day return to the blood through lymph<br>Without this drainage there is edema"
+ },
+ "au-circulacao-linfatica": {
+  "text": "<b>Circulação linfática</b>, na ordem: capilares linfáticos, vasos linfáticos, {{c1::linfonodos}}, troncos linfáticos, {{c1::ductos}} coletores e rede venosa.",
+  "extra": "Interstitial fluid becomes lymph when it enters the lymphatic capillaries<br><br><img src=\"nebli-uc02-an05-circulacao-linfatica.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-sem-linfaticos": {
+  "text": "Não têm <b>vasos linfáticos</b> os tecidos avasculares, o sistema nervoso {{c1::central}}, partes do baço, a medula óssea, os ossos e os {{c2::dentes}}.",
+  "extra": "Avascular tissues: cartilage, epidermis and cornea"
+ },
+ "au-troncos-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Troncos linfáticos</b>, região drenada:<br><br>- <u>vísceras</u> abdominais (estômago, fígado, baço e pâncreas): {{c1::intestinal}}<br>- <u>membros inferiores</u>, parede abdominal e pelve: {{c1::lombares}}</div>",
+  "extra": "These are the trunks that empty into the cisterna chyli<br>The intestinal trunk also drains the intestines"
+ },
+ "au-ducto-toracico": {
+  "text": "<b>Ducto torácico</b>: é o maior vaso linfático e desemboca no ângulo venoso {{c1::esquerdo}}, entre as veias subclávia e {{c2::jugular interna}}.",
+  "extra": "It is 38 to 45 cm long<br>The right lymphatic duct empties into the right venous angle"
+ },
+ "au-secundarios": {
+  "text": "Entre os <b>órgãos linfoides secundários</b>, o maior é o {{c1::baço}}.",
+  "extra": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood"
+ },
+ "au-nodulo-linfonodo": {
+  "text": "<b>Nódulos linfáticos</b> não são linfonodos: são tecido linfoide sem cápsula, nas {{c1::mucosas}}, e agregados no íleo e no {{c2::apêndice}}.",
+  "extra": "MALT is mucosa-associated lymphoid tissue, found in the digestive, urinary, genital and respiratory tracts<br>The pharyngeal lymphatic ring has the pharyngeal, palatine, tubal and lingual tonsils"
+ },
+ "au-capilares-troca": {
+  "text": "<b>Capilares</b> faltam nos epitélios, na córnea, na lente e na {{c1::cartilagem}}, tecidos que recebem nutrientes por difusão.",
+  "extra": "They lie close to almost every cell of the body, where they exchange nutrients and gases"
+ },
+ "au-primarios": {
+  "text": "Nos <b>órgãos linfoides primários</b>, a {{c1::medula óssea}} vermelha produz os linfócitos, e parte deles amadurece depois no <u>timo</u>.",
+  "extra": null
+ },
+ "au-comunicacoes-tipos": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Comunicações arteriovenosas</b>, além do leito capilar:<br><br>- <u>desvia</u> o sangue do leito: {{c1::anastomose}} arteriovenosa<br>- <u>filtra</u> sangue no rim: {{c1::glomérulo}}<br>- <u>liga</u> redes capilares venosas: circulação {{c1::porta}}</div>",
+  "extra": "The capillary bed itself is the commonest arteriovenous communication"
+ },
+ "au-tonsilas": {
+  "text": "<b>Anel linfático da faringe</b>: tonsilas faríngea, palatinas, {{c1::tubária}} e {{c1::lingual}}.",
+  "extra": "The tubal tonsil lies near the opening of the auditory tube and the lingual tonsil at the root of the tongue<br>Together they form a ring around the entrance of the pharynx"
+ }
+}

@@ -1,0 +1,901 @@
+{
+ "revisor": {
+  "identidade": "Claude Sonnet 5.5 (claude-sonnet-5-5), revisor unico, agente independente, rubrica revisor-calibrado 15/11/2026 + MODELOS-AUTORAL 16/11 (C4: organizador <= 3 lacunas)",
+  "execucao": "revisor-unico/uc02-an05-circulatorio-linfatico-1-2026-11-16/plan-d7b5e1eef0547b51",
+  "execucao_segunda_passada": "revisor-unico/uc02-an05-circulatorio-linfatico-1-2026-11-16/plan-fb57622b8fbff5e5"
+ },
+ "plan_hash_revisado": "fb57622b8fbff5e5",
+ "acervo": [
+  {
+   "key": "ak1555796495985",
+   "veredito": "sair",
+   "motivo": "MCAT: a dica da lacuna lista as alternativas (oxygenated or deoxygenated), padrão que Davi reprova; sem negrito; repete au-pulmonar-inverso."
+  },
+  {
+   "key": "ak1472321262004",
+   "veredito": "sair",
+   "motivo": "AnKing: raiz da resposta na frente (pericardial/pericardium); repete a nota compartilhada da cavidade pericárdica (aula 01) e o au-pericardio-seroso; verso é clínica (pericardite, tamponamento) que a aula não pede e duplica au-tamponamento."
+  },
+  {
+   "key": "ak1470850165637",
+   "veredito": "sair",
+   "motivo": "AnKing: verso vazio e repete o verso de au-volume (veias = vasos de capacitância); sem mecanismo próprio."
+  },
+  {
+   "key": "ak1555796223998",
+   "veredito": "sair",
+   "motivo": "MCAT: repete a relação de ak1470839322331 (átrio direito a ventrículo direito pela tricúspide, com figura), de kh-valva-tricuspide e de au-cuspides; sete notas sobre a mesma valva."
+  },
+  {
+   "key": "ak1555801443821",
+   "veredito": "fica",
+   "motivo": "MCAT: é o único card da definição de artéria (L6); rebaixar de verde para azul."
+  },
+  {
+   "key": "ak1555802687389",
+   "veredito": "fica",
+   "motivo": "MCAT: par da anterior, define veia (L6); rebaixar para azul."
+  },
+  {
+   "key": "ak1470839351508",
+   "veredito": "fica",
+   "motivo": "AnKing: arteríola como vaso de resistência serve L10, com figuras; verso passa de 40 palavras (física da resistência), é original AnKing e fica; rebaixar para azul."
+  },
+  {
+   "key": "ak1555796233474",
+   "veredito": "fica",
+   "motivo": "MCAT: única nota de posição da mitral (L40); verso explica bicúspide; rebaixar para azul."
+  },
+  {
+   "key": "ak1470839322331",
+   "veredito": "fica",
+   "motivo": "AnKing: fluxo AD a VD pela tricúspide, com figura; serve L40."
+  },
+  {
+   "key": "ak1470839294833",
+   "veredito": "fica",
+   "motivo": "AnKing: fluxo VE a aorta pela valva aórtica, com figura; serve L41 e RT1."
+  },
+  {
+   "key": "ak1470839348573",
+   "veredito": "sair",
+   "motivo": "AnKing: arteríola como menores ramos das artérias é entrega por raiz, verso vazio, repete au-arterias-tipos, au-sequencia e ak1470839351508, e a figura aa1ef... já está em outra nota."
+  },
+  {
+   "key": "ak1470839388021",
+   "veredito": "fica",
+   "motivo": "AnKing: capilar como local de troca serve L11; passa a ser dono da ideia \"troca\", e au-capilares-troca perde c1 (regra do projeto)."
+  },
+  {
+   "key": "ak1472321253969",
+   "veredito": "fica",
+   "motivo": "AnKing: camada externa do pericárdio é o fibroso, serve L27, com figura; não repete au-pericardio-fibroso, que cobre a continuidade com a adventícia e o diafragma."
+  },
+  {
+   "key": "ak1486945301523",
+   "veredito": "fica",
+   "motivo": "AnKing: ducto linfático direito e lado direito acima do diafragma, com três figuras, serve EX1; au-ducto-direito sai por repetir."
+  },
+  {
+   "key": "ak1486945128758",
+   "veredito": "fica",
+   "motivo": "AnKing (cópia viva): timo como local de maturação de T serve L62; au-primarios perde c2."
+  },
+  {
+   "key": "ak1486945131833",
+   "veredito": "fica",
+   "motivo": "AnKing (cópia viva): órgãos secundários e reação ao antígeno serve L63; au-secundarios fica só com o baço."
+  },
+  {
+   "key": "ak1486831445995",
+   "veredito": "fica",
+   "motivo": "AnKing (cópia viva): placas de Peyer sem cápsula no íleo servem L64; au-nodulo-linfonodo mantém apêndice e mucosas, que o AnKing não cobre."
+  }
+ ],
+ "completude": [
+  {
+   "item": "L4",
+   "veredito": "falta",
+   "o_que_falta": "A composição dos sistemas (cardiovascular = coração e vasos sanguíneos; linfático = vasos linfáticos e órgãos linfoides) só aparece no verso de au-componentes, que cobra outra coisa (hematopoiéticos).",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Componentes dos sistemas</b>:<br><br>- sistema cardiovascular: vasos sanguíneos e {{c1::coração}}<br>- sistema linfático: vasos linfáticos e {{c1::órgãos linfoides}}</div> | Verso: The lymphatic system runs in parallel with the cardiovascular one and returns tissue fluid to the veins | Fonte: lâmina 4.",
+   "resolucao": "card novo au-sistemas",
+   "segunda_passada": "ok: coberto por au-sistemas."
+  },
+  {
+   "item": "L12",
+   "veredito": "falta",
+   "o_que_falta": "Das quatro comunicações arteriovenosas só a circulação porta tem card; anastomose arteriovenosa e glomérulo só aparecem em verso, e a classificação não é cobrada.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Comunicações arteriovenosas</b>, além do leito capilar:<br><br>- <u>desvia</u> o sangue do leito capilar: {{c1::anastomose}} arteriovenosa<br>- <u>filtra</u> o sangue no rim: {{c1::glomérulo}}<br>- <u>liga</u> uma rede capilar venosa a outra: circulação {{c1::porta}}</div> | Verso: The capillary bed itself is the commonest arteriovenous communication | Fonte: lâmina 12.",
+   "resolucao": "card novo au-comunicacoes-tipos",
+   "segunda_passada": "ok: coberto por au-comunicacoes-tipos, que ainda pede encurtar a frente (ver cards)."
+  },
+  {
+   "item": "L64",
+   "veredito": "falta",
+   "o_que_falta": "Anel linfático da faringe: só as tonsilas palatina e faríngea têm card (IO Kenhub); tubária e lingual só aparecem em verso.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Anel linfático da faringe</b>, além da faríngea e das palatinas:<br><br>- junto ao óstio da tuba auditiva: tonsila {{c1::tubária}}<br>- na raiz da língua: tonsila {{c1::lingual}}</div> | Verso: The four tonsils plus the lymphoid tissue between them form a ring around the entrance of the pharynx | Fonte: lâmina 64.",
+   "resolucao": "card novo au-tonsilas",
+   "segunda_passada": "ok: coberto por au-tonsilas, que pede a correção grave de raiz (ver cards)."
+  },
+  {
+   "item": "RP3",
+   "veredito": "falta",
+   "o_que_falta": "Ligamento pericardicofrênico: só no verso de au-pericardio-fibroso; a prática pede identificá-lo.",
+   "proposta": "Frente: <b>Pericárdio fibroso</b>: prende-se ao centro tendíneo do diafragma pelo ligamento {{c1::pericardicofrênico}}. | Verso: The sternopericardial ligaments fix it to the sternum | Fonte: lâmina 27.",
+   "resolucao": "card novo au-pericardicofrenico (o ligamento) e IO do pericárdio",
+   "segunda_passada": "ok: coberto por au-pericardicofrenico."
+  },
+  {
+   "item": "RP1",
+   "veredito": "falta",
+   "o_que_falta": "Identificar músculo pectíneo, trabéculas cárneas e miocárdio: só há texto (au-pectineos sem figura; au-ventriculo com figura numerada); não há IO Kenhub desses três.",
+   "proposta": "Dois IO Kenhub (átrio direito com os músculos pectíneos; ventrículo com as trabéculas cárneas), com comentário \"Ridges of the right atrial wall\" e \"Ridges of myocardium in the ventricular wall\"; ou figura da lâmina 35 em au-pectineos. | Fonte: lâminas 35 e 36.",
+   "resolucao": "figura da lâmina 35 no verso de au-pectineos e organizador au-ventriculo com figura numerada",
+   "segunda_passada": "ok: au-pectineos ganhou a figura da lâmina 35 e au-ventriculo tem figura numerada com legenda."
+  },
+  {
+   "item": "M1",
+   "veredito": "falta",
+   "o_que_falta": "\"A valva pulmonar é a mais superior\" não tem card (só \"sem cordas tendíneas\" no verso de au-cuspides).",
+   "proposta": "Frente: <b>Valvas do coração</b>: vista de cima, a mais superior e anterior é a valva {{c1::pulmonar}}. | Verso: The aortic valve lies just behind and to the left of it, between the two atrioventricular valves | Fonte: lâmina 41 e figura da lâmina 42.",
+   "resolucao": "card novo au-pulmonar-superior",
+   "segunda_passada": "ok: coberto por au-pulmonar-superior."
+  }
+ ],
+ "cards": [
+  {
+   "key": "au-funcoes",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador em pe, tres lacunas c1 curtas, criterio visivel em cada linha, fiel a lamina 3; verso acrescenta hormonios e temperatura sem repetir a frente.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-componentes",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "\"segundo a aula\" e muleta e o termo hematopoiético não é explicado; o verso (composição dos sistemas cardiovascular e linfático) não tem relação com a frente, e o item L4 fica sem card (ver completude).",
+   "padroes": [
+    "escrita",
+    "verso"
+   ],
+   "frente": "<b>Órgãos hematopoiéticos</b>, que formam as células do sangue: medula óssea, {{c1::baço}} e {{c1::fígado}}.",
+   "verso": "In the adult, the red bone marrow is the main site of blood-cell formation<br>The liver and spleen contribute mostly before birth",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-fechado",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Circuito fechado com a sequência artéria, capilar, veia; lacunas curtas e fiéis às lâminas 5 e 7; verso liga ao sistema linfático.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-pulmonar-inverso",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "\"ao contrário da circulação sistêmica\" entrega o sentido por oposição a quem já sabe a sistêmica; a frente não diz para onde vai cada vaso. Card central, fica verde.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Na <b>circulação pulmonar</b>, a <u>artéria</u> leva aos pulmões sangue {{c1::desoxigenado}}, e a <u>veia</u> traz de volta ao coração sangue {{c1::oxigenado}}.",
+   "verso": "Artery and vein are defined by the direction of flow, not by the oxygen content",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-sequencia",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Raiz entrega: arteríola vem de artéria e vênula de veia, na própria frase; o verso tem \";\" (gate de verso). Lacuna só em capilar.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "frente": "<b>Vasos sanguíneos</b>, na ordem do fluxo: artéria, arteríola, {{c1::capilar}}, vênula e veia.",
+   "verso": "Arteries branch and carry blood away to irrigate<br>Veins merge as tributaries and drain the tissues",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-tunicas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador fiel à lâmina 8 (PV3), figura focal com rótulos inteiros, verso acrescenta o capilar. Obs.: o slide repete \"Lâmina Elástica Interna\" duas vezes (a segunda é externa); erro do slide visível na figura, não cobrado.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-arterias-tipos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Três linhas com critério visível (condução, distribuição, resistência), fiel à lâmina 10; verso dá os exemplos de elástica e o papel da muscular.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-capilares",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Conteúdo visual (três tipos de capilar) sem figura; Davi pede figura em tudo que se desenha. Pôr recorte da lâmina 11 com os três tipos, sem o título da lâmina.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Capilares sanguíneos</b>, tipos:<br><br>- parede <u>sem poros</u>: {{c1::contínuo}}<br>- endotélio com <u>poros</u>: {{c1::fenestrado}}<br>- membrana basal <u>incompleta</u> e grandes fendas: {{c1::sinusoide}}</div>",
+   "verso": "Permeability rises from continuous to sinusoidal capillaries",
+   "resolucao": "texto aplicado; figura nova da lâmina 11 com o rótulo da esquerda inteiro",
+   "segunda_passada": "corrigir leve: figura nova da lâmina 11 serve (três tipos, direcionada), mas o rótulo \"Endotélio (Túnica Íntima)\" está cortado na borda esquerda; recortar com margem."
+  },
+  {
+   "key": "au-capilares-troca",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Item L11 em uma frase situada; \"troca\" é fácil, mas é o nome do item, e a lista de territórios sem capilar é a cobrança real (cartilagem).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "corrigir leve: c1 \"troca\" repete o AnKing ak1470839388021 (capilares, local de troca); fica só a lista sem capilar.",
+   "frente_2": "<b>Capilares</b> faltam nos epitélios, na córnea, na lente e na {{c1::cartilagem}}, tecidos que recebem nutrientes por difusão.",
+   "verso_2": "They lie close to almost every cell of the body, where they exchange nutrients and gases"
+  },
+  {
+   "key": "au-comunicacoes",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna em adjetivo (venosa) com resposta quase binária; o que se decora é a veia que liga as duas redes. O verso lista as outras comunicações (ver completude L12).",
+   "padroes": [
+    "lacuna-ruim",
+    "verso"
+   ],
+   "frente": "<b>Circulação porta</b>: uma {{c1::veia}} liga uma rede capilar a outra rede capilar, sem passar pelo coração.",
+   "verso": "Example: the hepatic portal vein links gut capillaries to the liver sinusoids<br>Other arteriovenous communications: capillary bed, arteriovenous anastomoses and renal glomerulus",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-microcirculacao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Cadeia arteríola, metarteríola, capilares, vênula; a raiz arteríola está na frase, mas o card ensina a cadeia (calibração \"cadeia\"), e o verso dá 10 a 100 capilares.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-vasomotricidade",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "As duas lacunas se entregam: com \"leito capilar\" visível, \"pré-capilares\" sai pela raiz, e vice-versa (dois cards). Rótulo cortado na figura: \"Esfincteres pré-capilares relaxados\" aparece como \"ré-capilares\" na borda esquerda; recortar com margem. Um só cloze.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "<b>Vasomotricidade</b>: a contração e o relaxamento dos esfíncteres {{c1::pré-capilares}} regulam o fluxo de sangue na rede onde ocorre a troca com os tecidos.",
+   "verso": "When they contract, blood bypasses the bed through the thoroughfare channel<br><br><img src=\"nebli-uc02-an05-microcirculacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado; figura refeita com o rótulo \"Esfincteres pré-capilares relaxados\" inteiro."
+  },
+  {
+   "key": "au-anastomoses",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso \"They prevent heat loss\" é só metade: a anastomose da pele abre para perder calor e fecha para poupá-lo; como está, contradiz o \"regulam\".",
+   "padroes": [
+    "verso",
+    "precisao"
+   ],
+   "frente": "<b>Anastomoses arteriovenosas</b>: desviam o sangue do leito capilar e regulam a {{c1::temperatura}} corporal, nas extremidades e mucosas.",
+   "verso": "They open to release heat and close to save it<br>The shunt skips the capillary bed",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-veias-tipos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador fiel à lâmina 16; adjetivos médias/grandes são inferíveis, mas o eixo (o que cada veia faz) é o que a lâmina cobra; verso traz o seio venoso.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-bomba-muscular",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna \"válvulas\" é entrega (impedem o refluxo); card verde fica com um só cloze, no tríceps sural. Figura boa, recortar a faixa branca à direita.",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "<b>Bomba muscular esquelética</b>: a contração do {{c1::tríceps sural}} comprime as veias médias da perna e empurra o sangue para cima, e as <u>válvulas</u> impedem o refluxo.",
+   "verso": "It is called the second heart<br>Venous return, like lymph flow, is helped by muscle contraction<br><br><img src=\"nebli-uc02-an05-bomba-muscular.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-perfurantes",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "c2 \"profundas\" sai por oposição a \"superficiais\" (card de graça). Figura defeituosa: duas linhas de chamada sem rótulo, rótulo cortado na borda esquerda (\"cia\") e a legenda \"Bomba muscular esquelética\" da lâmina embaixo, que não é desta estrutura. Recortar só o painel da direita (Superficial/Perforating vein/Fascia layer), sem a legenda.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "<b>Veias perfurantes</b> atravessam a {{c1::fáscia}} muscular e levam o sangue das veias <u>superficiais</u> para as profundas.",
+   "verso": "They are also called communicating veins<br>Their valves keep the flow one-way, from superficial to deep<br><br><img src=\"nebli-uc02-an05-perfurantes.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado; figura agora só o painel rotulado, sem a legenda da bomba. Resta uma linha de chamada sem rótulo na borda esquerda, detalhe menor."
+  },
+  {
+   "key": "au-acompanhantes",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "\"duas\" é palpite certo de quem lê \"duas ou mais\"; o que se decora é a artéria companheira e o mesmo nome.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Veias acompanhantes</b>: nos membros, seguem a {{c1::artéria}} e levam o mesmo nome, em geral duas ou mais por artéria.",
+   "verso": "The pulse of the artery helps push venous blood: the arteriovenous pump",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "corrigir leve: \"correm coladas ao vaso que traz o sangue\" é escrita estranha (a artéria leva sangue do coração, a veia traz) e \"duas\" segue palpite; lacuna no que se decora, o mesmo nome.",
+   "frente_2": "<b>Veias acompanhantes</b>: nos membros, correm junto da artéria, levam o {{c1::mesmo nome}} dela e são, em geral, duas ou mais."
+  },
+  {
+   "key": "au-volume",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Número do item L20 em frase situada; o verso dá o nome (vasos de capacitância), o que prende o número.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-lados",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso com \";\" (gate de verso). Card central, mantém verde.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Coração</b>: o lado {{c1::direito}} bombeia para a circulação <u>pulmonar</u> (pequena), e o lado {{c1::esquerdo}} bombeia para a circulação <u>sistêmica</u> (grande).",
+   "verso": "The right side receives deoxygenated blood from the body<br>The left side receives oxygenated blood from the lungs",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-localizacao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Mediastino médio e um terço à direita, ambos curtos e das lâminas 22 e 23; figura focal da lâmina 23. Obs.: o mediastino médio já está em três notas (este c1, kh-mediastino-medio e a nota compartilhada da aula 01).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-base-apice",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "\"a base é superior\" sai por oposição a \"o ápice é inferior\" na mesma frase. Fonte é a lâmina 24 (base superior, com os grandes vasos); atlas como o Moore chamam de base a face posterior, então a frase fica \"segundo a aula\".",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Coração</b>: a base, onde chegam e saem os grandes vasos, é {{c1::superior}}, e o ápice é formado pelo ventrículo {{c2::esquerdo}}.",
+   "verso": "The base lies behind the sternum at the level of the third costal cartilage<br>The apex points down and to the left",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-faces-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador por face (Q0356) com figura da lâmina 25; o verso liga face e margem. Obs.: o rótulo \"(AD)\" da figura sobrepõe \"Costelas\", detalhe pequeno.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-faces-b",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso cita \"the trap in the exam\" (não pertence ao card) e o card visual fica sem figura.",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Coração</b>, câmara de cada face:<br><br>- pulmonar <u>direita</u>: {{c1::átrio}} direito<br>- pulmonar <u>esquerda</u>: {{c1::ventrículo}} esquerdo</div>",
+   "verso": "The left pulmonary surface lies along the left border, not the inferior one<br>The inferior border belongs to the diaphragmatic surface<br><br><img src=\"nebli-uc02-an05-faces.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-pericardio",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "c2 \"movimento\" é colocação (\"liberdade de movimento\"); frente de 29 palavras com três ideias.",
+   "padroes": [
+    "lacuna-ruim",
+    "tamanho"
+   ],
+   "frente": "<b>Pericárdio</b>: membrana {{c1::fibrosserosa}} que envolve o coração e a origem dos grandes vasos, fixa sua posição no mediastino e permite o movimento.",
+   "verso": "It has a fibrous part and a serous part",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-pericardio-fibroso",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Camada superficial com a continuidade com adventícia e diafragma; verso traz os ligamentos pericardicofrênico e esternopericárdicos (MO2).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-pericardio-seroso",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura com duas setas à direita sem rótulo (apontam o miocárdio). Recortar só a parte esquerda, onde estão os rótulos.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Pericárdio seroso</b>, lâminas:<br><br>- <u>externa</u>, fundida ao pericárdio fibroso: {{c1::parietal}}<br>- <u>interna</u>, sobre o coração: {{c1::visceral}}<br>- outro nome da lâmina interna: {{c2::epicárdio}}</div>",
+   "verso": "The pericardial cavity, with pericardial fluid, lies between the two layers<br><br><img src=\"nebli-uc02-an05-pericardio-seroso.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; as duas setas sem rótulo são da figura original da lâmina 30 e ficam (defeito leve)",
+   "segunda_passada": "corrigir leve: a figura não foi refeita: as duas setas à direita seguem sem rótulo; recortar só a parte esquerda."
+  },
+  {
+   "key": "au-tamponamento",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Resposta visível por raiz: \"cavidade pericárdica\" sai de \"pericárdio fibroso\" na própria frase (lint). Lacuna no que decide o mecanismo: a camada fibrosa que não se distende. Clínica fica em um card só (M2); AnKing da cavidade pericárdica repete.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "No <b>tamponamento cardíaco</b>, o líquido acumulado na cavidade entre as lâminas do pericárdio comprime o coração, porque a camada {{c1::fibrosa}} externa não se distende.",
+   "verso": "The heart cannot fill properly during diastole<br>Even a small, fast effusion is enough because the fibrous layer cannot stretch",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-camadas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador das três camadas (L31) com figura da parede; o verso dá o 95% e o endocárdio nas valvas.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-sulcos",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "c2 \"septo\" sai por \"entre os ventrículos\"; a figura traz as siglas SC, SIVA, SIVP sem legenda. Manter c1 e pôr a legenda no verso. (O sulco coronário também é o atrioventricular, ambos corretos, então o cloze fica em \"átrios\".)",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "<b>Sulco coronário</b>: separa os {{c1::átrios}} dos ventrículos, e os sulcos interventriculares anterior e posterior marcam por fora o septo entre os ventrículos.",
+   "verso": "The coronary arteries run in these grooves<br>In the figure, SC is the coronary sulcus, SIVA and SIVP are the anterior and posterior interventricular grooves<br><br><img src=\"nebli-uc02-an05-externa.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; figura refeita com a legenda das siglas inteira",
+   "segunda_passada": "corrigir leve: figura com legenda embaixo, mas ela está cortada (SIVA pela metade, SIVP ausente) e há um fragmento de coração no canto superior esquerdo; como o verso já define SC, SIVA e SIVP, cortar a legenda da figura e o fragmento."
+  },
+  {
+   "key": "au-camaras",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Átrios receptores e ventrículos de bombeamento, lacunas c1 em dois nomes curtos; verso dá a bomba dupla e os septos.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-pectineos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato de lâmina 35 correto, uma lacuna, verso com a função das aurículas. Falta figura (identificação, ver completude RP1).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-ventriculo",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Frente de 33 palavras com raiz visível (\"cordas\" na linha 2 entrega \"cordas tendíneas\"); a figura traz os números 1, 2, 3 e o verso não diz qual é qual (figura inútil); verso com \";\".",
+   "padroes": [
+    "tamanho",
+    "resposta-visivel",
+    "imagem",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Ventrículos</b>, parede interna:<br><br>- cristas de <u>miocárdio</u>: {{c1::trabéculas cárneas}}<br>- cones de miocárdio que <u>puxam</u> a valva: {{c1::músculos papilares}}<br>- fios de <u>conjuntivo</u> entre o cone e a valva: {{c1::cordas tendíneas}}</div>",
+   "verso": "In the figure, 1 is the trabeculae carneae, 2 the papillary muscles and 3 the tendinous cords<br>Trabeculae and papillary muscles are myocardium, the cords are connective tissue<br><br><img src=\"nebli-uc02-an05-ventriculo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "corrigir leve: figura numerada com legenda no verso, ok; o lint ainda marca 33 palavras na frente. Encurtar.",
+   "frente_2": "<div data-nebli-organizacao=\"true\"><b>Ventrículos</b>, parede interna:<br><br>- cristas de <u>miocárdio</u>: {{c1::trabéculas cárneas}}<br>- cones que <u>puxam</u> a valva: {{c1::músculos papilares}}<br>- fios de <u>conjuntivo</u> até o cone: {{c1::cordas tendíneas}}</div>"
+  },
+  {
+   "key": "au-valvas-funcao",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "\"atrioventriculares impedem que volte para os átrios\" entrega a resposta pela raiz, e a primeira sai por oposição; verso com \";\". O único nome a decorar é semilunar.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "frente": "<b>Valvas</b> {{c1::semilunares}}, a aórtica e a pulmonar, impedem que o sangue das artérias volte para os ventrículos.",
+   "verso": "The atrioventricular valves, tricuspid and mitral, stop blood from flowing back from the ventricles to the atria",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "corrigir leve: tem a mesma resposta (semilunares) que au-sistole: dois cards, uma resposta, risco de interferência. Mudar a lacuna para as duas valvas (aórtica e pulmonar), que é o que RT1 cobra e que o au-sistole não cobra.",
+   "frente_2": "<b>Valvas semilunares</b>, a {{c1::aórtica}} e a {{c1::pulmonar}}, impedem que o sangue das artérias volte para os ventrículos."
+  },
+  {
+   "key": "au-valva-mecanismo",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura é a lâmina inteira: caixas de texto vermelhas, linha solta à direita da válvula fechada e siglas CT e PM sem legenda. Recortar os dois corações, sem o texto vermelho, e definir CT e PM no verso.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "Quando o <b>ventrículo</b> contrai, os músculos papilares também contraem e puxam as {{c1::cordas tendíneas}}, o que impede a {{c2::eversão}} da valva para o átrio.",
+   "verso": "The valve opens when atrial pressure exceeds ventricular pressure and the papillary muscles are relaxed<br>In the figure, CT is the tendinous cords and PM the papillary muscles<br><br><img src=\"nebli-uc02-an05-valva-mecanismo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "figura refeita só com as duas valvas; a linha com círculo é da figura original",
+   "segunda_passada": "corrigir leve: caixas vermelhas saíram e CT/PM estão definidos no verso; resta a linha solta com círculo à direita da valva fechada; recortar."
+  },
+  {
+   "key": "au-cuspides",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "\"três válvulas (anterior, posterior e septal)\" enumera as três na própria frase: o número sai contando. Lacuna na válvula que só a tricúspide tem (septal).",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Valva atrioventricular direita</b> (tricúspide): tem as válvulas anterior, posterior e {{c1::septal}}.",
+   "verso": "The left valve, the mitral, has only two cusps, anterior and posterior, hence bicuspid<br>Semilunar valves have three cusps and no tendinous cords",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-coronarias",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Duas ideias independentes numa frase (coronárias e seio coronário); fica melhor como organizador de duas linhas, que é o que Q0358 cobra.",
+   "padroes": [
+    "tamanho"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Circulação do próprio coração</b>:<br><br>- <u>artérias</u> coronárias: primeiros ramos da {{c1::aorta}}<br>- <u>retorno venoso</u>, seio coronário: abre-se no átrio {{c1::direito}}</div>",
+   "verso": "Their openings lie above the right and left cusps of the aortic valve",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-sistole",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Binário: a segunda linha sai por oposição à primeira. Uma lacuna com o mecanismo (pressão do ventrículo maior que a da artéria) ensina por quê e cobre L39, que não tem card.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Na <b>sístole ventricular</b>, a pressão no ventrículo supera a das artérias e abre as valvas {{c1::semilunares}}.",
+   "verso": "In diastole it is the reverse, with the atrioventricular valves open and the semilunar valves closed<br>The pulmonary and aortic valves open and blood goes to the lungs and the aorta<br><br><img src=\"nebli-uc02-an05-valvas-superior.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-esqueleto",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna em verbo (fixa) e em palavra inferível (dilatação); nada de nome para decorar. Lacuna no nome, com a função visível. A figura tem um fragmento de coração cortado no canto superior esquerdo e não destaca o esqueleto: recortar.",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "<b>Tecido conjuntivo denso</b> que fixa as valvas e evita a dilatação excessiva dos óstios forma o {{c1::esqueleto fibroso}} do coração.",
+   "verso": "Its four fibrous rings also insulate the atria electrically from the ventricles<br><br><img src=\"nebli-uc02-an05-esqueleto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; fragmento do canto coberto",
+   "segunda_passada": "corrigir leve: o fragmento do canto superior esquerdo foi coberto mas sobrou um pedaço rosa cortado na borda; recortar a margem esquerda e o topo."
+  },
+  {
+   "key": "au-linfa-funcoes",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "\"(resposta imune)\" entrega \"defesa\" e \"lipossolúveis\" entrega \"lipídios\" (raiz); verso com \";\". Card verde: rebaixar para azul.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Sistema linfático</b>, funções:<br><br>- drena o excesso de líquido {{c1::intersticial}}<br>- transporta os {{c1::lipídios}} absorvidos no intestino<br>- participa da {{c1::defesa}} do organismo</div>",
+   "verso": "About 3 liters of fluid a day return to the blood through lymph<br>Without this drainage there is edema",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-circulacao-linfatica",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura traz o crédito cortado (\"Copyright © 20\") no canto inferior esquerdo e um fragmento verde cortado no canto superior; recortar. Rótulos misturam inglês e português.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Circulação linfática</b>, na ordem: capilares linfáticos, vasos linfáticos, {{c1::linfonodos}}, troncos linfáticos, {{c1::ductos}} coletores e rede venosa.",
+   "verso": "Interstitial fluid becomes lymph when it enters the lymphatic capillaries<br><br><img src=\"nebli-uc02-an05-circulacao-linfatica.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: crédito sumiu; resta um pequeno fragmento verde cortado no canto superior esquerdo, detalhe menor."
+  },
+  {
+   "key": "au-capilar-linfatico",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Três atributos da lâmina 49 em lacunas curtas; verso explica a permeabilidade maior (agrega).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-vasos-linfaticos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Válvulas numerosas e membrana basal descontínua (L50), uma lacuna; o verso dá o aspecto em colar.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-transporte-linfa",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador das três forças (L51) em lacunas curtas; verso dá o contraste com o coração.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-sem-linfaticos",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lista incompleta apresentada como completa: falta \"partes do baço\" da lâmina 52 (Davi: \"lista tem que ter tudo\").",
+   "padroes": [
+    "precisao"
+   ],
+   "frente": "Não têm <b>vasos linfáticos</b> os tecidos avasculares, o sistema nervoso {{c1::central}}, partes do baço, a medula óssea, os ossos e os {{c2::dentes}}.",
+   "verso": "Avascular tissues: cartilage, epidermis and cornea",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-troncos-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador por território (L56) com figura de atlas. Obs.: a figura mostra jugular, subclávio, lombar e intestinal, mas não o broncomediastinal.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-troncos-b",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "\"intestinos\" na frente entrega \"intestinal\" pela raiz (lint). Trocar por vísceras abdominais e deixar o intestino no verso.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Troncos linfáticos</b>, região drenada:<br><br>- <u>vísceras</u> abdominais (estômago, fígado, baço e pâncreas): {{c1::intestinal}}<br>- <u>membros inferiores</u>, parede abdominal e pelve: {{c1::lombares}}</div>",
+   "verso": "These are the trunks that empty into the cisterna chyli<br>The intestinal trunk also drains the intestines",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-cisterna",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Cisterna do quilo com ducto torácico e troncos lombares/intestinal (L58); verso dá a posição em L2.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-ducto-direito",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "c2 \"resto\" é de graça (\"todo o resto do corpo\") e c1 \"superior\" sai por contexto; frente de 31 palavras (lint). Organizador de território, com os dois ductos nomeados.",
+   "padroes": [
+    "lacuna-ruim",
+    "tamanho"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Ductos linfáticos</b>, território:<br><br>- <u>lado direito</u> da cabeça, do pescoço e do tórax e membro superior direito: ducto {{c1::linfático direito}}<br>- todo o <u>restante</u> do corpo: ducto {{c1::torácico}}</div>",
+   "verso": "Lymph from both lower limbs and the abdomen reaches the left venous angle<br>The thoracic duct also drains the left half of the head, neck and thorax<br><br><img src=\"nebli-uc02-an05-areas-drenagem.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "retirado: repete o AnKing 1486945301523 (território do ducto linfático direito); o contraste com o ducto torácico foi para o verso de au-ducto-toracico",
+   "segunda_passada": "corrigir leve: a primeira linha repete o AnKing ak1486945301523 (ducto linfático direito drena o lado direito acima do diafragma), e o lint marca \"linfático\" no título. Regra do projeto: sai o autoral; o contraste \"torácico drena o restante\" vai para o verso de au-ducto-toracico."
+  },
+  {
+   "key": "au-ducto-toracico",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Figura inutilizável: rótulos em espanhol (Conducto, yugular, subclavio), cortados na borda direita (\"subclavi\", \"izquierd\") e com os títulos da lâmina. Trocar por figura Kenhub dos dois ângulos venosos; se não houver boa, sem figura.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Ducto torácico</b>: é o maior vaso linfático e desemboca no ângulo venoso {{c1::esquerdo}}, entre as veias subclávia e {{c2::jugular interna}}.",
+   "verso": "It is 38 to 45 cm long<br>The right lymphatic duct empties into the right venous angle<br><br><img src=\"nebli-uc02-an05-ductos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; sem figura (a da lâmina 61 tinha rótulos em espanhol cortados); os ductos têm IO do Kenhub",
+   "segunda_passada": "ok: texto aplicado; sem figura (IO Kenhub do ducto cobre a identificação). Aceitável."
+  },
+  {
+   "key": "au-primarios",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Primários com nascimento e maturação (L62/PV2) e o timo no mediastino, não no abdome; verso explica B e T.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "reescrito como na segunda passada, sem as letras soltas B e T que o lint reprova (ficam no verso)",
+   "segunda_passada": "corrigir leve: c2 \"timo\" repete o AnKing ak1486945128758 (timo, maturação dos linfócitos T).",
+   "frente_2": "Nos <b>órgãos linfoides primários</b>, a {{c1::medula óssea}} vermelha produz os linfócitos B e os pré-T, que depois amadurecem no timo."
+  },
+  {
+   "key": "au-secundarios",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso com \";\" (gate de verso). Fica azul (não caiu em prova).",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Órgãos linfoides secundários</b>: é neles que ocorre a {{c1::resposta imune}}, e o maior deles é o {{c2::baço}}.",
+   "verso": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "corrigir leve: c1 (resposta imune) repete o AnKing ak1486945131833; sobra só o baço como maior órgão.",
+   "frente_2": "Entre os <b>órgãos linfoides secundários</b>, o maior é o {{c1::baço}}.",
+   "verso_2": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood"
+  },
+  {
+   "key": "au-nodulo-linfonodo",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Sigla MALT sem o nome por extenso na frente; duas ideias coladas. Frente enxuta e MALT explicada no verso.",
+   "padroes": [
+    "contexto-sigla"
+   ],
+   "frente": "<b>Nódulos linfáticos</b> não são linfonodos: são tecido linfoide sem cápsula, nas {{c1::mucosas}}, e agregados no íleo e no {{c2::apêndice}}.",
+   "verso": "MALT is mucosa-associated lymphoid tissue, found in the digestive, urinary, genital and respiratory tracts<br>The pharyngeal lymphatic ring has the pharyngeal, palatine, tubal and lingual tonsils",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+  },
+  {
+   "key": "au-sistemas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador de duas linhas com a composição dos sistemas (L4), duas lacunas c1 curtas; raiz linf- parcial na linha 2 mas \"órgãos linfoides\" não sai só pelo nome. Cobre a falta apontada.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-comunicacoes-tipos",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Organizador de três linhas fiel à lâmina 12, com 3 lacunas; o lint marca 33 palavras. Encurtar as linhas. A linha \"porta\" convive com au-comunicacoes (organizador e avulso).",
+   "padroes": [
+    "tamanho"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Comunicações arteriovenosas</b>, além do leito capilar:<br><br>- <u>desvia</u> o sangue do leito: {{c1::anastomose}} arteriovenosa<br>- <u>filtra</u> sangue no rim: {{c1::glomérulo}}<br>- <u>liga</u> redes capilares venosas: circulação {{c1::porta}}</div>",
+   "verso": "The capillary bed itself is the commonest arteriovenous communication",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)"
+  },
+  {
+   "key": "au-tonsilas",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "As duas linhas se entregam pela raiz: \"tuba auditiva\" para \"tubária\" e \"língua\" para \"lingual\". Lacuna nos nomes da lista, com a localização no verso.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Anel linfático da faringe</b>: tonsilas faríngea, palatinas, {{c1::tubária}} e {{c1::lingual}}.",
+   "verso": "The tubal tonsil lies near the opening of the auditory tube and the lingual tonsil at the root of the tongue<br>Together they form a ring around the entrance of the pharynx",
+   "resolucao": "reescrito como proposto na segunda passada (lacunas nos nomes, localização no verso)"
+  },
+  {
+   "key": "au-pericardicofrenico",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Um fato de lâmina 27 com lacuna no nome do ligamento; a raiz pericardico- vem do nome composto (pericárdio mais diafragma), conhecimento da matéria; verso traz os ligamentos esternopericárdicos.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-pulmonar-superior",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato de posição (M1) em uma lacuna; verso situa a aórtica; rosa adequado.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "au-cuspides",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "um organizador das valvas por câmaras: \"Valvas do coração, entre quais câmaras\": átrio direito a ventrículo direito: {{c1::tricúspide}}; átrio esquerdo a ventrículo esquerdo: {{c1::mitral}}; ventrículo esquerdo a aorta: {{c1::aórtica}} (pulmonar em segunda nota). Hoje são 11 notas no cruzamento valva x posição x número de válvulas (MCAT, AnKing, 4 Kenhub, au-cuspides, au-valvas-funcao).",
+   "resolucao": ""
+  },
+  {
+   "key": "au-troncos-a",
+   "posicao": 2,
+   "criterio": "familia",
+   "organizador_que_absorve": "os próprios au-troncos-a e au-troncos-b são o organizador; o risco é o par arbitrário subclávio x membro superior e jugular x cabeça; manter os IO Kenhub dos troncos como identificação e não criar avulsos de território.",
+   "resolucao": ""
+  },
+  {
+   "key": "au-ducto-toracico",
+   "posicao": 3,
+   "criterio": "composta",
+   "organizador_que_absorve": "o organizador de território dos ductos (au-ducto-direito corrigido) mais o card do ângulo venoso: esquerdo/jugular interna/subclávia são três coisas de uma vez; dar ao ângulo venoso uma figura nomeada e deixar uma lacuna.",
+   "resolucao": ""
+  },
+  {
+   "key": "au-pericardio-seroso",
+   "posicao": 4,
+   "criterio": "familia",
+   "organizador_que_absorve": "uma cadeia em pé do pericárdio, de fora para dentro: fibroso, lâmina parietal, cavidade, lâmina visceral = epicárdio; epicárdio já aparece em au-camadas e em au-pericardio-seroso (c2).",
+   "resolucao": ""
+  },
+  {
+   "key": "au-faces-b",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "juntar au-faces-a e au-faces-b num único organizador de quatro faces com a margem correspondente (é a pegadinha Q0356): esternocostal/anterior/ventrículo direito, diafragmática/inferior/dois ventrículos, pulmonar direita/átrio direito, pulmonar esquerda/ventrículo esquerdo; a nota atual quebra em duas de 2 lacunas.",
+   "resolucao": ""
+  },
+  {
+   "key": "au-primarios",
+   "posicao": 6,
+   "criterio": "familia",
+   "organizador_que_absorve": "um organizador primário x secundário (onde surgem x onde ocorre a resposta) com medula, timo, linfonodos e baço, em duas notas de 2 lacunas.",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 10.0,
+  "cards_com_figura": 93,
+  "autorais_com_figura": 17,
+  "autorais": 52,
+  "media_palavras_frente_autorais": 21.2,
+  "verdes_rebaixar": "Rebaixar para azul: os 8 cards verdes de acervo que ficam (ak1555801443821, ak1555802687389, ak1470839351508, ak1555796233474), au-secundarios (2) e au-linfa-funcoes (1). Saem 3 verdes de acervo (ak1470850165637, ak1555796223998) e caem 2 por cloze único (au-bomba-muscular, au-vasomotricidade). De 51 verdes (33%) sobram cerca de 35 (23%).",
+  "segunda_passada": "36 verdes de 146 (25%): ainda rebaixar para azul as cópias vivas de Peyer (2 cards) e dos órgãos secundários, e o au-ducto-direito sai (2 verdes). Resultam cerca de 31."
+ },
+ "plan_hash_final": "638abb9dd7c65f67",
+ "decisoes_executor": [
+  "verdes: as cópias vivas de Peyer e de órgãos secundários são notas de outras aulas associadas; a cor delas vem do rótulo HighYield do AnKing e não foi mexida aqui; total 34 verdes de 141"
+ ]
+}
