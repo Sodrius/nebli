@@ -1,0 +1,775 @@
+{
+ "o_que_a_aula_ensina": "As articulações como união entre os ossos: a classificação estrutural (fibrosa, cartilagínea, sinovial) e a funcional (sinartrose, anfiartrose, diartrose); os tipos de articulação fibrosa (suturas e seus formatos, sindesmose, gonfose, membrana interóssea) e cartilagínea (sincondrose, sínfise), com a sinostose; a estrutura da articulação sinovial e seus elementos acessórios (ligamentos, discos, meniscos, lábios, bolsas); os seis tipos de articulação sinovial pelo formato, número de eixos e movimentos; a vascularização e a inervação (lei de Hilton); e os termos de movimento com o plano e o eixo de cada um.",
+ "onde_se_encaixa": "Terceira aula de Anatomia da UC02: usa planos e eixos (aula 01) e os ossos (aula 02) para explicar o movimento, e prepara a aula de músculos (04), que move essas articulações.",
+ "o_que_lembrar": "Mais mobilidade, menos estabilidade. Fibrosa = tecido denso; cartilagínea = cartilagem hialina (sincondrose, primária, imóvel) ou fibrocartilagem (sínfise, secundária, linha mediana); sinovial = cavidade com líquido dentro de uma cápsula. Gonfoses, suturas e sindesmoses são fibrosas. Cápsula: membrana fibrosa por fora, sinovial por dentro, que produz o líquido; cartilagem articular é avascular e sem nervos, nutrida pelo líquido sinovial. Discos e meniscos amortecem. Plana não axial; gínglimo e trocóidea uniaxiais; elipsóidea e selar biaxiais; esferóidea triaxial. Flexão/extensão: plano sagital, eixo látero-lateral; abdução/adução: plano frontal, eixo ântero-posterior; rotação: plano transverso, eixo longitudinal.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    2,
+    8
+   ],
+   "papel": "principio",
+   "titulo": "Artrologia e as duas classificações das articulações"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    9,
+    20
+   ],
+   "papel": "principio",
+   "titulo": "Articulações fibrosas: suturas, sindesmose, gonfose, membrana interóssea"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    21,
+    25
+   ],
+   "papel": "principio",
+   "titulo": "Articulações cartilagíneas: sincondrose e sínfise"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    26,
+    29
+   ],
+   "papel": "principio",
+   "titulo": "Vascularização e inervação das articulações fibrosas e cartilagíneas; lei de Hilton"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    30,
+    41
+   ],
+   "papel": "principio",
+   "titulo": "Articulação sinovial: estrutura, vascularização e elementos acessórios"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    42,
+    50
+   ],
+   "papel": "principio",
+   "titulo": "Tipos de articulação sinovial"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    51,
+    51
+   ],
+   "papel": "exemplo",
+   "titulo": "Entorse",
+   "ilustra": "B5"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "Artrologia é o estudo das articulações e cinesiologia o estudo do movimento",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "Os ossos nunca se tocam diretamente: há sempre tecido conjuntivo entre eles (massa sólida ou cavidade lubrificada); quanto mais mobilidade, menos estabilidade",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "Os 206 ossos se articulam por cerca de 360 articulações",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "Classificação estrutural: fibrosa (massa de tecido denso não modelado), cartilagínea (cartilagem hialina ou fibrocartilagem, pouco ou nenhum movimento) e sinovial (cavidade entre os ossos, envolta por cápsula)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "Classificação funcional: sinartrose (imóvel), anfiartrose (ligeiramente móvel) e diartrose (livre movimento)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "Mapa dos tipos: fibrosa (sutura, sindesmose, membrana interóssea); cartilagínea (sincondrose, sínfise); sinovial (plana; trocóidea e gínglimo uniaxiais; elipsóidea e selar biaxiais; esferóidea triaxial)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "saber": "Nas articulações fibrosas o grau de movimento depende do comprimento das fibras que unem os ossos; a ossificação desse tecido é uma sinostose",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "saber": "Suturas existem apenas entre ossos do crânio e da face, unidos por tecido conjuntivo denso não modelado",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "saber": "Sutura plana: união retilínea (internasal, intermaxilar, interpalatina)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "saber": "Sutura escamosa: união entre ossos em bisel, de grande curvatura (temporal com parietal)",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "saber": "Suturas serreadas ou dentadas: coronal, sagital e lambdóidea",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "saber": "Esquindilese: encaixe de um osso numa fenda de outro (vômer no esfenoide)",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "saber": "Fontanelas (fontículos) são as áreas fibrosas largas entre os ossos do crânio do recém-nascido, que fecham por sinostose entre 8 e 18 meses; o fechamento prematuro é a craniossinostose",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "saber": "As suturas fecham ao longo da vida (frontal por volta dos 8 anos, término por volta dos 80); a sutura frontal que persiste é a sutura metópica",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B2",
+   "saber": "Sindesmose: fibras em feixes (ligamento); a tibiofibular distal e a radioulnar são exemplos",
+   "tipo": "T3",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "saber": "Gonfose (sindesmose dentoalveolar): o dente preso ao alvéolo pelo ligamento periodontal, uma sinartrose",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "saber": "Membrana interóssea: fibras dispostas em lâmina entre rádio e ulna e entre tíbia e fíbula",
+   "tipo": "T3",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B3",
+   "saber": "Sincondrose: cartilagínea primária, imóvel, de cartilagem hialina, que ossifica (sinostose); exemplos: lâmina epifisial (transitória), costocondrais e a esternocostal da costela I",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "saber": "Sínfise: cartilagínea secundária, forte e ligeiramente móvel, com disco de fibrocartilagem e cartilagem articular nas faces ósseas, na linha mediana (púbica, manubrioesternal, xifoesternal)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "saber": "Os discos intervertebrais e a sínfise sacrococcígea são sínfises",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B3",
+   "saber": "No corpo vertebral em corte: osso cortical por fora, trabecular com medula por dentro e cartilagem na face voltada para o disco (epífise anular)",
+   "tipo": "T6",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B4",
+   "saber": "Articulações fibrosas e cartilagíneas são avasculares e se nutrem por difusão de estruturas vizinhas, sobretudo o periósteo",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B4",
+   "saber": "Exceção vascularizada: o ligamento periodontal (gonfose)",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B4",
+   "saber": "Exceção vascularizada: as suturas",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B4",
+   "saber": "Lei de Hilton: os nervos que suprem os músculos que movem uma articulação também inervam a articulação e a pele sobre ela",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B5",
+   "saber": "Articulação sinovial: cavidade envolta por cápsula; classifica-se pelo formato do encaixe e pelo número de eixos; elementos acessórios: ligamentos, bolsas, discos, meniscos e lábios articulares",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B5",
+   "saber": "Partes da articulação sinovial: cartilagem articular (hialina), cavidade articular com líquido sinovial e cápsula articular com membrana fibrosa externa e membrana sinovial interna",
+   "tipo": "T6",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B5",
+   "saber": "Vascularização: membrana sinovial muito vascularizada (plexos periarticular e sinovial); cápsula e ligamentos moderadamente; cartilagem articular avascular, nutrida por difusão do líquido sinovial",
+   "tipo": "T3",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B5",
+   "saber": "A cartilagem articular é avascular e não inervada",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B5",
+   "saber": "Ligamentos ligam osso a osso e limitam a amplitude; não são contráteis; podem ser intracapsulares (cruzados do joelho) ou extracapsulares (colateral medial)",
+   "tipo": "T3",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B5",
+   "saber": "Disco articular: fibrocartilagem que divide a cavidade articular em duas (temporomandibular, esternoclavicular)",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B5",
+   "saber": "Meniscos são discos incompletos, em meia-lua, do joelho",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B5",
+   "saber": "Lábio articular: fibrocartilagem na margem da cavidade que aumenta a área de contato (lábio glenoidal no ombro, acetabular no quadril)",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B5",
+   "saber": "Bolsas sinoviais (bursas) têm parede como a da cápsula e protegem estruturas durante o movimento; sua inflamação é a bursite",
+   "tipo": "T1",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B6",
+   "saber": "Plana: faces planas, pequenas, não axial, com deslizamento (intercarpais, intermetacarpais, intertarsais, intermetatarsais)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B6",
+   "saber": "Gínglimo (dobradiça): face convexa em face côncava, uniaxial, flexão e extensão em torno do eixo látero-lateral, no plano sagital (talocrural)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B6",
+   "saber": "Trocóidea: pivô dentro de um anel de osso e ligamento, uniaxial, rotação em torno do eixo longitudinal (atlantoaxial)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B6",
+   "saber": "As radioulnares proximal e distal são trocóideas e fazem a supinação e a pronação do antebraço",
+   "tipo": "T5",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B6",
+   "saber": "Elipsóidea: projeção oval convexa em depressão oval, biaxial, flexão/extensão e abdução/adução (radiocarpal, carpometacarpais II a V)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B6",
+   "saber": "Selar: faces em sela que se encaixam, biaxial (carpometacarpal do polegar, entre o trapézio e o primeiro metacarpal)",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B6",
+   "saber": "No polegar os planos se invertem: flexão/extensão no plano frontal (eixo ântero-posterior) e abdução/adução no plano sagital (eixo látero-lateral)",
+   "tipo": "T3",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B6",
+   "saber": "Esferóidea: cabeça esférica em cavidade em forma de taça, triaxial (ombro e quadril): flexão/extensão no eixo látero-lateral, abdução/adução no ântero-posterior, rotação no longitudinal",
+   "tipo": "T4",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B7",
+   "saber": "Entorse: torção da articulação que estira ou rompe ligamentos, sem luxação dos ossos, podendo lesar vasos, músculos, tendões ou nervos vizinhos",
+   "tipo": "T7",
+   "fora": "",
+   "arquivo": "F4"
+  },
+  {
+   "id": "Q0205",
+   "fonte": "prova",
+   "ref": "q-0205",
+   "arquivo": "banco",
+   "bloco": "B2",
+   "saber": "Gonfoses, suturas e sindesmoses são todas articulações fibrosas",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "Q0206",
+   "fonte": "prova",
+   "ref": "q-0206",
+   "arquivo": "banco",
+   "bloco": "B5",
+   "saber": "Discos articulares e meniscos são as estruturas que amortecem o impacto nas articulações sinoviais",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "Q0278",
+   "fonte": "prova",
+   "ref": "q-0278",
+   "arquivo": "banco",
+   "bloco": "B5",
+   "saber": "A cápsula tem membrana sinovial interna, que produz o líquido sinovial, e membrana fibrosa externa; a cartilagem hialina é avascular e nutrida por difusão do líquido sinovial",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "MV1",
+   "fonte": "apostila",
+   "ref": "Material preparatório de movimentos, p. 2–3",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Cada movimento ocorre num plano em torno de um eixo perpendicular a ele: flexão/extensão no plano sagital e eixo látero-lateral; abdução/adução no plano frontal e eixo ântero-posterior; rotação no plano transverso e eixo longitudinal",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "MV2",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 4–5",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Flexão aproxima dois segmentos (diminui o ângulo) e extensão faz o contrário; no tornozelo chamam-se dorsiflexão e flexão plantar",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "MV3",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 6–7",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Abdução afasta o segmento da linha mediana e adução aproxima; no pé, os movimentos correspondentes são eversão e inversão",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "MV4",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 8",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Inclinação (flexão) lateral é o afastamento da coluna (tronco ou cabeça) da linha mediana",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "MV5",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 9",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Rotação lateral (externa) volta a face anterior para fora e rotação medial (interna) para dentro; no antebraço, supinação deixa a palma anterior e pronação a deixa posterior",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "MV6",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 10",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Circundução é o movimento circular que descreve um cone, combinando flexão, abdução, extensão e adução",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "MV7",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 11–13",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Movimentos próprios: escápula (elevação e depressão), mandíbula (protrusão, retrusão, elevação, abaixamento e desvio lateral) e pelve (anteversão e retroversão)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "MV8",
+   "fonte": "apostila",
+   "ref": "Material preparatório, p. 14",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Oposição do polegar aproxima sua polpa das polpas dos outros dedos; o movimento contrário é a reposição",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "MC1",
+   "fonte": "apostila",
+   "ref": "Material complementar, p. 2–8",
+   "arquivo": "F1",
+   "bloco": "B6",
+   "saber": "Outras planas: acromioclavicular, esternoclaviculares, esternocostais, zigoapofisárias, sacroilíaca, tibiofibular proximal, subtalar e tarsometatarsais",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "MC2",
+   "fonte": "apostila",
+   "ref": "Material complementar, p. 9–14",
+   "arquivo": "F1",
+   "bloco": "B6",
+   "saber": "Outros gínglimos: cotovelo (umeroulnar e umerorradial), joelho, interfalângicas e temporomandibular",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "MC3",
+   "fonte": "apostila",
+   "ref": "Material complementar, p. 15–16",
+   "arquivo": "F1",
+   "bloco": "B6",
+   "saber": "As costovertebrais das costelas I a VII são trocóideas (movimento de alavanca de bomba) e as das costelas VIII a X são planas (alça de balde)",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "MC4",
+   "fonte": "apostila",
+   "ref": "Material complementar, p. 18–24",
+   "arquivo": "F1",
+   "bloco": "B6",
+   "saber": "Outras elipsóideas: metacarpofalângicas, metatarsofalângicas e atlanto-occipitais",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "RP1",
+   "fonte": "exercicio",
+   "ref": "Roteiro prático, Aula 3",
+   "arquivo": "F5",
+   "bloco": "B5",
+   "saber": "Identificar na peça os elementos da articulação sinovial: lábio articular, cápsula articular, cartilagem articular, meniscos, ligamentos e discos articulares",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "RP2",
+   "fonte": "exercicio",
+   "ref": "Roteiro prático, Aula 3",
+   "arquivo": "F5",
+   "bloco": "B6",
+   "saber": "Identificar um exemplo de cada tipo sinovial: planas (carpo e tarso), esferóideas (ombro e quadril), trocóidea (radioulnar proximal), elipsóidea (radiocarpal, metacarpofalângicas), selar (polegar) e gínglimo (cotovelo e tornozelo)",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "RT1",
+   "fonte": "exercicio",
+   "ref": "Roteiro de estudo teórico, Aula 3",
+   "arquivo": "F6",
+   "bloco": "B3",
+   "saber": "Sinostose é a ossificação do tecido que une os ossos e ocorre em articulações fibrosas (suturas) e cartilagíneas (sincondroses)",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "M1",
+   "fonte": "monitoria",
+   "ref": "Monitoria A, p. 4",
+   "arquivo": "F35",
+   "bloco": "B5",
+   "saber": "Disco articular e menisco aumentam a congruência entre os ossos e absorvem choque; o menisco é em meia-lua e não atravessa toda a face articular",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "M2",
+   "fonte": "monitoria",
+   "ref": "Monitoria B, p. 3",
+   "arquivo": "F36",
+   "bloco": "B5",
+   "saber": "A membrana sinovial é ricamente vascularizada e produz o líquido sinovial, que lubrifica a articulação",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "PV1",
+   "fonte": "prova",
+   "ref": "P3 Anatomia, gabarito comentado, item 11",
+   "arquivo": "F14",
+   "bloco": "B3",
+   "saber": "A classificação funcional de uma articulação pode mudar com a idade: uma que é anfiartrose antes dos 25 anos passa a sinartrose depois, quando ossifica",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "PV2",
+   "fonte": "prova",
+   "ref": "P3 composta turma 108, p. 10",
+   "arquivo": "F16",
+   "bloco": "B6",
+   "saber": "Considerando o eixo longitudinal e o plano transverso, o movimento é a rotação interna/externa",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "PV3",
+   "fonte": "prova",
+   "ref": "P3 composta turma 108, p. 10",
+   "arquivo": "F16",
+   "bloco": "B5",
+   "saber": "Na alavanca anatômica, os ligamentos conectam os ossos, o movimento ocorre nas articulações e os músculos se inserem nos ossos pelos tendões",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "MO1",
+   "fonte": "livro",
+   "ref": "Moore cap. 1, articulações sinoviais",
+   "arquivo": "F47",
+   "bloco": "B5",
+   "saber": "A cavidade articular é um espaço potencial com pequeno volume de líquido; a membrana fibrosa e os ligamentos têm muitas fibras de dor, e a membrana sinovial é relativamente insensível",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "MO2",
+   "fonte": "livro",
+   "ref": "Moore cap. 1, vascularização e inervação",
+   "arquivo": "F47",
+   "bloco": "B4",
+   "saber": "Os nervos articulares levam a propriocepção, a percepção do movimento e da posição das partes do corpo",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "MO3",
+   "fonte": "livro",
+   "ref": "Moore cap. 1, tipos de articulação sinovial",
+   "arquivo": "F47",
+   "bloco": "B6",
+   "saber": "Nas articulações biaxiais e na esferóidea também é possível a circundução; o gínglimo tem cápsula frouxa na frente e atrás e ligamentos colaterais fortes dos lados",
+   "tipo": "T5",
+   "fora": ""
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "objetivos da aula",
+  "17": "figura de artigo sobre sinostose das suturas, conteúdo nas lâminas 15 e 16",
+  "22": "figura em inglês do desenvolvimento do esterno e da clavícula, sem texto da aula",
+  "33": "figura do plexo periarticular, conteúdo na lâmina 32",
+  "34": "figura da vascularização do joelho, conteúdo na lâmina 32",
+  "36": "figura em inglês da articulação sinovial, conteúdo na lâmina 31",
+  "47": "fotos dos movimentos do punho, conteúdo na lâmina 46"
+ }
+}

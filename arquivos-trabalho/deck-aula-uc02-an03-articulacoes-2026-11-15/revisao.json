@@ -1,0 +1,858 @@
+{
+ "revisor": {
+  "identidade": "Claude Sonnet 5.5 (claude-sonnet-5-5), revisor único, agente independente, rubrica revisor-calibrado 15/11/2026",
+  "execucao": "revisor-unico/uc02-an03-articulacoes-2026-11-15/plan-9ee3f289bf371700"
+ },
+ "plan_hash_revisado": "11d44a402cf7e96b",
+ "completude": [
+  {
+   "item": "Q0206",
+   "veredito": "falta",
+   "o_que_falta": "Q0206 e M1 (discos e meniscos amortecem o impacto e melhoram o encaixe) só aparecem no verso de au-disco e au-menisco; nenhuma lacuna cobra a função, que a P-questão pede.",
+   "proposta": "Frente: As fibrocartilagens <b>intra-articulares</b>, os discos e os meniscos, melhoram o encaixe entre os ossos e {{c1::amortecem o impacto}}. | Verso: The meniscus is a crescent-shaped incomplete disc, so it does not cross the whole joint surface | Fonte: Q0206, M1, lâminas 38 e 39.",
+   "resolucao": "card novo au-amortecem",
+   "segunda_passada": "ok: coberto por au-amortecem."
+  },
+  {
+   "item": "L30",
+   "veredito": "falta",
+   "o_que_falta": "Os cinco acessórios da sinovial (ligamento, bolsa, disco, menisco, lábio) são cobrados um a um, mas nenhum organizador os junta com a função de cada um, que é o que confunde (disco x menisco x lábio).",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Acessórios da articulação sinovial</b>, função:<br><br>- une osso a osso e limita a amplitude: {{c1::ligamento}}<br>- divide a cavidade em duas: {{c1::disco}} articular<br>- aumenta a área de contato na margem da cavidade: {{c1::lábio}} articular</div> | Verso: Menisci are incomplete discs of the knee<br>Bursae protect structures during movement | Fonte: lâmina 30, 37 a 41.",
+   "resolucao": "card novo au-acessorios",
+   "segunda_passada": "ok: coberto por au-acessorios."
+  },
+  {
+   "item": "L18",
+   "veredito": "falta",
+   "o_que_falta": "A lâmina 18 marca a classe funcional de cada sindesmose (radioulnar: anfiartrose; tibiofibular distal: sinartrose) e o item da lista só diz que são exemplos; nenhum card cobra o par.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Sindesmoses</b>, classe funcional:<br><br>- <u>radioulnar</u>: {{c1::anfiartrose}}<br>- <u>tibiofibular</u> distal: {{c1::sinartrose}}</div> | Verso: Both are held by bundles of fibers, but the tibiofibular one is rigid and the radioulnar one gives a little | Fonte: lâmina 18 (conferir as caixas de cor antes de instalar).",
+   "resolucao": "card novo au-sindesmose-classe, conferido na lâmina 18",
+   "segunda_passada": "ok: coberto por au-sindesmose-classe (conferido na lâmina 18)."
+  },
+  {
+   "item": "MO1",
+   "veredito": "falta",
+   "o_que_falta": "A cavidade articular como espaço potencial com pouco líquido só está no verso de kh-txt-liquido; a lacuna lá é só 'líquido sinovial'.",
+   "proposta": "Frente: A <b>cavidade articular</b> é um {{c1::espaço potencial}}, com apenas um pequeno volume de líquido sinovial. | Verso: Pain fibers are in the fibrous membrane and the ligaments; the synovial membrane is relatively insensitive | Fonte: material de movimentos (MO1).",
+   "resolucao": "card novo au-espaco-potencial, com o verso da segunda passada",
+   "segunda_passada": "coberto por au-espaco-potencial, mas o verso dele ainda precisa ser trocado (leve)."
+  }
+ ],
+ "cards": [
+  {
+   "key": "au-mv-planos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: organizador em pé, três lacunas no plano (não no movimento), cada par com o termo discriminante sublinhado, verso com a regra (eixo perpendicular ao plano). Figura dos planos seria bem-vinda, mas o par de cards eixos/planos e o polegar já carregam o assunto.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-mv-eixos",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "'flexão' fica na lacuna com 'e extensão' escrito ao lado (e 'abdução' com 'e adução'): a resposta sai pela dupla visível, por oposição (B3). Verso 'The exam gives the axis...' é meta, não ensina. Corrigir: a lacuna é o par inteiro (3 palavras), e o verso liga eixo e plano (PV2).",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Movimentos</b>, o que ocorre em torno de cada eixo:<br><br>- eixo <u>látero-lateral</u>: {{c1::flexão e extensão}}<br>- eixo <u>ântero-posterior</u>: {{c1::abdução e adução}}<br>- eixo <u>longitudinal</u>: {{c1::rotação}}</div>",
+   "verso": "The axis is perpendicular to the plane of the movement: lateral axis with the sagittal plane, anteroposterior with the frontal, longitudinal with the transverse.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-flexao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna em verbo ('diminui'/'aumenta'), com resposta binária que se acerta no chute (50%); o que se decora é o nome do movimento, não o verbo (Anti 1792677732026). Inverter: definição na frente, termo na lacuna.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "O movimento que <u>diminui</u> o <b>ângulo</b> entre dois segmentos do corpo é a {{c1::flexão}}, e o que o <u>aumenta</u> é a {{c1::extensão}}.",
+   "verso": "At the ankle the pair is called dorsiflexion and plantar flexion.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: a frente reescrita (\"Ângulo entre dois segmentos do corpo: o movimento que o diminui é a flexão...\") mantém termo na lacuna e definição visível; boa."
+  },
+  {
+   "key": "au-abducao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Mesmo defeito de au-flexao: lacunas em verbo ('afasta'/'aproxima'), binárias. A definição vai na frente e o nome do movimento na lacuna. Verso correto (eixo no dedo médio e no segundo artelho, Moore).",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "O movimento que <u>afasta</u> o segmento da <b>linha mediana</b> é a {{c1::abdução}}, e o que o <u>aproxima</u> é a {{c1::adução}}.",
+   "verso": "In the hand and foot the reference is the middle finger or the second toe.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: \"Linha mediana: o movimento que afasta o segmento dela é a abdução...\" serve pelo mesmo motivo."
+  },
+  {
+   "key": "au-pe",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: critério observável (planta para fora/dentro) que induz o nome, duas lacunas no mesmo índice, verso liga ao par abdução/adução do material. Os IO Kenhub de eversão e inversão acompanham.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-rotacao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'(externa)' e '(interna)' ao lado das lacunas 'lateral'/'medial' entregam um sinônimo da resposta; o verso repete eixo longitudinal e plano transverso, já em au-mv-planos e au-mv-eixos. Mover os sinônimos para o verso.",
+   "padroes": [
+    "resposta-visivel",
+    "verso",
+    "repeticao"
+   ],
+   "frente": "Na <b>rotação</b> {{c1::lateral}}, a face <u>anterior</u> do membro se volta para fora, e na rotação {{c1::medial}}, para dentro.",
+   "verso": "Lateral rotation is also called external, and medial rotation internal.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-supinacao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: contexto (antebraço), traço observável (palma para a frente/trás) e verso com a posição anatômica e o rádio sobre a ulna. Os IO Kenhub de supinação e pronação e a figura de au-radioulnares fecham o visual.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-circunducao",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "c2 'adução' sai por completar a sequência 'flexão, abdução, extensão e ___' (pares: abdução visível entrega adução). São dois cards (c1 e c2) onde o segundo não ensina. Um card só, com 'cone' na lacuna e a sequência visível.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "Na <b>circundução</b>, o segmento percorre um círculo e descreve um {{c1::cone}}, pela sequência de flexão, abdução, extensão e adução.",
+   "verso": "It is possible in biaxial joints and in ball-and-socket joints.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-oposicao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: movimento do polegar definido pelo traço observável (polpa com polpa dos outros dedos), sem raiz visível na resposta, verso com a reposição. Único card do deck para MV8; figura do polegar em oposição melhoraria, não reprova.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-pelve",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso fala de escápula e mandíbula, outra coisa ('away'); não ensina nada da pelve. Trocar por uma linha sobre o efeito da anteversão.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "Na <b>pelve</b>, a inclinação para a <u>frente</u> é a {{c1::anteversão}}, e a inclinação para trás é a {{c1::retroversão}}.",
+   "verso": "Anteversion tips the top of the pelvis forward and deepens the lumbar curve.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-artrologia",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: dois termos em índices separados (um card por lacuna), verso com a etimologia que fixa artro- e cinesi-. Valor baixo (lâmina 3) mas é item da aula.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-mobilidade",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: a troca mobilidade x estabilidade (a relação que a lâmina 4 destaca) em duas lacunas de uma palavra, índices separados, verso com as duas formas de tecido entre os ossos.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-360",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: número da lâmina 5 em lacuna única, verso dá o porquê (um osso encontra vários). Trivia, mas curto.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-estrutural",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Conjunto de três tipos escrito como frase: 'cartilagínea' fica visível e sem critério na frente (o critério só aparece no verso). V-pilar da aula merece o organizador completo, as três linhas com critério e lacuna (3).",
+   "padroes": [
+    "nao-ensina",
+    "precisao"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Articulações</b>, classificação pela estrutura:<br><br>- massa de tecido <u>denso não modelado</u>: {{c1::fibrosa}}<br>- cartilagem <u>hialina</u> ou fibrocartilagem, pouco ou nenhum movimento: {{c1::cartilagínea}}<br>- <u>cavidade</u> envolta por cápsula: {{c1::sinovial}}</div>",
+   "verso": "Mobility generally rises from fibrous to cartilaginous to synovial joints.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-funcional",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: organizador em pé, critério de movimento sublinhado em cada linha, uma lacuna por linha (3), verso com a etimologia e a ligação aos tipos estruturais.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-mapa-fibrosas",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Pela lâmina 8 os três tipos fibrosos são sutura, sindesmose e membrana interóssea, e a gonfose é a sindesmose dentoalveolar; o verso não diz isso e o organizador a põe em paralelo à sindesmose (Q0205 a trata em paralelo, então mantém-se). Figura mostra sutura e membrana interóssea, sem gonfose, e tem uma linha de chamada sem rótulo ao lado da ulna: recortar só o painel (b) ou pôr o painel da gonfose.",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Articulações fibrosas</b>, tipos:<br><br>- entre ossos do <u>crânio</u>: {{c1::sutura}}<br>- fibras em <u>feixes</u>, como um ligamento: {{c1::sindesmose}}<br>- <u>dente</u> no alvéolo: {{c1::gonfose}}</div>",
+   "verso": "Gomphosis is the dentoalveolar syndesmosis.<br>The interosseous membrane is also a syndesmosis, with fibers in a sheet.<br><br><img src=\"nebli-uc02-an03-fibrosas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: linha sem rótulo coberta (resta um traço mínimo ao lado de \"Ulna\", irrelevante); verso esclarece gonfose e membrana."
+  },
+  {
+   "key": "au-mapa-cartilagineas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: par primária/secundária com o critério (hialina x disco de fibrocartilagem) visível, duas lacunas, verso com imóvel/ossifica e forte/linha mediana.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fibras-comprimento",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: relação causal da lâmina 9 e verso que a ilustra (fibra curta da sutura x mais longa da sindesmose). A lacuna aceita só \"comprimento\" na prática (a lâmina o diz).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-sinostose",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso repete a frente (suturas e sincondroses) em vez de explicar; sinostose é o nome que o aluno tem de entender (syn + oste).",
+   "padroes": [
+    "verso",
+    "repeticao"
+   ],
+   "frente": "Quando o tecido que une dois ossos <u>ossifica</u>, como nas <b>suturas</b> e nas sincondroses, a união passa a se chamar {{c1::sinostose}}.",
+   "verso": "Syn- means together and -ostosis bone: two bones become one.<br>The epiphyseal plate becomes a synostosis in the adult.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-sutura-local",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'crânio' sai pelo par visível 'e da face' (completa-se o par); o sublinhado em 'face' ainda aponta para ele. Pôr o par inteiro na lacuna (3 palavras).",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Suturas</b>: só existem entre ossos do {{c1::crânio e face}}, unidos por tecido conjuntivo {{c2::denso não modelado}}.",
+   "verso": "A small extra bone inside a suture is a sutural bone.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-suturas-forma-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: duas formas com o traço geométrico sublinhado, lacuna só no nome, verso com os exemplos; figura da sutura escamosa focal (seta no temporal x parietal). Lista dividida em duas notas pela regra das 3 lacunas.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-suturas-forma-b",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Texto correto. A figura (lâmina 14) tem rótulos cortados na borda esquerda ('ONTAL', 'O FRONTAL') e outros nomes que não são do card. Recortar a vista inferior com a seta no vômer, ou recortar abaixo do corte à esquerda.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: figura agora só a vista inferior com a seta no vômer, sem rótulo cortado."
+  },
+  {
+   "key": "au-fontanelas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: fato situado (recém-nascido), faixa de idade num cloze único, figura PT focal com os fontículos rotulados e verso que dá o porquê (deformar no parto, crescimento do cérebro).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-craniossinostose",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: termo definido pelo traço (fechamento prematuro), verso com a consequência. Única clínica leve ligada a lâmina 15, sem tratamento.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-metopica",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: fato situado (sutura frontal) com duas lacunas curtas (idade, nome). Conferir o 8 anos com Moore: a sutura frontal costuma fechar nos primeiros dois anos; aqui segue a lâmina 16, que é a fonte do aluno.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-sindesmose",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Lint: ponto e vírgula, e duas ideias numa frase (Davi: 'tipo de card ruim, com ponto e vírgula'). Duas frases curtas, mesmo índice.",
+   "padroes": [
+    "escrita"
+   ],
+   "frente": "<b>Sindesmose</b>: as fibras formam {{c1::feixes}}, como um ligamento. Na membrana <u>interóssea</u>, formam uma {{c1::lâmina}}.",
+   "verso": "The distal tibiofibular joint is the classic syndesmosis.<br>Interosseous membranes join radius to ulna and tibia to fibula.<br><br><img src=\"nebli-uc02-an03-sindesmose.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-gonfose",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "A lacuna 'periodontal' repete o IO Kenhub kh-lig-periodontal e a linha do mapa; o novo é a classe funcional (sinartrose), que liga ao organizador funcional. Verso 'sinartrose' passa para a frente e o verso liga à lista de vascularizadas.",
+   "padroes": [
+    "repeticao",
+    "verso"
+   ],
+   "frente": "<b>Gonfose</b> (sindesmose dentoalveolar): o dente fica preso ao alvéolo pelo ligamento periodontal, sem movimento, como numa {{c1::sinartrose}}.",
+   "verso": "Gomphos means peg, like a tooth in its socket.<br>With the sutures, it is one of the two vascularized fibrous joints.<br><br><img src=\"nebli-uc02-an03-gonfose.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok. Concordo com a declaração: a classe da gonfose (sem movimento = sinartrose) é conteúdo da lâmina 19, distinto do raciocínio da idade. Ressalva: com au-sincondrose e au-sindesmose-classe, \"sinartrose\" vira resposta de quatro notas (família, risco de leech leve); está no risco_leech via au-idade-funcional."
+  },
+  {
+   "key": "au-sincondrose",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'primária' repete a lacuna de au-mapa-cartilagineas e 'ossifica' o assunto de au-sinostose. Trocar a lacuna por algo que só este card traz (sinartrose, c1) e manter ossifica (c2).",
+   "padroes": [
+    "repeticao"
+   ],
+   "frente": "<b>Sincondrose</b>: articulação cartilagínea primária, de cartilagem <u>hialina</u>, <u>imóvel</u> ({{c1::sinartrose}}) e que, com o tempo, {{c2::ossifica}}.",
+   "verso": "It is made of hyaline cartilage; its ossification leaves a synostosis, a kind of scar.<br><br><img src=\"nebli-uc02-an03-sincondrose.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-sincondrose-ex",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'entre epífise e diáfise' dá a raiz de 'epifisial' (radical visível, lint); sem figura, embora a da lâmina 21 mostre os três exemplos.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Sincondroses</b>, exemplos:<br><br>- <u>transitória</u>, cartilagem de crescimento dos ossos longos: {{c1::lâmina epifisial}}<br>- costela com a sua <u>cartilagem</u>: {{c1::costocondral}}<br>- <u>primeira</u> costela com o manúbrio: {{c1::esternocostal}}</div>",
+   "verso": "The other sternocostal joints are synovial.<br><br><img src=\"nebli-uc02-an03-sincondrose.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-idade-funcional",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: relação (ossifica, logo imóvel) que ensina o raciocínio de PV1; verso explica que a classe funcional muda e a estrutural não.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok: mantém-se ao lado de au-gonfose (ver parecer dessa); o contexto discrimina (ossificação, antes anfiartrose)."
+  },
+  {
+   "key": "au-sinfise",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: duas lacunas curtas (ligeiramente móveis, mediana) e figura focal das três sínfises da lâmina 23; verso com o disco e a cartilagem hialina.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-corpo-vertebral",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "A lacuna 'cartilagem' sai pelo contexto (face voltada para o disco) e o card não cobra o termo que a lâmina 25 destaca, a 'epífise anular'; o verso só afirma 'cartilage rim is the annular epiphysis'. Cobra o termo da lâmina (em anatomia, 'epífise anular' costuma ser o anel ósseo: manter o nome como da lâmina e conferir com Moore).",
+   "padroes": [
+    "nao-ensina",
+    "verso"
+   ],
+   "frente": "No corte do <b>corpo vertebral</b>, a camada de cartilagem articular voltada para o disco é a {{c1::epífise anular}}, e o interior é de osso {{c2::trabecular}} com medula.",
+   "verso": "Cortical bone forms the outer shell.<br>Annular epiphysis is the lecture name for the cartilage layer facing the disc.<br><br><img src=\"nebli-uc02-an03-vertebra.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-avasculares",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'avasculares' sai da oração seguinte ('se nutrem por difusão a partir de vizinhas'), e a frase vale como regra absoluta quando suturas e gonfose são vascularizadas (lâminas 27 e 28). Deixar 'avasculares' visível com 'em geral', cobrar difusão e periósteo, e citar as exceções no verso.",
+   "padroes": [
+    "resposta-visivel",
+    "precisao"
+   ],
+   "frente": "Articulações <b>fibrosas</b> e cartilagíneas, em geral <u>avasculares</u>, se nutrem por {{c1::difusão}}, sobretudo a partir do {{c2::periósteo}}.",
+   "verso": "Exceptions: sutures and the periodontal ligament are vascularized.<br>The intervertebral disc is fed from the capillaries of the vertebral end plates.<br><br><img src=\"nebli-uc02-an03-avascular.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-excecoes",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "'(ligamento periodontal)' entre parênteses é a definição de gonfose e entrega a lacuna c1 (lint e B3). Tirar o parêntese; o ligamento vai ao verso.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Entre as articulações <b>fibrosas</b>, as <u>exceções</u> que têm vasos são as {{c1::suturas}} e a {{c1::gonfose}}.",
+   "verso": "Gomphosis is the periodontal ligament of the tooth, supplied by dental and alveolar arteries.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-hilton",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "As duas lacunas saem pela própria frase ('os músculos que a movem', 'a pele sobre ela'): nada que se decore. O que se decora é o nome da lei. Verso de biografia (cirurgião britânico) não ensina; trocar pela consequência da lei.",
+   "padroes": [
+    "lacuna-ruim",
+    "nao-ensina"
+   ],
+   "frente": "O nervo que supre os <b>músculos</b> que movem uma articulação também supre a própria <u>articulação</u> e a pele sobre ela: é a lei de {{c1::Hilton}}.",
+   "verso": "Joint, moving muscles and overlying skin share the same nerve branches, so their spinal segments match.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: a lacuna agora é o nome da lei (Hilton), não mais o óbvio; verso explica a consequência."
+  },
+  {
+   "key": "au-propriocepcao",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: definição que induz o termo, sem raiz visível, verso com a dor da membrana fibrosa e dos ligamentos (MO1).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-eixos-a",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: organizador por número de eixos com as 3 lacunas (c1 plana, c2 duas uniaxiais), figura dos ícones dos tipos focal e legível, verso com a analogia dobradiça/pivô.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-eixos-b",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso 'Joints also differ in the shape of the fit...' é enchimento, e a nota não tem a figura dos ícones que a nota irmã usa (2 usos, sem repetição excessiva). Dizer o que cada tipo adiciona.",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Articulações sinoviais</b>, tipos pelo número de eixos:<br><br>- <u>biaxiais</u>: {{c1::elipsóidea}} e {{c1::selar}}<br>- <u>triaxial</u>: {{c2::esferóidea}}</div>",
+   "verso": "Ellipsoid and saddle joints allow flexion/extension and abduction/adduction.<br>Ball-and-socket joints add rotation.<br><br><img src=\"nebli-uc02-an03-tipos-icones.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-capsula",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'fibras de dor' põe a raiz de 'fibrosa' na frente. Trocar por 'muito sensível à dor'. Figura boa (lâmina 31) e verso correto.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Na <b>cápsula articular</b>, a camada <u>externa</u>, resistente e muito sensível à dor, é a membrana {{c1::fibrosa}}.",
+   "verso": "The inner synovial membrane is relatively insensitive to pain.<br><br><img src=\"nebli-uc02-an03-sinovial-partes.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-vasc-sinovial",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: três linhas com o grau como critério e lacuna na estrutura (3 lacunas), c2 só na cartilagem avascular; verso explica o plexo periarticular.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-cartilagem-difusao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Texto e verso bons (explicam por que a cartilagem cicatriza mal). A figura tem uma linha de chamada sem rótulo cortada no canto inferior direito: recortar acima dela.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura refeita com todos os rótulos inteiros (recorte até o fim da figura); a linha de chamada sem rótulo que resta é da figura original da lâmina 35, que já vem cortada na fonte",
+   "segunda_passada": "AINDA FALTA (leve): o recorte subiu, mas o rótulo inferior \"Articular cartilage\" continua cortado na borda de baixo e uma linha de chamada ainda desce sem rótulo. Cortar acima da segunda \"Articular cartilage\" (logo abaixo de \"Joint capsule\") ou incluir o rodapé inteiro."
+  },
+  {
+   "key": "au-ligamentos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: contraste ligamento x tendão em duas lacunas de três palavras, verso com a alavanca anatômica (PV3).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-intra-extra",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: par de exemplos do joelho com figura da lâmina 37 focal; verso correto (intracapsular fica dentro da cápsula fibrosa).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-disco",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: definição que induz o termo, exemplos TMJ e esternoclavicular, figura da lâmina 38 com os dois discos, verso com a função.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-menisco",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: o traço (incompletos, meia-lua) e a localização, figura com setas no joelho, verso com a função de amortecer.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-labio",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Lint: ponto e vírgula e duas ideias na mesma frase. Figura (lâmina 40) tem rótulos cortados no topo do painel do ombro ('Tendão do músculo supra-espinal' etc.): recortar abaixo ou usar só a metade do quadril e a vista do ombro inteira.",
+   "padroes": [
+    "escrita",
+    "imagem"
+   ],
+   "frente": "O <b>lábio articular</b> é um anel de fibrocartilagem na <u>margem</u> da cavidade, que aumenta a área de contato. No ombro é o lábio {{c1::glenoidal}} e no quadril, o lábio {{c1::acetabular}}.",
+   "verso": "It deepens the socket of the two ball-and-socket joints.<br><br><img src=\"nebli-uc02-an03-labio.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: sem ponto e vírgula; na figura os rótulos do topo agora aparecem inteiros (Acrômio, Ligamento capsular, Tendão do supra-espinal), legível."
+  },
+  {
+   "key": "au-plana",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Lint: ponto e vírgula. A lacuna c2 'intercarpais' tem várias respostas certas (intertarsais, acromioclavicular...), e o próprio verso as lista (B2). Trocar o exemplo por 'não axial' e deixar os exemplos no verso.",
+   "padroes": [
+    "duas-respostas",
+    "escrita"
+   ],
+   "frente": "Na articulação <b>plana</b>, as faces <u>planas</u> e pequenas só fazem {{c1::deslizamento}}, e por isso ela é {{c2::não axial}}.",
+   "verso": "Examples: the intercarpal, intermetacarpal, intertarsal and intermetatarsal joints.<br>Also the acromioclavicular, zygapophysial, sacroiliac and proximal tibiofibular joints.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-ginglimo",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "c2 'sagital' repete o que au-mv-planos ensina (flexão/extensão: sagital) e a nota não traz o que é próprio do tipo. Manter eixo (cruzamento tipo x eixo, risco de leech listado) e deixar o plano para o organizador de planos. Verso bom.",
+   "padroes": [
+    "repeticao"
+   ],
+   "frente": "<b>Gínglimo</b> (dobradiça): só faz flexão e extensão, em torno do eixo {{c1::látero-lateral}}.",
+   "verso": "A convex surface fits a concave one, as in the ankle (talocrural joint).<br>The capsule is loose in front and behind, with strong collateral ligaments.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-exemplos-tipos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: organizador de exemplo para tipo (3 linhas, 3 lacunas, discriminador sublinhado em cada linha), absorve os pares articulação x tipo que viram leech. Mantém o par com os IO Kenhub.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-trocoidea",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'fazendo só {{rotação}}' sai por 'um pivô gira' (verbo na frente). Cobrar o eixo, que é o que a lâmina 44 diz, e deixar rotação visível. Figura certa (atlantoaxial com eixo de rotação).",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Trocóidea</b>: um pivô gira dentro de um anel de osso e {{c1::ligamento}}, com rotação em torno do eixo {{c2::longitudinal}}.",
+   "verso": "In the median atlantoaxial joint the dens of the axis turns inside the ring of the atlas.<br><br><img src=\"nebli-uc02-an03-trocoidea.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: correção aplicada como proposta, texto conferido no plan.json atual."
+  },
+  {
+   "key": "au-costovertebrais",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: faixa de costelas (1 a 7, 8 a 10) com o movimento que explica cada tipo no verso. Par arbitrário, ver risco_leech. Fonte: lâmina da aula (Moore classifica a cabeça da costela como plana; seguir a lâmina).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-radioulnares",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "'giram o {{rádio}} sobre a ulna' com 'Radioulnares' na frente: radical visível (rádio no nome). A lacuna c2 não ensina; o que a lâmina 45 liga ao tipo é o movimento (supinação e pronação). Figura é colagem de quatro painéis (cotovelo, punho com linhas sem rótulo, ícone cortado no topo): usar só o painel direito, supinação/pronação.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "As <b>radioulnares</b> proximal e distal são articulações {{c1::trocóideas}}, que permitem a {{c2::supinação e pronação}} do antebraço.",
+   "verso": "The radius turns over the ulna around the longitudinal axis.<br><br><img src=\"nebli-uc02-an03-radioulnar.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "texto aplicado; figura refeita só com o painel de supinação e pronação, com o rótulo HUMERORADIAL JOINT inteiro",
+   "segunda_passada": "texto ok; figura só do painel de supinação e pronação, boa e focal, mas o rótulo \"HUMERORADIAL JOINT\" ainda aparece cortado na borda esquerda (leve): recortar um pouco à direita ou cobrir."
+  },
+  {
+   "key": "au-elipsoidea",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: forma (oval em oval), número de eixos e os dois pares de movimento, com exemplos no verso. O segundo par sai em parte por contagem de eixos, mas a lacuna cobra a regra da lâmina 46.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-selar",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "c1 'polegar' sai de 'primeiro metacarpal' na mesma frase; o card cobra só o exemplo e deixa o que é a selar (faces em sela, biaxial) no verso. 'sela' na lacuna seria raiz de 'selar'. Cobrar o trapézio e dar no verso a forma e a inversão de planos do polegar.",
+   "padroes": [
+    "resposta-visivel",
+    "nao-ensina"
+   ],
+   "frente": "O exemplo de articulação <b>selar</b> é a carpometacarpal do <u>polegar</u>, entre o primeiro metacarpal e o {{c1::trapézio}}.",
+   "verso": "Saddle-shaped surfaces fit each other.<br>Biaxial: flexion/extension and abduction/adduction, with the planes swapped in the thumb.",
+   "resolucao": "aplicado como proposto (frente reescrita pelo executor onde o lint reprovava artigo solto no início); conferido ok na segunda passada",
+   "segunda_passada": "ok: lacuna só no trapézio, verso traz forma, biaxial e inversão de planos do polegar."
+  },
+  {
+   "key": "au-polegar-planos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: exceção da lâmina 49 (planos invertidos) em duas lacunas de uma palavra, figura da lâmina focal (planos e eixos), verso com a rotação de 90 graus. Alto risco de confusão com au-mv-planos (ver risco_leech).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-esferoidea",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: forma (cabeça esférica em taça), triaxial como lacuna principal e quadril como segunda; figura da lâmina 50 com ombro e quadril, verso com os três movimentos e eixos.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-entorse",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: único card clínico da aula (lâmina 51), com a diferença para luxação; sem tratamento nem epidemiologia. Dentro da linha de Davi.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "mantido como revisto (ok): a troca pelo AnKing 1544202436089 foi desfeita porque o card é Only_Step_2 e o gate de seleção o barra"
+  },
+  {
+   "key": "ak1559532147455",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Acervo MCAT que deve sair: três lacunas ('Synovial', 'lubricates', 'smooth movement') que saem pelo contexto, sem mecanismo, e repetem ak1488247849925 (membrana sinovial secreta o líquido) e kh-txt-liquido. Os demais de acervo servem: kh-txt-extensao, kh-txt-cartilagem, kh-txt-liquido, kh-txt-membrana, kh-txt-bursa (cobrem L31, L35, L41, MV2) e os dois AnKing (hialina/colágeno II, ácido hialurônico) são aceitáveis como reforço barato.",
+   "padroes": [
+    "repeticao",
+    "lacuna-ruim"
+   ],
+   "frente": "",
+   "verso": "",
+   "resolucao": "retirado do deck, como proposto",
+   "segunda_passada": "ok: retirado do plano."
+  },
+  {
+   "key": "au-amortecem",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: função de discos e meniscos (Q0206, M1) em lacuna de três palavras com o encaixe visível; verso liga ao menisco incompleto. Ressalva menor: a lacuna é verbal, mas é o que o item pede.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok (card novo, primeira revisão aqui)."
+  },
+  {
+   "key": "au-acessorios",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: organizador em pé, função como critério sublinhado, 3 lacunas c1 (ligamento, disco, lábio), verso acrescenta menisco e bolsa; fecha L30.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok (card novo, primeira revisão aqui)."
+  },
+  {
+   "key": "au-sindesmose-classe",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: par de classes funcionais conferido na lâmina 18, duas lacunas curtas, critério (radioulnar x tibiofibular) sublinhado, verso diz qual é mais rígida.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok (card novo, primeira revisão aqui)."
+  },
+  {
+   "key": "au-espaco-potencial",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso fala de dor na membrana fibrosa e nos ligamentos, outro assunto; não explica por que a cavidade é só um espaço potencial. Trocar por linha que explique.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "A <b>cavidade articular</b> é um {{c1::espaço potencial}}, com apenas um pequeno volume de <u>líquido sinovial</u>.",
+   "verso": "The cartilage surfaces touch, separated only by a thin film of synovial fluid, so there is no open space inside the cavity.",
+   "resolucao": "verso proposto na segunda passada aplicado",
+   "segunda_passada": "(card novo) pede o verso corrigido acima."
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "au-polegar-planos",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "o organizador au-mv-planos ganha no verso a exceção do polegar (flexão/extensão no plano frontal, abdução/adução no sagital); au-polegar-planos fica como contraste e a figura da lâmina 49 sustenta",
+   "resolucao": ""
+  },
+  {
+   "key": "au-costovertebrais",
+   "posicao": 2,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "nenhum cobre o par; manter o verso (bomba x balde) e acrescentar a figura da lâmina 16; não criar mais um card avulso por costela",
+   "resolucao": ""
+  },
+  {
+   "key": "au-exemplos-tipos",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "ele próprio é o absorvedor dos pares articulação x tipo (e os IO Kenhub de cada articulação ficam ao lado); não somar avulsos de exemplo (au-plana já perdeu o exemplo)",
+   "resolucao": ""
+  },
+  {
+   "key": "au-mv-eixos",
+   "posicao": 4,
+   "criterio": "composta",
+   "organizador_que_absorve": "par x eixo x plano: au-mv-planos e au-mv-eixos juntos são o organizador; o ginglimo e a trocoidea não repetem plano nem eixo além do necessário",
+   "resolucao": ""
+  },
+  {
+   "key": "au-trocoidea",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "um organizador tipo sinovial x eixo x movimento (gínglimo: látero-lateral; trocóidea: longitudinal; esferóidea: três eixos) em duas notas de 3 lacunas absorve au-ginglimo, au-trocoidea e au-esferoidea",
+   "resolucao": ""
+  },
+  {
+   "key": "au-eixos-b",
+   "posicao": 6,
+   "criterio": "familia",
+   "organizador_que_absorve": "au-eixos-a e au-eixos-b somam os seis tipos por número de eixos; confere-se que a lacuna c2 (esferóidea) não sai por exclusão com o verso corrigido",
+   "resolucao": ""
+  },
+  {
+   "key": "au-fontanelas",
+   "posicao": 7,
+   "criterio": "composta",
+   "organizador_que_absorve": "faixa 8 e 18 meses num cloze, com au-metopica (8 anos) e au-360 num bloco de números; se virar lapso, trocar por organizador 'idades de fechamento' (fontanelas, sutura frontal, término das suturas)",
+   "resolucao": ""
+  },
+  {
+   "key": "au-avasculares",
+   "posicao": 8,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "vascularização por tipo (fibrosa e cartilagínea: avascular; exceções; sinovial: alta/moderada/ausente) é o que au-vasc-sinovial faz para a sinovial; acrescentar uma nota irmã para fibrosa/cartilagínea em vez de três avulsos (avasculares, excecoes, cartilagem-difusao)",
+   "resolucao": ""
+  },
+  {
+   "key": "au-sincondrose",
+   "posicao": 9,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "au-mapa-cartilagineas (primária/hialina x secundária/fibrocartilagem) e au-funcional; a versão corrigida só mantém o que o organizador não tem (sinartrose, ossifica)",
+   "resolucao": ""
+  },
+  {
+   "key": "au-idade-funcional",
+   "posicao": 10,
+   "criterio": "familia",
+   "organizador_que_absorve": "au-funcional (sinartrose/anfiartrose/diartrose) com o verso que diz que a classe funcional muda e a estrutural não",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 18.4,
+  "cards_com_figura": 119
+ },
+ "plan_hash_final": "37242d0e1e63c448",
+ "pos_revisao": [
+  {
+   "origem": "busca por significado (índice refeito em 16/11), lida depois da revisão",
+   "mudanca": "nenhuma no deck: o único candidato (AnKing 1544202436089, sprain × strain) é Only_Step_2 e ficou em EXCLUIDOS"
+  }
+ ]
+}

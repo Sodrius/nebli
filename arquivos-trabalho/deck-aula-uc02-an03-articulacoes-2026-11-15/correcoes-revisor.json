@@ -1,0 +1,106 @@
+{
+ "au-mv-eixos": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Movimentos</b>, o que ocorre em torno de cada eixo:<br><br>- eixo <u>látero-lateral</u>: {{c1::flexão e extensão}}<br>- eixo <u>ântero-posterior</u>: {{c1::abdução e adução}}<br>- eixo <u>longitudinal</u>: {{c1::rotação}}</div>",
+  "extra": "The axis is perpendicular to the plane of the movement: lateral axis with the sagittal plane, anteroposterior with the frontal, longitudinal with the transverse."
+ },
+ "au-flexao": {
+  "text": "<b>Ângulo</b> entre dois segmentos do corpo: o movimento que o <u>diminui</u> é a {{c1::flexão}}, e o que o <u>aumenta</u> é a {{c1::extensão}}.",
+  "extra": "At the ankle the pair is called dorsiflexion and plantar flexion."
+ },
+ "au-abducao": {
+  "text": "<b>Linha mediana</b>: o movimento que <u>afasta</u> o segmento dela é a {{c1::abdução}}, e o que o <u>aproxima</u> é a {{c1::adução}}.",
+  "extra": "In the hand and foot the reference is the middle finger or the second toe."
+ },
+ "au-rotacao": {
+  "text": "Na <b>rotação</b> {{c1::lateral}}, a face <u>anterior</u> do membro se volta para fora, e na rotação {{c1::medial}}, para dentro.",
+  "extra": "Lateral rotation is also called external, and medial rotation internal."
+ },
+ "au-circunducao": {
+  "text": "Na <b>circundução</b>, o segmento percorre um círculo e descreve um {{c1::cone}}, pela sequência de flexão, abdução, extensão e adução.",
+  "extra": "It is possible in biaxial joints and in ball-and-socket joints."
+ },
+ "au-pelve": {
+  "text": "Na <b>pelve</b>, a inclinação para a <u>frente</u> é a {{c1::anteversão}}, e a inclinação para trás é a {{c1::retroversão}}.",
+  "extra": "Anteversion tips the top of the pelvis forward and deepens the lumbar curve."
+ },
+ "au-estrutural": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Articulações</b>, classificação pela estrutura:<br><br>- massa de tecido <u>denso não modelado</u>: {{c1::fibrosa}}<br>- cartilagem <u>hialina</u> ou fibrocartilagem, pouco ou nenhum movimento: {{c1::cartilagínea}}<br>- <u>cavidade</u> envolta por cápsula: {{c1::sinovial}}</div>",
+  "extra": "Mobility generally rises from fibrous to cartilaginous to synovial joints."
+ },
+ "au-mapa-fibrosas": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Articulações fibrosas</b>, tipos:<br><br>- entre ossos do <u>crânio</u>: {{c1::sutura}}<br>- fibras em <u>feixes</u>, como um ligamento: {{c1::sindesmose}}<br>- <u>dente</u> no alvéolo: {{c1::gonfose}}</div>",
+  "extra": "Gomphosis is the dentoalveolar syndesmosis.<br>The interosseous membrane is also a syndesmosis, with fibers in a sheet.<br><br><img src=\"nebli-uc02-an03-fibrosas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-sinostose": {
+  "text": "Quando o tecido que une dois ossos <u>ossifica</u>, como nas <b>suturas</b> e nas sincondroses, a união passa a se chamar {{c1::sinostose}}.",
+  "extra": "Syn- means together and -ostosis bone: two bones become one.<br>The epiphyseal plate becomes a synostosis in the adult."
+ },
+ "au-sutura-local": {
+  "text": "<b>Suturas</b>: só existem entre ossos do {{c1::crânio e face}}, unidos por tecido conjuntivo {{c2::denso não modelado}}.",
+  "extra": "A small extra bone inside a suture is a sutural bone."
+ },
+ "au-sindesmose": {
+  "text": "<b>Sindesmose</b>: as fibras formam {{c1::feixes}}, como um ligamento. Na membrana <u>interóssea</u>, formam uma {{c1::lâmina}}.",
+  "extra": "The distal tibiofibular joint is the classic syndesmosis.<br>Interosseous membranes join radius to ulna and tibia to fibula.<br><br><img src=\"nebli-uc02-an03-sindesmose.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-gonfose": {
+  "text": "<b>Gonfose</b> (sindesmose dentoalveolar): o dente fica preso ao alvéolo pelo ligamento periodontal, sem movimento, como numa {{c1::sinartrose}}.",
+  "extra": "Gomphos means peg, like a tooth in its socket.<br>With the sutures, it is one of the two vascularized fibrous joints.<br><br><img src=\"nebli-uc02-an03-gonfose.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-sincondrose": {
+  "text": "<b>Sincondrose</b>: articulação cartilagínea primária, de cartilagem <u>hialina</u>, <u>imóvel</u> ({{c1::sinartrose}}) e que, com o tempo, {{c2::ossifica}}.",
+  "extra": "It is made of hyaline cartilage; its ossification leaves a synostosis, a kind of scar.<br><br><img src=\"nebli-uc02-an03-sincondrose.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-sincondrose-ex": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Sincondroses</b>, exemplos:<br><br>- <u>transitória</u>, cartilagem de crescimento dos ossos longos: {{c1::lâmina epifisial}}<br>- costela com a sua <u>cartilagem</u>: {{c1::costocondral}}<br>- <u>primeira</u> costela com o manúbrio: {{c1::esternocostal}}</div>",
+  "extra": "The other sternocostal joints are synovial.<br><br><img src=\"nebli-uc02-an03-sincondrose.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-corpo-vertebral": {
+  "text": "No corte do <b>corpo vertebral</b>, a camada de cartilagem articular voltada para o disco é a {{c1::epífise anular}}, e o interior é de osso {{c2::trabecular}} com medula.",
+  "extra": "Cortical bone forms the outer shell.<br>Annular epiphysis is the lecture name for the cartilage layer facing the disc.<br><br><img src=\"nebli-uc02-an03-vertebra.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-avasculares": {
+  "text": "Articulações <b>fibrosas</b> e cartilagíneas, em geral <u>avasculares</u>, se nutrem por {{c1::difusão}}, sobretudo a partir do {{c2::periósteo}}.",
+  "extra": "Exceptions: sutures and the periodontal ligament are vascularized.<br>The intervertebral disc is fed from the capillaries of the vertebral end plates.<br><br><img src=\"nebli-uc02-an03-avascular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-excecoes": {
+  "text": "Entre as articulações <b>fibrosas</b>, as <u>exceções</u> que têm vasos são as {{c1::suturas}} e a {{c1::gonfose}}.",
+  "extra": "Gomphosis is the periodontal ligament of the tooth, supplied by dental and alveolar arteries."
+ },
+ "au-hilton": {
+  "text": "<b>Músculos</b> que movem uma articulação: o nervo que os supre também supre a própria <u>articulação</u> e a pele sobre ela, pela lei de {{c1::Hilton}}.",
+  "extra": "Joint, moving muscles and overlying skin share the same nerve branches, so their spinal segments match."
+ },
+ "au-eixos-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Articulações sinoviais</b>, tipos pelo número de eixos:<br><br>- <u>biaxiais</u>: {{c1::elipsóidea}} e {{c1::selar}}<br>- <u>triaxial</u>: {{c2::esferóidea}}</div>",
+  "extra": "Ellipsoid and saddle joints allow flexion/extension and abduction/adduction.<br>Ball-and-socket joints add rotation.<br><br><img src=\"nebli-uc02-an03-tipos-icones.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-capsula": {
+  "text": "Na <b>cápsula articular</b>, a camada <u>externa</u>, resistente e muito sensível à dor, é a membrana {{c1::fibrosa}}.",
+  "extra": "The inner synovial membrane is relatively insensitive to pain.<br><br><img src=\"nebli-uc02-an03-sinovial-partes.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-labio": {
+  "text": "<b>Lábio articular</b>: anel de fibrocartilagem na <u>margem</u> da cavidade, que aumenta a área de contato. No ombro é o lábio {{c1::glenoidal}} e no quadril, o lábio {{c1::acetabular}}.",
+  "extra": "It deepens the socket of the two ball-and-socket joints.<br><br><img src=\"nebli-uc02-an03-labio.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-plana": {
+  "text": "Na articulação <b>plana</b>, as faces <u>planas</u> e pequenas só fazem {{c1::deslizamento}}, e por isso ela é {{c2::não axial}}.",
+  "extra": "Examples: the intercarpal, intermetacarpal, intertarsal and intermetatarsal joints.<br>Also the acromioclavicular, zygapophysial, sacroiliac and proximal tibiofibular joints."
+ },
+ "au-ginglimo": {
+  "text": "<b>Gínglimo</b> (dobradiça): só faz flexão e extensão, em torno do eixo {{c1::látero-lateral}}.",
+  "extra": "A convex surface fits a concave one, as in the ankle (talocrural joint).<br>The capsule is loose in front and behind, with strong collateral ligaments."
+ },
+ "au-trocoidea": {
+  "text": "<b>Trocóidea</b>: um pivô gira dentro de um anel de osso e {{c1::ligamento}}, com rotação em torno do eixo {{c2::longitudinal}}.",
+  "extra": "In the median atlantoaxial joint the dens of the axis turns inside the ring of the atlas.<br><br><img src=\"nebli-uc02-an03-trocoidea.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-radioulnares": {
+  "text": "<b>Radioulnares</b> proximal e distal: são articulações {{c1::trocóideas}}, que permitem a {{c2::supinação e pronação}} do antebraço.",
+  "extra": "The radius turns over the ulna around the longitudinal axis.<br><br><img src=\"nebli-uc02-an03-radioulnar.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-selar": {
+  "text": "<b>Articulação selar</b>: o exemplo é a carpometacarpal do <u>polegar</u>, entre o primeiro metacarpal e o {{c1::trapézio}}.",
+  "extra": "Saddle-shaped surfaces fit each other.<br>Biaxial: flexion/extension and abduction/adduction, with the planes swapped in the thumb."
+ }
+}
