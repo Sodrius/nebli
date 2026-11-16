@@ -196,3 +196,4 @@ A pergunta de todo card: **"isso agrega algo no conhecimento ou está só para f
 - Negrito na palavra que carrega a relação (edições de Davi 1793784423639 e 1794245993191).
 - Relação quantitativa vai em palavras que explicam o que ela significa; símbolo só no verso (B6).
 - Lacuna no que Davi precisa reconhecer: os nomes; a categoria do fármaco vira a pista (A1, B5).
+- Pendência da UC07 entregue à sessão que reservou a UC07 para a prova; esta rodada não grava nela.

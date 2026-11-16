@@ -3541,3 +3541,4 @@ Davi: “deck todo do kenhub faltando negrito, traduções do anking também”.
 - **1794508490283** (verso-longo) — Davi: “comando” · 1794508490283: Only the free drug acts…; with 99.9%… → With 99.9% binding, only 0.1% is {{c1::free}}, so displacing 0.1% {{c2::doubles}} the active fraction.
 - **1794508492958** (lacuna-no-que-importa) — Davi: “reescreve o card para me ajudar a decorar os inibidores, somente, não o que eles inibem; é desimportante o que eles inibem, importante é quem são” · 1794508492958: inibidor → isoforma → classe do fármaco: {{c1::ketoconazole}} …
 - **1791780613803** — Imunologia 67: fica com a outra conversa.
+- **1792328896320** — UC07 (IO ramo lateral do ramo posterior): fica com a sessão que reservou a UC07 para a prova.
