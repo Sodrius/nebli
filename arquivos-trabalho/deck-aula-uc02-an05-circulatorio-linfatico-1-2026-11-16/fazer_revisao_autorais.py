@@ -37,7 +37,6 @@ C = [
  ("au-arterias-tipos", "antif", "padrao", "critério visível por linha e o nome na lacuna", "artérias elásticas, musculares e arteríolas, como a aula do sistema circulatório apresenta"),
  ("au-capilares", "antif", "padrao", "critério visível por linha e o nome na lacuna", "capilares contínuo, fenestrado e sinusoide, como a aula do sistema circulatório apresenta"),
  ("au-capilares-troca", "dermat", "contexto", "duas lacunas ligadas por relação na mesma frase", "capilares: vasos de troca, como a aula do sistema circulatório apresenta"),
- ("au-comunicacoes", "sinus", "decora", "fato situado em que o atributo torna a resposta única", "circulação porta, como a aula do sistema circulatório apresenta"),
  ("au-microcirculacao", "sinus", "decora", "fato situado em que o atributo torna a resposta única", "metarteríola, como a aula do sistema circulatório apresenta"),
  ("au-vasomotricidade", "dermat", "contexto", "duas lacunas ligadas por relação na mesma frase", "vasomotricidade, como a aula do sistema circulatório apresenta"),
  ("au-anastomoses", "sinus", "decora", "fato situado em que o atributo torna a resposta única", "anastomoses arteriovenosas, como a aula do sistema circulatório apresenta"),

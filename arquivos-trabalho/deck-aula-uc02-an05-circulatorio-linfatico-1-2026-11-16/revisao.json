@@ -4,7 +4,7 @@
   "execucao": "revisor-unico/uc02-an05-circulatorio-linfatico-1-2026-11-16/plan-d7b5e1eef0547b51",
   "execucao_segunda_passada": "revisor-unico/uc02-an05-circulatorio-linfatico-1-2026-11-16/plan-fb57622b8fbff5e5"
  },
- "plan_hash_revisado": "fb57622b8fbff5e5",
+ "plan_hash_revisado": "3010de0ce3e20705",
  "acervo": [
   {
    "key": "ak1555796495985",
@@ -151,7 +151,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-componentes",
@@ -164,8 +165,9 @@
    ],
    "frente": "<b>Órgãos hematopoiéticos</b>, que formam as células do sangue: medula óssea, {{c1::baço}} e {{c1::fígado}}.",
    "verso": "In the adult, the red bone marrow is the main site of blood-cell formation<br>The liver and spleen contribute mostly before birth",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-fechado",
@@ -175,7 +177,9 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: frente com uma lacuna só, como proposto | formatação rodada 4: figura retirada (circuito fechado é conceito; a figura da circulação sistêmica fica na IO)",
+   "terceira_passada": "corrigir leve: fusão: \"capilares\" repete a lacuna de au-sequencia (artéria, arteríola, capilar, vênula e veia); deixar só \"fechado\", que é o fato novo do card.",
+   "frente_3": "<b>Sistema cardiovascular</b>: é um circuito {{c1::fechado}}, em que o sangue sai do coração pelas artérias, passa pelos capilares e volta pelas veias."
   },
   {
    "key": "au-pulmonar-inverso",
@@ -187,8 +191,9 @@
    ],
    "frente": "Na <b>circulação pulmonar</b>, a <u>artéria</u> leva aos pulmões sangue {{c1::desoxigenado}}, e a <u>veia</u> traz de volta ao coração sangue {{c1::oxigenado}}.",
    "verso": "Artery and vein are defined by the direction of flow, not by the oxygen content",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-sequencia",
@@ -201,8 +206,9 @@
    ],
    "frente": "<b>Vasos sanguíneos</b>, na ordem do fluxo: artéria, arteríola, {{c1::capilar}}, vênula e veia.",
    "verso": "Arteries branch and carry blood away to irrigate<br>Veins merge as tributaries and drain the tissues",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: figura retirada (a do capilar fica só em au-capilares-troca, para não repetir)",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "corrigir leve: figura não casa: o destaque é a vênula e a lacuna é o capilar; usar o capilar do Kenhub."
   },
   {
    "key": "au-tunicas",
@@ -212,7 +218,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-arterias-tipos",
@@ -222,7 +229,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-capilares",
@@ -234,8 +242,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Capilares sanguíneos</b>, tipos:<br><br>- parede <u>sem poros</u>: {{c1::contínuo}}<br>- endotélio com <u>poros</u>: {{c1::fenestrado}}<br>- membrana basal <u>incompleta</u> e grandes fendas: {{c1::sinusoide}}</div>",
    "verso": "Permeability rises from continuous to sinusoidal capillaries",
-   "resolucao": "texto aplicado; figura nova da lâmina 11 com o rótulo da esquerda inteiro",
-   "segunda_passada": "corrigir leve: figura nova da lâmina 11 serve (três tipos, direcionada), mas o rótulo \"Endotélio (Túnica Íntima)\" está cortado na borda esquerda; recortar com margem."
+   "resolucao": "texto aplicado; figura nova da lâmina 11 com o rótulo da esquerda inteiro | terceira passada: aplicado como proposto",
+   "segunda_passada": "corrigir leve: figura nova da lâmina 11 serve (três tipos, direcionada), mas o rótulo \"Endotélio (Túnica Íntima)\" está cortado na borda esquerda; recortar com margem.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-capilares-troca",
@@ -245,10 +254,11 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
    "segunda_passada": "corrigir leve: c1 \"troca\" repete o AnKing ak1470839388021 (capilares, local de troca); fica só a lista sem capilar.",
    "frente_2": "<b>Capilares</b> faltam nos epitélios, na córnea, na lente e na {{c1::cartilagem}}, tecidos que recebem nutrientes por difusão.",
-   "verso_2": "They lie close to almost every cell of the body, where they exchange nutrients and gases"
+   "verso_2": "They lie close to almost every cell of the body, where they exchange nutrients and gases",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-comunicacoes",
@@ -261,8 +271,9 @@
    ],
    "frente": "<b>Circulação porta</b>: uma {{c1::veia}} liga uma rede capilar a outra rede capilar, sem passar pelo coração.",
    "verso": "Example: the hepatic portal vein links gut capillaries to the liver sinusoids<br>Other arteriovenous communications: capillary bed, arteriovenous anastomoses and renal glomerulus",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: nota retirada; a circulação porta fica na linha 3 de au-comunicacoes-tipos, com o exemplo da veia porta no verso",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "corrigir leve: fusão: a circulação porta é a linha 3 de au-comunicacoes-tipos; esta nota só acrescenta o exemplo da veia porta hepática. Suspender esta e levar o exemplo para o verso de au-comunicacoes-tipos, sem perder informação."
   },
   {
    "key": "au-microcirculacao",
@@ -272,7 +283,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-vasomotricidade",
@@ -285,8 +297,9 @@
    ],
    "frente": "<b>Vasomotricidade</b>: a contração e o relaxamento dos esfíncteres {{c1::pré-capilares}} regulam o fluxo de sangue na rede onde ocorre a troca com os tecidos.",
    "verso": "When they contract, blood bypasses the bed through the thoroughfare channel<br><br><img src=\"nebli-uc02-an05-microcirculacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado; figura refeita com o rótulo \"Esfincteres pré-capilares relaxados\" inteiro."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado; figura refeita com o rótulo \"Esfincteres pré-capilares relaxados\" inteiro.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-anastomoses",
@@ -299,8 +312,9 @@
    ],
    "frente": "<b>Anastomoses arteriovenosas</b>: desviam o sangue do leito capilar e regulam a {{c1::temperatura}} corporal, nas extremidades e mucosas.",
    "verso": "They open to release heat and close to save it<br>The shunt skips the capillary bed",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-veias-tipos",
@@ -310,7 +324,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: figura trocada pela vênula",
+   "terceira_passada": "corrigir leve: figura não casa: o Kenhub mostra a válvula da veia, mas as lacunas são vênulas, veias médias e grandes. Trocar pela vênula (Kenhub) ou pelo arco venoso dorsal do pé."
   },
   {
    "key": "au-bomba-muscular",
@@ -323,8 +338,9 @@
    ],
    "frente": "<b>Bomba muscular esquelética</b>: a contração do {{c1::tríceps sural}} comprime as veias médias da perna e empurra o sangue para cima, e as <u>válvulas</u> impedem o refluxo.",
    "verso": "It is called the second heart<br>Venous return, like lymph flow, is helped by muscle contraction<br><br><img src=\"nebli-uc02-an05-bomba-muscular.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-perfurantes",
@@ -337,8 +353,9 @@
    ],
    "frente": "<b>Veias perfurantes</b> atravessam a {{c1::fáscia}} muscular e levam o sangue das veias <u>superficiais</u> para as profundas.",
    "verso": "They are also called communicating veins<br>Their valves keep the flow one-way, from superficial to deep<br><br><img src=\"nebli-uc02-an05-perfurantes.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado; figura agora só o painel rotulado, sem a legenda da bomba. Resta uma linha de chamada sem rótulo na borda esquerda, detalhe menor."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado; figura agora só o painel rotulado, sem a legenda da bomba. Resta uma linha de chamada sem rótulo na borda esquerda, detalhe menor.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-acompanhantes",
@@ -350,9 +367,10 @@
    ],
    "frente": "<b>Veias acompanhantes</b>: nos membros, seguem a {{c1::artéria}} e levam o mesmo nome, em geral duas ou mais por artéria.",
    "verso": "The pulse of the artery helps push venous blood: the arteriovenous pump",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
    "segunda_passada": "corrigir leve: \"correm coladas ao vaso que traz o sangue\" é escrita estranha (a artéria leva sangue do coração, a veia traz) e \"duas\" segue palpite; lacuna no que se decora, o mesmo nome.",
-   "frente_2": "<b>Veias acompanhantes</b>: nos membros, correm junto da artéria, levam o {{c1::mesmo nome}} dela e são, em geral, duas ou mais."
+   "frente_2": "<b>Veias acompanhantes</b>: nos membros, correm junto da artéria, levam o {{c1::mesmo nome}} dela e são, em geral, duas ou mais.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-volume",
@@ -362,7 +380,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-lados",
@@ -374,8 +393,9 @@
    ],
    "frente": "<b>Coração</b>: o lado {{c1::direito}} bombeia para a circulação <u>pulmonar</u> (pequena), e o lado {{c1::esquerdo}} bombeia para a circulação <u>sistêmica</u> (grande).",
    "verso": "The right side receives deoxygenated blood from the body<br>The left side receives oxygenated blood from the lungs",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: fica sem figura; as figuras das circulações pulmonar e sistêmica já estão em au-pulmonar-inverso e au-fechado, e a nota do coração no Kenhub é lâmina histológica",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "corrigir leve: lados do coração sem figura; usar o IO novo do coração ou a circulação pulmonar/sistêmica do Kenhub."
   },
   {
    "key": "au-localizacao",
@@ -385,7 +405,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-base-apice",
@@ -397,8 +418,9 @@
    ],
    "frente": "<b>Coração</b>: a base, onde chegam e saem os grandes vasos, é {{c1::superior}}, e o ápice é formado pelo ventrículo {{c2::esquerdo}}.",
    "verso": "The base lies behind the sternum at the level of the third costal cartilage<br>The apex points down and to the left",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-faces-a",
@@ -408,7 +430,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-faces-b",
@@ -421,8 +444,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Coração</b>, câmara de cada face:<br><br>- pulmonar <u>direita</u>: {{c1::átrio}} direito<br>- pulmonar <u>esquerda</u>: {{c1::ventrículo}} esquerdo</div>",
    "verso": "The left pulmonary surface lies along the left border, not the inferior one<br>The inferior border belongs to the diaphragmatic surface<br><br><img src=\"nebli-uc02-an05-faces.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-pericardio",
@@ -435,8 +459,9 @@
    ],
    "frente": "<b>Pericárdio</b>: membrana {{c1::fibrosserosa}} que envolve o coração e a origem dos grandes vasos, fixa sua posição no mediastino e permite o movimento.",
    "verso": "It has a fibrous part and a serous part",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-pericardio-fibroso",
@@ -446,7 +471,9 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: verso com figura, como proposto | formatação rodada 4: figura retirada para não repetir a de au-pericardio (o Kenhub local não tem outra do pericárdio fibroso)",
+   "terceira_passada": "corrigir leve: estrutura localizável sem figura; reusar a do pericárdio (Kenhub) já usada em au-pericardio.",
+   "verso_3": "Below, a ligament anchors it to the diaphragm<br>It is dense irregular connective tissue<br><br><img src=\"khref-cc411cfedd008197dfa0-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
   },
   {
    "key": "au-pericardio-seroso",
@@ -458,8 +485,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Pericárdio seroso</b>, lâminas:<br><br>- <u>externa</u>, fundida ao pericárdio fibroso: {{c1::parietal}}<br>- <u>interna</u>, sobre o coração: {{c1::visceral}}<br>- outro nome da lâmina interna: {{c2::epicárdio}}</div>",
    "verso": "The pericardial cavity, with pericardial fluid, lies between the two layers<br><br><img src=\"nebli-uc02-an05-pericardio-seroso.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "texto aplicado; as duas setas sem rótulo são da figura original da lâmina 30 e ficam (defeito leve)",
-   "segunda_passada": "corrigir leve: a figura não foi refeita: as duas setas à direita seguem sem rótulo; recortar só a parte esquerda."
+   "resolucao": "texto aplicado; as duas setas sem rótulo são da figura original da lâmina 30 e ficam (defeito leve) | terceira passada: aplicado como proposto",
+   "segunda_passada": "corrigir leve: a figura não foi refeita: as duas setas à direita seguem sem rótulo; recortar só a parte esquerda.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-tamponamento",
@@ -471,8 +499,9 @@
    ],
    "frente": "No <b>tamponamento cardíaco</b>, o líquido acumulado na cavidade entre as lâminas do pericárdio comprime o coração, porque a camada {{c1::fibrosa}} externa não se distende.",
    "verso": "The heart cannot fill properly during diastole<br>Even a small, fast effusion is enough because the fibrous layer cannot stretch",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-camadas",
@@ -482,7 +511,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-sulcos",
@@ -495,8 +525,9 @@
    ],
    "frente": "<b>Sulco coronário</b>: separa os {{c1::átrios}} dos ventrículos, e os sulcos interventriculares anterior e posterior marcam por fora o septo entre os ventrículos.",
    "verso": "The coronary arteries run in these grooves<br>In the figure, SC is the coronary sulcus, SIVA and SIVP are the anterior and posterior interventricular grooves<br><br><img src=\"nebli-uc02-an05-externa.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "texto aplicado; figura refeita com a legenda das siglas inteira",
-   "segunda_passada": "corrigir leve: figura com legenda embaixo, mas ela está cortada (SIVA pela metade, SIVP ausente) e há um fragmento de coração no canto superior esquerdo; como o verso já define SC, SIVA e SIVP, cortar a legenda da figura e o fragmento."
+   "resolucao": "texto aplicado; figura refeita com a legenda das siglas inteira | terceira passada: aplicado como proposto",
+   "segunda_passada": "corrigir leve: figura com legenda embaixo, mas ela está cortada (SIVA pela metade, SIVP ausente) e há um fragmento de coração no canto superior esquerdo; como o verso já define SC, SIVA e SIVP, cortar a legenda da figura e o fragmento.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-camaras",
@@ -506,7 +537,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-pectineos",
@@ -516,7 +548,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-ventriculo",
@@ -531,9 +564,10 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Ventrículos</b>, parede interna:<br><br>- cristas de <u>miocárdio</u>: {{c1::trabéculas cárneas}}<br>- cones de miocárdio que <u>puxam</u> a valva: {{c1::músculos papilares}}<br>- fios de <u>conjuntivo</u> entre o cone e a valva: {{c1::cordas tendíneas}}</div>",
    "verso": "In the figure, 1 is the trabeculae carneae, 2 the papillary muscles and 3 the tendinous cords<br>Trabeculae and papillary muscles are myocardium, the cords are connective tissue<br><br><img src=\"nebli-uc02-an05-ventriculo.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
    "segunda_passada": "corrigir leve: figura numerada com legenda no verso, ok; o lint ainda marca 33 palavras na frente. Encurtar.",
-   "frente_2": "<div data-nebli-organizacao=\"true\"><b>Ventrículos</b>, parede interna:<br><br>- cristas de <u>miocárdio</u>: {{c1::trabéculas cárneas}}<br>- cones que <u>puxam</u> a valva: {{c1::músculos papilares}}<br>- fios de <u>conjuntivo</u> até o cone: {{c1::cordas tendíneas}}</div>"
+   "frente_2": "<div data-nebli-organizacao=\"true\"><b>Ventrículos</b>, parede interna:<br><br>- cristas de <u>miocárdio</u>: {{c1::trabéculas cárneas}}<br>- cones que <u>puxam</u> a valva: {{c1::músculos papilares}}<br>- fios de <u>conjuntivo</u> até o cone: {{c1::cordas tendíneas}}</div>",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-valvas-funcao",
@@ -546,9 +580,10 @@
    ],
    "frente": "<b>Valvas</b> {{c1::semilunares}}, a aórtica e a pulmonar, impedem que o sangue das artérias volte para os ventrículos.",
    "verso": "The atrioventricular valves, tricuspid and mitral, stop blood from flowing back from the ventricles to the atria",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
    "segunda_passada": "corrigir leve: tem a mesma resposta (semilunares) que au-sistole: dois cards, uma resposta, risco de interferência. Mudar a lacuna para as duas valvas (aórtica e pulmonar), que é o que RT1 cobra e que o au-sistole não cobra.",
-   "frente_2": "<b>Valvas semilunares</b>, a {{c1::aórtica}} e a {{c1::pulmonar}}, impedem que o sangue das artérias volte para os ventrículos."
+   "frente_2": "<b>Valvas semilunares</b>, a {{c1::aórtica}} e a {{c1::pulmonar}}, impedem que o sangue das artérias volte para os ventrículos.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-valva-mecanismo",
@@ -560,8 +595,9 @@
    ],
    "frente": "Quando o <b>ventrículo</b> contrai, os músculos papilares também contraem e puxam as {{c1::cordas tendíneas}}, o que impede a {{c2::eversão}} da valva para o átrio.",
    "verso": "The valve opens when atrial pressure exceeds ventricular pressure and the papillary muscles are relaxed<br>In the figure, CT is the tendinous cords and PM the papillary muscles<br><br><img src=\"nebli-uc02-an05-valva-mecanismo.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "figura refeita só com as duas valvas; a linha com círculo é da figura original",
-   "segunda_passada": "corrigir leve: caixas vermelhas saíram e CT/PM estão definidos no verso; resta a linha solta com círculo à direita da valva fechada; recortar."
+   "resolucao": "figura refeita só com as duas valvas; a linha com círculo é da figura original | terceira passada: aplicado como proposto",
+   "segunda_passada": "corrigir leve: caixas vermelhas saíram e CT/PM estão definidos no verso; resta a linha solta com círculo à direita da valva fechada; recortar.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-cuspides",
@@ -573,8 +609,9 @@
    ],
    "frente": "<b>Valva atrioventricular direita</b> (tricúspide): tem as válvulas anterior, posterior e {{c1::septal}}.",
    "verso": "The left valve, the mitral, has only two cusps, anterior and posterior, hence bicuspid<br>Semilunar valves have three cusps and no tendinous cords",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-coronarias",
@@ -586,8 +623,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Circulação do próprio coração</b>:<br><br>- <u>artérias</u> coronárias: primeiros ramos da {{c1::aorta}}<br>- <u>retorno venoso</u>, seio coronário: abre-se no átrio {{c1::direito}}</div>",
    "verso": "Their openings lie above the right and left cusps of the aortic valve",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-sistole",
@@ -599,8 +637,9 @@
    ],
    "frente": "Na <b>sístole ventricular</b>, a pressão no ventrículo supera a das artérias e abre as valvas {{c1::semilunares}}.",
    "verso": "In diastole it is the reverse, with the atrioventricular valves open and the semilunar valves closed<br>The pulmonary and aortic valves open and blood goes to the lungs and the aorta<br><br><img src=\"nebli-uc02-an05-valvas-superior.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-esqueleto",
@@ -613,8 +652,9 @@
    ],
    "frente": "<b>Tecido conjuntivo denso</b> que fixa as valvas e evita a dilatação excessiva dos óstios forma o {{c1::esqueleto fibroso}} do coração.",
    "verso": "Its four fibrous rings also insulate the atria electrically from the ventricles<br><br><img src=\"nebli-uc02-an05-esqueleto.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "texto aplicado; fragmento do canto coberto",
-   "segunda_passada": "corrigir leve: o fragmento do canto superior esquerdo foi coberto mas sobrou um pedaço rosa cortado na borda; recortar a margem esquerda e o topo."
+   "resolucao": "texto aplicado; fragmento do canto coberto | terceira passada: aplicado como proposto",
+   "segunda_passada": "corrigir leve: o fragmento do canto superior esquerdo foi coberto mas sobrou um pedaço rosa cortado na borda; recortar a margem esquerda e o topo.",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-linfa-funcoes",
@@ -627,8 +667,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Sistema linfático</b>, funções:<br><br>- drena o excesso de líquido {{c1::intersticial}}<br>- transporta os {{c1::lipídios}} absorvidos no intestino<br>- participa da {{c1::defesa}} do organismo</div>",
    "verso": "About 3 liters of fluid a day return to the blood through lymph<br>Without this drainage there is edema",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-circulacao-linfatica",
@@ -640,8 +681,9 @@
    ],
    "frente": "<b>Circulação linfática</b>, na ordem: capilares linfáticos, vasos linfáticos, {{c1::linfonodos}}, troncos linfáticos, {{c1::ductos}} coletores e rede venosa.",
    "verso": "Interstitial fluid becomes lymph when it enters the lymphatic capillaries<br><br><img src=\"nebli-uc02-an05-circulacao-linfatica.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: crédito sumiu; resta um pequeno fragmento verde cortado no canto superior esquerdo, detalhe menor."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: crédito sumiu; resta um pequeno fragmento verde cortado no canto superior esquerdo, detalhe menor.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-capilar-linfatico",
@@ -651,7 +693,9 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: verso com figura, como proposto | formatação rodada 4: figura retirada (mostrava vaso linfático, não capilar; fica só em au-vasos-linfaticos)",
+   "terceira_passada": "corrigir leve: estrutura localizável sem figura; usar o vaso linfático do Kenhub (já em au-vasos-linfaticos).",
+   "verso_3": "That makes them more permeable than blood capillaries, even to proteins and cells.<br><br><img src=\"khref-e7562922ddc51205b693-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
   },
   {
    "key": "au-vasos-linfaticos",
@@ -661,7 +705,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-transporte-linfa",
@@ -671,7 +716,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-sem-linfaticos",
@@ -683,8 +729,9 @@
    ],
    "frente": "Não têm <b>vasos linfáticos</b> os tecidos avasculares, o sistema nervoso {{c1::central}}, partes do baço, a medula óssea, os ossos e os {{c2::dentes}}.",
    "verso": "Avascular tissues: cartilage, epidermis and cornea",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-troncos-a",
@@ -694,7 +741,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-troncos-b",
@@ -706,8 +754,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Troncos linfáticos</b>, região drenada:<br><br>- <u>vísceras</u> abdominais (estômago, fígado, baço e pâncreas): {{c1::intestinal}}<br>- <u>membros inferiores</u>, parede abdominal e pelve: {{c1::lombares}}</div>",
    "verso": "These are the trunks that empty into the cisterna chyli<br>The intestinal trunk also drains the intestines",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-cisterna",
@@ -717,7 +766,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-ducto-direito",
@@ -730,8 +780,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Ductos linfáticos</b>, território:<br><br>- <u>lado direito</u> da cabeça, do pescoço e do tórax e membro superior direito: ducto {{c1::linfático direito}}<br>- todo o <u>restante</u> do corpo: ducto {{c1::torácico}}</div>",
    "verso": "Lymph from both lower limbs and the abdomen reaches the left venous angle<br>The thoracic duct also drains the left half of the head, neck and thorax<br><br><img src=\"nebli-uc02-an05-areas-drenagem.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "retirado: repete o AnKing 1486945301523 (território do ducto linfático direito); o contraste com o ducto torácico foi para o verso de au-ducto-toracico",
-   "segunda_passada": "corrigir leve: a primeira linha repete o AnKing ak1486945301523 (ducto linfático direito drena o lado direito acima do diafragma), e o lint marca \"linfático\" no título. Regra do projeto: sai o autoral; o contraste \"torácico drena o restante\" vai para o verso de au-ducto-toracico."
+   "resolucao": "retirado: repete o AnKing 1486945301523 (território do ducto linfático direito); o contraste com o ducto torácico foi para o verso de au-ducto-toracico | terceira passada: aplicado como proposto",
+   "segunda_passada": "corrigir leve: a primeira linha repete o AnKing ak1486945301523 (ducto linfático direito drena o lado direito acima do diafragma), e o lint marca \"linfático\" no título. Regra do projeto: sai o autoral; o contraste \"torácico drena o restante\" vai para o verso de au-ducto-toracico.",
+   "terceira_passada": "removido do plano (repetia o AnKing ak1486945301523); nada a avaliar."
   },
   {
    "key": "au-ducto-toracico",
@@ -743,8 +794,9 @@
    ],
    "frente": "<b>Ducto torácico</b>: é o maior vaso linfático e desemboca no ângulo venoso {{c1::esquerdo}}, entre as veias subclávia e {{c2::jugular interna}}.",
    "verso": "It is 38 to 45 cm long<br>The right lymphatic duct empties into the right venous angle<br><br><img src=\"nebli-uc02-an05-ductos.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "texto aplicado; sem figura (a da lâmina 61 tinha rótulos em espanhol cortados); os ductos têm IO do Kenhub",
-   "segunda_passada": "ok: texto aplicado; sem figura (IO Kenhub do ducto cobre a identificação). Aceitável."
+   "resolucao": "texto aplicado; sem figura (a da lâmina 61 tinha rótulos em espanhol cortados); os ductos têm IO do Kenhub | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado; sem figura (IO Kenhub do ducto cobre a identificação). Aceitável.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-primarios",
@@ -754,9 +806,10 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": "reescrito como na segunda passada, sem as letras soltas B e T que o lint reprova (ficam no verso)",
+   "resolucao": "reescrito como na segunda passada, sem as letras soltas B e T que o lint reprova (ficam no verso) | terceira passada: figura trocada pela medula óssea vermelha",
    "segunda_passada": "corrigir leve: c2 \"timo\" repete o AnKing ak1486945128758 (timo, maturação dos linfócitos T).",
-   "frente_2": "Nos <b>órgãos linfoides primários</b>, a {{c1::medula óssea}} vermelha produz os linfócitos B e os pré-T, que depois amadurecem no timo."
+   "frente_2": "Nos <b>órgãos linfoides primários</b>, a {{c1::medula óssea}} vermelha produz os linfócitos B e os pré-T, que depois amadurecem no timo.",
+   "terceira_passada": "corrigir leve: figura não casa: o destaque é o timo e a lacuna é a medula óssea vermelha; trocar pela IO nova da medula óssea vermelha."
   },
   {
    "key": "au-secundarios",
@@ -768,10 +821,11 @@
    ],
    "frente": "<b>Órgãos linfoides secundários</b>: é neles que ocorre a {{c1::resposta imune}}, e o maior deles é o {{c2::baço}}.",
    "verso": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
    "segunda_passada": "corrigir leve: c1 (resposta imune) repete o AnKing ak1486945131833; sobra só o baço como maior órgão.",
    "frente_2": "Entre os <b>órgãos linfoides secundários</b>, o maior é o {{c1::baço}}.",
-   "verso_2": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood"
+   "verso_2": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood",
+   "terceira_passada": "ok: c1/c1 e figura conferidos; se havia figura pendente da segunda passada, segue pendente."
   },
   {
    "key": "au-nodulo-linfonodo",
@@ -783,8 +837,9 @@
    ],
    "frente": "<b>Nódulos linfáticos</b> não são linfonodos: são tecido linfoide sem cápsula, nas {{c1::mucosas}}, e agregados no íleo e no {{c2::apêndice}}.",
    "verso": "MALT is mucosa-associated lymphoid tissue, found in the digestive, urinary, genital and respiratory tracts<br>The pharyngeal lymphatic ring has the pharyngeal, palatine, tubal and lingual tonsils",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual.",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-sistemas",
@@ -794,7 +849,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   },
   {
    "key": "au-comunicacoes-tipos",
@@ -806,7 +862,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Comunicações arteriovenosas</b>, além do leito capilar:<br><br>- <u>desvia</u> o sangue do leito: {{c1::anastomose}} arteriovenosa<br>- <u>filtra</u> sangue no rim: {{c1::glomérulo}}<br>- <u>liga</u> redes capilares venosas: circulação {{c1::porta}}</div>",
    "verso": "The capillary bed itself is the commonest arteriovenous communication",
-   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia)"
+   "resolucao": "aplicado como proposto (primeira e segunda passadas; destaque ou comprimento ajustado onde o lint pedia) | terceira passada: verso com o exemplo da veia porta hepática, como proposto",
+   "terceira_passada": "corrigir leve: recebe o exemplo da nota fundida (au-comunicacoes); mantém a figura do glomérulo.",
+   "verso_3": "The capillary bed itself is the commonest arteriovenous communication<br>Portal circulation example: the hepatic portal vein links gut capillaries to the liver sinusoids<br><br><img src=\"khref-676c4ea8a8afb8e065d3-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
   },
   {
    "key": "au-tonsilas",
@@ -818,7 +876,8 @@
    ],
    "frente": "<b>Anel linfático da faringe</b>: tonsilas faríngea, palatinas, {{c1::tubária}} e {{c1::lingual}}.",
    "verso": "The tubal tonsil lies near the opening of the auditory tube and the lingual tonsil at the root of the tongue<br>Together they form a ring around the entrance of the pharynx",
-   "resolucao": "reescrito como proposto na segunda passada (lacunas nos nomes, localização no verso)"
+   "resolucao": "reescrito como proposto na segunda passada (lacunas nos nomes, localização no verso) | terceira passada: figura da tonsila palatina retirada (o card cobra a tubária e a lingual; o Kenhub local não tem figura do anel inteiro)",
+   "terceira_passada": "corrigir grave: figura errada para o card: o destaque é a tonsila palatina e o card cobre a tubária e a lingual; trocar por figura do anel da faringe (Kenhub, se houver tonsila tubária/lingual; senão a da lâmina 64). Frente e lacunas ok com c1/c1."
   },
   {
    "key": "au-pericardicofrenico",
@@ -828,7 +887,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: figura do diafragma (Kenhub) no verso",
+   "terceira_passada": "corrigir leve: estrutura localizável (centro tendíneo do diafragma) sem figura; usar o IO novo do diafragma do Kenhub."
   },
   {
    "key": "au-pulmonar-superior",
@@ -838,7 +898,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto",
+   "terceira_passada": "ok: regra C4b e figura conferidas, frente faz sentido com as lacunas escondidas juntas."
   }
  ],
  "risco_leech": [
@@ -894,9 +955,10 @@
   "verdes_rebaixar": "Rebaixar para azul: os 8 cards verdes de acervo que ficam (ak1555801443821, ak1555802687389, ak1470839351508, ak1555796233474), au-secundarios (2) e au-linfa-funcoes (1). Saem 3 verdes de acervo (ak1470850165637, ak1555796223998) e caem 2 por cloze único (au-bomba-muscular, au-vasomotricidade). De 51 verdes (33%) sobram cerca de 35 (23%).",
   "segunda_passada": "36 verdes de 146 (25%): ainda rebaixar para azul as cópias vivas de Peyer (2 cards) e dos órgãos secundários, e o au-ducto-direito sai (2 verdes). Resultam cerca de 31."
  },
- "plan_hash_final": "784dfd78b3c1fb0e",
+ "plan_hash_final": "0f20b57cc3cead4d",
  "decisoes_executor": [
-  "verdes: as cópias vivas de Peyer e de órgãos secundários são notas de outras aulas associadas; a cor delas vem do rótulo HighYield do AnKing e não foi mexida aqui; total 34 verdes de 141"
+  "verdes: as cópias vivas de Peyer e de órgãos secundários são notas de outras aulas associadas; a cor delas vem do rótulo HighYield do AnKing e não foi mexida aqui; total 34 verdes de 141",
+  "terceira passada (F-20261116-CLAUDE-03): 21 frases fundidas em índice único, 28 clozes com figura do Kenhub, 21 estruturas novas como IO; 'córtex' do linfonodo fica fora (rótulo de figura sem texto da aula)"
  ],
  "pos_instalacao": [
   {
@@ -916,5 +978,12 @@
     "au-pericardio-fibroso": "lacuna passa para 'adventícia', para não cobrar o mesmo fato de au-pericardicofrenico"
    }
   }
- ]
+ ],
+ "terceira_passada_geral": {
+  "c1_c1": "Das 21 frases fundidas, todas continuam fazendo sentido com as duas lacunas escondidas e têm resposta única (base-apice, localizacao, pericardio-fibroso, valvas-funcao, valva-mecanismo, nodulo-linfonodo, cisterna, ducto-toracico, sem-linfaticos, capilar-linfatico, lados, camaras, fechado). Em nenhuma a palavra da lacuna aparece de novo na frente. Mantive \"pulmonar-inverso\" e \"lados\" como pares binários aceitos.",
+  "fusoes": "1) au-fechado perde \"capilares\" (repete au-sequencia). 2) au-comunicacoes passa a verso de au-comunicacoes-tipos. au-faces-a e -b não fundem (4 linhas passam de 3 lacunas).",
+  "figuras_kenhub": "Escolha boa na maioria (pericárdio, tricúspide, pulmonar, anel, vaso linfático, tronco intestinal, cisterna, ducto torácico, baço, Peyer, glomérulo, veia porta, veias braquiais, ápice). Não casam: au-tonsilas (palatina para tubária e lingual, errada), au-veias-tipos (válvula), au-sequencia (vênula para capilar), au-primarios (timo para medula óssea). Fracas mas aceitáveis: au-camaras (só átrio direito), au-microcirculacao (arteríola para metarteríola). Sem figura em estrutura localizável: au-pericardio-fibroso, au-pericardicofrenico, au-capilar-linfatico, au-lados, au-componentes (baço, fígado; baço tem IO).",
+  "estruturas_fora": "Os 25 motivos convencem, com duas ressalvas leves: \"Córtex\" (a lâmina 53 mostra o linfonodo; vale um IO de linfonodo com córtex e medula, se o Kenhub tiver) e \"Fígado\" (lâmina 4 o lista como hematopoiético e au-componentes o usa como lacuna; a aula própria do fígado cobre a estrutura, aceitável). As 21 novas IO são pertinentes.",
+  "figuras_pendentes_2a_passada": "não conferi de novo e seguem pendentes se não refeitas: au-capilares (rótulo cortado), au-pericardio-seroso (setas sem rótulo), au-sulcos (legenda cortada), au-valva-mecanismo (linha solta), au-esqueleto (borda rosa)."
+ }
 }

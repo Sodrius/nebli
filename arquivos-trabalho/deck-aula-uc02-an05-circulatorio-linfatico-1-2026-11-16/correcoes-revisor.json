@@ -15,10 +15,6 @@
   "text": "<div data-nebli-organizacao=\"true\"><b>Capilares sanguíneos</b>, tipos:<br><br>- parede <u>sem poros</u>: {{c1::contínuo}}<br>- endotélio com <u>poros</u>: {{c1::fenestrado}}<br>- membrana basal <u>incompleta</u> e grandes fendas: {{c1::sinusoide}}</div>",
   "extra": "Permeability rises from continuous to sinusoidal capillaries<br><br><img src=\"nebli-uc02-an05-capilares.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
- "au-comunicacoes": {
-  "text": "<b>Circulação porta</b>: uma {{c1::veia}} liga uma rede capilar a outra rede capilar, sem passar pelo coração.",
-  "extra": "Example: the hepatic portal vein links gut capillaries to the liver sinusoids<br>Other arteriovenous communications: capillary bed, arteriovenous anastomoses and renal glomerulus"
- },
  "au-vasomotricidade": {
   "text": "<b>Vasomotricidade</b>: a contração e o relaxamento dos esfíncteres {{c1::pré-capilares}} regulam o fluxo de sangue na rede onde ocorre a troca com os tecidos.",
   "extra": "When they contract, blood bypasses the bed through the thoroughfare channel<br><br><img src=\"nebli-uc02-an05-microcirculacao.png\" style=\"width:100%;max-width:850px;height:auto\">"
@@ -44,7 +40,7 @@
   "extra": "The right side receives deoxygenated blood from the body<br>The left side receives oxygenated blood from the lungs"
  },
  "au-base-apice": {
-  "text": "<b>Coração</b>: a base, onde chegam e saem os grandes vasos, é {{c1::superior}}, e o ápice é formado pelo ventrículo {{c2::esquerdo}}.",
+  "text": "<b>Coração</b>: a base, onde chegam e saem os grandes vasos, é {{c1::superior}}, e o ápice é formado pelo ventrículo {{c1::esquerdo}}.",
   "extra": "The base lies behind the sternum at the level of the third costal cartilage<br>The apex points down and to the left"
  },
  "au-faces-b": {
@@ -76,7 +72,7 @@
   "extra": "The atrioventricular valves, tricuspid and mitral, stop blood from flowing back from the ventricles to the atria"
  },
  "au-valva-mecanismo": {
-  "text": "Quando o <b>ventrículo</b> contrai, os músculos papilares também contraem e puxam as {{c1::cordas tendíneas}}, o que impede a {{c2::eversão}} da valva para o átrio.",
+  "text": "Quando o <b>ventrículo</b> contrai, os músculos papilares também contraem e puxam as {{c1::cordas tendíneas}}, o que impede a {{c1::eversão}} da valva para o átrio.",
   "extra": "The valve opens when atrial pressure exceeds ventricular pressure and the papillary muscles are relaxed<br>In the figure, CT is the tendinous cords and PM the papillary muscles<br><br><img src=\"nebli-uc02-an05-valva-mecanismo.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-cuspides": {
@@ -104,7 +100,7 @@
   "extra": "Interstitial fluid becomes lymph when it enters the lymphatic capillaries<br><br><img src=\"nebli-uc02-an05-circulacao-linfatica.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-sem-linfaticos": {
-  "text": "Não têm <b>vasos linfáticos</b> os tecidos avasculares, o sistema nervoso {{c1::central}}, partes do baço, a medula óssea, os ossos e os {{c2::dentes}}.",
+  "text": "Não têm <b>vasos linfáticos</b> os tecidos avasculares, o sistema nervoso {{c1::central}}, partes do baço, a medula óssea, os ossos e os {{c1::dentes}}.",
   "extra": "Avascular tissues: cartilage, epidermis and cornea"
  },
  "au-troncos-b": {
@@ -112,7 +108,7 @@
   "extra": "These are the trunks that empty into the cisterna chyli<br>The intestinal trunk also drains the intestines"
  },
  "au-ducto-toracico": {
-  "text": "<b>Ducto torácico</b>: é o maior vaso linfático e desemboca no ângulo venoso {{c1::esquerdo}}, entre as veias subclávia e {{c2::jugular interna}}.",
+  "text": "<b>Ducto torácico</b>: é o maior vaso linfático e desemboca no ângulo venoso {{c1::esquerdo}}, entre as veias subclávia e {{c1::jugular interna}}.",
   "extra": "It is 38 to 45 cm long<br>The right lymphatic duct empties into the right venous angle"
  },
  "au-secundarios": {
@@ -120,7 +116,7 @@
   "extra": "Lymph nodes (about 600) filter lymph<br>The spleen removes antigens and old or defective blood cells from the blood"
  },
  "au-nodulo-linfonodo": {
-  "text": "<b>Nódulos linfáticos</b> não são linfonodos: são tecido linfoide sem cápsula, nas {{c1::mucosas}}, e agregados no íleo e no {{c2::apêndice}}.",
+  "text": "<b>Nódulos linfáticos</b> não são linfonodos: são tecido linfoide sem cápsula, nas {{c1::mucosas}}, e agregados no íleo e no {{c1::apêndice}}.",
   "extra": "MALT is mucosa-associated lymphoid tissue, found in the digestive, urinary, genital and respiratory tracts<br>The pharyngeal lymphatic ring has the pharyngeal, palatine, tubal and lingual tonsils"
  },
  "au-capilares-troca": {
@@ -133,7 +129,7 @@
  },
  "au-comunicacoes-tipos": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Comunicações arteriovenosas</b>, além do leito capilar:<br><br>- <u>desvia</u> o sangue do leito: {{c1::anastomose}} arteriovenosa<br>- <u>filtra</u> sangue no rim: {{c1::glomérulo}}<br>- <u>liga</u> redes capilares venosas: circulação {{c1::porta}}</div>",
-  "extra": "The capillary bed itself is the commonest arteriovenous communication"
+  "extra": "The capillary bed itself is the commonest arteriovenous communication<br>Portal circulation example: the hepatic portal vein links gut capillaries to the liver sinusoids<br><br><img src=\"khref-676c4ea8a8afb8e065d3-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-tonsilas": {
   "text": "<b>Anel linfático da faringe</b>: tonsilas faríngea, palatinas, {{c1::tubária}} e {{c1::lingual}}.",
@@ -144,7 +140,15 @@
   "extra": null
  },
  "au-pericardio-fibroso": {
-  "text": "<b>Pericárdio fibroso</b>: camada superficial, resistente e {{c1::inelástica}}, contínua com a {{c2::adventícia}} dos grandes vasos.",
+  "text": "<b>Pericárdio fibroso</b>: camada superficial, resistente e {{c1::inelástica}}, contínua com a {{c1::adventícia}} dos grandes vasos.",
   "extra": "Below, a ligament anchors it to the diaphragm<br>It is dense irregular connective tissue"
+ },
+ "au-fechado": {
+  "text": "<b>Sistema cardiovascular</b>: é um circuito {{c1::fechado}}, em que o sangue sai do coração pelas artérias, passa pelos capilares e volta pelas veias.",
+  "extra": null
+ },
+ "au-capilar-linfatico": {
+  "text": null,
+  "extra": "That makes them more permeable than blood capillaries, even to proteins and cells."
  }
 }

@@ -1,7 +1,7 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "conferente-formatacao-final-uc02-an05-rodada3-2026-11-16T09:39:21"
+  "execucao": "conferente-formatacao-final-uc02-an05-rodada5-2026-11-16T14:39:48"
  },
  "cards": {
   "au-funcoes": {
@@ -26,34 +26,33 @@
   },
   "au-sistemas": {
    "nid": 1794831487922,
-   "sha256": "15fc9e7fc62ca5a5a630ce34ec65a65820cd9e58f3a9a39d26dc9f45c1d056d1",
+   "sha256": "130a2d1c3b9b8ac43e8f0347c7c75637789d6ec58ae90f47531a1ecabea34221",
    "cards": [
     1794831487922
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador com 2 itens e 2 lacunas; sublinhado nos discriminantes cardiovascular e linfático fora das lacunas; verso em uma linha em inglês. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Organizador de 2 itens, 2 lacunas c1 de uma palavra ou duas, sublinhado em cardiovascular e linfático fora delas; verso inglês de uma linha. Abri a figura khref do Kenhub: diagrama do sistema cardiovascular inteiro em verde, rótulo \"Sistema cardiovascular\", legível; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-fechado": {
-   "nid": 1794831488237,
-   "sha256": "e944dc988d55fdc39528e12a71949a67f7c82b4e966d0653eca17a3f5a2f0628",
+   "nid": 1794849530804,
+   "sha256": "31eceb2527435324757902662244e2fb87115f7d5b9f9baca516bf5a16d54ca9",
    "cards": [
-    1794831488238,
-    1794831488239
+    1794849530804
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Duas lacunas (fechado, capilares) de uma palavra; as outras palavras visíveis (artérias, veias) não entregam a resposta; verso curto em inglês. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Card sem figura (retirada): uma lacuna de uma palavra (fechado), negrito no contexto, as demais palavras da frente não entregam a resposta; verso inglês de uma linha sem hífen nem ponto e vírgula; HTML balanceado. O defeito da figura desaparece."
   },
   "au-pulmonar-inverso": {
    "nid": 1794831489296,
-   "sha256": "c7312676ae9395f026f54e859cfb992a1dce77b8656a1b2946df772fe783b3b0",
+   "sha256": "659d6bbaf9f03ae54aa11e31142b3271f5f087696b3ba2c60b8d137d4c63cbba",
    "cards": [
     1794831489296
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas c1 (desoxigenado, oxigenado) sem destaque dentro; sublinhado em artéria e veia como discriminantes; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas c1 desoxigenado e oxigenado escondidas juntas: a frente ainda faz sentido e o par é único; sublinhado em artéria e veia fora da lacuna; verso inglês de uma linha. Abri a figura khref do Kenhub: diagrama com a circulação pulmonar em verde e rótulo \"Circulação pulmonar\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-sequencia": {
    "nid": 1794831489544,
@@ -77,13 +76,13 @@
   },
   "au-arterias-tipos": {
    "nid": 1794831490866,
-   "sha256": "764392f239cfe598ae728e82c3d036e43bfbd1953a1b87f3ada3df6a1bea259e",
+   "sha256": "96bb9271b45babac42ba4f54a15e7848b6c133ee19a35ecb7bf6749c082ad6d7",
    "cards": [
     1794831490866
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 3 itens com sublinhado em condução, distribuidoras e resistência; lacunas de uma palavra; verso em duas linhas inglesas sem hífen inicial. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Organizador de 3 itens e 3 lacunas c1 de uma palavra, sublinhado nos critérios; verso em duas linhas inglesas curtas sem hífen. Abri a figura khref do Kenhub: corte histológico com rótulo \"Artéria elástica\" (um dos três tipos); marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-capilares": {
    "nid": 1794831492818,
@@ -97,43 +96,33 @@
   },
   "au-capilares-troca": {
    "nid": 1794831493319,
-   "sha256": "6308cf08a7ce25cd5c416e4710133b0ecc054336f5b6a03dd696262e494c4506",
+   "sha256": "ae89484a951a4448af8b702ce1ed44b6bd8ba421ff7ee009348f6884bf781281",
    "cards": [
     1794831493320
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (cartilagem) de uma palavra; negrito em Capilares; verso inglês de uma linha com o porquê da troca; sem ponto e vírgula. Reconferido com as partes C e E lidas inteiras."
-  },
-  "au-comunicacoes": {
-   "nid": 1794831493817,
-   "sha256": "7ed3401fc24a6127bd422161166a63e5fab89b4720830a8ced85ef69f62891ad",
-   "cards": [
-    1794831493817
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Uma lacuna (veia); definição da circulação porta sem citar a resposta; verso em duas linhas curtas em inglês (22 palavras), sem hífen inicial. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (cartilagem), negrito em Capilares; verso inglês de uma linha; sem ponto e vírgula. Abri a figura khref do Kenhub: histologia com um capilar em verde e rótulo \"Capilar\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-comunicacoes-tipos": {
    "nid": 1794831494080,
-   "sha256": "673c8883636a8d4ec9e0ebb2e93ae50857388baf6fe3784976446d94dd3354c1",
+   "sha256": "3caec9f4877f473052ec916fc98b8d57fb71310eb6c866be0401bb500817438f",
    "cards": [
     1794831494080
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 3 itens e 3 lacunas de uma palavra; sublinhado nos verbos discriminantes (desvia, filtra, liga); verso inglês curto. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Organizador de 3 itens e 3 lacunas, sublinhado nos verbos; verso em três linhas inglesas curtas, sem hífen inicial (a linha do exemplo porta repete pouco da frente). Abri a figura khref do Kenhub: histologia com glomérulo em verde e rótulo \"Glomérulo\" (um dos três itens); marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-microcirculacao": {
    "nid": 1794831494390,
-   "sha256": "fdc2f93ef240f13a7448c49decc7817c4f7c71b2b2597770b5dfb74715458f21",
+   "sha256": "864c5cf5d26747aa1ca120818af98d67b917d87eaec70608ea03a9c2e570ec03",
    "cards": [
     1794831494391
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (metarteríola); a palavra arteríola visível não é a raiz do que se pede, e o sublinhado em pós-capilar fica fora da lacuna; verso inglês curto. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (metarteríola), pós-capilar sublinhado fora dela; verso inglês de uma linha. Abri a figura khref do Kenhub: histologia com arteríola em verde e rótulo \"Arteríola\" (mostra o início do trajeto, não a metarteríola); marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-vasomotricidade": {
    "nid": 1794831494646,
@@ -157,13 +146,13 @@
   },
   "au-veias-tipos": {
    "nid": 1794831495148,
-   "sha256": "ff66d5b1a573717fd58dbd5c37957696c78941d536b824d8083ee41b86793c3f",
+   "sha256": "af9774bfddb60d4b65b27e15c635a1b13b9e478811734dc07c7631a354895577",
    "cards": [
     1794831495149
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 3 itens e 3 lacunas; sublinhado em capilares, válvulas e coração; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Organizador de 3 itens e 3 lacunas com sublinhado em capilares, válvulas e coração; verso inglês de uma linha. Abri a figura khref do Kenhub: histologia com vênula em verde e rótulo \"Vênula\" (um dos três tipos); marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-bomba-muscular": {
    "nid": 1794831495646,
@@ -187,13 +176,13 @@
   },
   "au-acompanhantes": {
    "nid": 1794831496215,
-   "sha256": "70303d5b87dd60401b1504cc17f7eed2ec97e074334e45ec4659cda1e40d3ab7",
+   "sha256": "5ecb7c37e20a63a9bc60ff999b82572727f78f503bc6536c3804f76b52280f11",
    "cards": [
     1794831496215
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacuna de duas palavras (mesmo nome); negrito no termo de contexto; verso inglês de uma linha com a bomba arteriovenosa. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacuna de duas palavras (mesmo nome), sem a palavra repetida na frente; verso inglês de uma linha. Abri a figura khref do Kenhub: braço com as veias braquiais em verde e rótulo \"Veias braquiais\", nítido; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-volume": {
    "nid": 1794831496468,
@@ -216,26 +205,24 @@
    "analise": "Duas lacunas c1 (direito, esquerdo) com sublinhado em pulmonar e sistêmica; verso em duas linhas curtas em inglês. Reconferido com as partes C e E lidas inteiras."
   },
   "au-localizacao": {
-   "nid": 1794831496972,
-   "sha256": "455e0952b5fd17c0c08fc09bbf00a71bac8717e776f2f13b429efc7a5140a8af",
+   "nid": 1794849544799,
+   "sha256": "174d93b1002258705939349a0f85f37db33010bde514bfc6fac58ac106940cdb",
    "cards": [
-    1794831496972,
-    1794831496973
+    1794849544799
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (médio) e c2 (um terço) separadas; abri a figura do mediastino: legível, rótulos inteiros, vista lateral coerente com o card. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas fundidas c1 médio e c1 um terço, nenhuma repetida fora da lacuna; escondidas juntas a frente faz sentido e a resposta é única; verso inglês de uma linha e figura do mediastino. Figura nebli-uc02-an05 já vista, não mudou."
   },
   "au-base-apice": {
-   "nid": 1794831497572,
-   "sha256": "a5758e260a7c2b22ec705d01f0ea8a05656a52d137e5c5506a3b8c7fad9718c8",
+   "nid": 1794849547028,
+   "sha256": "8a57923b2cf86da12803b20ecb1a6f8c00e450399745ca92ff3e8b46ba050aff",
    "cards": [
-    1794831497572,
-    1794831497573
+    1794849547029
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (superior) e c2 (esquerdo) de uma palavra; as duas não se denunciam entre si; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas fundidas c1 superior e c1 esquerdo: escondidas juntas, a frente continua clara e a resposta é única; sem destaque dentro delas; verso em duas linhas inglesas. Abri a figura khref do Kenhub: tórax com o ápice do coração em verde, rótulo \"Ápice do coração\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-faces-a": {
    "nid": 1794831498495,
@@ -259,34 +246,33 @@
   },
   "au-pericardio": {
    "nid": 1794831498997,
-   "sha256": "8345f676cbfca17aae285f7bf6f6bec81cbfc8857fb94711bed801c40ab05b69",
+   "sha256": "fe869e2dba0b179013defea3b2c0db85a82452db019c62856e7d375fde69d178",
    "cards": [
     1794831498997
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Verso novo relido: duas linhas inglesas curtas que dão o papel de cada camada (fixar e permitir movimento), sem repetir a resposta fibrosserosa; frente com uma lacuna de uma palavra, sem raiz visível, sem ponto e vírgula."
+   "analise": "Uma lacuna (fibrosserosa) sem raiz visível; verso novo com duas linhas inglesas sobre o papel de cada camada, sem hífen. Abri a figura khref do Kenhub: tórax com o pericárdio em verde, rótulo \"Pericárdio\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-pericardio-fibroso": {
-   "nid": 1794831499497,
-   "sha256": "aaae69504e00d1d2d58189242ecc108b045f3a97d4569fd6bac796271e3ff226",
+   "nid": 1794849549552,
+   "sha256": "530430f6c47e157f52c2fa258f08a24afce4da2ecf13755579b8bff1d7ddd0db",
    "cards": [
-    1794831499497,
-    1794831499498
+    1794849549553
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Frente relida: lacunas c1 inelástica e c2 adventícia, uma palavra cada, sem cobrar o diafragma, o que resolve a duplicação com au-pericardicofrenico; verso de duas linhas inglesas curtas sem hífen, com tecido conjuntivo denso irregular e o ligamento."
+   "analise": "Card sem figura (retirada): lacunas c1 inelástica e c1 adventícia fundidas, uma palavra cada, sem destaque dentro; escondidas juntas a frase continua clara e a resposta é única; verso de duas linhas inglesas curtas sem hífen. Sem figura repetida."
   },
   "au-pericardicofrenico": {
    "nid": 1794831500097,
-   "sha256": "d922fe4c4a54c52c6686a3ec4f8948fef9e989797b74467686427bd3ebbfdd9b",
+   "sha256": "01fface7f7ad6583b1bbaea502fc69868f7e53e50b73af929b131c90eb52be25",
    "cards": [
     1794831500097
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente nova relida: negrito no ligamento, sublinhado em diafragma fora da lacuna, uma lacuna de duas palavras (centro tendíneo) sem raiz visível; verso inglês de uma linha sem hífen. Sem figura. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna de duas palavras (centro tendíneo), negrito no ligamento e sublinhado em diafragma fora da lacuna; verso inglês de uma linha. Abri a figura khref do Kenhub: diafragma em verde, rótulo \"Diafragma\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-pericardio-seroso": {
    "nid": 1794831500418,
@@ -301,13 +287,13 @@
   },
   "au-tamponamento": {
    "nid": 1794831500772,
-   "sha256": "d8bc6ef8d06ff364748f7c590db0df9e29151f3db414e3dc019b87e47dbd7477",
+   "sha256": "ecb86e878bb51d821d29b6951a75c927b8090a0108fe4389368837771bd78924",
    "cards": [
     1794831500772
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (fibrosa); a frase explica o mecanismo sem entregar a resposta; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (fibrosa) sem a palavra repetida na frente; verso em duas linhas inglesas curtas. Abri a figura khref do Kenhub: tronco com a cavidade pericárdica contornada em verde, rótulo \"Cavidade pericárdica\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-camadas": {
    "nid": 1794831501020,
@@ -331,13 +317,13 @@
   },
   "au-camaras": {
    "nid": 1794831505495,
-   "sha256": "3be0260b41e384f72516298d511aa982c4f418fa5d12832a9690a48adbb9f87e",
+   "sha256": "a10a95d79fe18b1aa84674e82bf56c01ec34912e2de09b4dfdd78dfba2ef2982",
    "cards": [
     1794831505495
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas c1 (receptoras, bombeamento) de uma palavra; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas c1 receptoras e c1 bombeamento fundidas: escondidas juntas a frase se entende, termos opostos e únicos; verso inglês de uma linha (20 palavras). Abri a figura khref do Kenhub: tórax com o átrio direito em verde, rótulo \"Átrio direito\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-pectineos": {
    "nid": 1794831626921,
@@ -361,44 +347,43 @@
   },
   "au-valvas-funcao": {
    "nid": 1794831628237,
-   "sha256": "2987f24628d1a8aae0d14d64159d20c7ab7d8706e1e9d63627d3e91f47d7bb13",
+   "sha256": "983b81a07e718027f6499f979b02f37c61c7787eedcb945d2ecd1acc20830857",
    "cards": [
     1794831628238
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas c1 (aórtica, pulmonar) sem destaque dentro; verso inglês de uma linha com as valvas atrioventriculares. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas c1 aórtica e c1 pulmonar fundidas; escondidas juntas a frente faz sentido (as duas semilunares, ordem indiferente); verso inglês de uma linha. Abri a figura khref do Kenhub: coração aberto com a valva aórtica em verde, rótulo \"Valva aórtica\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-valva-mecanismo": {
-   "nid": 1794831628495,
-   "sha256": "2adfe808648ccc14a31d2dc6d703562ef7cf1c18920d9118ae3d42851c5c5266",
+   "nid": 1794849563426,
+   "sha256": "fa88c45e4e57cb463b488a491a4eee8a739255f0612628d7b2a186c835c27771",
    "cards": [
-    1794831628495,
-    1794831628496
+    1794849563426
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (cordas tendíneas) e c2 (eversão); abri a figura da valva aberta e fechada: legível, com siglas CT e PM explicadas no verso; círculo sem rótulo é detalhe da lâmina, aceito. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas fundidas c1 cordas tendíneas (duas palavras) e c1 eversão; juntas a causa e o efeito se completam e a resposta é única; verso em duas linhas inglesas e figura da valva já vista, sem mudança. Figura nebli-uc02-an05 já vista, não mudou."
   },
   "au-cuspides": {
    "nid": 1794831629444,
-   "sha256": "5493f0a37515defdc24738804f2cb5cc4392d9156ec06ef1126992cf44864686",
+   "sha256": "244b08b022229dacc10b3b1939faefe1fef04d824fa09c56f3cf0a429e731b3e",
    "cards": [
     1794831629445
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (septal); negrito na valva; verso em duas linhas inglesas curtas (23 palavras). Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (septal); negrito na valva; verso em duas linhas inglesas, sem hífen. Abri a figura khref do Kenhub: átrio e ventrículo direitos abertos, valva tricúspide em verde, rótulo \"Valva tricúspide\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-coronarias": {
    "nid": 1794831630793,
-   "sha256": "f29fb618c10951b30b211e9ff09b9011e07d318fef3dbce46f7f35ef9aaf5bb9",
+   "sha256": "2f047d4066cf6af105071d67903f031bd20de2b567ea2e6f493344222c1e3558",
    "cards": [
     1794831630793
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 2 itens com lacunas aorta e direito; sublinhado em artérias e retorno venoso; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Organizador de 2 itens e 2 lacunas c1 (aorta, direito), sublinhado em artérias e retorno venoso; verso inglês de uma linha. Abri a figura khref do Kenhub: coração com a artéria coronária esquerda em verde e rótulo \"Artéria coronária esquerda\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-sistole": {
    "nid": 1794831631393,
@@ -412,23 +397,23 @@
   },
   "au-pulmonar-superior": {
    "nid": 1794831631649,
-   "sha256": "9bcbd58922c485bd90b4bd5af2de8cb83671b77e3cd44b061c45eb2a881c6988",
+   "sha256": "556bf1196655d281a654db2cd4e37b5ed45d27006f25dd8752af4057d152ce46",
    "cards": [
     1794831631649
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (pulmonar); frase curta com a posição da valva; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (pulmonar); verso inglês de uma linha. Abri a figura khref do Kenhub: coração aberto com a valva pulmonar em verde e ampliada, rótulo \"Valva pulmonar\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-esqueleto": {
    "nid": 1794831631896,
-   "sha256": "a44924dadb38da57dd5fe6fee79a94f9a78f7568676338fc519f6871ec54b3e8",
+   "sha256": "96de9d646b56470d053a55d948290c6087df9a95d39d20416432c40bfcb7cf3a",
    "cards": [
     1794831631896
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Figura retirada, ficou só o texto: uma lacuna de duas palavras (esqueleto fibroso) sem destaque dentro, negrito no contexto, verso inglês de uma linha com o papel de isolamento elétrico dos anéis; sem figura não há mais defeito de imagem. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna de duas palavras (esqueleto fibroso) sem destaque dentro; verso inglês de uma linha. Abri a figura khref do Kenhub: vista superior das valvas com o anel fibroso da tricúspide em verde, rótulo \"Anel fibroso da valva tricúspide\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-linfa-funcoes": {
    "nid": 1794831632721,
@@ -451,25 +436,24 @@
    "analise": "Duas lacunas c1 (linfonodos, ductos); abri a figura da circulação linfática: fluxograma legível e rótulos completos; fragmento verde minúsculo no canto não atrapalha. Reconferido com as partes C e E lidas inteiras."
   },
   "au-capilar-linfatico": {
-   "nid": 1794831633225,
-   "sha256": "24aae072fa1f1c911779d7638248c89f770cd6c1e0814e3ca5bb7ddb536fde84",
+   "nid": 1794849570154,
+   "sha256": "92ab9c91d77e00146613acc3a27c2a8b11f0e7a84a548ec81d419362b625b77c",
    "cards": [
-    1794831633225,
-    1794831633226
+    1794849570154
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (cego) e c2 (basal) em índices separados; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Card sem figura (retirada, que estava rotulada como vaso linfático): lacunas c1 cego e c1 basal fundidas, uma palavra cada, escondidas juntas a frase continua clara; verso inglês de uma linha sem hífen; HTML balanceado."
   },
   "au-vasos-linfaticos": {
    "nid": 1794831633571,
-   "sha256": "2c19ff63bb83fe2042387791ab599f62bb148a21b46547f8f1390b3e40c8b58c",
+   "sha256": "19e99e72307f8a2ff537fb4c9fbcec5d2859641e13b4240fc3550190d4ed36f4",
    "cards": [
     1794831633571
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (válvulas); sublinhado em descontínua fora da lacuna; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (válvulas), sublinhado em descontínua fora dela; verso inglês de uma linha. Abri a figura khref do Kenhub: histologia com vaso linfático em verde e rótulo \"Vaso linfático\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-transporte-linfa": {
    "nid": 1794831634069,
@@ -482,15 +466,14 @@
    "analise": "Organizador de 3 itens e 3 lacunas de uma palavra, título em negrito e linha vazia; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
   },
   "au-sem-linfaticos": {
-   "nid": 1794831634392,
-   "sha256": "b601c02d8c2e0c8487d0c68dace434eb27df1b3b391f623938f0f940bf15a3be",
+   "nid": 1794849571626,
+   "sha256": "d76073e00607d88324e55e82b229eba4e39a791f657f3e09c90f009bf17acd70",
    "cards": [
-    1794831634392,
-    1794831634393
+    1794849571626
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (central) e c2 (dentes) de uma palavra; lista longa mas com só 2 lacunas; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas fundidas c1 central e c1 dentes: escondidas juntas a lista ainda faz sentido e cada resposta é única; verso inglês de uma linha sem figura (lista de tecidos, não estrutura localizável)."
   },
   "au-troncos-a": {
    "nid": 1794831634747,
@@ -504,66 +487,63 @@
   },
   "au-troncos-b": {
    "nid": 1794831634996,
-   "sha256": "924cacd7ede19377224405e06a93a6ebb36c7f977710c21874d5d8bedc2cb000",
+   "sha256": "bd779ba3ee6a86d7c0f0af1838000509d623a21a7e2f4e824c477d85ceaebdb4",
    "cards": [
     1794831634996
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 2 itens e 2 lacunas (intestinal, lombares); sublinhado em vísceras e membros inferiores; verso em duas linhas inglesas. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Organizador de 2 itens e 2 lacunas (intestinal, lombares), sublinhado em vísceras e membros inferiores; verso em duas linhas inglesas. Abri a figura khref do Kenhub: região lombar com o tronco intestinal em verde, rótulo \"Tronco intestinal\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-cisterna": {
-   "nid": 1794831635995,
-   "sha256": "51239e2f19753ba09efc34bdef922d4401c01814f558491aef870288feebe7ad",
+   "nid": 1794849573802,
+   "sha256": "4e32e28a4a93daf17eb8c3677deb3f3081350cbe0522c32e051c4d4d58d16119",
    "cards": [
-    1794831635995,
-    1794831635996
+    1794849573802
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (torácico) e c2 (intestinal) em índices separados; verso inglês de uma linha. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas c1 torácico e c1 intestinal fundidas: juntas a frase se completa e a resposta é única; verso inglês de uma linha. Abri a figura khref do Kenhub: abdome com a cisterna do quilo em verde (pequena) e rótulo \"Cisterna do quilo\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-ducto-toracico": {
-   "nid": 1794831637420,
-   "sha256": "3cdbd097f5e312b8ee2b739965c13f3d615dc0a509c7dc109e9431310ff48c9b",
+   "nid": 1794849575580,
+   "sha256": "c18df20d432db3407fd101ab50512a84993b740e8f4d1bc15fa8d940094d8eb8",
    "cards": [
-    1794831637420,
-    1794831637421
+    1794849575580
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (esquerdo) e c2 (jugular interna, duas palavras); verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas c1 esquerdo e c1 jugular interna (duas palavras) fundidas; escondidas juntas a frente faz sentido; verso em duas linhas inglesas. Abri a figura khref do Kenhub: abdome com o ducto torácico em verde (fino) e rótulo \"Ducto torácico\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-primarios": {
    "nid": 1794831637770,
-   "sha256": "1a65055a3c86ba6d6434897ad0aa6218b9dfb4023f34159bfc4c5bb7a650ae9f",
+   "sha256": "8755d2b8ec736107f92900b0147c2fbab118ef3d239ee570ebec92abb2d60c2c",
    "cards": [
     1794831637770
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna de duas palavras (medula óssea), sublinhado em timo fora dela; verso em duas linhas inglesas (27 palavras). Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna de duas palavras (medula óssea), timo sublinhado fora dela; verso em duas linhas inglesas (27 palavras). Abri a figura khref do Kenhub: histologia com rótulo \"Medula óssea vermelha\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-secundarios": {
    "nid": 1794831638596,
-   "sha256": "12bb464aa56a730d0f20805ab703b4e0e5b680762e2b3e2c82e6ef43fa837ca2",
+   "sha256": "5c4c4b376b8915129082f63d35c9f25c97adfc7264c364e85ea7129a3d8ba94e",
    "cards": [
     1794831638596
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna (baço); frase curta; verso em duas linhas inglesas curtas. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Uma lacuna (baço); verso em duas linhas inglesas curtas. Abri a figura khref do Kenhub: abdome superior com o baço em verde e rótulo \"Baço\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-nodulo-linfonodo": {
-   "nid": 1794831639848,
-   "sha256": "09226e9a0e8667b8dd9bd0aabb96ade29008b60b4407525462f9d3b7edcf936e",
+   "nid": 1794849578927,
+   "sha256": "6bb907797aef663a1053643cf1f9e9ca90c6a235c03891c51d7b9dd307d1c704",
    "cards": [
-    1794831639848,
-    1794831639849
+    1794849578927
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 (mucosas) e c2 (apêndice); verso em duas linhas inglesas (26 palavras), sem hífen inicial. Reconferido com as partes C e E lidas inteiras."
+   "analise": "Lacunas c1 mucosas e c1 apêndice fundidas; juntas a frase faz sentido e as respostas são únicas; verso em duas linhas inglesas (35 palavras). Abri a figura khref do Kenhub: figura do sistema linfático com as placas de Peyer em verde, rótulo \"Placas de Peyer\"; marca do Kenhub preservada, estrutura e rótulo em português conferidos."
   },
   "au-tonsilas": {
    "nid": 1794831641072,

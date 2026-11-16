@@ -1,5 +1,35 @@
 {
  "campos": {
+  "au-sistemas:Extra": {
+   "sha256": "d232dfecc5cab4aa3a318b7b31334b198ca592457ea45c9056d1d4fa72d2f7ee",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-sistemas:Extra:0"
+    }
+   ]
+  },
+  "au-pulmonar-inverso:Extra": {
+   "sha256": "ea7c4593175606f5a3f06c9e28427d54ab240cd45d6a0df880905b1965214bcf",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-pulmonar-inverso:Extra:0"
+    }
+   ]
+  },
   "au-tunicas:Extra": {
    "sha256": "97542dd0ce787f5c908d1a1c007130fedc2f984eaaf10cebc769de075b92c626",
    "viewport": 390,
@@ -12,6 +42,21 @@
      "available": 389,
      "overflow": false,
      "key": "au-tunicas:Extra:0"
+    }
+   ]
+  },
+  "au-arterias-tipos:Extra": {
+   "sha256": "970f1c1f5c00031ad9f3bef71a9fd6c75336ea7aa9870f8cac70db63b5ee61a3",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-arterias-tipos:Extra:0"
     }
    ]
   },
@@ -69,6 +114,51 @@
     }
    ]
   },
+  "au-capilares-troca:Extra": {
+   "sha256": "6e6bef24fb5a6d1ec7d67588973fdc6e35ba95d9e346f7391809d34b439f052c",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-capilares-troca:Extra:0"
+    }
+   ]
+  },
+  "au-comunicacoes-tipos:Extra": {
+   "sha256": "984043106db55acae145717a4c50fec75f200d65a4ba7f24b8e14e93635ae2dc",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-comunicacoes-tipos:Extra:0"
+    }
+   ]
+  },
+  "au-microcirculacao:Extra": {
+   "sha256": "a1fbdfb2667431ba8fb90d79323d1e4c139c05ad18518bbdcbb7e29fd5193197",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-microcirculacao:Extra:0"
+    }
+   ]
+  },
   "au-vasomotricidade:Extra": {
    "sha256": "01f32e9e534a81b806be1a32e4514af0e4d6d398361364de7ba67dc30dd591b1",
    "viewport": 390,
@@ -81,6 +171,21 @@
      "available": 389,
      "overflow": false,
      "key": "au-vasomotricidade:Extra:0"
+    }
+   ]
+  },
+  "au-veias-tipos:Extra": {
+   "sha256": "5cf4b856dc1aa71142ac1ae99ac5527e51488da1d9e33ee3da8d441c1e3feff8",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-veias-tipos:Extra:0"
     }
    ]
   },
@@ -114,6 +219,21 @@
     }
    ]
   },
+  "au-acompanhantes:Extra": {
+   "sha256": "0ea5d1674278e2e09106dbcef91f7fdf4c5a50b4c6329cfa6ee17604853333b5",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-acompanhantes:Extra:0"
+    }
+   ]
+  },
   "au-localizacao:Extra": {
    "sha256": "db48b2d6f2ddb6566e5ee23a93bec45b148c815777e487756693a12e2342eb70",
    "viewport": 390,
@@ -126,6 +246,21 @@
      "available": 389,
      "overflow": false,
      "key": "au-localizacao:Extra:0"
+    }
+   ]
+  },
+  "au-base-apice:Extra": {
+   "sha256": "b37f83a00097d693bc00318f46954cc42712415104a063652cccb329080dac56",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-base-apice:Extra:0"
     }
    ]
   },
@@ -159,6 +294,21 @@
     }
    ]
   },
+  "au-pericardio:Extra": {
+   "sha256": "175f63ca2d61d9612f8f1d927bd44c93f9529a9c65f92667c0835aacbe96c444",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-pericardio:Extra:0"
+    }
+   ]
+  },
   "ak1472321253969:Extra": {
    "sha256": "acfbdb9831ac7f69f08c2c2ee4722faf1f5ca7db432ea9078fd8d423c0f11b94",
    "viewport": 390,
@@ -174,6 +324,21 @@
     }
    ]
   },
+  "au-pericardicofrenico:Extra": {
+   "sha256": "8084c8945597ab81a53adcdd6e93bec311ef9f347a95f06aaf022a44a0eb39e8",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-pericardicofrenico:Extra:0"
+    }
+   ]
+  },
   "au-pericardio-seroso:Extra": {
    "sha256": "5c2b3097d821357c763c9d25c8994d72b19b6c3b62cabdb9acaa0d77d5c39540",
    "viewport": 390,
@@ -186,6 +351,21 @@
      "available": 389,
      "overflow": false,
      "key": "au-pericardio-seroso:Extra:0"
+    }
+   ]
+  },
+  "au-tamponamento:Extra": {
+   "sha256": "d21a27efa62dfddf2720435c7e5f21fa19e2b643079dedd06c8a62c497b70e25",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-tamponamento:Extra:0"
     }
    ]
   },
@@ -219,6 +399,21 @@
     }
    ]
   },
+  "au-camaras:Extra": {
+   "sha256": "0976ffa49d992b5155d953dbfb374e9fa8b7ad172a8951f050b7b1c4ce00e061",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-camaras:Extra:0"
+    }
+   ]
+  },
   "au-pectineos:Extra": {
    "sha256": "f95101bd6ffd610a4bbef62805b0babbce1f9f82feff59aaf79b8e9de3243f15",
    "viewport": 390,
@@ -249,6 +444,21 @@
     }
    ]
   },
+  "au-valvas-funcao:Extra": {
+   "sha256": "e247b2d474ad81cde077f55ba96ae93f2bc322707f3ec45ac2cad5047109a9d2",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-valvas-funcao:Extra:0"
+    }
+   ]
+  },
   "au-valva-mecanismo:Extra": {
    "sha256": "d136e5a568e8772c153629494c2c6f8c59bd6be1ecedeada54fbd309b0ba49dd",
    "viewport": 390,
@@ -276,6 +486,36 @@
      "available": 389,
      "overflow": false,
      "key": "ak1470839322331:Extra:0"
+    }
+   ]
+  },
+  "au-cuspides:Extra": {
+   "sha256": "84ebe5ef81dd8f355834f621c0ac9d50f63d38432230309df2ea04cf8720de7a",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-cuspides:Extra:0"
+    }
+   ]
+  },
+  "au-coronarias:Extra": {
+   "sha256": "cb5adf452270634c523891a1dabbfe9d539fd16bc2e6932af9461078ceb10181",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-coronarias:Extra:0"
     }
    ]
   },
@@ -318,6 +558,36 @@
     }
    ]
   },
+  "au-pulmonar-superior:Extra": {
+   "sha256": "c1d5af44eb6af04874508b79f4fba71bdb52cc2345d93cbe146a83836a2088d9",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-pulmonar-superior:Extra:0"
+    }
+   ]
+  },
+  "au-esqueleto:Extra": {
+   "sha256": "2fdacfb2e7317100f79e63841cf777136992e81120002316f2d2e7083e6fea14",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-esqueleto:Extra:0"
+    }
+   ]
+  },
   "au-circulacao-linfatica:Extra": {
    "sha256": "c7b9898a1529334cc3d20f6e3a3920ecc6ad5209bfe81e870c96eb8465b0a374",
    "viewport": 390,
@@ -333,6 +603,21 @@
     }
    ]
   },
+  "au-vasos-linfaticos:Extra": {
+   "sha256": "c8217099dbc43c76d8cf3e61721f584b91d641271f9de756f3dedee1ee888818",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-vasos-linfaticos:Extra:0"
+    }
+   ]
+  },
   "au-troncos-a:Extra": {
    "sha256": "fb24815fa239cc2638cacf2f8b37c07793f312bd1a8c1fe24f3104199b32ab61",
    "viewport": 390,
@@ -345,6 +630,36 @@
      "available": 389,
      "overflow": false,
      "key": "au-troncos-a:Extra:0"
+    }
+   ]
+  },
+  "au-troncos-b:Extra": {
+   "sha256": "b93110fe2d7fd2cb73b5269cac895c0ae35ec4bedc2425a6eabdb26d0d2d9a96",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-troncos-b:Extra:0"
+    }
+   ]
+  },
+  "au-cisterna:Extra": {
+   "sha256": "29796d6a7d96ff027e983c4aef5bc079d0b7947ccc513cbedd929a8812a01322",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-cisterna:Extra:0"
     }
    ]
   },
@@ -378,6 +693,66 @@
      "available": 389,
      "overflow": false,
      "key": "ak1486945301523:Extra:2"
+    }
+   ]
+  },
+  "au-ducto-toracico:Extra": {
+   "sha256": "39b11ba7414e3054128e1f45c4506ae0d0a7875169655a524c3054bc6734a76a",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-ducto-toracico:Extra:0"
+    }
+   ]
+  },
+  "au-primarios:Extra": {
+   "sha256": "a274f1fa07e389b0f942268260ffc0bdc30c3b53dc24876925e070e880669053",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-primarios:Extra:0"
+    }
+   ]
+  },
+  "au-secundarios:Extra": {
+   "sha256": "58c04378927aa6023c7430c60a634948411071cd8108df62fb63b542f709ff5f",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-secundarios:Extra:0"
+    }
+   ]
+  },
+  "au-nodulo-linfonodo:Extra": {
+   "sha256": "32ccc3505e4f00b34a27d40ebfdc66dffa09834c6f45fa581977ebfda8e52deb",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-nodulo-linfonodo:Extra:0"
     }
    ]
   }
