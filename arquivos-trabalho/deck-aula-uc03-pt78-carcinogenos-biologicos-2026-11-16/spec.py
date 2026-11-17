@@ -623,10 +623,10 @@ _fmt5_extra = {
  "iarc-grupo1-familias-2": "Adenovirus is not a group 1 family.<br>HPV types 16 and 18 are the best known of the high-risk ones.<br>HTLV-1: human T-lymphotropic virus 1.",
  "retrovirus-complexos": "Tax of HTLV-1 (human T-lymphotropic virus 1), for example, switches on transcription from the viral promoter, the LTR (long terminal repeat).<br>Simple retroviruses carry no such region.",
  "e6-telomerase": "High-risk E6 binds p53 more tightly than low-risk E6.<br>Telomerase rebuilds the chromosome ends, so the cell does not run out of divisions.",
- "linhagens-parentais": "The parent viruses caused no tumour, while the derivatives, carrying the extra sequence, did.<br>Avian tumours came from the avian leukosis line and murine ones from the murine leukaemia line.",
+ "linhagens-parentais": "The parent viruses caused no tumour, while the derivatives, carrying the extra sequence, did.<br>That is how the first oncogenes were shown to be cellular genes the virus had picked up, not viral inventions.",
 }
 _fmt5_text = {
- "linhagens-parentais": "Every <b>transducing retrovirus</b> descends from a harmless parent line (avian leukosis or murine leukaemia virus), and its oncogene is a copy of a gene that healthy cells carry, so it was picked up by {{c1::transduction}}",
+ "linhagens-parentais": "Every <b>transducing retrovirus</b> descends from a harmless parent line (avian leukosis or murine leukaemia virus), and the extra sequence that makes it transform is nearly identical to a gene already present in the {{c1::host genome}}",
 }
 for _c in CARDS:
     if _c["kind"] != "autoral":
