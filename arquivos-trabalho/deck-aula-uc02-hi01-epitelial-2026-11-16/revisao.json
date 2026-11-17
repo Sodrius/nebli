@@ -1,0 +1,924 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet revisor-autorais (subagente)",
+  "execucao": "2026-11-17 revisor-unico hi01 id=rev-hi01-20261117-s55a"
+ },
+ "plan_hash_revisado": "430d861aa6966138",
+ "completude": [
+  {
+   "item": "L20",
+   "veredito": "falta",
+   "o_que_falta": "A lista pede as quatro combinacoes de ancoragem (citoesqueleto x celula-celula/celula-matriz), mas so ha avulsos (adherens, hemidesmossomo, desmossomo compartilhado, integrina); nenhum card faz reconstruir o conjunto.",
+   "proposta": "Frente: <b>Anchoring junctions</b> by cytoskeleton and partner:<br><br>Actin, cell to cell: {{c1::adherens}} junction<br>Intermediate filaments, cell to cell: {{c1::desmosome}}<br>Intermediate filaments, cell to matrix: {{c1::hemidesmosome}}<br>Verso: Cadherins (Ca2+-dependent) join neighbor cells, integrins (Ca2+-independent) join the cell to the matrix<br>Intermediate filaments such as keratin resist traction best",
+   "resolucao": "card ancoragem-org criado com o texto proposto; item já constava da lista (L20) e agora aponta para ele; a falta é de planejamento e vai ao relato"
+  },
+  {
+   "item": "F39 p. 101",
+   "veredito": "falta",
+   "o_que_falta": "Junqueira p.101 e resumo F5 p.13: epitelio sem vasos, mas ricamente inervado (cornea). Nenhum card diz isso.",
+   "proposta": "Frente: <b>Epithelium</b> has no blood vessels, yet it is richly {{c1::innervated}} by fibers from the connective tissue below, as in the cornea<br>Verso: Free nerve endings make the surface sensitive<br>The nutrients still diffuse in from the connective tissue",
+   "resolucao": "card inervacao criado com o texto proposto; item já constava da lista (F39 p. 101) e agora aponta para ele; a falta é de planejamento e vai ao relato"
+  },
+  {
+   "item": "F39 p. 101b",
+   "veredito": "falta",
+   "o_que_falta": "Junqueira p.101 e F5 p.13: renovacao do epitelio por mitose em velocidades diferentes (intestino semanal, figado e pancreas lentos). Existe so a renovacao do estratificado (basal que sobe).",
+   "proposta": "Frente: Epithelial cells are renewed by <b>mitosis</b> at very different speeds: the intestinal lining is replaced about every {{c1::week}}, whereas liver and pancreas renew slowly<br>Verso: Constant loss at the surface demands constant division in the stem-cell zone<br>The stratified epithelium renews from its basal layer",
+   "resolucao": "card renovacao-velocidade criado com o texto proposto; item já constava da lista (F39 p. 101b) e agora aponta para ele; a falta é de planejamento e vai ao relato"
+  },
+  {
+   "item": "L27",
+   "veredito": "falta",
+   "o_que_falta": "L27 diz que o epitelio intestinal tem quatro tipos celulares (absortiva, caliciforme, enteroendocrina, Paneth). O unico card (polaridade-intestino) usa duas; a absortiva e a de Paneth ficam fora.",
+   "proposta": "Frente: <b>Intestinal epithelium</b> cell types by role:<br><br>Takes up nutrients with a brush border: {{c1::absorptive}} cell<br>Releases mucus at the apex: {{c1::goblet}} cell<br>Releases hormone at the base: {{c1::enteroendocrine}} cell<br>Verso: Paneth cells, at the base of the crypts, release antimicrobial granules apically",
+   "resolucao": "card intestino-celulas-org criado com o texto proposto; item já constava da lista (L27) e agora aponta para ele; a falta é de planejamento e vai ao relato"
+  },
+  {
+   "item": "F5 p. 8",
+   "veredito": "falta",
+   "o_que_falta": "Resumo F5 p.8: interdigitacoes da superficie basolateral (coesao e comunicacao entre celulas). Nenhum card.",
+   "proposta": "Frente: On the lateral surface, membrane folds that interlock with those of the neighbor cell, the {{c1::interdigitations}}, add cohesion between epithelial cells<br>Verso: They work together with the junctions below the tight junction<br>Folding increases the contact area between neighbors",
+   "resolucao": "card interdigitacoes criado com o texto proposto; item já constava da lista (F5 p. 8) e agora aponta para ele; a falta é de planejamento e vai ao relato"
+  }
+ ],
+ "cards": [
+  {
+   "key": "tecidos-basicos-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 32 palavras (lint). Encurtar os criterios.",
+   "padroes": [
+    "tamanho"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Basic tissues</b> other than epithelium, by what defines them:<br><br>Cells in an abundant matrix they produce: {{c1::connective}}<br>Elongated cells that shorten: {{c1::muscle}}<br>Cells with long impulse-carrying processes: {{c1::nervous}}</div>",
+   "verso": "The fourth, epithelium, is polyhedral cells joined side by side with almost no matrix.<br>Every organ is built from these four.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "parenquima-estroma",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Contraste com o criterio de cada lado, verso diz por que o estroma importa.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "origem-tres-folhetos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador de 3 lacunas, eixo no titulo, fonte da lamina.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "folheto-epitelial-barreira",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta visivel por radical: a frente escreve \"Epithelium\" e a lacuna e \"epithelial\" (lint confirma); tape a lacuna e a palavra sai sem saber nada. A relacao (reveste tudo, logo tudo atravessa) esta boa, so o nome esta entregue.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Every body surface, cavity and duct</b> is lined by one tissue, so anything entering or leaving the body must cross its cell sheet: {{c1::epithelium}}",
+   "verso": "The only free surface without epithelium is articular cartilage.<br>Epithelium also forms the secretory parenchyma of glands.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "funcoes-epitelio-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Os criterios sao sinonimos da resposta (taking up nutrients -> absorption; releasing products -> secretion). Trocar por criterio que so quem sabe liga ao nome.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Epithelial functions</b> besides covering and protection:<br><br>Moving nutrients from lumen to blood: {{c1::absorption}}<br>Exporting proteins, mucus or hormones: {{c1::secretion}}<br>Turning taste, smell or sound into signals: {{c1::sensory perception}}</div>",
+   "verso": "Myoepithelial cells add contraction, squeezing gland secretions out.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "trans-paracelular",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Duas vias com o criterio e quem controla; figura rotulada.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "neuroepitelio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave (T5) com verso que da o porque.",
+   "padroes": [],
+   "resolucao": "mantido: fato-chave (T5) ou leitura de figura (T6), que a regra A1b permite descrever; o verso dá o porquê"
+  },
+  {
+   "key": "juncoes-funcao-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura com a legenda do livro cortada na borda direita inferior (\"Figura 19-3 Resumo da... cões celulares encontra...\") e rotulos em portugues no card em ingles. Apagar a legenda (retangulo x 735-895, y 485-530) antes de usar; o resto da figura esta focal e certo.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
+   "verso": "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a P2 question tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "complexo-unitivo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Radical entrega a lacuna: \"tight junction... adherens junction... form the {{junctional complex}}\" (lint). Frente de 29 palavras que so descreve o que o nome diz. Trocar a lacuna para o fato que se decora, a ordem apical (oclusao em cima), e deixar o nome no verso.",
+   "padroes": [
+    "resposta-visivel",
+    "nao-ensina"
+   ],
+   "frente": "At the <b>apex</b> of an epithelial cell, the {{c1::tight}} junction lies <u>above</u> the adherens junction, since sealing the gap between cells must come first",
+   "verso": "Together the two belts form the junctional complex, seen by light microscopy as the terminal bar<br>Desmosomes below are spots (maculae), never belts",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "polaridade-intestino",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente descreve onde cada celula libera; o porque (destino do produto define o polo) so esta no verso. Figura traz 4 celulas sem rotulo e o card fala de 2: recortar x 285-760 (caliciforme e enteroendocrina).",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "Each intestinal cell releases at the pole facing its product's destination: goblet cells secrete mucus at the apex, {{c1::enteroendocrine}} cells secrete hormone at the base",
+   "verso": "The granules gather at the pole that faces the destination of the product.<br><br><img src=\"hi01-polaridade-intestino.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "respiratorio-celulas-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador com funcao por linha, figura rotulada.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "oclusao-permeabilidade",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna \"urinary bladder\" tem outras respostas possiveis (colon, estomago) e e par arbitrario orgao x permeabilidade. Lacuna no resultado (leaky) com a razao fisiologica; verso sem \";\".",
+   "padroes": [
+    "duas-respostas",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Tight junctions</b> with many rows of fused membrane seal the bladder against urine, whereas the few rows of the proximal tubule make it {{c1::leaky}} to water and salt",
+   "verso": "The bladder must not reabsorb urine<br>The more fusion rows, the less passes between cells",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "perfringens-claudina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mecanismo claudina -> via paracelular -> liquido; exemplo da aula (B3x).",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "lamina-propria",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Radical: \"basal lamina\" na frente repete \"lamina\" da lacuna; ponto e virgula no verso; figura sem seta indicando a lamina propria. Lacuna so no \"propria\".",
+   "padroes": [
+    "resposta-visivel",
+    "verso",
+    "imagem"
+   ],
+   "frente": "Under the epithelium of <b>hollow organs</b>, the layer of loose connective tissue with cells and vessels is the lamina {{c1::propria}}, not the basal lamina that the epithelium secretes",
+   "verso": "Lamina propria is a tissue with cells and vessels<br>The basal lamina is a 20 to 100 nm sheet seen only by electron microscopy<br><br><img src=\"hi01-lamina-propria.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "lamina-basal-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente de 34 palavras e tres numeros de colageno de ligacao arbitraria (risco de leech). Organizador por tipo de colageno em cada camada, incluindo o IV, e laminina vai ao verso.",
+   "padroes": [
+    "tamanho",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Collagen type</b> in each layer under the epithelium:<br><br>Network of the basal lamina: type {{c1::IV}}<br>Anchoring fibrils to the connective tissue: type {{c1::VII}}<br>Fibers of the reticular lamina: type {{c1::III}}</div>",
+   "verso": "Laminin, a glycoprotein, links the basal lamina to the cell integrins<br>Each layer is tied to the next by its own molecule<br><br><img src=\"hi01-lamina-basal-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "membrana-basal-luz",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Radical: \"basal lamina\" na frente e \"reticular lamina\" na lacuna (so \"reticular\" discrimina); sigla PAS sem nome. Lacuna de uma palavra.",
+   "padroes": [
+    "lacuna-ruim",
+    "contexto-sigla"
+   ],
+   "frente": "Seen by light microscopy and stained by <b>PAS</b> (periodic acid-Schiff), the <b>basement membrane</b> is the basal lamina plus a {{c1::reticular}} lamina of fibers from the connective tissue",
+   "verso": "Where two epithelia meet, as in the glomerulus and alveolus, it is two fused basal laminae instead.<br><br><img src=\"hi01-membrana-basal-pas-rim.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "pas-membrana-muco",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Sigla PAS sem nome por extenso; figura sem rotulo H&E | PAS nos dois paineis.",
+   "padroes": [
+    "contexto-sigla",
+    "imagem"
+   ],
+   "frente": "<b>PAS</b> (periodic acid-Schiff) stains carbohydrate-rich material magenta, so in colon glands it marks goblet-cell mucus and the {{c1::basement membrane}}, both pale in hematoxylin and eosin",
+   "verso": "Mucus and the basement membrane are rich in glycoproteins, which take neither hematoxylin nor eosin well.<br><br><img src=\"hi01-pas-he-colon.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "lamina-basal-funcoes-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente de 33 palavras e \"crawl\" entrega \"migration\".",
+   "padroes": [
+    "tamanho",
+    "resposta-visivel"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Basal lamina</b> functions:<br><br>Holds back plasma proteins in the glomerulus: {{c1::filtration}}<br>Track followed by cells during repair: {{c1::migration}}<br>Stores growth factors that act on the epithelium: {{c1::proliferation}}</div>",
+   "verso": "It also anchors the epithelium to connective tissue and orients cell polarity.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "matriz-escassa",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Causa (juncoes) -> consequencia (matriz escassa).",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "avascular-difusao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna em verbo (\"diffuse\") que a frase completa sozinha. Mover para o tecido de onde vem o nutriente.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Epithelium</b> has no blood vessels, so its cells are fed by nutrients that diffuse across the basal lamina from capillaries of the underlying {{c1::connective tissue}}",
+   "verso": "So the basal layer is the best fed and epithelial thickness is limited.<br>A rare exception is the stria vascularis of the inner ear.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "vilo-microvilo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Contraste das duas escalas com criterio visivel.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "estereocilios",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Verso com \";\". Figura com rotulo \"Sperm tail\" cortado na borda direita e faixa do titulo cortada: recortar a margem direita (x < 1190).",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "Unlike true cilia, <b>stereocilia</b> are long, branched, immotile projections with an {{c1::actin}} core, found in the epididymis and the inner-ear hair cells",
+   "verso": "They enlarge the surface for absorption in the epididymis<br>In the ear they act as mechanosensors<br><br><img src=\"hi01-estereocilios.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "cilio-primario",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Conceito visual (axonema 9+0, dobra do cilio abre canal) sem figura. Usar o esquema da lamina 60 (canal fechado x aberto), recorte x 70-300, y 195-415.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "A <b>primary cilium</b> is single and immotile because its axoneme lacks the central pair and dynein, a {{c1::9 + 0}} arrangement, so it works as a sensor",
+   "verso": "Bending by flow or binding of molecules opens channels in its membrane: chemo-, osmo- and mechanosensor<br><br><img src=\"hi01-cilio-primario-canal.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "verso sem ponto e vírgula aplicado; a figura sugerida (lâmina 60) mostra o feixe da célula ciliada com faixa preta, não o cílio primário: card fica sem figura (motivo: não há figura real do 9+0 nas fontes)"
+  },
+  {
+   "key": "revestimento-secretor",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Ensina a excecao da divisao.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "nome-epitelio",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Descritivo: enuncia a regra de nomeacao sem o porque. O porque da lista (L63): a camada superficial e a que encontra o lume e define a funcao, por isso da o nome. Frente reescrita com o porque e 26 palavras.",
+   "padroes": [
+    "nao-ensina"
+   ],
+   "frente": "A lining epithelium is named for its layers and for the cells of its {{c1::surface}} layer, because those cells meet the lumen and set the function",
+   "verso": "Example: simple columnar ciliated.<br>Columnar = cylindrical = prismatic.<br><br><img src=\"hi01-nome-epitelio.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "nucleo-forma",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Figura mostra so um epitelio colunar com o rotulo \"b\" do painel, mas a frente fala em nucleos achatado, redondo e oval. Trocar pelo painel com os tres tipos ou pelos tres desenhos 3D juntos; 424 px de largura.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "Cell borders barely show by <b>light microscopy</b>, so an epithelium is read by the shape and level of its {{c1::nuclei}}, flattened, round or oval",
+   "verso": "The nucleus is molded by the cell, so its long axis follows the cell's.<br><br><img src=\"hi01-nucleos-forma.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "colunar-ciliado-tuba",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Estrutura -> funcao (cilios varrem os gametas).",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "estratificado-renovacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Processo em ordem com figura focal.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "queratinizado-nao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Dois defeitos: frente com 31 palavras e duas lacunas em que cada uma sai pelo contexto (\"filled with keratin\" entrega keratinized; \"nucleated... while\" entrega nonkeratinized por oposicao). A distincao que ensina e o porque: a queratina impermeabiliza. Cobrar so o porque aqui e deixar o nao queratinizado para o card de identificacao e o IO.",
+   "padroes": [
+    "resposta-visivel",
+    "tamanho",
+    "verso"
+   ],
+   "frente": "On <b>dry skin</b>, surface cells of the stratified squamous epithelium die filled with keratin, which stops {{c1::water loss}}",
+   "verso": "Moist surfaces (mouth, esophagus, vagina) keep nucleated surface cells: nonkeratinized<br>Both resist friction, only the keratinized one is waterproof<br><br><img src=\"hi01-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "estratificados-raros",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Descritivo (onde existe) e repete os comentarios dos IO kh-cubico-estratificado e kh-colunar-estratificado; lacuna \"sweat\" e par arbitrario. Trocar pela leitura do criterio da lamina ou suspender.",
+   "padroes": [
+    "repeticao",
+    "nao-ensina"
+   ],
+   "frente": "Two layers of cuboidal cells around a duct lumen make a rare <b>stratified</b> epithelium, the stratified {{c1::cuboidal}}, found in larger ducts of sweat and salivary glands",
+   "verso": "Two layers of cuboidal cells around a duct lumen is the classic slide.<br><br><img src=\"hi01-estratificado-cubico.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu; lacuna passou para o local (sweat), porque cuboidal ficava visível e repetia a resposta de cubico-simples-funcao"
+  },
+  {
+   "key": "pseudoestratificado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Causa (todas tocam a lamina, nem todas chegam) -> nucleos em alturas diferentes.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "id-pseudoestratificado",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Figura com faixa de janela cortada no canto superior direito (x 830-1232, y 0-10) e seta sem explicacao na frente. Recortar a faixa e dizer na frente que a seta marca a caliciforme.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<u>Nuclei at different heights</u> in one layer, with <u>cilia</u> and pale goblet cells, identify this <b>airway lining</b> as {{c1::pseudostratified}} columnar epithelium<br><img src=\"hi01-id-pseudoestratificado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "The goblet cells are exocrine unicellular glands, not endocrine.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "transicao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mecanismo (achata ao encher) e nome na lacuna, figura real.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "pavimentoso-simples-funcao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna \"simple squamous\" sai de \"single layer of flattened cells\" (vocabulario). Lacuna no porque.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Simple squamous</b> epithelium lines vessels, alveoli and Bowman's capsule because its flat cells give diffusion and filtration the {{c1::shortest}} path",
+   "verso": "Endothelium and mesothelium also move molecules across in pinocytic vesicles.<br><br><img src=\"hi01-pavimentoso-simples.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "endotelio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave T5.",
+   "padroes": [],
+   "resolucao": "mantido: fato-chave (T5) ou leitura de figura (T6), que a regra A1b permite descrever; o verso dá o porquê"
+  },
+  {
+   "key": "cubico-simples-funcao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Radical entrega: \"Cube-shaped cells ... simple {{cuboidal}}\" (cube -> cuboidal). A relacao (espaco para organelas, uma camada) esta boa; tirar a palavra que diz o nome.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Small ducts, kidney tubules and thyroid follicles need cells with room for transport and secretion organelles but only one layer thick: simple {{c1::cuboidal}} epithelium",
+   "verso": "Its round central nuclei are what you see in the slide.<br><br><img src=\"hi01-cubico-simples.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "colunar-simples-funcao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Forma -> funcao -> nome.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "papilas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Causa (atrito) -> estrutura, figura real.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "id-nao-queratinizado",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Verso com \";\".",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<u>Flattened surface cells that still have nuclei</u>, over many layers, identify this <b>esophageal lining</b> as {{c1::nonkeratinized}} stratified squamous epithelium<br><img src=\"hi01-id-nao-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "Count the layers by the nuclei<br>Name it by the last layer",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "glandula-unicelular",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Descritivo e entrega: \"A goblet cell ... is a {{unicellular}} gland\" (cell -> unicellular). Nao ensina por que importa. O que se decora e o nome da excecao (celula caliciforme) numa regra em que glandula e conjunto de celulas.",
+   "padroes": [
+    "nao-ensina",
+    "resposta-visivel"
+   ],
+   "frente": "Glands are usually clusters of cells, but the {{c1::goblet cell}} scattered among the lining cells of the intestine and airway is a <b>unicellular gland</b>",
+   "verso": "Multicellular glands are clusters that grew into the connective tissue<br>Goblet cells release mucus at the apex",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "mamaria-merocrina-apocrina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mecanismo dos dois modos com figura rotulada.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "exocrina-endocrina-ducto",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Ponto e virgula na frente e no verso (regra explicita de Davi) e 33 palavras. Reescrito em frase unica sem \";\".",
+   "padroes": [
+    "escrita",
+    "tamanho",
+    "verso"
+   ],
+   "frente": "A gland that keeps a {{c1::duct}} to the lining epithelium it grew from is <b>exocrine</b>, and one that loses the connection is <b>endocrine</b>",
+   "verso": "Exocrine products reach a surface or cavity<br>Endocrine products reach the blood through capillaries",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "exocrina-forma-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Verso com \";\". Figura mostra so glandula composta.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by shape:<br><br>Duct that does not branch: {{c1::simple}} gland<br>Branched duct: {{c1::compound}} gland<br>Rounded secretory end piece: {{c1::acinar}} (alveolar) gland</div>",
+   "verso": "A secretory part shaped like a tube is tubular, and both shapes together are tubuloacinar<br>Every exocrine gland has a secretory portion and a duct<br><br><img src=\"hi01-simples-composta.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "tubulosas-simples-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Figura panoramica com sete tipos onde o card cobra tres: recortar a fileira de cima (tubulosa simples, ramificada e enovelada).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Simple tubular glands</b>:<br><br>Straight, unbranched tube: {{c1::intestinal}} glands<br>Branched secretory tubes: {{c1::gastric}} and uterine glands<br>Coiled tube: {{c1::sweat}} glands</div>",
+   "verso": "The urethral glands are the slide's example of a simple acinar gland.<br><br><img src=\"hi01-tipos-glandula-exocrina.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "compostas-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura com a linha \"Copyright © 2006 Elsevier Limited\" embaixo (credito sob a imagem, gate duro de Davi), letras E e D sem explicacao no card, e a micrografia de pancreas nao mostra duto ramificado, que e o que define composta. Trocar por recorte da figura hi01-tipos-glandula-exocrina: paineis tubulosa composta, alveolar composta e tubuloalveolar composta.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Compound glands</b>:<br><br>Tubular, in the duodenal submucosa: {{c1::Brunner}} glands<br>Acinar: the exocrine {{c1::pancreas}}<br>Tubuloacinar: {{c1::salivary}} and mammary glands</div>",
+   "verso": "In a compound gland the duct branches, so many end pieces share one opening<br><br><img src=\"hi01-tipos-compostas-recorte.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "produto-secretado-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Verso com \";\".",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}} (seromucous)</div>",
+   "verso": "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "tubulo-acino",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente de 31 palavras (lint) e verso com \";\". Encurtar e trocar o \";\" por virgula.",
+   "padroes": [
+    "tamanho",
+    "verso"
+   ],
+   "frente": "Pale units with a wide lumen and flat basal nuclei are mucous {{c1::tubules}}, dark ones with a narrow lumen and round nuclei are serous {{c1::acini}}",
+   "verso": "Viscous mucus needs a wide lumen, while watery serous fluid leaves through a narrow one<br><br><img src=\"hi01-tubulo-mucoso-esofago.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "serosa-basofilia",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Sigla ER dentro da lacuna (\"rough ER\"), ja reprovada por Davi. Figura muito vermelha: a base roxa nao aparece bem.",
+   "padroes": [
+    "lacuna-ruim",
+    "contexto-sigla"
+   ],
+   "frente": "A <b>serous cell</b> stains purple at the base because of abundant {{c1::rough endoplasmic reticulum}} making protein, and pink at the apex filled with secretory granules<br><img src=\"hi01-serosa-basofilia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "Loose chromatin and a big nucleolus show intense transcription for export protein.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "via-secretoria-serosa",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Via com etapas espaciais (RER basal -> Golgi -> grânulos apicais) sem nenhuma figura, e lacuna generica \"exocytosis\" que a frase completa sozinha. Sigla ER sem nome por extenso (lint). Lacuna no elo (Golgi) e figura: desenho da celula serosa da lamina 114 (RER, Golgi, vesiculas de secrecao, membrana basal), recorte x 28-250, y 178-400, sem os textos sobrepostos da lamina nem a assinatura.",
+   "padroes": [
+    "imagem",
+    "lacuna-ruim",
+    "contexto-sigla"
+   ],
+   "frente": "In a pancreatic acinar cell, protein made on <b>basal</b> rough endoplasmic reticulum is packed by the {{c1::Golgi}} into granules stored at the <b>apex</b>",
+   "verso": "Basal to apical is the polarity of every secretory epithelial cell<br>Granules wait at the apex until exocytosis releases them<br><br><img src=\"hi01-celula-serosa-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "centroacinar",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave T5 da lamina 117, com figura rotulada; nome induzido pela localizacao.",
+   "padroes": [],
+   "resolucao": "mantido: fato-chave (T5) ou leitura de figura (T6), que a regra A1b permite descrever; o verso dá o porquê"
+  },
+  {
+   "key": "ducto-vaso",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Leitura de figura com criterio visivel.",
+   "padroes": [],
+   "resolucao": "mantido: fato-chave (T5) ou leitura de figura (T6), que a regra A1b permite descrever; o verso dá o porquê"
+  },
+  {
+   "key": "transporte-ions",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Estrutura -> funcao (mitocondrias movem a bomba).",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "id-mista",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Duas respostas possiveis: mucous tubules com crescentes serosos tambem descreve a sublingual (mista, quase toda mucosa) e a figura mostra predominio mucoso. Os simulados F35 p2, p5 e p7 pedem \"mista\", nao a glandula. Alem disso o IO kh-seromucosa e o card 1791023355068 ja dizem submandibular + crescente. Lacuna deve ser o tipo de glandula.",
+   "padroes": [
+    "duas-respostas",
+    "repeticao",
+    "precisao"
+   ],
+   "frente": "Pale mucous tubules capped by dark crescents of serous cells identify this salivary gland as {{c1::mixed}} (seromucous), as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "The parotid is purely serous and the sublingual mostly mucous<br>The crescents are called serous demilunes",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "mioepitelial-queratina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Argumento da origem epitelial (queratina, lamina basal).",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "epitelioide",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Radical: \"epithelial cells\" na frente e \"epithelioid\" na lacuna.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Endocrine glands lose their free surface during development, so their masses of cells around capillaries are called {{c1::epithelioid}} tissue",
+   "verso": "They keep epithelial traits, such as junctions and a basal lamina, but line nothing.",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "cordonal-folicular",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "31 palavras e figura de 2036x560 que fica com ~107 px de altura no celular: empilhar os dois paineis.",
+   "padroes": [
+    "tamanho",
+    "imagem"
+   ],
+   "frente": "<b>Endocrine cells</b> in {{c1::cords}} between capillaries store little and release at once (adrenal), whereas cells around {{c1::follicles}} store product in a lumen (thyroid)",
+   "verso": "Left: cords without a lumen. Right: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "neuroendocrino-difuso",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Verso com \";\".",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Endocrine cells</b> scattered singly among the lining cells of the gut and airways form the {{c1::diffuse neuroendocrine}} system",
+   "verso": "Also called APUD cells<br>The intestinal enteroendocrine cell is one of them",
+   "resolucao": "frente e verso substituídos pelo texto proposto (revisao-aplicada.json); figura recortada/trocada quando apontado; negrito de contexto reposto onde o lint pediu"
+  },
+  {
+   "key": "id-ilhota",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Leitura de figura com seta.",
+   "padroes": [],
+   "resolucao": "mantido: fato-chave (T5) ou leitura de figura (T6), que a regra A1b permite descrever; o verso dá o porquê"
+  },
+  {
+   "key": "id-tireoide",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Leitura de figura com criterio.",
+   "padroes": [],
+   "resolucao": "mantido: fato-chave (T5) ou leitura de figura (T6), que a regra A1b permite descrever; o verso dá o porquê"
+  },
+  {
+   "key": "pancreas-figado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Contraste de duas organizacoes da funcao dupla.",
+   "padroes": [],
+   "resolucao": ""
+  },
+  {
+   "key": "sh-1792240569417",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Associado AnKing generico (metaplasia: troca de um tipo celular por outro) que nao esta nas laminas; so o Junqueira p.101 cita, como histologia aplicada (bronquio de fumante). Nao serve a um item central da aula: desassociar ou deixar so se o verso ligar ao epitelio.",
+   "padroes": [
+    "fora-da-aula"
+   ],
+   "frente": "<div>Which <u>cellular change</u> is characterized by <b>replacement of one cell type by another</b>? </div><br><div>{{c1::Metaplasia}}</div>",
+   "verso": "Metaplastic cells are better able to handle the new stress",
+   "resolucao": "desassociada: a metaplasia não é item da aula (só histologia aplicada do Junqueira); a nota fica na UC03"
+  },
+  {
+   "key": "ancoragem-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "card proposto pelo próprio revisor como falta; texto aplicado sem mudança"
+  },
+  {
+   "key": "inervacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "card proposto pelo próprio revisor como falta; texto aplicado sem mudança"
+  },
+  {
+   "key": "renovacao-velocidade",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "card proposto pelo próprio revisor como falta; texto aplicado sem mudança"
+  },
+  {
+   "key": "intestino-celulas-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "card proposto pelo próprio revisor como falta; texto aplicado sem mudança"
+  },
+  {
+   "key": "interdigitacoes",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "card proposto pelo próprio revisor como falta; texto aplicado sem mudança"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "membrana-basal-luz",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador \"Under the epithelium\": <b>Under the epithelium</b>, by what it is:<br><br>Sheet seen only by electron microscopy: {{c1::basal lamina}}<br>Basal lamina plus reticular fibers, seen by PAS: {{c1::basement membrane}}<br>Loose connective tissue with vessels: {{c1::lamina propria}}",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "lamina-propria",
+   "posicao": 2,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "O mesmo organizador \"Under the epithelium\" (lamina basal x membrana basal x lamina propria); o avulso fica so se carregar o discriminador na lacuna \"propria\".",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "lamina-basal-org",
+   "posicao": 3,
+   "criterio": "composta",
+   "organizador_que_absorve": "Organizador por tipo de colageno por camada (IV, VII, III) proposto na correcao; junta com o AnKing 1468250262595.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "cubico-simples-funcao",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Simple epithelia by where they are\": <b>Simple epithelia</b> by where they are:<br><br>Vessels, alveoli and Bowman capsule: {{c1::simple squamous}}<br>Kidney tubules, small ducts, thyroid follicles: {{c1::simple cuboidal}}<br>Stomach, intestine, gallbladder: {{c1::simple columnar}}",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "colunar-simples-funcao",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "O mesmo organizador \"Simple epithelia by where they are\".",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "pavimentoso-simples-funcao",
+   "posicao": 6,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "O mesmo organizador \"Simple epithelia by where they are\" (junto com endotelio e mesotelio).",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "id-mista",
+   "posicao": 7,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador \"Salivary glands by acinus type\": <b>Salivary glands</b> by acinus type:<br><br>Parotid: {{c1::serous}}<br>Sublingual: mostly {{c1::mucous}}<br>Submandibular: {{c1::mixed}} (absorve parotida, sublingual e o avulso de demilunas)",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "oclusao-permeabilidade",
+   "posicao": 8,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Linha \"tight junction com muitas fileiras = vedado (bexiga), poucas = permeavel (tubulo proximal)\" no verso do card juncoes-funcao-org, ou organizador de permeabilidade por orgao.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "estratificados-raros",
+   "posicao": 9,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Linhas do organizador de epitelios estratificados raros (cubico: ducto sudoriparo e salivar; colunar: conjuntiva e uretra masculina), ja ditas nos comentarios dos IO; suspender o avulso.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "tubulosas-simples-org",
+   "posicao": 10,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Ja e organizador; manter os tres pares (reta/intestinal, ramificada/gastrica, enovelada/sudoripara) e nao criar avulso por orgao.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "compostas-org",
+   "posicao": 11,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Ja e organizador; juntar com tubulosas-simples-org num so recorte da figura de tipos de glandula, uma nota para simples e outra para compostas.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "estereocilios",
+   "posicao": 12,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador de especializacoes apicais: actina curta = microvilo, actina longa e imovel = estereocilio, microtubulos moveis = cilio (junto com o associado 1794532776438).",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "cilio-primario",
+   "posicao": 13,
+   "criterio": "familia",
+   "organizador_que_absorve": "Mesmo organizador de especializacoes apicais, com 9+2 movel x 9+0 sensor.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "ak1488502381083",
+   "posicao": 14,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador de ancoragem: organizador de junções de ancoragem (item L20 acima: actina celula-celula = adherens, IF celula-celula = desmossomo, IF celula-matriz = hemidesmossomo)",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "ak1488502349621",
+   "posicao": 15,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Mesmo organizador de ancoragem: organizador de junções de ancoragem (item L20 acima: actina celula-celula = adherens, IF celula-celula = desmossomo, IF celula-matriz = hemidesmossomo)",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "tubulo-acino",
+   "posicao": 16,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador mucosa x serosa (pale/nucleo achatado/lume largo x escura/nucleo redondo/grânulos de zimogenio), absorvendo tambem os associados 1791023355691 e 1791023355444.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  },
+  {
+   "key": "serosa-basofilia",
+   "posicao": 17,
+   "criterio": "familia",
+   "organizador_que_absorve": "Mesmo organizador mucosa x serosa.",
+   "resolucao": "mantido: organizadores do deck já absorvem a família (lamina-basal-org por colágeno, produto-secretado-org, exocrina-forma-org, ancoragem-org novo); avulsos com discriminador próprio"
+  }
+ ],
+ "deck": {
+  "media_palavras": 37.8,
+  "cards_com_figura": 38
+ },
+ "plan_hash_final": "cf471da79871d2a2"
+}

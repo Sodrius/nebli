@@ -1,0 +1,25 @@
+{
+ "em": "2026-11-17",
+ "regra": "F-20261116-CLAUDE-03: HY 1-3 das seções do tema entra por padrão; fora só com motivo.",
+ "secoes": [
+  "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+  "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells::Extra",
+  "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::03_Derm::02_Epithelial_cell_junctions",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::09_Cilia_structure::*Basics",
+  "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::03_Derm::01_Skin_layers::*Skin_Layers_&_Glands"
+ ],
+ "decisoes": {
+  "1468250262595": "entra",
+  "1488502376965": "fora: coberto pela cópia NEBLI viva 1794534410309 (UC01), associada nesta aula",
+  "1496164062309": "fora: coberto pela cópia NEBLI viva 1794420122279 (UC03 75), associada nesta aula",
+  "1468250046217": "fora: repete a cópia associada 1794532769785 (citoqueratina é o filamento intermediário do epitélio); desmina é do músculo, outra aula",
+  "1468250283753": "fora: clínica (Goodpasture), a aula não ensina doença",
+  "1471224477196": "fora: outra aula: junção comunicante no músculo cardíaco (Tecido muscular)",
+  "1475376574700": "fora: clínica (Goodpasture), a aula não ensina doença",
+  "1475376677237": "fora: clínica (Alport), a aula não ensina doença",
+  "1517175847699": "fora: coberto pela cópia NEBLI viva 1794532769785 (UC01 citoesqueleto), associada nesta aula",
+  "1518219637289": "fora: outra aula: perda de E-caderina no carcinoma invasivo é da aula de metástase",
+  "1468250104716": "fora: coberto pela cópia NEBLI viva 1794532776687 (UC01), associada nesta aula",
+  "1468250119090": "fora: coberto pela cópia NEBLI viva 1794532777288 (UC01), associada nesta aula"
+ }
+}

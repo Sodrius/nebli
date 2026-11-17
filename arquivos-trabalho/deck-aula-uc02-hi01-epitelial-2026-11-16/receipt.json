@@ -1,0 +1,1006 @@
+{
+ "run_id": "uc02-hi01-20261116a",
+ "selection_hash": "cf471da79871d2a2",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P1::Histologia::01 Tecidos epiteliais",
+ "notes": [
+  {
+   "key": "tecidos-basicos-org",
+   "nid": 1794896549235,
+   "cards": {
+    "1794896549235": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "parenquima-estroma",
+   "nid": 1794896549485,
+   "cards": {
+    "1794896549485": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "origem-tres-folhetos",
+   "nid": 1794896549736,
+   "cards": {
+    "1794896549736": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "folheto-epitelial-barreira",
+   "nid": 1794896550056,
+   "cards": {
+    "1794896550056": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "funcoes-epitelio-org",
+   "nid": 1794896550314,
+   "cards": {
+    "1794896550314": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "trans-paracelular",
+   "nid": 1794896550561,
+   "cards": {
+    "1794896550561": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "neuroepitelio",
+   "nid": 1794896550816,
+   "cards": {
+    "1794896550816": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "juncoes-funcao-org",
+   "nid": 1794896551061,
+   "cards": {
+    "1794896551061": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1488502349621",
+   "nid": 1794896551312,
+   "cards": {
+    "1794896551313": {
+     "ord": 0,
+     "flag": 4
+    },
+    "1794896551312": {
+     "ord": 1,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "ak1488502365775",
+   "nid": 1794896551660,
+   "cards": {
+    "1794896551660": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "ancoragem-org",
+   "nid": 1794896551977,
+   "cards": {
+    "1794896551977": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "complexo-unitivo",
+   "nid": 1794896552236,
+   "cards": {
+    "1794896552236": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "interdigitacoes",
+   "nid": 1794896552487,
+   "cards": {
+    "1794896552487": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "ak1488502381083",
+   "nid": 1794896552735,
+   "cards": {
+    "1794896552736": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "ak1488502387243",
+   "nid": 1794896552986,
+   "cards": {
+    "1794896552987": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "polaridade-intestino",
+   "nid": 1794896553238,
+   "cards": {
+    "1794896553239": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "intestino-celulas-org",
+   "nid": 1794896553486,
+   "cards": {
+    "1794896553486": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "respiratorio-celulas-org",
+   "nid": 1794896553736,
+   "cards": {
+    "1794896553737": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "oclusao-permeabilidade",
+   "nid": 1794896554056,
+   "cards": {
+    "1794896554057": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "perfringens-claudina",
+   "nid": 1794896554311,
+   "cards": {
+    "1794896554311": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "lamina-propria",
+   "nid": 1794896554560,
+   "cards": {
+    "1794896554560": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "ak1468250262595",
+   "nid": 1794896554812,
+   "cards": {
+    "1794896554812": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "lamina-basal-org",
+   "nid": 1794896555059,
+   "cards": {
+    "1794896555059": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "membrana-basal-luz",
+   "nid": 1794896555312,
+   "cards": {
+    "1794896555313": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-membrana-basal-epiderme",
+   "nid": 1794896555557,
+   "cards": {
+    "1794896555557": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "pas-membrana-muco",
+   "nid": 1794896555811,
+   "cards": {
+    "1794896555811": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "lamina-basal-funcoes-org",
+   "nid": 1794896556138,
+   "cards": {
+    "1794896556138": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "matriz-escassa",
+   "nid": 1794896556388,
+   "cards": {
+    "1794896556388": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "avascular-difusao",
+   "nid": 1794896556639,
+   "cards": {
+    "1794896556639": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "inervacao",
+   "nid": 1794896556885,
+   "cards": {
+    "1794896556885": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "kh-microvilosidades",
+   "nid": 1794896557137,
+   "cards": {
+    "1794896557137": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "vilo-microvilo",
+   "nid": 1794896557384,
+   "cards": {
+    "1794896557385": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "estereocilios",
+   "nid": 1794896557637,
+   "cards": {
+    "1794896557638": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-estereocilios",
+   "nid": 1794896557955,
+   "cards": {
+    "1794896557956": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-pseudo-estereocilios",
+   "nid": 1794896558209,
+   "cards": {
+    "1794896558209": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "cilio-primario",
+   "nid": 1794896558461,
+   "cards": {
+    "1794896558461": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "revestimento-secretor",
+   "nid": 1794896558713,
+   "cards": {
+    "1794896558713": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "nome-epitelio",
+   "nid": 1794896558961,
+   "cards": {
+    "1794896558961": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "nucleo-forma",
+   "nid": 1794896559209,
+   "cards": {
+    "1794896559209": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-colunar-simples",
+   "nid": 1794896559460,
+   "cards": {
+    "1794896559460": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-colunar-borda",
+   "nid": 1794896559708,
+   "cards": {
+    "1794896559708": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "colunar-ciliado-tuba",
+   "nid": 1794896560028,
+   "cards": {
+    "1794896560028": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "kh-escamoso-simples",
+   "nid": 1794896560287,
+   "cards": {
+    "1794896560287": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-cubico-simples",
+   "nid": 1794896560532,
+   "cards": {
+    "1794896560532": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "estratificado-renovacao",
+   "nid": 1794896560786,
+   "cards": {
+    "1794896560786": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "renovacao-velocidade",
+   "nid": 1794896561035,
+   "cards": {
+    "1794896561035": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "queratinizado-nao",
+   "nid": 1794896561287,
+   "cards": {
+    "1794896561287": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "estratificados-raros",
+   "nid": 1794896561537,
+   "cards": {
+    "1794896561538": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "kh-cubico-estratificado",
+   "nid": 1794896561785,
+   "cards": {
+    "1794896561785": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-colunar-estratificado",
+   "nid": 1794896562106,
+   "cards": {
+    "1794896562107": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "pseudoestratificado",
+   "nid": 1794896562359,
+   "cards": {
+    "1794896562359": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "id-pseudoestratificado",
+   "nid": 1794896562614,
+   "cards": {
+    "1794896562614": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-pseudoestratificado",
+   "nid": 1794896562859,
+   "cards": {
+    "1794896562859": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-respiratorio-traqueia",
+   "nid": 1794896563110,
+   "cards": {
+    "1794896563110": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "transicao",
+   "nid": 1794896563361,
+   "cards": {
+    "1794896563361": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-urotelio",
+   "nid": 1794896563610,
+   "cards": {
+    "1794896563610": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "pavimentoso-simples-funcao",
+   "nid": 1794896563860,
+   "cards": {
+    "1794896563861": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "endotelio",
+   "nid": 1794896564186,
+   "cards": {
+    "1794896564186": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "cubico-simples-funcao",
+   "nid": 1794896564434,
+   "cards": {
+    "1794896564434": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "colunar-simples-funcao",
+   "nid": 1794896564685,
+   "cards": {
+    "1794896564686": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "papilas",
+   "nid": 1794896564935,
+   "cards": {
+    "1794896564935": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "id-nao-queratinizado",
+   "nid": 1794896565185,
+   "cards": {
+    "1794896565185": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-nao-queratinizado",
+   "nid": 1794896565434,
+   "cards": {
+    "1794896565434": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-queratinizado",
+   "nid": 1794896565684,
+   "cards": {
+    "1794896565685": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "glandula-unicelular",
+   "nid": 1794896566005,
+   "cards": {
+    "1794896566005": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-caliciforme",
+   "nid": 1794896566260,
+   "cards": {
+    "1794896566260": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1523305751823",
+   "nid": 1794896566509,
+   "cards": {
+    "1794896566509": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "ak1523305593012",
+   "nid": 1794896566761,
+   "cards": {
+    "1794896566761": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "mamaria-merocrina-apocrina",
+   "nid": 1794896567013,
+   "cards": {
+    "1794896567013": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "exocrina-endocrina-ducto",
+   "nid": 1794896567262,
+   "cards": {
+    "1794896567262": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "exocrina-forma-org",
+   "nid": 1794896567512,
+   "cards": {
+    "1794896567512": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "tubulosas-simples-org",
+   "nid": 1794896567762,
+   "cards": {
+    "1794896567762": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "compostas-org",
+   "nid": 1794896568081,
+   "cards": {
+    "1794896568082": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "produto-secretado-org",
+   "nid": 1794896568338,
+   "cards": {
+    "1794896568338": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "tubulo-acino",
+   "nid": 1794896568587,
+   "cards": {
+    "1794896568587": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-glandulas-mucosas",
+   "nid": 1794896568837,
+   "cards": {
+    "1794896568837": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-glandulas-serosas",
+   "nid": 1794896569084,
+   "cards": {
+    "1794896569084": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "serosa-basofilia",
+   "nid": 1794896569333,
+   "cards": {
+    "1794896569333": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "via-secretoria-serosa",
+   "nid": 1794896569588,
+   "cards": {
+    "1794896569588": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "centroacinar",
+   "nid": 1794896569835,
+   "cards": {
+    "1794896569835": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "ducto-vaso",
+   "nid": 1794896570159,
+   "cards": {
+    "1794896570159": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-ducto-intercalar",
+   "nid": 1794896570410,
+   "cards": {
+    "1794896570410": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "transporte-ions",
+   "nid": 1794896570662,
+   "cards": {
+    "1794896570663": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "kh-ducto-estriado",
+   "nid": 1794896570910,
+   "cards": {
+    "1794896570910": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "kh-crescente-seroso",
+   "nid": 1794896571160,
+   "cards": {
+    "1794896571160": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "id-mista",
+   "nid": 1794896571412,
+   "cards": {
+    "1794896571412": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-seromucosa",
+   "nid": 1794896571660,
+   "cards": {
+    "1794896571660": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "mioepitelial-queratina",
+   "nid": 1794896571982,
+   "cards": {
+    "1794896571982": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-mioepiteliais",
+   "nid": 1794896572233,
+   "cards": {
+    "1794896572233": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "epitelioide",
+   "nid": 1794896572485,
+   "cards": {
+    "1794896572485": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "cordonal-folicular",
+   "nid": 1794896572734,
+   "cards": {
+    "1794896572734": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "neuroendocrino-difuso",
+   "nid": 1794896572986,
+   "cards": {
+    "1794896572986": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "id-ilhota",
+   "nid": 1794896573237,
+   "cards": {
+    "1794896573237": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "id-tireoide",
+   "nid": 1794896573486,
+   "cards": {
+    "1794896573486": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "pancreas-figado",
+   "nid": 1794896573741,
+   "cards": {
+    "1794896573741": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  }
+ ],
+ "puxados_para_reavaliar": [
+  1791023296668,
+  1791023355818,
+  1791023355068
+ ],
+ "cards_tag_aula": 129,
+ "cards_new_lesson": 96,
+ "expected": 96,
+ "green": 32,
+ "blue": 45,
+ "pink": 19,
+ "compartilhados_tag": [
+  1790980910107,
+  1791147098269,
+  1791023355944,
+  1794534410309,
+  1794532768208,
+  1794532769785,
+  1791000304527,
+  1791000315902,
+  1794602645359,
+  1794420122279,
+  1794562436891,
+  1790980912831,
+  1794532779060,
+  1791023296668,
+  1794532776687,
+  1794532777888,
+  1794532776438,
+  1794532777288,
+  1791023357394,
+  1794688531137,
+  1791023297666,
+  1794622524941,
+  1791023355691,
+  1791023355818,
+  1791023355444,
+  1794535365654,
+  1791023355068,
+  1791023354693,
+  1791023355318
+ ],
+ "problems": [],
+ "at": "2026-11-17T06:23:12.977769+00:00",
+ "reposicao_pedida": 96
+}

@@ -1,0 +1,146 @@
+{
+ "tecidos-basicos-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Basic tissues</b> other than epithelium, by what defines them:<br><br>Cells in an abundant matrix they produce: {{c1::connective}}<br>Elongated cells that shorten: {{c1::muscle}}<br>Cells with long impulse-carrying processes: {{c1::nervous}}</div>",
+  "The fourth, epithelium, is polyhedral cells joined side by side with almost no matrix.<br>Every organ is built from these four."
+ ],
+ "folheto-epitelial-barreira": [
+  "Every <b>body surface</b>, cavity and duct is lined by one tissue, so anything entering or leaving the body must cross its cell sheet: {{c1::epithelium}}",
+  "The only free surface without epithelium is articular cartilage.<br>Epithelium also forms the secretory parenchyma of glands."
+ ],
+ "funcoes-epitelio-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Epithelial functions</b> besides covering and protection:<br><br>Moving nutrients from lumen to blood: {{c1::absorption}}<br>Exporting proteins, mucus or hormones: {{c1::secretion}}<br>Turning taste, smell or sound into signals: {{c1::sensory perception}}</div>",
+  "Myoepithelial cells add contraction, squeezing gland secretions out."
+ ],
+ "juncoes-funcao-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
+  "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a P2 question tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "complexo-unitivo": [
+  "At the <b>apex</b> of an epithelial cell, the {{c1::tight}} junction lies <u>above</u> the adherens junction, since sealing the gap between cells must come first",
+  "Together the two belts form the junctional complex, seen by light microscopy as the terminal bar<br>Desmosomes below are spots (maculae), never belts"
+ ],
+ "polaridade-intestino": [
+  "Each intestinal cell releases at the pole facing its product's destination: goblet cells secrete mucus at the apex, {{c1::enteroendocrine}} cells secrete hormone at the base",
+  "The granules gather at the pole that faces the destination of the product.<br><br><img src=\"hi01-polaridade-intestino.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "oclusao-permeabilidade": [
+  "<b>Tight junctions</b> with many rows of fused membrane seal the bladder against urine, whereas the few rows of the proximal tubule make it {{c1::leaky}} to water and salt",
+  "The bladder must not reabsorb urine<br>The more fusion rows, the less passes between cells"
+ ],
+ "lamina-propria": [
+  "Under the epithelium of <b>hollow organs</b>, the layer of loose connective tissue with cells and vessels is the lamina {{c1::propria}}, not the basal lamina that the epithelium secretes",
+  "Lamina propria is a tissue with cells and vessels<br>The basal lamina is a 20 to 100 nm sheet seen only by electron microscopy<br><br><img src=\"hi01-lamina-propria.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "lamina-basal-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Collagen type</b> in each layer under the epithelium:<br><br>Network of the basal lamina: type {{c1::IV}}<br>Anchoring fibrils to the connective tissue: type {{c1::VII}}<br>Fibers of the reticular lamina: type {{c1::III}}</div>",
+  "Laminin, a glycoprotein, links the basal lamina to the cell integrins<br>Each layer is tied to the next by its own molecule<br><br><img src=\"hi01-lamina-basal-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "membrana-basal-luz": [
+  "Seen by light microscopy and stained by <b>PAS</b> (periodic acid-Schiff), the <b>basement membrane</b> is the basal lamina plus a {{c1::reticular}} lamina of fibers from the connective tissue",
+  "Where two epithelia meet, as in the glomerulus and alveolus, it is two fused basal laminae instead.<br><br><img src=\"hi01-membrana-basal-pas-rim.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "pas-membrana-muco": [
+  "<b>PAS</b> (periodic acid-Schiff) stains carbohydrate-rich material magenta, so in colon glands it marks goblet-cell mucus and the {{c1::basement membrane}}, both pale in hematoxylin and eosin",
+  "Mucus and the basement membrane are rich in glycoproteins, which take neither hematoxylin nor eosin well.<br><br><img src=\"hi01-pas-he-colon.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "lamina-basal-funcoes-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Basal lamina</b> functions:<br><br>Holds back plasma proteins in the glomerulus: {{c1::filtration}}<br>Track followed by cells during repair: {{c1::migration}}<br>Stores growth factors that act on the epithelium: {{c1::proliferation}}</div>",
+  "It also anchors the epithelium to connective tissue and orients cell polarity."
+ ],
+ "avascular-difusao": [
+  "<b>Epithelium</b> has no blood vessels, so its cells are fed by nutrients that diffuse across the basal lamina from capillaries of the underlying {{c1::connective tissue}}",
+  "So the basal layer is the best fed and epithelial thickness is limited.<br>A rare exception is the stria vascularis of the inner ear."
+ ],
+ "estereocilios": [
+  "Unlike true cilia, <b>stereocilia</b> are long, branched, immotile projections with an {{c1::actin}} core, found in the epididymis and the inner-ear hair cells",
+  "They enlarge the surface for absorption in the epididymis<br>In the ear they act as mechanosensors<br><br><img src=\"hi01-estereocilios.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "cilio-primario": [
+  "A <b>primary cilium</b> is single and immotile because its axoneme lacks the central pair and dynein, a {{c1::9 + 0}} arrangement, so it works as a sensor",
+  "Bending by flow or binding of molecules opens channels in its membrane: chemo-, osmo- and mechanosensor"
+ ],
+ "nome-epitelio": [
+  "A lining epithelium is named for its layers and for the cells of its {{c1::surface}} layer, because those cells meet the lumen and set the function",
+  "Example: simple columnar ciliated.<br>Columnar = cylindrical = prismatic.<br><br><img src=\"hi01-nome-epitelio.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "nucleo-forma": [
+  "Cell borders barely show by <b>light microscopy</b>, so an epithelium is read by the shape and level of its {{c1::nuclei}}, flattened, round or oval",
+  "The nucleus is molded by the cell, so its long axis follows the cell's.<br><br><img src=\"hi01-nucleos-forma.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "queratinizado-nao": [
+  "On <b>dry skin</b>, surface cells of the stratified squamous epithelium die filled with keratin, which stops {{c1::water loss}}",
+  "Moist surfaces (mouth, esophagus, vagina) keep nucleated surface cells: nonkeratinized<br>Both resist friction, only the keratinized one is waterproof<br><br><img src=\"hi01-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "estratificados-raros": [
+  "<b>Stratified cuboidal</b> epithelium, two layers of cube-shaped cells around a lumen, is rare and lines the larger ducts of {{c1::sweat}} glands",
+  "It also lines large salivary ducts, and stratified columnar appears in the conjunctiva<br><br><img src=\"hi01-estratificado-cubico.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "id-pseudoestratificado": [
+  "<u>Nuclei at different heights</u> in one layer, with <u>cilia</u> and pale goblet cells, identify this <b>airway lining</b> as {{c1::pseudostratified}} columnar epithelium<br><img src=\"hi01-id-pseudoestratificado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "The goblet cells are exocrine unicellular glands, not endocrine."
+ ],
+ "pavimentoso-simples-funcao": [
+  "<b>Simple squamous</b> epithelium lines vessels, alveoli and Bowman's capsule because its flat cells give diffusion and filtration the {{c1::shortest}} path",
+  "Endothelium and mesothelium also move molecules across in pinocytic vesicles.<br><br><img src=\"hi01-pavimentoso-simples.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "cubico-simples-funcao": [
+  "Small ducts, kidney tubules and thyroid follicles need cells with room for transport and secretion organelles but only one layer thick: simple {{c1::cuboidal}} epithelium",
+  "Its round central nuclei are what you see in the slide.<br><br><img src=\"hi01-cubico-simples.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "id-nao-queratinizado": [
+  "<u>Flattened surface cells that still have nuclei</u>, over many layers, identify this <b>esophageal lining</b> as {{c1::nonkeratinized}} stratified squamous epithelium<br><img src=\"hi01-id-nao-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "Count the layers by the nuclei<br>Name it by the last layer"
+ ],
+ "glandula-unicelular": [
+  "Glands are usually clusters of cells, but the {{c1::goblet cell}} scattered among the lining cells of the intestine and airway is a <b>unicellular gland</b>",
+  "Multicellular glands are clusters that grew into the connective tissue<br>Goblet cells release mucus at the apex"
+ ],
+ "exocrina-endocrina-ducto": [
+  "A gland that keeps a {{c1::duct}} to the lining epithelium it grew from is <b>exocrine</b>, and one that loses the connection is <b>endocrine</b>",
+  "Exocrine products reach a surface or cavity<br>Endocrine products reach the blood through capillaries"
+ ],
+ "exocrina-forma-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by shape:<br><br>Duct that does not branch: {{c1::simple}} gland<br>Branched duct: {{c1::compound}} gland<br>Rounded secretory end piece: {{c1::acinar}} (alveolar) gland</div>",
+  "A secretory part shaped like a tube is tubular, and both shapes together are tubuloacinar<br>Every exocrine gland has a secretory portion and a duct<br><br><img src=\"hi01-simples-composta.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "tubulosas-simples-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Simple tubular glands</b>:<br><br>Straight, unbranched tube: {{c1::intestinal}} glands<br>Branched secretory tubes: {{c1::gastric}} and uterine glands<br>Coiled tube: {{c1::sweat}} glands</div>",
+  "The urethral glands are the slide's example of a simple acinar gland.<br><br><img src=\"hi01-tipos-glandula-exocrina.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "compostas-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Compound glands</b>:<br><br>Tubular, in the duodenal submucosa: {{c1::Brunner}} glands<br>Acinar: the exocrine {{c1::pancreas}}<br>Tubuloacinar: {{c1::salivary}} and mammary glands</div>",
+  "In a compound gland the duct branches, so many end pieces share one opening<br><br><img src=\"hi01-tipos-compostas-recorte.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "produto-secretado-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}} (seromucous)</div>",
+  "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate"
+ ],
+ "tubulo-acino": [
+  "Pale units with a wide lumen and flat basal nuclei are mucous {{c1::tubules}}, dark ones with a narrow lumen and round nuclei are serous {{c1::acini}}",
+  "Viscous mucus needs a wide lumen, while watery serous fluid leaves through a narrow one<br><br><img src=\"hi01-tubulo-mucoso-esofago.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "serosa-basofilia": [
+  "A <b>serous cell</b> stains purple at the base because of abundant {{c1::rough endoplasmic reticulum}} making protein, and pink at the apex filled with secretory granules<br><img src=\"hi01-serosa-basofilia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "Loose chromatin and a big nucleolus show intense transcription for export protein."
+ ],
+ "via-secretoria-serosa": [
+  "In a pancreatic acinar cell, protein made on <b>basal</b> rough endoplasmic reticulum is packed by the {{c1::Golgi}} into granules stored at the <b>apex</b>",
+  "Basal to apical is the polarity of every secretory epithelial cell<br>Granules wait at the apex until exocytosis releases them<br><br><img src=\"hi01-celula-serosa-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "id-mista": [
+  "Pale mucous tubules capped by dark crescents of serous cells identify this salivary gland as {{c1::mixed}} (seromucous), as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "The parotid is purely serous and the sublingual mostly mucous<br>The crescents are called serous demilunes"
+ ],
+ "epitelioide": [
+  "Endocrine glands lose their free surface during development, so their masses of cells around capillaries are called {{c1::epithelioid}} tissue",
+  "They keep epithelial traits, such as junctions and a basal lamina, but line nothing."
+ ],
+ "cordonal-folicular": [
+  "<b>Endocrine cells</b> in {{c1::cords}} between capillaries store little and release at once (adrenal), whereas cells around {{c1::follicles}} store product in a lumen (thyroid)",
+  "Left: cords without a lumen. Right: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "neuroendocrino-difuso": [
+  "<b>Endocrine cells</b> scattered singly among the lining cells of the gut and airways form the {{c1::diffuse neuroendocrine}} system",
+  "Also called APUD cells<br>The intestinal enteroendocrine cell is one of them"
+ ]
+}

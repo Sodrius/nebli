@@ -1,0 +1,1115 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "03",
+  "slug": "histo-03-tecidos-epiteliais"
+ },
+ "gerado_em": "2026-11-16 22:01",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/03 - Tecido epitelial",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 03 - Tecido Epitelial",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: histo-03-tecidos-epiteliais)",
+   "caminho": "banco/questoes",
+   "existe": true,
+   "arquivos": 2
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/03 - Tecido epitelial/Tecido epitelial - Etapas 1 a 3 - FO.pdf",
+   "tamanho": 48007081,
+   "local": "fontes/aula/Tecido epitelial - Etapas 1 a 3 - FO.pdf",
+   "texto": "fontes/aula/Tecido epitelial - Etapas 1 a 3 - FO.txt",
+   "paginas": 45,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): confirma, nunca origina card (MEMORY §3); conteúdo coberto pelo slide e pelo Junqueira",
+   "caracteres": 98101
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/03 - Tecido epitelial/Tecido epitelial - slides - FO.pdf",
+   "tamanho": 10350853,
+   "local": "fontes/aula/Tecido epitelial - slides - FO.pdf",
+   "texto": "fontes/aula/Tecido epitelial - slides - FO.txt",
+   "paginas": 138,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 32078,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "trechos achados (p. 3, 18) são de células do sangue e mutação/reparo, sem nada de epitélio",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 2022 composta: DNA recombinante, diferenciação e sangue; nenhuma questão de epitélio",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de epitélio",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de epitélio",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de epitélio",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de epitélio",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de epitélio",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "trechos achados são de capilares, baço, timo, barreira hematoencefálica: outras aulas (circulatório, linfático, nervoso)",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "trechos achados são de capilares, linfonodo, timo, nervoso e embriologia: outras aulas; nenhuma questão de epitélio",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 03 - Tecido Epitelial/Tecido Epitelial I.pdf",
+   "tamanho": 10815448,
+   "local": "fontes/aula/Tecido Epitelial I.pdf",
+   "texto": "fontes/aula/Tecido Epitelial I.txt",
+   "paginas": 138,
+   "estado": "descartado",
+   "motivo": "idêntico às lâminas F2 (mesmo texto, conferido com cmp): Tecido Epitelial I da turma = slides da aula",
+   "caracteres": 32078
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 03 - Tecido Epitelial/Tecido Epitelial II.pdf",
+   "tamanho": 66434,
+   "local": "fontes/aula/Tecido Epitelial II.pdf",
+   "texto": "fontes/aula/Tecido Epitelial II.txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 553
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (adiposo); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 23499
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (circulatório); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 16970
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (conjuntivo); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 21371
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (linfático); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 17507
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (muscular); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 6001
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (nervoso); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 17571
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (sangue); não há monitoria de epitélio na pasta da turma",
+   "caracteres": 5553
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (sistema circulatório); os de epitélio são V e VIII, lidos"
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (diferenciação/fatores de crescimento); os de epitélio são V e VIII, lidos",
+   "caracteres": 10379
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (células do sangue); os de epitélio são V e VIII, lidos",
+   "caracteres": 3307
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (células do sangue); os de epitélio são V e VIII, lidos",
+   "caracteres": 6618
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (cartilagem e osso); os de epitélio são V e VIII, lidos",
+   "caracteres": 2825
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": "fontes/material/simulado-epitelial.txt",
+   "paginas": 21,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (tecido adiposo); os de epitélio são V e VIII, lidos",
+   "caracteres": 2310
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (tecido conjuntivo); os de epitélio são V e VIII, lidos",
+   "caracteres": 4634
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": "fontes/material/simulado-glandular.txt",
+   "paginas": 19,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (cardiovascular); os de epitélio são V e VIII, lidos"
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (linfático); os de epitélio são V e VIII, lidos"
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (tecido nervoso); os de epitélio são V e VIII, lidos",
+   "caracteres": 1172
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 1482814
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "bibliografia complementar; a referência da aula é o Junqueira (1º livro da lâmina 2), lido no capítulo 4 inteiro"
+  },
+  {
+   "id": "F41",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "bibliografia complementar; a referência da aula é o Junqueira (1º livro da lâmina 2), lido no capítulo 4 inteiro"
+  },
+  {
+   "id": "F42",
+   "origem": "banco",
+   "categoria": "prova",
+   "original": "banco/questoes",
+   "local": null,
+   "texto": "fontes/banco-questoes.txt",
+   "paginas": 2,
+   "estado": "lido",
+   "motivo": ""
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "epitél",
+   "epitelial",
+   "glândula",
+   "microvilo",
+   "estereocílio",
+   "esterocílio",
+   "cílio",
+   "lâmina basal",
+   "membrana basal",
+   "junção",
+   "zônula",
+   "desmossomo",
+   "hemidesmossomo",
+   "merócrin",
+   "holócrin",
+   "apócrin",
+   "acino",
+   "ácino",
+   "serosa",
+   "mucosa",
+   "endotélio",
+   "mesotélio",
+   "urotélio",
+   "pseudoestratificado",
+   "queratinizado",
+   "mioepitelial",
+   "cordonal",
+   "folicular"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "3",
+    "termos": [
+     "endotélio"
+    ],
+    "trecho": "ormônios e glicose; • Componentes de baixo peso molecular do plasma encontram-se em equilíbrio com o interstício por meio de um fluxo no endotélio; • As principais proteínas do plasma são albuminas, globulinas (a, b e d), lipoproteínas (rec"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "18",
+    "termos": [
+     "junção"
+    ],
+    "trecho": "as e catalisar reações de trocas de fitas, levando à formação do heterodúplex de DNA (junção alternativa entre duas fitas de DNA); • O mecanismo de atuação da RecA pode ser assim simplificado: inicialmente, a RecA reconhece de DNA fita simp"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "3",
+    "termos": [
+     "epitél",
+     "endotélio"
+    ],
+    "trecho": "Aula 4 – Fisiologia dos Epitélios de Transporte 1. Considerações iniciais • O organismo humano pode ser fragmentado nos compartimentos intra e extracelular. Esse último pode ainda se"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "5",
+    "termos": [
+     "endotélio"
+    ],
+    "trecho": "asma e no interstício são bastante semelhantes, mas a concentração de proteínas no plasma é muito maior, devido à quase impermeabilidade do endotélio em relação a essas moléculas. As concentrações proteica e iônica do fluido intracelular sã"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "6",
+    "termos": [
+     "epitél",
+     "epitelial"
+    ],
+    "trecho": "do ao fluxo de íons como Cl- pelas tight junctions; • Matematicamente, o estudo dessa dinâmica de fluidos pode ser facilitado pelo conhecimento da Ddp transepitelial = ddp basolateral – ddp apical. A ddp transepitelial é medida a partir do "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "7",
+    "termos": [
+     "epitél",
+     "epitelial"
+    ],
+    "trecho": "correção do volume desse, sem movimento de água do meio intracelular. Aula 5 – Introdução à Histologia e Tecido Epitelial 1. Considerações iniciais • Os tecidos são fundamentalmente constituídos de uma matriz extracelular (MEC) e de células"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "8",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "junção",
+     "desmossomo",
+     "hemidesmossomo"
+    ],
+    "trecho": "s são a proteção, absorção de íons e moléculas, percepção de estímulos. Exceção: células mioepiteliais realizam contração e auxiliam secreção por glândulas. • O caráter justaposto das células deriva da presença de junções intercelulares de "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "9",
+    "termos": [
+     "epitél",
+     "microvilo",
+     "estereocílio",
+     "cílio",
+     "junção"
+    ],
+    "trecho": "e tamanho variado e formato de dedos, os microvilos encontram-se presentes principalmente em células epiteliais do intestino delgado e túbulo proximal renal. Em seu interior encontram-se filamentos de actina, que interagem entre si e com a "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "10",
+    "termos": [
+     "epitél",
+     "glândula",
+     "endotélio",
+     "mesotélio"
+    ],
+    "trecho": "3. Tipos de Epitélios • Divididos em dois grupos principais, epitélios de revestimento e epitélios glandulares. Alguns deslizes podem ser encontrados nessa divisão, pois a"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "11",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "lâmina basal",
+     "pseudoestratificado",
+     "queratinizado"
+    ],
+    "trecho": "3.2.2 Epitélio de revestimento estratificado pavimentoso • Por ser estratificado, configura-se em diversas camadas. As células mais próximas do tecido conjuntivo são "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "12",
+    "termos": [
+     "epitél",
+     "glândula",
+     "merócrin",
+     "holócrin",
+     "apócrin",
+     "acino",
+     "ácino",
+     "serosa",
+     "mucosa",
+     "folicular"
+    ],
+    "trecho": "as que formam fluido aquoso – glândulas pancreáticas); mistas (glândulas parótidas). 4.1.2 Glândulas multicelulares endócrinas • Conexão com o epitélio é destruída. As glândulas, portanto, não apresentam ductos, e as secreções são lançadas "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "13",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "acino",
+     "ácino"
+    ],
+    "trecho": " no núcleo. Presentes no esôfago, por exemplo. 5. Análise aprofundada das características dos tecidos epiteliais • A partir de agora, serão aprofundadas algumas características essenciais ao entendimento dos tecidos epiteliais; • Como menci"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "14",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "acino",
+     "ácino",
+     "serosa",
+     "endotélio",
+     "mesotélio"
+    ],
+    "trecho": "normalmente realizada por vesículas. Esse fenômeno ocorre de maneira recorrente nos endotélios (epitélios simples pavimentosos que revestem os capilares sanguíneos e linfáticos) e mesotélios (epitélios simples pavimentosos que revestem cavi"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "15",
+    "termos": [
+     "epitél",
+     "epitelial"
+    ],
+    "trecho": "s e órgãos, além de diferentes tipos de célula. Diferencia-se dos demais tipos de tecidos (epitelial, cartilaginoso e adiposo), esses constituídos principalmente por células; • De maneira simplificada, a MEC é constituída de proteínas fibro"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "17",
+    "termos": [
+     "mucosa"
+    ],
+    "trecho": "cido conjuntivo normal, estando concentrados em locais de penetração de bactéria e proteínas estranhas, como a mucosa intestinal, e inflamações; • Seus precursores são linfócitos B. Os linfócitos produzem imunoglobulinas/anticorpos, que apr"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "18",
+    "termos": [
+     "lâmina basal"
+    ],
+    "trecho": "grupo de proteínas com rigidez e elasticidade variada. Tais proteínas podem ser encontradas na pele, cartilagem, osso, músculo liso e lâmina basal; • De maneira simples, são classificados predominantemente pela função: formam fibrilas, asso"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "20",
+    "termos": [
+     "glândula"
+    ],
+    "trecho": "a. A formação de redes se dá ao redor de órgãos do parênquima (predominância de células) como as glândulas endócrinas. Tais redes ocorrem de maneira frouxa; • Ps: são consideradas argirófilas, devido à afinidade por sais de prata. 3.3 Siste"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "22",
+    "termos": [
+     "epitél",
+     "mucosa"
+    ],
+    "trecho": "• A fibronectina é uma glicoproteína famosa, sintetizada por fibroblastos e algumas células epiteliais, que participam da migração e adesão celulares pela interação com as células, colágeno e glicosaminoglicanos; • Ps: a interação célula-ME"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "24",
+    "termos": [
+     "lâmina basal"
+    ],
+    "trecho": "loculares são grandes e esféricas, sendo sua membrana plasmática envolvida por uma lâmina basal. A gotícula de gordura pode ser removida por solventes orgânicos; • Em meio ao tecido adiposo unilocular podem ser encontrados septos de tecido "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "25",
+    "termos": [
+     "epitél",
+     "glândula",
+     "cordonal"
+    ],
+    "trecho": "agem pela ATP sintetase; • Na histogênese do tecido multilocular destaca-se o caráter epitelioide adquirido pelas células mesenquimais antes do início do acúmulo de gordura. A célula adiposa multilocular assemelha-se à uma glândula endócrin"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "27",
+    "termos": [
+     "mucosa"
+    ],
+    "trecho": "izado na síntese de RNA, DNA e coenzimas em tecidos de renovação rápida, como medula óssea, pele e mucosa intestinal; • Um primeiro detalhe importante a seu respeito é a diferença do aceptor de elétrons, NADP+, que se reduz em NADPH. Em tec"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "2",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "microvilo",
+     "serosa",
+     "mucosa",
+     "cordonal",
+     "folicular"
+    ],
+    "trecho": "Sobre o tecido Epitelial, assinale VERDADEIRO ou FALSO (D Você deve selecionar exatamente 5 opções. VERDADEIRO FALSO Células epiteliais são unidas por fortes junções celulares"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "3",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "lâmina basal",
+     "membrana basal",
+     "acino",
+     "ácino",
+     "folicular"
+    ],
+    "trecho": "firmação: O) Você deve selecionar 0 para 10 opções. FALSO VERDADEIRO Em A temos um epitélio glandular endócrino e em B um epitélio glandular (mm) oO exócrino. Em A temos acinos serosos. Ae B mostram tecidos epiteliais glandulares. Em A temo"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "4",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "glândula",
+     "pseudoestratificado",
+     "queratinizado"
+    ],
+    "trecho": "Analisando a lâmina contendo o corte histológico do tecido epitelial abaixo, assinale VERDADEIRO ou FALSO para as seguintes afirmações VERDADEIRO FALSO O epitélio estratificado pavimentoso queratinizado tem importante f"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "5",
+    "termos": [
+     "epitél",
+     "epitelial"
+    ],
+    "trecho": "Carcinomas, neoplasias malignas de origem no tecido epitelial, são responsáveis pela maior parte dos cânceres em adultos. No momento do diagnóstico, podem se encontrar células tumorais em tecidos como o tecido c"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "1",
+    "termos": [
+     "acino",
+     "ácino"
+    ],
+    "trecho": ". (O É um tecido formado por muitos tipos de células, e matriz extracelular formada principalmente por ácinos serosos. Indique a alternativa INCORRETA sobre as células do tecido conjuntivo: P2 Histologia © 0 colágeno é sintetizado pelos fib"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "4",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "lâmina basal",
+     "membrana basal"
+    ],
+    "trecho": "Sobre o tecido epitelial, assinale a afirmação CORRETA: Q Você deve selecionar pelo menos 1 opção. (O Asfibras do tecido conjuntivo entre as células epiteliais dão força ao ep"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "6",
+    "termos": [
+     "epitél",
+     "epitelial"
+    ],
+    "trecho": "VERDADEIRO [| Carcinomas, neoplasias malignas de origem no tecido epitelial, são responsáveis pela maior parte dos cânceres em adultos. No momento do diagnóstico, podem se encontrar células tumorais em tecidos como o tecid"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "8",
+    "termos": [
+     "epitél",
+     "epitelial"
+    ],
+    "trecho": "tivo frouxo; Mais células e menos matriz que o TCD, células não justapostas como o epitelial e presença de fibras proteicas "
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "9",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "pseudoestratificado"
+    ],
+    "trecho": "ndica células de revestimento, com função de proteção. O traço A indica um tecido epitelial de revestimento estratificado colunar ciliado. Aseta B indica as células caliciformes, que tem secreção endócrina. Otraço A indica um tecido epiteli"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "10",
+    "termos": [
+     "epitél",
+     "glândula",
+     "acino",
+     "ácino",
+     "folicular"
+    ],
+    "trecho": "P2 Histologia Em A temos acinos serosos. Ae B mostram tecidos epiteliais glandulares. Em B temos uma glândula endócrina folicular. Em A temos uma glândula endócrina folicular. Em A temos um epitélio glandular endócrino e "
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "2",
+    "termos": [
+     "zônula"
+    ],
+    "trecho": "ração são formados por: | (D Você deve selecionar pelo menos 1 opção. ® Junções do tipo zônulas de adesão e desmosomos, responsáveis por maior adesão celular, bem como por junções a comunicantes responsaveis pela transferéncia do impulso ca"
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "3",
+    "termos": [
+     "lâmina basal"
+    ],
+    "trecho": "élula nesvosa e a muscular, há a fenda sináptica. Esta fenda sináptica não possui © em Vo lâmina basal, facilitando a difusão de neurotransmissores. No tecido muscular esquelético, a liberação de cálcio na região intracelular se inicia com "
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "2",
+    "termos": [
+     "lâmina basal",
+     "endotélio"
+    ],
+    "trecho": "énicos são uma característica exclusiva do baço. O Osseios esplênicos possuem um endotélio continuo, com lamina basal reforçada. Sobre a estrutura histológica dos capilares sanguíneos, assinale a alternativa CORRETA: (D Você deve selecionar"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "3",
+    "termos": [
+     "endotélio"
+    ],
+    "trecho": "o mesmo nunca acontece com os vasos sanguíneos. As válvulas das veias são formadas por endotélio e tecido conjuntivo fibroelástico ua (projeção da túnica íntima), e impedem o refluxo do sangue no leito venoso. Aestrutura geral dos vasos é c"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "6",
+    "termos": [
+     "lâmina basal",
+     "endotélio"
+    ],
+    "trecho": "elecionar pelo menos 1 opção. O Endotélio e pés-terminais de astrócitos. (O Endotélio fenestrado, lâmina basal dupla e fibras reticulares. X O Endotélio, Cél. de Schwann, oligodendrécitos. X © Lamina basal, tec. Conjuntivo denso e pés-termi"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "7",
+    "termos": [
+     "epitél",
+     "queratinizado"
+    ],
+    "trecho": "envolvido do que o timo jovem. % & corpúsculos de Hassall são compostos por células reticuloepiteliais do tipo VI, e podem ser queratinizados. O Corpúsculos de Hassall podem ser encontrados em diversos órgão linfoides. v. (O Não há macrófag"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "9",
+    "termos": [
+     "epitél",
+     "glândula"
+    ],
+    "trecho": "to do blastocisto se diferencia em citotrofoblasto e sinciciotrofoblasto após aderir ao epitélio uterino. / O Cório é por definição a fusão do 3º folheto germinativo, o mesoderma intrauterino e qualquer tipo de trofoblasto. K (O Aformação d"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "10",
+    "termos": [
+     "mucosa"
+    ],
+    "trecho": "aspagem de útero e envia o material para análise anatomopatológica, que identifica restos embrionários na mucosa. Em uma mulher de ciclo normal, qual a idade presumível do embrião? (D Você deve selecionar pelo menos 1 opção. © aproximadamen"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "13",
+    "termos": [
+     "epitél",
+     "glândula",
+     "mucosa"
+    ],
+    "trecho": "ofoblastoX @ 3 indica o sinciciotrofoblasto O 6 indica a o saco vitelino O 4indica o epitélio uterino >= O 4indica o mesoderma extraembrionário X Assinale a alternativa INCORRETA: ® Você deve selecionar pelo menos 1 opção. (O Segundo estudo"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "1",
+    "termos": [
+     "lâmina basal",
+     "endotélio"
+    ],
+    "trecho": "os 1 opção. (O Capilares fenestrados apresentam fenestras em suas células endoteliais e lamina basal incompleta. O Oscapilares descontínuos (sinusóides) apresentam células endoteliais unidas por junções de oclusão, lâmina basal continua, e "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "3",
+    "termos": [
+     "glândula",
+     "mucosa"
+    ],
+    "trecho": "ra que ocorra a implantação, a mucosa uterina se prepara com o processo de decidualização com glândulas uterinas ativas. (O Janela de implantação é o termo dado ao trofoblasto que apresenta receptores uterinos em sua superficie para induzir"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "4",
+    "termos": [
+     "epitél"
+    ],
+    "trecho": "e o primeiro corpúsculo polar está se formando Assinale a alternativa CORRETA O Desde o nascimento o epitélio seminífero é composto por espermatogônias, espermátides e células de Sertoli. O Aespermatogênese masculina leva à formação de espe"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "5",
+    "termos": [
+     "epitél",
+     "glândula",
+     "endotélio",
+     "queratinizado"
+    ],
+    "trecho": "iva correta: © Você deve selecionar pelo menos 1 opção. © Corpúsculos de Hassall são compostos por células reticuloepiteliais e podem ser queratinizados. (O Não há macrófagos no Timo. © Otimo adulto é maior, mais ativo e desenvolvido do que"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "7",
+    "termos": [
+     "mucosa"
+    ],
+    "trecho": "raspagem de útero e envia o material para análise anatomopatológica, que identifica restos embrionários na mucosa. Em uma mulher de ciclo normal, qual a idade presumível do embrião? © aproximadamente 13 dias O aproximadamente 5 semanas © ap"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "8",
+    "termos": [
+     "lâmina basal",
+     "endotélio"
+    ],
+    "trecho": "s. (O Endotélio e pés-terminais de astrócitos e oligodedrócitos. © Endotélio com junções oclusivas, lâmina basal e pés-terminais de astrécitos. (O Lamina basal, tec. Conjuntivo denso e pés-terminais de astrócitos. (O Endotélio fenestrado, l"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "12",
+    "termos": [
+     "epitél"
+    ],
+    "trecho": "bre a figura abaixo é correto dizer que: O 3indica o citotrofoblasto. (O 4indica o epitélio uterino. (O 4 indica o mesoderma extraembrionário. O 6indica a 0 saco vitelino. © indica o sinciciotrofoblasto. Analisando a imagem abaixo, assinale"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "14",
+    "termos": [
+     "epitél",
+     "glândula"
+    ],
+    "trecho": "rpo do embrião. © Otrofoblasto do blastocisto se diferencia em citotrofoblasto e sinciciotrofoblasto após aderir ao epitélio uterino. (O As células do sinciciotrofoblasto se organizam camadas ao redor das glândulas uterinas. "
+   },
+   {
+    "arquivo": "F42",
+    "pagina": "q-0273",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "membrana basal"
+    ],
+    "trecho": "--- id: 0273 tags: [histologia-tecido-epitelial, epitélio, polaridade-celular, membrana-basal, junções-celulares] aula: histo-03-tecidos-epiteliais nivel: facil formato: MC conceito_central: "
+   },
+   {
+    "arquivo": "F42",
+    "pagina": "q-0365",
+    "termos": [
+     "epitél",
+     "epitelial",
+     "mucosa",
+     "pseudoestratificado"
+    ],
+    "trecho": "--- id: 365 aula: histo-03-tecidos-epiteliais tags: [] tags_pendentes_aprovacao: [tecido-epitelial] nivel: medio formato: CE conceito_central: \"Tecido epitelial de revestimento\" gabarito: I"
+   }
+  ],
+  "em": "2026-11-16 22:03"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "Capítulo 4, Tecido Epitelial (pp. 65-88; pdf 86-107)"
+ }
+}
