@@ -49,6 +49,9 @@ def lint(frente: str, verso: str = "") -> list[str]:
 def main(argv):
     run = Path(argv[0]).resolve()
     plan = json.loads((run / "plan.json").read_text(encoding="utf-8"))
+    if int(plan.get("pipeline_versao") or 1) >= 20:  # 16/11: o revisor só entra com planejamento e montagem verdes (etapas 1–4)
+        from nebli import gates_v20
+        gates_v20.exigir(run, 5, plan, acao="revisão")
     casos = json.loads((ROOT / "config" / "revisor-casos.json").read_text(encoding="utf-8"))
     ents = [e for e in plan.get("entries", []) if (e.get("fields") or {}).get("Text")]
     uso = Counter(s for e in plan.get("entries", []) for s in set(re.findall(r'<img[^>]+src="([^"]+)"', json.dumps(e.get("fields", {})).replace('\\"', '"'))))

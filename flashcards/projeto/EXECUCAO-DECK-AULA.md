@@ -4,6 +4,21 @@
 
 **O que tem de ser simples é cada pedido de deck** (Davi, 12/11: “simplificar o pipeline é deixá-lo mais simples e direcionado para o objetivo: gerar o deck como já especifiquei, não ficar cumprindo metazinha”). Cinco passos, nove arquivos por corrida, doze gates que travam erros reais. A versão v19 (E0–E8, 54 arquivos, 78 gates) está em `arquivo/2026-11-12-reforma/EXECUCAO-DECK-AULA-v19.md`; corridas antigas seguem pelos gates da versão delas. O porquê de cada regra está no MEMORY; o que é um bom card, no MODELOS-AUTORAL; o que é um bom deck, no GUIA-4.
 
+## Etapas consecutivas, travadas (16/11, F-20261116-CLAUDE-04)
+
+Davi: “garante que isso vai acontecer sempre com gates + revisão e planejamento sempre no pipeline, que deve ocorrer em etapas”. Cada etapa só começa com as anteriores verdes; a ferramenta da etapa seguinte **recusa rodar** (`gates_v20.exigir`). Onde a corrida está e o que falta: `python3 -m nebli.gates_v20 <corrida>`.
+
+| Etapa | O que entrega | Sai verde quando (gate) | Quem recusa se não estiver |
+|---|---|---|---|
+| 1 Abrir | leitura inteira, aprendizados | gate 1 | — |
+| 2 Fontes | todo arquivo lido ou descartado, trechos achados | gate 2 | — |
+| 3 Planejamento | lista com **tudo da aula, página a página**, `porque` em cada item de mecanismo, congelada | gate 3 | busca (`nebli.semantica`, `nebli.busca_acervos`) e `build.py` |
+| 4 Montagem | varredura AnKing HY do tema, card para todo item, autoral que **explica** | gates 4–10 | `nebli.revisor_entrada` (o revisor não começa) |
+| 5 Revisão | revisor único **confere** completude e profundidade (`explica|descreve`), tudo resolvido | gate 11 | `apply.py` (não instala) |
+| 6 Instalar e entregar | instalado = plano, Tabs, conferência final, relato | gate 12 | — |
+
+Lista sem `versao: 2` só vale em corrida cuja lista já estava congelada antes de 16/11; em qualquer outra, o gate 3 reprova.
+
 Comandos com `/usr/bin/python3` (tem PyMuPDF e fastembed). Corrida: `arquivos-trabalho/deck-aula-<uc>-<curto>-<slug>-<data>`.
 
 ## 1. Abrir

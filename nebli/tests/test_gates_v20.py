@@ -26,13 +26,14 @@ def _run(tmp, lista_d=None, fontes_d=None, slides=None):
 def _lista(itens, blocos=None, **kw):
     d = {"o_que_a_aula_ensina": "a" * 160, "onde_se_encaixa": "b" * 70, "o_que_lembrar": "c" * 90, "clinica_e_tema": False,
          "blocos": blocos or [{"id": "B1", "laminas": [1, 3], "papel": "principio"}, {"id": "B2", "laminas": [4, 5], "papel": "exemplo", "ilustra": "B1"}],
-         "itens": itens, "laminas_sem_conteudo": {}}
+         "itens": itens, "laminas_sem_conteudo": {}, "versao": 2}
     d.update(kw)
     return d
 
 
 def _item(i, fonte="lamina", ref="1", bloco="B1", fora=""):
-    return {"id": i, "fonte": fonte, "ref": ref, "bloco": bloco, "saber": f"relação que Davi tem de lembrar no item {i}", "tipo": "T1", "fora": fora}
+    return {"id": i, "fonte": fonte, "ref": ref, "bloco": bloco, "saber": f"relação que Davi tem de lembrar no item {i}", "tipo": "T1", "fora": fora,
+            "porque": "o mecanismo que a fonte dá para esta relação"}
 
 
 def _entry(key, itens, texto="X {{c1::alvo}}", origin="AnKing", **kw):
@@ -83,6 +84,10 @@ class GatesV20Tests(unittest.TestCase):
     def test_g5_card_sem_item_e_autoral_sem_lacuna_reprovam(self):
         with tempfile.TemporaryDirectory() as d:
             run = _run(d, _lista([_item("L1")]))
+            (run / "busca").mkdir()
+            (run / "busca" / "secoes.jsonl").write_text(json.dumps({"tag": "#AK::T", "arquivo": "busca/s.txt"}) + "\n")
+            (run / "busca" / "s.txt").write_text("# tag\n")
+            (run / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": ["#AK::T"], "decisoes": {}}))
             self.assertFalse(g.g5_anking(run, {"entries": [_entry("a", [])], "compartilhados": {}})[1])
             self.assertFalse(g.g5_anking(run, {"entries": [_entry("au", ["L1"], origin="Autoral")], "compartilhados": {}})[1])
             self.assertTrue(g.g5_anking(run, {"entries": [_entry("au", ["L1"], origin="Autoral", lacuna="busquei em AnKing e externos; nada cobra a relação")],
@@ -122,7 +127,7 @@ class GatesV20Tests(unittest.TestCase):
             plan = {"selection_hash": "h1", "entries": [_entry("au", ["L1"], origin="Autoral")]}
             self.assertFalse(g.g11_revisao(run, plan)[1])
             rev = {"revisor": {"identidade": "sonnet", "execucao": "x1"}, "plan_hash_final": "h1",
-                   "cards": [{"key": "au", "veredito": "corrigir", "resolucao": ""}], "completude": []}
+                   "cards": [{"key": "au", "veredito": "corrigir", "profundidade": "explica", "resolucao": ""}], "completude": []}
             (run / "revisao.json").write_text(json.dumps(rev))
             self.assertFalse(g.g11_revisao(run, plan)[1])
             rev["cards"][0]["resolucao"] = "frente reescrita como o revisor propôs"
@@ -185,13 +190,15 @@ class Versao2Tests(unittest.TestCase):
             self.assertEqual(lista.problemas(run), [])
             antiga = dict(ruim); antiga.pop("versao")
             _run(d, antiga, f)
-            self.assertEqual(lista.problemas(run), [])  # corrida antiga segue pela regra dela
+            (run / "etapas").mkdir(exist_ok=True)
+            (run / "etapas" / "lista-congelada.meta.json").write_text(json.dumps({"sha256": "x", "em": lista.CORTE_V2 - 10}))
+            self.assertEqual(lista.problemas(run), [])  # corrida congelada antes de 16/11 segue pela regra dela
 
     def test_arquivo_da_uc_sem_trecho_reprova_e_item_sem_porque_reprova(self):
         with tempfile.TemporaryDirectory() as d:
             run = Path(d); (run / "fontes").mkdir()
             f = self._fontes(run, [10, 11], categoria="uc")
-            item = _item("R1", fonte="resumo", ref="resumo p. 10") | {"arquivo": "F9"}
+            item = _item("R1", fonte="resumo", ref="resumo p. 10") | {"arquivo": "F9", "porque": ""}
             _run(d, _lista([item], versao=2), f)
             probs = lista.problemas(run)
             self.assertTrue(any("trechos['F9']" in p for p in probs))
@@ -231,3 +238,23 @@ class Versao2Tests(unittest.TestCase):
             rev["cards"][0].update(resolucao="frente reescrita com o mecanismo e a lacuna no nome")
             (run / "revisao.json").write_text(json.dumps(rev))
             self.assertTrue(g.g11_revisao(run, plan)[1])
+
+
+class EtapasTests(unittest.TestCase):
+    """F-20261116-CLAUDE-04: etapas consecutivas; nenhuma ferramenta roda com etapa anterior vermelha; lista v2 obrigatória em corrida nova."""
+
+    def test_exigir_recusa_com_etapa_anterior_vermelha(self):
+        with tempfile.TemporaryDirectory() as d:
+            run = _run(d, _lista([_item("L1")], versao=2))
+            with self.assertRaises(SystemExit):
+                g.exigir(run, 4, acao="busca")  # leitura e fontes não feitas
+            g.exigir(run, 1, acao="abrir")  # nada antes da etapa 1
+
+    def test_lista_sem_versao_reprova_em_corrida_nova_e_passa_em_legado(self):
+        with tempfile.TemporaryDirectory() as d:
+            sem_versao = _lista([_item("L1")]); sem_versao.pop("versao")
+            run = _run(d, sem_versao)
+            self.assertTrue(any("versao" in p for p in lista.problemas(run)))
+            (run / "etapas").mkdir()
+            (run / "etapas" / "lista-congelada.meta.json").write_text(json.dumps({"sha256": "x", "em": lista.CORTE_V2 - 10}))
+            self.assertEqual(lista.problemas(run), [])

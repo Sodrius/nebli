@@ -195,6 +195,8 @@ def exigir_planejamento(run: Path, etapa: str = "a busca"):
     if versao(run) >= 20:  # reforma v20: a busca só roda com a lista do que tem que ser sabido congelada
         if not (run / "etapas" / "lista-congelada.json").exists():
             raise SystemExit(f"{etapa} recusada: congele antes a lista (python3 -m nebli.lista congelar {run})")
+        from nebli import gates_v20  # 16/11: leitura, fontes e lista (página a página, com porquê) verdes antes de buscar
+        gates_v20.exigir(run, 4, acao=etapa)
         return
     if versao(run) < 7:
         return

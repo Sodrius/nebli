@@ -157,7 +157,8 @@ def g5_anking(run, plan):
     for e in plan.get("entries", []):
         if e.get("origin") == "Autoral" and len(str(e.get("lacuna", "")).strip()) < 30:
             pend.append(f"{e['key']} autoral sem 'lacuna' (busca do item em AnKing e acervos sem card que sirva)")
-    if int(d.get("versao") or 1) >= 2:
+    from nebli import lista as _lista
+    if _lista.exige_v2(run, d):
         pend += varredura_anking(run, plan)
     return ("[5] AnKing a serviço da aula: todo card aponta o item que faz lembrar; autoral só com lacuna registrada; HY das seções do tema decidido" + (f": {pend[:5]}" if pend else ""), not pend)
 
@@ -307,7 +308,8 @@ def g11_revisao(run, plan):
                if p.get("veredito") in ("corrigir", "falta") and len(str(p.get("resolucao", "")).strip()) < 10]
     if abertos:
         pend.append(f"apontamentos sem resolução: {abertos[:4]}")
-    if int((_json(Path(run) / "lista.json") or {}).get("versao") or 1) >= 2:
+    from nebli import lista as _lista
+    if _lista.exige_v2(run):
         # F-20261116-CLAUDE-03: “pé pra ser mais que realmente explica, quando autoral”; o revisor julga cada autoral
         prof = {c.get("key"): c for c in r.get("cards", []) if c.get("key") in autorais}
         sem = sorted(k for k in autorais if (prof.get(k) or {}).get("profundidade") not in ("explica", "descreve"))
@@ -317,6 +319,47 @@ def g11_revisao(run, plan):
         if rasos:
             pend.append(f"autorais descritivos sem correção: {rasos[:3]}")
     return ("[11] um revisor (completude + qualidade), apontamentos resolvidos, ligado ao plano final" + (f": {pend[:4]}" if pend else ""), not pend)
+
+
+ETAPAS = (  # F-20261116-CLAUDE-04: “planejamento e revisão sempre no pipeline, que deve ocorrer em etapas”
+    ("1 abrir", "leitura inteira registrada", lambda run, plan: [g1_leitura(run)]),
+    ("2 fontes", "fontes amplas, todo arquivo decidido", lambda run, plan: [g2_fontes(run)]),
+    ("3 planejamento", "lista completa página a página, com porquê, congelada", lambda run, plan: [g3_lista(run)]),
+    ("4 montagem", "AnKing HY varrido, cards de todos os itens, forma, foco", lambda run, plan: [
+        g4_cumprida(run, plan), g5_anking(run, plan), g6_modelo(run, plan), g7_forma(run, plan), g8_imagem(run, plan),
+        g9_duplicata(plan), g10_foco(run, plan)]),
+    ("5 revisão", "revisor único: completude conferida, profundidade de cada autoral", lambda run, plan: [g11_revisao(run, plan)]),
+)
+
+
+def exigir(run, antes_de, plan=None, acao=""):
+    """Recusa `acao` enquanto alguma etapa anterior a `antes_de` (número 2–6) não estiver verde. Chamado pela busca (antes da 4),
+    pelo build (antes da 4), pelo revisor_entrada (antes da 5) e pelo apply (antes da 6)."""
+    run = Path(run)
+    if plan is None:
+        plan = _json(run / "plan.json") or {"entries": []}
+    falhas = []
+    for nome, _, f in ETAPAS[: antes_de - 1]:
+        falhas += [f"etapa {nome}: {lab}" for lab, ok in f(run, plan) if ok is not True]
+    if falhas:
+        raise SystemExit(f"{acao or 'passo'} recusado: etapas anteriores incompletas\n  " + "\n  ".join(falhas[:8]))
+
+
+def situacao(run):
+    run = Path(run)
+    plan = _json(run / "plan.json") or {"entries": []}
+    for nome, oque, f in ETAPAS:
+        res = f(run, plan)
+        ok = all(o is True for _, o in res)
+        print(f"{'✓' if ok else '✗'} {nome}: {oque}")
+        for lab, o in res:
+            if o is not True:
+                print(f"    {lab[:220]}")
+        if not ok:
+            print(f"→ próxima coisa a fazer: etapa {nome}")
+            return 1
+    print("→ etapas 1–5 verdes: python3 apply.py, Tabs, conferência final, relato")
+    return 0
 
 
 def verificar(run, plan, fase="pre", com_anki=True):
@@ -344,3 +387,11 @@ def verificar(run, plan, fase="pre", com_anki=True):
         else:
             out.append(("[12] instalado = plano: conferir com o Anki aberto (sem --sem-anki)", None))
     return out
+
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) != 2:
+        print("uso: python3 -m nebli.gates_v20 <corrida>   # mostra a etapa em que a corrida está e o que falta")
+        sys.exit(2)
+    sys.exit(situacao(sys.argv[1]))

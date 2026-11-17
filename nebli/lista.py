@@ -37,6 +37,9 @@ PAPEIS = ("principio", "exemplo", "motivacao", "resumo", "repeticao")
 TIPOS = tuple(f"T{i}" for i in range(1, 8))
 TIPOS_COM_PORQUE = ("T1", "T2", "T3", "T4", "T7")
 VERSAO = 2
+# Desde este instante (16/11, F-20261116-CLAUDE-03/04) a versão 2 é obrigatória: só a corrida cuja lista já estava congelada antes
+# segue a regra antiga. Lista sem 'versao' numa corrida nova reprova (não há como escapar da cobertura página a página).
+CORTE_V2 = 1794877046
 RAIZ = Path(__file__).resolve().parent.parent
 
 
@@ -196,9 +199,24 @@ def problemas(run):
             probs.append(f"arquivo lido {a['id']} ({Path(str(a.get('original'))).name[:40]}) sem nenhum item na lista")
     if fontes.get("referencia") and sum(1 for i in itens if i.get("fonte") == "livro") < 3:
         probs.append("livro de referência com menos de 3 itens")
-    if int(d.get("versao") or 1) >= 2:
+    if exige_v2(run, d):
+        if int(d.get("versao") or 1) < 2:
+            probs.append("lista sem 'versao': 2 (obrigatória desde 16/11): recriar pelo esqueleto ou acrescentar e cobrir página a página")
         probs += problemas_v2(run, d, fontes)
     return probs
+
+
+def legado(run):
+    meta = Path(run) / "etapas" / "lista-congelada.meta.json"
+    try:
+        return json.loads(meta.read_text())["em"] < CORTE_V2
+    except (OSError, ValueError, KeyError):
+        return False
+
+
+def exige_v2(run, d=None):
+    d = d if d is not None else (_ler(run) or {})
+    return int(d.get("versao") or 1) >= 2 or not legado(run)
 
 
 def problemas_v2(run, d, fontes):

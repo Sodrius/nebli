@@ -2058,3 +2058,12 @@ Davi, literal (16/11):
 Medido no deck 78 Carcinógenos biológicos (16/11): transcrição de 110 páginas → 11 itens; segundo bloco de lâminas (52 páginas) → 3 itens; 17 AnKing × 56 autorais; o gate 3 só exigia ≥ 1 item por arquivo lido.
 
 Aplicação: (1) `nebli/lista.py` versão 2: esqueleto com uma linha por página dos arquivos da aula; gate 3 exige cada página da aula e de cada `trechos` declarado (UC, prova, livro) com item ou motivo em `paginas_sem_conteudo`, e `porque` (≥ 30 caracteres) em todo item T1–T4/T7. (2) Gate 5: `busca/varredura-anking.json` com as seções do tema e decisão de todo HY 1–3 (entra por padrão; fora com motivo). (3) Gate 11: todo autoral com `profundidade: explica|descreve`, descritivo corrigido. (4) Revisor único passa a conferir a completude (falta sai com a página pulada) e a julgar a profundidade. (5) MEMORY §2 e §4, MODELOS-AUTORAL A1b, GUIA-4 §3b, pipeline. Testes em `nebli/tests/test_gates_v20.py` (4 novos). Corridas abertas antes (lista sem `versao`) seguem a regra antiga. Pipeline e revisor anteriores em `arquivo/2026-11-16-profundidade/`.
+
+## F-20261116-CLAUDE-04 — sempre: gates + planejamento + revisão, em etapas consecutivas; avisar todas as conversas
+
+Davi, literal (16/11):
+
+> garante que isso vai acontecer sempre com gates + revisão e planejamento sempre no pipeline, que deve ocorrer em etapas
+> avisa para todas as conversas o nível de profundidade que quero, que quero sempre planejado e revisado tudo da aula, para cobrir bem tudo e que quero isso em etapas consecutivas sempre no pipeline, organizadas já o que são e de forma funcional
+
+Aplicação: (1) lista versão 2 obrigatória: só escapa corrida com lista congelada antes de 16/11 (`lista.CORTE_V2`); gates 5 e 11 seguem a mesma regra. (2) `gates_v20.ETAPAS` + `exigir()`: busca e build recusam sem etapas 1–3 verdes; `revisor_entrada` recusa sem 1–4; `apply.py` já recusava sem 1–5. `python3 -m nebli.gates_v20 <corrida>` mostra a etapa e o que falta. (3) Tabela das etapas no topo do pipeline; CLAUDE.md (lido por toda conversa) e `/deck-aula` com o nível de profundidade. (4) Aviso enviado às conversas abertas. Testes: `nebli/tests/test_gates_v20.py` (16).
