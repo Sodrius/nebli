@@ -2034,3 +2034,14 @@ Davi, literal (16/11):
 > ajusta o deck de peritônio, que não abordou tudo do slide + notas + material extra
 
 Aplicação: revisão pós-entrega do deck UC08 Anatomia 13 (Cavidade abdominal e peritônio) partindo do deck vivo, pela regra já escrita (MEMORY §8 e F-20261113-CLAUDE-01/03): reler lâmina a lâmina o slide da aula, as perguntas orientadoras e o roteiro (as "notas" da aula), o material extra (Prática de Anatomia II e Moore) e cobrir o que ficou de fora, com o gate `nebli.estruturas` (F-20261116-CLAUDE-03) rodado na corrida de revisão. Nada de regra nova: o que faltou foi cumprir a cobertura por fonte que o pipeline já exige; o caso entra no GUIA-4 §3 como anti-exemplar de deck de anatomia com fonte lida por alto.
+
+## F-20261116-CLAUDE-05 — UC02 Anatomia: classificações morfológicas dos músculos e principais artérias e veias com card do Kenhub
+
+Davi, literal (16/11):
+
+> para musculo faltou também mencionar as classificações morflógicas dos músuclos, tipo circular, forma ads estriações, ... esse tipo de coisa, que tem no slide e material extra
+> para vasos, faltou mencionar as principais artérias e veias, para ter card do kenhub disso, pelo menos as principais (tipo a umeral...)
+> continua e faz isso depois
+
+Aplicação: (1) Anatomia 04 (músculos): toda classificação morfológica do slide e do material extra (forma do músculo, arranjo e direção das fibras, número de ventres e de cabeças, tipo de inserção, músculo circular) tem card, com um músculo de exemplo em IO do Kenhub por classe; (2) Anatomia 05 e 06 (vasos): as principais artérias e veias de cada região têm IO do Kenhub, mesmo quando o slide só as mostra na figura (a "umeral" de Davi é a artéria braquial); (3) regra escrita no MEMORY §3, junto da cobertura de anatomia. Interpretação do executor: "principais" = os troncos de cada segmento (aorta e ramos do arco, eixo do membro superior e do inferior, ramos viscerais da aorta abdominal, cavas, braquiocefálicas, jugulares, eixo venoso dos membros, safenas, porta e ázigo), não todos os ramos.
+
