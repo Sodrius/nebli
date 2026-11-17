@@ -616,6 +616,29 @@ for _c in CARDS:
 
 finalizar(CARDS, HERE, BUSCA)
 
+# ---- consertos da 5ª passada da formatação final (linhas duplicadas pelas substituições em cascata) ----
+_fmt5_extra = {
+ "fracao-atribuivel": "HTLV-1 is the human T-lymphotropic virus 1.<br>Hepatitis B virus accounts for 56% of its tumours, Merkel cell polyomavirus for 80% and Epstein-Barr virus for 50 to 85% of theirs.",
+ "iarc-grupo1-org": "HBV and HCV are the hepatitis B and C viruses, EBV the Epstein-Barr virus and KSHV the Kaposi sarcoma herpesvirus; IARC is the International Agency for Research on Cancer.<br>High-risk HPV types complete the list.<br>Merkel cell polyomavirus (MCPyV) and HPV68 are group 2A, SV40 and CMV remain candidates with no proof.",
+ "iarc-grupo1-familias-2": "Adenovirus is not a group 1 family.<br>HPV types 16 and 18 are the best known of the high-risk ones.<br>HTLV-1: human T-lymphotropic virus 1.",
+ "retrovirus-complexos": "Tax of HTLV-1 (human T-lymphotropic virus 1), for example, switches on transcription from the viral promoter, the LTR (long terminal repeat).<br>Simple retroviruses carry no such region.",
+ "e6-telomerase": "High-risk E6 binds p53 more tightly than low-risk E6.<br>Telomerase rebuilds the chromosome ends, so the cell does not run out of divisions.",
+ "linhagens-parentais": "The parent viruses caused no tumour, while the derivatives, carrying the extra sequence, did.<br>Avian tumours came from the avian leukosis line and murine ones from the murine leukaemia line.",
+}
+_fmt5_text = {
+ "linhagens-parentais": "Every <b>transducing retrovirus</b> descends from a harmless parent line (avian leukosis or murine leukaemia virus), and its oncogene is a copy of a gene that healthy cells carry, so it was picked up by {{c1::transduction}}",
+}
+for _c in CARDS:
+    if _c["kind"] != "autoral":
+        continue
+    if _c.get("key") in _fmt5_extra:
+        _c["extra"] = _fmt5_extra[_c["key"]]
+    if _c.get("key") in _fmt5_text:
+        _c["text"] = _fmt5_text[_c["key"]]
+    if _c.get("key") == "origens-cancer-org":
+        _c["text"] = _c["text"].replace("<b>Acquired causes of cancer</b>, of which infection is the only one whose cause can be prevented:",
+                                        "<b>Acquired causes of cancer</b>, grouped by the kind of agent:")
+
 VERSO = {}
 for c in CARDS:
     if c["key"] in VERSO and c["kind"] != "autoral":
