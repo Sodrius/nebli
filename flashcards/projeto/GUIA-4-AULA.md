@@ -46,7 +46,8 @@ Tirado dos exemplares e anti-exemplares acima; vale para deck novo e para revis�
 4. **Sem duplicado**: mesmo fato em dois cards do deck (inclusive associado de outra aula) → fica um, o outro sai desta aula ou vira linha de verso; família de fatos paralelos → um organizador.
 5. **Figura**: nenhuma figura repetida no deck; recorte de região diferente da mesma figura de base vale; sem marcação de slide; todo card visual com figura.
 6. **Clínica e laterais**: clínica só a que a aula ou a prova cita, uma por condição; lateral entra quando explica o processo da aula (protease de IgA mostra por que a IgA importa; deficiência de IgA compensada pela IgM mostra o papel do pIgR), nunca fármaco, conduta ou epidemiologia.
-7. **Comentários de Davi no deck**: todos atendidos e marcados `CORRIGIDO`, com os comandos de imagem, comentário e escrita resolvidos.
+7. **Cobertura página a página e profundidade** (F-20261116-CLAUDE-03): cada página da fala, de cada bloco de lâminas e do trecho da aula em apostila/resumo/livro/prova tem item ou motivo; nenhum autoral descritivo; HY das seções do tema decidido card a card. Anti: **78 Carcinógenos biológicos (16/11)** — transcrição de 110 páginas virou 11 itens, o segundo bloco de lâminas (52 páginas) virou 3, e saíram 17 AnKing para 56 autorais.
+8. **Comentários de Davi no deck**: todos atendidos e marcados `CORRIGIDO`, com os comandos de imagem, comentário e escrita resolvidos.
 - **Lição errada do deck 60 que não pode ser generalizada:** "reclassificar os vírus do estudo dirigido como princípio" valeu ali porque o estudo dirigido pedia cada vírus como conteúdo. Nunca reclassificar um exemplo como princípio para passar o gate: o gate existe para avisar que o deck está virando o exemplo.
 
 ## 4. Como conferir antes de entregar (E7)

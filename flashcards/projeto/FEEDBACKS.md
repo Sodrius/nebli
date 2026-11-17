@@ -2045,3 +2045,16 @@ Davi, literal (16/11):
 
 Aplicação: (1) Anatomia 04 (músculos): toda classificação morfológica do slide e do material extra (forma do músculo, arranjo e direção das fibras, número de ventres e de cabeças, tipo de inserção, músculo circular) tem card, com um músculo de exemplo em IO do Kenhub por classe; (2) Anatomia 05 e 06 (vasos): as principais artérias e veias de cada região têm IO do Kenhub, mesmo quando o slide só as mostra na figura (a "umeral" de Davi é a artéria braquial); (3) regra escrita no MEMORY §3, junto da cobertura de anatomia. Interpretação do executor: "principais" = os troncos de cada segmento (aorta e ramos do arco, eixo do membro superior e do inferior, ramos viscerais da aorta abdominal, cavas, braquiocefálicas, jugulares, eixo venoso dos membros, safenas, porta e ázigo), não todos os ramos.
 
+
+## F-20261116-CLAUDE-03 — profundidade: card que explica o porquê; cobertura completa no planejamento; mais AnKing HY
+
+Davi, literal (16/11):
+
+> quero que no pipeline seja reforçada a profundidade do deck, que tem vindo com mts cards descritivos superficiais e não tem coberto de forma completa tudo
+> pé pra ser mais que realmetne epxlica, quando autoral. é necessário isso. card superficial não me agrega entendimento do pq
+> pode puxar mais anking hy tbm
+> também não tá cobrindo todo o material da aula (arrumar isso no planejamento e na revisão, para o planejamento ser completo e a revisão só garantir), deixando coisas de fora
+
+Medido no deck 78 Carcinógenos biológicos (16/11): transcrição de 110 páginas → 11 itens; segundo bloco de lâminas (52 páginas) → 3 itens; 17 AnKing × 56 autorais; o gate 3 só exigia ≥ 1 item por arquivo lido.
+
+Aplicação: (1) `nebli/lista.py` versão 2: esqueleto com uma linha por página dos arquivos da aula; gate 3 exige cada página da aula e de cada `trechos` declarado (UC, prova, livro) com item ou motivo em `paginas_sem_conteudo`, e `porque` (≥ 30 caracteres) em todo item T1–T4/T7. (2) Gate 5: `busca/varredura-anking.json` com as seções do tema e decisão de todo HY 1–3 (entra por padrão; fora com motivo). (3) Gate 11: todo autoral com `profundidade: explica|descreve`, descritivo corrigido. (4) Revisor único passa a conferir a completude (falta sai com a página pulada) e a julgar a profundidade. (5) MEMORY §2 e §4, MODELOS-AUTORAL A1b, GUIA-4 §3b, pipeline. Testes em `nebli/tests/test_gates_v20.py` (4 novos). Corridas abertas antes (lista sem `versao`) seguem a regra antiga. Pipeline e revisor anteriores em `arquivo/2026-11-16-profundidade/`.

@@ -75,6 +75,19 @@ Lição: mostrar o que a parte faz (modularidade), não só que ela existe.
 ✗ `{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing`
 Lição: dizer onde aquilo se encaixa na sequência da aula (o que vem antes, o que causa depois).
 
+## A1b. Explicar, não descrever: o porquê vai na frente (F-20261116-CLAUDE-03)
+
+Davi (16/11): “tem vindo com mts cards descritivos superficiais”; “pé pra ser mais que realmente explica, quando autoral. é necessário isso. card superficial não me agrega entendimento do pq”. Cruza com E1 (“explicar e pôr cloze, ao invés de puxar uma frase”) e E4 (“pode ser mais específico, do como isso ocorre”).
+
+**Teste:** leia a frente sem a lacuna e pergunte “por quê?” ou “como?”. Se a frente já responde (causa, condição, mecanismo, consequência), o card explica. Se ela só diz o que a coisa é, onde fica, que existe ou que “participa/está associada”, é descritivo: reescrever com o `porque` do item da lista. Descritivo só é aceitável em fato-chave (T5) e leitura de figura (T6), e aí o verso dá o porquê.
+
+Sinais de descritivo: verbo vazio (“is involved in”, “plays a role”, “is associated with”, “is found in”, “has”); lacuna num nome que a frente não faz deduzir; mecanismo só no verso; frase da lâmina com uma palavra apagada.
+
+✗ `<b>EBV</b> infects {{c1::B cells}}` · ✓ `<b>EBV</b> enters {{c1::B cells}} through CD21, so its latent proteins can drive them to proliferate` (receptor → tropismo → consequência).
+✗ `T cells that survive the contraction become long-lived {{c1::memory}} cells` (1791625427783, “tá mt geralzão”) · ✓ dizer o que muda na célula e por que responde mais rápido.
+✗ `In tuberculous granulomas, macrophage-mediated immune injury contributes to central {{c1::necrosis}}` (1791910088199, “do como isso ocorre”) · ✓ macrófago ativado por IFN-γ libera enzimas e radicais, a hipóxia do centro completa a necrose caseosa.
+Modelos de como deve ficar: HDAC (1791631347467), Tregs/CTLA-4 (1791625434983), receptor → tropismo (1792695019413), desbridamento (1793984255474).
+
 ## A2. Custo-efetividade: um card carrega mais de uma coisa útil, sem virar Frankenstein
 
 Davi: “exemplo de card que poderia ter uma consequência, já em sequência, sobre o que acontece quando ele não é transcrito, ajudando a decorar mais algo sem custo; precisamos usar mais o conceito de custo-efetividade” (1791627550702). “bom exemplo de card que conjuga duas informações: não precisa de um card pro ileum ser distal three-fifths, porque se sei o card do jejunum já sei o outro” (1790972069911). “ÓTIMO CARD, JÁ RETOMA MTS COISAS DE UMA SÓ VEZ, COM COMENTÁRIO BOM E QUE SE MANTÉM NO MEU CAMPO DE VISÃO” (1792175044587). “é um card rápido, que lembra muita coisa e organiza minha cabeça” (1793476864632).
@@ -431,7 +444,7 @@ Anti do tipo: **Anti 1792166988890** (clínica antes da base); **Anti 1792175049
 
 ## Checklist final de cada autoral (antes do revisor)
 
-1. Ensina uma relação (A1) e tem lugar no processo da aula; não repete outro card (A3); é desta aula e do ciclo básico (A4).
+1. Ensina uma relação (A1) e **explica**: a frente responde por quê/como, não só o quê (A1b); tem lugar no processo da aula; não repete outro card (A3); é desta aula e do ciclo básico (A4).
 2. Faz sentido sozinho daqui a meses: órgão/processo/desenvolvimento na frente (A6).
 3. Lacuna no nome que se decora, 1–3 palavras, de preferência no fim (B1, B4).
 4. Uma resposta só; sem “x ou y”; dica de categoria só se ambíguo; sem iniciais (B2, B5).

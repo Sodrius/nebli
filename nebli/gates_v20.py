@@ -157,7 +157,59 @@ def g5_anking(run, plan):
     for e in plan.get("entries", []):
         if e.get("origin") == "Autoral" and len(str(e.get("lacuna", "")).strip()) < 30:
             pend.append(f"{e['key']} autoral sem 'lacuna' (busca do item em AnKing e acervos sem card que sirva)")
-    return ("[5] AnKing a serviço da aula: todo card aponta o item que faz lembrar; autoral só com lacuna registrada" + (f": {pend[:5]}" if pend else ""), not pend)
+    if int(d.get("versao") or 1) >= 2:
+        pend += varredura_anking(run, plan)
+    return ("[5] AnKing a serviço da aula: todo card aponta o item que faz lembrar; autoral só com lacuna registrada; HY das seções do tema decidido" + (f": {pend[:5]}" if pend else ""), not pend)
+
+
+HY_PUXAR = ("1-HighYield", "2-RelativelyHighYield", "3-HighYield-temporary")
+
+
+def varredura_anking(run, plan):
+    """F-20261116-CLAUDE-03 (“pode puxar mais anking hy tbm”): nas seções do recurso que cobrem o tema da aula
+    (`busca/varredura-anking.json` › `secoes`), todo card HY 1–3 listado por `nebli.semantica secoes` tem decisão:
+    "entra" (e está no plano) ou "fora: <motivo>" (clínica/conduta, outra aula, repete, Only_Step_2). Entrar é o padrão."""
+    run = Path(run)
+    v = _json(run / "busca" / "varredura-anking.json")
+    if not v:
+        return ["busca/varredura-anking.json ausente (seções do tema e decisão de cada HY 1–3)"]
+    secoes = set(v.get("secoes") or [])
+    if not secoes:
+        return ["varredura-anking.json sem 'secoes' do tema"]
+    arquivos = {}
+    log = run / "busca" / "secoes.jsonl"
+    if log.exists():
+        for linha in log.read_text(encoding="utf-8").splitlines():
+            try:
+                r = json.loads(linha)
+            except ValueError:
+                continue
+            arquivos[r.get("tag")] = r.get("arquivo")
+    pend = []
+    hy = set()
+    for t in sorted(secoes):
+        arq = arquivos.get(t)
+        if not arq or not (run / arq).exists():
+            pend.append(f"seção do tema sem listagem de `nebli.semantica secoes`: {t[-60:]}")
+            continue
+        for linha in (run / arq).read_text(encoding="utf-8").splitlines()[1:]:
+            partes = linha.split(" ", 2)
+            if len(partes) >= 2 and partes[0].isdigit() and partes[1] in HY_PUXAR:
+                hy.add(partes[0])
+    dec = {str(k): str(x).strip() for k, x in (v.get("decisoes") or {}).items()}
+    no_plano = {str(e.get("src")) for e in plan.get("entries", []) if e.get("origin") != "Autoral"}
+    no_plano |= {str(n) for n in (plan.get("compartilhados") or {})}
+    sem = sorted(hy - set(dec))
+    if sem:
+        pend.append(f"{len(sem)} HY das seções do tema sem decisão: {sem[:4]}")
+    for nid in sorted(hy & set(dec)):
+        x = dec[nid]
+        if x == "entra":
+            if nid not in no_plano:
+                pend.append(f"HY {nid} marcado 'entra' e ausente do plano")
+        elif not (x.lower().startswith("fora:") and len(x) >= 20):
+            pend.append(f"HY {nid}: decisão inválida (\"entra\" ou \"fora: motivo\")")
+    return pend
 
 
 # 6 ─ autoral filho de modelo elogiado
@@ -255,6 +307,15 @@ def g11_revisao(run, plan):
                if p.get("veredito") in ("corrigir", "falta") and len(str(p.get("resolucao", "")).strip()) < 10]
     if abertos:
         pend.append(f"apontamentos sem resolução: {abertos[:4]}")
+    if int((_json(Path(run) / "lista.json") or {}).get("versao") or 1) >= 2:
+        # F-20261116-CLAUDE-03: “pé pra ser mais que realmente explica, quando autoral”; o revisor julga cada autoral
+        prof = {c.get("key"): c for c in r.get("cards", []) if c.get("key") in autorais}
+        sem = sorted(k for k in autorais if (prof.get(k) or {}).get("profundidade") not in ("explica", "descreve"))
+        if sem:
+            pend.append(f"autorais sem 'profundidade' (explica|descreve) no parecer: {sem[:3]}")
+        rasos = [k for k, c in prof.items() if c.get("profundidade") == "descreve" and len(str(c.get("resolucao", "")).strip()) < 10]
+        if rasos:
+            pend.append(f"autorais descritivos sem correção: {rasos[:3]}")
     return ("[11] um revisor (completude + qualidade), apontamentos resolvidos, ligado ao plano final" + (f": {pend[:4]}" if pend else ""), not pend)
 
 
@@ -265,6 +326,16 @@ def verificar(run, plan, fase="pre", com_anki=True):
     out = [g1_leitura(run), g2_fontes(run), g3_lista(run), g4_cumprida(run, plan), g5_anking(run, plan), g6_modelo(run, plan),
            g7_forma(run, plan), g8_imagem(run, plan), g9_duplicata(plan), g10_foco(run, plan), g11_revisao(run, plan)]
     out += plan_checks_frentes(run, plan)
+    # F-20261116-CLAUDE-03: em aula de anatomia, toda estrutura do Kenhub citada nas fontes está no deck ou tem motivo (precisa do Anki aberto)
+    from nebli import estruturas
+    if estruturas.aplica(plan):
+        if com_anki:
+            from nebli.decks import Anki
+            out.append(estruturas.gate(run, plan, Anki(), estruturas._fora_do_spec(run)))
+        else:
+            rel = _json(run / "estruturas.json") or {}
+            ok = rel.get("selection_hash") == plan.get("selection_hash") and not rel.get("faltando")
+            out.append(("[duro F-20261116-CLAUDE-03] estruturas das fontes no deck (rodar python3 -m nebli.estruturas verificar <corrida> com o plano atual)", ok))
     if fase == "pos":
         if com_anki:
             vivos = live_checks(plan, run)

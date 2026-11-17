@@ -13,6 +13,15 @@ lista.json:
             bloco, saber (o que Davi tem de lembrar, como relação, ≥ 25 caracteres), tipo: T1..T7, fora (motivo, se não vira card)}]
   laminas_sem_conteudo: {"1": "capa", …}
 Item de prova/exercício só fica fora com motivo que começa por “outra aula:” ou “não dado na aula:” (F-20261112-CLAUDE-08: no deck só o que a aula deu), seguido do porquê. Todo arquivo lido do fontes.json tem ≥ 1 item.
+
+Lista versão 2 (16/11, F-20261116-CLAUDE-03: “não tá cobrindo todo o material da aula (arrumar isso no planejamento e na revisão,
+para o planejamento ser completo e a revisão só garantir)”; “card superficial não me agrega entendimento do pq”):
+  - cobertura página a página: todo arquivo lido da pasta da aula (transcrição, segundo bloco de lâminas, roteiro) tem cada página
+    coberta por item (`paginas: [n]` ou “p. n” no ref) ou declarada em `paginas_sem_conteudo: {"F12": {"7": "repete L7"}}`;
+    arquivo lido da UC, de prova, de exercício ou livro com mais de uma página declara `trechos: {"F21": "561-566"}` (as páginas da aula)
+    e cada página do trecho fica coberta do mesmo jeito.
+  - `porque`: todo item de mecanismo, processo, contraste, conjunto ou clínica (T1–T4, T7) diz o porquê/como que a fonte dá
+    (≥ 30 caracteres); é o que o card vai ter de fazer entender, não só lembrar.
 """
 from __future__ import annotations
 
@@ -26,6 +35,9 @@ from pathlib import Path
 FONTES = ("lamina", "transcricao", "prova", "exercicio", "apostila", "resumo", "livro", "video", "monitoria")
 PAPEIS = ("principio", "exemplo", "motivacao", "resumo", "repeticao")
 TIPOS = tuple(f"T{i}" for i in range(1, 8))
+TIPOS_COM_PORQUE = ("T1", "T2", "T3", "T4", "T7")
+VERSAO = 2
+RAIZ = Path(__file__).resolve().parent.parent
 
 
 def _ler(run):
@@ -39,6 +51,44 @@ def paginas_slides(run):
         return {}
     t = p.read_text(encoding="utf-8")
     return {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"===== página (\d+) =====\n(.*?)(?=\n===== página |\Z)", t, re.S)}
+
+
+def _paginas_texto(txt):
+    return {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"===== página (\d+) =====\n(.*?)(?=\n===== página |\Z)", txt, re.S)}
+
+
+def paginas_arquivo(run, a):
+    """Páginas com texto de um arquivo do fontes.json ({n: texto}); {} se o texto não tem marcas de página."""
+    for base in (Path(run), RAIZ):
+        p = base / str(a.get("texto") or "")
+        if a.get("texto") and p.is_file():
+            return {n: t for n, t in _paginas_texto(p.read_text(encoding="utf-8", errors="replace")).items() if len(t) >= 40}
+    return {}
+
+
+def paginas_ref(item):
+    """Páginas que um item cobre: campo `paginas` ou números do ref depois de p./pág./página/lâmina (aceita intervalo 12-14)."""
+    out = set()
+    for n in item.get("paginas") or []:
+        try:
+            out.add(int(n))
+        except (TypeError, ValueError):
+            pass
+    pad = r"(?:pp?\.?|p[aá]g(?:ina)?s?\.?|l[aâ]minas?|slides?)\s*(\d+)(?:\s*[-–]\s*(\d+))?"
+    for m in re.finditer(pad, str(item.get("ref", "")), re.I):
+        a, b = int(m.group(1)), int(m.group(2) or m.group(1))
+        if 0 <= b - a <= 60:
+            out.update(range(a, b + 1))
+    return out
+
+
+def intervalo(txt):
+    out = set()
+    for m in re.finditer(r"(\d+)(?:\s*[-–]\s*(\d+))?", str(txt or "")):
+        a, b = int(m.group(1)), int(m.group(2) or m.group(1))
+        if 0 <= b - a <= 400:
+            out.update(range(a, b + 1))
+    return out
 
 
 def questoes_banco(run):
@@ -58,14 +108,23 @@ def esqueleto(run):
         fontes = json.loads((run / "fontes.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         fontes = {"arquivos": []}
+    for i in itens:
+        i["porque"] = ""
     for a in fontes.get("arquivos", []):
         if a.get("slides") or a.get("origem") == "banco":
             continue
         cat = {"prova": "prova", "aula": "apostila", "uc": "resumo", "material": "exercicio"}.get(a.get("categoria"), "apostila")
-        itens.append({"id": f"{a['id']}-1", "fonte": cat, "ref": Path(str(a.get("original", ""))).name[:80], "arquivo": a["id"],
-                      "bloco": "", "saber": "", "tipo": "", "fora": "", "_nota": "ler o arquivo; uma linha por ponto da aula; apagar se não houver"})
-    d = {"o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "clinica_e_tema": False, "motivo_clinica": "",
-         "blocos": [], "itens": itens, "laminas_sem_conteudo": {}}
+        nome = Path(str(a.get("original", ""))).name[:60]
+        pags = paginas_arquivo(run, a) if a.get("categoria") == "aula" else {}
+        if pags:  # pasta da aula: uma linha por página, como as lâminas (transcrição, segundo bloco de lâminas, roteiro)
+            fonte = "transcricao" if re.search(r"transcri", nome, re.I) else cat
+            itens += [{"id": f"{a['id']}p{n}", "fonte": fonte, "ref": f"{nome}, p. {n}", "paginas": [n], "arquivo": a["id"],
+                       "bloco": "", "saber": "", "porque": "", "tipo": "", "fora": ""} for n in sorted(pags)]
+            continue
+        itens.append({"id": f"{a['id']}-1", "fonte": cat, "ref": nome, "arquivo": a["id"], "bloco": "", "saber": "", "porque": "",
+                      "tipo": "", "fora": "", "_nota": "ler o trecho da aula; uma linha por ponto, com 'p. N' no ref; declarar trechos[id]"})
+    d = {"versao": VERSAO, "o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "clinica_e_tema": False, "motivo_clinica": "",
+         "blocos": [], "itens": itens, "laminas_sem_conteudo": {}, "paginas_sem_conteudo": {}, "trechos": {}}
     (run / "lista.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"lista.json criada com {len(itens)} linhas para preencher")
 
@@ -137,6 +196,47 @@ def problemas(run):
             probs.append(f"arquivo lido {a['id']} ({Path(str(a.get('original'))).name[:40]}) sem nenhum item na lista")
     if fontes.get("referencia") and sum(1 for i in itens if i.get("fonte") == "livro") < 3:
         probs.append("livro de referência com menos de 3 itens")
+    if int(d.get("versao") or 1) >= 2:
+        probs += problemas_v2(run, d, fontes)
+    return probs
+
+
+def problemas_v2(run, d, fontes):
+    """Planejamento completo por construção (F-20261116-CLAUDE-03): cada página das fontes da aula e de cada trecho declarado tem item
+    ou motivo; cada item de mecanismo diz o porquê. A revisão só confere."""
+    probs = []
+    itens = d.get("itens", [])
+    for i in itens:
+        if not str(i.get("fora", "")).strip() and i.get("tipo") in TIPOS_COM_PORQUE and len(str(i.get("porque", "")).strip()) < 30:
+            probs.append(f"{i.get('id')}: 'porque' ausente (o porquê/como que o card vai fazer entender, ≥ 30 caracteres)")
+    sem = d.get("paginas_sem_conteudo") or {}
+    trechos = d.get("trechos") or {}
+    for a in fontes.get("arquivos", []):
+        if a.get("estado") != "lido" or a.get("slides") or a.get("origem") == "banco":
+            continue
+        pags = paginas_arquivo(run, a)
+        if len(pags) <= 1:
+            continue
+        fid = a["id"]
+        nome = Path(str(a.get("original"))).name[:40]
+        if a.get("categoria") == "aula":
+            alvo = set(pags)
+        elif fid in trechos:
+            alvo = intervalo(trechos[fid]) & set(pags)
+            if not alvo:
+                probs.append(f"{fid} ({nome}): trecho '{trechos[fid]}' sem página com texto")
+                continue
+        else:
+            probs.append(f"{fid} ({nome}): declarar trechos['{fid}'] com as páginas da aula (ex.: \"561-566\")")
+            continue
+        cobertas = set()
+        for i in itens:
+            if str(i.get("arquivo")) == fid:
+                cobertas |= paginas_ref(i)
+        motivos = {int(k): v for k, v in (sem.get(fid) or {}).items() if str(k).isdigit() and len(str(v).strip()) >= 10}
+        faltam = sorted(alvo - cobertas - set(motivos))
+        if faltam:
+            probs.append(f"{fid} ({nome}): {len(faltam)} página(s) sem item nem motivo em paginas_sem_conteudo: {faltam[:12]}")
     return probs
 
 

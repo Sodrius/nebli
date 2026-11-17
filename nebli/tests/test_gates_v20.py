@@ -160,3 +160,74 @@ class GatesV20Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Versao2Tests(unittest.TestCase):
+    """F-20261116-CLAUDE-03: planejamento completo página a página, porquê em todo item de mecanismo, HY do tema decidido,
+    profundidade de cada autoral julgada. Lista sem `versao` (corrida antiga) não muda."""
+
+    def _fontes(self, run, paginas, categoria="aula", fid="F9"):
+        (run / "fontes" / "aula").mkdir(parents=True, exist_ok=True)
+        (run / "fontes" / "aula" / "fala.txt").write_text("".join(f"\n===== página {n} =====\n{'texto da fala com conteúdo ' * 3}" for n in paginas))
+        return {"arquivos": [{"id": fid, "categoria": categoria, "estado": "lido", "original": "/x/Transcrição.pdf", "texto": "fontes/aula/fala.txt"}]}
+
+    def test_pagina_da_fala_sem_item_reprova_e_coberta_ou_com_motivo_passa(self):
+        with tempfile.TemporaryDirectory() as d:
+            run = Path(d); (run / "fontes").mkdir()
+            f = self._fontes(run, [1, 2, 3])
+            base = [_item("L1", ref="1") | {"porque": "porque a fonte explica o mecanismo inteiro"}]
+            ruim = _lista(base + [_item("T1", fonte="transcricao", ref="fala p. 1") | {"arquivo": "F9", "porque": "x" * 30}], versao=2)
+            _run(d, ruim, f)
+            self.assertTrue(any("F9" in p and "[2, 3]" in p for p in lista.problemas(run)))
+            bom = _lista(base + [_item("T1", fonte="transcricao", ref="fala p. 1-2") | {"arquivo": "F9", "porque": "x" * 30}], versao=2,
+                         paginas_sem_conteudo={"F9": {"3": "repete a lâmina 1 (L1)"}})
+            _run(d, bom, f)
+            self.assertEqual(lista.problemas(run), [])
+            antiga = dict(ruim); antiga.pop("versao")
+            _run(d, antiga, f)
+            self.assertEqual(lista.problemas(run), [])  # corrida antiga segue pela regra dela
+
+    def test_arquivo_da_uc_sem_trecho_reprova_e_item_sem_porque_reprova(self):
+        with tempfile.TemporaryDirectory() as d:
+            run = Path(d); (run / "fontes").mkdir()
+            f = self._fontes(run, [10, 11], categoria="uc")
+            item = _item("R1", fonte="resumo", ref="resumo p. 10") | {"arquivo": "F9"}
+            _run(d, _lista([item], versao=2), f)
+            probs = lista.problemas(run)
+            self.assertTrue(any("trechos['F9']" in p for p in probs))
+            self.assertTrue(any("'porque' ausente" in p for p in probs))
+            _run(d, _lista([item | {"porque": "a enzima só age com o cofator ligado"}], versao=2, trechos={"F9": "10-11"}), f)
+            self.assertTrue(any("[11]" in p for p in lista.problemas(run)))
+            _run(d, _lista([item | {"porque": "a enzima só age com o cofator ligado", "ref": "resumo pp. 10-11"}], versao=2, trechos={"F9": "10-11"}), f)
+            self.assertEqual(lista.problemas(run), [])
+
+    def test_g5_hy_do_tema_sem_decisao_ou_entra_fora_do_plano_reprova(self):
+        with tempfile.TemporaryDirectory() as d:
+            run = _run(d, _lista([_item("L1")], versao=2))
+            (run / "busca" / "secoes").mkdir(parents=True)
+            (run / "busca" / "secoes" / "s.txt").write_text("# tag (3 notas)\n111 1-HighYield frente a\n222 2-RelativelyHighYield frente b\n333 5-LowYield frente c\n")
+            (run / "busca" / "secoes.jsonl").write_text(json.dumps({"tag": "#AK::T", "arquivo": "busca/secoes/s.txt"}) + "\n")
+            plan = {"entries": [_entry("ak1", ["L1"], src="111")]}
+            (run / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": ["#AK::T"], "decisoes": {"111": "entra"}}))
+            self.assertFalse(g.g5_anking(run, plan)[1])  # 222 sem decisão
+            (run / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": ["#AK::T"], "decisoes": {"111": "entra", "222": "entra"}}))
+            self.assertFalse(g.g5_anking(run, plan)[1])  # 222 'entra' e não está no plano
+            (run / "busca" / "varredura-anking.json").write_text(json.dumps({"secoes": ["#AK::T"], "decisoes": {"111": "entra", "222": "fora: tratamento, aula de processo"}}))
+            self.assertTrue(g.g5_anking(run, plan)[1])
+            (run / "busca" / "varredura-anking.json").unlink()
+            self.assertFalse(g.g5_anking(run, plan)[1])
+
+    def test_g11_autoral_sem_profundidade_ou_descritivo_aberto_reprova(self):
+        with tempfile.TemporaryDirectory() as d:
+            run = _run(d, _lista([_item("L1")], versao=2))
+            plan = {"entries": [_entry("au1", ["L1"], origin="Autoral")], "selection_hash": "h"}
+            rev = {"revisor": {"identidade": "sonnet", "execucao": "x"}, "plan_hash_final": "h",
+                   "cards": [{"key": "au1", "veredito": "ok"}], "completude": []}
+            (run / "revisao.json").write_text(json.dumps(rev))
+            self.assertFalse(g.g11_revisao(run, plan)[1])
+            rev["cards"][0].update(profundidade="descreve", veredito="corrigir")
+            (run / "revisao.json").write_text(json.dumps(rev))
+            self.assertFalse(g.g11_revisao(run, plan)[1])
+            rev["cards"][0].update(resolucao="frente reescrita com o mecanismo e a lacuna no nome")
+            (run / "revisao.json").write_text(json.dumps(rev))
+            self.assertTrue(g.g11_revisao(run, plan)[1])
