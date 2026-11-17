@@ -460,6 +460,16 @@ for _c in CARDS:
             REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Extra"] = "verso acrescentado por pedido do revisor único (cópia AnKing sem verso): " + _r.get("problema", "")[:120]
     _aplicadas.append(_c["key"])
 
+# ---- etapa 5: profundidade (A1b). O revisor devolveu frente_profunda/verso_profundo para os autorais 'descreve' ----
+for _c in CARDS:
+    _r = _por_chave.get(_c.get("key")) or next((x for x in _rev["cards"] if x.get("key") == _c.get("key")), None)
+    if not _r or _c["kind"] != "autoral":
+        continue
+    if _r.get("frente_profunda"):
+        _c["text"] = _r["frente_profunda"]
+    if _r.get("verso_profundo"):
+        _c["extra"] = _r["verso_profundo"]
+
 _negrito = {
  "hit-and-run": ("leaving the damage behind", "leaving the <b>damage behind</b>"),
  "retrovirus-complexos": ("such as HIV and HTLV-1", "such as <b>HIV</b> and <b>HTLV-1</b>"),
@@ -467,7 +477,7 @@ _negrito = {
  "hepatite-cronica": ("In chronic hepatitis B or C,", "In <b>chronic hepatitis</b> B or hepatitis C,"),
  "classes-oncoproteinas-org-2": ("Membrane G protein with GTPase activity", "Membrane <b>GTP-binding protein</b>"),
  "malaria-cofator": ("Chronic {{c1::malaria}}", "Chronic {{c1::malaria}} in <b>endemic Africa</b>"),
- "hallmarks-virais": ("The classic list of cancer traits", "The classic list of <b>cancer traits</b>"),
+ "hallmarks-virais": ("Viral oncoproteins such as HPV E5, E6 and E7", "<b>Viral oncoproteins</b> such as HPV E5, E6 and E7"),
  "intervencao": ("an infection-related tumour has a known cause", "an <b>infection-related tumour</b> has a known cause"),
  "burkitt-fuga-imune": ("Burkitt cells <u>escape", "<b>Burkitt cells</b> <u>escape"),
  "transformacao-lenta": ("tumour <u>fast</u> in <u>all</u> infected animals", "tumour fast in all infected animals"),
