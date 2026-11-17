@@ -3,32 +3,39 @@
   "MEMORY.md": [
    "§5 na aula de músculos: cada músculo que a professora usa como exemplo de um critério (formato, tamanho, direção, origem, inserção, localização, ação) existe no Kenhub e entra como IO de um destaque; o critério em si vira organizador curto.",
    "§4 e a clínica: a aula cita síndrome compartimental, paralisia flácida e espástica e sarcopenia como ilustração; ficam três clozes rosa, e os cards clínicos do AnKing sobre compartimento, túnel do carpo e reflexos ficam fora com motivo.",
-   "§3, o que caiu em prova manda na cor: a P3 cobrou a fixação pelo tendão e não pela fáscia, os conectores da alavanca e os pares agonista e antagonista; esses três viram verdes."
+   "§3, o que caiu em prova manda na cor: a P3 cobrou a fixação pelo tendão e não pela fáscia, os conectores da alavanca e os pares agonista e antagonista; esses três viram verdes.",
+   "§3 e §5 de 16/11 (F-20261116-CLAUDE-03) aplicados a esta aula já instalada: o gate nebli.estruturas achou 27 estruturas das fontes fora do deck; 8 entraram como IO do Kenhub (atlanto-occipital, cápsula articular, miofibrila, sarcômero, glúteos, periósteo, coração, subserosa) e 19 ficaram fora com motivo; 20 clozes ganharam a figura do Kenhub do músculo ou da estrutura.",
+   "§2 e §4 novos de 16/11 (profundidade): autoral tem de explicar o porquê ou o como, e descritivo só cabe em fato-chave e leitura de figura com o porquê no verso; em músculos a maior parte dos autorais é nome de estrutura ou classificação, e os que forem mexidos daqui em diante levam a causa ou a consequência na frente."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
    "C4 de 16/11 nos nomes de músculos: a lâmina 33 tem doze nomes pelo formato, então nascem três notas de três linhas, cada uma com o formato visível e o nome na lacuna, em vez de uma lista de doze.",
    "C3b na aula de músculos: hipertrofia e hiperplasia, origem e inserção, intrínseca e extrínseca, bicaudado e policaudado são pares em que uma resposta entrega a outra, por isso as duas lacunas ficam no mesmo índice.",
-   "Parte E, raiz visível: 'fáscia' entrega 'fasciotomia' e 'articulações' entrega 'biarticular'; reescrevi as duas frentes para tirar a raiz antes de montar o plano."
+   "Parte E, raiz visível: 'fáscia' entrega 'fasciotomia' e 'articulações' entrega 'biarticular'; reescrevi as duas frentes para tirar a raiz antes de montar o plano.",
+   "C4b de 16/11 nesta aula: as frases de duas lacunas (tendão e periósteo, fascículo e sarcômero, área transversal e comprimento, as três classes de alavanca) passaram a índice único; os organizadores de nomes de músculos ficaram como estavam.",
+   "A1b de 16/11: o teste é ler a frente sem a lacuna e perguntar por quê; verbo vazio e frase da lâmina com uma palavra apagada são sinal de descritivo. Em músculos isso pede que card novo diga para que serve a estrutura ou por que tem aquele nome, e não só onde fica."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
    "Pergunta 1 nesta aula: o assunto é o vocabulário geral dos músculos (tipos, composição, classificações, alavancas, contração), não a origem e a inserção de cada músculo; os músculos entram só como exemplo do critério que a professora mostrou.",
-   "Figura por objetivo: as lâminas 16, 44 a 47, 52 e 56 são esquemas de relação com vários rótulos e vão no verso do cloze correspondente; os desenhos de padrões e de peniformes ilustram os organizadores."
+   "Figura por objetivo: as lâminas 16, 44 a 47, 52 e 56 são esquemas de relação com vários rótulos e vão no verso do cloze correspondente; os desenhos de padrões e de peniformes ilustram os organizadores.",
+   "§3 item 7 de 16/11: cada página da fala, das lâminas e do trecho da aula em apostila, livro e prova tem item ou motivo; o anti-exemplar é o deck 78, com 110 páginas em 11 itens. Em músculos a conferência por estrutura achou dezenas de nomes das fontes sem card, o que confirma que a lista por lâmina sozinha deixava passar."
   ],
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
    "Passo 2 nesta corrida: as lâminas vêm em dois PDFs (39 e 18 páginas); juntei num só slides.pdf de 57 páginas e anotei no fontes.json que a parte dois começa na lâmina 40.",
-   "Passo 3: a monitoria dá o braquial como agonista da flexão do cotovelo e a lâmina 56 dá o bíceps; registrei os dois na lista e o card segue a lâmina, com a divergência no motivo."
+   "Passo 3: a monitoria dá o braquial como agonista da flexão do cotovelo e a lâmina 56 dá o bíceps; registrei os dois na lista e o card segue a lâmina, com a divergência no motivo.",
+   "F-20261116-CLAUDE-04 (peritônio, UC08) lido em 16/11: a cobrança é cobrir slide, notas e material extra por fonte; nesta aula o gate de estruturas rodou com as duas partes das lâminas, o roteiro prático, o gabarito da prova e o banco.",
+   "Pipeline relido inteiro em 16/11 à noite, depois das mudanças de profundidade: agora são seis etapas travadas e a lista versão 2 cobre página a página com o porquê de cada item; a lista de músculos foi congelada antes, então segue a regra antiga, mas o retrabalho desta aula já usa a cobertura por fonte (gate de estruturas) e a revisão independente a cada mudança."
   ]
  },
- "feedbacks_lidos_ate": "F-20261116-CLAUDE-02",
+ "feedbacks_lidos_ate": "F-20261116-CLAUDE-05",
  "leitura_sha256": {
-  "MEMORY.md": "492417e4e2ad760dff6ca75a36ad45926fbc7c6bbedf9e465313ed8a855bb120",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "292d59e9c2e9179b66ed808f7827b3d15faa21b6975557c2e59116ec47b32794",
-  "flashcards/projeto/GUIA-4-AULA.md": "fe63d73bc121cced0922c5dfb46069b12a46e0d003184b1c96688e49a4ae99af",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "6855431eb085ed339add3f266a5ad5412461f312f9a0889779ed014b8f02d69b"
+  "MEMORY.md": "a2dccae40df565bcca9a61e76ff2cdc1c3ae2fc5ca0d4acd1bb5146d49e054d3",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "7eb600472b00827631cb70b7645be5ca82299df129699fedc37a652c6050aaef",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "31f57f93a0b4bd1d2c86c23d3a1ea24a6ee05220937e90ff0a0230f259147a57"
  },
  "guias_sha256": {
   "GUIA-1-REGRAS.md": "2cb6c64c05cc87460d0f123b557beb512478318d6c808482aabd58f3185855b1",
-  "MODELOS-AUTORAL.md": "292d59e9c2e9179b66ed808f7827b3d15faa21b6975557c2e59116ec47b32794"
+  "MODELOS-AUTORAL.md": "7eb600472b00827631cb70b7645be5ca82299df129699fedc37a652c6050aaef"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
  "guias_aprendizados": {}

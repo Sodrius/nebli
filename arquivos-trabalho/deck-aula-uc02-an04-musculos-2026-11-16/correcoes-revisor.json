@@ -1,6 +1,6 @@
 {
  "au-miologia": {
-  "text": "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam {{c2::40 a 60%}} da <u>massa corporal</u>.",
+  "text": "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam {{c1::40 a 60%}} da <u>massa corporal</u>.",
   "extra": "Myology is the study of muscles.<br>Most muscles come in pairs."
  },
  "au-puxam": {
@@ -17,10 +17,10 @@
  },
  "au-septos": {
   "text": "<b>Septos intermusculares</b> são espessamentos da {{c1::fáscia}} que dividem a musculatura em <u>compartimentos</u> funcionais.",
-  "extra": "The elastic sheath makes the pull of each muscle group more efficient<br>Pressure rising inside a closed compartment is the basis of compartment syndrome"
+  "extra": "The elastic sheath makes the pull of each muscle group more efficient<br>Pressure rising inside a closed compartment is the basis of compartment syndrome<br><br><img src=\"nebli-uc02-an04-compartimentos.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-tendao": {
-  "text": "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouca irrigação, por isso são {{c2::brancos}}.",
+  "text": "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouca irrigação, por isso são {{c1::brancos}}.",
   "extra": "The tendon meets the muscle at the myotendinous junction and the bone at the osteotendinous junction.<br><br><img src=\"nebli-uc02-an04-tendao.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-bainha": {
@@ -29,7 +29,7 @@
  },
  "au-aponeurose": {
   "text": "<b>Aponeuroses</b> são tendões em forma de {{c1::lâmina}}, que distribuem a <u>força</u> da contração e inserem o músculo em osso ou em outro músculo.",
-  "extra": "Examples: abdominal, thoracolumbar, epicranial, palmar and plantar aponeuroses<br>The tendon proper is cord-like; the aponeurosis is its flat, sheet-like version<br><br><img src=\"nebli-uc02-an04-aponeuroses.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "extra": "Examples: abdominal, thoracolumbar, epicranial, palmar and plantar aponeuroses<br>The tendon proper is cord-like, and the aponeurosis is its flat, sheet-like version<br><br><img src=\"nebli-uc02-an04-aponeuroses.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-padroes": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Músculos</b>, padrão dos fascículos:<br><br>- ventre que se <u>afila</u> nas pontas: {{c1::fusiforme}}<br>- fibras em <u>anel</u> ao redor de um orifício: {{c1::circular}}<br>- fibras em <u>leque</u> até um tendão: {{c1::triangular}}</div>",
@@ -37,7 +37,7 @@
  },
  "au-peniforme": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Músculos peniformes</b>, exemplos da aula prática:<br><br>- <u>extensor longo dos dedos</u>: {{c1::unipenado}}<br>- <u>reto femoral</u>: {{c1::bipenado}}<br>- <u>deltoide</u>: {{c1::multipenado}}</div>",
-  "extra": "Uni- puts the fascicles on one side of the tendon, bi- on both sides, multi- around several tendons<br>Many short fascicles give more force and less range<br><br><img src=\"nebli-uc02-an04-peniforme.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "extra": "Uni- puts the fascicles on one side of the tendon, bi- on both sides, multi- around several tendons<br>Also called semipennate (semipeniforme), pennate (peniforme) and multipennate (multipeniforme)<br><br><img src=\"nebli-uc02-an04-peniforme.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-origens": {
   "text": "Nos nomes <b>bíceps</b>, <b>tríceps</b> e <b>quadríceps</b>, o prefixo conta os tendões de {{c1::origem}}: dois, três e quatro.",
@@ -63,10 +63,6 @@
   "text": "Em uma pessoa <u>consciente</u>, a leve <b>contração</b> que não produz movimento, mas estabiliza as articulações e mantém a postura, é o {{c1::tônus muscular}}.",
   "extra": "It keeps the muscle firm and ready to respond<br>Also called tonic contraction"
  },
- "au-excentrica-quem": {
-  "text": "Ao <u>desacelerar</u> um movimento, o <b>músculo</b> produz força enquanto se alonga: é a contração {{c1::excêntrica}}.",
-  "extra": "The stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly<br>During the concentric phase the agonist shortens and the antagonist yields"
- },
  "au-atrofia": {
   "text": "Na <b>atrofia muscular</b>, a forma por <u>desnervação</u> é degenerativa e patológica, e a forma por <u>desuso</u> é {{c1::reversível}}.",
   "extra": "Atrophy is the reduction of fiber volume, the opposite of hypertrophy<br>Without nerve input the fibers degenerate, whereas a disused muscle recovers when training resumes"
@@ -81,14 +77,38 @@
  },
  "au-tamanho-b": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo tamanho:<br><br>- <u>grande</u>: {{c1::magno}}<br>- o <u>maior</u> de um grupo: {{c1::máximo}}<br>- o <u>menor</u> de um grupo: {{c1::mínimo}}</div>",
-  "extra": null
+  "extra": "Gluteus maximus, medius and minimus<br>Adductor magnus, longus and brevis"
  },
  "au-acao-a": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pela ação:<br><br>- <u>enrijece</u> uma parte do corpo: {{c1::tensor}}<br>- <u>reduz</u> um órgão ou passagem: {{c1::constritor}}<br>- <u>ergue</u> uma parte do corpo: {{c1::levantador}}</div>",
   "extra": null
  },
  "au-alavanca-1": {
-  "text": "<b>Alavanca de primeira classe</b>: na articulação {{c1::atlanto-occipital}}, os músculos da <u>nuca</u> equilibram o peso do {{c2::crânio}}.",
+  "text": "<b>Alavanca de primeira classe</b>: na articulação {{c1::atlanto-occipital}}, os músculos da <u>nuca</u> equilibram o peso do {{c1::crânio}}.",
   "extra": null
+ },
+ "au-formato-d": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo formato:<br><br>- quatro lados, só dois <u>paralelos</u>: {{c1::trapézio}}<br>- borda <u>denteada</u>, em zigue-zague: {{c1::serrátil}}<br>- lados <u>iguais</u> e ângulos retos: {{c1::quadrado}}</div>",
+  "extra": "Serratus means saw-toothed, like the edge of a saw<br>Trapezius, serratus anterior and quadratus femoris are the lab examples"
+ },
+ "au-tamanho-c": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo tamanho:<br><br>- o mais volumoso de um <u>par</u>: {{c1::maior}}<br>- o mais <u>comprido</u>: {{c1::longo}}<br>- o menos comprido: {{c1::curto}}</div>",
+  "extra": "Pectoralis major and minor form a pair, while the three glutei are maximus, medius and minimus<br>Adductor longus and brevis are the long and the short one"
+ },
+ "au-fasica": {
+  "text": null,
+  "extra": "Isotonic means the muscle changes length while it produces force.<br>In the eccentric type the stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly.<br><br><img src=\"nebli-uc02-an04-contracoes.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-tendao-nao-fascia": {
+  "text": null,
+  "extra": "Ligaments join bone to bone, whereas tendons join muscle to bone."
+ },
+ "au-formato-a": {
+  "text": null,
+  "extra": "Delta is the triangular Greek letter<br>Orbis means circle in Latin"
+ },
+ "au-composicao": {
+  "text": null,
+  "extra": "The belly is red and shortens, and the tendon is white and transmits the pull.<br><br><img src=\"nebli-uc02-an04-composicao.png\" style=\"width:100%;max-width:850px;height:auto\">"
  }
 }

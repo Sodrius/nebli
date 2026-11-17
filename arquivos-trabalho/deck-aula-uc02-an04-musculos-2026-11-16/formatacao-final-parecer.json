@@ -1,19 +1,18 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "conferente-formatacao-final-uc02-an04-rodada2-2026-11-16T08:54:56-03:00"
+  "execucao": "conferente-formatacao-final-uc02-an04-rodada-pos-feedback-rodada2-2026-11-17T08:16:12-03:00"
  },
  "cards": {
   "au-miologia": {
-   "nid": 1794828599523,
-   "sha256": "4d7da7aa0946f78429a0f2a7c0486bc0a28f400e395a1c0d6e9efb8ade8c0991",
+   "nid": 1794879319566,
+   "sha256": "ef11f41b4ed4b040dc039e76637fa3e362d9cc1ab6a98ecd093fb797f3249b6a",
    "cards": [
-    1794828599523,
-    1794828599524
+    1794879319566
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Frase comum com 2 lacunas no mesmo índice c1 (400; 40 a 60%), um card só, conforme C4b; números de até 3 termos, sem destaque dentro. Negrito só em 'Músculos' e sublinhado em 'massa corporal', fora das lacunas. Com as duas escondidas a frase continua clara e a resposta é única. Verso em inglês, 2 linhas curtas, sem hífen inicial nem ';', não repete a frente. Sem figura (fato numérico, não estrutura)."
   },
   "au-funcoes": {
    "nid": 1794828599873,
@@ -63,17 +62,17 @@
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Rodada 2: a figura que não mostrava os discos intercalares saiu e o verso ficou só com o texto. Uma lacuna de 2 palavras (discos intercalares), sem destaque dentro; negrito só em 'músculo cardíaco'; resposta ausente do resto da frente; sem ';'. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', sem <img>, HTML balanceado; a primeira linha dá a função dos discos e a segunda o contraste com a fibra esquelética. Sem figura."
   },
   "au-liso-celula": {
    "nid": 1794828601951,
-   "sha256": "84cdd3edd1895cdaef18d21c6f313b23ca41007a9a80eb06434103dc8da5d6c0",
+   "sha256": "d72b7c23d9c4703d6d6bc4c5fca86c9389363bebdb33f63d8bbd8b0e434732e4",
    "cards": [
     1794828601951
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Uma lacuna de 1 palavra (lenta), sem destaque dentro; negrito em 'Músculo liso' e sublinhado em 'central', fora da lacuna; resposta não aparece em outro ponto da frente. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-dd78e1b3ef8921ee02c6 aberta: corte histológico da parede de um órgão oco com a camada de músculo liso realçada em verde e o rótulo 'Músculo liso' inteiro e legível, marca do Kenhub preservada. Ressalva leve, aceita: o aumento é baixo e o realce cobre o tecido, então a figura localiza o músculo liso na parede do órgão, mas não deixa ver a célula fusiforme de núcleo central que a frente descreve. A lacuna não é uma estrutura, por isso não reprova. Figura não repetida em outro cloze autoral."
   },
   "au-liso-tipos": {
    "nid": 1794828602267,
@@ -96,35 +95,34 @@
    "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 15 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura peristalse aberta: legivel, inteira, sem credito."
   },
   "au-esfincter": {
-   "nid": 1794828602775,
-   "sha256": "93ae75ec7db67bfa4c58e7be7387e8c865c0c98aeef8af4d4494d22f4e1cf4de",
+   "nid": 1794879323960,
+   "sha256": "473859142e19e68539a3a12f4ccf87813dd99a78edbab26f86ef17f4b7979244",
    "cards": [
-    1794828602776,
-    1794828602777
+    1794879323960
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (circular; esquelético), um card só, conforme C4b; sem destaque dentro. Negrito em 'Esfíncter' e sublinhado em 'involuntária', fora das lacunas. Nenhuma das respostas aparece em outro ponto da frente ('involuntária' e 'voluntário' são contexto, não lacuna). Com as duas escondidas as duas frases seguem compreensíveis e a resposta é única (tipo de arranjo; tipo de músculo). Verso em inglês com 1 linha, sem hífen inicial nem ';'. Sem figura."
   },
   "au-vasos": {
    "nid": 1794828604123,
-   "sha256": "2f92164c2d6a6853e639f267c0e08332c37ee35670757de09323bfaa533885f0",
+   "sha256": "34a73cb751e0224860c5284f5d22e441c65b7fd95c1a798ac07ce62a2977d6bf",
    "cards": [
     1794828604123
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Uma lacuna de 1 palavra (média), sem destaque dentro; negrito em 'vasos sanguíneos' e sublinhado em 'vasoconstrição', fora da lacuna; resposta não aparece em outro ponto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-455ea5a429a740d6047c aberta: corte histológico da parede arterial com a camada média realçada em verde e o rótulo 'Túnica média da artéria' inteiro e legível, marca do Kenhub preservada. Mostra exatamente a estrutura da lacuna. Figura não repetida em outro cloze autoral."
   },
   "au-composicao": {
    "nid": 1794828604698,
-   "sha256": "638200fe370b137b1322800481ed29ef7eeb01601fb8be42ca4a6e6e05182cbf",
+   "sha256": "5a2c3d2491724cfed4fc0564eb48dcc0243b6e62344d66ff88cebbbe84180fff",
    "cards": [
     1794828604698
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 14 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura composicao aberta: legivel, inteira, sem credito."
+   "analise": "Rodada 2: o ponto e vírgula do verso saiu ('..., and the tendon is white...'). Duas lacunas de 1 palavra no mesmo índice c1 (ventre; tendão), um card só, conforme C4b; sem destaque dentro; negrito em 'Músculo esquelético' e sublinhado em 'contrátil' e 'não contrátil', fora das lacunas; respostas ausentes do resto da frente; com as duas escondidas os parênteses (porção contrátil, porção não contrátil) levam a uma resposta única cada. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-composicao.png aberta: bíceps braquial com o ventre vermelho e os tendões brancos, rótulos 'tendão (porção não contrátil)' e 'ventre muscular (porção contrátil)' inteiros e legíveis, sem crédito. Mostra as duas estruturas das lacunas. Ressalva leve, aceita: sobrou um tracinho solto à direita da figura. Figura não repetida em outro cloze autoral."
   },
   "au-origem-insercao": {
    "nid": 1794828604949,
@@ -137,26 +135,24 @@
    "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura origem aberta: legivel, inteira, sem credito."
   },
   "au-tendao-nao-fascia": {
-   "nid": 1794828605198,
-   "sha256": "9dcacbe7b0aecae7bf819a81df0c87fe6ba6134fa29009e9fec00f6ddd46140e",
+   "nid": 1794879327186,
+   "sha256": "b335dd6bb55df61cdab1d04b2721720883bbe3105bba917d05745563ec265797",
    "cards": [
-    1794828605198,
-    1794828605199
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 10 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
-  },
-  "au-fascia-profunda": {
-   "nid": 1794828606049,
-   "sha256": "329ad6bf9288c7d69a76dbfe6b82a78c43e77d87625e2e1cbca2dadd04489eeb",
-   "cards": [
-    1794828606049,
-    1794828606050
+    1794879327186
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura fascia-camadas aberta: legivel, inteira, sem credito."
+   "analise": "Rodada 2: o verso agora é 'Ligaments join bone to bone, whereas tendons join muscle to bone.', sem ponto e vírgula. Duas lacunas de 1 palavra no mesmo índice c1 (tendão; periósteo), um card só, conforme C4b; sem destaque dentro; negrito em 'Fixação no osso' (3 palavras) e sublinhado em 'fáscia', fora das lacunas; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-560ce0ca69b413ffeef8 (aberta nesta sessão, arquivo inalterado): corte histológico de osso com a camada que o reveste realçada em verde e o rótulo 'Periósteo' inteiro e legível, marca do Kenhub preservada. Mostra o periósteo, onde o tendão se ancora; o tendão não aparece, o que se aceita. Figura não repetida em outro cloze autoral."
+  },
+  "au-fascia-profunda": {
+   "nid": 1794879328234,
+   "sha256": "c0c97acbde254b991d9b8ddd8a57007173fc164f0a25401721a0f658d6e07212",
+   "cards": [
+    1794879328234
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (denso; subcutânea), um card só, conforme C4b; sem destaque dentro; negrito só em 'Fáscia muscular'; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-fascia-camadas.png aberta: bloco em camadas da pele ao músculo, com os rótulos 'Fáscia Superficial', 'Fáscia Profunda' e 'Músculo' em caixas e os demais em inglês, todos inteiros e legíveis. Mostra a fáscia profunda logo abaixo do tecido subcutâneo, como a frente diz. Ressalva leve, aceita: na borda inferior sobra um resto quase apagado de uma linha de legenda cortada. Figura não repetida em outro cloze autoral."
   },
   "au-fascia-funcoes": {
    "nid": 1794828606974,
@@ -179,25 +175,24 @@
    "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura envoltorios aberta: legivel, inteira, sem credito."
   },
   "au-hierarquia": {
-   "nid": 1794828608290,
-   "sha256": "6aee15a5db4b7e7299abcff87f51d7aaab0b771e775b65a8d09b4559a96c9d0a",
+   "nid": 1794879331385,
+   "sha256": "cca06886fdb10240b03b7db4a389b8a5f0482969487d490c34eaca5777f5a9db",
    "cards": [
-    1794828608290,
-    1794828608291
+    1794879331385
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 8 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (fascículo; sarcômero), um card só, conforme C4b; sem destaque dentro; negrito só em 'Músculo esquelético'; respostas ausentes do resto da frente; a sequência do maior para o menor torna a resposta única mesmo com as duas escondidas. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-bfd00c8611d1a926faf0 aberta: esquema do músculo aberto em fascículos, fibras e miofibrila, com ampliação do trecho realçado em verde e o rótulo 'Sarcômero' inteiro e legível, marca do Kenhub preservada. Mostra a hierarquia inteira que a frente enumera. Figura não repetida em outro cloze autoral."
   },
   "au-septos": {
    "nid": 1794828608649,
-   "sha256": "226942f5cd90002bfaf7d13c06cf3a66cea3999748fdb0d79b91ce3bc843884f",
+   "sha256": "11cb49546db0df2a741a74c2ec3bb940a69fa997ab9b03865b434d3a53296e96",
    "cards": [
     1794828608649
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 24 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Uma lacuna de 1 palavra (fáscia), sem destaque dentro; negrito em 'Septos intermusculares' e sublinhado em 'compartimentos', fora da lacuna; resposta não aparece em outro ponto da frente. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-compartimentos.png aberta: corte transversal da perna direita com os rótulos em português (septos intermusculares, fáscia muscular, compartimentos anterior, lateral e posterior, tíbia, fíbula), todos inteiros e legíveis, sem crédito de fonte. Mostra os septos saindo da fáscia e separando os compartimentos, que é o que o card pede. Há uma faixa branca vazia no topo, sem prejuízo. Figura não repetida em outro cloze autoral."
   },
   "au-compartimental": {
    "nid": 1794828608898,
@@ -210,15 +205,14 @@
    "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
   },
   "au-retinaculos": {
-   "nid": 1794828609152,
-   "sha256": "41e82d77a4052b5d3a8e30336100e88ff53f4e5bbce4650b79521ae150840b6d",
+   "nid": 1794879332510,
+   "sha256": "8dc63c3ea21f3bd6da144d729152df51f9c1fb9aa60ef9f3242ccd9328ccf98d",
    "cards": [
-    1794828609153,
-    1794828609154
+    1794879332510
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura retinaculos aberta: legivel, inteira, sem credito."
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (transversais; tendões), um card só, conforme C4b; sem destaque dentro; negrito só em 'Retináculos'; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-retinaculos.png aberta: dorso do punho e da mão com a faixa do retináculo dos extensores em azul segurando os tendões, título 'retináculos dos extensores da mão' e 'vista dorsal' inteiros e legíveis, sem crédito. Mostra o que o card pede. Ressalva leve, aceita: sobraram algumas linhas finas de chamada sem rótulo cruzando o desenho. Figura não repetida em outro cloze autoral."
   },
   "au-subserosa": {
    "nid": 1794828610001,
@@ -231,15 +225,14 @@
    "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
   },
   "au-tendao": {
-   "nid": 1794828610322,
-   "sha256": "a6f5a56190572830a3fc6172712cf9947a2692e20192613446c74d98a93be5d3",
+   "nid": 1794879333934,
+   "sha256": "3fd9e494a365ab0e3d0602ff91ae3090d3209d3179cd07ce5e527347ddf7c8a1",
    "cards": [
-    1794828610322,
-    1794828610323
+    1794879333934
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura tendao aberta: legivel, inteira, sem credito."
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (modelado; brancos), um card só, conforme C4b; sem destaque dentro; negrito em 'Tendões' e sublinhado em 'invariável', fora das lacunas; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-tendao.png aberta: tendão branco ligando o ventre vermelho ao osso, com os rótulos Muscles, Tendon, Bone, Collagen, Golgi tendon organ e Type Ib afferent inteiros e legíveis, sem crédito. Mostra o tendão e as duas junções citadas no verso. Figura não repetida em outro cloze autoral."
   },
   "au-bainha": {
    "nid": 1794828611025,
@@ -253,23 +246,23 @@
   },
   "au-aponeurose": {
    "nid": 1794828611276,
-   "sha256": "08612d59498d8a8bf047460f9cdab1cfc71c78668b1bafd89f22be6a5dc8633d",
+   "sha256": "543adae004f5f2f26750eb5d05f9d8bb459a309713f656eba92bcc1edc4ff467",
    "cards": [
     1794828611276
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 20 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura aponeuroses aberta: legivel, inteira, sem credito."
+   "analise": "Rodada 2: o ponto e vírgula do verso saiu ('..., and the aponeurosis is its flat, sheet-like version'). Uma lacuna de 1 palavra (lâmina), sem destaque dentro; negrito em 'Aponeuroses' e sublinhado em 'força', fora da lacuna; resposta ausente do resto da frente; sem ';'. Verso em inglês com 2 linhas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-aponeuroses.png aberta: montagem da lâmina com cinco regiões em que a aponeurose aparece como lâmina branca (parede abdominal, cabeça em vista lateral, palma da mão, planta do pé, dorso), as mesmas cinco do verso; legendas 'vista lateral' e 'vista plantar' inteiras e legíveis, sem crédito. Mostra o que o card pede. Ressalva leve, aceita: sobraram linhas de chamada sem rótulo no abdome, na mão e no pé. Figura não repetida em outro cloze autoral."
   },
   "au-mimica": {
    "nid": 1794828612027,
-   "sha256": "d3b8e88259ea662051b19149a4088c45fccc514a7131af83fff91b144d915f5f",
+   "sha256": "adfaf3289ac34a732f602031963dce60e9fff6dfe053a3113a3421605c0efa0d",
    "cards": [
     1794828612028
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Uma lacuna de 1 palavra (pele), sem destaque dentro; negrito em 'Músculos da mímica' (3 palavras) e sublinhado em 'ossos', fora da lacuna; resposta não aparece em outro ponto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-1a8e2905d8ca3cb09c2d aberta: vista anterior da face com os músculos da mímica e o orbicular da boca realçado em verde, rótulo 'Músculo orbicular da boca' inteiro e legível, marca do Kenhub preservada. Mostra os músculos de que o card fala; a caixa do rótulo fica sobre a região dos olhos, sem tapar o músculo realçado. Figura não repetida em outro cloze autoral."
   },
   "au-padroes": {
    "nid": 1794828612347,
@@ -281,26 +274,45 @@
    "veredito": "aprovado",
    "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 20 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura padroes aberta: legivel, inteira, sem credito."
   },
+  "au-paralelo": {
+   "nid": 1794879339359,
+   "sha256": "c11b5bb1eadc79f98612399d857107c1d1ad3926be28ebfa92afd34f82663efc",
+   "cards": [
+    1794879339359
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Card novo. Uma lacuna de 1 palavra (paralelo), sem destaque dentro; negrito só em 'Fascículos'; a resposta e a sua raiz não aparecem em outro ponto da frente; a descrição (seguem o eixo longitudinal, fibras longas, grande amplitude e menos força) leva a uma resposta única. Sem ';', não começa por artigo solto. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente (traz o sartório como exemplo e o vizinho fusiforme). Sem figura."
+  },
   "au-peniforme": {
    "nid": 1794828612600,
-   "sha256": "0c641beabd8b0b45670b3a71ffaccc17fa4508e0d6bf8e1767f6f187b468e369",
+   "sha256": "2f79de1b3d62295db66c2044c4010614acc5fc7d5d6d1e49ff252923fb159ba3",
    "cards": [
     1794828612600
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 27 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura peniforme aberta: legivel, inteira, sem credito. Figura sem rotulos mas com os tres padroes na ordem uni, bi, multi, legivel e coerente com o verso; aceita."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (unipenado, bipenado, multipenado), sem destaque dentro. Negrito só no título ('Músculos peniformes'); em cada linha o nome do músculo vem sublinhado (o mais longo tem 4 palavras). A raiz 'pen' do título reaparece nas respostas: exceção já aceita pelo revisor de conteúdo, porque o conteúdo é a lógica do nome (o prefixo uni, bi, multi é o que se lembra). Verso em inglês com 2 linhas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-peniforme.png aberta: três ventres lado a lado, com os fascículos de um lado do tendão, dos dois lados e ao redor de vários tendões, na ordem uni, bi, multi. Não tem rótulos, mas é legível e casa com a primeira linha do verso. Figura não repetida em outro cloze autoral."
   },
-  "au-forca-amplitude": {
-   "nid": 1794828612851,
-   "sha256": "99cfbe7a0871ccdef0d2bf97122cafb1dc77afb865b982765949c6ce210d4c1f",
+  "au-peniforme-forca": {
+   "nid": 1794879340437,
+   "sha256": "eaa75750024ba57b42ac1d835c945729b332e7d238d5284af27ce36a202a6ad2",
    "cards": [
-    1794828612851,
-    1794828612852
+    1794879340437
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Card novo. Duas lacunas de 1 palavra no mesmo índice c1 (força; amplitude), um card só, conforme C4b: par que se opõe. Sem destaque dentro; negrito só em 'Músculo peniforme'; as respostas não aparecem em outro ponto da frente; a causa visível (fascículos curtos e oblíquos, mais fibras no mesmo volume) leva às duas respostas mesmo com ambas escondidas ('mais ... e menor ... de movimento'). Sem ';'. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente (dá a regra da área transversal e do comprimento da fibra). Sem figura."
+  },
+  "au-forca-amplitude": {
+   "nid": 1794879340735,
+   "sha256": "56c321062079b42b5c52ce19fd6120730cdb982d0482a9b97d72d9d3439649db",
+   "cards": [
+    1794879340736
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (transversal; comprimento), um card só, conforme C4b; sem destaque dentro; negrito só em 'músculo'; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara (área ... do ventre; ... das fibras). Sem ';'. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente. Sem figura."
   },
   "au-ventres": {
    "nid": 1794828613200,
@@ -314,13 +326,13 @@
   },
   "au-origens": {
    "nid": 1794828614271,
-   "sha256": "965a81cacf58898de588d9436026bf215bcdd7ad6a4f0d4c2dd89fccc19ed419",
+   "sha256": "4d4cd2ced80bd56056aad8e63e0daf2360b5acf5699f63244cab4aa3797ace81",
    "cards": [
     1794828614271
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 21 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Uma lacuna de 1 palavra (origem), sem destaque dentro; três negritos de 1 palavra (bíceps, tríceps, quadríceps), fora da lacuna; resposta não aparece em outro ponto da frente. Verso em inglês com 3 linhas curtas, uma por músculo, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-e9b92a5e6f0aa32a7f04 aberta: bíceps braquial realçado em verde, com as duas cabeças de origem saindo separadas da escápula e o tendão de inserção único, rótulo 'Músculo bíceps braquial' inteiro e legível, marca do Kenhub preservada. Mostra o que o card pede (dois tendões de origem). Figura não repetida em outro cloze autoral."
   },
   "au-insercoes": {
    "nid": 1794828615524,
@@ -334,83 +346,113 @@
   },
   "au-ecm": {
    "nid": 1794828616673,
-   "sha256": "4d4869d4748f43f4faa3dfe8e3d2fc9179384279a76a78dccd939c5bd8d35fc2",
+   "sha256": "14b11412b57fd853a5b0491d9fdae4a982c821bb4ad015a99b6487f1fd58ee8e",
    "cards": [
     1794828616673
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 26 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Nome decodificado de proposito (cleido- vs clavicula nao compartilha raiz ortografica, e o verso explica); aceito."
+   "analise": "Uma lacuna de 1 palavra (clavícula), sem destaque dentro; negrito no nome do músculo e sublinhado em 'mastoide', fora da lacuna; 'cleido' no nome não tem a grafia de 'clavícula', e decifrar o nome é o próprio conteúdo. Verso em inglês com 2 linhas, sem hífen inicial nem ';'; <img> depois de <br><br> com largura responsiva; HTML balanceado. Ressalva leve, aceita: a segunda linha do verso retoma a inserção no processo mastoide, que a frente já diz, e só acrescenta o osso temporal. Figura khref-dbb3d47e9e94b3f28a65 aberta: vista anterior do pescoço com os dois esternocleidomastóideos realçados em verde, do esterno e da clavícula até atrás da orelha, rótulo 'Músculo esternocleidomastóideo' inteiro e legível, marca do Kenhub preservada. Mostra as duas origens e a inserção. Figura não repetida em outro cloze autoral."
+  },
+  "au-formato-d": {
+   "nid": 1794879346613,
+   "sha256": "08f100e554b4f15774c223e330d789fd614b223a5096dd6ce29dea2ec7df0450",
+   "cards": [
+    1794879346613
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Rodada 2: o verso ganhou a figura do serrátil anterior. Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (trapézio, serrátil, quadrado), sem destaque dentro. Negrito só no título ('Nomes de músculos'); um sublinhado por linha na palavra que separa (paralelos, denteada, iguais). As respostas não aparecem em outro ponto da frente ('quatro lados' está na linha do trapézio e não tem a grafia de 'quadrado'). Sem ';'. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-0a4083b530fb09c9818b aberta: vista anterior do tórax com o serrátil anterior realçado em verde dos dois lados, as digitações presas costela a costela formando a borda em dentes de serra, rótulo 'Músculo serrátil anterior' inteiro e legível, marca do Kenhub preservada. Mostra o segundo exemplo do card e a 'borda denteada' da frente. O src aparece uma só vez na entrada, sem repetição em outro cloze autoral."
   },
   "au-formato-a": {
    "nid": 1794828617175,
-   "sha256": "ac518135d2be85d98ea35d968201e2b0a3660f23c1d6735818e0d821f8b231a0",
+   "sha256": "ee2c54da9c29d576f76b2ae7120a316e19949d38880a5e82794b6f869600d673",
    "cards": [
     1794828617175
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Rodada 2: o verso agora tem duas linhas sem ponto e vírgula ('Delta is the triangular Greek letter' e 'Orbis means circle in Latin'). Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (deltoide, orbicular, romboide), sem destaque dentro; negrito só no título e um sublinhado por linha (triangular, circular, losango); respostas ausentes do resto da frente. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-75e2d023b7b660403f6f (aberta nesta sessão, arquivo inalterado): ombro com o deltoide realçado em verde, de forma triangular, rótulo 'Músculo deltoide' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card. Figura não repetida em outro cloze autoral."
   },
   "au-formato-b": {
    "nid": 1794828617426,
-   "sha256": "c0282503ccb3239bc62af3e8a2ce4de0c4b900844dba0e042fae62e615267ff5",
+   "sha256": "3927c0cc040a30769ca847d5c56a9dd86555ca8c3c8f12f76fadb3702d9e4173",
    "cards": [
     1794828617426
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 9 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (pectíneo, piriforme, grácil), sem destaque dentro; negrito só no título e um sublinhado por linha (pente, pera, fino); respostas ausentes do resto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-792fd34e36d993ee8a27 aberta: vista posterior da pelve com o piriforme realçado em verde, em forma de pera, rótulo 'Músculo piriforme' inteiro e legível, marca do Kenhub preservada. Mostra o segundo exemplo do card. Figura não repetida em outro cloze autoral."
   },
   "au-formato-c": {
    "nid": 1794828617676,
-   "sha256": "dadbc8619b2ec0f5d322dd79532b1bc28256e6a2f5c66a5cab5bcc05b4b80aa0",
+   "sha256": "33d4d162c63d6314c7478961e301e6186ed57a8ad00cd7e08c96e09bc01a44d3",
    "cards": [
     1794828617676
    ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (platisma, esplênio, redondo), sem destaque dentro; negrito só no título e um sublinhado por linha (plano, faixa, espesso); respostas ausentes do resto da frente. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-a25aadbfd27373ace095 aberta: vista anterior do pescoço com o platisma realçado em verde, lâmina fina e larga da mandíbula à clavícula, rótulo 'Platisma' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card. Figura não repetida em outro cloze autoral."
+  },
+  "au-tamanho-c": {
+   "nid": 1794879353185,
+   "sha256": "43457d9c45b41090f10b322394f69c41532fb14fc822359a6aa4dde3f504548c",
+   "cards": [
+    1794879353185
+   ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 21 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Card novo. Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (maior, longo, curto), sem destaque dentro. Negrito só no título; sublinhado em 'par' e 'comprido'; a terceira linha fica sem destaque, o que não fere a regra. As respostas não aparecem em outro ponto da frente ('comprido' não tem a raiz de 'longo'). Sem ';'. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente. Sem figura (adjetivos de tamanho, não uma estrutura)."
   },
   "au-tamanho-a": {
    "nid": 1794828622437,
-   "sha256": "156c3bcdc5a6668713f171f82334913244f0e378eed6d9b6abde8e1e3432c48b",
+   "sha256": "5e14bb88abdfe7b9c9c2085bcafced2a1f21449d4774ef0d21ffb416c9570d6b",
    "cards": [
     1794828622437
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 5 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (latíssimo, longuíssimo, vasto), sem destaque dentro; negrito só no título e um sublinhado por linha (largo, comprimento, imenso); respostas ausentes do resto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-8df1d4ce4b7baffc167b aberta: vista posterior do tronco com o latíssimo do dorso realçado em verde, cobrindo toda a largura das costas, rótulo 'Músculo latíssimo do dorso' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card. Figura não repetida em outro cloze autoral."
   },
   "au-tamanho-b": {
    "nid": 1794828622807,
-   "sha256": "064d44f75e2939f22ff07feaa45584909e750138c20fe191904609f900ec340e",
+   "sha256": "439a0db9ff144f9966c757c61ec5e65ed4ea370f3c78b567dbf58b87ffe1e05e",
    "cards": [
     1794828622807
    ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Rodada 2: o verso agora tem duas linhas sem ponto e vírgula ('Gluteus maximus, medius and minimus' e 'Adductor magnus, longus and brevis'). Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (magno, máximo, mínimo), sem destaque dentro; negrito só no título e um sublinhado por linha (grande, maior, menor); respostas ausentes do resto da frente. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-0905c1d70daa9d0df12f (aberta nesta sessão, arquivo inalterado): corte transversal de cadáver na altura do quadril com os dois glúteos máximos realçados em verde, rótulo 'Músculo glúteo máximo' inteiro e legível, marca do Kenhub preservada. Mostra o exemplo de 'máximo' do verso; há bastante margem branca, sem prejuízo. Figura não repetida em outro cloze autoral."
+  },
+  "au-posicao-b": {
+   "nid": 1794879358210,
+   "sha256": "f916f6310c01773272f80cd24fd9f204102d2641175d780adaa91949dbbb38ac",
+   "cards": [
+    1794879358210
+   ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Organizador relido: sublinhado agora em grande, maior e menor, que discriminam os itens; 'grupo' sem destaque; 3 lacunas c1 de 1 palavra, itens com '- ', sem ';', verso em ingles de 11 palavras sem hifen inicial."
+   "analise": "Card novo. Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (posterior, lateral, superior), sem destaque dentro. Negrito só em 'Nomes de músculos' (3 palavras); um sublinhado por linha (trás, longe, cabeça). As respostas não aparecem em outro ponto da frente. Sem ';'. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente (dá os opostos e um exemplo). Sem figura (termos de posição, não uma estrutura)."
   },
   "au-direcao": {
    "nid": 1794829517048,
-   "sha256": "4e752be4fe890409474d31558a2cb80b41a8490812468c6412d2b40faeec2f73",
+   "sha256": "ab7c17496a44f2a53890ab22d6e4bd9603d98a6caf22cf5fd9e7458e4a6c3db0",
    "cards": [
     1794829517048
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (reto, transverso, oblíquo), sem destaque dentro; negrito só em 'Nomes de músculos' e um sublinhado por linha (paralelos, perpendiculares, diagonal); respostas ausentes do resto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-85785e723d009dab4fc1 aberta: vista anterior do tronco com o reto do abdome realçado em verde, fascículos verticais ao lado da linha mediana, rótulo 'Músculo reto do abdome' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card (fascículos paralelos à linha mediana). Figura não repetida em outro cloze autoral."
   },
   "au-posicao": {
    "nid": 1794829517796,
-   "sha256": "096df6d4799d3cf2906c425786202ff6d0ff0e71ec787af1e798f0603b9cf0e7",
+   "sha256": "0ebaaf159a51b49866c7883fb2ee907cb8ffdcd79eab137dd0aacc968f16aa07",
    "cards": [
     1794829517796
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (externo, interno, intermédio), sem destaque dentro; negrito só em 'Nomes de músculos'; sublinhado em 'superficial' e 'profundo', terceira linha sem destaque; respostas ausentes do resto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-8329f67dec65ebec3b95 aberta: vista anterolateral do tronco com o oblíquo externo do abdome realçado em verde, rótulo 'Músculo oblíquo externo do abdome' inteiro e legível, marca do Kenhub preservada (a marca d'água é forte, mas não tapa o músculo). Mostra o exemplo de 'externo' citado no verso. Figura não repetida em outro cloze autoral."
   },
   "au-intrinseco": {
    "nid": 1794829518046,
@@ -424,53 +466,63 @@
   },
   "au-manguito": {
    "nid": 1794829519646,
-   "sha256": "ec0060e3f23862e5145db8306389ec79542581f8aac60047d40464bcdb9c8ea5",
+   "sha256": "c1a1708bab66bc0a37ac8966e05bb95372c4e93c08152ac9e63a1aa0f8302b59",
    "cards": [
     1794829519646
    ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (supraespinal, infraespinal, subescapular), sem destaque dentro; negrito só em 'Manguito rotador' e um sublinhado por linha (acima, abaixo, anterior). 'espinha' e 'escápula' aparecem na frente e têm a raiz das respostas: exceção já aceita pelo revisor de conteúdo, porque o conteúdo é a lógica do nome (o prefixo supra, infra, sub é o que se lembra). Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-838c2a142921b76f589e aberta: vista posterior da escápula com o supraespinal realçado em verde, acima da espinha, e o infraespinal em vermelho abaixo dela, rótulo 'Músculo supraespinal' inteiro e legível, marca do Kenhub preservada. Mostra a relação com a espinha da escápula que o card usa. Figura não repetida em outro cloze autoral."
+  },
+  "au-acao-d": {
+   "nid": 1794879362663,
+   "sha256": "66656d4a6b0de471e196cb3834de0fd22602b909d71bb47c73da599b1ff4bb72",
+   "cards": [
+    1794879362663
+   ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 23 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Prefixos supra/infra/sub sao o alvo; 'espinha' e 'escapula' visiveis so cuidam do eixo, nao entregam o prefixo; aceito."
+   "analise": "Card novo. Organizador com título, linha vazia e 2 itens iniciados por '- ', 2 lacunas de 1 palavra no índice c1 (adutor, abaixador), dentro do limite de 3, sem destaque dentro. Negrito só em 'Nomes de músculos'; um sublinhado por linha (aproxima, deprime). As respostas não aparecem em outro ponto da frente. Sem ';'. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente. Sem figura. Observação de coerência para o executor, sem reprovar: o verso de au-acao-b ainda traz 'A depressor (abaixador) lowers a part of the body' e o de au-acao-c traz 'Adductors do the opposite and bring the bone toward the midline', ou seja, os dois itens deste card novo já estão ditos no verso dos irmãos."
   },
   "au-acao-a": {
    "nid": 1794829519898,
-   "sha256": "4e72776f35e7ec6de1866d84ccc60432c4d66c0d34d5b5d7c4b99ed2039c4578",
+   "sha256": "7a3f763caa0ae1cee3aa48cbdefa310c32da1a60e29b3966dffd52d27f5baa64",
    "cards": [
     1794829519898
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador relido: 'eleva' virou 'ergue', sem raiz comum com 'levantador'; enrijece/reduz/ergue sublinhados, 3 lacunas de 1 palavra, itens com '- ', verso em ingles de 9 palavras, HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (tensor, constritor, levantador), sem destaque dentro; negrito só em 'Nomes de músculos' e um sublinhado por linha (enrijece, reduz, ergue); nenhum dos verbos tem a raiz da resposta. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-dcd1f9c43c5e4b199f44 aberta: vista posterior da pelve e do fêmur com o tensor da fáscia lata realçado em verde na face lateral da coxa, rótulo 'Músculo tensor da fáscia lata' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card. Figura não repetida em outro cloze autoral."
   },
   "au-acao-b": {
    "nid": 1794829520248,
-   "sha256": "e15c2eafa4a59ed6c0fac4b4cac4bb880524237a6e095b13cf49cead9bab1f9c",
+   "sha256": "535422334ae0c2819063afd6b7f122a9b66297feb1deb4c06e035862d80753d8",
    "cards": [
     1794829520248
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (3); resposta nao aparece na frente nem por raiz; verso em ingles com 17 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (supinador, pronador, rotador), sem destaque dentro; negrito só em 'Nomes de músculos'; sublinhado em 'frente' e 'eixo', segunda linha sem destaque; 'gira' não tem a grafia de 'rotador'. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-73be239d71b71ff73e56 aberta: antebraço e mão em vista posterior com o supinador realçado em verde, enrolado na parte proximal do rádio, rótulo 'Músculo supinador' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card. Figura não repetida em outro cloze autoral. Observação de coerência, sem reprovar: a segunda linha do verso ('A depressor (abaixador) lowers a part of the body') ficou sobrando, porque o abaixador agora é item do card novo au-acao-d."
   },
   "au-acao-c": {
    "nid": 1794829521499,
-   "sha256": "fd63c00b156a5fe06bceefaeb0ea4dba7d24c704b2dedbe2657d29dec0ac6ee1",
+   "sha256": "769b057d6ffa58acf7ca893bcb265b89f338c5e364d6b58aa400183f1a86b7e9",
    "cards": [
     1794829521499
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 11 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (flexor, extensor, abdutor), sem destaque dentro; negrito só em 'Nomes de músculos' e um sublinhado por linha (diminui, aumenta, afasta); respostas ausentes do resto da frente. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-57863a56373f405d945d aberta: antebraço e mão em vista anterior com o flexor radial do carpo realçado em verde, do epicôndilo medial até a base da mão, rótulo 'Músculo flexor radial do carpo' inteiro e legível, marca do Kenhub preservada. Mostra o primeiro exemplo do card. Figura não repetida em outro cloze autoral."
   },
   "au-cruzamento": {
    "nid": 1794829521748,
-   "sha256": "dbd1e6bcfff0840fe2b365132b0195452ad3e8e90a4b1779f612a87e615a4c47",
+   "sha256": "de4b51866391dd0bb278e666efd3f11806cb1998bc235155ecf259d30f9a85e6",
    "cards": [
     1794829521748
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 16 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura biarticular aberta: legivel, inteira, sem credito."
+   "analise": "Uma lacuna de 1 palavra (biarticular), sem destaque dentro; negrito só em 'Sartório'; a palavra 'articulação' não aparece na frente, que diz 'cruzar o quadril e o joelho'. Verso em inglês com 2 linhas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-biarticular.png aberta: três painéis com os títulos monoarticular, biarticular e triarticular; no do meio o sartório e o tensor da fáscia lata cruzam quadril e joelho; rótulos 'Sartório', 'Tensor da Fascia Lata', 'Flexor radial do carpo' e 'Flexor ulnar do carpo' inteiros e legíveis, sem crédito. Mostra o que o card pede e a comparação do verso. Ressalva leve, aceita: no primeiro painel as abreviações 'pec', 'add brev' e 'grac' são pequenas. Figura não repetida em outro cloze autoral."
   },
   "au-alavanca-def": {
    "nid": 1794829522571,
@@ -503,37 +555,34 @@
    "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 8 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura classes aberta: legivel, inteira, sem credito."
   },
   "au-alavanca-1": {
-   "nid": 1794829523322,
-   "sha256": "bf0a11b4d34d8cc43f5e7685622c0c0a3aa33736555838c54cd658990912e776",
+   "nid": 1794879372379,
+   "sha256": "18f894be827898b3d7a29894f96fa909bf396b3d192d37a6bb52d11f83982708",
    "cards": [
-    1794829523322,
-    1794829523323
+    1794879372379
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente relida: 'suboccipitais' trocado por 'músculos da nuca', sem raiz de 'occipital' vazando a c1 (atlanto-occipital); c2 crânio com 1 palavra, 2 lacunas, sublinhado em nuca fora das lacunas; verso em ingles com imagem em formato correto. Figura alavanca-1.png reaberta: legivel, inteira, sem credito."
+   "analise": "Duas lacunas de 1 termo no mesmo índice c1 (atlanto-occipital; crânio), um card só, conforme C4b; sem destaque dentro; negrito em 'Alavanca de primeira classe' (4 palavras, no limite) e sublinhado em 'nuca', fora das lacunas; respostas ausentes do resto da frente ('músculos da nuca' no lugar de suboccipitais evita entregar a raiz); com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-alavanca-1.png aberta: cabeça de perfil com o eixo (E) na articulação atlanto-occipital, a força (F) nos mm. suboccipitais e a carga (C) no peso do crânio, ao lado do esquema e da tesoura da alavanca de 1ª classe; todos os rótulos inteiros e legíveis, sem crédito. Mostra o que o card pede. Figura não repetida em outro cloze autoral."
   },
   "au-alavanca-2": {
-   "nid": 1794829524502,
-   "sha256": "22a3e2d20d160d208a87541e1722f286254bb696806bb27b242fbfda27a9876e",
+   "nid": 1794879373435,
+   "sha256": "0afb0a16490dfbd5f890eaca7ba1e64a6db32e2ee6ccef8573040e26c6636bb6",
    "cards": [
-    1794829524502,
-    1794829524503
+    1794879373435
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura alavanca-2 aberta: legivel, inteira, sem credito."
+   "analise": "Duas lacunas no mesmo índice c1 (tríceps sural, 2 palavras; vantagem, 1 palavra), um card só, conforme C4b; sem destaque dentro; negrito em 'Alavanca de segunda classe' (4 palavras, no limite); respostas ausentes do resto da frente; com as duas escondidas a frase segue clara. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-alavanca-2.png aberta: perna e pé na ponta dos dedos com o eixo (E) na articulação metatarsofalângica, a carga (C) no peso do corpo e a força (F) no m. tríceps sural, ao lado do esquema, do carrinho de mão e do quadro 'vantagem mecânica' (menos velocidade e amplitude, mais força); todos os rótulos inteiros e legíveis, sem crédito. Mostra o que o card e o verso dizem. Figura não repetida em outro cloze autoral."
   },
   "au-alavanca-3": {
-   "nid": 1794829524908,
-   "sha256": "6011d28c46e2c4180758cc27fae1310c410b72b54997666b62c31c8af9c10b71",
+   "nid": 1794879373809,
+   "sha256": "b04ec41cdf301e4ba07c3e71af4c13ab46ffb7aa3632256a71dfe97f752649b6",
    "cards": [
-    1794829524908,
-    1794829524909
+    1794879373809
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 15 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura alavanca-3 aberta: legivel, inteira, sem credito."
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (comum; desvantagem), um card só, conforme C4b; sem destaque dentro; negrito em 'Alavanca de terceira classe' (4 palavras, no limite) e sublinhado em 'flexão do cotovelo', fora das lacunas; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-alavanca-3.png aberta: braço fletido com o eixo (E) na articulação do cotovelo, a força (F) no m. bíceps braquial e a carga (C) no peso do antebraço, ao lado do esquema, da pinça e do quadro 'desvantagem mecânica' com 'mais comum no corpo'; todos os rótulos inteiros e legíveis, sem crédito. Mostra o que o card pede. Detalhe da própria lâmina: no esquema pequeno a carga aparece como 'R' e nos outros como 'C'. Figura não repetida em outro cloze autoral."
   },
   "au-velocidade": {
    "nid": 1794829525253,
@@ -546,26 +595,24 @@
    "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 35 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
   },
   "au-unidade-motora": {
-   "nid": 1794829525523,
-   "sha256": "af7f455b97fe8c7f3d4e9a855cdf2db7c89d9bbd22646a31b5f86ec6798cb823",
+   "nid": 1794879374731,
+   "sha256": "9c0848a7125ef3a6ca9d1a11ac11cfc9ffe3bc61fda61d7a5a5db93715e47b63",
    "cards": [
-    1794829525524,
-    1794829525525
+    1794879374731
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 18 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura unidade-motora aberta: legivel, inteira, sem credito."
+   "analise": "Duas lacunas no mesmo índice c1 (neurônio, 1 palavra; fibras musculares, 2 palavras), um card só, conforme C4b; sem destaque dentro; negrito só em 'Unidade motora'; respostas ausentes do resto da frente ('motora' e 'motor' são contexto, não lacuna); com as duas escondidas a frase segue clara. Verso em inglês com 2 linhas curtas, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-unidade-motora.png aberta: medula espinal, corpo do neurônio motor, axônio e as fibras musculares que cada unidade inerva (Motor unit 1 e 2), com os rótulos em inglês inteiros e legíveis, sem crédito. Mostra o que o card pede. Ressalva leve, aceita: ficou o círculo vermelho de marcação da lâmina sobre uma junção e a letra '(a)' do painel. Figura não repetida em outro cloze autoral."
   },
   "au-reflexa": {
-   "nid": 1794829525874,
-   "sha256": "4544cd5daca77783b11edc2e6daef4ed3d3c3a5c1d068b0e8209ec915101de48",
+   "nid": 1794879375034,
+   "sha256": "97cd6f883812eb11d311c05261c8a8683649d15ea1afe03a54255b0bd52453e1",
    "cards": [
-    1794829525874,
-    1794829525875
+    1794879375034
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 15 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Duas lacunas de 1 palavra no mesmo índice c1 (miotático; diafragma), um card só, conforme C4b: dois exemplos da mesma regra. Sem destaque dentro; negrito só em 'Contração reflexa'; respostas ausentes do resto da frente ('reflexa' e 'reflexo' são contexto, não lacuna); com as duas escondidas a frase segue clara. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura khref-5fa33ee2e5a391c52949 aberta: cavidade torácica aberta em vista anterior com o diafragma realçado em verde, rótulo 'Diafragma' inteiro e legível, marca do Kenhub preservada. Mostra a estrutura da segunda lacuna. Figura não repetida em outro cloze autoral."
   },
   "au-tonus": {
    "nid": 1794829526355,
@@ -578,15 +625,14 @@
    "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 13 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
   },
   "au-tonus-some": {
-   "nid": 1794829526596,
-   "sha256": "09df51f23638a7b250fe1f019373dc3037caa959a43306f82ba5940b5fe92b11",
+   "nid": 1794879376006,
+   "sha256": "2e765c08c39c174fd4a981969990c28864ef1a6ded34f67bbe1c5dceddbf445d",
    "cards": [
-    1794829526597,
-    1794829526598
+    1794879376006
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 2 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (1); resposta nao aparece na frente nem por raiz; verso em ingles com 12 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Duas lacunas no mesmo índice c1 (anestesia geral, 2 palavras; nervo, 1 palavra), um card só, conforme C4b; sem destaque dentro; negrito só em 'Tônus muscular'; respostas ausentes do resto da frente; com as duas escondidas a frase segue clara, e 'sono ou ...' e '(paralisia)' servem de pista para cada uma. Sem ';'. Verso em inglês com 1 linha, sem hífen inicial nem ';', não repete a frente. Sem figura."
   },
   "au-tonias": {
    "nid": 1794829526946,
@@ -600,23 +646,13 @@
   },
   "au-fasica": {
    "nid": 1794829527221,
-   "sha256": "ea3e09fd2e23b8bb24542b4e2a06c62dde88f9914fa5d6a39c8d23048eb21cf8",
+   "sha256": "997340f3d28a8f211170ef9f33c5c7c94b72f985414ab00f798eb05f86b7cfb1",
    "cards": [
     1794829527221
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador (titulo, linha vazia, itens com \"- \") com 3 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (4); resposta nao aparece na frente nem por raiz; verso em ingles com 10 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado. Figura contracoes aberta: legivel, inteira, sem credito."
-  },
-  "au-excentrica-quem": {
-   "nid": 1794829527497,
-   "sha256": "c2e25d75dc33bdbad99f5f0adaabd28c1aeabe03a6a71b4e68405f35ce1b11df",
-   "cards": [
-    1794829527498
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Frente em portugues, autossuficiente com 1 lacuna(s) de 1 a 3 palavras, fora de negrito/sublinhado; destaques fora das lacunas (2); resposta nao aparece na frente nem por raiz; verso em ingles com 28 palavras, sem hifen no inicio, nao repete a frente; sem ';' e HTML balanceado."
+   "analise": "Organizador com título, linha vazia e 3 itens iniciados por '- ', 3 lacunas de 1 palavra no índice c1 (isométrica, concêntrica, excêntrica), sem destaque dentro; negrito só em 'Contração fásica' e um sublinhado por linha (sem, encurtamento, alongamento); respostas ausentes do resto da frente ('isotônica' fica visível nas duas últimas linhas e não é lacuna). Sem ';'. Verso em inglês com 2 linhas, a segunda mais longa mas dentro do limite, sem hífen inicial nem ';', não repete a frente; <img> depois de <br><br> com largura responsiva; HTML balanceado. Figura nebli-uc02-an04-contracoes.png aberta: três desenhos do braço com halter, na ordem dos itens: 'sem movimento', 'movimento' com a seta subindo e 'movimento' com a seta descendo; legendas inteiras e legíveis, sem crédito. Mostra os três tipos na mesma ordem do card. Figura não repetida em outro cloze autoral."
   },
   "au-tensao": {
    "nid": 1794829527747,

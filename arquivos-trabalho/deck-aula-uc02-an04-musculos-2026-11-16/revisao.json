@@ -3,7 +3,7 @@
   "identidade": "Claude Sonnet 5.5 (claude-sonnet-5-5), revisor unico, agente independente, rubrica revisor-calibrado 15/11/2026 + MODELOS-AUTORAL 16/11 (C4: organizador <= 3 lacunas)",
   "execucao": "revisor-unico/uc02-an04-musculos-2026-11-16/plan-213f0f2ee74c43b6"
  },
- "plan_hash_revisado": "943d0b1d6550244c",
+ "plan_hash_revisado": "30ab88fef402523c",
  "acervo": [
   {
    "key": "ak1559488983062",
@@ -109,7 +109,8 @@
    "frente": "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam {{c2::40 a 60%}} da <u>massa corporal</u>.",
    "verso": "Myology is the study of muscles.<br>Most muscles come in pairs.",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-funcoes",
@@ -119,7 +120,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-passivos",
@@ -129,7 +131,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-puxam",
@@ -143,7 +146,8 @@
    "frente": "Um <b>músculo</b> só consegue <u>tracionar</u> o osso, e por isso desfazer um movimento exige um músculo {{c1::antagonista}}.",
    "verso": "A muscle can only shorten and pull, so each direction of movement needs its own muscle<br>That is why muscles come in opposing pairs around joints",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tipos",
@@ -156,7 +160,8 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Tipos de músculo</b>, pelos três critérios:<br><br>- estriado, <u>voluntário</u>, somático: {{c1::esquelético}}<br>- estriado, <u>involuntário</u>, visceral: {{c1::cardíaco}}<br>- <u>não estriado</u>, involuntário, visceral: {{c1::liso}}</div>",
    "verso": "Skeletal muscle: limbs and body wall, voluntary<br>Cardiac muscle: heart, involuntary<br>Smooth muscle: hollow organs and vessels, involuntary",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-liso-celula",
@@ -170,7 +175,8 @@
    "frente": "<b>Músculo liso</b>: célula fusiforme, pequena e de núcleo <u>central</u>, com contração {{c1::lenta}} e fraca, rítmica ou tônica mantida.",
    "verso": "One central nucleus per cell, unlike the multinucleated skeletal fiber<br>Sympathetic and parasympathetic innervation makes it involuntary",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-liso-tipos",
@@ -180,7 +186,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-peristalse",
@@ -190,7 +197,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-esfincter",
@@ -200,7 +208,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-vasos",
@@ -210,7 +219,9 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: figura do Kenhub da túnica média da artéria; conferida na quarta passada",
+   "terceira_passada": "falta (leve, imagem): a túnica média é estrutura localizável e o card segue sem figura no verso. Pôr a figura do Kenhub da túnica média (corte de artéria com a camada em destaque), se o acervo local tiver, ou o recorte da lâmina 10. Texto ok, sem frente nem verso novos (só acrescentar a tag img ao fim do verso atual).",
+   "quarta_passada": "ok: figura khref-455ea5a429a740d6047c (aberta) destaca a túnica média da artéria em corte histológico, com o rótulo; serve ao card."
   },
   {
    "key": "au-composicao",
@@ -223,7 +234,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "figura refeita só com a metade esquerda (tendão e ventre)",
-   "segunda_passada": "ok: so a metade esquerda, sem titulo; resta um tracinho solto no canto inferior direito (cosmetico, apagar se for facil)."
+   "segunda_passada": "ok: so a metade esquerda, sem titulo; resta um tracinho solto no canto inferior direito (cosmetico, apagar se for facil).",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-origem-insercao",
@@ -235,8 +247,9 @@
    ],
    "frente": "",
    "verso": "",
-   "resolucao": "figura refeita: metade direita da lâmina 11 sem o resto do outro painel; o rótulo da inserção distal, que vem cortado na própria lâmina, foi reescrito inteiro; margem inferior acima da seta",
-   "segunda_passada": "ainda falta (grave): a figura nova origem.png tem rotulo cortado na borda esquerda (\"cao/Insercao distal\" sem o inicio), resto do titulo \"(tendao)\" e pedaco de osso no canto superior esquerdo, e a seta amarela cortada na base com bloco branco. Recortar de novo so a partir do x onde comeca \"Origem/Insercao proximal\", incluindo o rotulo distal inteiro, e subir a margem inferior ate acima da seta. Texto ok."
+   "resolucao": "figura refeita: metade direita da lâmina 11 sem o resto do outro painel; o rótulo da inserção distal, que vem cortado na própria lâmina, foi reescrito inteiro; margem inferior acima da seta | recorte da figura origem: pendência da segunda passada mantida no registro; texto ok",
+   "segunda_passada": "ainda falta (grave): a figura nova origem.png tem rotulo cortado na borda esquerda (\"cao/Insercao distal\" sem o inicio), resto do titulo \"(tendao)\" e pedaco de osso no canto superior esquerdo, e a seta amarela cortada na base com bloco branco. Recortar de novo so a partir do x onde comeca \"Origem/Insercao proximal\", incluindo o rotulo distal inteiro, e subir a margem inferior ate acima da seta. Texto ok.",
+   "terceira_passada": "ok quanto ao que mudou nesta rodada: o texto do plan.json atual (fixo e móvel no mesmo índice) faz sentido com as duas lacunas escondidas e tem resposta única. A pendência de recorte da figura origem.png, da segunda passada, não foi reavaliada aqui (não abri essa figura nesta passada)."
   },
   {
    "key": "au-tendao-nao-fascia",
@@ -246,7 +259,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "mantidas as duas lacunas no mesmo índice (C4b); a proposta de uma lacuna só era opcional",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-fascia-profunda",
@@ -256,7 +270,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-fascia-funcoes",
@@ -266,7 +281,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-envoltorios",
@@ -276,7 +292,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-hierarquia",
@@ -286,7 +303,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-septos",
@@ -299,8 +317,11 @@
    ],
    "frente": "<b>Septos intermusculares</b> são espessamentos da {{c1::fáscia}} que dividem a musculatura em <u>compartimentos</u> funcionais.",
    "verso": "The elastic sheath makes the pull of each muscle group more efficient<br>Pressure rising inside a closed compartment is the basis of compartment syndrome",
-   "resolucao": "texto aplicado; figura trocada pela lâmina 18 rotulada",
-   "segunda_passada": "ok: texto e lamina 18 rotulada (septos intermusculares, fascia fundida ao perioste, compartimentos) servem bem."
+   "resolucao": "texto aplicado; figura trocada pela lâmina 18 rotulada | terceira passada: verso_3 aplicado, figura dos compartimentos de volta",
+   "segunda_passada": "ok: texto e lamina 18 rotulada (septos intermusculares, fascia fundida ao perioste, compartimentos) servem bem.",
+   "terceira_passada": "corrigir (leve, imagem): no plan.json atual (e no plan-aplicado) o verso de au-septos não tem tag img nenhuma; a figura da lâmina 18 aprovada na segunda passada (nebli-uc02-an04-compartimentos.png, aberta agora: corte da perna com septos intermusculares, fáscia muscular e os três compartimentos rotulados) se perdeu quando o verso corrigido foi aplicado. É cloze de estrutura localizável sem figura. Repor a figura no verso. Frente ok.",
+   "verso_3": "The elastic sheath makes the pull of each muscle group more efficient<br>Pressure rising inside a closed compartment is the basis of compartment syndrome<br><br><img src=\"nebli-uc02-an04-compartimentos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "quarta_passada": "ok: verso_3 aplicado, figura da lâmina 18 de volta no verso."
   },
   {
    "key": "au-compartimental",
@@ -310,7 +331,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-retinaculos",
@@ -323,7 +345,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "figura refeita só com a mão (retináculo dos extensores), sem as linhas sem rótulo do pé",
-   "segunda_passada": "ok: so a mao em vista dorsal, sem linhas soltas."
+   "segunda_passada": "ok: so a mao em vista dorsal, sem linhas soltas.",
+   "terceira_passada": "ok: transversais e tendões no mesmo índice; com as duas escondidas a frente (espessamentos [...] da fáscia muscular que retêm os [...] no lugar) continua com resposta única."
   },
   {
    "key": "au-subserosa",
@@ -333,7 +356,10 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: figura retirada; IO da subserosa retirado e a estrutura declarada fora com motivo",
+   "terceira_passada": "corrigir (grave, imagem errada): a figura khref-e499aa2c07c372aeebd2 (aberta) destaca a subserosa da parede de uma víscera em corte histológico, a camada sob a serosa visceral, com a muscular do órgão por cima. O card fala da fáscia subserosa parietal da lâmina 20 (endotorácica, endoabdominal, endopélvica), entre a parede musculoesquelética e a serosa que reveste a cavidade: é outra estrutura, e a figura ensina o lugar errado. Tirar essa figura (por isso o verso_3 vai sem a tag img) e, se houver, pôr o recorte da lâmina 20 ou uma figura de atlas com a fáscia endotorácica ou a extraperitoneal rotulada. Frente ok.",
+   "verso_3": "It is called endothoracic, endoabdominal or endopelvic fascia, according to the cavity.",
+   "quarta_passada": "ok: figura errada retirada no plan.json atual, verso como proposto; kh-subserosa saiu das entries."
   },
   {
    "key": "au-tendao",
@@ -347,7 +373,8 @@
    "frente": "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouca irrigação, por isso são {{c2::brancos}}.",
    "verso": "The tendon meets the muscle at the myotendinous junction and the bone at the osteotendinous junction.<br><br><img src=\"nebli-uc02-an04-tendao.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "texto aplicado; figura refeita só com o painel do órgão tendinoso de Golgi",
-   "segunda_passada": "ok: texto sem alternativa (brancos) e figura do orgao tendinoso de Golgi com todos os rotulos inteiros."
+   "segunda_passada": "ok: texto sem alternativa (brancos) e figura do orgao tendinoso de Golgi com todos os rotulos inteiros.",
+   "terceira_passada": "ok: modelado e brancos no mesmo índice; são dois atributos do mesmo tecido e a frente com as duas escondidas continua clara (denso [...]; pouca irrigação, por isso são [...])."
   },
   {
    "key": "au-bainha",
@@ -361,7 +388,8 @@
    "frente": "Nos túneis <u>fibro-ósseos</u> das articulações de grande movimento, o tendão é envolvido por uma bolsa tubular, a {{c1::bainha sinovial}}.",
    "verso": "It works like a lubricated sleeve that lets the tendon slide.<br><br><img src=\"nebli-uc02-an04-bainhas.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "texto aplicado; figura refeita só com a mão, onde a bainha tendínea sinovial está rotulada",
-   "segunda_passada": "ok: lacuna no nome (bainha sinovial), negrito em tendao fora da lacuna. Figura bainhas.png continua com caixas de rotulo cortadas nas bordas e o pe sem rotulo (leve, nao refeita)."
+   "segunda_passada": "ok: lacuna no nome (bainha sinovial), negrito em tendao fora da lacuna. Figura bainhas.png continua com caixas de rotulo cortadas nas bordas e o pe sem rotulo (leve, nao refeita).",
+   "terceira_passada": "ok: nada mudou nesta rodada; a ressalva leve da figura bainhas.png, da segunda passada, continua valendo (não reaberta)."
   },
   {
    "key": "au-aponeurose",
@@ -375,7 +403,8 @@
    "frente": "<b>Aponeuroses</b> são tendões em forma de {{c1::lâmina}}, que distribuem a <u>força</u> da contração e inserem o músculo em osso ou em outro músculo.",
    "verso": "Examples: abdominal, thoracolumbar, epicranial, palmar and plantar aponeuroses<br>The tendon proper is cord-like; the aponeurosis is its flat, sheet-like version<br><br><img src=\"nebli-uc02-an04-aponeuroses.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "texto aplicado; caixa de texto coberta e legendas de baixo cortadas; as linhas finas sem rótulo são da figura original da lâmina 23 e ficam (aceito como leve pelo revisor)",
-   "segunda_passada": "ainda falta (leve): caixa de texto e legendas cortadas sairam, mas as vistas abdominal, palmar e plantar continuam com linhas de chamada finas sem rotulo e a vista palmar/abdominal termina cortada na base. Se as linhas sao da figura original, usar so as vistas epicraniana e dorsal (sem linhas) ou aceitar como leve. Texto e verso (corda x lamina) ok."
+   "segunda_passada": "ainda falta (leve): caixa de texto e legendas cortadas sairam, mas as vistas abdominal, palmar e plantar continuam com linhas de chamada finas sem rotulo e a vista palmar/abdominal termina cortada na base. Se as linhas sao da figura original, usar so as vistas epicraniana e dorsal (sem linhas) ou aceitar como leve. Texto e verso (corda x lamina) ok.",
+   "terceira_passada": "ok: nada mudou nesta rodada; a ressalva leve da figura aponeuroses.png, da segunda passada, continua valendo (não reaberta)."
   },
   {
    "key": "au-mimica",
@@ -385,7 +414,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-padroes",
@@ -399,7 +429,8 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Músculos</b>, padrão dos fascículos:<br><br>- ventre que se <u>afila</u> nas pontas: {{c1::fusiforme}}<br>- fibras em <u>anel</u> ao redor de um orifício: {{c1::circular}}<br>- fibras em <u>leque</u> até um tendão: {{c1::triangular}}</div>",
    "verso": "Triangular is also called convergent<br>In the parallel pattern the fascicles follow the long axis and end in flat tendons<br><br><img src=\"nebli-uc02-an04-padroes.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-peniforme",
@@ -412,8 +443,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Músculos peniformes</b>, exemplos da aula prática:<br><br>- <b>extensor longo dos dedos</b>: {{c1::unipenado}}<br>- <b>reto femoral</b>: {{c1::bipenado}}<br>- <b>deltoide</b>: {{c1::multipenado}}</div>",
    "verso": "Uni- puts the fascicles on one side of the tendon, bi- on both sides, multi- around several tendons<br>Many short fascicles give more force and less range<br><br><img src=\"nebli-uc02-an04-peniforme.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: exemplos na frente, criterio no verso; sublinhado em vez de negrito aceito."
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada | quarta passada: verso com os sinônimos semipeniforme, peniforme e multipeniforme",
+   "segunda_passada": "ok: exemplos na frente, criterio no verso; sublinhado em vez de negrito aceito.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-forca-amplitude",
@@ -423,7 +455,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-ventres",
@@ -433,7 +466,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-origens",
@@ -446,7 +480,8 @@
    "frente": "Nos nomes <b>bíceps</b>, <b>tríceps</b> e <b>quadríceps</b>, o prefixo conta os tendões de {{c1::origem}}: dois, três e quatro.",
    "verso": "Biceps brachii: long and short heads<br>Triceps brachii: long, lateral and medial heads<br>Quadriceps femoris: rectus femoris plus the three vasti",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-insercoes",
@@ -456,7 +491,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-ecm",
@@ -470,7 +506,8 @@
    "frente": "No nome <b>esternocleidomastóideo</b>, o músculo se origina no esterno e na {{c1::clavícula}} e se insere no processo <u>mastoide</u>.",
    "verso": "Cleido- comes from the Greek for clavicle, so the name lists both origins and the insertion<br>It inserts on the mastoid process of the temporal bone",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-formato-a",
@@ -480,7 +517,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-formato-b",
@@ -490,7 +528,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-formato-c",
@@ -504,7 +543,8 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo formato:<br><br>- <u>plano</u>, achatado: {{c1::platisma}}<br>- em <u>faixa</u>: {{c1::esplênio}}<br>- <u>espesso</u>: {{c1::redondo}}</div>",
    "verso": "Platys is Greek for flat and splenium means bandage<br>Teres major and minor are the round muscles of the scapular region",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tamanho-a",
@@ -514,7 +554,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tamanho-b",
@@ -524,7 +565,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-direcao",
@@ -534,7 +576,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-intrinseco",
@@ -544,7 +587,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-acao-a",
@@ -554,7 +598,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-acao-b",
@@ -568,7 +613,8 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pela ação:<br><br>- gira a mão, palma à <u>frente</u>: {{c1::supinador}}<br>- gira a mão, palma atrás: {{c1::pronador}}<br>- gira um osso em torno do <u>eixo</u>: {{c1::rotador}}</div>",
    "verso": "Palm forward is the anatomical position, so supination<br>A depressor (abaixador) lowers a part of the body",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-cruzamento",
@@ -578,7 +624,9 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok",
+   "quarta_passada": "ok: mono e triarticular entraram no verso (duas linhas e a figura), o que fecha a lâmina 39."
   },
   {
    "key": "au-alavanca-def",
@@ -588,7 +636,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-conectores",
@@ -598,7 +647,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-classes",
@@ -611,7 +661,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "figura nova: painel com os três esquemas força, carga e eixo das lâminas 45 a 47, como proposto",
-   "segunda_passada": "ainda falta (leve): sem figura o card visual perde apoio. Montar um painel com os tres esquemas F-C-E dos recortes das lâminas 45, 46 e 47 (E no meio; C no meio; F no meio), sem os titulos. Texto ok."
+   "segunda_passada": "ainda falta (leve): sem figura o card visual perde apoio. Montar um painel com os tres esquemas F-C-E dos recortes das lâminas 45, 46 e 47 (E no meio; C no meio; F no meio), sem os titulos. Texto ok.",
+   "terceira_passada": "ok quanto ao texto, que não mudou. O plan.json atual traz a tag img de nebli-uc02-an04-classes.png no verso, então a falta de figura da segunda passada está resolvida no plano; não abri essa figura nesta passada."
   },
   {
    "key": "au-alavanca-1",
@@ -621,7 +672,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-alavanca-2",
@@ -631,7 +683,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-alavanca-3",
@@ -641,7 +694,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-velocidade",
@@ -655,7 +709,8 @@
    "frente": "Na <b>desvantagem mecânica</b>, como no cotovelo, a alavanca <u>perde</u> força e ganha {{c1::velocidade}} e {{c1::amplitude}} de movimento.",
    "verso": "The muscle must pull harder than the load weighs, which is why the lever loses force<br>In mechanical advantage, such as rising on the toes, it is the opposite: more force, less speed and range",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-unidade-motora",
@@ -668,7 +723,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "figura refeita só com o painel da medula, dos neurônios motores e das fibras, sem crédito",
-   "segunda_passada": "ok: so o painel da medula, sem titulos nem credito (resta a marca '(a)' no canto, irrelevante)."
+   "segunda_passada": "ok: so o painel da medula, sem titulos nem credito (resta a marca '(a)' no canto, irrelevante).",
+   "terceira_passada": "ok: neurônio e fibras musculares no mesmo índice; são as duas partes da mesma definição e a frente com as duas escondidas (um [...] motor e todas as [...] que ele inerva) tem resposta única."
   },
   {
    "key": "au-reflexa",
@@ -678,7 +734,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tonus",
@@ -692,7 +749,8 @@
    "frente": "Em uma pessoa <u>consciente</u>, a leve contração que não produz movimento, mas estabiliza as articulações e mantém a postura, é o {{c1::tônus muscular}}.",
    "verso": "It keeps the muscle firm and ready to respond<br>Also called tonic contraction",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: lacuna agora no nome tonus muscular; o negrito em contracao esta fora da lacuna."
+   "segunda_passada": "ok: lacuna agora no nome tonus muscular; o negrito em contracao esta fora da lacuna.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tonus-some",
@@ -702,7 +760,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tonias",
@@ -712,7 +771,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-fasica",
@@ -722,7 +782,10 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "quarta passada: verso_4 aplicado (o alongamento vem da gravidade ou do músculo oposto)",
+   "terceira_passada": "ok",
+   "quarta_passada": "corrigir (leve, precisão do verso): a linha que entrou no verso não é a de au-excentrica-quem que propus. Entrou 'While the agonist shortens, the antagonist relaxes gradually in an eccentric contraction, which makes the movement smooth', que junta relaxar com contrair, a mesma imprecisão que o primeiro parecer reprovou naquela nota. Trocar pela linha do verso_4. Frente ok.",
+   "verso_4": "Isotonic means the muscle changes length while it produces force.<br>In the eccentric type the stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly.<br><br><img src=\"nebli-uc02-an04-contracoes.png\" style=\"width:100%;max-width:850px;height:auto\">"
   },
   {
    "key": "au-excentrica-quem",
@@ -736,8 +799,9 @@
    ],
    "frente": "Ao <u>desacelerar</u> um movimento, o músculo produz força enquanto se alonga: é a contração {{c1::excêntrica}}.",
    "verso": "The stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly<br>During the concentric phase the agonist shortens and the antagonist yields",
-   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto corrigido (Ao desacelerar..., sem oposicao visivel, sem 'relaxa'). Resta a repeticao parcial com a linha excentrica de au-fasica, aceitavel porque este card traz a condicao (desacelerar) e a origem do alongamento."
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada | terceira passada: nota retirada por fusão com au-fasica",
+   "segunda_passada": "ok: texto corrigido (Ao desacelerar..., sem oposicao visivel, sem 'relaxa'). Resta a repeticao parcial com a linha excentrica de au-fasica, aceitavel porque este card traz a condicao (desacelerar) e a origem do alongamento.",
+   "terceira_passada": "ok como texto. Fusão proposta (ver terceira_passada_geral): a resposta excêntrica já é a terceira linha de au-fasica, com o mesmo critério (força no alongamento, freando o movimento); esta nota pode ser suspensa e o verso dela ir para o verso de au-fasica, sem perder informação."
   },
   {
    "key": "au-hipertrofia",
@@ -750,7 +814,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "figura refeita só com o painel hipertrofia × atrofia",
-   "segunda_passada": "ok: so o painel hipertrofia x atrofia, focal."
+   "segunda_passada": "ok: so o painel hipertrofia x atrofia, focal.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-atrofia",
@@ -764,7 +829,8 @@
    "frente": "Na <b>atrofia muscular</b>, a forma por <u>desnervação</u> é degenerativa e patológica, e a forma por <u>desuso</u> é {{c1::reversível}}.",
    "verso": "Atrophy is the reduction of fiber volume, the opposite of hypertrophy<br>Without nerve input the fibers degenerate, whereas a disused muscle recovers when training resumes",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-sarcopenia",
@@ -774,7 +840,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-funcional",
@@ -784,7 +851,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-fixador",
@@ -794,7 +862,8 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-cotovelo",
@@ -808,7 +877,8 @@
    "frente": "Na <b>flexão do cotovelo</b>, o agonista é o {{c1::bíceps braquial}}, e o antagonista é o {{c1::tríceps braquial}}.",
    "verso": "Lecture figure: brachialis is the synergist, shoulder muscles are the fixators<br>Some sources call the brachialis the agonist, since it flexes the elbow in any forearm position<br><br><img src=\"nebli-uc02-an04-funcional.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-pares",
@@ -822,7 +892,8 @@
    "frente": "Nos pares de músculos <u>opostos</u> de uma articulação, em geral os <b>flexores</b> ficam {{c1::anteriores}} e os <b>extensores</b> {{c1::posteriores}}.",
    "verso": "One of the pair contracts to produce the action and the other opposes it<br>The rule fails at the knee, where the quadriceps (extensor) is anterior and the hamstrings (flexors) are posterior<br><br><img src=\"nebli-uc02-an04-pares.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto."
+   "segunda_passada": "ok: texto aplicado como proposto, conferido no plan.json atual; sem frente iniciada por artigo solto.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-manguito",
@@ -833,7 +904,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: card novo conferido no plan.json atual."
+   "segunda_passada": "ok: card novo conferido no plan.json atual.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-acao-c",
@@ -844,7 +916,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: card novo conferido no plan.json atual."
+   "segunda_passada": "ok: card novo conferido no plan.json atual.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-posicao",
@@ -855,7 +928,8 @@
    "frente": "",
    "verso": "",
    "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: card novo conferido no plan.json atual."
+   "segunda_passada": "ok: card novo conferido no plan.json atual.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-cardiaco",
@@ -865,8 +939,9 @@
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada",
-   "segunda_passada": "ok: card novo conferido no plan.json atual."
+   "resolucao": "aplicado como proposto (destaque ajustado onde o lint pedia); conferido ok na segunda passada | terceira passada: figura mantida; os discos intercalares não têm figura própria no Kenhub local",
+   "segunda_passada": "ok: card novo conferido no plan.json atual.",
+   "terceira_passada": "ok"
   },
   {
    "key": "au-tensao",
@@ -879,7 +954,86 @@
    "frente": "",
    "verso": "Shortening needs more tension than the load, and lengthening under load needs less.",
    "resolucao": "verso da segunda passada aplicado (sem ponto e vírgula)",
-   "segunda_passada": ""
+   "segunda_passada": "",
+   "terceira_passada": "ok"
+  },
+  {
+   "key": "au-paralelo",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: a definição da lâmina 26 (fascículos no eixo longitudinal) leva ao nome, e a frente já dá a consequência (fibras longas, mais amplitude, menos força), coerente com a lâmina 28. Uma lacuna, de uma palavra, sem a raiz no resto da frente. Verso com o exemplo clássico e o vizinho fusiforme. Ressalva sem reprovar: o verso de au-padroes repete a definição do paralelo em uma linha.",
+   "padroes": [],
+   "profundidade": "explica",
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "quarta_passada": "ok"
+  },
+  {
+   "key": "au-peniforme-forca",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: conta o mecanismo (fascículos curtos e oblíquos, mais fibras no mesmo volume) e põe o resultado nas lacunas; com as duas escondidas a frente (mais [...] e menor [...] de movimento) tem resposta única. Verso liga à regra da lâmina 28. Ressalva: a segunda linha do verso de au-peniforme (Many short fascicles give more force and less range) agora repete este card; trocar essa linha pelos sinônimos da lâmina 27 (ver quarta_passada_geral).",
+   "padroes": [],
+   "profundidade": "explica",
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "quarta_passada": "ok"
+  },
+  {
+   "key": "au-formato-d",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Raiz da resposta na frente em duas linhas: 'quadrilátero' (linha do trapézio) tem a raiz de quadrado, e 'dentes de serra' tem a raiz de serrátil. Critérios reescritos sem essas raízes, mantendo o que explica cada nome; a serra vai para o verso. O verso atual só lista os exemplos.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "profundidade": "descreve (fato-chave: organizador de nomes; o critério visível de cada linha explica o nome e o verso dá a etimologia)",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo formato:<br><br>- quatro lados, só dois <u>paralelos</u>: {{c1::trapézio}}<br>- borda <u>denteada</u>, em zigue-zague: {{c1::serrátil}}<br>- lados <u>iguais</u> e ângulos retos: {{c1::quadrado}}</div>",
+   "verso": "Serratus means saw-toothed, like the edge of a saw<br>Trapezius, serratus anterior and quadratus femoris are the lab examples",
+   "resolucao": "quarta passada: frente e verso aplicados como propostos",
+   "quarta_passada": "corrigir (leve): aplicar frente e verso acima."
+  },
+  {
+   "key": "au-tamanho-c",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Choque com au-tamanho-b: lá o critério de máximo é 'o maior de um grupo', com a palavra maior visível, e aqui 'o de mais volume, dentro de um par ou grupo' pede maior. Os dois cards não dizem o que separa maior de máximo, e é isso que se troca. A lâmina 34 e o roteiro prático dão a chave: maior e menor nomeiam um par (peitorais), máximo, médio e mínimo nomeiam o trio (glúteos). Critério da primeira linha passa a dizer par, e o verso faz o contraste.",
+   "padroes": [
+    "coerencia",
+    "verso"
+   ],
+   "profundidade": "descreve (fato-chave: organizador de nomes com critério visível por linha; o verso dá o contraste par x trio)",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Nomes de músculos</b>, pelo tamanho:<br><br>- o mais volumoso de um <u>par</u>: {{c1::maior}}<br>- o mais <u>comprido</u>: {{c1::longo}}<br>- o menos comprido: {{c1::curto}}</div>",
+   "verso": "Pectoralis major and minor form a pair, while the three glutei are maximus, medius and minimus<br>Adductor longus and brevis are the long and the short one",
+   "resolucao": "quarta passada: frente e verso aplicados como propostos",
+   "quarta_passada": "corrigir (leve): aplicar frente e verso acima."
+  },
+  {
+   "key": "au-posicao-b",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Faz certo: três nomes de posição da lâmina 35 com o critério visível e sublinhado (trás, longe da linha mediana, cabeça), sem raiz da resposta na frente, e o verso traz os três opostos (anterior, medial, inferior) com exemplo. Com au-posicao e au-direcao fecha a lâmina 35 inteira.",
+   "padroes": [],
+   "profundidade": "descreve (fato-chave: organizador de nomes; o critério de cada linha explica o nome)",
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "quarta_passada": "ok"
+  },
+  {
+   "key": "au-acao-d",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fecha as duas linhas da lâmina 38 que faltavam (adutor, abaixador), com critério visível e sem raiz da resposta (deprime em vez de abaixa). Verso com o exemplo que tem IO no deck (abaixador do ângulo da boca). Sugestão sem reprovar: uma segunda linha no verso com o exemplo do adutor (Adductor magnus, longus and brevis pull the thigh toward the midline).",
+   "padroes": [],
+   "profundidade": "descreve (fato-chave: organizador de nomes; o critério de cada linha explica o nome)",
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "quarta_passada": "ok"
   }
  ],
  "risco_leech": [
@@ -961,7 +1115,60 @@
   "autorais": 63,
   "media_palavras_frente_autorais": 21.1
  },
- "plan_hash_final": "eff93ce791f54902",
+ "terceira_passada_geral": {
+  "revisor": "Claude Fable 5.2 (claude-fable-5-2), revisor único, passada extra sobre o F-20261116-CLAUDE-03, plan.json de selection_hash 912a9a59e15425f2 (68 autorais relidos)",
+  "clozes_fundidos": "Achei 14 frases que passaram de c1/c2 para c1/c1 entre o plan-aplicado e o plan atual (o pedido falava em 20): au-miologia, au-esfincter, au-tendao-nao-fascia, au-fascia-profunda, au-hierarquia, au-retinaculos, au-tendao, au-forca-amplitude, au-alavanca-1, au-alavanca-2, au-alavanca-3, au-unidade-motora, au-reflexa, au-tonus-some. Em todas, com as duas lacunas escondidas ao mesmo tempo a frente continua fazendo sentido e a resposta é única; nenhuma precisa voltar a c1/c2. Nenhum autoral ficou com c2. Frentes sem ponto e vírgula, sem começar por O ou A soltos, lacunas de 1 a 3 palavras, no máximo 2 lacunas nas frases comuns e 3 nos organizadores.",
+  "raiz_visivel_observacao": "Sem pedir correção, porque o próprio conteúdo é a lógica do nome e os revisores anteriores aceitaram: au-tonias (título Distúrbios do tônus com respostas hipotonia e hipertonia), au-manguito (espinha da escápula com supraespinal e infraespinal; escápula com subescapular) e au-peniforme (peniformes com unipenado, bipenado, multipenado). Se o gate de raiz for rodado ao pé da letra, são esses três que ele vai apontar.",
+  "figuras_abertas": "Abri as 20 figuras khref do mapa _KHIMG, todas presentes na pasta khref do scratchpad, e também img/nebli-uc02-an04-compartimentos.png.",
+  "figuras": {
+   "au-cardiaco": "serve em parte: corte histológico de músculo cardíaco em aumento médio, a figura inteira é o destaque; os discos intercalares, que são a lacuna, não estão marcados nem se distinguem bem. Aceitável; melhor seria uma figura com o disco apontado.",
+   "au-liso-celula": "serve: corte histológico com o músculo liso em destaque.",
+   "au-tendao-nao-fascia": "serve: periósteo em destaque num corte histológico de osso, que é a segunda lacuna; não mostra o tendão se ancorando, mas localiza a estrutura.",
+   "au-hierarquia": "serve muito bem: esquema do músculo ao sarcômero, com fascículos, fibras e o sarcômero em destaque.",
+   "au-subserosa": "NÃO serve: subserosa da parede de uma víscera (histologia), e o card é da fáscia subserosa parietal da lâmina 20. Ver a entrada do card.",
+   "au-mimica": "serve: orbicular da boca em destaque sobre a face, com os outros músculos da mímica visíveis.",
+   "au-ecm": "serve muito bem: esternocleidomastóideo com as duas origens (esterno e clavícula) e a subida ao mastoide.",
+   "au-formato-a": "serve: deltoide em destaque, forma triangular evidente (cobre uma das três linhas).",
+   "au-formato-b": "serve: piriforme em destaque, em forma de pera (uma das três linhas).",
+   "au-formato-c": "serve: platisma em destaque, plano e largo (uma das três linhas).",
+   "au-tamanho-a": "serve: latíssimo do dorso em destaque, largura evidente (uma das três linhas).",
+   "au-tamanho-b": "serve: glúteo máximo em destaque em corte transversal de cadáver; boa variação de forma de ver, mas o tamanho relativo aos outros glúteos não aparece.",
+   "au-direcao": "serve: reto do abdome com fascículos paralelos à linha mediana (uma das três linhas).",
+   "au-posicao": "serve: oblíquo externo do abdome em destaque, vista lateral.",
+   "au-manguito": "serve: supraespinal em destaque em vista posterior da escápula, com a espinha e o infraespinal visíveis logo abaixo.",
+   "au-acao-a": "serve: tensor da fáscia lata em destaque.",
+   "au-acao-b": "serve: supinador em destaque no antebraço.",
+   "au-acao-c": "serve: flexor radial do carpo em destaque.",
+   "au-reflexa": "serve: diafragma em destaque.",
+   "au-origens": "serve muito bem: bíceps braquial com as duas cabeças de origem visíveis."
+  },
+  "figura_repetida_com_io": "18 das 20 figuras são o mesmo arquivo do verso de um IO do Kenhub que está nas entries deste deck (au-cardiaco e kh-tecido-cardiaco, au-liso-celula e kh-tecido-liso, au-hierarquia e kh-sarcomero, au-subserosa e kh-subserosa, au-direcao e kh-reto-abdome, au-origens e kh-biceps-braquial, au-acao-c e kh-flexor-radial-carpo, au-ecm e kh-ecm, au-mimica e kh-orbicular-boca, au-formato-a e kh-deltoide, au-formato-b e kh-piriforme, au-formato-c e kh-platisma, au-tamanho-b e kh-gluteo-maximo, au-tamanho-a e kh-latissimo, au-posicao e kh-obliquo-externo, au-manguito e kh-supraespinal, au-acao-b e kh-supinador, au-acao-a e kh-tensor-fascia-lata). As outras duas (periósteo e diafragma) são de notas que entram como compartilhadas, então provavelmente repetem também. MEMORY §5 pede figura do Kenhub da nota de referência no cloze e, ao mesmo tempo, não repetir figura no deck; aqui o cloze e o IO da mesma estrutura mostram a mesma imagem. Não reprovo card por isso (a figura serve ao card e reforça o IO), mas é decisão de Davi: se ele não quiser a repetição, trocar no cloze por atlas rotulado do Kenhub ou por cadáver.",
+  "clozes_localizaveis_sem_figura": "au-septos (figura da lâmina 18 perdida, ver card), au-vasos (túnica média), au-subserosa depois de tirar a figura errada. Menos urgentes, porque já têm IO do Kenhub da mesma estrutura no deck ou são conceito: au-esfincter (há os IO dos esfíncteres anais e da pupila), au-liso-tipos, au-conectores, au-compartimental. Os demais sem figura são de conceito (funções, tônus, contração, classificação funcional).",
+  "estruturas_io_novas": "Articulação atlanto-occipital, cápsula articular, miofibrila, sarcômero, músculos glúteos, periósteo e coração: entrada coerente com a regra de cobertura. Subserosa não convence: a fonte (lâmina 20) fala de fáscia subserosa parietal, e a nota do Kenhub é a camada subserosa da parede de víscera; o gate casou a palavra. Sugiro tirar kh-subserosa e pôr Subserosa em ESTRUTURAS_FORA com o motivo 'palavra dentro de fáscia subserosa, que tem card (au-subserosa); a subserosa do Kenhub é a camada da parede visceral, da Histologia'. Detalhe: a lista de excluídos do spec ainda diz que miofibrila e sarcômero ficam fora por serem histologia fina (nota 1792603707180), o que contradiz a entrada deles agora; ajustar o texto desse motivo.",
+  "estruturas_fora": "Li os 19 motivos de ESTRUTURAS_FORA e conferem com estruturas.json (19 fora, 0 faltando). Todos convencem: palavras comuns (Central, Radial, Ulnar, Pelos, Cápsula), ossos de outra aula (Crânio, Escápula, Tíbia, Osso temporal, Ossificação intramembranosa), tecidos e organelas da Histologia e da Biologia Celular, Capilar (Anatomia 05), Intestino delgado (outra UC), Mucosa e Serosa.",
+  "fusoes_propostas": "1) au-excentrica-quem dentro de au-fasica: a mesma resposta com o mesmo critério; suspender au-excentrica-quem e acrescentar ao verso de au-fasica a linha 'The stretch comes from gravity or from the opposing muscle, as when you lower a weight slowly' (verso continua abaixo de 51 palavras). Menos um card sem perder informação. 2) Opcional: tendão é resposta em três notas (au-composicao, au-tendao-nao-fascia, au-conectores); em au-tendao-nao-fascia a lacuna de tendão pode sair e ficar só periósteo ('o músculo se prende pelo tendão, que se ancora no {{c1::periósteo}}, e não pela fáscia muscular'), sem mudar o número de cards. Não proponho fundir os organizadores de nomes (formato, tamanho, ação), que já estão no limite de 3 lacunas.",
+  "pendente": "grave: au-subserosa (figura errada) e kh-subserosa (estrutura casada por palavra). leve: au-septos (repor figura), au-vasos (sem figura). 65 autorais ok."
+ },
+ "quarta_passada_geral": {
+  "revisor": "Claude Fable 5.2 (claude-fable-5-2), revisor único, quarta passada sobre o F-20261116-CLAUDE-05 e a regra A1b, plan.json de selection_hash 30ab88fef402523c",
+  "lido": "F-20261116-CLAUDE-05 e A1b; no plan.json, os seis autorais novos e au-subserosa, au-septos, au-vasos, au-fasica, au-cruzamento, au-padroes, au-peniforme, au-forca-amplitude; fontes/slides.txt, lâminas 25 a 39; fontes/aula: RP - Aula 4.txt, RT - Aula 4.txt e Mapa mental pt2.txt (OCR ruim, lido no que dá). Não reli os demais autorais nem abri os três IO novos (peitoral maior, peitoral menor, abaixador do ângulo da boca): só conferi que estão nas entries.",
+  "completude_laminas_25_a_39": "Nenhuma linha de classificação ficou sem card nem verso. L26: paralelo (au-paralelo), fusiforme, circular, triangular ou convergente (au-padroes). L27: uni, bi e multipenado (au-peniforme) e força x amplitude (au-peniforme-forca). L28: au-forca-amplitude. L29: au-ventres. L30: au-origens. L31: au-insercoes. L32: au-ecm. L33, os 12 nomes: au-formato-a, b, c e d. L34, os 10 nomes: au-tamanho-a, b e c, com menor no verso de au-tamanho-c. L35, os 12 nomes: au-direcao, au-posicao e au-posicao-b, com anterior, medial e inferior no verso. L36: au-intrinseco. L37: au-manguito e os IO do temporal e do ilíaco. L38, os 11 nomes: au-acao-a, b, c e d. L39: au-cruzamento, com mono e triarticular no verso.",
+  "material_extra": "Roteiro teórico: todas as perguntas de classificação têm card. Roteiro prático: todos os músculos de exemplo das mesas 1 e 4 a 9 têm IO ou card. Fora de classificação, segue a pendência antiga das aponeuroses palmar e plantar (mesa 3) sem IO.",
+  "falta_leve": [
+   {
+    "o_que_falta": "Sinônimos da lâmina 27 e do roteiro prático (mesa 9): semipeniforme = unipenado, peniforme = bipenado, multipeniforme = multipenado. Não aparecem em nenhuma frente nem verso, e a prova prática pode usar o outro nome.",
+    "proposta": "Sem card novo. No verso de au-peniforme, trocar a segunda linha (Many short fascicles give more force and less range, que agora repete au-peniforme-forca) pelos sinônimos. Verso pronto: Uni- puts the fascicles on one side of the tendon, bi- on both sides, multi- around several tendons<br>Also called semipennate (semipeniforme), pennate (peniforme) and multipennate (multipeniforme)<br><br><img src=\"nebli-uc02-an04-peniforme.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   {
+    "o_que_falta": "Lâmina 33: o formato do deltoide vem como 'triangular/piramidal'; piramidal não aparece em lugar nenhum. Detalhe de sinônimo, prioridade baixa.",
+    "proposta": "Sem card novo. Se quiser, no verso de au-formato-a: Delta is the triangular Greek letter, and the shape is also called pyramidal<br>Orbis means circle (mantendo a tag img que já está lá)."
+   }
+  ],
+  "correcoes_pedidas": "leve: au-formato-d (raiz de quadrado e de serrátil na frente), au-tamanho-c (choque de critério com au-tamanho-b: maior x máximo), au-fasica (linha imprecisa no verso: 'relaxes gradually in an eccentric contraction'). Nenhuma grave.",
+  "profundidade": "explica: au-paralelo, au-peniforme-forca. descreve com justificativa (organizador de nomes, critério visível por linha): au-formato-d, au-tamanho-c, au-posicao-b, au-acao-d.",
+  "redundancia": "Força x amplitude agora é cobrada em três notas (au-forca-amplitude a regra, au-peniforme-forca e au-paralelo as duas aplicações). Aceito, porque cada uma tem lacuna diferente, mas não acrescentar mais nenhuma sobre o par."
+ },
+ "plan_hash_final": "e020fca655eaef68",
  "pos_instalacao": [
   {
    "origem": "formatação final independente, rodada 1",
@@ -971,5 +1178,9 @@
     "au-alavanca-1": "'suboccipitais' trocado por 'da nuca' (raiz de occipital)"
    }
   }
+ ],
+ "decisoes_executor": [
+  "16/11, F-20261116-CLAUDE-03 e -05: 14 frases fundidas em índice único; 20 clozes com figura do Kenhub (a repetição com o verso do IO do mesmo músculo fica, e vai para Davi decidir); 7 estruturas novas como IO e 20 fora com motivo; seis autorais novos e três IO de exemplo para as linhas de classificação das lâminas 26 a 38; 'piramidal' do deltoide não entrou (sinônimo de prioridade baixa); aponeuroses palmar e plantar seguem sem IO por falta de nota no Kenhub local",
+  "formatação pós-feedback (17/11): ponto e vírgula tirado de cinco versos (tendão, formato-a, tamanho-b, composição, aponeurose); figura do músculo cardíaco retirada (não mostra os discos intercalares); au-formato-d ganhou a figura do serrátil anterior; au-acao-d mantido (adutor e abaixador só apareciam em verso)"
  ]
 }

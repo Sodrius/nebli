@@ -5,7 +5,7 @@
 import json as _json, pathlib as _pl, re as _re, sys as _sys
 HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
-from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar
+from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar, _call
 
 PIPELINE_VERSAO = 20
 _MC = "figura de largura fixa pequena, crédito de imagem e link de vídeo retirados do verso; fica uma linha curta com o que a aula diz"
@@ -36,6 +36,13 @@ L = LESSON
 K = lambda nid, cod, bloco, alvo, slide, motivo, **kw: acervo(nid, cod, bloco, alvo, slide, motivo, lesson=L, run_id=RUN_ID, **kw)
 FUN, TIP, ESQ, CLA, ALA, CON, FNC = ("A-funcoes", "B-tipos-e-musculo-liso", "C-esqueletico-fascias-e-tendoes", "D-classificacao-anatomica", "E-alavancas",
                                      "F-contracao-tonus-e-volume", "G-classificacao-funcional")
+_CORN = {"V": "verde", "A": "azul", "R": "rosa"}
+def KH(key, nid, cod, bloco, alvo, slide, motivo, itens):
+    """IO do Kenhub; se a nota já tem cópia NEBLI viva em outra aula, entra por associação, sem duplicar."""
+    vivas = _call("findNotes", query=f'"tag:NEBLI::source::nid-{nid}" -"tag:NEBLI::retirado::*" -"tag:NEBLI::run::{RUN_ID}"')
+    if vivas:
+        return sh(vivas[0], _CORN[cod[0]], bloco, alvo, slide, motivo + "; a nota já é de outra aula e entra aqui por associação", itens=list(itens))
+    return kh("kh-" + key, nid, cod, bloco, alvo, slide, motivo, itens=list(itens))
 IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: IMG(f"nebli-uc02-an04-{n}.png")
 SEM = "busquei em AnKing, MCAT, AnatoKing, Dope, BlueLink e Kenhub (busca/anking.txt e semantica.jsonl); "
@@ -59,14 +66,44 @@ EXCLUIDOS = [
  (1559359993468, "MCAT esfíncter interno da uretra (liso, parassimpático): anatomia do trato urinário, de outra aula; o par esfíncter liso × esquelético entra pelos IO do ânus"),
  (1559399504875, "MCAT piloereção: lacuna de frase inteira; o eretor do pelo entra pelo IO do Kenhub"),
  (1482022061641, "AnKing contrações tônicas e fásicas do músculo liso gastrintestinal, VIP, motilina: fisiologia do digestório (UC08)"),
- (1792603707180, "Kenhub fibra muscular, miofibrila e sarcômero, e as camadas da bainha do tendão: histologia fina, de outra aula (Histologia do tecido muscular); a hierarquia entra pelo cloze da lâmina 16"),
+ (1792603707180, "Kenhub fibra muscular, miofibrila e sarcômero, e as camadas da bainha do tendão: a nota de três estruturas num card só fica fora; miofibrila e sarcômero entram pelas notas próprias do Kenhub, e a hierarquia pelo cloze da lâmina 16"),
  (1792601429471, "Kenhub ventres anterior e posterior do digástrico e demais músculos de cada região (oblíquo interno, flexor ulnar do carpo, vastos): anatomia regional; a aula usa um exemplo por critério"),
 ]
 FORA_DO_RECORTE = []
+ESTRUTURAS_FORA = {
+ "Subserosa": "a aula dá a fáscia subserosa da parede do corpo; a subserosa do Kenhub é a camada da parede das vísceras, da Histologia",
+ "Capilar": "citado só na vascularização do músculo; o capilar é card da Anatomia 05",
+ "Cápsula": "palavra dentro de 'cápsula articular', que tem card",
+ "Central": "palavra comum no texto (direção ou adjetivo), não a estrutura do Kenhub",
+ "Radial": "palavra comum no texto (direção ou adjetivo), não a estrutura do Kenhub",
+ "Ulnar": "palavra comum no texto (direção ou adjetivo), não a estrutura do Kenhub",
+ "Pelos": "palavra comum no texto (pelos músculos), não a estrutura",
+ "Crânio": "osso citado só como ponto de fixação ou exemplo; é card da Anatomia 02",
+ "Escápula": "osso citado só como ponto de fixação ou exemplo; é card da Anatomia 02",
+ "Tíbia": "osso citado só como ponto de fixação ou exemplo; é card da Anatomia 02",
+ "Osso temporal": "o roteiro prático pede o músculo temporal, que tem card; o osso é da Anatomia 02",
+ "Intestino delgado": "órgão citado só como exemplo de peristalse; é de outra UC",
+ "Mitocôndria": "organela citada só na hipertrofia; é da Biologia Celular",
+ "Mucosa": "citada só como local de músculo liso; é da Histologia",
+ "Serosa": "citada só para situar a fáscia subserosa, que tem card; a serosa é da Histologia",
+ "Ossificação intramembranosa": "aparece no gabarito da prova em item de ossos; é da Anatomia 02",
+ "Tecido adiposo": "tecido citado só na composição das fáscias e dos tendões; é assunto da Histologia",
+ "Tecido conjuntivo": "tecido citado só na composição das fáscias e dos tendões; é assunto da Histologia",
+ "Tecido conjuntivo denso": "tecido citado só na composição das fáscias e dos tendões; é assunto da Histologia",
+ "Tecido conjuntivo frouxo": "tecido citado só na composição das fáscias e dos tendões; é assunto da Histologia"
+}
 
 CARDS = [
  # ---------- A. Funções (lâminas 3–4)
- au("au-miologia", "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam de 40 a {{c2::60%}} da <u>massa corporal</u>.",
+ # ---------- estruturas citadas nas fontes e achadas pelo gate nebli.estruturas (F-20261116-CLAUDE-03)
+ KH("articulacao-atlanto-occipital", 1792571968689, "A-aula", ALA, "articulação atlanto-occipital", 45, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L45"]),
+ KH("capsula-articular", 1792517965047, "R-detalhe", ALA, "cápsula articular", 45, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["Q0209"]),
+ KH("miofibrila", 1792603707181, "R-detalhe", CON, "miofibrila", 54, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L54"]),
+ KH("sarcomero", 1792603707183, "R-detalhe", ESQ, "sarcômero", 16, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L16"]),
+ KH("musculos-gluteos", 1792517965001, "A-aula", CLA, "músculos glúteos", 34, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["RP6"]),
+ KH("periosteo", 1792603707102, "A-aula", ESQ, "periósteo", 14, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L14"]),
+ KH("coracao", 1792603706975, "A-aula", TIP, "coração", 5, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ au("au-miologia", "<b>Músculos</b>: são cerca de {{c1::400}} no corpo e somam de 40 a {{c1::60%}} da <u>massa corporal</u>.",
     "R-detalhe", FUN, "número e massa dos músculos", 3, "lâmina 3", extra="Myology is the study of muscles.<br>Most muscles come in pairs.", itens=["L3"],
     lacuna=SEM + "nenhum card dá o número de músculos e a fração da massa corporal"),
  au("au-funcoes", ORG("<b>Músculos</b>, funções além do movimento:<br><br>- produção de <u>calor</u>: {{c1::termogênese}}<br>- peças ósseas unidas e em <u>posição</u>: {{c1::postura}}<br>- vísceras e tecidos <u>internos</u>: {{c1::proteção}}"),
@@ -75,7 +112,7 @@ CARDS = [
  au("au-passivos", "No <b>aparelho locomotor</b>, ossos e articulações são os elementos {{c1::passivos}}, e os músculos são os elementos {{c1::ativos}}.",
     "V-pilar", FUN, "elementos passivos e ativos", 4, "lâminas 4, 11 e 42: a ideia que a professora repete três vezes",
     extra="Bones are the levers, joints are the axes and muscles produce the force.", itens=["L4", "Q0209"], lacuna=CLI + "nenhum card dá os elementos passivos e ativos do aparelho locomotor"),
- au("au-puxam", "<b>Músculos</b> só {{c1::puxam}}, nunca empurram, e por isso desfazer um movimento exige um músculo {{c2::antagonista}}.",
+ au("au-puxam", "<b>Músculos</b> só {{c1::puxam}}, nunca empurram, e por isso desfazer um movimento exige um músculo {{c1::antagonista}}.",
     "A-aula", FUN, "músculo só puxa", 4, "Moore, capítulo 1: contração dos músculos",
     extra="That is why muscles are arranged in opposing pairs around joints.", itens=["MO1", "Q0210"], lacuna=SEM + "o MCAT define o par antagonista; falta o porquê (músculo só puxa)"),
  # ---------- B. Tipos de músculo e músculo liso (5–10)
@@ -85,7 +122,7 @@ CARDS = [
  *_m([("tecido-esqueletico", 1792603707023, "músculo esquelético (tecido)"), ("tecido-cardiaco", 1792603707024, "músculo cardíaco (tecido)"), ("tecido-liso", 1792603707025, "músculo liso (tecido)")],
      "V-pilar", 5, ["L5"], "lâmina 5: reconhecer os três tipos de músculo", bloco=TIP),
  K(1559489248211, "A-aula", TIP, "esquelético: fibra multinucleada", 5, "MCAT: a fibra esquelética é multinucleada (monitoria)", origin="MCAT", itens=["M1"]),
- au("au-liso-celula", "<b>Músculo liso</b>: as células são fusiformes, pequenas e têm {{c1::um}} núcleo <u>central</u>, e a contração é {{c2::lenta}} e fraca, rítmica ou tônica mantida.",
+ au("au-liso-celula", "<b>Músculo liso</b>: as células são fusiformes, pequenas e têm {{c1::um}} núcleo <u>central</u>, e a contração é {{c1::lenta}} e fraca, rítmica ou tônica mantida.",
     "A-aula", TIP, "célula e contração do músculo liso", 6, "lâmina 6", extra="It is innervated by the sympathetic and parasympathetic systems.", itens=["L6"],
     lacuna="o MCAT diz que o liso não tem estrias; falta a célula e o tipo de contração"),
  au("au-liso-tipos", "<b>Músculo liso</b>, dois arranjos: nos órgãos ocos e nos <u>pequenos</u> vasos é o liso {{c1::visceral}}, e nas vias respiratórias, nos <u>grandes</u> vasos e no olho é o {{c1::multiunitário}}.",
@@ -96,7 +133,7 @@ CARDS = [
     "A-aula", TIP, "peristalse: duas camadas", 7, "lâmina 7 e roteiro teórico",
     extra="It moves the content along hollow organs: digestive tube, uterine tubes, ductus deferens and ureters." + FIG("peristalse"), itens=["L7"],
     lacuna="o MCAT define peristalse com lacuna de frase; falta o mecanismo das duas camadas"),
- au("au-esfincter", "<b>Esfíncter</b>: musculatura {{c1::circular}} que abre e fecha um orifício ou canal, em geral <u>involuntária</u>. Quando é voluntário, o esfíncter é de músculo {{c2::esquelético}}.",
+ au("au-esfincter", "<b>Esfíncter</b>: musculatura {{c1::circular}} que abre e fecha um orifício ou canal, em geral <u>involuntária</u>. Quando é voluntário, o esfíncter é de músculo {{c1::esquelético}}.",
     "A-aula", TIP, "esfíncter", 8, "lâmina 8", extra="Sphincters control the passage of food, fluids and feces.", itens=["L8"],
     lacuna="o AnKing e o MCAT tratam de esfíncteres específicos; falta a definição e a exceção voluntária"),
  kh("kh-esfincter-anal-interno", 1792591018220, "A-aula", TIP, "esfíncter anal interno (liso, involuntário)", 8, "lâmina 8: o esfíncter involuntário da figura", itens=["L8"]),
@@ -115,12 +152,12 @@ CARDS = [
  au("au-origem-insercao", "<b>Fixação do músculo</b>: a origem (inserção proximal) é o ponto {{c1::fixo}}, e a inserção distal é o ponto {{c1::móvel}}.",
     "V-pilar", ESQ, "ponto fixo e ponto móvel", 11, "lâmina 11, q-0208 e Moore", extra="Some muscles act both ways: in a push-up the hand is fixed and the trunk moves." + FIG("origem"),
     itens=["L11", "Q0208", "MO2"], lacuna=SEM + "nenhum card define origem e inserção pelo ponto fixo e móvel"),
- au("au-tendao-nao-fascia", "<b>Fixação no osso</b>: o músculo se prende pelo {{c1::tendão}}, que se ancora no {{c2::periósteo}}, e não pela <u>fáscia</u> muscular.",
+ au("au-tendao-nao-fascia", "<b>Fixação no osso</b>: o músculo se prende pelo {{c1::tendão}}, que se ancora no {{c1::periósteo}}, e não pela <u>fáscia</u> muscular.",
     "V-pilar", ESQ, "músculo se fixa pelo tendão, no periósteo", 11, "q-0208, q-0209 e gabarito comentado da P3: a pegadinha da fáscia",
     extra="Ligaments join bone to bone; tendons join muscle to bone.", itens=["Q0208", "PV2", "Q0209"], lacuna="o MCAT diz que o tendão liga osso e músculo; falta o periósteo e a pegadinha da fáscia, que caiu em prova"),
  kh("kh-ventre", 1792603707178, "A-aula", ESQ, "ventre muscular", 11, "lâmina 11", itens=["L11"]),
  kh("kh-tendao", 1792603707092, "A-aula", ESQ, "tendão", 11, "lâminas 11 e 21", itens=["L11", "L21"]),
- au("au-fascia-profunda", "<b>Fáscia muscular</b> (profunda): tecido conjuntivo {{c1::denso}}, organizado e sem gordura, logo abaixo da tela {{c2::subcutânea}}.",
+ au("au-fascia-profunda", "<b>Fáscia muscular</b> (profunda): tecido conjuntivo {{c1::denso}}, organizado e sem gordura, logo abaixo da tela {{c1::subcutânea}}.",
     "A-aula", ESQ, "fáscia muscular ou profunda", 12, "lâmina 12 e roteiro teórico", extra="It wraps, packs and isolates the deep structures of the body." + FIG("fascia-camadas"),
     itens=["L12"], lacuna=CLI + "nenhum card define a fáscia muscular"),
  kh("kh-fascia", 1792540111390, "A-aula", ESQ, "fáscia", 12, "lâmina 12", itens=["L12"]),
@@ -134,15 +171,15 @@ CARDS = [
     lacuna="o AnKing só cita endomísio como antígeno na doença celíaca; nenhum card dá os três envoltórios"),
  *_m([("epimisio", 1792603707175, "epimísio"), ("perimisio", 1792603707176, "perimísio"), ("endomisio", 1792603707177, "endomísio")], "V-pilar", 16, ["L16", "PV1"],
      "lâmina 16 e P3: reconhecer cada envoltório", bloco=ESQ),
- au("au-hierarquia", "<b>Músculo esquelético</b>, do maior para o menor: músculo, {{c1::fascículo}}, fibra, miofibrila e {{c2::sarcômero}}.",
+ au("au-hierarquia", "<b>Músculo esquelético</b>, do maior para o menor: músculo, {{c1::fascículo}}, fibra, miofibrila e {{c1::sarcômero}}.",
     "R-detalhe", ESQ, "hierarquia do músculo", 16, "lâmina 16", extra="All the fibers of a fascicle run parallel.", itens=["L16"], lacuna="o MCAT define sarcômero; falta a hierarquia da lâmina"),
- au("au-septos", "<b>Septos intermusculares</b> são espessamentos da {{c1::fáscia}} que separam os músculos em {{c2::compartimentos}} funcionais.",
+ au("au-septos", "<b>Septos intermusculares</b> são espessamentos da {{c1::fáscia}} que separam os músculos em {{c1::compartimentos}} funcionais.",
     "A-aula", ESQ, "septos e compartimentos", 17, "lâmina 17", extra="The elastic sheath makes muscle pull more efficient during contraction." + FIG("compartimentos"), itens=["L17"],
     lacuna="o AnKing trata da síndrome compartimental; falta o que forma o compartimento"),
  au("au-compartimental", "Na <b>síndrome compartimental</b>, a pressão sobe num compartimento fechado por tecido <u>inextensível</u>, e o tratamento é abrir esse envoltório: a {{c1::fasciotomia}}.",
     "R-detalhe", ESQ, "fasciotomia", 17, "lâmina 17: o exemplo clínico da professora (síndrome tibial anterior)",
     extra="Rising pressure compresses vessels and nerves inside the compartment.", itens=["L17"], lacuna="o AnKing tem a clínica completa da síndrome; a aula só cobra o tratamento que decorre da anatomia"),
- au("au-retinaculos", "<b>Retináculos</b> são espessamentos {{c1::transversais}} da fáscia muscular que retêm os {{c2::tendões}} no lugar durante o movimento.",
+ au("au-retinaculos", "<b>Retináculos</b> são espessamentos {{c1::transversais}} da fáscia muscular que retêm os {{c1::tendões}} no lugar durante o movimento.",
     "A-aula", ESQ, "retináculos", 19, "lâmina 19, roteiros teórico e prático", extra="Examples: flexor retinaculum of the foot and extensor retinaculum of the hand." + FIG("retinaculos"),
     itens=["L19", "RP2"], lacuna="o AnKing cita retináculos só no túnel do carpo; falta a definição"),
  *_m([("retinaculo-flexores", 1792540111637, "retináculo dos flexores"), ("retinaculo-extensores", 1792540111659, "retináculo dos extensores da mão")], "A-aula", 19, ["L19", "RP2"],
@@ -150,11 +187,11 @@ CARDS = [
  au("au-subserosa", "<b>Fáscia subserosa</b>: fica entre a parede musculoesquelética e a membrana que reveste a cavidade, com quantidade variável de tecido {{c1::adiposo}}.",
     "R-detalhe", ESQ, "fáscia subserosa", 20, "lâmina 20", extra="It is called endothoracic, endoabdominal or endopelvic fascia, according to the cavity.", itens=["L20"],
     lacuna=SEM + "nenhum card dá a fáscia subserosa"),
- au("au-tendao", "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouco suprimento {{c2::vascular}}, o que lhes dá a cor branca.",
+ au("au-tendao", "<b>Tendões</b> são feitos de tecido conjuntivo denso {{c1::modelado}}, têm comprimento <u>invariável</u> e pouco suprimento {{c1::vascular}}, o que lhes dá a cor branca.",
     "A-aula", ESQ, "propriedades do tendão", 21, "lâmina 21", extra="The tendon meets the muscle at the myotendinous junction and the bone at the osteotendinous junction." + FIG("tendao"),
     itens=["L21"], lacuna="o AnKing dá o colágeno tipo I do tendão; faltam as propriedades da lâmina"),
  K(1480391575478, "R-detalhe", ESQ, "órgão tendinoso de Golgi mede a tensão", 21, "AnKing: o receptor do tendão citado na lâmina 21", itens=["L21"]),
- au("au-bainha", "<b>Bainha sinovial tendínea</b>: bolsa {{c1::tubular}} que envolve o tendão nos túneis <u>fibro-ósseos</u> de articulações de grande {{c2::movimentação}}.",
+ au("au-bainha", "<b>Bainha sinovial tendínea</b>: bolsa {{c1::tubular}} que envolve o tendão nos túneis <u>fibro-ósseos</u> de articulações de grande {{c1::movimentação}}.",
     "A-aula", ESQ, "bainha sinovial tendínea", 22, "lâmina 22 e roteiro teórico", extra="It works like a lubricated sleeve that lets the tendon slide." + FIG("bainhas"), itens=["L22"],
     lacuna="o AnKing cita a tenossinovite; falta a definição da bainha"),
  au("au-aponeurose", "<b>Aponeuroses</b> são tendões em forma de {{c1::lâmina}}, que distribuem a <u>força</u> da contração e inserem o músculo em osso ou em outro músculo.",
@@ -174,7 +211,23 @@ CARDS = [
     "A-aula", CLA, "tipos de peniforme", 27, "lâmina 27 e roteiro prático (mesa 9)",
     extra="Lab examples: extensor digitorum longus, rectus femoris and deltoid, in this order." + FIG("peniforme"), itens=["L27"],
     lacuna=SEM + "nenhum card dá os tipos de músculo peniforme"),
- au("au-forca-amplitude", "No <b>músculo</b>, a força depende da área {{c1::transversal}} do ventre (número de fibras), e a amplitude do movimento depende do {{c2::comprimento}} das fibras.",
+ # ---------- classificações morfológicas que faltavam (F-20261116-CLAUDE-05)
+ au("au-paralelo", "<b>Fascículos</b> que seguem o eixo longitudinal do músculo formam o padrão {{c1::paralelo}}, de fibras longas, que dá grande amplitude de movimento e menos força.",
+    "A-aula", CLA, "padrão paralelo e o que ele dá", 26, "lâminas 26 e 28", extra="The sartorius is the classic strap muscle.<br>Fusiform muscles are almost parallel, with a belly that tapers toward the tendons.", itens=["L26"], lacuna=SEM + "nenhum card dá esta classificação da aula de músculos"),
+ au("au-peniforme-forca", "<b>Músculo peniforme</b>: os fascículos são curtos e oblíquos ao tendão, e assim cabem mais fibras no mesmo volume, o que dá mais {{c1::força}} e menor {{c1::amplitude}} de movimento.",
+    "A-aula", CLA, "por que o peniforme é forte", 27, "lâminas 27 e 28", extra="Force follows the total cross-sectional area of the fibers, and range follows fiber length.", itens=["L27"], lacuna=SEM + "nenhum card dá esta classificação da aula de músculos"),
+ KH("peitoral-maior", 1792517964870, "A-aula", CLA, "músculo peitoral maior (convergente, triangular)", 26, "lâmina 26: exemplo do padrão convergente (F-20261116-CLAUDE-05)", ["L26"]),
+ au("au-formato-d", NOM("pelo formato:<br><br>- quadrilátero de dois lados <u>paralelos</u>: {{c1::trapézio}}<br>- borda em <u>dentes de serra</u>: {{c1::serrátil}}<br>- quatro lados de tamanho <u>parecido</u>: {{c1::quadrado}}"),
+    "A-aula", CLA, "nomes pelo formato: trapézio, serrátil, quadrado", 33, "lâmina 33: as linhas da tabela que faltavam", extra="Trapezius, serratus anterior and quadratus femoris are the lab examples.", itens=["L33"], lacuna=SEM + "nenhum card dá esta classificação da aula de músculos"),
+ au("au-tamanho-c", NOM("pelo tamanho, dentro de um par ou grupo:<br><br>- o de mais <u>volume</u>: {{c1::maior}}<br>- o mais <u>comprido</u>: {{c1::longo}}<br>- o menos comprido: {{c1::curto}}"),
+    "A-aula", CLA, "nomes pelo tamanho: maior, longo, curto", 34, "lâmina 34: as linhas da tabela que faltavam", extra="Pectoralis major and minor; adductor longus and brevis.", itens=["L34"], lacuna=SEM + "nenhum card dá esta classificação da aula de músculos"),
+ KH("peitoral-menor", 1792571968868, "A-aula", CLA, "músculo peitoral menor (par com o maior)", 34, "lâmina 34: exemplo de maior e menor (F-20261116-CLAUDE-05)", ["L34"]),
+ au("au-posicao-b", NOM("pela posição em relação a outro de mesmo nome:<br><br>- voltado para <u>trás</u>: {{c1::posterior}}<br>- <u>longe</u> da linha mediana: {{c1::lateral}}<br>- em direção à <u>cabeça</u>: {{c1::superior}}"),
+    "A-aula", CLA, "nomes pela posição: posterior, lateral, superior", 35, "lâmina 35: as linhas da tabela que faltavam", extra="Anterior, medial and inferior name the opposite member of each pair, as in tibialis anterior and posterior.", itens=["L35"], lacuna=SEM + "nenhum card dá esta classificação da aula de músculos"),
+ au("au-acao-d", NOM("pela ação:<br><br>- <u>aproxima</u> o osso da linha mediana: {{c1::adutor}}<br>- <u>deprime</u> uma parte do corpo: {{c1::abaixador}}"),
+    "A-aula", CLA, "nomes pela ação: adutor, abaixador", 38, "lâmina 38: as linhas da tabela que faltavam", extra="The depressor anguli oris pulls the corner of the mouth down.", itens=["L38"], lacuna=SEM + "nenhum card dá esta classificação da aula de músculos"),
+ KH("abaixador-angulo-boca", 1792591018415, "A-aula", CLA, "músculo abaixador do ângulo da boca", 38, "lâmina 38: exemplo de abaixador (F-20261116-CLAUDE-05)", ["L38"]),
+ au("au-forca-amplitude", "No <b>músculo</b>, a força depende da área {{c1::transversal}} do ventre (número de fibras), e a amplitude do movimento depende do {{c1::comprimento}} das fibras.",
     "V-pilar", CLA, "força × amplitude", 28, "lâminas 27 e 28", extra="Pennate muscles pack many short fascicles: more force, less range of motion.", itens=["L28", "L27"],
     lacuna=SEM + "nenhum card liga força à área transversal e amplitude ao comprimento das fibras"),
  au("au-ventres", "Pelo número de <b>ventres</b>, o músculo com dois é {{c1::digástrico}}, e o músculo com vários, como o reto do abdome, é {{c1::poligástrico}}.",
@@ -241,7 +294,7 @@ CARDS = [
  *_m([("supinador", 1792540111608, "músculo supinador"), ("pronador-redondo", 1792540111500, "músculo pronador redondo"), ("tensor-fascia-lata", 1792517965021, "músculo tensor da fáscia lata"),
       ("levantador-escapula", 1792571968762, "músculo levantador da escápula")], "R-detalhe", 38, ["L38"], "lâmina 38: exemplos de nomes pela ação"),
  au("au-cruzamento", "<b>Sartório</b>: por cruzar o quadril e o joelho, é um músculo {{c1::biarticular}}.",
-    "A-aula", CLA, "cruzamento de articulações", 39, "lâmina 39 e mapa mental", extra="In a biarticular muscle, the action at one joint depends on the position of the other." + FIG("biarticular"),
+    "A-aula", CLA, "cruzamento de articulações", 39, "lâmina 39 e mapa mental", extra="In a biarticular muscle, the action at one joint depends on the position of the other.<br>A muscle that crosses one joint is monoarticular, and one that crosses three is triarticular." + FIG("biarticular"),
     itens=["L39", "MM2"], lacuna=SEM + "nenhum card classifica os músculos pelo número de articulações que cruzam"),
  kh("kh-sartorio", 1792540111889, "A-aula", CLA, "músculo sartório (biarticular)", 39, "lâmina 39", itens=["L39", "MM2"]),
  kh("kh-reto-femoral", 1792540111890, "A-aula", CLA, "músculo reto femoral (bipenado e biarticular)", 39, "lâmina 39 e roteiro prático (mesa 9)", itens=["L39", "RP7", "MM2"]),
@@ -255,33 +308,33 @@ CARDS = [
  au("au-classes", ORG("<b>Alavancas</b>, o que fica no meio em cada classe:<br><br>- <u>primeira</u> classe: {{c1::eixo}}<br>- <u>segunda</u> classe: {{c1::carga}}<br>- <u>terceira</u> classe: {{c1::força}}"),
     "V-pilar", ALA, "três classes de alavanca", 44, "lâmina 44", extra="Seesaw, wheelbarrow and tweezers are the everyday examples." + FIG("classes"), itens=["L44"],
     lacuna=SEM + "nenhum card dá as três classes de alavanca"),
- au("au-alavanca-1", "<b>Alavanca de primeira classe</b>: na articulação {{c1::atlanto-occipital}}, os músculos <u>suboccipitais</u> equilibram o peso do {{c2::crânio}}.",
+ au("au-alavanca-1", "<b>Alavanca de primeira classe</b>: na articulação {{c1::atlanto-occipital}}, os músculos <u>suboccipitais</u> equilibram o peso do {{c1::crânio}}.",
     "A-aula", ALA, "primeira classe: atlanto-occipital", 45, "lâmina 45 e mapa mental",
     extra="It is the only class that can work at a mechanical advantage or disadvantage, depending on where the axis is." + FIG("alavanca-1"), itens=["L45", "MM1"],
     lacuna=SEM + "nenhum card dá o exemplo de alavanca de primeira classe"),
  kh("kh-suboccipitais", 1792591018430, "R-detalhe", ALA, "músculos suboccipitais", 45, "lâmina 45: a força da alavanca de primeira classe", itens=["L45"]),
- au("au-alavanca-2", "<b>Alavanca de segunda classe</b>: ao ficar na ponta dos pés, o {{c1::tríceps sural}} ergue o peso do corpo, em {{c2::vantagem}} mecânica.",
+ au("au-alavanca-2", "<b>Alavanca de segunda classe</b>: ao ficar na ponta dos pés, o {{c1::tríceps sural}} ergue o peso do corpo, em {{c1::vantagem}} mecânica.",
     "A-aula", ALA, "segunda classe: ponta dos pés", 46, "lâmina 46", extra="The axis is at the metatarsophalangeal joints.<br>More force, less speed and range." + FIG("alavanca-2"), itens=["L46"],
     lacuna=SEM + "nenhum card dá o exemplo de alavanca de segunda classe"),
- au("au-alavanca-3", "<b>Alavanca de terceira classe</b>: é a mais {{c1::comum}} no corpo e opera em {{c2::desvantagem}} mecânica, como o bíceps braquial na <u>flexão do cotovelo</u>.",
+ au("au-alavanca-3", "<b>Alavanca de terceira classe</b>: é a mais {{c1::comum}} no corpo e opera em {{c1::desvantagem}} mecânica, como o bíceps braquial na <u>flexão do cotovelo</u>.",
     "V-pilar", ALA, "terceira classe: a mais comum", 47, "lâmina 47", extra="The force is applied between the axis (elbow) and the load (weight of the forearm)." + FIG("alavanca-3"), itens=["L47"],
     lacuna=SEM + "nenhum card dá a alavanca de terceira classe"),
  au("au-velocidade", "Na alavanca em <b>desvantagem mecânica</b>, o músculo faz mais força, mas o movimento ganha {{c1::velocidade}} e {{c1::amplitude}}.",
     "A-aula", ALA, "o que a terceira classe ganha", 47, "lâminas 46 e 47: as setas de velocidade, amplitude e força", extra="In mechanical advantage it is the opposite: more force, less speed and range.",
     itens=["L47", "L46"], lacuna=SEM + "nenhum card dá a troca entre força e velocidade nas alavancas"),
  # ---------- F. Inervação, contração, tônus e volume (48–55)
- au("au-unidade-motora", "<b>Unidade motora</b>: é formada por um {{c1::neurônio}} motor e por todas as {{c2::fibras musculares}} que ele inerva.",
+ au("au-unidade-motora", "<b>Unidade motora</b>: é formada por um {{c1::neurônio}} motor e por todas as {{c1::fibras musculares}} que ele inerva.",
     "V-pilar", CON, "unidade motora", 48, "lâmina 48", extra="Muscle force depends on how many motor units are recruited.<br>Skeletal muscle innervation is somatic, voluntary or reflex." + FIG("unidade-motora"),
     itens=["L48", "MM1"], lacuna="o MCAT cita a unidade motora em abalo e fasciculação; falta a definição"),
  K(1479351970168, "A-step", CON, "sistema nervoso somático inerva o músculo esquelético", 48, "AnKing: a inervação somática da lâmina 48, achada pela busca por significado", itens=["L48"]),
- au("au-reflexa", "<b>Contração reflexa</b>: atividade automática do músculo esquelético, como o reflexo {{c1::miotático}} e os movimentos respiratórios do {{c2::diafragma}}.",
+ au("au-reflexa", "<b>Contração reflexa</b>: atividade automática do músculo esquelético, como o reflexo {{c1::miotático}} e os movimentos respiratórios do {{c1::diafragma}}.",
     "A-aula", CON, "contração reflexa", 49, "lâmina 49 e roteiro teórico", extra="Skeletal muscle is called voluntary, but part of its activity is not under voluntary control.", itens=["L49"],
     lacuna="o AnKing e o MCAT têm a fisiologia do reflexo; falta a contração reflexa como tipo de contração"),
  sh(1794772766882, "azul", CON, "diafragma", 49, "lâmina 49: o músculo dos movimentos respiratórios reflexos; a nota já é de outra aula e entra aqui por associação", itens=["L49"]),
- au("au-tonus", "<b>Tônus muscular</b>: leve contração do músculo no indivíduo {{c1::consciente}}, que não produz {{c2::movimento}}, mas estabiliza as articulações e mantém a <u>postura</u>.",
+ au("au-tonus", "<b>Tônus muscular</b>: leve contração do músculo no indivíduo {{c1::consciente}}, que não produz {{c1::movimento}}, mas estabiliza as articulações e mantém a <u>postura</u>.",
     "V-pilar", CON, "tônus muscular", 50, "lâmina 50 e roteiro teórico", extra="It keeps the muscle firm and ready to respond.", itens=["L50"],
     lacuna="o MCAT define hipotonia; nenhum card define o tônus muscular"),
- au("au-tonus-some", "<b>Tônus muscular</b> desaparece em duas situações: na inconsciência (sono ou {{c1::anestesia geral}}) e na lesão do {{c2::nervo}} (paralisia).",
+ au("au-tonus-some", "<b>Tônus muscular</b> desaparece em duas situações: na inconsciência (sono ou {{c1::anestesia geral}}) e na lesão do {{c1::nervo}} (paralisia).",
     "A-aula", CON, "quando o tônus some", 50, "lâmina 50", extra="So tone is an active state that depends on continuous nerve input.", itens=["L50"],
     lacuna=SEM + "nenhum card dá as situações em que o tônus desaparece"),
  au("au-tonias", "<b>Distúrbios do tônus</b>: a {{c1::hipotonia}} dá <u>flacidez</u> ao músculo, e a {{c1::hipertonia}} dá <u>rigidez</u> ou espasticidade, com aumento dos reflexos.",
@@ -289,17 +342,14 @@ CARDS = [
     lacuna="o MCAT define hipotonia com lacuna de frase; falta o par da lâmina"),
  au("au-fasica", ORG("<b>Contração fásica</b>, tipos:<br><br>- força <u>sem</u> mudar o comprimento, sem movimento: {{c1::isométrica}}<br>- força com <u>encurtamento</u>: isotônica {{c1::concêntrica}}<br>- força no <u>alongamento</u>, freando o movimento: isotônica {{c1::excêntrica}}"),
     "V-pilar", CON, "isométrica, concêntrica, excêntrica", 52, "lâmina 52, roteiro teórico e monitoria",
-    extra="Isotonic means the muscle changes length while it produces force." + FIG("contracoes"), itens=["L52"],
+    extra="Isotonic means the muscle changes length while it produces force.<br>While the agonist shortens, the antagonist relaxes gradually in an eccentric contraction, which makes the movement smooth." + FIG("contracoes"), itens=["L52", "MO1"],
     lacuna=SEM + "nenhum card dá os tipos de contração fásica"),
- au("au-excentrica-quem", "Enquanto o <b>agonista</b> se contrai de forma concêntrica, o antagonista relaxa aos poucos, numa contração {{c1::excêntrica}}.",
-    "A-aula", CON, "antagonista em contração excêntrica", 52, "Moore, capítulo 1, e lâmina 52", extra="This controlled relaxation makes the movement smooth.", itens=["MO1", "L52"],
-    lacuna=SEM + "nenhum card liga a contração excêntrica ao antagonista"),
  au("au-hipertrofia", "<b>Hipertrofia</b> é o aumento do {{c1::volume}} das fibras musculares, e <b>hiperplasia</b> é o aumento do {{c1::número}} de fibras.",
     "V-pilar", CON, "hipertrofia × hiperplasia", 54, "lâmina 54 e roteiro teórico",
     extra="Hypertrophy adds myofibrils, mitochondria and sarcoplasmic reticulum, and needs training frequency and load." + FIG("hipertrofia"), itens=["L54"],
     lacuna="o AnKing diz que o músculo esquelético só faz hipertrofia; falta a definição das duas"),
  K(1487460268378, "A-step", CON, "tecidos permanentes só fazem hipertrofia", 54, "AnKing: o músculo esquelético cresce por hipertrofia (lâmina 54)", itens=["L54"]),
- au("au-atrofia", "<b>Atrofia muscular</b>: pode ser patológica, por {{c1::desnervação}}, ou por {{c2::desuso}}, que é reversível.",
+ au("au-atrofia", "<b>Atrofia muscular</b>: pode ser patológica, por {{c1::desnervação}}, ou por {{c1::desuso}}, que é reversível.",
     "A-aula", CON, "atrofia muscular", 55, "lâmina 55 e roteiro teórico", extra="Atrophy is the reduction of fiber volume.", itens=["L55"],
     lacuna="o MCAT define atrofia com lacuna de frase; faltam as duas causas da lâmina"),
  au("au-sarcopenia", "No <b>envelhecimento</b>, a perda de massa e de fibras musculares, com aumento de tecido adiposo, é a {{c1::sarcopenia}}.",
@@ -370,6 +420,11 @@ _COR = _json.loads(_CORF.read_text()) if _CORF.exists() else {}  # frente e vers
 for _c in CARDS:
     if _c["key"] in _COR:
         _c["text"] = _COR[_c["key"]]["text"] or _c["text"]; _c["extra"] = _COR[_c["key"]]["extra"] or _c["extra"]
+# F-20261116-CLAUDE-03: cloze de estrutura localizável sem figura ganha a imagem do Kenhub da estrutura (nota de referência, marca preservada)
+_KHIMG = {"au-liso-celula": "khref-dd78e1b3ef8921ee02c6-back.jpg", "au-tendao-nao-fascia": "khref-560ce0ca69b413ffeef8-back.jpg", "au-hierarquia": "khref-bfd00c8611d1a926faf0-back.jpg", "au-mimica": "khref-1a8e2905d8ca3cb09c2d-back.jpg", "au-ecm": "khref-dbb3d47e9e94b3f28a65-back.jpg", "au-formato-a": "khref-75e2d023b7b660403f6f-back.jpg", "au-formato-b": "khref-792fd34e36d993ee8a27-back.jpg", "au-formato-c": "khref-a25aadbfd27373ace095-back.jpg", "au-tamanho-a": "khref-8df1d4ce4b7baffc167b-back.jpg", "au-tamanho-b": "khref-0905c1d70daa9d0df12f-back.jpg", "au-direcao": "khref-85785e723d009dab4fc1-back.jpg", "au-posicao": "khref-8329f67dec65ebec3b95-back.jpg", "au-manguito": "khref-838c2a142921b76f589e-back.jpg", "au-acao-a": "khref-dcd1f9c43c5e4b199f44-back.jpg", "au-acao-b": "khref-73be239d71b71ff73e56-back.jpg", "au-acao-c": "khref-57863a56373f405d945d-back.jpg", "au-reflexa": "khref-5fa33ee2e5a391c52949-back.jpg", "au-origens": "khref-e9b92a5e6f0aa32a7f04-back.jpg", "au-vasos": "khref-455ea5a429a740d6047c-back.jpg", "au-formato-d": "khref-0a4083b530fb09c9818b-back.jpg"}
+for _c in CARDS:
+    if _c["key"] in _KHIMG and "<img" not in (_c.get("extra") or ""):
+        _c["extra"] = (_c.get("extra") or "") + IMG(_KHIMG[_c["key"]])
 finalizar(CARDS, HERE, BUSCA)
 for _c in CARDS:
     if _c["kind"] == "autoral" and not _c.get("busca"):
@@ -383,6 +438,27 @@ DUPLICACAO = {}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
+ "khref-0a4083b530fb09c9818b-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo serrátil anterior em destaque, com a borda denteada nas costelas",
+ "khref-455ea5a429a740d6047c-back.jpg": "figura do Kenhub (nota de referência, marca preservada): túnica média da artéria em corte histológico",
+ "khref-2f99952506fcdd20291b-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo cardíaco em destaque",
+ "khref-dd78e1b3ef8921ee02c6-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo liso em destaque",
+ "khref-560ce0ca69b413ffeef8-back.jpg": "figura do Kenhub (nota de referência, marca preservada): periósteo em destaque",
+ "khref-bfd00c8611d1a926faf0-back.jpg": "figura do Kenhub (nota de referência, marca preservada): sarcômero em destaque",
+ "khref-1a8e2905d8ca3cb09c2d-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo orbicular da boca em destaque",
+ "khref-dbb3d47e9e94b3f28a65-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo esternocleidomastóideo em destaque",
+ "khref-75e2d023b7b660403f6f-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo deltoide em destaque",
+ "khref-792fd34e36d993ee8a27-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo piriforme em destaque",
+ "khref-a25aadbfd27373ace095-back.jpg": "figura do Kenhub (nota de referência, marca preservada): platisma em destaque",
+ "khref-8df1d4ce4b7baffc167b-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo latíssimo do dorso em destaque",
+ "khref-0905c1d70daa9d0df12f-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo glúteo máximo em destaque",
+ "khref-85785e723d009dab4fc1-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo reto do abdome em destaque",
+ "khref-8329f67dec65ebec3b95-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo oblíquo externo do abdome em destaque",
+ "khref-838c2a142921b76f589e-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo supraespinal em destaque",
+ "khref-dcd1f9c43c5e4b199f44-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo tensor da fáscia lata em destaque",
+ "khref-73be239d71b71ff73e56-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo supinador em destaque",
+ "khref-57863a56373f405d945d-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo flexor radial do carpo em destaque",
+ "khref-5fa33ee2e5a391c52949-back.jpg": "figura do Kenhub (nota de referência, marca preservada): diafragma em destaque",
+ "khref-e9b92a5e6f0aa32a7f04-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo bíceps braquial em destaque",
  "nebli-uc02-an04-peristalse.png": "lâmina 7: intestino delgado em corte com a musculatura longitudinal e a circular em detalhe",
  "nebli-uc02-an04-composicao.png": "lâmina 11: braço com tendão, ventre, origem (ponto fixo) e inserção (ponto móvel) apontados",
  "nebli-uc02-an04-fascia-camadas.png": "lâmina 12: bloco da pele ao músculo com a fáscia superficial e a fáscia profunda",
