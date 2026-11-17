@@ -33,6 +33,24 @@ def negrito_contexto(texto):
 
 
 def excesso_negrito(texto):
+    """Confere cada card: irmãos de outro índice permanecem visíveis.
+
+    Apagar todas as lacunas simultaneamente infla artificialmente a proporção
+    de negrito de comparações c1/c2 e não corresponde à tela do estudante.
+    """
+    indices = set(re.findall(r'\{\{c(\d+)::', texto or ''))
+    if not indices:
+        return _excesso_negrito_card(texto)
+    for indice in indices:
+        render = re.sub(r'\{\{c(\d+)::(.*?)\}\}',
+                        lambda m: m.group(0) if m.group(1) == indice else m.group(2).split('::')[0],
+                        texto, flags=re.S)
+        if _excesso_negrito_card(render):
+            return True
+    return False
+
+
+def _excesso_negrito_card(texto):
     """F-20261109-CODEX-01: rejeita frases inteiras usadas como destaque.
 
     Mede só a frente visível, sem as respostas. É um alerta mecânico para
@@ -48,7 +66,12 @@ def excesso_negrito(texto):
         return True
     # F-20261116-CLAUDE-01 (1792677737476, Davi: "EXCESSO DE NEGRITO, COLOCA GATE CONTRA ISSO"): linha de
     # organizador com o critério inteiro em negrito (≥ 3 palavras, ≥ 80% da linha) também é excesso.
-    for linha in re.split(r'<br\s*/?>', visivel, flags=re.I)[1:]:
+    # Também cobre a primeira linha, listas e blocos HTML. Só linhas que
+    # realmente cobram lacuna: um título curto em negrito não é um defeito.
+    for original in re.split(r'<br\s*/?>|</(?:div|p|li)>|\n', texto or '', flags=re.I):
+        if not re.search(r'\{\{c\d+::', original):
+            continue
+        linha = re.sub(r'\{\{c\d+::.*?\}\}', '', original, flags=re.S)
         tl = len(words(linha))
         bl = sum(len(words(s)) for s in re.findall(r'<(?:b|strong)\b[^>]*>(.*?)</(?:b|strong)>', linha, re.I | re.S))
         if bl >= 3 and tl and bl / tl >= .8:

@@ -1,0 +1,12 @@
+img/
+render/
+*.jpg
+*.png
+*.html
+*.anki2
+__pycache__/
+nebli-snapshot.json
+cards-antes.json
+cards-preflight.json
+cards-depois.json
+backup-cards-final.json

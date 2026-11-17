@@ -496,3 +496,8 @@ Estado aprovado: O cerebelo recebe a propriocepção {{c3::ipsilateral}} da {{c1
 - **1794245993191** — Davi: “olha como negrito tá ruim, vou arrumar”. O negrito saiu do contexto (cerebelo, tronco) e foi para medial e bilateral, dentro das lacunas. C1.
 - **1793984255474** — Davi: “card ficou bom, explica processo e lembra nome importante para a aula!!!”. Modelo §T1; o verso agora diz o porquê.
 - **1792753611767** — Davi pediu “coloca como exemplar” do verso que explica o porquê do número. C3.
+
+
+## Edição elogiada em 17/11
+
+**1793784423639** — Edição de Davi elogiada, preservada na frente com seus índices e negritos. O elogio não autoriza normalizar a versão aprovada; o aprendizado é a associação mastócito, receptor FcεRI e sensibilização, com mecanismo no Extra.

@@ -1,0 +1,71 @@
+"""Evidência verificável para corrigir escrita, negrito e comandos (17/11).
+
+O gate confere vínculo com o texto efetivo; julgar se a pista é boa continua
+sendo responsabilidade do revisor. Não deduz qualidade de uma contagem.
+"""
+import hashlib
+import html
+import re
+
+
+def texto(s):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]*>', ' ', s or ''))).strip()
+
+
+def hash_campos(campos):
+    import json
+    return hashlib.sha256(json.dumps(campos, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+
+def conferir(campos, parecer):
+    """Lista de falhas, incluindo parecer vazio ou referente a outro texto."""
+    erros = []
+    if not parecer or parecer.get('sha256') != hash_campos(campos):
+        return ['parecer ausente ou anterior à última edição']
+    frente = campos.get('Text', '')
+    respostas = re.findall(r'\{\{c\d+::(.*?)(?:::.*?)?\}\}', frente, re.S)
+    julgados = parecer.get('lacunas', [])
+    if respostas and len(julgados) != len(respostas):
+        erros.append('cada ocorrência de lacuna exige análise de unicidade')
+    for resposta, j in zip(respostas, julgados):
+        if texto(j.get('resposta')) != texto(resposta):
+            erros.append('análise não corresponde à resposta efetiva')
+        pista = j.get('pista', '')
+        if not pista or pista not in texto(re.sub(r'\{\{c\d+::.*?\}\}', '', frente, flags=re.S)):
+            erros.append('pista discriminante não está visível na frente')
+        if not j.get('alternativa') or len(j.get('porque_nao', '')) < 30:
+            erros.append('falta alternativa plausível e motivo concreto para excluí-la')
+    for campo in ['Text', 'Extra']:
+        if campo not in campos:
+            continue
+        destaques = re.findall(r'<(?:b|strong)\b[^>]*>(.*?)</(?:b|strong)>', campos[campo], re.I | re.S)
+        evidencias = parecer.get('destaques', {}).get(campo, [])
+        if [texto(x) for x in destaques] != [x.get('trecho') for x in evidencias]:
+            erros.append(f'{campo}: negritos sem análise ou diferentes do parecer')
+        if any(len(x.get('funcao', '')) < 25 for x in evidencias):
+            erros.append(f'{campo}: falta explicar como o destaque guia a recuperação')
+    if len(parecer.get('clareza', '')) < 50:
+        erros.append('falta julgamento concreto de contexto, ação e alvo')
+    return erros
+
+
+def comandos_cumpridos(antes, depois, comandos, evidencias):
+    """Uma marcação só sai com mudança na dimensão pedida e evidência."""
+    erros = []
+    for cmd in comandos:
+        e = evidencias.get(cmd, {})
+        if len(e.get('motivo', '')) < 30:
+            erros.append(f'{cmd}: falta evidência do atendimento')
+        if cmd == 'escrita' and antes.get('Text') == depois.get('Text'):
+            if not e.get('io_kenhub') and not e.get('ja_atendido_conferido'):
+                erros.append('escrita: frente não mudou')
+        if cmd == 'comentario' and antes.get('Extra') == depois.get('Extra'):
+            if not e.get('ja_atendido_conferido'):
+                erros.append('comentario: verso não mudou')
+        if cmd == 'imagem':
+            imgs = lambda d: re.findall(r'<img[^>]+src=[\"\x27]([^\"\x27]+)', ' '.join(d.values()), re.I)
+            if not imgs(depois) or not e.get('inspecao'):
+                erros.append('imagem: sem figura ou sem inspeção visual registrada')
+            if imgs(antes) == imgs(depois) and not e.get('layout_alterado') and not e.get('ja_atendido_conferido'):
+                erros.append('imagem: figura e layout não mudaram')
+    return erros

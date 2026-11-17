@@ -296,3 +296,9 @@ EXEMPLARES.update({1794245990215:'Davi: MELHOREI, APRENDE. Aprova sua própria e
 _rodada12 = json.loads(Path(__file__).with_name("analises-feedback-20261112.json").read_text())
 NOTAS.update({int(k):v for k,v in _rodada12["notas"].items()})
 EXEMPLARES.update({int(k):v for k,v in _rodada12["exemplares"].items()})
+
+
+# Rodada 17/11: causas e exemplos específicos; não são elogios do executor.
+_rodada17 = json.loads(Path(__file__).with_name("analises-feedback-20261117.json").read_text())
+NOTAS.update({int(k):v for k,v in _rodada17["notas"].items()})
+EXEMPLARES.update({int(k):v for k,v in _rodada17["exemplares"].items()})

@@ -2067,3 +2067,10 @@ Davi, literal (16/11):
 > avisa para todas as conversas o nível de profundidade que quero, que quero sempre planejado e revisado tudo da aula, para cobrir bem tudo e que quero isso em etapas consecutivas sempre no pipeline, organizadas já o que são e de forma funcional
 
 Aplicação: (1) lista versão 2 obrigatória: só escapa corrida com lista congelada antes de 16/11 (`lista.CORTE_V2`); gates 5 e 11 seguem a mesma regra. (2) `gates_v20.ETAPAS` + `exigir()`: busca e build recusam sem etapas 1–3 verdes; `revisor_entrada` recusa sem 1–4; `apply.py` já recusava sem 1–5. `python3 -m nebli.gates_v20 <corrida>` mostra a etapa e o que falta. (3) Tabela das etapas no topo do pipeline; CLAUDE.md (lido por toda conversa) e `/deck-aula` com o nível de profundidade. (4) Aviso enviado às conversas abertas. Testes: `nebli/tests/test_gates_v20.py` (16).
+
+
+## F-20261117-CODEX-01 — todos os comentários e QWER, aplicar no fim
+
+Davi: “conserta os comentários do anki todos e adicionar gates para tudo que sinalizei, especialmente negrito e escrita ruim”; “CORRIGE TODOS OS FEEDBACKS PENDENTES, SEJA COMENTÁRIOS SEJA COMANDO DE QWER, QUE DEIXO PARA VC SE GUIAR”; “aplica no fim, depois de deixar tudo pronto, porque estou suando o claude também”; “continua até o fim sem pedir permissão”.
+
+Regra no MODELOS-AUTORAL B3/C1 e GUIA-1; implementação em `nebli.revisao_feedback`, qualidade_comentarios, gates_v20 e rodada_comentarios. Parecer vinculado ao texto final, alternativa plausível por lacuna e função de cada destaque; comandos exigem evidência da dimensão cumprida. Propostas preparadas fora do Anki e comparação do vivo antes da janela final de escrita. Correção do executor não é aprovação de Davi.

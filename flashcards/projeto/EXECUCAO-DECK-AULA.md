@@ -65,7 +65,7 @@ Comandos com `/usr/bin/python3` (tem PyMuPDF e fastembed). Corrida: `arquivos-tr
 8. Imagem real, focal, legível a 390 px, sem fonte embaixo; item visual com figura.
 9. Sem card repetido.
 10. Foco: princípio pesa mais que exemplo; clínica ≤ 5% fora de aula clínica (medida automática na frente).
-11. Revisor único, apontamentos resolvidos, ligado ao plano final; todo autoral com `profundidade`, descritivo corrigido (versão 2).
+11. Revisor único, apontamentos resolvidos, ligado ao plano final; todo autoral com `profundidade`, descritivo corrigido (versão 2). Listas criadas desde 17/11 levam `revisao_feedback: 1`: cada ocorrência de lacuna tem pista visível, alternativa plausível e motivo para excluí-la; cada negrito de frente/verso tem função explicada; julgamento da clareza e hash dos campos finais (`nebli.revisao_feedback.conferir`). Não basta declarar “sem ambiguidade” ou contar destaques.
 12. Instalado = plano (ordem, texto vivo, árvore).
 
 Também valem, em qualquer versão: relatório AnKing (antes/depois/porquê de toda cópia alterada), UC07, UC19, correções vigentes, sem fonte Only_Step_2. Métricas de cada deck no relato: % de lâminas, de páginas da fala e de questões com card, faltas achadas pelo revisor (meta zero), autorais descritivos corrigidos, HY do tema entra/fora, % AnKing/autoral, % clínica, figuras em itens visuais.

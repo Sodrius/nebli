@@ -318,6 +318,15 @@ def g11_revisao(run, plan):
         rasos = [k for k, c in prof.items() if c.get("profundidade") == "descreve" and len(str(c.get("resolucao", "")).strip()) < 10]
         if rasos:
             pend.append(f"autorais descritivos sem correção: {rasos[:3]}")
+    if (_json(Path(run) / 'lista.json') or {}).get('revisao_feedback') == 1:
+        from nebli.revisao_feedback import conferir
+        cards = {c.get('key'): c for c in r.get('cards', [])}
+        for e in plan.get('entries', []):
+            if e.get('origin') == 'Autoral':
+                campos = {k: v for k, v in (e.get('fields') or {}).items() if k in ('Text', 'Extra')}
+                erros = conferir(campos, cards.get(e['key'], {}).get('revisao_feedback'))
+                if erros:
+                    pend.append(f"{e['key']}: " + '; '.join(erros[:2]))
     return ("[11] um revisor (completude + qualidade), apontamentos resolvidos, ligado ao plano final" + (f": {pend[:4]}" if pend else ""), not pend)
 
 

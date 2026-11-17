@@ -63,7 +63,7 @@ Casos vivos (verso como está hoje → frase de Davi):
 
 Três fases da reclamação dele, todas valem: **ausência** (“FALTAM NEGRITOS”), **lugar errado** (“no lugar errado”, “não deixar só no título”) e **excesso** (“EXCESSO DE NEGRITO” nos organizadores com a linha inteira em negrito).
 
-**Teste:** negrito em 1–2 trechos de contexto **fora** da lacuna (onde estou / quem age); sublinhado ou itálico no atributo que leva à resposta; nunca dentro de `{{c::}}`; nunca a linha inteira; no organizador, no máximo um destaque por linha, só no fragmento que separa uma linha da outra.
+**Teste:** negrito no fragmento que carrega a relação ou separa linhas; sublinhado ou itálico no atributo que leva à resposta; nunca a linha inteira. Negrito dentro da lacuna é preservado nas edições de Davi documentadas em MODELOS C1. Para cada destaque real, citar o trecho e explicar sua função. Para cada lacuna, confrontar uma alternativa plausível com a pista visível; alternativa igualmente correta exige reescrita. Parecer ligado ao texto final por `revisao_feedback.conferir` (17/11).
 
 > `After contraction, {{c1::SERCA}} pumps Ca²⁺ back into the sarcoplasmic reticulum` → “card sem negrito”
 

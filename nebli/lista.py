@@ -126,7 +126,7 @@ def esqueleto(run):
             continue
         itens.append({"id": f"{a['id']}-1", "fonte": cat, "ref": nome, "arquivo": a["id"], "bloco": "", "saber": "", "porque": "",
                       "tipo": "", "fora": "", "_nota": "ler o trecho da aula; uma linha por ponto, com 'p. N' no ref; declarar trechos[id]"})
-    d = {"versao": VERSAO, "o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "clinica_e_tema": False, "motivo_clinica": "",
+    d = {"versao": VERSAO, "revisao_feedback": 1, "o_que_a_aula_ensina": "", "onde_se_encaixa": "", "o_que_lembrar": "", "clinica_e_tema": False, "motivo_clinica": "",
          "blocos": [], "itens": itens, "laminas_sem_conteudo": {}, "paginas_sem_conteudo": {}, "trechos": {}}
     (run / "lista.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"lista.json criada com {len(itens)} linhas para preencher")

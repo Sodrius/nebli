@@ -197,3 +197,10 @@ A pergunta de todo card: **"isso agrega algo no conhecimento ou está só para f
 - Relação quantitativa vai em palavras que explicam o que ela significa; símbolo só no verso (B6).
 - Lacuna no que Davi precisa reconhecer: os nomes; a categoria do fármaco vira a pista (A1, B5).
 - Pendência da UC07 entregue à sessão que reservou a UC07 para a prova; esta rodada não grava nela.
+
+
+## Feedbacks de 17/11 — escrita, negrito e QWER
+
+Antes de retirar QWER, conferir a dimensão pedida no card final e vincular a revisão ao hash dos campos; em cada lacuna, registrar pista visível, alternativa plausível e por que ela não cabe; justificar cada negrito pela recuperação que orienta.
+
+O gate confere a correspondência entre parecer e versão final; a qualidade da pista e da alternativa exige julgamento. Negrito na primeira linha e em div/p também é conferido; cada irmão é avaliado com somente seu índice oculto. Figura: conferir imagem carregada, alvo, legenda e leitura a 390 px; fonte/tamanho, por si, não provam escolha adequada. Bandeira só volta com histórico confiável.

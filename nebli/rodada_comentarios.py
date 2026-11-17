@@ -111,7 +111,7 @@ def abrir(pasta, A):
         it.update({"familia": "", "similares": {"busca": "", "nids": [], "corrigidos": []}, "causa": "",
                    "prevencao": {"gate": "", "nao_mecanizavel": "", "indicacao": "", "exemplo": ""}, "corrigido": False,
                    "reescrito": None, "modelo": {"tipo": "", "nid": ""}, "tab": ""})
-    r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "modelos_sha256": _sha(MODELOS),
+    r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "revisao_feedback": 1, "modelos_sha256": _sha(MODELOS),
          "itens": [itens[k] for k in sorted(itens)], "sync": False}
     (pasta / "RODADA.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(itens)
@@ -198,6 +198,22 @@ def verificar(pasta, A):
         except Exception as e:  # sem base do Tab não há como provar "atual"
             ruim = {"erro": str(e)[:80]}
         out.append(("[duro] passo 7 (v19): Tab dos cards reescritos atual no vivo" + (f": {ruim}" if ruim else ""), not ruim))
+    if r.get('revisao_feedback') == 1:
+        from nebli.revisao_feedback import conferir, comandos_cumpridos
+        erros = []
+        corrigidos = [i for i in itens.values() if i.get('corrigido') is True]
+        notas = {n['noteId']: n for n in A('notesInfo', notes=[i['nid'] for i in corrigidos])} if corrigidos else {}
+        for it in corrigidos:
+            n = notas.get(it['nid']) or {}
+            campos = {k: v['value'] for k, v in n.get('fields', {}).items() if k in ('Text', 'Extra')}
+            problemas = conferir(campos, it.get('revisao_feedback')) if campos and it.get('reescrito') else []
+            evidencia = it.get('comandos_evidencias') or {}
+            comandos = [c for t in it['tipos'] if t.startswith('comando:') for c in t[8:].split(',')]
+            depois = {k: v['value'] for k, v in n.get('fields', {}).items()}
+            problemas += comandos_cumpridos(it.get('antes_campos') or {}, depois, comandos, evidencia)
+            if problemas:
+                erros.append(f"{it['nid']}: {problemas[0]}")
+        out.append(('[duro] escrita/negrito/unicidade e cumprimento de QWER conferidos na versão final' + (f': {erros[:6]}' if erros else ''), not erros))
     out.append(("[duro] passo 7: sincronizado depois da escrita (\"sync\": true)", r.get("sync") is True or not itens))
     return out
 
