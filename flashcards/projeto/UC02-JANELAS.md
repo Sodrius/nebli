@@ -14,7 +14,7 @@ Fora: Distúrbios da imunidade; Identificação de bactérias patogênicas (sem 
 
 ## Como trabalhar
 
-1. Entrada normal: `CLAUDE.md` → `ESTADO-ATUAL.md` → leitura inteira de MEMORY, MODELOS-AUTORAL, GUIA-4, pipeline v20 e FEEDBACKS novas (hoje até F-20261116-CLAUDE-05).
+1. Entrada normal: `CLAUDE.md` → `ESTADO-ATUAL.md` → leitura inteira de MEMORY, MODELOS-AUTORAL, GUIA-4, pipeline v20 e FEEDBACKS novas (hoje até o fim do arquivo: há dois pares de blocos com os números F-20261116-CLAUDE-03 e -04, de conversas diferentes; ler os quatro e o -05).
 2. Reivindicar a aula no ESTADO-ATUAL antes de abrir a corrida; não tocar em aula de outra janela; reler antes de gravar.
 3. `/deck-aula <aula>`: pipeline v20 inteiro, sem plano para aprovar, até instalado, suspenso e relatado; seguir para a próxima da pista até Davi mandar parar.
 4. Anki: Davi estuda enquanto as janelas trabalham. Escrita só por `nebli.decks.escrita()`, janela curta; se o complemento recusar (editor aberto, operação ativa), esperar e tentar de novo, nunca contornar. Não tocar a nota em tela. Sync só com Davi ocioso.
@@ -24,6 +24,8 @@ Fora: Distúrbios da imunidade; Identificação de bactérias patogênicas (sem 
 ## Barra de qualidade (o que reprova um deck)
 
 **Cobertura.** Fontes amplas, Drive pessoal primeiro (slide só do Drive, nunca do Moodle): slide lâmina a lâmina, material guia e roteiros, material extra, provas antigas, resumos de veteranos, livro. Lista do que tem que ser sabido congelada antes da busca. Nada do slide, do material guia e da prova fica sem card; classificações e listas da aula entram inteiras. Em morfologia (histologia, embriologia, anatomia), toda estrutura citada tem card de imagem ou motivo escrito; o gate `nebli.estruturas` cobre anatomia, e nas outras o executor faz a mesma conferência à mão e a registra.
+
+**Profundidade e etapas (regra de 16/11 à noite, F-20261116-CLAUDE-03 e -04 da outra conversa).** Autoral explica o porquê ou o como na frente (MODELOS-AUTORAL A1b); descritivo só em fato-chave e leitura de figura, com o porquê no verso. A lista é versão 2: uma linha por página da fala, de cada bloco de lâminas e do trecho da aula em apostila, livro e prova, com `porque` em todo item de mecanismo. Todo AnKing HY 1 a 3 das seções do tema é decidido card a card (`busca/varredura-anking.json`). As seis etapas são travadas: a ferramenta da etapa seguinte recusa rodar com a anterior vermelha (`python3 -m nebli.gates_v20 <corrida>` mostra onde a corrida está).
 
 **Fidelidade.** UC02 é para levar para a vida: ciclo básico, o que a aula ensina. Clínica só quando a aula cobra, no máximo 5 a 7% do deck. Divergência entre slide e gabarito ou livro: o card segue o que está certo e a divergência vai no relato.
 
