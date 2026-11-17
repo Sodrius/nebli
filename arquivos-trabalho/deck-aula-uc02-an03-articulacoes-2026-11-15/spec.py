@@ -5,7 +5,7 @@
 import json as _json, pathlib as _pl, re as _re, sys as _sys
 HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
-from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar
+from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar, _call
 
 PIPELINE_VERSAO = 20
 _KT = "destaque acrescentado (negrito no contexto e sublinhado no termo que discrimina); o texto do Kenhub fica"
@@ -36,6 +36,13 @@ L = LESSON
 K = lambda nid, cod, bloco, alvo, slide, motivo, **kw: acervo(nid, cod, bloco, alvo, slide, motivo, lesson=L, run_id=RUN_ID, **kw)
 MOV, CLA, FIB, CAR, VAS, SIN, TIP = ("A-movimentos", "B-classificacao", "C-fibrosas", "D-cartilagineas", "E-vasos-e-nervos", "F-sinovial-e-acessorios",
                                      "G-tipos-de-sinoviais")
+_CORN = {"V": "verde", "A": "azul", "R": "rosa"}
+def KH(key, nid, cod, bloco, alvo, slide, motivo, itens):
+    """IO do Kenhub; se a nota já tem cópia NEBLI viva em outra aula, entra por associação, sem duplicar."""
+    vivas = _call("findNotes", query=f'"tag:NEBLI::source::nid-{nid}" -"tag:NEBLI::retirado::*" -"tag:NEBLI::run::{RUN_ID}"')
+    if vivas:
+        return sh(vivas[0], _CORN[cod[0]], bloco, alvo, slide, motivo + "; a nota já é de outra aula e entra aqui por associação", itens=list(itens))
+    return kh("kh-" + key, nid, cod, bloco, alvo, slide, motivo, itens=list(itens))
 IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: IMG(f"nebli-uc02-an03-{n}.png")
 SEM = "busquei em AnKing, MCAT, AnatoKing, Dope, BlueLink e Kenhub (busca/anking.txt e semantica.jsonl); "
@@ -66,6 +73,39 @@ EXCLUIDOS = [
  (1792517965049, "Kenhub coxim adiposo da unidade de articulações sinoviais: a aula não trata de coxins adiposos"),
 ]
 FORA_DO_RECORTE = []
+ESTRUTURAS_FORA = {
+ "Capilar": "citado só na nutrição da membrana sinovial; o capilar é card da Anatomia 05",
+ "Cápsula": "palavra dentro de 'cápsula articular', que tem card",
+ "Central": "palavra comum no texto (direção ou adjetivo), não a estrutura do Kenhub",
+ "Radial": "palavra comum no texto (direção ou adjetivo), não a estrutura do Kenhub",
+ "Ulnar": "palavra comum no texto (direção ou adjetivo), não a estrutura do Kenhub",
+ "Coluna vertebral": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Costelas": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Crânio": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Escápula": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Fíbula": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Mandíbula": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Ossos do carpo": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Rádio": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Tálus": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Tíbia": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Úmero": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Vértebras cervicais": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Vértebras torácicas": "osso citado só como peça de uma articulação de exemplo; é card da Anatomia 02",
+ "Hálux": "dedo citado só num exemplo de articulação; é de outra aula",
+ "Polegar": "dedo citado no movimento de oposição e na articulação selar, que têm card; o polegar em si é de outra aula",
+ "Medula": "palavra dentro de 'medula óssea', citada de passagem",
+ "Medula óssea": "citada de passagem na nutrição do osso; é card da Anatomia 02",
+ "Membro inferior": "região citada só para situar um movimento; é termo da Anatomia 01",
+ "Membro superior": "região citada só para situar um movimento; é termo da Anatomia 01",
+ "Palma da mão": "região citada só para situar um movimento; é termo da Anatomia 01",
+ "Plano mediano": "região citada só para situar um movimento; é termo da Anatomia 01",
+ "Plano sagital": "plano dos movimentos de flexão e extensão; o plano é card da Anatomia 01 e aqui entra no card dos planos de cada movimento",
+ "Ossificação endocondral": "citada no roteiro prático ao falar da sincondrose; a ossificação é card da Anatomia 02",
+ "Ossificação intramembranosa": "aparece no gabarito da prova em item de ossos; é da Anatomia 02",
+ "Tecido conjuntivo": "tecido citado só na composição da cápsula e dos ligamentos; é assunto da Histologia",
+ "Tecido conjuntivo denso": "tecido citado só na composição da cápsula e dos ligamentos; é assunto da Histologia"
+}
 
 CARDS = [
  # ---------- A. Movimentos (objetivo da lâmina 2; material de movimentos)
@@ -93,7 +133,7 @@ CARDS = [
     "V-pilar", MOV, "supinação e pronação", 2, "material de movimentos e lâmina 45",
     extra="In the anatomical position the forearm is supinated.<br>The radius rotates over the ulna.", itens=["MV5", "L45"],
     lacuna=SEM + "o AnKing cita pronação e supinação só em lesões de nervo"),
- au("au-circunducao", "<b>Circundução</b>: movimento circular que descreve um {{c1::cone}} e combina flexão, abdução, extensão e {{c2::adução}}.",
+ au("au-circunducao", "<b>Circundução</b>: movimento circular que descreve um {{c1::cone}} e combina flexão, abdução, extensão e {{c1::adução}}.",
     "A-aula", MOV, "circundução", 2, "material de movimentos e Moore",
     extra="It is possible in biaxial joints and in ball-and-socket joints.", itens=["MV6", "MO3"], lacuna=SEM + "nenhum card define circundução"),
  au("au-oposicao", "No <b>polegar</b>, o movimento que aproxima a sua polpa da polpa dos <u>outros dedos</u> é a {{c1::oposição}}.",
@@ -133,10 +173,17 @@ CARDS = [
         ("rot-medial-coxa", 1792517965089, "rotação medial da coxa"), ("circunducao-coxa", 1792517965090, "circundução da coxa")], "R-detalhe",
        ["MV2", "MV3", "MV5", "MV6", "L50"], "lâmina 50: os movimentos da esferóidea do quadril"),
  # ---------- B. Classificação (lâminas 3–8)
- au("au-artrologia", "<b>Articulações</b>: o seu estudo é a {{c1::artrologia}}, e o estudo do <u>movimento</u> é a {{c2::cinesiologia}}.",
+ # ---------- estruturas citadas nas fontes e achadas pelo gate nebli.estruturas (F-20261116-CLAUDE-03)
+ KH("articulacoes-esternocostais", 1792571968840, "A-aula", TIP, "articulações esternocostais", 21, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L21"]),
+ KH("articulacoes-intercarpais", 1792540111491, "A-aula", TIP, "articulações intercarpais", 42, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L42"]),
+ KH("articulacoes-tarsometatarsais", 1792540111883, "A-aula", TIP, "articulações tarsometatarsais", 0, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["MC1"]),
+ KH("cartilagem-hialina", 1792603707021, "A-aula", CAR, "cartilagem hialina", 6, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L6"]),
+ KH("fibrocartilagem", 1792603707120, "A-aula", CAR, "fibrocartilagem", 6, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L6"]),
+ KH("periosteo", 1792603707102, "R-detalhe", SIN, "periósteo", 26, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L26"]),
+ au("au-artrologia", "<b>Articulações</b>: o seu estudo é a {{c1::artrologia}}, e o estudo do <u>movimento</u> é a {{c1::cinesiologia}}.",
     "R-detalhe", CLA, "artrologia e cinesiologia", 3, "lâmina 3: os dois termos",
     extra="Arthro- means joint and kinesio- means movement.", itens=["L3"], lacuna=SEM + "nenhum card dá os dois termos"),
- au("au-mobilidade", "Entre dois <b>ossos</b> há sempre tecido {{c1::conjuntivo}}, e quanto maior a <u>mobilidade</u> da articulação, menor a sua {{c2::estabilidade}}.",
+ au("au-mobilidade", "Entre dois <b>ossos</b> há sempre tecido {{c1::conjuntivo}}, e quanto maior a <u>mobilidade</u> da articulação, menor a sua {{c1::estabilidade}}.",
     "A-aula", CLA, "mobilidade × estabilidade", 4, "lâmina 4: os ossos nunca se tocam e a troca entre mobilidade e estabilidade",
     extra="The tissue between the bones is a solid mass or a lubricated cavity.", itens=["L4"], lacuna=CLI + "nenhum card dá essa regra geral"),
  au("au-360", "No <b>esqueleto</b>, os 206 ossos se unem por cerca de {{c1::360}} <u>articulações</u>.",
@@ -167,7 +214,7 @@ CARDS = [
     "A-aula", FIB, "sinostose", 9, "lâminas 9 e 21 e roteiro teórico: sinostose em fibrosas e cartilagíneas",
     extra="It happens in fibrous joints, such as sutures, and in cartilaginous joints, such as the epiphyseal plate.", itens=["L9", "RT1", "L21"],
     lacuna=SEM + "nenhum card do AnKing define sinostose"),
- au("au-sutura-local", "<b>Suturas</b> existem apenas entre os ossos do {{c1::crânio}} e da <u>face</u>, unidos por tecido conjuntivo {{c2::denso não modelado}}.",
+ au("au-sutura-local", "<b>Suturas</b> existem apenas entre os ossos do {{c1::crânio}} e da <u>face</u>, unidos por tecido conjuntivo {{c1::denso não modelado}}.",
     "A-aula", FIB, "onde há suturas", 10, "lâmina 10", extra="A small extra bone inside a suture is a sutural bone.", itens=["L10"],
     lacuna=SEM + "nenhum card dá onde as suturas existem e o tecido que as forma"),
  au("au-suturas-forma-a", ORG("<b>Suturas</b>, tipos pela forma da união:<br><br>- união <u>retilínea</u>: {{c1::plana}}<br>- ossos em <u>bisel</u>, de grande curvatura: {{c1::escamosa}}"),
@@ -189,7 +236,7 @@ CARDS = [
  au("au-craniossinostose", "No <b>lactente</b>, o fechamento <u>prematuro</u> das fontanelas e das suturas chama-se {{c1::craniossinostose}}.",
     "R-detalhe", FIB, "craniossinostose", 15, "lâmina 15: o termo que a professora pôs na lâmina",
     extra="The skull cannot expand evenly, so its shape changes.", itens=["L15"], lacuna=SEM + "nenhum card define craniossinostose"),
- au("au-metopica", "<b>Sutura frontal</b>: fecha por volta dos {{c1::8}} anos, e quando persiste no adulto chama-se sutura {{c2::metópica}}.",
+ au("au-metopica", "<b>Sutura frontal</b>: fecha por volta dos {{c1::8}} anos, e quando persiste no adulto chama-se sutura {{c1::metópica}}.",
     "R-detalhe", FIB, "sutura frontal e metópica", 16, "lâmina 16: idades de fechamento",
     extra="Sutures go on closing through life, ending around the age of 80.", itens=["L16"], lacuna=SEM + "nenhum card dá a sutura metópica"),
  au("au-sindesmose", "<b>Sindesmose</b>: as fibras se dispõem em {{c1::feixes}}, como um ligamento; na membrana <u>interóssea</u>, elas se dispõem em {{c1::lâmina}}.",
@@ -205,7 +252,7 @@ CARDS = [
     lacuna=SEM + "nenhum card dá a gonfose"),
  kh("kh-lig-periodontal", 1792601429501, "A-aula", FIB, "ligamento periodontal", 19, "lâmina 19", itens=["L19", "L27"]),
  # ---------- D. Cartilagíneas (21–25)
- au("au-sincondrose", "<b>Sincondrose</b>: articulação cartilagínea {{c1::primária}}, <u>imóvel</u>, que com o tempo {{c2::ossifica}}.",
+ au("au-sincondrose", "<b>Sincondrose</b>: articulação cartilagínea {{c1::primária}}, <u>imóvel</u>, que com o tempo {{c1::ossifica}}.",
     "A-aula", CAR, "sincondrose: primária e transitória", 21, "lâmina 21",
     extra="It is made of hyaline cartilage; its ossification leaves a synostosis, a kind of scar." + FIG("sincondrose"), itens=["L21", "RT1"],
     lacuna=SEM + "nenhum card caracteriza a sincondrose"),
@@ -213,7 +260,7 @@ CARDS = [
     "A-aula", CAR, "exemplos de sincondrose", 21, "lâmina 21: os três exemplos",
     extra="The other sternocostal joints are synovial.", itens=["L21"], lacuna=SEM + "nenhum card dá os exemplos de sincondrose"),
  kh("kh-costocondrais", 1792571968842, "A-aula", CAR, "articulações costocondrais", 21, "lâmina 21: exemplo de sincondrose", itens=["L21"]),
- au("au-sinfise", "<b>Sínfises</b> são articulações cartilagíneas secundárias, fortes e {{c1::ligeiramente móveis}}, e ficam todas na linha {{c2::mediana}}.",
+ au("au-sinfise", "<b>Sínfises</b> são articulações cartilagíneas secundárias, fortes e {{c1::ligeiramente móveis}}, e ficam todas na linha {{c1::mediana}}.",
     "A-aula", CAR, "sínfise: ligeiramente móvel e mediana", 23, "lâmina 23",
     extra="A fibrocartilage disc joins the bones, whose surfaces are covered by hyaline cartilage." + FIG("sinfise"), itens=["L23"],
     lacuna=SEM + "nenhum card caracteriza a sínfise"),
@@ -222,7 +269,7 @@ CARDS = [
  *_art([("sinfise-intervertebral", 1792571968727, "sínfise intervertebral"), ("disco-intervertebral", 1792571968695, "disco intervertebral")], "A-aula", 24, ["L24"],
        "lâmina 24: os discos intervertebrais são sínfises", bloco=CAR),
  kh("kh-sacrococcigea", 1792571968714, "R-detalhe", CAR, "articulação (sínfise) sacrococcígea", 24, "lâmina 24", itens=["L24"]),
- au("au-corpo-vertebral", "No <b>corpo vertebral</b>, a face voltada para o disco é coberta por {{c1::cartilagem}}, e o interior é de osso {{c2::trabecular}} com medula.",
+ au("au-corpo-vertebral", "No <b>corpo vertebral</b>, a face voltada para o disco é coberta por {{c1::cartilagem}}, e o interior é de osso {{c1::trabecular}} com medula.",
     "R-detalhe", CAR, "corte do corpo vertebral", 25, "lâmina 25: o corte histológico da sínfise intervertebral",
     extra="Cortical bone forms the outer shell.<br>The cartilage rim is the annular epiphysis." + FIG("vertebra"), itens=["L25"],
     lacuna=SEM + "nenhum card mostra o corte do corpo vertebral com o disco"),
@@ -231,7 +278,7 @@ CARDS = [
     extra="The functional class describes movement, so it can change during life; the structural origin does not.", itens=["PV1"],
     lacuna=SEM + "nenhum card dá a mudança de classe funcional com a idade"),
  # ---------- E. Vasos e nervos (26–29)
- au("au-avasculares", "Articulações <b>fibrosas</b> e cartilagíneas são {{c1::avasculares}} e se nutrem por <u>difusão</u> a partir de estruturas vizinhas, sobretudo o {{c2::periósteo}}.",
+ au("au-avasculares", "Articulações <b>fibrosas</b> e cartilagíneas são {{c1::avasculares}} e se nutrem por <u>difusão</u> a partir de estruturas vizinhas, sobretudo o {{c1::periósteo}}.",
     "A-aula", VAS, "fibrosas e cartilagíneas avasculares", 26, "lâmina 26", extra="The intervertebral disc is fed from the capillaries of the vertebral end plates." + FIG("avascular"),
     itens=["L26"], lacuna=SEM + "nenhum card dá a nutrição das articulações fibrosas e cartilagíneas"),
  au("au-excecoes", "Entre as articulações <b>fibrosas</b>, duas são <u>vascularizadas</u>: as {{c1::suturas}} e a {{c1::gonfose}} (ligamento periodontal).",
@@ -268,7 +315,7 @@ CARDS = [
     "A-aula", SIN, "vascularização por estrutura", 32, "lâmina 32: a tabela",
     extra="The periarticular plexus is a net of arterial anastomoses around the joint.", itens=["L32"],
     lacuna=SEM + "nenhum card dá o grau de vascularização de cada parte"),
- au("au-cartilagem-difusao", "Sem vasos e sem {{c1::nervos}}, a <b>cartilagem articular</b> se nutre por <u>difusão</u> a partir do {{c2::líquido sinovial}}.",
+ au("au-cartilagem-difusao", "Sem vasos e sem {{c1::nervos}}, a <b>cartilagem articular</b> se nutre por <u>difusão</u> a partir do {{c1::líquido sinovial}}.",
     "V-pilar", SIN, "cartilagem articular: avascular, sem nervos", 35, "lâminas 32 e 35 e q-0278",
     extra="That is why damaged articular cartilage heals poorly and does not hurt by itself." + FIG("cart-avascular"), itens=["L32", "L35", "Q0278"],
     lacuna="o AnKing dá o tipo de cartilagem; falta a nutrição por difusão e a falta de inervação"),
@@ -289,13 +336,13 @@ CARDS = [
     "R-detalhe", SIN, "entorse", 51, "lâminas 37 e 51: a única clínica que a aula define",
     extra="It can also injure nearby vessels, muscles, tendons or nerves.", itens=["L51", "L37"],
     lacuna="a busca por significado achou o AnKing 1544202436089 (sprain × strain), mas ele é marcado Only_Step_2 e o gate o barra; os demais tratam de entorses específicas do tornozelo"),
- au("au-disco", "<b>Disco articular</b>: placa de {{c1::fibrocartilagem}} que divide a cavidade articular em {{c2::duas}}, como na temporomandibular e na <u>esternoclavicular</u>.",
+ au("au-disco", "<b>Disco articular</b>: placa de {{c1::fibrocartilagem}} que divide a cavidade articular em {{c1::duas}}, como na temporomandibular e na <u>esternoclavicular</u>.",
     "A-aula", SIN, "disco articular", 38, "lâmina 38 e q-0206",
     extra="Discs improve the fit between the bones and absorb shock." + FIG("discos"), itens=["L38", "Q0206", "M1"],
     lacuna=SEM + "nenhum card define disco articular"),
  kh("kh-disco-articular", 1792517965046, "A-aula", SIN, "disco articular", 38, "lâmina 38", itens=["L38", "RP1"]),
  kh("kh-disco-atm", 1792601429159, "R-detalhe", SIN, "disco articular da temporomandibular", 38, "lâmina 38: o exemplo", itens=["L38"]),
- au("au-menisco", "<b>Meniscos</b> são discos {{c1::incompletos}}, em forma de <u>meia-lua</u>, encontrados na articulação do {{c2::joelho}}.",
+ au("au-menisco", "<b>Meniscos</b> são discos {{c1::incompletos}}, em forma de <u>meia-lua</u>, encontrados na articulação do {{c1::joelho}}.",
     "A-aula", SIN, "meniscos", 39, "lâmina 39, monitoria e q-0206",
     extra="They do not cross the whole articular surface.<br>Like discs, they improve the fit and absorb shock." + FIG("meniscos"), itens=["L39", "M1", "Q0206"],
     lacuna="o AnKing só tem as lesões de menisco; falta a definição"),
@@ -321,36 +368,36 @@ CARDS = [
  *_art([("tipo-plana", 1792517965040, "articulação plana"), ("tipo-ginglimo", 1792517965042, "gínglimo (dobradiça)"), ("tipo-trocoidea", 1792517965044, "articulação trocóidea"),
         ("tipo-elipsoidea", 1792517965041, "articulação elipsóidea"), ("tipo-selar", 1792517965045, "articulação selar"),
         ("tipo-esferoidea", 1792517965043, "articulação esferóidea")], "V-pilar", 30, ["L30", "L8", "RP2"], "lâminas 30 e 42 a 50: reconhecer cada tipo pela forma"),
- au("au-plana", "<b>Articulação plana</b>: faces planas e pequenas, que só fazem {{c1::deslizamento}}, e por isso é <u>não axial</u>; exemplo: as {{c2::intercarpais}}.",
+ au("au-plana", "<b>Articulação plana</b>: faces planas e pequenas, que só fazem {{c1::deslizamento}}, e por isso é <u>não axial</u>; exemplo: as {{c1::intercarpais}}.",
     "A-aula", TIP, "plana: deslizamento", 42, "lâmina 42 e material complementar",
     extra="Also the acromioclavicular, zygapophysial, sacroiliac, proximal tibiofibular and tarsal joints.", itens=["L42", "MC1"],
     lacuna=SEM + "nenhum card caracteriza a articulação plana"),
- au("au-ginglimo", "<b>Gínglimo</b> (dobradiça): faz só flexão e extensão, em torno do eixo {{c1::látero-lateral}}, no plano {{c2::sagital}}.",
+ au("au-ginglimo", "<b>Gínglimo</b> (dobradiça): faz só flexão e extensão, em torno do eixo {{c1::látero-lateral}}, no plano {{c1::sagital}}.",
     "A-aula", TIP, "gínglimo: eixo e plano", 43, "lâmina 43",
     extra="A convex surface fits a concave one, as in the ankle (talocrural joint).<br>The capsule is loose in front and behind, with strong collateral ligaments.",
     itens=["L43", "MV1", "MO3"], lacuna=SEM + "nenhum card caracteriza o gínglimo"),
- au("au-trocoidea", "<b>Trocóidea</b>: um pivô gira dentro de um anel de osso e {{c1::ligamento}}, fazendo só {{c2::rotação}} em torno do eixo <u>longitudinal</u>.",
+ au("au-trocoidea", "<b>Trocóidea</b>: um pivô gira dentro de um anel de osso e {{c1::ligamento}}, fazendo só {{c1::rotação}} em torno do eixo <u>longitudinal</u>.",
     "A-aula", TIP, "trocóidea: pivô em anel", 44, "lâmina 44",
     extra="In the median atlantoaxial joint the dens of the axis turns inside the ring of the atlas." + FIG("trocoidea"), itens=["L44"],
     lacuna=SEM + "nenhum card caracteriza a trocóidea"),
  kh("kh-atlantoaxial", 1792571968688, "A-aula", TIP, "articulação atlantoaxial mediana", 44, "lâmina 44: o exemplo de trocóidea", itens=["L44", "RP2"]),
  kh("kh-dente-axis", 1792571968679, "R-detalhe", TIP, "dente do áxis", 44, "lâmina 44: o pivô da atlantoaxial", itens=["L44"]),
- au("au-radioulnares", "<b>Radioulnares</b> proximal e distal: são articulações do tipo {{c1::trocóidea}}, e juntas giram o {{c2::rádio}} sobre a ulna.",
+ au("au-radioulnares", "<b>Radioulnares</b> proximal e distal: são articulações do tipo {{c1::trocóidea}}, e juntas giram o {{c1::rádio}} sobre a ulna.",
     "A-aula", TIP, "radioulnares são trocóideas", 45, "lâmina 45 e roteiro prático",
     extra="This rotation is the pronation and supination of the forearm." + FIG("radioulnar"), itens=["L45", "RP2"],
     lacuna=SEM + "nenhum card dá o tipo das radioulnares"),
- au("au-elipsoidea", "<b>Elipsóidea</b>: projeção <u>oval</u> convexa numa depressão oval, {{c1::biaxial}}: faz flexão e extensão e também {{c2::abdução e adução}}.",
+ au("au-elipsoidea", "<b>Elipsóidea</b>: projeção <u>oval</u> convexa numa depressão oval, {{c1::biaxial}}: faz flexão e extensão e também {{c1::abdução e adução}}.",
     "A-aula", TIP, "elipsóidea: biaxial", 46, "lâmina 46",
     extra="The radiocarpal (wrist) joint is the example.<br>Metacarpophalangeal and atlanto-occipital joints are also ellipsoid.", itens=["L46", "MC4"],
     lacuna=SEM + "nenhum card caracteriza a elipsóidea"),
- au("au-selar", "<b>Articulação selar</b>: o exemplo é a carpometacarpal do {{c1::polegar}}, entre o {{c2::trapézio}} e o primeiro metacarpal.",
+ au("au-selar", "<b>Articulação selar</b>: o exemplo é a carpometacarpal do {{c1::polegar}}, entre o {{c1::trapézio}} e o primeiro metacarpal.",
     "A-aula", TIP, "selar: carpometacarpal do polegar", 48, "lâmina 48",
     extra="Each surface is saddle-shaped and fits the other; it is biaxial.", itens=["L48"], lacuna=SEM + "nenhum card dá a articulação selar"),
  au("au-polegar-planos", "No <b>polegar</b>, os planos se invertem: a flexão e a extensão ocorrem no plano {{c1::frontal}}, e a abdução e a adução, no plano {{c1::sagital}}.",
     "A-aula", TIP, "planos invertidos no polegar", 49, "lâmina 49",
     extra="The thumb is rotated 90 degrees in relation to the other fingers." + FIG("polegar"), itens=["L49"],
     lacuna=SEM + "nenhum card dá a inversão dos planos no polegar"),
- au("au-esferoidea", "<b>Esferóidea</b> (cabeça esférica numa cavidade em <u>taça</u>): é a única {{c1::triaxial}} e existe no ombro e no {{c2::quadril}}.",
+ au("au-esferoidea", "<b>Esferóidea</b> (cabeça esférica numa cavidade em <u>taça</u>): é a única {{c1::triaxial}} e existe no ombro e no {{c1::quadril}}.",
     "A-aula", TIP, "esferóidea: triaxial", 50, "lâmina 50",
     extra="Flexion and extension, abduction and adduction, and rotation, each around its own axis." + FIG("esferoidea"), itens=["L50", "RP2"],
     lacuna=SEM + "nenhum card caracteriza a esferóidea"),
@@ -378,10 +425,6 @@ CARDS = [
        "A-aula", 42, ["MC1", "L42"], "material complementar: outras articulações planas"),
  kh("kh-art-tibiofibular-proximal", 1792540111872, "R-detalhe", TIP, "articulação tibiofibular proximal", 42, "material complementar: plana", itens=["MC1"]),
  kh("kh-art-cabeca-costela", 1792571968843, "R-detalhe", TIP, "articulação da cabeça da costela (costovertebral)", 44, "material complementar", itens=["MC3"]),
- au("au-amortecem", "As fibrocartilagens <b>intra-articulares</b>, os discos e os meniscos, melhoram o <u>encaixe</u> entre os ossos e {{c1::amortecem o impacto}}.",
-    "A-aula", SIN, "função de discos e meniscos", 39, "q-0206 e monitoria: a função que a questão cobra (falta apontada pelo revisor)",
-    extra="The meniscus is a crescent-shaped incomplete disc, so it does not cross the whole joint surface.", itens=["Q0206", "M1"],
-    lacuna="o AnKing só tem as lesões de menisco; nenhum card cobra a função de discos e meniscos"),
  au("au-acessorios", ORG("<b>Acessórios da articulação sinovial</b>, função:<br><br>- une osso a osso e <u>limita</u> a amplitude: {{c1::ligamento}}<br>- <u>divide</u> a cavidade em duas: {{c1::disco}} articular<br>- aumenta a área de contato na <u>margem</u> da cavidade: {{c1::lábio}} articular"),
     "A-aula", SIN, "acessórios da sinovial pela função", 30, "lâminas 30 e 37 a 41: os acessórios lado a lado (falta apontada pelo revisor)",
     extra="Menisci are incomplete discs of the knee.<br>Bursae protect structures during movement.", itens=["L30"],
@@ -416,6 +459,11 @@ _COR = _json.loads((HERE / "correcoes-revisor.json").read_text())  # frente e ve
 for _c in CARDS:
     if _c["key"] in _COR:
         _c["text"] = _COR[_c["key"]]["text"] or _c["text"]; _c["extra"] = _COR[_c["key"]]["extra"] or _c["extra"]
+# F-20261116-CLAUDE-03: cloze de estrutura ou movimento localizável sem figura ganha a imagem do Kenhub (nota de referência, marca preservada)
+_KHIMG = {"au-flexao": "khref-776b5ba919dd86a7e832-back.jpg", "au-abducao": "khref-7336dc3b1a611c57e12d-back.jpg", "au-pe": "khref-3edc53a3b949a0c23bd7-back.jpg", "au-rotacao": "khref-d043d569b55443c8480f-back.jpg", "au-supinacao": "khref-37de209514695be7beff-back.jpg", "au-circunducao": "khref-dcb431525fa63a243871-back.jpg", "au-sutura-local": "khref-2a3c3b7b1ad06161b505-back.jpg", "au-vasc-sinovial": "khref-112dca087492772271c8-back.jpg", "au-ligamentos": "khref-50256b8b70b9701d3e87-back.jpg", "au-ginglimo": "khref-d6c362a8ecfe5f6350e3-back.jpg", "au-elipsoidea": "khref-b1382d793fb6cad79198-back.jpg", "au-costovertebrais": "khref-ff392ddbe81bd01676ad-back.jpg", "au-acessorios": "khref-ae1f72aea297ab4bce7f-back.jpg"}
+for _c in CARDS:
+    if _c["key"] in _KHIMG and "<img" not in (_c.get("extra") or ""):
+        _c["extra"] = (_c.get("extra") or "") + IMG(_KHIMG[_c["key"]])
 finalizar(CARDS, HERE, BUSCA)
 for _c in CARDS:
     if _c["kind"] == "autoral" and not _c.get("busca"):
@@ -429,6 +477,24 @@ DUPLICACAO = {"au-idade-funcional": "ganho: aqui a sinartrose é o ponto de cheg
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
+ "khref-76e1f8395bd48f436a72-back.jpg": "figura do Kenhub (nota de referência, marca preservada): placa epifisária em corte histológico, a sincondrose transitória do osso em crescimento",
+ "khref-61c458a4e8f9d3aa1ed8-back.jpg": "figura do Kenhub (nota de referência, marca preservada): articulações intercarpais em destaque, com ampliação",
+ "khref-03251ea84ad8ed19498a-back.jpg": "figura do Kenhub (nota de referência, marca preservada): esquema da articulação selar com os dois eixos de movimento",
+ "khref-837379e95ffc0ad03875-back.jpg": "figura do Kenhub (nota de referência, marca preservada): disco articular da articulação temporomandibular em destaque",
+ "khref-776b5ba919dd86a7e832-back.jpg": "figura do Kenhub (nota de referência, marca preservada): flexão do antebraço em destaque",
+ "khref-7336dc3b1a611c57e12d-back.jpg": "figura do Kenhub (nota de referência, marca preservada): abdução do braço em destaque",
+ "khref-3edc53a3b949a0c23bd7-back.jpg": "figura do Kenhub (nota de referência, marca preservada): eversão do pé em destaque",
+ "khref-d043d569b55443c8480f-back.jpg": "figura do Kenhub (nota de referência, marca preservada): rotação lateral do braço em destaque",
+ "khref-37de209514695be7beff-back.jpg": "figura do Kenhub (nota de referência, marca preservada): supinação do antebraço em destaque",
+ "khref-dcb431525fa63a243871-back.jpg": "figura do Kenhub (nota de referência, marca preservada): circundução do braço em destaque",
+ "khref-2a3c3b7b1ad06161b505-back.jpg": "figura do Kenhub (nota de referência, marca preservada): sutura coronal em destaque",
+ "khref-112dca087492772271c8-back.jpg": "figura do Kenhub (nota de referência, marca preservada): membrana sinovial da articulação do joelho em destaque",
+ "khref-50256b8b70b9701d3e87-back.jpg": "figura do Kenhub (nota de referência, marca preservada): ligamento colateral tibial do joelho em destaque",
+ "khref-bf37a6a58f1c8baa5dd9-back.jpg": "figura do Kenhub (nota de referência, marca preservada): menisco medial em destaque",
+ "khref-d6c362a8ecfe5f6350e3-back.jpg": "figura do Kenhub (nota de referência, marca preservada): articulação do cotovelo em destaque",
+ "khref-b1382d793fb6cad79198-back.jpg": "figura do Kenhub (nota de referência, marca preservada): articulação radiocarpal em destaque",
+ "khref-ff392ddbe81bd01676ad-back.jpg": "figura do Kenhub (nota de referência, marca preservada): articulação da cabeça da costela em destaque",
+ "khref-ae1f72aea297ab4bce7f-back.jpg": "figura do Kenhub (nota de referência, marca preservada): disco articular em destaque",
  "nebli-uc02-an03-fibrosas.png": "lâmina 9: sutura (linha sutural com tecido fibroso) e sindesmose do antebraço com a membrana interóssea, em detalhe",
  "nebli-uc02-an03-escamosa.png": "lâmina 12: crânio em vista lateral com seta na sutura escamosa, entre temporal e parietal",
  "nebli-uc02-an03-esquindilese.png": "lâmina 14: base do crânio e corte sagital com setas no encaixe do vômer no esfenoide",

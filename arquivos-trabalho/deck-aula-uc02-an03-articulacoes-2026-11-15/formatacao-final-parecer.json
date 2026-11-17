@@ -1,18 +1,18 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "conferente-formatacao-final-uc02-an03-rodada2-2026-11-16T03:36:14"
+  "execucao": "conferente-formatacao-final-uc02-an03-rodada-pos-feedback-rodada2-2026-11-17T08:16:11"
  },
  "cards": {
   "au-mv-planos": {
    "nid": 1794810576670,
-   "sha256": "516fbc8c7d82baf2105ca7eac567ccacdee9648aeab987a9ae537b123f95dbd6",
+   "sha256": "1bc121d386e626280dd341207e7737811069c24e9a96076ccb4ba4be0cbd8a4a",
    "cards": [
     1794810576670
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Organizador de 3 lacunas c1 (sagital, frontal, transverso), título com o eixo 'Movimentos', itens com sublinhado no movimento; nenhuma resposta visível; verso em inglês de 1 linha, sem repetir a frente."
+   "analise": "Organizador com título 'Movimentos' em negrito, linha vazia e 3 linhas iniciadas por '- ', 3 lacunas c1 de 1 palavra (sagital, frontal, transverso); o movimento sublinhado em cada linha fica fora da lacuna e nenhuma resposta aparece em outro ponto; verso novo em inglês com 2 linhas (eixo perpendicular ao plano, flexão lateral da coluna e pronação), sem hífen nem ponto e vírgula, não repete a frente. Sem figura: o card trata de planos, não de estrutura localizável."
   },
   "au-mv-eixos": {
    "nid": 1794810576922,
@@ -26,63 +26,63 @@
   },
   "au-flexao": {
    "nid": 1794810577174,
-   "sha256": "a9bb73a0b28c27f2f9c835c3a74e2590041961de77782c4fefe0e0c3f8e0acab",
+   "sha256": "3fcc33e3c50c35ceedde6160e73f1ae10f001e38ffa62de6538006acae1a4d19",
    "cards": [
     1794810577174
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de 1 palavra (flexão, extensão), 'diminui' e 'aumenta' sublinhados fora das lacunas; verso sobre dorsiflexão e flexão plantar acrescenta, não repete."
+   "analise": "Frase comum com 2 lacunas c1 de 1 palavra (flexão, extensão), um card só; 'diminui' e 'aumenta' sublinhados fora das lacunas tornam cada resposta única com as duas escondidas; 'Ângulo' em negrito de contexto. Verso em inglês de 1 linha (dorsiflexão e flexão plantar), img depois de <br><br> com largura responsiva. Figura khref-776b5ba919dd86a7e832 aberta: braço com seta verde e rótulo 'Flexão do antebraço', rótulo inteiro e legível, marca Kenhub e crédito preservados no canto; mostra o movimento cobrado e não se repete em outro cloze."
   },
   "au-abducao": {
    "nid": 1794810577420,
-   "sha256": "0b05e0e06daff0832c4b58673be9b867fd5ed1a1440bb35deaa89464bfa5dbe7",
+   "sha256": "fc5c94dfb72dcff512fda29b6e94c9cd91529df944d9061d32b8be29fb62eb03",
    "cards": [
     1794810577421
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Abdução/adução em lacunas simples; 'afasta' e 'aproxima' sublinhados discriminam; verso traz a referência do dedo médio e do segundo artelho, diferente da frente."
+   "analise": "Duas lacunas c1 (abdução, adução) numa frase; 'afasta' e 'aproxima' sublinhados fora das lacunas discriminam; 'Linha mediana' em negrito de contexto. Verso de 1 linha em inglês com a referência do dedo médio e do segundo artelho. Figura khref-7336dc3b1a611c57e12d aberta: homem de frente com o braço se afastando do tronco, setas verdes e rótulo 'Abdução do braço' inteiro, marca Kenhub preservada; coerente com o card."
   },
   "au-pe": {
    "nid": 1794810577673,
-   "sha256": "0865ff3c2be09a9fa92e62494ca7735499ae2b28005c214f38add9f27320c064",
+   "sha256": "6e8e5035a5f307922f5f18d5ed127856a9898f193b2f9a662dbb9bd53297167c",
    "cards": [
     1794810577673
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Eversão/inversão com 'fora' e 'dentro' sublinhados; resposta não aparece na frente; verso curto liga a abdução e adução do pé."
+   "analise": "Duas lacunas c1 (eversão, inversão); 'fora' e 'dentro' sublinhados fora das lacunas; começa por 'No pé', com 'pé' em negrito. Verso de 1 linha em inglês. Figura khref-3edc53a3b949a0c23bd7 aberta: pé com seta verde para fora e rótulo 'Eversão do pé', legível, marca Kenhub preservada; mostra o movimento da primeira lacuna."
   },
   "au-rotacao": {
    "nid": 1794810577919,
-   "sha256": "84208b1e3778a73a91d24c70bf0534f2880a03b96217207be416435b1924ff3b",
+   "sha256": "dd6d21123f6ebd059b4052120041801b7b1679e3b613bf135ce50b275fc6a315",
    "cards": [
     1794810577919
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacunas lateral/medial de 1 palavra, 'anterior' sublinhado; verso dá os sinônimos externa e interna sem repetir a frente."
+   "analise": "Duas lacunas c1 (lateral, medial) de 1 palavra; com as duas escondidas a frase ainda decide cada uma por 'para fora' e 'para dentro'; 'anterior' sublinhado e 'rotação' em negrito fora das lacunas. Verso de 1 linha dá os sinônimos externa e interna. Figura khref-d043d569b55443c8480f aberta: cotovelo fletido com o antebraço girando para fora, seta verde no braço e rótulo 'Rotação lateral do braço' em duas linhas, inteiro; marca Kenhub preservada."
   },
   "au-supinacao": {
    "nid": 1794810578176,
-   "sha256": "f36977249e558735a5741e9e866b7a8ac2ebcad611b42c939e82d11fef9ffc3f",
+   "sha256": "956795dcaf7782a5cd67903fa9e3a91ef22921d321893a2817991d4168264ccf",
    "cards": [
     1794810578176
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Supinação e pronação em 1 palavra cada; 'frente' sublinhado discrimina e 'antebraço' em negrito dá contexto; verso fala da posição anatômica e do rádio sobre a ulna."
+   "analise": "Duas lacunas c1 (supinação, pronação); 'frente' sublinhado e 'antebraço' em negrito fora das lacunas; resposta única pelo par frente e trás. Verso de 2 linhas curtas em inglês (posição anatômica, rádio sobre a ulna). Figura khref-37de209514695be7beff aberta: antebraço em duas posições, seta verde levando a palma para a frente, rótulo 'Supinação do antebraço' inteiro, marca Kenhub preservada; não é a mesma figura de au-radioulnares."
   },
   "au-circunducao": {
    "nid": 1794810578497,
-   "sha256": "bb45f13e08691215861dfe78154cac5113f3cd95e00106dc944cd19aa8151a1a",
+   "sha256": "326074699e7dfe885811e4fbd03e42e4e6309b053cd30872521a2ade653a9d8a",
    "cards": [
     1794810578497
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Uma lacuna ('cone'), frase com 1 lacuna, negrito em circundução fora da lacuna; verso sobre articulações biaxiais e esferóideas acrescenta informação."
+   "analise": "Lacuna única 'cone'; 'circundução' em negrito fora da lacuna; a palavra não aparece em outro ponto. Verso de 1 linha sobre articulações biaxiais e esferóideas. Figura khref-dcb431525fa63a243871 aberta: braço em três posições com setas verdes em círculo e rótulo 'Circundução do braço', legível, marca Kenhub preservada; mostra o cone descrito na frente."
   },
   "au-oposicao": {
    "nid": 1794810578745,
@@ -105,26 +105,24 @@
    "analise": "Anteversão/retroversão em lacunas simples, 'frente' sublinhado; verso explica o efeito na curva lombar, sem repetir a frente."
   },
   "au-artrologia": {
-   "nid": 1794810590096,
-   "sha256": "be0b4d127f7b067138c294c0d9f155f2f689a7721c2ad3720668d88eae53a194",
+   "nid": 1794894993063,
+   "sha256": "6d249f9b4cd5e54c18991456e5e68ac459c6bad107226a9fa33d1b9e490c7f97",
    "cards": [
-    1794810590096,
-    1794810590097
+    1794894993063
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (artrologia c1, cinesiologia c2); 'movimento' sublinhado separa as duas; sem oposição que entregue a outra; verso dá as raízes arthro- e kinesio-."
+   "analise": "Agora um card só, com as 2 lacunas em c1 (artrologia, cinesiologia), par que se completa; 'Articulações' em negrito e 'movimento' sublinhado fora das lacunas separam as duas respostas; a forma 'artro-' não aparece na frente. Verso de 1 linha com as raízes arthro- e kinesio-. Sem figura: nomes de disciplinas, não estrutura."
   },
   "au-mobilidade": {
-   "nid": 1794810590518,
-   "sha256": "f16d80740ed362173f420aecd55c6c219f215a3536c953270484ffaa7b4cd13d",
+   "nid": 1794894993488,
+   "sha256": "0798be2bfa33436dc501e740adec4f17d80909c0159ff72f18103180edf59777",
    "cards": [
-    1794810590518,
-    1794810590519
+    1794894993488
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacunas c1 'conjuntivo' e c2 'estabilidade', 'mobilidade' sublinhada; nada vazado por raiz; verso curto sobre massa sólida ou cavidade lubrificada."
+   "analise": "Um card com 2 lacunas c1 (conjuntivo, estabilidade) de 1 palavra; com as duas escondidas a frase continua legível e cada resposta é única ('tecido ...' entre ossos; o inverso da 'mobilidade' sublinhada); 'ossos' em negrito de contexto. Verso de 1 linha em inglês. Sem figura: princípio geral, sem estrutura localizável."
   },
   "au-360": {
    "nid": 1794810590876,
@@ -138,13 +136,13 @@
   },
   "au-estrutural": {
    "nid": 1794810591120,
-   "sha256": "cd4a6dcede80e50eb3051cb2a64f47261c381d48d088597a8595f73194078f89",
+   "sha256": "b47540d16223ef638d7a0236fe1e6d1c8141855a75366ee892f5801aadce2d50",
    "cards": [
     1794810591120
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Reconferido na entrada nova: a linha 2 agora diz 'peça de tecido hialino ou disco resistente', sem 'cartilagem' nem 'fibro-' visíveis, então nenhuma raiz das três respostas (fibrosa, cartilagínea, sinovial) aparece; 3 lacunas c1, sublinhados fora das lacunas, título com o eixo, sem ponto e vírgula; verso em inglês de 1 linha."
+   "analise": "Organizador com título, linha vazia e 3 linhas '- ', 3 lacunas c1 (fibrosa, cartilagínea, sinovial); a frente não traz 'cartilagem', 'fibro-' nem 'sinóvia', só os critérios sublinhados (denso não modelado, hialino, cavidade). Verso corrigido tem 2 linhas em inglês: a primeira dá os dois tecidos das cartilagíneas, a segunda a ordem de mobilidade; sem hífen nem ponto e vírgula. Sem figura: classificação, não estrutura."
   },
   "au-funcional": {
    "nid": 1794810591372,
@@ -197,15 +195,14 @@
    "analise": "Lacuna única 'sinostose'; 'ossifica' sublinhado, 'suturas' em negrito; verso dá a etimologia e a lâmina epifisial no adulto."
   },
   "au-sutura-local": {
-   "nid": 1794810592697,
-   "sha256": "60e98c18807fb783363fa5c86706753a54388d71a462e677cc9cc9082b67bba5",
+   "nid": 1794894999163,
+   "sha256": "bb6c9b755188d9830d0ac1e1c5378220c307738693f112fe37515c8ad7d5d248",
    "cards": [
-    1794810592697,
-    1794810592698
+    1794894999163
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (crânio e face c1, denso não modelado c2), 2 a 3 palavras; sem oposição vazada; verso curto sobre osso suturário."
+   "analise": "Um card com 2 lacunas c1 de 3 palavras (crânio e face, denso não modelado), nome do lugar e tecido da mesma estrutura; 'Suturas' em negrito de contexto; nenhuma palavra das lacunas aparece fora delas. Verso de 1 linha (osso suturário), img depois de <br><br> com largura responsiva. Figura khref-2a3c3b7b1ad06161b505 aberta: crânio em vista lateral com a sutura coronal em verde e rótulo 'Sutura coronal' inteiro; mostra suturas entre ossos do crânio e da face; marca Kenhub preservada. Observação: esta exportação (1360 px) traz a marca-d'água diagonal '© www.kenhub.com' repetida sobre o desenho; não esconde a estrutura nem o rótulo."
   },
   "au-suturas-forma-a": {
    "nid": 1794810593047,
@@ -248,15 +245,14 @@
    "analise": "Lacuna única 'craniossinostose', 'prematuro' sublinhado, 'lactente' em negrito; a raiz 'sinostose' aparece só no verso/outras notas, não na frente; verso explica a forma do crânio."
   },
   "au-metopica": {
-   "nid": 1794810595122,
-   "sha256": "ab6a4cd4a9148d35f1713dcf1bde8a28043ad0241194e8e8affc1360f140923e",
+   "nid": 1794895003842,
+   "sha256": "c83f5136c7a59c43cdd98be7828cb9980373df66111b8606f84d9212b1e8ef7c",
    "cards": [
-    1794810595122,
-    1794810595123
+    1794895003842
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (8 c1, metópica c2); 'sutura frontal' em negrito; sem oposição que entregue; verso sobre o fechamento das suturas até os 80 anos."
+   "analise": "Rodada 2. Texto em ordem: um card com 2 lacunas c1 de 1 palavra (8, metópica), 'Sutura frontal' em negrito de contexto, 'metópica' não aparece fora da lacuna, sem ponto e vírgula, verso de 1 linha em inglês que não repete a frente. Continua sem figura: o executor informou que o acervo Kenhub baixado não tem a sutura frontal (metópica) nem crânio de recém-nascido em vista anterior, e a única figura da aula com suturas do recém-nascido (fontanelas.png) já está em au-fontanelas; como previsto na rodada anterior, sem figura disponível o card passa só com o texto. A disponibilidade no acervo é informação do executor, não foi conferida por mim."
   },
   "au-sindesmose": {
    "nid": 1794810595473,
@@ -289,15 +285,14 @@
    "analise": "Lacuna única 'sinartrose', sem raiz exposta; figura gonfose.png aberta: dente no alvéolo com ligamento periodontal rotulado, legível; verso traz a etimologia e a vascularização."
   },
   "au-sincondrose": {
-   "nid": 1794810597297,
-   "sha256": "1b299ff17b2f0a3eaf676a010aaae6a3a1dc752aa37803f93ee219884a7e106d",
+   "nid": 1794895009037,
+   "sha256": "6a588c9b99189a43b465383152da22ad894b07588d7f125bfd1dd5185b62396d",
    "cards": [
-    1794810597297,
-    1794810597298
+    1794895009038
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (sinartrose c1, ossifica c2), 'hialina' e 'imóvel' sublinhados; figura sincondrose.png aberta: lâmina epifisial e articulações costais, legível e coerente com a aula."
+   "analise": "Rodada 2. Um card com 2 lacunas c1 de 1 palavra (sinartrose, ossifica), 'Sincondrose' em negrito, 'hialina' e 'imóvel' sublinhados fora das lacunas; verso de 2 linhas em inglês (sinostose, lâmina epifisial como exemplo transitório), img depois de <br><br> com largura responsiva. Figura trocada: khref-76e1f8395bd48f436a72 aberta, corte histológico de osso em crescimento com a placa epifisária em verde dentro de uma ampliação circular e rótulo 'Placa epifisária' inteiro e legível, selo Kenhub preservado no canto (a linha de crédito embaixo fica pouco nítida sobre o tecido); mostra a cartilagem hialina do exemplo citado no verso. A repetição acabou: nebli-uc02-an03-sincondrose.png ficou só em au-sincondrose-ex e esta figura não aparece em outro cloze da entrada."
   },
   "au-sincondrose-ex": {
    "nid": 1794810597645,
@@ -311,46 +306,43 @@
   },
   "au-idade-funcional": {
    "nid": 1794810598146,
-   "sha256": "d8a6a0d687334418e1458660248e0acc6d463bc53b31db94966c2acb2b51bd0a",
+   "sha256": "37a67a9a408c6df781731a861fa71ef98b4a8817395d68e8f6e39fbc13b8c7fb",
    "cards": [
     1794810598146
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna única 'sinartrose', 'ossifica' sublinhado e 'idade' em negrito; verso diferencia classe funcional e origem estrutural."
+   "analise": "Lacuna única 'sinartrose' de 1 palavra; 'idade' em negrito e 'ossifica' sublinhado fora da lacuna; 'anfiartrose' visível dá o ponto de partida sem entregar a resposta. Verso corrigido em 2 linhas curtas em inglês (a classe funcional pode mudar, a estrutural não), sem hífen nem ponto e vírgula, não repete a frente. Sem figura: mudança de classe, não estrutura."
   },
   "au-sinfise": {
-   "nid": 1794810598466,
-   "sha256": "f4e53bf7620480f176e937c61b63a472d4f65c23962b5e51e7675527ddc64a28",
+   "nid": 1794895011513,
+   "sha256": "6e5539a62ae0ecb9d8a43d7fb5aadb35b861291331d96967cf18a95362acfc5f",
    "cards": [
-    1794810598466,
-    1794810598467
+    1794895011513
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (ligeiramente móveis c1, mediana c2); figura sinfise.png aberta: sínfise púbica, manubrioesternal e xifoesternal, legível, sem crédito."
+   "analise": "Um card com 2 lacunas c1 (ligeiramente móveis, 2 palavras; mediana, 1 palavra), dois atributos da mesma estrutura; 'Sínfises' em negrito de contexto; nada vazado. Verso de 2 linhas em inglês (disco de fibrocartilagem; exemplos). Figura nebli-uc02-an03-sinfise.png aberta: sínfise púbica com corte ampliado, sínfise manubrioesternal e xifoesternal, três rótulos em português inteiros e legíveis, todas na linha mediana como o card cobra; sem crédito embaixo; não se repete em outro cloze."
   },
   "au-corpo-vertebral": {
-   "nid": 1794810600386,
-   "sha256": "20f3b77d8dbe4041d71bf5ed0d7f992713878b1430ccd5d28df37681f2e4faa6",
+   "nid": 1794895015563,
+   "sha256": "7a06d9c00a4b188c927b7369b4003ddd3f6e182fbbeb6541459e452ac2b53774",
    "cards": [
-    1794810600386,
-    1794810600387
+    1794895015563
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas (epífise anular c1, trabecular c2); figura vertebra.png aberta: corte do corpo vertebral com osso cortical, trabecular, cartilagem articular (epífise anular), nítida e em português."
+   "analise": "Rodada 2. Frente igual e em ordem: um card com 2 lacunas c1 (epífise anular, 2 palavras; trabecular, 1 palavra), 'corpo vertebral' em negrito, respostas fora do resto da frase. O verso perdeu a linha que repetia a frente e ficou com 1 linha em inglês ('Cortical bone forms the outer shell'), que acrescenta a camada externa sem repetir nem usar metatexto; img depois de <br><br> com largura responsiva. Figura nebli-uc02-an03-vertebra.png aberta de novo: corte histológico de dois corpos vertebrais com o disco, setas e rótulos em português inteiros e legíveis (osso cortical, osso trabecular, cartilagem articular (epífise anular), margem epifisial, medula óssea); mostra as duas respostas e o osso cortical do verso; não se repete em outro cloze."
   },
   "au-avasculares": {
-   "nid": 1794810600746,
-   "sha256": "a5d61caa50b70f7d9ce19b140fe92f59de02cd153ed21701b0531541f12d9424",
+   "nid": 1794895016059,
+   "sha256": "4b89ef6d0539bee011af764b0e2c096c83006cd03bc0d0ccada28403e23fc852",
    "cards": [
-    1794810600747,
-    1794810600748
+    1794895016060
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (difusão, periósteo), 'avasculares' sublinhado; figura avascular.png aberta: capilares das placas terminais e disco, em português, legível, coerente com o verso."
+   "analise": "Um card com 2 lacunas c1 de 1 palavra (difusão, periósteo), como e de onde vem a nutrição; 'fibrosas' em negrito e 'avasculares' sublinhado fora das lacunas. Verso de 2 linhas em inglês (exceções vascularizadas; disco nutrido pelas placas terminais), sem ponto e vírgula. Figura nebli-uc02-an03-avascular.png aberta: corpo vertebral com artéria segmentar, capilares das placas terminais e disco intervertebral, rótulos em português inteiros e legíveis; há um '6' de numeração do painel no canto, que não atrapalha; coerente com a segunda linha do verso."
   },
   "au-excecoes": {
    "nid": 1794810601095,
@@ -406,13 +398,13 @@
   },
   "au-acessorios": {
    "nid": 1794810604122,
-   "sha256": "60aaf02fdd086a3d0d84c0c684f571d36ffd2c59c3e403990d09f25122f48ee6",
+   "sha256": "b127e8a41750218b96b8e6421790e4c38f3c85d4d1e9131f1de234baa5161dec",
    "cards": [
     1794810604122
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 3 lacunas (ligamento, disco, lábio), 'limita', 'divide' e 'margem' sublinhados; verso cita meniscos e bolsas, sem repetir a frente."
+   "analise": "Organizador com título de 4 palavras em negrito, linha vazia e 3 linhas '- ', 3 lacunas c1 de 1 palavra (ligamento, disco, lábio); 'limita', 'divide' e 'margem' sublinhados fora das lacunas; nenhuma resposta aparece em outra linha. Verso de 2 linhas em inglês (meniscos, bolsas). Figura khref-837379e95ffc0ad03875 aberta: articulação temporomandibular em corte com o disco em verde, ampliação circular e rótulo 'Disco articular da articulação temporomandibular' inteiro; mostra o disco dividindo a cavidade em duas, a linha do meio do organizador; marca Kenhub preservada. Observação: exportação de 1360 px com a marca-d'água diagonal repetida sobre o desenho, sem esconder a estrutura."
   },
   "au-capsula": {
    "nid": 1794810606044,
@@ -426,45 +418,44 @@
   },
   "au-espaco-potencial": {
    "nid": 1794810607125,
-   "sha256": "47f105462651cca0ade05edc500eeae9fbe1d2d6612081bd45183592a0b0301c",
+   "sha256": "117623a1ef17dbbfd0625976a212f275d8058131ba71e73db8bba957dc9faaad",
    "cards": [
     1794810607125
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna 'espaço potencial' (2 palavras), 'líquido sinovial' sublinhado; verso explica o filme de líquido sem cavidade aberta."
+   "analise": "Lacuna única 'espaço potencial' (2 palavras); 'Cavidade articular' em negrito e 'líquido sinovial' sublinhado fora da lacuna; resposta não aparece em outro ponto. Verso corrigido: 1 frase em inglês (as cartilagens se tocam, separadas por um filme de líquido), sem hífen nem ponto e vírgula, explica o termo em vez de repetir a frente. Sem figura: o card cobra o conceito de espaço potencial; uma figura da cavidade ajudaria, mas a que existe (sinovial-partes) já está em au-capsula."
   },
   "au-vasc-sinovial": {
    "nid": 1794810607369,
-   "sha256": "ff2b5bf6acf635d4e124ed392ff0ba73032691c3bc068479f93f2f76f7745030",
+   "sha256": "834c8b62c0050a0e70de86f4aca9a6c0110a03620e1edb03b65cb3e0573aa183",
    "cards": [
     1794810607369,
     1794810607370
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Organizador de 3 lacunas com índices c1 (sinovial, cápsula) e c2 (cartilagem); graus alto/moderado/ausente sublinhados; sem vazamento; verso explica o plexo periarticular."
+   "analise": "Organizador com título 'Diartrose' (não entrega 'sinovial'), linha vazia e 3 linhas '- ', 3 lacunas de 1 palavra: c1 sinovial e cápsula, c2 cartilagem; alto, moderado e ausente sublinhados fora das lacunas; cada card continua legível com o outro índice à mostra. Verso de 1 linha em inglês sobre o plexo periarticular. Figura khref-112dca087492772271c8 aberta: corte sagital do joelho com a membrana sinovial contornada em verde e rótulo 'Membrana sinovial da articulação do joelho' inteiro, marca Kenhub preservada; mostra a camada mais vascularizada, a primeira linha."
   },
   "au-cartilagem-difusao": {
-   "nid": 1794810607726,
-   "sha256": "2f02a7225e06474e15f410b007a4ff2c4726992d850408b23b0514dfe700c5fb",
+   "nid": 1794895030591,
+   "sha256": "3a8821a39f306787b37947ad35b6a4763e2d2fdba404270a8fc837ff3ff94904",
    "cards": [
-    1794810607726,
-    1794810607727
+    1794895030591
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (nervos c1, líquido sinovial c2), 'difusão' sublinhado; figura cart-avascular.png aberta: vaso e nervo só na cápsula, cartilagem sem eles, legível em inglês."
+   "analise": "Um card com 2 lacunas c1 (nervos, 1 palavra; líquido sinovial, 2 palavras); 'cartilagem articular' em negrito e 'difusão' sublinhado fora das lacunas; começa por 'Sem vasos', resposta única. Verso de 1 linha em inglês com a consequência (cicatriza mal e não dói). Figura nebli-uc02-an03-cart-avascular.png aberta: articulação sinovial em corte com 'Blood vessel' e 'Nerve' só na cápsula e a cartilagem articular lisa, rótulos em inglês legíveis; coerente com o card. Observação: no canto inferior direito sobra uma linha de chamada cujo rótulo ficou fora do recorte; os rótulos que o card usa estão inteiros."
   },
   "au-ligamentos": {
    "nid": 1794810608070,
-   "sha256": "5f6b3abd3f9da24d1de10197670ca3807ae2351bcf2931041aac33737ec6d744",
+   "sha256": "00fb8fbe5df7f512797fd02d9ed4e6387c9e2b7c1ced98295a0701c23e4c862c",
    "cards": [
     1794810608070
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas c1 (osso a osso, músculo a osso), 'limitam' sublinhado; verso sobre ligamentos não contráteis e alavanca anatômica."
+   "analise": "Duas lacunas c1 de 3 palavras (osso a osso, músculo a osso), par que se opõe; 'Ligamentos' em negrito e 'limitam' sublinhado fora das lacunas; 'osso' só aparece dentro das lacunas. Verso de 2 linhas em inglês (não contráteis; alavanca anatômica). Figura khref-50256b8b70b9701d3e87 aberta: joelho em vista anterior com o ligamento colateral tibial em verde e rótulo 'Ligamento colateral tibial do joelho' inteiro, marca Kenhub preservada; mostra um ligamento unindo fêmur e tíbia; não é a figura de au-intra-extra."
   },
   "au-intra-extra": {
    "nid": 1794810608896,
@@ -477,36 +468,24 @@
    "analise": "Duas lacunas c1 (intracapsulares, extracapsular), 'medial' sublinhado; figura ligamentos.png aberta: joelho com cruzados e colateral medial rotulados, legível; rótulos entregam a resposta só no verso, o que é aceito."
   },
   "au-disco": {
-   "nid": 1794810609897,
-   "sha256": "52023013903db7d0d6df0f686e17aac75bb4cf40efe87413478de857eb038341",
+   "nid": 1794895038995,
+   "sha256": "1d49aca55ef8579262aa963907f0ccc8d547945efac109afcc87d432333c3c34",
    "cards": [
-    1794810609897,
-    1794810609898
+    1794895038995
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas (fibrocartilagem c1, duas c2), 'esternoclavicular' sublinhado; figura discos.png aberta: articulação temporomandibular e esternoclavicular com disco articular rotulado, legível."
+   "analise": "Um card com 2 lacunas c1 de 1 palavra (fibrocartilagem, duas), material e efeito do mesmo disco; 'Disco articular' em negrito e 'esternoclavicular' sublinhado fora das lacunas. Verso de 1 linha em inglês (encaixe e amortecimento). Figura nebli-uc02-an03-discos.png aberta: articulação temporomandibular com as cavidades superior e inferior e o disco articular, e a esternoclavicular com o seu disco, rótulos em português inteiros e legíveis; mostra as duas cavidades que o card cobra."
   },
   "au-menisco": {
-   "nid": 1794810611319,
-   "sha256": "cefd4101183c9f2265b579344bb186463e4613e426c19d0202c4aa8be5440ec9",
+   "nid": 1794895044563,
+   "sha256": "6f3ccdfd1242e0767345720a914f421d0657c5e1d6a5201bde3b454989084468",
    "cards": [
-    1794810611319,
-    1794810611320
+    1794895044563
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas (incompletos c1, joelho c2), 'meia-lua' sublinhado; figura meniscos.png aberta: meniscos medial e lateral em vista superior e joelho, legível."
-  },
-  "au-amortecem": {
-   "nid": 1794810612175,
-   "sha256": "4977574a68ff52795e3cc1d181512abb467c0aa8639afbfa26f70803656aecf6",
-   "cards": [
-    1794810612176
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna única 'amortecem o impacto' (3 palavras), 'encaixe' sublinhado; verso explica o menisco como disco incompleto."
+   "analise": "Card fundido com au-amortecem: 2 lacunas c1 (incompletos, 1 palavra; amortecem o impacto, 3 palavras), forma e função da mesma estrutura; 'Meniscos' em negrito e 'meia-lua' sublinhado fora das lacunas; com as duas escondidas a frase segue clara. Verso de 1 frase em inglês com o contraste com o disco articular. Figura nebli-uc02-an03-meniscos.png aberta: platô tibial em vista superior com menisco medial e lateral rotulados e joelho em vista anterior com setas nos meniscos, rótulos legíveis; mostra a meia-lua incompleta."
   },
   "au-labio": {
    "nid": 1794810612493,
@@ -519,25 +498,24 @@
    "analise": "Duas lacunas c1 (glenoidal, acetabular), 'margem' sublinhado; figura labio.png aberta: ombro e quadril com lábio rotulado, rótulos pequenos mas os principais em fonte grande, legível."
   },
   "au-plana": {
-   "nid": 1794810613499,
-   "sha256": "e49b254b6227d0a600864cd53d68b22786528356c86296a83609408e6e8f8140",
+   "nid": 1794895051570,
+   "sha256": "7b569798b7f84f8a73c3e9cb7ac100f720e18bead619eab80cdf30b88d980ab4",
    "cards": [
-    1794810613499,
-    1794810613500
+    1794895051570
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (deslizamento c1, não axial c2), 'planas' sublinhado; verso lista exemplos sem repetir a frente (o verso tem 2 linhas, até 51 palavras)."
+   "analise": "Um card com 2 lacunas c1 (deslizamento, 1 palavra; não axial, 2 palavras), movimento e classe que decorre dele; 'plana' em negrito e 'planas' sublinhado fora das lacunas. Verso de 2 linhas em inglês só com exemplos, cerca de 20 palavras; a segunda linha é uma lista comprida, dentro do limite. Figura khref-61c458a4e8f9d3aa1ed8 aberta: mão em vista palmar com as articulações intercarpais em verde, ampliação circular e rótulo 'Articulações intercarpais' inteiro, marca Kenhub preservada; é o primeiro exemplo do verso."
   },
   "au-ginglimo": {
    "nid": 1794810615172,
-   "sha256": "8c8ebf7d87fff6f1590c32c76be29455c87cd6ef8cdbbf8acdd5b5a71df65a20",
+   "sha256": "f0b160a4679cb8356ea7acd782168a829e47f873ebb5d5e185bb99d7b060e50c",
    "cards": [
     1794810615172
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacuna única 'látero-lateral'; 'Gínglimo' em negrito; verso explica o encaixe convexo-côncavo no tornozelo e cápsula frouxa."
+   "analise": "Lacuna única 'látero-lateral'; 'Gínglimo' em negrito fora da lacuna; nada vazado. Verso de 2 linhas em inglês (encaixe convexo-côncavo no cotovelo e no tornozelo; cápsula frouxa e colaterais fortes). Figura khref-d6c362a8ecfe5f6350e3 aberta: membro superior em vista anterior com a articulação do cotovelo em verde e rótulo 'Articulação do cotovelo' inteiro, marca Kenhub preservada; é o exemplo de gínglimo citado no verso."
   },
   "au-exemplos-tipos": {
    "nid": 1794810615419,
@@ -550,57 +528,54 @@
    "analise": "Organizador de 3 lacunas, cada uma com exemplo sublinhado e tipo oculto; sem raiz vazada; verso lembra a temporomandibular."
   },
   "au-trocoidea": {
-   "nid": 1794810616998,
-   "sha256": "734936a06e0f76377c9d195f1800d71ddf42895a243df5d4829051bcb0efba1b",
+   "nid": 1794895060425,
+   "sha256": "9a8ce3ba146f27b358e2ed8231ab46ce6b36b1bce415adcca1ffd57946e905d0",
    "cards": [
-    1794810616998,
-    1794810616999
+    1794895060426
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (ligamento c1, longitudinal c2); figura trocoidea.png aberta: atlas e áxis com dente e eixo de rotação rotulados em inglês, legível, com apenas um '(c)' de painel."
+   "analise": "Um card com 2 lacunas c1 de 1 palavra (ligamento, longitudinal); 'Trocóidea' em negrito de contexto; respostas fora do resto da frase. Verso de 1 linha em inglês com o dente do áxis no anel do atlas. Figura nebli-uc02-an03-trocoidea.png aberta: atlas e áxis em vista posterossuperior com 'Dens', 'Transverse ligament' e 'Axis of rotation' rotulados em inglês, legíveis; mostra o anel de osso e ligamento e o eixo de rotação; traz a legenda do painel '(c) Atlantoaxial joint, posterosuperior view' e margens brancas largas, sem crédito de fonte."
   },
   "au-costovertebrais": {
    "nid": 1794810617846,
-   "sha256": "237871792292becc1889ead62b7653cd94306e4d5054564301abd555660773d8",
+   "sha256": "7b212e53c4be07d84139e835ad0dafb6e7ce245d89ed639d0c07953cb954abfe",
    "cards": [
     1794810617846
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas c1 (trocóideas, planas), contexto 'Costovertebrais' em negrito; verso explica alça de bomba e de balde."
+   "analise": "Duas lacunas c1 de 1 palavra (trocóideas, planas); 'Costovertebrais' em negrito de contexto; os grupos de costelas e os apelidos entre parênteses separam as respostas. Verso de 2 linhas curtas em inglês (pump handle, bucket handle). Figura khref-ff392ddbe81bd01676ad aberta: vértebra torácica em vista superior com a articulação da cabeça da costela em verde, ampliação circular e rótulo 'Articulação da cabeça da costela' inteiro, marca Kenhub preservada. Observação: exportação de 1360 px com a marca-d'água diagonal repetida, sem esconder a estrutura."
   },
   "au-radioulnares": {
-   "nid": 1794810618417,
-   "sha256": "0a3447d183fdeab54baa43ead5c3b14be82bbd6a5fd3e159f255f249b8d6c864",
+   "nid": 1794895063575,
+   "sha256": "0b7f357db5a678bbddf517989b4abc22bf462c087c2b8e82dfe9ef42d00557e3",
    "cards": [
-    1794810618417,
-    1794810618418
+    1794895063575
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (trocóideas c1, supinação e pronação c2); figura radioulnar.png aberta: antebraço em supinação e pronação com articulações radioulnares rotuladas, legível."
+   "analise": "Um card com 2 lacunas c1 (trocóideas, 1 palavra; supinação e pronação, 3 palavras), tipo e movimento da mesma articulação; 'Radioulnares' em negrito de contexto. Verso de 1 linha em inglês (rádio gira sobre a ulna no eixo longitudinal). Figura nebli-uc02-an03-radioulnar.png aberta: antebraço em supinação e em pronação com 'Proximal radioulnar joint', 'Distal radioulnar joint' e 'Radius bone rotating over ulna', rótulos em maiúsculas inteiros e legíveis, título 'supinação/pronação (antebraço)' no alto; mostra as duas articulações e o movimento cobrados."
   },
   "au-elipsoidea": {
-   "nid": 1794810618770,
-   "sha256": "b3992ec2e857ca349cde53efd699ae9b9ceabe951aa06313325ee61bc8c14bb4",
+   "nid": 1794895064240,
+   "sha256": "e358f3f50c0fc02a921017f42216e304f46f8bad3fdd515e13bebc91c644f995",
    "cards": [
-    1794810618770,
-    1794810618771
+    1794895064240
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas (biaxial c1, abdução e adução c2), 'oval' sublinhado; verso cita o punho e outras articulações elipsóideas."
+   "analise": "Um card com 2 lacunas c1 (biaxial, 1 palavra; abdução e adução, 3 palavras), número de eixos e o segundo par de movimentos; 'Elipsóidea' em negrito e 'oval' sublinhado fora das lacunas; a frase tem dois sinais de dois-pontos, o que pesa um pouco na leitura mas não é defeito de regra. Verso de 2 linhas em inglês (punho como exemplo; outras elipsóideas). Figura khref-b1382d793fb6cad79198 aberta: punho com as faces da articulação radiocarpal em verde e rótulo 'Articulação radiocarpal' inteiro, marca Kenhub preservada; é o exemplo do verso."
   },
   "au-selar": {
    "nid": 1794810619872,
-   "sha256": "4ca865d8a9cebf5831178c0940b0db083fa0bf1d338f1e869bbe89c47ee36c4a",
+   "sha256": "f875094778a69e2a3fad4a9abd1dfe98d7c53f49bd793c227d8d6052cb73b9d7",
    "cards": [
     1794810619873
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacuna única 'trapézio', 'polegar' sublinhado; verso explica o encaixe selar e os planos invertidos."
+   "analise": "Lacuna única 'trapézio'; 'Articulação selar' em negrito e 'polegar' sublinhado fora da lacuna. Verso de 2 linhas em inglês (faces em sela; biaxial com os planos trocados no polegar). Figura khref-03251ea84ad8ed19498a aberta: esquema do Kenhub com as duas peças em sela, setas verdes dos dois eixos e rótulo 'Articulação selar' inteiro, marca preservada; mostra o encaixe e os dois eixos descritos no verso. Observação: a figura ensina o tipo de articulação, não localiza o trapézio."
   },
   "au-polegar-planos": {
    "nid": 1794810620441,
@@ -613,15 +588,14 @@
    "analise": "Duas lacunas c1 (frontal, sagital), frase de 2 lacunas; figura polegar.png aberta: mão com plano frontal e sagital do polegar, legível, rótulos coerentes com o card."
   },
   "au-esferoidea": {
-   "nid": 1794810620694,
-   "sha256": "965165e3d6d4d53b84caa9dd0493d275fa75de3c8768e5dc3b124201c7cf7d8d",
+   "nid": 1794895068672,
+   "sha256": "eab14fdd753b9004a1be9205fdd1fa8d1e23471acde73bf2060138c4d8e8e433",
    "cards": [
-    1794810620694,
-    1794810620695
+    1794895068672
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Duas lacunas de índices distintos (triaxial c1, quadril c2), 'taça' sublinhado; figura esferoidea.png aberta: ombro e quadril com ícone de eixos, legível."
+   "analise": "Um card com 2 lacunas c1 de 1 palavra (triaxial, quadril); 'Esferóidea' em negrito e 'taça' sublinhado fora das lacunas; 'ombro' visível pede o par. Verso de 1 linha em inglês com os três pares de movimento. Figura nebli-uc02-an03-esferoidea.png aberta: ombro com as setas de abdução/adução, flexão/extensão e rotação e três eixos, quadril com 'Acetabulum of hip bone' e 'Head of femur' e ícone da esfera na taça; títulos em português grandes; os rótulos das setas do ombro são pequenos, mas inteiros e legíveis."
   },
   "au-entorse": {
    "nid": 1794810621544,

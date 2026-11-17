@@ -25,7 +25,7 @@
  },
  "au-estrutural": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Articulações</b>, classificação pela estrutura:<br><br>- massa de tecido <u>denso não modelado</u>: {{c1::fibrosa}}<br>- peça de tecido <u>hialino</u> ou disco resistente, pouco ou nenhum movimento: {{c1::cartilagínea}}<br>- <u>cavidade</u> envolta por cápsula: {{c1::sinovial}}</div>",
-  "extra": "Mobility generally rises from fibrous to cartilaginous to synovial joints."
+  "extra": "Cartilaginous joints are united by hyaline cartilage or by fibrocartilage.<br>Mobility generally rises from fibrous to cartilaginous to synovial joints."
  },
  "au-mapa-fibrosas": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Articulações fibrosas</b>, tipos:<br><br>- entre ossos do <u>crânio</u>: {{c1::sutura}}<br>- fibras em <u>feixes</u>, como um ligamento: {{c1::sindesmose}}<br>- <u>dente</u> no alvéolo: {{c1::gonfose}}</div>",
@@ -36,7 +36,7 @@
   "extra": "Syn- means together and -ostosis bone: two bones become one.<br>The epiphyseal plate becomes a synostosis in the adult."
  },
  "au-sutura-local": {
-  "text": "<b>Suturas</b>: só existem entre ossos do {{c1::crânio e face}}, unidos por tecido conjuntivo {{c2::denso não modelado}}.",
+  "text": "<b>Suturas</b>: só existem entre ossos do {{c1::crânio e face}}, unidos por tecido conjuntivo {{c1::denso não modelado}}.",
   "extra": "A small extra bone inside a suture is a sutural bone."
  },
  "au-sindesmose": {
@@ -48,19 +48,19 @@
   "extra": "Gomphos means peg, like a tooth in its socket.<br>With the sutures, it is one of the two vascularized fibrous joints.<br><br><img src=\"nebli-uc02-an03-gonfose.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-sincondrose": {
-  "text": "<b>Sincondrose</b>: articulação cartilagínea primária, de cartilagem <u>hialina</u>, <u>imóvel</u> ({{c1::sinartrose}}) e que, com o tempo, {{c2::ossifica}}.",
-  "extra": "It is made of hyaline cartilage; its ossification leaves a synostosis, a kind of scar.<br><br><img src=\"nebli-uc02-an03-sincondrose.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "text": "<b>Sincondrose</b>: articulação cartilagínea primária, de cartilagem <u>hialina</u>, <u>imóvel</u> ({{c1::sinartrose}}) e que, com o tempo, {{c1::ossifica}}.",
+  "extra": "Its ossification leaves a synostosis, a kind of bony scar.<br>The epiphyseal plate of a growing long bone is the transient example.<br><br><img src=\"khref-76e1f8395bd48f436a72-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-sincondrose-ex": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Sincondroses</b>, exemplos:<br><br>- <u>transitória</u>, cartilagem de crescimento dos ossos longos: {{c1::lâmina epifisial}}<br>- costela com a sua <u>cartilagem</u>: {{c1::costocondral}}<br>- <u>primeira</u> costela com o manúbrio: {{c1::esternocostal}}</div>",
   "extra": "The other sternocostal joints are synovial.<br><br><img src=\"nebli-uc02-an03-sincondrose.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-corpo-vertebral": {
-  "text": "No corte do <b>corpo vertebral</b>, a camada de cartilagem articular voltada para o disco é a {{c1::epífise anular}}, e o interior é de osso {{c2::trabecular}} com medula.",
-  "extra": "Cortical bone forms the outer shell.<br>Annular epiphysis is the lecture name for the cartilage layer facing the disc.<br><br><img src=\"nebli-uc02-an03-vertebra.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "text": "No corte do <b>corpo vertebral</b>, a camada de cartilagem articular voltada para o disco é a {{c1::epífise anular}}, e o interior é de osso {{c1::trabecular}} com medula.",
+  "extra": "Cortical bone forms the outer shell.<br><br><img src=\"nebli-uc02-an03-vertebra.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-avasculares": {
-  "text": "Articulações <b>fibrosas</b> e cartilagíneas, em geral <u>avasculares</u>, se nutrem por {{c1::difusão}}, sobretudo a partir do {{c2::periósteo}}.",
+  "text": "Articulações <b>fibrosas</b> e cartilagíneas, em geral <u>avasculares</u>, se nutrem por {{c1::difusão}}, sobretudo a partir do {{c1::periósteo}}.",
   "extra": "Exceptions: sutures and the periodontal ligament are vascularized.<br>The intervertebral disc is fed from the capillaries of the vertebral end plates.<br><br><img src=\"nebli-uc02-an03-avascular.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-excecoes": {
@@ -84,23 +84,55 @@
   "extra": "It deepens the socket of the two ball-and-socket joints.<br><br><img src=\"nebli-uc02-an03-labio.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-plana": {
-  "text": "Na articulação <b>plana</b>, as faces <u>planas</u> e pequenas só fazem {{c1::deslizamento}}, e por isso ela é {{c2::não axial}}.",
-  "extra": "Examples: the intercarpal, intermetacarpal, intertarsal and intermetatarsal joints.<br>Also the acromioclavicular, zygapophysial, sacroiliac and proximal tibiofibular joints."
+  "text": "Na articulação <b>plana</b>, as faces <u>planas</u> e pequenas só fazem {{c1::deslizamento}}, e por isso ela é {{c1::não axial}}.",
+  "extra": "Examples: intercarpal, intermetacarpal, intertarsal, intermetatarsal and tarsometatarsal joints.<br>Also subtalar, proximal tibiofibular, sternocostal, zygapophysial, acromioclavicular, sternoclavicular and sacroiliac joints.<br><br><img src=\"khref-61c458a4e8f9d3aa1ed8-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-ginglimo": {
   "text": "<b>Gínglimo</b> (dobradiça): só faz flexão e extensão, em torno do eixo {{c1::látero-lateral}}.",
-  "extra": "A convex surface fits a concave one, as in the ankle (talocrural joint).<br>The capsule is loose in front and behind, with strong collateral ligaments."
+  "extra": "A convex surface fits a concave one, as in the elbow and the ankle (talocrural joint).<br>The capsule is loose in front and behind, with strong collateral ligaments.<br><br><img src=\"khref-d6c362a8ecfe5f6350e3-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-trocoidea": {
-  "text": "<b>Trocóidea</b>: um pivô gira dentro de um anel de osso e {{c1::ligamento}}, com rotação em torno do eixo {{c2::longitudinal}}.",
+  "text": "<b>Trocóidea</b>: um pivô gira dentro de um anel de osso e {{c1::ligamento}}, com rotação em torno do eixo {{c1::longitudinal}}.",
   "extra": "In the median atlantoaxial joint the dens of the axis turns inside the ring of the atlas.<br><br><img src=\"nebli-uc02-an03-trocoidea.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-radioulnares": {
-  "text": "<b>Radioulnares</b> proximal e distal: são articulações {{c1::trocóideas}}, que permitem a {{c2::supinação e pronação}} do antebraço.",
+  "text": "<b>Radioulnares</b> proximal e distal: são articulações {{c1::trocóideas}}, que permitem a {{c1::supinação e pronação}} do antebraço.",
   "extra": "The radius turns over the ulna around the longitudinal axis.<br><br><img src=\"nebli-uc02-an03-radioulnar.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-selar": {
   "text": "<b>Articulação selar</b>: o exemplo é a carpometacarpal do <u>polegar</u>, entre o primeiro metacarpal e o {{c1::trapézio}}.",
-  "extra": "Saddle-shaped surfaces fit each other.<br>Biaxial: flexion/extension and abduction/adduction, with the planes swapped in the thumb."
+  "extra": "Saddle-shaped surfaces fit each other.<br>Biaxial: flexion/extension and abduction/adduction, with the planes swapped in the thumb.<br><br><img src=\"khref-03251ea84ad8ed19498a-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-mv-planos": {
+  "text": null,
+  "extra": "Each movement happens in a plane, around the axis perpendicular to that plane.<br>Lateral flexion of the spine is also frontal, and pronation and supination are transverse."
+ },
+ "au-idade-funcional": {
+  "text": null,
+  "extra": "The functional class describes movement, so it can change during life.<br>The structural class stays the same."
+ },
+ "au-sinfise": {
+  "text": null,
+  "extra": "A fibrocartilage disc joins bones whose surfaces are covered by hyaline cartilage.<br>Examples: pubic, intervertebral, manubriosternal, xiphisternal and sacrococcygeal.<br><br><img src=\"nebli-uc02-an03-sinfise.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-costovertebrais": {
+  "text": null,
+  "extra": "Pump handle raises the sternum.<br>Bucket handle widens the chest.<br><br><img src=\"khref-ff392ddbe81bd01676ad-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-elipsoidea": {
+  "text": null,
+  "extra": "The radiocarpal (wrist) joint is the example.<br>Metacarpophalangeal, metatarsophalangeal, carpometacarpal II to V and atlanto-occipital joints are also ellipsoid.<br><br><img src=\"khref-b1382d793fb6cad79198-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-acessorios": {
+  "text": null,
+  "extra": "Menisci are incomplete discs of the knee.<br>Bursae protect structures during movement.<br><br><img src=\"khref-837379e95ffc0ad03875-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-espaco-potencial": {
+  "text": "<b>Cavidade articular</b>: é um {{c1::espaço potencial}}, com apenas um pequeno volume de <u>líquido sinovial</u>.",
+  "extra": null
+ },
+ "au-menisco": {
+  "text": "<b>Meniscos</b>: discos {{c1::incompletos}} do joelho, em <u>meia-lua</u>, que melhoram o encaixe dos ossos e {{c1::amortecem o impacto}}.",
+  "extra": "Articular discs do the same job, but they cross the whole joint and split the cavity in two.<br><br><img src=\"nebli-uc02-an03-meniscos.png\" style=\"width:100%;max-width:850px;height:auto\">"
  }
 }

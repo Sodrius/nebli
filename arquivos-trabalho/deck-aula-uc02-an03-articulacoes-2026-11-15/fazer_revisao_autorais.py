@@ -85,7 +85,6 @@ C = [
  ("au-esferoidea", "ima", "lista", "lista da fonte com parte visível", "a esferóidea pelos eixos e pelos dois exemplos"),
  ("au-exemplos-tipos", "antif", "padrao", "critério visível por linha e o nome na lacuna", "os outros exemplos de cada tipo, do material complementar"),
  ("au-costovertebrais", "forame", "oposicao", "dois nomes com o critério de cada um visível", "as costovertebrais por nível"),
- ("au-amortecem", "sinus", "decora", "fato situado em que o atributo torna a resposta única", "a função de discos e meniscos"),
  ("au-acessorios", "antif", "padrao", "critério visível por linha e o nome na lacuna", "três acessórios da sinovial pela função"),
  ("au-sindesmose-classe", "meso", "lista", "duas linhas com uma palavra destacada cada", "a classe funcional de cada sindesmose da lâmina 18"),
  ("au-espaco-potencial", "sinus", "decora", "estrutura em negrito com o atributo que a distingue", "a cavidade articular como espaço potencial"),
