@@ -1,0 +1,612 @@
+{
+ "revisor": {
+  "identidade": "Claude Sonnet 5.5 (claude-sonnet-5-5), revisor unico, agente independente, rubrica revisor-calibrado 15/11/2026 + MODELOS-AUTORAL 16/11 (C4 organizador <= 3 lacunas; C4b duas lacunas no mesmo indice; regra de imagem em anatomia)",
+  "execucao": "revisor-unico/uc02-an06-circulatorio-linfatico-2-2026-11-16/plan-bc24a59a2e66cf83"
+ },
+ "plan_hash_revisado": "81b1ce64a5fb6f24",
+ "acervo": [
+  {
+   "key": "ak1486778716772",
+   "veredito": "sair",
+   "motivo": "Repete a primeira linha de au-trigono-limites (limite superior = ligamento inguinal), verso vazio (lint), figuras repetidas em 3 notas."
+  },
+  {
+   "key": "ak1486778497083",
+   "veredito": "ok",
+   "motivo": "NAVeL: unico card que cobra a ordem lateral-medial do trigono (lamina 20); serve. A lacuna longa (nerve-artery-vein-lymphatics) e do AnKing e Davi aceita mnemonico; au-trigono-limites nao cobra a ordem em lacuna."
+  },
+  {
+   "key": "ak1521680301551",
+   "veredito": "sair",
+   "motivo": "Raiz da resposta na frente ('femoral vein' / 'femoral triangle', lint), duplica au-safenas, e o verso e clinica cirurgica (acesso pela safena) que a aula nao pede."
+  },
+  {
+   "key": "ak1521594761405",
+   "veredito": "sair",
+   "motivo": "Duplica a metade inferior de au-cavas (iliacas comuns formam a cava inferior), traz nivel vertebral L4-L5 que nao esta nas laminas (e varia: L5 na maioria dos textos) e tem siglas sem nome por extenso (IVC, L4, L5)."
+  }
+ ],
+ "completude": [
+  {
+   "item": "EX1 (L22)",
+   "veredito": "falta",
+   "o_que_falta": "As veias profundas do membro inferior de baixo para cima (plantares, tibiais e fibulares, poplitea, femoral) so aparecem no verso de au-femoral-iliaca, sem lacuna; nao ha IO de veia poplitea, fibular, tibial posterior nem dorsal do pe. Item do exercicio e da lamina 22.",
+   "proposta": "Frente: <b>Veias profundas do membro inferior</b>, <u>de baixo para cima</u>:<br><br>plantares → {{c1::tibiais e fibulares}} → {{c1::poplítea}} → {{c1::femoral}} | Verso: Each deep vein accompanies the artery of the same name<br>Above the inguinal ligament the femoral vein continues as the external iliac<br><br><img nebli-uc02-an06-veias-mi.png (lâmina 22, hoje em au-drenagem-mi)> | Fonte: lâmina 22 e exercício EX1.",
+   "resolucao": "coberto: EX1 por au-profundas-mi, RT1 por au-cavas-territorio, L7/L46 pela nota au-coronarias da aula 05 associada, L44 no verso de au-braquiocefalica, L38 e L16 nos versos reescritos"
+  },
+  {
+   "item": "RT1 (roteiro teorico: qual veia recebe todo o aporte venoso da cavidade abdominopelvica e membros inferiores; qual recebe o do torax, MS, cabeca e pescoco)",
+   "veredito": "falta",
+   "o_que_falta": "Pergunta direta do roteiro; so aparece no verso de au-cavas (nao e cobrada em lacuna).",
+   "proposta": "Frente: A <b>veia cava inferior</b> recebe todo o sangue da cavidade {{c1::abdominopélvica}} e dos membros inferiores, e a superior, o do tórax, da cabeça, do pescoço e dos membros superiores. | Verso: Two large trunks collect the whole systemic venous return: the inferior one from below the diaphragm, the superior one from above | Fonte: roteiro teórico, lâminas 28 e 45. (Lacuna em 'abdominopélvica' para não sair pela raiz 'inferior/superior'.)",
+   "resolucao": "coberto: EX1 por au-profundas-mi, RT1 por au-cavas-territorio, L7/L46 pela nota au-coronarias da aula 05 associada, L44 no verso de au-braquiocefalica, L38 e L16 nos versos reescritos"
+  },
+  {
+   "item": "L7 e L46",
+   "veredito": "falta",
+   "o_que_falta": "Leve: coronarias e ostio do seio coronario tem IO compartilhado, mas o retorno venoso (seio coronario recebe as veias do coracao e abre no atrio direito) so aparece no verso de au-trajeto-direito.",
+   "proposta": "Frente: O <b>seio coronário</b> recolhe as veias do coração e se abre no {{c1::átrio direito}}. | Verso: It runs in the coronary sulcus on the back of the heart, between atria and ventricles | Fonte: lâminas 7 e 46. (Opcional: cobre-se com o verso e os IO.)",
+   "resolucao": "coberto: EX1 por au-profundas-mi, RT1 por au-cavas-territorio, L7/L46 pela nota au-coronarias da aula 05 associada, L44 no verso de au-braquiocefalica, L38 e L16 nos versos reescritos"
+  },
+  {
+   "item": "L44",
+   "veredito": "falta",
+   "o_que_falta": "Veia vertebral (e destino da jugular externa) sem card; so jugulares interna e externa tem IO.",
+   "proposta": "Sem nota nova: acrescentar ao verso de au-braquiocefalica a linha 'The external jugular drains into the subclavian vein and the vertebral vein into the brachiocephalic vein'.",
+   "resolucao": "coberto: EX1 por au-profundas-mi, RT1 por au-cavas-territorio, L7/L46 pela nota au-coronarias da aula 05 associada, L44 no verso de au-braquiocefalica, L38 e L16 nos versos reescritos"
+  },
+  {
+   "item": "L38 e L16",
+   "veredito": "falta",
+   "o_que_falta": "Raspao: a segunda metade de L38 (obstrucao da cava superior usa o sistema azigo) e as arterias suprarrenais (L16) so existiam fora dos cards; as correcoes de au-azigo e au-abdominal-pares (verso) resolvem sem nota nova.",
+   "proposta": "Aplicar os versos propostos em au-azigo e au-abdominal-pares.",
+   "resolucao": "coberto: EX1 por au-profundas-mi, RT1 por au-cavas-territorio, L7/L46 pela nota au-coronarias da aula 05 associada, L44 no verso de au-braquiocefalica, L38 e L16 nos versos reescritos"
+  }
+ ],
+ "cards": [
+  {
+   "key": "au-coronariana",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Lacuna unica e binaria (sistemica) vale pouco, e o verso so repete a aula ('The lecture lists...'): nao diz por que a coronariana e sistemica. Frente mantida; o verso passa a dar o porque (sai da aorta) e o retorno pelo seio coronario.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Circulação coronariana</b>: é a parte da circulação {{c1::sistêmica}} que irriga o próprio coração.",
+   "verso": "The right and left coronary arteries arise from the ascending aorta, and the cardiac veins return the blood to the right atrium through the coronary sinus<br><br><img src=\"khref-a6c3092bd5cd1561a35b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "verso aplicado como proposto",
+   "segunda_passada": "ok: texto aplicado; figura Kenhub destaca a coronaria direita (o verso cita as duas), serve."
+  },
+  {
+   "key": "au-trajeto-direito",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Sequencia fiel a lamina 3, duas lacunas curtas no mesmo indice (C4b), a frente faz sentido com as duas escondidas e a resposta e unica; verso acrescenta a origem do sangue (cavas e seio coronario). Figura da lamina 3 serve (so o icone do coracao e a linha rosa do topo esquerdo sao residuo de lamina: recortar se der).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: figura recortada sem linhas; resta uma lasca do icone no canto superior esquerdo (menor, ignorar)."
+  },
+  {
+   "key": "au-trajeto-esquerdo",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Resposta por oposicao (C3b): 'ventriculo esquerdo' esta visivel na mesma frase, entao 'atrio' sai por exclusao, e 'chega por quatro veias' ja diz atrio. O verso so repete a frente em ordem (C3). Troca: lacunas nas duas valvas do coracao esquerdo (mitral e aortica), que sao o que a lamina 3 pede, e verso com o porque.",
+   "padroes": [
+    "resposta-visivel",
+    "verso",
+    "lacuna-ruim"
+   ],
+   "frente": "Depois da <b>hematose</b>, as quatro veias pulmonares levam o sangue ao átrio esquerdo, que o passa ao ventrículo esquerdo pela valva {{c1::mitral}}. Daí o sangue sai para o corpo pela valva {{c1::aórtica}}.",
+   "verso": "The mitral valve is also called the bicuspid valve, because it has two cusps<br>It stops blood from flowing back into the left atrium when the ventricle contracts<br><br><img src=\"khref-418f6fc2d674678d0c32-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "frente e verso aplicados; figura trocada pela valva mitral do Kenhub",
+   "segunda_passada": "corrigir leve: a figura Kenhub destaca as veias pulmonares e o card cobra as valvas mitral e aortica; trocar pela figura Kenhub das valvas (ja existem IO de valva aortica e mitral nas notas associadas) mantendo o texto.",
+   "frente_2": "Depois da <b>hematose</b>, as quatro veias pulmonares levam o sangue ao átrio esquerdo, que o passa ao ventrículo esquerdo pela valva {{c1::mitral}}. Daí o sangue sai para o corpo pela valva {{c1::aórtica}}.",
+   "verso_2": "The mitral valve is also called the bicuspid valve, because it has two cusps<br>It stops blood from flowing back into the left atrium when the ventricle contracts<br><br><img src=\"khref-418f6fc2d674678d0c32-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-colateral",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Moore (nao e da lamina) e a cor azul diz 'A-aula': deveria ser rosa (detalhe), como au-terminais. Lacuna 'anastomoses' compete com 'colaterais' (o proprio titulo 'Circulacao colateral'): duas respostas possiveis. O verso repete o fim da frente ('levam tempo' / 'nao compensam'). Troca: lacuna no nome 'colaterais' e verso com o porque. Preferivel: fundir com au-terminais (ver fusoes).",
+   "padroes": [
+    "duas-respostas",
+    "verso"
+   ],
+   "frente": "Quando um vaso principal é ocluído, o sangue segue por canais menores, as vias {{c1::colaterais}}, que se abrem aos poucos.",
+   "verso": "Collaterals are small anastomoses that must widen first, so they cannot rescue a sudden occlusion",
+   "resolucao": "aplicado com uma lacuna só (colaterais) e cor rosa, R-detalhe; não fundido com au-terminais (dois conceitos)",
+   "segunda_passada": "ok: lacuna unica 'colaterais', cor rosa."
+  },
+  {
+   "key": "au-terminais",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'retina' como lacuna nao e unica (o proprio verso lista cerebro, figado, rins, baco e intestino como terminais funcionais) e o que se decora e o conceito, nao o orgao. Troca: lacuna no nome 'terminais'. Sem figura, mas e conceito, nao estrutura localizavel. Preferivel: fundir com au-colateral.",
+   "padroes": [
+    "duas-respostas",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Artérias sem anastomoses</b> com as vizinhas são {{c1::terminais}}, e a oclusão de uma delas interrompe a irrigação do território.",
+   "verso": "The central artery of the retina is a true end artery<br>Brain, liver, kidneys, spleen and intestines have only functional end arteries",
+   "resolucao": "aplicado como proposto",
+   "segunda_passada": "ok: nao fundir e aceitavel (dois conceitos, uma lacuna cada)."
+  },
+  {
+   "key": "au-aorta-partes",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Duas lacunas triviais: 'abdominal' sai por oposicao com 'Aorta toracica' e 'arco' sai pela sequencia ascendente-arco-descendente. Card repete o que 6 IO (aorta, descendente, toracica, abdominal, ascendente, arco) ja identificam. Troca: lacuna unica no limite (diafragma), que e o fato que se decora.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim",
+    "repeticao"
+   ],
+   "frente": "<b>Aorta torácica</b>: reúne a parte ascendente, o arco e a parte descendente, que termina no {{c1::diafragma}}, onde a aorta passa a ser a abdominal.",
+   "verso": "The aorta crosses the diaphragm through the aortic hiatus, at about the level of T12<br>The abdominal aorta gives the abdominal and pelvic branches<br><br><img src=\"khref-048d32c4ff205dd5-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado; figura trocada pelo hiato aórtico do Kenhub",
+   "segunda_passada": "corrigir leve: a figura Kenhub e um corte sagital com a aorta abdominal em verde, sem marcar o diafragma que a lacuna cobra; trocar por figura que mostre a aorta atravessando o diafragma (hiato aortico). Texto ok.",
+   "frente_2": "<b>Aorta torácica</b>: reúne a parte ascendente, o arco e a parte descendente, que termina no {{c1::diafragma}}, onde a aorta passa a ser a abdominal.",
+   "verso_2": "The aorta crosses the diaphragm through the aortic hiatus, at about the level of T12<br>The abdominal aorta gives the abdominal and pelvic branches<br><br><img src=\"khref-048d32c4ff205dd5-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-arco",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Organizador fiel a lamina 8 (concordo com a divergencia a), mas a frente tem 35 palavras (lint) por repetir 'esquerda' em duas linhas. O verso 'Three branches, from right to left' acrescenta pouco; aproveitar para resolver a divergencia do gabarito (coronarias nao sao ramos do arco). Texto enxuto, 3 lacunas, um destaque por linha.",
+   "padroes": [
+    "tamanho",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Ramos do arco da aorta</b>:<br><br>- <u>direita</u>, cabeça e membro superior: tronco {{c1::braquiocefálico}}<br>- <u>esquerda</u>, cabeça e pescoço: {{c1::carótida comum}}<br>- <u>esquerda</u>, membro superior: {{c1::subclávia}}</div>",
+   "verso": "Three branches, from right to left<br>The coronary arteries arise lower, from the ascending aorta, so they are not branches of the arch<br><br><img src=\"nebli-uc02-an06-arco.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado, com título em negrito mais curto e menos sublinhado (limite do lint)",
+   "segunda_passada": "ok: frase enxuta, um destaque por linha, titulo com 3 palavras em negrito; verso resolve a divergencia do gabarito."
+  },
+  {
+   "key": "au-tronco-braquiocefalico",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Duas lacunas no mesmo indice, resposta unica, verso mostra o contraste com o lado esquerdo (acrescenta o que au-arco nao diz: a bifurcacao). Segue a lamina 8 e o gabarito P4 corretamente. Coexiste com au-arco (Davi, 15/11: organizador e avulso podem conviver).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-willis",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato situado, duas lacunas curtas no mesmo indice, sem raiz na frente; verso acrescenta de onde vem a vertebral. Figura do Kenhub (nao aberta, conferida pelo executor).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura trocada pela artéria basilar na base do encéfalo, que mostra o círculo arterial",
+   "segunda_passada": "corrigir leve: a figura destaca so a carotida interna no pescoco e nao mostra o poligono de Willis nem a vertebral; trocar por figura Kenhub do poligono (vista inferior do encefalo). Texto ok.",
+   "frente_2": "<b>Circulação cerebral</b>: vem das artérias carótidas {{c1::internas}} e das {{c1::vertebrais}}, que se unem no polígono de Willis.",
+   "verso_2": "The vertebral arteries are branches of the subclavian arteries.<br><br><img src=\"khref-f2a25c29c5d21873db4d-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-ms-arterias",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Cadeia nomeada pela regiao, duas lacunas no mesmo indice, radial e ulnar visiveis nao entregam; verso traz o criterio do nome. Figura de atlas rotulado (Davi pediu esse tipo para percurso); alta e densa, mas medida sem overflow a 390 px.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-toracica-interna",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Fato situado com o nome antigo entre parenteses (contexto); duas lacunas curtas; verso acrescenta o trajeto junto ao esterno; responde a pergunta do roteiro (ramo da subclavia que irriga a parede anterior).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: figura Kenhub exata."
+  },
+  {
+   "key": "au-toracica-ramos",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso com ponto e virgula (regra: verso sem ';'). Resto ok: lista completa da lamina 14, criterio por linha, 2 lacunas.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Aorta torácica descendente</b>, ramos:<br><br>- <u>viscerais</u>: pericárdicas, {{c1::bronquiais}}, esofágicas e mediastinais<br>- <u>parietais</u>: {{c1::intercostais posteriores}}, subcostais e frênicas superiores</div>",
+   "verso": "Visceral branches go to organs<br>Parietal branches go to the wall and the diaphragm<br><br><img src=\"nebli-uc02-an06-toracicos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-mesentericas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Territorios batem com as laminas 16 e 17; as duas lacunas (superior/inferior) sao um par que se opoe no mesmo indice, o que a C4b permite, e a resposta so sai por saber qual alca cada uma serve; verso acrescenta ceco e pancreas.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-abdominal-pares",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "O titulo diz 'ramos pares' como se a lista fosse completa, mas as suprarrenais (lamina 16) so aparecem no verso. Em vez de quarta linha (estouraria o tamanho), o titulo passa a 'alguns ramos pares' e o verso diz que as suprarrenais sao o quarto par.",
+   "padroes": [
+    "precisao",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Aorta abdominal</b>, alguns ramos pares e o que irrigam:<br><br>- <u>rins</u>: {{c1::renais}}<br>- testículos ou <u>ovários</u>: {{c1::gonadais}}<br>- face inferior do <u>diafragma</u>: {{c1::frênicas}} inferiores</div>",
+   "verso": "The suprarenal arteries are a fourth pair, to the adrenal glands above the kidneys<br><br><img src=\"khref-c1e526a56a0057c3f18b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-iliacas",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Par externa/interna no mesmo indice com o territorio de cada uma visivel; verso acrescenta que as comuns sao os ultimos ramos da aorta (PV1). Cobre a pergunta do roteiro.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "figura trocada pela artéria ilíaca externa do Kenhub, ao lado da interna",
+   "segunda_passada": "corrigir leve: a figura destaca a iliaca COMUM e o card cobra externa x interna; trocar por figura em que as duas apareçam separadas (Kenhub da bifurcacao da iliaca comum). Texto ok.",
+   "frente_2": "<b>Artérias ilíacas</b>: a {{c1::externa}} segue para o membro inferior, e a {{c1::interna}} irriga os órgãos da pelve e a região glútea.",
+   "verso_2": "The common iliac arteries are the terminal branches of the aorta.<br><br><img src=\"khref-eb7e7999afd914c2ddb0-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-trigono-limites",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Organizador em pe, 3 lacunas curtas, criterio visivel por linha, fiel a lamina 20; verso cobre o conteudo lateral para medial. Figura da lamina e focal (triangulo desenhado, nervo, arteria e veia rotulados). Duplicado pelo AnKing ak1486778716772, que deve sair.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-mi-arterias",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Cadeia ilíaca externa, femoral, poplitea com 'atras do joelho' situando a poplitea; verso acrescenta a divisao abaixo do joelho.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-femoral-iliaca",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "Resposta por oposicao (C3b): 'ilíaca interna' esta visivel na frase, entao 'externa' sai pelo par e 'comum' sai por exclusao. O verso (veias profundas do pe a femoral) nao tem relacao com a frente e e o unico lugar onde EX1 aparece (ver completude). Troca: as duas ilíacas na lacuna (mesmo indice) e 'comum' visivel; verso passa a dizer o paralelo com a artéria.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "frente": "<b>Veia femoral</b>: ao entrar na pelve, passa a ser a veia ilíaca {{c1::externa}}, que se une à ilíaca {{c1::interna}} e forma a ilíaca comum.",
+   "verso": "The name changes at the inguinal ligament, as it does for the artery (external iliac becomes femoral)<br><br><img src=\"khref-c4496b0f893cf08ac353-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: externa e interna escondidas juntas; figura Kenhub da veia iliaca externa destacada serve."
+  },
+  {
+   "key": "au-drenagem-mi",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Texto bom (organizador em pe, 3 lacunas, criterio visivel; MO2 no verso). A figura nao e direcionada: a lamina 22 mostra veias nomeadas do membro, nao os tres sistemas (profundas sob a fascia, superficiais na tela subcutanea, perfurantes). Trocar por figura do Kenhub em corte (fascia, safena, veias profundas, perfurante) e usar a lamina 22 no card novo das veias profundas.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Veias do membro inferior</b>, sistemas:<br><br>- sob a <u>fáscia</u>, junto das artérias: {{c1::profundas}}<br>- na tela <u>subcutânea</u>, independentes das artérias: {{c1::superficiais}}<br>- <u>ligam</u> os dois sistemas: {{c1::perfurantes}}</div>",
+   "verso": "Deep veins of the limbs usually run in pairs beside the artery<br><br><img src=\"nebli-uc02-an06-veias-mi.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "figura trocada pelo recorte de veia superficial, perfurante e fáscia, sem o rótulo clínico",
+   "segunda_passada": "corrigir leve: a figura da aula 05 mostra superficial, perfurante e fascia (serve) mas traz o rotulo clinico 'incompetent perforating valve causing abnormal blood flow', que e clinica fora da aula; recortar so a metade com rotulos normais, ou usar outra do Kenhub.",
+   "frente_2": "<div data-nebli-organizacao=\"true\"><b>Veias do membro inferior</b>, sistemas:<br><br>- sob a <u>fáscia</u>, junto das artérias: {{c1::profundas}}<br>- na tela <u>subcutânea</u>, independentes das artérias: {{c1::superficiais}}<br>- <u>ligam</u> os dois sistemas: {{c1::perfurantes}}</div>",
+   "verso_2": "Deep veins of the limbs usually run in pairs beside the artery<br><br><img src=\"nebli-uc02-an05-perfurantes.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-safenas",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso com ponto e virgula. A figura (lamina 24) traz linhas de chamada sem rotulo (perna esquerda, caixa do hiato) e um fragmento de texto cortado ('Su') junto a seta do hiato: recortar, ficando so os paineis rotulados (hiato safeno, fossa poplitea). Duplicado pelo AnKing ak1521680301551, que deve sair.",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "<b>Veia safena magna</b>: entra na veia {{c1::femoral}} pelo hiato safeno, e a safena <u>parva</u> entra na veia {{c1::poplítea}}.",
+   "verso": "The great saphenous vein runs up the medial side<br>The small saphenous vein runs up the back of the leg and pierces the fascia<br><br><img src=\"nebli-uc02-an06-safenas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "verso sem ponto e vírgula; figura recortada de novo, sem o fragmento de texto e sem a seta solta; as linhas finas que restam são do quadro do hiato",
+   "segunda_passada": "corrigir leve: sumiu o 'Su', mas restam tres linhas de chamada sem rotulo no recorte do hiato safeno e algumas na perna direita; recortar mais justo (so as setas rotuladas).",
+   "frente_2": "<b>Veia safena magna</b>: entra na veia {{c1::femoral}} pelo hiato safeno, e a safena <u>parva</u> entra na veia {{c1::poplítea}}.",
+   "verso_2": "The great saphenous vein runs up the medial side<br>The small saphenous vein runs up the back of the leg and pierces the fascia<br><br><img src=\"nebli-uc02-an06-safenas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-cavas",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Verso com ponto e virgula. A figura (lamina de aneis do Gray em ingles, borrada) mostra so a cava superior e a braquiocefalica esquerda: nao mostra a formacao da inferior pelas iliacas comuns, metade do card, e tem traqueia e bronquios em volta. Trocar por figura das duas cavas (Kenhub) ou usar a da lamina 28. AnKing ak1521594761405 duplica a metade inferior e deve sair.",
+   "padroes": [
+    "verso",
+    "imagem",
+    "repeticao"
+   ],
+   "frente": "<b>Veias cavas</b>: a inferior nasce da união das duas veias {{c1::ilíacas comuns}}, e a superior nasce da união das duas veias {{c1::braquiocefálicas}}.",
+   "verso": "The inferior vena cava drains the abdomen, pelvis and lower limbs<br>The superior drains the thorax, upper limbs, head and neck<br><br><img src=\"nebli-uc02-an06-braquiocefalicas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "verso aplicado; figura trocada pela veia cava inferior do Kenhub",
+   "segunda_passada": "ok: figura Kenhub destaca a cava inferior (nao mostra a uniao das iliacas, mas e focal e a metade superior esta no texto)."
+  },
+  {
+   "key": "au-abdominais",
+   "veredito": "corrigir",
+   "gravidade": "grave",
+   "problema": "A cauda 'que trazem o sangue que já passou pelo fígado' entrega a resposta (hepáticas drenam o fígado): acerta-se pelo contexto, nao por saber (C3b). Lista de 5 em que so 1 e testada; 'direto' e falso para as esquerdas (gonadal e suprarrenal esquerdas drenam na renal esquerda), o que o verso deve dizer. Troca: 3 lacunas curtas no mesmo indice (renais e suprarrenais juntas, pois uma contem a raiz da outra) mais hepaticas.",
+   "padroes": [
+    "resposta-visivel",
+    "precisao",
+    "lacuna-ruim"
+   ],
+   "frente": "Desembocam na <b>veia cava inferior</b> as veias {{c1::renais}}, {{c1::suprarrenais}}, gonadais, frênicas inferiores e {{c1::hepáticas}}.",
+   "verso": "The hepatic veins drain the liver, which has already received the portal blood from the gut<br>On the left, the gonadal and suprarenal veins end in the left renal vein<br><br><img src=\"nebli-uc02-an06-veias-abdominais.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "segunda passada aplicada: lacunas em gonadais e hepáticas, com renais e suprarrenais visíveis",
+   "segunda_passada": "corrigir grave: com 'renais' escondida, 'suprarrenais' fica visivel e contem a raiz da resposta (a palavra da lacuna aparece no resto da frente). Esconder gonadais e hepaticas, deixar renais e suprarrenais visiveis.",
+   "frente_2": "Desembocam na <b>veia cava inferior</b> as veias renais, suprarrenais, {{c1::gonadais}}, frênicas inferiores e {{c1::hepáticas}}.",
+   "verso_2": "The hepatic veins drain the liver, which has already received the portal blood from the gut<br>On the left, the gonadal and suprarenal veins end in the left renal vein<br><br><img src=\"nebli-uc02-an06-veias-abdominais.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  {
+   "key": "au-porta-funcao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "O titulo 'porta hepático' entrega a lacuna 'fígado' pela raiz hepat- (hepático = do fígado); o que se decora de verdade e o baço. Retirar 'hepático' do titulo (a lamina usa os dois nomes). Verso bom (porque o sangue vai ao figado).",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Sistema porta</b>: leva o sangue venoso dos órgãos gastrointestinais e do {{c1::baço}} ao {{c1::fígado}}, antes de ele chegar à veia cava inferior.",
+   "verso": "There the absorbed nutrients are stored and substances are detoxified<br><br><img src=\"khref-312443cbccef9bd1184b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: titulo sem 'hepatico'; figura Kenhub da veia porta serve."
+  },
+  {
+   "key": "au-porta-formacao",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Texto ok (esplenica e mesentericas, como a lamina 30; nuance: a mesenterica inferior costuma desaguar na esplenica, mas o card segue a lamina). A figura tem, no painel esquerdo, nove linhas de chamada sem rotulo e o painel nao mostra veias gastricas direita/cistica citadas no verso: recortar so o painel direito rotulado (esplenica, mesenterica superior e inferior, gastrica esquerda).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Veia porta</b>: forma-se pela veia {{c1::esplênica}} com as veias {{c1::mesentéricas}} superior e inferior.",
+   "verso": "The right and left gastric veins and the cystic vein also drain into it<br><br><img src=\"nebli-uc02-an06-porta.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: figura so com o painel rotulado (esplenica, mesenterica superior e inferior, gastrica esquerda), serve."
+  },
+  {
+   "key": "au-azigo",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "'colateral' tem sinonimos (alternativa, anastomotica): risco de duas respostas, mas e o termo da lamina 33; manter. O verso so cobre a obstrucao da cava inferior; a lamina 38 (item L38) pede tambem a cava superior. Verso reescrito com as duas.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Veia ázigo</b>: é tributária da veia cava {{c1::superior}} e forma uma via {{c1::colateral}} entre as duas cavas.",
+   "verso": "If the inferior vena cava is blocked, the azygos system carries blood from the abdomen and back up to the superior cava<br>If the superior cava is blocked, it can carry blood down toward the inferior cava<br><br><img src=\"nebli-uc02-an06-azigo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-azigo-lados",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Direitas x esquerdas no mesmo indice; verso explica por que a hemiazigo precisa cruzar a linha media. Figura Kenhub do sistema azigo. Par arbitrario, mas esta no organizador de risco abaixo.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: figura Kenhub destaca a hemiazigo; serve."
+  },
+  {
+   "key": "au-superficial-tronco",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Estrutura localizavel sem figura (regra de imagem de 16/11). A lamina 37 tem painel que mostra as veias toracoepigastrica, axilar e femoral: recortar o painel direito (rotulado em ingles) como nebli-uc02-an06-superficial-tronco.png. Texto ok: em cima/embaixo situa e a resposta e unica.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "No <b>tronco</b>, o retorno venoso superficial drena para as veias {{c1::axilares}}, em cima, e para as veias {{c1::femorais}}, embaixo.",
+   "verso": "These superficial veins also become a collateral route when a vena cava is obstructed<br><br><img src=\"nebli-uc02-an06-superficial-tronco.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: figura da lamina 37 mostra axilar, toracoepigastrica e femoral rotuladas, serve."
+  },
+  {
+   "key": "au-ms-veias",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Concordo com a divergencia (b): a basilica e superficial (lamina 40 esta errada; a propria legenda da figura da lamina 42 a mostra superficial), e o verso lista as profundas certas. Organizador em pe, 3 lacunas, criterio lateral/medial/cotovelo visivel. O alerta de raiz ('mediana') e falso positivo: vem de 'medial' na linha 2, que e outra palavra e outro lado; nao entrega. Figura com os dois paineis rotulados serve.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-braquiocefalica",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Duas lacunas no mesmo indice, resposta unica; verso traz o contraste com o tronco braquiocefalico. Opcional: acrescentar ao verso a linha 'The external jugular drains into the subclavian vein and the vertebral vein into the brachiocephalic vein' (item L44, ver completude).",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "aplicado como proposto pelo revisor",
+   "segunda_passada": "ok: verso com a linha da vertebral; figura Kenhub da braquiocefalica esquerda serve."
+  },
+  {
+   "key": "au-profundas-mi",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Cadeia em pe com tres lacunas curtas no mesmo indice (tibiais, poplitea, femoral), criterio anatomico visivel por linha (perna, joelho, coxa); fecha o EX1 e a lamina 22. Figura da lamina 22 serve (veias nomeadas do membro). A linha final do verso repete o paralelo de au-femoral-iliaca, mas como verso, sem prejuizo.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "",
+   "segunda_passada": "ok"
+  },
+  {
+   "key": "au-cavas-territorio",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Texto bom (lacuna unica 'abdominopelvica', sem raiz na frente, responde ao roteiro), mas e territorio de veias localizaveis e o verso nao tem figura (regra de imagem de 16/11). Usar a figura Kenhub da veia cava inferior de au-cavas (2 notas, abaixo do limite de repeticao).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Veia cava inferior</b>: recebe todo o sangue da cavidade {{c1::abdominopélvica}} e dos membros inferiores, e a superior recebe o do tórax, da cabeça, do pescoço e dos membros superiores.",
+   "verso": "Two large trunks collect the whole systemic venous return: one from below the diaphragm and one from above.<br><br><img src=\"khref-a3042ff5bb8c94b58d53-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "figura da veia cava superior do Kenhub no verso (a da inferior já está em au-cavas, para não repetir)",
+   "segunda_passada": "corrigir leve (figura)",
+   "frente_2": "<b>Veia cava inferior</b>: recebe todo o sangue da cavidade {{c1::abdominopélvica}} e dos membros inferiores, e a superior recebe o do tórax, da cabeça, do pescoço e dos membros superiores.",
+   "verso_2": "Two large trunks collect the whole systemic venous return: one from below the diaphragm and one from above.<br><br><img src=\"khref-a3042ff5bb8c94b58d53-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "au-iliacas",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "familia iliaca externa x interna x comum, arterial e venosa (au-iliacas, au-mi-arterias, au-femoral-iliaca, 3 IO de arteria, 3 IO de veia, au-cavas): um organizador 'No membro inferior, do vaso da pelve ao da coxa' com linhas artéria ilíaca externa → {{femoral}} e veia femoral → ilíaca {{externa}}, mais uma linha para a interna (pelve e glútea).",
+   "resolucao": ""
+  },
+  {
+   "key": "au-tronco-braquiocefalico",
+   "posicao": 2,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "au-arco ja diz 'direita: tronco braquiocefalico'; a bifurcacao em carotida comum e subclavia direitas pode virar quarta linha do verso de au-arco e o avulso ficar so se Davi o quiser (coexistencia permitida).",
+   "resolucao": ""
+  },
+  {
+   "key": "au-safenas",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "organizador das safenas: magna, face medial, desagua na {{femoral}} pelo hiato safeno; parva, face posterior da perna, perfura a fascia e desagua na {{poplítea}} (hoje dois pares veia x desembocadura em uma frase, mais 2 IO e o AnKing).",
+   "resolucao": ""
+  },
+  {
+   "key": "au-trajeto-esquerdo",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "organizador das valvas por passagem (átrio direito a ventrículo direito: tricúspide; ventrículo direito a tronco pulmonar: pulmonar; átrio esquerdo a ventrículo esquerdo: mitral; ventrículo esquerdo a aorta: aórtica); as quatro valvas ja sao IO e aparecem em au-trajeto-direito e esquerdo.",
+   "resolucao": ""
+  },
+  {
+   "key": "au-azigo-lados",
+   "posicao": 5,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "par arbitrario direita/esquerda x azigo/hemiazigo/acessoria; ja e organizador de fato (uma frase com dois pares). Manter como esta e conferir o IO de cada veia.",
+   "resolucao": ""
+  },
+  {
+   "key": "au-ms-veias",
+   "posicao": 6,
+   "criterio": "familia",
+   "organizador_que_absorve": "ja e o organizador (cefalica lateral, basilica medial, mediana do cotovelo); risco restante e confundir lateral/medial com a divergencia da lamina 40, tratada no verso.",
+   "resolucao": ""
+  }
+ ],
+ "fusoes_propostas": [
+  {
+   "notas": [
+    "au-colateral",
+    "au-terminais"
+   ],
+   "proposta": "Uma nota so: Frente: Se uma artéria é ocluída, as <u>anastomoses</u> abrem vias {{c1::colaterais}} aos poucos, mas a artéria <u>sem anastomoses</u> é {{c1::terminal}} e o território perde a irrigação. | Verso: Collaterals open slowly, so they cannot rescue a sudden occlusion<br>The central artery of the retina is a true end artery. Cor rosa (Moore, detalhe). Suspender au-terminais."
+  },
+  {
+   "notas": [
+    "au-cavas",
+    "ak1521594761405"
+   ],
+   "proposta": "Manter so au-cavas; o AnKing sai (acervo)."
+  },
+  {
+   "notas": [
+    "au-trigono-limites",
+    "ak1486778716772"
+   ],
+   "proposta": "Manter so au-trigono-limites; o AnKing sai (acervo)."
+  },
+  {
+   "notas": [
+    "au-safenas",
+    "ak1521680301551"
+   ],
+   "proposta": "Manter so au-safenas; o AnKing sai (acervo)."
+  }
+ ],
+ "divergencias": {
+  "a": "Concordo: coronarias saem da aorta ascendente e a subclavia direita sai do tronco braquiocefalico; a lamina 8 e Moore estao certas e o gabarito nao oficial esta errado. A correcao de au-arco poe isso no verso.",
+  "b": "Concordo: a basilica e veia superficial (lamina 40 esta errada; a legenda da figura da lamina 42 a mostra superficial)."
+ },
+ "motivos_fora": "Nenhum motivo de 'fora' em estruturas.json me desconvence: ducto linfatico direito, ducto toracico, cisterna do quilo e tronco intestinal sao cards da Anatomia 05 (conferido no plan da aula 05: au-cisterna, au-ducto-toracico, kh-ducto-linfatico-direito, kh-cisterna-quilo); Q0263 (cavidade dorsal) e da Anatomia 01.",
+ "cor": "au-colateral deveria ser rosa (Moore, nao e da lamina; motivo 'A-aula' esta errado). au-ms-veias (azul) poderia ser verde: exercicio com gabarito e roteiro. Verdes: 16 de 121 notas (13%), sem excesso.",
+ "clinica": "Sem excesso: nenhum card de tratamento ou conduta. A clinica que existe e a obstrucao das cavas pelo sistema azigo (L38, o professor deu na lamina 38) e a retina como exemplo (retirada na correcao); o AnKing ak1521680301551 traz clinica cirurgica e sai.",
+ "figuras": {
+  "defeito": [
+   "nebli-uc02-an06-porta.png: painel esquerdo com ~9 linhas de chamada sem rotulo; recortar so o direito",
+   "nebli-uc02-an06-safenas.png: linhas de chamada sem rotulo e fragmento 'Su' cortado junto ao hiato",
+   "nebli-uc02-an06-braquiocefalicas.png: borrada, em ingles, so cava superior (a inferior nao aparece), com traqueia e bronquios",
+   "nebli-uc02-an06-veias-mi.png: serve para as veias nomeadas, nao para os 3 sistemas de au-drenagem-mi",
+   "nebli-uc02-an06-trajeto.png: icone do coracao e linha rosa residuais no topo esquerdo (menor)"
+  ],
+  "sem_figura": [
+   "au-superficial-tronco (lamina 37 tem figura boa)",
+   "au-colateral e au-terminais (conceito, nao estrutura: dispensavel)"
+  ],
+  "ok": [
+   "arco",
+   "arterias-ms",
+   "azigo",
+   "toracicos",
+   "trigono",
+   "veias-abdominais",
+   "veias-ms"
+  ],
+  "khref": "nao abertas (conforme o enunciado)"
+ },
+ "deck": {
+  "media_palavras": 21.7,
+  "media_palavras_frente_autorais": 21.7,
+  "cards_com_figura": 118,
+  "autorais_com_figura": 26,
+  "autorais": 29,
+  "verdes": "16 de 121 (13%)"
+ },
+ "plan_hash_final": "3b42c78827d9ff54",
+ "segunda_passada_geral": {
+  "selection_hash": "81b1ce64a5fb6f24",
+  "cards": 31,
+  "ok": 23,
+  "corrigir": 8,
+  "graves": [
+   "au-abdominais"
+  ],
+  "leves": [
+   "au-trajeto-esquerdo",
+   "au-aorta-partes",
+   "au-willis",
+   "au-iliacas",
+   "au-drenagem-mi",
+   "au-safenas",
+   "au-cavas-territorio"
+  ],
+  "resumo": "Primeira passada aplicada. Resta 1 grave (raiz 'renais' dentro de 'suprarrenais' visivel em au-abdominais) e leves de figura: valvas x veias pulmonares, aorta sem diafragma, Willis sem poligono, iliaca comum no card externa/interna, rotulo clinico na figura de perfurantes, linhas sem rotulo no hiato safeno, e au-cavas-territorio sem figura. Figuras refeitas (porta, safenas, trajeto, superficial-tronco) e as khref abertas; as demais servem."
+ },
+ "decisoes_executor": [
+  "acervo: retirados os três AnKing apontados (1486778716772, 1521680301551, 1521594761405); NAVeL mantido",
+  "pós-instalação, 16/11: 8 figuras corrigidas a pedido do conferente de formatação (willis com a basilar no verso; artérias do membro superior, mesentéricas e femoral-ilíaca com outra figura do Kenhub; cavas com as figuras trocadas entre si; ázigo e sistemas de veias recortados de novo) e 5 vasos principais incluídos como IO do Kenhub pelo F-20261116-CLAUDE-05; nenhum texto de frente mudou",
+  "formatação rodada 2: au-mesentericas passa a usar o recorte da lâmina 17 (aorta abdominal com as duas mesentéricas rotuladas) e a figura dos sistemas de veias foi aparada"
+ ]
+}

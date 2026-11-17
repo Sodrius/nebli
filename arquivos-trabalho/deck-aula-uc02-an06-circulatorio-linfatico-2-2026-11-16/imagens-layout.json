@@ -1,0 +1,463 @@
+{
+ "campos": {
+  "au-coronariana:Extra": {
+   "sha256": "e595cd1d211e3d049584b42934cefd4978e29aef0899174500471650ec998002",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-coronariana:Extra:0"
+    }
+   ]
+  },
+  "au-trajeto-direito:Extra": {
+   "sha256": "29faf4959136f4008775e567888d191c764cb0d494d2f4a7c8f2761470be1fb9",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 259.59375,
+     "naturalWidth": 1584,
+     "naturalHeight": 1056,
+     "available": 389,
+     "overflow": false,
+     "key": "au-trajeto-direito:Extra:0"
+    }
+   ]
+  },
+  "au-trajeto-esquerdo:Extra": {
+   "sha256": "2a5c1679e3b5f553fe1486015137ae4a60e2411bf0a61c81edcea1d4b67c4174",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-trajeto-esquerdo:Extra:0"
+    }
+   ]
+  },
+  "au-aorta-partes:Extra": {
+   "sha256": "4cb372d70df292f9ccd31a00018a66284521ffa72d2f462a4ff3a0fa686dc509",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-aorta-partes:Extra:0"
+    }
+   ]
+  },
+  "au-arco:Extra": {
+   "sha256": "d076714cc582f11fcfde5ac86c84e7b41fdb04d2d74d61d0b128912b6c9f818c",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 267.515625,
+     "naturalWidth": 1441,
+     "naturalHeight": 990,
+     "available": 389,
+     "overflow": false,
+     "key": "au-arco:Extra:0"
+    }
+   ]
+  },
+  "au-tronco-braquiocefalico:Extra": {
+   "sha256": "f74eef9537aca908030e701f6343923f74972d9373a36acc6424c927f279fc73",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-tronco-braquiocefalico:Extra:0"
+    }
+   ]
+  },
+  "au-willis:Extra": {
+   "sha256": "3d9e45413339c0b0f460bdb2341bf655d4311a4e6fca527855dd77576dcfa4fb",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-willis:Extra:0"
+    }
+   ]
+  },
+  "au-ms-arterias:Extra": {
+   "sha256": "28f568124fceffea1a129b0be4dca4ca401057980ebf74a9d88051974a082282",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-ms-arterias:Extra:0"
+    }
+   ]
+  },
+  "au-toracica-interna:Extra": {
+   "sha256": "d5d51ea2047c14d35c58887a7004a34d949f2d8d59cce33ea4ee932270c0b9c0",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-toracica-interna:Extra:0"
+    }
+   ]
+  },
+  "au-toracica-ramos:Extra": {
+   "sha256": "7719183ed6eda58455e31b91565bee18261bdbde1b3b0438353bae03b715c136",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 480.9375,
+     "naturalWidth": 770,
+     "naturalHeight": 951,
+     "available": 389,
+     "overflow": false,
+     "key": "au-toracica-ramos:Extra:0"
+    }
+   ]
+  },
+  "au-mesentericas:Extra": {
+   "sha256": "096de73d85da50d57afc7c1185c61ba1b0a26c30d3a4b59536c1256d90cd1176",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 425.40625,
+     "naturalWidth": 876,
+     "naturalHeight": 957,
+     "available": 389,
+     "overflow": false,
+     "key": "au-mesentericas:Extra:0"
+    }
+   ]
+  },
+  "au-abdominal-pares:Extra": {
+   "sha256": "45f35441137c97a916f038ceaa054e6feb877f756715f33c8c825f5fb3a78153",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-abdominal-pares:Extra:0"
+    }
+   ]
+  },
+  "au-iliacas:Extra": {
+   "sha256": "08cd0c1bc765e8947f5aaad54d2ef18320ace6529b1cb7f1609c14f02078cfa5",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-iliacas:Extra:0"
+    }
+   ]
+  },
+  "au-trigono-limites:Extra": {
+   "sha256": "b1e5e89154d4228740c228def5d857b717894a88af0ac9b9c923cd5860f2298e",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 184.03125,
+     "naturalWidth": 1551,
+     "naturalHeight": 733,
+     "available": 389,
+     "overflow": false,
+     "key": "au-trigono-limites:Extra:0"
+    }
+   ]
+  },
+  "ak1486778497083:Extra": {
+   "sha256": "aea092ce5d34b312572e0e0622d1f7ccb41399d21baa78b3d5c4a3ab674e094d",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 355.140625,
+     "naturalWidth": 1182,
+     "naturalHeight": 1078,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1486778497083:Extra:0"
+    },
+    {
+     "width": 389.40625,
+     "height": 143.8125,
+     "naturalWidth": 4500,
+     "naturalHeight": 1662,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1486778497083:Extra:1"
+    }
+   ]
+  },
+  "au-mi-arterias:Extra": {
+   "sha256": "53b57893d3459f4fa5239ee5c3f6d33f114353705c1b554eedaf30a8f6746dc3",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-mi-arterias:Extra:0"
+    }
+   ]
+  },
+  "au-femoral-iliaca:Extra": {
+   "sha256": "d751380b881cc66eb40e0a6ceeb66e2154a6ec6db7cfe3deee277059f219352d",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-femoral-iliaca:Extra:0"
+    }
+   ]
+  },
+  "au-profundas-mi:Extra": {
+   "sha256": "efb09e3507d1abd58c29a39eed381ce28566300b4f06de3cbf0f2771ac0dd563",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 271.390625,
+     "naturalWidth": 1320,
+     "naturalHeight": 920,
+     "available": 389,
+     "overflow": false,
+     "key": "au-profundas-mi:Extra:0"
+    }
+   ]
+  },
+  "au-drenagem-mi:Extra": {
+   "sha256": "6b355320e75179c7c2bab78388ebedd173f478ce3681df6c8d3a1099c5e94aed",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 252.78125,
+     "naturalWidth": 533,
+     "naturalHeight": 346,
+     "available": 389,
+     "overflow": false,
+     "key": "au-drenagem-mi:Extra:0"
+    }
+   ]
+  },
+  "au-safenas:Extra": {
+   "sha256": "a41ebbd3e8738ae6d80b9b3efde793acde8aef83f7a5a4f7797dfba382104d0c",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 506.390625,
+     "naturalWidth": 687,
+     "naturalHeight": 1034,
+     "available": 389,
+     "overflow": false,
+     "key": "au-safenas:Extra:0"
+    }
+   ]
+  },
+  "au-cavas:Extra": {
+   "sha256": "5c10701412825d91d154f621ac8d47abb9517530c2cf947282af758258c9840f",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-cavas:Extra:0"
+    }
+   ]
+  },
+  "au-abdominais:Extra": {
+   "sha256": "02f96e54d5062e3401c9a45c4f8e7b99df66c795877cdd4cc821d39958c0809b",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 285.5625,
+     "naturalWidth": 1365,
+     "naturalHeight": 1001,
+     "available": 389,
+     "overflow": false,
+     "key": "au-abdominais:Extra:0"
+    }
+   ]
+  },
+  "au-cavas-territorio:Extra": {
+   "sha256": "b03829798c1d5013c611f04dd32563e1b9e55662d476f85c4aa3c12795f85120",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 2000,
+     "naturalHeight": 2000,
+     "available": 389,
+     "overflow": false,
+     "key": "au-cavas-territorio:Extra:0"
+    }
+   ]
+  },
+  "au-porta-funcao:Extra": {
+   "sha256": "f4305b15f6f73a200b406bcff5a6c1a8e369e3db84c2c69d46c452eeb58656ba",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-porta-funcao:Extra:0"
+    }
+   ]
+  },
+  "au-porta-formacao:Extra": {
+   "sha256": "2b6dd022d4d0a4d62a42b9154af9d82317cbea84d511adc8042148e7a722dfe6",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 506.390625,
+     "naturalWidth": 715,
+     "naturalHeight": 931,
+     "available": 389,
+     "overflow": false,
+     "key": "au-porta-formacao:Extra:0"
+    }
+   ]
+  },
+  "au-azigo:Extra": {
+   "sha256": "2af1d0b0fdd992f2ddf8d4147e24351537f1dd54d1d15ef3911666b14c53b308",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 456.03125,
+     "naturalWidth": 865,
+     "naturalHeight": 1013,
+     "available": 389,
+     "overflow": false,
+     "key": "au-azigo:Extra:0"
+    }
+   ]
+  },
+  "au-azigo-lados:Extra": {
+   "sha256": "f2142479dc8f815237f80526f74133df67831bdde37f3fbc7dd98e2521932629",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-azigo-lados:Extra:0"
+    }
+   ]
+  },
+  "au-superficial-tronco:Extra": {
+   "sha256": "247ace4a9a6d8f4838f7c94d0792c1d8ddb226ccbf94cc17d8c99ffecff0124a",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 506.390625,
+     "naturalWidth": 550,
+     "naturalHeight": 1001,
+     "available": 389,
+     "overflow": false,
+     "key": "au-superficial-tronco:Extra:0"
+    }
+   ]
+  },
+  "au-ms-veias:Extra": {
+   "sha256": "b2cb42f15d4912c3a204bc1858b7c0b0f6d0718530aa00f1fd7d7788d6cc02b1",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 249.6875,
+     "naturalWidth": 1558,
+     "naturalHeight": 999,
+     "available": 389,
+     "overflow": false,
+     "key": "au-ms-veias:Extra:0"
+    }
+   ]
+  },
+  "au-braquiocefalica:Extra": {
+   "sha256": "0016174de14de6cf9e67d4d7c126adc54c6c89a57b7b33ea3fb83a705986b25e",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1360,
+     "naturalHeight": 1360,
+     "available": 389,
+     "overflow": false,
+     "key": "au-braquiocefalica:Extra:0"
+    }
+   ]
+  }
+ }
+}

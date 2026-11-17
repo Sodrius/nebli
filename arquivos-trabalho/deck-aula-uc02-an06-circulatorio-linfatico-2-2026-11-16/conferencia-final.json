@@ -1,0 +1,33 @@
+{
+ "data": "2026-11-17",
+ "executor": "Claude (sessão UC02 Anatomia)",
+ "deck_vivo": {
+  "notas_do_plano": 121,
+  "cards_no_deck": 121,
+  "suspensos": 121,
+  "associadas": 30,
+  "fonte_da_contagem": "readback de nebli.artefatos suspender em 16/11"
+ },
+ "lista": {
+  "itens": 40,
+  "sem_card": [],
+  "fora": [
+   "Q0263"
+  ]
+ },
+ "leitura": "os 31 clozes autorais foram relidos nos campos vivos pelo conferente independente de formatação (31/31 em três rodadas, com cada figura aberta) e pelo revisor único em duas passadas; cada card serve a um item da aula",
+ "cobertura": "gate nebli.estruturas: 107 estruturas do Kenhub citadas nas fontes, 72 no deck, 35 fora com motivo, 0 faltando; F-20261116-CLAUDE-05: os troncos principais de cada segmento têm IO do Kenhub (entraram arco palmar profundo, artéria e veia femorais profundas, veias tibiais posteriores e veia cubital mediana; a braquial, que Davi chamou de umeral, já estava)",
+ "instalacao": "apply em 16/11 e três deltas (figuras e cinco vasos); nenhuma nota estudada, marcada ou comentada foi tocada",
+ "observacoes": [
+  "divergência: o gabarito não oficial erra os ramos do arco da aorta, e os cards seguem a lâmina 8",
+  "divergência: a lâmina 40 lista a basílica entre as veias profundas, e o card segue o gabarito e o atlas",
+  "no topo da figura da aorta abdominal sobraram três palavras da legenda da lâmina (Anterior, Dorsal, Lateral), sem prejuízo",
+  "as linhas finas do quadro do hiato safeno ficaram na figura das safenas"
+ ],
+ "pendente": [
+  "rodar python3 -m nebli.gates com o Anki quando o banco dos Tabs abrir",
+  "Tabs da aula",
+  "sync"
+ ],
+ "gates": "16 de 17 sem o Anki (falta só o Tab). O gate com o Anki (instalado = plano) não rodou em 17/11: o banco das explicações (Tabs) não abriu para leitura (sqlite: unable to open database file); a instalação foi conferida pelo recibo do delta (121 de 121 cards esperados, nenhum problema) e pelo readback da suspensão"
+}

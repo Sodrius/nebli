@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "§5 na aula dos grandes vasos: quase todo item é identificar um vaso, então o deck é majoritariamente IO do Kenhub; os clozes ficam para o que é regra (ramos do arco, formação da porta e das cavas, onde cada safena desemboca).",
+   "§5, sem duplicar: as aulas 01, 04 e 05 já puxaram vários vasos e músculos do Kenhub (tronco braquiocefálico, cavas, coronárias, sartório, adutor longo); aqui eles entram por associação, com a mesma nota e o mesmo histórico.",
+   "§3, prova manda na cor: a P4 cobrou o tronco braquiocefálico só à direita, as ilíacas como últimos ramos da aorta e as braquiocefálicas formando a cava superior; esses pontos viram verdes.",
+   "§3 e §5 novos de 16/11 (F-20261116-CLAUDE-03) aplicados nesta aula: o gate nebli.estruturas achou 76 estruturas das lâminas e do material complementar fora do deck; 41 entraram como IO do Kenhub e 35 ficaram fora com motivo (órgãos citados como território, termos de outras aulas); 14 clozes ganharam a figura do Kenhub da estrutura de que falam.",
+   "§3 novo de 16/11 (F-20261116-CLAUDE-05): os troncos principais de cada segmento têm IO do Kenhub mesmo quando só aparecem na figura da lâmina; nesta aula a conferência achou cinco fora do deck (arco palmar profundo, artéria e veia femorais profundas, veias tibiais posteriores, veia cubital mediana), que entraram; a braquial, que Davi chamou de umeral, já estava.",
+   "§2 e §4 novos de 16/11 (profundidade): autoral tem de explicar o porquê ou o como, e descritivo só cabe em fato-chave e leitura de figura com o porquê no verso; em vasos a maior parte dos autorais é nome de estrutura ou classificação, e os que forem mexidos daqui em diante levam a causa ou a consequência na frente."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "C4 nos ramos da aorta: os ramos do arco cabem em três linhas com o território visível; os ramos da aorta abdominal viram um organizador de ramos pares e os ímpares ficam para os IO e para o card do AnKing do tronco celíaco.",
+   "C3b nos pares desta aula: ilíaca externa e interna, mesentérica superior e inferior, ázigo e hemiázigo por lado, safena magna e parva; as duas lacunas de cada par ficam no mesmo índice.",
+   "Parte E, raiz visível: no card do seio coronário a resposta sairia de 'sulco coronário', por isso o item fica pelos IO do Kenhub e não por cloze.",
+   "C4b de 16/11 nesta aula: as dez frases de duas lacunas (trajeto do sangue, partes da aorta, tronco braquiocefálico, torácica interna, femoral e ilíaca, porta, ázigo, retorno superficial, braquiocefálica) passaram a índice único; o deck caiu de 131 para 121 cards com o mesmo conteúdo.",
+   "A1b de 16/11: o teste é ler a frente sem a lacuna e perguntar por quê; verbo vazio e frase da lâmina com uma palavra apagada são sinal de descritivo. Em vasos isso pede que card novo diga para que serve a estrutura ou por que tem aquele nome, e não só onde fica."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Pergunta 1 nesta aula: é o mapa vascular por região, com o trajeto do sangue; os ramos de cada artéria de órgão e a neurovascular ficam para as UCs de sistemas.",
+   "Figura por objetivo: as figuras das lâminas 3, 8, 20, 24, 30 e 36 mostram relação entre vários vasos e vão no verso do cloze; cada vaso isolado é IO do Kenhub.",
+   "§3 item 7 de 16/11: cada página da fala, das lâminas e do trecho da aula em apostila, livro e prova tem item ou motivo; o anti-exemplar é o deck 78, com 110 páginas em 11 itens. Em vasos a conferência por estrutura achou dezenas de nomes das fontes sem card, o que confirma que a lista por lâmina sozinha deixava passar."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Passo 2 nesta corrida: a detecção automática pegou o Material Complementar de 9 páginas; as lâminas são o PDF de 47 páginas, registrado à mão; o gabarito não oficial erra os ramos do arco (põe as coronárias e a subclávia direita) e o card segue a lâmina.",
+   "Passo 3: a lâmina 40 põe a veia basílica entre as profundas e o gabarito e o atlas a põem entre as superficiais; registrei no motivo do card, que segue o gabarito e o atlas.",
+   "F-20261116-CLAUDE-04 (peritônio, UC08) lido em 16/11: a cobrança é a mesma do F-03, cobrir slide, notas e material extra por fonte; nesta aula o gate nebli.estruturas já roda com as lâminas, o roteiro teórico e o material complementar.",
+   "Pipeline relido inteiro em 16/11 à noite, depois das mudanças de profundidade: agora são seis etapas travadas e a lista versão 2 cobre página a página com o porquê de cada item; a lista de vasos foi congelada antes, então segue a regra antiga, mas o retrabalho desta aula já usa a cobertura por fonte (gate de estruturas) e a revisão independente a cada mudança."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261116-CLAUDE-05",
+ "leitura_sha256": {
+  "MEMORY.md": "a2dccae40df565bcca9a61e76ff2cdc1c3ae2fc5ca0d4acd1bb5146d49e054d3",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "7eb600472b00827631cb70b7645be5ca82299df129699fedc37a652c6050aaef",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "31f57f93a0b4bd1d2c86c23d3a1ea24a6ee05220937e90ff0a0230f259147a57"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "2cb6c64c05cc87460d0f123b557beb512478318d6c808482aabd58f3185855b1",
+  "MODELOS-AUTORAL.md": "7eb600472b00827631cb70b7645be5ca82299df129699fedc37a652c6050aaef"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

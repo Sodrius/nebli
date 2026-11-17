@@ -1,0 +1,502 @@
+{
+ "o_que_a_aula_ensina": "Os grandes vasos por região: o trajeto do sangue nas circulações pulmonar, sistêmica e coronariana; os ramos do arco da aorta e da aorta descendente torácica e abdominal; as artérias dos membros e da cabeça; o trígono femoral; as veias superficiais e profundas dos membros; as veias abdominais com o sistema porta; o retorno venoso torácico com o sistema ázigo; e a formação das veias cavas.",
+ "onde_se_encaixa": "Sexta e última aula de Anatomia da UC02 (P3): aplica por região a anatomia geral dos vasos da aula 05 e dá o mapa vascular que as UCs de sistemas vão detalhar.",
+ "o_que_lembrar": "Arco da aorta: tronco braquiocefálico (só à direita), carótida comum esquerda e subclávia esquerda. As coronárias são os primeiros ramos da aorta e o seio coronário abre no átrio direito. Tronco celíaco: hepática comum, gástrica esquerda e esplênica. Ilíaca externa vai ao membro inferior. Safena magna entra na femoral pelo hiato safeno e a parva na poplítea. A veia porta nasce da esplênica com as mesentéricas. A ázigo liga as duas cavas e drena na cava superior. As braquiocefálicas formam a cava superior e as ilíacas comuns formam a cava inferior.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    2,
+    7
+   ],
+   "papel": "principio",
+   "titulo": "Tipos de circulação: pulmonar, sistêmica e coronariana"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    8,
+    12
+   ],
+   "papel": "principio",
+   "titulo": "Arco da aorta: cabeça e pescoço, membros superiores e torácicas internas"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    13,
+    18
+   ],
+   "papel": "principio",
+   "titulo": "Aorta descendente: ramos torácicos, abdominais e ilíacas"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    19,
+    21
+   ],
+   "papel": "principio",
+   "titulo": "Trígono femoral e principais artérias"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    22,
+    26
+   ],
+   "papel": "principio",
+   "titulo": "Veias do membro inferior: superficiais, profundas e perfurantes"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    27,
+    31
+   ],
+   "papel": "principio",
+   "titulo": "Veias abdominais e sistema porta hepático"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    32,
+    39
+   ],
+   "papel": "principio",
+   "titulo": "Retorno venoso torácico e sistema ázigo"
+  },
+  {
+   "id": "B8",
+   "laminas": [
+    40,
+    46
+   ],
+   "papel": "principio",
+   "titulo": "Veias do membro superior, da cabeça e do pescoço, braquiocefálicas e seio coronário"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "lâmina 2",
+   "arquivo": "F2",
+   "bloco": "B1",
+   "saber": "Tipos de circulação: pulmonar, sistêmica e fetal, e a circulação coronariana como parte da sistêmica",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "lâmina 3",
+   "arquivo": "F2",
+   "bloco": "B1",
+   "saber": "Trajeto do sangue: veias cavas e seio coronário, átrio direito, valva tricúspide, ventrículo direito, valva pulmonar, tronco pulmonar, artérias pulmonares, pulmões, veias pulmonares, átrio esquerdo, valva mitral, ventrículo esquerdo, valva aórtica, aorta",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "lâmina 5",
+   "arquivo": "F2",
+   "bloco": "B1",
+   "saber": "Grandes vasos da circulação sistêmica: carótida, aorta, mesentéricas, renais e ilíacas do lado arterial; jugular, cavas superior e inferior, hepática, porta, renais e ilíacas do lado venoso",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "lâmina 6",
+   "arquivo": "F2",
+   "bloco": "B1",
+   "saber": "A aorta se divide em torácica (ascendente, arco e descendente) e abdominal (ramos abdominais e pélvicos da descendente)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "lâmina 7",
+   "arquivo": "F2",
+   "bloco": "B1",
+   "saber": "Circulação coronariana: as artérias coronárias correm nos sulcos coronário e interventriculares, e o sangue venoso volta pelo seio coronário",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "lâmina 8",
+   "arquivo": "F2",
+   "bloco": "B2",
+   "saber": "Ramos do arco da aorta: tronco braquiocefálico (membro superior direito e lado direito da cabeça e do pescoço), carótida comum esquerda (cabeça e pescoço) e subclávia esquerda (membro superior esquerdo)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "lâmina 9",
+   "arquivo": "F2",
+   "bloco": "B2",
+   "saber": "A circulação cerebral vem das artérias carótidas internas e vertebrais, que se unem no polígono de Willis",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "lâmina 10",
+   "arquivo": "F2",
+   "bloco": "B2",
+   "saber": "Artérias da cabeça e do pescoço: carótida comum, que se divide em interna e externa, e vertebral",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "lâmina 11",
+   "arquivo": "F2",
+   "bloco": "B2",
+   "saber": "Artérias do membro superior: do tronco braquiocefálico (direita) ou direto do arco (subclávia esquerda), seguem subclávia, axilar, braquial, radial e ulnar",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "lâmina 12",
+   "arquivo": "F2",
+   "bloco": "B2",
+   "saber": "As artérias torácicas internas (antigas mamárias internas) são ramos das subclávias e irrigam a parede anterior do tórax",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "lâmina 14",
+   "arquivo": "F2",
+   "bloco": "B3",
+   "saber": "Aorta torácica descendente: ramos viscerais (pericárdicas, bronquiais, esofágicas, mediastinais) e parietais (intercostais posteriores, subcostais, frênicas superiores)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "lâmina 16",
+   "arquivo": "F2",
+   "bloco": "B3",
+   "saber": "Aorta abdominal: frênicas inferiores, tronco celíaco (hepática comum, gástrica esquerda, esplênica), suprarrenais e mesentérica superior (intestino delgado, ceco, colo ascendente e transverso, pâncreas)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "lâmina 17",
+   "arquivo": "F2",
+   "bloco": "B3",
+   "saber": "Aorta abdominal: renais, gonadais (testiculares ou ováricas) e mesentérica inferior (colo transverso, descendente, sigmoide e reto)",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "lâmina 18",
+   "arquivo": "F2",
+   "bloco": "B3",
+   "saber": "Artérias ilíacas: a externa vai ao membro inferior e a interna aos órgãos pélvicos (útero, próstata, bexiga) e à região glútea",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "lâmina 20",
+   "arquivo": "F2",
+   "bloco": "B4",
+   "saber": "Trígono femoral: limites são o ligamento inguinal (superior), o sartório (lateral) e o adutor longo (medial); de lateral para medial contém o nervo femoral, a artéria femoral, a veia femoral e os linfonodos inguinais profundos",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "lâmina 22",
+   "arquivo": "F2",
+   "bloco": "B5",
+   "saber": "Principais veias do membro inferior: arco venoso dorsal, dorsal do pé, tibial posterior, fibular, poplítea, femoral, safena magna, safena parva e ilíaca comum",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "lâmina 23",
+   "arquivo": "F2",
+   "bloco": "B5",
+   "saber": "Drenagem venosa do membro inferior: veias profundas, sob a fáscia, acompanham as artérias; veias superficiais, na tela subcutânea, seguem independentes (safenas); veias perfurantes ligam as duas",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "lâmina 24",
+   "arquivo": "F2",
+   "bloco": "B5",
+   "saber": "A safena magna sobe pela face medial e entra na veia femoral pelo hiato safeno; a safena parva sobe pela face posterior da perna, perfura a fáscia e entra na veia poplítea",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "lâmina 28",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "Veias abdominais: ilíacas comuns, renais, suprarrenais, gonadais, frênicas inferiores e hepáticas chegam à veia cava inferior; a veia porta leva sangue ao fígado",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "lâmina 29",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "O sistema porta hepático conduz o sangue venoso dos órgãos gastrointestinais e do baço para o fígado, para armazenamento de energia e detoxificação",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "lâmina 30",
+   "arquivo": "F2",
+   "bloco": "B6",
+   "saber": "A veia porta se forma pela esplênica com as mesentéricas superior e inferior, e recebe as gástricas direita e esquerda e a cística",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "lâmina 32",
+   "arquivo": "F2",
+   "bloco": "B7",
+   "saber": "Retorno venoso torácico: as veias torácicas internas drenam para as veias braquiocefálicas",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "lâmina 33",
+   "arquivo": "F2",
+   "bloco": "B7",
+   "saber": "A veia ázigo forma uma via colateral entre a cava superior e a cava inferior e é tributária da cava superior: é a alternativa de drenagem do tórax, do abdome e do dorso quando a cava inferior obstrui",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "lâmina 36",
+   "arquivo": "F2",
+   "bloco": "B7",
+   "saber": "Sistema ázigo: a ázigo recebe as intercostais posteriores direitas, a hemiázigo e a hemiázigo acessória; a hemiázigo e a hemiázigo acessória recebem as intercostais posteriores esquerdas",
+   "tipo": "T4",
+   "fora": ""
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "lâmina 38",
+   "arquivo": "F2",
+   "bloco": "B7",
+   "saber": "Na síndrome da veia cava superior e na compressão da veia cava inferior, o sangue volta pelo sistema ázigo",
+   "tipo": "T7",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "lâmina 40",
+   "arquivo": "F2",
+   "bloco": "B8",
+   "saber": "Veias do membro superior: superficiais são a cefálica, a basílica e a mediana do cotovelo; profundas são radial, ulnar, braquial e axilar",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "lâmina 42",
+   "arquivo": "F2",
+   "bloco": "B8",
+   "saber": "Identificar as veias do membro superior em vista anterior: cefálica (lateral), basílica (medial), mediana do cotovelo, braquiais, axilar e subclávia",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "lâmina 44",
+   "arquivo": "F2",
+   "bloco": "B8",
+   "saber": "Veias da cabeça e do pescoço: jugular interna, jugular externa e vertebral, que chegam às subclávias e braquiocefálicas",
+   "tipo": "T6",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "lâmina 45",
+   "arquivo": "F2",
+   "bloco": "B8",
+   "saber": "Cada veia braquiocefálica se forma pela jugular interna com a subclávia, e as duas braquiocefálicas se fundem na veia cava superior",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "lâmina 46",
+   "arquivo": "F2",
+   "bloco": "B8",
+   "saber": "O seio coronário recebe as veias do coração, corre no sulco coronário e se abre no átrio direito",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "Q0263",
+   "fonte": "prova",
+   "ref": "q-0263",
+   "arquivo": "banco",
+   "bloco": "B1",
+   "saber": "A cavidade dorsal é contínua e a ventral é dividida pelo diafragma",
+   "tipo": "T1",
+   "fora": "outra aula: Anatomia 01 (cavidades do corpo); a questão foi classificada nesta aula, mas cobra as cavidades"
+  },
+  {
+   "id": "Q0359",
+   "fonte": "prova",
+   "ref": "q-0359",
+   "arquivo": "banco",
+   "bloco": "B8",
+   "saber": "O ducto linfático direito drena o lado direito do tórax, da cabeça, do pescoço e o membro superior direito; o ducto torácico drena o resto, nasce na cisterna do quilo; ambos se abrem no ângulo das veias subclávia e jugular",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "PV1",
+   "fonte": "prova",
+   "ref": "P4 composta (turma 108): assinale a incorreta sobre os grandes vasos",
+   "arquivo": "F16",
+   "bloco": "B2",
+   "saber": "O tronco braquiocefálico existe só do lado direito e dá a carótida comum e a subclávia direitas; os últimos ramos da aorta são as ilíacas; as braquiocefálicas direita e esquerda formam a cava superior",
+   "tipo": "T3",
+   "fora": ""
+  },
+  {
+   "id": "RT1",
+   "fonte": "apostila",
+   "ref": "roteiro teórico e gabarito dos exercícios",
+   "arquivo": "F3",
+   "bloco": "B6",
+   "saber": "A veia cava inferior recebe todo o sangue da cavidade abdominopélvica e dos membros inferiores, e a cava superior recebe o do tórax, dos membros superiores, da cabeça e do pescoço",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "RT2",
+   "fonte": "apostila",
+   "ref": "roteiro teórico e gabarito dos exercícios",
+   "arquivo": "F3",
+   "bloco": "B7",
+   "saber": "O retorno venoso superficial do tronco drena para as veias axilares e femorais",
+   "tipo": "T5",
+   "fora": ""
+  },
+  {
+   "id": "EX1",
+   "fonte": "exercicio",
+   "ref": "gabarito não oficial dos exercícios da aula 06",
+   "arquivo": "F33",
+   "bloco": "B5",
+   "saber": "Veias profundas do membro inferior, de baixo para cima: plantares, tibiais e fibulares, poplítea e femoral",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "M1",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sistema Circulatório (A): veias",
+   "arquivo": "F42",
+   "bloco": "B5",
+   "saber": "A veia femoral entra na pelve como ilíaca externa, que se une à ilíaca interna e forma a ilíaca comum; as duas ilíacas comuns formam a cava inferior",
+   "tipo": "T2",
+   "fora": ""
+  },
+  {
+   "id": "MO1",
+   "fonte": "livro",
+   "ref": "Moore cap. 1, artérias",
+   "arquivo": "F46",
+   "bloco": "B2",
+   "saber": "Quando um canal principal é ocluído, os canais colaterais aumentam e dão um trajeto alternativo (circulação colateral), mas levam tempo para abrir e não compensam uma oclusão súbita",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "MO2",
+   "fonte": "livro",
+   "ref": "Moore cap. 1, veias",
+   "arquivo": "F46",
+   "bloco": "B5",
+   "saber": "As veias profundas dos membros costumam se apresentar como pares de veias acompanhantes, embora sejam desenhadas como um vaso só",
+   "tipo": "T1",
+   "fora": ""
+  },
+  {
+   "id": "MO3",
+   "fonte": "livro",
+   "ref": "Moore cap. 1, artérias terminais",
+   "arquivo": "F46",
+   "bloco": "B1",
+   "saber": "Artérias terminais verdadeiras não se anastomosam com as vizinhas, e sua oclusão interrompe a irrigação do território (a retina é o exemplo)",
+   "tipo": "T5",
+   "fora": ""
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "4": "figura da circulação pulmonar, conteúdo na lâmina 3",
+  "13": "figura dos ramos da aorta descendente, conteúdo nas lâminas 14 a 18",
+  "15": "figura da aorta abdominal, conteúdo nas lâminas 16 a 18",
+  "19": "figura do trígono femoral, conteúdo na lâmina 20",
+  "21": "figura das principais artérias, sem texto",
+  "25": "figura das veias safenas, conteúdo na lâmina 24",
+  "26": "figura das veias profundas, sem texto",
+  "27": "figura das veias abdominais, conteúdo na lâmina 28",
+  "31": "figura sem texto",
+  "34": "repete a lâmina 33",
+  "35": "figura do sistema ázigo, conteúdo na lâmina 36",
+  "37": "figura do retorno venoso superficial do tronco, sem texto",
+  "39": "figura sem texto",
+  "41": "figura das veias comunicantes, conteúdo na lâmina 40",
+  "43": "figura sem texto",
+  "47": "lâmina vazia"
+ }
+}

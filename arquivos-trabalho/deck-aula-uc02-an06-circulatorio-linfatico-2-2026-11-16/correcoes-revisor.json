@@ -1,0 +1,74 @@
+{
+ "au-coronariana": {
+  "text": "<b>Circulação coronariana</b>: é a parte da circulação {{c1::sistêmica}} que irriga o próprio coração.",
+  "extra": "The right and left coronary arteries arise from the ascending aorta, and the cardiac veins return the blood to the right atrium through the coronary sinus<br><br><img src=\"khref-a6c3092bd5cd1561a35b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-trajeto-esquerdo": {
+  "text": "Depois da <b>hematose</b>, as quatro veias pulmonares levam o sangue ao átrio esquerdo, que o passa ao ventrículo esquerdo pela valva {{c1::mitral}}. Daí o sangue sai para o corpo pela valva {{c1::aórtica}}.",
+  "extra": "The mitral valve is also called the bicuspid valve, because it has two cusps<br>It stops blood from flowing back into the left atrium when the ventricle contracts<br><br><img src=\"khref-361e8082503cf3ed0323-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-colateral": {
+  "text": "Quando um <b>vaso principal</b> é ocluído, o sangue segue por canais menores, as vias {{c1::colaterais}}, que se abrem aos poucos.",
+  "extra": "Collaterals are small anastomoses that must widen first, so they cannot rescue a sudden occlusion"
+ },
+ "au-terminais": {
+  "text": "<b>Artérias sem anastomoses</b> com as vizinhas são {{c1::terminais}}, e a oclusão de uma delas interrompe a irrigação do território.",
+  "extra": "The central artery of the retina is a true end artery<br>Brain, liver, kidneys, spleen and intestines have only functional end arteries"
+ },
+ "au-aorta-partes": {
+  "text": "<b>Aorta torácica</b>: reúne a parte ascendente, o arco e a parte descendente, que termina no {{c1::diafragma}}, onde a aorta passa a ser a abdominal.",
+  "extra": "The aorta crosses the diaphragm through the aortic hiatus, at about the level of T12<br>The abdominal aorta gives the abdominal and pelvic branches<br><br><img src=\"khref-24acfb83ca071661fd0f-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-arco": {
+  "text": "<div data-nebli-organizacao=\"true\">Ramos do <b>arco da aorta</b>:<br><br>- à direita, cabeça e membro superior: tronco {{c1::braquiocefálico}}<br>- à esquerda, <u>cabeça</u> e pescoço: {{c1::carótida comum}}<br>- à esquerda, <u>membro superior</u>: {{c1::subclávia}}</div>",
+  "extra": "Three branches, from right to left<br>The coronary arteries arise lower, from the ascending aorta, so they are not branches of the arch<br><br><img src=\"nebli-uc02-an06-arco.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-toracica-ramos": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Aorta torácica descendente</b>, ramos:<br><br>- <u>viscerais</u>: pericárdicas, {{c1::bronquiais}}, esofágicas e mediastinais<br>- <u>parietais</u>: {{c1::intercostais posteriores}}, subcostais e frênicas superiores</div>",
+  "extra": "Visceral branches go to organs<br>Parietal branches go to the wall and the diaphragm<br><br><img src=\"nebli-uc02-an06-toracicos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-abdominal-pares": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Aorta abdominal</b>, alguns ramos pares e o que irrigam:<br><br>- <u>rins</u>: {{c1::renais}}<br>- testículos ou <u>ovários</u>: {{c1::gonadais}}<br>- face inferior do <u>diafragma</u>: {{c1::frênicas}} inferiores</div>",
+  "extra": "The suprarenal arteries are a fourth pair, to the adrenal glands above the kidneys<br><br><img src=\"khref-c1e526a56a0057c3f18b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-femoral-iliaca": {
+  "text": "<b>Veia femoral</b>: ao entrar na pelve, passa a ser a veia ilíaca {{c1::externa}}, que se une à ilíaca {{c1::interna}} e forma a ilíaca comum.",
+  "extra": "The name changes at the inguinal ligament, as it does for the artery (external iliac becomes femoral)<br><br><img src=\"khref-3853c220f0d2fcc24626-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-drenagem-mi": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Veias do membro inferior</b>, sistemas:<br><br>- sob a <u>fáscia</u>, junto das artérias: {{c1::profundas}}<br>- na tela <u>subcutânea</u>, independentes das artérias: {{c1::superficiais}}<br>- <u>ligam</u> os dois sistemas: {{c1::perfurantes}}</div>",
+  "extra": "Deep veins of the limbs usually run in pairs beside the artery<br><br><img src=\"nebli-uc02-an06-sistemas-veias.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-safenas": {
+  "text": "<b>Veia safena magna</b>: entra na veia {{c1::femoral}} pelo hiato safeno, e a safena <u>parva</u> entra na veia {{c1::poplítea}}.",
+  "extra": "The great saphenous vein runs up the medial side<br>The small saphenous vein runs up the back of the leg and pierces the fascia<br><br><img src=\"nebli-uc02-an06-safenas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-cavas": {
+  "text": "<b>Veias cavas</b>: a inferior nasce da união das duas veias {{c1::ilíacas comuns}}, e a superior nasce da união das duas veias {{c1::braquiocefálicas}}.",
+  "extra": "The inferior vena cava drains the abdomen, pelvis and lower limbs<br>The superior drains the thorax, upper limbs, head and neck<br><br><img src=\"khref-a0d3a07025dd63c5833b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-abdominais": {
+  "text": "Desembocam na <b>veia cava inferior</b> as veias renais, suprarrenais, {{c1::gonadais}}, frênicas inferiores e {{c1::hepáticas}}.",
+  "extra": "The hepatic veins drain the liver, which has already received the portal blood from the gut<br>On the left, the gonadal and suprarenal veins end in the left renal vein<br><br><img src=\"nebli-uc02-an06-veias-abdominais.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-porta-funcao": {
+  "text": "<b>Sistema porta</b>: leva o sangue venoso dos órgãos gastrointestinais e do {{c1::baço}} ao {{c1::fígado}}, antes de ele chegar à veia cava inferior.",
+  "extra": "There the absorbed nutrients are stored and substances are detoxified<br><br><img src=\"khref-312443cbccef9bd1184b-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-porta-formacao": {
+  "text": "<b>Veia porta</b>: forma-se pela veia {{c1::esplênica}} com as veias {{c1::mesentéricas}} superior e inferior.",
+  "extra": "The right and left gastric veins and the cystic vein also drain into it<br><br><img src=\"nebli-uc02-an06-porta.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-azigo": {
+  "text": "<b>Veia ázigo</b>: é tributária da veia cava {{c1::superior}} e forma uma via {{c1::colateral}} entre as duas cavas.",
+  "extra": "If the inferior vena cava is blocked, the azygos system carries blood from the abdomen and back up to the superior cava<br>If the superior cava is blocked, it can carry blood down toward the inferior cava<br><br><img src=\"nebli-uc02-an06-azigo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-superficial-tronco": {
+  "text": "No <b>tronco</b>, o retorno venoso superficial drena para as veias {{c1::axilares}}, em cima, e para as veias {{c1::femorais}}, embaixo.",
+  "extra": "These superficial veins also become a collateral route when a vena cava is obstructed<br><br><img src=\"nebli-uc02-an06-superficial-tronco.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-willis": {
+  "text": null,
+  "extra": "The vertebral arteries are branches of the subclavian arteries<br>The two vertebrals join into the basilar artery, which reaches the circle from behind<br><br><img src=\"khref-00f35e9dfc0f4b36057e-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ }
+}

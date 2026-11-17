@@ -1,0 +1,287 @@
+{
+  "revisor": {
+    "papel": "independente",
+    "execucao": "conferente-formatacao-final-uc02-an06-rodada3-2026-11-17T02:51:37-03:00"
+  },
+  "cards": {
+    "au-coronariana": {
+      "nid": 1794851110269,
+      "sha256": "d1245530f23b2bb89da21e74116b80d8e858427a471810d25583070e3da0c138",
+      "cards": [1794851110269],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Frente com uma lacuna de 1 palavra (sistêmica), sem destaque dentro dela, negrito de 2 palavras no assunto (Circulação coronariana); a resposta é única pelo contraste implícito com a pulmonar e não aparece em outro ponto. Verso em inglês, 1 linha, traz origem das coronárias na aorta ascendente e retorno pelo seio coronário, que a frente não diz. Figura Kenhub aberta: tórax aberto em vista anterior com lupa sobre o coração, artéria coronária direita em verde, rótulo 'Artéria coronária direita' inteiro, logo e marca d'água do Kenhub preservados. <br><br> antes do img e style responsivo corretos.",
+      "correcao": ""
+    },
+    "au-trajeto-direito": {
+      "nid": 1794851110522,
+      "sha256": "0cadc9acba334c4c534160b2d209aed19c4fdb8c572608631da1825fe4e36560",
+      "cards": [1794851110522],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Frase de percurso com duas lacunas no mesmo índice (pulmonar, tronco pulmonar), conforme C4b; com as duas escondidas a frente continua legível e a resposta é única, porque a tricúspide e o ventrículo direito ficam visíveis. Negrito só em 'átrio direito'. Verso de 1 linha em inglês com o que chega ao átrio direito (duas cavas e seio coronário). Figura da lâmina aberta: coração em corte coronal com rótulos em português inteiros (valva tricúspide, valva do tronco pulmonar, tronco pulmonar) e o fluxograma numerado de 1 a 14 ao lado, tudo legível. Observação que não reprova: no topo da figura sobrou um filete rosado e um canto marrom do enfeite da lâmina (cerca de 30 px), que pode ser aparado num próximo recorte.",
+      "correcao": ""
+    },
+    "au-trajeto-esquerdo": {
+      "nid": 1794851110843,
+      "sha256": "d6aa4943f47a16da6d557c3108bdbff8a131f508e63061a14f228a8415761f90",
+      "cards": [1794851110843],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Duas frases, duas lacunas de 1 palavra no mesmo índice (mitral, aórtica), sem destaque dentro; negrito só em 'hematose'. Escondidas as duas, o trajeto veias pulmonares, átrio esquerdo, ventrículo esquerdo, corpo deixa cada valva com resposta única. Verso em inglês, 2 linhas, explica o sinônimo bicúspide e a função antirrefluxo, sem repetir a frente. Figura Kenhub aberta: coração aberto pelo ventrículo esquerdo, valva mitral e cordas tendíneas em verde com lupa, rótulo 'Valva mitral' inteiro, marca do Kenhub preservada. A valva aórtica não está rotulada, mas a figura cobre uma das duas respostas com destaque único, o que é aceitável.",
+      "correcao": ""
+    },
+    "au-colateral": {
+      "nid": 1794851111596,
+      "sha256": "e9249202cab03989507b077f3ca358af9a84673cc3de606b55453e7e860bc8de",
+      "cards": [1794851111596],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Card de conceito, sem estrutura localizável, por isso sem figura. Frente com uma lacuna de 1 palavra (colaterais) no meio da frase, negrito em 'vaso principal'; 'canais menores' e 'se abrem aos poucos' induzem a resposta sem entregá-la. Verso em inglês, 1 linha de 17 palavras, dá a consequência (não salvam oclusão súbita). Sem ponto e vírgula, sem hífen inicial, HTML sem tags abertas.",
+      "correcao": ""
+    },
+    "au-terminais": {
+      "nid": 1794851111845,
+      "sha256": "517e36a360d349373b504ecc148dce7289a7d4c5b5c0b6be4261e1fdbfb22afa",
+      "cards": [1794851111845],
+      "imagem_vista": false,
+      "veredito": "aprovado",
+      "analise": "Card de conceito sem figura. Negrito de 3 palavras no critério (Artérias sem anastomoses), lacuna de 1 palavra (terminais) e a consequência visível depois dela; a raiz 'termin' não aparece em outro ponto da frente. Verso em inglês com 2 linhas: exemplo verdadeiro (artéria central da retina) e as terminais funcionais (cérebro, fígado, rins, baço, intestinos), conteúdo que a frente não tem.",
+      "correcao": ""
+    },
+    "au-aorta-partes": {
+      "nid": 1794851112098,
+      "sha256": "98a4ba5ddb44fa176e12164c6416e8cba322e633755c31ff3d6696b6dffb97fc",
+      "cards": [1794851112098],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Negrito de 2 palavras (Aorta torácica), uma lacuna de 1 palavra (diafragma) que é o limite entre torácica e abdominal; a palavra não se repete na frente. Verso em inglês, 2 linhas, acrescenta o hiato aórtico em T12 e os ramos da abdominal. Figura Kenhub aberta: diafragma em vista inferior com a aorta cortada no hiato, contorno verde e rótulo 'Hiato aórtico' inteiro, marca do Kenhub preservada. A figura mostra exatamente o ponto cobrado e o termo do verso.",
+      "correcao": ""
+    },
+    "au-arco": {
+      "nid": 1794851113172,
+      "sha256": "aa54cbcf8a4715d88db8f135f05dbd4c1c631ef9abca08ea4718219a49b279f3",
+      "cards": [1794851113172],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Organizador bem formado: div data-nebli-organizacao, título 'Ramos do arco da aorta:' com negrito de 3 palavras, linha vazia, três linhas iniciadas por '- ' e três lacunas no mesmo índice (braquiocefálico, carótida comum, subclávia), todas com 1 ou 2 palavras. O critério de cada linha é o lado e o território, com sublinhado só na palavra que separa as duas linhas da esquerda. Verso em inglês com 2 linhas (ordem da direita para a esquerda e o vizinho que confunde, as coronárias). Figura da lâmina aberta: esquema vermelho da aorta com os três ramos rotulados em português, setas para cabeça e pescoço e membros superiores, rótulos inteiros e grandes, coronárias também nomeadas.",
+      "correcao": ""
+    },
+    "au-tronco-braquiocefalico": {
+      "nid": 1794851113421,
+      "sha256": "c10df1612827777ff2e886539ada8d600d07b9a539a5da0a5dfda874ce64e8b6",
+      "cards": [1794851113421],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Negrito de 2 palavras no assunto, duas lacunas de 1 palavra no mesmo índice (direito, subclávia), partes do mesmo fato (lado e ramo), como pede C4b. 'carótida comum' visível deixa 'subclávia' como resposta única. Verso de 1 linha em inglês com o contraste do lado esquerdo. Figura Kenhub aberta: mediastino superior em vista anterior, tronco braquiocefálico em verde saindo do arco para a direita, rótulo 'Tronco braquiocefálico' inteiro, marca preservada. É a mesma ilustração de base de outro card (veia cava superior), mas com destaque diferente, o que a regra permite.",
+      "correcao": ""
+    },
+    "au-willis": {
+      "nid": 1794851114172,
+      "sha256": "e6f5f7105710829060b93bb508def8349668b83e0106a638e7f53397091ac2b5",
+      "cards": [1794851114172],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 2. Frente igual à da rodada 1 e em ordem: negrito de 2 palavras em 'Circulação cerebral', duas lacunas de 1 palavra no mesmo índice (internas, vertebrais). O verso agora tem 2 linhas em inglês, sem hífen nem ponto e vírgula: origem das vertebrais na subclávia e a união delas na artéria basilar, que chega ao círculo por trás. Com isso o rótulo da figura passa a ter explicação no card. Figura Kenhub (mesmo arquivo da rodada 1, conferido): base do encéfalo em vista inferior, artéria basilar em verde formada pelas duas vertebrais, cotos das carótidas internas visíveis à frente, rótulo 'Artéria basilar' inteiro, marca preservada.",
+      "correcao": ""
+    },
+    "au-ms-arterias": {
+      "nid": 1794851119399,
+      "sha256": "bba0083dbeebe4276347eeec649e23731f826d912ca52e6274ade7dd6012bb56",
+      "cards": [1794851119399],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 2. Frente e verso iguais aos da rodada 1 e em ordem: 'No membro superior' em negrito, duas lacunas de 1 palavra no mesmo índice (axilar, braquial), radial e ulnar visíveis, verso de 1 linha em inglês com o porquê da troca de nome. A figura da lâmina, ilegível no celular, foi trocada. Figura Kenhub nova aberta (khref-dbe7f1aae0914e6d): ombro e braço em vista anterior sobre o esqueleto, artéria braquial em verde da axila ao cotovelo, com a axilar em vermelho acima e a divisão em radial e ulnar abaixo do cotovelo; rótulo único 'Artéria braquial' grande e inteiro, marca do Kenhub preservada. Mostra a segunda resposta com destaque único e deixa ver o resto da cadeia. Não repete figura de outro card.",
+      "correcao": ""
+    },
+    "au-toracica-interna": {
+      "nid": 1794851122474,
+      "sha256": "7a8a1502da660696026dad1689807492843ede96670fbb6ba2744edbee498d4c",
+      "cards": [1794851122474],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Negrito de 3 palavras no nome, sinônimo antigo entre parênteses, duas lacunas de 1 palavra no mesmo índice (subclávia, anterior): origem e território do mesmo vaso. Nenhuma das duas respostas aparece em outro ponto. Verso de 1 linha em inglês (uma de cada lado, ao lado do esterno). Figura Kenhub aberta: caixa torácica em vista anterior com as duas artérias torácicas internas em verde junto do esterno, rótulo 'Artéria torácica interna' inteiro e marca preservada; a origem na subclávia é visível.",
+      "correcao": ""
+    },
+    "au-toracica-ramos": {
+      "nid": 1794851123051,
+      "sha256": "e254d67788384dd654d5cab5f5318d03e54cdb1921a332b26d202adade37b7bf",
+      "cards": [1794851123051],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Organizador de duas linhas: título com negrito de 3 palavras (Aorta torácica descendente), linha vazia, linhas iniciadas por '- ', sublinhado só no critério (viscerais, parietais) e duas lacunas no mesmo índice (bronquiais; intercostais posteriores, 2 palavras). Verso em inglês com 2 linhas curtas que explicam os dois grupos. Figura da lâmina aberta: aorta torácica em vista anterior com rótulos em português inteiros (Aa. bronquiais, Aa. esofágicas, ramos mediastinais, ramos pericárdicos, Aa. intercostais posteriores, frênicas superiores, A. subcostal), ou seja, todos os itens das duas linhas. Imagem um pouco borrada, mas legível. Observação que não reprova: há um traço horizontal solto ao lado de 'Vista anterior' no rodapé.",
+      "correcao": ""
+    },
+    "au-mesentericas": {
+      "nid": 1794851124547,
+      "sha256": "99cd59b6c19fe900b40026920c10ea9f8f01f5999a54d5dabd68e2b34e34a065",
+      "cards": [1794851124547],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 3. Texto igual e em ordem: negrito de 2 palavras em 'Artérias mesentéricas', duas lacunas de 1 palavra no mesmo índice (superior, inferior), verso de 1 linha em inglês, <br><br> antes do img e style responsivo. A figura passou a ser o recorte da lâmina (nebli-uc02-an06-aorta-abdominal.png, 876 x 957 px), aberto: aorta abdominal em vista anterior sobre a coluna de L1 a L5, com 'Artéria mesentérica superior' saindo logo abaixo do tronco celíaco, na altura de L1, e 'Artéria mesentérica inferior' saindo em L3, as duas rotuladas à esquerda com linha de chamada até o coto. Os demais rótulos em português estão inteiros (renal, gonadal, frênica inferior, suprarrenal média, lombares, ilíaca comum, sacral mediana), sem corte nas bordas e legíveis. Agora as duas respostas do card aparecem nomeadas na mesma figura, uma acima da outra, o que sustenta o par superior e inferior. O território no intestino não é desenhado, mas a figura deixa de ser um corte e mostra a origem das duas. Não repete figura de outro card. Observação que não reprova: no topo sobraram três palavras soltas da legenda da lâmina (Anterior, Dorsal, Lateral), que podem ser aparadas num próximo recorte.",
+      "correcao": ""
+    },
+    "au-abdominal-pares": {
+      "nid": 1794851124872,
+      "sha256": "f73c4a488b5d49a9707f451c9e0aad28a5e43cbb070f9e30f454ee3d8312414f",
+      "cards": [1794851124872],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Organizador com título (negrito em 'Aorta abdominal'), linha vazia e três linhas iniciadas por '- ', cada uma com o órgão sublinhado e a lacuna no nome do ramo (renais, gonadais, frênicas), três lacunas de 1 palavra no mesmo índice. 'inferiores' fica fora da lacuna, o que mantém a resposta curta. Verso de 1 linha em inglês com o quarto par (suprarrenais). Figura Kenhub aberta: corpo inteiro com a árvore arterial e lupa sobre o abdome, artérias renais em verde saindo da aorta, rótulo 'Artéria renal' no canto superior esquerdo, inteiro, marca preservada. Cobre uma das três linhas com destaque único. O destaque é pequeno no corpo inteiro, mas a lupa resolve.",
+      "correcao": ""
+    },
+    "au-iliacas": {
+      "nid": 1794851126373,
+      "sha256": "38690fc712ef9ee93ee27317c201f4bbea8ae886b40175e04082e11179cb6ffb",
+      "cards": [1794851126374],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Par que se opõe com duas lacunas de 1 palavra no mesmo índice (externa, interna), negrito de 2 palavras no assunto, destino de cada uma visível, de modo que as duas respostas não se trocam. Verso de 1 linha em inglês com a origem (ilíacas comuns como ramos terminais da aorta). Figura Kenhub aberta: abdome posterior e pelve em vista anterior, aorta bifurcando, artéria ilíaca externa direita em verde seguindo para o membro, rótulo de duas linhas inteiro, marca preservada; a ilíaca interna aparece ao lado, descendo para a pelve.",
+      "correcao": ""
+    },
+    "au-trigono-limites": {
+      "nid": 1794851127696,
+      "sha256": "8223a0b0a31ae22b0b9253efb491beaf99e2b85033500340094748216a165b76",
+      "cards": [1794851127696],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Organizador de três limites: título com negrito em 'Trígono femoral', linha vazia, três linhas iniciadas por '- ' com a posição sublinhada e a lacuna no nome (inguinal, sartório, adutor longo), no máximo 2 palavras, mesmo índice. Verso de 1 linha em inglês com o conteúdo de lateral para medial (nervo, artéria, veia, linfonodos). Figura aberta: dois painéis de atlas em vista anterior, o trígono contornado em preto no painel A, rótulos em inglês inteiros e nítidos (Inguinal ligament, Sartorius, Adductor longus, Femoral nerve, artery, vein). Mostra os três limites e o conteúdo do verso. O painel B é extra, mas não atrapalha.",
+      "correcao": ""
+    },
+    "au-mi-arterias": {
+      "nid": 1794851129271,
+      "sha256": "debfde37f3a3dfe23042ff9ccf2049725a262cb0ae3c7d92c5e974dde0e4bdc8",
+      "cards": [1794851129271],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Cadeia de continuação com duas lacunas de 1 palavra no mesmo índice (femoral, poplítea), negrito em 'membro inferior', pista de lugar ('atrás do joelho') para a segunda. Verso de 1 linha em inglês com a divisão em tibiais. Figura Kenhub aberta: coxa em vista anterior com a artéria femoral em verde do ligamento inguinal até o hiato dos adutores, rótulo 'Artéria femoral' inteiro, marca preservada. A poplítea não aparece nessa vista, mas a figura cobre a primeira resposta com destaque único e é diferente da usada nos outros cards.",
+      "correcao": ""
+    },
+    "au-femoral-iliaca": {
+      "nid": 1794851131346,
+      "sha256": "73b75144a71b458dc01448a001759aa0af2de11d5930a3e83a9cf138dd97e2f5",
+      "cards": [1794851131346],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 2. Texto igual e em ordem: negrito em 'Veia femoral', duas lacunas de 1 palavra no mesmo índice (externa, interna), 'ilíaca comum' visível como destino, verso de 1 linha em inglês com o paralelo arterial. A figura do corte coronal do reto foi trocada. Figura Kenhub nova aberta (khref-3853c220f0d2fcc24626): corpo inteiro em vista anterior com a árvore venosa, as duas veias ilíacas comuns em verde formando o V abaixo da cava inferior, rótulo 'Veia ilíaca comum' grande e inteiro, marca preservada. Agora se vê a continuidade que o card descreve: a veia sobe pela coxa, passa a ilíaca e termina na comum, que forma a cava. Observação que não reprova: no corpo inteiro o trecho verde é pequeno e não há lupa, mas continua visível e o rótulo aponta para ele.",
+      "correcao": ""
+    },
+    "au-profundas-mi": {
+      "nid": 1794851132349,
+      "sha256": "f4106b734529fc8df7eaf23a24e8236b1f35e8a85025bf4592c19ab774d0f3d1",
+      "cards": [1794851132349],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Organizador em ordem espacial: título com dois negritos curtos (profundas, membro inferior) e o eixo 'de baixo para cima', linha vazia, três linhas iniciadas por '- ' com a região sublinhada e a lacuna no nome (tibiais, poplítea, femoral), 1 palavra cada, mesmo índice. Verso em inglês com 2 linhas (acompanham a artéria homônima; continuação como ilíaca externa). Figura da lâmina aberta: membros inferiores em vista anterior e posterior com rótulos azuis grandes em português, inteiros (Femoral, Poplítea, Fibular, Tibial Posterior, além das safenas e da ilíaca comum). As três respostas estão nomeadas.",
+      "correcao": ""
+    },
+    "au-drenagem-mi": {
+      "nid": 1794851132666,
+      "sha256": "d85ba25e4f05caec5b01235480483d2e4c96bf1f682a028755a2b8f2fcf0f329",
+      "cards": [1794851132666],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 3. Campos iguais (mesmo sha256) e em ordem: organizador com título em negrito, linha vazia, três linhas iniciadas por '- ' e três lacunas de 1 palavra no mesmo índice (profundas, superficiais, perfurantes), verso de 1 linha em inglês. Figura aparada e aberta de novo (agora 398 x 342 px): a faixa branca da direita saiu, o esquema em corte ocupa a largura toda e termina logo depois dos rótulos 'Superficial vein', 'Perforating vein' e 'Fascia layer', todos inteiros. 'Deep vein' aparece sob a veia profunda, à esquerda, com traço de chamada e letra do mesmo porte dos outros. Os três sistemas do organizador e a fáscia da primeira linha estão nomeados. A veia profunda e a seta de fluxo seguem encostadas na borda esquerda e no topo, mas isso é o limite da figura da lâmina e não esconde nenhum nome. Arquivo pequeno, de desenho simples e letra grande, legível na largura de celular.",
+      "correcao": ""
+    },
+    "au-safenas": {
+      "nid": 1794851132924,
+      "sha256": "f38d32e20daf19b2e0735a3179d24f6dfc4d590bf6ff84fc8de727d7f73f045b",
+      "cards": [1794851132924],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Negrito de 3 palavras em 'Veia safena magna', sublinhado em 'parva' para marcar o contraste, duas lacunas de 1 palavra no mesmo índice (femoral, poplítea): par que se completa. 'hiato safeno' visível ancora a primeira. Verso em inglês com 2 linhas sobre o trajeto de cada safena. Figura da lâmina aberta: composição com três painéis (hiato safeno com v. femoral e v. safena magna; membro inteiro com as duas safenas; fossa poplítea com v. poplítea e a safena parva perfurando a fáscia), rótulos azuis em português inteiros e grandes. Observação que não reprova: dentro dos painéis sobraram linhas de chamada finas do atlas original sem rótulo e um pontilhado laranja cortado no painel poplíteo, mas os rótulos azuis dominam e nada do que o card cobra fica sem nome.",
+      "correcao": ""
+    },
+    "au-cavas": {
+      "nid": 1794851133422,
+      "sha256": "8f17053b141c02b1b64daeccb69a96dfa9d13773c69c055888b5719f31b7d86b",
+      "cards": [1794851133422],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 2. Frente igual e em ordem: negrito em 'Veias cavas', duas lacunas no mesmo índice (ilíacas comuns, 2 palavras; braquiocefálicas). Verso em inglês com as mesmas 2 linhas de território, <br><br> antes do img e style responsivo. A figura foi trocada com a do card de território, como proposto. Figura Kenhub (khref-a0d3a07025dd63c5833b, arquivo já aberto na rodada 1 e conferido de novo): mediastino em vista anterior, as duas veias braquiocefálicas azuis descendo do pescoço e se unindo na veia cava superior em verde, rótulo 'Veia cava superior' inteiro, marca preservada. Agora uma das duas respostas (braquiocefálicas) está desenhada na figura, na própria união que a frente descreve. A formação da inferior pelas ilíacas comuns fica coberta pela figura do card au-femoral-iliaca.",
+      "correcao": ""
+    },
+    "au-abdominais": {
+      "nid": 1794851134171,
+      "sha256": "6c0c5fb7861bc2082c9233e0c0f71a678929565de179bec257e20da05174ad5c",
+      "cards": [1794851134171],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Frase em lista com negrito de 3 palavras em 'veia cava inferior' e duas lacunas de 1 palavra no mesmo índice (gonadais, hepáticas) entre três itens visíveis (renais, suprarrenais, frênicas inferiores); a lista é a da fonte, o que fecha a resposta. Verso em inglês com 2 linhas (o sangue portal já passou pelo fígado; à esquerda a gonadal e a suprarrenal terminam na renal). Figura da lâmina aberta: veia cava inferior em vista anterior com rótulos azuis grandes em português (Vv. Hepáticas, Vv. Frênicas Inferiores, Vv. Suprarrenais, Vv. Renais, V. Testicular ou Ovárica, V. Ilíaca Comum) e rótulos pequenos do atlas à direita, todos inteiros, inclusive 'Veia sacral mediana' rente à borda inferior. Os cinco itens da frente estão nomeados.",
+      "correcao": ""
+    },
+    "au-cavas-territorio": {
+      "nid": 1794851134421,
+      "sha256": "1a2d4d3baa19149371c73665f0bd0a121acc1c722b0be689412f8041148d5710",
+      "cards": [1794851134422],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 2. Frente igual e em ordem: negrito de 3 palavras em 'Veia cava inferior', uma lacuna de 1 palavra (abdominopélvica), território da superior visível como contraste. Verso de 1 linha em inglês sobre os dois troncos, abaixo e acima do diafragma. A figura foi trocada com a do card au-cavas. Figura Kenhub (khref-a3042ff5bb8c94b58d53, arquivo já aberto na rodada 1 e conferido de novo): coração em vista anterior com a veia cava inferior em verde chegando por baixo e a cava superior em azul chegando por cima, rótulo 'Veia cava inferior' inteiro, marca preservada. O destaque agora é o assunto em negrito do card, e os dois troncos do verso aparecem na mesma figura.",
+      "correcao": ""
+    },
+    "au-porta-funcao": {
+      "nid": 1794851134740,
+      "sha256": "8b43426f7abe2e1db19e342521d5049bb30765d8bbd2bef51265ea2b29600e4a",
+      "cards": [1794851134740],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Negrito de 2 palavras em 'Sistema porta', duas lacunas de 1 palavra no mesmo índice (baço, fígado): origem extra e destino do mesmo fluxo. 'antes de ele chegar à veia cava inferior' fecha a resposta do destino. Verso de 1 linha em inglês com o que o fígado faz com esse sangue. Figura Kenhub aberta: abdome superior em vista anterior com fígado, estômago rebatido, pâncreas e baço, veia porta hepática em verde com lupa, rótulo inteiro, marca preservada. Baço e fígado, as duas respostas, estão visíveis na mesma figura.",
+      "correcao": ""
+    },
+    "au-porta-formacao": {
+      "nid": 1794851134996,
+      "sha256": "d73d41f7b4ec7e869a8a82ee01581043ad40bded9cda270cb6103fc2b7323d44",
+      "cards": [1794851134997],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Frase curta com negrito em 'Veia porta' e duas lacunas de 1 palavra no mesmo índice (esplênica, mesentéricas); 'superior e inferior' fora da lacuna dá a pista da segunda sem entregar a primeira. Verso de 1 linha em inglês com as outras tributárias (gástricas e cística). Figura aberta: esquema limpo do sistema porta com fígado, pâncreas e baço, rótulos em inglês inteiros e grandes (Splenic vein, Superior mesenteric vein, Inferior mesenteric vein, Left gastric vein, PORTAL). Mostra a formação cobrada e a gástrica esquerda citada no verso. Figura diferente da usada no card da função do sistema porta.",
+      "correcao": ""
+    },
+    "au-azigo": {
+      "nid": 1794851135497,
+      "sha256": "6ba5044884b7196c5f0e7a79ef158da756f876dc5c0f98286eba422aa39a48a9",
+      "cards": [1794851135497],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Rodada 2. Campos iguais (mesmo sha256) e em ordem: negrito em 'Veia ázigo', duas lacunas de 1 palavra no mesmo índice (superior, colateral), verso em inglês com 2 linhas sobre os dois sentidos do desvio. Figura recortada de novo e aberta (865 x 1013 px): a faixa azul do cabeçalho e o canto azul-escuro sumiram, o topo começa nos rótulos, e a base agora vai até o fim do desenho, com a cava inferior e a ázigo chegando embaixo e a legenda 'Vista Anterolateral' inteira. Rótulos em português inteiros e legíveis, com as caixas azuis da lâmina em Veia ázigo, Veia hemiázigo acessória e Veia hemiázigo; a ázigo aparece subindo ao lado da coluna até a cava superior, que é a relação cobrada.",
+      "correcao": ""
+    },
+    "au-azigo-lados": {
+      "nid": 1794851135749,
+      "sha256": "398e0a56473626cd836701d2ef918e8c8a2bc235354461803524eb57889a6d4d",
+      "cards": [1794851135749],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Par que se opõe com duas lacunas de 1 palavra no mesmo índice (direitas, esquerdas), negrito em 'Sistema ázigo', os três nomes de veia visíveis. Verso de 1 linha em inglês com o cruzamento das hemiázigos para a ázigo. Figura Kenhub aberta: tórax em vista lateral esquerda com o mediastino posterior, veia hemiázigos em verde ao lado da aorta e lupa, rótulo 'Veia hemiázigos' inteiro, marca preservada; as intercostais posteriores esquerdas aparecem desembocando nela. Vista diferente da figura do outro card da ázigo, sem repetição.",
+      "correcao": ""
+    },
+    "au-superficial-tronco": {
+      "nid": 1794851136818,
+      "sha256": "e316b7a0b8b084473012887bf9aa892b99ecce82588e81859322512fab7eafd2",
+      "cards": [1794851136818],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Começa por 'No tronco' em negrito, duas lacunas de 1 palavra no mesmo índice (axilares, femorais), cada uma com a pista de posição ('em cima', 'embaixo'). Verso de 1 linha em inglês com a função de via colateral. Figura aberta: hemitronco em vista anterior com a rede venosa superficial sobre a tela subcutânea, rótulos em inglês inteiros e grandes (Axillary vein, Lateral thoracic vein, Thoraco-epigastric vein, Peri-umbilical veins, Superficial epigastric vein, Femoral vein). As duas respostas são os extremos rotulados da figura.",
+      "correcao": ""
+    },
+    "au-ms-veias": {
+      "nid": 1794851137071,
+      "sha256": "3b1126c9b5203a5262d6f2af9c7ee8d84cc7a3890d6e5c98b341b1669fd39a1f",
+      "cards": [1794851137071],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Organizador: título com negrito de 4 palavras em 'Veias do membro superior' e o eixo 'superficiais', linha vazia, três linhas iniciadas por '- ' com a posição sublinhada e a lacuna no nome (cefálica, basílica, mediana), 1 palavra cada, mesmo índice. 'do cotovelo' se repete na terceira linha fora da lacuna, sem entregar a resposta. Verso de 1 linha em inglês com as profundas. Figura da lâmina aberta: dois painéis, ombro em vista anterior com Cephalic vein, Basilic vein e Axillary vein, e o membro inteiro com Cephalic, Basilic, Median cubital, Brachial, Radial, Ulnar e legenda de veias profundas e superficiais; rótulos em inglês inteiros e legíveis. Nomeia as três respostas e as profundas do verso.",
+      "correcao": ""
+    },
+    "au-braquiocefalica": {
+      "nid": 1794851139647,
+      "sha256": "d0db5260df0d1d078059835f2f1ef06d8019e8ae9619ac5c1aa45e1b128c1511",
+      "cards": [1794851139647],
+      "imagem_vista": true,
+      "veredito": "aprovado",
+      "analise": "Negrito de 2 palavras em 'Veia braquiocefálica', duas lacunas de 1 palavra no mesmo índice (interna, subclávia): as duas veias que se unem. 'jugular' visível fecha a primeira resposta. Verso em inglês com 2 linhas: uma de cada lado, ao contrário do tronco arterial, e o destino da jugular externa e da vertebral. Figura Kenhub aberta: tórax aberto em vista anterior com lupa na base do pescoço, veia braquiocefálica esquerda em verde, formada pela jugular interna e pela subclávia visíveis, rótulo de duas linhas inteiro, marca preservada. Mesma ilustração de base do card da circulação coronariana, mas com outro destaque e outra lupa, o que não conta como repetição.",
+      "correcao": ""
+    }
+  }
+}
