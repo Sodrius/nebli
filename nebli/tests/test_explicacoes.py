@@ -153,6 +153,7 @@ class ExplicacoesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             def launch(cmd, **kwargs):
                 self.assertIn('approval_policy="never"', cmd)
+                self.assertIn("model_providers.openai.supports_websockets=false", cmd)
                 self.assertIn("--json", cmd)
                 self.assertEqual(kwargs["timeout"], 3000)
                 kwargs["stdout"].write('{"type":"thread.started"}\n')

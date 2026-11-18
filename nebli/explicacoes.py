@@ -245,6 +245,7 @@ def codex_cli(system, payload):
         prompt = system + "\n\nCards:\n" + json.dumps(payload, ensure_ascii=False, indent=1)
         cmd = [exe, "exec", "--ephemeral", "--sandbox", "read-only",
                "--disable", "unbounded_connection_retries",
+               "-c", "model_providers.openai.supports_websockets=false",
                "-c", 'approval_policy="never"', "--json",
                "--skip-git-repo-check", "--output-last-message", str(output), "-"]
         with (trace / "eventos.jsonl").open("w") as events, (trace / "stderr.log").open("w") as errors:
