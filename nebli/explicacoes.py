@@ -302,7 +302,7 @@ def drop_empty_link(text):
     return EMPTY_LINK.sub("", text).strip() if text else text
 
 
-def pendencia(card, saved):
+def pendencia(card, saved, preservar_formato_antigo=False):
     """Pendência real; estilo antigo válido continua preservado."""
     if saved is None:
         return "faltando"
@@ -314,7 +314,7 @@ def pendencia(card, saved):
         return "revisar"
     if not (texto or "").strip():
         return "faltando"
-    if problema_estilo(texto):
+    if not preservar_formato_antigo and problema_estilo(texto):
         return "formato_incompleto"
     return None
 
@@ -380,7 +380,8 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
     for index, card in enumerate(cards, 1):
         ordered = [f["value"] for f in sorted(card["fields"].values(), key=lambda f: f["order"])]
         saved = have.get(card["cardId"])
-        valid = saved and pendencia(card, (saved[0], saved[2], saved[4])) is None
+        valid = saved and pendencia(card, (saved[0], saved[2], saved[4]),
+                                   preservar_formato_antigo=saved[1] != version) is None
         if redo_since and valid and (saved[3] or '') >= redo_since and saved[1] == version:
             continue
         if pending_only and valid:

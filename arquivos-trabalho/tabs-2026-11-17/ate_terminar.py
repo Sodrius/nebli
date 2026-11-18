@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from nebli.decks import Anki
-from nebli.explicacoes import collect, pendencia, store_path
+from nebli.explicacoes import collect, pendencia, store_path, style_version, STYLE
 
 HERE = Path(__file__).parent
 TZ = ZoneInfo("America/Sao_Paulo")
@@ -41,12 +41,15 @@ def registrar(**data):
 def conferir():
     cards = collect(Anki(), QUERY)
     with sqlite3.connect(store_path().as_uri() + "?mode=ro", uri=True) as db:
-        saved = {cid: (digest, status, texto) for cid, digest, status, texto in
-                 db.execute("select card_id, hash, status, texto from explicacoes")}
+        saved = {cid: (digest, status, texto, estilo) for cid, digest, status, texto, estilo in
+                 db.execute("select card_id, hash, status, texto, estilo from explicacoes")}
+    current_style = style_version(STYLE.read_text())
     reasons = Counter()
     pending = []
     for card in cards:
-        reason = pendencia(card, saved.get(card["cardId"]))
+        row = saved.get(card["cardId"])
+        reason = pendencia(card, row[:3] if row else None,
+                           preservar_formato_antigo=bool(row and row[3] != current_style))
         if reason:
             reasons[reason] += 1
             pending.append(card["cardId"])

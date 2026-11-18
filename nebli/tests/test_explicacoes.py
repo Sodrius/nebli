@@ -131,6 +131,10 @@ class ExplicacoesTests(unittest.TestCase):
         self.assertEqual(explicacoes.pendencia(current, (digest, "ok", "Um parágrafo.")), "formato_incompleto")
         self.assertEqual(explicacoes.pendencia(current, (digest, "revisar", self.TAB_TEXT)), "revisar")
         self.assertEqual(explicacoes.pendencia(current, ("outro", "ok", self.TAB_TEXT)), "alterado")
+        self.assertIsNone(explicacoes.pendencia(current, (digest, "ok", "Texto no formato antigo."),
+                                               preservar_formato_antigo=True))
+        self.assertEqual(explicacoes.pendencia(current, ("outro", "ok", "Texto antigo."),
+                                               preservar_formato_antigo=True), "alterado")
 
     def test_paid_api_key_prevents_launch(self):
         with patch.dict("os.environ", {"ANTHROPIC_API_KEY": "test"}), \
