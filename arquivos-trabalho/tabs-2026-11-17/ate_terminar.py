@@ -51,12 +51,13 @@ def conferir():
         row = saved.get(card["cardId"])
         reason = pendencia(card, row[:3] if row else None,
                            preservar_formato_antigo=bool(row and row[3] != current_style))
+        if cloze_vazio(card):
+            vazios.append({"card_id": card["cardId"], "note_id": card["note"],
+                           "ord": card["ord"], "motivo": "Índice cloze sem lacuna no Text; card preservado."})
+            reason = reason or "card_vazio"
         if reason:
             reasons[reason] += 1
             pending.append(card["cardId"])
-            if cloze_vazio(card):
-                vazios.append({"card_id": card["cardId"], "note_id": card["note"],
-                               "ord": card["ord"], "motivo": "Índice cloze sem lacuna no Text; card preservado."})
     result = {"total": len(cards), "validos": len(cards) - len(pending),
               "pendentes": len(pending), "motivos": dict(reasons), "ids": pending,
               "consulta": QUERY, "estilos_antigos_validos_preservados": True}
