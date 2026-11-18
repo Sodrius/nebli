@@ -237,13 +237,32 @@ def codex_cli(system, payload):
         raise RuntimeError("Codex CLI não encontrado.")
     with tempfile.TemporaryDirectory(prefix="nebli-tab-") as tmp:
         output = Path(tmp) / "resposta.json"
+        logs = ROOT / "arquivos-trabalho" / "tabs-cli-logs"
+        logs.mkdir(parents=True, exist_ok=True)
+        trace = Path(tempfile.mkdtemp(prefix="lote-", dir=logs))
+        (trace / "cards.json").write_text(
+            json.dumps([p["id"] for p in payload]), encoding="utf-8")
         prompt = system + "\n\nCards:\n" + json.dumps(payload, ensure_ascii=False, indent=1)
         cmd = [exe, "exec", "--ephemeral", "--sandbox", "read-only",
+               "--disable", "unbounded_connection_retries",
+               "-c", 'approval_policy="never"', "--json",
                "--skip-git-repo-check", "--output-last-message", str(output), "-"]
-        done = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
-                              cwd=tmp, timeout=600)
+        with (trace / "eventos.jsonl").open("w") as events, (trace / "stderr.log").open("w") as errors:
+            done = subprocess.run(cmd, input=prompt, stdout=events, stderr=errors,
+                                  text=True, cwd=tmp, timeout=max(600, 60 * len(payload)))
         if done.returncode or not output.is_file():
-            raise RuntimeError(f"Codex CLI não devolveu JSON (exit {done.returncode}): {done.stderr[-500:]}")
+            detail = (trace / "stderr.log").read_text(encoding="utf-8")[-500:]
+            if not detail.strip():
+                for line in reversed((trace / "eventos.jsonl").read_text(encoding="utf-8").splitlines()):
+                    try:
+                        event = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    if event.get("type") in ("error", "turn.failed"):
+                        detail = event.get("message") or event.get("error", {}).get("message", "")
+                        if detail:
+                            break
+            raise RuntimeError(f"Codex CLI não devolveu JSON (exit {done.returncode}; log {trace}): {detail}")
         answer = output.read_text(encoding="utf-8").strip()
         answer = re.sub(r"^```(?:json)?\s*|\s*```$", "", answer)
         return json.loads(answer), 0
@@ -283,11 +302,34 @@ def drop_empty_link(text):
     return EMPTY_LINK.sub("", text).strip() if text else text
 
 
+def pendencia(card, saved):
+    """Pendência real; estilo antigo válido continua preservado."""
+    if saved is None:
+        return "faltando"
+    digest, status, texto = saved
+    ordered = [f["value"] for f in sorted(card["fields"].values(), key=lambda f: f["order"])]
+    if digest != card_hash(ordered, card["ord"]):
+        return "alterado"
+    if status != "ok":
+        return "revisar"
+    if not (texto or "").strip():
+        return "faltando"
+    if problema_estilo(texto):
+        return "formato_incompleto"
+    return None
+
+
 def generate(call, query, limit=None, redo=False, simulate=False, db=None, backend="auto",
              workers=1, batch_size=BATCH, pending_only=False, redo_since=None):
     db = db or open_store()
     system = STYLE.read_text(encoding="utf-8")
     version = style_version(system)
+    if batch_size >= 50:
+        system += ("\n\nO lote maior serve apenas para paralelizar o trabalho. Cada explicação "
+                   "continua independente e com a mesma profundidade exigida acima. Não encurte "
+                   "as explicações para acomodar a quantidade de cards, não substitua etapas "
+                   "causais por nomes de processos e não reduza o terceiro parágrafo a resumo. "
+                   "Explique os elos que sustentam cada previsão, com termos definidos.")
     # Regra editorial específica sem mudar a versão global do estilo: cards de
     # anatomia devem ensinar também para que a estrutura serve, não apenas seu
     # nome, localização ou relações espaciais.
@@ -309,8 +351,8 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
                "falta e use o terceiro parágrafo para aprofundar a versão cientificamente rigorosa, como "
                "no exemplo positivo de Emax versus Vmax. Use 'revisar' apenas quando não for possível "
                "identificar com segurança nem o assunto ou o alvo que deveria ser explicado.")
-    have = {cid: (h, style, status, stamp) for cid, h, style, status, stamp in
-            db.execute("select card_id, hash, estilo, status, gerado_em from explicacoes")}
+    have = {cid: (h, style, status, stamp, texto) for cid, h, style, status, stamp, texto in
+            db.execute("select card_id, hash, estilo, status, gerado_em, texto from explicacoes")}
     todo = []
     cards = collect(call, query, limit)
     # Regeneração completa: evitar milhares de consultas HTTP individuais.
@@ -338,11 +380,12 @@ def generate(call, query, limit=None, redo=False, simulate=False, db=None, backe
     for index, card in enumerate(cards, 1):
         ordered = [f["value"] for f in sorted(card["fields"].values(), key=lambda f: f["order"])]
         saved = have.get(card["cardId"])
-        if redo_since and saved and (saved[3] or '') >= redo_since and saved[:2] == (card_hash(ordered, card['ord']), version) and saved[2] == 'ok':
+        valid = saved and pendencia(card, (saved[0], saved[2], saved[4])) is None
+        if redo_since and valid and (saved[3] or '') >= redo_since and saved[1] == version:
             continue
-        if pending_only and saved and saved[0] == card_hash(ordered, card["ord"]) and saved[2] == "ok":
+        if pending_only and valid:
             continue
-        if not redo and not redo_since and saved and saved[:2] == (card_hash(ordered, card["ord"]), version) and not str(saved[2]).startswith("revisar"):
+        if not redo and not redo_since and valid and saved[1] == version:
             continue
         todo.append(item(payload_call, card, contexto=contexto))
         if len(todo) % 50 == 0:

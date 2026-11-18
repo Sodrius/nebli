@@ -14,6 +14,12 @@ def card(text, ord_, extra=""):
             "fields": {"Text": {"value": text, "order": 0}, "Extra": {"value": extra, "order": 1}}}
 
 
+def fake_anki(action, **params):
+    if action == "notesInfo":
+        return [{"noteId": nid, "tags": []} for nid in params["notes"]]
+    return []
+
+
 class ExplicacoesTests(unittest.TestCase):
     TEXT = "{{c1::Tetracyclines}} bind the {{c2::30S}} subunit, blocking {{c3::aminoacyl-tRNA::what?}}"
     TAB_TEXT = ("O complemento é um conjunto de proteínas de defesa do plasma que, ativadas, marcam e destroem micróbios.\n\n"
@@ -96,14 +102,14 @@ class ExplicacoesTests(unittest.TestCase):
             with patch.object(explicacoes, "collect", return_value=[current]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "claude", return_value=answer) as generate:
-                explicacoes.generate(None, "test", db=db)
-                explicacoes.generate(None, "test", db=db)
+                explicacoes.generate(fake_anki, "test", db=db)
+                explicacoes.generate(fake_anki, "test", db=db)
                 self.assertEqual(generate.call_count, 1)
                 current["fields"]["Extra"]["value"] = "Edited mechanism"
-                explicacoes.generate(None, "test", db=db)
+                explicacoes.generate(fake_anki, "test", db=db)
                 self.assertEqual(generate.call_count, 2)
                 db.execute("update explicacoes set estilo='old'")
-                explicacoes.generate(None, "test", db=db)
+                explicacoes.generate(fake_anki, "test", db=db)
                 self.assertEqual(generate.call_count, 3)
             db.close()
 
@@ -114,6 +120,17 @@ class ExplicacoesTests(unittest.TestCase):
             return []
         self.assertEqual(explicacoes.studied_related(call, card("", 0), "complement"), [])
         self.assertIn("prop:reps>0", queries[0])
+
+    def test_pending_requires_current_content_nonempty_prose_and_ok_status(self):
+        current = card("{{c1::C3b}} opsonizes microbes", 0)
+        values = [f["value"] for f in current["fields"].values()]
+        digest = explicacoes.card_hash(values, current["ord"])
+        self.assertIsNone(explicacoes.pendencia(current, (digest, "ok", self.TAB_TEXT)))
+        self.assertEqual(explicacoes.pendencia(current, None), "faltando")
+        self.assertEqual(explicacoes.pendencia(current, (digest, "ok", "")), "faltando")
+        self.assertEqual(explicacoes.pendencia(current, (digest, "ok", "Um parágrafo.")), "formato_incompleto")
+        self.assertEqual(explicacoes.pendencia(current, (digest, "revisar", self.TAB_TEXT)), "revisar")
+        self.assertEqual(explicacoes.pendencia(current, ("outro", "ok", self.TAB_TEXT)), "alterado")
 
     def test_paid_api_key_prevents_launch(self):
         with patch.dict("os.environ", {"ANTHROPIC_API_KEY": "test"}), \
@@ -128,13 +145,46 @@ class ExplicacoesTests(unittest.TestCase):
                 explicacoes.codex_cli("rules", [])
             launch.assert_not_called()
 
+    def test_codex_cli_keeps_batch_events_and_does_not_wait_for_approval(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            def launch(cmd, **kwargs):
+                self.assertIn('approval_policy="never"', cmd)
+                self.assertIn("--json", cmd)
+                self.assertEqual(kwargs["timeout"], 3000)
+                kwargs["stdout"].write('{"type":"thread.started"}\n')
+                output = Path(cmd[cmd.index("--output-last-message") + 1])
+                output.write_text('{"1":{"status":"ok","texto":"example"}}')
+                return explicacoes.subprocess.CompletedProcess(cmd, 0)
+            with patch.dict("os.environ", {}, clear=True), \
+                    patch.object(explicacoes, "ROOT", Path(tmp)), \
+                    patch.object(explicacoes.shutil, "which", return_value="codex"), \
+                    patch.object(explicacoes.subprocess, "run", side_effect=launch):
+                answer, _ = explicacoes.codex_cli("rules", [{"id": str(i)} for i in range(50)])
+            self.assertEqual(answer["1"]["status"], "ok")
+            traces = list((Path(tmp) / "arquivos-trabalho/tabs-cli-logs").iterdir())
+            self.assertEqual(len(json.loads((traces[0] / "cards.json").read_text())), 50)
+            self.assertIn("thread.started", (traces[0] / "eventos.jsonl").read_text())
+
+    def test_codex_cli_reports_usage_limit_from_json_events(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            def launch(cmd, **kwargs):
+                kwargs["stdout"].write(json.dumps({"type": "turn.failed", "error": {
+                    "message": "You have hit your usage limit"}}) + "\n")
+                return explicacoes.subprocess.CompletedProcess(cmd, 1)
+            with patch.dict("os.environ", {}, clear=True), \
+                    patch.object(explicacoes, "ROOT", Path(tmp)), \
+                    patch.object(explicacoes.shutil, "which", return_value="codex"), \
+                    patch.object(explicacoes.subprocess, "run", side_effect=launch):
+                with self.assertRaisesRegex(RuntimeError, "usage limit"):
+                    explicacoes.codex_cli("rules", [{"id": "1"}])
+
     def test_codex_backend_records_its_origin(self):
         with tempfile.TemporaryDirectory() as tmp:
             db = explicacoes.open_store(Path(tmp) / "cache.sqlite")
             with patch.object(explicacoes, "collect", return_value=[card("{{c1::C3b}} opsonizes microbes", 0)]), \
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "codex_cli", return_value=({"1": {"status": "ok", "texto": self.TAB_TEXT}}, 0)):
-                explicacoes.generate(None, "test", db=db, backend="codex")
+                explicacoes.generate(fake_anki, "test", db=db, backend="codex")
             self.assertEqual(db.execute("select modelo from explicacoes where card_id=1").fetchone()[0], "codex-cli")
             db.close()
 
@@ -147,7 +197,7 @@ class ExplicacoesTests(unittest.TestCase):
                     patch.object(explicacoes, "studied_related", return_value=[]), \
                     patch.object(explicacoes, "claude", side_effect=RuntimeError("quota")), \
                     patch.object(explicacoes, "codex_cli", return_value=(answer, 0)):
-                explicacoes.generate(None, "test", db=db)
+                explicacoes.generate(fake_anki, "test", db=db)
             self.assertEqual(db.execute("select modelo from explicacoes where card_id=1").fetchone()[0], "codex-cli")
             db.close()
 
