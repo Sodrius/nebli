@@ -46,6 +46,7 @@ def conferir():
     current_style = style_version(STYLE.read_text())
     reasons = Counter()
     pending = []
+    vazios = []
     for card in cards:
         row = saved.get(card["cardId"])
         reason = pendencia(card, row[:3] if row else None,
@@ -53,11 +54,23 @@ def conferir():
         if reason:
             reasons[reason] += 1
             pending.append(card["cardId"])
+            if cloze_vazio(card):
+                vazios.append({"card_id": card["cardId"], "note_id": card["note"],
+                               "ord": card["ord"], "motivo": "Índice cloze sem lacuna no Text; card preservado."})
     result = {"total": len(cards), "validos": len(cards) - len(pending),
               "pendentes": len(pending), "motivos": dict(reasons), "ids": pending,
               "consulta": QUERY, "estilos_antigos_validos_preservados": True}
+    result["cards_vazios"] = vazios
+    result["pendentes_geraveis"] = len(pending) - len(vazios)
     (HERE / "saldo-atual.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
     return result
+
+
+def cloze_vazio(card):
+    """Reconhece só o irmão cujo índice deixou de existir, sem apagar o card."""
+    raw = card.get("fields", {}).get("Text", {}).get("value", "")
+    indices = {int(n) for n in re.findall(r"\{\{c(\d+)::", raw)}
+    return bool(indices) and card["ord"] + 1 not in indices
 
 
 def quota_messages(since):
@@ -121,6 +134,11 @@ def main():
         if not saldo["pendentes"]:
             registrar(estado="concluido", **{k: v for k, v in saldo.items() if k != "ids"},
                       limite="Quatro tags reservadas a outras janelas excluídas da consulta.")
+            return
+        if not saldo["pendentes_geraveis"]:
+            registrar(estado="concluido_com_cards_vazios",
+                      **{k: v for k, v in saldo.items() if k != "ids"},
+                      limite="Quatro tags reservadas excluídas; cards vazios preservados, sem explicação inventada.")
             return
         rodada += 1
         stamp = datetime.now(TZ).strftime("%Y%m%d-%H%M%S")
