@@ -142,15 +142,16 @@ def main():
                       limite="Quatro tags reservadas excluídas; cards vazios preservados, sem explicação inventada.")
             return
         rodada += 1
+        lote = 10 if saldo["pendentes_geraveis"] <= 150 else 50
         stamp = datetime.now(TZ).strftime("%Y%m%d-%H%M%S")
         log = HERE / f"ate-terminar-{stamp}.log"
         registrar(estado="gerando", rodada=rodada, pendentes=saldo["pendentes"],
-                  motivos=saldo["motivos"], workers=8, lote=50, log=str(log))
+                  motivos=saldo["motivos"], workers=8, lote=lote, log=str(log))
         started = time.time()
         with log.open("w") as output:
             result = subprocess.run(
                 [sys.executable, "-u", "-m", "nebli.explicacoes", "gerar", QUERY,
-                 "--pendentes", "--backend", "codex", "--lote", "50", "--workers", "8"],
+                 "--pendentes", "--backend", "codex", "--lote", str(lote), "--workers", "8"],
                 cwd=ROOT, stdout=output, stderr=subprocess.STDOUT)
         messages = quota_messages(started)
         if messages:
