@@ -1,0 +1,649 @@
+{
+ "campos": {
+  "trans-paracelular:Extra": {
+   "sha256": "be800275e48e14c8f6d805015052872d7bfaead016a4635352cbdfdf7caf9fd2",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 206.25,
+     "naturalWidth": 1416,
+     "naturalHeight": 750,
+     "available": 389,
+     "overflow": false,
+     "key": "trans-paracelular:Extra:0"
+    }
+   ]
+  },
+  "juncoes-funcao-org:Extra": {
+   "sha256": "fec5f9848023c1795db3aac2e50b1b783ca8a2675f50f45f1897fe95df75d6ff",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 275.015625,
+     "naturalWidth": 640,
+     "naturalHeight": 452,
+     "available": 389,
+     "overflow": false,
+     "key": "juncoes-funcao-org:Extra:0"
+    }
+   ]
+  },
+  "ak1488502349621:Extra": {
+   "sha256": "86e6b7f4434c442e3d6ff2be1943f36d041ebc5ebae61497f9b3444f4fcfa766",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 350.296875,
+     "naturalWidth": 976,
+     "naturalHeight": 878,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1488502349621:Extra:0"
+    }
+   ]
+  },
+  "ak1488502381083:Extra": {
+   "sha256": "4e38613cda74977591fc5d5f6f0355e7345db9103ba5bacdefdce02873848019",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 205.3125,
+     "naturalWidth": 1358,
+     "naturalHeight": 716,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1488502381083:Extra:0"
+    }
+   ]
+  },
+  "polaridade-intestino:Extra": {
+   "sha256": "d49b692ff123b720d6b0a3474badd481dca0e350f0646b290d1c1cc07cdb42ac",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 426.296875,
+     "naturalWidth": 475,
+     "naturalHeight": 520,
+     "available": 389,
+     "overflow": false,
+     "key": "polaridade-intestino:Extra:0"
+    }
+   ]
+  },
+  "respiratorio-celulas-org:Extra": {
+   "sha256": "94f3ae4fc5b128a1b2907286b2fd847cd6e0765840cc1e2d04fd4408f4650a2d",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 506.390625,
+     "naturalWidth": 745,
+     "naturalHeight": 1002,
+     "available": 389,
+     "overflow": false,
+     "key": "respiratorio-celulas-org:Extra:0"
+    }
+   ]
+  },
+  "perfringens-claudina:Extra": {
+   "sha256": "e405435830d4dde731d01431eae2a169e69c973a55b3963f99599e6369bbb777",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 279.09375,
+     "naturalWidth": 406,
+     "naturalHeight": 291,
+     "available": 389,
+     "overflow": false,
+     "key": "perfringens-claudina:Extra:0"
+    }
+   ]
+  },
+  "lamina-propria:Extra": {
+   "sha256": "7f2823a33c53a3846e99c60bbd023c6dbe06afd483394daf26aeaeff8adbbbd9",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 166.671875,
+     "naturalWidth": 785,
+     "naturalHeight": 336,
+     "available": 389,
+     "overflow": false,
+     "key": "lamina-propria:Extra:0"
+    }
+   ]
+  },
+  "lamina-basal-org:Extra": {
+   "sha256": "66b1b2165216791def78264d980991d77cfff040929099a3825d6321a40f1de1",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 252.453125,
+     "naturalWidth": 1035,
+     "naturalHeight": 671,
+     "available": 389,
+     "overflow": false,
+     "key": "lamina-basal-org:Extra:0"
+    }
+   ]
+  },
+  "membrana-basal-luz:Extra": {
+   "sha256": "b457bd3cbcb85ad42f853a58fc4d3bb8b0d34e4712b182be4afc83eb652638bb",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 423.609375,
+     "naturalWidth": 626,
+     "naturalHeight": 681,
+     "available": 389,
+     "overflow": false,
+     "key": "membrana-basal-luz:Extra:0"
+    }
+   ]
+  },
+  "pas-membrana-muco:Extra": {
+   "sha256": "03d181d88f3bf180c9bb14f2aab2b7576926a9efb93e872cf96800d39260932d",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 234.75,
+     "naturalWidth": 977,
+     "naturalHeight": 589,
+     "available": 389,
+     "overflow": false,
+     "key": "pas-membrana-muco:Extra:0"
+    }
+   ]
+  },
+  "vilo-microvilo:Extra": {
+   "sha256": "2f02be0d206da3c0c5c9a1bf85072634b56262c9df105e79565c1fe30cfe7351",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 275.96875,
+     "naturalWidth": 1507,
+     "naturalHeight": 1068,
+     "available": 389,
+     "overflow": false,
+     "key": "vilo-microvilo:Extra:0"
+    }
+   ]
+  },
+  "estereocilios:Extra": {
+   "sha256": "13653b702e55bd57cc0bd7257a858d717c251e0fec0344725e74fa475771b553",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 466.625,
+     "naturalWidth": 600,
+     "naturalHeight": 719,
+     "available": 389,
+     "overflow": false,
+     "key": "estereocilios:Extra:0"
+    }
+   ]
+  },
+  "nome-epitelio:Extra": {
+   "sha256": "e4f801fc9b8313921f1d777b60374f0e4a50f51a08e57210ab78d7fd84923240",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 221.375,
+     "naturalWidth": 1029,
+     "naturalHeight": 585,
+     "available": 389,
+     "overflow": false,
+     "key": "nome-epitelio:Extra:0"
+    }
+   ]
+  },
+  "nucleo-forma:Extra": {
+   "sha256": "49b9cda62bde9e46f0ade65eed29492266ed10e84dad1dbd0fe5de36c8be72dc",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 136.703125,
+     "naturalWidth": 1370,
+     "naturalHeight": 481,
+     "available": 389,
+     "overflow": false,
+     "key": "nucleo-forma:Extra:0"
+    }
+   ]
+  },
+  "colunar-ciliado-tuba:Extra": {
+   "sha256": "ec4d58e8864c16e1913f8979334cc682bdeb00c1b5a0505f38a55f01862965aa",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 168.59375,
+     "naturalWidth": 1067,
+     "naturalHeight": 462,
+     "available": 389,
+     "overflow": false,
+     "key": "colunar-ciliado-tuba:Extra:0"
+    }
+   ]
+  },
+  "estratificado-renovacao:Extra": {
+   "sha256": "93c7e14f6e9ed3296bd5752b34a3d21af4d30125ca95359aeadafc184a4c6878",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 356.5,
+     "naturalWidth": 580,
+     "naturalHeight": 531,
+     "available": 389,
+     "overflow": false,
+     "key": "estratificado-renovacao:Extra:0"
+    }
+   ]
+  },
+  "queratinizado-nao:Extra": {
+   "sha256": "977e4edf676959550b2efbfa6c8bace4ee92f1dd02f6a6900a6219025894990b",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 266.234375,
+     "naturalWidth": 977,
+     "naturalHeight": 668,
+     "available": 389,
+     "overflow": false,
+     "key": "queratinizado-nao:Extra:0"
+    }
+   ]
+  },
+  "estratificados-raros:Extra": {
+   "sha256": "149ec726605a3589718b4a7f979e6a8b06bf9ec1428fc05c490218fb2933efaa",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 277.078125,
+     "naturalWidth": 950,
+     "naturalHeight": 676,
+     "available": 389,
+     "overflow": false,
+     "key": "estratificados-raros:Extra:0"
+    }
+   ]
+  },
+  "pseudoestratificado:Extra": {
+   "sha256": "2ce1fd1f602a656b265228a449eab25d92b281ca5a281b4c78f3a68d2ca3ad9e",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 201.734375,
+     "naturalWidth": 996,
+     "naturalHeight": 516,
+     "available": 389,
+     "overflow": false,
+     "key": "pseudoestratificado:Extra:0"
+    }
+   ]
+  },
+  "id-pseudoestratificado:Text": {
+   "sha256": "4dc52ea0e1bccf0ff7cb9a13dbae7c6ecdb0597be84e30ebd5f18dbdfaba7489",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 241.796875,
+     "naturalWidth": 1232,
+     "naturalHeight": 765,
+     "available": 389,
+     "overflow": false,
+     "key": "id-pseudoestratificado:Text:0"
+    }
+   ]
+  },
+  "transicao:Text": {
+   "sha256": "4610e2648ec5732b853a4681f78e1b6429b4e5f758517e0d61b50742f16451bc",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 256.71875,
+     "naturalWidth": 1080,
+     "naturalHeight": 712,
+     "available": 389,
+     "overflow": false,
+     "key": "transicao:Text:0"
+    }
+   ]
+  },
+  "pavimentoso-simples-funcao:Extra": {
+   "sha256": "f6ecb0a9cd565330692cb6884907b8c668051237ca85a53a5a0909edf98b1142",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 330.625,
+     "naturalWidth": 424,
+     "naturalHeight": 360,
+     "available": 389,
+     "overflow": false,
+     "key": "pavimentoso-simples-funcao:Extra:0"
+    }
+   ]
+  },
+  "endotelio:Extra": {
+   "sha256": "4d56ef2ff3f76980e58fd22a2bab94484253627eef8507d6fd50a87ecbd16721",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 288.5,
+     "naturalWidth": 988,
+     "naturalHeight": 732,
+     "available": 389,
+     "overflow": false,
+     "key": "endotelio:Extra:0"
+    }
+   ]
+  },
+  "cubico-simples-funcao:Extra": {
+   "sha256": "b19d02156b25c3f7ffb9d09e122dafb6d7f307b3113b69c4e1842712c3ab5c84",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 233.640625,
+     "naturalWidth": 440,
+     "naturalHeight": 264,
+     "available": 389,
+     "overflow": false,
+     "key": "cubico-simples-funcao:Extra:0"
+    }
+   ]
+  },
+  "colunar-simples-funcao:Extra": {
+   "sha256": "d981bf1b61bdc5face8731e45d40baee1f44481902bd25b6811ec513dbe715d1",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 245.171875,
+     "naturalWidth": 432,
+     "naturalHeight": 272,
+     "available": 389,
+     "overflow": false,
+     "key": "colunar-simples-funcao:Extra:0"
+    }
+   ]
+  },
+  "papilas:Extra": {
+   "sha256": "6271b6e9886763d55be55e63d154ea386294d9b3277ed2b7adb1c87505d03452",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 308.515625,
+     "naturalWidth": 1300,
+     "naturalHeight": 1030,
+     "available": 389,
+     "overflow": false,
+     "key": "papilas:Extra:0"
+    }
+   ]
+  },
+  "id-nao-queratinizado:Text": {
+   "sha256": "611b762bedd90b5b8400f2d8e9e6a49d0d695a1d229964424a6998537da051fa",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 193.234375,
+     "naturalWidth": 1203,
+     "naturalHeight": 597,
+     "available": 389,
+     "overflow": false,
+     "key": "id-nao-queratinizado:Text:0"
+    }
+   ]
+  },
+  "ak1523305751823:Extra": {
+   "sha256": "31377c392b3c8be8079802a0f85fa441e5e456b8753b1e661313b573dfbf7a70",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 398.234375,
+     "naturalWidth": 1322,
+     "naturalHeight": 1352,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1523305751823:Extra:0"
+    }
+   ]
+  },
+  "ak1523305593012:Extra": {
+   "sha256": "4e6b1f0829ffdd7973bb8789395f659e9b7a8869f61f7c8496947d60c44336c0",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 398.234375,
+     "naturalWidth": 1322,
+     "naturalHeight": 1352,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1523305593012:Extra:0"
+    }
+   ]
+  },
+  "mamaria-merocrina-apocrina:Extra": {
+   "sha256": "fcb6596b345f1f67c60553dd8f8eabd3852e8f42f394c7c80522179f00135ffb",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 333.53125,
+     "naturalWidth": 683,
+     "naturalHeight": 585,
+     "available": 389,
+     "overflow": false,
+     "key": "mamaria-merocrina-apocrina:Extra:0"
+    }
+   ]
+  },
+  "exocrina-forma-org:Extra": {
+   "sha256": "f94bc3184c0c95fc4f05007e1168f1d9d713ad86d06d1aa0d79942bc09085e23",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 490.4375,
+     "naturalWidth": 501,
+     "naturalHeight": 631,
+     "available": 389,
+     "overflow": false,
+     "key": "exocrina-forma-org:Extra:0"
+    }
+   ]
+  },
+  "tubulosas-simples-org:Extra": {
+   "sha256": "9325b659fd00277a9c1f199ecd58f1083f3ad5f93c0638336e518673c4956eb5",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 500.359375,
+     "naturalWidth": 565,
+     "naturalHeight": 726,
+     "available": 389,
+     "overflow": false,
+     "key": "tubulosas-simples-org:Extra:0"
+    }
+   ]
+  },
+  "compostas-org:Extra": {
+   "sha256": "a4eb08a08847ba19731c75c0786c16ee35cef5f10fdc180474c7feedf5677e46",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 493.796875,
+     "naturalWidth": 567,
+     "naturalHeight": 719,
+     "available": 389,
+     "overflow": false,
+     "key": "compostas-org:Extra:0"
+    }
+   ]
+  },
+  "tubulo-acino:Extra": {
+   "sha256": "18d21b217cb9d3313a0031fa52040178fb8ceb2cfa7f3c54802fd15def30a346",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 243.140625,
+     "naturalWidth": 655,
+     "naturalHeight": 409,
+     "available": 389,
+     "overflow": false,
+     "key": "tubulo-acino:Extra:0"
+    }
+   ]
+  },
+  "serosa-basofilia:Text": {
+   "sha256": "49ddd1c974f674f272c317becf3f78b616fddcfdabde1136b2862c16fb34ba3e",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 278.140625,
+     "naturalWidth": 847,
+     "naturalHeight": 605,
+     "available": 389,
+     "overflow": false,
+     "key": "serosa-basofilia:Text:0"
+    }
+   ]
+  },
+  "via-secretoria-serosa:Extra": {
+   "sha256": "70088182bf90e5d9fc7ef75085096b34887b8764e2cb5eae63315bf956d5893a",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 287.171875,
+     "naturalWidth": 400,
+     "naturalHeight": 295,
+     "available": 389,
+     "overflow": false,
+     "key": "via-secretoria-serosa:Extra:0"
+    }
+   ]
+  },
+  "centroacinar:Extra": {
+   "sha256": "04798715a36414f2cc18fc85bd0261c996045ab994e3fecdd1034e84b514bc90",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 231.640625,
+     "naturalWidth": 1170,
+     "naturalHeight": 696,
+     "available": 389,
+     "overflow": false,
+     "key": "centroacinar:Extra:0"
+    }
+   ]
+  },
+  "ducto-vaso:Text": {
+   "sha256": "63eea36e98b91fcf0abbd58d8b5a77fd71f9e27f26f1b452d2a2fa7725a7d25f",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 315.953125,
+     "naturalWidth": 896,
+     "naturalHeight": 727,
+     "available": 389,
+     "overflow": false,
+     "key": "ducto-vaso:Text:0"
+    }
+   ]
+  },
+  "id-mista:Text": {
+   "sha256": "39d57b43ef1efe11e045c86c0403f64ca96b5be61e3065c368bfcd56db476dea",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 342.40625,
+     "naturalWidth": 837,
+     "naturalHeight": 736,
+     "available": 389,
+     "overflow": false,
+     "key": "id-mista:Text:0"
+    }
+   ]
+  },
+  "cordonal-folicular:Extra": {
+   "sha256": "17b33694e6c193b810ccf52895bd34ea179dd3d897d4729d53757018cc856a21",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 436.125,
+     "naturalWidth": 900,
+     "naturalHeight": 1008,
+     "available": 389,
+     "overflow": false,
+     "key": "cordonal-folicular:Extra:0"
+    }
+   ]
+  },
+  "id-ilhota:Text": {
+   "sha256": "5538e214b7d787ad3975358822e4be62b84bed5c46e35cdeae3e3eaea0612b14",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 306.734375,
+     "naturalWidth": 928,
+     "naturalHeight": 731,
+     "available": 389,
+     "overflow": false,
+     "key": "id-ilhota:Text:0"
+    }
+   ]
+  },
+  "id-tireoide:Text": {
+   "sha256": "8d49f172e8941461bea3ad3d71725ab268d7eb8a4c09cf62fabccf31ac5b8236",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 266.609375,
+     "naturalWidth": 1018,
+     "naturalHeight": 697,
+     "available": 389,
+     "overflow": false,
+     "key": "id-tireoide:Text:0"
+    }
+   ]
+  }
+ }
+}

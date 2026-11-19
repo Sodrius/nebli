@@ -1,0 +1,785 @@
+{
+  "cards": {
+    "tecidos-basicos-org": {
+      "nid": 1794896549235,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Basic tissues</b> other than epithelium, by what defines them:<br><br>Cells in an abundant matrix they produce: {{c1::connective}}<br>Elongated cells that shorten: {{c1::muscle}}<br>Cells with long impulse-carrying processes: {{c1::nervous}}</div>",
+        "Extra": "The fourth, epithelium, is polyhedral cells joined side by side with almost no matrix.<br>Every organ is built from these four."
+      },
+      "sha256": "c9e0294e20b3ce80150c5de427a6cd23d08fe4e797c0922932af6db5db307f29",
+      "cards": [
+        1794896549235
+      ],
+      "tem_imagem": false
+    },
+    "parenquima-estroma": {
+      "nid": 1794896549485,
+      "campos": {
+        "Text": "In an <b>organ</b>, the cells that perform its specific function form the {{c1::parenchyma}}, and the supporting connective tissue carrying vessels and nerves forms the {{c1::stroma}}",
+        "Extra": "In glands the epithelium is the parenchyma.<br>The stroma brings blood supply, which the avascular epithelium lacks."
+      },
+      "sha256": "134be60148cc292108f847718674bea10e1eb111e7bb5fcecafa7ff2ddadfd80",
+      "cards": [
+        1794896549485
+      ],
+      "tem_imagem": false
+    },
+    "origem-tres-folhetos": {
+      "nid": 1794896549736,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Germ-layer origin</b> of epithelia, which are defined by arrangement, not origin:<br><br>Epidermis and glands of the skin: {{c1::ectoderm}}<br>Lining of the gut and airways: {{c1::endoderm}}<br>Endothelium and kidney tubules: {{c1::mesoderm}}</div>",
+        "Extra": "One germ layer gives rise to several tissues, never to just one."
+      },
+      "sha256": "e769221daca69f319508d4f5a4754c73239e24272965bdc90eb9a9a5def1b562",
+      "cards": [
+        1794896549736
+      ],
+      "tem_imagem": false
+    },
+    "folheto-epitelial-barreira": {
+      "nid": 1794896550056,
+      "campos": {
+        "Text": "Every <b>body surface</b>, cavity and duct is lined by one tissue, so anything entering or leaving the body must cross its cell sheet: {{c1::epithelium}}",
+        "Extra": "The only free surface without epithelium is articular cartilage.<br>Epithelium also forms the secretory parenchyma of glands."
+      },
+      "sha256": "80a3c513496c2f854d6a3264c0975918d91aeffa90d22d78756bb83cc6d794a1",
+      "cards": [
+        1794896550056
+      ],
+      "tem_imagem": false
+    },
+    "funcoes-epitelio-org": {
+      "nid": 1794896550314,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epithelial functions</b> besides covering and protection:<br><br>Moving nutrients from lumen to blood: {{c1::absorption}}<br>Exporting proteins, mucus or hormones: {{c1::secretion}}<br>Turning taste, smell or sound into signals: {{c1::sensory perception}}</div>",
+        "Extra": "Myoepithelial cells add contraction, squeezing gland secretions out."
+      },
+      "sha256": "1cbc6c240b010482c1e7c1f92e5f6e8f8df17bc8265814be6ea2bb7053bec79f",
+      "cards": [
+        1794896550314
+      ],
+      "tem_imagem": false
+    },
+    "trans-paracelular": {
+      "nid": 1794896550561,
+      "campos": {
+        "Text": "Solutes cross an <b>epithelium</b> either through the cells, the {{c1::transcellular}} route, or between them, the {{c1::paracellular}} route, which the tight junction controls",
+        "Extra": "The transcellular route needs transporters on both membrane domains.<br><br><img src=\"hi01-trans-paracelular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "f3b9177b7beb336ff5b64a4087de2f47f443bda7623558e94b3be96793a2e7dd",
+      "cards": [
+        1794896550561
+      ],
+      "tem_imagem": true
+    },
+    "neuroepitelio": {
+      "nid": 1794896550816,
+      "campos": {
+        "Text": "<b>Epithelial cells</b> that transduce taste, smell or sound, as in taste buds, olfactory mucosa and inner-ear hair cells, are {{c1::neuroepithelial}} cells",
+        "Extra": "They are epithelial in origin but pass a signal to sensory nerve fibers, which is why epithelium also counts as a sense organ."
+      },
+      "sha256": "78552899e5b72584346bc3d31e0835e35b36d71fc54e834854ba330df2b63041",
+      "cards": [
+        1794896550816
+      ],
+      "tem_imagem": false
+    },
+    "juncoes-funcao-org": {
+      "nid": 1794896551061,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
+        "Extra": "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a question of the second exam (P2) tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "26d95bc3fcb6ab592746afd23ec32a7680cd974aef632c93f9444c1440bc995a",
+      "cards": [
+        1794896551061
+      ],
+      "tem_imagem": true
+    },
+    "ancoragem-org": {
+      "nid": 1794896551977,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Anchoring junctions</b> by cytoskeleton and partner:<br><br>Actin, cell to cell: {{c1::adherens}} junction<br>Intermediate filaments, cell to cell: {{c1::desmosome}}<br>Intermediate filaments, cell to matrix: {{c1::hemidesmosome}}</div>",
+        "Extra": "Cadherins (Ca2+-dependent) join neighbor cells, integrins (Ca2+-independent) join the cell to the matrix<br>Intermediate filaments such as keratin resist traction best"
+      },
+      "sha256": "899eff40f926020019b2de049e68f59de9b9bf5554a9e4aeef3284042cc452b6",
+      "cards": [
+        1794896551977
+      ],
+      "tem_imagem": false
+    },
+    "complexo-unitivo": {
+      "nid": 1794896552236,
+      "campos": {
+        "Text": "At the <b>apex</b> of an epithelial cell, the {{c1::tight}} junction lies <u>above</u> the adherens junction, since sealing the gap between cells must come first",
+        "Extra": "Together the two belts form the junctional complex, seen by light microscopy as the terminal bar<br>Desmosomes below are spots (maculae), never belts"
+      },
+      "sha256": "ff271302ca87a3bd6a30e6e39d0432e2e60dae0d8766209805d7eeeadd64c62c",
+      "cards": [
+        1794896552236
+      ],
+      "tem_imagem": false
+    },
+    "interdigitacoes": {
+      "nid": 1794896552487,
+      "campos": {
+        "Text": "On the <b>lateral surface</b>, membrane folds that interlock with those of the neighbor cell, the {{c1::interdigitations}}, add cohesion between epithelial cells",
+        "Extra": "They work together with the junctions below the tight junction<br>Folding increases the contact area between neighbors"
+      },
+      "sha256": "4b725861f815c8443db06f236fae2ed3eeb1c31a757e47c97e8ed0fe068e9192",
+      "cards": [
+        1794896552487
+      ],
+      "tem_imagem": false
+    },
+    "polaridade-intestino": {
+      "nid": 1794896553238,
+      "campos": {
+        "Text": "Each <b>intestinal cell</b> releases at the pole facing its product's destination: goblet cells secrete mucus at the apex, {{c1::enteroendocrine}} cells secrete hormone at the base",
+        "Extra": "The granules gather at the pole that faces the destination of the product.<br><br><img src=\"hi01-polaridade-intestino.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "509cf7b1137409c1e43ff39393f0cacb64026c36d2af70e9660d1a809cb022fd",
+      "cards": [
+        1794896553239
+      ],
+      "tem_imagem": true
+    },
+    "intestino-celulas-org": {
+      "nid": 1794896553486,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Intestinal epithelium</b> cell types by role:<br><br>Takes up nutrients with a brush border: {{c1::absorptive}} cell<br>Releases mucus at the apex: {{c1::goblet}} cell<br>Releases hormone at the base: {{c1::enteroendocrine}} cell</div>",
+        "Extra": "Paneth cells, at the base of the crypts, release antimicrobial granules apically"
+      },
+      "sha256": "d37ad1d104f6189dd198383a77946b73af013b8f51444d0a1c6b704d2c71797c",
+      "cards": [
+        1794896553486
+      ],
+      "tem_imagem": false
+    },
+    "respiratorio-celulas-org": {
+      "nid": 1794896553736,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Respiratory epithelium</b> cells:<br><br>Beat the mucus toward the pharynx: {{c1::ciliated}} cells<br>Secrete the mucus: {{c1::goblet}} cells<br>Short stem cells that never reach the surface: {{c1::basal}} cells</div>",
+        "Extra": "Brush cells, neuroendocrine (Kulchitsky) cells and intraepithelial lymphocytes are also present.<br><br><img src=\"hi01-epitelio-respiratorio-celulas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "7bbf45c14277759571366a3c295e00015583527204d4183c37e34aaa307bdde4",
+      "cards": [
+        1794896553737
+      ],
+      "tem_imagem": true
+    },
+    "oclusao-permeabilidade": {
+      "nid": 1794896554056,
+      "campos": {
+        "Text": "<b>Tight junctions</b> with few fusion rows leak water and salt, unlike the bladder's sealed ones, in the {{c1::proximal tubule}}",
+        "Extra": "The bladder has many fusion rows because it must not reabsorb urine<br>The more fusion rows, the less passes between cells"
+      },
+      "sha256": "c35343a76e045f7a96d91b169bca3827592da7fa260eea6c46834eee10b0aa72",
+      "cards": [
+        1794896554057
+      ],
+      "tem_imagem": false
+    },
+    "perfringens-claudina": {
+      "nid": 1794896554311,
+      "campos": {
+        "Text": "<i>Clostridium perfringens</i> <b>enterotoxin</b> binds the {{c1::claudins}} of tight junctions, opening the paracellular route so fluid pours into the gut lumen",
+        "Extra": "<i>H. pylori</i> does the same in the stomach: CagA (cytotoxin-associated gene A) binds ZO-1 (zonula occludens 1) and JAM (junctional adhesion molecule) and disrupts the barrier.<br><br><img src=\"hi01-zonula-oclusao-proteinas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "74918dd4513f8f1320e4aae0e5cb58b95a0866392336eb96338993fa7baff8b7",
+      "cards": [
+        1794896554311
+      ],
+      "tem_imagem": true
+    },
+    "lamina-propria": {
+      "nid": 1794896554560,
+      "campos": {
+        "Text": "Under the epithelium of <b>hollow organs</b>, the layer of loose connective tissue with cells and vessels is the lamina {{c1::propria}}, not the basal lamina that the epithelium secretes",
+        "Extra": "Lamina propria is a tissue with cells and vessels<br>The basal lamina is a 20 to 100 nm sheet seen only by electron microscopy<br><br><img src=\"hi01-lamina-propria.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "b3ff719dab4921bc83399be9275fa271872e81f6ebeca88eb83f8a5e0370ffe1",
+      "cards": [
+        1794896554560
+      ],
+      "tem_imagem": true
+    },
+    "lamina-basal-org": {
+      "nid": 1794896555059,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Collagen type</b> in each layer under the epithelium:<br><br>Network of the basal lamina: type {{c1::IV}}<br>Anchoring fibrils to the connective tissue: type {{c1::VII}}<br>Fibers of the reticular lamina: type {{c1::III}}</div>",
+        "Extra": "Laminin, a glycoprotein, links the basal lamina to the cell integrins<br>Each layer is tied to the next by its own molecule<br><br><img src=\"hi01-lamina-basal-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "a7ea4e2ee31448380128c1a4be45c1d0189d13f907cfa108330e4c1952c41780",
+      "cards": [
+        1794896555059
+      ],
+      "tem_imagem": true
+    },
+    "membrana-basal-luz": {
+      "nid": 1794896555312,
+      "campos": {
+        "Text": "Seen by light microscopy and stained by <b>PAS</b> (periodic acid-Schiff), the <b>basement membrane</b> is the basal lamina plus a {{c1::reticular}} lamina of fibers from the connective tissue",
+        "Extra": "Where two epithelia meet, as in the glomerulus and alveolus, it is two fused basal laminae instead.<br><br><img src=\"hi01-membrana-basal-pas-rim.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "9257930414774489097edf62f96b8c21da46b1eabb284b825b35b12290c5ccab",
+      "cards": [
+        1794896555313
+      ],
+      "tem_imagem": true
+    },
+    "pas-membrana-muco": {
+      "nid": 1794896555811,
+      "campos": {
+        "Text": "<b>PAS</b> (periodic acid-Schiff) stains carbohydrate-rich material magenta, so in colon glands it marks goblet-cell mucus and the {{c1::basement membrane}}, both pale in hematoxylin and eosin",
+        "Extra": "Mucus and the basement membrane are rich in glycoproteins, which take neither hematoxylin nor eosin well.<br><br><img src=\"hi01-pas-he-colon.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "54ab0003a44c30f2df69313af156be086180407f23c8b11c343702e45f142325",
+      "cards": [
+        1794896555811
+      ],
+      "tem_imagem": true
+    },
+    "lamina-basal-funcoes-org": {
+      "nid": 1794896556138,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Basal lamina</b> functions:<br><br>Holds back plasma proteins in the glomerulus: {{c1::filtration}}<br>Track followed by cells during repair: {{c1::migration}}<br>Stores growth factors that act on the epithelium: {{c1::proliferation}}</div>",
+        "Extra": "It also anchors the epithelium to connective tissue and orients cell polarity."
+      },
+      "sha256": "7d2247437d59d711cb53eb686e943ab9849f89d8c749561888b1830a19dd8f1d",
+      "cards": [
+        1794896556138
+      ],
+      "tem_imagem": false
+    },
+    "matriz-escassa": {
+      "nid": 1794896556388,
+      "campos": {
+        "Text": "<b>Epithelial cells</b> adhere directly to one another through junctions, so epithelium has very little {{c1::extracellular matrix}}, unlike connective tissue",
+        "Extra": "This is why the second exam (P2) marks 'abundant matrix' as false."
+      },
+      "sha256": "4e7ed8e7b7a7d2d78a066e1e37812334e4f28871a5ec1b6bdf9300e67d473f1f",
+      "cards": [
+        1794896556388
+      ],
+      "tem_imagem": false
+    },
+    "avascular-difusao": {
+      "nid": 1794896556639,
+      "campos": {
+        "Text": "<b>Epithelium</b> has no blood vessels, so its cells are fed by nutrients that diffuse across the basal lamina from capillaries of the underlying {{c1::connective tissue}}",
+        "Extra": "So the basal layer is the best fed and epithelial thickness is limited.<br>A rare exception is the stria vascularis of the inner ear."
+      },
+      "sha256": "06cb7c3f29bfe68c7c8f2b50ae648b051a3ff560e7fe01c0966da8b9d073e04c",
+      "cards": [
+        1794896556639
+      ],
+      "tem_imagem": false
+    },
+    "inervacao": {
+      "nid": 1794896556885,
+      "campos": {
+        "Text": "<b>Epithelium</b> has no blood vessels, yet it is richly {{c1::innervated}} by fibers from the connective tissue below, as in the cornea",
+        "Extra": "Free nerve endings make the surface sensitive<br>The nutrients still diffuse in from the connective tissue"
+      },
+      "sha256": "3b1b44b026a59c377d72b83a1e81851c86d47be9275d3e395e29248133589adf",
+      "cards": [
+        1794896556885
+      ],
+      "tem_imagem": false
+    },
+    "vilo-microvilo": {
+      "nid": 1794896557384,
+      "campos": {
+        "Text": "Folds of epithelium over lamina propria that enlarge the <b>gut surface</b> are {{c1::villi}}, while actin-cored projections of one cell's apical membrane are {{c1::microvilli}}",
+        "Extra": "Villi belong to the tissue, microvilli to the cell: two scales of surface gain.<br><br><img src=\"hi01-microvilos-me.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "688e10c164917e0f338e445f0a62418a1a6da66977a2a51ce321ec7267bbf67d",
+      "cards": [
+        1794896557385
+      ],
+      "tem_imagem": true
+    },
+    "estereocilios": {
+      "nid": 1794896557637,
+      "campos": {
+        "Text": "Unlike true cilia, <b>stereocilia</b> are long, branched, immotile projections with an {{c1::actin}} core, found in the epididymis and the inner-ear hair cells",
+        "Extra": "They enlarge the surface for absorption in the epididymis<br>In the ear they act as mechanosensors<br><br><img src=\"hi01-estereocilios.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "775d3afea651c299802e0dae127f23ff39d6cd920b4c2d1bab621760e7fd141d",
+      "cards": [
+        1794896557638
+      ],
+      "tem_imagem": true
+    },
+    "cilio-primario": {
+      "nid": 1794896558461,
+      "campos": {
+        "Text": "A <b>primary cilium</b> is single and immotile because its axoneme lacks the central pair and dynein, a {{c1::9 + 0}} arrangement, so it works as a sensor",
+        "Extra": "Bending by flow or binding of molecules opens channels in its membrane: chemo-, osmo- and mechanosensor"
+      },
+      "sha256": "3f28b22fb6e52eae8c9a2a3e924002646d1dfc9c650cdb5f026727d1e4ca26f8",
+      "cards": [
+        1794896558461
+      ],
+      "tem_imagem": false
+    },
+    "revestimento-secretor": {
+      "nid": 1794896558713,
+      "campos": {
+        "Text": "<b>Lining and glandular</b> epithelium are an arbitrary division: in the {{c1::stomach}} every cell of the lining epithelium secretes",
+        "Extra": "In the trachea and intestine, goblet cells sit among the lining cells."
+      },
+      "sha256": "ed20b1d7706c5d9da0145754db973c5d69054a18b39e6d86ffe1c85745dcb235",
+      "cards": [
+        1794896558713
+      ],
+      "tem_imagem": false
+    },
+    "nome-epitelio": {
+      "nid": 1794896558961,
+      "campos": {
+        "Text": "A <b>lining epithelium</b> is named for its layers and for the cells of its {{c1::surface}} layer, because those cells meet the lumen and set the function",
+        "Extra": "Example: simple columnar ciliated.<br>Columnar = cylindrical = prismatic.<br><br><img src=\"hi01-nome-epitelio.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "31237b828a8bd3b326ddc089705533d5b9cce18c27d4f64f7c9f115ac90d04de",
+      "cards": [
+        1794896558961
+      ],
+      "tem_imagem": true
+    },
+    "nucleo-forma": {
+      "nid": 1794896559209,
+      "campos": {
+        "Text": "Cell borders barely show by <b>light microscopy</b>, so an epithelium is read by the shape and level of its {{c1::nuclei}}, flattened, round or oval",
+        "Extra": "The nucleus is molded by the cell, so its long axis follows the cell's.<br><br><img src=\"hi01-nucleos-forma.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "9acf0bdfadb049751f030c9e8dc59d736635a58c36f1ba69033e03e66b8372de",
+      "cards": [
+        1794896559209
+      ],
+      "tem_imagem": true
+    },
+    "colunar-ciliado-tuba": {
+      "nid": 1794896560028,
+      "campos": {
+        "Text": "In the <b>uterine tube</b> the simple columnar epithelium carries {{c1::cilia}} that sweep the gametes along",
+        "Extra": "Ciliated simple columnar differs from the airway lining, where nuclei sit at different heights.<br><br><img src=\"hi01-colunar-ciliado.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "5c5e5d394a0f0f43723ef462d786d2aa6086250b2b6a6c5a654ed339518e6438",
+      "cards": [
+        1794896560028
+      ],
+      "tem_imagem": true
+    },
+    "estratificado-renovacao": {
+      "nid": 1794896560786,
+      "campos": {
+        "Text": "In <b>stratified squamous</b> epithelium, cuboidal cells of the {{c1::basal}} layer divide and move up, flattening until the surface cells are shed",
+        "Extra": "The basal layer holds the stem cells because it lies next to the basal lamina and the nutrients.<br><br><img src=\"hi01-estratificado-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "14a43a2f07ba14077ab8d3abee18d515cd9b8b54b54f963d286af0783a08b9d0",
+      "cards": [
+        1794896560786
+      ],
+      "tem_imagem": true
+    },
+    "renovacao-velocidade": {
+      "nid": 1794896561035,
+      "campos": {
+        "Text": "Epithelial cells are renewed by <b>mitosis</b> at very different speeds: the intestinal lining is replaced about every {{c1::week}}, whereas liver and pancreas renew slowly",
+        "Extra": "Constant loss at the surface demands constant division in the stem-cell zone<br>The stratified epithelium renews from its basal layer"
+      },
+      "sha256": "1a27511ca3ba19e5685d9480f98e0ab9ffc766c63aafe3f31d65c2118a681169",
+      "cards": [
+        1794896561035
+      ],
+      "tem_imagem": false
+    },
+    "queratinizado-nao": {
+      "nid": 1794896561287,
+      "campos": {
+        "Text": "On <b>dry skin</b>, surface cells of the stratified squamous epithelium die filled with keratin, which stops {{c1::water loss}}",
+        "Extra": "Moist surfaces (mouth, esophagus, vagina) keep nucleated surface cells: nonkeratinized<br>Both resist friction, only the keratinized one is waterproof<br><br><img src=\"hi01-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "fc3d2326f6d69d8ea90884f137782979c1a3ac1db19aa193386eeabfe7acf4ca",
+      "cards": [
+        1794896561287
+      ],
+      "tem_imagem": true
+    },
+    "estratificados-raros": {
+      "nid": 1794896561537,
+      "campos": {
+        "Text": "<b>Stratified cuboidal</b> epithelium, two layers of cube-shaped cells around a lumen, is rare and lines the larger ducts of {{c1::sweat}} glands",
+        "Extra": "It also lines large salivary ducts, and stratified columnar appears in the conjunctiva<br><br><img src=\"hi01-estratificado-cubico.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "f2220af4479a867c8a851a2dc414e8a8b73af9386a959e34a6ef2c276debcc6a",
+      "cards": [
+        1794896561538
+      ],
+      "tem_imagem": true
+    },
+    "pseudoestratificado": {
+      "nid": 1794896562359,
+      "campos": {
+        "Text": "In <b>pseudostratified</b> epithelium every cell touches the basal lamina but only some reach the surface, so in a single layer the nuclei sit at {{c1::different heights}}",
+        "Extra": "Short basal cells sit beside tall columnar ones, which mimics layers.<br><br><img src=\"hi01-pseudoestratificado-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "36ee4124eea37cbf3c6e7e25c10b351ab2b92ef8ce4ca4aa331c9ffa35e3aafe",
+      "cards": [
+        1794896562359
+      ],
+      "tem_imagem": true
+    },
+    "id-pseudoestratificado": {
+      "nid": 1794896562614,
+      "campos": {
+        "Text": "<u>Nuclei at different heights</u> in one layer, with <u>cilia</u> and pale goblet cells, identify this <b>airway lining</b> as {{c1::pseudostratified}} columnar epithelium<br><img src=\"hi01-id-pseudoestratificado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "The goblet cells are exocrine unicellular glands, not endocrine."
+      },
+      "sha256": "b54f5d4d1f912b8c0e465411197846a121a2120abda9b42e5d7fd6a36ef1821b",
+      "cards": [
+        1794896562614
+      ],
+      "tem_imagem": true
+    },
+    "transicao": {
+      "nid": 1794896563361,
+      "campos": {
+        "Text": "In the <b>bladder</b>'s transitional epithelium, the dome-shaped surface {{c1::umbrella}} cells flatten as it fills, so the lining stretches without tearing and still blocks urine<br><img src=\"hi01-id-transicao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "It lines the renal calyces, ureters, bladder and urethra.<br>Today it is considered pseudostratified."
+      },
+      "sha256": "244d14fa146f9227804c3620ecabe074e8ba4a77b7ec0029ab08bb3bd71d357d",
+      "cards": [
+        1794896563361
+      ],
+      "tem_imagem": true
+    },
+    "pavimentoso-simples-funcao": {
+      "nid": 1794896563860,
+      "campos": {
+        "Text": "<b>Simple squamous</b> epithelium lines vessels, alveoli and Bowman's capsule because its flat cells give diffusion and filtration the {{c1::shortest}} path",
+        "Extra": "Endothelium and mesothelium also move molecules across in pinocytic vesicles.<br><br><img src=\"hi01-pavimentoso-simples.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "6ad19a3fdbc1ea716111f6ef3bbc5b3daf50b46c9ef6c6c6b811e1878007c8d0",
+      "cards": [
+        1794896563861
+      ],
+      "tem_imagem": true
+    },
+    "endotelio": {
+      "nid": 1794896564186,
+      "campos": {
+        "Text": "The simple squamous epithelium lining <b>blood and lymph vessels</b> is the {{c1::endothelium}}, and in the heart chambers it continues as the endocardium",
+        "Extra": "Seen at the light microscope as flat, dark nuclei bulging into the lumen.<br><img src=\"hi01-id-endotelio.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "7750c38d207969b5e03f07b417f886154b9b8c1c3aad42ca1da05e0aa12f55aa",
+      "cards": [
+        1794896564186
+      ],
+      "tem_imagem": true
+    },
+    "cubico-simples-funcao": {
+      "nid": 1794896564434,
+      "campos": {
+        "Text": "<b>Small ducts</b>, kidney tubules and thyroid follicles need cells with room for transport and secretion organelles but only one layer thick: simple {{c1::cuboidal}} epithelium",
+        "Extra": "Its round central nuclei are what you see in the slide.<br><br><img src=\"hi01-cubico-simples.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "e35465c34a1b29f52206c54d21c99bf168537ce8a304b4218e5c3150c4af6973",
+      "cards": [
+        1794896564434
+      ],
+      "tem_imagem": true
+    },
+    "colunar-simples-funcao": {
+      "nid": 1794896564685,
+      "campos": {
+        "Text": "<b>Tall cells</b> with oval nuclei have room for transporters, enzymes and granules, so the absorptive and secretory linings of the stomach, intestine and gallbladder are simple {{c1::columnar}}",
+        "Extra": "In the intestine the apical membrane bears a brush border.<br><br><img src=\"hi01-colunar-simples.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "db674821281e781af7149babb21890400ff5a60f159024d1dd5ff9710b0be4a1",
+      "cards": [
+        1794896564686
+      ],
+      "tem_imagem": true
+    },
+    "papilas": {
+      "nid": 1794896564935,
+      "campos": {
+        "Text": "Where epithelium suffers <b>friction</b>, as in skin and gums, connective tissue {{c1::papillae}} push into it, enlarging the contact area for anchoring and nourishment",
+        "Extra": "More contact surface means firmer attachment and shorter diffusion to the deep cells.<br><br><img src=\"hi01-papilas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "9176258eac009209ba478df92cc31addd8b2f192657475b8c58580ee2808b104",
+      "cards": [
+        1794896564935
+      ],
+      "tem_imagem": true
+    },
+    "id-nao-queratinizado": {
+      "nid": 1794896565185,
+      "campos": {
+        "Text": "<u>Flattened surface cells that still have nuclei</u>, over many layers, identify this <b>esophageal lining</b> as {{c1::nonkeratinized}} stratified squamous epithelium<br><img src=\"hi01-id-nao-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Count the layers by the nuclei<br>Name it by the last layer"
+      },
+      "sha256": "20b3434779665bb0d285eab4a1de33d52b2d594379e112b4ba262acaacdedc54",
+      "cards": [
+        1794896565185
+      ],
+      "tem_imagem": true
+    },
+    "glandula-unicelular": {
+      "nid": 1794896566005,
+      "campos": {
+        "Text": "Glands are usually clusters of cells, but the {{c1::goblet cell}} scattered among the lining cells of the intestine and airway is a <b>unicellular gland</b>",
+        "Extra": "Multicellular glands are clusters that grew into the connective tissue<br>Goblet cells release mucus at the apex"
+      },
+      "sha256": "4eb0d07feeb928f8c8034541f977f8022e7ad2cae89806030882acb879e1f0a7",
+      "cards": [
+        1794896566005
+      ],
+      "tem_imagem": false
+    },
+    "mamaria-merocrina-apocrina": {
+      "nid": 1794896567013,
+      "campos": {
+        "Text": "The <b>mammary gland</b> releases its proteins by exocytosis, {{c1::merocrine}} secretion, and its lipid droplets wrapped in apical membrane and cytoplasm, {{c1::apocrine}} secretion",
+        "Extra": "A lipid droplet has no granule membrane to fuse, so it leaves wrapped in the cell's own apex.<br><br><img src=\"hi01-mamaria-secrecao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "b2cdd6d27a7f955356a827c05e6dfee2e10122539949e796286557b4bd1859e1",
+      "cards": [
+        1794896567013
+      ],
+      "tem_imagem": true
+    },
+    "exocrina-endocrina-ducto": {
+      "nid": 1794896567262,
+      "campos": {
+        "Text": "A gland that keeps a {{c1::duct}} to the lining epithelium it grew from is <b>exocrine</b>, and one that loses the connection is <b>endocrine</b>",
+        "Extra": "Exocrine products reach a surface or cavity<br>Endocrine products reach the blood through capillaries"
+      },
+      "sha256": "497e5da1eb03e38e5ea7ca2b31273fc33ffe311f1cbe0a4a68ac10f62fe4a328",
+      "cards": [
+        1794896567262
+      ],
+      "tem_imagem": false
+    },
+    "exocrina-forma-org": {
+      "nid": 1794896567512,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by shape:<br><br>Duct that does not branch: {{c1::simple}} gland<br>Branched duct: {{c1::compound}} gland<br>Rounded secretory end piece: {{c1::acinar}} (alveolar) gland</div>",
+        "Extra": "A secretory part shaped like a tube is tubular, and both shapes together are tubuloacinar<br>Every exocrine gland has a secretory portion and a duct<br><br><img src=\"hi01-simples-composta.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "a38d65e56ccc335d0aa8fe59f25890ce40d3aaa4bdd40dc122fbe692f200a974",
+      "cards": [
+        1794896567512
+      ],
+      "tem_imagem": true
+    },
+    "tubulosas-simples-org": {
+      "nid": 1794896567762,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Simple tubular glands</b>:<br><br>Straight, unbranched tube: {{c1::intestinal}} glands<br>Branched secretory tubes: {{c1::gastric}} and uterine glands<br>Coiled tube: {{c1::sweat}} glands</div>",
+        "Extra": "The urethral glands are the slide's example of a simple acinar gland.<br><br><img src=\"hi01-tipos-glandula-exocrina.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "45097eda9a02f3dda4c8c79c11165a6400c5bacf0237bfd993c86ff18c8d240c",
+      "cards": [
+        1794896567762
+      ],
+      "tem_imagem": true
+    },
+    "compostas-org": {
+      "nid": 1794896568081,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Compound glands</b>:<br><br>Tubular, in the duodenal submucosa: {{c1::Brunner}} glands<br>Acinar: the exocrine {{c1::pancreas}}<br>Tubuloacinar: {{c1::salivary}} and mammary glands</div>",
+        "Extra": "In a compound gland the duct branches, so many end pieces share one opening<br><br><img src=\"hi01-tipos-compostas-recorte.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "662704e954c4a5f6541f747847595af071a444e526e34f5a84effc89487deac6",
+      "cards": [
+        1794896568082
+      ],
+      "tem_imagem": true
+    },
+    "produto-secretado-org": {
+      "nid": 1794896568338,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}}</div>",
+        "Extra": "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate<br>Mixed glands are also called seromucous"
+      },
+      "sha256": "0b03f3d9c2fb3f4cb8362146af64a796c9ce169c7f7455133f64ac191dda8af5",
+      "cards": [
+        1794896568338
+      ],
+      "tem_imagem": false
+    },
+    "tubulo-acino": {
+      "nid": 1794896568587,
+      "campos": {
+        "Text": "<b>Pale units</b> with a wide lumen and flat basal nuclei are mucous {{c1::tubules}}, dark ones with a narrow lumen and round nuclei are serous {{c1::acini}}",
+        "Extra": "Viscous mucus needs a wide lumen, while watery serous fluid leaves through a narrow one<br><br><img src=\"hi01-tubulo-mucoso-esofago.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "b79a40b35a477ffacb88e91532e46bd325f107bf835da0e2579e0d5cdc9ba1ff",
+      "cards": [
+        1794896568587
+      ],
+      "tem_imagem": true
+    },
+    "serosa-basofilia": {
+      "nid": 1794896569333,
+      "campos": {
+        "Text": "A <b>serous cell</b> stains purple at the base because of abundant {{c1::rough endoplasmic reticulum}} making protein, and pink at the apex filled with secretory granules<br><img src=\"hi01-serosa-basofilia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Loose chromatin and a big nucleolus show intense transcription for export protein."
+      },
+      "sha256": "de162158af3a5c6757a2c2fd5b3f523f673bb9322b938e4b604454d072ac8087",
+      "cards": [
+        1794896569333
+      ],
+      "tem_imagem": true
+    },
+    "via-secretoria-serosa": {
+      "nid": 1794896569588,
+      "campos": {
+        "Text": "In a pancreatic acinar cell, protein made on <b>basal</b> rough endoplasmic reticulum is packed by the {{c1::Golgi}} into granules stored at the <b>apex</b>",
+        "Extra": "Basal to apical is the polarity of every secretory epithelial cell<br>Granules wait at the apex until exocytosis releases them<br><br><img src=\"hi01-celula-serosa-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "2775d8f08d71fb16724d7b12d8b35d75cc2fa7148f59fd90b9f8bcae8c258b3a",
+      "cards": [
+        1794896569588
+      ],
+      "tem_imagem": true
+    },
+    "centroacinar": {
+      "nid": 1794896569835,
+      "campos": {
+        "Text": "Pale cells at the start of the intercalated duct, inside the secretory unit of the <b>exocrine pancreas</b>, are {{c1::centroacinar}} cells",
+        "Extra": "They are duct cells pushed into the acinus, which the salivary glands lack.<br><br><img src=\"hi01-centroacinar.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "8643607d8bf3124fe1bf16475e05fe609d1af1d7c32335563c002b48fb90f84a",
+      "cards": [
+        1794896569835
+      ],
+      "tem_imagem": true
+    },
+    "ducto-vaso": {
+      "nid": 1794896570159,
+      "campos": {
+        "Text": "In a <b>gland section</b>, a lumen ringed by {{c1::cuboidal}} cells is a duct, whereas a blood vessel is lined by flat endothelium<br><img src=\"hi01-id-ducto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Ducts carry the secretion from the end pieces to the surface."
+      },
+      "sha256": "0e55c9849a516f264061263c44a4659337e9fb3f745a328074d6e42b0265b137",
+      "cards": [
+        1794896570159
+      ],
+      "tem_imagem": true
+    },
+    "transporte-ions": {
+      "nid": 1794896570662,
+      "campos": {
+        "Text": "<b>Ion-transporting</b> epithelial cells, as in the proximal tubule and salivary striated ducts, have basal infoldings packed with {{c1::mitochondria}} that power the basolateral Na+/K+ pump",
+        "Extra": "Tight junctions stop the pumped ions from leaking back between the cells."
+      },
+      "sha256": "6fae38eb3da6cff88cbda420462c4d8c6d479427c58e283f8cace8f306e3b541",
+      "cards": [
+        1794896570663
+      ],
+      "tem_imagem": false
+    },
+    "id-mista": {
+      "nid": 1794896571412,
+      "campos": {
+        "Text": "Pale tubules capped by dark crescents identify this <b>salivary gland</b> as {{c1::mixed}}, as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Mixed means seromucous: pale mucous tubules capped by serous demilunes<br>The parotid is purely serous and the sublingual mostly mucous"
+      },
+      "sha256": "74264963accc8be0e1f1609440b42590851929ae6a84ddf300bfc80e31df0000",
+      "cards": [
+        1794896571412
+      ],
+      "tem_imagem": true
+    },
+    "mioepitelial-queratina": {
+      "nid": 1794896571982,
+      "campos": {
+        "Text": "<b>Myoepithelial cells</b> contract with actin and myosin like muscle, yet they contain {{c1::keratin}} filaments and lie inside the basal lamina, proof that they are epithelial",
+        "Extra": "Gap junctions and desmosomes link them, so they squeeze the whole end piece together."
+      },
+      "sha256": "4082accb2f75cb10f3a04d99be54082b96cccae1eb1bcca706031da11dc23fde",
+      "cards": [
+        1794896571982
+      ],
+      "tem_imagem": false
+    },
+    "epitelioide": {
+      "nid": 1794896572485,
+      "campos": {
+        "Text": "<b>Endocrine glands</b> lose their free surface during development, so their masses of cells around capillaries are called {{c1::epithelioid}} tissue",
+        "Extra": "They keep epithelial traits, such as junctions and a basal lamina, but line nothing."
+      },
+      "sha256": "7373162d51a21c822c65e2a9aab133e1277a9d6ec50d45e509e480554cd604b8",
+      "cards": [
+        1794896572485
+      ],
+      "tem_imagem": false
+    },
+    "cordonal-folicular": {
+      "nid": 1794896572734,
+      "campos": {
+        "Text": "<b>Endocrine cells</b> in {{c1::cords}} between capillaries store little and release at once (adrenal), whereas cells around {{c1::follicles}} store product in a lumen (thyroid)",
+        "Extra": "Top: cords without a lumen. Bottom: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "d0986839e8c3b7a29b954599cfde49db0b62a12f7023db29927c880308ce8158",
+      "cards": [
+        1794896572734
+      ],
+      "tem_imagem": true
+    },
+    "neuroendocrino-difuso": {
+      "nid": 1794896572986,
+      "campos": {
+        "Text": "<b>Endocrine cells</b> scattered singly among the lining cells of the gut and airways form the {{c1::diffuse neuroendocrine}} system",
+        "Extra": "Also called APUD cells (amine precursor uptake and decarboxylation)<br>The intestinal enteroendocrine cell is one of them"
+      },
+      "sha256": "5cae9deb8047d8b9ec0d77d16e924de5060c587867b6f0bcff380ff58c18b391",
+      "cards": [
+        1794896572986
+      ],
+      "tem_imagem": false
+    },
+    "id-ilhota": {
+      "nid": 1794896573237,
+      "campos": {
+        "Text": "Pale clusters of cells in cords, <u>with no lumen</u>, among <b>serous acini</b> identify a pancreatic {{c1::islet}}<br><img src=\"hi01-id-ilhota.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Islets of Langerhans are endocrine micro-organs of 100 to 200 µm, wrapped by thin connective tissue."
+      },
+      "sha256": "9368763a28add2e4d0c7db8d97bdb5f423483a185f283c53ca2dad4f95e8cf1c",
+      "cards": [
+        1794896573237
+      ],
+      "tem_imagem": true
+    },
+    "id-tireoide": {
+      "nid": 1794896573486,
+      "campos": {
+        "Text": "<u>Rings of cuboidal cells around pink colloid</u> identify this follicular <b>endocrine gland</b> as the {{c1::thyroid}}<br><img src=\"hi01-id-tireoide.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Parafollicular cells sit between the follicles."
+      },
+      "sha256": "11ec67a32f1d32d0d345fd14abbb604212f8c355c23782b5eff70895d52b4a1b",
+      "cards": [
+        1794896573486
+      ],
+      "tem_imagem": true
+    },
+    "pancreas-figado": {
+      "nid": 1794896573741,
+      "campos": {
+        "Text": "The <b>pancreas</b> is exocrine and endocrine through different cells, acini and islets, whereas in the {{c1::liver}} the same cell secretes bile into ducts and products into the blood",
+        "Extra": "Dual function can sit in separate populations or in one polarized cell."
+      },
+      "sha256": "9c257a108918f34cc0211c2d1cdd8adbd597722510efb6c105f3c595a2fdf713",
+      "cards": [
+        1794896573741
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

@@ -1,0 +1,783 @@
+{
+ "decks_uc08": [
+  "NEBLI::Primeiro ano::Segundo semestre::UC08",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Esôfago, estômago e intestino delgado",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Intestino grosso e canal anal",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Vascularização das vísceras",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Intestinos",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade I",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade II",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Cavidade abdominal e peritônio",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Fígado, pâncreas e vias biliares",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular::Embriologia do digestório, fígado e pâncreas",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Digestão e absorção dos nutrientes",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Função hepatobiliar e secreção pancreática",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Secreção gástrica"
+ ],
+ "compartilhados": {
+  "1790980910107": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_GI::GI_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::10_GI::01_Anatomy::04_Gastrointestinal_Tract",
+    "#AK_Step1_v12::#Bootcamp::Gastroenterology::08_Small_Intestine::03_SI_Histology",
+    "#AK_Step1_v12::#FirstAid::09_Gastrointestinal::02_Anatomy::04_Digestive_tract_histology",
+    "#AK_Step1_v12::#FirstAid::09_Gastrointestinal::02_Anatomy::04_Digestive_tract_histology::04_Jejunum::*Small_Intestine::Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::03_Gastrointestinal::01_Digestion_&_Absorption::07_Anatomy_of_the_Digestive_Unit",
+    "#AK_Step1_v12::#OME::Clinical::04_Organ_Systems::03_Gastrointestinal::01_Digestion_&_Absorption::07_Anatomy_of_the_Digestive_Unit",
+    "#AK_Step1_v12::#SketchyPhysiology::08_GI_Physiology::01_Structure_of_the_Tract::01_Digestive_Anatomy_Walkthrough",
+    "#AK_Step1_v12::^Systems::GI::histology",
+    "NEBLI::2026-uc08-biologia-tecidual-04-intestinos",
+    "NEBLI::2026-uc08-fisiologia-05-digestao-absorcao-nutrientes",
+    "NEBLI::2026-uc19-farmacologia-03-farmacocinetica-ii",
+    "NEBLI::compartilhado::fi05",
+    "NEBLI::compartilhado::u19fc03",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-04-intestinos::verde",
+    "NEBLI::cor::2026-uc08-fisiologia-05-digestao-absorcao-nutrientes::azul",
+    "NEBLI::cor::2026-uc19-farmacologia-03-farmacocinetica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-parede-e-superficie",
+    "NEBLI::ordem::bt04-05",
+    "NEBLI::ordem::fi05-01",
+    "NEBLI::ordem::u19fc03-35",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc19-farmacologia-03-farmacocinetica-ii",
+    "NEBLI::run::uc08-bt04-20261002a",
+    "NEBLI::source::nid-1486608754106"
+   ],
+   "cards": {
+    "1790980910107": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC19::P1::Farmacologia::03 Farmacocinética II"
+   ]
+  },
+  "1791147098269": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Respiratory::Respiratory_Physiology",
+    "#AK_Other::Card_Features::Needs_Histology_Image",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::4la3Ck",
+    "#AK_Step1_v12::#AMBOSS::ZTaZ6P",
+    "#AK_Step1_v12::#B&B::20_Pulm::01_Embryology_Anatomy_and_Physiology::02_Pulmonary_Anatomy_I",
+    "#AK_Step1_v12::#Bootcamp::Pulmonology::01_Introduction_to_the_Respiratory_System::01_Pulmonology_System_Function,_Anatomy,_and_Histology",
+    "#AK_Step1_v12::#Costanzo::Respiratory::01_Structure_of_the_Respiratory_System",
+    "#AK_Step1_v12::#FirstAid::16_Respiratory::02_Anatomy::01_Respiratory_tree::01_Conducting_zone",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::15_Respiratory::03_Pathology::03_Pneumonia",
+    "#AK_Step1_v12::#NinjaNerd::15_Respiratory::03_Pathology::10_Bronchiectasis",
+    "#AK_Step1_v12::#OME::PreClinical::Pulmonary::Pulmonary_1:_Lung::Obstructive_Lung_Disease",
+    "#AK_Step1_v12::#Physeo::02_Anatomy::02_Pulmonology::01_Overview_of_Respiratory_Anatomy",
+    "#AK_Step1_v12::^Systems::Respiratory::Anatomy",
+    "#AK_Step1_v12::^Systems::Respiratory::Physiology",
+    "#AK_Step2_v12::#B&B::14_Pulmonary_Critical_Care::01_Pulmonary_Disease::08_Bronchiectasis::Extra",
+    "NEBLI::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::2026-uc03-microbiologia-59-patogenese-viral",
+    "NEBLI::2026-uc03-patologia-24-patologia-ambiental",
+    "NEBLI::compartilhado::im67",
+    "NEBLI::compartilhado::mb59",
+    "NEBLI::cor::2026-uc03-imunologia-67-imunidade-mucosas::verde",
+    "NEBLI::cor::2026-uc03-microbiologia-59-patogenese-viral::verde",
+    "NEBLI::cor::2026-uc03-patologia-24-patologia-ambiental::azul",
+    "NEBLI::cor::2026-uc03-patologia-24-patologia-ambiental::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-particulado",
+    "NEBLI::ordem::im67-12",
+    "NEBLI::ordem::mb59-07",
+    "NEBLI::ordem::pat06-25",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::run::uc03-pat06-20261004a",
+    "NEBLI::run::uc03-pat06-20261009a",
+    "NEBLI::source::nid-1473289461901"
+   ],
+   "cards": {
+    "1791147098270": 3,
+    "1791147098269": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Imunologia::67 Imunidade de mucosas"
+   ]
+  },
+  "1791023355944": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::comando::imagem",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-33",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702294881426",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023355944": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1794534410309": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Dermatology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::tgaXCP",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+    "#AK_Step1_v12::#Bootcamp::Dermatology::01_General_Principles::01_Skin_Structure_and_Function",
+    "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::03_Derm::02_Epithelial_cell_junctions",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::06_Cardiovascular::02_Physiology::02_Intrinsic_Cardiac_Conduction_System",
+    "#AK_Step1_v12::#OME::02_The_Cell::01_Cell_Physio::08_Synapses",
+    "#AK_Step1_v12::#OME::PreClinical::02_The_Cell::01_Cell_Physio::08_Synapses",
+    "#AK_Step1_v12::#Pathoma::19_Derm::unorganized",
+    "#AK_Step1_v12::#UWorld::COMLEX::25759",
+    "#AK_Step1_v12::#UWorld::Step::11888",
+    "#AK_Step1_v12::^Systems::Dermatology",
+    "NEBLI::2026-uc01-fisiologia-23-transmissao-sinaptica",
+    "NEBLI::2026-uc01-fisiologia-24-sinalizacao-celular",
+    "NEBLI::compartilhado::u1fi24",
+    "NEBLI::cor::2026-uc01-fisiologia-23-transmissao-sinaptica::verde",
+    "NEBLI::cor::2026-uc01-fisiologia-24-sinalizacao-celular::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-fi23",
+    "NEBLI::ordem::fi23-08",
+    "NEBLI::ordem::u1fi24-05",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-fi23-20261112a",
+    "NEBLI::source::nid-1488502376965"
+   ],
+   "cards": {
+    "1794534410309": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Fisiologia::23 Transmissão sináptica"
+   ]
+  },
+  "1794532768208": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Dermatology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::01_Cell_Biology::06_Cytoskeleton",
+    "#AK_Step1_v12::#Bootcamp::Dermatology::01_General_Principles::01_Skin_Structure_and_Function",
+    "#AK_Step1_v12::#Bootcamp::Pharmacology::01_Pharmacodynamics::07_Membrane_Proteins",
+    "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::03_Derm::02_Epithelial_cell_junctions",
+    "#AK_Step1_v12::#NinjaNerd::06_Cardiovascular::02_Physiology::02_Intrinsic_Cardiac_Conduction_System",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::02_Musculoskeletal::03_Dermatology::01_Introduction_to_Skin",
+    "#AK_Step1_v12::#OME::Clinical::04_Organ_Systems::02_Musculoskeletal::03_Dermatology::01_Introduction_to_Skin",
+    "#AK_Step1_v12::#Pathoma::19_Derm::unorganized",
+    "#AK_Step1_v12::#Physeo::03_Physiology::09_MSK::05_Skin",
+    "#AK_Step1_v12::#UWorld::Step::6502",
+    "#AK_Step1_v12::^Systems::Dermatology",
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-22",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bc10-20261112a",
+    "NEBLI::source::nid-1488502360747"
+   ],
+   "cards": {
+    "1794532768209": 4,
+    "1794532768210": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1794532769785": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_3_(Neoplasia)",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::1Qa2E4",
+    "#AK_Step1_v12::#AMBOSS::t6aX5l",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::03_Cytoskeleton",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells::Extra",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::03_Neoplasia::14_Important_immunohistochemical_stains::*Cytokeratin",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::29",
+    "#AK_Step1_v12::#OME_banner::Basic_Science::04_General_Physiology::03_Cytoskeleton",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia::04_Clinical_Characteristics",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia_Alt_Tagging::BlueGalaxies::04_Clinical_Characteristics::Immunohistochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::02_Cell_Structure",
+    "#AK_Step1_v12::#UWorld::COMLEX::25201",
+    "#AK_Step1_v12::#UWorld::Step::1160",
+    "#AK_Step1_v12::#UWorld::Step::2092",
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-29",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bc10-20261112a",
+    "NEBLI::source::nid-1517175847699"
+   ],
+   "cards": {
+    "1794532769785": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1791000304527": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Dermatology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::E3a844",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+    "#AK_Step1_v12::#Bootcamp::Dermatology::01_General_Principles::01_Skin_Structure_and_Function",
+    "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::03_Derm::02_Epithelial_cell_junctions",
+    "#AK_Step1_v12::#NBME::30",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Pathoma::19_Derm::unorganized",
+    "#AK_Step1_v12::^Systems::Dermatology",
+    "NEBLI::2026-uc01-fisiologia-30-transporte-agua",
+    "NEBLI::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::2026-uc03-microbiologia-39-homem-ambiente-microrganismo",
+    "NEBLI::2026-uc08-fisiologia-05-digestao-absorcao-nutrientes",
+    "NEBLI::compartilhado::im67",
+    "NEBLI::compartilhado::mb39",
+    "NEBLI::compartilhado::u1fi30",
+    "NEBLI::cor::2026-uc01-fisiologia-30-transporte-agua::azul",
+    "NEBLI::cor::2026-uc03-imunologia-67-imunidade-mucosas::rosa",
+    "NEBLI::cor::2026-uc03-microbiologia-39-homem-ambiente-microrganismo::azul",
+    "NEBLI::cor::2026-uc08-fisiologia-05-digestao-absorcao-nutrientes::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-epitelio",
+    "NEBLI::ordem::fi05-04",
+    "NEBLI::ordem::im67-17",
+    "NEBLI::ordem::mb39-81",
+    "NEBLI::ordem::u1fi30-11",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc08-fi05-20261003a",
+    "NEBLI::source::nid-1488502337028"
+   ],
+   "cards": {
+    "1791000304527": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Digestão e absorção dos nutrientes"
+   ]
+  },
+  "1791000315902": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Dermatology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::E3a844",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+    "#AK_Step1_v12::#Bootcamp::Dermatology::01_General_Principles::01_Skin_Structure_and_Function",
+    "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::03_Derm::02_Epithelial_cell_junctions",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Pathoma::19_Derm::unorganized",
+    "#AK_Step1_v12::^Systems::Dermatology",
+    "NEBLI::2026-uc03-microbiologia-39-homem-ambiente-microrganismo",
+    "NEBLI::2026-uc08-fisiologia-05-digestao-absorcao-nutrientes",
+    "NEBLI::comando::comentario",
+    "NEBLI::compartilhado::mb39",
+    "NEBLI::cor::2026-uc03-microbiologia-39-homem-ambiente-microrganismo::azul",
+    "NEBLI::cor::2026-uc08-fisiologia-05-digestao-absorcao-nutrientes::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::H-paracelular",
+    "NEBLI::ordem::fi05-83",
+    "NEBLI::ordem::mb39-89",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::run::uc08-fi05-20261003a",
+    "NEBLI::source::nid-1488502340989",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791000315902": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Imunologia::67 Imunidade de mucosas"
+   ]
+  },
+  "1794602645359": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-03-membrana-plasmatica",
+    "NEBLI::author::uc01-bc03-rpe-dominios",
+    "NEBLI::cor::2026-uc01-biologia-celular-03-membrana-plasmatica::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc03",
+    "NEBLI::ordem::bc03-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bc03-20261112a"
+   ],
+   "cards": {
+    "1794602645359": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::03 Membrana plasmática"
+   ]
+  },
+  "1794420122279": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_3_(Neoplasia)",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::07_Proximal_Tubule",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::03_Neoplasia::01_Neoplasia_and_neoplastic_progression::01_Normal_cells",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::02_The_Cell::03_Inflammation_Neoplasia::10_General_Concepts_of_Neoplasia",
+    "#AK_Step1_v12::#OME::PreClinical::02_The_Cell::03_Inflammation_Neoplasia::10_General_Concepts_of_Neoplasia",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia::03_Tumor_Progression",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia_Alt_Tagging::BlueGalaxies::03_Tumor_Progression",
+    "NEBLI::2026-uc03-patologia-75-biologia-crescimento-tumores",
+    "NEBLI::cor::2026-uc03-patologia-75-biologia-crescimento-tumores::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-anaplasia",
+    "NEBLI::ordem::pt75-42",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt75-20261110a",
+    "NEBLI::source::nid-1496164062309"
+   ],
+   "cards": {
+    "1794420122280": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Patologia::75 Biologia e crescimento dos tumores"
+   ]
+  },
+  "1794562436891": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::author::uc01-u1bc10-rpe-cilio-flagelo",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-60",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bc10-20261112a"
+   ],
+   "cards": {
+    "1794562436892": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1790980912831": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::2026-uc08-biologia-tecidual-04-intestinos",
+    "NEBLI::author::uc08-bt04-vilina",
+    "NEBLI::compartilhado::u1bc10",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-04-intestinos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::C-celulas-do-epitelio",
+    "NEBLI::ordem::bt04-31",
+    "NEBLI::ordem::u1bc10-71",
+    "NEBLI::origem::Autoral",
+    "NEBLI::reavaliar::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::run::uc08-bt04-20261002a"
+   ],
+   "cards": {
+    "1790980912832": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1794532779060": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::author::uc01-u1bc10-microvilo",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-72",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bc10-20261112a"
+   ],
+   "cards": {
+    "1794532779060": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1791023296668": {
+   "tags": [
+    "H::DigestiveTract",
+    "NEBLI::2026-uc08-biologia-tecidual-04-intestinos",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-04-intestinos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-celulas-do-epitelio",
+    "NEBLI::ordem::bt04-26",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt04-20261002a",
+    "NEBLI::source::nid-1702224810842",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023296668": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Intestinos"
+   ]
+  },
+  "1794532776687": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::03_Cytoskeleton",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::09_Cilia_structure::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::General_Physiology::Cytoskeleton_Organelles",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-61",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bc10-20261112a",
+    "NEBLI::source::nid-1468250104716"
+   ],
+   "cards": {
+    "1794532776688": 4,
+    "1794532776687": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1794532777888": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::03_Cytoskeleton",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::09_Cilia_structure::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#OME::PreClinical::General_Physiology::Cytoskeleton_Organelles",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-66",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bc10-20261112a",
+    "NEBLI::source::nid-1468250111962"
+   ],
+   "cards": {
+    "1794532777888": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1794532776438": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::author::uc01-u1bc10-cilio-microvilo",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-59",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bc10-20261112a"
+   ],
+   "cards": {
+    "1794532776438": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1794532777288": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::AnKing_Image::!Subjects::Pulmonology::Kartagener_syndrome",
+    "#AK_Other::AnKing_Image::AhmedA::Kartagener_syndrome",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::vx0AyR",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::03_Cytoskeleton",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::01_Cell_Biology::06_Cytoskeleton",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::01_Cell_Biology::07_Primary_Ciliary_Dyskinesia",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::09_Cilia_structure::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::General_Physiology::Cytoskeleton_Organelles",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto",
+    "NEBLI::cor::2026-uc01-biologia-celular-10-tecnicas-citoesqueleto::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc10",
+    "NEBLI::ordem::u1bc10-63",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bc10-20261112a",
+    "NEBLI::source::nid-1468250119090"
+   ],
+   "cards": {
+    "1794532777288": 3,
+    "1794532777289": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::10 Técnicas e citoesqueleto"
+   ]
+  },
+  "1791023357394": {
+   "tags": [
+    "H::DigestiveTract",
+    "NEBLI::2026-uc08-anatomia-13-cavidade-abdominal-peritonio",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::comando::imagem",
+    "NEBLI::compartilhado::an13",
+    "NEBLI::cor::2026-uc08-anatomia-13-cavidade-abdominal-peritonio::rosa",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-parede-do-tubo",
+    "NEBLI::ordem::an13-05",
+    "NEBLI::ordem::bt03-43",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702138739648",
+    "NEBLI_comentario::respondido"
+   ],
+   "cards": {
+    "1791023357394": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1794688531137": {
+   "tags": [
+    "NEBLI::2026-uc08-anatomia-13-cavidade-abdominal-peritonio",
+    "NEBLI::cor::2026-uc08-anatomia-13-cavidade-abdominal-peritonio::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-caracteristicas",
+    "NEBLI::ordem::an13-03",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::lote::007",
+    "NEBLI::referencia-externa::modulo::tipos-de-tecidos",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::histology-of-duodenum",
+    "NEBLI::referencia-externa::unidade::types-of-simple-epithelia",
+    "NEBLI::run::uc08-an13-20261114a",
+    "NEBLI::source::nid-1792603707055"
+   ],
+   "cards": {
+    "1794688531137": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Cavidade abdominal e peritônio"
+   ]
+  },
+  "1791023297666": {
+   "tags": [
+    "H::DigestiveTract",
+    "leech",
+    "NEBLI::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::2026-uc08-biologia-tecidual-04-intestinos",
+    "NEBLI::compartilhado::im67",
+    "NEBLI::cor::2026-uc03-imunologia-67-imunidade-mucosas::azul",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-04-intestinos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-celulas-do-epitelio",
+    "NEBLI::ordem::bt04-33",
+    "NEBLI::ordem::im67-15",
+    "NEBLI::origem::Histology",
+    "NEBLI::reavaliar::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::run::uc08-bt04-20261002a",
+    "NEBLI::source::nid-1702225273915"
+   ],
+   "cards": {
+    "1791023297666": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Imunologia::67 Imunidade de mucosas"
+   ]
+  },
+  "1794622524941": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-18-compartimentos-intracelulares-iii",
+    "NEBLI::author::uc01-u1bc18-rpe-exocrinas",
+    "NEBLI::cor::2026-uc01-biologia-celular-18-compartimentos-intracelulares-iii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bc18",
+    "NEBLI::ordem::u1bc18-58",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bc18-20261112a"
+   ],
+   "cards": {
+    "1794622524941": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::18 Compartimentos intracelulares III"
+   ]
+  },
+  "1791023355691": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "leech",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-31",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702294697860",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023355691": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1791023355818": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-32",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702294697860",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023355818": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1791023355444": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "leech",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-29",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702294558765",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023355444": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1794535365654": {
+   "tags": [
+    "NEBLI::2026-uc01-biologia-celular-18-compartimentos-intracelulares-iii",
+    "NEBLI::author::uc01-u1bc18-zimogenios",
+    "NEBLI::cor::2026-uc01-biologia-celular-18-compartimentos-intracelulares-iii::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-bc18",
+    "NEBLI::ordem::u1bc18-47",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bc18-20261112a"
+   ],
+   "cards": {
+    "1794535365654": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Biologia Celular::18 Compartimentos intracelulares III"
+   ]
+  },
+  "1791023355068": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-26",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702296410763"
+   ],
+   "cards": {
+    "1791023355068": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1791023354693": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-23",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702296274795",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023354694": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  },
+  "1791023355318": {
+   "tags": [
+    "H::DigestiveTractAssociatedOrgans",
+    "leech",
+    "NEBLI::2026-uc08-biologia-tecidual-03-estrutura-estomago",
+    "NEBLI::cor::2026-uc08-biologia-tecidual-03-estrutura-estomago::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-cavidade-oral",
+    "NEBLI::ordem::bt03-28",
+    "NEBLI::origem::Histology",
+    "NEBLI::run::uc08-bt03-20261002a",
+    "NEBLI::source::nid-1702296589459",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791023355318": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago"
+   ]
+  }
+ },
+ "at": "2026-11-17T06:21:59.527790+00:00"
+}

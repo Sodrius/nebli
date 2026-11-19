@@ -13,7 +13,7 @@
  ],
  "juncoes-funcao-org": [
   "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
-  "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a P2 question tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a question of the second exam (P2) tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "complexo-unitivo": [
   "At the <b>apex</b> of an epithelial cell, the {{c1::tight}} junction lies <u>above</u> the adherens junction, since sealing the gap between cells must come first",
@@ -24,8 +24,8 @@
   "The granules gather at the pole that faces the destination of the product.<br><br><img src=\"hi01-polaridade-intestino.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "oclusao-permeabilidade": [
-  "<b>Tight junctions</b> with many rows of fused membrane seal the bladder against urine, whereas the few rows of the proximal tubule make it {{c1::leaky}} to water and salt",
-  "The bladder must not reabsorb urine<br>The more fusion rows, the less passes between cells"
+  "<b>Tight junctions</b> with few fusion rows leak water and salt, unlike the bladder's sealed ones, in the {{c1::proximal tubule}}",
+  "The bladder has many fusion rows because it must not reabsorb urine<br>The more fusion rows, the less passes between cells"
  ],
  "lamina-propria": [
   "Under the epithelium of <b>hollow organs</b>, the layer of loose connective tissue with cells and vessels is the lamina {{c1::propria}}, not the basal lamina that the epithelium secretes",
@@ -112,8 +112,8 @@
   "In a compound gland the duct branches, so many end pieces share one opening<br><br><img src=\"hi01-tipos-compostas-recorte.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "produto-secretado-org": [
-  "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}} (seromucous)</div>",
-  "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate"
+  "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}}</div>",
+  "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate<br>Mixed glands are also called seromucous"
  ],
  "tubulo-acino": [
   "Pale units with a wide lumen and flat basal nuclei are mucous {{c1::tubules}}, dark ones with a narrow lumen and round nuclei are serous {{c1::acini}}",
@@ -128,8 +128,8 @@
   "Basal to apical is the polarity of every secretory epithelial cell<br>Granules wait at the apex until exocytosis releases them<br><br><img src=\"hi01-celula-serosa-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "id-mista": [
-  "Pale mucous tubules capped by dark crescents of serous cells identify this salivary gland as {{c1::mixed}} (seromucous), as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
-  "The parotid is purely serous and the sublingual mostly mucous<br>The crescents are called serous demilunes"
+  "Pale tubules capped by dark crescents identify this <b>salivary gland</b> as {{c1::mixed}}, as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "Mixed means seromucous: pale mucous tubules capped by serous demilunes<br>The parotid is purely serous and the sublingual mostly mucous"
  ],
  "epitelioide": [
   "Endocrine glands lose their free surface during development, so their masses of cells around capillaries are called {{c1::epithelioid}} tissue",
@@ -137,10 +137,38 @@
  ],
  "cordonal-folicular": [
   "<b>Endocrine cells</b> in {{c1::cords}} between capillaries store little and release at once (adrenal), whereas cells around {{c1::follicles}} store product in a lumen (thyroid)",
-  "Left: cords without a lumen. Right: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "Top: cords without a lumen. Bottom: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "neuroendocrino-difuso": [
   "<b>Endocrine cells</b> scattered singly among the lining cells of the gut and airways form the {{c1::diffuse neuroendocrine}} system",
-  "Also called APUD cells<br>The intestinal enteroendocrine cell is one of them"
+  "Also called APUD cells (amine precursor uptake and decarboxylation)<br>The intestinal enteroendocrine cell is one of them"
+ ],
+ "respiratorio-celulas-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Respiratory epithelium</b> cells:<br><br>Beat the mucus toward the pharynx: {{c1::ciliated}} cells<br>Secrete the mucus: {{c1::goblet}} cells<br>Short stem cells that never reach the surface: {{c1::basal}} cells</div>",
+  "Brush cells, neuroendocrine (Kulchitsky) cells and intraepithelial lymphocytes are also present.<br><br><img src=\"hi01-epitelio-respiratorio-celulas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "estratificado-renovacao": [
+  "In <b>stratified squamous</b> epithelium, cuboidal cells of the {{c1::basal}} layer divide and move up, flattening until the surface cells are shed",
+  "The basal layer holds the stem cells because it lies next to the basal lamina and the nutrients.<br><br><img src=\"hi01-estratificado-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "perfringens-claudina": [
+  "<i>Clostridium perfringens</i> <b>enterotoxin</b> binds the {{c1::claudins}} of tight junctions, opening the paracellular route so fluid pours into the gut lumen",
+  "<i>H. pylori</i> does the same in the stomach: CagA (cytotoxin-associated gene A) binds ZO-1 (zonula occludens 1) and JAM (junctional adhesion molecule) and disrupts the barrier.<br><br><img src=\"hi01-zonula-oclusao-proteinas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "matriz-escassa": [
+  "<b>Epithelial cells</b> adhere directly to one another through junctions, so epithelium has very little {{c1::extracellular matrix}}, unlike connective tissue",
+  "This is why the second exam (P2) marks 'abundant matrix' as false."
+ ],
+ "vilo-microvilo": [
+  "Folds of epithelium over lamina propria that enlarge the <b>gut surface</b> are {{c1::villi}}, while actin-cored projections of one cell's apical membrane are {{c1::microvilli}}",
+  "Villi belong to the tissue, microvilli to the cell: two scales of surface gain.<br><br><img src=\"hi01-microvilos-me.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "centroacinar": [
+  "Pale cells at the start of the intercalated duct, inside the secretory unit of the <b>exocrine pancreas</b>, are {{c1::centroacinar}} cells",
+  "They are duct cells pushed into the acinus, which the salivary glands lack.<br><br><img src=\"hi01-centroacinar.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "id-ilhota": [
+  "Pale clusters of cells in cords, <u>with no lumen</u>, among <b>serous acini</b> identify a pancreatic {{c1::islet}}<br><img src=\"hi01-id-ilhota.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "Islets of Langerhans are endocrine micro-organs of 100 to 200 µm, wrapped by thin connective tissue."
  ]
 }

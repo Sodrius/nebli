@@ -33,7 +33,7 @@ IMGS = ("hi01-polaridade-intestino.png", "hi01-epitelio-respiratorio-celulas.png
         "hi01-trans-paracelular.png", "hi01-zonula-oclusao-proteinas.png", "hi01-lamina-propria.png", "hi01-lamina-basal-camadas.png",
         "hi01-papilas.png", "hi01-nome-epitelio.png", "hi01-nucleos-forma.png", "hi01-pavimentoso-simples.png", "hi01-cubico-simples.png",
         "hi01-colunar-simples.png", "hi01-estratificado-camadas.png", "hi01-pseudoestratificado-esquema.png", "hi01-vilo-microvilo.png",
-        "hi01-estereocilios.png", "hi01-mamaria-secrecao.png", "hi01-cordonal-folicular.png", "hi01-colunar-ciliado.png", "hi01-estratificado-cubico.png", "hi01-tipos-compostas-recorte.png", "hi01-celula-serosa-desenho.png")
+        "hi01-estereocilios.png", "hi01-mamaria-secrecao.png", "hi01-cordonal-folicular.png", "hi01-colunar-ciliado.png", "hi01-estratificado-cubico.png", "hi01-tipos-compostas-recorte.png", "hi01-celula-serosa-desenho.png", "hi01-microvilos-me.png")
 MEDIA = {n: f"img/{n}" for n in IMGS}
 IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: f'<br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
@@ -589,6 +589,7 @@ IMAGENS_VISTAS = {
  "hi01-estratificado-camadas.png": "lâmina 9: camadas da epiderme do basal à córnea, com célula basal em divisão rotulada",
  "hi01-pseudoestratificado-esquema.png": "lâmina 74: pseudoestratificado ciliado com caliciformes e célula basal rotuladas",
  "hi01-vilo-microvilo.png": "lâmina 12/51: intestino com vilosidades e o detalhe das microvilosidades rotulados",
+ "hi01-microvilos-me.png": "lâmina 50: microscopia eletrônica de microvilos com filamentos de actina, trama terminal e glicocálice rotulados",
  "hi01-estereocilios.png": "lâmina 52: esquema do estereocílio ramificado com eixo de actina e micrografia do epidídimo",
  "hi01-mamaria-secrecao.png": "lâmina 93: células da mamária liberando proteínas por exocitose e gotículas de lipídio envoltas em membrana",
  "hi01-colunar-ciliado.png": "simulado Q18: epitélio simples colunar ciliado, uma camada com cílios; sem rótulo",

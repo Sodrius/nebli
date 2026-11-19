@@ -651,7 +651,7 @@
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
-    "Extra": "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a P2 question tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a question of the second exam (P2) tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -671,7 +671,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "257597a6c6dd8679",
+   "fields_hash": "bc8cce9f1f4df014",
    "cards": [
     {
      "n": 1,
@@ -1463,8 +1463,8 @@
     "NEBLI::run::uc02-hi01-20261116a"
    ],
    "fields": {
-    "Text": "<b>Tight junctions</b> with many rows of fused membrane seal the bladder against urine, whereas the few rows of the proximal tubule make it {{c1::leaky}} to water and salt",
-    "Extra": "The bladder must not reabsorb urine<br>The more fusion rows, the less passes between cells",
+    "Text": "<b>Tight junctions</b> with few fusion rows leak water and salt, unlike the bladder's sealed ones, in the {{c1::proximal tubule}}",
+    "Extra": "The bladder has many fusion rows because it must not reabsorb urine<br>The more fusion rows, the less passes between cells",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1484,7 +1484,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "4e71ee2d98dc1d49",
+   "fields_hash": "b83c40a56dc43219",
    "cards": [
     {
      "n": 1,
@@ -1536,7 +1536,7 @@
    ],
    "fields": {
     "Text": "<i>Clostridium perfringens</i> <b>enterotoxin</b> binds the {{c1::claudins}} of tight junctions, opening the paracellular route so fluid pours into the gut lumen",
-    "Extra": "<i>H. pylori</i> does the same in the stomach: CagA binds ZO-1 and JAM and disrupts the barrier.<br><br><img src=\"hi01-zonula-oclusao-proteinas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "<i>H. pylori</i> does the same in the stomach: CagA (cytotoxin-associated gene A) binds ZO-1 (zonula occludens 1) and JAM (junctional adhesion molecule) and disrupts the barrier.<br><br><img src=\"hi01-zonula-oclusao-proteinas.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1556,7 +1556,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "37928fecf5d4faf1",
+   "fields_hash": "a5bc655629f252ca",
    "cards": [
     {
      "n": 1,
@@ -2114,7 +2114,7 @@
    ],
    "fields": {
     "Text": "<b>Epithelial cells</b> adhere directly to one another through junctions, so epithelium has very little {{c1::extracellular matrix}}, unlike connective tissue",
-    "Extra": "This is why the P2 marks 'abundant matrix' as false.",
+    "Extra": "This is why the second exam (P2) marks 'abundant matrix' as false.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2134,7 +2134,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "d8523ebe45425734",
+   "fields_hash": "96e287d42d7757ac",
    "cards": [
     {
      "n": 1,
@@ -2395,7 +2395,7 @@
    ],
    "fields": {
     "Text": "Folds of epithelium over lamina propria that enlarge the <b>gut surface</b> are {{c1::villi}}, while actin-cored projections of one cell's apical membrane are {{c1::microvilli}}",
-    "Extra": "Villi belong to the tissue, microvilli to the cell: two scales of surface gain.<br><br><img src=\"hi01-vilo-microvilo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Villi belong to the tissue, microvilli to the cell: two scales of surface gain.<br><br><img src=\"hi01-microvilos-me.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2415,7 +2415,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "923013c693503c7c",
+   "fields_hash": "ab7fdead926b70f1",
    "cards": [
     {
      "n": 1,
@@ -5295,8 +5295,8 @@
     "NEBLI::run::uc02-hi01-20261116a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}} (seromucous)</div>",
-    "Extra": "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}}</div>",
+    "Extra": "Sebaceous glands secrete lipid<br>The mammary gland secretes protein, lipid and carbohydrate<br>Mixed glands are also called seromucous",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -5316,7 +5316,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "d784aa7e602e7698",
+   "fields_hash": "bb39c766771e181e",
    "cards": [
     {
      "n": 1,
@@ -5705,7 +5705,7 @@
     "NEBLI::run::uc02-hi01-20261116a"
    ],
    "fields": {
-    "Text": "Pale cells inside <b>pancreatic acini</b>, where the intercalated duct begins, are {{c1::centroacinar}} cells",
+    "Text": "Pale cells at the start of the intercalated duct, inside the secretory unit of the <b>exocrine pancreas</b>, are {{c1::centroacinar}} cells",
     "Extra": "They are duct cells pushed into the acinus, which the salivary glands lack.<br><br><img src=\"hi01-centroacinar.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5726,7 +5726,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "d2b90ebf61e12421",
+   "fields_hash": "fe27f00deea7e04f",
    "cards": [
     {
      "n": 1,
@@ -6098,8 +6098,8 @@
     "NEBLI::run::uc02-hi01-20261116a"
    ],
    "fields": {
-    "Text": "Pale mucous tubules capped by dark crescents of serous cells identify this <b>salivary gland</b> as {{c1::mixed}} (seromucous), as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
-    "Extra": "The parotid is purely serous and the sublingual mostly mucous<br>The crescents are called serous demilunes",
+    "Text": "Pale tubules capped by dark crescents identify this <b>salivary gland</b> as {{c1::mixed}}, as in the submandibular gland<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Mixed means seromucous: pale mucous tubules capped by serous demilunes<br>The parotid is purely serous and the sublingual mostly mucous",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6119,7 +6119,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ccea4bb20e913e39",
+   "fields_hash": "a9c80d6749657b34",
    "cards": [
     {
      "n": 1,
@@ -6439,7 +6439,7 @@
    ],
    "fields": {
     "Text": "<b>Endocrine cells</b> in {{c1::cords}} between capillaries store little and release at once (adrenal), whereas cells around {{c1::follicles}} store product in a lumen (thyroid)",
-    "Extra": "Left: cords without a lumen. Right: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Top: cords without a lumen. Bottom: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6459,7 +6459,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7c2a82f671c6953d",
+   "fields_hash": "d00cea483eada1aa",
    "cards": [
     {
      "n": 1,
@@ -6510,7 +6510,7 @@
    ],
    "fields": {
     "Text": "<b>Endocrine cells</b> scattered singly among the lining cells of the gut and airways form the {{c1::diffuse neuroendocrine}} system",
-    "Extra": "Also called APUD cells<br>The intestinal enteroendocrine cell is one of them",
+    "Extra": "Also called APUD cells (amine precursor uptake and decarboxylation)<br>The intestinal enteroendocrine cell is one of them",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6530,7 +6530,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6ac9a964c1714264",
+   "fields_hash": "ae0ab9736d38bd62",
    "cards": [
     {
      "n": 1,
@@ -6584,8 +6584,8 @@
     "NEBLI::run::uc02-hi01-20261116a"
    ],
    "fields": {
-    "Text": "<u>A pale island of cells in cords, with no lumen</u>, among <b>serous acini</b> identifies a pancreatic {{c1::islet}} (of Langerhans)<br><img src=\"hi01-id-ilhota.png\" style=\"width:100%;max-width:850px;height:auto\">",
-    "Extra": "An endocrine micro-organ of 100 to 200 µm, wrapped by thin connective tissue.",
+    "Text": "Pale clusters of cells in cords, <u>with no lumen</u>, among <b>serous acini</b> identify a pancreatic {{c1::islet}}<br><img src=\"hi01-id-ilhota.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Islets of Langerhans are endocrine micro-organs of 100 to 200 µm, wrapped by thin connective tissue.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6605,7 +6605,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fc657418c4f7fe0b",
+   "fields_hash": "a93d574216db81d4",
    "cards": [
     {
      "n": 1,
@@ -7343,7 +7343,8 @@
   "hi01-colunar-ciliado.png": "img/hi01-colunar-ciliado.png",
   "hi01-estratificado-cubico.png": "img/hi01-estratificado-cubico.png",
   "hi01-tipos-compostas-recorte.png": "img/hi01-tipos-compostas-recorte.png",
-  "hi01-celula-serosa-desenho.png": "img/hi01-celula-serosa-desenho.png"
+  "hi01-celula-serosa-desenho.png": "img/hi01-celula-serosa-desenho.png",
+  "hi01-microvilos-me.png": "img/hi01-microvilos-me.png"
  },
  "clones": {
   "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
@@ -7370,7 +7371,7 @@
   "compartilhados_associados": 29,
   "creditos_removidos": 5
  },
- "selection_hash": "cf471da79871d2a2",
+ "selection_hash": "52bcad768a4a85dd",
  "anking_compartilhados": [
   {
    "key": "sh-1790980910107",
@@ -7432,7 +7433,7 @@
    "origin": "AnKing",
    "fields": {
     "Text": "<u>Contractile</u> cells wrapped around acini, inside the basal lamina, are {{c1::<b>myoepithelial</b>}} cells",
-    "Extra": "- Squeeze secretion into the <b>ducts</b>",
+    "Extra": "Squeeze secretion into the <b>ducts</b><br><br><img src=\"hi01-mamaria-secrecao.png\" style=\"display:block;width:100%!important;max-width:900px!important;height:auto!important;max-height:none!important;margin:16px auto 0\"><br><br>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -7567,7 +7568,7 @@
    "origin": "AnKing",
    "fields": {
     "Text": "<div>What <u>proteins</u> are <b>tight junctions</b> composed of?</div><br><div>{{c1::Claudins and occludins::2}}</div>",
-    "Extra": "Claudins set charge and size selectivity of the paracellular pathway. After a meal, SGLT1 activity opens tight junctions via MLCK",
+    "Extra": "Claudins form the selective <b>paracellular pores</b>; different claudins favor different ions<br>Occludin helps regulate the seal, while ZO proteins anchor the junction to actin<br><br>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -7729,7 +7730,7 @@
    "origin": "AnKing",
    "fields": {
     "Text": "The <b>serosa</b> is covered by a simple squamous epithelium called {{c1::<b>mesothelium</b>}}",
-    "Extra": "The mesothelium is the thin outer epithelial sheet facing the peritoneal cavity; it secretes lubricating fluid.<br><br><img src=\"7622bdccaa72d53bb3fae2ccf397d414.webp\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+    "Extra": "The mesothelium is the thin outer epithelial sheet facing the peritoneal cavity; it secretes lubricating fluid.<br><br><img src=\"coment1711-serosa.png\" style=\"display:block;width:100%!important;max-width:900px!important;height:auto!important;max-height:none!important;margin:16px auto 0\"><br><br>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",

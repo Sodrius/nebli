@@ -1,0 +1,658 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-hi01-reconferencia-2026-11-19T13:59:40"
+ },
+ "cards": {
+  "tecidos-basicos-org": {
+   "nid": 1794896549235,
+   "sha256": "c9e0294e20b3ce80150c5de427a6cd23d08fe4e797c0922932af6db5db307f29",
+   "cards": [
+    1794896549235
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador em pé com título, três linhas, c1 único, lacunas de uma palavra e negrito só no título; verso de duas linhas sem hífen."
+  },
+  "parenquima-estroma": {
+   "nid": 1794896549485,
+   "sha256": "134be60148cc292108f847718674bea10e1eb111e7bb5fcecafa7ff2ddadfd80",
+   "cards": [
+    1794896549485
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice, negrito em organ, frente sem a resposta e verso de duas linhas que explica a vascularização."
+  },
+  "origem-tres-folhetos": {
+   "nid": 1794896549736,
+   "sha256": "e769221daca69f319508d4f5a4754c73239e24272965bdc90eb9a9a5def1b562",
+   "cards": [
+    1794896549736
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador por folheto com critério visível, lacunas únicas de uma palavra, negrito só no título; verso de uma linha."
+  },
+  "folheto-epitelial-barreira": {
+   "nid": 1794896550056,
+   "sha256": "80a3c513496c2f854d6a3264c0975918d91aeffa90d22d78756bb83cc6d794a1",
+   "cards": [
+    1794896550056
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única no fim, negrito em body surface, frente sem a raiz da resposta, verso curto com a exceção."
+  },
+  "funcoes-epitelio-org": {
+   "nid": 1794896550314,
+   "sha256": "1cbc6c240b010482c1e7c1f92e5f6e8f8df17bc8265814be6ea2bb7053bec79f",
+   "cards": [
+    1794896550314
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Três linhas com critério antes da lacuna, c1 único, negrito só no título, verso de uma linha."
+  },
+  "trans-paracelular": {
+   "nid": 1794896550561,
+   "sha256": "f3b9177b7beb336ff5b64a4087de2f47f443bda7623558e94b3be96793a2e7dd",
+   "cards": [
+    1794896550561
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice, negrito em epithelium e verso curto com figura grande e rotulada (limite de legibilidade, aceita)."
+  },
+  "neuroepitelio": {
+   "nid": 1794896550816,
+   "sha256": "78552899e5b72584346bc3d31e0835e35b36d71fc54e834854ba330df2b63041",
+   "cards": [
+    1794896550816
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente dá a relação (taste, smell, sound) e a lacuna 'neuroepithelial' é nome composto, não só a raiz; verso curto sem travessão."
+  },
+  "juncoes-funcao-org": {
+   "nid": 1794896551061,
+   "sha256": "26d95bc3fcb6ab592746afd23ec32a7680cd974aef632c93f9444c1440bc995a",
+   "cards": [
+    1794896551061
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura cortada antes das descrições da direita: sem texto truncado, rótulos em português da esquerda legíveis (ocludentes, ancoramento, comunicantes); restam só pontas de linha na borda, sem prejudicar. Organizador e verso (P2 explicado) corretos."
+  },
+  "ancoragem-org": {
+   "nid": 1794896551977,
+   "sha256": "899eff40f926020019b2de049e68f59de9b9bf5554a9e4aeef3284042cc452b6",
+   "cards": [
+    1794896551977
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com critério por linha (filamento e parceiro), lacunas únicas, verso de duas linhas sem hífen."
+  },
+  "complexo-unitivo": {
+   "nid": 1794896552236,
+   "sha256": "ff271302ca87a3bd6a30e6e39d0432e2e60dae0d8766209805d7eeeadd64c62c",
+   "cards": [
+    1794896552236
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Negrito em apex e sublinhado em above fora da lacuna, lacuna 'tight' única e verso de duas linhas."
+  },
+  "interdigitacoes": {
+   "nid": 1794896552487,
+   "sha256": "4b725861f815c8443db06f236fae2ed3eeb1c31a757e47c97e8ed0fe068e9192",
+   "cards": [
+    1794896552487
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única, negrito em lateral surface, verso de duas linhas curtas, frente sem resposta."
+  },
+  "polaridade-intestino": {
+   "nid": 1794896553238,
+   "sha256": "509cf7b1137409c1e43ff39393f0cacb64026c36d2af70e9660d1a809cb022fd",
+   "cards": [
+    1794896553239
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única, negrito em intestinal cell; a figura de duas células com seta no polo é focal, sem texto e grande o bastante."
+  },
+  "intestino-celulas-org": {
+   "nid": 1794896553486,
+   "sha256": "d37ad1d104f6189dd198383a77946b73af013b8f51444d0a1c6b704d2c71797c",
+   "cards": [
+    1794896553486
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com critério por linha, três lacunas c1, negrito só no título; verso de uma linha."
+  },
+  "respiratorio-celulas-org": {
+   "nid": 1794896553736,
+   "sha256": "7bbf45c14277759571366a3c295e00015583527204d4183c37e34aaa307bdde4",
+   "cards": [
+    1794896553737
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Recorte sem rótulos truncados: caliciforme, ciliada e basal legíveis (cerca de 9 px a 390 px) e cílios marcados; sobra uma célula parcial à direita, sem texto cortado. Organizador de três linhas com c1 único correto."
+  },
+  "oclusao-permeabilidade": {
+   "nid": 1794896554056,
+   "sha256": "c35343a76e045f7a96d91b169bca3827592da7fa260eea6c46834eee10b0aa72",
+   "cards": [
+    1794896554057
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente reescrita com lacuna 'proximal tubule', sem oposição que entregue a resposta; negrito em Tight junctions e verso explica o contraste da bexiga."
+  },
+  "perfringens-claudina": {
+   "nid": 1794896554311,
+   "sha256": "74918dd4513f8f1320e4aae0e5cb58b95a0866392336eb96338993fa7baff8b7",
+   "cards": [
+    1794896554311
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Siglas CagA, ZO-1 e JAM agora com extenso no verso; frente com lacuna 'claudins' e negrito em enterotoxin; figura rotulada da zonula occludens legível."
+  },
+  "lamina-propria": {
+   "nid": 1794896554560,
+   "sha256": "b3ff719dab4921bc83399be9275fa271872e81f6ebeca88eb83f8a5e0370ffe1",
+   "cards": [
+    1794896554560
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Micrografia agora recortada na interface epitélio, membrana e conjuntivo, com seta no tecido conjuntivo da lâmina própria: direcionada, legível e sem texto. Frente inalterada e correta."
+  },
+  "lamina-basal-org": {
+   "nid": 1794896555059,
+   "sha256": "a7ea4e2ee31448380128c1a4be45c1d0189d13f907cfa108330e4c1952c41780",
+   "cards": [
+    1794896555059
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com três lacunas c1, verso de duas linhas; figura rotulada e legível no limite, mostra camadas cobradas."
+  },
+  "membrana-basal-luz": {
+   "nid": 1794896555312,
+   "sha256": "9257930414774489097edf62f96b8c21da46b1eabb284b825b35b12290c5ccab",
+   "cards": [
+    1794896555313
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sigla PAS por extenso, negrito em PAS e basement membrane, lacuna única; micrografia PAS com setas focal e grande."
+  },
+  "pas-membrana-muco": {
+   "nid": 1794896555811,
+   "sha256": "54ab0003a44c30f2df69313af156be086180407f23c8b11c343702e45f142325",
+   "cards": [
+    1794896555811
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sigla expandida, lacuna de duas palavras, verso explica por que não cora em HE; figura lado a lado HE e PAS focal."
+  },
+  "lamina-basal-funcoes-org": {
+   "nid": 1794896556138,
+   "sha256": "7d2247437d59d711cb53eb686e943ab9849f89d8c749561888b1830a19dd8f1d",
+   "cards": [
+    1794896556138
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Três linhas com critério visível, c1 único, verso de uma linha; fatos de fonte."
+  },
+  "matriz-escassa": {
+   "nid": 1794896556388,
+   "sha256": "4e7ed8e7b7a7d2d78a066e1e37812334e4f28871a5ec1b6bdf9300e67d473f1f",
+   "cards": [
+    1794896556388
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "'P2' explicado como segunda prova no verso; frente com lacuna 'extracellular matrix' e negrito em Epithelial cells, sem figura."
+  },
+  "avascular-difusao": {
+   "nid": 1794896556639,
+   "sha256": "06cb7c3f29bfe68c7c8f2b50ae648b051a3ff560e7fe01c0966da8b9d073e04c",
+   "cards": [
+    1794896556639
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única, negrito em Epithelium, verso de duas linhas com porquê e exceção."
+  },
+  "inervacao": {
+   "nid": 1794896556885,
+   "sha256": "3b1b44b026a59c377d72b83a1e81851c86d47be9275d3e395e29248133589adf",
+   "cards": [
+    1794896556885
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única, negrito, verso de duas linhas curtas; frente sem a resposta."
+  },
+  "vilo-microvilo": {
+   "nid": 1794896557384,
+   "sha256": "688e10c164917e0f338e445f0a62418a1a6da66977a2a51ce321ec7267bbf67d",
+   "cards": [
+    1794896557385
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Eletromicrografia de microvilos focal e grande, com rótulos legíveis (microvilos, filamentos de actina, glicocálice, trama terminal; cerca de 8 px a 390 px) e sem texto cortado; ilustra a escala da célula cobrada na lacuna 'microvilli', no verso. Frente com duas lacunas no mesmo índice e negrito em gut surface."
+  },
+  "estereocilios": {
+   "nid": 1794896557637,
+   "sha256": "775d3afea651c299802e0dae127f23ff39d6cd920b4c2d1bab621760e7fd141d",
+   "cards": [
+    1794896557638
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura recortada só no esquema: sem seta solta, letra nem faixa de título, rótulos legíveis (actin core, branching stereocilium). Frente com lacuna 'actin' única."
+  },
+  "cilio-primario": {
+   "nid": 1794896558461,
+   "sha256": "3f28b22fb6e52eae8c9a2a3e924002646d1dfc9c650cdb5f026727d1e4ca26f8",
+   "cards": [
+    1794896558461
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Negrito em primary cilium, lacuna '9 + 0' única; verso explica mecanismo sensor."
+  },
+  "revestimento-secretor": {
+   "nid": 1794896558713,
+   "sha256": "ed20b1d7706c5d9da0145754db973c5d69054a18b39e6d86ffe1c85745dcb235",
+   "cards": [
+    1794896558713
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'stomach' única no fim, negrito no contexto, verso de uma linha."
+  },
+  "nome-epitelio": {
+   "nid": 1794896558961,
+   "sha256": "31237b828a8bd3b326ddc089705533d5b9cce18c27d4f64f7c9f115ac90d04de",
+   "cards": [
+    1794896558961
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'surface', negrito em lining epithelium; figura rotulada e legível (cerca de 10 px a 390)."
+  },
+  "nucleo-forma": {
+   "nid": 1794896559209,
+   "sha256": "9acf0bdfadb049751f030c9e8dc59d736635a58c36f1ba69033e03e66b8372de",
+   "cards": [
+    1794896559209
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Três micrografias lado a lado cabem sem rolar e os rótulos N estão legíveis; restam fiapos de outros painéis no topo e uma linha N cortada na borda, artefatos que não atrapalham a leitura."
+  },
+  "colunar-ciliado-tuba": {
+   "nid": 1794896560028,
+   "sha256": "5c5e5d394a0f0f43723ef462d786d2aa6086250b2b6a6c5a654ed339518e6438",
+   "cards": [
+    1794896560028
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente curta, lacuna única 'cilia', negrito em uterine tube; micrografia focal que mostra os cílios."
+  },
+  "estratificado-renovacao": {
+   "nid": 1794896560786,
+   "sha256": "14a43a2f07ba14077ab8d3abee18d515cd9b8b54b54f963d286af0783a08b9d0",
+   "cards": [
+    1794896560786
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura sem a coluna de rótulos cortada; mantém célula basal em divisão e basal lamina legíveis. Frente com lacuna 'basal' única e negrito em stratified squamous."
+  },
+  "renovacao-velocidade": {
+   "nid": 1794896561035,
+   "sha256": "1a27511ca3ba19e5685d9480f98e0ab9ffc766c63aafe3f31d65c2118a681169",
+   "cards": [
+    1794896561035
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'week', negrito em mitosis, verso de duas linhas."
+  },
+  "queratinizado-nao": {
+   "nid": 1794896561287,
+   "sha256": "fc3d2326f6d69d8ea90884f137782979c1a3ac1db19aa193386eeabfe7acf4ca",
+   "cards": [
+    1794896561287
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras, negrito em dry skin, verso de duas linhas; micrografia focal."
+  },
+  "estratificados-raros": {
+   "nid": 1794896561537,
+   "sha256": "f2220af4479a867c8a851a2dc414e8a8b73af9386a959e34a6ef2c276debcc6a",
+   "cards": [
+    1794896561538
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'sweat', negrito no tipo; micrografia do ducto com duas camadas focal."
+  },
+  "pseudoestratificado": {
+   "nid": 1794896562359,
+   "sha256": "36ee4124eea37cbf3c6e7e25c10b351ab2b92ef8ce4ca4aa331c9ffa35e3aafe",
+   "cards": [
+    1794896562359
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'different heights', negrito em pseudostratified; esquema rotulado e legível."
+  },
+  "id-pseudoestratificado": {
+   "nid": 1794896562614,
+   "sha256": "b54f5d4d1f912b8c0e465411197846a121a2120abda9b42e5d7fd6a36ef1821b",
+   "cards": [
+    1794896562614
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "IO com sublinhado nos atributos, negrito no contexto e lacuna única; figura grande com seta, sem entregar a resposta."
+  },
+  "transicao": {
+   "nid": 1794896563361,
+   "sha256": "244d14fa146f9227804c3620ecabe074e8ba4a77b7ec0029ab08bb3bd71d357d",
+   "cards": [
+    1794896563361
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'umbrella' única, negrito em bladder; figura grande da superfície em cúpula, sem rótulos que entreguem."
+  },
+  "pavimentoso-simples-funcao": {
+   "nid": 1794896563860,
+   "sha256": "6ad19a3fdbc1ea716111f6ef3bbc5b3daf50b46c9ef6c6c6b811e1878007c8d0",
+   "cards": [
+    1794896563861
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'shortest' única, negrito em Simple squamous; figura pequena (424 px) com rótulo na borda, aceitável e legível."
+  },
+  "endotelio": {
+   "nid": 1794896564186,
+   "sha256": "7750c38d207969b5e03f07b417f886154b9b8c1c3aad42ca1da05e0aa12f55aa",
+   "cards": [
+    1794896564186
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única, negrito em blood and lymph vessels; micrografia com setas nos núcleos achatados."
+  },
+  "cubico-simples-funcao": {
+   "nid": 1794896564434,
+   "sha256": "e35465c34a1b29f52206c54d21c99bf168537ce8a304b4218e5c3150c4af6973",
+   "cards": [
+    1794896564434
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cuboidal' única, negrito no contexto; esquema pequeno mas legível e focal."
+  },
+  "colunar-simples-funcao": {
+   "nid": 1794896564685,
+   "sha256": "db674821281e781af7149babb21890400ff5a60f159024d1dd5ff9710b0be4a1",
+   "cards": [
+    1794896564686
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'columnar' única, negrito em Tall cells; esquema focal e legível."
+  },
+  "papilas": {
+   "nid": 1794896564935,
+   "sha256": "9176258eac009209ba478df92cc31addd8b2f192657475b8c58580ee2808b104",
+   "cards": [
+    1794896564935
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'papillae' única, negrito em friction; micrografia grande que mostra as papilas."
+  },
+  "id-nao-queratinizado": {
+   "nid": 1794896565185,
+   "sha256": "20b3434779665bb0d285eab4a1de33d52b2d594379e112b4ba262acaacdedc54",
+   "cards": [
+    1794896565185
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "IO com sublinhado no traço discriminante, lacuna única; micrografia grande, sem seta que entregue."
+  },
+  "glandula-unicelular": {
+   "nid": 1794896566005,
+   "sha256": "4eb0d07feeb928f8c8034541f977f8022e7ad2cae89806030882acb879e1f0a7",
+   "cards": [
+    1794896566005
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'goblet cell', negrito em unicellular gland, verso de duas linhas."
+  },
+  "mamaria-merocrina-apocrina": {
+   "nid": 1794896567013,
+   "sha256": "b2cdd6d27a7f955356a827c05e6dfee2e10122539949e796286557b4bd1859e1",
+   "cards": [
+    1794896567013
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice, negrito em mammary gland; figura rotulada focal que mostra lipídios e proteínas."
+  },
+  "exocrina-endocrina-ducto": {
+   "nid": 1794896567262,
+   "sha256": "497e5da1eb03e38e5ea7ca2b31273fc33ffe311f1cbe0a4a68ac10f62fe4a328",
+   "cards": [
+    1794896567262
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'duct' única, negrito em exocrine e endocrine, verso de duas linhas."
+  },
+  "exocrina-forma-org": {
+   "nid": 1794896567512,
+   "sha256": "a38d65e56ccc335d0aa8fe59f25890ce40d3aaa4bdd40dc122fbe692f200a974",
+   "cards": [
+    1794896567512
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura nova mostra tubulosa simples, composta e alveolar/acinosa, cobrindo as três linhas do organizador, com títulos legíveis. Texto sem mudança, c1 único."
+  },
+  "tubulosas-simples-org": {
+   "nid": 1794896567762,
+   "sha256": "45097eda9a02f3dda4c8c79c11165a6400c5bacf0237bfd993c86ff18c8d240c",
+   "cards": [
+    1794896567762
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura nova com tubulosa simples, ramificada e enovelada em duas linhas, cobrindo as três linhas do card, com títulos legíveis a 390 px; texto sem mudança."
+  },
+  "compostas-org": {
+   "nid": 1794896568081,
+   "sha256": "662704e954c4a5f6541f747847595af071a444e526e34f5a84effc89487deac6",
+   "cards": [
+    1794896568082
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Texto correto (c1 único, título do eixo). A figura nova em três painéis (tubulosa composta, alveolar composta, tubuloalveolar composta) cobre as três linhas e os títulos ficam legíveis a 390 px."
+  },
+  "produto-secretado-org": {
+   "nid": 1794896568338,
+   "sha256": "0b03f3d9c2fb3f4cb8362146af64a796c9ce169c7f7455133f64ac191dda8af5",
+   "cards": [
+    1794896568338
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "'(seromucous)' removido da frente e levado ao verso; organizador com três lacunas c1 e título do eixo, sem entrega das outras linhas."
+  },
+  "tubulo-acino": {
+   "nid": 1794896568587,
+   "sha256": "b79a40b35a477ffacb88e91532e46bd325f107bf835da0e2579e0d5cdc9ba1ff",
+   "cards": [
+    1794896568587
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice, atributos visíveis, verso explica por quê; micrografia do túbulo mucoso rotulada."
+  },
+  "serosa-basofilia": {
+   "nid": 1794896569333,
+   "sha256": "de162158af3a5c6757a2c2fd5b3f523f673bb9322b938e4b604454d072ac8087",
+   "cards": [
+    1794896569333
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'rough endoplasmic reticulum' (3 palavras, sigla por extenso), negrito em serous cell; micrografia ilustra a basofilia e não entrega a resposta."
+  },
+  "via-secretoria-serosa": {
+   "nid": 1794896569588,
+   "sha256": "2775d8f08d71fb16724d7b12d8b35d75cc2fa7148f59fd90b9f8bcae8c258b3a",
+   "cards": [
+    1794896569588
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura agora com 'Golgi complex', 'RER' e 'Basement membrane' inteiros, sem título nem micrografia; rótulos legíveis e focal na célula serosa. Frente com lacuna 'Golgi' única e negrito em basal e apex."
+  },
+  "centroacinar": {
+   "nid": 1794896569835,
+   "sha256": "8643607d8bf3124fe1bf16475e05fe609d1af1d7c32335563c002b48fb90f84a",
+   "cards": [
+    1794896569835
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente reescrita sem 'acini' ('secretory unit of the exocrine pancreas'), negrito em exocrine pancreas, lacuna única; a raiz deixou de entregar. Figura rotulada com Centroacinar cells no verso, legível."
+  },
+  "ducto-vaso": {
+   "nid": 1794896570159,
+   "sha256": "0e55c9849a516f264061263c44a4659337e9fb3f745a328074d6e42b0265b137",
+   "cards": [
+    1794896570159
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cuboidal' única, negrito em gland section; micrografia com seta no ducto, sem texto."
+  },
+  "transporte-ions": {
+   "nid": 1794896570662,
+   "sha256": "6fae38eb3da6cff88cbda420462c4d8c6d479427c58e283f8cace8f306e3b541",
+   "cards": [
+    1794896570663
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'mitochondria' única, negrito no contexto, verso de uma linha com porquê."
+  },
+  "id-mista": {
+   "nid": 1794896571412,
+   "sha256": "74264963accc8be0e1f1609440b42590851929ae6a84ddf300bfc80e31df0000",
+   "cards": [
+    1794896571412
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "'(seromucous)' saiu da frente e foi ao verso; frente com negrito em salivary gland e lacuna 'mixed' única. Micrografia sem rótulo que entregue."
+  },
+  "mioepitelial-queratina": {
+   "nid": 1794896571982,
+   "sha256": "4082accb2f75cb10f3a04d99be54082b96cccae1eb1bcca706031da11dc23fde",
+   "cards": [
+    1794896571982
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'keratin' única, negrito em Myoepithelial cells, verso explica a junção."
+  },
+  "epitelioide": {
+   "nid": 1794896572485,
+   "sha256": "7373162d51a21c822c65e2a9aab133e1277a9d6ec50d45e509e480554cd604b8",
+   "cards": [
+    1794896572485
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'epithelioid', negrito em Endocrine glands, verso curto."
+  },
+  "cordonal-folicular": {
+   "nid": 1794896572734,
+   "sha256": "d0986839e8c3b7a29b954599cfde49db0b62a12f7023db29927c880308ce8158",
+   "cards": [
+    1794896572734
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Verso agora diz Top/Bottom, coerente com a figura empilhada (cordões em cima, folículos embaixo); frente com duas lacunas no mesmo índice e negrito no contexto."
+  },
+  "neuroendocrino-difuso": {
+   "nid": 1794896572986,
+   "sha256": "5cae9deb8047d8b9ec0d77d16e924de5060c587867b6f0bcff380ff58c18b391",
+   "cards": [
+    1794896572986
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "APUD agora com extenso no verso; frente com lacuna 'diffuse neuroendocrine' e negrito no contexto, verso de duas linhas."
+  },
+  "id-ilhota": {
+   "nid": 1794896573237,
+   "sha256": "9368763a28add2e4d0c7db8d97bdb5f423483a185f283c53ca2dad4f95e8cf1c",
+   "cards": [
+    1794896573237
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente sem 'island' e sem '(of Langerhans)'; sublinhado só em 'with no lumen', negrito em serous acini, lacuna 'islet' única; eponímia foi ao verso. Micrografia com seta, sem entregar."
+  },
+  "id-tireoide": {
+   "nid": 1794896573486,
+   "sha256": "11ec67a32f1d32d0d345fd14abbb604212f8c355c23782b5eff70895d52b4a1b",
+   "cards": [
+    1794896573486
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "IO com sublinhado no traço, lacuna 'thyroid' única, verso curto; micrografia dos folículos com coloide, grande."
+  },
+  "pancreas-figado": {
+   "nid": 1794896573741,
+   "sha256": "9c257a108918f34cc0211c2d1cdd8adbd597722510efb6c105f3c595a2fdf713",
+   "cards": [
+    1794896573741
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'liver' única, negrito em pancreas, verso de uma linha."
+  }
+ }
+}

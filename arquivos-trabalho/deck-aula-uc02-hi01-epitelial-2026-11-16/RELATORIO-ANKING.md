@@ -144,7 +144,7 @@ Antes:
 ```
 Depois:
 ```html
-- Squeeze secretion into the <b>ducts</b>
+Squeeze secretion into the <b>ducts</b><br><br><img src="hi01-mamaria-secrecao.png" style="display:block;width:100%!important;max-width:900px!important;height:auto!important;max-height:none!important;margin:16px auto 0"><br><br>
 ```
 
 ## sh-1794534410309 — fonte 1488502376965
@@ -222,7 +222,7 @@ Antes:
 ```
 Depois:
 ```html
-Claudins set charge and size selectivity of the paracellular pathway. After a meal, SGLT1 activity opens tight junctions via MLCK
+Claudins form the selective <b>paracellular pores</b>; different claudins favor different ions<br>Occludin helps regulate the seal, while ZO proteins anchor the junction to actin<br><br>
 ```
 
 ## sh-1794420122279 — fonte 1496164062309
@@ -344,7 +344,7 @@ Antes:
 ```
 Depois:
 ```html
-The mesothelium is the thin outer epithelial sheet facing the peritoneal cavity; it secretes lubricating fluid.<br><br><img src="7622bdccaa72d53bb3fae2ccf397d414.webp" style="width:100%;max-width:1050px;height:auto!important;max-height:none!important">
+The mesothelium is the thin outer epithelial sheet facing the peritoneal cavity; it secretes lubricating fluid.<br><br><img src="coment1711-serosa.png" style="display:block;width:100%!important;max-width:900px!important;height:auto!important;max-height:none!important;margin:16px auto 0"><br><br>
 ```
 
 ## sh-1791023297666 — fonte 1702225273915

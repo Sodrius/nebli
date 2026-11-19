@@ -1,0 +1,41 @@
+[
+ {
+  "nid": 1794896551061,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
+   "Extra": "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a question of the second exam (P2) tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "reconferência: figura com rótulos cortados na borda, recortada de novo",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi01-epitelial-2026-11-16/img/hi01-juncoes-esquema.png"
+  ]
+ },
+ {
+  "nid": 1794896553736,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Respiratory epithelium</b> cells:<br><br>Beat the mucus toward the pharynx: {{c1::ciliated}} cells<br>Secrete the mucus: {{c1::goblet}} cells<br>Short stem cells that never reach the surface: {{c1::basal}} cells</div>",
+   "Extra": "Brush cells, neuroendocrine (Kulchitsky) cells and intraepithelial lymphocytes are also present.<br><br><img src=\"hi01-epitelio-respiratorio-celulas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "reconferência: figura com rótulos cortados na borda, recortada de novo",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi01-epitelial-2026-11-16/img/hi01-epitelio-respiratorio-celulas.png"
+  ]
+ },
+ {
+  "nid": 1794896569588,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "In a pancreatic acinar cell, protein made on <b>basal</b> rough endoplasmic reticulum is packed by the {{c1::Golgi}} into granules stored at the <b>apex</b>",
+   "Extra": "Basal to apical is the polarity of every secretory epithelial cell<br>Granules wait at the apex until exocytosis releases them<br><br><img src=\"hi01-celula-serosa-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "reconferência: figura com rótulos cortados na borda, recortada de novo",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi01-epitelial-2026-11-16/img/hi01-celula-serosa-desenho.png"
+  ]
+ }
+]

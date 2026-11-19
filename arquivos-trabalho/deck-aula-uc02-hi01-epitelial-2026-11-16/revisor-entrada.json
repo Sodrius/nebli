@@ -1,0 +1,3504 @@
+[
+ {
+  "key": "tecidos-basicos-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Basic tissues</b> other than epithelium, by what defines them:<br><br>Cells scattered in an abundant matrix they produce: {{c1::connective}}<br>Elongated cells able to shorten: {{c1::muscle}}<br>Cells with long processes that carry impulses: {{c1::nervous}}</div>",
+  "verso_html": "The fourth, epithelium, is polyhedral cells joined side by side with almost no matrix.<br>Every organ is built from these four.",
+  "lint": [
+   "frente com 32 palavras"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Sporothrix</b> appears as a <b>cigar-shaped budding cell in tissue</b>, the {{c1::yeast}} form, and grows as {{c1::mold}} in environmental culture.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "parenquima-estroma",
+  "origem": "Autoral",
+  "frente_html": "In an <b>organ</b>, the cells that perform its specific function form the {{c1::parenchyma}}, and the supporting connective tissue carrying vessels and nerves forms the {{c1::stroma}}",
+  "verso_html": "In glands the epithelium is the parenchyma.<br>The stroma brings blood supply, which the avascular epithelium lacks.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   }
+  ]
+ },
+ {
+  "key": "origem-tres-folhetos",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Germ-layer origin</b> of epithelia, which are defined by arrangement, not origin:<br><br>Epidermis and glands of the skin: {{c1::ectoderm}}<br>Lining of the gut and airways: {{c1::endoderm}}<br>Endothelium and kidney tubules: {{c1::mesoderm}}</div>",
+  "verso_html": "One germ layer gives rise to several tissues, never to just one.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "folheto-epitelial-barreira",
+  "origem": "Autoral",
+  "frente_html": "<b>Epithelium</b> lines every body surface, cavity and duct, so anything entering or leaving the body must cross an {{c1::epithelial}} sheet",
+  "verso_html": "The only free surface without epithelium is articular cartilage.<br>Epithelium also forms the secretory parenchyma of glands.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"epithelial\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "funcoes-epitelio-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Epithelial functions</b> besides covering and protection:<br><br>Enterocytes taking up nutrients: {{c1::absorption}}<br>Gland cells releasing their products: {{c1::secretion}}<br>Receptor cells of taste, smell and hearing: {{c1::sensory perception}}</div>",
+  "verso_html": "Myoepithelial cells add contraction, squeezing gland secretions out.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+    "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+    "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "trans-paracelular",
+  "origem": "Autoral",
+  "frente_html": "Solutes cross an <b>epithelium</b> either through the cells, the {{c1::transcellular}} route, or between them, the {{c1::paracellular}} route, which the tight junction controls",
+  "verso_html": "The transcellular route needs transporters on both membrane domains.<br><br><img src=\"hi01-trans-paracelular.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-trans-paracelular.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Renal clearance has three processes: - {{c1:: filtration }} and {{c2:: secretion }} add drug to the urine - {{c3:: reabsorption }} takes drug back",
+    "davi": "card ruim",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "neuroepitelio",
+  "origem": "Autoral",
+  "frente_html": "<b>Epithelial cells</b> that transduce taste, smell or sound, as in taste buds, olfactory mucosa and inner-ear hair cells, are {{c1::neuroepithelial}} cells",
+  "verso_html": "They are epithelial in origin but pass a signal to sensory nerve fibers, which is why epithelium also counts as a sense organ.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "juncoes-funcao-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Cell junctions</b> by what they do:<br><br>Hold cells together against pulling: {{c1::anchoring}} junctions<br>Seal the space between neighbor cells: {{c1::occluding}} junctions<br>Open channels between neighbor cytoplasms: {{c1::communicating}} junctions</div>",
+  "verso_html": "Tight junctions are occluding, gap junctions communicating.<br>Desmosomes anchor but do not seal, which a P2 question tests.<br><br><img src=\"hi01-juncoes-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-juncoes-esquema.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ak1488502349621",
+  "origem": "AnKing",
+  "frente_html": "<b>Adherens junctions</b> form a \"belt\" that <i>connects</i> {{c1::actin}} cytoskeletons of adjacent cells via {{c2::cadherins}}",
+  "verso_html": "<img src=\"5e0e29a89c9c0dcbac22b9244b473ff6.jpg\" width=\"587\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "5e0e29a89c9c0dcbac22b9244b473ff6.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "ak1488502365775",
+  "origem": "AnKing",
+  "frente_html": "<div>What <u>ion</u> is required by <b>cadherin</b> proteins in <b>epithelial</b> <b>cell</b> <b>junctions</b>?</div><br><div>{{c1::Ca<sup>2+</sup>}}</div>",
+  "verso_html": "<div>\"<b>Ca<sup>2+</sup></b>-dependent <b>ad</b>hesion protein\"</div>",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "complexo-unitivo",
+  "origem": "Autoral",
+  "frente_html": "At the apex of an <b>epithelial cell</b>, the tight junction and the adherens junction just below it encircle the cell as belts and together form the {{c1::junctional complex}}",
+  "verso_html": "Seen by light microscopy as the terminal bar.<br>Desmosomes below are spots (maculae), never belts.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"junctional\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   }
+  ]
+ },
+ {
+  "key": "ak1488502381083",
+  "origem": "AnKing",
+  "frente_html": "Which <u>epithelial cell junction</u> connects keratin in <b>basal cells</b> to the underlying basement membrane?<br><br>{{c1::Hemidesmosomes}}",
+  "verso_html": "<div><img src=\"3e87eae4ff4365b740050e6bd05fd2bc.jpg\" width=\"670\"><br></div>",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "3e87eae4ff4365b740050e6bd05fd2bc.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<i>{{c2::Dermatophytes::Which cutaneous fungi}}</i> contain {{c1::<b>keratinase</b>::enzyme}}, allowing them to subsist off <u>keratin</u>, a protein resistant to most organisms",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1488502387243",
+  "origem": "AnKing",
+  "frente_html": "<div>What <u>protein</u> in <b>hemidesmosomes</b> binds to <b>fibronectin</b>, <b>laminin</b>, or <b>collagen</b> in the basement membrane? </div><br><div>{{c1::Integrin}} </div><br><div><i>*Bonus: Ca<sup>2+</sup> dependent? Y/N</i></div>",
+  "verso_html": "*<i>Not</i> Ca<sup>2+</sup> dependent (vs. cadherins in desmosomes and adherens junctions)",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Influenza</b> and sialic acid: {{c1::Hemagglutinin}}: <b>binds</b> it to {{c2::enter}} {{c1::Neuraminidase}}: <b>cleaves</b> it to {{c2::leave}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "polaridade-intestino",
+  "origem": "Autoral",
+  "frente_html": "In the <b>intestinal lining</b>, goblet cells release mucus at the apex into the lumen, whereas {{c1::enteroendocrine}} cells release hormone at the base toward the capillaries",
+  "verso_html": "The granules gather at the pole that faces the destination of the product.<br><br><img src=\"hi01-polaridade-intestino.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-polaridade-intestino.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+    "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+    "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}",
+    "semelhanca": 0.84
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.82
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.76
+   }
+  ]
+ },
+ {
+  "key": "respiratorio-celulas-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Respiratory epithelium</b> cells:<br><br>Beat the mucus toward the pharynx: {{c1::ciliated}} cells<br>Secrete the mucus: {{c1::goblet}} cells<br>Short stem cells that never reach the surface: {{c1::basal}} cells</div>",
+  "verso_html": "Brush cells, neuroendocrine (Kulchitsky) cells and intraepithelial lymphocytes are also present.<br><br><img src=\"hi01-epitelio-respiratorio-celulas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-epitelio-respiratorio-celulas.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "oclusao-permeabilidade",
+  "origem": "Autoral",
+  "frente_html": "<b>Tight junctions</b> with many rows of fused membrane let almost nothing pass between cells, as in the {{c1::urinary bladder}}, while the few rows of the proximal tubule leave it leaky",
+  "verso_html": "The bladder must not reabsorb urine; the proximal tubule reabsorbs water and salt between cells.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "perfringens-claudina",
+  "origem": "Autoral",
+  "frente_html": "<i>Clostridium perfringens</i> <b>enterotoxin</b> binds the {{c1::claudins}} of tight junctions, opening the paracellular route so fluid pours into the gut lumen",
+  "verso_html": "<i>H. pylori</i> does the same in the stomach: CagA binds ZO-1 and JAM and disrupts the barrier.<br><br><img src=\"hi01-zonula-oclusao-proteinas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-zonula-oclusao-proteinas.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "lamina-propria",
+  "origem": "Autoral",
+  "frente_html": "Under the epithelium of <b>hollow organs</b> lies a layer of loose connective tissue called the {{c1::lamina propria}}, not to be confused with the basal lamina that the epithelium secretes",
+  "verso_html": "Lamina propria is a tissue with cells and vessels; the basal lamina is a 20 to 100 nm sheet seen only by electron microscopy.<br><br><img src=\"hi01-lamina-propria.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "raiz da resposta aparece na frente: \"lamina\""
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-lamina-propria.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.75
+   }
+  ]
+ },
+ {
+  "key": "ak1468250262595",
+  "origem": "AnKing",
+  "frente_html": "<div>What <u>type</u> of <b>collagen</b> makes up the <b>basement membrane</b>?</div><br><div>{{c1::Type IV}}</div>",
+  "verso_html": "Also makes up the basal lamina and lens",
+  "lint": [
+   "sigla sem nome por extenso no card: IV"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "lamina-basal-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Molecules anchoring the epithelium</b>:<br><br>Glycoprotein linking the basal lamina to cell integrins: {{c1::laminin}}<br>Anchoring fibrils tying the basal lamina to connective tissue: type {{c1::VII}} collagen<br>Fibers of the reticular lamina: type {{c1::III}} collagen</div>",
+  "verso_html": "Type IV collagen forms the network of the basal lamina itself.<br>Each layer is tied to the next by a specific molecule.<br><br><img src=\"hi01-lamina-basal-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "frente com 34 palavras",
+   "sigla sem nome por extenso no card: III, VII",
+   "raiz da resposta aparece na frente: \"laminin\""
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-lamina-basal-camadas.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "membrana-basal-luz",
+  "origem": "Autoral",
+  "frente_html": "Seen by light microscopy and stained by PAS, the <b>basement membrane</b> is the basal lamina plus a {{c1::reticular lamina}} of fibers from the connective tissue",
+  "verso_html": "Where two epithelia meet, as in the glomerulus and alveolus, it is two fused basal laminae instead.<br><br><img src=\"hi01-membrana-basal-pas-rim.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "sigla sem nome por extenso no card: PAS",
+   "raiz da resposta aparece na frente: \"lamina\""
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-membrana-basal-pas-rim.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "pas-membrana-muco",
+  "origem": "Autoral",
+  "frente_html": "<b>PAS</b> stains carbohydrate-rich material magenta, so in colon glands it marks goblet-cell mucus and the {{c1::basement membrane}}, both pale in hematoxylin and eosin",
+  "verso_html": "Mucus and the basement membrane are rich in glycoproteins, which take neither hematoxylin nor eosin well.<br><br><img src=\"hi01-pas-he-colon.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "sigla sem nome por extenso no card: PAS"
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-pas-he-colon.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "lamina-basal-funcoes-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Basal lamina</b> functions:<br><br>Holding back plasma proteins in the kidney glomerulus: {{c1::filtration}}<br>Track along which cells crawl during repair: support for {{c1::migration}}<br>Binding growth factors that act on the epithelium: control of {{c1::proliferation}}</div>",
+  "verso_html": "It also anchors the epithelium to connective tissue and orients cell polarity.",
+  "lint": [
+   "frente com 33 palavras"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Renal clearance has three processes: - {{c1:: filtration }} and {{c2:: secretion }} add drug to the urine - {{c3:: reabsorption }} takes drug back",
+    "davi": "card ruim",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "matriz-escassa",
+  "origem": "Autoral",
+  "frente_html": "<b>Epithelial cells</b> adhere directly to one another through junctions, so epithelium has very little {{c1::extracellular matrix}}, unlike connective tissue",
+  "verso_html": "This is why the P2 marks 'abundant matrix' as false.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "avascular-difusao",
+  "origem": "Autoral",
+  "frente_html": "<b>Epithelium</b> has no blood vessels, so its cells live on nutrients that {{c1::diffuse}} from capillaries of the underlying connective tissue across the basal lamina",
+  "verso_html": "So the basal layer is the best fed and epithelial thickness is limited.<br>A rare exception is the stria vascularis of the inner ear.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "vilo-microvilo",
+  "origem": "Autoral",
+  "frente_html": "Folds of epithelium over lamina propria that enlarge the <b>gut surface</b> are {{c1::villi}}, while actin-cored projections of one cell's apical membrane are {{c1::microvilli}}",
+  "verso_html": "Villi belong to the tissue, microvilli to the cell: two scales of surface gain.<br><br><img src=\"hi01-vilo-microvilo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-vilo-microvilo.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.82
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.82
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.78
+   }
+  ]
+ },
+ {
+  "key": "estereocilios",
+  "origem": "Autoral",
+  "frente_html": "Unlike true cilia, <b>stereocilia</b> are long, branched, immotile projections with an {{c1::actin}} core, found in the epididymis and the inner-ear hair cells",
+  "verso_html": "They enlarge the surface for absorption in the epididymis; in the ear they act as mechanosensors.<br><br><img src=\"hi01-estereocilios.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-estereocilios.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "A fissura mediana anterior divide o bulbo ventral em metades simétricas, ladeada pelas {{c1::pirâmides}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na face anterior do bulbo , as elevações junto à fissura mediana são as {{c1::pirâmides}}.",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "cilio-primario",
+  "origem": "Autoral",
+  "frente_html": "A <b>primary cilium</b> is single and immotile because its axoneme lacks the central pair and dynein, a {{c1::9 + 0}} arrangement, so it works as a sensor",
+  "verso_html": "Bending by flow or binding of molecules opens channels in its membrane: chemo-, osmo- and mechanosensor.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "O neurônio sensitivo do gânglio espinal é {{c1::pseudounipolar}}: um axônio {{c2::periférico}} vem do receptor e um axônio {{c3::central}} entra na medula",
+    "davi": "CARD ruim: melhor uma imagem de um neurônio assim e uma explicação melhor",
+    "depois": "Os <b>neurônios sensitivos do gânglio espinal</b> são {{c1::pseudounipolares}}.",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "revestimento-secretor",
+  "origem": "Autoral",
+  "frente_html": "<b>Lining and glandular</b> epithelium are an arbitrary division: in the {{c1::stomach}} every cell of the lining epithelium secretes",
+  "verso_html": "In the trachea and intestine, goblet cells sit among the lining cells.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   }
+  ]
+ },
+ {
+  "key": "nome-epitelio",
+  "origem": "Autoral",
+  "frente_html": "A <b>lining epithelium</b> is named by its number of cell layers and by the shape of the cells in its {{c1::surface}} layer, plus any apical specialization",
+  "verso_html": "Example: simple columnar ciliated.<br>Columnar = cylindrical = prismatic.<br><br><img src=\"hi01-nome-epitelio.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-nome-epitelio.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "nucleo-forma",
+  "origem": "Autoral",
+  "frente_html": "Cell borders barely show by <b>light microscopy</b>, so an epithelium is read by the shape and level of its {{c1::nuclei}}, flattened, round or oval",
+  "verso_html": "The nucleus is molded by the cell, so its long axis follows the cell's.<br><br><img src=\"hi01-nucleos-forma.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-nucleos-forma.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "colunar-ciliado-tuba",
+  "origem": "Autoral",
+  "frente_html": "In the <b>uterine tube</b> the simple columnar epithelium carries {{c1::cilia}} that sweep the gametes along",
+  "verso_html": "Ciliated simple columnar differs from the airway lining, where nuclei sit at different heights.<br><br><img src=\"hi01-colunar-ciliado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-colunar-ciliado.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "estratificado-renovacao",
+  "origem": "Autoral",
+  "frente_html": "In <b>stratified squamous</b> epithelium, cuboidal cells of the {{c1::basal}} layer divide and move up, flattening until the surface cells are shed",
+  "verso_html": "The basal layer holds the stem cells because it lies next to the basal lamina and the nutrients.<br><br><img src=\"hi01-estratificado-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-estratificado-camadas.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "queratinizado-nao",
+  "origem": "Autoral",
+  "frente_html": "On <b>dry skin</b> the surface cells die filled with keratin, a {{c1::keratinized}} stratified squamous epithelium that stops water loss, while the moist mouth, esophagus and vagina keep nucleated surface cells: {{c1::nonkeratinized}}",
+  "verso_html": "Both resist friction; only the keratinized one is waterproof.<br><br><img src=\"hi01-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "frente com 31 palavras"
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-queratinizado.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<i>{{c2::Dermatophytes::Which cutaneous fungi}}</i> contain {{c1::<b>keratinase</b>::enzyme}}, allowing them to subsist off <u>keratin</u>, a protein resistant to most organisms",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "estratificados-raros",
+  "origem": "Autoral",
+  "frente_html": "<b>Stratified cuboidal</b> and stratified columnar epithelia are rare, found in the larger ducts of {{c1::sweat}} and salivary glands and in the conjunctiva",
+  "verso_html": "Two layers of cuboidal cells around a duct lumen is the classic slide.<br><br><img src=\"hi01-estratificado-cubico.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-estratificado-cubico.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "pseudoestratificado",
+  "origem": "Autoral",
+  "frente_html": "In <b>pseudostratified</b> epithelium every cell touches the basal lamina but only some reach the surface, so in a single layer the nuclei sit at {{c1::different heights}}",
+  "verso_html": "Short basal cells sit beside tall columnar ones, which mimics layers.<br><br><img src=\"hi01-pseudoestratificado-esquema.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-pseudoestratificado-esquema.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "id-pseudoestratificado",
+  "origem": "Autoral",
+  "frente_html": "<u>Nuclei at different heights</u> in one layer, with <u>cilia</u> and pale goblet cells, identify this <b>airway lining</b> as {{c1::pseudostratified}} columnar epithelium<br><img src=\"hi01-id-pseudoestratificado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "The goblet cells are exocrine unicellular glands, not endocrine.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-pseudoestratificado.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.76
+   }
+  ]
+ },
+ {
+  "key": "transicao",
+  "origem": "Autoral",
+  "frente_html": "In the <b>bladder</b>'s transitional epithelium, the dome-shaped surface {{c1::umbrella}} cells flatten as it fills, so the lining stretches without tearing and still blocks urine<br><img src=\"hi01-id-transicao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "It lines the renal calyces, ureters, bladder and urethra.<br>Today it is considered pseudostratified.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-transicao.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "pavimentoso-simples-funcao",
+  "origem": "Autoral",
+  "frente_html": "A single layer of <b>flattened cells</b> gives the shortest path for diffusion and filtration, which is why {{c1::simple squamous}} epithelium lines vessels, alveoli and Bowman's capsule",
+  "verso_html": "Endothelium and mesothelium also move molecules across in pinocytic vesicles.<br><br><img src=\"hi01-pavimentoso-simples.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-pavimentoso-simples.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "endotelio",
+  "origem": "Autoral",
+  "frente_html": "The simple squamous epithelium lining <b>blood and lymph vessels</b> is the {{c1::endothelium}}, and in the heart chambers it continues as the endocardium",
+  "verso_html": "Seen at the light microscope as flat, dark nuclei bulging into the lumen.<br><img src=\"hi01-id-endotelio.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-endotelio.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "cubico-simples-funcao",
+  "origem": "Autoral",
+  "frente_html": "<b>Cube-shaped cells</b> have room for the organelles of transport and secretion while staying one layer thick, which suits small ducts, kidney tubules and thyroid follicles: simple {{c1::cuboidal}} epithelium",
+  "verso_html": "Its round central nuclei are what you see in the slide.<br><br><img src=\"hi01-cubico-simples.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-cubico-simples.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "colunar-simples-funcao",
+  "origem": "Autoral",
+  "frente_html": "<b>Tall cells</b> with oval nuclei have room for transporters, enzymes and granules, so the absorptive and secretory linings of the stomach, intestine and gallbladder are simple {{c1::columnar}}",
+  "verso_html": "In the intestine the apical membrane bears a brush border.<br><br><img src=\"hi01-colunar-simples.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-colunar-simples.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "papilas",
+  "origem": "Autoral",
+  "frente_html": "Where epithelium suffers <b>friction</b>, as in skin and gums, connective tissue {{c1::papillae}} push into it, enlarging the contact area for anchoring and nourishment",
+  "verso_html": "More contact surface means firmer attachment and shorter diffusion to the deep cells.<br><br><img src=\"hi01-papilas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-papilas.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Scar formation</b> results in {{c1::75%}} of <u>tensile strength</u> regained by {{c2::3}} months",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "id-nao-queratinizado",
+  "origem": "Autoral",
+  "frente_html": "<u>Flattened surface cells that still have nuclei</u>, over many layers, identify this <b>esophageal lining</b> as {{c1::nonkeratinized}} stratified squamous epithelium<br><img src=\"hi01-id-nao-queratinizado.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "Count the layers by the nuclei; name it by the last layer.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-nao-queratinizado.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "glandula-unicelular",
+  "origem": "Autoral",
+  "frente_html": "A <b>goblet cell</b> scattered among the lining cells of the intestine or airway is a {{c1::unicellular}} gland",
+  "verso_html": "Multicellular glands are clusters that grew into the connective tissue.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.81
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.78
+   }
+  ]
+ },
+ {
+  "key": "ak1523305751823",
+  "origem": "AnKing",
+  "frente_html": "<b>Sebaceous glands</b> and <b>meibomian glands </b>are what type of exocrine gland?<br><br><div>{{c1::Holocrine}}</div>",
+  "verso_html": "<div>Meibomian glands - found in eyelid in tarsal plate, secrete oily substance to prevent the tear fluid from evaporating</div><br><div><img src=\"225250b44e68273635149da956f68ccb.jpg\" width=\"576\"><br></div>",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "225250b44e68273635149da956f68ccb.jpg",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.66
+   }
+  ]
+ },
+ {
+  "key": "ak1523305593012",
+  "origem": "AnKing",
+  "frente_html": "<b>Salivary</b> glands, <b>eccrine sweat </b>glands, and <b>apocrine sweat</b> glands are all <i>examples</i> of <u>what type</u> of <b>exocrine gland</b>?<br><br><div>{{c1::Merocrine}}</div>",
+  "verso_html": "<img src=\"225250b44e68273635149da956f68ccb.jpg\" width=\"576\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "225250b44e68273635149da956f68ccb.jpg",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Dermatophyte spores</b> coating the outside of the hair shaft form an {{c1::ectothrix}} infection, and spores inside it an {{c1::endothrix}} infection",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.64
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.64
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.64
+   }
+  ]
+ },
+ {
+  "key": "mamaria-merocrina-apocrina",
+  "origem": "Autoral",
+  "frente_html": "The <b>mammary gland</b> releases its proteins by exocytosis, {{c1::merocrine}} secretion, and its lipid droplets wrapped in apical membrane and cytoplasm, {{c1::apocrine}} secretion",
+  "verso_html": "A lipid droplet has no granule membrane to fuse, so it leaves wrapped in the cell's own apex.<br><br><img src=\"hi01-mamaria-secrecao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-mamaria-secrecao.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "exocrina-endocrina-ducto",
+  "origem": "Autoral",
+  "frente_html": "Glands form when <b>lining epithelium</b> grows into the connective tissue; if the connecting cells persist as a {{c1::duct}} the gland is exocrine, and if they disappear it is endocrine and secretes into capillaries",
+  "verso_html": "So exocrine products reach a surface or cavity; endocrine products reach the blood.",
+  "lint": [
+   "frente com 33 palavras",
+   "tem ponto e vírgula"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "exocrina-forma-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by shape:<br><br>Duct that does not branch: {{c1::simple}} gland<br>Branched duct: {{c1::compound}} gland<br>Rounded secretory end piece: {{c1::acinar}} (alveolar) gland</div>",
+  "verso_html": "A secretory part shaped like a tube is tubular; both shapes together, tubuloacinar.<br>Every exocrine gland has a secretory portion and a duct.<br><br><img src=\"hi01-simples-composta.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-simples-composta.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "O <b>ducto </b>{{c2::colédoco}} resulta da união do ducto {{c1::<u>cístico</u>}} com o ducto {{c1::<u>hepático comum</u>}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "tubulosas-simples-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Simple tubular glands</b>:<br><br>Straight, unbranched tube: {{c1::intestinal}} glands<br>Branched secretory tubes: {{c1::gastric}} and uterine glands<br>Coiled tube: {{c1::sweat}} glands</div>",
+  "verso_html": "The urethral glands are the slide's example of a simple acinar gland.<br><br><img src=\"hi01-tipos-glandula-exocrina.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-tipos-glandula-exocrina.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "O <b>ducto </b>{{c2::colédoco}} resulta da união do ducto {{c1::<u>cístico</u>}} com o ducto {{c1::<u>hepático comum</u>}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "compostas-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Compound glands</b>:<br><br>Tubular, in the duodenal submucosa: {{c1::Brunner}} glands<br>Acinar: the exocrine {{c1::pancreas}}<br>Tubuloacinar: {{c1::salivary}} and mammary glands</div>",
+  "verso_html": "In a compound gland the duct branches, so many end pieces share one opening.<br><br><img src=\"hi01-pancreas-acinosa.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-pancreas-acinosa.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "produto-secretado-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Exocrine glands</b> by product:<br><br>Thick glycoprotein secretion: {{c1::mucous}}<br>Watery protein secretion: {{c1::serous}}<br>Both in the same gland: {{c1::mixed}} (seromucous)</div>",
+  "verso_html": "Sebaceous glands secrete lipid; the mammary gland secretes protein, lipid and carbohydrate.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "tubulo-acino",
+  "origem": "Autoral",
+  "frente_html": "A <b>pale</b> secretory unit with flattened basal nuclei and a wide lumen is a mucous {{c1::tubule}}, whereas a dark one with round nuclei and a narrow lumen is a serous {{c1::acinus}}",
+  "verso_html": "Viscous mucus needs a wide lumen; watery serous fluid leaves through a narrow one.<br><br><img src=\"hi01-tubulo-mucoso-esofago.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "frente com 31 palavras"
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-tubulo-mucoso-esofago.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
+    "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
+    "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}",
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "serosa-basofilia",
+  "origem": "Autoral",
+  "frente_html": "A <b>serous cell</b> stains purple at the base because of abundant {{c1::rough ER}} making protein, and pink at the apex filled with secretory granules<br><img src=\"hi01-serosa-basofilia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "Loose chromatin and a big nucleolus show intense transcription for export protein.",
+  "lint": [
+   "sigla sem nome por extenso no card: ER"
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-serosa-basofilia.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "via-secretoria-serosa",
+  "origem": "Autoral",
+  "frente_html": "In a <b>pancreatic acinar cell</b>, protein made in the basal rough ER passes through the Golgi, condenses into granules and waits at the apex for {{c1::exocytosis}}",
+  "verso_html": "This basal-to-apical route is the polarity of every secretory epithelial cell.",
+  "lint": [
+   "sigla sem nome por extenso no card: ER"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "centroacinar",
+  "origem": "Autoral",
+  "frente_html": "Pale cells inside <b>pancreatic acini</b>, where the intercalated duct begins, are {{c1::centroacinar}} cells",
+  "verso_html": "They are duct cells pushed into the acinus, which the salivary glands lack.<br><br><img src=\"hi01-centroacinar.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-centroacinar.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.76
+   }
+  ]
+ },
+ {
+  "key": "ducto-vaso",
+  "origem": "Autoral",
+  "frente_html": "In a <b>gland section</b>, a lumen ringed by {{c1::cuboidal}} cells is a duct, whereas a blood vessel is lined by flat endothelium<br><img src=\"hi01-id-ducto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "Ducts carry the secretion from the end pieces to the surface.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-ducto.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "transporte-ions",
+  "origem": "Autoral",
+  "frente_html": "<b>Ion-transporting</b> epithelial cells, as in the proximal tubule and salivary striated ducts, have basal infoldings packed with {{c1::mitochondria}} that power the basolateral Na+/K+ pump",
+  "verso_html": "Tight junctions stop the pumped ions from leaking back between the cells.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "id-mista",
+  "origem": "Autoral",
+  "frente_html": "Pale mucous tubules capped by dark crescents of serous cells identify this <b>salivary gland</b> as the {{c1::submandibular}}<br><img src=\"hi01-id-mista.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "The parotid is purely serous and the sublingual mostly mucous.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-mista.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.84
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   }
+  ]
+ },
+ {
+  "key": "mioepitelial-queratina",
+  "origem": "Autoral",
+  "frente_html": "<b>Myoepithelial cells</b> contract with actin and myosin like muscle, yet they contain {{c1::keratin}} filaments and lie inside the basal lamina, proof that they are epithelial",
+  "verso_html": "Gap junctions and desmosomes link them, so they squeeze the whole end piece together.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "epitelioide",
+  "origem": "Autoral",
+  "frente_html": "<b>Endocrine glands</b> lose their free surface during development, so their masses of epithelial cells around capillaries are called {{c1::epithelioid}} tissue",
+  "verso_html": "They keep epithelial traits, such as junctions and a basal lamina, but line nothing.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "cordonal-folicular",
+  "origem": "Autoral",
+  "frente_html": "<b>Endocrine cells</b> in anastomosing {{c1::cords}} between capillaries store little and release at once, as in the adrenal, whereas cells around {{c1::follicles}} store their product in the lumen, as in the thyroid",
+  "verso_html": "Left: cords without a lumen. Right: follicles of simple cuboidal cells around colloid.<br><br><img src=\"hi01-cordonal-folicular.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "frente com 31 palavras"
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi01-cordonal-folicular.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+    "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+    "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "neuroendocrino-difuso",
+  "origem": "Autoral",
+  "frente_html": "<b>Endocrine cells</b> scattered singly among the lining cells of the gut and airways form the {{c1::diffuse neuroendocrine}} system",
+  "verso_html": "Also called APUD cells; the intestinal enteroendocrine cell is one of them.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+    "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+    "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}",
+    "semelhanca": 0.77
+   }
+  ]
+ },
+ {
+  "key": "id-ilhota",
+  "origem": "Autoral",
+  "frente_html": "<u>A pale island of cells in cords, with no lumen</u>, among <b>serous acini</b> identifies a pancreatic {{c1::islet}} (of Langerhans)<br><img src=\"hi01-id-ilhota.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "An endocrine micro-organ of 100 to 200 µm, wrapped by thin connective tissue.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-ilhota.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "id-tireoide",
+  "origem": "Autoral",
+  "frente_html": "<u>Rings of cuboidal cells around pink colloid</u> identify this follicular <b>endocrine gland</b> as the {{c1::thyroid}}<br><img src=\"hi01-id-tireoide.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "Parafollicular cells sit between the follicles.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi01-id-tireoide.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "pancreas-figado",
+  "origem": "Autoral",
+  "frente_html": "The <b>pancreas</b> is exocrine and endocrine through different cells, acini and islets, whereas in the {{c1::liver}} the same cell secretes bile into ducts and products into the blood",
+  "verso_html": "Dual function can sit in separate populations or in one polarized cell.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Enteroendocrine cells by hormone and effect: - L cells: {{c1::GLP-1::G…}} and peptide YY, slow digestion and promote fullness - I cells: {{c1::CCK::C…}}, bile and pancreatic enzyme release - K cells:",
+    "davi": "boa ideia, mas mal escrito, não dá foco não precisa das iniciais também, entrega mt",
+    "depois": "<b>Enteroendocrine hormones</b>: L · <b>incretin that slows gastric emptying</b>: {{c1::GLP-1}} I · <b>enzymes and gallbladder contraction</b>: {{c1::CCK}} K · <b>nutrient-triggered incretin</b>: {{c1::GIP}} EC · <b>peristaltic reflex</b>: {{c1::serotonin}} Gastric X/A-like · <b>hunger</b>: {{c1::ghrelin}}",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ }
+]
