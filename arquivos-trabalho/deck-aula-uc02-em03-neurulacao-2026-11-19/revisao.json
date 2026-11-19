@@ -1,0 +1,1392 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-19 14:30 rev-em03-7c41"
+ },
+ "plan_hash_revisado": "2f388c729f46f398",
+ "completude": [
+  {
+   "item": "M5 / M8 / M11 (monitoria p. 5; Liao p. 48; resumo parte II p. 2-3; slides p. 22-23, lâminas 43-46)",
+   "veredito": "falta",
+   "o_que_falta": "Mesoderma intermediário (rins e gônadas): as três fontes da lista o dão (M5 \"subdivisões do mesoderma\", M8 \"intermediário (rins, gônadas)\", M11 \"intermediário → rins e gônadas\") e nenhum card o cobra; paraxial (somitos), somático e esplâncnico têm card, o intermediário não. As páginas 22-23 do slide estão marcadas como Embriologia II, mas o mesmo conteúdo está na monitoria, no Liao e no resumo desta lista (bloco B3).",
+   "proposta": {
+    "Text": "The <b>intermediate</b> mesoderm, the strip between the paraxial and the lateral plate mesoderm in the trunk, forms the {{c1::kidneys}} and the {{c1::gonads}}",
+    "Extra": "Paraxial mesoderm forms the somites, and the lateral plate forms vessels, blood and serosa.<br>The position beside the axis sets the destiny of each strip."
+   },
+   "resolucao": "aceita: autoral intermediario"
+  },
+  {
+   "item": "L14 / M2 (slides p. 14; monitoria p. 3-4)",
+   "veredito": "falta",
+   "o_que_falta": "Só o AnKing \"Neurulation begins in the third week\" cobre a página 14; o fato próprio da lâmina (a linha primitiva desaparece até o dia 25 enquanto a placa neural avança) não tem card.",
+   "proposta": {
+    "Text": "While the neural plate forms, the <b>primitive streak</b> shrinks, and it disappears around day {{c1::25}}, ending gastrulation",
+    "Extra": "The streak is the site where cells entered during gastrulation, so neurulation advances as it regresses."
+   },
+   "resolucao": "aceita: autoral linha-some"
+  },
+  {
+   "item": "AnKing 1480550467449 e 1476583699009 (B&B Neuroembryology, HY 1)",
+   "veredito": "falta",
+   "o_que_falta": "Duas notas HY 1 sobre folato foram deixadas de fora com o motivo \"repete o autoral folato\" (varredura-anking.json): o AnKing tem prioridade sobre o autoral, não o contrário, e o autoral folato só fica se acrescentar o mecanismo (proteínas das bordas livres), que acrescenta. Entrar com 1480550467449 (defeitos do tubo neural e folato baixo antes da concepção e na gravidez) e deixar 1476583699009 (suplementação) para o verso ou como segunda nota.",
+   "proposta": "AnKing nid 1480550467449 (HY 1) no deck; autoral folato corrigido mantém o mecanismo da lâmina 16.",
+   "resolucao": "aceita: AnKing 1480550467449 entra (folato-baixo); 1476583699009 fica fora por repetir a mesma relação"
+  },
+  {
+   "item": "AnKing 1489112874704 (HY 2, semana de fechamento do tubo) e 1480550547295 (HY 2, extremidade caudal -> espinha bífida)",
+   "veredito": "falta",
+   "o_que_falta": "Duas notas HY 2 saíram porque \"o autoral neuroporos já dá os dias\" e \"repete o organizador dtn-tipos\". Motivo fraco (autoral no lugar do AnKing); como o organizador e o avulso convivem, a nota 1480550547295 entra com a pergunta pelo defeito caudal, e 1489112874704 entra como a semana de fechamento (4ª), já que neuroporos passa os dias para o verso.",
+   "proposta": "AnKing nids 1489112874704 e 1480550547295 no deck (ou motivo concreto para a exclusão).",
+   "resolucao": "aceita em parte: 1489112874704 entra (fecha-semana4); 1480550547295 fica fora por repetir a linha caudal de dtn-tipos, que tem figura"
+  },
+  {
+   "item": "M12 / M12b (P4 composta p. 9; P4 histologia p. 8)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "coberto pelo compartilhado 1793889229409 (notocorda induz a placa neural, itens L13, M12, M12b, M1); conferido no plan.json"
+  },
+  {
+   "item": "M13 (P4 histologia p. 11)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "coberto por espessamento (espessamento da ectoderme, contra involução e linha primitiva da gastrulação)"
+  },
+  {
+   "item": "paginas_sem_conteudo: Liao p. 45 (em branco); slides p. 10, 24, 28, 34",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "conferidas: Liao p. 45 em branco, p. 10 e 24 são títulos de seção, p. 28 e 34 repetem a sequência de eventos (p. 34 traz o link do origami)"
+  },
+  {
+   "item": "slides p. 19-21 (crista, derivados, linhagem)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "conferido: derivados da crista (organizador crista-regioes e seis AnKing de origem), EMT, divisões e linhagem têm card; a divergência da lâmina 20 (endotélio dos arcos aórticos e células parafoliculares) não virou card e o verso de crista-multipotente corrige o endotélio"
+  }
+ ],
+ "cards": [
+  {
+   "key": "notocorda-processo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A resposta \"notochordal process\" repete a raiz de \"notochord\" da própria frente (lint de raiz): quem não sabe o nome acerta por radical. A frente explica como se forma (nó primitivo, haste oca depois sólida), então a relação é boa; só a lacuna cai no lugar errado. A lacuna passa para o produto final (notochord) e o nome do estágio oco vai ao verso. A função indutora da notocorda já é cobrada pelo compartilhado 1793889229409, por isso aqui não se repete.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "A rod of <b>axial mesoderm</b> grows forward from the primitive node, hollow at first and solid by day 24, and becomes the embryo's rigid axis, the {{c1::notochord}}",
+   "verso": "Its hollow, growing stage is called the <b>notochordal process</b>.<br>It reaches full length around day 20 and remains only as the nucleus pulposus of the discs.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "df2ee12f5a86d10f6359d019e3c4be45f6c13e44ea35c8341653135281b25970",
+    "clareza": "Agente (haste de mesoderma axial), ação (cresce a partir do nó primitivo, oca e depois sólida) e resultado (eixo rígido do embrião) estão concretos, sem a raiz da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "notochord",
+      "pista": "grows forward from the primitive node, hollow at first and solid by day 24",
+      "alternativa": "notochordal process",
+      "porque_nao": "The process is only the hollow growing stage; the front says the rod is solid by day 24 and is the embryo rigid axis, which names the finished notochord, and the verso gives the stage name."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "axial mesoderm",
+       "funcao": "Marks the layer that gives the rod, so the lacuna is read as a mesodermal structure and not as ectoderm or endoderm."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "notochordal process",
+       "funcao": "Names the hollow growing stage that the old lacuna asked for, so that term is kept in the comment next to the answer."
+      }
+     ]
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "df2ee12f5a86d10f6359d019e3c4be45f6c13e44ea35c8341653135281b25970",
+    "clareza": "Agente (haste de mesoderma axial), ação (cresce a partir do nó primitivo, oca e depois sólida) e resultado (eixo rígido do embrião) estão concretos, sem a raiz da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "notochord",
+      "pista": "grows forward from the primitive node, hollow at first and solid by day 24",
+      "alternativa": "notochordal process",
+      "porque_nao": "The process is only the hollow growing stage; the front says the rod is solid by day 24 and is the embryo rigid axis, which names the finished notochord, and the verso gives the stage name."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "axial mesoderm",
+       "funcao": "Marks the layer that gives the rod, so the lacuna is read as a mesodermal structure and not as ectoderm or endoderm."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "notochordal process",
+       "funcao": "Names the hollow growing stage that the old lacuna asked for, so that term is kept in the comment next to the answer."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "espessamento",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A lacuna está num verbo (\"thickens\") que a frase quase completa e que admite \"differentiates\" ou \"folds\"; sem pista de que é uma mudança física, a resposta não é única. A figura mostra o título do slide (\"Neurulação\"), a faixa superior e cortes na borda e é uma vista dorsal que não mostra espessamento: recortar sem título nem faixa (o painel superior do corte transversal do slide 16 mostra o espessamento melhor, mas já está em placa-tubo).",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "<b>Neurulation</b> starts with a physical change: the ectoderm above the notochord {{c1::thickens}} into the neural plate, while involution and the primitive streak belong to <b>gastrulation</b>",
+   "verso": "The thickened plate is neuroectoderm, around day 18.<br><br><img src=\"u2em03-s13b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor, recorte s13b sem título",
+   "revisao_feedback": {
+    "sha256": "403d6b6aa095ff228d361e4be4059c4cae763dbf678ebdc16a33a90ac6cb1d3e",
+    "clareza": "Processo (neurulação), condição (ectoderma sobre a notocorda) e evento (mudança física, espessamento) são concretos; o contraste com a gastrulação continua.",
+    "lacunas": [
+     {
+      "resposta": "thickens",
+      "pista": "the ectoderm above the notochord",
+      "alternativa": "folds",
+      "porque_nao": "Folding is the next step, after the plate exists; the front says the ectoderm becomes the plate itself through a physical change, and the plate is thickened ectoderm (P4 histologia gabarito)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neurulation",
+       "funcao": "Names the process being defined, so the learner reads the whole sentence as neurulation."
+      },
+      {
+       "trecho": "gastrulation",
+       "funcao": "Marks the process the distractor events belong to, so the learner separates neurulation from gastrulation."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "403d6b6aa095ff228d361e4be4059c4cae763dbf678ebdc16a33a90ac6cb1d3e",
+    "clareza": "Processo (neurulação), condição (ectoderma sobre a notocorda) e evento (mudança física, espessamento) são concretos; o contraste com a gastrulação continua.",
+    "lacunas": [
+     {
+      "resposta": "thickens",
+      "pista": "the ectoderm above the notochord",
+      "alternativa": "folds",
+      "porque_nao": "Folding is the next step, after the plate exists; the front says the ectoderm becomes the plate itself through a physical change, and the plate is thickened ectoderm (P4 histologia gabarito)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neurulation",
+       "funcao": "Names the process being defined, so the learner reads the whole sentence as neurulation."
+      },
+      {
+       "trecho": "gastrulation",
+       "funcao": "Marks the process the distractor events belong to, so the learner separates neurulation from gastrulation."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "placa-tubo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta visível nas três linhas: \"Folds fuse\" na linha 3 entrega \"neural folds\" da linha 1, \"Furrow\" é tradução direta de \"groove\" na linha 2 e \"tube\" está no título (\"From plate to tube\") e entrega \"neural tube\" (lint de raiz: folds). Davi reclama de termo repetido e de resposta que sai pela frase vizinha. Reescrita: título sem tube, linha 3 sem \"folds\", linha 2 sem \"furrow\", um negrito discriminante por linha. A relação (bordas sobem, sulco, fusão) é a da aula e a figura do slide 16 é boa e focal.",
+   "padroes": [
+    "resposta-visivel",
+    "organizador",
+    "negrito"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Neural plate</b>, step by step:<br><br>Edges of the plate <b>rise</b>: {{c1::neural folds}}<br>Central <b>depression</b> left between the edges: {{c1::neural groove}}<br>Edges <b>meet</b> at the midline and sink below the surface ectoderm: {{c1::neural tube}}</div>",
+   "verso": "After fusion the tube loses its link to the surface ectoderm, which closes over it.<br><br><img src=\"u2em03-s16a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "fb7592e86de5d4510ecb2d72f0d70eda90f82da12704d2aaa734f283c86e70ca",
+    "clareza": "Organizador em pé: título com a estrutura de partida, uma linha por passo com o evento visível (sobem, depressão, encontram-se e afundam) e a lacuna no nome da estrutura.",
+    "lacunas": [
+     {
+      "resposta": "neural folds",
+      "pista": "Edges of the plate",
+      "alternativa": "neural crest",
+      "porque_nao": "The structure that rises is the fold, a ridge of tissue; the crest is the cell population that later leaves it, and the verb rise describes the ridge, not migrating cells."
+     },
+     {
+      "resposta": "neural groove",
+      "pista": "left between the edges",
+      "alternativa": "neural sulcus",
+      "porque_nao": "Sulcus is the Latin form of the same structure and the aula uses groove; the depression between the raised edges is the groove that the verso figure labels."
+     },
+     {
+      "resposta": "neural tube",
+      "pista": "at the midline and sink below the surface ectoderm",
+      "alternativa": "neural canal",
+      "porque_nao": "The canal is the lumen inside the finished tube; the line describes the edges fusing and sinking, whose product is the tube itself, and the figure labels it neural tube."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neural plate",
+       "funcao": "Names the starting structure and the axis of the organizer, so each line reads as a step from the plate."
+      },
+      {
+       "trecho": "rise",
+       "funcao": "Rise is the word that separates the first step from the others and points to the ridges of the plate edges."
+      },
+      {
+       "trecho": "depression",
+       "funcao": "Depression is the word that separates the second step and points to the groove between the ridges."
+      },
+      {
+       "trecho": "meet",
+       "funcao": "Meet is the word that separates the third step and points to the fusion that closes the tube."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "fb7592e86de5d4510ecb2d72f0d70eda90f82da12704d2aaa734f283c86e70ca",
+    "clareza": "Organizador em pé: título com a estrutura de partida, uma linha por passo com o evento visível (sobem, depressão, encontram-se e afundam) e a lacuna no nome da estrutura.",
+    "lacunas": [
+     {
+      "resposta": "neural folds",
+      "pista": "Edges of the plate",
+      "alternativa": "neural crest",
+      "porque_nao": "The structure that rises is the fold, a ridge of tissue; the crest is the cell population that later leaves it, and the verb rise describes the ridge, not migrating cells."
+     },
+     {
+      "resposta": "neural groove",
+      "pista": "left between the edges",
+      "alternativa": "neural sulcus",
+      "porque_nao": "Sulcus is the Latin form of the same structure and the aula uses groove; the depression between the raised edges is the groove that the verso figure labels."
+     },
+     {
+      "resposta": "neural tube",
+      "pista": "at the midline and sink below the surface ectoderm",
+      "alternativa": "neural canal",
+      "porque_nao": "The canal is the lumen inside the finished tube; the line describes the edges fusing and sinking, whose product is the tube itself, and the figure labels it neural tube."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neural plate",
+       "funcao": "Names the starting structure and the axis of the organizer, so each line reads as a step from the plate."
+      },
+      {
+       "trecho": "rise",
+       "funcao": "Rise is the word that separates the first step from the others and points to the ridges of the plate edges."
+      },
+      {
+       "trecho": "depression",
+       "funcao": "Depression is the word that separates the second step and points to the groove between the ridges."
+      },
+      {
+       "trecho": "meet",
+       "funcao": "Meet is the word that separates the third step and points to the fusion that closes the tube."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "folato",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A frente diz \"low folate levels\" e a lacuna é \"folic acid\": sinônimo na própria frase entrega a resposta (e \"folate\" também seria resposta válida, então não é única). Reescrita sem \"folate\" na frente, com o mecanismo da lâmina 16 (bordas livres expressam proteínas que ligam o ácido fólico) e a consequência (tubo aberto); o verso passa a ter o porquê e o sinônimo. As duas notas AnKing HY 1 sobre folato foram deixadas de fora por \"repetir o autoral\": ver completude.",
+   "padroes": [
+    "resposta-visivel",
+    "duas-respostas",
+    "verso"
+   ],
+   "frente": "Proteins on the <b>free edges</b> of the closing neural tube bind {{c1::folic acid}}, so a shortage of this <b>vitamin</b> leaves the tube open",
+   "verso": "Folate is the same vitamin (B9).<br>Without it the edges fail to fuse and the tube stays open, giving neural tube defects.<br>Supplementing before and early in pregnancy lowers the risk.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "4f5328de734b27e99232453d52455cc88b550e930bd4aed90596bf73d01626aa",
+    "clareza": "Agente (proteínas das bordas livres do tubo que se fecha), ação (ligam uma vitamina) e consequência (a falta deixa o tubo aberto) são concretos; sem sinônimo da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "folic acid",
+      "pista": "bind",
+      "alternativa": "vitamin B12",
+      "porque_nao": "The aula ties the binding proteins on the free edges to folate, and the verso adds that folate is vitamin B9; B12 has no binding role in tube closure in the sources, and the frente asks for the vitamin whose shortage leaves the tube open."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "free edges",
+       "funcao": "Locates where the binding proteins sit, which is the specific clue that leads to folic acid."
+      },
+      {
+       "trecho": "vitamin",
+       "funcao": "Says what kind of molecule is missing, so the lacuna asks for the vitamin name and not a mechanism."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "4f5328de734b27e99232453d52455cc88b550e930bd4aed90596bf73d01626aa",
+    "clareza": "Agente (proteínas das bordas livres do tubo que se fecha), ação (ligam uma vitamina) e consequência (a falta deixa o tubo aberto) são concretos; sem sinônimo da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "folic acid",
+      "pista": "bind",
+      "alternativa": "vitamin B12",
+      "porque_nao": "The aula ties the binding proteins on the free edges to folate, and the verso adds that folate is vitamin B9; B12 has no binding role in tube closure in the sources, and the frente asks for the vitamin whose shortage leaves the tube open."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "free edges",
+       "funcao": "Locates where the binding proteins sit, which is the specific clue that leads to folic acid."
+      },
+      {
+       "trecho": "vitamin",
+       "funcao": "Says what kind of molecule is missing, so the lacuna asks for the vitamin name and not a mechanism."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "neuroporos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 34 palavras (lint), com três números (22, 25, 28) que não são cobrados na lacuna; dias vão para o verso e a frente fica no mecanismo (zíper do meio para as pontas, por isso as pontas fecham por último). A figura u2em03-s17a mostra as vesículas encefálicas, não os neuroporos: a lâmina 34 (p. 17 do PDF) traz o embrião em vista dorsal com \"cranial neuropore\" e \"caudal neuropore\" rotulados; usar esse recorte como u2em03-s17b.png (a figura das vesículas fica para o card tres-vesiculas ou sai).",
+   "padroes": [
+    "tamanho",
+    "imagem",
+    "verso"
+   ],
+   "frente": "Neural tube closure starts mid-embryo and spreads toward both ends like a <b>zipper</b>, so the last openings to close are the {{c1::neuropores}}",
+   "verso": "Closure starts around day 22. The <b>cranial</b> neuropore closes around day 25 and the <b>caudal</b> around day 28.<br>Until then the tube opens into the amniotic cavity.<br><br><img src=\"u2em03-s17b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com a figura s17b; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "b8560546c97d91a9706b5c6f92fd2ba55e6dea0bec08f4471ad766940fa6077b",
+    "clareza": "Processo (fechamento em zíper a partir do meio), consequência (últimas aberturas a fechar) e alvo (neuroporos) concretos, em uma frase curta; dias no verso.",
+    "lacunas": [
+     {
+      "resposta": "neuropores",
+      "pista": "toward both ends like a",
+      "alternativa": "cranial and caudal ends",
+      "porque_nao": "The question asks for the name of the openings that close last; ends is a location, not the structure name the aula and the resumo give (neuroporos), and the verso days attach to the neuropores."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "zipper",
+       "funcao": "Zipper is the mechanism word: closure starts in the middle and spreads, which explains why the ends are last."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "cranial",
+       "funcao": "Marks the cranial neuropore and its day, so the two closing days are kept apart."
+      },
+      {
+       "trecho": "caudal",
+       "funcao": "Marks the caudal neuropore and its day, the later of the two."
+      }
+     ]
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "5773e8ba85eb0599fbe53ed401d34ecd15a65b14d512968ddf308167030212f6",
+    "clareza": "Processo (fechamento em zíper a partir do meio), consequência (últimas aberturas a fechar) e alvo (neuroporos) concretos, em uma frase curta; dias no verso.",
+    "lacunas": [
+     {
+      "resposta": "neuropores",
+      "pista": "toward both ends like a",
+      "alternativa": "cranial and caudal ends",
+      "porque_nao": "The question asks for the name of the openings that close last; ends is a location, not the structure name the aula and the resumo give (neuroporos), and the verso days attach to the neuropores."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "zipper",
+       "funcao": "Zipper is the mechanism word: closure starts in the middle and spreads, which explains why the ends are last."
+      }
+     ],
+     "Extra": [
+      {
+       "trecho": "cranial",
+       "funcao": "Marks the cranial neuropore and its day, so the two closing days are kept apart."
+      },
+      {
+       "trecho": "caudal",
+       "funcao": "Marks the caudal neuropore and its day, the later of the two."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "dtn-tipos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A linha \"Cranial\" admite duas respostas: encefalocele também é defeito craniano (o próprio verso a lista como terceiro tipo), então \"anencephaly\" não é única, e a linha \"Caudal\" aceita subtipos de espinha bífida. Falta figura em conceito visual: a lâmina 34 (p. 17 do PDF) traz o embrião com os neuroporos e os três defeitos; recortar a faixa Normal/Anencephaly/Spina bifida como u2em03-s17c.png. Reescrita: cada linha diz o que falha em se formar, o que separa anencefalia de encefalocele (cérebro e calota ausentes, não herniados) e de espinha bífida (arcos vertebrais abertos sobre a medula).",
+   "padroes": [
+    "duas-respostas",
+    "imagem",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Neuropore</b> that stays open, and what fails to form:<br><br><b>Cranial</b>: brain and skull vault: {{c1::anencephaly}}<br><b>Caudal</b>: vertebral arches over the cord: {{c1::spina bifida}}</div>",
+   "verso": "Encephalocele, a herniated brain through a skull defect, is the third type listed.<br><br><img src=\"u2em03-s17c.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com a figura s17c",
+   "revisao_feedback": {
+    "sha256": "5d217263bdf6f175146f6bfe7e32ca129c53323b9b0b273dbab64f1deed1559b",
+    "clareza": "Organizador em pé: título com o eixo (neuroporo aberto e o que deixa de se formar) e uma linha por extremidade com o tecido que falta; lacuna no nome do defeito.",
+    "lacunas": [
+     {
+      "resposta": "anencephaly",
+      "pista": "brain and skull vault:",
+      "alternativa": "encephalocele",
+      "porque_nao": "In encephalocele the brain forms and herniates through a skull defect; here the line says brain and skull vault fail to form, which is anencephaly, and the verso names encephalocele as the herniation type."
+     },
+     {
+      "resposta": "spina bifida",
+      "pista": "vertebral arches over the cord:",
+      "alternativa": "myelomeningocele",
+      "porque_nao": "Myelomeningocele is a subtype of the open vertebral arches described here; the aula and the resumo name the umbrella defect for the caudal neuropore, spina bifida."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neuropore",
+       "funcao": "Names the axis of the organizer, the neuropore that fails to close."
+      },
+      {
+       "trecho": "Cranial",
+       "funcao": "Cranial is the word that selects the first line and its defect."
+      },
+      {
+       "trecho": "Caudal",
+       "funcao": "Caudal is the word that selects the second line and its defect."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "8d9321fd207fea632358456d100a8e8f3a3a5ff0b55a4b4ef97552dfce80f96c",
+    "clareza": "Organizador em pé: título com o eixo (neuroporo aberto e o que deixa de se formar) e uma linha por extremidade com o tecido que falta; lacuna no nome do defeito.",
+    "lacunas": [
+     {
+      "resposta": "anencephaly",
+      "pista": "brain and skull vault:",
+      "alternativa": "encephalocele",
+      "porque_nao": "In encephalocele the brain forms and herniates through a skull defect; here the line says brain and skull vault fail to form, which is anencephaly, and the verso names encephalocele as the herniation type."
+     },
+     {
+      "resposta": "spina bifida",
+      "pista": "vertebral arches over the cord:",
+      "alternativa": "myelomeningocele",
+      "porque_nao": "Myelomeningocele is a subtype of the open vertebral arches described here; the aula and the resumo name the umbrella defect for the caudal neuropore, spina bifida."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neuropore",
+       "funcao": "Names the axis of the organizer, the neuropore that fails to close."
+      },
+      {
+       "trecho": "Cranial",
+       "funcao": "Cranial is the word that selects the first line and its defect."
+      },
+      {
+       "trecho": "Caudal",
+       "funcao": "Caudal is the word that selects the second line and its defect."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "crista-emt",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Texto bom: a perda das junções explica por que a célula sai do tubo e migra. Só a figura u2em03-s19b.png: o painel da direita (Crump Institute, com Neural Crest Cells, Neural Tube e Notochord rotulados) é a parte útil, mas a imagem traz também o desenho em miniatura à esquerda e o crédito \"Crump Institute for Biological Imaging\" embaixo: recortar só o painel da direita, sem crédito. Mesmo arquivo, mesmo texto.",
+   "padroes": [
+    "imagem"
+   ],
+   "resolucao": "aplicado: frente e verso do revisor, recorte s19b refeito só com o painel rotulado",
+   "revisao_feedback": {
+    "sha256": "50039af2489abff6969da1b80c54a1317a8704bd167d8b1b1fc82e2eb29cf78a",
+    "clareza": "Agente (células da crista nas bordas das pregas), ação (perdem junções por EMT) e consequência (saem do tubo e migram) concretos e em ordem natural.",
+    "lacunas": [
+     {
+      "resposta": "cell junctions",
+      "pista": "lose their",
+      "alternativa": "polarity",
+      "porque_nao": "Polarity is also altered in an EMT, but the front says what lets the cells leave the tube, and the aula states that losing the epithelial junctions allows migration."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "epithelial-mesenchymal transition",
+       "funcao": "Names the mechanism that explains the loss of junctions, so the lacuna is read as the first event of the transition."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "frente": "Neural crest cells at the edges of the neural folds lose their {{c1::cell junctions}} in an <b>epithelial-mesenchymal transition</b>, so they can leave the tube and migrate",
+   "verso": "They migrate from the back toward ventrolateral regions, while the lateral folding goes on.<br><br><img src=\"u2em03-s19b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  },
+  {
+   "key": "crista-divisoes",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna numa posição arbitrária da lista (cranial, ___, trunk, lumbosacral): \"cardiac\" e \"cervical\" também cabem, e \"cardiac\" é irmão do organizador crista-regioes (cranial, trunk, cardiac) no mesmo deck, o que mistura divisão com região de derivados. Verso vazio. Reescrita: a posição (\"entre as duas primeiras\") torna a resposta única e o verso separa divisão (lâmina 19) de região de derivados (lâmina 20). Alternativa preferida pelo risco de leech: fundir a lista das quatro divisões no verso de crista-regioes e suspender este card.",
+   "padroes": [
+    "lacuna-ruim",
+    "verso",
+    "familia"
+   ],
+   "frente": "Because a crest cell's fate depends on where along the <b>head-to-tail</b> axis it arises, the crest is divided into cranial, trunk, lumbosacral and, between the first two, the {{c1::vagal}} division",
+   "verso": "Cranial crest forms facial bone and cartilage, and trunk crest forms body-wall ganglia and the adrenal medulla.<br>The aula lists cardiac crest by its derivatives, not as one of these four divisions.",
+   "resolucao": "aplicado: frente e verso do revisor; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "7d752642d2e7b937d13e68980ec3d06d1d684247461f425fd5ecce1b82b727b5",
+    "clareza": "Causa (o destino depende do nível ao longo do eixo cabeça-cauda) e consequência (divisão em quatro) concretas; a posição entre cranial e tronco torna a lacuna única.",
+    "lacunas": [
+     {
+      "resposta": "vagal",
+      "pista": "between the first two, the",
+      "alternativa": "cardiac",
+      "porque_nao": "Cardiac is the name of a derivative region on slide 20, not one of the four divisions listed on slide 19 (cranial, vagal, trunk, lumbosacral), and the verso says so."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "head-to-tail",
+       "funcao": "Head-to-tail is the axis that orders the divisions, so the lacuna is placed by position along it."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "aad1f19f2a383217b09e31c59e4963c15b18fb06793afc211ba517260bf0d7b3",
+    "clareza": "Causa (o destino depende do nível ao longo do eixo cabeça-cauda) e consequência (divisão em quatro) concretas; a posição entre cranial e tronco torna a lacuna única.",
+    "lacunas": [
+     {
+      "resposta": "vagal",
+      "pista": "between the first two, the",
+      "alternativa": "cardiac",
+      "porque_nao": "Cardiac is the name of a derivative region on slide 20, not one of the four divisions listed on slide 19 (cranial, vagal, trunk, lumbosacral), and the verso says so."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "head-to-tail",
+       "funcao": "Head-to-tail is the axis that orders the divisions, so the lacuna is placed by position along it."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "crista-multipotente",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Sem defeito: o porquê (migratória e multipotente) explica derivados espalhados, a lacuna é de uma palavra, e o verso corrige o endotélio dos arcos aórticos (mesoderma) contra a lâmina 20, conforme a monitoria.",
+   "padroes": [],
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "3efb151190c5ef9b7e7a6ba3c0ed39091301afdc49ea0be0a6252acbaa8caa6f",
+    "clareza": "Agente (a crista), propriedade (migratória, multipotente) e consequência (derivados por todo o corpo) concretos; lido sozinho diz de que população fala.",
+    "lacunas": [
+     {
+      "resposta": "multipotent",
+      "pista": "because the crest is a migratory population of",
+      "alternativa": "pluripotent",
+      "porque_nao": "Pluripotent cells can form all three germ layers; the crest gives a wide but restricted set of derivatives, and the aula and the monitoria call it multipotent."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "migratory",
+       "funcao": "Carries the migration half of the explanation, so the lacuna holds only the potency half the learner has to recall."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "crista-regioes",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador em pé, título com o eixo, derivados vindos da lâmina 20 e da monitoria, três lacunas no mesmo índice e uma região por linha; o verso acrescenta o que se repete entre regiões. Frente com 33 palavras, aceitável em organizador. Ponto de risco: \"cardiac\" convive com \"vagal\" do card crista-divisoes (ver risco de leech).",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "4bdf65432bbd882671fa1cbd1a141ba1d2732b90d0e4f3454d2025a1586bfd6e",
+    "clareza": "Eixo claro (região da crista por seus derivados), uma linha por região com derivados concretos, lacuna no nome da região.",
+    "lacunas": [
+     {
+      "resposta": "cranial",
+      "pista": "Face bones and cartilage, middle ear ossicles, odontoblasts:",
+      "alternativa": "vagal",
+      "porque_nao": "Face bones and cartilage, ossicles and odontoblasts are listed under the cranial crest on slide 20; vagal is a division name with no derivatives in the aula."
+     },
+     {
+      "resposta": "trunk",
+      "pista": "Adrenal medulla, ganglia of the body wall and limbs:",
+      "alternativa": "lumbosacral",
+      "porque_nao": "Slide 20 lists the adrenal medulla and the peripheral ganglia of trunk and limbs under the trunk crest; lumbosacral has no derivatives listed in the aula."
+     },
+     {
+      "resposta": "cardiac",
+      "pista": "Aorticopulmonary septum and great artery walls:",
+      "alternativa": "vagal",
+      "porque_nao": "Slide 20 and the monitoria list the aorticopulmonary septum and great artery walls under the cardiac crest; vagal is only a division name on slide 19."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neural crest",
+       "funcao": "Names the organizer axis, so each line is read as one region of the crest and its derivatives."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "linhagem-neural",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A lacuna \"neuroectoderm\" repete \"neural progenitors\" e \"ectoderm\" da própria frase (raiz) e coincide com o compartilhado 1793889229409 (notocorda induz ectoderma a formar a placa neural/neuroectoderma): mesma relação duas vezes (A3). O que o card tem de novo é o contraste com o ectoderma de superfície, que vira epiderme. Reescrita pondo a lacuna nesse contraste e deixando a cadeia da lâmina 21 no verso.",
+   "padroes": [
+    "repeticao",
+    "resposta-visivel"
+   ],
+   "frente": "Notochord signals turn the ectoderm above it into <b>neuroectoderm</b>, which gives the neural progenitors, while the rest of the ectoderm stays as {{c1::surface ectoderm}} and forms the epidermis",
+   "verso": "Each step narrows the fate: epiblast, ectoderm, neuroectoderm, neural progenitors.<br>Surface ectoderm is also called non-neural ectoderm.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "8abb4402a903d79a237ffb2b9ce1fa5def96eb9cb078b6ac1814a1ac50b24390",
+    "clareza": "Condição (sinal da notocorda) e contraste (o resto do ectoderma) concretos; a lacuna fica no que não é induzido, e o verso guarda a cadeia da lâmina 21.",
+    "lacunas": [
+     {
+      "resposta": "surface ectoderm",
+      "pista": "while the rest of the ectoderm stays as",
+      "alternativa": "non-neural ectoderm",
+      "porque_nao": "Non-neural ectoderm is a synonym and the verso says surface ectoderm is also called that; any other answer, such as epidermis, is already in the sentence after the blank."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neuroectoderm",
+       "funcao": "Names the induced branch, so the contrast with the blank is read as induced versus not induced."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "8abb4402a903d79a237ffb2b9ce1fa5def96eb9cb078b6ac1814a1ac50b24390",
+    "clareza": "Condição (sinal da notocorda) e contraste (o resto do ectoderma) concretos; a lacuna fica no que não é induzido, e o verso guarda a cadeia da lâmina 21.",
+    "lacunas": [
+     {
+      "resposta": "surface ectoderm",
+      "pista": "while the rest of the ectoderm stays as",
+      "alternativa": "non-neural ectoderm",
+      "porque_nao": "Non-neural ectoderm is a synonym and the verso says surface ectoderm is also called that; any other answer, such as epidermis, is already in the sentence after the blank."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neuroectoderm",
+       "funcao": "Names the induced branch, so the contrast with the blank is read as induced versus not induced."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "dobra-cc",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Tautologia na frente (\"flat disc ... from a flat disc\") e nenhuma pista do que o dobramento produz; a lacuna \"ventrally\" fica uma escolha entre dois lados. Reescrita acrescenta a forma de C (Liao p. 49: de bastão a C), que é o resultado do dobramento. Figura u2em03-s27a boa (cortes sagitais com prega cranial e caudal, cavidade amniótica e saco vitelino rotulados), mas traz linhas de chamada sem texto e uma foto avulsa no canto inferior esquerdo: recortar só os três cortes sagitais.",
+   "padroes": [
+    "escrita",
+    "imagem"
+   ],
+   "frente": "In <b>cephalocaudal folding</b>, the head and tail folds bend the flat disc {{c1::ventrally}}, turning the embryo from a straight rod into a C-shaped body inside the amniotic cavity",
+   "verso": "It happens at the same time as neural tube closure.<br>The amniotic cavity lies on the dorsal side, above the ectoderm.<br><br><img src=\"u2em03-s27a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com \"curved body\" no lugar de \"C-shaped\" (símbolo sem definição); formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "2132fcce74fb6484371061483049d51a4a89abe0758923b434f31842327f7cca",
+    "clareza": "Processo (dobramento céfalo-caudal), agente (pregas cranial e caudal) e resultado (de bastão a corpo em C na cavidade amniótica) concretos e sem repetição.",
+    "lacunas": [
+     {
+      "resposta": "ventrally",
+      "pista": "the head and tail folds bend the flat disc",
+      "alternativa": "dorsally",
+      "porque_nao": "The embryo bends away from the amniotic cavity, which lies on its dorsal side (verso), toward the yolk sac; a dorsal bend would push the disc into the cavity."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cephalocaudal folding",
+       "funcao": "Names the process, so the lacuna is read as the direction of this folding and not of the lateral one."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "2132fcce74fb6484371061483049d51a4a89abe0758923b434f31842327f7cca",
+    "clareza": "Processo (dobramento céfalo-caudal), agente (pregas cranial e caudal) e resultado (de bastão a corpo em C na cavidade amniótica) concretos e sem repetição.",
+    "lacunas": [
+     {
+      "resposta": "ventrally",
+      "pista": "the head and tail folds bend the flat disc",
+      "alternativa": "dorsally",
+      "porque_nao": "The embryo bends away from the amniotic cavity, which lies on its dorsal side (verso), toward the yolk sac; a dorsal bend would push the disc into the cavity."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cephalocaudal folding",
+       "funcao": "Names the process, so the lacuna is read as the direction of this folding and not of the lateral one."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "amnio",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "\"amniotic fluid\" compartilha a raiz de \"amnion\" da própria frase (lint de raiz) e \"amniotic cavity\" também serviria; o card só descreve (o âmnion se expande) sem o que se decora de novo e o verso está vazio. A lista traz a correção da monitoria (o âmnion existe antes da gastrulação; a lâmina 26 diz que se forma durante). Reescrita: lacuna no próprio âmnion, com a pista de que já existia antes da gastrulação e de que se expande até envolver o embrião, e verso com a correção e o porquê (a dobra não o cria, só o envolve).",
+   "padroes": [
+    "resposta-visivel",
+    "verso",
+    "nao-ensina"
+   ],
+   "frente": "As the body folds, the {{c1::amnion}}, which already existed dorsal to the ectoderm <b>before gastrulation</b>, expands until it surrounds the embryo",
+   "verso": "The amniotic cavity opens in week 2, so folding does not create it, it only wraps the embryo in it.<br>The slide says it forms during gastrulation; the monitoria places it earlier, in week 2.",
+   "resolucao": "aplicado: frente e verso do revisor com o aviso de divergência sem citar a lâmina; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "68e52424f2271bce4da4939addc74dab1f81134475522b3471f1d5cc565fdc53",
+    "clareza": "Agente (a estrutura que já existia dorsal ao ectoderma antes da gastrulação), ação (se expande até envolver o embrião) e momento (conforme o corpo se dobra) concretos, sem a raiz da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "amnion",
+      "pista": "which already existed dorsal to the ectoderm",
+      "alternativa": "yolk sac",
+      "porque_nao": "The yolk sac lies ventral to the embryo and is pinched off and regresses, so it neither sits dorsal to the ectoderm nor expands to surround the embryo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "before gastrulation",
+       "funcao": "Marks the timing correction, before gastrulation, that the monitoria makes against the slide wording."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "2b3e3d3ffc44d31bab196c87141bd3ff56d77fc550a233ff6342a2d9b0588710",
+    "clareza": "Agente (a estrutura que já existia dorsal ao ectoderma antes da gastrulação), ação (se expande até envolver o embrião) e momento (conforme o corpo se dobra) concretos, sem a raiz da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "amnion",
+      "pista": "which already existed dorsal to the ectoderm",
+      "alternativa": "yolk sac",
+      "porque_nao": "The yolk sac lies ventral to the embryo and is pinched off and regresses, so it neither sits dorsal to the ectoderm nor expands to surround the embryo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "before gastrulation",
+       "funcao": "Marks the timing correction, before gastrulation, that the monitoria makes against the slide wording."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "dobra-lateral",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Sem defeito de texto: agente (pregas laterais), ação (encontram-se na linha média ventral) e consequência (fecha o corpo e o endoderma vira tubo) em ordem natural; verso de duas linhas com o que o dobramento deixa. Ajuste leve: a figura u2em03-s29b tem linhas de chamada sem texto e a maquete 3D abaixo, melhor recortar só os dois cortes transversais com \"pregas laterais\".",
+   "padroes": [
+    "imagem"
+   ],
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "a594fde97be6fa5d05b2394b3294f14a042991f659f9206fdeeeafbbbff761a1",
+    "clareza": "Agente (bordas laterais do disco), ação (encontram-se na linha média ventral) e alvo (tubo digestório primitivo) concretos; diz o processo e o que ele produz.",
+    "lacunas": [
+     {
+      "resposta": "gut tube",
+      "pista": "turns the endoderm into the",
+      "alternativa": "digestive tube",
+      "porque_nao": "Digestive tube is a synonym the verso uses indirectly (gut tube runs from the future mouth to the anus); the lacuna asks for the endodermal product, not for a different organ, and heart tube would be mesodermal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lateral folding",
+       "funcao": "Names the process, so the lacuna is read as the result of the lateral and not of the cephalocaudal folding."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "lateral-folhas",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Parietal e visceral são sinônimos de somático e esplâncnico (a lâmina 22 usa \"somático\" e \"visceral\"), então a lacuna aceita duas respostas corretas. A frente também não destaca o que separa as duas linhas (dorsal x ventral). Reescrita: negrito em dorsally/ventrally e verso com os sinônimos.",
+   "padroes": [
+    "duas-respostas",
+    "negrito"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Lateral plate mesoderm</b>, split by the coelom:<br><br>Sheet curving <b>dorsally</b>, under the ectoderm (body wall): {{c1::somatic}}<br>Sheet curving <b>ventrally</b>, around the gut (gut wall, heart): {{c1::splanchnic}}</div>",
+   "verso": "The space between the two sheets becomes the body cavities.<br>Somatic is also called parietal and splanchnic is also called visceral.<br>Each sheet forms the serosa on its own side.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "bbcd436886118b5f73ac56c548860c0e32da3d6df2d373b83e9577b40bc979c5",
+    "clareza": "Organizador em pé: título com o eixo e uma linha por folha, com a direção da curva (negrito) e o destino visíveis antes da lacuna.",
+    "lacunas": [
+     {
+      "resposta": "somatic",
+      "pista": "Sheet curving",
+      "alternativa": "parietal",
+      "porque_nao": "Parietal is the synonym of somatic and the verso now says so; the sheet under the ectoderm that forms the body wall is the somatic one in the term the aula uses."
+     },
+     {
+      "resposta": "splanchnic",
+      "pista": "Sheet curving",
+      "alternativa": "visceral",
+      "porque_nao": "Visceral is the synonym of splanchnic and the verso now says so; the sheet around the gut that forms gut wall and heart is the splanchnic one in the term the aula uses."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lateral plate mesoderm",
+       "funcao": "Names the organizer axis, the lateral plate mesoderm split by the coelom."
+      },
+      {
+       "trecho": "dorsally",
+       "funcao": "Dorsally is the word that separates the first sheet from the second and points to the body-wall layer."
+      },
+      {
+       "trecho": "ventrally",
+       "funcao": "Ventrally is the word that separates the second sheet and points to the layer around the gut."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "bbcd436886118b5f73ac56c548860c0e32da3d6df2d373b83e9577b40bc979c5",
+    "clareza": "Organizador em pé: título com o eixo e uma linha por folha, com a direção da curva (negrito) e o destino visíveis antes da lacuna.",
+    "lacunas": [
+     {
+      "resposta": "somatic",
+      "pista": "Sheet curving",
+      "alternativa": "parietal",
+      "porque_nao": "Parietal is the synonym of somatic and the verso now says so; the sheet under the ectoderm that forms the body wall is the somatic one in the term the aula uses."
+     },
+     {
+      "resposta": "splanchnic",
+      "pista": "Sheet curving",
+      "alternativa": "visceral",
+      "porque_nao": "Visceral is the synonym of splanchnic and the verso now says so; the sheet around the gut that forms gut wall and heart is the splanchnic one in the term the aula uses."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lateral plate mesoderm",
+       "funcao": "Names the organizer axis, the lateral plate mesoderm split by the coelom."
+      },
+      {
+       "trecho": "dorsally",
+       "funcao": "Dorsally is the word that separates the first sheet from the second and points to the body-wall layer."
+      },
+      {
+       "trecho": "ventrally",
+       "funcao": "Ventrally is the word that separates the second sheet and points to the layer around the gut."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "somitos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A lacuna \"segmented\" é o que se entende, não o que se decora (\"paired blocks\" já induz segmentado, e \"symmetric\" ou \"repeated\" também caberiam). O que se decora da aula é de que folheto vêm os somitos: mesoderma paraxial. Reescrita com a lacuna no folheto e a posição ao lado do tubo neural como pista; a consequência (estruturas segmentadas) fica na frase.",
+   "padroes": [
+    "lacuna-ruim",
+    "duas-respostas"
+   ],
+   "frente": "From about day 20, {{c1::paraxial}} mesoderm <b>beside</b> the neural tube breaks into paired blocks, the <b>somites</b>, so the vertebrae and ribs they build are segmented",
+   "verso": "About 3 pairs form per day, up to some 44 pairs.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "624745b82c029f687e94258edea9638139182adde45e1190b96b1c7b7a295f3e",
+    "clareza": "Agente (mesoderma que se divide em blocos pareados), posição (ao lado do tubo neural), tempo (dia 20) e consequência (estruturas segmentadas) concretos.",
+    "lacunas": [
+     {
+      "resposta": "paraxial",
+      "pista": "mesoderm beside the neural tube breaks into paired blocks",
+      "alternativa": "axial",
+      "porque_nao": "Axial mesoderm is the notochord, on the midline under the tube; blocks lying beside the tube are paraxial, and the intermediate mesoderm lies farther out toward the lateral plate and forms kidneys and gonads."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "beside",
+       "funcao": "Beside is the word that gives the position and translates the para- of paraxial without naming the answer."
+      },
+      {
+       "trecho": "somites",
+       "funcao": "Names the blocks formed by this layer, so the lacuna is read as their source."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "624745b82c029f687e94258edea9638139182adde45e1190b96b1c7b7a295f3e",
+    "clareza": "Agente (mesoderma que se divide em blocos pareados), posição (ao lado do tubo neural), tempo (dia 20) e consequência (estruturas segmentadas) concretos.",
+    "lacunas": [
+     {
+      "resposta": "paraxial",
+      "pista": "mesoderm beside the neural tube breaks into paired blocks",
+      "alternativa": "axial",
+      "porque_nao": "Axial mesoderm is the notochord, on the midline under the tube; blocks lying beside the tube are paraxial, and the intermediate mesoderm lies farther out toward the lateral plate and forms kidneys and gonads."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "beside",
+       "funcao": "Beside is the word that gives the position and translates the para- of paraxial without naming the answer."
+      },
+      {
+       "trecho": "somites",
+       "funcao": "Names the blocks formed by this layer, so the lacuna is read as their source."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "somito-partes",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador em pé, título com o eixo (parte do somito pelo que forma), uma linha por parte e três lacunas no mesmo índice, com o desenho da lâmina 31 (painel D rotula esclerótomo, dermátomo e miótomo). Ponto leve: \"Dermis\" e \"dermatome\" compartilham raiz, mas o que se decora é o mapeamento parte -> derivado, e a figura tem painéis panorâmicos: recortar os painéis C e D. Risco de leech por composta (ver abaixo).",
+   "padroes": [
+    "imagem"
+   ],
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "cc720eadcfde413e83dcd44e916f268cad5ce88496f0ae627a3a144697829204",
+    "clareza": "Eixo claro (parte do somito pelo que forma), uma linha por parte com o derivado visível, lacuna no nome da parte.",
+    "lacunas": [
+     {
+      "resposta": "sclerotome",
+      "pista": "Vertebrae and ribs:",
+      "alternativa": "myotome",
+      "porque_nao": "Myotome forms skeletal muscle, which is the next line; the vertebrae and ribs belong to the sclerotome, the part named from the Greek for hard."
+     },
+     {
+      "resposta": "myotome",
+      "pista": "Skeletal muscle:",
+      "alternativa": "dermomyotome",
+      "porque_nao": "The dermomyotome is a real compartment that gives muscle and dermis, but the aula and the resumo divide the somite into sclerotome, myotome and dermatome only, and the line names a single tissue."
+     },
+     {
+      "resposta": "dermatome",
+      "pista": "Deep skin layer of the back:",
+      "alternativa": "myotome",
+      "porque_nao": "Myotome forms skeletal muscle, which has its own line; the dermis of the back comes from the dermatome in the three-part division the aula uses."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Somite",
+       "funcao": "Names the structure divided, so each line is read as one part of the somite."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "saco-vitelino",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente boa (o fechamento ventral separa o tubo do saco vitelino, que regride), mas verso vazio e sem figura em conceito visual. Verso novo com a origem do saco vitelino (hipoblasto deslocado, monitoria p. 2) contra a do endoderma embrionário (epiblasto). Figura: recorte do terceiro painel do corte sagital da lâmina 27 (u2em03-s27c.png, \"Yolk sac cavity\" rotulado), região diferente da usada em dobra-cc.",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "As lateral folding closes the endoderm into the primitive gut, the gut is pinched off from the {{c1::yolk sac}}, which then <b>regresses</b>",
+   "verso": "The yolk sac comes from the hypoblast, pushed aside during gastrulation, while the embryonic endoderm comes from the epiblast.<br><br><img src=\"u2em03-s27c.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com a figura s27c",
+   "revisao_feedback": {
+    "sha256": "e42be777ad65809dd6fcc77eecba971b3abe79955ac923c82782200b81b1bc75",
+    "clareza": "Agente (dobramento lateral), ação (fecha o endoderma em tubo e o separa) e alvo (saco vitelino) concretos; o verso dá a origem do saco vitelino.",
+    "lacunas": [
+     {
+      "resposta": "yolk sac",
+      "pista": "the gut is pinched off from the",
+      "alternativa": "amnion",
+      "porque_nao": "The amnion lies dorsal and expands around the embryo; the structure the gut is pinched off from is the endoderm-lined yolk sac on the ventral side, which regresses (Liao p. 50)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "regresses",
+       "funcao": "Marks the fate of the yolk sac, regression, which contrasts it with the amnion that expands in the neighbouring card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "e42be777ad65809dd6fcc77eecba971b3abe79955ac923c82782200b81b1bc75",
+    "clareza": "Agente (dobramento lateral), ação (fecha o endoderma em tubo e o separa) e alvo (saco vitelino) concretos; o verso dá a origem do saco vitelino.",
+    "lacunas": [
+     {
+      "resposta": "yolk sac",
+      "pista": "the gut is pinched off from the",
+      "alternativa": "amnion",
+      "porque_nao": "The amnion lies dorsal and expands around the embryo; the structure the gut is pinched off from is the endoderm-lined yolk sac on the ventral side, which regresses (Liao p. 50)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "regresses",
+       "funcao": "Marks the fate of the yolk sac, regression, which contrasts it with the amnion that expands in the neighbouring card."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "membranas",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"Oropharyngeal\" é sinônimo de buccopharyngeal e seria aceito; o negrito só em \"tail end\" deixa \"head end\" sem destaque, e a figura u2em03-s33a mostra dois ovais vermelhos sem rótulo (placa precordal e membrana cloacal), então não ensina qual é qual: acrescentar os dois rótulos ao arquivo. Reescrita: negrito simétrico nos dois extremos e sinônimo no verso.",
+   "padroes": [
+    "duas-respostas",
+    "negrito",
+    "imagem"
+   ],
+   "frente": "Where no mesoderm grows between ectoderm and endoderm, the two layers form a membrane: the {{c1::buccopharyngeal}} at the <b>head end</b> and the {{c1::cloacal}} at the <b>tail end</b>",
+   "verso": "The head-end site is the prechordal plate, and this membrane is also called oropharyngeal.<br>Both membranes later rupture, opening the mouth and the anus.<br><br><img src=\"u2em03-s33a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "1b7a99c7cf5140c68c614ffafc6bd5dcc7e4c2cc67acbdf69dc6d38f61c4c3df",
+    "clareza": "Condição (ausência de mesoderma entre ectoderma e endoderma), resultado (membrana) e posição (cabeça, cauda) concretos; duas lacunas do mesmo fato no mesmo índice.",
+    "lacunas": [
+     {
+      "resposta": "buccopharyngeal",
+      "pista": "the two layers form a membrane: the",
+      "alternativa": "oropharyngeal",
+      "porque_nao": "Oropharyngeal is the synonym of buccopharyngeal and the verso now says so; the aula and the monitoria use buccopharyngeal."
+     },
+     {
+      "resposta": "cloacal",
+      "pista": "at the head end and the",
+      "alternativa": "anal",
+      "porque_nao": "At this stage the tail-end membrane is the single cloacal membrane; the anal membrane only exists after the cloaca is divided, and the front places the membrane at the tail end."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "head end",
+       "funcao": "Marks the head end, so the first blank is read as the membrane at the mouth side."
+      },
+      {
+       "trecho": "tail end",
+       "funcao": "Marks the tail end, so the second blank is read as the membrane at the anal side."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "1b7a99c7cf5140c68c614ffafc6bd5dcc7e4c2cc67acbdf69dc6d38f61c4c3df",
+    "clareza": "Condição (ausência de mesoderma entre ectoderma e endoderma), resultado (membrana) e posição (cabeça, cauda) concretos; duas lacunas do mesmo fato no mesmo índice.",
+    "lacunas": [
+     {
+      "resposta": "buccopharyngeal",
+      "pista": "the two layers form a membrane: the",
+      "alternativa": "oropharyngeal",
+      "porque_nao": "Oropharyngeal is the synonym of buccopharyngeal and the verso now says so; the aula and the monitoria use buccopharyngeal."
+     },
+     {
+      "resposta": "cloacal",
+      "pista": "at the head end and the",
+      "alternativa": "anal",
+      "porque_nao": "At this stage the tail-end membrane is the single cloacal membrane; the anal membrane only exists after the cloaca is divided, and the front places the membrane at the tail end."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "head end",
+       "funcao": "Marks the head end, so the first blank is read as the membrane at the mouth side."
+      },
+      {
+       "trecho": "tail end",
+       "funcao": "Marks the tail end, so the second blank is read as the membrane at the anal side."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "estomodeu",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Texto bom: a membrana que separa o intestino do estomodeu até romper na 4ª semana dá a posição e o momento. Só a figura u2em03-s33b: o painel da direita está cortado na borda (rótulos truncados, \"e\" solto) e traz um realce amarelo avulso; recortar só o painel da esquerda, com \"estomodeu\", \"membrana buco-faríngea\" e \"intestino cefálico\" legíveis. Mesmo arquivo, mesmo texto.",
+   "padroes": [
+    "imagem"
+   ],
+   "resolucao": "aplicado: frente e verso do revisor, recorte s33b refeito só com o painel da esquerda",
+   "revisao_feedback": {
+    "sha256": "d4d0382940e6e2af97867ba4a6e111ef4673156013b337476eb83cc8f06b1f22",
+    "clareza": "Agente (membrana bucofaríngea), posição (entre o intestino e a boca primitiva) e momento (rompe na 4ª semana) concretos; a aposição define o termo.",
+    "lacunas": [
+     {
+      "resposta": "stomodeum",
+      "pista": "the primitive mouth lined by ectoderm",
+      "alternativa": "oral cavity",
+      "porque_nao": "The front already calls the pit the primitive mouth, and the oral cavity is the definitive structure after the membrane ruptures; the term the aula asks for is stomodeum, the ectoderm-lined pit."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "primitive mouth",
+       "funcao": "Gives the plain-language meaning of the blank, so the learner links the term stomodeum to the primitive mouth."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "frente": "The buccopharyngeal membrane separates the gut from the {{c1::stomodeum}}, the <b>primitive mouth</b> lined by ectoderm, until it ruptures in week 4",
+   "verso": "The cloacal membrane closes the tail end until about week 8.<br><br><img src=\"u2em03-s33b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  },
+  {
+   "key": "intermediario",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "06405ee5b66644337560bd8f1a6871c0e62431df1dbe219190c1175298cd9068",
+    "clareza": "Posição da faixa (entre paraxial e lateral) leva aos destinos; lacunas nos dois órgãos.",
+    "lacunas": [
+     {
+      "resposta": "kidneys",
+      "pista": "the strip between the paraxial and the lateral plate mesoderm in the trunk, forms the",
+      "alternativa": "adrenal cortex",
+      "porque_nao": "o córtex da adrenal vem do mesoderma, mas a aula dá à faixa intermediária só rins e gônadas"
+     },
+     {
+      "resposta": "gonads",
+      "pista": "the strip between the paraxial and the lateral plate mesoderm in the trunk, forms the",
+      "alternativa": "bladder",
+      "porque_nao": "a bexiga vem do seio urogenital endodérmico, não da faixa intermediária"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "intermediate",
+       "funcao": "nomeia a faixa e guia a recuperação para os órgãos urogenitais"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "linha-some",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "227d905c0aafc4f9e91425adcb77bc697f02623781515ed80d95687f1e9c9532",
+    "clareza": "Fato situado no tempo (dia 25), ligado ao fim da gastrulação.",
+    "lacunas": [
+     {
+      "resposta": "25",
+      "pista": "and it disappears around day",
+      "alternativa": "20",
+      "porque_nao": "no dia 20 a placa neural ainda está se formando com a linha presente"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "primitive streak",
+       "funcao": "estrutura que encolhe e guia a recuperação para o dia em que some"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "crista-regioes",
+   "posicao": 1,
+   "criterio": "composta",
+   "organizador_que_absorve": "Já é o organizador; o risco é a vizinha crista-divisoes (vagal x cardiac). Manter o organizador com o verso \"divisões: cranial, vagal, trunk, lumbosacral; cardíaca é região de derivados\" e suspender crista-divisoes (ou mantê-la corrigida).",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  },
+  {
+   "key": "somito-partes",
+   "posicao": 2,
+   "criterio": "composta",
+   "organizador_que_absorve": "Três pares parte -> derivado na mesma nota, junto com somitos e lateral-folhas (par somático x esplâncnico). Manter o organizador e acrescentar ao verso uma linha \"paraxial: somitos; lateral: somático e esplâncnico\" para separar as famílias.",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  },
+  {
+   "key": "pia",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Origem embrionária x tecido: nove cards (medula, snp, schwann, adrenal-medula, melanocitos, cranio-odonto, aracnoide, pia, retina) cobram o mesmo atributo com respostas que se alternam entre crista e tubo neural. Organizador proposto: {\"Text\": \"<b>Embryonic origin</b> of nervous tissue:<br><br>Pia, arachnoid and Schwann cells: {{c1::neural crest}}<br>Spinal cord, CNS neurons and retina: {{c1::neural tube}}<br>Dura mater and microglia: {{c1::mesoderm}}\", \"Extra\": \"The pia and arachnoid come from the crest, the dura from mesoderm.<br>The retina is an outgrowth of the neural tube, not of the crest.\"}",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  },
+  {
+   "key": "aracnoide",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "O mesmo organizador de origem embrionária; pia e aracnoide têm a mesma resposta, o mesmo verso (\"Whereas the dura mater is derived from mesoderm\") e a mesma figura 88c0295080bdfe19f8eeb9321a156a58.webp (2 notas): o organizador cobra os dois de uma vez.",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  },
+  {
+   "key": "schwann",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "O mesmo organizador de origem embrionária (Schwann cells na linha da crista).",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  },
+  {
+   "key": "crista-divisoes",
+   "posicao": 6,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Verso de crista-regioes com as quatro divisões; ver correção do card.",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  },
+  {
+   "key": "membranas",
+   "posicao": 7,
+   "criterio": "composta",
+   "organizador_que_absorve": "Duas lacunas no mesmo índice (bucofaríngea e cloacal); estomodeu repete \"buccopharyngeal membrane\" na frente. Aceitável pelo discriminador head end x tail end; se errar, dividir em dois cards.",
+   "resolucao": "aceito o risco: as cópias AnKing de origem embrionária ficam como no original; o organizador crista-regioes ancora as regiões"
+  }
+ ],
+ "deck": {
+  "media_palavras": 19.6,
+  "media_palavras_autorais": 25.0,
+  "cards_com_figura": 18,
+  "notas": 37,
+  "autorais": 20,
+  "autorais_corrigir": 16,
+  "reprovados_por_padrao": {
+   "resposta-visivel": 5,
+   "lacuna-ruim": 4,
+   "imagem": 8,
+   "organizador": 2,
+   "negrito": 3,
+   "duas-respostas": 5,
+   "verso": 5,
+   "tamanho": 1,
+   "familia": 1,
+   "repeticao": 1,
+   "escrita": 1,
+   "nao-ensina": 1
+  }
+ },
+ "plan_hash_final": "910b478442304d93"
+}

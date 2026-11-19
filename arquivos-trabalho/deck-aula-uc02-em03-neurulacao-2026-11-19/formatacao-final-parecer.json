@@ -1,0 +1,256 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "claude-sonnet-gate12-u2em03-20261119-1200"
+ },
+ "cards": {
+  "notocorda-processo": {
+   "nid": 1795109656665,
+   "sha256": "df2ee12f5a86d10f6359d019e3c4be45f6c13e44ea35c8341653135281b25970",
+   "cards": [
+    1795109656665
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna unica de uma palavra (notochord), induzida por mecanismo (haste de mesoderma axial, eixo rigido) sem a raiz na frente; negrito so em axial mesoderm; verso de 2 linhas curtas sem hifen, travessao ou ponto e virgula, nomeia o processo notocordal sem repetir a frente.",
+   "imagem_vista": false
+  },
+  "espessamento": {
+   "nid": 1795109657277,
+   "sha256": "403d6b6aa095ff228d361e4be4059c4cae763dbf678ebdc16a33a90ac6cb1d3e",
+   "cards": [
+    1795109657278
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna unica 'thickens', contexto de neurulacao dado e contraste gastrulacao em negrito discriminante; verso curto. Figura s13b legivel, focal na placa neural (rotulo '18 days' fraco sobre fundo preto, ressalva menor, sem texto cortado relevante).",
+   "imagem_vista": true
+  },
+  "linha-some": {
+   "nid": 1795109657778,
+   "sha256": "227d905c0aafc4f9e91425adcb77bc697f02623781515ed80d95687f1e9c9532",
+   "cards": [
+    1795109657778
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna numerica unica (day 25) com contexto claro (linha primitiva regride, fim da gastrulacao); negrito so no sujeito; verso de 1 linha explica o porque (neurulacao avanca enquanto a linha regride). Sem sigla ou simbolo.",
+   "imagem_vista": false
+  },
+  "placa-tubo": {
+   "nid": 1795109658029,
+   "sha256": "fb7592e86de5d4510ecb2d72f0d70eda90f82da12704d2aaa734f283c86e70ca",
+   "cards": [
+    1795109658029
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com 3 lacunas de 2 palavras, titulo nomeia o eixo, um negrito discriminante por linha (rise, depression, meet) fora das lacunas; verso 1 linha causal. Figura s16a legivel e focal nos 4 estagios (moldura do slide e margem branca, sem texto cortado de rotulo).",
+   "imagem_vista": true
+  },
+  "folato": {
+   "nid": 1795109658278,
+   "sha256": "4f5328de734b27e99232453d52455cc88b550e930bd4aed90596bf73d01626aa",
+   "cards": [
+    1795109658278
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna unica 'folic acid' com mecanismo (proteinas nas bordas livres, falta fecha o tubo aberto); negrito em free edges e vitamin; verso de 3 linhas curtas com sinonimo B9, consequencia e prevencao; sem hifen, travessao ou ponto e virgula.",
+   "imagem_vista": false
+  },
+  "neuroporos": {
+   "nid": 1795109659201,
+   "sha256": "b8560546c97d91a9706b5c6f92fd2ba55e6dea0bec08f4471ad766940fa6077b",
+   "cards": [
+    1795109659201
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente boa (lacuna unica neuropores, zipper em negrito). Verso se contradiz: diz que a aula da dias 24 a 26 para o fechamento inteiro e logo depois o neuroporo caudal fecha no dia 28, alem de meta-fala 'the lecture'; corrigido. Figura s17b pequena e de baixa resolucao, com o rotulo 'Cranial neuropore' cortado no topo: recortar ou trocar a figura (nao resolvivel por texto). | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "Neural tube closure starts mid-embryo and spreads toward both ends like a <b>zipper</b>, so the last openings to close are the {{c1::neuropores}}",
+    "verso": "Closure starts around day 22.<br>The <b>cranial</b> neuropore closes around day 25 and the <b>caudal</b> around day 28.<br>Until then the tube opens into the amniotic cavity.<br><br><img src=\"u2em03-s17b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "dtn-tipos": {
+   "nid": 1795109659805,
+   "sha256": "5d217263bdf6f175146f6bfe7e32ca129c53323b9b0b273dbab64f1deed1559b",
+   "cards": [
+    1795109659805
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas com titulo que nomeia o eixo, negrito discriminante (Cranial, Caudal), pista por estrutura que falha sem raiz comum; verso 1 frase que separa anencefalia de encefalocele. Figura s17c legivel e focal (normal, anencefalia, espinha bifida), sem marcas.",
+   "imagem_vista": true
+  },
+  "crista-emt": {
+   "nid": 1795109660875,
+   "sha256": "50039af2489abff6969da1b80c54a1317a8704bd167d8b1b1fc82e2eb29cf78a",
+   "cards": [
+    1795109660876
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de 2 palavras (cell junctions) com consequencia visivel; EMT escrita por extenso e em negrito; verso 1 linha. Figura s19b legivel, focal na crista e tubo neural, sem texto cortado ou marcas.",
+   "imagem_vista": true
+  },
+  "crista-divisoes": {
+   "nid": 1795109661127,
+   "sha256": "7d752642d2e7b937d13e68980ec3d06d1d684247461f425fd5ecce1b82b727b5",
+   "cards": [
+    1795109661127
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente aprovada: lacuna unica 'vagal', posicao entre cranial e tronco como pista, negrito em head-to-tail. Verso mistura idiomas: 'The aula lists' em ingles; trocado por 'The lecture'. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "Because a crest cell's fate depends on where along the <b>head-to-tail</b> axis it arises, the crest is divided into cranial, trunk, lumbosacral and, between the first two, the {{c1::vagal}} division",
+    "verso": "Cranial crest forms facial bone and cartilage, and trunk crest forms body-wall ganglia and the adrenal medulla.<br>The lecture lists cardiac crest by its derivatives, not as one of these four divisions."
+   }
+  },
+  "crista-multipotente": {
+   "nid": 1795109661379,
+   "sha256": "3efb151190c5ef9b7e7a6ba3c0ed39091301afdc49ea0be0a6252acbaa8caa6f",
+   "cards": [
+    1795109661379
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente ok (lacuna unica multipotent, migratory em negrito). Verso nao explica o porque da lacuna: so fala de endotelio, com negacao e meta-fala 'The slide lists'; reescrito para dizer o que multipotente permite e manter a ressalva do endotelio em uma linha. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "Neural crest derivatives turn up all over the body because the crest is a <b>migratory</b> population of {{c1::multipotent}} cells",
+    "verso": "Multipotent crest cells become neurons, glia, melanocytes or facial cartilage depending on where they settle.<br>Vessel endothelium is not one of them: it comes from mesoderm, and the crest only forms the wall around it."
+   }
+  },
+  "crista-regioes": {
+   "nid": 1795109661626,
+   "sha256": "4bdf65432bbd882671fa1cbd1a141ba1d2732b90d0e4f3454d2025a1586bfd6e",
+   "cards": [
+    1795109661626
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com 3 lacunas de 1 palavra, titulo nomeia o eixo, derivados como pista sem raiz comum; negrito so no titulo (padrao aceito); verso 1 linha sobre derivados compartilhados.",
+   "imagem_vista": false
+  },
+  "linhagem-neural": {
+   "nid": 1795109664848,
+   "sha256": "8abb4402a903d79a237ffb2b9ce1fa5def96eb9cb078b6ac1814a1ac50b24390",
+   "cards": [
+    1795109664848
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de 2 palavras (surface ectoderm) com cadeia de destino visivel; negrito em neuroectoderm; verso 2 linhas curtas com a sequencia de restricao e sinonimo non-neural. Sem hifen, travessao ou ponto e virgula.",
+   "imagem_vista": false
+  },
+  "dobra-cc": {
+   "nid": 1795109665352,
+   "sha256": "2132fcce74fb6484371061483049d51a4a89abe0758923b434f31842327f7cca",
+   "cards": [
+    1795109665352
+   ],
+   "veredito": "aprovado",
+   "analise": "Texto aprovado (lacuna unica ventrally, negrito em cephalocaudal folding, verso 3 linhas curtas, sem simbolos ou siglas). Figura s27a ruim: residuo de slide (titulo '(corte sagital)' no topo, linhas-guia sem rotulo, miniatura 3D solta, rotulos prega cranial/caudal em portugues). Recortar so o painel central ou usar a variante limpa; correcao textual nao se aplica. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "In <b>cephalocaudal folding</b>, the head and tail folds bend the flat disc {{c1::ventrally}}, turning the embryo from a straight rod into a curved body inside the amniotic cavity",
+    "verso": "It happens at the same time as neural tube closure.<br>The amniotic cavity lies on the dorsal side, above the ectoderm.<br><br><img src=\"u2em03-s27a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "amnio": {
+   "nid": 1795109665603,
+   "sha256": "68e52424f2271bce4da4939addc74dab1f81134475522b3471f1d5cc565fdc53",
+   "cards": [
+    1795109665604
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente aprovada (lacuna unica amnion, before gastrulation em negrito). Verso traz 'monitoria' (termo em portugues) e uma divergencia entre fontes que contradiz a frente e confunde quem revisa; reescrito em 2 linhas diretas. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "As the body folds, the {{c1::amnion}}, which already existed dorsal to the ectoderm <b>before gastrulation</b>, expands until it surrounds the embryo",
+    "verso": "The amniotic cavity opens in week 2, so folding does not create it, it only wraps the embryo in it.<br>That is why the folded embryo ends up floating in amniotic fluid."
+   }
+  },
+  "dobra-lateral": {
+   "nid": 1795109665852,
+   "sha256": "a594fde97be6fa5d05b2394b3294f14a042991f659f9206fdeeeafbbbff761a1",
+   "cards": [
+    1795109665852
+   ],
+   "veredito": "aprovado",
+   "analise": "Texto aprovado (lacuna unica gut tube, negrito em lateral folding, verso 3 linhas curtas). Figura s29b com residuo de slide: linhas-guia sem rotulo, miniaturas 3D soltas, rotulo 'pregas laterais' em portugues. Recortar apenas o corte transversal esquerdo/direito; correcao textual nao se aplica. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "In <b>lateral folding</b> the side edges of the disc meet at the ventral midline, which closes the body and turns the endoderm into the {{c1::gut tube}}",
+    "verso": "The endoderm ends up ventral to the mesoderm.<br>The gut tube runs from the future mouth to the future anus.<br><br><img src=\"u2em03-s29b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "lateral-folhas": {
+   "nid": 1795109666103,
+   "sha256": "bbcd436886118b5f73ac56c548860c0e32da3d6df2d373b83e9577b40bc979c5",
+   "cards": [
+    1795109666103
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas, titulo nomeia o eixo, negrito discriminante (dorsally, ventrally) fora da lacuna, pistas de parede corporal e intestino sem raiz comum; verso de 3 linhas curtas com sinonimos parietal e visceral.",
+   "imagem_vista": false
+  },
+  "somitos": {
+   "nid": 1795109666350,
+   "sha256": "624745b82c029f687e94258edea9638139182adde45e1190b96b1c7b7a295f3e",
+   "cards": [
+    1795109666351
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna unica 'paraxial' induzida pela posicao (beside em negrito) e pelos blocos pareados; somites em negrito; verso 1 linha com numero. Sem sigla ou simbolo; sem hifen, travessao ou ponto e virgula.",
+   "imagem_vista": false
+  },
+  "intermediario": {
+   "nid": 1795109666670,
+   "sha256": "06405ee5b66644337560bd8f1a6871c0e62431df1dbe219190c1175298cd9068",
+   "cards": [
+    1795109666670
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de 1 palavra (kidneys, gonads) no mesmo indice; negrito em intermediate como sujeito; verso de 2 linhas curtas que situa os vizinhos paraxial e lateral e o porque da posicao.",
+   "imagem_vista": false
+  },
+  "somito-partes": {
+   "nid": 1795109666925,
+   "sha256": "cc720eadcfde413e83dcd44e916f268cad5ce88496f0ae627a3a144697829204",
+   "cards": [
+    1795109666925
+   ],
+   "veredito": "aprovado",
+   "analise": "Linha 'Dermis of the back: dermatome' entrega a resposta pela raiz comum (derm-); trocado por 'Deep skin layer of the back'. Demais linhas e verso ok; 3 lacunas, negrito so no titulo. Figura s31a legivel, rotulos de sclerotome, myotome e dermatome visiveis no painel D, borda direita do slide com recorte (ressalva menor). | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "<div data-nebli-organizacao=\"true\"><b>Somite</b>, part by what it forms:<br><br>Vertebrae and ribs: {{c1::sclerotome}}<br>Skeletal muscle: {{c1::myotome}}<br>Deep skin layer of the back: {{c1::dermatome}}</div>",
+    "verso": "Skeletal muscle thus comes from paraxial mesoderm.<br><br><img src=\"u2em03-s31a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "saco-vitelino": {
+   "nid": 1795109667178,
+   "sha256": "e42be777ad65809dd6fcc77eecba971b3abe79955ac923c82782200b81b1bc75",
+   "cards": [
+    1795109667178
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de 2 palavras (yolk sac) induzida por estrangulamento do intestino primitivo e regressao em negrito; verso 1 frase com origem hipoblastica sem repetir a frente. Figura s27c recortada do terceiro painel, legivel e focal (restam linhas-guia sem rotulo, ressalva menor).",
+   "imagem_vista": true
+  },
+  "membranas": {
+   "nid": 1795109667426,
+   "sha256": "1b7a99c7cf5140c68c614ffafc6bd5dcc7e4c2cc67acbdf69dc6d38f61c4c3df",
+   "cards": [
+    1795109667426
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de 1 palavra separadas por head end e tail end em negrito; contexto (ausencia de mesoderma) explica a membrana; verso de 3 linhas curtas com sinonimo oropharyngeal e a ruptura. Figura s33a limpa, focal nas duas extremidades marcadas em vermelho, sem texto.",
+   "imagem_vista": true
+  },
+  "estomodeu": {
+   "nid": 1795109667678,
+   "sha256": "d4d0382940e6e2af97867ba4a6e111ef4673156013b337476eb83cc8f06b1f22",
+   "cards": [
+    1795109667678
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna unica 'stomodeum' com definicao (boca primitiva revestida por ectoderma) em negrito e ruptura na semana 4; verso de 1 linha mais figura. Figura s33b legivel e focal, rotulos em portugues (estomodeu, membrana buco-faringea) so no verso, sem texto cortado relevante.",
+   "imagem_vista": true
+  }
+ }
+}

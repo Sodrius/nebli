@@ -16,7 +16,7 @@ SHORT = "u2em03"
 LESSON = "2026-uc02-embriologia-03-neurulacao-dobramento"
 DECK = "NEBLI::UC02::P3::Embriologia::27 Neurulação e dobramento do corpo"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 19/11/2026"
-_FIG = ("s13b", "s16a", "s17a", "s19b", "s27a", "s29b", "s31a", "s33a", "s33b")
+_FIG = ("s13b", "s16a", "s17b", "s17c", "s19b", "s27a", "s27c", "s29b", "s31a", "s33a", "s33b")
 MEDIA = {f"u2em03-{k}.png": f"img/u2em03-{k}.png" for k in _FIG}
 IMG = lambda k: f'<br><br><img src="u2em03-{k}.png" style="width:100%;max-width:700px;height:auto">'
 BUSCA = ("Três caminhos (19/11/2026): seções do recurso do tema lidas inteiras (B&B Neuroembryology e Extra; First Aid Neurulation e Plates; B&B Germ Layers e Embryogenesis; Bootcamp Germ Layers; First Aid Early fetal development e genes da embriogênese; busca/secoes); palavra no NEBLI vivo e nos acervos (notochord, neural plate, neural tube, neuropore, neural crest, somite, folding, buccopharyngeal); significado. ")
@@ -38,6 +38,9 @@ CARDS = [
     extra='The thickened plate is neuroectoderm, around day 18.' + IMG('s13b'), itens=['M13', 'L13', 'M2'], lacuna=LAC_),
  # B2 — neurulação
  ak('terceira-semana', 1479351736926, 'A-aula', A_, 'neurulação na 3ª semana', 14, "lâmina 27 (p. 14); monitoria p. 4", itens=['L14', 'M2']),
+ au('linha-some', "While the neural plate forms, the <b>primitive streak</b> shrinks, and it disappears around day {{c1::25}}, ending gastrulation",
+    'R-detalhe', A_, 'linha primitiva some no dia 25', 14, "lâmina 28 (p. 14); monitoria p. 3-4 (falta do revisor)", extra="The streak is the site where cells entered during gastrulation, so neurulation advances as it regresses.", itens=['L14', 'M2'], lacuna=LAC_),
+ ak('fecha-semana4', 1489112874704, 'A-aula', A_, 'tubo neural fecha na semana 4', 17, "lâmina 33 (p. 17); monitoria p. 4", itens=['L17', 'M3']),
  au('placa-tubo', ORG('<b>From plate to tube</b>, by what happens:<br><br>Edges of the plate rise: {{c1::neural folds}}<br>Furrow left between them: {{c1::neural groove}}<br>Folds fuse at the midline and sink: {{c1::neural tube}}'),
     'V-pilar', A_, 'placa, pregas, sulco e tubo', 15, "lâminas 29-31 (p. 15-16); monitoria p. 3-4; Liao p. 47",
     extra='After fusion the tube loses its link to the surface ectoderm, which closes over it.' + IMG('s16a'), itens=['L15', 'M2', 'M7'], organizador=True, lacuna=LAC_),
@@ -49,6 +52,7 @@ CARDS = [
  au('folato', 'The free edges of the closing neural tube express proteins that bind {{c1::folic acid}}, which is why low <b>folate</b> levels raise the risk of neural tube defects',
     'A-aula', A_, 'ácido fólico e fechamento', 16, "lâmina 32 (p. 16); monitoria p. 4",
     extra='Supplementing it before and early in pregnancy lowers that risk.', itens=['L16', 'M3'], lacuna=LAC_),
+ ak('folato-baixo', 1480550467449, 'A-aula', A_, 'folato baixo e DTN', 16, "lâmina 32 (p. 16); monitoria p. 4", itens=['L16', 'M3']),
  au('dtn-tipos', ORG('<b>Neuropore</b> that fails to close and its defect:<br><br>Cranial: {{c1::anencephaly}}<br>Caudal: {{c1::spina bifida}}'),
     'R-detalhe', A_, 'anencefalia × espinha bífida', 17, "lâmina 34 (p. 17); resumo parte II p. 2; monitoria p. 4",
     extra='Encephalocele, a herniated brain through a skull defect, is the third type listed.', itens=['L17', 'M10', 'M3'], organizador=True, lacuna=LAC_),
@@ -84,6 +88,8 @@ CARDS = [
  au('somitos', 'Somites form from about day 20 as paired blocks of <b>paraxial mesoderm</b> beside the neural tube, which is why the vertebrae, ribs and back muscles they build are {{c1::segmented}}',
     'A-aula', A_, 'somitos segmentados', 31, "monitoria p. 5; resumo parte II p. 2; Liao p. 48",
     extra='About 3 pairs form per day, up to some 44 pairs.', itens=['M5', 'M11', 'M8'], lacuna=LAC_),
+ au('intermediario', "The <b>intermediate</b> mesoderm, the strip between the paraxial and the lateral plate mesoderm in the trunk, forms the {{c1::kidneys}} and the {{c1::gonads}}",
+    'A-aula', A_, 'mesoderma intermediário → rins e gônadas', 31, "monitoria p. 5; Liao p. 48; resumo parte II p. 3 (falta do revisor)", extra="Paraxial mesoderm forms the somites, and the lateral plate forms vessels, blood and serosa.<br>The position beside the axis sets the destiny of each strip.", itens=['M5', 'M8', 'M11'], lacuna=LAC_),
  au('somito-partes', ORG('<b>Somite</b>, part by what it forms:<br><br>Vertebrae and ribs: {{c1::sclerotome}}<br>Skeletal muscle: {{c1::myotome}}<br>Dermis of the back: {{c1::dermatome}}'),
     'V-pilar', A_, 'esclerótomo, miótomo, dermátomo', 31, "resumo parte II p. 2; lâmina 61 (p. 31)",
     extra='Skeletal muscle thus comes from paraxial mesoderm.' + IMG('s31a'), itens=['M11', 'L31', 'M5'], organizador=True, lacuna=LAC_),
@@ -126,10 +132,10 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
 VERSO = {}
-DUPLICACAO = {"retina": "ganho: outro derivado do tubo neural (retina), além da medula", "schwann": "ganho: glia periférica da crista, além dos neurônios do SNP", "adrenal-medula": "ganho: derivado endócrino da crista", "melanocitos": "ganho: derivado da pele vindo da crista", "cranio-odonto": "ganho: derivados da crista cranial", "aracnoide": "ganho: leptomeninge da crista", "pia": "ganho: a outra leptomeninge da crista", "crista-fusao": "ganho: momento em que a crista se forma (fusão das pregas)", "snp": "ganho: neurônios periféricos da crista, contra os centrais do tubo"}
+DUPLICACAO = {"folato-baixo": "ganho: associação clínica do folato baixo (HY 1), além do mecanismo da proteína ligadora no autoral folato", "fecha-semana4": "ganho: semana de fechamento", "retina": "ganho: outro derivado do tubo neural (retina), além da medula", "schwann": "ganho: glia periférica da crista, além dos neurônios do SNP", "adrenal-medula": "ganho: derivado endócrino da crista", "melanocitos": "ganho: derivado da pele vindo da crista", "cranio-odonto": "ganho: derivados da crista cranial", "aracnoide": "ganho: leptomeninge da crista", "pia": "ganho: a outra leptomeninge da crista", "crista-fusao": "ganho: momento em que a crista se forma (fusão das pregas)", "snp": "ganho: neurônios periféricos da crista, contra os centrais do tubo"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {"u2em03-s13b.png": "lâmina 26: notocorda induzindo a placa neural, em três estágios", "u2em03-s16a.png": "lâmina 31: esquemas e cortes da placa ao tubo neural", "u2em03-s17a.png": "lâmina 33: vesículas encefálicas e medula", "u2em03-s19b.png": "lâmina 38: migração da crista neural do dorso para a região ventrolateral", "u2em03-s27a.png": "lâmina 53: dobramento céfalo-caudal em corte sagital com pregas cranial e caudal", "u2em03-s29b.png": "lâmina 58: dobramento lateral em corte transversal com pregas laterais", "u2em03-s31a.png": "lâmina 61: cortes com somito, esclerótomo, miótomo, mesoderma somático e esplâncnico", "u2em03-s33a.png": "lâmina 65: disco sem mesoderma na placa precordal e na região cloacal", "u2em03-s33b.png": "lâmina 66: estomodeu e membrana bucofaríngea em corte sagital"}
+IMAGENS_VISTAS = {"u2em03-s13b.png": "lâmina 26: notocorda induzindo a placa neural, em três estágios", "u2em03-s16a.png": "lâmina 31: esquemas e cortes da placa ao tubo neural", "u2em03-s17b.png": "lâmina 34: embrião em vista dorsal com neuroporos cranial e caudal, pregas e sulco neural", "u2em03-s17c.png": "lâmina 34: embriões normal, com anencefalia e com espinha bífida", "u2em03-s27c.png": "lâmina 53 (terceiro painel): embrião dobrado com cavidade amniótica e saco vitelino", "u2em03-s19b.png": "lâmina 38: migração da crista neural do dorso para a região ventrolateral", "u2em03-s27a.png": "lâmina 53: dobramento céfalo-caudal em corte sagital com pregas cranial e caudal", "u2em03-s29b.png": "lâmina 58: dobramento lateral em corte transversal com pregas laterais", "u2em03-s31a.png": "lâmina 61: cortes com somito, esclerótomo, miótomo, mesoderma somático e esplâncnico", "u2em03-s33a.png": "lâmina 65: disco sem mesoderma na placa precordal e na região cloacal", "u2em03-s33b.png": "lâmina 66: estomodeu e membrana bucofaríngea em corte sagital"}
 REVISAO = {}
 _V = [c["key"] for c in CARDS if c["kind"] != "compartilhado" and str(c.get("motivo", "")).split(":")[0] in ("V-pilar", "V-prova", "V-hy")]
 ESCOPO = {"objetivo": "como a notocorda induz o sistema nervoso, como o tubo neural fecha, o que a crista neural forma e como o dobramento faz do disco um corpo com tubo digestório", "centrais": [["núcleo: notocorda, placa e tubo neural, crista neural, somitos, dobramentos"] + _V], "exemplos": [], "outras_aulas": ["Embriologia II (gastrulação e folhetos)", "neuroanatomia da UC07 (vesículas secundárias, defeitos)"]}

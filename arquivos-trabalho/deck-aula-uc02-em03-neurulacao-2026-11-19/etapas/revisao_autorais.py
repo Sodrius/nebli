@@ -37,6 +37,8 @@ A = [
  ('crista-multipotente', 'T1', 'causa (multipotência e migração) explica derivados espalhados', 'receptor e tropismo viraram multipotência'),
  ('crista-regioes', 'T4', 'derivados por linha, lacuna na região', 'mecanismos de RNA viraram regiões da crista'),
  ('somitos', 'T1', 'causa (blocos pareados) explica a segmentação', 'receptor e tropismo viraram segmentação'),
+ ('intermediario', 'T1', 'posição (faixa entre paraxial e lateral) leva aos destinos na lacuna', 'receptor e tropismo viraram rins e gônadas'),
+ ('linha-some', 'T5', 'fato situado no tempo (dia 25) com o porquê no verso', '75% virou dia 25'),
  ('somito-partes', 'T4', 'destino por linha, lacuna na parte do somito', 'mecanismos de RNA viraram partes do somito'),
  ('dobra-cc', 'T1', 'mecanismo (pregas cranial e caudal) leva à direção da curva', 'receptor e tropismo viraram dobramento céfalo-caudal'),
  ('dobra-lateral', 'T1', 'mecanismo (bordas se encontram) leva ao tubo', 'receptor e tropismo viraram tubo digestório'),

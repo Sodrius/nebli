@@ -1,0 +1,52 @@
+{
+ "em": "2026-11-19",
+ "decks": [
+  "24 Gametogênese e fertilização",
+  "26 Implantação e gastrulação",
+  "27 Neurulação e dobramento do corpo"
+ ],
+ "falta": "nenhum item das três listas (70 + 27 + 33) sem card (gate 4 em cada uma); a aula da Profa. Marilene foi dividida por lâmina entre a II e a III, e as lâminas de cada lado estão marcadas como da outra aula; membranas bucofaríngea e cloacal, pedidas pelo revisor da II, entraram na III",
+ "sobreposicao": [
+  {
+   "resposta": "notochord",
+   "cards": [
+    "em02 eventos",
+    "em03 notocorda-processo",
+    "em03 nucleo-pulposo"
+   ],
+   "decisao": "mantido: na II a notocorda é um produto da gastrulação, na III é a origem (processo notocordal) e o destino (núcleo pulposo)"
+  },
+  {
+   "resposta": "yolk sac",
+   "cards": [
+    "em02 epiblasto",
+    "em02 bilaminar",
+    "em03 saco-vitelino"
+   ],
+   "decisao": "mantido: origem do saco (hipoblasto), posição no disco bilaminar e separação do tubo digestório no dobramento"
+  },
+  {
+   "resposta": "paraxial",
+   "cards": [
+    "em02 mesoderma-faixas",
+    "em03 somitos"
+   ],
+   "decisao": "mantido: na II a faixa pelo destino, na III a segmentação dos somitos"
+  },
+  {
+   "resposta": "surface ectoderm",
+   "cards": [
+    "em02 ecto-glandulas",
+    "em02 ecto-cristalino",
+    "em03 linhagem-neural"
+   ],
+   "decisao": "mantido: na III o contraste com o neuroectoderma, que é o que a lâmina 41 ensina"
+  }
+ ],
+ "divergencias": [
+  "lâmina 39 dá à crista cardíaca o endotélio dos arcos aórticos (a monitoria corrige: mesoderma) e as células parafoliculares e o timo (AnKing: endoderma); mantido o AnKing",
+  "lâmina 13 (Embriologia I): ovócito primário na ovulação, contra secundário nas demais fontes",
+  "dias de fechamento do tubo neural: lâmina 24 a 26, monitoria e resumo 25 e 28"
+ ],
+ "formatacao_e_inducao": "cada autoral passou pelo revisor único, pelo Revisor Mestre e pela formatação final"
+}

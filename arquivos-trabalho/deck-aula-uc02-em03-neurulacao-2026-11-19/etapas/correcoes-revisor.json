@@ -1,1 +1,78 @@
-{}
+{
+ "notocorda-processo": [
+  "A rod of <b>axial mesoderm</b> grows forward from the primitive node, hollow at first and solid by day 24, and becomes the embryo's rigid axis, the {{c1::notochord}}",
+  "Its hollow, growing stage is called the <b>notochordal process</b>.<br>It reaches full length around day 20 and remains only as the nucleus pulposus of the discs."
+ ],
+ "espessamento": [
+  "<b>Neurulation</b> starts with a physical change: the ectoderm above the notochord {{c1::thickens}} into the neural plate, while involution and the primitive streak belong to <b>gastrulation</b>",
+  "The thickened plate is neuroectoderm, around day 18.<br><br><img src=\"u2em03-s13b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "placa-tubo": [
+  "<div data-nebli-organizacao=\"true\"><b>Neural plate</b>, step by step:<br><br>Edges of the plate <b>rise</b>: {{c1::neural folds}}<br>Central <b>depression</b> left between the edges: {{c1::neural groove}}<br>Edges <b>meet</b> at the midline and sink below the surface ectoderm: {{c1::neural tube}}</div>",
+  "After fusion the tube loses its link to the surface ectoderm, which closes over it.<br><br><img src=\"u2em03-s16a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "folato": [
+  "Proteins on the <b>free edges</b> of the closing neural tube bind {{c1::folic acid}}, so a shortage of this <b>vitamin</b> leaves the tube open",
+  "Folate is the same vitamin (B9).<br>Without it the edges fail to fuse and the tube stays open, giving neural tube defects.<br>Supplementing before and early in pregnancy lowers the risk."
+ ],
+ "neuroporos": [
+  "Neural tube closure starts mid-embryo and spreads toward both ends like a <b>zipper</b>, so the last openings to close are the {{c1::neuropores}}",
+  "Closure starts around day 22.<br>The <b>cranial</b> neuropore closes around day 25 and the <b>caudal</b> around day 28.<br>Until then the tube opens into the amniotic cavity.<br><br><img src=\"u2em03-s17b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "dtn-tipos": [
+  "<div data-nebli-organizacao=\"true\"><b>Neuropore</b> that stays open, and what fails to form:<br><br><b>Cranial</b>: brain and skull vault: {{c1::anencephaly}}<br><b>Caudal</b>: vertebral arches over the cord: {{c1::spina bifida}}</div>",
+  "Encephalocele also fails at the cranial end, but only part of the brain herniates, so anencephaly is the one where the vault and brain are missing.<br><br><img src=\"u2em03-s17c.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "crista-emt": [
+  "Neural crest cells at the edges of the neural folds lose their {{c1::cell junctions}} in an <b>epithelial-mesenchymal transition</b>, so they can leave the tube and migrate",
+  "They migrate from the back toward ventrolateral regions, while the lateral folding goes on.<br><br><img src=\"u2em03-s19b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "crista-divisoes": [
+  "Because a crest cell's fate depends on where along the <b>head-to-tail</b> axis it arises, the crest is divided into cranial, trunk, lumbosacral and, between the first two, the {{c1::vagal}} division",
+  "Cranial crest forms facial bone and cartilage, and trunk crest forms body-wall ganglia and the adrenal medulla.<br>The lecture lists cardiac crest by its derivatives, not as one of these four divisions."
+ ],
+ "linhagem-neural": [
+  "Notochord signals turn the ectoderm above it into <b>neuroectoderm</b>, which gives the neural progenitors, while the rest of the ectoderm stays as {{c1::surface ectoderm}} and forms the epidermis",
+  "Each step narrows the fate: epiblast, ectoderm, neuroectoderm, neural progenitors.<br>Surface ectoderm is also called non-neural ectoderm."
+ ],
+ "dobra-cc": [
+  "In <b>cephalocaudal folding</b>, the head and tail folds bend the flat disc {{c1::ventrally}}, turning the embryo from a straight rod into a curved body inside the amniotic cavity",
+  "It happens at the same time as neural tube closure.<br>The amniotic cavity lies on the dorsal side, above the ectoderm.<br><br><img src=\"u2em03-s27a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "amnio": [
+  "As the body folds, the {{c1::amnion}}, which already existed dorsal to the ectoderm <b>before gastrulation</b>, expands until it surrounds the embryo",
+  "The amniotic cavity opens in week 2, so folding does not create it, it only wraps the embryo in it.<br>That is why the folded embryo ends up floating in amniotic fluid."
+ ],
+ "lateral-folhas": [
+  "<div data-nebli-organizacao=\"true\"><b>Lateral plate mesoderm</b>, split by the coelom:<br><br>Sheet curving <b>dorsally</b>, under the ectoderm (body wall): {{c1::somatic}}<br>Sheet curving <b>ventrally</b>, around the gut (gut wall, heart): {{c1::splanchnic}}</div>",
+  "The space between the two sheets becomes the body cavities.<br>Somatic is also called parietal and splanchnic is also called visceral.<br>Each sheet forms the serosa on its own side."
+ ],
+ "somitos": [
+  "From about day 20, {{c1::paraxial}} mesoderm <b>beside</b> the neural tube breaks into paired blocks, the <b>somites</b>, so the vertebrae and ribs they build are segmented",
+  "About 3 pairs form per day, up to some 44 pairs."
+ ],
+ "saco-vitelino": [
+  "As lateral folding closes the endoderm into the primitive gut, the gut is pinched off from the {{c1::yolk sac}}, which then <b>regresses</b>",
+  "The yolk sac comes from the hypoblast, pushed aside during gastrulation, while the embryonic endoderm comes from the epiblast.<br><br><img src=\"u2em03-s27c.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "membranas": [
+  "Where no mesoderm grows between ectoderm and endoderm, the two layers form a membrane: the {{c1::buccopharyngeal}} at the <b>head end</b> and the {{c1::cloacal}} at the <b>tail end</b>",
+  "The head-end site is the prechordal plate, and this membrane is also called oropharyngeal.<br>Both membranes later rupture, opening the mouth and the anus.<br><br><img src=\"u2em03-s33a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "estomodeu": [
+  "The buccopharyngeal membrane separates the gut from the {{c1::stomodeum}}, the <b>primitive mouth</b> lined by ectoderm, until it ruptures in week 4",
+  "The cloacal membrane closes the tail end until about week 8.<br><br><img src=\"u2em03-s33b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "crista-multipotente": [
+  "Neural crest derivatives turn up all over the body because the crest is a <b>migratory</b> population of {{c1::multipotent}} cells",
+  "Multipotent crest cells become neurons, glia, melanocytes or facial cartilage depending on where they settle.<br>Vessel endothelium is not one of them: it comes from mesoderm, and the crest only forms the wall around it."
+ ],
+ "dobra-lateral": [
+  "In <b>lateral folding</b> the side edges of the disc meet at the ventral midline, which closes the body and turns the endoderm into the {{c1::gut tube}}",
+  "The endoderm ends up ventral to the mesoderm.<br>The gut tube runs from the future mouth to the future anus.<br><br><img src=\"u2em03-s29b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "somito-partes": [
+  "<div data-nebli-organizacao=\"true\"><b>Somite</b>, part by what it forms:<br><br>Vertebrae and ribs: {{c1::sclerotome}}<br>Skeletal muscle: {{c1::myotome}}<br>Deep skin layer of the back: {{c1::dermatome}}</div>",
+  "Skeletal muscle thus comes from paraxial mesoderm.<br><br><img src=\"u2em03-s31a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ]
+}

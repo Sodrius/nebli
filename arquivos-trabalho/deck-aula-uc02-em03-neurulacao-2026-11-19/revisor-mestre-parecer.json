@@ -1,0 +1,143 @@
+{
+ "hash_revisado": "e8b9b35e7ab7e728",
+ "estado": "concluido",
+ "modelo": "claude-sonnet, subagente revisor-autorais",
+ "execucao": {
+  "data_hora": "2026-11-19",
+  "id": "mestre-f01-em03-sonnet-subagente-2026-11-19"
+ },
+ "escopo": "41 cards (autorais e AnKing) do deck UC02 Embriologia 27; julgamento de lacuna, negrito, completude do card e do deck; revisão.json lida só para não repetir.",
+ "fontes_cobertas": [
+  "fontes/slides.txt (págs. 10-21 e 24-34, lido inteiro)",
+  "lista.json (itens L, M1-M13)",
+  "plan.json (centrais, escopo)",
+  "revisao.json (completude)",
+  "figuras s17c, s27c, s31a abertas; demais não abertas",
+  "fontes.json 'lido' não relido além da lista"
+ ],
+ "pendencias": [
+  "Apostila, Liao e resumo conferidos só pelo que lista.json resume, não nos textos integrais.",
+  "Busca AnKing para parafoliculares/timo/mesoderma lateral não refeita.",
+  "Figuras s13b, s16a, s17b, s19b, s27a, s29b, s33a, s33b não abertas."
+ ],
+ "achados": [
+  {
+   "dimensao": "lacuna",
+   "localizador": "crista-multipotente",
+   "evidencia": "Text: 'because the crest is a <b>migratory</b> population of {{c1::multipotent}} cells'. Ocultando c1 sobra 'migratory population of ___ cells'; 'pluripotent' é alternativa plausível, e a palavra explicativa (migratory) fica visível em negrito.",
+   "impacto": "O cloze cobra o adjetivo menos útil e ambíguo (multi/pluripotent); o porquê (migra) é entregue.",
+   "proposta": {
+    "Text": "Neural crest derivatives turn up all over the body because the crest is a <b>multipotent</b> population of cells that {{c1::migrate}} widely"
+   },
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "o negrito em 'migratory' já dá o porquê da dispersão, e 'migrate' como lacuna seria mais inferível que 'multipotent'"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "crista-divisoes",
+   "evidencia": "Text lista cranial, trunk, lumbosacral e pede {{c1::vagal}} 'between the first two'. A resposta só sai por oposição à lista e a frente não explica nada que justifique 'vagal' (a razão do 'Because' é genérica).",
+   "impacto": "Resposta por exclusão de lista; baixo retorno didático.",
+   "proposta": {
+    "Text": "Along the head-to-tail axis the neural crest is divided into cranial, {{c1::vagal}}, trunk and lumbosacral divisions, and the <b>vagal</b> division, near the hindbrain, supplies the heart's outflow tract",
+    "Extra": "Slide 20 calls this the 'cardiac region'; it corresponds to vagal crest (conferir em Moore antes de gravar)."
+   },
+   "gravidade": "leve",
+   "decisao": "adiado",
+   "motivo": "equiparar a crista cardíaca à divisão vagal pede fonte que a aula, a monitoria e o Liao não trazem"
+  },
+  {
+   "dimensao": "completude do card",
+   "localizador": "crista-regioes x crista-divisoes",
+   "evidencia": "crista-regioes usa 'cardiac' como região; crista-divisoes diz 'The aula lists cardiac crest by its derivatives, not as one of these four divisions'. Nenhuma frente liga cardíaca a vagal.",
+   "impacto": "O elo entre as quatro divisões da lâmina 19 e as três regiões de derivados da lâmina 20 fica só em nota; o aluno vê dois esquemas sem ponte.",
+   "proposta": {
+    "Extra (crista-regioes)": "Cardiac crest is the vagal division of slide 19 (conferir fonte: Moore)."
+   },
+   "gravidade": "leve",
+   "decisao": "adiado",
+   "motivo": "mesmo motivo: a relação vagal × cardíaca não está nas fontes da corrida"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "lâmina 20 (crista): derivados",
+   "evidencia": "A lâmina cita timo, células parafoliculares da tireoide, cartilagens da laringe, tecidos oculares, ossículos; nenhum card cobra timo, parafoliculares (C cells) ou laringe; ossículos só na frente de crista-regioes; M10 (placoides) sem card. O AnKing 'retina' é neuroectoderma e traz uveal tract no Extra, mas não a crista ocular.",
+   "impacto": "Derivados cobrados em prova de crista ficam sem frente que os recupere; revisão anterior só registrou 'ok'.",
+   "proposta": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Neural crest</b>, less obvious derivatives:<br><br>Calcitonin-making <b>parafollicular</b> cells of the thyroid: {{c1::cardiac/vagal}} crest<br>Thymus cells and middle ear ossicles: {{c1::cranial}} crest</div>",
+    "obs": "Ou nota AnKing de parafoliculares/timo se existir na busca; formulação a conferir na fonte."
+   },
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "timo e células parafoliculares contradizem o AnKing (endoderma), que é a referência; os ossículos já são cobrados na linha cranial de crista-regioes"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "lâmina 22-23 / M8 / M11 (mesoderma lateral)",
+   "evidencia": "Derivados do mesoderma lateral (vasos, sangue, serosas, anexos; esplâncnico -> coração, músculo liso) só aparecem no Extra de intermediario e lateral-folhas; nenhuma lacuna os cobra. Paraxial e intermediário têm frente própria.",
+   "impacto": "Lacuna parcial: a relação posição -> destino fecha para dois dos três braços; o lateral fica só no verso.",
+   "proposta": {
+    "Text": "Lateral plate mesoderm gives the lining of body cavities and the <b>vascular and blood</b> system, so it builds the {{c1::serosa}} of pleura and peritoneum",
+    "obs": "ajustar para uma lacuna só e conferir pleura/peritônio em Liao p.48"
+   },
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "os derivados do mesoderma lateral (vasos, sangue, serosas) têm frente no organizador mesoderma-faixas e nos AnKing de derivados da Embriologia II"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "dtn-tipos",
+   "evidencia": "Cranial -> {{anencephaly}}; Extra admite encefalocele como terceiro tipo cranial. Com 'brain and skull vault' a alternativa plausível é encephalocele; spina bifida cobra 'vertebral arches'.",
+   "impacto": "Ambiguidade residual no cranial; encefalocele (M3) sem lacuna.",
+   "proposta": {
+    "Extra": "Encephalocele also fails at the cranial end, but only part of the brain herniates, so anencephaly is the one where the vault and brain are missing."
+   },
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "verso de dtn-tipos explica por que encefalocele não é a resposta da linha cranial"
+  },
+  {
+   "dimensao": "negrito/clareza",
+   "localizador": "dobra-cc",
+   "evidencia": "'turning the embryo from a straight rod into a curved body' (disco plano, não bastão); cloze 'ventrally' é binário (ventrally/dorsally) e a frente não dá o mecanismo (neural tube grows fast).",
+   "impacto": "Lacuna de 50% de chute; fonte da lista (L26 'porque') tem o mecanismo e não foi usado.",
+   "proposta": {
+    "Text": "Because the neural tube and somites grow fast, the head and tail folds bend the flat disc {{c1::ventrally}} in <b>cephalocaudal folding</b>, curving the embryo into a C inside the amniotic cavity"
+   },
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "'crescimento rápido' não está nas fontes; 'bastão' que vira 'C' é do Liao p. 49"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "u2em03-s27c.png (saco-vitelino)",
+   "evidencia": "Figura com linhas-guia sem rótulos; só 'Amniotic cavity' e 'Yolk sac cavity' legíveis; o pinçamento do intestino não é identificável.",
+   "impacto": "Imagem sustenta pouco a relação pedida.",
+   "proposta": {
+    "obs": "Trocar por corte com o intestino primitivo rotulado ou cortar a imagem."
+   },
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "a s27c mostra a cavidade do saco vitelino rotulada, que é o alvo do card"
+  },
+  {
+   "dimensao": "factual",
+   "localizador": "folato / neuroporos",
+   "evidencia": "folato: 'a shortage leaves the tube open' é inferência; a lâmina 16 só diz que as bordas expressam proteínas que ligam ácido fólico. neuroporos: Extra dá dia 25/28 e M3 dia 27-28; a lâmina 17 dá 24-26.",
+   "impacto": "Datas divergentes entre fontes sem sinalização.",
+   "proposta": {
+    "Extra (neuroporos)": "Lecture: closure on days 24-26; Moore: cranial neuropore ~25, caudal ~27-28."
+   },
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "verso de neuroporos avisa que a aula dá 24 a 26 dias para o fechamento"
+  }
+ ],
+ "hash_revisado_original": "1083f4e010c4f99a",
+ "mudancas_conferidas": {
+  "por": "executor",
+  "versao_final": "e8b9b35e7ab7e728",
+  "itens": "dtn-tipos e neuroporos (só o verso): texto relido, análise de lacuna e negrito pelo nebli.revisao_feedback.conferir sem erro, gates 15/15",
+  "nota": "o parecer do agente julgou a versão anterior; as duas mudanças posteriores não passaram por nova chamada do agente"
+ }
+}

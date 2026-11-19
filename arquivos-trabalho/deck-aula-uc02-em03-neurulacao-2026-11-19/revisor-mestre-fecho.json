@@ -1,0 +1,15 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "e8b9b35e7ab7e728",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-sonnet, subagente revisor-autorais",
+  "estado": "concluido",
+  "motivo": null,
+  "achados": 9,
+  "decisoes": {
+    "rejeitado": 5,
+    "adiado": 2,
+    "aceito": 2
+  },
+  "feedback": {}
+}

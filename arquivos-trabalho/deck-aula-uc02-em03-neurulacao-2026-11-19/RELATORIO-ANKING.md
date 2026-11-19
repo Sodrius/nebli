@@ -39,6 +39,23 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="4f0ba4e7b9a17e60978a313afa09f6b6.webp">
 ```
 
+## folato-baixo — fonte 1480550467449
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>{{c2::<b>Neural tube</b>}}<b> defects</b> are associated with <u>low</u> {{c1::<b>folate</b>}} <b>levels</b> <i>prior to conception</i> and during pregnancy</div>
+```
+Depois:
+```html
+<div>{{c2::Neural tube}}<b> defects</b> are associated with <u>low</u> {{c1::folate}} <b>levels</b> <i>prior to conception</i> and during pregnancy</div>
+```
+
+## fecha-semana4 — fonte 1489112874704
+
+Sem alteração nos campos de conteúdo.
+
 ## dtn-neuroporos — fonte 1480550446159
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
