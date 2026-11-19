@@ -1,0 +1,150 @@
+{
+ "funcoes-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Blood</b> functions:<br><br>Moves oxygen, nutrients, hormones and wastes between organs: {{c1::transport}}<br>Brings leukocytes and antibodies to infected tissue: {{c1::defense}}<br>Buffers pH and spreads heat across the body: {{c1::homeostasis}}</div>",
+  "Because blood reaches every tissue, it links distant organs<br>Clotting (hemostasis) also protects homeostasis, so it is not a separate answer here"
+ ],
+ "hematocrito": [
+  "",
+  "About 39 to 50% in men and 35 to 45% in women<br>A thin grey layer of leukocytes and platelets lies above it<br><br><img src=\"hi04-hematocrito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "plasma-composicao": [
+  "The plasma that keeps pH and osmolarity right for cells is about {{c1::90}}% water and {{c1::7}}% <b>proteins</b>",
+  "Small solutes equilibrate with interstitial fluid, so only the proteins set plasma apart<br>The rest is salts (1%) and organic compounds such as glucose, amino acids and hormones (2%)"
+ ],
+ "soro-plasma": [
+  "Blood left to clot without anticoagulant uses up its <b>fibrinogen</b> in the clot, so the fluid above the clot is {{c1::serum}}",
+  "Plasma is collected with anticoagulant and keeps the clotting factors<br><br><img src=\"hi04-soro-plasma.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "romanowsky": [
+  "In <b>Romanowsky</b> stains such as Giemsa, the acid dye {{c1::eosin}} turns acidophilic structures pink, while methylene blue turns basophilic ones blue",
+  "Structures that bind the purple azures are called azurophilic<br>A smear spreads a drop thin so cells lie apart"
+ ],
+ "hemacia-acidofila": [
+  "Red cells are packed with hemoglobin, a <b>basic protein</b>, so they bind the acid dye eosin and are called {{c1::acidophilic}}",
+  "Hemoglobin carries O2 as oxyhemoglobin and CO2 as carbaminohemoglobin"
+ ],
+ "anemia": [
+  "<b>Anemia</b> is a shortage of functional {{c1::hemoglobin}} for oxygenating the tissues, even when the red cell count is normal",
+  "Causes: bleeding, low marrow output or faster destruction of red cells<br>Each cell may carry little hemoglobin, so it stains pale (hypochromic anemia)"
+ ],
+ "granulocitos-org": [
+  "<b>Agranulocytes</b>, the leukocytes without specific granules and with a regular nucleus, are the {{c1::monocyte}} and the {{c1::lymphocyte}}",
+  "Granulocytes (neutrophil, eosinophil, basophil) have specific granules and a lobed nucleus<br>All leukocytes also have azurophilic granules, which are lysosomes"
+ ],
+ "neutrofilo-nucleo": [
+  "A mature neutrophil nucleus is split into {{c1::2 to 5}} <b>lobes</b> joined by thin chromatin threads, while a young cell still has a curved rod nucleus",
+  "The nucleus segments as the cell ages, so many rod-nucleus cells in blood mean fast release from the marrow"
+ ],
+ "cromatina-sexual": [
+  "In female neutrophils, a small <b>drumstick</b> appendage of the nucleus holds one inactivated sex chromosome, known as the {{c1::Barr body}}",
+  "It is condensed as heterochromatin, so its genes are not transcribed"
+ ],
+ "granulos-neutrofilo-org": [
+  "",
+  "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "eosinofilo-granulos": [
+  "Eosinophil granules are large and stain with eosin because their central <b>crystalloid core</b> is made mostly of arginine-rich {{c1::major basic protein}}",
+  "Its granules also hold eosinophil cationic protein and peroxidase, toxic to parasites"
+ ],
+ "basofilo-aspecto": [
+  "Basophil granules are rich in acidic, sulfated <b>heparin</b>, so they bind the {{c1::basic}} dye so densely that they hide the nucleus",
+  "Basophils are the rarest leukocytes, under 1%, so they are hard to find in a smear<br><br><img src=\"hi04-id-basofilo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "basofilo-mastocito": [
+  "Like tissue <b>mast cells</b>, basophils bind immunoglobulin E (IgE) and release histamine, but basophils circulate in blood while mast cells live in {{c1::connective tissue}}",
+  "Different origins, similar function: both degranulate when IgE on the surface meets the antigen in allergy"
+ ],
+ "linfocito-pequeno": [
+  "A <b>small lymphocyte</b> is about as large as a {{c1::red cell}}, with a round dark nucleus filling it and only a thin blue rim of cytoplasm",
+  "A notch in the nucleus does not make it a monocyte, which is more than twice as wide as a red cell<br><br><img src=\"hi04-id-linfocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "linfocito-recircula": [
+  "Unlike other leukocytes, which do not return to the blood after entering the tissues, {{c1::lymphocytes}} <b>recirculate</b> continuously, some living for years",
+  "That explains their very variable life span, from days to years"
+ ],
+ "linfocitos-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+  "NK = natural killer<br>They look alike in smears and are told apart by surface molecules"
+ ],
+ "monocito-nao-terminal": [
+  "Granulocytes are {{c1::terminal}} cells, but the monocyte can <b>still differentiate</b>: after a brief stay in blood it becomes a macrophage in the tissue",
+  "Terminal means the cell cannot change further and works until it dies<br>Time in blood: about 8 hours (Junqueira ch. 13), 20 hours (slide 80), a few days (Junqueira ch. 12)"
+ ],
+ "monocito-maior": [
+  "Monocytes are the <b>largest</b> leukocytes in a smear, with room for over two red cells, and their kidney-shaped nucleus looks pale because it is rich in {{c1::euchromatin}}",
+  "Loose chromatin fits a cell that is not terminal<br><br><img src=\"hi04-id-monocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "plaqueta-estrutura": [
+  "The pale blue periphery of a platelet, which keeps its shape with a <b>marginal bundle</b> of microtubules, is the {{c1::hyalomere}}",
+  "The central purple granulomere stores the granules<br>Actin and myosin later retract the clot<br><br><img src=\"hi04-plaqueta.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "hemostasia-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+  "The clot then retracts by platelet actin and myosin and is removed by plasmin"
+ ],
+ "celulas-terminais": [
+  "Blood cells are highly specialized, short-lived and <b>unable to divide</b>, so they are replaced continuously from marrow stem cells by {{c1::hematopoiesis}}",
+  "Hematopoiesis draws on stem and progenitor cells that stay undifferentiated in the marrow"
+ ],
+ "nichos": [
+  "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released in the vascular niche",
+  "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "medula-estroma": [
+  "The marrow stroma is a mesh of <b>reticular cells</b> and type III collagen crossed by {{c1::sinusoid}} capillaries",
+  "Stromal cells and endothelium secrete the cytokines that drive hematopoiesis<br>Adipocytes make up about half of adult red marrow"
+ ],
+ "fatores-crescimento": [
+  "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
+  "Early factors act on many lineages, late ones on a single lineage"
+ ],
+ "epo": [
+  "Low blood oxygen makes <b>kidney</b> interstitial cells release erythropoietin, which prevents {{c1::apoptosis}} of red-cell precursors and drives hemoglobin synthesis",
+  "In hypoxia, hypoxia-inducible factor HIF-1α escapes degradation and turns on the EPO gene<br>So lung disease raises the red-cell count"
+ ],
+ "tpo-regulacao": [
+  "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
+  "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets"
+ ],
+ "g-csf": [
+  "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+  "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis"
+ ],
+ "fatores-transcricao": [
+  "<b>Inside the nucleus</b>, {{c1::transcription}} factors choose the blood lineage: they switch on the genes of one lineage and switch off those of the others",
+  "They act at every step, together with the growth factors outside the cell"
+ ],
+ "b12-folato": [
+  "Red-cell precursors need <b>DNA synthesis</b> to mature, so a lack of folic acid or {{c1::vitamin B12}} stalls erythroid maturation",
+  "Iron is the third nutrient: it goes into the heme of hemoglobin"
+ ],
+ "diferenciacao-geral": [
+  "As blood cells mature, the <b>nucleus shrinks</b> and its open chromatin becomes closed, {{c1::heterochromatic}}, while the cytoplasm fills with the final product",
+  "Hemoglobin in red cells, specific granules in granulocytes"
+ ],
+ "eritroide-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Erythroid maturation</b>, middle steps:<br><br>Smaller cell, blue cytoplasm full of ribosomes: {{c1::basophilic}} erythroblast<br>Hemoglobin plus ribosomes, pink-blue mix: {{c1::polychromatic}} erythroblast<br>Pink cytoplasm, pyknotic nucleus: {{c1::orthochromatic}} erythroblast</div>",
+  "Proerythroblast before, reticulocyte and red cell after<br>Mitoses occur only in the first stages<br><br><img src=\"hi04-maturacao-eritroide.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "mieloide-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Granulocyte maturation</b>, in order:<br><br>Large cell with the first azurophilic granules: {{c1::promyelocyte}}<br>Deeply notched nucleus: {{c1::metamyelocyte}}<br>Curved rod nucleus, last step before lobes: {{c1::band}}</div>",
+  "Myeloblast comes first, and the myelocyte sits between promyelocyte and metamyelocyte<br>From myeloblast to blood takes about 11 days<br><br><img src=\"hi04-maturacao-mieloide.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "reserva-neutrofilos": [
+  "In infection, more neutrophils reach the blood because production rises and they spend less time <b>waiting</b> in the marrow {{c1::reserve}} compartment",
+  "Exercise or epinephrine instead releases the marginated pool, with no extra production<br>Mature neutrophils wait about 4 days in the marrow reserve before entering the blood"
+ ],
+ "plaquetas-contagem": [
+  "<b>Platelets</b> circulate at {{c1::150 to 450}} thousand per microliter of blood and last <u>about 10 days</u>",
+  "Red cells are 4 to 5.4 million per microliter in women and 4.6 to 6 million in men"
+ ],
+ "bilirrubina": [
+  "When macrophages digest old red cells, <b>heme</b> is converted in the end into {{c1::bilirubin}} while the iron is reused",
+  "Globin is broken down into amino acids"
+ ],
+ "fatores-fonte-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Hematopoietic growth factors</b> by main source:<br><br>Kidney interstitial cells: {{c1::erythropoietin}}<br>Liver: {{c1::thrombopoietin}}<br>Endothelium, fibroblasts and macrophages, for the granulocyte series: {{c1::G-CSF}}</div>",
+  "G-CSF = granulocyte colony-stimulating factor<br>They act on red cells, megakaryocytes and granulocytes"
+ ]
+}

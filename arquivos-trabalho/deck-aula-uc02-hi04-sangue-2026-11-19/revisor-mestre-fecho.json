@@ -1,0 +1,16 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "d398b60c2b885fe6",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus (subagente revisor-autorais)",
+  "estado": "concluido",
+  "motivo": "Todos os 87 cards foram julgados um a um. A cobertura do deck foi confrontada com as 98 lâminas de Sangue, as 59 de Hematopoese, o Resumo P1 (F3 p.3-13), a P1 2023 (F4), as Questões I (F27) e a lista congelada. Junqueira (F38) e Liao (F18) foram conferidos por amostragem, por meio dos itens da lista e de leitura direta de trechos (granulocitopoese, p.263). Ross e Kierszenbaum não têm texto extraível.",
+  "achados": 27,
+  "decisoes": {
+    "ajustado": 12,
+    "rejeitado": 7,
+    "aceito": 6,
+    "adiado": 2
+  },
+  "feedback": {}
+}

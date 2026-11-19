@@ -1,0 +1,653 @@
+{
+  "cards": {
+    "conjuntivo-circulante": {
+      "nid": 1795123604348,
+      "campos": {
+        "Text": "Blood is a <b>connective tissue</b> whose cells float in a liquid extracellular matrix, the {{c1::plasma}}, moved through a closed system by the heart",
+        "Extra": "Blood volume is about 7% of body weight."
+      },
+      "sha256": "6badf2aa6612e5f27a8dd83fdc5e5ba5004126453c34d843569768d215e1595e",
+      "cards": [
+        1795123604350
+      ],
+      "tem_imagem": false
+    },
+    "funcoes-org": {
+      "nid": 1795123604664,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Blood</b> functions:<br><br>Moves oxygen, nutrients, hormones and wastes between organs: {{c1::transport}}<br>Brings leukocytes and antibodies to infected tissue: {{c1::defense}}<br>Buffers pH and spreads heat across the body: {{c1::homeostasis}}</div>",
+        "Extra": "Because blood reaches every tissue, it links distant organs<br>Clotting (hemostasis) also protects homeostasis, so it is not a separate answer here"
+      },
+      "sha256": "24c1b4e0c42bd416778112092d79b62fa69a73a50b761bc396bb6d7cdc333f27",
+      "cards": [
+        1795123604664
+      ],
+      "tem_imagem": false
+    },
+    "hematocrito": {
+      "nid": 1795123604918,
+      "campos": {
+        "Text": "Centrifuged blood with anticoagulant settles by <b>density</b>, and the fraction of its volume taken by the red bottom layer of erythrocytes is the {{c1::hematocrit}}",
+        "Extra": "About 39 to 50% in men and 35 to 45% in women<br>A thin grey layer of leukocytes and platelets lies above it<br><br><img src=\"hi04-hematocrito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "2138864d30bc58eee4576a788a35fa79446a8ada40345570bd2f6a40f040a873",
+      "cards": [
+        1795123604918
+      ],
+      "tem_imagem": true
+    },
+    "plasma-composicao": {
+      "nid": 1795123605170,
+      "campos": {
+        "Text": "The plasma that keeps pH and osmolarity right for cells is about {{c1::90}}% water and {{c1::7}}% <b>proteins</b>",
+        "Extra": "Small solutes equilibrate with interstitial fluid, so only the proteins set plasma apart<br>The rest is salts (1%) and organic compounds such as glucose, amino acids and hormones (2%)"
+      },
+      "sha256": "f0fcbdb6728e3f9228ad5b783ef7998870ebdb4e7245236171006c09741aab22",
+      "cards": [
+        1795123605170
+      ],
+      "tem_imagem": false
+    },
+    "proteinas-plasma-org": {
+      "nid": 1795123605418,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Plasma proteins</b> by role:<br><br>Made in the liver, holds water in the vessels: {{c1::albumin}}<br>Gamma globulins: {{c1::antibodies}}<br>Converted into fibrin in the clot: {{c1::fibrinogen}}</div>",
+        "Extra": "Lack of albumin causes generalized edema<br>Prothrombin is the other clotting protein"
+      },
+      "sha256": "5b20f737c094ada15e6212664c4bb9020bb7eedda88489508339dd96c9e61d2e",
+      "cards": [
+        1795123605418
+      ],
+      "tem_imagem": false
+    },
+    "trombina-fibrina": {
+      "nid": 1795123605668,
+      "campos": {
+        "Text": "In clotting, <b>prothrombin</b> becomes thrombin, which converts soluble fibrinogen into {{c1::fibrin}}, whose polymerized net traps blood cells",
+        "Extra": "Platelets and about 16 plasma proteins take part in the cascade."
+      },
+      "sha256": "0130feaa9adfb2d10572f1bd3a1bf8c50cbb66b9891b1580568131b277140a61",
+      "cards": [
+        1795123605668
+      ],
+      "tem_imagem": false
+    },
+    "soro-plasma": {
+      "nid": 1795123605915,
+      "campos": {
+        "Text": "Blood left to clot without anticoagulant uses up its <b>fibrinogen</b> in the clot, so the fluid above the clot is {{c1::serum}}",
+        "Extra": "Plasma is collected with anticoagulant and keeps the clotting factors<br><br><img src=\"hi04-soro-plasma.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "37d50a34010715e614443cd4f4a02d737abc24600eae75f2ade6aaa40206d366",
+      "cards": [
+        1795123605915
+      ],
+      "tem_imagem": true
+    },
+    "romanowsky": {
+      "nid": 1795123606170,
+      "campos": {
+        "Text": "In <b>Romanowsky</b> stains such as Giemsa, the acid dye {{c1::eosin}} turns acidophilic structures pink, while methylene blue turns basophilic ones blue",
+        "Extra": "Structures that bind the purple azures are called azurophilic<br>A smear spreads a drop thin so cells lie apart"
+      },
+      "sha256": "1d2637acdc3b0f1aedf08ac45cd89a0162a11cd10ee0d857d0e14ff9afd9d27f",
+      "cards": [
+        1795123606170
+      ],
+      "tem_imagem": false
+    },
+    "membrana-hemacia": {
+      "nid": 1795123608248,
+      "campos": {
+        "Text": "The biconcave shape is held by a <b>cytoskeleton</b> of {{c1::spectrin}} and actin anchored to the membrane, so its defects make spherical, fragile red cells",
+        "Extra": "This is hereditary spherocytosis, cleared early by spleen macrophages<br><br><img src=\"hi04-membrana-hemacia.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "a5d45ba65c307783ee9ef2692800e67f4d07281345def9db8cb96e40aa6f199f",
+      "cards": [
+        1795123608248
+      ],
+      "tem_imagem": true
+    },
+    "hemacia-acidofila": {
+      "nid": 1795123608492,
+      "campos": {
+        "Text": "Red cells are packed with hemoglobin, a <b>basic protein</b>, so they bind the acid dye eosin and are called {{c1::acidophilic}}",
+        "Extra": "Hemoglobin carries O2 as oxyhemoglobin and CO2 as carbaminohemoglobin"
+      },
+      "sha256": "dd3d2143c72f9d48b222402263b1cfce04b45430ac07204f2fc09a9c95efd277",
+      "cards": [
+        1795123608493
+      ],
+      "tem_imagem": false
+    },
+    "anemia": {
+      "nid": 1795123609318,
+      "campos": {
+        "Text": "<b>Anemia</b> is a shortage of functional {{c1::hemoglobin}} for oxygenating the tissues, even when the red cell count is normal",
+        "Extra": "Causes: bleeding, low marrow output or faster destruction of red cells<br>Each cell may carry little hemoglobin, so it stains pale (hypochromic anemia)"
+      },
+      "sha256": "19997edce8dd9d6baa98fda3d28803e8d8d552daf854b06d64ef754e7bb83818",
+      "cards": [
+        1795123609318
+      ],
+      "tem_imagem": false
+    },
+    "bilirrubina": {
+      "nid": 1795123609567,
+      "campos": {
+        "Text": "When macrophages digest old red cells, <b>heme</b> is converted in the end into {{c1::bilirubin}} while the iron is reused",
+        "Extra": "Globin is broken down into amino acids"
+      },
+      "sha256": "5818d32b9b75ecf754d32f7692fe0226984e634b98fa98015acaf3e750d4fe2c",
+      "cards": [
+        1795123609568
+      ],
+      "tem_imagem": false
+    },
+    "reticulocito-poucos": {
+      "nid": 1795123610319,
+      "campos": {
+        "Text": "Reticulocytes stay only <b>about a day</b> in the blood before maturing, so normally they are just {{c1::0.5 to 2.5}}% of red cells",
+        "Extra": "Many reticulocytes suggest the marrow is replacing lost cells, as after bleeding."
+      },
+      "sha256": "bd9fc5f6042aecc15e44a00171c547338cef965944338a07dfba37f0116e085f",
+      "cards": [
+        1795123610319
+      ],
+      "tem_imagem": false
+    },
+    "granulocitos-org": {
+      "nid": 1795123610992,
+      "campos": {
+        "Text": "<b>Agranulocytes</b>, the leukocytes without specific granules and with a regular nucleus, are the {{c1::monocyte}} and the {{c1::lymphocyte}}",
+        "Extra": "Granulocytes (neutrophil, eosinophil, basophil) have specific granules and a lobed nucleus<br>All leukocytes also have azurophilic granules, which are lysosomes"
+      },
+      "sha256": "e626c12dac13a8d3424ee4abfc3b48b65dd9ca866af015d58aef7e0093b4f2bf",
+      "cards": [
+        1795123610992
+      ],
+      "tem_imagem": false
+    },
+    "neutrofilo-nucleo": {
+      "nid": 1795123611242,
+      "campos": {
+        "Text": "A mature neutrophil nucleus is split into {{c1::2 to 5}} <b>lobes</b> joined by thin chromatin threads, while a young cell still has a curved rod nucleus",
+        "Extra": "The nucleus segments as the cell ages, so many rod-nucleus cells in blood mean fast release from the marrow"
+      },
+      "sha256": "39f1c08b701ada5ccea7ccc5b85d414adc608860541256e8b7dc6a0952c0024f",
+      "cards": [
+        1795123611242
+      ],
+      "tem_imagem": false
+    },
+    "cromatina-sexual": {
+      "nid": 1795123611995,
+      "campos": {
+        "Text": "In female neutrophils, a small <b>drumstick</b> appendage of the nucleus holds one inactivated sex chromosome, known as the {{c1::Barr body}}",
+        "Extra": "It is condensed as heterochromatin, so its genes are not transcribed"
+      },
+      "sha256": "f2130194a8b56758dd098b874ecf5014e5742a0a1df7157ce68ca9ecf697a8e8",
+      "cards": [
+        1795123611995
+      ],
+      "tem_imagem": false
+    },
+    "nome-neutrofilo": {
+      "nid": 1795123612491,
+      "campos": {
+        "Text": "Eosinophil granules bind the acid dye and basophil granules the basic dye, whereas <b>neutrophil</b> specific granules stain {{c1::neutral}}, which names the cell",
+        "Extra": "The P1 marked false that the name comes from neutralizing microbes"
+      },
+      "sha256": "7885ab2cda9255afc2f41982310de42f4a2b1a787800fd574ec4f94658d2bb32",
+      "cards": [
+        1795123612491
+      ],
+      "tem_imagem": false
+    },
+    "granulos-neutrofilo-org": {
+      "nid": 1795123613065,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
+        "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "d36485650cd1a390c9b0d3d42252514161a44effef1384de67ef8015e1474840",
+      "cards": [
+        1795123613065
+      ],
+      "tem_imagem": true
+    },
+    "diapedese": {
+      "nid": 1795123613318,
+      "campos": {
+        "Text": "Leukocytes leave venules by actively squeezing between endothelial cells with <b>amoeboid</b> movements, a process called {{c1::diapedesis}}",
+        "Extra": "They are guided by chemotaxis, moving toward higher concentrations of signals from the injured tissue."
+      },
+      "sha256": "38cddef0fa7fe3b9e24af5c49a127f8a00b8a3d7e575626de06c14789766db54",
+      "cards": [
+        1795123613318
+      ],
+      "tem_imagem": false
+    },
+    "eosinofilo-granulos": {
+      "nid": 1795123613817,
+      "campos": {
+        "Text": "Eosinophil granules are large and stain with eosin because their central <b>crystalloid core</b> is made mostly of arginine-rich {{c1::major basic protein}}",
+        "Extra": "Its granules also hold eosinophil cationic protein and peroxidase, toxic to parasites"
+      },
+      "sha256": "5ee27270c987ec3ea0188b220103b8ebe8f7a358a9554b2d6f2926359a5ec54c",
+      "cards": [
+        1795123613817
+      ],
+      "tem_imagem": false
+    },
+    "identifica-granulocito-org": {
+      "nid": 1795123614635,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Identify the granulocyte</b> in a smear:<br><br>2 to 5 lobes, small pale granules: {{c1::neutrophil}}<br>Bilobed nucleus, large pink granules: {{c1::eosinophil}}<br>Large dark granules hide the nucleus: {{c1::basophil}}</div>",
+        "Extra": "Agranulocytes: monocyte, kidney nucleus and largest cell, and lymphocyte, round dark nucleus, size of a red cell"
+      },
+      "sha256": "dad683795f7c54c6cddf25f5b923e011d37202c40245feed3e607031efe470a0",
+      "cards": [
+        1795123614635
+      ],
+      "tem_imagem": false
+    },
+    "basofilo-aspecto": {
+      "nid": 1795123615492,
+      "campos": {
+        "Text": "Basophil granules are rich in acidic, sulfated <b>heparin</b>, so they bind the {{c1::basic}} dye so densely that they hide the nucleus",
+        "Extra": "Basophils are the rarest leukocytes, under 1%, so they are hard to find in a smear<br><br><img src=\"hi04-id-basofilo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "8a8526b1f285a6db8b751acaaf04d7179701045c0a661ab0fb086c52d652dd29",
+      "cards": [
+        1795123615492
+      ],
+      "tem_imagem": true
+    },
+    "basofilo-mastocito": {
+      "nid": 1795123616241,
+      "campos": {
+        "Text": "Like tissue <b>mast cells</b>, basophils bind immunoglobulin E (IgE) and release histamine, but basophils circulate in blood while mast cells live in {{c1::connective tissue}}",
+        "Extra": "Different origins, similar function: both degranulate when IgE on the surface meets the antigen in allergy"
+      },
+      "sha256": "4b85620b5a267948b1c212af4a8a0e0c75e6a78c531c7ab1dcaea092122bb286",
+      "cards": [
+        1795123616241
+      ],
+      "tem_imagem": false
+    },
+    "linfocito-funcional": {
+      "nid": 1795123616492,
+      "campos": {
+        "Text": "Among the leukocytes, the {{c1::lymphocytes}} are the main <b>functional cells</b> of the immune system, recognizing foreign molecules and fighting them with antibodies or cytotoxicity",
+        "Extra": "Monocytes are also agranulocytes but act as phagocytes and antigen presenters"
+      },
+      "sha256": "903101cba3980f2978eed76549e402185ac6689e03da437f930bfd2f21aaf94c",
+      "cards": [
+        1795123616492
+      ],
+      "tem_imagem": false
+    },
+    "linfocito-pequeno": {
+      "nid": 1795123617068,
+      "campos": {
+        "Text": "A <b>small lymphocyte</b> is about as large as a {{c1::red cell}}, with a round dark nucleus filling it and only a thin blue rim of cytoplasm",
+        "Extra": "A notch in the nucleus does not make it a monocyte, which is more than twice as wide as a red cell<br><br><img src=\"hi04-id-linfocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "e1a5c0c9d3bf9b5a84a4c279a802dc755f90182ac838f3d2119195a073e2b7df",
+      "cards": [
+        1795123617068
+      ],
+      "tem_imagem": true
+    },
+    "linfocito-recircula": {
+      "nid": 1795123617818,
+      "campos": {
+        "Text": "Unlike other leukocytes, which do not return to the blood after entering the tissues, {{c1::lymphocytes}} <b>recirculate</b> continuously, some living for years",
+        "Extra": "That explains their very variable life span, from days to years"
+      },
+      "sha256": "0708e83110493f247e2bf9ec199abf9a48de83dbc7e132e9bcfdec1da711ffc7",
+      "cards": [
+        1795123617818
+      ],
+      "tem_imagem": false
+    },
+    "linfocitos-org": {
+      "nid": 1795123618068,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+        "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules"
+      },
+      "sha256": "9bfe503275005313f29990041090600c60d40a08a4951889cf821ba060bfe917",
+      "cards": [
+        1795123618068
+      ],
+      "tem_imagem": false
+    },
+    "monocito-nao-terminal": {
+      "nid": 1795123619143,
+      "campos": {
+        "Text": "Granulocytes are {{c1::terminal}} cells, but the monocyte can <b>still differentiate</b>: after a brief stay in blood it becomes a macrophage in the tissue",
+        "Extra": "Terminal means the cell cannot change further and works until it dies<br>Time in blood: about 8 hours (Junqueira ch. 13), 20 hours (slide 80), a few days (Junqueira ch. 12)"
+      },
+      "sha256": "3070113b54d2aa657c220387e1f3fd6d18f7180d6efd1fc192795f7e9f7fd9e0",
+      "cards": [
+        1795123619143
+      ],
+      "tem_imagem": false
+    },
+    "monocito-maior": {
+      "nid": 1795123619393,
+      "campos": {
+        "Text": "Monocytes are the <b>largest</b> leukocytes in a smear, with room for over two red cells, and their kidney-shaped nucleus looks pale because it is rich in {{c1::euchromatin}}",
+        "Extra": "Loose chromatin fits a cell that is not terminal<br><br><img src=\"hi04-id-monocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "64f189b04cc85d21ae7e3a6efec3d5c44962cc531e41faf1f1277a928e531f36",
+      "cards": [
+        1795123619394
+      ],
+      "tem_imagem": true
+    },
+    "plaquetas-contagem": {
+      "nid": 1795123620144,
+      "campos": {
+        "Text": "<b>Platelets</b> circulate at {{c1::150 to 450}} thousand per microliter of blood and last <u>about 10 days</u>",
+        "Extra": "Red cells are 4 to 5.4 million per microliter in women and 4.6 to 6 million in men"
+      },
+      "sha256": "ebd03b187305d93d81510a3a597522f2f163d32f61e8a1525e75bfe275f8a736",
+      "cards": [
+        1795123620144
+      ],
+      "tem_imagem": false
+    },
+    "plaqueta-estrutura": {
+      "nid": 1795123620714,
+      "campos": {
+        "Text": "The pale blue periphery of a platelet, which keeps its shape with a <b>marginal bundle</b> of microtubules, is the {{c1::hyalomere}}",
+        "Extra": "The central purple granulomere stores the granules<br>Actin and myosin later retract the clot<br><br><img src=\"hi04-plaqueta.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "5c456aed482ec9285dcf43ca77034fee75bd2f72f7967b1712bacb50fa2046be",
+      "cards": [
+        1795123620714
+      ],
+      "tem_imagem": true
+    },
+    "hemostasia-org": {
+      "nid": 1795123620969,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+        "Extra": "The clot then retracts by platelet actin and myosin and is removed by plasmin"
+      },
+      "sha256": "b443986a2e9b5ec22075a79c2f5503876ac4320ac7b133972fb0ba070b603524",
+      "cards": [
+        1795123620969
+      ],
+      "tem_imagem": false
+    },
+    "medula-vermelha-amarela": {
+      "nid": 1795123621218,
+      "campos": {
+        "Text": "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
+        "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "5d94e1663f877fe8c83d6e0f355245d42eec037508b226857061977c919dd060",
+      "cards": [
+        1795123621218
+      ],
+      "tem_imagem": true
+    },
+    "celulas-terminais": {
+      "nid": 1795123621968,
+      "campos": {
+        "Text": "Blood cells are highly specialized, short-lived and <b>unable to divide</b>, so they are replaced continuously from marrow stem cells by {{c1::hematopoiesis}}",
+        "Extra": "Hematopoiesis draws on stem and progenitor cells that stay undifferentiated in the marrow"
+      },
+      "sha256": "19e2e974c62e6292a1068b6ba66476495acbd54c48c8d97636d5d24d9dafdd15",
+      "cards": [
+        1795123621968
+      ],
+      "tem_imagem": false
+    },
+    "sitios-org": {
+      "nid": 1795123622217,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Hematopoiesis</b> by period:<br><br>Embryo, first weeks: {{c1::yolk sac}}<br>Fetus, peak at 3 to 4 months: {{c1::liver}}<br>From birth on: {{c1::bone marrow}}</div>",
+        "Extra": "Spleen and thymus also help in the fetus<br>In adults red marrow stays in sternum, vertebrae, ribs and skull<br><br><img src=\"hi04-sitios.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "f572e4794686bdeac1877041e473e48e13edc896185cc727a2fd473a2f46d1cd",
+      "cards": [
+        1795123622217
+      ],
+      "tem_imagem": true
+    },
+    "blasto-morfologia": {
+      "nid": 1795123623142,
+      "campos": {
+        "Text": "Stem and progenitor cells look alike, like large lymphocytes, so the first cell with a <b>lineage-specific</b> look is the precursor, or {{c1::blast}}",
+        "Extra": "Potency and self-renewal fall at each step while specialization rises."
+      },
+      "sha256": "5444ffeeb7a5de98173b7e88507879d079e4a3ca76f01fda67b2d6c1aad7edfe",
+      "cards": [
+        1795123623142
+      ],
+      "tem_imagem": false
+    },
+    "nichos": {
+      "nid": 1795123623392,
+      "campos": {
+        "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released in the vascular niche",
+        "Extra": "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "658a0c066f43f96df0fc32a677726d74603436d2dd7b21c24cef07da87b55d43",
+      "cards": [
+        1795123623393
+      ],
+      "tem_imagem": true
+    },
+    "medula-estroma": {
+      "nid": 1795123623642,
+      "campos": {
+        "Text": "The marrow stroma is a mesh of <b>reticular cells</b> and type III collagen crossed by {{c1::sinusoid}} capillaries",
+        "Extra": "Stromal cells and endothelium secrete the cytokines that drive hematopoiesis<br>Adipocytes make up about half of adult red marrow"
+      },
+      "sha256": "8093fd79f2508cc79cb2a6978c4acd4af84f753e4959610d0ef7283cc0e735a7",
+      "cards": [
+        1795123623642
+      ],
+      "tem_imagem": false
+    },
+    "sangue-periferico": {
+      "nid": 1795123623892,
+      "campos": {
+        "Text": "Compared with bone marrow, full of precursors, <b>peripheral blood</b> holds only mature circulating cells and proportionally more {{c1::erythrocytes}}",
+        "Extra": "Peripheral blood has proportionally fewer platelets and leukocytes than marrow"
+      },
+      "sha256": "86f672bc9f52ebcfde3efc383a4d018248eff2d1d5b70bf826514b98b9038dd6",
+      "cards": [
+        1795123623892
+      ],
+      "tem_imagem": false
+    },
+    "fatores-crescimento": {
+      "nid": 1795123624144,
+      "campos": {
+        "Text": "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
+        "Extra": "Early factors act on many lineages, late ones on a single lineage"
+      },
+      "sha256": "946dc541d15dcf648e4d65080b9ea8e31c11d9e2e2784d1f7240ba8017393d34",
+      "cards": [
+        1795123624144
+      ],
+      "tem_imagem": false
+    },
+    "epo": {
+      "nid": 1795123624393,
+      "campos": {
+        "Text": "Low blood oxygen makes <b>kidney</b> interstitial cells release erythropoietin, which prevents {{c1::apoptosis}} of red-cell precursors and drives hemoglobin synthesis",
+        "Extra": "In hypoxia, hypoxia-inducible factor HIF-1α escapes degradation and turns on the EPO gene<br>So lung disease raises the red-cell count"
+      },
+      "sha256": "84e689abb84a0075fc065a0b72a60685244b32fe29a2bb1df95f35d7538da029",
+      "cards": [
+        1795123624393
+      ],
+      "tem_imagem": false
+    },
+    "tpo-regulacao": {
+      "nid": 1795123624967,
+      "campos": {
+        "Text": "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
+        "Extra": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets"
+      },
+      "sha256": "d69baf033d2be3a5fe46d8a85273c911c31999084419c2548c4ea8630a97e067",
+      "cards": [
+        1795123624967
+      ],
+      "tem_imagem": false
+    },
+    "g-csf": {
+      "nid": 1795123625219,
+      "campos": {
+        "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+        "Extra": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis"
+      },
+      "sha256": "80754db5918868e5ba6d8e9413ae0785dab2889e4b96fcae6f15fc39e081aa2e",
+      "cards": [
+        1795123625219
+      ],
+      "tem_imagem": false
+    },
+    "fatores-transcricao": {
+      "nid": 1795123625470,
+      "campos": {
+        "Text": "<b>Inside the nucleus</b>, {{c1::transcription}} factors choose the blood lineage: they switch on the genes of one lineage and switch off those of the others",
+        "Extra": "They act at every step, together with the growth factors outside the cell"
+      },
+      "sha256": "69e6b286c091250f98421ecde3a5814aba90cbb336b4bafa24d6601e315e7b38",
+      "cards": [
+        1795123625470
+      ],
+      "tem_imagem": false
+    },
+    "b12-folato": {
+      "nid": 1795123625719,
+      "campos": {
+        "Text": "Red-cell precursors need <b>DNA synthesis</b> to mature, so a lack of folic acid or {{c1::vitamin B12}} stalls erythroid maturation",
+        "Extra": "Iron is the third nutrient: it goes into the heme of hemoglobin"
+      },
+      "sha256": "b7df27b2bfc83a5252411b64d555b98206ae482a83d8f72c93f61c6604209aab",
+      "cards": [
+        1795123625720
+      ],
+      "tem_imagem": false
+    },
+    "fatores-fonte-org": {
+      "nid": 1795123625968,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Hematopoietic growth factors</b> by main source:<br><br>Kidney interstitial cells: {{c1::erythropoietin}}<br>Liver: {{c1::thrombopoietin}}<br>Endothelium, fibroblasts and macrophages, for the granulocyte series: {{c1::G-CSF}}</div>",
+        "Extra": "G-CSF = granulocyte colony-stimulating factor<br>They act on red cells, megakaryocytes and granulocytes"
+      },
+      "sha256": "f716bcc13c1c96da13e16898e9583e2c6c0b7b84fe6536b1cb72c4c2489bdcf1",
+      "cards": [
+        1795123625968
+      ],
+      "tem_imagem": false
+    },
+    "diferenciacao-geral": {
+      "nid": 1795123627641,
+      "campos": {
+        "Text": "As blood cells mature, the <b>nucleus shrinks</b> and its open chromatin becomes closed, {{c1::heterochromatic}}, while the cytoplasm fills with the final product",
+        "Extra": "Hemoglobin in red cells, specific granules in granulocytes"
+      },
+      "sha256": "f2c267f375d147d24739916425a0d0232f02820be0f20caa13bc5ae22c7bdae8",
+      "cards": [
+        1795123627641
+      ],
+      "tem_imagem": false
+    },
+    "eritroide-org": {
+      "nid": 1795123627893,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Erythroid maturation</b>, middle steps:<br><br>Smaller cell, blue cytoplasm full of ribosomes: {{c1::basophilic}} erythroblast<br>Hemoglobin plus ribosomes, pink-blue mix: {{c1::polychromatic}} erythroblast<br>Pink cytoplasm, pyknotic nucleus: {{c1::orthochromatic}} erythroblast</div>",
+        "Extra": "Proerythroblast before, reticulocyte and red cell after<br>Mitoses occur only in the first stages<br><br><img src=\"hi04-maturacao-eritroide.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "4035306e1ef2f78f8dafa7dd2a7fb50a05520d9ef7b756282a24a6e7472ffacf",
+      "cards": [
+        1795123627893
+      ],
+      "tem_imagem": true
+    },
+    "perda-nucleo": {
+      "nid": 1795123628142,
+      "campos": {
+        "Text": "Losing the nucleus leaves room for <b>more hemoglobin</b>, cuts the cell's own O2 use and makes it smaller and more {{c1::deformable}}",
+        "Extra": "A macrophage at the center of the erythroblastic island eats the extruded nuclei."
+      },
+      "sha256": "2d2401a56a5a8aa29cb8cf2594a4acb52707dcf6a2451a3f4c81fcf2d4042668",
+      "cards": [
+        1795123628142
+      ],
+      "tem_imagem": false
+    },
+    "mieloide-org": {
+      "nid": 1795123628392,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Granulocyte maturation</b>, in order:<br><br>Large cell with the first azurophilic granules: {{c1::promyelocyte}}<br>Deeply notched nucleus: {{c1::metamyelocyte}}<br>Curved rod nucleus, last step before lobes: {{c1::band}}</div>",
+        "Extra": "Myeloblast comes first, and the myelocyte sits between promyelocyte and metamyelocyte<br>From myeloblast to blood takes about 11 days<br><br><img src=\"hi04-maturacao-mieloide.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "23a37ae1203ab827da9c7cee4e2763176fc5d5a7379575046b76108267ae8fd7",
+      "cards": [
+        1795123628392
+      ],
+      "tem_imagem": true
+    },
+    "desvio-esquerda": {
+      "nid": 1795123628713,
+      "campos": {
+        "Text": "When infection or a growth factor speeds neutrophil release, <b>immature forms</b> such as band cells reach the blood, a {{c1::left shift}}",
+        "Extra": "The marrow reserve is used up before maturation ends."
+      },
+      "sha256": "92a8642249b57eee4aedb7966c931872f333af6e47df97d974ebac851e5154d9",
+      "cards": [
+        1795123628713
+      ],
+      "tem_imagem": false
+    },
+    "megacariocito-endomitose": {
+      "nid": 1795123628968,
+      "campos": {
+        "Text": "Megakaryocytes replicate their DNA <b>without dividing</b>, by {{c1::endomitosis}}, becoming giant polyploid cells whose cytoplasm will form many platelets",
+        "Extra": "Demarcation membranes outline each future platelet."
+      },
+      "sha256": "366df10d22cde5e6ffbec120bee647fc64f0de3271178e20628e5f9e2909e3a7",
+      "cards": [
+        1795123628968
+      ],
+      "tem_imagem": false
+    },
+    "proplaquetas": {
+      "nid": 1795123629220,
+      "campos": {
+        "Text": "Megakaryocytes sit next to marrow {{c1::sinusoids}} and push <b>long processes</b> into their lumen, whose tips break off as platelets",
+        "Extra": "Platelets are released continuously, not only when clotting is needed."
+      },
+      "sha256": "5d9653bb8d26a1b6656bb9988097340aa591a1dc52d9c32cd709ea419af2a890",
+      "cards": [
+        1795123629220
+      ],
+      "tem_imagem": false
+    },
+    "reserva-neutrofilos": {
+      "nid": 1795123629469,
+      "campos": {
+        "Text": "In infection, more neutrophils reach the blood because production rises and they spend less time <b>waiting</b> in the marrow {{c1::reserve}} compartment",
+        "Extra": "Exercise or epinephrine instead releases the marginated pool, with no extra production<br>Mature neutrophils wait about 4 days in the marrow reserve before entering the blood"
+      },
+      "sha256": "d6ba144dee5718c842dd5db7cf1014ec858b1d477a7a5487fa568917ae49cb20",
+      "cards": [
+        1795123629469
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

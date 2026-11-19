@@ -1,13 +1,13 @@
 {
  "campos": {
   "hematocrito:Extra": {
-   "sha256": "615ce9117f943d813bdbda051f47b76df431c8709282fd66fc087e8215ecc78e",
+   "sha256": "ec1b5f73295d0ed054f802f059eb73f6d854312775cab1e8fab98a91aede916d",
    "viewport": 390,
    "medidas": [
     {
      "width": 389.40625,
-     "height": 404.46875,
-     "naturalWidth": 517,
+     "height": 363.65625,
+     "naturalWidth": 575,
      "naturalHeight": 537,
      "available": 389,
      "overflow": false,
@@ -16,7 +16,7 @@
    ]
   },
   "soro-plasma:Extra": {
-   "sha256": "6acc4955120f58baa68cb4d329d9bd36b37368d87a2ca92d7782ffaf7c31e02f",
+   "sha256": "fdcc9522dfcdd5bc98bc0e30a57774ede4e15735d4cdb6f8fcbe9748f44d8a72",
    "viewport": 390,
    "medidas": [
     {
@@ -154,7 +154,7 @@
    ]
   },
   "granulos-neutrofilo-org:Extra": {
-   "sha256": "59d411fd100deaea10980ca20fd397574e9302f67b56e0d0e39af6df17ea1e2a",
+   "sha256": "809b05b4b80279902a9b87bab23f245680f577998da8923f61522d35394bbc12",
    "viewport": 390,
    "medidas": [
     {
@@ -183,8 +183,8 @@
     }
    ]
   },
-  "basofilo-aspecto:Text": {
-   "sha256": "d88e90e73dc1f074a0a2d6044c5250e7189bd4d232a057e41a06e2b6bee9229e",
+  "basofilo-aspecto:Extra": {
+   "sha256": "de6d936d661120a804526c8908e440829ebe292424af2ee1b6f0a6ec60772796",
    "viewport": 390,
    "medidas": [
     {
@@ -194,7 +194,7 @@
      "naturalHeight": 218,
      "available": 389,
      "overflow": false,
-     "key": "basofilo-aspecto:Text:0"
+     "key": "basofilo-aspecto:Extra:0"
     }
    ]
   },
@@ -213,8 +213,8 @@
     }
    ]
   },
-  "linfocito-pequeno:Text": {
-   "sha256": "15d75dcc232fc8e77e6be4a5371f9e4c1dd90641a6e73bebcd6ca69a1334bfe5",
+  "linfocito-pequeno:Extra": {
+   "sha256": "6de793dae390edda4d8565397be90d8b5a69aabb6a8f9a88b2e4254ba97bf0f9",
    "viewport": 390,
    "medidas": [
     {
@@ -224,7 +224,7 @@
      "naturalHeight": 216,
      "available": 389,
      "overflow": false,
-     "key": "linfocito-pequeno:Text:0"
+     "key": "linfocito-pequeno:Extra:0"
     }
    ]
   },
@@ -252,8 +252,8 @@
     }
    ]
   },
-  "monocito-maior:Text": {
-   "sha256": "c1a6e4894646c3df80b0bf33a1d4a9ab31db8c822df219941f1e1de3cd2e59ca",
+  "monocito-maior:Extra": {
+   "sha256": "ec189cc02495caf7cc0387948d9ba1783c01a59301acc33999c9e2841fb4b04b",
    "viewport": 390,
    "medidas": [
     {
@@ -263,12 +263,12 @@
      "naturalHeight": 132,
      "available": 389,
      "overflow": false,
-     "key": "monocito-maior:Text:0"
+     "key": "monocito-maior:Extra:0"
     }
    ]
   },
   "plaqueta-estrutura:Extra": {
-   "sha256": "ccc3a5ee37d75213a8a7922d7d9ce1ab4d336143ad309dfd29b094e5849f5835",
+   "sha256": "6a675d65f8e3e631e24a90488444cf05c1093f5ddd9e3ebaaeba32773c425b11",
    "viewport": 390,
    "medidas": [
     {
@@ -328,14 +328,14 @@
    ]
   },
   "nichos:Extra": {
-   "sha256": "f802bf7b418bac6275f6f8545b438cb1e3623b97c1cc00f9b7ae68a2c09e7c11",
+   "sha256": "4e5ffb0ea76398ce96cf54513fdaad95132f7b5a147e02ce401f0289d67de148",
    "viewport": 390,
    "medidas": [
     {
      "width": 389.40625,
-     "height": 282.625,
-     "naturalWidth": 682,
-     "naturalHeight": 495,
+     "height": 181.25,
+     "naturalWidth": 1100,
+     "naturalHeight": 512,
      "available": 389,
      "overflow": false,
      "key": "nichos:Extra:0"
@@ -358,7 +358,7 @@
    ]
   },
   "mieloide-org:Extra": {
-   "sha256": "0617e164c9fb47e55697ffe091784a800327c197973f51a851467e26c3653bfa",
+   "sha256": "f82e0f8d327146456152d0c540ba1ddb6ee26ebd5c484dd88f9c313aa4a95949",
    "viewport": 390,
    "medidas": [
     {
@@ -369,6 +369,30 @@
      "available": 389,
      "overflow": false,
      "key": "mieloide-org:Extra:0"
+    }
+   ]
+  },
+  "ak1480563965313:Extra": {
+   "sha256": "38b14b3576ec282bd08e10357de62f91504040105e693d3622dea6b708d3ce57",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.390625,
+     "height": 483.125,
+     "naturalWidth": 403,
+     "naturalHeight": 500,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1480563965313:Extra:0"
+    },
+    {
+     "width": 389.390625,
+     "height": 292.046875,
+     "naturalWidth": 800,
+     "naturalHeight": 600,
+     "available": 389,
+     "overflow": false,
+     "key": "ak1480563965313:Extra:1"
     }
    ]
   }

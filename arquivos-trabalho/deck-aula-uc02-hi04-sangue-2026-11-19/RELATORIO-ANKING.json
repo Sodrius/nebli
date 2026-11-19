@@ -1,5 +1,5 @@
 {
-  "selection_hash": "d398b60c2b885fe6",
+  "selection_hash": "c3e9be4ce6402e74",
   "notas": [
     {
       "key": "ak1520729572199",
@@ -292,6 +292,20 @@
       ]
     },
     {
+      "key": "ak1473385326286",
+      "source_nid": 1473385326286,
+      "fields_hash": "c06a6d331d20b4fa021e9dd7b3415b777c2924d53b6e40a7bb054ef40e01d38b",
+      "source_hash": "98a3dff8a05415ffbd8cfb9e4d71992dc4775f30e8d266fef646da3519e218ea",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b>Erythropoietin </b>(EPO)}} is a <u>hormone</u> synthesized in the <u>kidneys</u> in response to {{c2::<b>hypoxia</b>}}</div>",
+          "depois": "<div>{{c1::Erythropoietin (EPO)}} is a <u>hormone</u> synthesized in the <u>kidneys</u> in response to {{c2::hypoxia}}</div>",
+          "motivo": "crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
       "key": "ak1480563839363",
       "source_nid": 1480563839363,
       "fields_hash": "f6f7f2172b79717af03a1d3df574a37b4374c86fe98334053c7028e49305fc7b",
@@ -372,6 +386,26 @@
       ]
     },
     {
+      "key": "ak1480563965313",
+      "source_nid": 1480563965313,
+      "fields_hash": "21feb6a7d37cdf143347d17c333511c9fd27a4e4765295d2749675a8f64c723e",
+      "source_hash": "b9c7c8cdb4e0d36789edfb982a2e5de3940ca90266d27456ef7d0dbb1a3fcf65",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "A(n) {{c1::<b>left</b>}}<b> shift</b> is an <u>increase</u> in <b>neutrophil</b> <i>precursors</i>, such as band cells and metamyelocytes, in peripheral blood",
+          "depois": "A(n) {{c1::left}}<b> shift</b> is an <u>increase</u> in <b>neutrophil</b> <i>precursors</i>, such as band cells and metamyelocytes, in peripheral blood",
+          "motivo": "crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69a7994c345cfd4b72e3d9a048296bb6.jpg\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.<br></span></i><br><span style=\"font-size: 10pt;\"><img src=\"0f95df0026d6469cacb53751677cac8f.JPG\" alt=\"File:Chronic Myeloid Leukemia smear 2009-04-09.JPG\"></span><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Chronic_Myeloid_Leukemia_smear_2009-04-09.JPG\">Paulo Henrique Orlandi Mourao</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>",
+          "depois": "<img src=\"69a7994c345cfd4b72e3d9a048296bb6.jpg\"><img src=\"0f95df0026d6469cacb53751677cac8f.JPG\" alt=\"File:Chronic Myeloid Leukemia smear 2009-04-09.JPG\"></span>",
+          "motivo": "crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
       "key": "sh-1791647353546",
       "source_nid": 1476502591395,
       "fields_hash": "a3a5729beeddd959307351ebf8fdc8fef6a02702c094ef15eac000677b0ad2ad",
@@ -439,6 +473,13 @@
           "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
         }
       ]
+    },
+    {
+      "key": "sh-1791780361432",
+      "source_nid": 1487642722079,
+      "fields_hash": "f7ccaaee7b532f467d7d24018c10a17e40909119497cd9318afa3d9c1b954b6c",
+      "source_hash": "6ad8325758073a64ab8cd689195507d57cc3d0bdaf446768ff4703bd20a33977",
+      "alteracoes": []
     },
     {
       "key": "sh-1791780359733",

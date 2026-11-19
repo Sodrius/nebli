@@ -1,0 +1,32 @@
+{
+ "cards": {
+  "bilirrubina": {
+   "campos": {
+    "Text": "When macrophages digest old red cells, <b>heme</b> is converted in the end into {{c1::bilirubin}} while the iron is reused",
+    "Extra": "Globin is broken down into amino acids"
+   },
+   "sha256": "5818d32b9b75ecf754d32f7692fe0226984e634b98fa98015acaf3e750d4fe2c"
+  },
+  "plaquetas-contagem": {
+   "campos": {
+    "Text": "<b>Platelets</b> circulate at {{c1::150 to 450}} thousand per microliter of blood and last <u>about 10 days</u>",
+    "Extra": "Red cells are 4 to 5.4 million per microliter in women and 4.6 to 6 million in men"
+   },
+   "sha256": "ebd03b187305d93d81510a3a597522f2f163d32f61e8a1525e75bfe275f8a736"
+  },
+  "fatores-fonte-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Hematopoietic growth factors</b> by main source:<br><br>Kidney interstitial cells: {{c1::erythropoietin}}<br>Liver: {{c1::thrombopoietin}}<br>Endothelium, fibroblasts and macrophages, for the granulocyte series: {{c1::G-CSF}}</div>",
+    "Extra": "G-CSF = granulocyte colony-stimulating factor<br>They act on red cells, megakaryocytes and granulocytes"
+   },
+   "sha256": "f716bcc13c1c96da13e16898e9583e2c6c0b7b84fe6536b1cb72c4c2489bdcf1"
+  },
+  "reserva-neutrofilos": {
+   "campos": {
+    "Text": "In infection, more neutrophils reach the blood because production rises and they spend less time <b>waiting</b> in the marrow {{c1::reserve}} compartment",
+    "Extra": "Exercise or epinephrine instead releases the marginated pool, with no extra production<br>Mature neutrophils wait about 4 days in the marrow reserve before entering the blood"
+   },
+   "sha256": "d6ba144dee5718c842dd5db7cf1014ec858b1d477a7a5487fa568917ae49cb20"
+  }
+ }
+}

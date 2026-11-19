@@ -1,0 +1,2321 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet revisor-autorais (subagente)",
+  "execucao": "2026-11-19 18:17 revisor-unico-hi04-20261119"
+ },
+ "plan_hash_revisado": "d398b60c2b885fe6",
+ "completude": [
+  {
+   "item": "F38 p. 265",
+   "veredito": "falta",
+   "o_que_falta": "A lista traz o item (compartimentos dos neutrófilos; a infecção lança formas jovens), mas nenhum card diz como a infecção causa neutrofilia (mais produção e menos tempo na reserva medular) nem a neutrofilia sem produção (epinefrina e exercício soltam o pool marginal). Só o desvio à esquerda usa a ideia pela metade.",
+   "proposta": "Frente: In infection, neutrophils reach the blood in larger numbers because production rises and they spend less time in the marrow {{c1::reserve}} compartment<br>Verso: The mitotic compartment takes about 3 days, maturation 4 and reserve about 4<br>Exercise or epinephrine instead releases the marginated pool, with no extra production",
+   "resolucao": "aceita: card novo reserva-neutrofilos"
+  },
+  {
+   "item": "F4 p. 3 (P1 2023, Q3e)",
+   "veredito": "falta",
+   "o_que_falta": "A prova marca como falso \"o nome neutrófilo vem de neutralizar agentes infecciosos\". A lista cita o item mas não há card sobre a origem do nome (grânulos que não ligam nem corante ácido nem básico).",
+   "proposta": "Frente: Eosinophil granules bind the acid dye eosin and basophil granules the basic dye, whereas <b>neutrophil</b> specific granules stain {{c1::neutral}}, which names the cell, not microbe neutralization<br>Verso: Neutrophils do kill microbes by phagocytosis, but the name refers to staining (P1 2023 marked the other reading false)",
+   "resolucao": "aceita: card novo nome-neutrofilo"
+  },
+  {
+   "item": "F4 p. 3 (P1 2023, Q3d) e L71",
+   "veredito": "falta",
+   "o_que_falta": "A prova troca \"linfócitos\" por \"leucócitos\" como principais células funcionais do sistema imune (falso); a lista mapeou L71 em linfocitos-org, mas nenhum card diz isso.",
+   "proposta": "Frente: Among the leukocytes, the {{c1::lymphocytes}} are the main <b>functional cells</b> of the immune system: they recognize foreign molecules and fight them by antibody or cytotoxic responses<br>Verso: Not all leukocytes are agranulocytes with this role; monocytes are also agranulocytes but act as phagocytes and antigen presenters",
+   "resolucao": "aceita: card novo linfocito-funcional"
+  },
+  {
+   "item": "L24 e F38 p. 243 (tab. 12.3), p. 252",
+   "veredito": "falta",
+   "o_que_falta": "Contagem de plaquetas (150 a 450 mil por microlitro) e de hemácias (4 a 6 milhões) está na lista (L24) e no Junqueira, mas só os leucócitos têm card.",
+   "proposta": "Frente: Platelets circulate at {{c1::150}} to {{c1::450}} thousand per microliter of blood and last about 10 days<br>Verso: Red cells: 4 to 5.4 million (women) and 4.6 to 6 million (men)",
+   "resolucao": "aceita: card novo plaquetas-contagem"
+  },
+  {
+   "item": "F41 p. 29, 32, 34, 36 e F38 p. 258 (tab. 13.2)",
+   "veredito": "falta",
+   "o_que_falta": "O item F41p29 (fatores por alvo, T4) não tem organizador; EPO, TPO e G-CSF viraram três avulsos que cruzam fator × fonte × alvo (nove pares). Um organizador por fonte absorve os avulsos e protege contra leech.",
+   "proposta": "Frente: <b>Hematopoietic growth factors</b> by main source:<br><br>Kidney interstitial cells: {{c1::erythropoietin}}<br>Liver: {{c1::thrombopoietin}}<br>Endothelium, fibroblasts and macrophages: {{c1::G-CSF}}<br>Verso: Erythropoietin acts on red cells, thrombopoietin on megakaryocytes and G-CSF (granulocyte colony-stimulating factor) on granulocytes",
+   "resolucao": "aceita: card novo fatores-fonte-org"
+  },
+  {
+   "item": "F3 p. 13 e F41 p. 4–5",
+   "veredito": "falta",
+   "o_que_falta": "A lista cita \"sangue periférico × medula\" (resumo P1) e o slide mostra os dois, mas nenhum card compara a composição.",
+   "proposta": "Frente: Compared with bone marrow, which is full of precursors, peripheral blood holds only mature circulating cells and proportionally more {{c1::erythrocytes}}<br>Verso: Peripheral blood has fewer platelets and leukocytes than marrow in proportion",
+   "resolucao": "aceita: card novo sangue-periferico"
+  },
+  {
+   "item": "F28 p. 1 (Q6) e F38 p. 241",
+   "veredito": "falta",
+   "o_que_falta": "A pergunta orientadora 6 (destino da hemoglobina: heme vira bilirrubina e o ferro é reaproveitado) está na lista (F28p1) mas nenhum card de texto a cobra; o AnKing 1476661124964 só traz figura. Dispensar se a figura dele já mostrar heme → bilirrubina.",
+   "proposta": "Frente: When macrophages digest old red cells, the heme of hemoglobin is turned into {{c1::bilirubin}} and the iron is reused<br>Verso: Globin is broken down into amino acids",
+   "resolucao": "aceita: card novo bilirrubina"
+  },
+  {
+   "item": "F29 p. 1–12 e L56, L63, L73, L79",
+   "veredito": "falta",
+   "o_que_falta": "O simulado e o laminário cobram identificação por critério (lóbulos, grânulos, tamanho em hemácias), hoje espalhada em IO, AnKing e autorais de identificação sem organizador: cruzamento célula × traço (candidato a leech). Criar dois organizadores de até 3 lacunas.",
+   "proposta": "Frente: <b>Identify the granulocyte</b><br><br>2 to 5 lobes, small pale granules: {{c1::neutrophil}}<br>Bilobed nucleus, large pink granules: {{c1::eosinophil}}<br>Large granules hide the nucleus: {{c1::basophil}}<br>Verso: Agranulocytes: monocyte (kidney nucleus, largest cell) and lymphocyte (round dark nucleus, size of a red cell)",
+   "resolucao": "aceita: card novo identifica-granulocito-org"
+  },
+  {
+   "item": "F4 p. 3 (P1 2023, Q3c)",
+   "veredito": "falta",
+   "o_que_falta": "A lista afirma \"hemácias não ocupam a maior parte da medula\", mas o pacote não traz o gabarito nem o Junqueira lido sustenta a frase (o cap. 13 dá produção diária de hemácias maior que a de granulócitos). Só escrever card se Davi ou o gabarito confirmar; não incluí proposta.",
+   "proposta": "(sem card: conferir o gabarito da P1 2023)",
+   "resolucao": "não aplicada: o próprio revisor não achou fonte que sustente a frase; sem card para não inventar"
+  },
+  {
+   "item": "L8 (hematócrito), L16 (soro), L23 (corantes)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Cobertos por hematocrito, soro-plasma e romanowsky; as relações estão nas frentes, com os reparos apontados nos cards.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "L33, L46, L64, L80, L86, L91",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Cobertos por AnKing e autorais; L80 traz a divergência 20 h (slide) × 8 h (Junqueira p. 267) × alguns dias (p. 251), agora no verso proposto de monocito-nao-terminal.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F25 p. 5 (monitoria, eosinófilo)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Nenhum card repete a histamina no eosinófilo nem diz que ele não fagocita; o AnKing ak1479267441906 segue o Junqueira (fagocita complexos antígeno-anticorpo).",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F27 p. 3–4 (questões 14–21)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "B12, sítios, nichos, EPO (HIF correto no verso), G-CSF e formas imaturas estão cobertos; a resposta 19 de F27 inverte o HIF e o card não a segue.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F41 p. 7, 14, 34, 36, 45, 54, 57",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Cada página tem card que diz a relação, não só o título; p. 27 (mapa de fatores de transcrição) corretamente marcada sem conteúdo próprio.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F3 p. 3–7, 11–12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Resumo P1: sangue, hematócrito, plasma, coagulação, esfregaço, leucócitos e nichos cobertos; p. 5 (ABO e Rh) e p. 13 pendente acima.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F38 p. 240, 245, 251, 255, 258, 261, 267, 268",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Relações presentes (7,5 µm, MBP no core, hialômero/cromômero, progenitoras, EPO que impede apoptose, reticulócito 1 dia, 8 h do monócito, TPO do fígado); reparos nos cards mieloide-org e epo.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "slides 8, 16, 23, 33, 46, 64, 80, 86, 91 e Hematopoese p. 7, 14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Sorteio conferido: item da página presente na lista e com card; paginas_sem_conteudo (F41 p. 10, 11, 13, 17–19, 27, 30) conferidas como figura sem texto novo.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "1473385326286 (HY 1, Bootcamp Erythrocyte/Other Anemias): EPO é sintetizada no rim em resposta à hipóxia",
+   "veredito": "falta",
+   "o_que_falta": "HY da seção do eritrócito do Bootcamp fora de `secoes` e sem decisão; o autoral epo diz o mesmo (rim + hipóxia). AnKing primeiro: trazer o HY e deixar o autoral para o que ele acrescenta (impede a apoptose dos precursores).",
+   "proposta": "AnKing nid 1473385326286 (cartão HY); autoral epo reescrito como em cards[epo].frente",
+   "resolucao": "aceita: HY 1473385326286 entra; o autoral epo cobra a apoptose dos precursores"
+  },
+  {
+   "item": "1480563965313 (HY 1, left shift = aumento de precursores de neutrófilos) e 1480563969014",
+   "veredito": "falta",
+   "o_que_falta": "HY em Bootcamp Neutrophil e FA Neutrophil Left Shift (04_Pathology), fora de `secoes` e sem decisão; o autoral desvio-esquerda diz o mesmo; sem motivo escrito de exclusão.",
+   "proposta": "AnKing nid 1480563965313",
+   "resolucao": "aceita: HY 1480563965313 entra; o autoral desvio-esquerda explica o porquê"
+  },
+  {
+   "item": "1487642722079 (HY 1, NADPH oxidase e burst oxidativo) com 1487642726245 e 1487642718524",
+   "veredito": "falta",
+   "o_que_falta": "A lâmina 46 e o Junqueira p. 246 citam NADPH oxidase e radicais; o autoral granulos-neutrofilo-org só traz uma linha de verso. HY de Pixorize Neutrophils-Granules e Bootcamp Neutrophil fora das seções varridas e sem decisão.",
+   "proposta": "AnKing nid 1487642722079 (O2 → superóxido pela NADPH oxidase)",
+   "resolucao": "aceita: HY 1487642722079 entra (NADPH oxidase, lâmina 46)"
+  },
+  {
+   "item": "1476583799809 e 1476583707008 (HY 1, hipersegmentação de neutrófilos em deficiência de B12 e folato)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Aponta a ligação lóbulos × B12 da questão 14 de F27; pode ficar fora com o motivo \"clínica de anemia megaloblástica\" desde que o motivo seja escrito.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "Seções FA da aula (8) e decisões",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "observacao": "Todas as notas das 8 seções estão decididas; motivos \"além da lâmina\" não aparecem; 1479267300858 (anisocitose) tem motivo fraco (\"clínica do hemograma\") mas é detalhe lateral aceitável.",
+   "resolucao": "ok, nada a fazer"
+  }
+ ],
+ "cards": [
+  {
+   "key": "conjuntivo-circulante",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: a frente dá o porquê (células flutuando numa matriz líquida) e a lacuna cai no nome que a matriz recebe; verso curto com o número de volume.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6badf2aa6612e5f27a8dd83fdc5e5ba5004126453c34d843569768d215e1595e",
+    "clareza": "Diz que o assunto é o sangue como tecido conjuntivo, com agente (células), contexto (matriz extracelular líquida, circuito fechado) e alvo (nome da matriz); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "plasma",
+      "pista": "liquid extracellular matrix",
+      "alternativa": "ground substance",
+      "porque_nao": "Ground substance é o gel amorfo do conjuntivo comum; a frente descreve a matriz líquida que carrega as células do sangue, cujo nome é plasma, então ela não satisfaz a frase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "connective tissue",
+       "funcao": "Marca a classe que o card ensina (o sangue é conjuntivo porque suas células estão numa matriz), guiando o olhar para a relação antes da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "funcoes-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Organizador de rótulos genéricos (Anti 1792677734151): cada lacuna repete a paráfrase da linha, \"Carries\" sai por sinônimo em \"transport\", a linha 3 aceita \"hemostasis\" (por causa de \"clots\") e \"immunity\" serve na linha 2. Sigla O2 sem nome. Só descreve; o porquê (o sangue chega a todo tecido) está fora do card.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel",
+    "contexto-sigla"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Blood</b> functions:<br><br>Moves oxygen, nutrients, hormones and wastes between organs: {{c1::transport}}<br>Brings leukocytes and antibodies to infected tissue: {{c1::defense}}<br>Buffers pH and spreads heat across the body: {{c1::homeostasis}}</div>",
+   "verso": "Because blood reaches every tissue, it links distant organs<br>Clotting (hemostasis) also protects homeostasis, so it is not a separate answer here",
+   "revisao_feedback": {
+    "sha256": "24c1b4e0c42bd416778112092d79b62fa69a73a50b761bc396bb6d7cdc333f27",
+    "clareza": "Título nomeia o órgão e o eixo; cada linha tem ação concreta (move, traz, tampona) e o alvo é o nome da função; oxygen vem por extenso.",
+    "lacunas": [
+     {
+      "resposta": "transport",
+      "pista": "Moves oxygen, nutrients, hormones and wastes between organs",
+      "alternativa": "delivery",
+      "porque_nao": "Delivery é paráfrase do verbo da linha e equivale a transporte; não é outra função do sangue, então conta como a mesma resposta."
+     },
+     {
+      "resposta": "defense",
+      "pista": "Brings leukocytes and antibodies to infected tissue",
+      "alternativa": "immunity",
+      "porque_nao": "Immunity é quase sinônimo de defense e vale como a mesma resposta; nenhuma outra função do sangue leva leucócitos e anticorpos ao tecido infectado."
+     },
+     {
+      "resposta": "homeostasis",
+      "pista": "Buffers pH and spreads heat across the body",
+      "alternativa": "hemostasis",
+      "porque_nao": "Hemostasis cobriria coagulação, que saiu da linha; tampão de pH e calor só se encaixam em homeostase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Blood",
+       "funcao": "Destaque só no título, que nomeia o assunto; as pistas das linhas, que separam as funções, não estão destacadas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: oxygen por extenso, linha 3 sem \"clots\" (hemostasis deixou de caber); delivery e immunity são sinônimos aceitos como a mesma resposta."
+  },
+  {
+   "key": "hematocrito",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura com rótulos cortados na borda direita (\"Leucócit\", \"Hemácia\") e sem os valores do slide; o verso diz 40–50% nos homens, mas a lista e o slide 8 dizem 39–50%.",
+   "padroes": [
+    "imagem",
+    "precisao"
+   ],
+   "verso": "About 39 to 50% in men and 35 to 45% in women<br>A thin grey layer of leukocytes and platelets lies above it<br><br><img src=\"hi04-hematocrito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "trocar o arquivo por um recorte de img/cand/s008.png (x 90–600, y 200–800) com os rótulos Plasma, Leucócitos e Hemácias inteiros e sem o título nem os valores em vermelho do slide",
+   "revisao_feedback": {
+    "sha256": "2138864d30bc58eee4576a788a35fa79446a8ada40345570bd2f6a40f040a873",
+    "clareza": "Define o hematócrito por agente (centrifugação com anticoagulante), mecanismo (densidade) e alvo (fração de volume dos eritrócitos); sem ambiguidade de contexto.",
+    "lacunas": [
+     {
+      "resposta": "hematocrit",
+      "pista": "fraction of its volume taken by the red bottom layer",
+      "alternativa": "packed cell volume",
+      "porque_nao": "Packed cell volume é o mesmo exame com outro nome e conta como a mesma resposta; nenhuma outra medida é a fração de volume ocupada pelos eritrócitos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "density",
+       "funcao": "Destaca a densidade, a causa da separação em camadas, que explica por que as hemácias ficam no fundo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: texto com 39–50% e figura refeita com Plasma, Leucócitos e Hemácias inteiros; a chave de chaveta à direita está cortada na borda, sem prejuízo."
+  },
+  {
+   "key": "plasma-composicao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Lacuna num adjetivo inferável (\"extracellular\"): a frente acabou de dizer \"interstitial fluid\", então \"interstitial\" ou \"tissue\" completam a frase; os números 90% e 7% (L10) ficam sem cobrança.",
+   "padroes": [
+    "lacuna-ruim",
+    "duas-respostas"
+   ],
+   "frente": "The plasma that keeps pH and osmolarity right for cells is about {{c1::90}}% water and {{c1::7}}% <b>proteins</b>",
+   "verso": "Small solutes equilibrate with interstitial fluid, so only the proteins set plasma apart<br>The rest is salts (1%) and organic compounds such as glucose, amino acids and hormones (2%)",
+   "revisao_feedback": {
+    "sha256": "f0fcbdb6728e3f9228ad5b783ef7998870ebdb4e7245236171006c09741aab22",
+    "clareza": "Diz de que fluido fala (plasma), a função (pH e osmolaridade) e pede dois números da composição, 90% e 7%, sem termo repetido.",
+    "lacunas": [
+     {
+      "resposta": "90",
+      "pista": "is about",
+      "alternativa": "80",
+      "porque_nao": "O valor 80% não é o da aula; a composição dada é 90% de água e 7% de proteínas, e os dois números estão amarrados à mesma frase."
+     },
+     {
+      "resposta": "7",
+      "pista": "% water and",
+      "alternativa": "3",
+      "porque_nao": "Três por cento é a soma de sais e orgânicos citada no verso, não as proteínas; a ordem água e proteínas fixa 7%."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "proteins",
+       "funcao": "Destaca \"proteins\", o componente que distingue o plasma do líquido intersticial; guia a lacuna dos 7%."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacunas nos números 90 e 7, sem termo repetido na frente."
+  },
+  {
+   "key": "proteinas-plasma-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: uma linha por proteína com o papel que a distingue (albumina segura água; fibrinogênio vira fibrina), três lacunas num índice e verso que dá a consequência (edema). Leve: sublinhar \"holds water\" e \"Converted into fibrin\" guiaria melhor o olhar.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5b20f737c094ada15e6212664c4bb9020bb7eedda88489508339dd96c9e61d2e",
+    "clareza": "Título diz o eixo (proteínas do plasma por papel); cada linha traz a função concreta, e o verso explica o que acontece sem albumina; fica compreensível sem o resto do deck.",
+    "lacunas": [
+     {
+      "resposta": "albumin",
+      "pista": "Made in the liver, holds water in the vessels",
+      "alternativa": "fibrinogen",
+      "porque_nao": "Fibrinogênio também é feito no fígado, mas não segura água nos vasos; manter a água é a pressão oncótica da albumina, então a linha exclui fibrinogênio."
+     },
+     {
+      "resposta": "antibodies",
+      "pista": "Gamma globulins",
+      "alternativa": "immunoglobulins",
+      "porque_nao": "Immunoglobulins é a mesma entidade que antibodies e vale como a mesma resposta; as globulinas alfa e beta não são gama, então nenhuma outra resposta diferente serve."
+     },
+     {
+      "resposta": "fibrinogen",
+      "pista": "Converted into fibrin in the clot",
+      "alternativa": "prothrombin",
+      "porque_nao": "A protrombina vira trombina, não fibrina; só o fibrinogênio é convertido em fibrina, então a pista separa as duas proteínas da coagulação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Plasma proteins",
+       "funcao": "Destaca só o título, que nomeia o eixo; as pistas das linhas poderiam ser sublinhadas para dirigir o olhar ao critério de cada proteína."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "trombina-fibrina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: cadeia protrombina → trombina → fibrina → rede que prende células; o fibrinogênio visível é o elo anterior (radical de cadeia aceito pela rubrica). Verso agrega os cerca de 16 proteínas do Junqueira.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0130feaa9adfb2d10572f1bd3a1bf8c50cbb66b9891b1580568131b277140a61",
+    "clareza": "Descreve a coagulação com agente (trombina), substrato (fibrinogênio solúvel) e resultado (rede polimerizada que prende células); o alvo da lacuna é o produto final.",
+    "lacunas": [
+     {
+      "resposta": "fibrin",
+      "pista": "polymerized net traps blood cells",
+      "alternativa": "clot",
+      "porque_nao": "O coágulo é a rede mais as células presas; a rede polimerizada que prende as células é a própria fibrina, então \"clot\" é resposta mais frouxa e só passa como quase-acerto."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "prothrombin",
+       "funcao": "Destaca a protrombina, o início da cadeia, de modo que o olhar segue protrombina → trombina → fibrina; marcar também \"thrombin\" ajudaria."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "soro-plasma",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"not plasma\" entrega a lacuna por oposição (B3): só resta o outro membro do par. A figura traz a moldura vermelha do slide e legenda em português.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "Blood left to clot without anticoagulant uses up its <b>fibrinogen</b> in the clot, so the fluid above the clot is {{c1::serum}}",
+   "verso": "Plasma is collected with anticoagulant and keeps the clotting factors<br><br><img src=\"hi04-soro-plasma.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "recortar sem a caixa vermelha do slide",
+   "revisao_feedback": {
+    "sha256": "37d50a34010715e614443cd4f4a02d737abc24600eae75f2ade6aaa40206d366",
+    "clareza": "Contrasta soro e plasma por agente (coagulação sem anticoagulante), consumo do fibrinogênio e alvo (líquido sobrenadante); o par oposto não aparece mais na frase.",
+    "lacunas": [
+     {
+      "resposta": "serum",
+      "pista": "uses up its fibrinogen in the clot",
+      "alternativa": "plasma",
+      "porque_nao": "Plasma ainda tem fibrinogênio e foi colhido com anticoagulante; a frente diz que o fibrinogênio foi consumido, então só serum serve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fibrinogen",
+       "funcao": "Destaca o fibrinogênio consumido, o discriminante entre soro e plasma."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa quanto ao texto (\"not plasma\" saiu). A figura ainda tem a caixa vermelha e a legenda em português do slide; não foi refeita."
+  },
+  {
+   "key": "romanowsky",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Radical visível: \"azures\" na lacuna e \"azurophilic\" na frente (entrega por raiz, não por cadeia); frente com 33 palavras e três fatos (rosa, azul, púrpura).",
+   "padroes": [
+    "resposta-visivel",
+    "tamanho-card"
+   ],
+   "frente": "In <b>Romanowsky</b> stains such as Giemsa, the acid dye {{c1::eosin}} turns acidophilic structures pink, while methylene blue turns basophilic ones blue",
+   "verso": "Structures that bind the purple azures are called azurophilic<br>A smear spreads a drop thin so cells lie apart",
+   "revisao_feedback": {
+    "sha256": "1d2637acdc3b0f1aedf08ac45cd89a0162a11cd10ee0d857d0e14ff9afd9d27f",
+    "clareza": "Nomeia a técnica e o par ácido-básico; a lacuna pede o corante ácido, sem raiz repetida na frente.",
+    "lacunas": [
+     {
+      "resposta": "eosin",
+      "pista": "the acid dye",
+      "alternativa": "methylene blue",
+      "porque_nao": "Methylene blue é o corante básico que a própria frase usa para as estruturas basófilas azuis; o corante ácido que cora de rosa é eosin."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Romanowsky",
+       "funcao": "Destaca \"Romanowsky\", situando o olhar na técnica; as cores que separam a resposta não estão destacadas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em eosin, sem raiz azur- na frente, frase curta."
+  },
+  {
+   "key": "membrana-hemacia",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Texto bom (citoesqueleto → forma → esferocitose). Figura com a moldura vermelha do slide e uma linha de chamada cortada na borda inferior; recortar só o esquema com Espectrina e Actina legíveis.",
+   "padroes": [
+    "imagem"
+   ],
+   "figura_acao": "Recortar só o esquema, sem moldura vermelha nem linha de chamada cortada.",
+   "revisao_feedback": {
+    "sha256": "a5d45ba65c307783ee9ef2692800e67f4d07281345def9db8cb96e40aa6f199f",
+    "clareza": "Diz qual estrutura da hemácia (citoesqueleto sob a membrana) sustenta a forma bicôncava e a consequência de seus defeitos; alvo da lacuna é a proteína principal.",
+    "lacunas": [
+     {
+      "resposta": "spectrin",
+      "pista": "cytoskeleton of",
+      "alternativa": "ankyrin",
+      "porque_nao": "Ankyrin liga a rede à banda 3, mas \"cytoskeleton of ___ and actin\" descreve o par clássico espectrina-actina; ankyrin não é citado como componente ao lado da actina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cytoskeleton",
+       "funcao": "Destaca \"cytoskeleton\", a estrutura sob a membrana que mantém o formato, guiando o olhar para o mecanismo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido: apontamento só de figura da lâmina, sem texto a mudar; registrado no relato",
+   "conferencia_pos": "Texto inalterado e ainda válido; a figura não foi refeita (moldura vermelha e legenda cortada em membrana-hemacia; painel esquerdo da medula): pendente, leve."
+  },
+  {
+   "key": "hemacia-acidofila",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"look ___\" aceita \"pink\"/\"red\" além de \"acidophilic\"; pedir o nome técnico (\"are called\").",
+   "padroes": [
+    "lacuna-ruim",
+    "duas-respostas"
+   ],
+   "frente": "Red cells are packed with hemoglobin, a <b>basic protein</b>, so they bind the acid dye eosin and are called {{c1::acidophilic}}",
+   "verso": "Hemoglobin carries O2 as oxyhemoglobin and CO2 as carbaminohemoglobin",
+   "revisao_feedback": {
+    "sha256": "dd3d2143c72f9d48b222402263b1cfce04b45430ac07204f2fc09a9c95efd277",
+    "clareza": "Explica por que a hemácia é rosa (hemoglobina é proteína básica que liga o corante ácido) e pede o termo técnico com \"are called\".",
+    "lacunas": [
+     {
+      "resposta": "acidophilic",
+      "pista": "are called",
+      "alternativa": "eosinophilic",
+      "porque_nao": "Eosinophilic é sinônimo de acidophilic e conta como a mesma resposta; \"pink\" já não completa \"are called\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "basic protein",
+       "funcao": "Destaca a natureza básica da hemoglobina, o elo que explica a afinidade pelo corante ácido."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: \"are called\" pede o termo técnico; eosinophilic é sinônimo."
+  },
+  {
+   "key": "anemia",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "\"too little functional ___\": \"red cells\" também serve (a frente cita destruição de hemácias como causa), embora o verso diga que a contagem pode ser normal.",
+   "padroes": [
+    "duas-respostas"
+   ],
+   "frente": "<b>Anemia</b> is a shortage of functional {{c1::hemoglobin}} for oxygenating the tissues, even when the red cell count is normal",
+   "verso": "Causes: bleeding, low marrow output or faster destruction of red cells<br>Each cell may carry little hemoglobin, so it stains pale (hypochromic anemia)",
+   "revisao_feedback": {
+    "sha256": "19997edce8dd9d6baa98fda3d28803e8d8d552daf854b06d64ef754e7bb83818",
+    "clareza": "Define anemia pelo que falta (hemoglobina funcional) e exclui a contagem de hemácias na própria frase.",
+    "lacunas": [
+     {
+      "resposta": "hemoglobin",
+      "pista": "shortage of functional",
+      "alternativa": "red cells",
+      "porque_nao": "A frente diz que a contagem de hemácias pode ser normal, o que exclui red cells; falta hemoglobina funcional."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Anemia",
+       "funcao": "Destaca o termo definido, Anemia, ponto de partida; \"functional\" deixou de ser destacado e seria o discriminante melhor."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: \"even when the red cell count is normal\" exclui red cells; o negrito ficou em \"Anemia\" e perdeu \"functional\", leve."
+  },
+  {
+   "key": "reticulocito-poucos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: número com causa (fica cerca de um dia no sangue, por isso é raro) e consequência no verso; condiz com a questão V/F da P1 (grande quantidade é falso).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bd9fc5f6042aecc15e44a00171c547338cef965944338a07dfba37f0116e085f",
+    "clareza": "Explica por que o reticulócito é raro no sangue (permanece cerca de um dia) com número-alvo claro; verso liga o aumento à reposição de perdas.",
+    "lacunas": [
+     {
+      "resposta": "0.5 to 2.5",
+      "pista": "stay only about a day in the blood",
+      "alternativa": "1",
+      "porque_nao": "Um valor único de 1% cabe dentro da faixa mas não é a faixa 0,5 a 2,5% do Junqueira; a pista dá a lógica e a faixa é o número a decorar."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "about a day",
+       "funcao": "Destaca a curta permanência no sangue, a causa que explica a baixa porcentagem."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "granulocitos-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Entrega por radical: \"Granules\" → granulocytes e \"No specific granules\" → agranulocytes; além disso repete o AnKing 1479267342960 (mononuclear × granulocytes) sem relação nova (3 e 1b). Substituir por quem são os agranulócitos (item L40), que a prova V/F usa.",
+   "padroes": [
+    "resposta-visivel",
+    "repeticao"
+   ],
+   "frente": "<b>Agranulocytes</b>, the leukocytes without specific granules and with a regular nucleus, are the {{c1::monocyte}} and the {{c1::lymphocyte}}",
+   "verso": "Granulocytes (neutrophil, eosinophil, basophil) have specific granules and a lobed nucleus<br>All leukocytes also have azurophilic granules, which are lysosomes",
+   "revisao_feedback": {
+    "sha256": "e626c12dac13a8d3424ee4abfc3b48b65dd9ca866af015d58aef7e0093b4f2bf",
+    "clareza": "Define agranulócitos por dois critérios (sem grânulos específicos, núcleo regular) e pede os dois membros; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "monocyte",
+      "pista": "are the",
+      "alternativa": "neutrophil",
+      "porque_nao": "Neutrófilo tem grânulos específicos e núcleo lobulado, o que contraria os dois critérios dados."
+     },
+     {
+      "resposta": "lymphocyte",
+      "pista": "and the",
+      "alternativa": "eosinophil",
+      "porque_nao": "Eosinófilo tem grânulos específicos e núcleo bilobulado, o que contraria os critérios; os dois membros são monócito e linfócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Agranulocytes",
+       "funcao": "Destaca \"Agranulocytes\", o grupo definido; os critérios que o separam não estão destacados."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: virou frase com dois membros; sem radical visível."
+  },
+  {
+   "key": "neutrofilo-nucleo",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "A lacuna \"band\" repete a lacuna da linha 3 de mieloide-org (\"curved rod nucleus\" → band) e o IO/AnKing do bastonete; a frente só descreve. Trocar a lacuna para o número de lóbulos e dar o porquê no verso.",
+   "padroes": [
+    "repeticao",
+    "nao-ensina"
+   ],
+   "frente": "A mature neutrophil nucleus is split into {{c1::2 to 5}} <b>lobes</b> joined by thin chromatin threads, while a young cell still has a curved rod nucleus",
+   "verso": "The nucleus segments as the cell ages, so many rod-nucleus cells in blood mean fast release from the marrow",
+   "revisao_feedback": {
+    "sha256": "39f1c08b701ada5ccea7ccc5b85d414adc608860541256e8b7dc6a0952c0024f",
+    "clareza": "Descreve o núcleo do neutrófilo maduro (lóbulos ligados por pontes de cromatina) e contrasta com o jovem em bastonete; alvo é o número.",
+    "lacunas": [
+     {
+      "resposta": "2 to 5",
+      "pista": "is split into",
+      "alternativa": "3",
+      "porque_nao": "A forma mais frequente tem três lóbulos, mas a faixa da aula é de 2 a 5; a lacuna pede a faixa completa."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lobes",
+       "funcao": "Destaca \"lobes\", a unidade que a faixa numérica conta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: a lacuna agora é \"2 to 5\", sem repetir band do organizador."
+  },
+  {
+   "key": "cromatina-sexual",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"condensed, untranscribed sex chromatin, the ___\" aceita \"inactive X chromosome\"; usar o eponímio como alvo com o conteúdo descrito na frase.",
+   "padroes": [
+    "duas-respostas"
+   ],
+   "frente": "In female neutrophils, a small <b>drumstick</b> appendage of the nucleus holds the inactivated X chromosome, known as the {{c1::Barr body}}",
+   "verso": "The X is condensed as heterochromatin, so its genes are not transcribed",
+   "revisao_feedback": {
+    "sha256": "f2130194a8b56758dd098b874ecf5014e5742a0a1df7157ce68ca9ecf697a8e8",
+    "clareza": "Diz em que célula, onde e o que o apêndice contém; a lacuna pede o eponímio, já que o conteúdo está descrito.",
+    "lacunas": [
+     {
+      "resposta": "Barr body",
+      "pista": "holds one inactivated sex chromosome, known as the",
+      "alternativa": "sex chromatin",
+      "porque_nao": "Sex chromatin nomeia o material, e a aula o chama de cromatina sexual; mas o termo que a frase pede para o apêndice é o corpúsculo de Barr, e \"sex chromosome\" está dito antes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "drumstick",
+       "funcao": "Destaca \"drumstick\", o aspecto visual que o aluno liga ao corpúsculo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: \"one inactivated sex chromosome\" no lugar de \"X chromosome\" mantém o nome do eponímio como único alvo."
+  },
+  {
+   "key": "granulos-neutrofilo-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Figura: círculo vermelho do slide sobre o Golgi (irrelevante), rótulos minúsculos (440 px) e só dois dos três tipos de grânulo aparecem; sinônimos primário/secundário não estão no verso.",
+   "padroes": [
+    "imagem",
+    "verso"
+   ],
+   "verso": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "recortar sem o círculo vermelho e ampliar; ou trocar por eletromicrografia do Junqueira (fig. 12.7)",
+   "revisao_feedback": {
+    "sha256": "d36485650cd1a390c9b0d3d42252514161a44effef1384de67ef8015e1474840",
+    "clareza": "Título nomeia a célula e o eixo; cada linha dá tamanho, número e conteúdo que separam um tipo do outro.",
+    "lacunas": [
+     {
+      "resposta": "specific",
+      "pista": "Small, numerous, antibacterial enzymes",
+      "alternativa": "secondary",
+      "porque_nao": "Secondary é sinônimo de specific (slide 46) e conta como a mesma resposta; azurophilic e tertiary ficam excluídos por \"small, numerous\"."
+     },
+     {
+      "resposta": "azurophilic",
+      "pista": "Larger, fewer, true lysosomes",
+      "alternativa": "primary",
+      "porque_nao": "Primary é sinônimo de azurophilic e vale como a mesma resposta; \"true lysosomes\" não descreve os específicos nem os terciários."
+     },
+     {
+      "resposta": "tertiary",
+      "pista": "Phosphatases and metalloproteinases",
+      "alternativa": "secretory vesicles",
+      "porque_nao": "As vesículas secretoras carregam receptores de membrana e não estão no slide; só o grânulo terciário é citado com fosfatases e metaloproteinases."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Neutrophil granules",
+       "funcao": "Destaca o título; o critério de cada linha carrega a discriminação e não está destacado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Verso passa (sinônimos primário e secundário, NADPH oxidase). A figura ainda tem o círculo vermelho e rótulos pequenos; não foi refeita."
+  },
+  {
+   "key": "diapedese",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: o movimento ameboide ativo é o porquê, e a pergunta da P1 (saída ativa por movimento ameboide, V) fica recuperável. \"Extravasation\" é sinônimo e vale como a mesma resposta.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "38cddef0fa7fe3b9e24af5c49a127f8a00b8a3d7e575626de06c14789766db54",
+    "clareza": "Diz quem sai (leucócitos), por onde (vênulas, entre células endoteliais), como (movimentos ameboides ativos) e o nome do processo.",
+    "lacunas": [
+     {
+      "resposta": "diapedesis",
+      "pista": "actively squeezing between endothelial cells",
+      "alternativa": "extravasation",
+      "porque_nao": "Extravasation é sinônimo genérico de sair do vaso e valeria como a mesma resposta; a aula e a P1 chamam de diapedese a passagem ativa entre células endoteliais por movimento ameboide."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "amoeboid",
+       "funcao": "Destaca \"amoeboid\", o tipo de movimento que torna a saída ativa, ponto do item V/F da P1."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "eosinofilo-granulos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"an arginine-rich protein\" repete \"protein\" da resposta; \"eosinophil cationic protein\" também é proteína básica do grânulo, e só a região (core cristaloide) separa as duas. Atenção à monitoria: ela põe histamina no eosinófilo, mas a histamina é do basófilo e do mastócito e atrai o eosinófilo (Junqueira p. 246).",
+   "padroes": [
+    "resposta-visivel",
+    "duas-respostas"
+   ],
+   "frente": "Eosinophil granules are large and stain with eosin because their central <b>crystalloid core</b> is made mostly of arginine-rich {{c1::major basic protein}}",
+   "verso": "Its granules also hold eosinophil cationic protein and peroxidase, toxic to parasites",
+   "revisao_feedback": {
+    "sha256": "5ee27270c987ec3ea0188b220103b8ebe8f7a358a9554b2d6f2926359a5ec54c",
+    "clareza": "Explica por que o grânulo é rosa (core cristaloide de proteína básica), com local e alvo claros; \"protein\" não aparece mais fora da lacuna.",
+    "lacunas": [
+     {
+      "resposta": "major basic protein",
+      "pista": "arginine-rich",
+      "alternativa": "eosinophil cationic protein",
+      "porque_nao": "A proteína catiônica não é rica em arginina e fica no externum; \"arginine-rich\" no core cristaloide aponta para a proteína básica principal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "crystalloid core",
+       "funcao": "Destaca \"crystalloid core\", a região que contém a resposta, separando-a da matriz."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: \"protein\" saiu de fora da lacuna e \"arginine-rich\" aponta a proteína básica principal; histamina ausente."
+  },
+  {
+   "key": "basofilo-aspecto",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Repete a resposta do AnKing 1479267449622 (heparina nos grânulos do basófilo) sem relação nova; a figura (205 px) é ampliada e borrada, está na frente e não mostra a lacuna (heparina não se vê). Reescrever no porquê da basofilia e levar a figura ao verso.",
+   "padroes": [
+    "repeticao",
+    "imagem",
+    "nao-ensina"
+   ],
+   "frente": "Basophil granules are rich in acidic, sulfated <b>heparin</b>, so they bind the {{c1::basic}} dye so densely that they hide the nucleus",
+   "verso": "Basophils are the rarest leukocytes, under 1%, so they are hard to find in a smear<br><br><img src=\"hi04-id-basofilo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "figura de 205 px: trocar por foto maior do Junqueira (fig. 12.10) ou deixar só o IO kh-basofilo",
+   "revisao_feedback": {
+    "sha256": "8a8526b1f285a6db8b751acaaf04d7179701045c0a661ab0fb086c52d652dd29",
+    "clareza": "Explica a basofilia (heparina sulfatada ácida liga o corante básico) e o efeito (esconde o núcleo); a heparina deixou de ser a lacuna.",
+    "lacunas": [
+     {
+      "resposta": "basic",
+      "pista": "bind the",
+      "alternativa": "acid",
+      "porque_nao": "Heparina sulfatada é ácida e liga corante básico; um corante ácido (eosina) não cora esses grânulos, então só basic serve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "heparin",
+       "funcao": "Destaca \"heparin\", a molécula ácida que explica a afinidade pelo corante básico."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em basic, heparina fora da lacuna e figura fora do card."
+  },
+  {
+   "key": "basofilo-mastocito",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Lacuna em \"bone marrow\" não distingue basófilo de mastócito (os dois vêm da medula: \"myeloid\", \"progenitor\" também servem) e a sigla IgE vem sem nome. A diferença que a aula ensina (um circula, o outro mora no conjuntivo) fica no verso.",
+   "padroes": [
+    "lacuna-ruim",
+    "contexto-sigla"
+   ],
+   "frente": "Like tissue <b>mast cells</b>, basophils bind immunoglobulin E (IgE) and release histamine, but basophils circulate in blood while mast cells live in {{c1::connective tissue}}",
+   "verso": "Different origins, similar function: both degranulate when IgE on the surface meets the antigen in allergy",
+   "revisao_feedback": {
+    "sha256": "4b85620b5a267948b1c212af4a8a0e0c75e6a78c531c7ab1dcaea092122bb286",
+    "clareza": "Compara basófilo e mastócito por IgE e histamina e põe a diferença (circula × mora no conjuntivo) na lacuna; IgE vem por extenso.",
+    "lacunas": [
+     {
+      "resposta": "connective tissue",
+      "pista": "mast cells live in",
+      "alternativa": "blood",
+      "porque_nao": "O basófilo é que circula no sangue, como a frase já diz; o mastócito vive no tecido, então só connective tissue serve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mast cells",
+       "funcao": "Destaca \"mast cells\", o parceiro da comparação; a lacuna agora testa a diferença de localização."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: a lacuna testa a diferença (conjuntivo × sangue) e IgE por extenso."
+  },
+  {
+   "key": "linfocito-pequeno",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Figura de 205 px ampliada (borrada), na frente, mostra a cor azul do anel (a lacuna \"blue\" fica visível na imagem); repete a identificação do IO kh-linfocito-pequeno e do AnKing 1479267508916. Lacuna melhor: o tamanho em hemácias (régua histológica), que o par com o monócito usa.",
+   "padroes": [
+    "imagem",
+    "resposta-visivel",
+    "repeticao"
+   ],
+   "frente": "A <b>small lymphocyte</b> is about as large as a {{c1::red cell}}, with a round dark nucleus filling it and only a thin blue rim of cytoplasm",
+   "verso": "A notch in the nucleus does not make it a monocyte, which is more than twice as wide as a red cell<br><br><img src=\"hi04-id-linfocito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "205 px: trocar por foto maior (Junqueira fig. 12.13) ou omitir, o IO já identifica",
+   "revisao_feedback": {
+    "sha256": "e1a5c0c9d3bf9b5a84a4c279a802dc755f90182ac838f3d2119195a073e2b7df",
+    "clareza": "Descreve o linfócito pequeno por tamanho, núcleo e anel de citoplasma; a lacuna é a régua de tamanho, não a cor, e não há figura na frente.",
+    "lacunas": [
+     {
+      "resposta": "red cell",
+      "pista": "is about as large as a",
+      "alternativa": "monocyte",
+      "porque_nao": "O monócito tem mais que o dobro do tamanho de uma hemácia (verso e card do monócito); o linfócito pequeno equivale a uma hemácia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "small lymphocyte",
+       "funcao": "Destaca \"small lymphocyte\", a célula identificada; o critério de tamanho está na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em red cell e sem figura na frente."
+  },
+  {
+   "key": "linfocito-recircula",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Precisão: o Junqueira (p. 249) diz que os outros leucócitos \"não retornam ao sangue\" depois de migrar, não que \"morrem nos tecidos\" (macrófagos, por exemplo, persistem).",
+   "padroes": [
+    "precisao"
+   ],
+   "frente": "Unlike other leukocytes, which do not return to the blood after entering the tissues, {{c1::lymphocytes}} <b>recirculate</b> continuously, some living for years",
+   "verso": "That explains their very variable life span, from days to years",
+   "revisao_feedback": {
+    "sha256": "0708e83110493f247e2bf9ec199abf9a48de83dbc7e132e9bcfdec1da711ffc7",
+    "clareza": "Contrasta linfócitos com os demais leucócitos pelo retorno ao sangue, de acordo com o Junqueira p. 249.",
+    "lacunas": [
+     {
+      "resposta": "lymphocytes",
+      "pista": "which do not return to the blood after entering the tissues",
+      "alternativa": "memory T cells",
+      "porque_nao": "Células T de memória são um subgrupo; o contraste com \"other leukocytes\" e \"living for years\" é da classe inteira dos linfócitos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "recirculate",
+       "funcao": "Destaca \"recirculate\", o comportamento que separa linfócitos dos outros leucócitos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: \"do not return to the blood\" segue o Junqueira p. 249."
+  },
+  {
+   "key": "linfocitos-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "CD4/CD8 sem nome por extenso e \"CD8 killers\" ao lado de \"Kill ... without priming\" mistura T citotóxico com NK; o discriminante (precisar de sensibilização) precisa estar visível.",
+   "padroes": [
+    "contexto-sigla",
+    "duas-respostas"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+   "verso": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules",
+   "revisao_feedback": {
+    "sha256": "9bfe503275005313f29990041090600c60d40a08a4951889cf821ba060bfe917",
+    "clareza": "Título nomeia o eixo; cada linha dá a ação, com CD4 e CD8 explicados e o discriminante \"without priming\" sublinhado.",
+    "lacunas": [
+     {
+      "resposta": "B",
+      "pista": "Differentiate into plasma cells that make antibodies",
+      "alternativa": "T",
+      "porque_nao": "Células T não viram plasmócitos secretores de anticorpos; só a B."
+     },
+     {
+      "resposta": "T",
+      "pista": "need antigen priming",
+      "alternativa": "NK",
+      "porque_nao": "As NK atuam sem sensibilização e estão na linha seguinte; precisar de priming caracteriza a T."
+     },
+     {
+      "resposta": "NK",
+      "pista": "without priming",
+      "alternativa": "CD8 T",
+      "porque_nao": "O linfócito T CD8 também mata células infectadas, mas precisa de priming; só \"without priming\" aponta para NK."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphocytes",
+       "funcao": "Destaca só o título; o discriminante da linha NK está sublinhado, não em negrito."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: CD4 e CD8 com nome do tipo de célula e priming como discriminante; \"CD4\" e \"CD8\" seguem sem extenso, leve."
+  },
+  {
+   "key": "monocito-nao-terminal",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "\"the monocyte is an ___ stage\" aceita \"transitional\", \"precursor\", \"immature\": resposta não única (B2). A contradição das fontes sobre o tempo no sangue está bem posta no verso (8 h no cap. 13, 20 h no slide 80), mas o Junqueira p. 251 diz \"alguns dias\"; registrar as três.",
+   "padroes": [
+    "duas-respostas",
+    "lacuna-ruim"
+   ],
+   "frente": "Granulocytes are {{c1::terminal}} cells, but the monocyte can <b>still differentiate</b>: after a brief stay in blood it becomes a macrophage in the tissue",
+   "verso": "Terminal means the cell cannot change further and works until it dies<br>Time in blood: about 8 hours (Junqueira ch. 13), 20 hours (slide 80), a few days (Junqueira ch. 12)",
+   "revisao_feedback": {
+    "sha256": "3070113b54d2aa657c220387e1f3fd6d18f7180d6efd1fc192795f7e9f7fd9e0",
+    "clareza": "Contrasta granulócitos terminais com o monócito, que ainda se diferencia em macrófago; o par de termos é o do slide 36.",
+    "lacunas": [
+     {
+      "resposta": "terminal",
+      "pista": "Granulocytes are",
+      "alternativa": "end-stage",
+      "porque_nao": "End-stage descreve a célula terminal e vale como a mesma resposta; o termo da aula é terminal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "still differentiate",
+       "funcao": "Destaca \"still differentiate\", o traço do monócito que contrasta com a célula terminal."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em terminal, termo do slide 36; end-stage é sinônimo; verso registra as três durações."
+  },
+  {
+   "key": "monocito-maior",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura de 186x132 px na frente, ampliada e borrada; lacuna em adjetivo inferável (\"looks pale because the chromatin is loose\": open, decondensed e less dense também servem). Cobrar o substantivo e mover a figura ao verso.",
+   "padroes": [
+    "imagem",
+    "lacuna-ruim"
+   ],
+   "frente": "Monocytes are the <b>largest</b> leukocytes in a smear, with room for over two red cells, and their kidney-shaped nucleus looks pale because it is rich in {{c1::euchromatin}}",
+   "verso": "Loose chromatin fits a cell that is not terminal<br><br><img src=\"hi04-id-monocito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "186 px: trocar por foto maior do Junqueira (fig. 12.15)",
+   "revisao_feedback": {
+    "sha256": "64f189b04cc85d21ae7e3a6efec3d5c44962cc531e41faf1f1277a928e531f36",
+    "clareza": "Identifica o monócito por tamanho, forma do núcleo e cromatina clara, com o substantivo euchromatin como alvo; sem figura na frente.",
+    "lacunas": [
+     {
+      "resposta": "euchromatin",
+      "pista": "looks pale because it is rich in",
+      "alternativa": "heterochromatin",
+      "porque_nao": "Heterochromatin é a cromatina densa e escura do linfócito; um núcleo claro é rico em eucromatina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "largest",
+       "funcao": "Destaca \"largest\", o critério de tamanho que identifica o monócito no esfregaço."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: substantivo euchromatin e sem figura na frente."
+  },
+  {
+   "key": "plaqueta-estrutura",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "A frente escreve \"granulomere\": o outro membro do par já está visível e \"hyalomere\" sai por oposição (B3); a figura é boa (rotula as duas regiões).",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "The pale blue periphery of a platelet, which keeps its shape with a <b>marginal bundle</b> of microtubules, is the {{c1::hyalomere}}",
+   "verso": "The central purple granulomere stores the granules<br>Actin and myosin later retract the clot<br><br><img src=\"hi04-plaqueta.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "revisao_feedback": {
+    "sha256": "5c456aed482ec9285dcf43ca77034fee75bd2f72f7967b1712bacb50fa2046be",
+    "clareza": "Descreve a região periférica da plaqueta e o que a sustenta; o granulômero saiu da frente.",
+    "lacunas": [
+     {
+      "resposta": "hyalomere",
+      "pista": "pale blue periphery of a platelet",
+      "alternativa": "granulomere",
+      "porque_nao": "O granulômero é a região central púrpura, que a frase não descreve; periferia azul-clara com microtúbulos é o hialômero."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "marginal bundle",
+       "funcao": "Destaca \"marginal bundle\", o anel de microtúbulos que define o hialômero."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: granulomere saiu da frente, hialômero deixou de sair por oposição."
+  },
+  {
+   "key": "hemostasia-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"primary\" e \"secondary\" saem pela ordem do título (\"in order\") e pelas palavras \"plug\" e \"recruits more\": entrega por contexto (B3). Sigla ADP sem nome. Lacuna melhor nos elos que se decoram (plug, ADP, clot).",
+   "padroes": [
+    "resposta-visivel",
+    "contexto-sigla"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+   "verso": "The clot then retracts by platelet actin and myosin and is removed by plasmin",
+   "revisao_feedback": {
+    "sha256": "b443986a2e9b5ec22075a79c2f5503876ac4320ac7b133972fb0ba070b603524",
+    "clareza": "Título nomeia o processo e a ordem; os elos plug, ADP e clot vão nas lacunas e ADP vem por extenso.",
+    "lacunas": [
+     {
+      "resposta": "plug",
+      "pista": "Stick to exposed collagen",
+      "alternativa": "activation",
+      "porque_nao": "Ativação plaquetária acompanha a adesão, mas o resultado que se decora é o tampão formado pelo aderir ao colágeno."
+     },
+     {
+      "resposta": "ADP",
+      "pista": "that recruits more platelets",
+      "alternativa": "thromboxane",
+      "porque_nao": "O tromboxano A2 também recruta plaquetas, mas a fonte (Junqueira p. 252) cita o ADP liberado pelo tampão."
+     },
+     {
+      "resposta": "clot",
+      "pista": "With fibrin, trap cells",
+      "alternativa": "coagulation",
+      "porque_nao": "Coagulation nomeia o processo e o slide o pareia com formação de coágulo; vale como quase a mesma resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Platelets in hemostasis",
+       "funcao": "Destaca só o título; os elos que se decoram não estão destacados."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa em parte: plug, ADP e clot são os elos; coagulation segue sendo quase sinônimo de clot na linha 3, leve."
+  },
+  {
+   "key": "medula-vermelha-amarela",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Texto bom. A figura é composta: o painel esquerdo (sinusoide com leucócito e megacariócito) tem a legenda inferior cortada e não trata de adipócitos; recortar o painel direito (H&E com asteriscos nos adipócitos).",
+   "padroes": [
+    "imagem"
+   ],
+   "figura_acao": "Recortar só o esquema, sem moldura vermelha nem linha de chamada cortada.",
+   "revisao_feedback": {
+    "sha256": "5d94e1663f877fe8c83d6e0f355245d42eec037508b226857061977c919dd060",
+    "clareza": "Diz o que a medula vermelha faz, o que muda quando para de produzir e a cor resultante; alvo da lacuna é o tipo celular que a preenche.",
+    "lacunas": [
+     {
+      "resposta": "adipocytes",
+      "pista": "marrow that stops producing fills with",
+      "alternativa": "fat",
+      "porque_nao": "Fat ou fat cells nomeiam as mesmas células e valem como a mesma resposta; nenhum outro tipo celular preenche a medula inativa na fonte."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stops producing",
+       "funcao": "Destaca \"stops producing\", a condição que desencadeia a troca por gordura, ligando causa e resultado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido: apontamento só de figura da lâmina, sem texto a mudar; registrado no relato",
+   "conferencia_pos": "Texto inalterado e ainda válido; a figura não foi refeita (moldura vermelha e legenda cortada em membrana-hemacia; painel esquerdo da medula): pendente, leve."
+  },
+  {
+   "key": "celulas-terminais",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "\"undifferentiated ___ cells\": \"stem\" também serve (o card seguinte, blasto-morfologia, separa stem de progenitor). A definição que a lista pede (L F41p3) é hematopoese; o termo está no verso.",
+   "padroes": [
+    "duas-respostas"
+   ],
+   "frente": "Blood cells are highly specialized, short-lived and <b>unable to divide</b>, so they are replaced continuously from marrow stem cells by {{c1::hematopoiesis}}",
+   "verso": "Hematopoiesis draws on stem and progenitor cells that stay undifferentiated in the marrow",
+   "revisao_feedback": {
+    "sha256": "19e2e974c62e6292a1068b6ba66476495acbd54c48c8d97636d5d24d9dafdd15",
+    "clareza": "Explica por que o sangue precisa de reposição (células especializadas, curtas e sem divisão) e pede o nome do processo.",
+    "lacunas": [
+     {
+      "resposta": "hematopoiesis",
+      "pista": "replaced continuously from marrow stem cells by",
+      "alternativa": "differentiation",
+      "porque_nao": "Diferenciação é parte do processo, mas o nome da reposição contínua de células sanguíneas a partir de células-tronco é hematopoiese."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "unable to divide",
+       "funcao": "Destaca \"unable to divide\", a causa que obriga à reposição contínua."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: hematopoiesis é o alvo e stem deixou de caber."
+  },
+  {
+   "key": "sitios-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como organizador de sequência (modelo Viral cycle); três lacunas num índice, figura boa e grande no verso. Descritivo por natureza: o porquê da troca de sítio é da aula seguinte; leve: sublinhar \"peak at 3 to 4 months\".",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f572e4794686bdeac1877041e473e48e13edc896185cc727a2fd473a2f46d1cd",
+    "clareza": "Título nomeia o assunto e o eixo (período da vida); cada linha dá a fase e a cronologia concreta; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "yolk sac",
+      "pista": "Embryo, first weeks",
+      "alternativa": "aorta-gonad-mesonephros region",
+      "porque_nao": "A região aorta-gônada-mesonefro semeia o fígado depois (semanas 4 a 6, Junqueira); \"first weeks\" aponta para as ilhas do saco vitelino."
+     },
+     {
+      "resposta": "liver",
+      "pista": "Fetus, peak at 3 to 4 months",
+      "alternativa": "spleen",
+      "porque_nao": "O baço ajuda no feto mas tem pico menor e mais tardio na figura; o fígado é o principal sítio aos 3 a 4 meses."
+     },
+     {
+      "resposta": "bone marrow",
+      "pista": "From birth on",
+      "alternativa": "red marrow",
+      "porque_nao": "Red marrow é a mesma resposta; nenhum outro órgão assume depois do nascimento em pessoa saudável."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Hematopoiesis",
+       "funcao": "Destaca o título, que nomeia o assunto; as pistas temporais de cada linha não estão destacadas, mas o eixo de tempo já ordena o olhar."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido descritivo de propósito: leitura de esfregaço ou dado cobrado em prova, com o porquê no verso"
+  },
+  {
+   "key": "blasto-morfologia",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: explica por que o blasto é o primeiro reconhecível (morfologia específica de linhagem) e o verso dá a regra potência × especialização.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5444ffeeb7a5de98173b7e88507879d079e4a3ca76f01fda67b2d6c1aad7edfe",
+    "clareza": "Contrasta células-tronco e progenitoras (indistinguíveis) com o precursor (primeira morfologia própria), com o nome do estágio como alvo.",
+    "lacunas": [
+     {
+      "resposta": "blast",
+      "pista": "first cell with a lineage-specific look",
+      "alternativa": "promyelocyte",
+      "porque_nao": "Promielócito é um estágio posterior de uma linhagem; o card pede o termo geral da primeira célula reconhecível, que é blast."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lineage-specific",
+       "funcao": "Destaca \"lineage-specific\", o critério que define o estágio blasto."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "nichos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A figura mostra só o nicho vascular: está cortada à direita e o nicho osteoblástico e o endósteo, que são a lacuna, não aparecem (slide 14 completo em img/cand/h014.png). \"near the bone\" entrega \"osteoblastic\" por radical e o contraste vascular está na mesma frase.",
+   "padroes": [
+    "imagem",
+    "resposta-visivel"
+   ],
+   "frente": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released in the vascular niche",
+   "verso": "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "figura_acao": "trocar o arquivo por recorte de img/cand/h014.png (x 200–870, y 350–780) que inclui Nicho Osteoblástico e Endósteo à direita",
+   "revisao_feedback": {
+    "sha256": "658a0c066f43f96df0fc32a677726d74603436d2dd7b21c24cef07da87b55d43",
+    "clareza": "Diz o que acontece com a célula-tronco (ancorada e quiescente) e contrasta com a maturação no nicho vascular; figura agora mostra os dois nichos.",
+    "lacunas": [
+     {
+      "resposta": "osteoblastic",
+      "pista": "Anchored to the matrix by adhesion molecules",
+      "alternativa": "endosteal",
+      "porque_nao": "Endosteal é o outro nome do nicho osteoblástico e vale como a mesma resposta; o vascular fica excluído porque aparece depois na frase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "quiescent",
+       "funcao": "Destaca \"quiescent\", a função que define este nicho em oposição ao vascular."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: figura refeita com Nicho Osteoblástico e Endósteo; \"near the bone\" saiu."
+  },
+  {
+   "key": "medula-estroma",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Duas ideias no mesmo card (malha reticular com sinusoides; origem das citocinas); a segunda vai ao verso. \"sinusoid\" também é a lacuna de proplaquetas: par que se confunde.",
+   "padroes": [
+    "tamanho-card",
+    "repeticao"
+   ],
+   "frente": "The marrow stroma is a mesh of <b>reticular cells</b> and type III collagen crossed by {{c1::sinusoid}} capillaries",
+   "verso": "Stromal cells and endothelium secrete the cytokines that drive hematopoiesis<br>Adipocytes make up about half of adult red marrow",
+   "revisao_feedback": {
+    "sha256": "8093fd79f2508cc79cb2a6978c4acd4af84f753e4959610d0ef7283cc0e735a7",
+    "clareza": "Descreve a malha do estroma e os capilares que a atravessam; a ideia das citocinas foi para o verso.",
+    "lacunas": [
+     {
+      "resposta": "sinusoid",
+      "pista": "type III collagen crossed by",
+      "alternativa": "fenestrated",
+      "porque_nao": "Fenestrated descreve o endotélio dos sinusoides, mas a frase pede o tipo de capilar da medula, sinusoide, e a fonte o chama assim."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "reticular cells",
+       "funcao": "Destaca \"reticular cells\", o componente celular da malha; não guia a lacuna dos sinusoides."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: uma ideia só na frente."
+  },
+  {
+   "key": "fatores-crescimento",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "\"proliferation, differentiation and ___\": o Junqueira lista \"apoptose\" como terceiro processo e o slide, \"maturação\"; as duas completam. A frase \"switch on genes\" também descreve os fatores de transcrição do card seguinte (par que se confunde).",
+   "padroes": [
+    "duas-respostas",
+    "repeticao"
+   ],
+   "frente": "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
+   "verso": "Early factors act on many lineages, late ones on a single lineage",
+   "revisao_feedback": {
+    "sha256": "946dc541d15dcf648e4d65080b9ea8e31c11d9e2e2784d1f7240ba8017393d34",
+    "clareza": "Descreve a via do fator de crescimento (receptor, mensageiro, genes) e contrasta fora da célula com o card dos fatores de transcrição.",
+    "lacunas": [
+     {
+      "resposta": "growth factors",
+      "pista": "Outside the cell, hematopoietic",
+      "alternativa": "cytokines",
+      "porque_nao": "Cytokines é a classe geral e abrange os fatores; a lista da aula chama de fatores de crescimento e é o termo do card vizinho."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "membrane receptors",
+       "funcao": "Destaca \"membrane receptors\", o ponto de entrada da cadeia."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em growth factors, com \"Outside the cell\" como discriminante; cytokines é classe geral, leve."
+  },
+  {
+   "key": "epo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Lacuna trivial (\"low blood ___\" → oxygen, inferível pela lógica) e o fato rim + hipóxia → EPO repete o AnKing 1473385326286 (HY 1, Bootcamp Erythrocyte, fora das seções varridas). Cobrar o que a EPO faz (impede a apoptose dos precursores, Junqueira p. 261). A explicação do HIF no verso está correta (a resposta 19 de F27 inverte o HIF).",
+   "padroes": [
+    "lacuna-ruim",
+    "repeticao"
+   ],
+   "frente": "Low blood oxygen makes <b>kidney</b> interstitial cells release erythropoietin, which prevents {{c1::apoptosis}} of red-cell precursors and drives hemoglobin synthesis",
+   "verso": "In hypoxia, hypoxia-inducible factor HIF-1α escapes degradation and turns on the EPO gene<br>So lung disease raises the red-cell count",
+   "revisao_feedback": {
+    "sha256": "84e689abb84a0075fc065a0b72a60685244b32fe29a2bb1df95f35d7538da029",
+    "clareza": "Diz o gatilho (oxigênio baixo), o órgão (rim) e dois efeitos da EPO; a lacuna cai no efeito que se decora, impedir a apoptose.",
+    "lacunas": [
+     {
+      "resposta": "apoptosis",
+      "pista": "which prevents",
+      "alternativa": "proliferation",
+      "porque_nao": "A EPO também estimula a diferenciação e a saída precoce de reticulócitos, mas o Junqueira (p. 261) a descreve como a que previne a apoptose dos precursores."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "kidney",
+       "funcao": "Destaca \"kidney\", o órgão que produz cerca de 90% da EPO."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em apoptosis; o HY 1473385326286 entrou como card AnKing."
+  },
+  {
+   "key": "tpo-regulacao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna num adjetivo derivado por lógica (\"rise when platelets are ___\": low/reduced servem). Cobrar o termo da fonte, \"constitutively\".",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
+   "verso": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets",
+   "revisao_feedback": {
+    "sha256": "d69baf033d2be3a5fe46d8a85273c911c31999084419c2548c4ea8630a97e067",
+    "clareza": "Explica a regulação por retroalimentação (produção constante, remoção pelas plaquetas) e pede o termo da aula, constitutivamente.",
+    "lacunas": [
+     {
+      "resposta": "constitutively",
+      "pista": "is made",
+      "alternativa": "continuously",
+      "porque_nao": "Continuously é sinônimo de constitutively e conta como a mesma resposta; o slide diz produção constitucional."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "removal",
+       "funcao": "Destaca \"removal\", o mecanismo de depuração que torna o TPO inverso à contagem de plaquetas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: constitutively é o termo do slide; continuously é sinônimo."
+  },
+  {
+   "key": "g-csf",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "\"multiplies and activates neutrophils\" não exclui GM-CSF (mesmas células produtoras, tabela 13.2 do Junqueira). Siglas CSF, IL, LPS, TNF sem nome por extenso no card.",
+   "padroes": [
+    "duas-respostas",
+    "contexto-sigla"
+   ],
+   "frente": "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+   "verso": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis",
+   "revisao_feedback": {
+    "sha256": "80754db5918868e5ba6d8e9413ae0785dab2889e4b96fcae6f15fc39e081aa2e",
+    "clareza": "Diz o gatilho, as células produtoras e a série que o fator estimula; as siglas LPS e G-CSF vêm explicadas (LPS por extenso, G-CSF no verso).",
+    "lacunas": [
+     {
+      "resposta": "G-CSF",
+      "pista": "main stimulant of the granulocyte series",
+      "alternativa": "GM-CSF",
+      "porque_nao": "GM-CSF também age em granulócitos mas não é o principal estimulante da série (o slide dá esse papel ao G-CSF)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Infection",
+       "funcao": "Destaca \"Infection\", o gatilho que induz o fator."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: LPS por extenso, G-CSF explicado no verso, GM-CSF excluído por \"main stimulant\"."
+  },
+  {
+   "key": "fatores-transcricao",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "\"switch on the genes of one lineage\" vale também para os fatores de crescimento do card anterior (\"through second messengers, switch on genes\"): resposta \"growth\" é viável. Discriminar por lugar (dentro do núcleo × fora da célula).",
+   "padroes": [
+    "duas-respostas",
+    "nao-ensina"
+   ],
+   "frente": "Inside the nucleus, {{c1::transcription}} factors choose the blood lineage: they switch on the genes of one lineage and switch off those of the others",
+   "verso": "They act at every step, together with the growth factors outside the cell",
+   "revisao_feedback": {
+    "sha256": "69e6b286c091250f98421ecde3a5814aba90cbb336b4bafa24d6601e315e7b38",
+    "clareza": "Discrimina o fator de transcrição pelo lugar (dentro do núcleo) e pela ação (liga genes de uma linhagem, desliga os outros).",
+    "lacunas": [
+     {
+      "resposta": "transcription",
+      "pista": "factors choose the blood lineage",
+      "alternativa": "growth",
+      "porque_nao": "Fatores de crescimento atuam fora da célula, o que \"Inside the nucleus\" exclui."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Inside the nucleus",
+       "funcao": "Destaca \"Inside the nucleus\", o discriminante de lugar contra os fatores de crescimento."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: \"Inside the nucleus\" separa dos fatores de crescimento."
+  },
+  {
+   "key": "b12-folato",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A lacuna cobra o ferro, o item mais fácil; a questão 14 de F27 pergunta como a falta de B12 afeta a hematopoese (síntese de DNA, maturação). Sigla DNA e B12 sem explicação no verso.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "Red-cell precursors need <b>DNA synthesis</b> to mature, so a lack of folic acid or {{c1::vitamin B12}} stalls erythroid maturation",
+   "verso": "Iron is the third nutrient: it goes into the heme of hemoglobin",
+   "revisao_feedback": {
+    "sha256": "b7df27b2bfc83a5252411b64d555b98206ae482a83d8f72c93f61c6604209aab",
+    "clareza": "Liga B12 e folato à síntese de DNA e à maturação eritroide; o alvo é a vitamina B12, objeto da questão 14 de F27.",
+    "lacunas": [
+     {
+      "resposta": "vitamin B12",
+      "pista": "a lack of folic acid or",
+      "alternativa": "iron",
+      "porque_nao": "O ferro entra no heme da hemoglobina, não na síntese de DNA que a frase cita."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "DNA synthesis",
+       "funcao": "Destaca \"DNA synthesis\", o processo que B12 e folato alimentam."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: lacuna em vitamin B12 ligada à síntese de DNA."
+  },
+  {
+   "key": "diferenciacao-geral",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Lacuna em verbo (\"condenses\"), inferível de \"shrinks\" e com sinônimos (closes, compacts): Anti 1791631343592. Cobrar o substantivo (heterocromatina).",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "As blood cells mature, the nucleus shrinks and its open chromatin becomes closed, {{c1::heterochromatic}}, while the cytoplasm fills with the final product",
+   "verso": "Hemoglobin in red cells, specific granules in granulocytes",
+   "revisao_feedback": {
+    "sha256": "f2c267f375d147d24739916425a0d0232f02820be0f20caa13bc5ae22c7bdae8",
+    "clareza": "Descreve a diferenciação (núcleo encolhe, cromatina fecha, citoplasma acumula produto) e pede o substantivo.",
+    "lacunas": [
+     {
+      "resposta": "heterochromatic",
+      "pista": "open chromatin becomes closed,",
+      "alternativa": "condensed",
+      "porque_nao": "Condensed é sinônimo de heterochromatic para cromatina fechada e vale como quase a mesma resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "nucleus shrinks",
+       "funcao": "Destaca \"nucleus shrinks\", a primeira mudança nuclear."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: substantivo em vez de verbo; condensed é sinônimo, leve."
+  },
+  {
+   "key": "eritroide-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Frente com 31 palavras; \"grey cytoplasm\" não está na fonte (o Junqueira diz mistura de rosa e azul); sigla RNA. Organizador de sequência aceito (modelo Viral cycle), figura boa.",
+   "padroes": [
+    "tamanho-card",
+    "precisao"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Erythroid maturation</b>, middle steps:<br><br>Smaller cell, blue cytoplasm full of ribosomes: {{c1::basophilic}} erythroblast<br>Hemoglobin plus ribosomes, pink-blue mix: {{c1::polychromatic}} erythroblast<br>Pink cytoplasm, pyknotic nucleus: {{c1::orthochromatic}} erythroblast</div>",
+   "verso": "Proerythroblast before, reticulocyte and red cell after<br>Mitoses occur only in the first stages<br><br><img src=\"hi04-maturacao-eritroide.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "revisao_feedback": {
+    "sha256": "4035306e1ef2f78f8dafa7dd2a7fb50a05520d9ef7b756282a24a6e7472ffacf",
+    "clareza": "Título nomeia a linhagem e o trecho; cada linha dá cor do citoplasma e estado do núcleo, sem sigla e sem \"grey\".",
+    "lacunas": [
+     {
+      "resposta": "basophilic",
+      "pista": "Smaller cell, blue cytoplasm full of ribosomes",
+      "alternativa": "proerythroblast",
+      "porque_nao": "Proeritroblasto não cabe antes de \"erythroblast\"; mas azul liga a basophilic, cor e nome da mesma raiz."
+     },
+     {
+      "resposta": "polychromatic",
+      "pista": "Hemoglobin plus ribosomes",
+      "alternativa": "polychromatophilic",
+      "porque_nao": "Polychromatophilic é sinônimo do Junqueira e do slide, aceito como a mesma resposta."
+     },
+     {
+      "resposta": "orthochromatic",
+      "pista": "Pink cytoplasm, pyknotic nucleus",
+      "alternativa": "acidophilic",
+      "porque_nao": "Acidophilic erythroblast é nome antigo do ortocromático; mesma entidade."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Erythroid maturation",
+       "funcao": "Destaca só o título; cor do citoplasma e estado do núcleo não estão destacados."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: frase curta, sem \"grey\" nem RNA."
+  },
+  {
+   "key": "perda-nucleo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: explica por que a hemácia perde o núcleo (mais hemoglobina, menos consumo de oxigênio, mais deformável). Leve: \"O2\" por extenso e negrito no gancho do verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "2d2401a56a5a8aa29cb8cf2594a4acb52707dcf6a2451a3f4c81fcf2d4042668",
+    "clareza": "Diz o efeito da perda do núcleo (espaço para hemoglobina, menor consumo de oxigênio, tamanho e deformabilidade); alvo é a última vantagem.",
+    "lacunas": [
+     {
+      "resposta": "deformable",
+      "pista": "smaller and more",
+      "alternativa": "flexible",
+      "porque_nao": "Flexible é sinônimo de deformable e conta como a mesma resposta; nenhuma outra propriedade segue \"smaller and more\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "more hemoglobin",
+       "funcao": "Destaca \"more hemoglobin\", a primeira vantagem, que abre a cadeia de benefícios."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "mieloide-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Erro no verso: \"Myeloblast, then myelocyte, come between\" (o mieloblasto vem ANTES do promielócito; só o mielócito fica entre promielócito e metamielócito). Além disso, \"first specific granules appear: promyelocyte\" segue o texto de Junqueira p. 263, mas a figura 13.11 (p. 264) põe os grânulos específicos a partir do mielócito e o promielócito tem os primeiros azurófilos.",
+   "padroes": [
+    "precisao",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Granulocyte maturation</b>, in order:<br><br>Large cell with the first azurophilic granules: {{c1::promyelocyte}}<br>Deeply notched nucleus: {{c1::metamyelocyte}}<br>Curved rod nucleus, last step before lobes: {{c1::band}}</div>",
+   "verso": "Myeloblast comes first, and the myelocyte sits between promyelocyte and metamyelocyte<br>From myeloblast to blood takes about 11 days<br><br><img src=\"hi04-maturacao-mieloide.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "revisao_feedback": {
+    "sha256": "23a37ae1203ab827da9c7cee4e2763176fc5d5a7379575046b76108267ae8fd7",
+    "clareza": "Título nomeia a linhagem e a ordem; cada linha traz o traço do estágio, e o verso agora posiciona o mieloblasto e o mielócito.",
+    "lacunas": [
+     {
+      "resposta": "promyelocyte",
+      "pista": "Large cell with the first azurophilic granules",
+      "alternativa": "myeloblast",
+      "porque_nao": "O texto do Junqueira (p. 263) também dá grânulos azurófilos ao mieloblasto, mas \"first\" e a figura 13.11 colocam o início no promielócito."
+     },
+     {
+      "resposta": "metamyelocyte",
+      "pista": "Deeply notched nucleus",
+      "alternativa": "myelocyte",
+      "porque_nao": "O mielócito tem núcleo esférico ou em rim sem chanfradura profunda; a chanfradura define o metamielócito."
+     },
+     {
+      "resposta": "band",
+      "pista": "Curved rod nucleus, last step before lobes",
+      "alternativa": "stab cell",
+      "porque_nao": "Stab cell é a mesma entidade que band."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Granulocyte maturation",
+       "funcao": "Destaca só o título; os traços de cada estágio não estão destacados."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)",
+   "conferencia_pos": "Passa: o verso agora posiciona certo mieloblasto e mielócito, e a linha 1 usa azurophilic; fica a divergência de fonte (p. 263 × fig. 13.11) registrada em F."
+  },
+  {
+   "key": "desvio-esquerda",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: a causa (infecção ou fator de crescimento acelera a liberação) leva à consequência (formas jovens no sangue) e ao nome; cobre a questão 2 da P1 2023. Ponto de 1b: o AnKing 1480563965313 (HY 1, left shift) diz o mesmo e ficou fora das seções varridas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "92a8642249b57eee4aedb7966c931872f333af6e47df97d974ebac851e5154d9",
+    "clareza": "Explica quando formas imaturas chegam ao sangue (infecção ou fator de crescimento acelera a saída) e dá o nome do achado; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "left shift",
+      "pista": "immature forms such as band cells reach the blood",
+      "alternativa": "bandemia",
+      "porque_nao": "Bandemia nomeia só o aumento de bastonetes, enquanto desvio à esquerda cobre qualquer forma jovem granulocítica; a aula e a P1 pedem o segundo termo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "immature forms",
+       "funcao": "Destaca \"immature forms\", o achado que define o desvio à esquerda."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "megacariocito-endomitose",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: o porquê do megacariócito gigante (replica o DNA sem dividir) e o destino do citoplasma; \"endoreduplication\" é sinônimo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "366df10d22cde5e6ffbec120bee647fc64f0de3271178e20628e5f9e2909e3a7",
+    "clareza": "Diz o que o megacariócito faz com o DNA, o nome do processo e o resultado (célula poliploide gigante que forma plaquetas).",
+    "lacunas": [
+     {
+      "resposta": "endomitosis",
+      "pista": "without dividing",
+      "alternativa": "endoreduplication",
+      "porque_nao": "Endoreduplication é sinônimo e vale como a mesma resposta; a aula diz endomitose, e \"without dividing\" exclui a mitose comum."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "without dividing",
+       "funcao": "Destaca \"without dividing\", a característica central (copia o DNA sem dividir a célula)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "proplaquetas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: a posição junto aos sinusoides explica a liberação das plaquetas (Junqueira p. 268). Observação: \"sinusoid\" também é lacuna de medula-estroma; manter contextos diferentes.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5d9653bb8d26a1b6656bb9988097340aa591a1dc52d9c32cd709ea419af2a890",
+    "clareza": "Diz onde está o megacariócito, o que projeta e o destino das pontas; lê-se sozinho no contexto da medula.",
+    "lacunas": [
+     {
+      "resposta": "sinusoids",
+      "pista": "Megakaryocytes sit next to marrow",
+      "alternativa": "capillaries",
+      "porque_nao": "Capillaries é a classe geral; a fonte diz capilares sinusoides, vasos largos cuja parede deixa os prolongamentos entrarem no lúmen, então \"vessels\" só passaria de forma frouxa."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "long processes",
+       "funcao": "Destaca \"long processes\", as estruturas que atravessam a parede e se fragmentam em plaquetas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "ak1479267329028",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "AnKing diz 8 a 10 dias; o slide 86 diz 10 a 12 e o Junqueira e o resumo P1, cerca de 10. Não reescrever a frente; acrescentar a divergência no verso.",
+   "padroes": [
+    "precisao",
+    "verso"
+   ],
+   "verso": "pl<b>8</b>lets<br>The slide gives 10 to 12 days and Junqueira about 10",
+   "resolucao": "original AnKing preservado; o apontamento (figura ou valor divergente) fica registrado no relato"
+  },
+  {
+   "key": "ak1479267342960",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "A mesma figura a28825ae…webp está em 3 notas do deck (esta, ak1520729572199 e ak1479267380639) e fe5b7ca1…webp em 2: figura repetida; só fica no card em que a lacuna aponta algo nela.",
+   "padroes": [
+    "imagem"
+   ],
+   "resolucao": "original AnKing preservado; o apontamento (figura ou valor divergente) fica registrado no relato"
+  },
+  {
+   "key": "ak1479267380639",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Card do monócito com a foto de linfócito (a28825…webp, \"Hem1Lymphocyte\") além da foto do monócito: figura repetida em 3 notas e mostra outra célula.",
+   "padroes": [
+    "imagem"
+   ],
+   "resolucao": "original AnKing preservado; o apontamento (figura ou valor divergente) fica registrado no relato"
+  },
+  {
+   "key": "ak1479267249308",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "\"Do RBCs contain organelles? No\" repete a relação do card do núcleo (ak1479267245077) e do 1479265720028; um sim/não por fato a mais. Sugestão: suspender ou deixar como linha de verso.",
+   "padroes": [
+    "repeticao"
+   ],
+   "resolucao": "original AnKing preservado; o apontamento (figura ou valor divergente) fica registrado no relato"
+  },
+  {
+   "key": "ak1520729572199",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Cinco lacunas num índice (60/30/6/3/1%) e siglas USMLE e WBC sem extenso: resposta composta, candidata a leech; não reescrever, mas dividir em dois cards de até 3 lacunas ou aceitar como já está se Davi o retém.",
+   "padroes": [
+    "tamanho-card",
+    "contexto-sigla"
+   ],
+   "resolucao": "original AnKing preservado; o apontamento (figura ou valor divergente) fica registrado no relato"
+  },
+  {
+   "key": "reserva-neutrofilos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A frente explica a neutrofilia da infecção (Junqueira p. 265), mas \"less time in the marrow ___ compartment\" também aceita \"maturation\"; falta a palavra que diz que a célula já madura espera.",
+   "padroes": [
+    "duas-respostas"
+   ],
+   "frente": "In infection, more neutrophils reach the blood because production rises and they spend less time <b>waiting</b> in the marrow {{c1::reserve}} compartment",
+   "verso": "Exercise or epinephrine instead releases the marginated pool, with no extra production<br>Mature neutrophils wait about 4 days in the marrow reserve before entering the blood",
+   "revisao_feedback": {
+    "sha256": "d6ba144dee5718c842dd5db7cf1014ec858b1d477a7a5487fa568917ae49cb20",
+    "clareza": "Explica a neutrofilia da infecção (mais produção, menos espera na reserva medular); \"waiting\" exclui o compartimento de maturação.",
+    "lacunas": [
+     {
+      "resposta": "reserve",
+      "pista": "less time waiting in the marrow",
+      "alternativa": "maturation",
+      "porque_nao": "Maturation é o compartimento onde a célula ainda se forma; \"waiting\" descreve a reserva de neutrófilos já maduros."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "waiting",
+       "funcao": "Destaca \"waiting\", que separa a reserva do compartimento de maturação."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "conferencia_pos": "Passa: reescrita aplicada resolve o apontamento.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)"
+  },
+  {
+   "key": "nome-neutrofilo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado: contrasta a afinidade tintorial dos três granulócitos e explica a origem do nome, cobrindo a questão 3e da P1 2023; o radical neutral/neutrophil é a relação ensinada, não entrega vazia.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "7885ab2cda9255afc2f41982310de42f4a2b1a787800fd574ec4f94658d2bb32",
+    "clareza": "Contrasta a afinidade tintorial de eosinófilo, basófilo e neutrófilo e explica a origem do nome; o radical neutral/neutrophil é a relação ensinada.",
+    "lacunas": [
+     {
+      "resposta": "neutral",
+      "pista": "neutrophil specific granules stain",
+      "alternativa": "pink",
+      "porque_nao": "Pink é a cor do eosinófilo, cujo grânulo liga o corante ácido; o neutrófilo cora com tom neutro."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neutrophil",
+       "funcao": "Destaca \"neutrophil\", o objeto do nome; contrasta com os outros dois granulócitos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok"
+  },
+  {
+   "key": "identifica-granulocito-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como leitura de critérios (T6): lóbulos, grânulos e núcleo identificam o granulócito; absorve o cruzamento célula × traço. Leve: sublinhar os traços em cada linha.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "dad683795f7c54c6cddf25f5b923e011d37202c40245feed3e607031efe470a0",
+    "clareza": "Título nomeia a tarefa (identificar o granulócito no esfregaço); cada linha dá número de lóbulos, tamanho e cor dos grânulos.",
+    "lacunas": [
+     {
+      "resposta": "neutrophil",
+      "pista": "2 to 5 lobes, small pale granules",
+      "alternativa": "eosinophil",
+      "porque_nao": "O eosinófilo tem núcleo bilobulado e grânulos grandes rosa."
+     },
+     {
+      "resposta": "eosinophil",
+      "pista": "Bilobed nucleus, large pink granules",
+      "alternativa": "basophil",
+      "porque_nao": "O basófilo tem grânulos escuros que escondem o núcleo, não grânulos rosa."
+     },
+     {
+      "resposta": "basophil",
+      "pista": "Large dark granules hide the nucleus",
+      "alternativa": "neutrophil",
+      "porque_nao": "O neutrófilo tem grânulos pequenos e pálidos e núcleo visível."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Identify the granulocyte",
+       "funcao": "Destaca o título; os traços que separam as três células estão sem destaque."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido descritivo de propósito: leitura de esfregaço ou dado cobrado em prova, com o porquê no verso"
+  },
+  {
+   "key": "linfocito-funcional",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave (T5): fecha o item da P1 2023 (leucócitos ≠ linfócitos); o verso traz o vizinho que confunde.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "903101cba3980f2978eed76549e402185ac6689e03da437f930bfd2f21aaf94c",
+    "clareza": "Diz o que a célula faz (reconhece moléculas estranhas, combate com anticorpos ou citotoxicidade) e pede o nome da classe.",
+    "lacunas": [
+     {
+      "resposta": "lymphocytes",
+      "pista": "are the main functional cells of the immune system",
+      "alternativa": "monocytes",
+      "porque_nao": "Monócitos fagocitam e apresentam antígeno, mas a frase descreve reconhecimento e resposta por anticorpo ou citotoxicidade, que é do linfócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "functional cells",
+       "funcao": "Destaca \"functional cells\", o papel que separa os linfócitos dos demais leucócitos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido descritivo de propósito: leitura de esfregaço ou dado cobrado em prova, com o porquê no verso"
+  },
+  {
+   "key": "plaquetas-contagem",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Negrito em \"blood\", que não discrimina; a vida média (cerca de 10 dias) é o fato que o AnKing diz 8–10.",
+   "padroes": [
+    "negrito"
+   ],
+   "frente": "<b>Platelets</b> circulate at {{c1::150 to 450}} thousand per microliter of blood and last <u>about 10 days</u>",
+   "verso": "Red cells are 4 to 5.4 million per microliter in women and 4.6 to 6 million in men",
+   "revisao_feedback": {
+    "sha256": "ebd03b187305d93d81510a3a597522f2f163d32f61e8a1525e75bfe275f8a736",
+    "clareza": "Dá a contagem e a vida da plaqueta numa frase, com a faixa em milhares por microlitro como alvo.",
+    "lacunas": [
+     {
+      "resposta": "150 to 450",
+      "pista": "Platelets circulate at",
+      "alternativa": "100 to 300",
+      "porque_nao": "A faixa 100 a 300 mil não é a da aula; o Junqueira e a lista dão 150 a 450 mil."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Platelets",
+       "funcao": "Destaca \"Platelets\", a célula contada, ponto de partida da frase."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "conferencia_pos": "Passa: reescrita aplicada resolve o apontamento.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)"
+  },
+  {
+   "key": "sangue-periferico",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave (T5) do resumo P1 p. 13; leve: \"proportionally more\" depende de a medula ter muitos precursores de leucócitos, e o verso diz isso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "86f672bc9f52ebcfde3efc383a4d018248eff2d1d5b70bf826514b98b9038dd6",
+    "clareza": "Compara sangue periférico e medula e pede o tipo celular proporcionalmente maior; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "erythrocytes",
+      "pista": "peripheral blood holds only mature circulating cells and proportionally more",
+      "alternativa": "platelets",
+      "porque_nao": "O resumo diz que o sangue periférico tem menos plaquetas e leucócitos que a medula; só eritrócitos aumentam em proporção."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "peripheral blood",
+       "funcao": "Destaca \"peripheral blood\", o objeto da comparação."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido descritivo de propósito: leitura de esfregaço ou dado cobrado em prova, com o porquê no verso"
+  },
+  {
+   "key": "bilirrubina",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Negrito em \"iron\" (não é a lacuna) e \"biliverdin\" é intermediário plausível; dizer \"in the end\" e destacar \"heme\".",
+   "padroes": [
+    "negrito",
+    "duas-respostas"
+   ],
+   "frente": "When macrophages digest old red cells, <b>heme</b> is converted in the end into {{c1::bilirubin}} while the iron is reused",
+   "verso": "Globin is broken down into amino acids",
+   "revisao_feedback": {
+    "sha256": "5818d32b9b75ecf754d32f7692fe0226984e634b98fa98015acaf3e750d4fe2c",
+    "clareza": "Diz quem digere (macrófagos), o destino do heme (bilirrubina ao fim) e do ferro (reaproveitado); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "bilirubin",
+      "pista": "is converted in the end into",
+      "alternativa": "biliverdin",
+      "porque_nao": "A biliverdina é só intermediária; \"in the end\" pede o produto final, a bilirrubina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "heme",
+       "funcao": "Destaca \"heme\", a molécula cujo destino é o alvo da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "conferencia_pos": "Passa: reescrita aplicada resolve o apontamento.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)"
+  },
+  {
+   "key": "fatores-fonte-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Linha 3 aceita GM-CSF (mesmas células produtoras) e a linha do fígado ignora a EPO fetal; organizador sem negrito além do título.",
+   "padroes": [
+    "duas-respostas"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Hematopoietic growth factors</b> by main source:<br><br>Kidney interstitial cells: {{c1::erythropoietin}}<br>Liver: {{c1::thrombopoietin}}<br>Endothelium, fibroblasts and macrophages, for the granulocyte series: {{c1::G-CSF}}</div>",
+   "verso": "G-CSF = granulocyte colony-stimulating factor<br>They act on red cells, megakaryocytes and granulocytes",
+   "revisao_feedback": {
+    "sha256": "f716bcc13c1c96da13e16898e9583e2c6c0b7b84fe6536b1cb72c4c2489bdcf1",
+    "clareza": "Título nomeia o eixo (fonte principal); cada linha traz órgão ou células, e a linha 3 diz a série granulocítica; siglas explicadas no verso.",
+    "lacunas": [
+     {
+      "resposta": "erythropoietin",
+      "pista": "Kidney interstitial cells",
+      "alternativa": "thrombopoietin",
+      "porque_nao": "Trombopoetina é feita no fígado; o rim produz cerca de 90% da EPO."
+     },
+     {
+      "resposta": "thrombopoietin",
+      "pista": "Liver",
+      "alternativa": "erythropoietin",
+      "porque_nao": "O fígado fetal faz EPO, mas no adulto ela vem do rim, e a linha do rim já pede a EPO."
+     },
+     {
+      "resposta": "G-CSF",
+      "pista": "for the granulocyte series",
+      "alternativa": "GM-CSF",
+      "porque_nao": "GM-CSF não é o principal estimulante da série granulocítica; \"for the granulocyte series\" aponta o G-CSF."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Hematopoietic growth factors",
+       "funcao": "Destaca só o título; as fontes de cada linha não estão destacadas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "conferencia_pos": "Passa: reescrita aplicada resolve o apontamento.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json e reanalisados (conferir sem falha)"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "ak1520729572199",
+   "posicao": 1,
+   "criterio": "composta",
+   "organizador_que_absorve": "Dividir em dois organizadores de até 3 lacunas (neutrófilo, linfócito, monócito / eosinófilo, basófilo) mantendo a mnemônica NLMEB no verso",
+   "resolucao": ""
+  },
+  {
+   "key": "hemacia-acidofila",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Novo organizador \"Afinidade tintorial\": hemácia e grânulo do eosinófilo = acidófilo; grânulo do basófilo e RNA do reticulócito = basófilo; grânulos lisossômicos = azurófilo (3 lacunas). Absorve também romanowsky e as linhas de cor",
+   "resolucao": ""
+  },
+  {
+   "key": "romanowsky",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Mesmo organizador \"Afinidade tintorial\" (corante → cor → nome)",
+   "resolucao": ""
+  },
+  {
+   "key": "mieloide-org",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Mantém o organizador, com o erro do verso corrigido; estágio × traço tem seis nomes parecidos (mielo-, promielo-, mielo-cito, metamielo-cito, bastonete); acrescentar a linha do mielócito num segundo organizador de 3 lacunas",
+   "resolucao": ""
+  },
+  {
+   "key": "eritroide-org",
+   "posicao": 5,
+   "criterio": "familia",
+   "organizador_que_absorve": "Mantém o organizador; basófilo, policromático e ortocromático diferem por uma palavra, então o discriminante (cor e núcleo) deve estar sublinhado; mesma estrutura do mieloide-org",
+   "resolucao": ""
+  },
+  {
+   "key": "epo",
+   "posicao": 6,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Fatores de crescimento por fonte\" (rim, fígado, endotélio/fibroblasto/macrófago): EPO, TPO, G-CSF",
+   "resolucao": ""
+  },
+  {
+   "key": "g-csf",
+   "posicao": 7,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Mesmo organizador \"Fatores de crescimento por fonte\"; o avulso fica só com o mecanismo da infecção e o discriminante contra GM-CSF",
+   "resolucao": ""
+  },
+  {
+   "key": "tpo-regulacao",
+   "posicao": 8,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Mesmo organizador \"Fatores de crescimento por fonte\"; o avulso fica com a regulação por plaquetas",
+   "resolucao": ""
+  },
+  {
+   "key": "ak1479267449622",
+   "posicao": 9,
+   "criterio": "composta",
+   "organizador_que_absorve": "Duas respostas (heparina e histamina) e a histamina confunde com a monitoria (que põe histamina no eosinófilo): manter o AnKing e acrescentar no verso \"eosinophils are attracted by it\"; tirar a heparina do autoral basofilo-aspecto",
+   "resolucao": ""
+  },
+  {
+   "key": "basofilo-aspecto",
+   "posicao": 10,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Resposta heparina repetida do AnKing 1479267449622; reescrito em afinidade tintorial e absorvido pelo organizador \"Afinidade tintorial\"",
+   "resolucao": ""
+  },
+  {
+   "key": "neutrofilo-nucleo",
+   "posicao": 11,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Lacuna \"band\" repete a linha 3 do mieloide-org e o IO; trocar para \"2 to 5\" ou suspender",
+   "resolucao": ""
+  },
+  {
+   "key": "fatores-transcricao",
+   "posicao": 12,
+   "criterio": "familia",
+   "organizador_que_absorve": "Par fatores de crescimento × fatores de transcrição: organizador \"Fora × dentro da célula\" ou os dois avulsos com discriminante de lugar",
+   "resolucao": ""
+  },
+  {
+   "key": "monocito-nao-terminal",
+   "posicao": 13,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Organizador \"Tempo no sangue\" em dois cards: reticulócito cerca de 1 dia, monócito cerca de 8 h, plaqueta cerca de 10 dias, hemácia 120 dias (números sem mecanismo, com divergência entre fontes)",
+   "resolucao": ""
+  },
+  {
+   "key": "ak1479267329028",
+   "posicao": 14,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Mesmo organizador \"Tempo no sangue\"; AnKing diz 8–10 dias e o slide 10–12",
+   "resolucao": ""
+  },
+  {
+   "key": "trombina-fibrina",
+   "posicao": 15,
+   "criterio": "familia",
+   "organizador_que_absorve": "Família fibrinogênio/fibrina/trombina/protrombina em quatro cards: manter o card da cadeia como organizador e deixar proteinas-plasma-org e soro-plasma só com o discriminante (albumina, serum)",
+   "resolucao": ""
+  },
+  {
+   "key": "linfocitos-org",
+   "posicao": 16,
+   "criterio": "composta",
+   "organizador_que_absorve": "Lacunas de uma letra (B, T) com CD4/CD8: manter o organizador, mas com o discriminante sublinhado; o IO e o AnKing de linfócito não devem repetir a lista",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 26.9,
+  "cards_com_figura": 36,
+  "notas_autorais_e_anking": 74,
+  "notas_com_figura_incluindo_io": 36,
+  "autorais_ok": 11,
+  "autorais_corrigir": 35,
+  "autorais_graves": 16,
+  "profundidade_descreve": 16
+ },
+ "plan_hash_final": "c3e9be4ce6402e74",
+ "segunda_passada": {
+  "execucao": "2026-11-19 18:24 revisor-unico-hi04-20261119-2",
+  "plan_hash": "c3e9be4ce6402e74"
+ }
+}

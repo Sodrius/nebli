@@ -1,0 +1,754 @@
+{
+ "decks_uc08": [
+  "NEBLI::Primeiro ano::Segundo semestre::UC08",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Esôfago, estômago e intestino delgado",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Intestino grosso e canal anal",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Vascularização das vísceras",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Intestinos",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade I",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade II",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Cavidade abdominal e peritônio",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Fígado, pâncreas e vias biliares",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular::Embriologia do digestório, fígado e pâncreas",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Digestão e absorção dos nutrientes",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Função hepatobiliar e secreção pancreática",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Secreção gástrica"
+ ],
+ "compartilhados": {
+  "1791647353546": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::YganFP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::01_Glucose",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::01_Insulin::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::11_ATP_Export_and_Phosphocreatine",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::16_Ketones:_Ketone_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::40_Ketone_bodies",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::42_Metabolic_fuel_use",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::42_Metabolic_fuel_use::01_Fasting_and_starvation::*Starvation_Days_1-3",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::03_Erythrocytes",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::01_Physiology::02_Erythropoiesis:_Red_Blood_Cell_Formation_(Part_1)",
+    "#AK_Step1_v12::#OME_banner::Basic_Science::02_Metabolism",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::03_Ketone_Bodies",
+    "#AK_Step1_v12::#UWorld::COMLEX::24996",
+    "#AK_Step1_v12::#UWorld::Step::1887",
+    "#AK_Step1_v12::^Systems::Biochem::BGadds",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism",
+    "#AK_Step1_v12::^Systems::Biochem::miscellaneous",
+    "NEBLI::2026-uc01-bioquimica-27-introducao-metabolismo",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::compartilhado::bq27c",
+    "NEBLI::compartilhado::bq33",
+    "NEBLI::cor::2026-uc01-bioquimica-27-introducao-metabolismo::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::verde",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::E-adiposo-cerebro-rim-sangue",
+    "NEBLI::ordem::bq25-69",
+    "NEBLI::ordem::bq27c-94",
+    "NEBLI::ordem::bq33-76",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq25-20261010a",
+    "NEBLI::source::nid-1476502591395"
+   ],
+   "cards": {
+    "1791647353546": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::25 Integração metabólica I"
+   ]
+  },
+  "1794624624456": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::01_Glucose::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::20_Pulm::01_Embryology_Anatomy_and_Physiology::06_Hemoglobin::Extra",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::03_Erythrocytes",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Glycolysis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::02_Glycolysis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc01-bioquimica-28-glicolise",
+    "NEBLI::cor::2026-uc01-bioquimica-28-glicolise::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq28",
+    "NEBLI::ordem::bq28c-03",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq28-20261113a",
+    "NEBLI::source::nid-1479267263688"
+   ],
+   "cards": {
+    "1794624624456": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P2::Bioquímica::28 Glicólise"
+   ]
+  },
+  "1794895121212": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::01_Glucose::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::03_Erythrocytes",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-15",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1479267268809"
+   ],
+   "cards": {
+    "1794895121212": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::11 Via das pentoses e radicais livres"
+   ]
+  },
+  "1791780341641": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_2_(Inflammation)",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Acute_and_Chronic_Inflammation",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Neutrophils_In_Acute_Inflammation",
+    "#AK_Other::AnKing_Image::AhmedK::Neutrophils_In_Acute_Inflammation",
+    "#AK_Other::AnKing_Image::Marcos::Acute_and_Chronic_Inflammation",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::07_Acute_and_Chronic_Inflammation",
+    "#AK_Step1_v12::#Bootcamp::Pathology::01_Inflammatory_Response::01_Acute_Inflammatory_Response",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::02_Inflammation::04_Acute_inflammation::*Basics",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::02_Neutrophils::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::02_Immunology::01_Physiology::01_Inflammation:_Vascular_Events_(Part_1)",
+    "#AK_Step1_v12::#NinjaNerd::02_Immunology::01_Physiology::06_Immune_System:_Overview",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Pathoma::02_Inflammation::01_Acute_Inflammation::1",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::02_Acute_Inflammation",
+    "#AK_Step1_v12::#Physeo::08_Immunology::02_Immunodeficiencies::08_Severe_Combined_Immunodeficiency",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::01_Neutrophils-Overview",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::2026-uc03-patologia-38-inflamacao-aguda",
+    "NEBLI::compartilhado::im22n",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::azul",
+    "NEBLI::cor::2026-uc03-patologia-38-inflamacao-aguda::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-definicao-e-sinais",
+    "NEBLI::ordem::im22n-18",
+    "NEBLI::ordem::pt38-12",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt38-20261011a",
+    "NEBLI::source::nid-1487639081947"
+   ],
+   "cards": {
+    "1791780341641": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Patologia::38 Inflamação aguda"
+   ]
+  },
+  "1791983679757": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_2_(Inflammation)",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Acute_and_Chronic_Inflammation",
+    "#AK_Other::AnKing_Image::Marcos::Acute_and_Chronic_Inflammation",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::07_Acute_and_Chronic_Inflammation",
+    "#AK_Step1_v12::#Bootcamp::Immunology::03_Inflammatory_Response::04_Chronic_Inflammatory_Response",
+    "#AK_Step1_v12::#Bootcamp::Pathology::01_Inflammatory_Response::04_Chronic_Inflammatory_Response",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::02_Inflammation::06_Chronic_inflammation",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::06_Macrophages::*Basics",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::11_Lymphocytes::*Basics",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::15_Plasma_cells::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Pathoma::02_Inflammation::02_Chronic_Inflammation",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::06_Chronic_Inflammation",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::09_Cytokines_from_Macrophages_&_Dendritic_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::07_Monocytes/Macrophages",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::2026-uc03-patologia-62-inflamacao-cronica",
+    "NEBLI::compartilhado::im22n",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::azul",
+    "NEBLI::cor::2026-uc03-patologia-62-inflamacao-cronica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-como-se-reconhece",
+    "NEBLI::ordem::im22n-54",
+    "NEBLI::ordem::pt62-07",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt62-20261014a",
+    "NEBLI::source::nid-1487642816623"
+   ],
+   "cards": {
+    "1791983679758": 3,
+    "1791983679759": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Patologia::62 Inflamação crônica"
+   ]
+  },
+  "1792242114274": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Neutrophils",
+    "#AK_Other::AnKing_Image::AhmedK::Neutrophils",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::9OaNuk",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::05_Neutrophil",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::02_Neutrophils::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::30",
+    "#AK_Step1_v12::#NBME::Free120::2024",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::01_Neutrophils-Overview",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-celulas-citocinas",
+    "NEBLI::ordem::im22n-10",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-im22-20261017a",
+    "NEBLI::source::nid-1479267349398"
+   ],
+   "cards": {
+    "1792242114274": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P1::Imunologia::22 Mecanismos efetores imunes"
+   ]
+  },
+  "1791780361432": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_2_(Inflammation)",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Chronic_Granulomatous_Disease",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Respiratory_Burst",
+    "#AK_Other::AnKing_Image::AhmedA::Chronic_Granulomatous_Disease",
+    "#AK_Other::AnKing_Image::Aiman::Respiratory_Burst",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::13_Immunology::02_Clinical_Immunology::03_Immune_Deficiency_Syndromes",
+    "#AK_Step1_v12::#B&B::14_Infectious_Disease::01_Basics_of_Microbiology::07_Bacterial_Identification::Extra",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::03_Free_Radicals",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::03_Respiratory_(Oxidative)_Burst:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::05_Neutrophil",
+    "#AK_Step1_v12::#Bootcamp::Microbiology::01_Fundamentals_of_Bacteriology::03_Bacterial_Morphology",
+    "#AK_Step1_v12::#FirstAid::02_Immunology::03_Immune_Responses::07_Respiratory_burst::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::16",
+    "#AK_Step1_v12::#NBME::33",
+    "#AK_Step1_v12::#OME::Clinical::Pediatrics::Pediatric_Subspecialties::Immunodeficiencies",
+    "#AK_Step1_v12::#Pathoma::02_Inflammation::01_Acute_Inflammation::3",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::03_Neutrophils",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::02_Neutrophils-Granules",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::03_Neutrophils-Oxidative_Burst",
+    "#AK_Step1_v12::#SketchyPath::11_Immunology::02_Immunodeficiency::04_Phagocytic_Cell_Disorders",
+    "#AK_Step1_v12::#UWorld::#UWSA2",
+    "#AK_Step1_v12::#UWorld::COMLEX::23684",
+    "#AK_Step1_v12::#UWorld::Step::571",
+    "#AK_Step1_v12::#UWorld::Step::6658",
+    "#AK_Step2_v12::!Shelf::Peds",
+    "#AK_Step2_v12::#Bootcamp::Pediatrics::05_Immunology_and_Genetics::01_Immunodeficiencies::05_Phagocyte_Disorders",
+    "#AK_Step2_v12::#UWorld::COMLEX::102313",
+    "#AK_Step2_v12::#UWorld::Step::12518",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::2026-uc03-patologia-38-inflamacao-aguda",
+    "NEBLI::compartilhado::im22",
+    "NEBLI::compartilhado::im22n",
+    "NEBLI::compartilhado::u2bq01",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::verde",
+    "NEBLI::cor::2026-uc03-patologia-38-inflamacao-aguda::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::D-mecanismos-efetores",
+    "NEBLI::ordem::im22-16",
+    "NEBLI::ordem::im22n-25",
+    "NEBLI::ordem::pt38-116",
+    "NEBLI::ordem::u2bq01-58",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt38-20261011a",
+    "NEBLI::source::nid-1487642722079"
+   ],
+   "cards": {
+    "1791780361433": 3,
+    "1791780361432": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Patologia::38 Inflamação aguda"
+   ]
+  },
+  "1791780359733": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_2_(Inflammation)",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::AOaREk",
+    "#AK_Step1_v12::#AMBOSS::VWaG4j",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::05_Neutrophil",
+    "#AK_Step1_v12::#Bootcamp::Immunology::03_Inflammatory_Response::02_Neutrophil_Migration",
+    "#AK_Step1_v12::#Bootcamp::Pathology::01_Inflammatory_Response::02_Neutrophil_Migration",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::02_Inflammation::05_Leukocyte_extravasation::*Transmigration",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::02_Neutrophils::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::20",
+    "#AK_Step1_v12::#NBME::31",
+    "#AK_Step1_v12::#NBME::32",
+    "#AK_Step1_v12::#NBME::Free120",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Pathoma::02_Inflammation::01_Acute_Inflammation::2",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::03_Neutrophils",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::08_Macrophages",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::09_Cytokines_from_Macrophages_&_Dendritic_Cells",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::02_Complement::01_Common_Complement_Pathway",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::01_Neutrophils-Overview",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::05_Cytokines::08_IL-8",
+    "#AK_Step1_v12::#UWorld::COMLEX::106913",
+    "#AK_Step1_v12::#UWorld::COMLEX::24909",
+    "#AK_Step1_v12::#UWorld::COMLEX::25417",
+    "#AK_Step1_v12::#UWorld::Step::1800",
+    "#AK_Step1_v12::#UWorld::Step::7656",
+    "#AK_Step1_v12::#UWorld::Step::8539",
+    "NEBLI::2026-uc03-imunologia-07-organizacao-sistema-imune",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::2026-uc03-patologia-38-inflamacao-aguda",
+    "NEBLI::compartilhado::im07n",
+    "NEBLI::compartilhado::im22n",
+    "NEBLI::cor::2026-uc03-imunologia-07-organizacao-sistema-imune::azul",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::azul",
+    "NEBLI::cor::2026-uc03-patologia-38-inflamacao-aguda::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-alteracoes-celulares",
+    "NEBLI::ordem::im07n-76",
+    "NEBLI::ordem::im22n-15",
+    "NEBLI::ordem::pt38-100",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt38-20261011a",
+    "NEBLI::source::nid-1487642652400"
+   ],
+   "cards": {
+    "1791780359734": 3,
+    "1791780359735": 3,
+    "1791780359733": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Patologia::38 Inflamação aguda"
+   ]
+  },
+  "1792242115096": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Neutrophils",
+    "#AK_Other::AnKing_Image::AhmedK::Neutrophils",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::05_Neutrophil",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::02_Neutrophils::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::Free120::2024",
+    "#AK_Step1_v12::#NinjaNerd::02_Immunology::01_Physiology::02_Inflammation:_Cellular_Events_(Part_2)",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::04_Innate_Immune_Response",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::02_Acute_Inflammation",
+    "#AK_Step1_v12::#Physeo::08_Immunology::02_Immunodeficiencies::08_Severe_Combined_Immunodeficiency",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::01_Neutrophils-Overview",
+    "#AK_Step1_v12::#SketchyImmunology::01_Components_of_the_Immune_System::01_Cells_of_the_Immune_System::01_Cells_of_the_Immune_System",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-celulas-citocinas",
+    "NEBLI::ordem::im22n-14",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-im22-20261017a",
+    "NEBLI::source::nid-1479267372624"
+   ],
+   "cards": {
+    "1792242115096": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P1::Imunologia::22 Mecanismos efetores imunes"
+   ]
+  },
+  "1792242114595": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Neutrophils",
+    "#AK_Other::AnKing_Image::AhmedK::Neutrophils",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::9OaNuk",
+    "#AK_Step1_v12::#AMBOSS::HqaK-l",
+    "#AK_Step1_v12::#AMBOSS::VWaG4j",
+    "#AK_Step1_v12::#B&B::12_Hematology::03_White_Blood_Cells::02_Chronic_Leukemia::Extra",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::06_Inflammation_Principles",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::05_Neutrophil",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::02_Neutrophils::*Basics",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::02_Neutrophils::*Neutrophilia",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::31",
+    "#AK_Step1_v12::#NBME::Free120::2024",
+    "#AK_Step1_v12::#NinjaNerd::02_Immunology::01_Physiology::06_Immune_System:_Overview",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::02_Acute_Inflammation",
+    "#AK_Step1_v12::#Physeo::08_Immunology::02_Immunodeficiencies::08_Severe_Combined_Immunodeficiency",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::01_Neutrophils-Overview",
+    "#AK_Step1_v12::#SketchyImmunology::02_Innate_Immune_System::03_Phagocytes::02_Neutrophils",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-celulas-citocinas",
+    "NEBLI::ordem::im22n-12",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-im22-20261017a",
+    "NEBLI::source::nid-1479267366025"
+   ],
+   "cards": {
+    "1792242114596": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P1::Imunologia::22 Mecanismos efetores imunes"
+   ]
+  },
+  "1791780353019": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::W1aPfj",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::03_B-cells",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::06_Eosinophil",
+    "#AK_Step1_v12::#DirtyMedicine::03_Microbiology::27_Nematodes_(Intestinal_Parasites)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::08_Eosinophils::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::33",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::05_Eosinophils",
+    "#AK_Step1_v12::#SketchyImmunology::01_Components_of_the_Immune_System::01_Cells_of_the_Immune_System::01_Cells_of_the_Immune_System",
+    "#AK_Step1_v12::#UWorld::COMLEX::107602",
+    "#AK_Step1_v12::#UWorld::Step::107248",
+    "#AK_Step1_v12::#UWorld::Step::523",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::2026-uc03-patologia-38-inflamacao-aguda",
+    "NEBLI::compartilhado::im67",
+    "NEBLI::cor::2026-uc03-imunologia-67-imunidade-mucosas::verde",
+    "NEBLI::cor::2026-uc03-patologia-38-inflamacao-aguda::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-alteracoes-celulares",
+    "NEBLI::ordem::im67-77",
+    "NEBLI::ordem::pt38-67",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc03-imunologia-67-imunidade-mucosas",
+    "NEBLI::run::uc03-pt38-20261011a",
+    "NEBLI::source::nid-1479267424779"
+   ],
+   "cards": {
+    "1791780353019": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Imunologia::67 Imunidade de mucosas"
+   ]
+  },
+  "1791780353397": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::W1aPfj",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity::Extra",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::06_Eosinophil",
+    "#AK_Step1_v12::#Bootcamp::Pulmonology::05_Obstructive_Lung_Disease::02_Asthma",
+    "#AK_Step1_v12::#DirtyMedicine::03_Microbiology::27_Nematodes_(Intestinal_Parasites)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::08_Eosinophils::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::33",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::06_Chronic_Inflammation",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::05_Eosinophils",
+    "#AK_Step1_v12::#UWorld::COMLEX::107602",
+    "#AK_Step1_v12::#UWorld::COMLEX::26626",
+    "#AK_Step1_v12::#UWorld::Step::107248",
+    "#AK_Step1_v12::#UWorld::Step::17600",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "#PANCE::EOR::PEDS",
+    "#PANCE::PULM::obstructive_pulmonary_diseases",
+    "leech",
+    "NEBLI::2026-uc03-imunologia-64-hipersensibilidade",
+    "NEBLI::2026-uc03-patologia-38-inflamacao-aguda",
+    "NEBLI::2026-uc03-patologia-62-inflamacao-cronica",
+    "NEBLI::compartilhado::hs64",
+    "NEBLI::compartilhado::pt62",
+    "NEBLI::cor::2026-uc03-imunologia-64-hipersensibilidade::verde",
+    "NEBLI::cor::2026-uc03-patologia-38-inflamacao-aguda::azul",
+    "NEBLI::cor::2026-uc03-patologia-62-inflamacao-cronica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-alteracoes-celulares",
+    "NEBLI::ordem::hs64-26",
+    "NEBLI::ordem::pt38-68",
+    "NEBLI::ordem::pt62-48",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc03-imunologia-64-hipersensibilidade",
+    "NEBLI::run::uc03-pt38-20261011a",
+    "NEBLI::source::nid-1479267436105"
+   ],
+   "cards": {
+    "1791780353398": 3,
+    "1791780353397": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Imunologia_ok::64 Reações de hipersensibilidade"
+   ]
+  },
+  "1791629596372": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Immunology",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Antibody_isotypes",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::IgE_Dependent_Mast_Cells_Activation",
+    "#AK_Other::AnKing_Image::AhmedA::IgE_Dependent_Mast_Cells_Activation",
+    "#AK_Other::AnKing_Image::Mujeeb::Antibody_isotypes",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::bUaHbP",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::03_Mast_Cell",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::04_Basophil",
+    "#AK_Step1_v12::#Bootcamp::Immunology::07_Antibodies::03_Antibody_Isotypes",
+    "#AK_Step1_v12::#DirtyMedicine::02_Immunology::02_Antibody_Isotypes_(IgM,_IgG,_IgA,_IgE,_IgD)",
+    "#AK_Step1_v12::#FirstAid::02_Immunology::03_Immune_Responses::02_Immunoglobulin_isotypes",
+    "#AK_Step1_v12::#FirstAid::02_Immunology::03_Immune_Responses::02_Immunoglobulin_isotypes::05_IgE",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::09_Basophils",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::10_Mast_cells",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::02_Immunology::01_Physiology::07_Antibody_Structure_&_Function",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::08_B_Cell_Activation",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::08_B_Cell_Activation",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::17_Antibodies",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::18_B_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::01_Immunoglobulins::04_Immunoglobulin_E_(IgE)",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::06_Mast_Cells",
+    "#AK_Step1_v12::#SketchyImmunology::03_The_Adaptive_Immune_System::01_Antibodies_and_Receptors::02_Antibody_Classes_and_Functions",
+    "#AK_Step1_v12::^Systems::Immunology::HumoralImmunity/ClassSwitching",
+    "NEBLI::2026-uc03-imunologia-17-reconhecimento-adaptativo",
+    "NEBLI::2026-uc03-imunologia-49-ativacao-celulas-b",
+    "NEBLI::compartilhado::im17n",
+    "NEBLI::cor::2026-uc03-imunologia-17-reconhecimento-adaptativo::azul",
+    "NEBLI::cor::2026-uc03-imunologia-49-ativacao-celulas-b::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::G-efetoras",
+    "NEBLI::ordem::im17n-47",
+    "NEBLI::ordem::im49-78",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-im49-20261010a",
+    "NEBLI::source::nid-1487117260690"
+   ],
+   "cards": {
+    "1791629596372": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Imunologia_ok::49 Ativação de células B"
+   ]
+  },
+  "1791983680358": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Monocyte",
+    "#AK_Other::AnKing_Image::AhmedK::Monocyte",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::07_Monocyte_and_Macrophage",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::05_Monocytes",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::09_Cytokines_from_Macrophages_&_Dendritic_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::07_Monocytes/Macrophages",
+    "#AK_Step1_v12::#SketchyImmunology::02_Innate_Immune_System::03_Phagocytes::01_Macrophages",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc02-histologia-02-tecido-conjuntivo",
+    "NEBLI::2026-uc03-patologia-47-inflamacao-granulomatosa",
+    "NEBLI::2026-uc03-patologia-62-inflamacao-cronica",
+    "NEBLI::compartilhado::hi02",
+    "NEBLI::cor::2026-uc02-histologia-02-tecido-conjuntivo::verde",
+    "NEBLI::cor::2026-uc03-patologia-62-inflamacao-cronica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-macrofago",
+    "NEBLI::ordem::hi02-13",
+    "NEBLI::ordem::pt62-10",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt62-20261014a",
+    "NEBLI::source::nid-1479267376848",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791983680358": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Patologia::62 Inflamação crônica"
+   ]
+  },
+  "1793986739464": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::Pathoma_Hematology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::cPaadk",
+    "#AK_Step1_v12::#B&B::12_Hematology::01_Hemostasis::02_Platelet_Activation",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::01_Thrombocyte",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::06_Platelets::01_Platelet_Overview",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::04_Thrombocytes_(platelets)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::03_Physiology::03_Platelet_plug_formation_(primary_hemostasis)::*Exposure",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::03_Physiology::04_Thrombogenesis",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::03_Antiplatelet,_Anticoagulant,_Thrombolytic_Agents",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::01_Physiology::07_Hemostasis:_Coagulation_Cascade",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::19_Platelet_Disorders",
+    "#AK_Step1_v12::#OME::Clinical::Internal_Medicine::Hematology-Oncology::Approach_To_Bleeding",
+    "#AK_Step1_v12::#Pathoma::04_Hemostasis::03_Other_Disorders_of_Hemostasis",
+    "#AK_Step1_v12::#Physeo::11_Pathology::10_HemeOnc_Pathology::03_HIT_DIC_Disorders_of_Fibrinolysis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::18_Platelet_Disorders::01_Platelet_Plug_Formation",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::01_Anticoagulants_&_Thrombolytics::03_Antiplatelet_agents",
+    "#AK_Step1_v12::^Systems::HemeOnc::Hematology",
+    "NEBLI::2026-uc03-patologia-69-hemostasia-trombose",
+    "NEBLI::cor::2026-uc03-patologia-69-hemostasia-trombose::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B-endotelio",
+    "NEBLI::ordem::pt69-27",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt69-20261106a",
+    "NEBLI::source::nid-1474056842486"
+   ],
+   "cards": {
+    "1793986739464": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Patologia::69 Hemostasia, trombose, embolia e infarto"
+   ]
+  },
+  "1793986734190": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::Pathoma_Hematology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::01_Thrombocyte",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::06_Platelets::01_Platelet_Overview",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::04_Thrombocytes_(platelets)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::03_Physiology::03_Platelet_plug_formation_(primary_hemostasis)::*Adhesion_Activation",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::03_Physiology::04_Thrombogenesis",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::01_Physiology::07_Hemostasis:_Coagulation_Cascade",
+    "#AK_Step1_v12::#OME::Clinical::Internal_Medicine::Hematology-Oncology::Approach_To_Bleeding",
+    "#AK_Step1_v12::#Pathoma::04_Hemostasis::03_Other_Disorders_of_Hemostasis",
+    "#AK_Step1_v12::#Physeo::11_Pathology::10_HemeOnc_Pathology::03_HIT_DIC_Disorders_of_Fibrinolysis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::18_Platelet_Disorders::01_Platelet_Plug_Formation",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::01_Anticoagulants_&_Thrombolytics::03_Antiplatelet_agents",
+    "#AK_Step1_v12::^Systems::HemeOnc::Hematology",
+    "NEBLI::2026-uc03-patologia-69-hemostasia-trombose",
+    "NEBLI::cor::2026-uc03-patologia-69-hemostasia-trombose::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-hemostasia-normal",
+    "NEBLI::ordem::pt69-10",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt69-20261106a",
+    "NEBLI::source::nid-1474059949481"
+   ],
+   "cards": {
+    "1793986734191": 5,
+    "1793986734190": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Patologia::69 Hemostasia, trombose, embolia e infarto"
+   ]
+  },
+  "1794791971170": {
+   "tags": [
+    "NEBLI::2026-uc02-anatomia-02-ossos",
+    "NEBLI::2026-uc02-anatomia-05-circulatorio-linfatico-1",
+    "NEBLI::compartilhado::u2an05",
+    "NEBLI::cor::2026-uc02-anatomia-02-ossos::azul",
+    "NEBLI::cor::2026-uc02-anatomia-05-circulatorio-linfatico-1::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::objetivo::A-esqueleto-e-funcoes",
+    "NEBLI::ordem::u2an02-07",
+    "NEBLI::ordem::u2an05-139",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::lote::007",
+    "NEBLI::referencia-externa::modulo::sistemas-corporais",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::histology-bone-marrow",
+    "NEBLI::run::uc02-an02-20261115a",
+    "NEBLI::source::nid-1792603707388"
+   ],
+   "cards": {
+    "1794791971171": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Anatomia::08 Generalidades dos ossos"
+   ]
+  },
+  "1794791971444": {
+   "tags": [
+    "NEBLI::2026-uc02-anatomia-02-ossos",
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::compartilhado::hi03",
+    "NEBLI::cor::2026-uc02-anatomia-02-ossos::rosa",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-esqueleto-e-funcoes",
+    "NEBLI::ordem::hi03-39",
+    "NEBLI::ordem::u2an02-08",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::lote::007",
+    "NEBLI::referencia-externa::modulo::sistemas-corporais",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::histology-bone-marrow",
+    "NEBLI::run::uc02-an02-20261115a",
+    "NEBLI::source::nid-1792603707387"
+   ],
+   "cards": {
+    "1794791971444": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Anatomia::08 Generalidades dos ossos"
+   ]
+  }
+ },
+ "at": "2026-11-19T21:26:37.135770+00:00"
+}

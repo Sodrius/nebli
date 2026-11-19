@@ -268,6 +268,19 @@ Depois:
 Megakaryocytes release platelets in the pulmonary circulation
 ```
 
+## ak1473385326286 — fonte 1473385326286
+
+**Text** — crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual
+
+Antes:
+```html
+<div>{{c1::<b>Erythropoietin </b>(EPO)}} is a <u>hormone</u> synthesized in the <u>kidneys</u> in response to {{c2::<b>hypoxia</b>}}</div>
+```
+Depois:
+```html
+<div>{{c1::Erythropoietin (EPO)}} is a <u>hormone</u> synthesized in the <u>kidneys</u> in response to {{c2::hypoxia}}</div>
+```
+
 ## ak1480563839363 — fonte 1480563839363
 
 **Text** — crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual
@@ -364,6 +377,30 @@ Depois:
 
 ```
 
+## ak1480563965313 — fonte 1480563965313
+
+**Text** — crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual
+
+Antes:
+```html
+A(n) {{c1::<b>left</b>}}<b> shift</b> is an <u>increase</u> in <b>neutrophil</b> <i>precursors</i>, such as band cells and metamyelocytes, in peripheral blood
+```
+Depois:
+```html
+A(n) {{c1::left}}<b> shift</b> is an <u>increase</u> in <b>neutrophil</b> <i>precursors</i>, such as band cells and metamyelocytes, in peripheral blood
+```
+
+**Extra** — crédito da figura retirado de baixo da imagem (gate de imagem) ou formatação tirada de dentro da lacuna (regra de forma); conteúdo igual
+
+Antes:
+```html
+<img src="69a7994c345cfd4b72e3d9a048296bb6.jpg"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.<br></span></i><br><span style="font-size: 10pt;"><img src="0f95df0026d6469cacb53751677cac8f.JPG" alt="File:Chronic Myeloid Leukemia smear 2009-04-09.JPG"></span><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Chronic_Myeloid_Leukemia_smear_2009-04-09.JPG">Paulo Henrique Orlandi Mourao</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>
+```
+Depois:
+```html
+<img src="69a7994c345cfd4b72e3d9a048296bb6.jpg"><img src="0f95df0026d6469cacb53751677cac8f.JPG" alt="File:Chronic Myeloid Leukemia smear 2009-04-09.JPG"></span>
+```
+
 ## sh-1791647353546 — fonte 1476502591395
 
 Sem alteração nos campos de conteúdo.
@@ -425,6 +462,10 @@ Depois:
 ```html
 <img src="fe5b7ca1ea637da274be316b836f6c7e.webp" width="602"><br><br>- Made in the bone marrow, they circulate looking for invaders
 ```
+
+## sh-1791780361432 — fonte 1487642722079
+
+Sem alteração nos campos de conteúdo.
 
 ## sh-1791780359733 — fonte 1487642652400
 
