@@ -1,14 +1,10 @@
 {
- "au-tipos-exemplos-b": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Tipos de ossos</b>, exemplos:<br><br>- <u>esterno</u>, costelas e escápula: {{c1::planos}}<br>- <u>metacarpais</u> e falanges: {{c1::longos}}</div>",
-  "extra": "A phalanx is small but still a long bone, because it has a shaft and two ends<br>Flat bones protect: scapula, sternum and frontal bone"
- },
  "au-localizacao-a": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos fora do padrão</b>:<br><br>- <u>dentro de um tendão</u>: {{c1::sesamoide}}<br>- <u>tecido mole</u> que ossificou: {{c1::heterotópico}}</div>",
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela localização:<br><br>- <u>dentro de um tendão</u>: {{c1::sesamoide}}<br>- <u>tecido mole</u> que ossificou: {{c1::heterotópico}}</div>",
   "extra": "Sesamoid bones grow inside tendons and protect them from friction<br>Heterotopic bone appears when soft tissue ossifies, as in a long-standing muscle injury"
  },
  "au-localizacao-b": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos fora do padrão</b>:<br><br>- centro de ossificação extra, <u>sem fusão</u>: {{c1::acessório}}<br>- <u>entre os ossos</u> da calvária: {{c1::sutural}}</div>",
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela localização:<br><br>- centro de ossificação extra, <u>sem fusão</u>: {{c1::acessório}}<br>- <u>entre os ossos</u> da calvária: {{c1::sutural}}</div>",
   "extra": "Accessory = supernumerary. Sutural = Wormian<br>These bones can raise the total above 206<br><br><img src=\"nebli-uc02-an02-sutural.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-processos-articulares-b": {
@@ -17,10 +13,30 @@
  },
  "au-processos-fixacao-b": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, saliências de fixação:<br><br>- superfície <u>rugosa</u>: {{c1::tuberosidade}}<br>- <u>arredondado</u>: {{c1::tubérculo}}</div>",
-  "extra": "Radial tuberosity and the greater tubercle of the humerus are examples<br>Rough surfaces mark where tendons and ligaments pull on the bone"
+  "extra": "Tibial tuberosity and the greater tubercle of the humerus are examples<br>Rough surfaces mark where tendons and ligaments pull on the bone<br><br><img src=\"khref-fe6b2d9ac5cf5003f99c-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-carpo-b": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Ossos do carpo</b>, de lateral para medial:<br><br>- fileira <u>distal</u>: trapézio, {{c1::trapezoide}}, capitato e {{c1::hamato}}</div>",
   "extra": "Four short bones in the distal row<br>Mnemonic from medial to lateral: Here Comes The Thumb (hamate, capitate, trapezoid, trapezium)<br><br><img src=\"khatlas-301-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-morfologia-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela morfologia:<br><br>- <u>comprimento</u> maior que a largura, como fêmur e falanges: {{c1::longo}}<br>- as três medidas <u>parecidas</u>, como carpais e tarsais: {{c1::curto}}</div>",
+  "extra": "Long bones: humerus, radius, ulna, femur, tibia, fibula, metacarpals, metatarsals and phalanges<br>Short bones are mostly spongy bone and exist only in the carpus and the tarsus<br><br><img src=\"khatlas-3719-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-morfologia-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela morfologia:<br><br>- <u>fino</u>, duas lâminas corticais, como esterno e escápula: {{c1::plano}}<br>- forma <u>complexa</u>, como vértebras e mandíbula: {{c1::irregular}}</div>",
+  "extra": "Flat bones protect: skull vault, sternum, ribs, scapula and hip bone<br>The calcaneus is sometimes classed as irregular, though many books call it short<br><br><img src=\"khref-95f76cf309786ed9-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-processos-fixacao-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, saliências de fixação:<br><br>- rugosa, logo <u>acima</u> da saliência articular em par: {{c1::epicôndilo}}<br>- projeção <u>muito grande</u>: {{c1::trocânter}}</div>",
+  "extra": "Medial epicondyle of the humerus and greater trochanter of the femur are examples<br>Rough surfaces mark where tendons and ligaments pull on the bone"
+ },
+ "au-processos-lineares-b": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, outras saliências:<br><br>- projeção <u>fina e pontuda</u>: {{c1::espinha}}<br>- forma de <u>roldana</u>: {{c1::tróclea}}<br>- simples <u>projeção</u> do osso: {{c1::protuberância}}</div>",
+  "extra": "Scapular spine and the external occipital protuberance are examples, and the spinous process of a vertebra is named for the same pointed shape<br>Trochlea means pulley: it guides a tendon or another bone<br><br><img src=\"khref-a37e868f1dcc595a-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-processos-lineares-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, outras saliências:<br><br>- elevação alongada e <u>proeminente</u>: {{c1::crista}}<br>- elevação alongada e <u>pouco saliente</u>: {{c1::linha}}</div>",
+  "extra": "Iliac crest and the linea aspera of the femur are examples<br>Abdominal muscles attach to the iliac crest and thigh muscles to the linea aspera<br><br><img src=\"khref-2e8d8ced7429dbd243a6-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  }
 }

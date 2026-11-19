@@ -1,19 +1,18 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "conferente-formatacao-final-uc02-an02-rodada3-2026-11-16T02:52:19"
+  "execucao": "conferente-formatacao-final-uc02-an02-rodada2-2026-11-19T14:05:29"
  },
  "cards": {
   "au-sistema-esqueletico": {
-   "nid": 1794791969742,
-   "sha256": "3003e59257b6ef0bde5e8f8bf2abdae2b698f098a81f0dadbbbb30fc737dce1c",
+   "nid": 1794896692984,
+   "sha256": "4afa33dfb095c642c66643b3daee830032fa281864a48fb5161a47ed3198b878",
    "cards": [
-    1794791969742,
-    1794791969743
+    1794896692984
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 22 palavras, verso 17 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Cloze c1 cartilagem e c2 18% (1 palavra cada), sem inicial; negrito no título, sublinhado em \"peso corporal\" fora das lacunas."
+   "analise": "Frente: cartilagem e 18% agora no mesmo índice c1 (um card), lacunas de 1 palavra, sem destaque dentro; negrito em \"Sistema esquelético\" (2 palavras) e sublinhado em \"peso corporal\" fora das lacunas; sem ponto e vírgula; com as duas escondidas a frase ainda se lê e nenhuma resposta aparece em outro ponto. Verso em inglês, 2 linhas curtas (17 palavras), sem hífen, não repete a frente. Sem figura (card de conceito e número, não de estrutura localizável)."
   },
   "au-funcoes": {
    "nid": 1794791970091,
@@ -27,15 +26,14 @@
    "analise": "Conferi o HTML dos dois campos: frente 24 palavras, verso 19 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador: título em negrito, linha vazia (<br><br>) e três linhas com sublinhado no critério; lacunas de 1 palavra; 3 lacunas."
   },
   "au-calcio": {
-   "nid": 1794791970569,
-   "sha256": "d86105c2e0619226cc329f72883a9a98c9887b0f4fffb386ee295af44e46b5ea",
+   "nid": 1794896693684,
+   "sha256": "59281be577d4b5aa0c94b3bab8553d3f9adb7545c0f3b8709df9415661f83b1e",
    "cards": [
-    1794791970569,
-    1794791970570
+    1794896693684
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 23 palavras, verso 22 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Negrito em \"Cálcio\", sublinhado em \"conforme a necessidade\", ambos fora das lacunas 99% e fósforo."
+   "analise": "Frente: 99% e fósforo no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Cálcio\", sublinhado em \"conforme a necessidade\" fora das lacunas; sem ponto e vírgula; nenhuma resposta visível em outro ponto. Verso em inglês, 2 linhas curtas (22 palavras), sem hífen, acrescenta a hidroxiapatita e a liberação quando a calcemia cai. Sem figura (não é estrutura localizável)."
   },
   "au-medula-adulto": {
    "nid": 1794807683845,
@@ -49,13 +47,13 @@
   },
   "au-axial-apendicular-numeros": {
    "nid": 1794807685056,
-   "sha256": "d7ad9df1cf5125f019c5bd98787656892b983ab904986a1d6348bba14dec795b",
+   "sha256": "67c656e964f89e29957f945f51373745bca6ff339879aa29dbf720cb2b5f2245",
    "cards": [
     1794807685056
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 21 palavras, verso 17 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Corrigido: 80 e 126 no mesmo índice c1, sem subtração possível com um só visível."
+   "analise": "Agora é organizador (div data-nebli-organizacao): título \"Ossos do adulto, contagem:\", linha vazia (<br><br>) e três linhas iniciadas por \"- \" com o critério sublinhado (total, axial, apendicular); 3 lacunas numéricas (206, 80, 126) no mesmo índice c1, todas escondidas juntas, então não há subtração possível; sem destaque dentro de lacuna, sem ponto e vírgula. Verso em inglês, 2 linhas curtas (17 palavras), sem hífen. Sem figura (card de contagem). HTML balanceado."
   },
   "au-origem": {
    "nid": 1794791972770,
@@ -68,25 +66,24 @@
    "analise": "Conferi o HTML dos dois campos: frente 24 palavras, verso 22 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Duas lacunas no mesmo índice, sem resposta visível; negrito no título, sublinhados em paraxial e lateral; verso de 2 linhas curtas."
   },
   "au-intramembranosa": {
-   "nid": 1794791973870,
-   "sha256": "8ac23fbfb10e3be4ce9408a0536f56c1c91a0b2381e9106b599175ab16c1d3de",
+   "nid": 1794896697436,
+   "sha256": "7a09bd579154b7c8510617289233e149b990aab21daf8ce9bc9c17556b977d0b",
    "cards": [
-    1794791973870,
-    1794791973871
+    1794896697436
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 20 palavras, verso 12 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas mesenquimais e osteoide; a coincidência de raiz \"osteo\" com \"osteoblastos\" não entrega a palavra inteira. Figura ossif-intramembranosa: painel de 4 etapas (células mesenquimais, osteoblastos, osteocitos presos na matriz, trabéculas e periósteo), rótulos em inglês da lâmina; inteira, sem corte, sem crédito, legível. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: mesenquimais e osteoide no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"ossificação intramembranosa\" e sublinhado em \"diretamente\" fora das lacunas; sem ponto e vírgula. \"osteoblastos\" visível divide só o prefixo osteo com \"osteoide\", sem entregar a palavra. Verso em inglês, 1 linha (13 palavras), sem hífen, traz o passo seguinte (osteócitos, trabéculas, periósteo). Figura aberta (nebli-uc02-an02-ossif-intramembranosa.png): painel de 4 etapas com células mesenquimais, osteoblastos, matriz orgânica não calcificada, osteócitos, trabéculas e periósteo; rótulos em inglês inteiros e legíveis, sem corte nem crédito. <img> depois de <br><br>, width:100%;max-width:850px;height:auto."
   },
   "au-clavicula": {
    "nid": 1794791974216,
-   "sha256": "ee35c83a6af55adc29ad38e260c0a4840e4b3e2f00391dca881607b31bf1dd40",
+   "sha256": "4adbe878fc1a5b315670ad49658cc8c0ed7f3fbd9362c768fea3380ca71d9531",
    "cards": [
     1794791974216
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 21 palavras, verso 17 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Uma lacuna de 1 palavra, negrito no título, sublinhado em \"longos\"; verso em 2 linhas, sem hífen."
+   "analise": "Frente inalterada na forma: uma lacuna de 1 palavra (intramembranosa), negrito em \"Clavícula\", sublinhado em \"longos\", sem ponto e vírgula, resposta fora da frente. Verso em inglês, 2 linhas curtas (17 palavras), sem hífen. Figura nova aberta (khref-1e9549708913dd443e6b-back.jpg, Kenhub): ombro em vista posterior com a clavícula em verde e o rótulo \"Clavícula\" inteiro e legível; marca KENHUB e © www.kenhub.com preservadas no canto. Figura diferente das outras do deck (mesma ilustração de base de outros cards, mas com destaque próprio). <img> depois de <br><br>, largura responsiva."
   },
   "au-endocondral-centros": {
    "nid": 1794791975740,
@@ -100,45 +97,44 @@
   },
   "au-sinostose": {
    "nid": 1794791976240,
-   "sha256": "87ff07f79bc3c91a30304f0f4f98b1bcd5620b7f700b7025cacc287704fc6620",
+   "sha256": "a562cf3e377bcf6468985d29bfa1ab10616abb7a8aae2240e87720ea9a848272",
    "cards": [
     1794791976240,
     1794791976241
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 23 palavras, verso 28 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e duas linhas; 3 lacunas; verso 28 palavras em 2 linhas."
+   "analise": "Organizador com título (\"Região de crescimento\", 3 palavras em negrito), linha vazia e duas linhas iniciadas por \"- \"; 3 lacunas de 1 palavra (lâmina e linha em c1, sinostose em c2), sem destaque dentro; critério sublinhado em cada linha; sem ponto e vírgula. Em cada card a frente continua legível e a resposta é única. Verso em inglês, 2 linhas (28 palavras), sem hífen. Figura nova aberta (khref-76e1f8395bd48f436a72-back.jpg, Kenhub): corte histológico de osso em crescimento com a cartilagem de crescimento em verde e o rótulo \"Placa epifisária\" inteiro e legível; marca KENHUB preservada. Registro: o Kenhub chama de placa epifisária o que a frente chama de lâmina epifisial (mesma estrutura). <img> depois de <br><br>, largura responsiva."
   },
   "au-crista-neural": {
    "nid": 1794807694705,
-   "sha256": "e2ac0e1ed8579281291c1569fe8728358bc1b86d6430af3b431d0fb8af5dde3b",
+   "sha256": "85c7dc66ff418e6ea35fbdfaa11b791492359f7d0af661baf8d9f51e9ea39bc7",
    "cards": [
     1794807694705
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 22 palavras, verso 20 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Corrigido: crista neural e mesoderma no mesmo índice c1; negritos em crânio, viscerocrânio e frontal, sublinhados em parietal e occipital, fora das lacunas. Figura craniofacial (já aberta): crânio fetal com legenda de origem (crista neural x mesoderma), inteira e legível. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: crista neural (2 palavras) e mesoderma no mesmo índice c1, sem destaque dentro; negrito em viscerocrânio e frontal, sublinhado em parietal e occipital, todos fora das lacunas e de 1 palavra; sem ponto e vírgula; nenhuma resposta visível. Verso em inglês, 2 linhas curtas (20 palavras), sem hífen. Figura aberta (nebli-uc02-an02-craniofacial.png): crânio fetal em vista lateral com Frontal, Parietal, Occipitals, Viscerocranium e Neurocranium rotulados e a legenda de cores (origem da crista neural x mesoderma); inteira, legível, sem crédito. <img> depois de <br><br>, largura responsiva."
   },
   "au-feto": {
-   "nid": 1794791977066,
-   "sha256": "2c4a8fc67ccdb2cbe3aac201469e1bf80f9ed7811cdb65c2d5e3d1b35cce85fb",
+   "nid": 1794896701387,
+   "sha256": "cef07cc60cd800970e4d80a9a353c17fb28f54072bca6edced95f25c7c2e52c4",
    "cards": [
-    1794791977066,
-    1794791977067
+    1794896701387
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 26 palavras, verso 10 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas intramembranosa e cartilagem, sem raiz visível; negrito em \"feto de 12 semanas\". Figura feto: feto corado com calvária de ossificação intramembranosa, ossos longos calcificados e extremidades cartilaginosas rotuladas; inteira, sem corte nem crédito. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: intramembranosa e cartilagem no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"feto de 12 semanas\" (4 palavras), sublinhado em \"extremidades\"; sem ponto e vírgula; nenhuma resposta visível em outro ponto. Verso em inglês, 1 linha (10 palavras), sem hífen. Figura aberta (nebli-uc02-an02-feto.png): feto corado com \"Intramembranous ossification\" na calvária, \"Cartilage\" nas extremidades e \"Calcified endochondral bone\" nas diáfises; rótulos inteiros, sem corte nem crédito. <img> depois de <br><br>, largura responsiva."
   },
   "au-orgao": {
    "nid": 1794791977420,
-   "sha256": "0c3cffb18f4a6e1e85b396545d709a663145ab7af9b809516c75805080a35bee",
+   "sha256": "822a7aec69f9b9e339406c108c2f8d319fa6e9fde63f06b07719ab42285de783",
    "cards": [
     1794791977420
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 23 palavras, verso 20 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Uma lacuna (hematopoiético), negrito no título; frente de 23 palavras; verso 2 linhas."
+   "analise": "Frente: uma lacuna de 1 palavra (hematopoiético), sem destaque dentro; negrito em \"Osso como órgão\" (3 palavras); sem ponto e vírgula; resposta fora da frente. Verso novo em inglês, 2 linhas curtas (22 palavras), sem hífen, liga cada tecido ao que ele explica (dói, sangra, cicatriza). Sem figura (conceito, não estrutura localizável). HTML balanceado."
   },
   "au-celulas": {
    "nid": 1794791979243,
@@ -151,16 +147,26 @@
    "veredito": "aprovado",
    "analise": "Conferi o HTML dos dois campos: frente 24 palavras, verso 15 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador em pé, título, <br><br>, três linhas com sublinhado no verbo-critério; 3 lacunas."
   },
+  "au-hormonios-osso": {
+   "nid": 1794896704485,
+   "sha256": "c822df4374962ef7c1018c51db89967d1bc9ed56f3db6aa88e7c19a7fecec4dc",
+   "cards": [
+    1794896704485
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Card novo. Organizador (div data-nebli-organizacao) com título \"Tecido ósseo, hormônios:\", linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (osteocalcina, FGF23) no mesmo índice c1, sem destaque dentro; sublinhado no critério de cada linha (secreta, presa na matriz); sem ponto e vírgula; nenhuma resposta visível na frente e o hormônio par de cada linha (lipocalina-2, esclerostina) fixa a resposta. Verso em inglês, 2 linhas (23 palavras), sem hífen, explica a sigla FGF23 e o que cada hormônio faz. Sem figura (não é estrutura localizável). HTML balanceado."
+  },
   "au-massa-ossea": {
    "nid": 1794791979589,
-   "sha256": "fc78788143b5bc89dfd8b4d5b7ddc3860bee501ed0f6c4f01b1223b2628c28ec",
+   "sha256": "789426575271f620c38cba9c22dd853006011ab02683e105ac9dbb1f3602839a",
    "cards": [
     1794791979590,
     1794791979591
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 25 palavras, verso 22 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador com 3 lacunas e critério sublinhado em cada linha; verso 2 linhas (a segunda tem duas frases curtas)."
+   "analise": "Organizador com título, linha vazia e três linhas iniciadas por \"- \"; 3 lacunas de 1 palavra (osteopenia e osteoporose em c1, osteopetrose em c2), sem destaque dentro; critério sublinhado em cada linha; sem ponto e vírgula. O prefixo osteo é comum às três, mas o que se cobra é o sufixo e nenhuma palavra inteira aparece. Verso novo em inglês, 2 linhas (31 palavras, a segunda com duas frases curtas), sem hífen, dá o mecanismo de cada extremo. Sem figura. HTML balanceado."
   },
   "au-osteon": {
    "nid": 1794808095533,
@@ -204,15 +210,14 @@
    "analise": "Conferi o HTML dos dois campos: frente 31 palavras, verso 22 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador de 2 linhas com 31 palavras, lacunas de 1 palavra; verso 2 linhas."
   },
   "au-aposicional": {
-   "nid": 1794791986569,
-   "sha256": "78fc9c906f3df98ac0c354fc560148c493244783cd82aa4f8017d2f804d7530d",
+   "nid": 1794896713185,
+   "sha256": "d66cf99370510c6e87cd06309bcd342297e15db70532c3217dce9ec04a3d11f4",
    "cards": [
-    1794791986569,
-    1794791986570
+    1794896713186
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 21 palavras, verso 9 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas osteoclastos (coincide em \"osteo\" com osteoblastos, mas a palavra inteira não aparece) e cavidade medular (2 palavras). Figura aposicional: 4 cortes (lactente a adulto) com setas azuis, osso depositado por osteoblastos por fora e reabsorvido por osteoclastos por dentro; ícone do fêmur no canto inteiro (conferido com ampliação); sem crédito, legível. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: osteoclastos (1 palavra) e cavidade medular (2 palavras) no mesmo índice c1 (um card), sem destaque dentro; negrito em \"crescimento aposicional\", sublinhados em \"por fora\" e \"por dentro\" fora das lacunas; sem ponto e vírgula. \"osteoblastos\" visível divide o prefixo osteo com a lacuna, mas a palavra cobrada (a célula que reabsorve) não aparece. Verso em inglês, 1 linha (10 palavras), sem hífen, traz a consequência. Figura aberta (nebli-uc02-an02-aposicional.png): quatro cortes da diáfise (lactente, criança, adulto jovem, adulto) com setas azuis, \"Bone deposited by osteoblasts\", \"Bone resorbed by osteoclasts\", \"Medullary cavity\", \"Periosteum\" e o fêmur de referência no canto; rótulos inteiros e legíveis, sem crédito. <img> depois de <br><br>, largura responsiva."
   },
   "au-osso-longo-partes": {
    "nid": 1794791987864,
@@ -225,48 +230,44 @@
    "analise": "Conferi o HTML dos dois campos: frente 18 palavras, verso 37 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas metáfises e diáfise (índice único); verso 37 palavras em 3 linhas, sem hífen nem travessão. Figura khatlas-3469 (Kenhub): fêmur em corte com placa epifisial, cavidade medular, medula amarela, canal nutrício etc. e fêmur colorido por diáfise, apófise, metáfise e epífise; inteira, marca KENHUB aceita, legível. Tag <img> com width:100% e max-width:850px."
   },
   "au-idade-ossea": {
-   "nid": 1794791989239,
-   "sha256": "0f20347b5b75794377615ea1799a8007e023904a3a2aaf5c83eabec66b42aa1f",
+   "nid": 1794896715059,
+   "sha256": "6d79d1b181a0eed59f2f521b5b8266073c7365cce30a01a0d878944e1a41d391",
    "cards": [
-    1794791989239,
-    1794791989240
+    1794896715059
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 23 palavras, verso 17 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas escura e cartilagem; negrito em \"lâmina epifisial\"; verso 2 linhas acima da imagem. Figura idade-ossea: radiografias de mão de indivíduo em crescimento (setas azuis nas lâminas epifisiais, faixas escuras) e de adulto, legendas em português; inteira, sem crédito, legível. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: escura e cartilagem no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"lâmina epifisial\" fora das lacunas; sem ponto e vírgula; nenhuma resposta visível em outro ponto. Verso em inglês, 2 linhas curtas (17 palavras), sem hífen. Figura aberta (nebli-uc02-an02-idade-ossea.png): radiografia de mão de indivíduo em crescimento com setas azuis nas faixas escuras das lâminas epifisiais (falanges, rádio e ulna) ao lado da mão do adulto sem elas; legendas \"indivíduo em crescimento\" e \"adulto\" inteiras, sem crédito. <img> depois de <br><br>, largura responsiva."
   },
   "au-sesamoide": {
-   "nid": 1794791989842,
-   "sha256": "1824aa6676c871dbdc3ecd4e7ef2df4d0488f5a77b40797ee6111bf71b022949",
+   "nid": 1794896715710,
+   "sha256": "a3d38e5c55a6fb67c00ef0a8be342e41091f9a02e152159d1e83f59f595f00a5",
    "cards": [
-    1794791989843,
-    1794791989844
+    1794896715710
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 20 palavras, verso 18 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas tendões e patela; sublinhado em \"atrito\"; verso 2 linhas acima da imagem. Figura sesamoides: joelho em vista anterior com patela e tendão do quadríceps, pé em vista inferior com sesamoides do hálux e TC 3D; legendas em inglês da lâmina (aceitas), legendas em português \"vista anterior/inferior\"; inteira, sem crédito; rótulos pequenos do joelho são secundários, a patela está rotulada. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: tendões e patela no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Ossos sesamoides\", sublinhado em \"atrito\"; sem ponto e vírgula; nenhuma resposta visível. Verso em inglês, 2 linhas curtas (18 palavras), sem hífen. Figura aberta (nebli-uc02-an02-sesamoides.png): joelho em vista anterior com Patella e Quadriceps tendon rotulados, pé em vista inferior com \"Sesamoid bones\" no hálux e TC 3D do antepé; legendas \"vista anterior\" e \"vista inferior\" inteiras, sem crédito. Registro: o texto miúdo do equipamento na borda da TC vem espelhado da lâmina e não é rótulo do card; os rótulos do joelho são pequenos, mas a patela se lê. Figura diferente da de au-localizacao-a (patela do Kenhub). <img> depois de <br><br>, largura responsiva."
   },
   "au-pneumaticos": {
-   "nid": 1794791990191,
-   "sha256": "fe22dff8fbf9f7aa6e08660eaa3c68aa4ec310c972442ceeb3f572be6abfdeaa",
+   "nid": 1794896716384,
+   "sha256": "2cfd8d5c92f29e8b63be5b05d540fa79d8bb5a1a40d5b8ae60199a0cd491dac3",
    "cards": [
-    1794791990191,
-    1794791990192
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 22 palavras, verso 17 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas etmoide e esfenoide, sem raiz visível; negrito só no título."
-  },
-  "au-nutricia": {
-   "nid": 1794791992015,
-   "sha256": "f2c06d992d591defa993286be940f0e9e7e3ed42cfed648be5e05c8d7a7781e3",
-   "cards": [
-    1794791992015,
-    1794791992016
+    1794896716384
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 17 palavras, verso 18 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Reescrita: diáfise (c1) e nutrícia (c2), sem raiz visível (\"principal vaso\", \"forame nutrício\" só no verso); sem oposição entre as duas. Figura nutricio (aberta): artéria nutriente e forame nutrício rotulados em português, inteira (borda direita conferida). Tag <img> com width:100% e max-width:850px."
+   "analise": "Rodada 2. Texto igual ao da rodada anterior e em ordem: etmoide e esfenoide no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Ossos pneumáticos\"; sem ponto e vírgula; nenhuma resposta visível; verso em inglês de 2 linhas curtas (18 palavras), sem hífen. Figura nova aberta (khref-4fa076ae063447f76d33-back.jpg, Kenhub): crânio em corte sagital com o seio esfenoidal em verde e o rótulo \"Seio esfenoidal\" inteiro e legível; o seio frontal aparece na fronte, sem rótulo; marca KENHUB, © www.kenhub.com e marca d'água preservadas. Mostra uma das duas respostas (esfenoide) e o que o card ensina (cavidade de ar dentro do osso); o etmoide não fica destacado, o que é aceitável com uma figura por card. Figura usada só neste card. <img> depois de <br><br>, width:100%;max-width:850px;height:auto. Corrige a reprovação anterior (falta de figura)."
+  },
+  "au-nutricia": {
+   "nid": 1794896719259,
+   "sha256": "2f447fd06205f70ca39d0ff1f900b58ff21c80debdf8e31272878ad3c63e6e79",
+   "cards": [
+    1794896719259
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente: diáfise e nutrícia no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Osso longo\"; sem ponto e vírgula; \"nutrício\" não aparece na frente (\"um forame\", \"principal vaso\"). Verso em inglês, 1 linha (19 palavras), sem hífen, diz o que o vaso irriga. Figura aberta (nebli-uc02-an02-nutricio.png): osso longo com \"Forame nutrício\" e \"Artéria nutriente\" entrando no corpo, mais osso compacto, cavidade medular e periósteo; rótulos em português inteiros (borda direita conferida), sem crédito. <img> depois de <br><br>, largura responsiva."
   },
   "au-vasos": {
    "nid": 1794791992485,
@@ -280,37 +281,46 @@
    "analise": "Conferido no HTML novo: frente 25 palavras, verso 9 palavras, 3 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador de 3 lacunas (nutrícios e epifisiais c1, periosteais c2), \"metafisiais\" visível mas sem entregar nenhuma resposta; sem figura de propósito, verso de 1 linha."
   },
   "au-acidentes-def": {
-   "nid": 1794791993093,
-   "sha256": "1cf59bc221abcb7ca0cc0bbb217ae9c044f1655ccb1e6c1b1c0cae010174282d",
+   "nid": 1794896720385,
+   "sha256": "1fb284af2b10e5b74f0f7f53c79773c0e4f8cf238f2e7e5b13a196d53f652256",
    "cards": [
-    1794791993093,
-    1794791993094
+    1794896720385
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 27 palavras, verso 11 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Sem figura de propósito; 2 lacunas, critério sublinhado em cada uma, verso de 1 linha."
+   "analise": "Frente: tendões e ligamentos no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Acidentes ósseos\", sublinhado nos dois critérios entre parênteses (músculo a osso, osso a osso), que tornam cada resposta única; sem ponto e vírgula. Verso em inglês, 1 linha (11 palavras), sem hífen. Sem figura (definição geral, não estrutura localizável). HTML balanceado."
   },
   "au-orificios": {
    "nid": 1794791993440,
-   "sha256": "0f61164c9e089e0e1ba418ca0ca72c807f51a66271740521b9b943c522cc8b6e",
+   "sha256": "f99fc0c20e5e8c3fc5be8885b0d53262716849afd56a834ccb6773c0d00677b0",
    "cards": [
     1794791993440,
     1794791993441
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 25 palavras, verso 21 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador com 3 lacunas e critério sublinhado; verso 2 linhas em inglês."
+   "analise": "Organizador com título, linha vazia e três linhas iniciadas por \"- \"; 3 lacunas de 1 palavra (forame e fissura em c1, meato em c2), sem destaque dentro; critério sublinhado em cada linha (abertura, fenda, tubo); sem ponto e vírgula. Verso em inglês, 2 linhas curtas (21 palavras), sem hífen, com um exemplo de cada. Figura nova aberta (khref-74d91e307b1938f0dd0b-back.jpg, Kenhub): base do crânio em vista inferior com o forame magno em verde e o rótulo \"Forame magno\" inteiro e legível; marca KENHUB e marca d'água preservadas. Bate com o primeiro exemplo do verso. <img> depois de <br><br>, largura responsiva."
   },
   "au-depressoes": {
    "nid": 1794791993790,
-   "sha256": "f939e050533497239a9cdf92687ae4f5dcae93db9f184b7288ff0eeebc09dc4a",
+   "sha256": "44b3c1d3a44f8b95c8123f7c6097524944c79c006bdc33870057864358a97372",
    "cards": [
     1794791993790,
     1794791993791
    ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e três linhas iniciadas por \"- \"; 3 lacunas de 1 palavra (fossa e sulco em c1, incisura em c2), sem destaque dentro; critério sublinhado em cada linha (rasa, canaleta, entalhe); sem ponto e vírgula. Verso em inglês, 2 linhas (25 palavras), sem hífen. Figura nova aberta (khref-fossa-olecrani-7f3d92ce-back.jpg, Kenhub): úmero em vista posterior com a fossa do olécrano em verde, ampliada no círculo, rótulo \"Fossa do olécrano\" inteiro e legível; marca KENHUB e marca d'água preservadas. Registro: a figura mostra a fossa do olécrano e o verso cita a fossa mandibular como exemplo; as duas são fossas, não é erro de forma."
+  },
+  "au-acidentes-grupos": {
+   "nid": 1794896722259,
+   "sha256": "9784b61ee89abe7ac8b13b47379e4fe8f12bd26a8dfaf72750ff2f1f48522633",
+   "cards": [
+    1794896722259
+   ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 23 palavras, verso 25 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Organizador com 3 lacunas e critério sublinhado; verso 2 linhas."
+   "analise": "Card novo. Organizador (div data-nebli-organizacao) com título \"Acidentes ósseos, dois grupos:\", linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (depressões, processos) no mesmo índice c1, sem destaque dentro; critério sublinhado em cada linha (passagem, articulações); sem ponto e vírgula; nenhuma resposta visível em outro ponto. Verso em inglês, 2 linhas (25 palavras), sem hífen, lista os membros de cada grupo. Sem figura (classificação geral). HTML balanceado."
   },
   "au-apendicular": {
    "nid": 1794791995668,
@@ -323,25 +333,34 @@
    "analise": "Conferi o HTML dos dois campos: frente 18 palavras, verso 8 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Uma lacuna (cíngulos), sublinhado em \"membros\"; verso de 1 linha, 8 palavras."
   },
   "au-cranio-numeros": {
-   "nid": 1794792000867,
-   "sha256": "17c6e8ae8b262a20e4261f58297a4cd8ae9bb6066710fde5dd16c3308198e45e",
+   "nid": 1794896734310,
+   "sha256": "8e7ec26def27edebe1f1f30cdcb3e46f3a688da879ab350cb5cd435fd68f06c0",
    "cards": [
-    1794792000867,
-    1794792000868
+    1794896734310
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 18 palavras, verso 16 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Duas lacunas numéricas sem total na frente, logo sem subtração; negrito nos dois termos, sublinhado nos critérios."
+   "analise": "Frente: 8 e 14 no mesmo índice c1 (um card), sem destaque dentro, sem total visível (nenhuma subtração possível); negrito em Neurocrânio e viscerocrânio, sublinhado em encéfalo e face, todos fora das lacunas; sem ponto e vírgula. Verso em inglês, 3 linhas curtas (25 palavras), sem hífen, lista os ossos de cada parte. Figura nova aberta (khref-17d68ae61ff9641e57f0-back.jpg, Kenhub): crânio em vista lateral com o neurocrânio em verde e a face sem cor, rótulo \"Neurocrânio\" inteiro e legível; marca KENHUB preservada. A divisão que o card cobra fica visível de uma vez. <img> depois de <br><br>, largura responsiva."
   },
   "au-hioide": {
    "nid": 1794792004666,
-   "sha256": "5eb559a1586fcfded6e8183694a8ed8264219c05779a4ec064651d5137bc1163",
+   "sha256": "b56e1a7b45754c7b1a29c57c5793f2b81a362cdd408952fbab90d56fdf72531a",
    "cards": [
     1794792004666
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 18 palavras, verso 17 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Uma lacuna de 1 palavra; sublinhado em \"não se articula\"; verso 2 linhas."
+   "analise": "Frente: uma lacuna de 1 palavra (hioide), sem destaque dentro; negrito em \"ossos do corpo\" (3 palavras), sublinhado em \"não se articula\"; sem ponto e vírgula; não começa por artigo solto. Verso em inglês, 2 linhas curtas (17 palavras), sem hífen. Figura nova aberta (khref-148667843a25014397c9-back.jpg, Kenhub): dissecção lateral da face e do pescoço com o osso hioide em verde, repetido no círculo de ampliação, rótulo \"Osso hioide\" inteiro e legível; marca KENHUB e marca d'água preservadas. Registro: a figura tem muita coisa em volta (músculos, vasos, glândulas), mas o destaque verde isola o osso e mostra que ele fica suspenso entre músculos, que é o que o card ensina. <img> depois de <br><br>, largura responsiva."
+  },
+  "au-orbita": {
+   "nid": 1794896739710,
+   "sha256": "a70ff11a23530b2ffad7187809a12a12218a82671f928f7e4000bd5b4e5da653",
+   "cards": [
+    1794896739710
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Rodada 2. Texto igual ao da rodada anterior e em ordem: zigomático e palatino no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Órbita\"; sem ponto e vírgula; nenhuma resposta visível; verso em inglês de 2 linhas (33 palavras), sem hífen. Figura nova aberta (khref-lamina-orbitalis-os--136b2acc-back.jpg, Kenhub): crânio em vista anterior com as duas órbitas abertas e a lâmina orbital do etmoide em verde na parede medial, rótulo \"Lâmina orbital do etmoide\" inteiro e legível; marca KENHUB, © www.kenhub.com e marca d'água preservadas. Serve: mostra a órbita inteira e o contorno do zigomático e da maxila no assoalho e na margem lateral, sem rótulo, e o destaque bate com a parede medial citada no verso. Registro (exceção, como no carpo): o acervo Kenhub baixado não tem a órbita com os sete ossos nomeados, então nenhuma das duas respostas fica rotulada e o palatino nem é visível nesta vista. Figura usada só neste card. <img> depois de <br><br>, width:100%;max-width:850px;height:auto. Corrige a reprovação anterior (falta de figura)."
   },
   "au-cingulos": {
    "nid": 1794792004917,
@@ -356,94 +375,73 @@
   },
   "au-radio-tibia": {
    "nid": 1794792006891,
-   "sha256": "035481ab7239ed08d0b34573cd051badda5e8c5b5a766db9639238fc2420b665",
+   "sha256": "6b9c8bb60c63d1c13c3741e72e215c1ddd02b5395c0be175ecd30bde7d1b9ba8",
    "cards": [
     1794792006891
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 20 palavras, verso 27 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas lateral e medial no mesmo índice, ambas escondidas juntas; negrito em rádio e tíbia; verso 2 linhas."
+   "analise": "Frente: lateral e medial no mesmo índice c1, escondidas juntas, 1 palavra cada, sem destaque dentro; negrito em rádio e tíbia fora das lacunas; sem ponto e vírgula. Verso em inglês, 2 linhas (27 palavras), sem hífen. Figura nova aberta (khref-8930e40c2f6726c6e892-back.jpg, Kenhub): antebraço e mão com o rádio em verde, do lado do polegar, e a ulna sem cor, rótulo \"Rádio\" inteiro e legível; marca KENHUB preservada. Registro: a figura cobre só a metade do rádio; a tíbia não aparece (uma figura por card, aceito). <img> depois de <br><br>, largura responsiva."
   },
   "au-falanges": {
    "nid": 1794792010093,
-   "sha256": "86c942416e85e6b1b30b5e6138a3f50977e45bb0826f99478227f0f50e852e2a",
+   "sha256": "faf509c52e4e90616d3fc52a127e72a177d869c997544cf98f35ffe7823eba33",
    "cards": [
     1794792010093
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 14 palavras, verso 14 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Uma lacuna (duas); \"três\" aparece sublinhado mas a resposta continua exigindo saber; verso de 1 linha."
+   "analise": "Frente: uma lacuna de 1 palavra (duas), sem destaque dentro; negrito em \"Polegar\", sublinhado em \"três\" (o contraste, que não entrega a resposta); sem ponto e vírgula. Verso em inglês, 1 linha (14 palavras), sem hífen. Figura nova aberta (khref-89b2ae518419bdccf1c7-back.jpg, Kenhub): esqueleto inteiro com as falanges das mãos em verde e um círculo de ampliação da mão em que se contam duas falanges no polegar e três nos outros dedos; rótulo \"Falanges da mão\" inteiro e legível; marca KENHUB preservada. Registro: o esqueleto inteiro deixa a mão pequena, mas a ampliação resolve. <img> depois de <br><br>, largura responsiva."
   },
   "au-tarso": {
-   "nid": 1794792011944,
-   "sha256": "cbf3e13eedaf63fb6edca0225431d08192548e3985a248dddfe4d7bd3d333cd2",
+   "nid": 1794896750056,
+   "sha256": "8ad8dedd2b09992de1c98a80f1dc11868d27add1de9461b45795ea05da5670b8",
    "cards": [
-    1794792011944,
-    1794792011945
+    1794896750056
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi o HTML dos dois campos: frente 16 palavras, verso 11 palavras, tags b/u/i/div balanceadas, sem travessão nem hífen no verso, sem destaque dentro de lacuna. Lacunas calcâneo e cuboide; verso de 11 palavras acima da imagem. Figura khatlas-807 (Kenhub): pé com tálus, calcâneo, navicular, cuboide e os três cuneiformes rotulados; marca KENHUB aceita; inteira e legível. Tag <img> com width:100% e max-width:850px."
+   "analise": "Frente: calcâneo e cuboide no mesmo índice c1 (um card), 1 palavra cada, sem destaque dentro; negrito em \"Ossos do tarso\" (3 palavras), sublinhado em \"cuneiformes\"; sem ponto e vírgula; nenhuma resposta visível. Verso em inglês, 1 linha com duas frases curtas (11 palavras), sem hífen. Figura aberta (khatlas-807-en.jpg, atlas rotulado do Kenhub): pé em vista dorsal e em vista lateral com Talus, Calcaneus, Navicular bone, Cuboid bone e os três cuneiformes rotulados, além de metatarsais e falanges; rótulos inteiros e legíveis; marca KENHUB preservada. Todo nome da frente aparece na figura. <img> depois de <br><br>, largura responsiva."
   },
   "au-morfologia-a": {
    "nid": 1794807716082,
-   "sha256": "91bd77cd6d56bae9a1e537d937b3b456768116f5bfa9e4b959841a2050ca7790",
+   "sha256": "aa59a3ad5336015ed967eb0f4774093706ba34a9b9f40a6379629f820dd3ab7b",
    "cards": [
     1794807716082
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 19 palavras, verso 16 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador (fundido com o antigo au-tipos-exemplos-a) com título \"Ossos, tipos pela morfologia:\", linha vazia e duas linhas iniciadas por \"- \", cada uma com o critério sublinhado e os exemplos (fêmur e falanges, carpais e tarsais); 2 lacunas de 1 palavra (longo, curto) no mesmo índice c1, sem destaque dentro; sem ponto e vírgula; nenhuma resposta visível (\"comprimento\" não entrega \"longo\"). Verso em inglês, 2 linhas (28 palavras), sem hífen. Figura aberta (khatlas-3719-en.jpg, Kenhub): quadro com as faixas Long, Short, Flat, Irregular e Sesamoid bones e três exemplos desenhados em cada uma (Femur, Phalanges, Humerus; Carpal bones, Talus, Calcaneus); rótulos inteiros e legíveis; marca KENHUB preservada. Com a saída de au-tipos-exemplos-a, esta figura só aparece neste cloze. <img> depois de <br><br>, largura responsiva."
   },
   "au-morfologia-b": {
    "nid": 1794807716452,
-   "sha256": "45ae060f73a7e107e4dd0728d616ba6dedce1db3e98b34895bf0bdde7dcf16a4",
+   "sha256": "7faf6502159a896cbe15578759d9aa45180babfd1bee03219fcf9c424516777c",
    "cards": [
     1794807716452
    ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 17 palavras, verso 16 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
-  },
-  "au-tipos-exemplos-a": {
-   "nid": 1794807716760,
-   "sha256": "72ae3739c70c95e7ad57179e47b173983940ffb885278491c94e286f85d8eb49",
-   "cards": [
-    1794807716760
-   ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 15 palavras, verso 47 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas. Figura khatlas-3719 (aberta): faixas Long/Short/Flat/Irregular/Sesamoid; inteira, KENHUB aceito; cobre as linhas curtos e irregulares desta metade. Tag <img> com width:100% e max-width:850px."
-  },
-  "au-tipos-exemplos-b": {
-   "nid": 1794807717059,
-   "sha256": "cd5acff16ff401d4cc048a7f087082e824091de4bdefaaba46955632bbe33134",
-   "cards": [
-    1794807717059
-   ],
-   "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Texto de instrução removido do verso: agora 2 linhas em inglês (phalanx long bone; flat bones protect), 20 palavras, sem hífen nem travessão. Organizador com título, <br><br>, 2 linhas, 2 lacunas c1 (planos, longos), critério sublinhado, nenhuma resposta visível; HTML bem formado; sem figura."
+   "analise": "Rodada 2. Frente igual à anterior e em ordem: organizador com título \"Ossos, tipos pela morfologia:\", linha vazia e duas linhas iniciadas por \"- \", critério sublinhado e exemplos em cada linha; 2 lacunas de 1 palavra (plano, irregular) no mesmo índice c1, sem destaque dentro; sem ponto e vírgula; nenhuma resposta visível. Verso corrigido exatamente como proposto: 2 linhas em inglês (27 palavras), sem hífen, sem metatexto (\"The calcaneus is sometimes classed as irregular, though many books call it short\"). Figura reaberta (khref-95f76cf309786ed9-back.jpg, Kenhub): ombro em vista anterior com a escápula em verde, rótulo \"Escápula\" inteiro e legível, marca KENHUB preservada; exemplo de osso plano, sem repetição em outro cloze. <img> depois de <br><br>, width:100%;max-width:850px;height:auto."
   },
   "au-localizacao-a": {
    "nid": 1794807722630,
-   "sha256": "c7d509dc2ea13088786c308c18461b9b544096a9818b3147f03f1b81d5e4cfba",
+   "sha256": "cd33df44eff20061ecc62f08658e821630bad706952864d976b7b5b8e34780b5",
    "cards": [
     1794807722630
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 18 palavras, verso 23 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título \"Ossos, tipos pela localização:\", linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (sesamoide, heterotópico) no mesmo índice c1, sem destaque dentro; critério sublinhado em cada linha; sem ponto e vírgula. Verso em inglês, 2 linhas (23 palavras), sem hífen. Registro: cada linha do verso começa repetindo a definição da frente e só depois acrescenta (proteção contra o atrito; lesão muscular antiga); passa porque acrescenta, mas é o verso mais redundante do lote. Figura nova aberta (khref-6d933228a0411722e0d8-back.jpg, Kenhub): joelho em vista anterior com a patela em verde, rótulo \"Patela\" inteiro e legível, marca KENHUB preservada; é o exemplo de sesamoide e não é a mesma figura de au-sesamoide (lâmina da aula). <img> depois de <br><br>, largura responsiva."
   },
   "au-localizacao-b": {
    "nid": 1794807722932,
-   "sha256": "23539c430ba57cfb7f61b64e2574dadd76355c9526f2a8b5c19489f3b7b9af2d",
+   "sha256": "a9a321b1c8637ebbb0cbb57fb86e69a7c38f041c69bdc970b7c5bd740754d2e7",
    "cards": [
     1794807722933
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 21 palavras, verso 14 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas. Figura sutural (aberta): crânio posterior com osso sutural e sutura rotulados; inteira, legível. Tag <img> com width:100% e max-width:850px."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (acessório, sutural) no mesmo índice c1, sem destaque dentro; critério sublinhado em cada linha (sem fusão, entre os ossos); sem ponto e vírgula; nenhuma resposta visível. Verso em inglês, 2 linhas curtas (14 palavras), sem hífen, com os sinônimos e a consequência na contagem. Figura aberta (nebli-uc02-an02-sutural.png): crânio em vista posterior com \"osso sutural\" e \"sutura\" rotulados em português, inteira, legível, sem crédito. <img> depois de <br><br>, largura responsiva."
   },
   "au-processos-articulares-a": {
    "nid": 1794807725808,
@@ -457,73 +455,73 @@
   },
   "au-processos-articulares-b": {
    "nid": 1794807726109,
-   "sha256": "984606b606ec7b405d12c1e245c60d42a6d3ee4975241eb454cdbe2710fb9c43",
+   "sha256": "c9475a38a9933036379bb9409c245f8b2c777a34a2f219ac554aa8e6ae262499",
    "cards": [
     1794807726109
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 18 palavras, verso 20 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título \"Saliências que articulam:\" (3 palavras em negrito), linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (capítulo, fóvea) no mesmo índice c1, sem destaque dentro; critério sublinhado em cada linha; sem ponto e vírgula; nenhuma resposta visível. Verso em inglês, 2 linhas curtas (20 palavras), sem hífen. Registro: o verso é o mesmo de au-processos-articulares-a e dois dos três exemplos (côndilos, cabeça do úmero) são da outra metade; não reprova pela forma. Figura nova aberta (khref-c23efbea1dcd3b4a-back.jpg, Kenhub): úmero em vista anterior com o capítulo em verde, ampliado no círculo, rótulo \"Capítulo do úmero\" inteiro e legível, marca KENHUB preservada; bate com o exemplo do verso. <img> depois de <br><br>, largura responsiva."
   },
   "au-processos-fixacao-a": {
    "nid": 1794807726480,
-   "sha256": "419c9804ac64cca55cd6e6c0647f63a78afd915cccc5f06f9c366ea72389f12f",
+   "sha256": "09bdc5fa7818be0e98c2bb0dc2ceac961c0f1ecedf8ae072a7b925a0597276e4",
    "cards": [
     1794807726481
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 19 palavras, verso 24 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título \"Acidentes ósseos, saliências de fixação:\", linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (epicôndilo, trocânter) no mesmo índice c1, sem destaque dentro; critério sublinhado em cada linha. A primeira linha foi reescrita para \"saliência articular em par\", então \"côndilo\" não aparece mais na frente e a raiz da resposta não fica visível; sem ponto e vírgula. Verso em inglês, 2 linhas (24 palavras), sem hífen, com um exemplo de cada. Sem figura: o card trata de tipos de saliência, e a metade b da mesma família leva a figura."
   },
   "au-processos-fixacao-b": {
    "nid": 1794807726783,
-   "sha256": "8fc7b79cb817b3262e5632e8af8ebe4ce174c211f200dd8d0f9e7a431234a065",
+   "sha256": "04e839dcbc3d930ddbb89c46d09ba283c56c76560a7ceb5c3427285a0b120c16",
    "cards": [
     1794807726783
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 15 palavras, verso 22 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (tuberosidade, tubérculo) no mesmo índice c1, as duas escondidas juntas (a raiz comum não fica visível), sem destaque dentro; critério sublinhado em cada linha; sem ponto e vírgula. Verso em inglês, 2 linhas (22 palavras), sem hífen. Figura nova aberta (khref-fe6b2d9ac5cf5003f99c-back.jpg, Kenhub): joelho em vista anterior com o tendão do quadríceps e o ligamento da patela chegando à tuberosidade da tíbia contornada em verde, rótulo \"Tuberosidade da tíbia\" inteiro e legível, marca KENHUB preservada; bate com o primeiro exemplo do verso e mostra a fixação. <img> depois de <br><br>, largura responsiva."
   },
   "au-processos-lineares-a": {
    "nid": 1794807727082,
-   "sha256": "140d19c75e6f17ee260e30b5088dad31c83f30ac0720a43c1a42552049eabbca",
+   "sha256": "3ad04f710269343a9807749bddd833c153f63e5a266ef3da27866ce33b3446f9",
    "cards": [
     1794807727082
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 19 palavras, verso 23 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Rodada 2. Text e Extra exatamente como proposto. Organizador com título, linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas de 1 palavra (crista, linha) no mesmo índice c1, sem destaque dentro; critério sublinhado (proeminente, pouco saliente); \"linear\" saiu da frente, então a raiz da resposta não aparece mais; sem ponto e vírgula. Verso em inglês, 2 linhas (27 palavras), sem hífen, só com crista e linha (exemplos e o que se fixa em cada uma). Figura reaberta (khref-2e8d8ced7429dbd243a6-back.jpg, Kenhub): osso do quadril em vista lateral com a crista ilíaca em verde, rótulo \"Crista ilíaca\" inteiro e legível, marca KENHUB preservada; bate com o primeiro exemplo do verso e não se repete em outro cloze. <img> depois de <br><br>, width:100%;max-width:850px;height:auto."
   },
   "au-processos-lineares-b": {
    "nid": 1794807727382,
-   "sha256": "e42ad1fc2ff0c29a0079dffad45592cb91acd607a7b75d8e5919ce831e22b4fb",
+   "sha256": "2c248d0c27425748684497275830bbc7bbbec426b8e37d073604df8b24c18682",
    "cards": [
     1794807727382
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 18 palavras, verso 23 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título, linha vazia e três linhas iniciadas por \"- \"; 3 lacunas de 1 palavra (espinha, tróclea, protuberância) no mesmo índice c1, no limite de 3, sem destaque dentro; critério sublinhado em cada linha (fina e pontuda, roldana, projeção); sem ponto e vírgula; nenhuma resposta visível. Verso em inglês, 2 linhas (34 palavras), sem hífen. Registro: a primeira linha do verso tem 23 palavras e é a mais comprida do lote; cabe no limite do verso, mas não é linha curta. Figura nova aberta (khref-a37e868f1dcc595a-back.jpg, Kenhub): ombro em vista posterior com a espinha da escápula em verde, rótulo \"Espinha da escápula\" inteiro e legível, marca KENHUB preservada; mesma ilustração de base de au-clavicula com destaque diferente, o que não conta como repetição. <img> depois de <br><br>, largura responsiva."
   },
   "au-coluna-a": {
    "nid": 1794807735827,
-   "sha256": "f1a3f7bc92087eb5488df81899036436eef4c21f05d3b5dee7b8fbbd02f6a7c4",
+   "sha256": "c4680d9119c7aec3f480c8cbe6784c53eff03f90324a90026c37eb772565a8ea",
    "cards": [
     1794807735827
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 18 palavras, verso 18 palavras, 3 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título \"Coluna vertebral, número de vértebras:\", linha vazia e três linhas iniciadas por \"- \"; 3 lacunas numéricas (7, 12, 5) no mesmo índice c1, sem destaque dentro; região sublinhada em cada linha; sem ponto e vírgula; sem total na frente. Verso em inglês, 2 linhas curtas (18 palavras), sem hífen. Figura nova aberta (khref-be967fa6d18b5150a301-back.jpg, Kenhub): tronco em vista posterior com a coluna inteira em verde, do atlas ao cóccix, com costelas e pelve sem cor, rótulo \"Coluna vertebral\" inteiro e legível, marca KENHUB preservada; dá para ver as três regiões cobradas. <img> depois de <br><br>, largura responsiva."
   },
   "au-coluna-b": {
    "nid": 1794807736429,
-   "sha256": "047034b67bae885668d77a25e9ec28eb9ee5533d8219fb8f42b80bf345908319",
+   "sha256": "3049422cce6d616e99ee06b159d678c62b15e2fc1ec9696201666b1aa56c80cf",
    "cards": [
     1794807736429
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido no HTML novo: frente 18 palavras, verso 18 palavras, 2 lacunas na nota, tags balanceadas, sem hífen nem travessão no verso, sem destaque dentro de lacuna. Organizador com título, <br><br> e 2 linhas, lacunas de 1 palavra no mesmo índice, critério sublinhado, nenhuma resposta visível nem por oposição; verso em inglês de 2 linhas."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por \"- \"; 2 lacunas numéricas (5, 4) no mesmo índice c1, sem destaque dentro; região sublinhada em cada linha; sem ponto e vírgula. Verso em inglês, 2 linhas curtas (18 palavras), sem hífen; é o mesmo verso da metade a e serve às duas. Figura nova aberta (khref-225b42a721bea6dfd708-back.jpg, Kenhub): pelve em vista anterior com o sacro em verde e o cóccix logo abaixo, rótulo \"Sacro\" inteiro e legível, marca KENHUB preservada; figura diferente da metade a. <img> depois de <br><br>, largura responsiva."
   },
   "au-carpo-a": {
    "nid": 1794807758036,

@@ -1,0 +1,43 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "§5 (F-20261115-CLAUDE-06) nesta aula de ossos: cada osso e cada estrutura do osso que o Kenhub tem entra como IO com um destaque só; a figura de várias setas fica para os cards de relação (partes do osso longo, fileiras do carpo, ossos do tarso).",
+   "§2 e §3: o material preparatório da aula 02 pede o nome e a localização de todos os ossos, então ele é fonte da aula e cada osso vira item da lista; o material complementar sobre hormônios do osso não tem lâmina nem cobrança e fica fora com motivo.",
+   "§4: o AnKing tem cards diretos de ossificação (endocondral × membranosa, HY 1) e o MCAT tem ósteon, canal de Havers e canalículo; eles entram antes de qualquer cloze do slide sobre o mesmo ponto.",
+   "§3 e §5 de 16/11 (F-20261116-CLAUDE-03 e -05) aplicados a esta aula já instalada: o gate de estruturas achou 40 nomes das fontes fora do deck; 9 entraram como IO do Kenhub (seios paranasais, concha nasal, medula óssea, pericôndrio, cartilagem hialina, canal central, lacuna, meatos acústicos) e 31 ficaram fora com motivo, a maioria rótulos da figura da orelha; 23 clozes ganharam a figura do Kenhub. O §2 e o §4 novos pedem autoral que explica o porquê.",
+   "§8 de 19/11 (F-20261119-CLAUDE-01): os Tabs estão pausados para todo card novo ou refeito; a entrega desta aula não espera Tab e o gate do Tab fica pendente por config/tabs-pausados.json. Os itens novos de 19/11 sobre cards avulsos e o Revisor Mestre não mudam o retrabalho desta aula, que segue o pipeline v20."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "E2 aplicado aos acidentes ósseos: é família de fatos paralelos, então vira organizador por grupo da lâmina (orifícios, depressões, saliências articulares, de fixação e alongadas), cada um com três ou quatro linhas e o critério de forma antes do nome.",
+   "E3: card com número pede no verso o que explica ou usa o número; no card dos 80 e 126 ossos o verso diz por que a contagem varia (fusão com a idade, sesamoides, acessórios e suturais).",
+   "C3b: os quatro IO da lâmina do osso longo levam uma linha de comentário de 4 a 12 palavras com um negrito, dizendo de que centro de ossificação a parte vem ou o que ela contém.",
+   "E8: conferir o nome em duas fontes; a aula escreve lâmina epifisial e linha epifisial (Terminologia e Moore), e o Kenhub escreve placa epifisária, então o IO recebe o nome da aula.",
+   "C4 de 16/11 (3f31aca) nesta aula de ossos: os organizadores de acidentes ósseos, tipos de ossos, carpo e coluna tinham 4 ou 5 lacunas e foram divididos em duas notas de 2 ou 3; cada metade ganhou o seu verso com exemplos próprios, e a figura fica na metade que ela ilustra.",
+   "C4b e A1b de 16/11 nesta aula: 12 frases de duas lacunas passaram a índice único (cálcio e fósforo, etmoide e esfenoide, tendões e ligamentos); para os acidentes ósseos o porquê é a força que os forma, e os organizadores por critério visível seguem como fato-chave."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Pergunta 1 nesta aula: o assunto é o osso como órgão e a classificação dos ossos, não a histologia do tecido ósseo; a histologia fina fica para a Histologia 07 e entra aqui só o que a lâmina 20 mostra do ósteon.",
+   "§2, lição da UC08 P2: cada lâmina de figura precisa de card próprio; por isso as lâminas 15 (feto), 29 (idade óssea), 36 (sesamoides) e 38 (seios na tomografia) têm card com a figura.",
+   "§3 item 7 de 16/11: cada página das fontes tem item ou motivo; nos ossos a conferência mostrou que o material preparatório cita seios paranasais e meatos que o deck só tinha no texto de um cloze, sem card de imagem."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Passo 2: a detecção automática de lâminas pegou o Material Complementar de 8 páginas; conferi e registrei à mão o PDF de 55 páginas como slides da corrida, anotando isso no fontes.json.",
+   "Passo 4: o build regera a figura do Kenhub quando o nome muda, e nome longo demais não cabe ao lado da seta; nesses casos o nome fica curto ou o do Kenhub é mantido.",
+   "Pipeline relido inteiro em 16/11 à noite: seis etapas travadas e lista versão 2 página a página com o porquê; a lista dos ossos foi congelada em 15/11 e segue a regra antiga, mas o retrabalho confere a cobertura por fonte (slides, material complementar e preparatório, banco).",
+   "Pipeline relido em 19/11: a etapa 6 perdeu os Tabs enquanto durar a pausa; instalar, conferir campo a campo e relatar seguem iguais, e as seis etapas travadas continuam valendo."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
+  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "guias_aprendizados": {}
+}

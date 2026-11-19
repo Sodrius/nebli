@@ -5,7 +5,7 @@
 import json as _json, pathlib as _pl, re as _re, sys as _sys
 HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
-from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar
+from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar, _call
 
 PIPELINE_VERSAO = 20
 REESCRITA_MOTIVOS = {
@@ -45,6 +45,13 @@ L = LESSON
 K = lambda nid, cod, bloco, alvo, slide, motivo, **kw: acervo(nid, cod, bloco, alvo, slide, motivo, lesson=L, run_id=RUN_ID, **kw)
 FUN, DES, ARQ, TIP, VAS, ACI, ESQ = ("A-esqueleto-e-funcoes", "B-desenvolvimento-e-ossificacao", "C-arquitetura-e-superficies", "D-tipos-de-ossos",
                                      "E-vascularizacao", "F-acidentes-osseos", "G-organizacao-do-esqueleto")
+_CORN = {"V": "verde", "A": "azul", "R": "rosa"}
+def KH(key, nid, cod, bloco, alvo, slide, motivo, itens):
+    """IO do Kenhub; se a nota já tem cópia NEBLI viva em outra aula, entra por associação, sem duplicar."""
+    vivas = _call("findNotes", query=f'"tag:NEBLI::source::nid-{nid}" -"tag:NEBLI::retirado::*" -"tag:NEBLI::run::{RUN_ID}"')
+    if vivas:
+        return sh(vivas[0], _CORN[cod[0]], bloco, alvo, slide, motivo + "; a nota já é de outra aula e entra aqui por associação", itens=list(itens))
+    return kh("kh-" + key, nid, cod, bloco, alvo, slide, motivo, itens=list(itens))
 IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: IMG(f"nebli-uc02-an02-{n}.png")
 SEM = "busquei em AnKing, MCAT, Histology, AnatoKing, Dope, BlueLink e Kenhub (busca/anking.txt e semantica.jsonl); "
@@ -80,10 +87,53 @@ EXCLUIDOS = [
  (1792603707137, "Kenhub lamelas circunferenciais, intersticiais, endósteo osteonal e medular, linha de cimentação, lacuna de Howship, zonas da cartilagem epifisial: detalhe de histologia, outro assunto: Histologia 07"),
 ]
 FORA_DO_RECORTE = []
+ESTRUTURAS_FORA = {
+ "Lacuna": "a lacuna do Kenhub local é a do condrócito, na cartilagem; a do osteócito, que a aula dá, está no cloze das células do tecido ósseo",
+ "Canal central": "o canal central do ósteon (de Havers) já tem card por outra nota do Kenhub (kh-canal-central); a nota achada pelo gate é outra de mesmo nome",
+ "1.ª costela": "citada só na contagem das costelas do material preparatório; o deck traz as costelas em conjunto",
+ "Adipócito": "citado só como célula da medula amarela, que tem card; a célula é da Histologia",
+ "Cavidade nasal": "aparece só como rótulo na figura do crânio do material preparatório; os ossos que a formam (vômer, etmoide, conchas nasais inferiores) têm card",
+ "Septo nasal": "aparece só como rótulo na figura do crânio do material preparatório; os ossos que a formam (vômer, etmoide, conchas nasais inferiores) têm card",
+ "Cavidade timpânica": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Cóclea": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Lóbulo auricular": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Músculo temporal": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Nasofaringe": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Nervo coclear": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Nervo vestibular": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Tuba auditiva": "rótulo da figura de anatomia da orelha do material preparatório, que a aula usa só para mostrar os ossículos; é de outra UC",
+ "Orelha": "citada como local dos ossículos, que têm card; a orelha é de outra UC",
+ "Central": "palavra comum no texto, não a estrutura do Kenhub",
+ "Concha nasal média": "parte do osso etmoide; a aula conta só as conchas nasais inferiores, que são ossos próprios",
+ "Concha nasal superior": "parte do osso etmoide; a aula conta só as conchas nasais inferiores, que são ossos próprios",
+ "Dedos da mão": "região ou termo citado só para situar os ossos; é da Anatomia 01",
+ "Membro inferior": "região ou termo citado só para situar os ossos; é da Anatomia 01",
+ "Membro superior": "região ou termo citado só para situar os ossos; é da Anatomia 01",
+ "Plano mediano": "região ou termo citado só para situar os ossos; é da Anatomia 01",
+ "Polegar": "dedo citado no número de falanges, que tem card; o polegar em si é de outra aula",
+ "Hálux": "dedo citado no número de falanges, que tem card; o hálux em si é de outra aula",
+ "Encéfalo": "citado só como conteúdo do neurocrânio; é da UC07",
+ "Eritrócito": "citado só na função hematopoiética; a célula é da Histologia",
+ "Fibroblasto": "aparece só numa alternativa de questão; a célula é da Histologia",
+ "Medula": "palavra dentro de 'medula óssea', que tem card",
+ "Mucosa": "citada só como revestimento dos seios paranasais; é da Histologia",
+ "Tecido adiposo": "tecido citado só na lista do osso como órgão; é assunto da Histologia",
+ "Tecido conjuntivo": "tecido citado só na lista do osso como órgão; é assunto da Histologia",
+ "Tecido conjuntivo denso": "tecido citado só na lista do osso como órgão; é assunto da Histologia",
+ "Tecido nervoso": "tecido citado só na lista do osso como órgão; é assunto da Histologia"
+}
 
 CARDS = [
  # ---------- A. Esqueleto e funções (lâminas 3–8)
- au("au-sistema-esqueletico", "<b>Sistema esquelético</b>: é formado por ossos e {{c1::cartilagem}}, e o tecido ósseo responde por cerca de {{c2::18%}} do <u>peso corporal</u>.",
+ # ---------- estruturas citadas nas fontes e achadas pelo gate nebli.estruturas (F-20261116-CLAUDE-03)
+ KH("seios-paranasais", 1792540111311, "A-aula", TIP, "seios paranasais", 37, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L37"]),
+ KH("concha-nasal", 1792540111309, "R-detalhe", ESQ, "concha nasal", 14, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L14"]),
+ KH("medula-ossea", 1792603707166, "A-aula", FUN, "medula óssea", 6, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L6"]),
+ KH("pericondrio", 1792603707129, "R-detalhe", DES, "pericôndrio", 0, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["Q0191"]),
+ KH("cartilagem-hialina", 1792603707021, "A-aula", DES, "cartilagem hialina", 13, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L13"]),
+ KH("meato-acustico-interno", 1792591018571, "A-aula", ACI, "meato acústico interno", 50, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L50"]),
+ KH("meato-acustico-externo", 1792591018602, "R-detalhe", ACI, "meato acústico externo", 50, "estrutura citada nas fontes da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L50"]),
+ au("au-sistema-esqueletico", "<b>Sistema esquelético</b>: é formado por ossos e {{c1::cartilagem}}, e o tecido ósseo responde por cerca de {{c1::18%}} do <u>peso corporal</u>.",
     "A-aula", FUN, "composição do sistema esquelético", 4, "lâminas 3 e 4 e roteiro: o que compõe o sistema esquelético",
     extra="Osteology is the study of bones.<br>Cartilage gives resilience where the skeleton needs flexibility, as in joints.",
     itens=["L3", "L4"], lacuna=SEM + "nenhum card dá a composição do sistema esquelético"),
@@ -94,16 +144,14 @@ CARDS = [
  K(1559497788132, "A-aula", FUN, "medula vermelha produz as células do sangue", 6, "MCAT: a hematopoese da lâmina 6", origin="MCAT", itens=["L6"]),
  kh("kh-medula-vermelha", 1792603707388, "A-aula", FUN, "medula óssea vermelha", 6, "lâmina 6: onde ocorre a hematopoese", itens=["L6", "M2"]),
  kh("kh-medula-amarela", 1792603707387, "R-detalhe", FUN, "medula óssea amarela", 6, "monitoria: a medula que substitui a vermelha", itens=["M2"]),
- au("au-medula-adulto", "No adulto, a <b>medula óssea vermelha</b> fica nas <u>epífises</u> dos ossos longos e em ossos como esterno, costelas, vértebras e {{c1::quadril}}, e o restante vira medula {{c2::amarela}}.",
+ au("au-medula-adulto", "No adulto, a <b>medula óssea vermelha</b> fica nas <u>epífises</u> dos ossos longos e em ossos como esterno, costelas, vértebras e {{c1::quadril}}, e o restante vira medula {{c1::amarela}}.",
     "A-aula", FUN, "onde fica a medula vermelha no adulto", 6, "monitoria: distribuição da medula no adulto",
     extra="Yellow marrow is mostly fat, a store of triglycerides.<br>At birth all marrow is red.", itens=["M2", "L6"],
     lacuna=SEM + "o card do Histology sobre a mudança da medula é um parágrafo longo; nenhum card curto dá a distribuição no adulto"),
- au("au-calcio", "<b>Cálcio</b>: o osso guarda cerca de {{c1::99%}} do total do corpo e o libera <u>conforme a necessidade</u>, junto com o {{c2::fósforo}}.",
+ au("au-calcio", "<b>Cálcio</b>: o osso guarda cerca de {{c1::99%}} do total do corpo e o libera <u>conforme a necessidade</u>, junto com o {{c1::fósforo}}.",
     "A-aula", FUN, "reserva mineral", 5, "material complementar: função metabólica do osso",
     extra="This mineral store makes bone a metabolic organ, not only a frame.", itens=["C2"],
     lacuna=SEM + "nenhum card dá a fração do cálcio guardada no osso"),
- kh("kh-txt-206", 1792518705481, "V-pilar", FUN, "206 ossos no adulto", 8, "cloze do Kenhub: número de ossos", itens=["L8"],
-    fields_override={"Text": "No <b>adulto</b>, o sistema esquelético reúne {{c1::206}} <u>ossos</u>.", "Extra": "80 in the axial skeleton and 126 in the appendicular skeleton."}),
  au("au-axial-apendicular-numeros", "Dos 206 ossos do adulto, {{c1::80}} são do esqueleto <b>axial</b> e {{c1::126}} do <b>apendicular</b>.",
     "V-pilar", FUN, "80 axiais e 126 apendiculares", 8, "lâminas 8 e 54 e roteiro: divisão do esqueleto",
     extra="Children have more bones, which fuse with age.<br>Sesamoid, accessory and sutural bones can raise the count.", itens=["L8", "L54", "R2"],
@@ -115,7 +163,7 @@ CARDS = [
     lacuna=SEM + "nenhum card liga mesoderma paraxial e lateral aos ossos axiais e dos membros"),
  kh("kh-ossif-intramembranosa", 1792603707169, "A-aula", DES, "ossificação intramembranosa", 12, "lâmina 12", itens=["L12"]),
  K(1497378973098, "V-hy", DES, "ossos de ossificação membranosa: calvária, clavícula e face", 12, "AnKing: quais ossos se formam por via membranosa (lâminas 12 e 14, roteiro)", itens=["L12", "L14", "R1", "PV1"]),
- au("au-intramembranosa", "Na <b>ossificação intramembranosa</b>, células {{c1::mesenquimais}} viram osteoblastos <u>diretamente</u>, sem molde de cartilagem, e secretam o {{c2::osteoide}} que calcifica.",
+ au("au-intramembranosa", "Na <b>ossificação intramembranosa</b>, células {{c1::mesenquimais}} viram osteoblastos <u>diretamente</u>, sem molde de cartilagem, e secretam o {{c1::osteoide}} que calcifica.",
     "A-aula", DES, "sequência da ossificação intramembranosa", 12, "lâmina 12: as etapas da figura",
     extra="Trapped osteoblasts become osteocytes, trabeculae appear and the periosteum forms around them." + FIG("ossif-intramembranosa"), itens=["L12", "C1"],
     lacuna="o AnKing diz que o osso se forma direto; falta a sequência da lâmina (mesênquima, osteoblasto, osteoide)"),
@@ -127,11 +175,11 @@ CARDS = [
     extra="A periosteal bone collar forms first around the shaft.<br>Between them the epiphyseal plate keeps the bone growing in length." + FIG("ossif-endocondral"),
     itens=["L13", "MO1"], lacuna="o AnKing dá o molde de cartilagem; falta onde surge cada centro de ossificação"),
  kh("kh-placa-epifisaria", 1792603707121, "A-aula", DES, "lâmina (placa) epifisial", 13, "lâminas 13 e 29", itens=["L13", "L29"]),
- au("au-sinostose", "A fusão óssea entre diáfise e epífise, que fecha a <b>lâmina epifisial</b>, é uma {{c1::sinostose}} e deixa a {{c2::linha epifisial}}.",
+ au("au-sinostose", "A fusão óssea entre diáfise e epífise, que fecha a <b>lâmina epifisial</b>, é uma {{c1::sinostose}} e deixa a {{c1::linha epifisial}}.",
     "A-aula", DES, "sinostose e linha epifisial", 13, "roteiro (o que significa sinostose) e Moore",
     extra="Once the plate is replaced by bone, growth in length stops.", itens=["R3", "MO1", "R2"],
     lacuna=SEM + "nenhum card define sinostose"),
- au("au-feto", "No <b>feto de 12 semanas</b>, a calvária já mostra ossificação {{c1::intramembranosa}}, e os ossos longos têm a diáfise calcificada com as <u>extremidades</u> ainda de {{c2::cartilagem}}.",
+ au("au-feto", "No <b>feto de 12 semanas</b>, a calvária já mostra ossificação {{c1::intramembranosa}}, e os ossos longos têm a diáfise calcificada com as <u>extremidades</u> ainda de {{c1::cartilagem}}.",
     "R-detalhe", DES, "esqueleto fetal de 12 semanas", 15, "lâmina 15: a figura do feto corado",
     extra="That is why elbow, wrist, knee and ankle look translucent." + FIG("feto"), itens=["L15"],
     lacuna=SEM + "nenhum card usa o esqueleto fetal para mostrar as duas ossificações"),
@@ -161,7 +209,7 @@ CARDS = [
  K(1559530027775, "A-aula", ARQ, "canais de Havers levam vasos e nervos", 20, "MCAT: o que passa no canal central", origin="MCAT", itens=["L20"]),
  kh("kh-canaliculo", 1792603707136, "R-detalhe", ARQ, "canalículo ósseo", 20, "lâmina 20", itens=["L20"]),
  kh("kh-canal-volkmann", 1792603707146, "A-aula", ARQ, "canal perfurante (de Volkmann)", 20, "lâmina 20", itens=["L20"]),
- au("au-osteon", "<b>Ósteon</b>: lamelas {{c1::concêntricas}} em volta do canal central, e os canais centrais vizinhos se ligam por canais {{c2::perfurantes}} (de Volkmann).",
+ au("au-osteon", "<b>Ósteon</b>: lamelas {{c1::concêntricas}} em volta do canal central, e os canais centrais vizinhos se ligam por canais {{c1::perfurantes}} (de Volkmann).",
     "A-aula", ARQ, "organização do ósteon", 20, "lâmina 20: a relação entre as partes do ósteon",
     extra="Osteocytes sit in lacunae between the lamellae and reach each other through canaliculi." + FIG("osteon"), itens=["L20"],
     lacuna="Kenhub e MCAT nomeiam cada parte; falta o card que monta o ósteon inteiro, com a figura da lâmina"),
@@ -170,7 +218,7 @@ CARDS = [
  kh("kh-osso-esponjoso", 1792517964962, "V-pilar", ARQ, "osso esponjoso (trabecular)", 21, "lâmina 21", itens=["L21"]),
  K(1559497625436, "A-aula", ARQ, "osso esponjoso = trabecular", 21, "MCAT: sinônimos e localização do osso esponjoso", origin="MCAT", itens=["L21"]),
  kh("kh-trabecula", 1792603707144, "R-detalhe", ARQ, "trabécula óssea", 21, "lâmina 21", itens=["L21"]),
- au("au-cortical-esponjoso", "<b>Osso cortical</b> forma a superfície, e o osso {{c1::esponjoso}} fica no <u>interior</u>, em trabéculas preenchidas por {{c2::medula}}.",
+ au("au-cortical-esponjoso", "<b>Osso cortical</b> forma a superfície, e o osso {{c1::esponjoso}} fica no <u>interior</u>, em trabéculas preenchidas por {{c1::medula}}.",
     "V-pilar", ARQ, "cortical por fora, esponjoso por dentro", 21, "lâminas 19 e 21, roteiro e P3 (pouco trabecular na diáfise)",
     extra="The shaft of a long bone has little or no trabecular bone.<br>Under the microscope both are the same tissue.", itens=["L19", "L21", "PV3"],
     lacuna="o MCAT define cada um separado; falta a relação espacial entre os dois e o ponto da prova sobre a diáfise"),
@@ -186,34 +234,26 @@ CARDS = [
     "V-pilar", ARQ, "funções do periósteo", 24, "lâmina 24, roteiro, q-0191 e P3 (tendões se fixam ao periósteo)",
     extra="It also brings vessels and nerves to the bone, which is why it is so sensitive.", itens=["L24", "PV2", "Q0191"],
     lacuna="o AnKing só dá a origem do osteoblasto no periósteo; faltam as funções da lâmina"),
- au("au-aposicional", "No <b>crescimento aposicional</b>, osteoblastos do periósteo depositam osso <u>por fora</u> enquanto {{c1::osteoclastos}} reabsorvem <u>por dentro</u>, alargando a {{c2::cavidade medular}}.",
+ au("au-aposicional", "No <b>crescimento aposicional</b>, osteoblastos do periósteo depositam osso <u>por fora</u> enquanto {{c1::osteoclastos}} reabsorvem <u>por dentro</u>, alargando a {{c1::cavidade medular}}.",
     "A-aula", ARQ, "mecanismo do crescimento aposicional", 25, "lâmina 25: como o osso engrossa",
     extra="So the bone gets thicker without getting much heavier." + FIG("aposicional"), itens=["L25"],
     lacuna=SEM + "nenhum card explica o crescimento em espessura"),
  # ---------- D. Tipos de ossos (27–42)
  au("au-morfologia", ORG("<b>Ossos</b>, tipos pela morfologia:<br><br>- <u>comprimento</u> maior que a largura: {{c1::longo}}<br>- as três medidas <u>parecidas</u>: {{c1::curto}}<br>- <u>fino</u>, duas lâminas corticais: {{c2::plano}}<br>- forma <u>complexa</u>: {{c2::irregular}}<br>- <u>cavidade com ar</u>: {{c3::pneumático}}"),
     "V-pilar", TIP, "classificação pela morfologia", 27, "lâminas 27 a 37, roteiro e q-0203",
-    extra="Short bones are mostly spongy bone. Flat bones protect.", itens=["L27", "L30", "L31", "L34", "L37", "Q0203"],
+    extra="Short bones are mostly spongy bone. Flat bones protect.", itens=["L27", "L30", "L31", "L34", "L37", "Q0203", "MO2"],
     lacuna=SEM + "nenhum card classifica os ossos pela forma"),
- au("au-tipos-exemplos", ORG("<b>Tipos de ossos</b>, exemplos:<br><br>- <u>carpais</u> e tarsais: {{c1::curtos}}<br>- <u>vértebras</u> e calcâneo: {{c1::irregulares}}<br>- <u>esterno</u>, costelas e escápula: {{c2::planos}}<br>- <u>metacarpais</u> e falanges: {{c2::longos}}"),
-    "A-aula", TIP, "exemplos de cada tipo de osso", 27, "lâminas 27 a 34 e Moore: exemplos de cada tipo",
-    extra="Short bones exist only in the carpus and the tarsus.<br>A phalanx is small but still a long bone, because it has a shaft and two ends.", itens=["L27", "L30", "L31", "L34", "MO2"],
-    lacuna=SEM + "nenhum card dá os exemplos por tipo"),
- io("io-epifise-proximal", "Proximal epiphysis", "azul", TIP, 28, "lâmina 28: epífise na peça da aula", ["L28"], lines=["epífise proximal"], clip=_P28, mask_rects=_EPI, remarks="End of the bone, formed by a <b>secondary ossification center</b>"),
- io("io-metafise-proximal", "Proximal metaphysis", "azul", TIP, 28, "lâmina 28: metáfise na peça da aula", ["L28", "M1"], lines=["metáfise proximal"], clip=_P28, mask_rects=_EPI, remarks="Flared zone between shaft and end, beside the <b>growth plate</b>"),
- io("io-diafise", "Diaphysis", "azul", TIP, 28, "lâmina 28: diáfise na peça da aula", ["L28"], lines=["diáfise"], clip=_P28, mask_rects=_EPI, remarks="Shaft of compact bone around the <b>medullary cavity</b>"),
- io("io-linha-epifisial", "Epiphyseal line", "azul", TIP, 28, "lâmina 28: linha epifisial na peça da aula", ["L28", "R3"], lines=["linha epifisial"], clip=_P28, mask_rects=_EPI, remarks="Scar left where the <b>growth plate</b> closed"),
  kh("kh-cavidade-medular", 1792603707149, "A-aula", TIP, "cavidade (canal) medular", 28, "lâmina 28", itens=["L28"]),
  au("au-osso-longo-partes", "Um <b>osso longo</b> típico tem duas epífises, duas {{c1::metáfises}} e uma {{c1::diáfise}}, onde fica o <u>canal medular</u>.",
     "V-pilar", TIP, "partes do osso longo", 28, "lâmina 28 e monitoria: partes do osso longo",
     extra="The clavicle is a long bone without a medullary cavity." + IMG("khatlas-3469-en.jpg"), itens=["L28", "M1"],
     lacuna="os IO identificam cada parte; falta o card que as conta e as põe em relação, com a figura de várias setas"),
- au("au-idade-ossea", "Na radiografia de quem ainda cresce, a <b>lâmina epifisial</b> aparece como uma faixa {{c1::escura}} entre epífise e metáfise, porque ainda é de {{c2::cartilagem}}.",
+ au("au-idade-ossea", "Na radiografia de quem ainda cresce, a <b>lâmina epifisial</b> aparece como uma faixa {{c1::escura}} entre epífise e metáfise, porque ainda é de {{c1::cartilagem}}.",
     "R-detalhe", TIP, "idade óssea na radiografia", 29, "lâmina 29: mão em crescimento × adulta",
     extra="When it closes, only the epiphyseal line remains.<br>Comparing the hand with standards gives the bone age." + FIG("idade-ossea"), itens=["L29"],
     lacuna=SEM + "nenhum card mostra a lâmina epifisial na radiografia"),
  kh("kh-diploe", 1792591018520, "A-aula", TIP, "díploe", 32, "lâmina 32", itens=["L32"]),
- au("au-sesamoide", "<b>Ossos sesamoides</b> se desenvolvem dentro de {{c1::tendões}} e os protegem do <u>atrito</u>, e o maior deles é a {{c2::patela}}.",
+ au("au-sesamoide", "<b>Ossos sesamoides</b> se desenvolvem dentro de {{c1::tendões}} e os protegem do <u>atrito</u>, e o maior deles é a {{c1::patela}}.",
     "A-aula", TIP, "ossos sesamoides", 35, "lâminas 35 e 36, roteiro e Moore",
     extra="They also change the angle of the tendon, improving its leverage.<br>Their number varies in hands and feet." + FIG("sesamoides"), itens=["L35", "L36", "MO2"],
     lacuna="a busca por sesamoid só traz cards clínicos"),
@@ -230,7 +270,7 @@ CARDS = [
     extra="Accessory = supernumerary. Sutural = Wormian.<br>These bones can raise the total above 206." + FIG("sutural"), itens=["L35", "L40", "L41", "L42", "R2"],
     lacuna=SEM + "nenhum card classifica os ossos pela localização"),
  # ---------- E. Vascularização e inervação (44–47)
- au("au-nutricia", "A <b>artéria nutrícia</b> entra no osso longo pelo {{c1::forame nutrício}}, na {{c2::diáfise}}.",
+ au("au-nutricia", "A <b>artéria nutrícia</b> entra no osso longo pelo {{c1::forame nutrício}}, na {{c1::diáfise}}.",
     "V-pilar", VAS, "forame nutrício na diáfise", 44, "lâmina 44 e P3 da turma 108 (canal nutrício leva o feixe para a diáfise)",
     extra="It supplies the marrow and the inner part of the compact bone." + FIG("nutricio"), itens=["L44", "PV4"],
     lacuna="a busca por nutrient artery não traz card de osso"),
@@ -240,7 +280,7 @@ CARDS = [
     lacuna=SEM + "nenhum card reúne os grupos de vasos do osso longo"),
  kh("kh-vasos-periosteais", 1792603707154, "R-detalhe", VAS, "artéria e veia periosteais", 47, "lâmina 47", itens=["L47"]),
  # ---------- F. Acidentes ósseos (49–52)
- au("au-acidentes-def", "<b>Acidentes ósseos</b> surgem onde o osso responde a forças e onde se fixam os {{c1::tendões}}, que ligam <u>músculo a osso</u>, e os {{c2::ligamentos}}, que ligam <u>osso a osso</u>.",
+ au("au-acidentes-def", "<b>Acidentes ósseos</b> surgem onde o osso responde a forças e onde se fixam os {{c1::tendões}}, que ligam <u>músculo a osso</u>, e os {{c1::ligamentos}}, que ligam <u>osso a osso</u>.",
     "A-aula", ACI, "o que são acidentes ósseos", 49, "lâmina 49 e roteiro: ancoragem dos sistemas muscular e articular",
     extra="They are more marked in adults, because they respond to load." + FIG("tendao-ligamento"), itens=["L49"],
     lacuna=SEM + "nenhum card define acidente ósseo"),
@@ -261,11 +301,23 @@ CARDS = [
     extra="Trochlea means pulley: it guides a tendon or another bone.", itens=["L52"], lacuna=SEM + "nenhum card define esses acidentes"),
  # ---------- G. Organização do esqueleto (54–55 e material preparatório)
  K(1559497268203, "A-aula", ESQ, "componentes do esqueleto axial", 54, "MCAT: o que compõe o esqueleto axial", origin="MCAT", itens=["L54"]),
+ # ---------- classificações e estruturas que faltavam (F-20261116-CLAUDE-05 e terceira passada do revisor)
+ au("au-acidentes-grupos", ORG("<b>Acidentes ósseos</b>, dois grupos:<br><br>- dão <u>passagem</u> a vasos, nervos e tendões: {{c1::depressões}} e orifícios<br>- formam <u>articulações</u> ou pontos de fixação: {{c1::processos}}"),
+    "A-aula", ACI, "os dois grupos de acidentes ósseos", 50, "lâminas 50 a 52 (falta apontada pelo revisor)", extra="Fissure, foramen, fossa, groove, meatus and notch belong to the first group<br>Processes either articulate (condyle, head, capitulum, fovea) or anchor tendons and ligaments", itens=["L50", "L51"], lacuna=SEM + "nenhum card dá esta lista da aula de ossos"),
+ au("au-hormonios-osso", ORG("<b>Tecido ósseo</b>, hormônios:<br><br>- célula que <u>secreta</u> a matriz libera lipocalina-2 e: {{c1::osteocalcina}}<br>- célula <u>presa na matriz</u> libera esclerostina e: {{c1::FGF23}}"),
+    "R-detalhe", FUN, "função endócrina do osso", 16, "lâmina 16 (secreção de hormônios) e material complementar, páginas 4 a 8 (falta apontada pelo revisor)", extra="FGF23 (fibroblast growth factor 23) controls phosphate balance and osteocalcin acts on energy metabolism<br>Sclerostin and lipocalin-2 link bone to glucose metabolism", itens=["L16"], lacuna=SEM + "nenhum card dá esta lista da aula de ossos"),
+ au("au-orbita", "<b>Órbita</b>: é formada por sete ossos, que são frontal, esfenoide, etmoide, lacrimal, maxila, {{c1::zigomático}} e {{c1::palatino}}.",
+    "R-detalhe", ESQ, "os sete ossos da órbita", 55, "material preparatório, página 19 (falta apontada pelo revisor)", extra="Each of them also has its own identification card in this deck<br>The palatine contributes only a small process at the back of the floor", itens=["P6", "P7"], lacuna=SEM + "nenhum card dá esta lista da aula de ossos"),
+ KH("processo-estiloide-temporal", 1792591018502, "R-detalhe", ACI, "processo estiloide do temporal", 52, "acidente ósseo nomeado no material preparatório (terceira passada do revisor)", ["L52"]),
+ KH("processo-mastoide", 1792591018503, "R-detalhe", ACI, "processo mastoide do temporal", 52, "acidente ósseo nomeado no material preparatório (terceira passada do revisor)", ["L52"]),
+ KH("fossa-mandibular", 1792591018546, "R-detalhe", ACI, "fossa mandibular do temporal", 50, "acidente ósseo nomeado no material preparatório (terceira passada do revisor)", ["L50"]),
+ KH("processo-pterigoideo", 1792591018512, "R-detalhe", ACI, "processo pterigóideo do esfenoide", 52, "acidente ósseo nomeado no material preparatório (terceira passada do revisor)", ["L52"]),
+ KH("espinha-nasal-anterior", 1792591018487, "R-detalhe", ACI, "espinha nasal anterior da maxila", 52, "acidente ósseo nomeado no material preparatório (terceira passada do revisor)", ["L52"]),
+ KH("protuberancia-occipital-externa", 1792517964900, "A-aula", ACI, "protuberância occipital externa", 52, "lâmina 52: exemplo de protuberância (terceira passada do revisor)", ["L52"]),
+ KH("processo-espinhoso", 1792571968662, "A-aula", ACI, "processo espinhoso da vértebra", 52, "lâmina 52: exemplo de processo (terceira passada do revisor)", ["L52"]),
  au("au-apendicular", "<b>Esqueleto apendicular</b>: reúne os ossos dos <u>membros</u> e os dois {{c1::cíngulos}}, que os prendem ao esqueleto axial.",
     "V-pilar", ESQ, "componentes do esqueleto apendicular", 54, "lâmina 54 e roteiro",
-    extra="Upper limb: 64 bones. Lower limb: 62 bones.", itens=["L54", "P1", "P3"], lacuna="o MCAT cobre o axial; falta o apendicular com os cíngulos"),
- kh("kh-txt-cintura", 1792518705482, "A-aula", ESQ, "cíngulo escapular pertence ao esqueleto apendicular", 54, "cloze do Kenhub", itens=["L54", "Q0202"],
-    fields_override={"Text": "O <b>cíngulo do membro superior</b> (escapular) pertence ao esqueleto {{c1::apendicular}}.", "Extra": "It is formed by the clavicle and the scapula."}),
+    extra="Upper limb: 64 bones. Lower limb: 62 bones.", itens=["L54", "P1", "P3", "Q0202"], lacuna="o MCAT cobre o axial; falta o apendicular com os cíngulos"),
  au("au-cingulos", ORG("<b>Cíngulos</b>, ossos de cada um:<br><br>- <u>escapular</u>: {{c1::clavícula}} e {{c1::escápula}}<br>- <u>pélvico</u>: os dois {{c2::ossos do quadril}}"),
     "V-pilar", ESQ, "ossos dos cíngulos", 55, "lâmina 55, q-0202 e monitoria",
     extra="The pelvic girdle is not the bony pelvis, which also includes the sacrum and coccyx.<br>The clavicle is the only bony link between upper limb and trunk." + FIG("cingulos"),
@@ -315,7 +367,7 @@ CARDS = [
     lacuna=SEM + "nenhum card dá o número de falanges"),
  *_ossos([("osso-do-quadril", 1792540111864, "osso do quadril"), ("femur", 1792517964980, "fêmur"), ("patela", 1792517964895, "patela"), ("tibia", 1792517964982, "tíbia"),
           ("fibula", 1792517964981, "fíbula"), ("ossos-do-tarso", 1792540111879, "ossos do tarso")], "A-aula", 55, ["P3"], "material preparatório: ossos do membro inferior"),
- au("au-tarso", "<b>Ossos do tarso</b>, sete ao todo: tálus, {{c1::calcâneo}}, navicular, {{c2::cuboide}} e os três <u>cuneiformes</u>.",
+ au("au-tarso", "<b>Ossos do tarso</b>, sete ao todo: tálus, {{c1::calcâneo}}, navicular, {{c1::cuboide}} e os três <u>cuneiformes</u>.",
     "A-aula", ESQ, "sete ossos do tarso", 55, "material preparatório: ossos do tarso",
     extra="Cuneiforms: medial, intermediate and lateral. The calcaneus is the heel bone." + IMG("khatlas-807-en.jpg"), itens=["P4"],
     lacuna="os IO do Kenhub identificam cada osso; falta o card que os reúne, com a figura de várias setas"),
@@ -324,7 +376,7 @@ CARDS = [
           ("cuneiforme-lateral", 1792540111878, "cuneiforme lateral")], "R-detalhe", 55, ["P4"], "material preparatório: ossos do tarso"),
  *_ossos([("metatarsais", 1792517964978, "ossos metatarsais"), ("falanges-pe", 1792540111881, "falanges do pé")], "A-aula", 55, ["P3"], "material preparatório: pé"),
  # ---------- faltas de completude apontadas pelo revisor único (15/11)
- au("au-crista-neural", "<b>Viscerocrânio</b> e osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c2::mesoderma}}.",
+ au("au-crista-neural", "<b>Viscerocrânio</b> e osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c1::mesoderma}}.",
     "A-aula", DES, "origem embrionária dos ossos do crânio", 14, "lâmina 14: crista neural × mesoderma no crânio",
     extra="The calvaria ossifies by the intramembranous route and the skull base by the endochondral route." + FIG("craniofacial"), itens=["L14"],
     lacuna="os cards do AnKing dão a via de ossificação da calvária e da base do crânio; falta a origem embrionária da lâmina 14"),
@@ -358,7 +410,7 @@ def _dividir(cards, chave, n):
         if suf == "b": d["extra"] = _re.sub(r"(<br>)*<img[^>]+>", "", c["extra"])
         novos.append(d)
     cards[i:i + 1] = novos
-for _k, _n in (("au-morfologia", 2), ("au-tipos-exemplos", 2), ("au-localizacao", 2), ("au-processos-articulares", 2), ("au-processos-fixacao", 2),
+for _k, _n in (("au-morfologia", 2), ("au-localizacao", 2), ("au-processos-articulares", 2), ("au-processos-fixacao", 2),
                ("au-processos-lineares", 2), ("au-carpo", 1), ("au-coluna", 3)):
     _dividir(CARDS, _k, _n)
 _COR2 = _json.loads((HERE / "correcoes-divisao.json").read_text())  # ajustes do revisor nas metades dos organizadores divididos
@@ -388,6 +440,11 @@ for _c in CARDS:
 
 _IO = [c for c in CARDS if c["kind"] == "slideio"]  # IO da lâmina já traz cor e motivo; entra depois do finalizar
 CARDS[:] = [c for c in CARDS if c["kind"] != "slideio"]
+# F-20261116-CLAUDE-03: cloze de estrutura localizável sem figura ganha a imagem do Kenhub (nota de referência, marca preservada)
+_KHIMG = {"au-clavicula": "khref-1e9549708913dd443e6b-back.jpg", "au-hioide": "khref-148667843a25014397c9-back.jpg", "au-radio-tibia": "khref-8930e40c2f6726c6e892-back.jpg", "au-falanges": "khref-89b2ae518419bdccf1c7-back.jpg", "au-coluna-a": "khref-be967fa6d18b5150a301-back.jpg", "au-cranio-numeros": "khref-17d68ae61ff9641e57f0-back.jpg", "au-orificios": "khref-74d91e307b1938f0dd0b-back.jpg", "au-depressoes": "khref-fossa-olecrani-7f3d92ce-back.jpg", "au-processos-articulares-b": "khref-c23efbea1dcd3b4a-back.jpg", "au-processos-fixacao-b": "khref-fe6b2d9ac5cf5003f99c-back.jpg", "au-processos-lineares-a": "khref-2e8d8ced7429dbd243a6-back.jpg", "au-processos-lineares-b": "khref-a37e868f1dcc595a-back.jpg", "au-tipos-exemplos-b": "khref-95f76cf309786ed9-back.jpg", "au-localizacao-a": "khref-6d933228a0411722e0d8-back.jpg", "au-sinostose": "khref-76e1f8395bd48f436a72-back.jpg", "au-coluna-b": "khref-225b42a721bea6dfd708-back.jpg"}
+for _c in CARDS:
+    if _c["key"] in _KHIMG and "<img" not in (_c.get("extra") or ""):
+        _c["extra"] = (_c.get("extra") or "") + IMG(_KHIMG[_c["key"]])
 finalizar(CARDS, HERE, BUSCA)
 CARDS.extend(_IO)
 for _c in CARDS:
@@ -402,6 +459,32 @@ DUPLICACAO = {}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
+ "khref-lamina-orbitalis-os--136b2acc-back.jpg": "figura do Kenhub (nota de referência, marca preservada): crânio em vista anterior com a órbita e a lâmina orbital do etmoide em destaque",
+ "khref-4fa076ae063447f76d33-back.jpg": "figura do Kenhub (nota de referência, marca preservada): crânio em corte sagital com o seio esfenoidal em destaque e o seio frontal visível",
+ "khatlas-3719-en.jpg": "atlas do Kenhub (marca preservada), aberto em 17/11: quadro dos tipos de osso com três exemplos cada (longos, curtos, planos, irregulares, sesamoides), em inglês; põe o calcâneo entre os curtos, e o verso do card avisa que a aula o lista como irregular",
+ "khref-7155e150bfc244af93ef-back.jpg": "figura do Kenhub (nota de referência, marca preservada): medula óssea em destaque",
+ "khref-1e9549708913dd443e6b-back.jpg": "figura do Kenhub (nota de referência, marca preservada): clavícula em destaque",
+ "khref-fb87164f93ed4c4da7df-back.jpg": "figura do Kenhub (nota de referência, marca preservada): osso esponjoso em destaque",
+ "khref-560ce0ca69b413ffeef8-back.jpg": "figura do Kenhub (nota de referência, marca preservada): periósteo em destaque",
+ "khref-38876321c7107289f7ae-back.jpg": "figura do Kenhub (nota de referência, marca preservada): seios paranasais em destaque",
+ "khref-148667843a25014397c9-back.jpg": "figura do Kenhub (nota de referência, marca preservada): osso hioide em destaque",
+ "khref-8930e40c2f6726c6e892-back.jpg": "figura do Kenhub (nota de referência, marca preservada): rádio em destaque",
+ "khref-89b2ae518419bdccf1c7-back.jpg": "figura do Kenhub (nota de referência, marca preservada): falanges da mão em destaque",
+ "khref-be967fa6d18b5150a301-back.jpg": "figura do Kenhub (nota de referência, marca preservada): coluna vertebral em destaque",
+ "khref-17d68ae61ff9641e57f0-back.jpg": "figura do Kenhub (nota de referência, marca preservada): neurocrânio em destaque",
+ "khref-63cf0af782054e0fe59b-back.jpg": "figura do Kenhub (nota de referência, marca preservada): osteócito em destaque",
+ "khref-74d91e307b1938f0dd0b-back.jpg": "figura do Kenhub (nota de referência, marca preservada): forame magno em destaque",
+ "khref-fossa-olecrani-7f3d92ce-back.jpg": "figura do Kenhub (nota de referência, marca preservada): fossa do olécrano em destaque",
+ "khref-8cd72e2b41ce6bac9cb3-back.jpg": "figura do Kenhub (nota de referência, marca preservada): côndilo medial do fêmur em destaque",
+ "khref-c23efbea1dcd3b4a-back.jpg": "figura do Kenhub (nota de referência, marca preservada): capítulo do úmero em destaque",
+ "khref-fe6b2d9ac5cf5003f99c-back.jpg": "figura do Kenhub (nota de referência, marca preservada): tuberosidade da tíbia em destaque",
+ "khref-2e8d8ced7429dbd243a6-back.jpg": "figura do Kenhub (nota de referência, marca preservada): crista ilíaca em destaque",
+ "khref-a37e868f1dcc595a-back.jpg": "figura do Kenhub (nota de referência, marca preservada): espinha da escápula em destaque",
+ "khref-95f76cf309786ed9-back.jpg": "figura do Kenhub (nota de referência, marca preservada): escápula em destaque",
+ "khref-6d933228a0411722e0d8-back.jpg": "figura do Kenhub (nota de referência, marca preservada): patela em destaque",
+ "khref-76e1f8395bd48f436a72-back.jpg": "figura do Kenhub (nota de referência, marca preservada): placa epifisária em destaque",
+ "khref-225b42a721bea6dfd708-back.jpg": "figura do Kenhub (nota de referência, marca preservada): sacro em destaque",
+ "khref-c368beb34033ae44157e-back.jpg": "figura do Kenhub (nota de referência, marca preservada): trocanter maior do fêmur em destaque",
  "nebli-uc02-an02-ossif-intramembranosa.png": "lâmina 12: quatro etapas da ossificação intramembranosa, com legendas numeradas",
  "nebli-uc02-an02-ossif-endocondral.png": "lâmina 13: seis etapas da ossificação endocondral, do molde de cartilagem ao osso com linha epifisial",
  "nebli-uc02-an02-craniofacial.png": "lâmina 14: crânio colorido pela origem (crista neural × mesoderma) e pelo tipo de ossificação, com legenda",

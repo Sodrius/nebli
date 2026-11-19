@@ -3,7 +3,7 @@
   "identidade": "Claude Sonnet 5.5 (claude-sonnet-5-5), revisor único, agente independente, rubrica revisor-calibrado 15/11/2026",
   "execucao": "revisor-unico/uc02-an02-ossos-2026-11-15/plan-2fd36eff29bbc0f5"
  },
- "plan_hash_revisado": "7d33c4a43fb985d6",
+ "plan_hash_revisado": "93bceb7afe8744ad",
  "completude": [
   {
    "item": "L14",
@@ -58,6 +58,7 @@
  "cards": [
   {
    "key": "au-sistema-esqueletico",
+   "terceira_passada": "ok: com cartilagem e 18% escondidos juntos a frente continua legível e cada resposta é única; não é estrutura localizável, sem figura está certo.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Faz certo: fato situado com dois dados (composição e 18% do peso), lacunas curtas em índices separados, verso com o papel da cartilagem. Valor baixo (trivia da lâmina 4) mas é item da aula.",
@@ -68,6 +69,7 @@
   },
   {
    "key": "au-funcoes",
+   "terceira_passada": "ok: organizador não mudou; três funções mecânicas da lâmina 5, as demais (hematopoese, cálcio) em cards próprios.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Organizador em pé, critério mecânico concreto antes de cada lacuna, destaque de um por linha; verso completa as outras funções (sangue, cálcio). Respostas deduzíveis, mas é o que a lâmina 5 cobra.",
@@ -78,6 +80,7 @@
   },
   {
    "key": "au-calcio",
+   "terceira_passada": "ok: 99% e fósforo no mesmo índice; com os dois escondidos a frase ainda pede um número e um mineral, sem ambiguidade.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Verso genérico ('osso metabólico, não só arcabouço') não explica nada; falta o porquê de cálcio e fósforo irem juntos.",
@@ -90,6 +93,8 @@
   },
   {
    "key": "au-medula-adulto",
+   "quarta_passada": "ok: figura da histologia retirada; card só com texto, correto.",
+   "terceira_passada": "leve (figura): texto ok com as duas lacunas juntas. Abri khref-7155e150bfc244af93ef-back.jpg: é uma lâmina histológica com 'Medula óssea' em verde, a mesma figura do IO kh-medula-ossea; não mostra o que o card cobra (amarela na diáfise × vermelha nas epífises) e repete figura no deck. Trocar por figura macroscópica de osso longo cortado com as duas medulas (a das notas kh-medula-amarela/kh-medula-vermelha só se for macroscópica, ou a figura da lâmina 33), ou ficar sem.",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Lacuna c1 'quadril' fecha uma lista de 4 locais com outras respostas igualmente certas (crânio, pelve, proximal do fêmur): viola 'uma resposta só' e é par arbitrário (risco de leech). c2 'amarela' sai do verso/contexto. Trecho: 'esterno, costelas, vértebras e {{c1::quadril}}'.",
@@ -99,11 +104,15 @@
    ],
    "frente": "No adulto, o canal medular da <b>diáfise</b> dos ossos longos contém medula {{c1::amarela}}, e a medula {{c2::vermelha}} fica nas <u>epífises</u> e em ossos como esterno, costelas, vértebras e quadril.",
    "verso": "Yellow marrow is mostly fat, a store of triglycerides<br>At birth all marrow is red and active in making blood cells",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
-   "terceira_passada": "ok: amarela e vermelha no mesmo índice, com diáfise × epífises como discriminador; correto."
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json) | figura do Kenhub retirada (não mostrava amarela e vermelha)",
+   "terceira_passada_anterior": "ok: amarela e vermelha no mesmo índice, com diáfise × epífises como discriminador; correto."
   },
   {
    "key": "au-axial-apendicular-numeros",
+   "quarta_passada": "ok: frente_3 aplicada (total, axial e apendicular, três lacunas no mesmo índice) e kh-txt-206 fora do plano. Segue sem figura, aceitável.",
+   "terceira_passada": "leve (fusão): a frase com 80 e 126 juntos funciona. Mas kh-txt-206 cobra só o 206, que esta frente já mostra, e traz 80/126 no verso: são duas notas para uma contagem. Fundir numa nota só (frente_3, organizador de 3 lacunas, um card) e suspender kh-txt-206. É estrutura localizável (axial × apendicular) e segue sem figura: usar figura do esqueleto com as duas divisões coloridas, se o Kenhub tiver.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Ossos do adulto</b>, contagem:<br><br>- <u>total</u>: {{c1::206}}<br>- esqueleto <u>axial</u> (cabeça, pescoço e tronco): {{c1::80}}<br>- esqueleto <u>apendicular</u> (membros e cíngulos): {{c1::126}}</div>",
+   "verso_3": "Children have more bones, which fuse with age<br>Sesamoid, accessory and sutural bones can raise the count",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Resposta composta: 80 e 126 no mesmo índice c1, sem discriminador que diga qual é qual; repete o verso do Kenhub kh-txt-206 (que já traz 80 e 126). Risco de troca dos números.",
@@ -114,10 +123,11 @@
    "frente": "Dos 206 ossos do adulto, o esqueleto <b>axial</b> (cabeça, pescoço e tronco) tem {{c1::80}} e o <b>apendicular</b> (membros e cíngulos), {{c2::126}}.",
    "verso": "Children have more bones, which fuse with age<br>Sesamoid, accessory and sutural bones can raise the count",
    "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
-   "terceira_passada": "ok: 80 e 126 no mesmo índice com discriminador (cabeça/pescoço/tronco × membros/cíngulos); correto."
+   "terceira_passada_anterior": "ok: 80 e 126 no mesmo índice com discriminador (cabeça/pescoço/tronco × membros/cíngulos); correto."
   },
   {
    "key": "au-origem",
+   "terceira_passada": "ok: axiais e membros no mesmo índice, cada um com o seu mesoderma como pista; verso explica (esclerótomo, broto do membro).",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Figura (esquema do crânio com crista neural) e verso ('face e região frontal vêm da crista neural') tratam de outro assunto (lâmina 14); o card pergunta mesoderma paraxial × lateral. Verso 'fala de outra coisa' e a figura não é direcionada ao objetivo. A crista neural precisa de card próprio (ver completude L14).",
@@ -131,6 +141,7 @@
   },
   {
    "key": "au-intramembranosa",
+   "terceira_passada": "ok: mesenquimais e osteoide juntos; a frente conta o processo e cada lacuna tem resposta única. 'osteoide' divide o radical com 'osteoblastos', tolerável porque a pista é 'secretam o … que calcifica'.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Cadeia célula → osteoide com contraste 'sem molde de cartilagem'; figura de quatro passos legível e sem crédito. Sobreposição parcial com ak1497379005837 ('diretamente, sem cartilagem'), mas o autoral acrescenta mesenquimais/osteoide e a figura; manter.",
@@ -141,6 +152,7 @@
   },
   {
    "key": "au-endocondral-centros",
+   "terceira_passada": "ok: diáfise e epífises juntas, primário × secundários como discriminador; figura da lâmina 13 mantida.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Local do centro primário × secundários no mesmo índice, verso com colar periosteal e lâmina; figura de seis passos mostra o processo (cartão de relação, multi-rótulo aceito). Anatomia correta.",
@@ -151,6 +163,7 @@
   },
   {
    "key": "au-sinostose",
+   "terceira_passada": "ok: organizador não mudou. Abri khref-76e1f8395bd48f436a72-back.jpg: corte histológico com 'Placa epifisária' em verde; serve à linha 1 (lâmina aberta), não mostra a linha epifisial, e é a mesma figura do IO kh-placa-epifisaria (repetição no deck). Aceitável; melhor seria a radiografia da lâmina 29 se não estivesse em au-idade-ossea.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "'lâmina epifisial' na frente entrega 'linha epifisial' pela raiz (lint) e c2 mal ensina. Três nomes para a mesma estrutura (lâmina/placa/linha) são família sem discriminador: contrastar aberta × fechada.",
@@ -165,6 +178,7 @@
   },
   {
    "key": "au-feto",
+   "terceira_passada": "ok: intramembranosa e cartilagem juntas; calvária × extremidades dos ossos longos separam as duas respostas.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Leitura de figura com achado na lacuna e verso que explica por que as articulações parecem translúcidas. Figura focal e legível. A lacuna 'intramembranosa' repete a resposta de ak1497378973098, mas aqui vem com a peça.",
@@ -175,6 +189,9 @@
   },
   {
    "key": "au-orgao",
+   "quarta_passada": "ok: verso sem ponto e vírgula.",
+   "terceira_passada": "leve (verso): ponto e vírgula no verso. Frente ok (lacuna única).",
+   "verso_3": "Periosteum is the dense connective tissue and marrow holds fat and blood-forming tissue<br>That is why bone hurts, bleeds and heals",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Lista apresentada como completa mas omite tecido conjuntivo denso e secreção de hormônios da lâmina 16 ('lista tem que ter tudo').",
@@ -183,20 +200,25 @@
    ],
    "frente": "<b>Osso como órgão</b>: além do tecido ósseo, reúne tecido cartilaginoso, adiposo, nervoso, conjuntivo denso, vasos e tecido {{c1::hematopoiético}}, e ainda secreta hormônios.",
    "verso": "Periosteum is the dense connective tissue; marrow holds fat and blood-forming tissue<br>That is why bone hurts, bleeds and heals",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto"
   },
   {
    "key": "au-celulas",
+   "quarta_passada": "ok: figura do osteócito retirada; os três IO mostram cada célula.",
+   "terceira_passada": "leve (figura): organizador ok. Abri khref-63cf0af782054e0fe59b-back.jpg: corte histológico só com 'Osteócito' em verde, a mesma figura do IO kh-osteocito. O card compara três células e a figura mostra uma: para relação, o padrão é figura com vários rótulos (osteoblasto, osteócito e osteoclasto juntos, Atlas rotulado do Kenhub); se não houver, ficar sem, porque os três IO já mostram cada célula.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Organizador em pé, função concreta de cada célula antes do nome, um destaque por linha; verso dá remodelamento e os 95% de osteócitos. Coexiste com os IO Kenhub sem repetir.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "figura do Kenhub retirada"
   },
   {
    "key": "au-massa-ossea",
+   "quarta_passada": "ok: verso_3 aplicado, com os fatores da lâmina 17.",
+   "terceira_passada": "leve (completude): organizador ok. Os fatores da lâmina 17 que mudam a massa óssea (idade, status hormonal, patologias, glicocorticoides) não estão em nenhum campo do plano; entram na primeira linha do verso.",
+   "verso_3": "Bone mass is the balance between formation and resorption, shifted by age, hormones, disease and glucocorticoids<br>Osteoporosis: resorption outpaces formation. Osteopetrosis: osteoclasts fail to resorb, so bone stays dense",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Verso só repete que a massa segue o remodelamento; não explica o mecanismo que diferencia osteoporose de osteopetrose. Par osteopenia × osteoporose é confuso.",
@@ -206,10 +228,11 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Massa óssea</b> fora do normal:<br><br>- <u>reduzida</u>, grau leve: {{c1::osteopenia}}<br>- <u>reduzida</u>, com osso frágil: {{c1::osteoporose}}<br>- <u>aumentada</u>, osso denso demais: {{c2::osteopetrose}}</div>",
    "verso": "Bone mass is the balance between formation and resorption<br>Osteoporosis: resorption outpaces formation. Osteopetrosis: osteoclasts fail to resorb, so bone stays dense",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto"
   },
   {
    "key": "au-osteon",
+   "terceira_passada": "ok: central e perfurantes juntos, com Havers/eixo longo × Volkmann/transversal como pista de cada um; figura da lâmina 20.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "c1 'concêntricas' sai da própria frase ('em volta do canal central'); o card repete MCAT ak1559529270761/ak1559530027775 e os IO Kenhub. O que nenhum acervo faz é contrastar Havers (longitudinal) × Volkmann (transversal).",
@@ -220,10 +243,12 @@
    "frente": "<b>Ósteon</b>: o canal {{c1::central}} (de Havers) segue o <u>eixo longo</u> do osso, e os canais {{c2::perfurantes}} (de Volkmann) correm <u>transversalmente</u> e ligam canais centrais vizinhos.",
    "verso": "Lamellae are laid down in concentric rings around the central canal<br>Osteocytes sit in lacunae between the lamellae and reach each other through canaliculi<br><br><img src=\"nebli-uc02-an02-osteon.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
-   "terceira_passada": "ok: Havers segue o eixo longo e Volkmann cruza ligando canais de ósteons vizinhos; correto, discriminadores visíveis, figura da lâmina."
+   "terceira_passada_anterior": "ok: Havers segue o eixo longo e Volkmann cruza ligando canais de ósteons vizinhos; correto, discriminadores visíveis, figura da lâmina."
   },
   {
    "key": "au-cortical-esponjoso",
+   "quarta_passada": "ok: figura da histologia retirada; texto correto.",
+   "terceira_passada": "leve (figura): texto ok com as duas lacunas juntas. Abri khref-fb87164f93ed4c4da7df-back.jpg: lâmina histológica de 'Osso esponjoso' com moldura verde, a mesma figura do IO kh-osso-esponjoso; não mostra onde cada tipo fica no osso longo (cortical na diáfise, esponjoso nas epífises), que é o que o card cobra. Trocar por corte longitudinal de osso longo com os dois tipos (Atlas rotulado do Kenhub ou a figura da lâmina 21), ou ficar sem.",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Repete dois cards de acervo (MCAT ak1559497480992 compacto/cortical e ak1559497625436 esponjoso/trabecular/medula) e os IO Kenhub kh-osso-compacto/kh-osso-esponjoso; ordem de composição de Davi manda retirar o autoral. O que é novo é o fato da prova (PV3): diáfise tem pouco osso trabecular. Substituir por esse fato.",
@@ -232,12 +257,13 @@
    ],
    "frente": "A <b>diáfise</b> de um osso longo é feita sobretudo de osso {{c1::cortical}} em volta do canal medular, e o osso esponjoso fica nas {{c2::epífises}}.",
    "verso": "Cortical bone resists bending along the shaft<br>Spongy bone in the ends spreads load toward the joint",
-   "resolucao": "corrigido com a frente proposta, começando por 'Diáfise de um osso longo:' para a frente não abrir com artigo solto (lint) | segunda passada: frente reescrita sem dois-pontos ('Na diáfise de um osso longo predomina o osso cortical…') | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
+   "resolucao": "corrigido com a frente proposta, começando por 'Diáfise de um osso longo:' para a frente não abrir com artigo solto (lint) | segunda passada: frente reescrita sem dois-pontos ('Na diáfise de um osso longo predomina o osso cortical…') | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json) | figura do Kenhub retirada",
    "segunda_passada": "leve: a frente 'Diáfise de um osso longo: é feita...' soa estranha com os dois-pontos; reescrever: 'A <b>diáfise</b> de um osso longo é feita sobretudo de osso {{c1::cortical}} em volta do canal medular, e o osso <u>esponjoso</u> fica nas {{c2::epífises}}.' Anatomia correta (esponjoso também na metáfise, aceitável).",
-   "terceira_passada": "ok: frase natural, c1 no mesmo índice; anatomia correta (esponjoso também na metáfise, aceitável)."
+   "terceira_passada_anterior": "ok: frase natural, c1 no mesmo índice; anatomia correta (esponjoso também na metáfise, aceitável)."
   },
   {
    "key": "au-superficies",
+   "terceira_passada": "ok: organizador não mudou; figura da lâmina 22 mantida.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Figura é o painel do slide com linhas de chamada sem rótulo e o bloco de texto 'Externa / Cartilagem hialina / Avascular / Articulações'; 'articulações' na frente dá a raiz de 'cartilagem articular' (lint). Recortar sem o bloco de texto nem as linhas soltas, ou usar recorte da figura Kenhub.",
@@ -252,6 +278,8 @@
   },
   {
    "key": "au-periosteo-funcoes",
+   "quarta_passada": "ok: figura retirada; as duas lâminas têm IO próprio. Fora do autoral: o comentário de kh-periosteo continua 'Forms the endosteal layer of dura, splitting to enclose venous sinuses', que é da dura-máter; segue por corrigir.",
+   "terceira_passada": "leve (figura): organizador ok. Abri khref-560ce0ca69b413ffeef8-back.jpg: corte histológico com o 'Periósteo' inteiro em verde, a mesma figura do IO kh-periosteo; não separa a lâmina fibrosa da osteogênica, que é a pergunta. Aceitável como localização; o ideal é uma figura em que as duas lâminas apareçam distintas (base das notas kh-periosteo-fibrosa e kh-periosteo-osteogenica, se for outra ilustração).",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "As lacunas ('tendões' ao lado de 'ligamentos', 'reparo de fraturas') saem do contexto, e o organizador não tem critério→nome. Davi pede o que separa as duas lâminas do periósteo (lâmina 24), que os IO nomeiam mas não relacionam à função. Conferir a função por lâmina na fonte antes de aplicar.",
@@ -261,10 +289,11 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Periósteo</b>, duas lâminas:<br><br>- <u>externa</u>, com vasos, nervos e a fixação de tendões e ligamentos: {{c1::fibrosa}}<br>- <u>interna</u>, com células que engrossam o osso e reparam fraturas: {{c1::osteogênica}}</div>",
    "verso": "The osteogenic layer is what makes growth in thickness (appositional) possible<br>Vessels and nerves in the fibrous layer make the periosteum sensitive",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | figura do Kenhub retirada"
   },
   {
    "key": "au-aposicional",
+   "terceira_passada": "ok: osteoclastos e cavidade medular juntos; 'por fora' × 'por dentro' deixa as duas respostas únicas e a frente explica o mecanismo. O par osteoblasto × osteoclasto na mesma frase é o contraste que se quer ensinar.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Mostra deposição por fora e reabsorção por dentro com a figura certa (infante a adulto, rótulos de osteoblasto/osteoclasto, setas). Verso dá a consequência. Anatomia correta.",
@@ -301,6 +330,7 @@
   },
   {
    "key": "au-osso-longo-partes",
+   "terceira_passada": "ok: metáfises e diáfise juntas; 'duas … e uma …, onde fica o canal medular' fixa cada resposta. Figura do Atlas rotulado mantida.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Figura Kenhub excelente (cap-3469, partes coloridas). Verso não explica o que é metáfise (termo que a lacuna cobra) e deixa 'longos fazem hematopoese/endocondral' em outro card.",
@@ -327,6 +357,7 @@
   },
   {
    "key": "au-idade-ossea",
+   "terceira_passada": "ok: escura e cartilagem juntas; a frente dá o porquê (ainda é cartilagem, por isso escura).",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Relação visível (cartilagem na radiografia = faixa escura) com porquê na própria frente; figura de duas radiografias com setas nas lâminas abertas. Correto.",
@@ -349,6 +380,7 @@
   },
   {
    "key": "au-sesamoide",
+   "terceira_passada": "ok: tendões e patela juntos, cada um com pista própria (atrito × o maior deles).",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Relação (tendão, atrito, patela como o maior) com verso de alavanca; figura de joelho e pé mostra os dois exemplos da lâmina. Correto.",
@@ -359,6 +391,8 @@
   },
   {
    "key": "au-pneumaticos",
+   "quarta_passada": "ok: figura retirada; os quatro seios têm IO logo depois.",
+   "terceira_passada": "leve (figura): texto ok (etmoide e esfenoide juntos fecham a lista de quatro sem ambiguidade). Abri khref-38876321c7107289f7ae-back.jpg: corpo inteiro com um zoom sagital pequeno da cabeça, em que só os seios frontal e esfenoidal aparecem em verde; o etmoide (uma das lacunas) e a maxila não aparecem, o alvo ocupa uma fração mínima da figura e ela repete o IO kh-seios-paranasais. Trocar por vista frontal ou corte coronal com os quatro seios rotulados (Atlas rotulado do Kenhub).",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Figura é TC de sinusite do seio maxilar com legenda do slide ('Líquido dentro dos seio maxilar') e só mostra a maxila: clínica, erro de digitação e não mostra frontal/etmoide/esfenoide. A frente não diz o que é pneumático (definição só no verso) e deixa dois itens no mesmo c1 (resposta composta).",
@@ -369,7 +403,7 @@
    ],
    "frente": "<b>Ossos pneumáticos</b> têm cavidades de ar revestidas por mucosa: nos seios paranasais são o frontal, a maxila, o {{c1::etmoide}} e o {{c2::esfenoide}}.",
    "verso": "Air-filled cavities make the skull lighter and give the voice resonance<br>The temporal bone is also pneumatic<br>(trocar a figura por esquema/corte Kenhub rotulado com os quatro seios; não localizei arquivo único conferido)",
-   "resolucao": "corrigido como proposto; a tomografia de sinusite saiu, sem figura no lugar (os quatro seios têm IO do Kenhub logo depois)"
+   "resolucao": "corrigido como proposto; a tomografia de sinusite saiu, sem figura no lugar (os quatro seios têm IO do Kenhub logo depois) | figura do Kenhub retirada"
   },
   {
    "key": "au-localizacao",
@@ -387,6 +421,7 @@
   },
   {
    "key": "au-nutricia",
+   "terceira_passada": "ok: diáfise e nutrícia juntas, resposta única; o verso já nomeia o forame nutrício, como pedido na passada anterior.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "'artéria nutrícia' → 'forame nutrício' compartilha a raiz; o que se decora é a diáfise. Figura correta e limpa.",
@@ -396,10 +431,11 @@
    "frente": "A <b>artéria nutrícia</b> entra no osso longo por um forame, o forame {{c1::nutrício}}, localizado na {{c2::diáfise}}.",
    "verso": "It supplies the marrow and the inner part of the compact bone<br><br><img src=\"nebli-uc02-an02-nutricio.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
-   "terceira_passada": "leve: a frente não nomeia mais o forame nutrício (nome da lâmina 44 e do gabarito); acrescentar ao verso: 'The opening is the nutrient foramen (forame nutrício)'. Resto correto."
+   "terceira_passada_anterior": "leve: a frente não nomeia mais o forame nutrício (nome da lâmina 44 e do gabarito); acrescentar ao verso: 'The opening is the nutrient foramen (forame nutrício)'. Resto correto."
   },
   {
    "key": "au-vasos",
+   "terceira_passada": "ok no texto: organizador não mudou. Continua sem figura sendo relação espacial (decisão registrada: a figura da lâmina 47 foi reprovada na formatação); se o Kenhub tiver figura do suprimento arterial do osso longo, entra aqui. O IO kh-vasos-periosteais cobre só um dos três grupos.",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Linha 1 entrega a resposta: 'pelo forame nutrício: {{c1::nutrícios}}' (lint); repete ainda au-nutricia.",
@@ -410,10 +446,11 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Osso longo</b>, vasos e nervos por região:<br><br>- <u>diáfise</u>, por um forame: {{c1::nutrícios}}<br>- <u>extremidades</u>: {{c1::epifisiais}} e {{c1::metafisiais}}<br>- <u>superfície</u> externa: {{c2::periosteais}}</div>",
    "verso": "Artery, vein and nerve travel together in each group<br><br><img src=\"nebli-uc02-an02-vascularizacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: leve, decidido: a figura da lâmina 47 não volta, porque a conferência de formatação a reprovou (rótulo cortado e letras ilegíveis no celular); o card fica só com o texto",
-   "terceira_passada": "leve: sem figura, mas a relação por região é espacial e a figura da lâmina 47 (nebli-uc02-an02-vascularizacao.png) está livre; recolocar no verso. Texto correto, sem raiz na frente."
+   "terceira_passada_anterior": "leve: sem figura, mas a relação por região é espacial e a figura da lâmina 47 (nebli-uc02-an02-vascularizacao.png) está livre; recolocar no verso. Texto correto, sem raiz na frente."
   },
   {
    "key": "au-acidentes-def",
+   "terceira_passada": "ok: tendões e ligamentos juntos, cada um com a sua definição entre parênteses (músculo a osso × osso a osso); resposta única.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Figura do slide tem setas vermelhas cortadas na borda (tendão), rótulos em inglês irrelevantes (meniscus, cruciate) e os títulos que dão a resposta; 30 palavras.",
@@ -425,10 +462,11 @@
    "verso": "They are more marked in adults, because they respond to load<br><br><img src=\"nebli-uc02-an02-tendao-ligamento.png\" style=\"width:100%;max-width:850px;height:auto\"><br>(figura: recortar sem as setas cortadas)",
    "resolucao": "corrigido como proposto; figura recortada só no painel do joelho, sem as setas cortadas | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
    "segunda_passada": "ok: só o painel do joelho, sem setas cortadas; mostra o ligamento (colateral, cruzado) e o tendão do quadríceps aparece sem rótulo. Rótulos em inglês irrelevantes toleráveis.",
-   "terceira_passada": "ok: conceito abstrato, texto correto, sem figura aceitável."
+   "terceira_passada_anterior": "ok: conceito abstrato, texto correto, sem figura aceitável."
   },
   {
    "key": "au-orificios",
+   "terceira_passada": "ok: abri khref-74d91e307b1938f0dd0b-back.jpg: base do crânio em vista inferior com o 'Forame magno' em verde; é o exemplo de forame citado no verso, figura focal e não repetida no deck. Os outros dois exemplos têm IO (meato acústico externo e interno).",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Sem figura e sem exemplo real: o aluno não liga o termo a nenhum osso. Acrescentar exemplos ao verso.",
@@ -442,6 +480,8 @@
   },
   {
    "key": "au-depressoes",
+   "quarta_passada": "ok: o arquivo agora existe e abri khref-fossa-olecrani-7f3d92ce-back.jpg: úmero em vista posterior com zoom na extremidade distal e a 'Fossa do olécrano' em verde; figura focal, mostra uma fossa de verdade e não se repete no deck. O verso cita a fossa mandibular, que agora tem IO próprio (kh-fossa-mandibular); se quiser alinhar com a figura, trocar o primeiro exemplo por 'Olecranon fossa of the humerus'. Não é exigência.",
+   "terceira_passada": "pendente (figura não conferida): o arquivo khref-fossa-olecrani-7f3d92ce-back.jpg NÃO está na pasta khref exportada; não abri e não julgo. Pelo nome é a fossa do olécrano, que serve à linha 'fossa', mas o verso cita a fossa mandibular como exemplo: alinhar o exemplo do verso com a figura depois de conferi-la. Texto do organizador ok.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Sem figura e sem exemplo real.",
@@ -451,7 +491,7 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, depressões:<br><br>- depressão <u>rasa</u>: {{c1::fossa}}<br>- <u>canaleta</u> para vaso ou tendão: {{c1::sulco}}<br>- <u>entalhe</u> na margem do osso: {{c2::incisura}}</div>",
    "verso": "Mandibular fossa, radial groove of the humerus and greater sciatic notch are examples<br>A groove follows the path of the structure that lies in it",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: registrado; sem figura própria no Kenhub local"
   },
   {
    "key": "au-processos-articulares",
@@ -494,6 +534,7 @@
   },
   {
    "key": "au-apendicular",
+   "terceira_passada": "ok no texto. Fusão proposta: kh-txt-cintura ('o cíngulo escapular pertence ao esqueleto apendicular') é este mesmo fato no sentido inverso e o verso dele (clavícula e escápula) é o au-cingulos; suspender kh-txt-cintura e manter este, que ainda leva as contagens 64 e 62 no verso. Estrutura localizável sem figura: a figura da lâmina 55 já está em au-cingulos, aceitável.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Fato situado com lacuna única no nome que se decora; verso dá 64 e 62 (soma 126). Sobreposição leve com kh-txt-cintura (outro sentido), aceitável.",
@@ -517,6 +558,9 @@
   },
   {
    "key": "au-cranio-numeros",
+   "quarta_passada": "ok: verso_3 aplicado, com os seis ossos pares da face; figura mantida.",
+   "terceira_passada": "leve (completude no verso): 8 e 14 juntos funcionam (encéfalo × face). Abri khref-17d68ae61ff9641e57f0-back.jpg: crânio em vista lateral com o 'Neurocrânio' em verde e a face em cinza; serve bem ao contraste, embora seja a figura do IO kh-neurocranio. Falta no verso a lista dos seis ossos pares da face que o material preparatório enumera (p. 17); acrescentar a terceira linha.",
+   "verso_3": "Neurocranium: frontal, occipital, ethmoid, sphenoid, 2 temporal, 2 parietal<br>Face, unpaired: mandible and vomer<br>Face, paired: maxilla, zygomatic, palatine, nasal, lacrimal and inferior nasal concha<br><br><img src=\"khref-17d68ae61ff9641e57f0-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "8 e 14 no mesmo índice (composta, troca possível); verso não diz quais são os 8.",
@@ -526,11 +570,12 @@
    ],
    "frente": "O <b>neurocrânio</b> aloja o <u>encéfalo</u> e tem {{c1::8}} ossos; o <b>viscerocrânio</b> forma a <u>face</u> e tem {{c2::14}}.",
    "verso": "Neurocranium: frontal, occipital, ethmoid, sphenoid, 2 temporal, 2 parietal<br>Unpaired in the face: mandible and vomer",
-   "resolucao": "corrigido como proposto, sem ponto e vírgula e sem abrir com artigo solto",
+   "resolucao": "corrigido como proposto, sem ponto e vírgula e sem abrir com artigo solto | terceira passada: aplicado como proposto",
    "segunda_passada": "ok: 8 e 14 em índices separados, verso lista os 8; correto."
   },
   {
    "key": "au-hioide",
+   "terceira_passada": "ok: abri khref-148667843a25014397c9-back.jpg: dissecção lateral da face e do pescoço com o 'Osso hioide' em verde, preso só a músculos; mostra justamente por que ele não se articula. Repete a figura do IO kh-hioide, aceitável.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Segunda linha do verso (ossículos da orelha) fala de outra coisa; falta o porquê de o hioide não se articular.",
@@ -543,6 +588,7 @@
   },
   {
    "key": "au-cingulos",
+   "terceira_passada": "ok: organizador não mudou (clavícula e escápula em c1, osso do quadril em c2); figura da lâmina 55 mantida.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Figura destaca todo o esqueleto apendicular, não os cíngulos, e traz a caixa azul do slide; 'ossos' no título e na resposta ('ossos do quadril'); c1 composto. Q0202 cobrada.",
@@ -556,6 +602,7 @@
   },
   {
    "key": "au-radio-tibia",
+   "terceira_passada": "ok: lateral e medial juntos, cada um preso ao seu osso. Abri khref-8930e40c2f6726c6e892-back.jpg: antebraço e mão em vista anterior com o 'Rádio' em verde, do lado do polegar; serve à metade do rádio (a tíbia não aparece) e repete o IO kh-radio. Aceitável.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Relação lateral/medial por osso com verso que completa ulna, fíbula, polegar e hálux. Correto; é núcleo de risco de leech (ver risco_leech).",
@@ -579,6 +626,7 @@
   },
   {
    "key": "au-falanges",
+   "terceira_passada": "ok: abri khref-89b2ae518419bdccf1c7-back.jpg: esqueleto inteiro com as 'Falanges da mão' em verde e um zoom da mão em que se contam duas no polegar e três nos outros dedos; serve ao card. Repete o IO kh-falanges-mao, aceitável.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Número com contraste (duas × três), verso explica a ausência da falange média e o total de 14. Correto.",
@@ -589,6 +637,7 @@
   },
   {
    "key": "au-tarso",
+   "terceira_passada": "ok: calcâneo e cuboide juntos numa lista de sete com os outros cinco visíveis; resposta única. Figura do Atlas rotulado mantida.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Sete ossos com os três cuneiformes visíveis e lacunas em dois ossos; figura Kenhub rotulada de todos. Correto.",
@@ -638,6 +687,10 @@
   },
   {
    "key": "au-crista-neural",
+   "quarta_passada": "ok: frente_3 e verso_3 aplicados (dois negritos, verso sem ponto e vírgula).",
+   "terceira_passada": "leve (verso): crista neural e mesoderma juntos funcionam. O verso tem ponto e vírgula; verso_3 sem ele. A frente tem três negritos (crânio, viscerocrânio, frontal): tirar o de 'crânio' para ficar com dois destaques.",
+   "frente_3": "No crânio, o <b>viscerocrânio</b> e o osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c1::mesoderma}}.",
+   "verso_3": "Neural crest mesenchyme builds the face and the front of the vault<br>The rest of the vault comes from mesoderm<br><br><img src=\"nebli-uc02-an02-craniofacial.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Figura certa e focal (frontal, parietal, occipital e viscerocrânio rotulados, legenda de origem) e afirmação correta. O verso fala da via de ossificação, não do porquê da origem; trocar. Também situar 'no crânio' na frente.",
@@ -648,10 +701,11 @@
    "verso": "Neural crest mesenchyme builds the face and the front of the vault; the rest of the vault comes from mesoderm<br><br><img src=\"nebli-uc02-an02-craniofacial.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "resolucao": "segunda passada: frente e verso do revisor aplicados (situa 'no crânio' e o verso diz o que cada origem constrói) | terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)",
    "segunda_passada": "",
-   "terceira_passada": "ok: os dois tecidos no mesmo índice; afirmação e figura corretas."
+   "terceira_passada_anterior": "ok: os dois tecidos no mesmo índice; afirmação e figura corretas."
   },
   {
    "key": "au-clavicula",
+   "terceira_passada": "ok: abri khref-1e9549708913dd443e6b-back.jpg: escápula e úmero em vista posterior com a 'Clavícula' em verde; localiza o osso do card. É a mesma figura do IO kh-clavicula (repetição no deck), aceitável.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Correto: a clavícula ossifica sobretudo por via intramembranosa, com extremidades endocondrais; lacuna única no nome, verso com a exceção. Faz sentido sozinho.",
@@ -674,26 +728,36 @@
   },
   {
    "key": "au-morfologia-a",
+   "quarta_passada": "GRAVE, não aplicado: no plan.json atual a frente e o verso são os antigos (só 'comprimento maior que a largura: longo' e 'as três medidas parecidas: curto', verso sem exemplos e sem figura), mas au-tipos-exemplos-a/-b já saíram do plano. Resultado: os exemplos de cada tipo sumiram do deck ('carpais e tarsais' não aparece em nenhum campo; 'mandíbula', 'vértebras' e 'esterno' como exemplos de tipo também não). A correção está registrada em correcoes-revisor.json; suspeito que correcoes-divisao.json, mais antigo, reescreve as metades por cima. Aplicar frente_3 e verso_3 desta entrada, ou devolver au-tipos-exemplos-a/-b.",
+   "terceira_passada": "leve (fusão): sozinho está certo, mas au-morfologia-a/-b e au-tipos-exemplos-a/-b são quatro notas para os mesmos quatro tipos (critério numa, exemplos na outra, mesma lacuna). Fundir critério e exemplo na mesma linha: esta nota fica com longo e curto e absorve as linhas de au-tipos-exemplos (curtos; longos); quatro cards viram dois sem perder informação. Leva a figura do Atlas rotulado que hoje está em au-tipos-exemplos-a.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela morfologia:<br><br>- <u>comprimento</u> maior que a largura, como fêmur e falanges: {{c1::longo}}<br>- as três medidas <u>parecidas</u>, como carpais e tarsais: {{c1::curto}}</div>",
+   "verso_3": "Long bones: humerus, radius, ulna, femur, tibia, fibula, metacarpals, metatarsals and phalanges<br>Short bones are mostly spongy bone and exist only in the carpus and the tarsus<br><br><img src=\"khatlas-3719-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: título, duas linhas com critério concreto, mesmo índice c1; nenhuma resposta visível. Verso compartilhado com a outra metade (a parte de planos serve à metade b), tolerável.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira e quarta passadas: frente e verso com os exemplos aplicados no arquivo das metades (correcoes-divisao.json)"
   },
   {
    "key": "au-morfologia-b",
+   "quarta_passada": "GRAVE, não aplicado: mesma situação de au-morfologia-a. Frente e verso antigos no plano (sem exemplos, sem a figura da escápula, verso ainda igual ao da metade -a), com au-tipos-exemplos-b já retirada: os exemplos de osso plano e irregular e a ressalva do calcâneo ficaram fora do deck. Aplicar frente_3 e verso_3 desta entrada.",
+   "terceira_passada": "leve (fusão): mesma proposta de au-morfologia-a. Esta nota fica com plano e irregular e absorve as linhas de au-tipos-exemplos (planos; irregulares). O verso passa a trazer todos os exemplos de osso plano da lâmina 31 (hoje faltam crânio e quadril) e a ressalva do calcâneo. Leva a figura da escápula que hoje está em au-tipos-exemplos-b.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela morfologia:<br><br>- <u>fino</u>, duas lâminas corticais, como esterno e escápula: {{c1::plano}}<br>- forma <u>complexa</u>, como vértebras e mandíbula: {{c1::irregular}}</div>",
+   "verso_3": "Flat bones protect: skull vault, sternum, ribs, scapula and hip bone<br>The lecture also lists the calcaneus as irregular, though many books call it short<br><br><img src=\"khref-95f76cf309786ed9-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: plano × irregular com critérios distintos, mesmo índice; verso compartilhado tolerável.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira e quarta passadas: frente e verso com os exemplos (crânio e quadril como planos) aplicados no arquivo das metades"
   },
   {
    "key": "au-tipos-exemplos-a",
+   "quarta_passada": "fora do plano atual, como combinado; mas a fusão em au-morfologia-a não entrou no plano (ver a quarta_passada de lá), então os exemplos desta nota estão sem card.",
+   "terceira_passada": "ok como está; sai do plano (suspensa) se a fusão proposta em au-morfologia-a/-b for aplicada, porque as duas linhas passam para lá.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: curtos × irregulares, mandíbula no lugar do calcâneo resolve a contradição, verso explica o calcâneo; figura Kenhub dos cinco tipos aqui (cap-3719).",
@@ -704,6 +768,8 @@
   },
   {
    "key": "au-tipos-exemplos-b",
+   "quarta_passada": "fora do plano atual, como combinado; mas a fusão em au-morfologia-b não entrou no plano (ver a quarta_passada de lá), então os exemplos desta nota estão sem card.",
+   "terceira_passada": "ok como está; abri khref-95f76cf309786ed9-back.jpg: úmero, clavícula e a 'Escápula' em verde, em vista anterior; serve como exemplo de osso plano (o úmero ao lado é o exemplo de longo) e não se repete no deck. Sai do plano se a fusão de au-morfologia-a/-b for aplicada; se ficar, acrescentar ao verso os planos que faltam da lâmina 31 (crânio e quadril).",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Metade sem figura, embora a figura Kenhub dos tipos (cap-3719) mostre planos e longos; o verso repete a nota do calcâneo, que é da metade a.",
@@ -714,36 +780,45 @@
   },
   {
    "key": "au-localizacao-a",
+   "quarta_passada": "leve, não aplicado: o título no plano continua 'Ossos fora do padrão'; falta a frente_3 ('Ossos, tipos pela localização'). Mesma causa provável das outras metades (correcoes-divisao.json).",
+   "terceira_passada": "leve (título): 'Ossos fora do padrão' não é o nome da classificação; a lâmina chama de 'Tipos de ossos – localização' (35, 40 a 42) e é esse o eixo que Davi precisa reconhecer, em paralelo com 'tipos pela morfologia'. Trocar o título. Abri khref-6d933228a0411722e0d8-back.jpg: joelho em vista anterior com a 'Patela' em verde; serve à linha do sesamoide; repete o IO kh-patela, aceitável.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela localização:<br><br>- <u>dentro de um tendão</u>: {{c1::sesamoide}}<br>- <u>tecido mole</u> que ossificou: {{c1::heterotópico}}</div>",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "A figura do osso sutural ficou na metade a (sesamoide, heterotópico), que não pergunta sobre sutural: imagem não direcionada. Tirar a figura daqui; a metade a pode levar a figura de sesamoides (nebli-uc02-an02-sesamoides.png) se não estiver em au-sesamoide, senão ficar sem.",
    "padroes": [],
    "frente": "",
    "verso": "Sesamoid bones grow inside tendons and protect them from friction<br>Heterotopic bone appears when soft tissue ossifies, as in a long-standing muscle injury",
-   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)"
+   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json) | título corrigido para 'tipos pela localização' no arquivo das metades"
   },
   {
    "key": "au-localizacao-b",
+   "quarta_passada": "leve, não aplicado: o título no plano continua 'Ossos fora do padrão'; falta a frente_3.",
+   "terceira_passada": "leve (título): mesmo ajuste de au-localizacao-a, para o título dizer a classificação da lâmina. Resto ok, figura do osso sutural mantida.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela localização:<br><br>- centro de ossificação extra, <u>sem fusão</u>: {{c1::acessório}}<br>- <u>entre os ossos</u> da calvária: {{c1::sutural}}</div>",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "A metade b (acessório, sutural) não tem figura; o sutural precisa da figura que sobrou na metade a.",
    "padroes": [],
    "frente": "",
    "verso": "Accessory = supernumerary. Sutural = Wormian<br>These bones can raise the total above 206<br><br><img src=\"nebli-uc02-an02-sutural.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)"
+   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json) | título corrigido para 'tipos pela localização' no arquivo das metades"
   },
   {
    "key": "au-processos-articulares-a",
+   "quarta_passada": "ok: figura retirada; texto correto.",
+   "terceira_passada": "leve (figura): texto ok. Abri khref-8cd72e2b41ce6bac9cb3-back.jpg: pelve, coluna lombar e fêmur com os músculos iliopsoas e adutores em vermelho, e o 'Côndilo medial do fêmur' pequeno, em verde, no pé da figura. O alvo ocupa uma fração mínima, os músculos dominam e só um côndilo aparece destacado ('em pares' não se vê). Trocar por vista do fêmur distal (anterior ou inferior) com os dois côndilos, sem músculos.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: côndilo × cabeça com critério distinto, mesmo índice; verso com exemplos reais.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "figura do Kenhub retirada"
   },
   {
    "key": "au-processos-articulares-b",
+   "terceira_passada": "ok: abri khref-c23efbea1dcd3b4a-back.jpg: úmero em vista anterior com zoom no 'Capítulo do úmero' em verde, pequeno e redondo ao lado da tróclea; figura focal, é exatamente o critério da linha, e não se repete no deck.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "'pequena e redonda: capítulo' perde a referência (pequena em relação à cabeça) fora da outra metade; vira ambígua com tubérculo.",
@@ -754,26 +829,33 @@
   },
   {
    "key": "au-processos-fixacao-a",
+   "quarta_passada": "leve, aplicado em parte: a figura do corte axial saiu, mas a frente no plano continua 'logo acima do côndilo: epicôndilo' (raiz da resposta na frente); falta a frente_3.",
+   "terceira_passada": "leve (figura e raiz): abri khref-c368beb34033ae44157e-back.jpg: corte axial de cadáver na altura do quadril com o 'Trocanter maior do fêmur' como mancha verde entre músculos; num corte transversal não se vê que é uma 'projeção muito grande', e para aluno do 1º ano a figura não é legível. Trocar por fêmur proximal em vista anterior ou posterior com o trocânter destacado. Além disso, 'acima do côndilo' entrega 'epicôndilo' pela raiz (a passada anterior tolerou; com as duas lacunas no mesmo card vira resposta de graça); frente_3 descreve sem a raiz.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, saliências de fixação:<br><br>- rugosa, logo <u>acima</u> da saliência articular em par: {{c1::epicôndilo}}<br>- projeção <u>muito grande</u>: {{c1::trocânter}}</div>",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: epicôndilo × trocânter, verso com os dois exemplos reais.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "frente sem a raiz e figura retirada"
   },
   {
    "key": "au-processos-fixacao-b",
+   "quarta_passada": "leve, não aplicado: o verso no plano ainda cita 'Radial tuberosity', com a figura da tuberosidade da tíbia; falta o verso_3.",
+   "terceira_passada": "leve (verso): figura ok. Abri khref-fe6b2d9ac5cf5003f99c-back.jpg: joelho em vista anterior com o tendão do quadríceps e o ligamento da patela chegando à 'Tuberosidade da tíbia' em verde; mostra a tuberosidade como ponto de fixação, figura focal e não repetida. O verso cita a tuberosidade do rádio: trocar o exemplo para 'Tibial tuberosity', que é a da figura.",
+   "verso_3": "Tibial tuberosity and the greater tubercle of the humerus are examples<br>Rough surfaces mark where tendons and ligaments pull on the bone<br><br><img src=\"khref-fe6b2d9ac5cf5003f99c-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Verso (epicôndilo e trocânter) é da metade a; esta metade precisa dos seus exemplos.",
    "padroes": [],
    "frente": "",
    "verso": "Radial tuberosity and the greater tubercle of the humerus are examples<br>Rough surfaces mark where tendons and ligaments pull on the bone",
-   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)"
+   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json) | verso com o exemplo da figura"
   },
   {
    "key": "au-processos-lineares-a",
+   "terceira_passada": "ok: abri khref-2e8d8ced7429dbd243a6-back.jpg: osso do quadril em vista lateral com a 'Crista ilíaca' em verde ao longo da margem superior; é o exemplo de crista do verso, figura focal e não repetida.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: crista × linha, verso com exemplos (crista ilíaca, linha áspera).",
@@ -784,16 +866,21 @@
   },
   {
    "key": "au-processos-lineares-b",
+   "quarta_passada": "leve, não aplicado: frente e verso no plano são os antigos (duas linhas, sem protuberância; verso ainda com crista ilíaca e linha áspera, que são da metade -a). A protuberância ficou coberta só pelo IO novo kh-protuberancia-occipital-externa, sem a definição da lâmina 52; e não encontrei no plano o IO do processo espinhoso da vértebra que o executor relatou (nenhuma entrada com esse nome). Aplicar frente_3 e verso_3, ou ao menos conferir o IO.",
+   "terceira_passada": "leve (completude): abri khref-a37e868f1dcc595a-back.jpg: escápula e úmero em vista posterior com a 'Espinha da escápula' em verde; serve à linha da espinha e não se repete. Falta no deck inteiro a 'protuberância' da lâmina 52 (nenhum campo do plano a cita) e o 'processo espinhoso' da mesma lâmina; a protuberância entra como terceira linha deste organizador (3 lacunas, um card) e o processo espinhoso no verso.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, outras saliências:<br><br>- projeção <u>fina e pontuda</u>: {{c1::espinha}}<br>- forma de <u>roldana</u>: {{c1::tróclea}}<br>- simples <u>projeção</u> do osso: {{c1::protuberância}}</div>",
+   "verso_3": "Scapular spine and the external occipital protuberance are examples, and the spinous process of a vertebra is named for the same pointed shape<br>Trochlea means pulley: it guides a tendon or another bone<br><br><img src=\"khref-a37e868f1dcc595a-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: espinha × tróclea sem raiz na frente; verso explica tróclea e dá a espinha da escápula.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira linha (protuberância) e verso com o processo espinhoso aplicados"
   },
   {
    "key": "au-carpo-a",
+   "terceira_passada": "ok: organizador de uma linha com duas lacunas no mesmo índice, ordem lateral para medial correta; figura do Atlas rotulado mantida aqui.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: fileira proximal com duas lacunas no mesmo índice, ordem lateral→medial correta, verso com equivalência semilunar/piramidal; figura Kenhub rotulada.",
@@ -804,16 +891,19 @@
   },
   {
    "key": "au-carpo-b",
+   "quarta_passada": "leve, não aplicado: o verso no plano ainda traz khatlas-301-en.jpg, a mesma figura de au-carpo-a.",
+   "terceira_passada": "leve (figura repetida): o plano atual traz khatlas-301-en.jpg também nesta nota, vizinha de au-carpo-a, ao contrário da resolução registrada ('a figura fica só na metade -a'). Ou tirar daqui, ou usar outra vista dos carpais (dorsal, por exemplo). Texto e mnemônico ok.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Metade distal sem figura (a Kenhub com todos os carpais ficou só na a) e verso que repete a equivalência da proximal; falta o mnemônico no lugar certo.",
    "padroes": [],
    "frente": "",
    "verso": "Four short bones in the distal row<br>Mnemonic from medial to lateral: Here Comes The Thumb (hamate, capitate, trapezoid, trapezium)<br><br><img src=\"khatlas-301-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "terceira passada: verso novo aplicado; a figura do Kenhub fica só na metade -a, para a mesma figura não aparecer em duas notas"
+   "resolucao": "terceira passada: verso novo aplicado; a figura do Kenhub fica só na metade -a, para a mesma figura não aparecer em duas notas | figura mantida: o card é leitura de figura (as duas fileiras do carpo no mesmo atlas) e o gate de imagem exige figura; a repetição com au-carpo-a fica registrada para Davi"
   },
   {
    "key": "au-coluna-a",
+   "terceira_passada": "ok: abri khref-be967fa6d18b5150a301-back.jpg: tronco em vista posterior com a 'Coluna vertebral' inteira em verde, costelas e pelve em cinza; dá para contar as regiões, serve ao card. Repete o IO kh-coluna-vertebral, aceitável.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: 7, 12 e 5 no mesmo índice, números corretos, verso com 33 vértebras e costelas.",
@@ -824,6 +914,7 @@
   },
   {
    "key": "au-coluna-b",
+   "terceira_passada": "ok: abri khref-225b42a721bea6dfd708-back.jpg: pelve em vista anterior com o 'Sacro' em verde e o cóccix logo abaixo, em cinza; mostra as vértebras sacrais fundidas, serve ao card. Repete o IO kh-sacro, aceitável.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Meia boa sozinha: sacrais 5 e coccígeas cerca de 4 fundidas, correto; verso fecha a soma de 33 vértebras em 26 ossos.",
@@ -831,6 +922,41 @@
    "frente": "",
    "verso": "",
    "resolucao": ""
+  },
+  {
+   "key": "au-acidentes-grupos",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Quarta passada, card novo. Faz certo: organizador de duas linhas no mesmo índice, com o que cada grupo faz como critério (dar passagem × articular ou fixar) e o nome do grupo na lacuna; a divisão é a da lâmina (50 e 51), não inventada. Com as duas lacunas escondidas cada linha tem resposta única, e nenhuma lacuna repete palavra da frente. Verso distribui os dez termos pelos dois grupos, em duas linhas e sem ponto e vírgula. Conceito de classificação, sem figura está certo.",
+   "profundidade": "explica: a frente diz para que serve cada grupo (passagem de vasos, nervos e tendões; articulação ou fixação), que é o porquê da divisão, e não só o nome.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-hormonios-osso",
+   "veredito": "ok",
+   "gravidade": "",
+   "problema": "Quarta passada, card novo. Faz certo: os quatro hormônios do material complementar (p. 4 a 8) agrupados pela célula que os libera, que é a organização da própria fonte (p. 4); a célula vem descrita pela função e não pelo nome, então nenhuma lacuna divide raiz com a frente. O verso desfaz a sigla FGF23 e diz o que cada hormônio regula. Fato-chave de material complementar: um card basta. Observação de registro: aponta o item L16 porque C3 segue fora na lista congelada; a fonte real é o material complementar.",
+   "profundidade": "descreve, aceitável: é fato-chave (T5), a frente só associa célula e hormônio; o porquê (fosfato, metabolismo energético, glicose) está no verso, como A1b permite para T5.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "au-orbita",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Quarta passada, card novo. A frente está certa: sete ossos, cinco visíveis e dois na lacuna no mesmo índice, resposta única. O verso que eu mesmo propus tem metatexto na primeira linha ('Each of them also has its own identification card in this deck'), proibido pela regra de verso (sem 'this card/this deck') e sem conteúdo; trocar pela parede que cada osso forma, que é o que faz a lista durar. Registro: 'evid' diz Slide 55 e os itens são P6/P7, mas a fonte é o material preparatório p. 19 (Região da órbita). Estrutura localizável sem figura (o Kenhub local não tem a órbita com os sete ossos): aceito, com a ressalva registrada.",
+   "profundidade": "descreve, aceitável: lista de composição (T5); com o verso novo ganha o onde de cada osso.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "",
+   "verso": "Frontal forms the roof, maxilla and zygomatic the floor, and ethmoid and lacrimal the medial wall<br>The palatine contributes only a small process at the back of the floor",
+   "resolucao": "quarta passada: verso sem metatexto aplicado; fica sem figura (o Kenhub local não tem a órbita com os sete ossos)"
   }
  ],
  "risco_leech": [
@@ -1007,11 +1133,80 @@
   "media_palavras": 20.7,
   "cards_com_figura": 116
  },
- "plan_hash_final": "a2688eea24b7c78c",
+ "plan_hash_final": "7a813e1cf046648d",
+ "terceira_passada_geral": {
+  "plano_conferido": "plan.json com selection_hash 9537bd6132b8c6d7 (o mesmo de estruturas.json); 166 notas, 52 autorais, todos relidos nos campos Text e Extra.",
+  "resumo": "32 autorais ok, 19 com correção leve, 1 pendente por figura não conferida (au-depressoes). Nenhum grave. Nenhuma frase c1/c1 ficou ambígua com as duas lacunas escondidas; não peço separação de nenhuma.",
+  "figuras": {
+   "abertas": "Abri 22 das 23 figuras do _KHIMG com a ferramenta de leitura de imagem; o parecer de cada uma está no terceira_passada do card.",
+   "nao_encontrada": "khref-fossa-olecrani-7f3d92ce-back.jpg (au-depressoes) não está na pasta khref exportada; não abri e não julguei.",
+   "servem_bem": "au-clavicula, au-hioide, au-radio-tibia, au-falanges, au-coluna-a, au-coluna-b, au-cranio-numeros, au-orificios (forame magno), au-processos-articulares-b (capítulo do úmero), au-processos-fixacao-b (tuberosidade da tíbia), au-processos-lineares-a (crista ilíaca), au-processos-lineares-b (espinha da escápula), au-tipos-exemplos-b (escápula), au-localizacao-a (patela), au-sinostose (placa epifisária, serve a uma linha).",
+   "nao_servem_ao_que_o_card_cobra": "au-medula-adulto (histologia da medula, não mostra amarela × vermelha), au-cortical-esponjoso (histologia do esponjoso, não mostra a distribuição no osso longo), au-celulas (só o osteócito num card de três células), au-periosteo-funcoes (periósteo inteiro, sem separar as duas lâminas), au-pneumaticos (corpo inteiro, só frontal e esfenoidal, alvo minúsculo), au-processos-articulares-a (côndilo minúsculo sob músculos da coxa), au-processos-fixacao-a (trocânter em corte axial de cadáver).",
+   "repeticao_no_deck": "14 das 23 figuras são o mesmo arquivo do IO do Kenhub da própria estrutura, no mesmo deck: au-medula-adulto/kh-medula-ossea, au-clavicula/kh-clavicula, au-sinostose/kh-placa-epifisaria, au-celulas/kh-osteocito, au-cortical-esponjoso/kh-osso-esponjoso, au-periosteo-funcoes/kh-periosteo, au-pneumaticos/kh-seios-paranasais, au-localizacao-a/kh-patela, au-coluna-a/kh-coluna-vertebral, au-coluna-b/kh-sacro, au-cranio-numeros/kh-neurocranio, au-hioide/kh-hioide, au-radio-tibia/kh-radio, au-falanges/kh-falanges-mao. MEMORY §5 pede não repetir figura no deck (mesma base com destaque diferente não conta, mas aqui é o mesmo arquivo). Tolerei onde a figura serve ao card; onde não serve, a troca resolve as duas coisas. Além disso khatlas-301-en.jpg está em au-carpo-a e au-carpo-b, notas vizinhas.",
+   "localizaveis_ainda_sem_figura": "au-axial-apendicular-numeros (axial × apendicular), au-apendicular (membros e cíngulos), au-vasos (vasos por região do osso longo), au-morfologia-a e au-morfologia-b (resolvido se a fusão proposta for aplicada), e os clozes de texto do Kenhub kh-txt-cintura (cíngulo do membro superior) e kh-txt-sharpey (fibras perfurantes, que a figura da lâmina 20 mostra)."
+  },
+  "io_novos": "Os 8 IO que entraram pelo gate de estruturas não tiveram a figura aberta por mim (não estavam no pedido de leitura); julgo só nome e comentário. kh-lacuna é 'Cartilage lacuna' com comentário de condrócito, mas a 'lacuna' da aula é a do osteócito no ósteon (lâmina 20); a evidência 'Slide 12' vem de texto de OCR. Trocar pela lacuna óssea se o Kenhub tiver, ou declarar o motivo. Os outros sete (seios paranasais, concha nasal, medula óssea, pericôndrio, cartilagem hialina, meato acústico interno e externo) têm motivo e comentário coerentes. Fora dos 8: o comentário de kh-periosteo ('Forms the endosteal layer of dura, splitting to enclose venous sinuses') é da dura-máter, não do periósteo do osso desta aula; corrigir para algo como 'Osteogenic membrane covering bone, anchors tendons and ligaments'.",
+  "estruturas_fora": {
+   "parecer": "Os 32 motivos de ESTRUTURAS_FORA convencem: homônimos e palavras comuns (Central, Medula, Canal central), células e tecidos da Histologia, rótulos da figura da orelha, regiões da Anatomia 01, conchas média e superior como partes do etmoide.",
+   "ressalva": "Cavidade nasal e Septo nasal: o material preparatório tem página própria ('Ossos da cavidade nasal', 'Abertura piriforme: vômer, etmoide, septo nasal'), então 'só rótulo de figura' é fraco; o que sustenta deixar fora é que os IO de vômer, etmoide, palatino e conchas já dizem o que forma o septo e a cavidade. Reescrever o motivo assim.",
+   "o_que_o_gate_nao_viu": "O gate só acha nome que bate com o do Kenhub. Estruturas nomeadas no material preparatório que não estão no deck nem em ESTRUTURAS_FORA: processo estiloide, processo mastoide e fossa mandibular do temporal (p. 13; a fossa mandibular é ainda o exemplo de fossa no verso de au-depressoes), processo pterigoide, espinha nasal anterior, lâminas perpendicular e horizontal do palatino, processo palatino da maxila, meatos nasais (p. 20), abertura piriforme (p. 21), membrana timpânica e canais semicirculares (p. 25). Pela regra de MEMORY §3 cada uma precisa de IO do Kenhub ou de motivo declarado. Sugiro IO para processo estiloide, processo mastoide e fossa mandibular (servem também de exemplo de 'processo' e 'fossa' dos acidentes ósseos) e motivo para as demais (detalhe de osso do crânio de outra UC)."
+  },
+  "fusoes_propostas": [
+   "au-morfologia-a/-b + au-tipos-exemplos-a/-b: quatro notas viram duas, com critério e exemplo na mesma linha (frente_3 e verso_3 em au-morfologia-a e au-morfologia-b); au-tipos-exemplos-a/-b suspensas.",
+   "kh-txt-206 + au-axial-apendicular-numeros: uma nota com total, axial e apendicular (frente_3 em au-axial-apendicular-numeros); kh-txt-206 suspensa.",
+   "kh-txt-cintura + au-apendicular: mesmo fato nos dois sentidos; manter au-apendicular e suspender kh-txt-cintura.",
+   "Não proponho fundir as metades -a/-b dos demais organizadores (localização, processos, carpo, coluna): passariam de 3 lacunas."
+  ],
+  "classificacoes": {
+   "cobertas": "Morfologia (longo, curto, plano, irregular, com exemplos), pneumáticos (quatro ossos na frente, temporal no verso), localização (sesamoide, heterotópico, acessório, sutural), ossificação (intramembranosa × endocondral, com AnKing e a exceção da clavícula), arquitetura (cortical × esponjoso), superfícies, orifícios, depressões, processos articulares e de fixação, divisão do esqueleto (axial × apendicular, cíngulos) e contagens (206, 80, 126, 64 e 62 no verso, vértebras 7/12/5/5/4, 26/33, 12 pares de costelas, 8 e 14 do crânio, 8 carpais, 7 tarsais, 14 falanges).",
+   "faltam": [
+    {
+     "o_que": "Protuberância e processo espinhoso (lâmina 52): nenhum campo do plano os cita.",
+     "proposta": "Terceira linha e verso de au-processos-lineares-b (frente_3 e verso_3 no card)."
+    },
+    {
+     "o_que": "Os dois grandes grupos de acidentes ósseos (lâminas 50 e 51): depressões e orifícios dão passagem a tecidos moles; processos formam articulações ou pontos de fixação. Os cinco organizadores cobrem os itens, nenhum card cobra a divisão.",
+     "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Acidentes ósseos</b>, dois grupos:<br><br>- dão <u>passagem</u> a vasos, nervos e tendões: {{c1::depressões}} e orifícios<br>- formam <u>articulações</u> ou pontos de fixação: {{c1::processos}}</div> | Verso: Fissure, foramen, fossa, groove, meatus and notch belong to the first group<br>Processes either articulate (condyle, head, capitulum, fovea) or anchor tendons and ligaments | Fonte: lâminas 50 a 52."
+    },
+    {
+     "o_que": "Função endócrina do osso (material complementar p. 4 a 8; item C3 da lista, deixado fora como 'assunto que a aula não deu'). Pela regra de 16/11 o material complementar tem que estar coberto, e a lâmina 16 cita 'secreção de hormônios'; nenhum campo do plano nomeia osteocalcina, FGF23, esclerostina ou lipocalina-2.",
+     "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Tecido ósseo</b>, hormônios:<br><br>- célula que <u>secreta</u> a matriz libera lipocalina-2 e: {{c1::osteocalcina}}<br>- célula <u>presa na matriz</u> libera esclerostina e: {{c1::FGF23}}</div> | Verso: FGF23 (fibroblast growth factor 23) controls phosphate balance and osteocalcin acts on energy metabolism<br>Sclerostin and lipocalin-2 link bone to glucose metabolism | Fonte: material complementar p. 4 a 8."
+    },
+    {
+     "o_que": "Ossos da órbita (material preparatório p. 19: frontal, etmoide, lacrimal, maxila, zigomático, esfenoide e palatino): lista do material guia sem card.",
+     "proposta": "Frente: <b>Órbita</b>: é formada por sete ossos, que são frontal, esfenoide, etmoide, lacrimal, maxila, {{c1::zigomático}} e {{c1::palatino}}. | Verso: Every one of them also has its own identification card in this deck<br>The palatine contributes only a small process at the back of the floor | Fonte: material preparatório p. 19. Figura: Kenhub da órbita com os sete ossos rotulados, a conferir."
+    },
+    {
+     "o_que": "Exemplos de osso plano da lâmina 31 que não aparecem como exemplo de plano: ossos do crânio (só 'cranial vault' no verso da metade -a) e quadril.",
+     "proposta": "verso_3 de au-morfologia-b (ou verso de au-tipos-exemplos-b, se a fusão não for aplicada)."
+    },
+    {
+     "o_que": "Fatores que mudam a massa óssea (lâmina 17: idade, status hormonal, patologias, glicocorticoides).",
+     "proposta": "verso_3 de au-massa-ossea."
+    },
+    {
+     "o_que": "Os seis ossos pares do viscerocrânio como lista (material preparatório p. 17): cada um tem IO, a lista não está em nenhum verso.",
+     "proposta": "verso_3 de au-cranio-numeros."
+    }
+   ],
+   "menores_sem_card_proposto": "'Microscopicamente poroso' do osso cortical (lâmina 19) e 'modelamento × remodelamento ósseo' (material complementar p. 4) não aparecem em português nem em inglês no plano; cabem numa linha de verso de kh-osso-compacto e de au-celulas, se o executor quiser fechar."
+  }
+ },
+ "quarta_passada_geral": {
+  "plano_conferido": "plan.json com selection_hash 93bceb7afe8744ad; 166 notas. Reli no plano atual os campos dos 20 cards que mandei corrigir e dos três autorais novos.",
+  "resumo": "Aplicado e ok em 12: au-medula-adulto, au-axial-apendicular-numeros, au-orgao, au-celulas, au-massa-ossea, au-cortical-esponjoso, au-periosteo-funcoes, au-pneumaticos, au-cranio-numeros, au-crista-neural, au-processos-articulares-a e au-depressoes (figura agora aberta e aprovada). NÃO chegou ao plano em 8, todos metades de organizador: au-morfologia-a e -b (grave, porque au-tipos-exemplos já saiu e os exemplos de cada tipo ficaram sem card), au-localizacao-a e -b, au-processos-fixacao-a (só a figura saiu), au-processos-fixacao-b, au-processos-lineares-b e au-carpo-b. As correções estão em correcoes-revisor.json; a causa provável é correcoes-divisao.json, mais antigo, reescrevendo as metades depois.",
+  "novos": "au-acidentes-grupos ok (explica); au-hormonios-osso ok (descreve, aceitável como fato-chave com o porquê no verso); au-orbita corrigir leve (metatexto no verso que eu mesmo propus; verso novo na entrada).",
+  "io_novos": "Achei no plano seis dos sete IO relatados: processo estiloide, processo mastoide, fossa mandibular, processo pterigóideo, espinha nasal anterior e protuberância occipital externa; nomes e comentários coerentes, figuras não abertas por mim. O do processo espinhoso da vértebra não está no plano. kh-lacuna saiu e 'Lacuna' tem motivo que convence; o motivo novo de cavidade e septo nasais convence. O comentário de kh-periosteo continua o da dura-máter.",
+  "pendente_de_classificacao": "Exemplos dos quatro tipos morfológicos (regressão desta rodada, ver au-morfologia-a/-b); definição de protuberância e processo espinhoso da lâmina 52; crânio e quadril como exemplos de osso plano (iam no verso_3 de au-morfologia-b)."
+ },
  "pos_instalacao": [
   {
    "origem": "formatação final independente, rodadas 1 e 2",
    "correcoes": "8 reprovados na rodada 1 e 3 na rodada 2 (resposta por oposição ou pela raiz, figuras ruins retiradas, resto de anotação no verso), todos corrigidos; organizadores divididos em notas de até 3 lacunas"
   }
+ ],
+ "decisoes_executor": [
+  "17/11, F-20261116-CLAUDE-03 e -05: 12 frases em índice único; fusões aplicadas (tipos-exemplos em morfologia, kh-txt-206 em axial-apendicular, kh-txt-cintura em au-apendicular); três autorais novos (grupos de acidentes, hormônios do osso, órbita); o item C3 da lista segue formalmente fora porque a lista está congelada, mas o card dos hormônios existe e aponta L16; sete IO de acidentes do material preparatório; kh-lacuna retirado (era a lacuna da cartilagem); a abertura piriforme não tem nota no Kenhub local; o comentário de kh-periosteo (texto do próprio Kenhub, sobre a dura-máter) fica como está, registrado para Davi",
+  "formatação pós-feedback (19/11): au-processos-lineares-a e au-morfologia-b com o texto proposto pelo conferente; au-orbita com a figura do Kenhub do crânio em vista anterior (órbita com a lâmina orbital do etmoide); au-pneumaticos com a figura do Kenhub do seio esfenoidal em corte sagital"
  ]
 }

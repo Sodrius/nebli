@@ -1,6 +1,6 @@
 {
  "au-calcio": {
-  "text": "<b>Cálcio</b>: o osso guarda cerca de {{c1::99%}} do total do corpo e o libera <u>conforme a necessidade</u>, junto com o {{c2::fósforo}}.",
+  "text": "<b>Cálcio</b>: o osso guarda cerca de {{c1::99%}} do total do corpo e o libera <u>conforme a necessidade</u>, junto com o {{c1::fósforo}}.",
   "extra": "Calcium and phosphate are stored together as hydroxyapatite crystals in the bone matrix<br>When blood calcium falls, bone releases some of it"
  },
  "au-medula-adulto": {
@@ -8,7 +8,7 @@
   "extra": "Yellow marrow is mostly fat, a store of triglycerides<br>At birth all marrow is red and active in making blood cells"
  },
  "au-axial-apendicular-numeros": {
-  "text": "Dos 206 ossos do adulto, o esqueleto <b>axial</b> (cabeça, pescoço e tronco) tem {{c1::80}} e o <b>apendicular</b> (membros e cíngulos), {{c1::126}}.",
+  "text": "<div data-nebli-organizacao=\"true\"><b>Ossos do adulto</b>, contagem:<br><br>- <u>total</u>: {{c1::206}}<br>- esqueleto <u>axial</u> (cabeça, pescoço e tronco): {{c1::80}}<br>- esqueleto <u>apendicular</u> (membros e cíngulos): {{c1::126}}</div>",
   "extra": "Children have more bones, which fuse with age<br>Sesamoid, accessory and sutural bones can raise the count"
  },
  "au-origem": {
@@ -21,11 +21,11 @@
  },
  "au-orgao": {
   "text": "<b>Osso como órgão</b>: além do tecido ósseo, reúne tecido cartilaginoso, adiposo, nervoso, conjuntivo denso, vasos e tecido {{c1::hematopoiético}}, e ainda secreta hormônios.",
-  "extra": "Periosteum is the dense connective tissue; marrow holds fat and blood-forming tissue<br>That is why bone hurts, bleeds and heals"
+  "extra": "Periosteum is the dense connective tissue and marrow holds fat and blood-forming tissue<br>That is why bone hurts, bleeds and heals"
  },
  "au-massa-ossea": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Massa óssea</b> fora do normal:<br><br>- <u>reduzida</u>, grau leve: {{c1::osteopenia}}<br>- <u>reduzida</u>, com osso frágil: {{c1::osteoporose}}<br>- <u>aumentada</u>, osso denso demais: {{c2::osteopetrose}}</div>",
-  "extra": "Bone mass is the balance between formation and resorption<br>Osteoporosis: resorption outpaces formation. Osteopetrosis: osteoclasts fail to resorb, so bone stays dense"
+  "extra": "Bone mass is the balance between formation and resorption, shifted by age, hormones, disease and glucocorticoids<br>Osteoporosis: resorption outpaces formation. Osteopetrosis: osteoclasts fail to resorb, so bone stays dense"
  },
  "au-osteon": {
   "text": "<b>Ósteon</b>: o canal {{c1::central}} (de Havers) segue o <u>eixo longo</u> do osso, e os canais {{c1::perfurantes}} (de Volkmann) correm <u>transversalmente</u> e ligam ósteons vizinhos.",
@@ -47,24 +47,20 @@
   "text": "<div data-nebli-organizacao=\"true\"><b>Ossos</b>, tipos pela morfologia:<br><br>- <u>comprimento</u> maior que a largura: {{c1::longo}}<br>- as três medidas <u>parecidas</u>: {{c1::curto}}<br>- <u>fino</u>, duas lâminas corticais: {{c2::plano}}<br>- forma <u>complexa</u>: {{c2::irregular}}</div>",
   "extra": "Short bones are mostly spongy bone<br>Flat bones protect, as the cranial vault shields the brain"
  },
- "au-tipos-exemplos": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Tipos de ossos</b>, exemplos:<br><br>- <u>carpais</u> e tarsais: {{c1::curtos}}<br>- <u>vértebras</u> e mandíbula: {{c1::irregulares}}<br>- <u>esterno</u>, costelas e escápula: {{c2::planos}}<br>- <u>metacarpais</u> e falanges: {{c2::longos}}</div>",
-  "extra": "Short bones exist only in the carpus and the tarsus<br>The lecture also lists the calcaneus as irregular, though it is a tarsal bone and many books call it short<br>A phalanx is small but still a long bone, because it has a shaft and two ends<br><br><img src=\"khatlas-3719-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
- },
  "au-osso-longo-partes": {
   "text": "Um <b>osso longo</b> típico tem duas epífises, duas {{c1::metáfises}} e uma {{c1::diáfise}}, onde fica o <u>canal medular</u>.",
   "extra": "The metaphysis lies between epiphysis and diaphysis and holds the growth plate in children<br>Long bones form by endochondral ossification and make blood cells in their marrow<br>The clavicle is a long bone without a medullary cavity<br><br><img src=\"khatlas-3469-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-pneumaticos": {
-  "text": "<b>Ossos pneumáticos</b> têm cavidades de ar revestidas por mucosa: nos seios paranasais são o frontal, a maxila, o {{c1::etmoide}} e o {{c2::esfenoide}}.",
-  "extra": "Air-filled cavities make the skull lighter and give the voice resonance<br>The temporal bone is also pneumatic"
+  "text": "<b>Ossos pneumáticos</b> têm cavidades de ar revestidas por mucosa: nos seios paranasais são o frontal, a maxila, o {{c1::etmoide}} e o {{c1::esfenoide}}.",
+  "extra": "Air-filled cavities make the skull lighter and give the voice resonance<br>The temporal bone is also pneumatic<br><br><img src=\"khref-4fa076ae063447f76d33-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-localizacao": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Ossos fora do padrão</b>:<br><br>- <u>dentro de um tendão</u>: {{c1::sesamoide}}<br>- <u>tecido mole</u> que ossificou: {{c1::heterotópico}}<br>- centro de ossificação extra, <u>sem fusão</u>: {{c2::acessório}}<br>- <u>entre os ossos</u> da calvária: {{c2::sutural}}</div>",
   "extra": "Accessory = supernumerary. Sutural = Wormian<br>These bones can raise the total above 206<br><br><img src=\"nebli-uc02-an02-sutural.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-nutricia": {
-  "text": "<b>Osso longo</b>: o principal vaso entra por um forame da {{c1::diáfise}} e se chama artéria {{c2::nutrícia}}.",
+  "text": "<b>Osso longo</b>: o principal vaso entra por um forame da {{c1::diáfise}} e se chama artéria {{c1::nutrícia}}.",
   "extra": "It enters through the nutrient foramen and supplies the marrow and the inner part of the compact bone.<br><br><img src=\"nebli-uc02-an02-nutricio.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-vasos": {
@@ -72,7 +68,7 @@
   "extra": "Artery, vein and nerve travel together in each group"
  },
  "au-acidentes-def": {
-  "text": "<b>Acidentes ósseos</b> surgem onde o osso responde a forças e recebe a fixação de {{c1::tendões}} (<u>músculo a osso</u>) e {{c2::ligamentos}} (<u>osso a osso</u>).",
+  "text": "<b>Acidentes ósseos</b> surgem onde o osso responde a forças e recebe a fixação de {{c1::tendões}} (<u>músculo a osso</u>) e {{c1::ligamentos}} (<u>osso a osso</u>).",
   "extra": "They are more marked in adults, because they respond to load"
  },
  "au-orificios": {
@@ -100,8 +96,8 @@
   "extra": "That makes 33 vertebrae in 26 bones<br>There are 12 pairs of ribs, one for each thoracic vertebra"
  },
  "au-cranio-numeros": {
-  "text": "<b>Neurocrânio</b>: aloja o <u>encéfalo</u> e tem {{c1::8}} ossos, e o <b>viscerocrânio</b> forma a <u>face</u> e tem {{c2::14}}.",
-  "extra": "Neurocranium: frontal, occipital, ethmoid, sphenoid, 2 temporal, 2 parietal<br>Unpaired in the face: mandible and vomer"
+  "text": "<b>Neurocrânio</b>: aloja o <u>encéfalo</u> e tem {{c1::8}} ossos, e o <b>viscerocrânio</b> forma a <u>face</u> e tem {{c1::14}}.",
+  "extra": "Neurocranium: frontal, occipital, ethmoid, sphenoid, 2 temporal, 2 parietal<br>Face, unpaired: mandible and vomer<br>Face, paired: maxilla, zygomatic, palatine, nasal, lacrimal and inferior nasal concha<br><br><img src=\"khref-17d68ae61ff9641e57f0-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-hioide": {
   "text": "Entre os <b>ossos do corpo</b>, o único que <u>não se articula</u> com nenhum outro é o {{c1::hioide}}.",
@@ -116,7 +112,11 @@
   "extra": "Eight short bones in two rows of four<br>Lunate = semilunar, triquetrum = piramidal. Mnemonic from medial in the distal row: Here Comes The Thumb<br><br><img src=\"khatlas-301-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-crista-neural": {
-  "text": "No <b>crânio</b>, o <b>viscerocrânio</b> e o osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c1::mesoderma}}.",
-  "extra": "Neural crest mesenchyme builds the face and the front of the vault; the rest of the vault comes from mesoderm<br><br><img src=\"nebli-uc02-an02-craniofacial.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "text": "No crânio, o <b>viscerocrânio</b> e o osso <b>frontal</b> derivam da {{c1::crista neural}}, e o <u>parietal</u> e o <u>occipital</u>, do {{c1::mesoderma}}.",
+  "extra": "Neural crest mesenchyme builds the face and the front of the vault<br>The rest of the vault comes from mesoderm<br><br><img src=\"nebli-uc02-an02-craniofacial.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-orbita": {
+  "text": "<b>Órbita</b>: é formada por sete ossos, que são frontal, esfenoide, etmoide, lacrimal, maxila, {{c1::zigomático}} e {{c1::palatino}}.",
+  "extra": "Frontal forms the roof, maxilla and zygomatic the floor, and ethmoid and lacrimal the medial wall<br>The palatine contributes only a small process at the back of the floor<br><br><img src=\"khref-lamina-orbitalis-os--136b2acc-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  }
 }

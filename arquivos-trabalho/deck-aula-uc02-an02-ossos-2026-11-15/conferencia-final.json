@@ -2,10 +2,11 @@
  "data": "2026-11-16",
  "executor": "Claude (sessão UC02 Anatomia)",
  "deck_vivo": {
-  "notas_da_corrida": 158,
-  "cards_novos": 194,
-  "cards_com_tag_da_aula": 194,
-  "suspensos": 194
+  "notas_do_plano": 165,
+  "cards_no_deck": 189,
+  "suspensos": 189,
+  "associadas": 2,
+  "fonte_da_contagem": "readback de nebli.artefatos suspender em 19/11; campos vivos comparados um a um com o plano (0 diferenças)"
  },
  "lista": {
   "itens": 71,
@@ -22,7 +23,17 @@
   "figuras vascularizacao e tendao-ligamento (reprovadas na formatação: rótulo cortado; título de lâmina)"
  ],
  "pendente": [
-  "Tabs da aula (a geração de outra sessão ocupa o gerador)",
-  "sync"
+  "gate 12 com o Anki aberto",
+  "sync",
+  "Tabs quando Davi liberar"
+ ],
+ "revisao_pos_feedback": "16 a 19/11, F-20261116-CLAUDE-03 e -05: 12 frases de duas lacunas em índice único; clozes com figura do Kenhub (sete retiradas por não mostrarem o que o card cobra); 8 estruturas novas, mais sete acidentes ósseos do material preparatório e da lâmina 52, e 33 fora com motivo (gate nebli.estruturas: 0 faltando); fusões (tipos-exemplos em morfologia, kh-txt-206, kh-txt-cintura); três autorais novos (grupos de acidentes, hormônios do osso, órbita); revisor único em terceira e quarta passadas; formatação 53/53 em duas rodadas, com as figuras abertas",
+ "gates": "16 de 17 sem o Anki; o gate 12 (instalado = plano) pede o Anki aberto e não rodou nesta sessão; a instalação foi conferida campo a campo contra o plano. Tab: pausado por Davi (F-20261119-CLAUDE-01)",
+ "observacoes": [
+  "au-carpo-a e au-carpo-b compartilham o atlas das duas fileiras do carpo (exceção registrada)",
+  "au-orbita com a figura do crânio em vista anterior; zigomático e palatino não estão rotulados (o Kenhub local não tem a órbita com os sete ossos)",
+  "o item C3 da lista (hormônios do osso) segue formalmente fora porque a lista está congelada, mas o card existe e aponta L16",
+  "o comentário de kh-periosteo (texto do próprio Kenhub) fala da dura-máter",
+  "a abertura piriforme não tem nota no Kenhub local"
  ]
 }
