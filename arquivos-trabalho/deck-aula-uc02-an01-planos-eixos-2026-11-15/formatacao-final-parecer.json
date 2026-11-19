@@ -1,52 +1,50 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "conferente-formatacao-final-uc02-an01-rodada5-final-20261116T025220"
+  "execucao": "conferente-formatacao-final-uc02-an01-rodada2-pos-feedback-2026-11-19T14:05:28"
  },
  "cards": {
   "au-anatomia-etimologia": {
-   "nid": 1794772736889,
-   "sha256": "03235bbb66f665561d89a7a74a3c3d2eea4b5d40fbb98237f3654154c506278a",
+   "nid": 1794897658630,
+   "sha256": "5cf12f02dbecfb94a3c388ffe13558fbff2ea8a9fdde9216db66f8e9b492964f",
    "cards": [
-    1794772736890,
-    1794772736891
+    1794897658630
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 25 palavras, negrito só no assunto fora das lacunas, itálico nos étimos; verso de 2 linhas curtas."
+   "analise": "Rodada pós-feedback: as duas lacunas (corte, dissecação) agora no mesmo índice c1, um card só, conforme C4b (étimo e método do mesmo fato). Lacunas de 1 palavra, sem destaque dentro; negrito só em 'Anatomia', itálico nos étimos; com as duas escondidas a frase segue clara e cada resposta é única ('tome (…)' e 'se baseia na … de cadáveres'). Sem ponto e vírgula. Verso em inglês, 2 linhas curtas, sem hífen inicial, traz a etimologia de dissection e os ramos vizinhos, sem repetir a frente. Sem figura (conceito não localizável). HTML balanceado."
   },
   "au-subdisciplinas": {
-   "nid": 1794772737234,
-   "sha256": "a209a7175818f379875de514009368bd3128ce6c788b534ea28c087e96c77bb6",
+   "nid": 1794897658931,
+   "sha256": "c83e88a14f8f1ba4ebfd889e6c1ee50628ed6cb0f81b1fa9984b38a388124db5",
    "cards": [
-    1794772737235,
-    1794772737236
+    1794897658931
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 20 palavras, sublinhado em 'microscópicos' fora da lacuna; verso de 1 linha (10 palavras)."
+   "analise": "Rodada 2: o verso agora é 'Evolutionary biology is the fourth branch linked to gross anatomy.', sem metatexto. Está em inglês, tem 1 linha, sem hífen inicial nem ponto e vírgula, e acrescenta o quarto ramo sem repetir a frente. A frente não mudou: duas lacunas de 1 palavra em c1 (histologia, embriologia), negrito só em 'Anatomia macroscópica', sublinhado em 'microscópicos' fora da lacuna, sem ponto e vírgula, e as respostas não aparecem em outro ponto. Sem figura (conceito não localizável). HTML balanceado."
   },
   "au-sistemas-agrupados": {
    "nid": 1794772738057,
-   "sha256": "9ba6144d5b46b400fc0b8ceaa1c3483d1408d8485c14345db48cffa05f18e001",
+   "sha256": "e5de2b52e6dbbcdec5b0d8554576a059679d69a453c66038f36b259bc8d4cdd2",
    "cards": [
     1794772738057,
     1794772738058
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador em pé, negrito só no nome do sistema por linha (fragmento que separa as linhas), lacunas de 1 palavra; verso 2 linhas, 27 palavras."
+   "analise": "Rodada 2: o verso tem agora 2 linhas em inglês. A primeira diz que o aparelho locomotor reúne ossos, articulações e músculos; ela retoma a primeira linha da frente, mas em termos de estrutura e não de sistema. A segunda traz os sete sistemas restantes, informação nova. O verso ficou sem metatexto e sem a tradução da linha do circulatório. Sem hífen inicial e sem ponto e vírgula; os dois-pontos antes da lista são aceitos. A frente não mudou: organizador com título, linha vazia e duas linhas iniciadas por '- ', 3 lacunas de 1 palavra (c1 articular e muscular, c2 linfático), negrito só no título e na palavra que separa cada linha, nada em destaque dentro da lacuna, sem ponto e vírgula. Sem figura (classificação). HTML balanceado."
   },
   "au-formas-2": {
    "nid": 1794772738407,
-   "sha256": "71a09279cac14565764c1111a6fb3dcdb2f621882e1a697187c548ca527732c8",
+   "sha256": "6e621652822d616b1fe7eb075b3f068a0748d64bed38ee7aeb47b9d02d2ff9ae",
    "cards": [
     1794772738407,
     1794772738408
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador bem formado, um sublinhado por linha, lacunas de 1 palavra; frente 30 palavras, verso 2 linhas."
+   "analise": "Organizador com título, linha vazia e três linhas iniciadas por '- ', 3 lacunas de 1 palavra (c1 radiográfica e patológica, c2 clínica), um sublinhado por linha fora da lacuna, negrito só em 'Anatomia', sem ponto e vírgula; nenhuma resposta aparece em outro ponto da frente. Verso em inglês, 3 linhas (cerca de 35 palavras), sem hífen inicial nem ponto e vírgula. Observação não reprovatória: a terceira linha retoma a linha da patológica, mas acrescenta o contraste com a clínica (vizinho que confunde), por isso passa. Sem figura (formas de estudo, nada localizável). HTML balanceado."
   },
   "au-exame-fisico": {
    "nid": 1794772738758,
@@ -60,15 +58,14 @@
    "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador com 3 linhas e critério visível antes da lacuna, sublinhado por linha; verso 2 linhas."
   },
   "au-eponimo": {
-   "nid": 1794772739560,
-   "sha256": "3718704f9db06b9a27c8848342829760642be6ca400a1247e8a4e889a3b67165",
+   "nid": 1794897662483,
+   "sha256": "4be4bbab3f31f2b5486e47c353e93182c2bcb543018a923dc7534be4e38211f1",
    "cards": [
-    1794772739560,
-    1794772739561
+    1794897662484
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Lacunas c1 (1 palavra) e c2 (2 palavras), negrito/itálico fora das lacunas; verso 2 linhas, 24 palavras."
+   "analise": "Lacunas fundidas em c1 (epônimos, tuba auditiva), 1 e 2 palavras, sem destaque dentro; negrito em 'nome de pessoa' (3 palavras), itálico no exemplo; sem ponto e vírgula; com as duas escondidas a frase segue clara e 'trompa de Eustáquio' torna a segunda resposta única. Verso em inglês, 2 linhas, sem hífen inicial, não repete a frente. Figura khref-dc13a974 aberta: esquema do Kenhub da faringe em corte com a tuba auditiva em verde (óstio faríngeo e tubo), rótulo 'Tuba auditiva' inteiro e legível, marca KENHUB e crédito preservados. Observação não reprovatória: o recorte é carregado (artéria, nervos, glândula) e a ponta da seta cai na borda do tubo verde, mas o destaque em verde não deixa dúvida. Figura não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-abreviacao": {
    "nid": 1794772739908,
@@ -81,36 +78,34 @@
    "analise": "Releitura: verso agora todo em inglês ('m. = muscle, mm. = muscles' e a linha de abreviações), 2 linhas curtas, sem hífen nem travessão; frente com lacuna de 3 palavras, 13 palavras, HTML bem formado."
   },
   "au-posicao": {
-   "nid": 1794772740411,
-   "sha256": "ac41964c28c6629d69d6a4ed8c352d678b5ee0f77adc2de71c1ccd2493bc34dc",
+   "nid": 1794897663552,
+   "sha256": "d6ff7d8275d2febb4ee82c59597b486ca98078570b84bfc19c708ae8dd660efb",
    "cards": [
-    1794772740411,
-    1794772740412
+    1794897663552
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Sublinhados em 'palmas' e 'pés' fora das lacunas, negrito no assunto; verso 2 linhas."
+   "analise": "Lacunas fundidas em c1 ('a frente', 2 palavras, e 'paralelos'), sem destaque dentro; negrito em 'posição anatômica', sublinhados em 'palmas' e 'pés' fora das lacunas; sem ponto e vírgula; com as duas escondidas cada pista (palmas, pés) leva a uma resposta só. Verso em inglês, 3 linhas curtas (cerca de 28 palavras), sem hífen inicial, acrescenta ortostática, polegares laterais e a regra do decúbito. Figura khref-7bb53d9b aberta: Kenhub, mulher de pé de frente, palmas voltadas para a frente, pés apontando para a frente, moldura verde e rótulo 'Posição anatômica' inteiro, marca KENHUB preservada. Mostra exatamente o que o card pede. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-polegar": {
    "nid": 1794772740757,
-   "sha256": "da904352f5877cf71bc85e37a92fb549266c6a8fd78f94525e02a0132c556db9",
+   "sha256": "75d28f1f7943ed0451a1d91de80834114122da6e198bd0784f7c310a2c255650",
    "cards": [
     1794772740757
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Sublinhado na premissa e negrito em 'polegar' e 'dedo mínimo' (sujeitos, fora da lacuna); verso 2 linhas, 21 palavras."
+   "analise": "Duas lacunas de 1 palavra em c1 (lateral, medial), sem destaque dentro; negrito em 'polegar' e 'dedo mínimo', sublinhado na premissa (não é negrito); sem ponto e vírgula; respostas não aparecem em outro ponto. Verso em inglês, 2 linhas curtas, sem hífen inicial, define medial e o referencial. Figura khref-d8e8b275 aberta: Kenhub, esqueleto da mão com as falanges do polegar em verde, afastado para o lado, rótulo 'Polegar' inteiro, marca KENHUB preservada. Serve ao card (polegar na borda lateral da mão). Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-normal": {
-   "nid": 1794772742607,
-   "sha256": "99a7c7fba363636d2ed9bbec433a09678bc753ee097f5897394b73350952f811",
+   "nid": 1794897666430,
+   "sha256": "805d7017c31c0fff9583c334aae914c789890c41b2cb4c381e53c4c77086415d",
    "cards": [
-    1794772742607,
-    1794772742608
+    1794897666430
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 15 palavras, verso 1 linha. Ajuste leve não reprovatório: o sublinhado cai em 'critério', palavra genérica, e não em 'puramente'."
+   "analise": "Lacunas fundidas em c1 (maioria, estatístico), 1 palavra cada, sem destaque dentro; negrito em 'normal', sublinhado em 'critério'; sem ponto e vírgula; com as duas escondidas a frase segue clara. Verso em inglês, 1 linha com o exemplo dos cinco dedos, sem hífen inicial, não repete a frente. Sem figura (conceito, não estrutura). HTML balanceado. Observação leve que se mantém: o sublinhado cai em 'critério', palavra genérica."
   },
   "au-conceitos": {
    "nid": 1794772742958,
@@ -124,15 +119,14 @@
    "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador com critério sublinhado em cada linha, lacunas de 1 palavra em c1/c2; verso 2 linhas curtas."
   },
   "au-veias-variam": {
-   "nid": 1794772743908,
-   "sha256": "17fbf137b70b641a840a0bb1321612c6c63ccf12a7fee2f5f88e73e37a2294ba",
+   "nid": 1794897667906,
+   "sha256": "59a0fe60442b234b3cf31425d13351ec5a97d640171626600d7a37ea47f4d582",
    "cards": [
-    1794772743908,
-    1794772743909
+    1794897667906
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Negrito em 'mais variam'/'menos variam' (carrega a relação), sublinhado no contexto; verso 1 linha."
+   "analise": "Lacunas fundidas em c1 (veias, nervos), par que se opõe, 1 palavra cada, sem destaque dentro; negrito em 'mais variam' e 'menos variam' (2 palavras cada), sublinhado no contexto; sem ponto e vírgula; não começa por artigo solto. Verso em inglês, 1 linha, sem hífen inicial, traz a consequência prática. Sem figura (regra geral, nada localizável). HTML balanceado."
   },
   "au-pelve-sexo": {
    "nid": 1794772744260,
@@ -168,24 +162,23 @@
   },
   "au-estratos": {
    "nid": 1794772745683,
-   "sha256": "9651d2e397a7dcb464dc2a8d736a22dbd916a6d48d3bcfbf6d1277ba03f1cd95",
+   "sha256": "957ea5b353a6fbbbc158d0fc419e342a300df8cadae3f692a49b9f81b8373a78",
    "cards": [
     1794772745683
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: corte transversal de membro com osso, músculo, fáscia muscular, tela subcutânea (tecido adiposo, vasos e nervos) e pele, rótulos inteiros e legíveis, sem crédito. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+   "analise": "Duas lacunas em c1 (tela subcutânea, fáscia), 2 e 1 palavras, sem destaque dentro; negrito em 'Estratimeria', sublinhado na ordem; sem ponto e vírgula; as respostas não aparecem em outro ponto e a sequência visível (pele, …, … muscular, músculo e osso) as torna únicas. Verso em inglês, 1 linha, sem hífen inicial. Figura nebli-uc02-an01-estratimeria reaberta: corte transversal de membro com osso, músculo, fáscia muscular, tela subcutânea (tecido adiposo, vasos e nervos) e pele, rótulos inteiros e legíveis, sem crédito. Mostra as cinco camadas na ordem do card. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-delimitacao": {
-   "nid": 1794772745931,
-   "sha256": "a948b13d1112dc558a1b5b85567d14de5d2dda23624bde12331c3da46199e1e6",
+   "nid": 1794897671131,
+   "sha256": "526d221eab05234245119c99cf219d28edd86a6114d39676e11b769be2b26fbd",
    "cards": [
-    1794772745932,
-    1794772745933
+    1794897671131
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: seis planos de delimitação (superior/cranial, inferior/caudal, laterais direita e esquerda, anterior/ventral, posterior/dorsal) em caixas, inteira, texto não cortado. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+   "analise": "Lacunas fundidas em c1 (seis, quatro), par que se opõe, 1 palavra cada, sem destaque dentro; negrito em 'Planos de delimitação' (3 palavras) e 'secção', sublinhados em 'tangenciam' e 'atravessam'; sem ponto e vírgula. Verso em inglês, 2 linhas que listam os planos de cada grupo, sem hífen inicial nem ponto e vírgula. Figura nebli-uc02-an01-delimitacao reaberta: quatro caixas com os seis planos de delimitação (superior/cranial, inferior/caudal, lateral direita e esquerda, anterior/ventral, posterior/dorsal), rótulos inteiros e legíveis. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-intermediarias": {
    "nid": 1794772746283,
@@ -209,13 +202,13 @@
   },
   "au-axial": {
    "nid": 1794772748234,
-   "sha256": "c23b16164fb69e3904f2b14f658bf47453ef737144ea5b90cd3ca89e457eb842",
+   "sha256": "1bd48027db85fae75fb109741e0c7bfbbf4120466c967e8a27fbc8814962acbf",
    "cards": [
     1794772748234
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 12 palavras, verso 1 linha mínima (3 palavras) em inglês, bem formado; sem figura (card de terminologia)."
+   "analise": "Uma lacuna de 1 palavra (axial), sem destaque dentro; negrito em 'transverso', sublinhado em 'radiologia'; sem ponto e vírgula; resposta não aparece na frente. Verso em inglês, 1 linha mínima, sem hífen inicial. Figura nova khref-3d1c28e9 aberta: Kenhub, mulher de pé com os três planos em moldura e o transversal preenchido em verde, rótulo 'Plano transversal' inteiro, marca KENHUB preservada. Mostra o plano cobrado. Não se repete em outro cloze (au-planos-a/b usam khatlas-1252 e au-sagital usa a lâmina). img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-cortes": {
    "nid": 1794772748483,
@@ -229,15 +222,14 @@
    "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: três cortes de osso e de tubo (longitudinal, transverso, oblíquo) com rótulos em português, inteira e legível. Organizador com 3 linhas. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
   },
   "au-mao-pe": {
-   "nid": 1794772748834,
-   "sha256": "60aa5f99b13c50bb15ea83f7b91fbf4951e29a8873411e89a120839c0ae32961",
+   "nid": 1794897675181,
+   "sha256": "7cc8f4c50c9c57551b0194f3aa80cbf7d37e36bee2db9ce6558e23ce2a3df2d5",
    "cards": [
-    1794772748834,
-    1794772748835
+    1794897675181
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 16 palavras, negrito no assunto, sublinhados em mão/pé; verso de 1 linha."
+   "analise": "Só o texto foi avaliado: card sem figura de propósito (o Kenhub baixado não tem figura do plano mediano da mão e do pé). Lacunas fundidas em c1 (terceiro, segundo), 1 palavra cada, sem destaque dentro; negrito em 'Plano mediano', sublinhados em 'mão' e 'pé'; sem ponto e vírgula; com as duas escondidas cada pista leva a uma resposta só. Verso em inglês, 2 linhas curtas, sem hífen inicial, acrescenta o nome do dedo e o uso na abdução. HTML balanceado."
   },
   "au-corte-pe": {
    "nid": 1794772749184,
@@ -251,25 +243,24 @@
   },
   "au-caudal-rostral": {
    "nid": 1794772752386,
-   "sha256": "f19f02d12a0067bae4389a933c41099836531e303f96a7c1821a7ca64a8de979",
+   "sha256": "ee68f6a4fe03989c0ac2205ebb0521ee79e2fcfa31c8d1d6a55186ae95457aa3",
    "cards": [
     1794772752386,
     1794772752387
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Organizador com 3 linhas e sublinhado por linha; verso 1 linha longa (24 palavras) em inglês."
+   "analise": "Organizador com título, linha vazia e três linhas iniciadas por '- ', 3 lacunas de 1 palavra (c1 rostral e caudal, c2 cranial), um sublinhado por linha fora da lacuna, negrito só em 'Direções'; sem ponto e vírgula; respostas não aparecem em outro ponto. Verso em inglês, 1 linha longa (cerca de 26 palavras) com os exemplos do encéfalo, sem hífen inicial. Figura nova khref-a183e93b aberta: Kenhub, encéfalo em corte sagital com seta verde larga do cerebelo ao polo frontal, rótulo 'Rostral' inteiro, marca KENHUB preservada. Mostra o sentido rostral cobrado na primeira linha. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-palmar-plantar": {
-   "nid": 1794772753856,
-   "sha256": "70ff1421b469ecb9de755472cc71f6ffa0a7913fe3e4a28a8dfef32e7cf92d69",
+   "nid": 1794897683102,
+   "sha256": "f4abc6300468699922b6e98204c3bf3b88d47074798a64fc6f7fc4b905aec83c",
    "cards": [
-    1794772753857,
-    1794772753858
+    1794897683102
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 16 palavras, negrito em 'Dorsal' fora das lacunas; verso 2 linhas, 29 palavras."
+   "analise": "Lacunas fundidas em c1 (palmar, plantar), par que se completa, 1 palavra cada, sem destaque dentro; negrito em 'Dorsal', sublinhados em 'mão' e 'pé'; sem ponto e vírgula; a frente não traz 'palma' nem 'planta'. Verso em inglês, 2 linhas, sem hífen inicial. Figura nova khref-37a69479 aberta: Kenhub, homem de frente em posição anatômica com as duas palmas em verde, rótulo 'Palma da mão' inteiro, marca KENHUB preservada. Mostra a face palmar cobrada. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-eixos": {
    "nid": 1794772754207,
@@ -314,13 +305,13 @@
   },
   "au-proximal": {
    "nid": 1794772757633,
-   "sha256": "4c19a1e344c1a97a4d5b89f96cc299a1b8bf2f69305bde57da46c82cd4ded5e5",
+   "sha256": "ed5ebb2483ef2ecab2f6cdce449e5ae7f0b55105802e662cfde302b0f71fa5a2",
    "cards": [
     1794772757633
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 23 palavras, sublinhados em 'perto da raiz' e 'longe', negrito em 'membro'; verso 1 linha longa em inglês."
+   "analise": "Duas lacunas de 1 palavra em c1 (proximal, distal), par que se opõe, sem destaque dentro; negrito em 'membro', sublinhados em 'perto da raiz' e 'longe'; sem ponto e vírgula. Verso em inglês, 1 linha longa com o exemplo das falanges, sem hífen inicial. Figura nova khref-da68b4cd aberta: Kenhub, homem de frente com setas verdes subindo pelo membro superior e pelo inferior em direção à raiz, rótulo 'Proximal' inteiro, marca KENHUB preservada. Mostra o sentido proximal nos dois membros. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-planos-cortes": {
    "nid": 1794772758235,
@@ -344,34 +335,33 @@
   },
   "au-cav-funcao": {
    "nid": 1794772764382,
-   "sha256": "b0fd7dc2b63179eeccddba28978c6da6e29d47539c879887a75d3dcf159b3fff",
+   "sha256": "56eaa868b54a93c544a3a99f06c35e7e669c7c827ef94607980beee5e5691140",
    "cards": [
     1794772764382
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 21 palavras, sublinhados em 'neural'/'visceral' e negrito em 'paquimeria'; verso 2 linhas, 30 palavras."
+   "analise": "Rodada 2: a figura foi trocada por khref-ventral-body-cavity-5297cce3, que abri. É um esquema do Kenhub de uma mulher de perfil com a cavidade ventral inteira em verde (torácica, abdominal e pélvica) e a cavidade dorsal em lilás (craniana e canal vertebral). O rótulo 'Cavidade ventral' está inteiro e legível, e a marca KENHUB e o crédito foram preservados. A figura mostra numa vista só os dois tubos que o card opõe. Ela não aparece em nenhum outro cloze da entrada. A tag img vem depois de <br><br>, com width:100%;max-width:850px;height:auto. O texto não mudou: duas lacunas de 1 palavra em c1 (dorsal, ventral), negrito em 'paquimeria', sublinhados em 'neural' e 'visceral', sem ponto e vírgula, verso em inglês com 2 linhas sem hífen inicial. HTML balanceado."
   },
   "au-dorsal-conteudo": {
    "nid": 1794772765502,
-   "sha256": "1e41a8d9be67ec2632f83965f62d2c8c235e5597607870fd3c64f4cf9756c98f",
+   "sha256": "aefd71df2b3247f702eb1b69a193b3502fbcc168e19ea4739fd4601af1d08d7d",
    "cards": [
     1794772765502
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 17 palavras, sublinhados em 'cavidade craniana' e 'canal vertebral' fora das lacunas; verso 1 linha."
+   "analise": "Duas lacunas em c1 (encéfalo, medula espinal), 1 e 2 palavras, sem destaque dentro; negrito em 'Cavidade dorsal', sublinhados em 'cavidade craniana' e 'canal vertebral'; sem ponto e vírgula; cada continente visível leva a um conteúdo só. Verso em inglês, 1 linha, sem hífen inicial. Figura nova khref-1000c5db aberta: Kenhub, corte transversal do tronco com a medula espinal em verde dentro do canal vertebral, vértebra, nervos espinais e músculos em volta, rótulo 'Medula espinal' inteiro, marca KENHUB preservada. Mostra a medula no canal vertebral, metade do que o card cobra, o que basta. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-dorsal-ventral": {
-   "nid": 1794772766358,
-   "sha256": "39888cf3c9d1dc461be7573676a1c7378756692bbd170c09f5bbc25c844b5f48",
+   "nid": 1794897710131,
+   "sha256": "eb76ed21fe626dec64b4e63333fbf0c8959e1b2cf182c0e4f6c03fe326b7895c",
    "cards": [
-    1794772766358,
-    1794772766359
+    1794897710131
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura vista: perfil com cavidade dorsal (craniana, canal vertebral) e ventral (torácica, abdominopélvica), diafragma como faixa laranja, rótulos inteiros em português, borda superior com fio cinza leve sem texto perdido. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
+   "analise": "Lacunas fundidas em c1 (diafragma, abdominopélvica), 1 palavra cada, sem destaque dentro; negrito em 'Cavidade ventral', sublinhado em 'descontínua'; sem ponto e vírgula; com as duas escondidas a frase segue clara ('o músculo … a divide em torácica e …'). Verso em inglês, 1 linha sobre a continuidade da dorsal, sem hífen inicial. Figura nebli-uc02-an01-cavidades reaberta: perfil com cavidade dorsal (craniana, canal vertebral) e ventral (torácica, abdominal, pélvica, abdominopélvica), diafragma como faixa laranja, rótulos inteiros em português, fio cinza leve na borda superior sem texto perdido. Mostra a divisão cobrada. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado. Observação de conteúdo, fora da forma: 'diafragma' também é lacuna em au-caixa."
   },
   "au-toracica": {
    "nid": 1794772767659,
@@ -385,15 +375,14 @@
    "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Figura khatlas-1989 vista: Kenhub com cavidades pleural e pericárdica e mediastinos, rótulos em inglês inteiros; marca KENHUB aceita. Organizador de 3 linhas. Figura aberta e vista; tag img com style width:100%;max-width:850px;height:auto; texto do verso acima da imagem (<br><br> antes do img)."
   },
   "au-caixa": {
-   "nid": 1794772768008,
-   "sha256": "5bf2fab72ad0b462eb868b75eeb43110f1e07d90af7b8653e4a39717f711bcf6",
+   "nid": 1794897711604,
+   "sha256": "3b70c6663cb139d7d384c90c8ec72b6bf837284bb77e567d63f2e776a89b00d3",
    "cards": [
-    1794772768009,
-    1794772768010
+    1794897711605
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 14 palavras, sublinhados em 'esterno' e 'embaixo', verso 1 linha curta."
+   "analise": "Só o texto foi avaliado: card sem figura de propósito (o Kenhub baixado não tem figura da caixa torácica que sirva). Lacunas fundidas em c1 (vértebras, diafragma), 1 palavra cada, sem destaque dentro; negrito em 'Caixa torácica', sublinhado em 'embaixo'; sem ponto e vírgula; respostas não aparecem em outro ponto e cada pista (… torácicas; fechada embaixo pelo músculo …) leva a uma resposta só. Verso em inglês, 1 linha curta, sem hífen inicial. HTML balanceado."
   },
   "au-diafragma-niveis": {
    "nid": 1794772769958,
@@ -407,15 +396,14 @@
    "analise": "Figura reaberta: o rótulo agora está 'Hiato aórtico', ao lado de Forame da veia cava, Hiato esofágico e Centro tendíneo, tudo inteiro e legível; fonte do rótulo corrigido um pouco diferente das demais, sem prejuízo. Verso com mnemônico em inglês. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem."
   },
   "au-pelvica-conteudo": {
-   "nid": 1794772772359,
-   "sha256": "9d0b5e98cf2c5fbae7bb270a67c2bf6d8b459a8c859d85af05c4da50fc9bd0b6",
+   "nid": 1794897717931,
+   "sha256": "b395a80d4fa91668283f0de7f109909959e493a76e6ce20da5e99949dadb1341",
    "cards": [
-    1794772772359,
-    1794772772360
+    1794897717931
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 17 palavras, sublinhados em 'intestino grosso' e 'internos', verso 1 linha com vizinho (cavidade abdominal)."
+   "analise": "Lacunas fundidas em c1 (bexiga urinária, reprodutores), 2 e 1 palavras, sem destaque dentro; negrito em 'Cavidade pélvica', sublinhados em 'intestino grosso' e 'internos'; sem ponto e vírgula; com as duas escondidas a lista segue clara. Verso em inglês, 1 linha com o conteúdo da cavidade abdominal (vizinho), sem hífen inicial. Figura nova khref-cf8a05f9 aberta: Kenhub, corte transversal de cadáver na altura da pelve com a bexiga em verde, miniatura do nível do corte no canto, rótulo 'Bexiga' inteiro, marca KENHUB preservada. Mostra a bexiga dentro da pelve e dá a variação de cadáver pedida para anatomia. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-abd-limites": {
    "nid": 1794772772707,
@@ -439,13 +427,13 @@
   },
   "au-abdominopelvica": {
    "nid": 1794772773208,
-   "sha256": "7a879283663b1897bf00bbcd7d37892be09ff2bdfdda624bcca6c0a29497993a",
+   "sha256": "6f56a1130034103f242c6fe9cea51c565833b83d5116472357ffa2fcfea0f203",
    "cards": [
     1794772773208
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Sintaxe de cloze correta, lacuna curta, resposta não visível; HTML bem formado; verso em inglês sem hífen nem travessão. Frente 20 palavras, sublinhado em 'limite virtual'; verso 2 frases curtas na mesma linha."
+   "analise": "Uma lacuna de 2 palavras (abertura superior), sem destaque dentro; negrito em 'Cavidade abdominopélvica', sublinhado em 'limite virtual'; sem ponto e vírgula; resposta não aparece em outro ponto. Verso em inglês, 2 frases curtas numa linha, sem hífen inicial. Figura nova khref-c78ac582 aberta: Kenhub, pelve óssea vista de cima com o contorno da abertura superior em verde, rótulo 'Abertura superior da pelve' inteiro em duas linhas, marca KENHUB preservada (a figura traz também a marca d'água diagonal do Kenhub, que não cobre o rótulo nem o contorno). Mostra exatamente o limite cobrado. Não se repete em outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-formas-1-a": {
    "nid": 1794807851829,
@@ -469,23 +457,23 @@
   },
   "au-termo-descritivo-a": {
    "nid": 1794807853704,
-   "sha256": "b42a3a9290b4e056bc7553e8c33755f5db88de6bf333d157a48726be6ce2c884",
+   "sha256": "ef272f756d9d584b1bbcf74ec5623a1b990da79b7fa957c26b63ade8f7ec8b6c",
    "cards": [
     1794807853704
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (formato, tamanho), itálico nos exemplos; frente ~22 palavras; o verso traz os significados em inglês."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por '- ', 2 lacunas de 1 palavra em c1 (formato, tamanho), sem destaque dentro; negrito em 'Nomes anatômicos', sublinhado em 'critério', itálico nos exemplos; sem ponto e vírgula; respostas não aparecem em outro ponto. Verso em inglês, 2 linhas, sem hífen inicial, traz os significados dos nomes. Figura nova khref-792fd34e aberta: Kenhub, pelve e fêmur em vista posterior com o músculo piriforme em verde, em forma de pera, rótulo 'Músculo piriforme' inteiro, marca KENHUB preservada. Mostra o exemplo da primeira linha. Figura diferente da metade -b (khref-02da5160) e de qualquer outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-termo-descritivo-b": {
    "nid": 1794807854006,
-   "sha256": "2fc170e346801d73b220065d8c2e8fccf151bbd1f6dc512ab23a21187f247897",
+   "sha256": "ab09af04a058325a0603eb07a8c273214e2f6af164d392e113a5b7401f391f8b",
    "cards": [
     1794807854006
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (localização, função), itálico nos exemplos; as respostas dependem do significado do nome (temporal, adutor), não de oposição."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por '- ', 2 lacunas de 1 palavra em c1 (localização, função), sem destaque dentro; negrito em 'Nomes anatômicos', sublinhado em 'critério', itálico nos exemplos; sem ponto e vírgula; respostas não aparecem em outro ponto. Verso em inglês, 2 linhas, sem hífen inicial (o mesmo da metade -a, o que cabe em organizador dividido). Figura nova khref-02da5160 aberta: Kenhub, crânio em vista lateral com o músculo temporal em verde sobre a fossa temporal, rótulo 'Músculo temporal' inteiro, marca KENHUB preservada (com a marca d'água diagonal do Kenhub, que não atrapalha a leitura). Mostra o exemplo de nome por localização. Figura diferente da metade -a e de qualquer outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-fatores-a": {
    "nid": 1794807859281,
@@ -499,15 +487,14 @@
    "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 3 lacunas em c1/c2 (idade, sexo, etnia), 2 cards; frente ~24 palavras; verso 2 linhas."
   },
   "au-fatores-b": {
-   "nid": 1794807859680,
-   "sha256": "495d731d88d5718500a91334b58f0e9bfebc5d5d4c58ae77503806c9bf4083ca",
+   "nid": 1794897667604,
+   "sha256": "bf9293c01b0f968bd67b4661e2d60eefa2550bb6d815ee9905318431c124406e",
    "cards": [
-    1794807859680,
-    1794807859681
+    1794897667604
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (evolução, biotipo) em c1/c2; frente ~17 palavras; verso 2 linhas (o termo biotipo aparece só no verso, depois de virar)."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por '- ', 2 lacunas de 1 palavra agora no mesmo índice c1 (evolução, biotipo), um card só; sem destaque dentro; negrito no título 'Fatores de variação anatômica' (4 palavras, no limite), um sublinhado por linha; sem ponto e vírgula; respostas não aparecem em outro ponto. Verso em inglês, 2 linhas, sem hífen inicial, com exemplo de evolução e os dois critérios do biotipo. Sem figura (fatores, nada localizável; o biotipo tem figura em au-biotipo-altura e au-biotipo-composicao). HTML balanceado."
   },
   "au-principios-a": {
    "nid": 1794807861704,
@@ -571,13 +558,13 @@
   },
   "au-lateralidade-a": {
    "nid": 1794807878828,
-   "sha256": "ddcf71c51b678c9cf2c9a40aa1a8fe959e4c977f0ff8607955c0144635426806",
+   "sha256": "5c73b748a6f5bb9ca338ad02a0eabe07a2beb5d5306b025208831d0e43895a15",
    "cards": [
     1794807878829
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. Figura aberta: Bilaterais (pulmões), Unilateral (coração, estômago), Ipsilateral e Contralateral, rótulos inteiros e legíveis. 2 lacunas (bilateral, unilateral) definidas por 'com par'/'sem par', lexicalmente distintas, sem dedução por oposição. Tag img com style width:100%;max-width:850px;height:auto e texto acima da imagem. "
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por '- ', 2 lacunas de 1 palavra em c1 (bilateral, unilateral), sem destaque dentro; negrito em 'Lateralidade', um sublinhado por linha ('com par', 'sem par'); sem ponto e vírgula. Observação não reprovatória: o título 'Lateralidade' traz a raiz comum '-lateral', mas o que se cobra é o prefixo (bi-, uni-), que não aparece na frente, e a metade -b usa o mesmo título. Verso em inglês, 2 linhas com mais exemplos de órgãos, sem hífen inicial. Figura nebli-uc02-an01-lateralidade reaberta: tronco com órgãos e as caixas Bilaterais (pulmões), Unilateral (estômago), Ipsilateral e Contralateral, definições ao lado, rótulos inteiros e legíveis. A mesma figura está em au-lateralidade-b, a outra metade do mesmo organizador (mesmo título), repetição permitida; não aparece em nenhum outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   },
   "au-lateralidade-b": {
    "nid": 1794807879134,
@@ -601,13 +588,13 @@
   },
   "au-regioes-mi-b": {
    "nid": 1794807885204,
-   "sha256": "8bf288167bd42885c1137e70f0e20518170e80abd0158f9909cb61848171aacd",
+   "sha256": "fb32440ce11072833d66e5a5f5af3ec7ed6ace3ae765e5726e09d94d709974bc",
    "cards": [
     1794807885204
    ],
-   "imagem_vista": false,
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferido: clozes {{c1::}} bem formados, lacunas de 1 a 2 palavras, resposta não visível, no máximo 3 lacunas, sem resposta por oposição dentro da nota; organizador com título em negrito, <br><br> e uma linha por item com um sublinhado/itálico; verso em inglês, 1 a 2 linhas, sem hífen nem travessão; HTML bem formado. 2 lacunas (crural, talocrural) por critérios próprios (perna, tornozelo); verso 2 linhas curtas, sem figura (a chave de números está na -a)."
+   "analise": "Organizador com título, linha vazia e duas linhas iniciadas por '- ', 2 lacunas de 1 palavra em c1 (crural, talocrural), sem destaque dentro; negrito em 'Regiões do membro inferior' (4 palavras, no limite), sublinhado em 'nome anatômico'; sem ponto e vírgula; como as duas se escondem juntas, 'crural' não entrega 'talocrural'. Verso em inglês, 2 linhas curtas, sem hífen inicial. Figura nova khref-b4ddb710 aberta: Kenhub, esqueleto inteiro de frente com tíbia e fíbula dos dois lados em verde, rótulo 'Perna' inteiro, marca KENHUB preservada. Mostra a perna, a região da primeira linha. Figura diferente da metade -a (nebli-uc02-an01-partes-corpo) e de qualquer outro cloze. img depois de <br><br>, width:100%;max-width:850px;height:auto. HTML balanceado."
   }
  }
 }

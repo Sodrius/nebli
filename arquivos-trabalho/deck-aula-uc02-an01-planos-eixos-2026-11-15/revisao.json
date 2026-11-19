@@ -3,7 +3,54 @@
   "identidade": "claude-sonnet-5-5 / agente revisor único (subagente do pipeline v20), rubrica config/revisor-calibrado.md de 15-16/11/2026",
   "execucao": "revisor-unico-uc02-an01-20261115-sonnet55 (leitura inteira de revisor-calibrado.md, MODELOS-AUTORAL.md, GUIA-4-AULA.md, lista.json, fontes/slides.txt, banco-questoes.txt, plan.json, revisor-entrada.json, REVISAO-AUTORAIS.md; figuras abertas: as 17 PNG de img/ dos autorais, khatlas-1252 e khatlas-1989 (origens cap-1252.jpg e cap-1989.jpg), as 7 prévias de io/, p18f, p58f e lâminas 21, 22, 24 e 25)"
  },
- "plan_hash_revisado": "780ee5d4d1e713ae",
+ "plan_hash_revisado": "b0f3809e100d6bac",
+ "terceira_passada_geral": {
+  "revisor": "Claude (Fable 5.2), subagente revisor único, passada extra de 16-17/11/2026 sobre o plan.json de selection_hash b0f3809e100d6bac",
+  "lido": "FEEDBACKS.md (blocos de 16/11: CLAUDE-03 fundir clozes, CLAUDE-04 peritônio, CLAUDE-05, profundidade e etapas), MODELOS-AUTORAL (A1b, partes C e E inteiras), MEMORY §3 a §5, fontes/slides.txt inteiro (63 páginas), os campos dos 58 autorais e a lista das 86 notas não autorais do plan.json, estruturas.json, ESTRUTURAS_FORA e _KHIMG do spec.py. Os dois .txt de lâminas em fontes/aula são idênticos byte a byte a fontes/slides.txt. O arquivo 'Etapas 1 a 3' (material NEBLI antigo, que confirma e não origina) e o banco-questoes.txt foram consultados só por busca de termos, não lidos inteiros nesta passada. revisor-entrada.json: só a estrutura e a primeira entrada.",
+  "figuras_khref": {
+   "abertas": "as 16 do _KHIMG, todas presentes na pasta khref exportada e abertas uma a uma",
+   "au-posicao": "serve: corpo em pé, palmas para a frente, pés paralelos. É a mesma figura do IO vizinho kh-posicao-anatomica (ordens 18 e 19)",
+   "au-axial": "serve: destaca o plano transversal em verde entre os três planos. Figura não usada em outra nota",
+   "au-caixa": "serve mal: é a vista inferior do diafragma com a margem costal em verde. Mostra o diafragma fechando a caixa embaixo, mas não mostra esterno, costelas nem vértebras torácicas. É a mesma figura do IO kh-caixa-toracica (ordem 133), e a lista de excluídos do próprio plano recusa a nota 1792571969286 justamente porque 'a figura é a vista inferior do diafragma e não mostra a caixa': contradição a resolver",
+   "au-dorsal-conteudo": "serve pela metade: corte transversal com a medula espinal em verde dentro do canal vertebral. O encéfalo na cavidade craniana não aparece. Mesma figura do IO kh-medula-espinal (ordem 36)",
+   "au-pelvica-conteudo": "serve: corte transversal de cadáver com a bexiga em verde dentro da pelve, bom como variação de origem. Mesma figura do IO kh-bexiga (ordem 123)",
+   "au-eponimo": "serve com ressalva: destaca a tuba auditiva em verde, mas a prancha é carregada (carótida, plexos, glândula) e a seta termina na lâmina cinza ao lado do alvo. Aceitável porque o card é de nomenclatura",
+   "au-termo-descritivo-a": "serve: músculo piriforme em verde, a forma de pera fica visível",
+   "au-termo-descritivo-b": "serve: músculo temporal em verde sobre a região temporal do crânio",
+   "au-polegar": "serve: esqueleto da mão em vista anterior com o polegar em verde do lado lateral e o dedo mínimo do lado medial",
+   "au-mao-pe": "NÃO serve: destaca o plano mediano do corpo inteiro, que passa pelo umbigo e entre os pés. O card fala do plano mediano próprio da mão (terceiro dedo) e do pé (segundo dedo). A figura induz ao erro. Mesma figura do IO kh-plano-mediano (ordem 47)",
+   "au-proximal": "serve: setas verdes apontando para a raiz dos membros. Mesma figura do IO kh-proximal (ordem 68)",
+   "au-palmar-plantar": "serve pela metade: palma da mão em verde. A planta do pé não aparece",
+   "au-caudal-rostral": "serve para a primeira linha: seta verde no encéfalo em direção rostral. Mesma figura do IO vizinho kh-rostral (ordens 66 e 67)",
+   "au-abdominopelvica": "serve bem: contorno da abertura superior da pelve em verde. Mesma figura do IO vizinho kh-abertura-superior-pelve (ordens 160 e 161)",
+   "au-cav-funcao": "serve em parte: mostra as cavidades craniana, torácica e abdominopélvica sobre o corpo, mas o destaque verde está só na torácica e o canal vertebral não aparece. O card cobra dorsal e ventral. Mesma figura do IO kh-cav-toracica (ordem 137)",
+   "au-regioes-mi-b": "serve para a perna (região crural), em verde no esqueleto. O tornozelo não está destacado. Mesma figura do IO kh-perna (ordem 110)",
+   "repeticao": "10 das 16 figuras são o mesmo arquivo do verso de um IO do deck. Em três casos as duas notas são vizinhas na ordem (au-posicao, au-caudal-rostral, au-abdominopelvica), o que a MEMORY §5 pede para evitar. Fora do _KHIMG, au-lateralidade-a e au-lateralidade-b (ordens 87 e 88) também levam a mesma figura da lâmina 44",
+   "sem_figura_ainda": "Clozes de estrutura ou termo localizável sem figura: kh-txt-coronal (plano coronal, e o deck não tem IO do plano frontal, só do mediano, do sagital e do transverso), kh-txt-cav-abdominal (cavidade abdominal), au-corte-pe (corte transverso do pé no plano frontal), au-abd-limites (paredes da cavidade abdominal), au-pelve-limite (períneo), au-principios-b (os dois tubos da paquimeria, cuja figura da lâmina 27 ficou só em -a). Sem figura e sem necessidade: etimologia, subdisciplinas, formas de estudo, exame físico, abreviação, normal, conceitos, fatores, veias e nervos, intermédio e médio, interno e externo"
+  },
+  "estruturas_fora": "Os 24 motivos de ESTRUTURAS_FORA convencem: termos que só aparecem na prova P4 em questão de sistema nervoso, rótulos de figura de corte, ossos e órgãos citados só como exemplo de termo de posição, e 'Medula' como pedaço de 'medula espinal'. Nenhum pede card nesta aula.",
+  "estruturas_incluidas": "Nenhuma das 28 é claramente fora da aula: todas estão escritas nas lâminas 14, 19, 27, 36, 48 a 60. Como a maioria entra por associação com nota de outra aula ou por IO simples, o custo é baixo.",
+  "estruturas_sem_card_nem_motivo": "Estruturas escritas nas lâminas que não estão em no_deck nem em fora_com_motivo no estruturas.json (o gate não as achou): rins, glândulas suprarrenais e baço (lâmina 60, só no verso de au-pelvica-conteudo), pulmões e pleuras (lâmina 55), nervos espinais (lâmina 50), meninges (lâminas 49 e 50), músculos gastrocnêmio, sóleo e tibial posterior (lâmina 39), vastos lateral, intermédio e medial do quadríceps e cuneiformes lateral, intermédio e medial (lâmina 40), ângulo do esterno (lâmina 15), óstio interno da uretra (lâmina 41), cavidade oral (lâmina 42), pelve óssea e períneo (lâminas 62 e 63). Pela regra de 16/11, cada uma pede IO do Kenhub ou motivo declarado. Proposta: IO para rim, glândula suprarrenal, baço, pulmão e pleura (mesmo critério que pôs fígado, pâncreas e vesícula), IO ou associação para sóleo, gastrocnêmio, tibial posterior, vasto intermédio e cuneiforme intermédio (são os exemplos de intermédio da aula), e motivo para o resto. Não conferi o acervo Kenhub, só as fontes.",
+  "fusoes_propostas": [
+   "kh-txt-interno + kh-txt-externo viram uma nota de índice único: 'Em relação a uma <b>cavidade</b> ou órgão, {{c1::interno}} é o que está <u>mais perto do centro</u> e {{c1::externo}}, o que está <u>mais longe</u>.' Verso: 'Independent of direction: the internal urethral orifice is the upper one.<br>For the body as a whole, the skin is the most external layer.' É par que se opõe (C4b) e hoje gasta dois cards.",
+   "au-fatores-b: organizador de duas linhas em c1 e c2 (dois cards). Pode ficar c1 e c1 sem perda, porque os critérios das linhas são distintos (Australopithecus × constituição corporal).",
+   "kh-txt-coronal repete a segunda linha de au-planos-a (partes anterior e posterior: frontal, coronal). Melhor trocar o cloze de texto por um IO do Kenhub do plano frontal, se o acervo tiver, e deixar o sinônimo no organizador.",
+   "Opcional, sem ser correção: os organizadores de três linhas em c1, c1, c2 (sistemas-agrupados, formas-2, exame-fisico, conceitos, fatores-a, biotipo-altura, biotipo-composicao, cortes, caudal-rostral, eixos, toracica, diafragma-niveis) geram dois cards cada. Com as três lacunas em c1 seriam 12 cards a menos, dentro do limite de três lacunas da C4. Fica para Davi decidir, porque ele já escolheu índices mistos em exemplares."
+  ],
+  "listas": {
+   "completas": "formas de estudo (7 de 7), técnicas do exame físico (3), critérios de nome (4), abreviações (6 no verso), posição anatômica, posições cirúrgicas (6 IO), normal, variação, anomalia e monstruosidade, fatores de variação (5), biotipo por altura (3) e por composição (3), princípios de construção (4) e estratos (5), planos de delimitação (6 no verso) e de secção (4), cortes (3), direções (14 termos da lâmina 36), eixos (3), intermédio (3 critérios) e médio (3), interno e externo, superficial e profundo, lateralidade (4), partes do corpo (8), regiões do membro inferior (lâmina 47), funções das cavidades, cavidade dorsal e ventral, partes da cavidade torácica (4), conteúdo do mediastino, passagens do diafragma (3), conteúdo das cavidades abdominal e pélvica, limites das cavidades abdominal, pélvica e abdominopélvica",
+   "nao_estao_nas_fontes": "Quadrantes e regiões do abdome e termos de movimento não aparecem em nenhuma lâmina (a lâmina 2 só anuncia 'movimento' nos objetivos, e 'quadrantes' aparece só numa alternativa do banco, já citada no verso de au-formas-1). Não há card a propor a partir destas fontes.",
+   "faltam": [
+    "Lâmina 9, os 12 sistemas da anatomia sistêmica: o deck só tem os dois agrupamentos. Proposta em au-sistemas-agrupados (verso_3 com os outros sete sistemas).",
+    "Lâmina 10, técnicas da anatomia radiográfica (radiografia, tomografia, ressonância, ultrassonografia, endoscopia): nenhuma aparece pelo nome. Proposta em au-formas-2 (verso_3).",
+    "Lâmina 50, 'início dos nervos espinais' no canal vertebral: falta no verso de au-dorsal-conteudo. Proposta de verso: 'Both are bounded by bone and lined by the meninges, with cerebrospinal fluid.<br>The vertebral canal also holds the roots of the spinal nerves.' mais a figura atual.",
+    "Lâmina 17, o termo 'posição ortostática' (em pé, ereta): não está em card nem em verso. Proposta de verso para au-posicao: 'Standing upright is the orthostatic position.<br>So the thumbs point laterally and the forearms are supinated.<br>Every description assumes this position, even when the patient is lying down.' mais a figura.",
+    "Lâmina 42, exemplo de superior, médio e inferior (cavidade craniana, nasal e oral): só o exemplo ântero-posterior tem card (au-medio-torax). Basta uma linha no verso de au-intermedio-medio-b: 'Nasal cavity: middle, between the cranial cavity above and the oral cavity below.'",
+    "Lâmina 13, as quatro terminologias (Anatomica, Histologica, Embryologica, Neuroanatomica) e lâmina 11, os pontos de ausculta entre as costelas: sem card. Leitura do revisor: referência bibliográfica e detalhe de figura clínica, podem ficar fora com motivo declarado."
+   ]
+  },
+  "outros": "kh-txt-coronal começa por 'O ' e kh-txt-cav-abdominal por 'A ' soltos (não são autorais 'au-', mas são clozes de texto escritos pelo executor). Oito entradas antigas de autoral neste arquivo (au-formas-1, au-termo-descritivo, au-fatores, au-principios, au-planos, au-intermedio-medio, au-lateralidade, au-regioes-mi) não existem mais no plano: foram divididas em -a e -b e ficam só como histórico."
+ },
  "completude": [
   {
    "item": "L18 (decúbito lateral direito e esquerdo)",
@@ -107,6 +154,7 @@
  "cards": [
   {
    "key": "au-anatomia-etimologia",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: etimologia curta (corte e dissecação) herda o fato situado do jejuno; dois clozes de 1 palavra em índices diferentes; verso explica dis+sectio; negrito no universo, itálico nos radicais. Sem figura, mas o conteúdo não se desenha.",
@@ -117,6 +165,7 @@
   },
   {
    "key": "au-formas-1",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Frente: 'uma região do corpo: {{c1::topográfica}}' admite a resposta 'regional' (a própria lâmina 8 escreve 'Topográfica (Regional)'), o que dá duas respostas; título 'formas de estudo' sem dizer que a lista é parcial (4 de 7), contra 'lista tem que ter tudo'. 31 palavras (limite ~28). Corrigido com o sinônimo fora da lacuna e título que situa o grupo.",
@@ -130,6 +179,8 @@
   },
   {
    "key": "au-sistemas-agrupados",
+   "terceira_passada": "corrigir, leve: frente certa. Falta no verso a lista dos outros sistemas da lâmina 9, que não aparece em nenhum card do deck.",
+   "verso_3": "The locomotor apparatus joins bones, joints and muscles.<br>The circulatory system joins the cardiovascular and lymphatic systems.<br>The slide lists seven more: integumentary, nervous, digestive, respiratory, urinary, genital and endocrine.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Verso 'These are the systems the rest of this anatomy course covers' não explica nada (nem é verdade para todo curso): é o verso que 'não agrega'. Organizador e lacunas estão certos (lâmina 9: locomotor = esquelético, articular, muscular; circulatório = cardiovascular, linfático). Só o verso precisa dizer o que cada agrupamento faz.",
@@ -138,10 +189,12 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Anatomia sistêmica</b>, sistemas que se agrupam:<br><br>- aparelho <b>locomotor</b>: esquelético, {{c1::articular}} e {{c1::muscular}}<br>- sistema <b>circulatório</b>: cardiovascular e {{c2::linfático}}</div>",
    "verso": "The locomotor apparatus joins bones, joints and muscles, the parts that make movement possible.<br>The circulatory system joins the heart and blood vessels with the lymphatic vessels.",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto"
   },
   {
    "key": "au-formas-2",
+   "terceira_passada": "corrigir, leve: frente certa. As técnicas de imagem da lâmina 10 não aparecem pelo nome em nenhum card. Uma linha no verso resolve.",
+   "verso_3": "Imaging means radiography, CT, MRI and ultrasound.<br>Clinical (applied) anatomy joins surface and topographic anatomy at the bedside.<br>Structural changes associated with disease belong to pathological anatomy, not to clinical anatomy.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Linha 2 diz 'alterações estruturais causadas por doença', mas a lâmina 12 e a questão q-0201 (gabarito E) dizem 'associadas a doenças'; o distrator da prova é justamente trocar patológica por clínica, então a palavra do critério tem de ser a da fonte. Verso repete a frente na 2ª linha: trocar por a frase que desfaz o distrator.",
@@ -151,10 +204,11 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Anatomia</b>: formas de estudo ligadas à prática médica:<br><br>- <u>imagem e endoscopia</u> no vivo: {{c1::radiográfica}}<br>- alterações estruturais associadas a <u>doença</u>: {{c1::patológica}}<br>- <u>exame físico</u> do paciente: {{c2::clínica}}</div>",
    "verso": "Clinical (applied) anatomy joins surface and topographic anatomy at the bedside.<br>Structural changes associated with disease belong to pathological anatomy, not to clinical anatomy.",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto"
   },
   {
    "key": "au-exame-fisico",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Frente com 35 palavras (lint) por critérios longos ('sentir pelo toque o que está sob a pele', 'ouvir os sons do corpo com um instrumento'). Conteúdo e lacunas certos. Encurtado para ~20 palavras sem perder o discriminador de cada linha.",
@@ -167,6 +221,7 @@
   },
   {
    "key": "au-termo-descritivo",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Frente com 35 palavras e duas linhas ambíguas: 'adutor magno' leva função (adução) mas também tamanho (magnus = grande), e 'latíssimo do dorso' leva tamanho mas 'do dorso' é localização; um aluno atento acha duas respostas. Itálico só na palavra que carrega o critério resolve, e o verso avisa do magnus.",
@@ -180,6 +235,7 @@
   },
   {
    "key": "au-eponimo",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: dois termos que se opõem na mesma frase (herda o forame intervertebral × vertebral), lacunas de 1 a 2 palavras, verso explica por que o epônimo saiu (nada diz da forma ou do lugar) e dá o ângulo de Louis = ângulo do esterno; anatomia correta (tuba auditiva é o termo oficial).",
@@ -190,6 +246,7 @@
   },
   {
    "key": "au-abreviacao",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Resposta visível: a frente já traz 'm. é músculo e mm. é músculos', e o exemplo mostra a letra dobrada; a lacuna 'dobrando a letra' sai lendo a própria frase (Davi: 'card tem a resposta nele mesmo'). Corrigido: regra na frente, exemplos no verso. Card de baixo rendimento; se o executor preferir, é candidato a linha de verso da terminologia.",
@@ -202,16 +259,19 @@
   },
   {
    "key": "au-posicao",
+   "terceira_passada": "corrigir, leve: frente certa, e as duas lacunas juntas funcionam. A figura nova serve, mas é o mesmo arquivo do IO vizinho kh-posicao-anatomica (ordens 18 e 19). Trocar por outra vista (lateral ou posterior da lâmina 17) ou afastar as duas notas. Falta também o termo 'posição ortostática' da lâmina 17, que cabe no verso.",
+   "verso_3": "Standing upright is the orthostatic position.<br>So the thumbs point laterally and the forearms are supinated.<br>Every description assumes this position, even when the patient is lying down.<br><br><img src=\"khref-7bb53d9b470d36ac79b9-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: negrito no universo, sublinhado nos dois atributos, lacunas de 1 palavra no que se decora, verso dá a consequência (polegares laterais, antebraços supinados) e a regra de que toda descrição usa essa posição; anatomia correta.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: verso com 'posição ortostática' aplicado"
   },
   {
    "key": "au-polegar",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: cadeia posição anatômica → polegar lateral → mínimo medial, uma ideia, as duas lacunas se recuperam juntas (mesmo índice); verso define medial e diz que a referência pode ser a linha do próprio membro; anatomia correta.",
@@ -222,6 +282,7 @@
   },
   {
    "key": "au-normal",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: definição curta de 'normal' como critério estatístico, com exemplo no verso (cinco dedos); não repete au-conceitos; negrito/sublinhado coerentes.",
@@ -232,6 +293,7 @@
   },
   {
    "key": "au-conceitos",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: organizador em pé, título que nomeia o eixo (efeito na função), critério visível antes de cada lacuna, classificação da lâmina 20, um destaque por linha, verso com os dois exemplos (músculo fibular terceiro, anencefalia); anatomia correta.",
@@ -242,6 +304,7 @@
   },
   {
    "key": "au-fatores",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Duas respostas e desencontro com a lâmina: 'cor da pele' pode ser evolução (adaptação à radiação UV) e 'adaptação à altitude' pode ser etnia (populações andinas e tibetanas), então o aluno não decide; e a lâmina 24 de 'Evolução' mostra a sequência Australopithecus → Homo sapiens, não altitude (altitude é exemplo da monitoria). Corrigido com a imagem da lâmina 24 e com os exemplos de etnia da monitoria. Candidato a leech (cinco pares arbitrários).",
@@ -256,6 +319,8 @@
   },
   {
    "key": "au-veias-variam",
+   "terceira_passada": "corrigir, leve: com as duas lacunas no mesmo índice a frente funciona e a resposta é única (par que se opõe, C4b). Não separar de volta. O verso é genérico e não diz o porquê (A1b). Verso proposto com o motivo embriológico, a conferir em Moore antes de gravar.",
+   "verso_3": "Veins form from wide embryonic networks, so many alternative channels can persist.<br>That is why a superficial vein may be absent where the atlas shows it.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Duas respostas em um índice (veias e nervos juntos) e par sem mecanismo; separar em c1 e c2 deixa cada fato recuperável sozinho. Conteúdo correto (veias mais variáveis, nervos menos) e vindo da monitoria B.",
@@ -264,10 +329,11 @@
    ],
    "frente": "<u>De pessoa para pessoa</u>, as estruturas que <b>mais variam</b> são as {{c1::veias}} e as que <b>menos variam</b> são os {{c2::nervos}}.",
    "verso": "Individual variation must be kept in mind in the physical exam and in procedures.",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: verso proposto NÃO aplicado; o motivo embriológico não foi conferido em livro pelo revisor nem pelo executor, e o verso anterior fica"
   },
   {
    "key": "au-biotipo-altura",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Figura: a imagem recortada corta a cabeça do mediolíneo e do longilíneo na borda de cima e a mão direita do longilíneo na borda lateral (Davi: 'rótulo cortado na borda'), e o rótulo da figura diz 'Mediolíneo' enquanto o card e a lâmina 25 dizem 'normolíneo'. Texto: 'membros longos' ao lado de 'longilíneo' é entrega pelo radical, e 'tórax largo' é impreciso (a lâmina diz grande diâmetro ântero-posterior, isto é, profundo). Corrigido o texto; a figura precisa ser recortada de novo da lâmina 25 com os três corpos inteiros e o verso avisa do rótulo.",
@@ -283,6 +349,7 @@
   },
   {
    "key": "au-biotipo-composicao",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Texto aprovado (critérios da lâmina 26 fiéis). Só a figura: baixa resolução, faixa preta de borda no topo, legendas azuis sobre os pés dos corpos e pessoas de ambos os sexos que não ajudam a lacuna. Recortar de novo da lâmina 26, sem a faixa. Candidato a leech (ecto/meso/endo se confundem com brevi/normo/longi).",
@@ -296,6 +363,7 @@
   },
   {
    "key": "au-principios",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: organizador em pé com quatro termos parecidos (-meria) e critério visível por linha, dois grupos c1/c2 de duas lacunas, nada de linha inteira em negrito, verso com os dois fatos úteis (antímeros semelhantes, não simétricos; antimeria e metameria mais claras no embrião) e figura da lâmina 27 focal; anatomia correta.",
@@ -306,16 +374,22 @@
   },
   {
    "key": "au-estratos",
+   "terceira_passada": "corrigir, leve: a lacuna 'fáscia muscular' repete a raiz de 'músculo', que vem logo depois na frente. Deixar só 'fáscia' na lacuna. As duas lacunas juntas funcionam (cadeia em ordem).",
+   "frente_3": "<b>Estratimeria</b> de um membro, <u>da superfície ao centro</u>: pele, {{c1::tela subcutânea}}, {{c1::fáscia}} muscular, músculo e osso.",
+   "verso_3": "The subcutaneous tissue carries fat, vessels and nerves.<br><br><img src=\"nebli-uc02-an01-estratimeria.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: cadeia ordenada pele → tela subcutânea → fáscia muscular → músculo → osso, duas lacunas de 2 palavras no mesmo índice, verso diz o que a tela subcutânea carrega, figura da lâmina 28 limpa e rotulada.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: aplicado como proposto"
   },
   {
    "key": "au-delimitacao",
+   "terceira_passada": "corrigir, leve: a frente começa por artigo solto ('Os planos'). Conteúdo e as duas lacunas no mesmo índice estão certos.",
+   "frente_3": "<b>Planos de delimitação</b>: são {{c1::seis}} e apenas <u>tangenciam</u> o corpo, enquanto os de <b>secção</b> são {{c1::quatro}} e o <u>atravessam</u>.",
+   "verso_3": "Delimitation: superior/cranial, inferior/caudal, anterior/ventral, posterior/dorsal, and the right and left lateral planes.<br>Section: median, sagittal, frontal (coronal) and transverse.<br><br><img src=\"nebli-uc02-an01-delimitacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Resposta visível por contagem e por eliminação: a frente lista superior/inferior e anterior/posterior e deixa 'os dois {{c2::laterais}}', e 'seis' sai contando os seis termos escritos. Corrigido para um contraste que se decora de verdade: delimitação (6, tangenciam) × secção (4, atravessam), que também cobre L31.",
@@ -325,10 +399,11 @@
    ],
    "frente": "Os planos de <b>delimitação</b> são {{c1::seis}} e apenas <u>tangenciam</u> o corpo, e os planos de <b>secção</b> são {{c2::quatro}} e <u>atravessam</u> o corpo.",
    "verso": "Delimitation: superior/cranial, inferior/caudal, anterior/ventral, posterior/dorsal, and the right and left lateral planes.<br>Section: median, sagittal, frontal (coronal) and transverse.<br><br><img src=\"nebli-uc02-an01-delimitacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: aplicado como proposto"
   },
   {
    "key": "au-intermediarias",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: posição composta (inferior + medial) com o ponto de injeção do joelho na figura; lacuna de 1 palavra; verso dá o vizinho superolateral; figura focal e correta (joelho direito em vista anterior, lateral à esquerda de quem olha).",
@@ -339,6 +414,7 @@
   },
   {
    "key": "au-planos",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Organizador de 'Planos de secção' com 3 linhas, mas a lâmina 31 e a prova q-0262 contam quatro (mediano, sagital, frontal/coronal, transverso): lista incompleta ('lista tem que ter tudo'). Linha 1 'metades direita e esquerda: mediano' também admite 'sagital' (os sagitais dividem em partes direita e esquerda, só que desiguais); a prova P2 2023 usa 'coronal', e o card só aceita 'frontal'. Corrigido com a linha do sagital, 'iguais' no mediano e '(coronal)' ao lado. Figura do Kenhub tem muita informação (eixos e direções) e a marca KENHUB no canto: preferir o recorte só dos planos.",
@@ -354,6 +430,7 @@
   },
   {
    "key": "au-sagital",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Dois problemas: (1) c2 'perto dele é o {{paramediano}}' entrega pelo radical, a frente escreve 'plano mediano' e a resposta é para + mediano; (2) c1 'paralelos ao plano mediano' admite 'paramedianos' (a lâmina 32 escreve os dois nomes), então há duas respostas. Corrigido com 'perto ou longe dele' (só 'sagital' vale) e o paramediano passa ao verso.",
@@ -367,6 +444,7 @@
   },
   {
    "key": "au-axial",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: fato de livro (Moore) que a lâmina 35 também rotula ('Plano transverso (axial)'), situado em radiologia, lacuna de 1 palavra; verso explica a origem (transaxial). 'Transaxial' também seria aceita, mas o verso já a nomeia.",
@@ -377,6 +455,7 @@
   },
   {
    "key": "au-cortes",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: organizador em pé, critério pela relação com o eixo maior da parte (paralelo, perpendicular, fora de plano), verso explica que o eixo é o do corpo ou da parte cortada, figura da lâmina 34 limpa e focal; anatomia correta.",
@@ -387,6 +466,9 @@
   },
   {
    "key": "au-mao-pe",
+   "terceira_passada": "corrigir, grave: (1) a figura nova (khref-a5ca5df3366a9f00dbf1) destaca o plano mediano do corpo inteiro, não o da mão nem o do pé, e contradiz o card. Trocar por figura da mão ou do pé com o dedo do eixo visível (painel da lâmina 35 recortado, ou figura do Kenhub da mão). Das que abri, só a do esqueleto da mão (khref-d8e8b27509a9185b2d6f) mostra o terceiro dedo no eixo, mas destaca o polegar e já está em au-polegar. (2) Com as duas lacunas juntas a frente funciona, mas a lacuna 'médio' repete a raiz de 'mediano', que está em negrito na frente. Frente e verso propostos abaixo. A tag de imagem foi mantida, com o src a trocar.",
+   "frente_3": "<b>Plano mediano</b> da mão e do pé: na <u>mão</u> passa pelo {{c1::terceiro}} dedo, e no <u>pé</u>, pelo {{c1::segundo}}.",
+   "verso_3": "The third finger is the middle finger.<br>Fingers and toes spread away from these two axes, so abduction is measured from them.<br><br><img src=\"khref-a5ca5df3366a9f00dbf1-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Três defeitos: (1) resposta composta e arbitrária (terceiro × segundo no mesmo índice), par trocável sem mecanismo; (2) 'terceiro dedo' admite 'médio' ('dedo médio'), duas respostas; (3) a figura é uma colagem de quatro imagens com legendas minúsculas em inglês e o crédito 'Source: Mescher AL: Junqueira's Basic Histology… Copyright McGraw-Hill' (Davi: 'tirar fonte de debaixo da imagem'). O sublinhado em 'dedo' não discrimina nada. Corrigido com numeração romana em índices separados e o verso que liga III ao dedo médio e II ao segundo artelho; recortar a figura em duas peças sem crédito.",
@@ -397,11 +479,14 @@
    ],
    "frente": "O plano mediano da <b>mão</b> passa pelo dedo {{c1::III}}, e o do <b>pé</b> passa pelo dedo {{c2::II}}.",
    "verso": "Dedo III is the middle finger; dedo II is the second toe.<br>The long axis of the foot is horizontal, so a transverse section of the foot lies in the frontal plane.<br><br><img src=\"nebli-uc02-an01-maos-pes.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "corrigido com variação: índices separados (c1/c2) como proposto, mas com 'dedo médio' e 'segundo dedo' em vez de III e II, porque o lint lê algarismo romano como sigla sem nome e 'terceiro' admitia 'médio'; figura retirada (colagem com crédito visível) | segunda passada: leve, decidido: mantido 'dedo médio' sem '(III)', porque o lint do pipeline lê algarismo romano solto como sigla sem nome; o verso diz que o médio é o dedo III",
+   "resolucao": "corrigido com variação: índices separados (c1/c2) como proposto, mas com 'dedo médio' e 'segundo dedo' em vez de III e II, porque o lint lê algarismo romano como sigla sem nome e 'terceiro' admitia 'médio'; figura retirada (colagem com crédito visível) | segunda passada: leve, decidido: mantido 'dedo médio' sem '(III)', porque o lint do pipeline lê algarismo romano solto como sigla sem nome; o verso diz que o médio é o dedo III | terceira passada: frente aplicada (terceiro e segundo dedos) e figura do plano mediano do corpo retirada; fica sem figura (o Kenhub local não tem o plano da mão e do pé)",
    "segunda_passada": "leve: 'dedo médio' aceita também 'terceiro'/'III' (duas respostas leves); sugestão: '{{c1::médio}} (III)'. Fora isso, índices separados e a figura-colagem com crédito saiu: ok."
   },
   {
    "key": "au-caudal-rostral",
+   "terceira_passada": "corrigir, grave: a linha 'rumo ao rosto: rostral' entrega a resposta pela raiz (rosto, rostral), o mesmo defeito que a primeira passada apontou no sentido inverso. Trocar 'rosto' por 'face'. Leve: a figura é a mesma do IO vizinho kh-rostral (ordens 66 e 67). O resto está certo.",
+   "frente_3": "<div data-nebli-organizacao=\"true\"><b>Direções</b> na cabeça e no tronco:<br><br>- rumo à <u>face</u>, no encéfalo: {{c1::rostral}}<br>- rumo aos <u>pés</u> ou ao cóccix: {{c1::caudal}}<br>- rumo à <u>cabeça</u>: {{c2::cranial}}</div>",
+   "verso_3": "Rostral is used mostly for the brain: the frontal lobe is rostral to the cerebellum, and the cerebellum is caudal to the parietal lobe.<br><br><img src=\"khref-a183e93b34d9760f3ad3-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Entrega pelo radical: a frente escreve 'rostral' e a lacuna c2 é 'rosto' (rostral → rosto), é o anti 'colo transverso → mesocolo transverso'; c1 'cóccix' cai num detalhe da definição. Os três termos cranial/caudal/rostral formam família sem discriminador no deck. Corrigido como organizador (definição visível, termo na lacuna), que também deixa pronto o verso sobre o encéfalo.",
@@ -412,10 +497,11 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Direções</b> na cabeça e no tronco:<br><br>- rumo ao <u>rosto</u>: {{c1::rostral}}<br>- rumo aos <u>pés</u> ou ao cóccix: {{c1::caudal}}<br>- rumo à <u>cabeça</u>: {{c2::cranial}}</div>",
    "verso": "Rostral is used mostly for the brain: the frontal lobe is rostral to the cerebellum, and the cerebellum is caudal to the parietal lobe.<br><br><img src=\"nebli-uc02-an01-encefalo.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "corrigido como organizador proposto; a figura do encéfalo passou para o card novo au-planos-cortes"
+   "resolucao": "corrigido como organizador proposto; a figura do encéfalo passou para o card novo au-planos-cortes | terceira passada: frente e verso aplicados ('face' no lugar de 'rosto')"
   },
   {
    "key": "au-palmar-plantar",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "c1 'a face oposta à palmar é a {{dorsal}}' sai por oposição (palmar × dorsal) e c2 'a face que toca o solo é a plantar' é só glossa do nome; o verso troca de assunto (vértice do crânio, que não tem a ver com palmar/plantar). A relação que a prova q-0199 cobra é qual par se opõe a qual (dorsal opõe-se a palmar na mão e a plantar no pé). Corrigido para essa relação; sem figura: trazer o recorte da lâmina 36 (mão e pé).",
@@ -430,6 +516,7 @@
   },
   {
    "key": "au-eixos",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Aceitar sinônimos: a prova q-0262 chama os eixos de 'sagital' e 'transversal' e o card só aceita ântero-posterior e látero-lateral, então a resposta do aluno pode estar certa e ser marcada errada. Deixar o sinônimo ao lado da lacuna e usar o verso para o ponto que de fato confunde (eixo é linha, plano é superfície, mesmos nomes). Candidato a leech (eixo sagital/transversal × plano sagital/transverso).",
@@ -444,6 +531,7 @@
   },
   {
    "key": "au-intermedio-medio",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Organizador incompleto: a lâmina 41, o roteiro (R3: cinco critérios) e as lâminas 43 trazem interno/externo (intermédio) e proximal/distal nos membros (médio), que ficaram só no verso ('lista tem que ter tudo'). Também tem 38 palavras e respostas repetidas aos pares. Corrigido para 5 linhas (3 de intermédio, 2 de médio), no limite de cinco linhas; o card central da aula (e o maior risco de leech do deck) passa a cobrir todos os critérios.",
@@ -457,6 +545,7 @@
   },
   {
    "key": "au-camadas-perna",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Acerta pelo contexto: 'entre o superficial e o profundo, a camada é {{intermédia}}' é tautologia (a palavra 'entre' dá a resposta), e a lacuna não pede nada para decorar. O que se decora é qual músculo está em qual camada. Corrigido para pedir o sóleo; a figura (lâmina 39) é boa.",
@@ -470,6 +559,7 @@
   },
   {
    "key": "au-serie",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Quase tautologia (lateral, ?, medial → intermédio) e repete o organizador au-intermedio-medio. O valor está em saber que aqui o termo é 'intermédio' e não 'médio'. Corrigido para dizer isso; se o executor preferir, suspender e deixar só como linha de verso do organizador. Figura da lâmina 40 serve, mas tem linhas soltas e a palavra 'Proxima' cortada na borda direita.",
@@ -484,6 +574,7 @@
   },
   {
    "key": "au-medio-torax",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "'ocupa a posição {{média}}' admite 'intermédia' (a confusão exata que a aula desfaz) porque a frente não diz o critério. Basta nomear o eixo ântero-posterior na frente. Figura da lâmina 42 boa.",
@@ -496,6 +587,7 @@
   },
   {
    "key": "au-proximal",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "A lacuna cai na glossa ('raiz') e não no termo proximal; repete em parte o Kenhub kh-proximal/kh-distal. Corrigido para cobrar proximal e distal juntos (mesmo índice, para um não entregar o outro).",
@@ -509,6 +601,7 @@
   },
   {
    "key": "au-lateralidade",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Frente com 34 palavras (lint) e exemplos que a figura não mostra: o card usa rins e baço, a lâmina 44 mostra pulmões (bilateral) e estômago/coração (unilateral) e põe fígado e rins sob 'ipsilateral'. Corrigido com os exemplos da figura e frase mais curta. Candidato a leech (quatro termos parecidos).",
@@ -522,6 +615,7 @@
   },
   {
    "key": "au-partes",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: tronco = tórax, dorso, abdome e pelve, dois itens nas lacunas do mesmo índice, verso dá as outras quatro partes e a figura colorida da lâmina 47; anatomia correta (Moore).",
@@ -533,6 +627,7 @@
   },
   {
    "key": "au-regioes-mi",
+   "terceira_passada": "fora do plano atual (dividida em -a e -b), não reavaliada",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Imagem ausente em conteúdo visual (regiões do membro inferior, reclamação nº 1); a figura colorida da lâmina 47 com os números 1 a 10 já existe no deck (au-partes) e serve. Texto aprovado (femoral, genicular, crural, talocrural; poplítea no verso). Candidato a leech (nome comum × nome técnico).",
@@ -546,6 +641,7 @@
   },
   {
    "key": "au-cav-funcao",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Lacuna em verbo ('sustentam', num trio protegem/separam/sustentam que a frase completa) e em 'músculos' (ossos, ___, ligamentos): é decoreba de lista genérica que não ensina nada (anti 'lacuna em verbo'). A relação que a aula e o roteiro (R1) pedem é a paquimeria gerando as duas cavidades. Corrigido para essa relação, com a função das cavidades no verso.",
@@ -555,10 +651,11 @@
    ],
    "frente": "Pela <b>paquimeria</b>, o corpo tem dois tubos: o <u>neural</u> contém a cavidade {{c1::dorsal}} e o <u>visceral</u>, a cavidade {{c1::ventral}}.",
    "verso": "Dorsal: cranial cavity and vertebral canal (central nervous system). Ventral: thoracic and abdominopelvic cavities (viscera).<br>Cavities protect, separate and support the organs, and are bounded by bone, muscle and ligaments.<br><br><img src=\"nebli-uc02-an01-cavidades.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "corrigido como proposto (paquimeria → cavidades dorsal e ventral); sem a figura de cavidades, que ficou só em au-dorsal-ventral para não repetir a mesma figura em quatro cards (pedido de Davi: não repetir imagem)"
+   "resolucao": "corrigido como proposto (paquimeria → cavidades dorsal e ventral); sem a figura de cavidades, que ficou só em au-dorsal-ventral para não repetir a mesma figura em quatro cards (pedido de Davi: não repetir imagem) | figura mantida: mostra a cavidade torácica, uma das duas do card"
   },
   {
    "key": "au-dorsal-conteudo",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: cavidade craniana → encéfalo e canal vertebral → medula, lacunas de 1 palavra no mesmo índice, verso diz que as duas têm meninges e líquor em comum (a base da continuidade); anatomia correta.",
@@ -569,6 +666,7 @@
   },
   {
    "key": "au-dorsal-ventral",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Texto aprovado (descontínua porque o diafragma divide; dorsal contínua; verso explica meninges e líquor). Falta figura em relação espacial (a divisão pelo diafragma se desenha): usar a figura de cavidades já no deck (repete só em cartões espaciais).",
@@ -581,6 +679,7 @@
   },
   {
    "key": "au-toracica",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Texto aprovado. A figura do Kenhub (cap-1989) traz as subdivisões do mediastino e a cavidade peritoneal, que o deck deixou fora de propósito, e a marca KENHUB no canto; 'não direcionada'. Recortar só o tórax (metade superior, com pleural, pericárdica, abdominal e pélvica).",
@@ -593,6 +692,9 @@
   },
   {
    "key": "au-caixa",
+   "terceira_passada": "corrigir, leve: (1) a lacuna 'vértebras torácicas' repete a raiz de 'torácica', em negrito no começo da frente. Deixar só 'vértebras' na lacuna. (2) A figura nova é a vista inferior do diafragma: mostra o diafragma fechando a caixa, mas não o esterno, as costelas nem as vértebras, e repete o IO kh-caixa-toracica. Trocar por uma vista anterior do esqueleto do tórax, se houver. A tag foi mantida, com o src a trocar.",
+   "frente_3": "<b>Caixa torácica</b>: esterno, costelas e {{c1::vértebras}} torácicas, fechada <u>embaixo</u> pelo músculo {{c1::diafragma}}.",
+   "verso_3": "The thoracic muscles complete the wall.<br><br><img src=\"khref-0c0b55f8dc651cb94d92-back.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "c1 'costelas' é a única resposta possível de 'esterno, ___ e vértebras torácicas' (acerta pelo contexto); o que se esquece é a vértebra torácica. Mover a lacuna para 'vértebras torácicas'.",
@@ -601,10 +703,11 @@
    ],
    "frente": "<b>Caixa torácica</b>: <u>esterno</u>, costelas e {{c1::vértebras torácicas}}, fechada <u>embaixo</u> pelo músculo {{c2::diafragma}}.",
    "verso": "The thoracic muscles complete the wall.",
-   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json)"
+   "resolucao": "corrigido: frente e verso do revisor aplicados (correcoes-revisor.json) | terceira passada: frente aplicada e figura retirada (era a vista inferior do diafragma); kh-caixa-toracica retirado e a estrutura declarada fora com motivo"
   },
   {
    "key": "au-pelvica-conteudo",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: bexiga, intestino grosso e órgãos reprodutores internos (lâmina 60), lacunas curtas, verso traz o vizinho (conteúdo da cavidade abdominal) que a aula pede; anatomia correta.",
@@ -615,6 +718,7 @@
   },
   {
    "key": "au-abd-limites",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Texto aprovado (fechada na frente e nos lados pela musculatura ântero-lateral e atrás pela profunda posterior: é o ponto da prova P23-2). Falta figura em limite espacial; usar a figura de cavidades do deck.",
@@ -627,6 +731,7 @@
   },
   {
    "key": "au-pelve-limite",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: assoalho pélvico = períneo é a equivalência que a lâmina 62 e a prova P23-2 usam; lacuna de 1 palavra; verso curto. Observação: na nomenclatura estrita o assoalho pélvico (diafragma da pelve) e o períneo são vizinhos, mas aqui segue a aula e o gabarito.",
@@ -637,6 +742,7 @@
   },
   {
    "key": "au-abdominopelvica",
+   "terceira_passada": "corrigir, leve: frente e verso certos, e a figura mostra exatamente a abertura superior. Só que é o mesmo arquivo do IO vizinho kh-abertura-superior-pelve (ordens 160 e 161). Afastar as duas notas na ordem ou usar aqui a figura de cavidades em vista sagital.",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Lacuna 'pelve óssea' repete o radical de 'pélvica' na frente e admite 'abertura superior da pelve' e 'pelve verdadeira' (as três formas aparecem na lâmina 63, em R2 e em P23-3). Corrigido para um nome único, 'abertura superior', e o verso conduz a 'pelve verdadeira'. Falta figura em relação espacial.",
@@ -646,7 +752,7 @@
    ],
    "frente": "<b>Cavidade abdominopélvica</b>: o <u>limite virtual</u> entre a cavidade abdominal e a pélvica passa pela {{c1::abertura superior}} da pelve óssea.",
    "verso": "Below the inlet lies the true pelvis. The two parts are continuous, with no wall between them.<br><br><img src=\"nebli-uc02-an01-cavidades.png\" style=\"width:100%;max-width:850px;height:auto\">",
-   "resolucao": "corrigido como proposto (lacuna 'abertura superior'); sem repetir a figura de cavidades; o IO do Kenhub da abertura superior da pelve vem logo depois"
+   "resolucao": "corrigido como proposto (lacuna 'abertura superior'); sem repetir a figura de cavidades; o IO do Kenhub da abertura superior da pelve vem logo depois | figura igual à do IO vizinho mantida (repetição entre cloze e IO, aceita)"
   },
   {
    "key": "io-decubito-dorsal",
@@ -827,6 +933,7 @@
   },
   {
    "key": "au-subdisciplinas",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: dois clozes de 1 palavra em ramos que a lâmina 4 liga à macroscópica; anatomia correta; sublinhado em 'microscópicos'. Verso curto e um pouco vago ('fourth link'), sem custo.",
@@ -837,6 +944,7 @@
   },
   {
    "key": "au-pelve-sexo",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: organizador de 2 linhas, números 80–85° e 50–60° e forma da abertura batem com a lâmina 22; figura inteira, sem rodapé de crédito, focal nas duas pelves (os quadrinhos da mão são da lâmina, inofensivos); anatomia correta.",
@@ -847,6 +955,7 @@
   },
   {
    "key": "au-corte-pe",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Sem '(coronal)': a resposta 'coronal' (termo da prova P2 2023) seria marcada errada, e falta figura em relação espacial. Corrigido.",
@@ -860,6 +969,7 @@
   },
   {
    "key": "au-planos-cortes",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: mediano e frontal são verticais, logo dão corte longitudinal; 'transverso' fora da lacuna, sem radical entregue; figura do encéfalo da lâmina 46 (com muita legenda, mas focal o bastante).",
@@ -870,6 +980,7 @@
   },
   {
    "key": "au-diafragma-niveis",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: T8 (VCI), T10 (esôfago e vagos), T12 (aorta, ducto torácico, ázigo) corretos; organizador em pé, mnemônico no verso, 2 índices. Figura é a lâmina 58 (inclui o erro 'Hiato aótico' do slide, detalhe leve).",
@@ -950,6 +1061,7 @@
   },
   {
    "key": "au-formas-1-a",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: título, duas linhas e lacunas no mesmo índice (c1), sinônimo 'regional' fora da lacuna, sem resposta por oposição; figura não se aplica.",
@@ -960,6 +1072,7 @@
   },
   {
    "key": "au-formas-1-b",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: sistêmica e seccional no mesmo índice, critérios distintos, nada visível; verso serve às duas metades.",
@@ -970,6 +1083,7 @@
   },
   {
    "key": "au-termo-descritivo-a",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: formato e tamanho com itálico só na palavra que carrega o critério; as duas lacunas se recuperam juntas.",
@@ -980,6 +1094,7 @@
   },
   {
    "key": "au-termo-descritivo-b",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: localização e função, 'adutor' em itálico resolve a ambiguidade do magno; verso avisa do magnus.",
@@ -990,6 +1105,7 @@
   },
   {
    "key": "au-fatores-a",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "O verso de -a fala de evolução e altitude, que é linha de -b, e deixa a pelve (linha de -a) sem lugar certo. Texto das linhas aprovado.",
@@ -1002,6 +1118,7 @@
   },
   {
    "key": "au-fatores-b",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "O verso fala da pelve, que é de -a; falta aqui o que cada linha explica. Lacunas c1/c2 sem entrega.",
@@ -1010,10 +1127,11 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Fatores de variação anatômica</b>:<br><br>- <u>Australopithecus</u> a Homo sapiens: {{c1::evolução}}<br>- <u>constituição</u> corporal: {{c2::biotipo}}</div>",
    "verso": "Evolution also shapes populations over time, for example a larger lung capacity at altitude.<br>Body type (biotipo) is classified by height and by body composition.",
-   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json)"
+   "resolucao": "terceira passada: aplicado como proposto (organizador dividido em notas de até 3 lacunas, regra C4 de 16/11; ajustes de cada metade em correcoes-divisao.json) | lacunas em índice único (c1 + c1), como proposto"
   },
   {
    "key": "au-principios-a",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: antimeria e metameria no mesmo índice, critérios distintos; verso e figura (lâmina 27) servem a esta metade.",
@@ -1024,6 +1142,7 @@
   },
   {
    "key": "au-principios-b",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "O verso é o de antimeria/metameria (outra metade) e não fala de paquimeria nem estratimeria. Corrigido o verso.",
@@ -1036,6 +1155,7 @@
   },
   {
    "key": "au-planos-a",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: mediano (metades iguais) e frontal (coronal) no mesmo índice; figura do Kenhub só nesta metade; verso diz que o sagital paralelo existe.",
@@ -1046,6 +1166,7 @@
   },
   {
    "key": "au-planos-b",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "Verso repete o de -a, incluindo 'Frontal = coronal', que não é desta metade. Lacunas no mesmo índice, sem entrega ('desiguais' separa o sagital do mediano).",
@@ -1058,6 +1179,7 @@
   },
   {
    "key": "au-intermedio-medio-a",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Resposta por oposição dentro da nota: só existem dois termos, então no c2 as duas linhas de 'intermédio' ficam visíveis e 'médio' sai por eliminação (e no c1 a linha de 'médio' fica visível). Corrigido com as três lacunas no mesmo índice c1, que sai pelo critério e não pelo que sobrou.",
@@ -1071,6 +1193,7 @@
   },
   {
    "key": "au-intermedio-medio-b",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "grave",
    "problema": "Mesma oposição, agora completa: com só duas linhas, ver 'médio' em uma entrega 'intermédio' na outra (c1 × c2). Corrigido com as duas lacunas no índice c1.",
@@ -1084,26 +1207,30 @@
   },
   {
    "key": "au-lateralidade-a",
+   "terceira_passada": "corrigir, leve: frente certa. O verso fala de ipsilateral e contralateral, que são as linhas da outra metade (-b). Verso proposto com os exemplos desta metade.",
+   "verso_3": "Paired organs such as the lungs and the kidneys are bilateral.<br>Single organs such as the stomach, the liver and the spleen are unilateral.<br><br><img src=\"nebli-uc02-an01-lateralidade.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: com par/sem par, exemplos que a figura mostra (pulmões, estômago), figura só nesta metade; as duas lacunas no mesmo índice.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "terceira passada: verso aplicado no arquivo das metades"
   },
   {
    "key": "au-lateralidade-b",
+   "terceira_passada": "corrigir, leve: frente e verso certos. A figura é o mesmo arquivo da nota vizinha au-lateralidade-a (ordens 87 e 88). Recortar para esta metade só o painel de ipsilateral e contralateral da lâmina 44, ou usar outra figura.",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: ipsilateral e contralateral no mesmo índice; verso com os exemplos (fígado e rim direito; baço); sem figura, o conteúdo é relacional e a figura está em -a.",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "figura igual à da nota vizinha mantida (mesma lâmina, duas metades do organizador)"
   },
   {
    "key": "au-regioes-mi-a",
+   "terceira_passada": "ok",
    "veredito": "ok",
    "gravidade": "",
    "problema": "Aprovado: femoral e genicular no mesmo índice; figura numerada só nesta metade e o verso a explica.",
@@ -1114,6 +1241,7 @@
   },
   {
    "key": "au-regioes-mi-b",
+   "terceira_passada": "ok",
    "veredito": "corrigir",
    "gravidade": "leve",
    "problema": "O verso manda olhar os 'numbers on the figure', mas a figura ficou só em -a. Corrigido: sem referência à figura.",
@@ -1271,7 +1399,7 @@
   "media_palavras": 20.2,
   "cards_com_figura": 86
  },
- "plan_hash_final": "d9b6804f4a8387c7",
+ "plan_hash_final": "95060f80ffaae51d",
  "pos_instalacao": [
   {
    "origem": "formatação final independente, rodada 1 (43 aprovados, 7 reprovados)",
@@ -1292,5 +1420,9 @@
     "au-intermedio-medio-b": "nota só com os três critérios de médio; assim uma resposta não sai por exclusão da outra dentro da nota"
    }
   }
+ ],
+ "decisoes_executor": [
+  "17/11, F-20261116-CLAUDE-03 e -05: 12 frases em índice único; 14 clozes com figura do Kenhub; estruturas das lâminas com IO do Kenhub ou associação (conteúdo das cavidades e, a pedido do revisor, rim, baço, adrenal, pleura parietal, nervo espinal, dura-máter, gastrocnêmio, sóleo, tibial posterior, vastos, cuneiformes, pelve); sem nota no Kenhub local e por isso sem IO: pulmão inteiro, ângulo do esterno, óstio interno da uretra, cavidade oral, períneo; fusão de kh-txt-interno com kh-txt-externo não aplicada (são clozes do próprio Kenhub); os 12 organizadores em c1/c1/c2 ficam como estão e a opção de índice único vai para Davi decidir; as quatro terminologias (lâmina 13) e os pontos de ausculta (lâmina 11) ficam fora, como o revisor admite",
+  "formatação pós-feedback (17/11): versos de au-subdisciplinas e au-sistemas-agrupados sem citar a lâmina; au-cav-funcao com a figura do Kenhub que mostra a cavidade ventral e a dorsal de perfil"
  ]
 }

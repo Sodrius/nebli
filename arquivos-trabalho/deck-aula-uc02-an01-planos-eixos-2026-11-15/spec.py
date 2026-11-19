@@ -5,7 +5,7 @@
 import pathlib as _pl, re as _re, sys as _sys
 HERE = _pl.Path(__file__).parent
 _sys.path.insert(0, str(HERE.parents[1]))
-from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar
+from nebli.spec_lib import ak, au, sh, kh, acervo, ORG, finalizar, _call
 
 PIPELINE_VERSAO = 20
 REESCRITA_MOTIVOS = {
@@ -41,6 +41,13 @@ L = LESSON
 K = lambda nid, cod, bloco, alvo, slide, motivo, **kw: acervo(nid, cod, bloco, alvo, slide, motivo, lesson=L, run_id=RUN_ID, **kw)
 FOR, TER, POS, CON, PRI, PLA, DIR, REL, REG, CAV = ("A-formas-de-estudo", "B-terminologia", "C-posicao-anatomica", "D-conceitos-variacao",
     "E-construcao-corporea", "F-planos-e-cortes", "G-direcoes-e-eixos", "H-relacao-e-lateralidade", "I-regioes", "J-cavidades")
+_CORN = {"V": "verde", "A": "azul", "R": "rosa"}
+def KH(key, nid, cod, bloco, alvo, slide, motivo, itens):
+    """IO do Kenhub; se a nota já tem cópia NEBLI viva em outra aula, entra por associação, sem duplicar."""
+    vivas = _call("findNotes", query=f'"tag:NEBLI::source::nid-{nid}" -"tag:NEBLI::retirado::*" -"tag:NEBLI::run::{RUN_ID}"')
+    if vivas:
+        return sh(vivas[0], _CORN[cod[0]], bloco, alvo, slide, motivo + "; a nota já é de outra aula e entra aqui por associação", itens=list(itens))
+    return kh("kh-" + key, nid, cod, bloco, alvo, slide, motivo, itens=list(itens))
 IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: IMG(f"nebli-uc02-an01-{n}.png")
 SEM = "busquei em AnKing, MCAT, AnatoKing, Dope, BlueLink e Kenhub (busca/anking.txt e semantica.jsonl); "
@@ -82,10 +89,78 @@ EXCLUIDOS = [
  (1496586390409, "AnKing tumores neurogênicos no mediastino posterior: clínica, fora da aula"),
 ]
 FORA_DO_RECORTE = []
+ESTRUTURAS_FORA = {
+ "Caixa torácica": "a figura da nota do Kenhub é a vista inferior do diafragma e não mostra a caixa; a caixa entra pelo cloze de seus componentes e pelos IO de esterno, costelas e vértebras torácicas",
+ "Aorta": "citada só como exemplo numa figura de corte; é card da Anatomia 05 e 06",
+ "Axônio": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Neurônios": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Periférico": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Pelos": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Central": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Sistema nervoso central": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Sistema nervoso periférico": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Sistema nervoso simpático": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Substância cinzenta": "aparece só na prova P4 de anatomia, em questão de sistema nervoso, que não é assunto desta aula",
+ "Cavidade nasal": "rótulo de figura de corte usada para mostrar os planos; a estrutura é de outra UC",
+ "Cerebelo": "rótulo de figura de corte usada para mostrar os planos; a estrutura é de outra UC",
+ "Língua": "rótulo de figura de corte usada para mostrar os planos; a estrutura é de outra UC",
+ "Lobo frontal": "rótulo de figura de corte usada para mostrar os planos; a estrutura é de outra UC",
+ "Lobo parietal": "rótulo de figura de corte usada para mostrar os planos; a estrutura é de outra UC",
+ "Medula": "palavra dentro de 'medula espinal', que tem card",
+ "Fíbula": "osso citado só como exemplo de lateral e medial; é card da Anatomia 02",
+ "Tíbia": "osso citado só como exemplo de lateral e medial; é card da Anatomia 02",
+ "Mamilo": "citado só como referência de uma linha de superfície; a estrutura é de outra UC",
+ "Ossos do tarso": "citados só no exemplo do tornozelo; são card da Anatomia 02",
+ "Óstio externo da uretra": "citado só num exemplo de termo de posição; é de outra UC",
+ "Uretra": "citada só num exemplo de termo de posição; é de outra UC",
+ "Tecido adiposo": "citado só na estratificação das camadas; é assunto da Histologia",
+ "Tuba auditiva": "exemplo de epônimo (trompa de Eustáquio), que tem card; a estrutura é de outra UC"
+}
 
 CARDS = [
  # ---------- A. O que é anatomia e as formas de estudá-la (lâminas 3–12)
- au("au-anatomia-etimologia", "<b>Anatomia</b> vem do grego <i>ana</i> (de alto a baixo) e <i>tome</i> ({{c1::corte}}), e desde o século 17 seu estudo se baseia na {{c2::dissecação}} de cadáveres.",
+ # ---------- estruturas citadas nas lâminas e achadas pelo gate nebli.estruturas (F-20261116-CLAUDE-03)
+ KH("coracao", 1792603706975, "R-detalhe", CAV, "coração", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("pericardio", 1792571968909, "R-detalhe", CAV, "pericárdio", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("esofago", 1792540111332, "R-detalhe", CAV, "esôfago", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("traqueia", 1792540111322, "R-detalhe", CAV, "traqueia", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("estomago", 1792540111333, "R-detalhe", CAV, "estômago", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("figado", 1792540111350, "R-detalhe", CAV, "fígado", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("vesicula-biliar", 1792540111351, "R-detalhe", CAV, "vesícula biliar", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("pancreas", 1792540111352, "R-detalhe", CAV, "pâncreas", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("intestino-delgado", 1792540111334, "R-detalhe", CAV, "intestino delgado", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("intestino-grosso", 1792540111338, "R-detalhe", CAV, "intestino grosso", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("bexiga", 1792540111356, "R-detalhe", CAV, "bexiga", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("peritonio", 1792601428886, "R-detalhe", CAV, "peritônio", 48, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L48"]),
+ KH("encefalo", 1792540111289, "A-aula", CAV, "encéfalo", 27, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L27"]),
+ KH("medula-espinal", 1792540111294, "A-aula", CAV, "medula espinal", 27, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L27"]),
+ KH("cranio", 1792517964965, "A-aula", CAV, "crânio", 27, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L27"]),
+ KH("coluna-vertebral", 1792517964964, "A-aula", CAV, "coluna vertebral", 27, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L27"]),
+ KH("esterno", 1792517964871, "A-aula", CAV, "esterno", 53, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L53"]),
+ KH("costelas", 1792517964963, "A-aula", CAV, "costelas", 53, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L53"]),
+ KH("vertebras-toracicas", 1792517964969, "A-aula", CAV, "vértebras torácicas", 53, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L53"]),
+ KH("musculo-piriforme", 1792540111887, "R-detalhe", TER, "músculo piriforme", 5, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ KH("musculo-latissimo-do-dorso", 1792517964907, "R-detalhe", TER, "músculo latíssimo do dorso", 5, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ KH("musculo-temporal", 1792591018399, "R-detalhe", TER, "músculo temporal", 5, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ KH("musculo-adutor-magno", 1792517965023, "R-detalhe", TER, "músculo adutor magno", 5, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ KH("musculo-fibular-terceiro", 1792540112070, "R-detalhe", TER, "músculo fibular terceiro", 5, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ KH("ligamento-inguinal", 1792517964884, "R-detalhe", REG, "ligamento inguinal", 59, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L59"]),
+ KH("sistema-cardiovascular", 1792517965096, "R-detalhe", FOR, "sistema cardiovascular", 5, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L5"]),
+ KH("coccix", 1792517964972, "R-detalhe", DIR, "cóccix", 29, "estrutura citada nas lâminas da aula, achada pelo gate de estruturas (F-20261116-CLAUDE-03)", ["L29"]),
+ KH("rim", 1792540111353, "R-detalhe", CAV, "rim", 60, "estrutura escrita na lâmina 60, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L60"]),
+ KH("baco", 1792540111409, "R-detalhe", CAV, "baço", 60, "estrutura escrita na lâmina 60, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L60"]),
+ KH("glandula-adrenal", 1792540111364, "R-detalhe", CAV, "glândula adrenal (suprarrenal)", 60, "estrutura escrita na lâmina 60, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L60"]),
+ KH("pleura-parietal", 1792571968950, "R-detalhe", CAV, "pleura parietal", 55, "estrutura escrita na lâmina 55, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L55"]),
+ KH("nervo-espinal", 1792602484558, "R-detalhe", CAV, "nervo espinal", 50, "estrutura escrita na lâmina 50, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L50"]),
+ KH("dura-mater", 1792602484561, "R-detalhe", CAV, "dura-máter (meninge)", 49, "estrutura escrita na lâmina 49, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L49"]),
+ KH("gastrocnemio", 1792540111900, "R-detalhe", REL, "músculo gastrocnêmio", 39, "estrutura escrita na lâmina 39, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L39"]),
+ KH("soleo", 1792540111901, "R-detalhe", REL, "músculo sóleo", 39, "estrutura escrita na lâmina 39, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L39"]),
+ KH("tibial-posterior", 1792540111902, "R-detalhe", REL, "músculo tibial posterior", 39, "estrutura escrita na lâmina 39, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L39"]),
+ KH("vasto-lateral", 1792540111896, "R-detalhe", REL, "músculo vasto lateral", 40, "estrutura escrita na lâmina 40, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L40"]),
+ KH("vasto-medial", 1792540111897, "R-detalhe", REL, "músculo vasto medial", 40, "estrutura escrita na lâmina 40, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L40"]),
+ KH("ossos-cuneiformes", 1792540111880, "R-detalhe", REL, "ossos cuneiformes", 40, "estrutura escrita na lâmina 40, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L40"]),
+ KH("pelve", 1792540111870, "R-detalhe", CAV, "pelve óssea", 62, "estrutura escrita na lâmina 62, apontada pelo revisor na terceira passada (F-20261116-CLAUDE-03)", ["L62"]),
+ au("au-anatomia-etimologia", "<b>Anatomia</b> vem do grego <i>ana</i> (de alto a baixo) e <i>tome</i> ({{c1::corte}}), e desde o século 17 seu estudo se baseia na {{c1::dissecação}} de cadáveres.",
     "R-detalhe", FOR, "etimologia de anatomia e dissecação", 3, "abre a aula: a anatomia nasce do corte",
     extra="Dissection: <i>dis</i> (apart) + <i>sectio</i> (cut).<br>Histology, cell biology and embryology are its microscopic and developmental branches.",
     itens=["L3", "L4"], lacuna=SEM + "nenhum card traz a origem do termo anatomia nem a dissecação como método"),
@@ -110,7 +185,7 @@ CARDS = [
     "A-aula", TER, "critérios dos nomes anatômicos", 14, "lâmina 14: a terminologia é descritiva",
     extra="Piriform = pear-shaped. Latissimus = widest. Adductor names the movement.<br>Terms are in Latin (Terminologia Anatomica) and translated into each language.",
     itens=["L13", "L14"], lacuna=SEM + "nenhum card ensina os critérios de formação dos nomes anatômicos"),
- au("au-eponimo", "Termos com <b>nome de pessoa</b>, como <i>trompa de Eustáquio</i>, são {{c1::epônimos}} e foram retirados da Terminologia Anatômica, que usa {{c2::tuba auditiva}}.",
+ au("au-eponimo", "Termos com <b>nome de pessoa</b>, como <i>trompa de Eustáquio</i>, são {{c1::epônimos}} e foram retirados da Terminologia Anatômica, que usa {{c1::tuba auditiva}}.",
     "A-aula", TER, "epônimos fora da terminologia anatômica", 15, "lâmina 15: terminologia anatômica × clínica",
     extra="Eponyms say nothing about shape or place. The angle of Louis became the sternal angle.<br>The list fell from about 20,000 to 5,000 terms.",
     itens=["L15"], lacuna=SEM + "a busca por eponym só traz cards clínicos"),
@@ -120,7 +195,7 @@ CARDS = [
     lacuna=SEM + "nenhum acervo traz a regra das abreviações anatômicas"),
  # ---------- C. Posição anatômica e decúbitos (17–18)
  kh("kh-posicao-anatomica", 1792517964837, "V-pilar", POS, "posição anatômica", 17, "lâmina 17: a referência de toda descrição", itens=["L17"]),
- au("au-posicao", "Na <b>posição anatômica</b>, o corpo está em pé, com as <u>palmas</u> voltadas para {{c1::a frente}} e os <u>pés</u> {{c2::paralelos}}.",
+ au("au-posicao", "Na <b>posição anatômica</b>, o corpo está em pé, com as <u>palmas</u> voltadas para {{c1::a frente}} e os <u>pés</u> {{c1::paralelos}}.",
     "V-pilar", POS, "critérios da posição anatômica", 17, "lâmina 17 e roteiro: descrever a posição anatômica",
     extra="So the thumbs point laterally and the forearms are supinated.<br>Every description assumes this position, even when the patient is lying down.",
     itens=["L17", "MO5"], lacuna=SEM + "o Kenhub só identifica a figura; nenhum card cobra os critérios da posição"),
@@ -140,7 +215,7 @@ CARDS = [
  io("io-trendelenburg", "Trendelenburg position", "rosa", POS, 18, "lâmina 18: posição de Trendelenburg", ["L18"],
     lines=["Posição de Trendelemburg"], clip=_P18, remarks="Supine with the <b>head lower</b> than the legs"),
  # ---------- D. Normal, variação, anomalia; fatores e biotipos (19–26)
- au("au-normal", "Em anatomia, <b>normal</b> é o que aparece na {{c1::maioria}} das pessoas, um <u>critério</u> puramente {{c2::estatístico}}.",
+ au("au-normal", "Em anatomia, <b>normal</b> é o que aparece na {{c1::maioria}} das pessoas, um <u>critério</u> puramente {{c1::estatístico}}.",
     "A-aula", CON, "conceito de normal", 19, "lâmina 19 e roteiro: definir normal",
     extra="Five fingers on each hand is normal in this sense.", itens=["L19"], lacuna=SEM + "nenhum card define normal em anatomia"),
  au("au-conceitos", ORG("<b>Fora do padrão</b> anatômico, pelo efeito na função:<br><br>- <u>sem prejuízo</u> funcional: {{c1::variação}}<br>- prejuízo da função, <u>compatível com a vida</u>: {{c1::anomalia}}<br>- prejuízo <u>incompatível com a vida</u>: {{c2::monstruosidade}}"),
@@ -172,7 +247,7 @@ CARDS = [
     extra="The subcutaneous tissue carries fat, vessels and nerves." + FIG("estratimeria"), itens=["L28"],
     lacuna=SEM + "nenhum card cobra a sequência das camadas de um membro"),
  # ---------- F. Planos de delimitação, de secção e cortes (29–35)
- au("au-delimitacao", "<b>Planos de delimitação</b> são os {{c1::seis}} planos <u>tangentes ao corpo</u>: superior e inferior, anterior e posterior, e os dois {{c2::laterais}}.",
+ au("au-delimitacao", "<b>Planos de delimitação</b> são os {{c1::seis}} planos <u>tangentes ao corpo</u>: superior e inferior, anterior e posterior, e os dois {{c1::laterais}}.",
     "A-aula", PLA, "seis planos de delimitação", 29, "lâmina 29 e roteiro: quais são os planos de delimitação",
     extra="Superior = cranial, inferior = caudal, anterior = ventral, posterior = dorsal." + FIG("delimitacao"), itens=["L29"],
     lacuna=SEM + "os acervos só têm planos de secção"),
@@ -186,7 +261,7 @@ CARDS = [
     itens=["L31", "L32", "L33", "Q0262", "Q0200"], lacuna=SEM + "o Kenhub identifica cada plano na figura, mas nenhum card reúne os planos pelo que dividem"),
  kh("kh-plano-mediano", 1792517964840, "V-pilar", PLA, "plano mediano", 32, "lâmina 32 e P2 2023", itens=["L32", "Q0200"]),
  kh("kh-plano-sagital", 1792517964838, "V-pilar", PLA, "plano sagital", 32, "lâmina 32 e P2 2023", itens=["L32", "Q0200"]),
- au("au-sagital", "Planos <u>verticais</u> <b>paralelos ao plano mediano</b> são planos {{c1::sagitais}}, e o que passa <u>perto dele</u> é o {{c2::paramediano}}.",
+ au("au-sagital", "Planos <u>verticais</u> <b>paralelos ao plano mediano</b> são planos {{c1::sagitais}}, e o que passa <u>perto dele</u> é o {{c1::paramediano}}.",
     "A-aula", PLA, "sagital × paramediano", 32, "lâmina 32 e Moore: sagital, paramediano e linha mediana",
     extra="The median line is where the median plane meets the body surface, not a synonym of it." + FIG("planos-seccao"),
     itens=["L32", "MO1"], lacuna=SEM + "nenhum card separa sagital, paramediano e linha mediana"),
@@ -216,7 +291,7 @@ CARDS = [
  kh("kh-cranial", 1792517964849, "A-aula", DIR, "cranial", 36, "lâmina 36: cranial, em direção à cabeça", itens=["L36"]),
  kh("kh-caudal", 1792517964850, "A-aula", DIR, "caudal", 36, "lâmina 36: caudal; o Kenhub chama de 'Inferior', a aula e o Moore de caudal", nome="Caudal", itens=["L36", "L46"]),
  kh("kh-rostral", 1792517964851, "A-aula", DIR, "rostral", 36, "lâminas 36 e 46: rostral no encéfalo", itens=["L36", "L46"]),
- au("au-caudal-rostral", "<b>Caudal</b> significa <u>em direção</u> aos pés ou ao {{c1::cóccix}}, e <b>rostral</b> significa em direção ao {{c2::rosto}}.",
+ au("au-caudal-rostral", "<b>Caudal</b> significa <u>em direção</u> aos pés ou ao {{c1::cóccix}}, e <b>rostral</b> significa em direção ao {{c1::rosto}}.",
     "A-aula", DIR, "caudal e rostral", 36, "lâminas 36 e 46 e q-0199: rostral não é par de plantar",
     extra="Rostral is used mostly for the brain: the frontal lobe is rostral to the cerebellum." + FIG("encefalo"),
     itens=["L36", "Q0199"], lacuna=SEM + "a busca por rostral caudal só traz núcleos do tronco; nenhum card define os termos"),
@@ -228,7 +303,7 @@ CARDS = [
     lacuna=SEM + "a busca por proximal distal traz néfron e fármaco; nenhum card dá o critério"),
  kh("kh-palmar", 1792517964860, "A-aula", DIR, "palmar", 36, "lâmina 36: face palmar da mão", itens=["L36"]),
  kh("kh-plantar", 1792517964861, "A-aula", DIR, "plantar", 36, "lâmina 36: face plantar do pé", itens=["L36"]),
- au("au-palmar-plantar", "Na <u>mão</u>, a face oposta à <b>palmar</b> é a {{c1::dorsal}}, e no <u>pé</u> a face que toca o solo é a {{c2::plantar}}.",
+ au("au-palmar-plantar", "Na <u>mão</u>, a face oposta à <b>palmar</b> é a {{c1::dorsal}}, e no <u>pé</u> a face que toca o solo é a {{c1::plantar}}.",
     "A-aula", DIR, "palmar/dorsal e plantar/dorsal", 36, "lâmina 36 e q-0199 (P3 da turma 108): pares de opostos",
     extra="Dorsum: the upper side of the foot, tongue and nose, and the back of the hand.<br>Superior points to the vertex, the highest point of the skull.",
     itens=["L36", "Q0199", "MO4"], lacuna=SEM + "nenhum card cobra os pares de faces da mão e do pé"),
@@ -296,7 +371,7 @@ CARDS = [
  kh("kh-tornozelo", 1792517964944, "A-aula", REG, "tornozelo (região talocrural)", 47, "lâmina 47: regiões 8 e 9", itens=["L47"]),
  kh("kh-pe", 1792517964945, "A-aula", REG, "pé", 47, "lâmina 47: região 10", itens=["L47"]),
  # ---------- J. Cavidades do corpo (48–63)
- au("au-cav-funcao", "<b>Cavidades do corpo</b>: protegem, separam e {{c1::sustentam}} os <u>órgãos internos</u>, e são <u>delimitadas</u> por ossos, {{c2::músculos}} e ligamentos.",
+ au("au-cav-funcao", "<b>Cavidades do corpo</b>: protegem, separam e {{c1::sustentam}} os <u>órgãos internos</u>, e são <u>delimitadas</u> por ossos, {{c1::músculos}} e ligamentos.",
     "R-detalhe", CAV, "função e limites das cavidades", 48, "lâmina 48: para que servem as cavidades",
     extra="Two cavities follow from pachymery: dorsal (neural) and ventral (visceral)." + FIG("cavidades"), itens=["L48", "R1"],
     lacuna=SEM + "nenhum card dá a função geral das cavidades do corpo"),
@@ -308,7 +383,7 @@ CARDS = [
     extra="Both are bounded by bone and lined by the meninges, with cerebrospinal fluid.", itens=["L50", "P23-1"],
     lacuna=SEM + "o Kenhub só identifica as cavidades; nenhum card dá o conteúdo das duas juntas"),
  kh("kh-cav-ventral", 1792517964946, "V-pilar", CAV, "cavidade ventral", 51, "lâmina 51 e P2 2023", nome="Cavidade ventral", itens=["L51"]),
- au("au-dorsal-ventral", "<b>Cavidade ventral</b>: é <u>descontínua</u> porque o músculo {{c1::diafragma}} a divide em torácica e {{c2::abdominopélvica}}, enquanto a dorsal é contínua.",
+ au("au-dorsal-ventral", "<b>Cavidade ventral</b>: é <u>descontínua</u> porque o músculo {{c1::diafragma}} a divide em torácica e {{c1::abdominopélvica}}, enquanto a dorsal é contínua.",
     "V-pilar", CAV, "dorsal contínua × ventral descontínua", 51, "lâminas 49 e 51, roteiro e P2 2023 (a alternativa incorreta troca as duas)",
     extra="The dorsal cavity shares meninges and cerebrospinal fluid along its whole length.", itens=["L49", "L51", "P23-1", "R1"],
     lacuna=SEM + "nenhum card cobra a continuidade das cavidades"),
@@ -318,7 +393,7 @@ CARDS = [
     "V-pilar", CAV, "subdivisões da cavidade torácica", 53, "lâminas 53 a 57, roteiro e P2 2023",
     extra="The pericardial cavity lies inside the mediastinum." + IMG("khatlas-1989-en.jpg"), itens=["L53", "L55", "L56", "L57", "P23-2"],
     lacuna=SEM + "o AnatoKing só lista conteúdo do tórax numa figura; nenhum card reúne as partes da cavidade torácica"),
- au("au-caixa", "<b>Caixa torácica</b>: <u>esterno</u>, {{c1::costelas}} e vértebras torácicas, fechada <u>embaixo</u> pelo músculo {{c2::diafragma}}.",
+ au("au-caixa", "<b>Caixa torácica</b>: <u>esterno</u>, {{c1::costelas}} e vértebras torácicas, fechada <u>embaixo</u> pelo músculo {{c1::diafragma}}.",
     "A-aula", CAV, "componentes da caixa torácica", 54, "lâmina 54 e roteiro: o que compõe a caixa torácica",
     extra="The thoracic muscles complete the wall.", itens=["L54"], lacuna=SEM + "a nota Kenhub 'Caixa torácica' tem figura que não mostra a caixa; nenhum outro card a define"),
  kh("kh-cav-pleural", 1792517964958, "A-aula", CAV, "cavidade pleural", 55, "lâmina 55", itens=["L55"]),
@@ -345,7 +420,7 @@ CARDS = [
     extra="The diaphragm is the roof, and the lumbar spine lies behind.", itens=["L59", "L61", "P23-2"],
     lacuna=SEM + "nenhum card dá os limites da cavidade abdominal"),
  kh("kh-cav-pelvica", 1792517964952, "A-aula", CAV, "cavidade pélvica", 60, "lâminas 60 e 62", itens=["L60", "L62"]),
- au("au-pelvica-conteudo", "<b>Cavidade pélvica</b>: contém a {{c1::bexiga urinária}}, parte do <u>intestino grosso</u> e os órgãos {{c2::reprodutores}} <u>internos</u>.",
+ au("au-pelvica-conteudo", "<b>Cavidade pélvica</b>: contém a {{c1::bexiga urinária}}, parte do <u>intestino grosso</u> e os órgãos {{c1::reprodutores}} <u>internos</u>.",
     "A-aula", CAV, "conteúdo da cavidade pélvica", 60, "lâmina 60: abdominal × pélvica",
     extra="The abdominal cavity holds the kidneys, adrenals, stomach, spleen, liver, gallbladder, pancreas and most of the intestine.", itens=["L60"],
     lacuna=SEM + "o cloze do Kenhub cobre a cavidade abdominal; falta o conteúdo da pélvica"),
@@ -358,7 +433,7 @@ CARDS = [
     itens=["L59", "L63", "P23-3", "R2"], lacuna=SEM + "o Kenhub identifica a abertura superior da pelve; nenhum card diz que ela separa as duas cavidades"),
  kh("kh-abertura-superior-pelve", 1792601428811, "A-aula", CAV, "abertura superior da pelve", 63, "lâmina 63: o limite entre as cavidades", itens=["L63", "P23-3"]),
  # ---------- faltas de completude apontadas pelo revisor único (15/11)
- au("au-subdisciplinas", "<b>Anatomia macroscópica</b>: liga-se a ramos <u>microscópicos</u> e do desenvolvimento, que são a {{c1::histologia}}, a biologia celular e a {{c2::embriologia}}.",
+ au("au-subdisciplinas", "<b>Anatomia macroscópica</b>: liga-se a ramos <u>microscópicos</u> e do desenvolvimento, que são a {{c1::histologia}}, a biologia celular e a {{c1::embriologia}}.",
     "R-detalhe", FOR, "subdisciplinas da anatomia", 4, "lâmina 4: subdisciplinas",
     extra="Evolutionary biology is the fourth link shown on the slide.", itens=["L4"], lacuna=SEM + "nenhum card liga a anatomia às suas subdisciplinas"),
  au("au-pelve-sexo", ORG("<b>Pelve</b>, variação por sexo:<br><br>- ângulo subpúbico <u>80–85°</u>, abertura superior circular: {{c1::feminina}}<br>- ângulo subpúbico <u>50–60°</u>, abertura superior em coração: {{c1::masculina}}"),
@@ -408,6 +483,11 @@ for _c in CARDS:
         _c["text"], _c["extra"] = _COR2[_c["key"]]["text"], _COR2[_c["key"]]["extra"]
 _IO = [c for c in CARDS if c["kind"] == "slideio"]  # IO da lâmina já traz cor e motivo; entra depois do finalizar
 CARDS[:] = [c for c in CARDS if c["kind"] != "slideio"]
+# F-20261116-CLAUDE-03: cloze de estrutura localizável sem figura ganha a imagem do Kenhub (nota de referência, marca preservada)
+_KHIMG = {"au-posicao": "khref-7bb53d9b470d36ac79b9-back.jpg", "au-axial": "khref-3d1c28e985ec57c0414d-back.jpg", "au-dorsal-conteudo": "khref-1000c5dbe7b95df30ef4-back.jpg", "au-pelvica-conteudo": "khref-cf8a05f95e17e8fb0887-back.jpg", "au-eponimo": "khref-dc13a974435431f523ae-back.jpg", "au-termo-descritivo-a": "khref-792fd34e36d993ee8a27-back.jpg", "au-termo-descritivo-b": "khref-02da5160b0da6f25a251-back.jpg", "au-polegar": "khref-d8e8b27509a9185b2d6f-back.jpg", "au-proximal": "khref-da68b4cd6bda16421f02-back.jpg", "au-palmar-plantar": "khref-37a694797a5443be55b6-back.jpg", "au-caudal-rostral": "khref-a183e93b34d9760f3ad3-back.jpg", "au-abdominopelvica": "khref-c78ac582eb1786019046-back.jpg", "au-cav-funcao": "khref-ventral-body-cavity-5297cce3-back.jpg", "au-regioes-mi-b": "khref-b4ddb71042210a3abb0f-back.jpg"}
+for _c in CARDS:
+    if _c["key"] in _KHIMG and "<img" not in (_c.get("extra") or ""):
+        _c["extra"] = (_c.get("extra") or "") + IMG(_KHIMG[_c["key"]])
 finalizar(CARDS, HERE, BUSCA)
 CARDS.extend(_IO)
 for _c in CARDS:
@@ -425,6 +505,23 @@ DUPLICACAO = {}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
+ "khref-ventral-body-cavity-5297cce3-back.jpg": "figura do Kenhub (nota de referência, marca preservada): corpo de perfil com a cavidade ventral em verde e a dorsal em lilás",
+ "khref-7bb53d9b470d36ac79b9-back.jpg": "figura do Kenhub (nota de referência, marca preservada): posição anatômica em destaque",
+ "khref-3d1c28e985ec57c0414d-back.jpg": "figura do Kenhub (nota de referência, marca preservada): plano transversal em destaque",
+ "khref-0c0b55f8dc651cb94d92-back.jpg": "figura do Kenhub (nota de referência, marca preservada): caixa torácica em destaque",
+ "khref-1000c5dbe7b95df30ef4-back.jpg": "figura do Kenhub (nota de referência, marca preservada): medula espinal em destaque",
+ "khref-cf8a05f95e17e8fb0887-back.jpg": "figura do Kenhub (nota de referência, marca preservada): bexiga em destaque",
+ "khref-dc13a974435431f523ae-back.jpg": "figura do Kenhub (nota de referência, marca preservada): tuba auditiva em destaque",
+ "khref-792fd34e36d993ee8a27-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo piriforme em destaque",
+ "khref-02da5160b0da6f25a251-back.jpg": "figura do Kenhub (nota de referência, marca preservada): músculo temporal em destaque",
+ "khref-d8e8b27509a9185b2d6f-back.jpg": "figura do Kenhub (nota de referência, marca preservada): polegar em destaque",
+ "khref-a5ca5df3366a9f00dbf1-back.jpg": "figura do Kenhub (nota de referência, marca preservada): plano mediano em destaque",
+ "khref-da68b4cd6bda16421f02-back.jpg": "figura do Kenhub (nota de referência, marca preservada): proximal em destaque",
+ "khref-37a694797a5443be55b6-back.jpg": "figura do Kenhub (nota de referência, marca preservada): palma da mão em destaque",
+ "khref-a183e93b34d9760f3ad3-back.jpg": "figura do Kenhub (nota de referência, marca preservada): rostral em destaque",
+ "khref-c78ac582eb1786019046-back.jpg": "figura do Kenhub (nota de referência, marca preservada): abertura superior da pelve em destaque",
+ "khref-da5467a8ea4f8fe16819-back.jpg": "figura do Kenhub (nota de referência, marca preservada): cavidade torácica em destaque",
+ "khref-b4ddb71042210a3abb0f-back.jpg": "figura do Kenhub (nota de referência, marca preservada): perna em destaque",
  "nebli-uc02-an01-biotipo-altura.png": "três silhuetas da lâmina 25 com os nomes brevilíneo, mediolíneo e longilíneo embaixo; mostra a proporção tronco/membros",
  "nebli-uc02-an01-biotipo-composicao.png": "três pares de silhuetas da lâmina 26 com ectomorfo, mesomorfo e endomorfo; mostra a composição corporal",
  "nebli-uc02-an01-principios.png": "lâmina 27: antímeros, metâmeros e paquímeros desenhados sobre o corpo, com o nome de cada princípio",

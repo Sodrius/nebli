@@ -5,11 +5,11 @@
  },
  "au-sistemas-agrupados": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Anatomia sistêmica</b>, sistemas que se agrupam:<br><br>- aparelho <b>locomotor</b>: esquelético, {{c1::articular}} e {{c1::muscular}}<br>- sistema <b>circulatório</b>: cardiovascular e {{c2::linfático}}</div>",
-  "extra": "The locomotor apparatus joins bones, joints and muscles, the parts that make movement possible.<br>The circulatory system joins the heart and blood vessels with the lymphatic vessels."
+  "extra": "The locomotor apparatus joins bones, joints and muscles.<br>Seven more systems complete the list: integumentary, nervous, digestive, respiratory, urinary, genital and endocrine."
  },
  "au-formas-2": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Anatomia</b>: formas de estudo ligadas à prática médica:<br><br>- <u>imagem e endoscopia</u> no vivo: {{c1::radiográfica}}<br>- alterações estruturais associadas a <u>doença</u>: {{c1::patológica}}<br>- <u>exame físico</u> do paciente: {{c2::clínica}}</div>",
-  "extra": "Clinical (applied) anatomy joins surface and topographic anatomy at the bedside.<br>Structural changes associated with disease belong to pathological anatomy, not to clinical anatomy."
+  "extra": "Imaging means radiography, CT, MRI and ultrasound.<br>Clinical (applied) anatomy joins surface and topographic anatomy at the bedside.<br>Structural changes associated with disease belong to pathological anatomy, not to clinical anatomy."
  },
  "au-exame-fisico": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Técnicas do exame físico</b>:<br><br>- sentir pelo <u>toque</u>: {{c1::palpação}}<br>- <u>ouvir</u> com um instrumento: {{c1::ausculta}}<br>- <u>bater de leve</u> e ouvir o eco: {{c2::percussão}}</div>",
@@ -28,7 +28,7 @@
   "extra": "Evolution also shapes populations over time, for example a larger lung capacity at altitude.<br>The female pelvis has a wider subpubic angle and a rounder inlet."
  },
  "au-veias-variam": {
-  "text": "<u>De pessoa para pessoa</u>, as estruturas que <b>mais variam</b> são as {{c1::veias}} e as que <b>menos variam</b> são os {{c2::nervos}}.",
+  "text": "<u>De pessoa para pessoa</u>, as estruturas que <b>mais variam</b> são as {{c1::veias}} e as que <b>menos variam</b> são os {{c1::nervos}}.",
   "extra": "Individual variation must be kept in mind in the physical exam and in procedures."
  },
  "au-biotipo-altura": {
@@ -40,7 +40,7 @@
   "extra": "The ectomorph has a fast metabolism.<br><br><img src=\"nebli-uc02-an01-biotipo-composicao.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-delimitacao": {
-  "text": "Os planos de <b>delimitação</b> são {{c1::seis}} e apenas <u>tangenciam</u> o corpo, e os planos de <b>secção</b> são {{c2::quatro}} e <u>atravessam</u> o corpo.",
+  "text": "<b>Planos de delimitação</b>: são {{c1::seis}} e apenas <u>tangenciam</u> o corpo, enquanto os de <b>secção</b> são {{c1::quatro}} e o <u>atravessam</u>.",
   "extra": "Delimitation: superior/cranial, inferior/caudal, anterior/ventral, posterior/dorsal, and the right and left lateral planes.<br>Section: median, sagittal, frontal (coronal) and transverse.<br><br><img src=\"nebli-uc02-an01-delimitacao.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-planos": {
@@ -52,15 +52,15 @@
   "extra": "Near the median plane it is called paramedian; \"parasagittal\" is unnecessary.<br>The median line is where the median plane meets the body surface, not a synonym of it.<br><br><img src=\"nebli-uc02-an01-planos-seccao.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-mao-pe": {
-  "text": "<b>Plano mediano</b>: na <u>mão</u> passa pelo dedo {{c1::médio}}, e no <u>pé</u> passa pelo {{c2::segundo}} dedo.",
-  "extra": "The middle finger is finger III and the second toe is toe II."
+  "text": "<b>Plano mediano</b> da mão e do pé: na <u>mão</u> passa pelo {{c1::terceiro}} dedo, e no <u>pé</u>, pelo {{c1::segundo}}.",
+  "extra": "The third finger is the middle finger.<br>Fingers and toes spread away from these two axes, so abduction is measured from them."
  },
  "au-caudal-rostral": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Direções</b> na cabeça e no tronco:<br><br>- rumo ao <u>rosto</u>: {{c1::rostral}}<br>- rumo aos <u>pés</u> ou ao cóccix: {{c1::caudal}}<br>- rumo à <u>cabeça</u>: {{c2::cranial}}</div>",
+  "text": "<div data-nebli-organizacao=\"true\"><b>Direções</b> na cabeça e no tronco:<br><br>- rumo à <u>face</u>, no encéfalo: {{c1::rostral}}<br>- rumo aos <u>pés</u> ou ao cóccix: {{c1::caudal}}<br>- rumo à <u>cabeça</u>: {{c2::cranial}}</div>",
   "extra": "Rostral is used mostly for the brain: the frontal lobe is rostral to the cerebellum, and the cerebellum is caudal to the parietal lobe."
  },
  "au-palmar-plantar": {
-  "text": "<b>Dorsal</b> tem como face oposta a {{c1::palmar}}, na <u>mão</u>, e a {{c2::plantar}}, no <u>pé</u>.",
+  "text": "<b>Dorsal</b> tem como face oposta a {{c1::palmar}}, na <u>mão</u>, e a {{c1::plantar}}, no <u>pé</u>.",
   "extra": "On the foot, plantar is the sole, the face that touches the ground.<br>Dorsum: the upper side of the foot, tongue and nose, and the back of the hand."
  },
  "au-eixos": {
@@ -100,7 +100,7 @@
   "extra": "Dorsal: cranial cavity and vertebral canal (central nervous system). Ventral: thoracic and abdominopelvic cavities (viscera).<br>Cavities protect, separate and support the organs, and are bounded by bone, muscle and ligaments."
  },
  "au-dorsal-ventral": {
-  "text": "<b>Cavidade ventral</b>: é <u>descontínua</u> porque o músculo {{c1::diafragma}} a divide em torácica e {{c2::abdominopélvica}}, enquanto a dorsal é contínua.",
+  "text": "<b>Cavidade ventral</b>: é <u>descontínua</u> porque o músculo {{c1::diafragma}} a divide em torácica e {{c1::abdominopélvica}}, enquanto a dorsal é contínua.",
   "extra": "The dorsal cavity shares meninges and cerebrospinal fluid along its whole length.<br><br><img src=\"nebli-uc02-an01-cavidades.png\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-toracica": {
@@ -108,7 +108,7 @@
   "extra": "The pericardial cavity lies inside the mediastinum.<br><br><img src=\"khatlas-1989-en.jpg\" style=\"width:100%;max-width:850px;height:auto\">"
  },
  "au-caixa": {
-  "text": "<b>Caixa torácica</b>: <u>esterno</u>, costelas e {{c1::vértebras torácicas}}, fechada <u>embaixo</u> pelo músculo {{c2::diafragma}}.",
+  "text": "<b>Caixa torácica</b>: esterno, costelas e {{c1::vértebras}} torácicas, fechada <u>embaixo</u> pelo músculo {{c1::diafragma}}.",
   "extra": "The thoracic muscles complete the wall."
  },
  "au-abd-limites": {
@@ -118,5 +118,17 @@
  "au-abdominopelvica": {
   "text": "<b>Cavidade abdominopélvica</b>: o <u>limite virtual</u> entre a cavidade abdominal e a pélvica passa pela {{c1::abertura superior}} da pelve óssea.",
   "extra": "Below the inlet lies the true pelvis. The two parts are continuous, with no wall between them."
+ },
+ "au-estratos": {
+  "text": "<b>Estratimeria</b> de um membro, <u>da superfície ao centro</u>: pele, {{c1::tela subcutânea}}, {{c1::fáscia}} muscular, músculo e osso.",
+  "extra": "The subcutaneous tissue carries fat, vessels and nerves.<br><br><img src=\"nebli-uc02-an01-estratimeria.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-posicao": {
+  "text": "Na <b>posição anatômica</b>, o corpo está em pé, com as <u>palmas</u> voltadas para {{c1::a frente}} e os <u>pés</u> {{c1::paralelos}}.",
+  "extra": "Standing upright is the orthostatic position.<br>So the thumbs point laterally and the forearms are supinated.<br>Every description assumes this position, even when the patient is lying down."
+ },
+ "au-subdisciplinas": {
+  "text": "<b>Anatomia macroscópica</b>: liga-se a ramos <u>microscópicos</u> e do desenvolvimento, que são a {{c1::histologia}}, a biologia celular e a {{c1::embriologia}}.",
+  "extra": "Evolutionary biology is the fourth branch linked to gross anatomy."
  }
 }

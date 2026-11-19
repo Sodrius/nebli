@@ -1,0 +1,50 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "§5 reescrito nesta conversa (F-20261115-CLAUDE-04): em anatomia da UC02 a ordem é IO do Kenhub de toda estrutura, depois AnKing diretamente ligado, e cloze do slide por último; a mesma ilustração de base com destaque diferente não conta como figura repetida.",
+   "§5: figura com várias setas é desejada no verso de vez em quando, puxada do deck Atlas rotulado (preferir estado limpa); para planos e eixos a figura 1252 do Kenhub reúne planos, eixos e termos direcionais de uma vez.",
+   "§2 e §7: aula antiga da UC02 entra suspensa, frente em português com o nome da aula ou de livro brasileiro e verso em inglês; clínica só o que é central à aula.",
+   "§4: autoral só depois de provar que AnKing e Referências Externas não têm o item; numa aula de generalidades o AnKing é escasso, então a lacuna de cada autoral precisa registrar o que foi buscado.",
+   "§8 atualizado por outra sessão em 15/11 (F-20261115-CLAUDE-05): nebli.revisor_entrada grava revisor-painel.json com a régua de destaque e a variedade de figura do deck, e o alerta do painel se resolve na montagem, antes do revisor.",
+   "§5 reescrito nesta conversa (F-20261115-CLAUDE-06): a figura segue o objetivo do card, um destaque só para identificar estrutura e várias setas para relação ou conjunto; Kenhub em IO sempre antes de cloze ou IO do slide. Neste deck: figura de várias setas nos organizadores de planos, partes do corpo e cavidade torácica.",
+   "§3 e §5 de 16/11 (F-20261116-CLAUDE-03 e -05) aplicados a esta aula já instalada: o gate de estruturas achou 52 nomes das fontes fora do deck; 28 entraram como IO do Kenhub ou por associação (o conteúdo das cavidades, a caixa torácica, os músculos usados como exemplo de nome descritivo) e 24 ficaram fora com motivo, quase todos da prova P4 de sistema nervoso; 16 clozes ganharam a figura do Kenhub. O §2 e o §4 novos pedem autoral que explica o porquê.",
+   "Pausa dos Tabs de 19/11 (F-20261119-CLAUDE-01) na introdução à anatomia: os 165 cards de planos, eixos e cavidades saem sem explicação na aba Tab, e o relato desta aula passa a listar só cards, figuras e gates; quando Davi liberar, os termos de posição são os primeiros a pedir Tab, porque dependem do referencial."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "B3 pesa nesta aula: termos direcionais vêm em pares opostos (medial/lateral, proximal/distal), então a frente não pode dar um lado do par e pedir o outro por oposição; a pista tem de ser a referência anatômica concreta.",
+   "§T3 e §T4 são os tipos dominantes aqui: contraste por critério comum (plano que divide em direita/esquerda × anterior/posterior) e organizador com o critério visível por linha e a lacuna no nome, de 2 a 4 lacunas por índice.",
+   "C1: negrito só no fragmento que separa uma linha da outra (o eixo, o plano), nunca a linha inteira nem dentro da lacuna; C3: verso de 1 a 3 linhas com o porquê ou o vizinho que confunde.",
+   "C5: figura real e focal, olhada uma a uma; recorte de lâmina com título ou caixa de texto não entra, extrair a imagem embutida do PDF.",
+   "C1 reescrito em 15/11 (F-20261115-CLAUDE-05): cerca de 2 destaques visíveis por 10 palavras, negrito no universo junto com sublinhado ou itálico no atributo que leva à resposta; reescrevi os 45 autorais desta aula com os dois tipos antes do revisor, e no organizador um destaque por linha.",
+   "C3 e C3b acrescentados em 16/11 por outra sessão: verso em linhas sem hífen no início; todo IO, inclusive o do Kenhub, leva uma linha de comentário em inglês de 4 a 12 palavras com a função ou relação e um negrito, sem repetir o nome nem ponto final; reescrevi assim os nove comentários dos IO de lâmina deste deck. Negrito vai na palavra que carrega a relação.",
+   "Parte E acrescentada em 15/11 (F-20261115-CLAUDE-07), lida nesta conversa: E1 a frente conta o que acontece e por quê e a lacuna cai no nome que o processo produz (frase de lâmina com palavra apagada não passa); E2 mecanismo é card normal, família de fatos paralelos é organizador e estruturas numa figura são IO com o organizador ao lado; E3 o verso responde à pergunta que o card deixa no ar; E7 ler as frentes em ordem para achar repetição; E8 conferir nome e relação anatômica em duas fontes.",
+   "E1 corrigido em 16/11 (fbc6836): o exemplo da célula M passou a ter a lacuna na célula dendrítica, que recebe o antígeno e o apresenta; a lição é a mesma, a frente conta a ordem do transporte com o que cada célula faz.",
+   "C3b e C4 atualizados em 16/11 (3f31aca) e antis novos (69fe0b0): organizador com no máximo 3 lacunas por card, lista maior vira notas com número parecido de lacunas e o mesmo título; apliquei dividindo oito organizadores desta aula em dezesseis notas. Frase em palavras no lugar de fórmula, e lacuna no nome que importa lembrar.",
+   "C4b e A1b de 16/11 nesta aula: 12 frases de duas lacunas passaram a índice único (palmar e plantar, veias e nervos, encéfalo e medula); nos termos de posição o porquê é o referencial, como a posição anatômica explicar por que o polegar é lateral."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Pergunta 1: o assunto é a linguagem da anatomia (posição anatômica, planos, eixos, termos de relação e os conceitos de normal, variação e anomalia), não uma região do corpo; exemplos de órgãos nas lâminas são ilustração do termo.",
+   "§4, auditoria nos dois sentidos: cada lâmina de figura e cada gabarito de prova precisam de card próprio, lição da UC08 P2 que vale aqui para as lâminas que só mostram a figura do plano ou do movimento.",
+   "§3 item 7 de 16/11: cada página das fontes tem item ou motivo; nesta aula a conferência mostrou que os órgãos de cada cavidade estavam só no texto dos clozes, sem card de imagem para reconhecê-los."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Passo 3: a lista é congelada antes de qualquer busca em acervo, com uma linha por lâmina, questão de prova, ponto do resumo de veterano e ponto do livro; a busca recusa rodar antes do congelamento.",
+   "Passo 5: revisor único precedido de nebli.revisor_entrada, Tabs no nível de 15/11 com backend claude e gates sem NEBLI_SEM_TAB; outra sessão está gerando Tabs, então o passo 5.3 espera ela terminar.",
+   "Pipeline relido inteiro em 16/11 à noite: seis etapas travadas e lista versão 2 página a página com o porquê; a lista desta aula foi congelada em 15/11 e segue a regra antiga, mas o retrabalho confere a cobertura por fonte (lâminas, banco e prova de anatomia).",
+   "Etapa 6 relida em 19/11 para planos e eixos: sem Tab, o fechamento desta aula é a conferência campo a campo no Anki, a formatação das 27 chaves refeitas e o commit; as cavidades e os planos continuam travados pelas mesmas seis etapas."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
+  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "guias_aprendizados": {}
+}

@@ -4,7 +4,7 @@
   "extra": "The female pelvis has a wider subpubic angle and a rounder inlet.<br>Skin color and face shape are the classic examples of ethnicity."
  },
  "au-fatores-b": {
-  "text": "<div data-nebli-organizacao=\"true\"><b>Fatores de variação anatômica</b>:<br><br>- <u>Australopithecus</u> a Homo sapiens: {{c1::evolução}}<br>- <u>constituição</u> corporal: {{c2::biotipo}}</div>",
+  "text": "<div data-nebli-organizacao=\"true\"><b>Fatores de variação anatômica</b>:<br><br>- <u>Australopithecus</u> a Homo sapiens: {{c1::evolução}}<br>- <u>constituição</u> corporal: {{c1::biotipo}}</div>",
   "extra": "Evolution also shapes populations over time, for example a larger lung capacity at altitude.<br>Body type (biotipo) is classified by height and by body composition."
  },
  "au-principios-b": {
@@ -30,5 +30,9 @@
  "au-lateralidade-b": {
   "text": "<div data-nebli-organizacao=\"true\"><b>Lateralidade</b>, em relação à linha mediana:<br><br>- <u>mesmo lado</u>: {{c1::ipsilateral}}<br>- <u>lado oposto</u>: {{c1::contralateral}}</div>",
   "extra": "The liver and the right kidney are ipsilateral; the spleen is contralateral to the right kidney.<br><br><img src=\"nebli-uc02-an01-lateralidade.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ },
+ "au-lateralidade-a": {
+  "text": "<div data-nebli-organizacao=\"true\"><b>Lateralidade</b>, em relação à linha mediana:<br><br>- <u>com par</u> do outro lado (pulmões): {{c1::bilateral}}<br>- <u>sem par</u> (estômago): {{c1::unilateral}}</div>",
+  "extra": "Paired organs such as the lungs and the kidneys are bilateral.<br>Single organs such as the stomach, the liver and the spleen are unilateral.<br><br><img src=\"nebli-uc02-an01-lateralidade.png\" style=\"width:100%;max-width:850px;height:auto\">"
  }
 }
