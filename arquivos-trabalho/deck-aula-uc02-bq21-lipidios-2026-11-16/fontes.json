@@ -1,0 +1,668 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Bioquímica e biologia molecular",
+  "aula": "04",
+  "slug": "bioq-21-lipideos-rotas"
+ },
+ "gerado_em": "2026-11-16 22:31",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/04 - Metabolismo dos lipídeos",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 1
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Aula 02 - Metabolismo de Lipídeos",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: bioq-21-lipideos-rotas)",
+   "caminho": "banco/questoes",
+   "existe": true,
+   "arquivos": 1
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/04 - Metabolismo dos lipídeos/Metabolismo de lipídeos - slides.pdf",
+   "tamanho": 10810863,
+   "local": "fontes/aula/Metabolismo de lipídeos - slides.pdf",
+   "texto": "fontes/aula/Metabolismo de lipídeos - slides.txt",
+   "paginas": 93,
+   "estado": "lido",
+   "motivo": "slide pessoal, 93 lâminas, lido inteiro",
+   "caracteres": 21583,
+   "slides": true
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/04 - Metabolismo dos lipídeos/Metabolismo dos lipídeos - Etapas 1 a 3.pdf",
+   "tamanho": 9121686,
+   "local": "fontes/aula/Metabolismo dos lipídeos - Etapas 1 a 3.pdf",
+   "texto": "fontes/aula/Metabolismo dos lipídeos - Etapas 1 a 3.txt",
+   "paginas": 32,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina (MEMORY §3)",
+   "caracteres": 55455
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "uc",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/Apostila bioquímica UC02 - não autoral.pdf",
+   "tamanho": 455691,
+   "local": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.pdf",
+   "texto": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "apostila p. 5-8: exercícios de lipídios (13 perguntas)",
+   "caracteres": 10348
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "RESUMO P1: sem lipídios (busca de 15 termos sem achado de lipídios)",
+   "caracteres": 47187
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 composta 2022: sem lipídios na busca",
+   "caracteres": 2810
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "RESUMO P2: trechos achados (p. 3, 11, 23, 24) são fisiologia e histologia do adiposo, lidos; lipídios não aparecem",
+   "caracteres": 53018
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia: outra matéria",
+   "caracteres": 1643
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "lido",
+   "motivo": "P2 bioquímica 2023 p. 2: gabarito da síntese de ácidos graxos (malonil, condensação, redução, desidratação, liberação)",
+   "caracteres": 458
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "P2 composta p. 1 (termogênese no adiposo marrom), p. 6 (pós-refeição: ACC, malonil-CoA, CAT I) e p. 7 (glicose a partir de ácido graxo; ATP do estearato)",
+   "caracteres": 12329
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia: outra matéria",
+   "caracteres": 4422
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito: outra matéria",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito v2: outra matéria",
+   "caracteres": 423
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "P3 composta p. 12-13: V/F de ACC e CAT I por estado alimentar",
+   "caracteres": 20690
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "P4 anatomia: outra matéria",
+   "caracteres": 1173
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4 composta: sem lipídios na busca",
+   "caracteres": 19990
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: outra matéria",
+   "caracteres": 16215
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Aula 02 - Metabolismo de Lipídeos/Metabolismo de Lipídeos.pdf",
+   "tamanho": 10810863,
+   "local": "fontes/aula/Metabolismo de Lipídeos.pdf",
+   "texto": "fontes/aula/Metabolismo de Lipídeos.txt",
+   "paginas": 93,
+   "estado": "descartado",
+   "motivo": "duplicata exata do slide pessoal F1 (mesmo texto, 93 páginas)",
+   "caracteres": 21583
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Exercícios de Bioquímica I.pdf",
+   "tamanho": 482656,
+   "local": ".cache/fontes/UC02/4ebeb8e876e8-Exercícios de Bioquímica I.pdf",
+   "texto": ".cache/fontes/UC02/4ebeb8e876e8-Exercícios de Bioquímica I.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "Exercícios de Bioquímica I = mesma apostila F3",
+   "caracteres": 10348
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Exercícios de Bioquímica II.pdf",
+   "tamanho": 133613,
+   "local": ".cache/fontes/UC02/cea1f810ecca-Exercícios de Bioquímica II.pdf",
+   "texto": ".cache/fontes/UC02/cea1f810ecca-Exercícios de Bioquímica II.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "Exercícios II: aminoácidos e glicogênio, outra aula",
+   "caracteres": 5163
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Liao - Bioquímica.pdf",
+   "tamanho": 7574887,
+   "local": ".cache/fontes/UC02/e9feb698a380-Liao - Bioquímica.pdf",
+   "texto": ".cache/fontes/UC02/e9feb698a380-Liao - Bioquímica.txt",
+   "paginas": 49,
+   "estado": "lido",
+   "motivo": "Liao p. 10-23: mobilização, β-oxidação, corpos cetônicos, síntese, regulação",
+   "caracteres": 27469
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoácidos.pdf",
+   "tamanho": 74095,
+   "local": ".cache/fontes/UC02/874c6313b755-Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoá.pdf",
+   "texto": ".cache/fontes/UC02/874c6313b755-Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoá.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "aminoácidos: outra aula da pista B",
+   "caracteres": 4190
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo de Lipídeos.pdf",
+   "tamanho": 133581,
+   "local": ".cache/fontes/UC02/da78af20fe34-Monitoria - Gabarito dos Exercícios de Metabolismo de Lipíde.pdf",
+   "texto": ".cache/fontes/UC02/da78af20fe34-Monitoria - Gabarito dos Exercícios de Metabolismo de Lipíde.txt",
+   "paginas": 6,
+   "estado": "lido",
+   "motivo": "gabarito dos 15 exercícios de lipídios da monitoria",
+   "caracteres": 12696
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo do Glicogênio.pdf",
+   "tamanho": 106280,
+   "local": ".cache/fontes/UC02/5722a13a4985-Monitoria - Gabarito dos Exercícios de Metabolismo do Glicog.pdf",
+   "texto": ".cache/fontes/UC02/5722a13a4985-Monitoria - Gabarito dos Exercícios de Metabolismo do Glicog.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "glicogênio: outra aula da pista B",
+   "caracteres": 9232
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Via das Pentoses.pdf",
+   "tamanho": 82372,
+   "local": ".cache/fontes/UC02/a587839cd554-Monitoria - Gabarito dos Exercícios de Via das Pentoses.pdf",
+   "texto": ".cache/fontes/UC02/a587839cd554-Monitoria - Gabarito dos Exercícios de Via das Pentoses.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "pentoses: outra aula (já feita)",
+   "caracteres": 5107
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Aminoácidos (A).pdf",
+   "tamanho": 3862256,
+   "local": ".cache/fontes/UC02/163e339f1431-Monitoria - Metabolismo de Aminoácidos (A).pdf",
+   "texto": ".cache/fontes/UC02/163e339f1431-Monitoria - Metabolismo de Aminoácidos (A).txt",
+   "paginas": 8,
+   "estado": "descartado",
+   "motivo": "aminoácidos: outra aula",
+   "caracteres": 15838
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Aminoácidos (B).pdf",
+   "tamanho": 4458962,
+   "local": ".cache/fontes/UC02/c30f97d7e195-Monitoria - Metabolismo de Aminoácidos (B).pdf",
+   "texto": ".cache/fontes/UC02/c30f97d7e195-Monitoria - Metabolismo de Aminoácidos (B).txt",
+   "paginas": 8,
+   "estado": "descartado",
+   "motivo": "aminoácidos: outra aula",
+   "caracteres": 14820
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Glicogênio (A).pdf",
+   "tamanho": 3463002,
+   "local": ".cache/fontes/UC02/622111ba4a3c-Monitoria - Metabolismo de Glicogênio (A).pdf",
+   "texto": ".cache/fontes/UC02/622111ba4a3c-Monitoria - Metabolismo de Glicogênio (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "glicogênio: outra aula",
+   "caracteres": 16218
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Lipídeos (A).pdf",
+   "tamanho": 5395995,
+   "local": ".cache/fontes/UC02/fc06c18bbfde-Monitoria - Metabolismo de Lipídeos (A).pdf",
+   "texto": ".cache/fontes/UC02/fc06c18bbfde-Monitoria - Metabolismo de Lipídeos (A).txt",
+   "paginas": 6,
+   "estado": "lido",
+   "motivo": "monitoria A: texto completo de lipídios",
+   "caracteres": 10946
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Lipídeos (B).pdf",
+   "tamanho": 133581,
+   "local": ".cache/fontes/UC02/b67c6f960f99-Monitoria - Metabolismo de Lipídeos (B).pdf",
+   "texto": ".cache/fontes/UC02/b67c6f960f99-Monitoria - Metabolismo de Lipídeos (B).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria B de lipídios = mesmo PDF do gabarito F22 (mesmo texto)",
+   "caracteres": 12696
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (A).pdf",
+   "tamanho": 1082210,
+   "local": ".cache/fontes/UC02/60b7c06dc7f6-Monitoria - Via das Pentoses (A).pdf",
+   "texto": ".cache/fontes/UC02/60b7c06dc7f6-Monitoria - Via das Pentoses (A).txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "pentoses: outra aula",
+   "caracteres": 10058
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (B).pdf",
+   "tamanho": 2510388,
+   "local": ".cache/fontes/UC02/dbd8b253ae9f-Monitoria - Via das Pentoses (B).pdf",
+   "texto": ".cache/fontes/UC02/dbd8b253ae9f-Monitoria - Via das Pentoses (B).txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "pentoses: outra aula",
+   "caracteres": 5708
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (C).pdf",
+   "tamanho": 1059453,
+   "local": ".cache/fontes/UC02/eef764f4d7b7-Monitoria - Via das Pentoses (C).pdf",
+   "texto": ".cache/fontes/UC02/eef764f4d7b7-Monitoria - Via das Pentoses (C).txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "pentoses: outra aula",
+   "caracteres": 5516
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Bibliografia Básica/Lehninger - Princípios de Bioquímica.pdf",
+   "tamanho": 65247414,
+   "local": null,
+   "texto": "fontes/lehninger-17-21-lipidios.txt",
+   "paginas": 0,
+   "estado": "lido",
+   "motivo": "cap. 17.1-17.3 (PDF 698-721) e 21.1-21.2 (PDF 863-882) extraídos e lidos pelos resumos e trechos da aula"
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Bibliografia Básica/Marzzoco - Bioquímica Básica.pdf",
+   "tamanho": 60429970,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Marzzoco: o Lehninger cap. 17 e 21 é a referência lida"
+  },
+  {
+   "id": "F35",
+   "origem": "banco",
+   "categoria": "prova",
+   "original": "banco/questoes",
+   "local": null,
+   "texto": "fontes/banco-questoes.txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "banco: q-0264, q-0265, q-0156"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "lipídeo",
+   "lipídio",
+   "ácido graxo",
+   "ácidos graxos",
+   "beta-oxidação",
+   "β-oxidação",
+   "carnitina",
+   "corpos cetônicos",
+   "malonil",
+   "acetil-CoA carboxilase",
+   "triacilglicerol",
+   "lipase",
+   "palmit",
+   "cetoacidose",
+   "HMG"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "5",
+    "termos": [
+     "lipídeo"
+    ],
+    "trecho": "dem-se gerar radicais livres na cadeia de fosforilação oxidativa? Mapas Metabolismo de lipídeos "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "6",
+    "termos": [
+     "lipídeo",
+     "ácido graxo",
+     "ácidos graxos",
+     "beta-oxidação",
+     "β-oxidação",
+     "carnitina",
+     "palmit"
+    ],
+    "trecho": " Exercícios Metabolismo de lipídeos ` 1. O que provoca a degradação dos triacilgliceróis no tecido adiposo? 2. A pirofosfatase é uma enzima essencial para que o ﬂuxo de ácidos graxos par"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "8",
+    "termos": [
+     "lipídeo",
+     "ácidos graxos",
+     "corpos cetônicos",
+     "malonil"
+    ],
+    "trecho": " e como está o balanço de nitrogênio nas seguintes dietas: a) normal em carboidratos, proteínas e lipídeos. b) rica em proteínas. c) pobre em carboidratos, rico em proteínas. d) deficiente em um aminoácido essencial negativo. 3. O glucagon "
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "3",
+    "termos": [
+     "lipídio"
+    ],
+    "trecho": "ica e conformação em bicamada, sendo que as proteínas mantêm movimentação livre pelas porções apolares dos fosfolipídios; • Substâncias lipossolúveis (vitaminas e lipídios), gases (CO2, O2, NH3), moléculas polares não carregadas (etanol), á"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "11",
+    "termos": [
+     "lipídio"
+    ],
+    "trecho": " células especializadas na secreção. Tais células podem ainda sintetizar, armazenar e eliminar proteínas (pâncreas), lipídios (adrenal e sebáceas), complexos glicoproteicos (salivares). As moléculas a serem secretadas são armazenadas tempor"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "23",
+    "termos": [
+     "lipídio"
+    ],
+    "trecho": "ocular é o mais frequente em adultos e apresenta tal característica pelo acúmulo de carotenos em meio às gotas de lipídios; • Esse tecido forma uma camada uniforme abaixo da pele, denominada panículo adiposo, que tende a mudar de localizaçã"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "24",
+    "termos": [
+     "ácidos graxos",
+     "β-oxidação",
+     "lipase"
+    ],
+    "trecho": "recém- nascidos. Essa liberação de energia é estimulada pela noradrenalina em terminações nervosas que permeiam as células. Os ácidos graxos sofrem oxidação e a energia é produzida na forma de calor, distribuído aos capilares do tecido mult"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "27",
+    "termos": [
+     "lipídio",
+     "β-oxidação"
+    ],
+    "trecho": "a, sendo utilizado na minimização dos prejuízos causados pelos radicais de oxigênio (oxidação de proteínas e lipídios) em eritrócitos e células oculares, por exemplo; • As enzimas utilizadas nessa nova via encontram-se no citosol; • O deslo"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "2",
+    "termos": [
+     "malonil"
+    ],
+    "trecho": "P2 Bioquímica UC2 2 R Somente a alternativa I R 1 - malonil; 2 - condensação; 3 - redução; 4 - hidratação e 5 - liberação "
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "1",
+    "termos": [
+     "lipídio"
+    ],
+    "trecho": "o adiposo: branco e marrom, o ultimo não tem função importante em adultos humanos. © O metabolismo dos lipídios no tecido adiposo gera calor em um processo conhecido como termogênese. O Agoticula lipídica é circundada por membrana dentro do"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "6",
+    "termos": [
+     "ácidos graxos",
+     "carnitina",
+     "corpos cetônicos",
+     "malonil",
+     "acetil-CoA carboxilase"
+    ],
+    "trecho": " a degradação acelerada de cadeia beta da hemoglobina. O Devido ao impacto causado na síntese de ácidos graxos, que necessita do NADPH gerado na via das pentoses. O Devido ao bloqueio da via glicolítica impossibilitando o metabolismo anaeró"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "7",
+    "termos": [
+     "ácido graxo",
+     "ácidos graxos",
+     "β-oxidação"
+    ],
+    "trecho": " O As afirmações Ill e IV estão corretas O saldo de ATPs da oxidação completa de 1 mol de ácido esteárico (ácido graxo de 18 carbonos) no músculo esquelético é de 146. 1. Qual seria a saldo de ATPs na ausência completa de oxigênio? 2. Qual "
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "12",
+    "termos": [
+     "corpos cetônicos"
+    ],
+    "trecho": " Você deve selecionar O para 26 opções. VERDADEIRO Em C, a maior parte da glicose, aminoacidos e corpos cetônicos [af Via plasmaticos é originaria do figado. A curva Il representa a glicólise no fígado O As reações catalisadas por transamin"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "13",
+    "termos": [
+     "lipídio",
+     "carnitina",
+     "acetil-CoA carboxilase"
+    ],
+    "trecho": "angue pode significar lesão hepática. O glicogênio é considerado mais eficiente que lipídios para armazenamento de energia pois pode ser degradado rapidamente. A curva V pode representar a ativação do receptor acoplado a proteína-G TA (GPCR"
+   },
+   {
+    "arquivo": "F35",
+    "pagina": "q-0264",
+    "termos": [
+     "lipídeo",
+     "lipídio",
+     "ácidos graxos",
+     "β-oxidação",
+     "corpos cetônicos"
+    ],
+    "trecho": "--- id: 0264 tags: [bioquimica, cetogenese, diabetes, dieta] aula: bioq-21-lipideos-rotas nivel: medio formato: MC conceito_central: \"Metabolismo de lipídios e formação de corpos cetônicos em diferentes condições nutriciona"
+   }
+  ],
+  "em": "2026-11-16 22:31"
+ },
+ "referencia": {
+  "livro": "Lehninger, Princípios de Bioquímica (PDF da turma)",
+  "secao": "17.1-17.3 (mobilização, β-oxidação, corpos cetônicos) e 21.1-21.2 (síntese de ácidos graxos e de triacilgliceróis)"
+ }
+}

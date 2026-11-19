@@ -1,0 +1,335 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "claude-sonnet-gate12-u2bq02-20261117-0320",
+  "reconferencia": "claude-sonnet-gate12-colesterol-20261119-1301"
+ },
+ "cards": {
+  "lipolise-pka": {
+   "nid": 1794896353136,
+   "sha256": "f0bf2433bb27eb56ec0339da3a5746096d492f9711b9da28a00f816d60f3d48c",
+   "cards": [
+    1794896353136
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "lipases-ordem": {
+   "nid": 1794896353389,
+   "sha256": "15bd4960b9df23e4972bab8551fe9aab5ed03d301d4379c4f0f3548c4d712080",
+   "cards": [
+    1794896353389
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Defeito de formatação: Sigla PKA no verso sem nome; frente não a define. Demais itens (lacuna curta e única, negrito, verso de 1 a 3 linhas, sem hífen, travessão ou ponto e vírgula) conformes. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "correcao": {
+    "frente": "<div data-nebli-organizacao=\"true\"><b>Adipocyte lipolysis</b>, one lipase per fatty acid:<br><br>Adipose triglyceride lipase removes the first, leaving {{c1::diacylglycerol}}<br>Hormone-sensitive lipase removes the second, leaving {{c1::monoacylglycerol}}<br>The last lipase frees the third, leaving {{c1::glycerol}}</div>",
+    "verso": "Only hormone-sensitive lipase is switched on by protein kinase A (PKA) phosphorylation.<br>Free fatty acids leave on albumin and glycerol goes to the liver.<br><br><img src=\"u2bq02-s5.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "glicerol-unico": {
+   "nid": 1794896353637,
+   "sha256": "0f4c6e8331f2fef216181e96a7be85f26e38343a4cee3e8641b6248ad27d6a7b",
+   "cards": [
+    1794896353637
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "sintese-espelho": {
+   "nid": 1794896354311,
+   "sha256": "385a93af239c5d91701d3a7bc8ab3940657241c3eafeaeefd587d99fdd45ea1c",
+   "cards": [
+    1794896354311
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Defeito de formatação: Sigla ACP no verso sem nome. Demais itens (lacuna curta e única, negrito, verso de 1 a 3 linhas, sem hífen, travessão ou ponto e vírgula) conformes. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "correcao": {
+    "frente": "<b>Fatty acid synthesis</b> mirrors β-oxidation, but it <u>reduces</u> with {{c1::NADPH}} where degradation oxidized with FAD and NAD+, and it runs in the cytosol",
+    "verso": "Separate compartments and carriers (CoA in degradation, acyl carrier protein (ACP) in synthesis) keep the two from running as a futile cycle.<br>NADPH is the reduced form of NADP+, the cytosolic reducing coenzyme.<br><br><img src=\"u2bq02-s39.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "ativacao-ppi": {
+   "nid": 1794896354560,
+   "sha256": "6b7fe9905efbc643a95b00ffc34fa8f480af9aecc325a4d0af5463a1150417b7",
+   "cards": [
+    1794896354561
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "carnitina-cadeia-longa": {
+   "nid": 1794896355163,
+   "sha256": "14e92c58000c1be6f177b5e63e2ee821544d0c630157c003c62e4950652d4087",
+   "cards": [
+    1794896355163
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula. Figura focal, legível, sem legenda nem texto cortado, abaixo do texto."
+  },
+  "beta-ox-etapas": {
+   "nid": 1794896355414,
+   "sha256": "ce99694797b70ed83212b716ec26c353c734c4173024f8821ea7a1ddde659b55",
+   "cards": [
+    1794896355414
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula. Figura focal, legível, sem legenda nem texto cortado, abaixo do texto."
+  },
+  "palmitato-atp": {
+   "nid": 1794896356937,
+   "sha256": "db0d970a7ea82cbb49a3cc4e72357c1dd6ada78167176e1e8b906eec69f19847",
+   "cards": [
+    1794896356938
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "estearato-dnp": {
+   "nid": 1794896357188,
+   "sha256": "370069210dbdbd34cd285e385fd75c369e814f7a2a1400aa6cdab0667f5d9e26",
+   "cards": [
+    1794896357188
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "oaa-equilibrio": {
+   "nid": 1794896358002,
+   "sha256": "275e6021128940d46ff30e45fdd915489481fb7d94b73a33360898012dbf1e59",
+   "cards": [
+    1794896358002
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "figado-nao-usa": {
+   "nid": 1794896358763,
+   "sha256": "dff4f533a6cc9b80209c9c5f92b5dea250f725b224b02d83cfcb12e45c5434e3",
+   "cards": [
+    1794896358763
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Defeito de formatação: Verso traz legenda de bastidor em texto ([figura: painel direito da lâmina 35...]) acima da imagem; deve sair. Demais itens (lacuna curta e única, negrito, verso de 1 a 3 linhas, sem hífen, travessão ou ponto e vírgula) conformes. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "correcao": {
+    "frente": "<b>The liver</b> makes ketone bodies but exports them instead of burning them, because it lacks the {{c1::succinyl-CoA}} transferase that reactivates acetoacetate to acetoacetyl-CoA",
+    "verso": "Heart, muscle, kidney and, in long fasting, brain have the transferase (β-ketoacyl-CoA transferase) and turn acetoacetate back into 2 acetyl-CoA.<br><br><img src=\"u2bq02-s35b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "cetoacidose": {
+   "nid": 1794896359262,
+   "sha256": "f80b3c41f8ff3f3998e8b87250297a43a9e562e91d697ef4172dae9b9a2cf547",
+   "cards": [
+    1794896359262
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "quando-onde": {
+   "nid": 1794896359512,
+   "sha256": "d178795870e47eed5c6d857cf74ef89fd5293dd6d7aff5abc6458f9be56f2c70",
+   "cards": [
+    1794896359512
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "cetogenicos": {
+   "nid": 1794896359765,
+   "sha256": "4c1d8c77f64abb4b98afe4f7fb27b2373486aff5de9beeaf87475425bf95ea5d",
+   "cards": [
+    1794896359765
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "citrato-sai": {
+   "nid": 1794896360083,
+   "sha256": "750e75e252396a731269cea97be204b7bc070e94af708ca24db6587a165d8a1b",
+   "cards": [
+    1794896360083
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "enzima-malica": {
+   "nid": 1794896360336,
+   "sha256": "77229d5cb6fbf545b40cfa5c2a6d060ef9b85e3fdd7ce13cad3061db81547077",
+   "cards": [
+    1794896360336
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula. Figura focal, legível, sem legenda nem texto cortado, abaixo do texto."
+  },
+  "acp": {
+   "nid": 1794896360835,
+   "sha256": "77893cc1c85d206ac190d4d063c1f075acc2297a8c1c12b2654895f2ce204af6",
+   "cards": [
+    1794896360835
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "malonil-co2": {
+   "nid": 1794896361086,
+   "sha256": "0e6d4a25740207400f704a24cf7ecd3aaf83574ac4624034b341df2c937161c6",
+   "cards": [
+    1794896361086
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "fas-reacoes": {
+   "nid": 1794896361338,
+   "sha256": "574bb08fea297fe62b7b6c67e9ce84392a000c0c326d5aeb9205254d95fabb29",
+   "cards": [
+    1794896361338
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "fas-complexo": {
+   "nid": 1794896361836,
+   "sha256": "97902289ea94f3205a5652c2189435d2085de846847b5eca50ddd02802d5d7de",
+   "cards": [
+    1794896361837
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "palmitato-custo": {
+   "nid": 1794896362160,
+   "sha256": "1d3c4ff227cab5918cbace0d98a9bb867e8bc9bcdd467ecb4c0a92d2174625a5",
+   "cards": [
+    1794896362160
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "alongamento": {
+   "nid": 1794896362410,
+   "sha256": "cc15de037ada3548d6448f9b23eb10b6497aec74a0fc94fce8654364b8b8e197",
+   "cards": [
+    1794896362410
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "g3p-adiposo": {
+   "nid": 1794896362662,
+   "sha256": "1a4252c375b6ce3505b59eb5130c1956334d6ae12f368f0a311af346284b81d8",
+   "cards": [
+    1794896362662
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "tag-sintese": {
+   "nid": 1794896362913,
+   "sha256": "e19876f5334883f42a0c65fe22dc1d20ce0896bdcec86798998a2154bc53f554",
+   "cards": [
+    1794896362913
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Defeito de formatação: Verso traz legenda de bastidor em texto ([figura: painel da lâmina 60...]) acima da imagem; deve sair. Demais itens (lacuna curta e única, negrito, verso de 1 a 3 linhas, sem hífen, travessão ou ponto e vírgula) conformes. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "correcao": {
+    "frente": "<b>Triacylglycerol synthesis</b>: two acyl-CoA esterify glycerol-3-phosphate into {{c1::phosphatidic acid}}, which loses its phosphate to diacylglycerol and takes a third acyl",
+    "verso": "Phosphatidic acid is also the branch point for membrane glycerophospholipids.<br><br><img src=\"u2bq02-s60.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "palmitoil-freio": {
+   "nid": 1794896363413,
+   "sha256": "0431311b658f83d770dab494f992c772b34df8aad6b089f9937dab63fc571bec",
+   "cards": [
+    1794896363413
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "insulina-ativa": {
+   "nid": 1794896363660,
+   "sha256": "ed4e81b345887555024e25880e5bb0c0acb9b94e92391da6b0b8d3d26cbb4f22",
+   "cards": [
+    1794896363660
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "anaerobio": {
+   "nid": 1794896364239,
+   "sha256": "724745b6e69ef08ee61ad9c7c4e893a95afd339e7fd4ade0f08f9d72ebe3adcc",
+   "cards": [
+    1794896364239
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "cerebro-hemacia": {
+   "nid": 1794896364486,
+   "sha256": "a2fdff9ce47b73d122ac808a2120c0e958a801f2bcc05c1bbbb61a0f5b373a69",
+   "cards": [
+    1794896364486
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "deficit": {
+   "nid": 1794896364736,
+   "sha256": "5276e946eddeee2eb2c68ccce2dd6fc62d1520dba4d827527602db3434a09cad",
+   "cards": [
+    1794896364736
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "ciclo-futil": {
+   "nid": 1794896365438,
+   "sha256": "9f631e2af2284507547ce51030a2f9a423d547163f1a797e9cded1a6952801e1",
+   "cards": [
+    1794896365438
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+  },
+  "colesterol-ldl": {
+   "nid": 1794896365689,
+   "sha256": "649dd3e34ffc6aa6355b7c85ae57c5319d09cae1ac64a6c3fc07840c1628de74",
+   "cards": [
+    1794896365689
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Reconferido o campo vivo: lacuna c1 única e curta (HMG-CoA reductase) sem resposta visível; negrito só em LDL, fragmento que discrimina; sigla LDL acompanhada do nome na frente; verso de 2 linhas sem hífen inicial, travessão nem ponto e vírgula."
+  }
+ }
+}

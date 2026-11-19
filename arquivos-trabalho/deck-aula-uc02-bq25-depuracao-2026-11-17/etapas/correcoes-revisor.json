@@ -1,0 +1,50 @@
+{
+ "orgao-retido": [
+  "<div data-nebli-organizacao=\"true\"><b>Retained solute</b> points to the clearing organ that failed:<br><br>Urea and creatinine: {{c1::kidneys}}<br>Ammonia and heme breakdown products: {{c1::liver}}<br>Carbon dioxide: {{c1::lungs}}</div>",
+  "Glucose is cleared by muscle, liver and fat cells, which need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br>"
+ ],
+ "inclinacao": [
+  "On a plot of <b>mass removed</b> against plasma concentration, clearance is the {{c1::slope}} of the line, so a <u>more efficient organ</u> removes more at the same concentration",
+  "The slope does not change with concentration, which is why it measures the organ itself<br><br><img src=\"u2bq03-s22.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>"
+ ],
+ "definicao": [
+  "Because the <b>mass</b> an organ removes rises with plasma concentration, organs are compared by the mass removed <u>per unit of concentration</u>, called {{c1::clearance}}",
+  "mg/min divided by mg/mL leaves mL/min, the plasma volume cleaned each minute, an idealized volume rather than real plasma<br>Like the Pinheiros river: what counts is how much water ends up clean, not how much dirt was removed<br><br>"
+ ],
+ "volume-distribuicao": [
+  "A solute's <b>plasma concentration</b> falls faster the higher its clearance and <u>slower</u> the larger its {{c1::volume of distribution}}, because the same removal is spread over more fluid",
+  "The same cleaning effort takes longer in a warehouse than in a house<br>So a larger structure needs a proportionally larger clearance<br><br>"
+ ],
+ "clearances-tipicos": [
+  "Of the roughly 3,000 mL of plasma that flow each minute, the <b>liver</b> completely clears <b>ammonia</b> from about {{c1::700}} mL",
+  "About 23% of plasma flow (lungs clear carbon dioxide at about 500, kidneys creatinine at 120)<br>Clearance belongs to an organ and a solute together: glucose is 350 mL/min for cells but 0 for the kidneys<br><br>"
+ ],
+ "estacionario": [
+  "In a <b>steady state</b> the mass removed equals the mass produced, so when an organ's clearance <u>halves</u>, plasma concentration {{c1::doubles}}",
+  "The curve is a hyperbola, so late losses of clearance raise the concentration steeply<br><br><img src=\"u2bq03-s33.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>"
+ ],
+ "renais-tipicos": [
+  "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> reveals tubular handling:<br><br>Filtered and <u>secreted</u>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <u>reabsorbed</u>, so zero: {{c1::glucose}}<br><u>Too big to filter</u>, so zero: {{c1::albumin}}</div>",
+  "PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>"
+ ],
+ "nao-regulado": [
+  "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, a solute either rises or is defended:<br><br>Nothing senses it, so it <u>simply rises</u>: {{c1::urea}}, {{c1::creatinine}}, {{c1::uric acid}}<br>A sensor triggers <u>adaptation</u>: {{c2::Na+}}, {{c2::K+}}, {{c2::H+}}</div>",
+  "Nothing senses urea or creatinine, so only the clearance sets their level<br>Calcium and glucose are also regulated, so a fall in their clearance triggers adaptation instead of a plain rise<br><br>"
+ ],
+ "adaptacoes": [
+  "<div data-nebli-organizacao=\"true\"><b>Slow loss of clearance</b>: the remaining tissue compensates<br><br>Lungs, retained carbon dioxide: {{c1::tachypnea}}<br>Kidney, retained H+: more {{c1::bicarbonate}} generated<br>Liver, retained ammonia: {{c1::hypertrophy}}</div>",
+  "The remaining tissue raises its own intrinsic capacity to clear, which limits the rise of the retained solute<br>Retained ammonia causes hepatic encephalopathy<br><br>"
+ ],
+ "diabetes-clearance": [
+  "<b>Diabetes</b> is a failure of glucose clearance by cells: type 1 lacks insulin and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
+  "Glucose enters muscle and fat only with insulin, so it stays in the plasma<br>It is the same pattern as retained urea or ammonia: a depurator fails and its solute accumulates<br><br>"
+ ],
+ "adaptacao-cruzada": [
+  "When the <b>failing kidney</b> retains H+, the acidosis is partly offset by hyperventilation, which lowers pCO2: an <u>adaptation by another organ</u>, the {{c1::lungs}}",
+  "Retained H+ causes acidosis, bone demineralization and cardiac changes<br>Cross adaptation means another organ, excretory or not, takes over part of the job<br><br>"
+ ],
+ "perda-abrupta": [
+  "<b>Adaptation</b> raises the {{c1::intrinsic capacity}} of the remaining tissue, which takes time, so it cannot develop when clearance is lost <u>abruptly</u>, as in acute kidney injury",
+  "Fulminant hepatitis and acute respiratory failure are the liver and lung examples<br>With a slow loss, as in chronic disease, the remaining tissue has time to adapt<br><br>"
+ ]
+}

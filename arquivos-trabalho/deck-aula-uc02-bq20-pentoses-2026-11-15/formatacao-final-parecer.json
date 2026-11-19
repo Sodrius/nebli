@@ -1,0 +1,282 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "claude-sonnet-gate12-u2bq01-20261117-1200"
+ },
+ "cards": {
+  "destinos-g6p": {
+   "nid": 1794895116214,
+   "sha256": "3130627559b6472f16f23c5117fdde64649653f462b8c2eb013f483c8b177feb",
+   "cards": [
+    1794895116214
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "tecidos-produto": {
+   "nid": 1794895118132,
+   "sha256": "89567349c9322c8572519c50221e0833c13f62faa5de9d557beb7d63d5645dec",
+   "cards": [
+    1794895118133
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "nadph-estrutura": {
+   "nid": 1794895120006,
+   "sha256": "2ee4574ecd21afaa1b380cbca3124d635ff485725790c85d1d5ad0d1f616919d",
+   "cards": [
+    1794895120006
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "rbc-sem-mito": {
+   "nid": 1794895120673,
+   "sha256": "aa845d8a31d2136c121931068ea3310eb1be8bd83e1102c9b027d78cb080a4ee",
+   "cards": [
+    1794895120673
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "fase-unico-sentido": {
+   "nid": 1794895125269,
+   "sha256": "a350b695fb868e4300ce75a248433017221186810fde96e2b46b6c153e028e1d",
+   "cards": [
+    1794895125269
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "estresse-oxidativo": {
+   "nid": 1794895125964,
+   "sha256": "1814fbeb137b5dd72e650ee3e2f60ad599118f8d4967f00003a8fbb9e57dfb3e",
+   "cards": [
+    1794895125964
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "nao-ox-reacoes": {
+   "nid": 1794895126638,
+   "sha256": "6a7dc13e5140629f25056dcb281640ff924dd4e2bff9a57dbe8b79c54df7412e",
+   "cards": [
+    1794895126638
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente usa X5P, R5P e G3P sem nome (sigla nunca sozinha, B7); o nome so aparece no verso. Demais itens conferidos; figura s49 focal e legivel. | 17/11: a correção proposta pelo conferente (nomes por extenso na frente) foi gravada literalmente no campo vivo; texto e figura s49 conferidos contra a proposta.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>Xylulose-5-P (5C) + ribose-5-P (5C), by transketolase: {{c1::sedoheptulose-7-P}} (7C) + glyceraldehyde-3-P (3C)<br>The 7C sugar + glyceraldehyde-3-P (3C), by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}} (4C)</div>",
+    "verso": "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Both enzymes shuffle carbons without any net gain or loss.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "ribose-sem-g6pd": {
+   "nid": 1794895127393,
+   "sha256": "539c40034c7dfcab6f9b657278662e53c1734aafb17ff404264a412a2e12fbf9",
+   "cards": [
+    1794895127393
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "modos-1": {
+   "nid": 1794895127979,
+   "sha256": "307104a22883add36f834b3440e6b84f24af23fae1541aa20ec7178d9f17424d",
+   "cards": [
+    1794895127979
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "modos-2": {
+   "nid": 1794895128455,
+   "sha256": "8bca195e8c57f8c791bcea50060a0078ea1ff9d16d329513275d63f568924356",
+   "cards": [
+    1794895128455
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "g6pd-freio": {
+   "nid": 1794895129437,
+   "sha256": "a715e39bed2788170cc2c29e6c163013075200836c40abb7f2f2753fe3f35ae1",
+   "cards": [
+    1794895129437
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "fe2-hb": {
+   "nid": 1794895130361,
+   "sha256": "714aaa39e76f4164b3650e51915470df4eea0c2d47de57ac1c90fc62e4488b84",
+   "cards": [
+    1794895130361
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "sem-atp": {
+   "nid": 1794895130816,
+   "sha256": "62ea02c96f6db427ea575d5f08a800faba55c51e04456e833172edef9ccce47c",
+   "cards": [
+    1794895130816
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "oxidacao-completa": {
+   "nid": 1794895131239,
+   "sha256": "26c7f15a90e36c572aaa1850b9037edcf44af377c487f54ba3ab79edab53c079",
+   "cards": [
+    1794895131239
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "pools-nad": {
+   "nid": 1794895131815,
+   "sha256": "23ead8fe18e9f6688ce3aaf784ed94656db56ea399b34dd0ae1f6fb1250ae0a3",
+   "cards": [
+    1794895131815
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "gsh-cys": {
+   "nid": 1794895132288,
+   "sha256": "00f19a2291e151cb984e806a7135231626d0f642a8db8a67224447eb965119a2",
+   "cards": [
+    1794895132288
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "radical-cadeia": {
+   "nid": 1794895132752,
+   "sha256": "8d6eae4286716e42811593d93f107538ed61f8b7fd4110c659f0fcc7253ab11f",
+   "cards": [
+    1794895132752
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "vazamento": {
+   "nid": 1794895133138,
+   "sha256": "dfab6af81831a69e17afea7e0ba2540de76ed603c842fdc1a511781127b4f696",
+   "cards": [
+    1794895133138
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "hemolise-g6pd": {
+   "nid": 1794895136010,
+   "sha256": "75861bc5d1208e0583d9a90350645300c5a993d04a8db8209b2d608d962b0a5f",
+   "cards": [
+    1794895136010
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "gsh-dissulfeto": {
+   "nid": 1794895136837,
+   "sha256": "a509a72ebfdb2170c12fb94078fc39cb5604286ac6bc4cec78c588feef134131",
+   "cards": [
+    1794895136837
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado. Rotulos da figura em portugues (slide da aula), legiveis; aceito.",
+   "imagem_vista": true
+  },
+  "ribulose-destinos": {
+   "nid": 1794895137412,
+   "sha256": "e8de78c8dd8d6d095adf3c29f903a1bcf24260154e5509ecabeea27cf37a932f",
+   "cards": [
+    1794895137412
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "fase-oxidativa": {
+   "nid": 1794895138617,
+   "sha256": "3464e34c2a44eaf98baa4af4a79c4cff984e5e33f98128b843b1d002e9d6d9a7",
+   "cards": [
+    1794895138617
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "reciclagem": {
+   "nid": 1794895139088,
+   "sha256": "bf0ad7e729ae0c14afcd324dec681ee7dde8c7305e988d27dfde69c2ab4a2614",
+   "cards": [
+    1794895139088
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
+   "imagem_vista": true
+  },
+  "tc-ta": {
+   "nid": 1794895139662,
+   "sha256": "af1ae970d914227169a6d7682816a0598eced0391d795caab34292642d6eb543",
+   "cards": [
+    1794895139662
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "nadph-alto-glicolise": {
+   "nid": 1794895140440,
+   "sha256": "fbda7d6d3ae0b9d6ca9dabf16ac242d364c1f22aa5f2aac2ed2e2e04240ed2fc",
+   "cards": [
+    1794895140440
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "atp-alto-vpp": {
+   "nid": 1794895140815,
+   "sha256": "d10723e810d13d46db32c58e4edecc32cb25bf2dad1bb3bc9b5ece80d767eb28",
+   "cards": [
+    1794895140816
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  },
+  "destino-g6p-org": {
+   "nid": 1794895141261,
+   "sha256": "d84420a4039cf4af82b9b35503629cbf7809bf8fd518ce46fce1c5fb0755b969",
+   "cards": [
+    1794895141261
+   ],
+   "veredito": "aprovado",
+   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
+   "imagem_vista": false
+  }
+ }
+}

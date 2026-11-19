@@ -1,0 +1,302 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-17 03:36 rev-bq25-a1"
+ },
+ "plan_hash_revisado": "7dfec13cc8db2fdf",
+ "completude": [
+  {
+   "item": "L46/L48 (lâmina 46 e 48)",
+   "veredito": "falta",
+   "o_que_falta": "Parcial: a lista dos solutos regulados (Na, K, Ca, glicose, H+) e a dos não regulados (ureia, creatinina, ácido úrico) aparecem só como texto visível na frente do card nao-regulado; nenhum card as faz reconstruir sem abrir o verso.",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, a solute either rises or is defended:<br><br>Nothing senses it, so it <u>simply rises</u>: {{c1::urea}}, {{c1::creatinine}}, {{c1::uric acid}}<br>A sensor triggers <u>adaptation</u>: {{c2::Na⁺}}, {{c2::K⁺}}, {{c2::H⁺}}</div>  |  verso: Nothing senses urea or creatinine, so only the clearance sets their level<br>Calcium and glucose are also regulated, so a fall in their clearance triggers adaptation instead of a plain rise<br><br>",
+   "resolucao": "aceita: o organizador proposto substitui nao-regulado (mesma chave)"
+  },
+  {
+   "item": "L51 (lâmina 51)",
+   "veredito": "falta",
+   "o_que_falta": "A lâmina dá a adaptação do diabetes tipo 2: aumento da secreção de insulina até a exaustão do pâncreas; a lista (L51) e os cards só têm tipo 1 sem adaptação e tipo 2 com resistência.",
+   "proposta": "In <b>type 2 diabetes</b>, the cells' poor glucose clearance is partly compensated by the pancreas secreting {{c1::more insulin}}, until it is exhausted  |  verso: Insulin resistance keeps glucose in the plasma, so the beta cells work harder<br>Type 1 has no such adaptation because there is no insulin to raise<br><br>",
+   "resolucao": "aceita: autoral diabetes-t2 com o texto do revisor"
+  },
+  {
+   "item": "L53/L55 (lâminas 53 e 55)",
+   "veredito": "falta",
+   "o_que_falta": "K+ na doença renal crônica só aparece em linha de verso (adaptacoes e adaptacao-cruzada): o rim restante excreta mais K+ e o intestino assume parte, de 10% para 20% da excreção (figura da lâmina 55, rim 90% para 80%). Item central da adaptação, sem card recuperável.",
+   "proposta": "When a failing kidney retains <b>K⁺</b>, the remaining nephrons excrete more of it and the {{c1::intestine}} takes over a larger share  |  verso: K⁺ retention causes cardiac arrhythmias<br>The intestine goes from about 10% to 20% of K⁺ excretion, and the kidney from 90% to 80%<br><br>",
+   "resolucao": "aceita: autoral k-intestino com o texto do revisor"
+  },
+  {
+   "item": "AnKing 1474922413517 (HY 1, Bootcamp Glucose_Clearance, tag fora de secoes; lâmina 39 e 31)",
+   "veredito": "falta",
+   "o_que_falta": "A seção Bootcamp 04_Glucose_Clearance / FirstAid 'Clearance of Various Solutes' não está em secoes e nenhuma decisão a trata. A lâmina 31 e a 39 dão glicose renal = 0 mL/min; o HY 1 'glucose at a normal plasma level is completely reabsorbed in the PCT' explica o zero (o renais-tipicos só o nomeia). Entrar, ou registrar motivo. Os demais (limiar, Tm, splay, SGLT-2, gravidez) ficam fora: além da aula.",
+   "proposta": "AnKing nid 1474922413517",
+   "resolucao": "aceita: AnKing 1474922413517 entra (glicose-reabsorvida)"
+  }
+ ],
+ "cards": [
+  {
+   "key": "orgao-retido",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Título dá a lógica (soluto retido aponta o órgão depurador que falhou) e as três lacunas são únicas; bom filho do Modelo 1792787231967. Ajustes: CO2 sem nome por extenso (lint) e o verso repete creatinina, que já está na frente, em vez de dizer algo novo.",
+   "padroes": [
+    "contexto-sigla",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Retained solute</b> points to the clearing organ that failed:<br><br>Urea and creatinine: {{c1::kidneys}}<br>Ammonia and heme breakdown products: {{c1::liver}}<br>Carbon dioxide: {{c1::lungs}}</div>",
+   "verso": "Glucose is cleared by muscle, liver and fat cells, which need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "inclinacao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Texto bom (27 palavras, consequência na frente, verso explica por que a inclinação mede o órgão). Defeito de imagem: u2bq03-s22.png está cortada na borda direita, sem o rótulo P do eixo x e sem a ponta das retas (lamina-22 mostra 'P' embaixo à direita). Gráfico sem um dos eixos nomeados é a reclamação nº 1 de Davi (rótulo cortado). Os arcos vermelhos do ângulo ficam, são o conteúdo.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "On a plot of <b>mass removed</b> against plasma concentration, clearance is the {{c1::slope}} of the line, so a <u>more efficient organ</u> removes more at the same concentration",
+   "verso": "The slope does not change with concentration, which is why it measures the organ itself<br><br><img src=\"u2bq03-s22.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito; figura recortada de novo com o rótulo P"
+  },
+  {
+   "key": "definicao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Frente com ponto e vírgula (lint) e 30 palavras (>28). A lacuna 'volume' é o termo que a frase já pede ('a ___ of plasma cleared per minute'), fácil demais, e repete a resposta do compartilhado sh-1794508481662 (volume of plasma cleared per unit time, c2 plasma): resposta igual a card associado (A3). O que se decora aqui é o nome da grandeza que resolve o problema da massa removida: clearance. Verso diz 'the river example' sem o rio (não faz sentido sozinho) e Berne & Levy (p. 585) avisa que o volume é idealizado, não plasma real (precisão).",
+   "padroes": [
+    "lacuna-ruim",
+    "escrita",
+    "repeticao",
+    "verso"
+   ],
+   "frente": "Because the <b>mass</b> an organ removes rises with plasma concentration, organs are compared by the mass removed <u>per unit of concentration</u>, called {{c1::clearance}}",
+   "verso": "mg/min divided by mg/mL leaves mL/min, the plasma volume cleaned each minute, an idealized volume rather than real plasma<br>Like the Pinheiros river: what counts is how much water ends up clean, not how much dirt was removed<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "volume-distribuicao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente boa (27 palavras, causa visível, lacuna de 3 palavras no nome). Só o verso falha: 'clearance must match the size of what is being cleaned' flutua sem o exemplo da aula (casa x galpão, vila x metrópole, L25) e não liga ao que a frente disse. Reescrever o verso com a relação e o exemplo.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "A solute's <b>plasma concentration</b> falls faster the higher its clearance and <u>slower</u> the larger its {{c1::volume of distribution}}, because the same removal is spread over more fluid",
+   "verso": "The same cleaning effort takes longer in a warehouse than in a house<br>So a larger structure needs a proportionally larger clearance<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "clearances-tipicos",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Três números de órgão x soluto (700, 500, 120) em c1, sem nada que os explique: tabela da lâmina com lacuna, descritiva (A1b), não é T5 situado nem leitura de figura. É também o card mais perigoso para leech (três pares arbitrários de uma vez, 4 lacunas numéricas contando o verso). Os pares órgão-soluto já estão no orgao-retido. O que a lâmina 31 ensina é que clearance é fração do fluxo plasmático e propriedade do par órgão-soluto: um fato situado, uma lacuna. CO2 sem nome por extenso.",
+   "padroes": [
+    "nao-ensina",
+    "lacuna-ruim",
+    "tamanho",
+    "contexto-sigla"
+   ],
+   "frente": "Of the roughly 3,000 mL of plasma that flow each minute, the <b>liver</b> completely clears <b>ammonia</b> from about {{c1::700}} mL",
+   "verso": "About 23% of plasma flow (lungs clear carbon dioxide at about 500, kidneys creatinine at 120)<br>Clearance belongs to an organ and a solute together: glucose is 350 mL/min for cells but 0 for the kidneys<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "estacionario",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura u2bq03-s33.png traz a moldura vermelha do slide em volta de 'y = k/x' (marcação de slide, GUIA-4 3b.5) e a fórmula do slide competindo com a curva: recortar só título, eixos e hipérbole. Frente: 'equals production divided by clearance' é fórmula contada em palavras e depois a lacuna 'doubles' sai da conta da própria frase (aritmética, não memória); basta dar o balanço de massa e deixar o aluno raciocinar que, se a remoção igual à produção cai à metade do clearance, P dobra. Verso explica bem (hipérbole).",
+   "padroes": [
+    "imagem",
+    "resposta-visivel",
+    "escrita"
+   ],
+   "frente": "In a <b>steady state</b> the mass removed equals the mass produced, so when an organ's clearance <u>halves</u>, plasma concentration {{c1::doubles}}",
+   "verso": "The curve is a hyperbola, so late losses of clearance raise the concentration steeply<br><br><img src=\"u2bq03-s33.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito; moldura vermelha apagada da figura"
+  },
+  {
+   "key": "rim-direto",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "Faz certo: dá o porquê (a urina coletada entrega a massa removida), lacuna única de uma palavra, 24 palavras, verso diz por que os outros órgãos não se medem. 'urine' é fácil mas é a causa nomeada; não reprovar.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": ""
+  },
+  {
+   "key": "exemplo-livro",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "gravidade": "",
+   "problema": "T5 (fato situado) aceito como descritivo: exemplo numérico do Berne & Levy p. 585 (M3), resposta única 100, o verso dá o porquê (100 mg/min no volume de 100 mL de plasma). Não é fórmula solta, é aplicação com números da fonte.",
+   "padroes": [],
+   "frente": "",
+   "verso": "",
+   "resolucao": "mantido: fato-chave T5 (exemplo numérico do livro); A1b admite descritivo em T5 quando o verso dá o porquê, como aqui"
+  },
+  {
+   "key": "renais-tipicos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Bom organizador (o comportamento tubular está no critério de cada linha, lacuna no soluto, classificação da lâmina 39). Lint: 32 palavras (>28). PAH tem nome por extenso no verso, aceito. Encurtar sem perder o critério e pôr um sublinhado por linha no atributo que discrimina.",
+   "padroes": [
+    "tamanho",
+    "negrito"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> reveals tubular handling:<br><br>Filtered and <u>secreted</u>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <u>reabsorbed</u>, so zero: {{c1::glucose}}<br><u>Too big to filter</u>, so zero: {{c1::albumin}}</div>",
+   "verso": "PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "nao-regulado",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A lacuna 'unregulated' cai no rótulo e as duas listas (urea, creatinine, uric acid / Na, K, H, glucose) ficam visíveis na frente: o que se decora (quais solutos são regulados e quais não) não é cobrado, e 'unregulated' sai por oposição ao 'trigger adaptations' do fim da frase. O item L48 (lista dos solutos regulados) fica irrecuperável. Organizador com os solutos nas lacunas, índices cruzados c1/c2, 3 por índice.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, a solute either rises or is defended:<br><br>Nothing senses it, so it <u>simply rises</u>: {{c1::urea}}, {{c1::creatinine}}, {{c1::uric acid}}<br>A sensor triggers <u>adaptation</u>: {{c2::Na⁺}}, {{c2::K⁺}}, {{c2::H⁺}}</div>",
+   "verso": "Nothing senses urea or creatinine, so only the clearance sets their level<br>Calcium and glucose are also regulated, so a fall in their clearance triggers adaptation instead of a plain rise<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "adaptacoes",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Organizador com 38 palavras (>28): três linhas longas com a adaptação já dita antes da lacuna ('stronger respiratory muscles', 'made by the remaining kidney'). Título 'how the body adapts' não nomeia o eixo nem o porquê (restaurar o clearance perdido, L49) e fica descritivo. CO2 e NH3 sem nome por extenso. 'tachypnea' compete com 'hyperventilating' do adaptacao-cruzada (mesmo órgão, duas respostas próximas). K+ só no verso (ver falta L53/L55).",
+   "padroes": [
+    "tamanho",
+    "contexto-sigla",
+    "organizador",
+    "nao-ensina"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Slow loss of clearance</b>: the remaining tissue compensates<br><br>Lungs, retained carbon dioxide: {{c1::tachypnea}}<br>Kidney, retained H⁺: more {{c1::bicarbonate}} generated<br>Liver, retained ammonia: {{c1::hypertrophy}}</div>",
+   "verso": "The remaining tissue raises its own intrinsic capacity to clear, which limits the rise of the retained solute<br>Retained ammonia causes hepatic encephalopathy<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "diabetes-clearance",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A lacuna 'insulin' sai pelo contexto: 'Diabetes ... glucose entry depends on ___'. O que a lâmina 51 ensina (diabetes lido como clearance metabólico de glicose que falha; tipo 1 sem adaptação possível, tipo 2 resistência) não é cobrado. Cobrar a distinção entre os tipos, que é o que se decora, com o enquadramento de clearance na frente. A adaptação (mais insulina até exaustão) vai em card próprio (falta L51).",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Diabetes</b> is a failure of glucose clearance by cells: type 1 lacks insulin and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
+   "verso": "Glucose enters muscle and fat only with insulin, so it stays in the plasma<br>It is the same pattern as retained urea or ammonia: a depurator fails and its solute accumulates<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "adaptacao-cruzada",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Causa e compensação corretas (L54), mas a lacuna é o verbo que a oração final pede ('to lower pCO2' leva a 'hyperventilating'). O que se decora é o outro órgão que compensa (pulmões) e a ideia de cruzada (outro órgão, excretor ou não). Verso atual traz o K+ do intestino, que merece card próprio (falta L53/L55).",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel"
+   ],
+   "frente": "When the <b>failing kidney</b> retains H⁺, the acidosis is partly offset by hyperventilation, which lowers pCO₂: an <u>adaptation by another organ</u>, the {{c1::lungs}}",
+   "verso": "Retained H⁺ causes acidosis, bone demineralization and cardiac changes<br>Cross adaptation means another organ, excretory or not, takes over part of the job<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "perda-abrupta",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "'abrupt' sai por oposição a 'chronic' na mesma frase e aceita sinônimos (acute, sudden), com 'acute kidney injury' escrito logo depois (termo repetido): duas respostas e adjetivo inferível. Frente com 28 palavras. O que se decora na aula é a capacidade intrínseca do tecido remanescente, que leva tempo para subir (L49 a L53, L56).",
+   "padroes": [
+    "resposta-visivel",
+    "duas-respostas",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Adaptation</b> raises the {{c1::intrinsic capacity}} of the remaining tissue, which takes time, so it cannot develop when clearance is lost <u>abruptly</u>, as in acute kidney injury",
+   "verso": "Fulminant hepatitis and acute respiratory failure are the liver and lung examples<br>With a slow loss, as in chronic disease, the remaining tissue has time to adapt<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+  },
+  {
+   "key": "secrecao",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "AnKing 1474763228918 (HY 2). É a irmã '>' da fórmula que Davi mandou reescrever em 16/11 (Anti 1794508483284: 'parar de escrever como fórmula matemática'); a irmã '<' já está viva reescrita como sh-1794508483284. Aqui sobram o símbolo '>', a sigla GFR sem nome e o verso vazio. Se o texto do AnKing tiver de ficar, ao menos GFR por extenso na frente e o verso abaixo. Albumina, creatinina-nao-reabs, tfg-100 e gfr-creatinina ficam como estão (AnKing sem defeito novo).",
+   "padroes": [
+    "escrita",
+    "contexto-sigla",
+    "verso"
+   ],
+   "frente": "If the kidney clears a substance {{c2::faster}} than it filters plasma (<b>glomerular filtration rate</b>), the tubules must be adding it: net {{c1::secretion}}",
+   "verso": "Clearance above the filtration rate means the urine received more than was filtered<br>PAH is the classic case, because it is also secreted<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito; AnKing reescrito virou autoral secrecao, original fora com motivo na varredura"
+  },
+  {
+   "key": "diabetes-t2",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "texto proposto pelo revisor na completude; entra sem mudança",
+   "resolucao": "ok"
+  },
+  {
+   "key": "k-intestino",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "texto proposto pelo revisor na completude; entra sem mudança",
+   "resolucao": "ok"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "clearances-tipicos",
+   "posicao": 1,
+   "criterio": "composta",
+   "organizador_que_absorve": "orgao-retido já guarda os pares órgão-soluto; os três números saem das lacunas e vão para o verso do card único do fígado e da amônia (700 mL/min, 23% do fluxo plasmático)",
+   "resolucao": "absorvido pelas correções do revisor (clearances-tipicos com um número só, adaptacoes enxuto, secrecao em frase) e pelo organizador renais-tipicos"
+  },
+  {
+   "key": "adaptacoes",
+   "posicao": 2,
+   "criterio": "familia",
+   "organizador_que_absorve": "o próprio adaptacoes reescrito (pulmão, rim H+, fígado numa só frase de eixo), com adaptacao-cruzada cobrando só o órgão que compensa (pulmões) para não competir com 'tachypnea'",
+   "resolucao": "absorvido pelas correções do revisor (clearances-tipicos com um número só, adaptacoes enxuto, secrecao em frase) e pelo organizador renais-tipicos"
+  },
+  {
+   "key": "renais-tipicos",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "ele mesmo é o organizador (soluto x comportamento tubular); não somar avulsos de outros solutos além de albumina (AnKing) e creatinina (sh), que coexistem",
+   "resolucao": "absorvido pelas correções do revisor (clearances-tipicos com um número só, adaptacoes enxuto, secrecao em frase) e pelo organizador renais-tipicos"
+  },
+  {
+   "key": "secrecao",
+   "posicao": 4,
+   "criterio": "familia",
+   "organizador_que_absorve": "organizador novo: 'Clearance compared with the filtration rate': lower, net {{reabsorption}}; equal, no net handling; higher, net {{secretion}} (dois c1/c2), absorvendo o avulso '>' e as irmãs '<' e '=' vivas (sh)",
+   "resolucao": "absorvido pelas correções do revisor (clearances-tipicos com um número só, adaptacoes enxuto, secrecao em frase) e pelo organizador renais-tipicos"
+  }
+ ],
+ "deck": {
+  "media_palavras": 34,
+  "cards_com_figura": 3
+ },
+ "plan_hash_final": "e6f29b01405b26e3"
+}

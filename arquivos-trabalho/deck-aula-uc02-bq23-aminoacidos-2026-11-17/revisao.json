@@ -1,0 +1,486 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-17 03:53 rev-bq23-035304"
+ },
+ "plan_hash_revisado": "c6da1fbb3cf818f6",
+ "completude": [
+  {
+   "item": "L8 (slide p. 8)",
+   "veredito": "falta",
+   "o_que_falta": "[grave] A lâmina 8 (pool de aminoácidos livres: entra da dieta e da proteína do corpo; o grupo amino sai como amônia e ureia, o esqueleto vira glicose ou gordura) é lâmina de figura sem card próprio: o plano a mapeou ao card AnKing dos essenciais (1794686901670), que só traz a lista. Sem ele a ideia central da aula, que N e C seguem caminhos separados, não é recuperável.",
+   "proposta": "FRENTE: <b>Free amino acid pool</b>, after catabolism:<br><br>The <b>amino group</b> leaves as ammonia and then {{c1::urea}}<br>The <b>carbon skeleton</b> becomes {{c1::glucose}} or {{c1::fat}}, or is burned for energy  VERSO: Amino acids enter the pool from the diet and from body protein.<br>Anabolism draws on it for proteins, nonprotein nitrogen products and nonessential amino acids.<br><br>[figura: lâmina 8 recortada sem os ovais Food/Muscle/Waste/Energy, ou sem figura]",
+   "resolucao": "aceita: organizador pool"
+  },
+  {
+   "item": "L46 (slide p. 46; Monitoria B p. 4)",
+   "veredito": "falta",
+   "o_que_falta": "[grave] A ordem do ciclo no citosol (citrulina + aspartato → argininossuccinato → arginina + fumarato → ureia + ornitina) só existe em cards soltos (AnKing otc, argininosuccinase, arginase e o autoral argininossuccinato); nenhum deixa reconstruir a sequência, que é o que a monitoria B (Q4 e Q6) e o gabarito pedem. Também absorve os cruzamentos enzima × produto do risco de leech.",
+   "proposta": "FRENTE: <b>Urea cycle</b>, after citrulline reaches the cytosol:<br><br>With aspartate, <b>argininosuccinate synthetase</b> makes {{c1::argininosuccinate}}<br><b>Argininosuccinase</b> splits it into fumarate and {{c1::arginine}}<br><b>Arginase</b> splits arginine into urea and {{c1::ornithine}}  VERSO: Ornithine goes back into the mitochondria to take up another carbamoyl phosphate.<br>Fumarate leaves the cycle toward the Krebs cycle.<br><br>",
+   "resolucao": "aceita: organizador ciclo-citosol, reescrito para a resposta não aparecer no nome da enzima (gate 7)"
+  },
+  {
+   "item": "AnKing 1476312244851 (HY 3, Bootcamp 16 / First Aid Urea cycle)",
+   "veredito": "falta",
+   "o_que_falta": "[grave] 'First step of the urea cycle: CO2 and NH3 form carbamoyl phosphate via CPS I (requires 2 ATP)' foi posto fora por 'lacuna original longa', motivo fraco (AnKing mantém o texto). É a etapa 1 da lâmina 46 e a origem dos 2 dos 4 ATP; nenhum card do deck cobra CPS-I como a enzima que faz o carbamoil-fosfato.",
+   "proposta": "AnKing nid 1476312244851 entra como está; verso com a ligação ao custo (2 ATP de 4).",
+   "resolucao": "aceita: o AnKing tem lacuna de 4 palavras (gate 7 recusa), então entra como autoral cps1-etapa com lacuna curta e o mesmo fato"
+  },
+  {
+   "item": "AnKing 1476312255300 (HY 3, First Aid Urea cycle)",
+   "veredito": "falta",
+   "o_que_falta": "[grave] 'What is the rate-limiting enzyme of the urea cycle? CPS I' fora por 'lacuna original longa' (3 palavras, não é longa) e dito coberto por nag, nag-arginina e cps-deficiencia, que cobram o ativador e a deficiência, não a etapa limitante.",
+   "proposta": "AnKing nid 1476312255300 entra como está.",
+   "resolucao": "aceita: autoral cps1-limitante com lacuna curta (o AnKing tem lacuna de 4 palavras)"
+  },
+  {
+   "item": "AnKing 1476241290183 (HY 3, B&B/First Aid Amino acid breakdown); slide p. 37",
+   "veredito": "falta",
+   "o_que_falta": "[leve] 'Vitamin B6 (pyridoxal phosphate) is the aminotransferase cofactor' fora por 'lacuna original longa'. O PLP é cobrado na monitoria B (glutamina sintetase não usa B6) e na lâmina 37; hoje só é linha de verso do autoral transaminacao.",
+   "proposta": "AnKing nid 1476241290183 entra como está.",
+   "resolucao": "aceita: autoral plp com lacuna curta (o AnKing tem lacuna longa)"
+  },
+  {
+   "item": "Slide p. 3 itens 3 e 4 (L3)",
+   "veredito": "falta",
+   "o_que_falta": "[leve] A lâmina 3 dá dois motivos da reposição que não têm card: aminoácidos viram compostos nitrogenados não proteicos (fosfocreatina → creatinina, purinas → ácido úrico, heme → bilirrubina) e proteínas perdidas sem reciclar (mucosa, pele, cabelo, unha). L3 só cita 'oxidados, gliconeogênese e perdas'. Também cobre L27 (destino em compostos nitrogenados).",
+   "proposta": "FRENTE: <b>Nonprotein nitrogen compounds</b> made from amino acids, and what they become:<br><br>Phosphocreatine: {{c1::creatinine}}<br>Purines: {{c1::uric acid}}<br>Heme: {{c1::bilirubin}}  VERSO: Their nitrogen leaves in urine and feces and is not recycled into protein, so the diet must replace it.<br>The same happens to proteins lost with mucosa, skin, hair and nails.<br><br>",
+   "resolucao": "aceita: organizador nitrogenados"
+  },
+  {
+   "item": "Slide p. 12 (L12)",
+   "veredito": "falta",
+   "o_que_falta": "[leve] A pergunta da lâmina 12 ('por que precisamos de aminoácidos exógenos?': só 11 dos 20 são sintetizados e não há reserva) está mapeada ao AnKing dos essenciais, que só lista os 9; o porquê (sem via de síntese) não tem card.",
+   "proposta": "FRENTE: Human cells can synthesize only {{c1::11}} of the 20 amino acids and keep no amino acid reserve, so the rest must come from the diet  VERSO: Essential amino acids are the ones with no synthetic pathway in the body.<br>Tyrosine comes from phenylalanine and cysteine from methionine, so they turn essential if those run short.<br><br>",
+   "resolucao": "aceita: autoral sintese-11"
+  },
+  {
+   "item": "Slide p. 10 (L10)",
+   "veredito": "falta",
+   "o_que_falta": "[leve] A necessidade por kg maior no lactente que no adulto (714 contra 84 mg/kg/dia) está mapeada ao autoral complementar, que não a diz; nenhum card a cobra.",
+   "proposta": "FRENTE: Per kilogram of body weight, an infant needs about {{c1::eight}} times more essential amino acids than an adult, because growth keeps nitrogen balance positive  VERSO: About 714 against 84 mg/kg/day (FAO/WHO/UNU table, slide 10).<br><br>",
+   "resolucao": "aceita: autoral lactente"
+  },
+  {
+   "item": "Slide p. 25 (L25, L20)",
+   "veredito": "falta",
+   "o_que_falta": "[leve] Tripsina (após aminoácidos básicos) e elastase (após alifáticos) estão na lâmina 25 e não têm card; o autoral proteases só traz quimotripsina, carboxipeptidase e aminopeptidase. O nid NEBLI 1794500221408 cobre só a classe endo/exo.",
+   "proposta": "FRENTE: <b>Protein digestion</b>, where the pancreatic endopeptidases cut:<br><br>After basic residues: {{c1::trypsin}}<br>After aromatic residues: {{c1::chymotrypsin}}<br>After small aliphatic residues: {{c1::elastase}}  VERSO: All three cut inside the chain, so they make peptides that the exopeptidases then shorten.<br><br>",
+   "resolucao": "aceita: organizador endopeptidases"
+  },
+  {
+   "item": "Slides p. 50, 54, 58 (L50, L58)",
+   "veredito": "falta",
+   "o_que_falta": "[leve] Os bloqueios do ciclo da ureia por enzima (citrulinemia, acidúria argininossuccínica, argininemia, hiperamonemia tipos I e II) são o título de uma lâmina inteira; o deck traz só CPS-I (e OTC no verso). Um único card de mecanismo ('cada bloqueio acumula o substrato anterior'), dentro do limite de clínica.",
+   "proposta": "FRENTE: <b>Urea cycle blocks</b>, what builds up before the missing enzyme:<br><br>Argininosuccinase missing: {{c1::argininosuccinate}}<br>Arginase missing: {{c1::arginine}}<br>Carbamoyl phosphate synthetase I or OTC missing: {{c1::ammonia}}  VERSO: Each block piles up the substrate just before it.<br>Citrullinemia (argininosuccinate synthetase) raises citrulline.<br><br>",
+   "resolucao": "aceita: organizador bloqueios"
+  },
+  {
+   "item": "Gabarito exercícios p. 1 (M13); Exercícios de aminoácidos Q3",
+   "veredito": "falta",
+   "o_que_falta": "[leve] A alanina que chega do músculo inibe a piruvato quinase hepática e reforça o jejum (glucagon baixa a frutose-2,6-bisfosfato): é a ligação do transporte de amônia à glicemia, perguntada no gabarito, e sem card.",
+   "proposta": "FRENTE: In the liver, <b>alanine</b> arriving from muscle inhibits {{c1::pyruvate kinase}}, so glycolysis slows and pyruvate is free for gluconeogenesis  VERSO: Glucagon adds to this by lowering fructose 2,6-bisphosphate, which switches glycolysis off.<br><br>",
+   "resolucao": "aceita: autoral alanina-pk"
+  },
+  {
+   "item": "L36, L37, L45, L59, L60",
+   "veredito": "ok",
+   "o_que_falta": "Conferidos nas lâminas 36 a 60: transaminação, PLP, glutamato desidrogenase, ALT/AST e NAG/arginina têm card que recupera a relação.",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "P3 composta p. 11-15 (M16, M17)",
+   "veredito": "ok",
+   "o_que_falta": "Bicicleta/NADH (não NADPH), CPS-I (amônia alta, ureia baixa), transaminases reversíveis, ALT/AST, 2 N da ureia e alanina+glutamina têm card (autoral ou AnKing); a reconstrução das questões é possível.",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "Liao p. 24-31 (M18); Monitoria A e B",
+   "veredito": "ok",
+   "o_que_falta": "Sequência e V/F cobertos, salvo o que está acima (CPS-I etapa 1, ordem do ciclo, B6, alanina e piruvato quinase).",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "paginas_sem_conteudo e laminas_sem_conteudo",
+   "veredito": "ok",
+   "o_que_falta": "Conferido: lâminas 1, 18, 23, 26, 33, 35, 43, 61, 62 e F25 p. 8 são capa, repetição, link ou referência; nenhuma tem conteúdo omitido. A lâmina 8 não está nessa lista, mas ficou sem card (falta acima).",
+   "proposta": "",
+   "resolucao": "ok"
+  }
+ ],
+ "cards": [
+  {
+   "key": "sem-estoque",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 34 palavras (corte ~28): duas causas empilhadas antes do número. O negrito caiu em 'protein', palavra genérica, e não em 'no store', que é o que explica. A faixa 50-100 g vem do gabarito da monitoria; a lâmina 4 diz ~100 g, aceitável porque o verso traz a conta.",
+   "padroes": [
+    "tamanho-card",
+    "negrito"
+   ],
+   "frente": "With <b>no store</b> of protein and some amino acids oxidized every day, an adult must eat about {{c1::50 to 100}} g of protein to replace the nitrogen lost",
+   "verso": "About 400 g of body protein are broken down daily and 300 to 350 g are recycled.<br>Amino acids eaten beyond need are deaminated and their carbon is stored as fat or burned.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "balanco-n",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Organizador em pé, título com o eixo (N ingerido menos N excretado), critério visível por linha, 3 lacunas no mesmo índice, classificação da lâmina 7 e do gabarito; o sinal sai do conceito, não de pista lexical. Verso dá a ureia (90%) e o porquê (sem estoque, o balanço mostra construir ou perder tecido).",
+   "resolucao": "ok"
+  },
+  {
+   "key": "complementar",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A lacuna 'complementary' é só o rótulo e sai do próprio enunciado ('lack different... supplies all of them'): lacuna fácil demais e nome solto. O que a lâmina 13 ensina para decorar é qual aminoácido falta em qual alimento (arroz e cereais: lisina; feijão: metionina), que o verso só cita como 'lysine or methionine', sem dizer quem é quem.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel",
+    "verso"
+   ],
+   "frente": "<b>Rice</b> is short of {{c1::lysine}} and <b>beans</b> of {{c1::methionine}}, so eating them in the <u>same meal</u> supplies every essential amino acid",
+   "verso": "This is the <b>complementary effect</b>, vital in vegetarian diets, whose proteins are less abundant and less digestible.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "kwashiorkor",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Cadeia causal completa na frente (falta de proteína, albumina baixa, pressão oncótica menor, edema), lacuna única em 'albumin', clínica como exemplo do mecanismo; marasmo no verso é o vizinho que confunde. Sugestão opcional, não reprova: acrescentar ao verso que no marasmo a mobilização de proteína tecidual mantém a albumina sérica (lâmina 14).",
+   "resolucao": "ok"
+  },
+  {
+   "key": "esqueleto",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A lacuna 'acetyl-CoA' sai pelo radical e por oposição: 'acetoacetyl-CoA' está escrito logo depois, e o primeiro ramo já deu 'pyruvate or a Krebs intermediate'. A lacuna ainda cobre o produto e não a relação que a lâmina 16 ensina (por que o cetogênico não vira glicose, que está só no verso).",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "A <b>ketogenic</b> amino acid cannot make glucose because its carbon skeleton ends as {{c1::acetyl-CoA}}, which <u>cannot be turned back into oxaloacetate</u>",
+   "verso": "Glucogenic amino acids give pyruvate or a Krebs intermediate, so their carbon can become glucose.<br>Leucine and lysine are the only purely ketogenic ones.<br><br><img src=\"u2bq04-s49.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "absorcao",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Frase da lâmina 24 com lacuna em 'secondary active' enquanto 'Na+-coupled' já está escrito (é a definição): sai por equivalência e admite 'active' ou 'cotransport'. A lacuna melhor é o sódio, que explica o transporte; o termo 'secondary active' e o porquê vão ao verso.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel",
+    "nao-ensina"
+   ],
+   "frente": "Free amino acids enter the <b>enterocyte</b> on group-specific carriers (neutral, acidic, basic) driven by the {{c1::sodium}} gradient",
+   "verso": "Because the carriers need that gradient, absorption is secondary active transport, kept up by the Na<sup>+</sup>/K<sup>+</sup> pump.<br>Di- and tripeptides use a separate H<sup>+</sup>-coupled carrier.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "proteases",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "O título 'where each protease cuts' promete a lista toda, mas a lâmina 25 dá seis enzimas e o card traz três (faltam tripsina e elastase): lista incompleta apresentada como completa. Proposta: dividir em dois organizadores, este só das pontas da cadeia e um novo dos cortes internos (ver completude, slide 25).",
+   "padroes": [
+    "organizador"
+   ],
+   "frente": "<b>Protein digestion</b>, enzymes that cut from the chain ends:<br><br>From the C-terminal end: {{c1::carboxypeptidase}}<br>From the N-terminal end, on the brush border: {{c1::aminopeptidase}}",
+   "verso": "Di- and tripeptides are finished inside the enterocyte by intracellular peptidases.<br>Endopeptidases such as trypsin, chymotrypsin and elastase cut inside the chain first.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "meia-vida",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "O verso só repete a frente ('breakdown is regulated, not random'); o que a lâmina 30 acrescenta é a definição de meia-vida e que proteína defeituosa também dura pouco.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Regulatory enzymes</b> such as ornithine decarboxylase last minutes while hemoglobin lasts 120 days, because a short {{c1::half-life}} lets the cell change an enzyme's level quickly",
+   "verso": "Half-life is the time for half of the molecules to be degraded.<br>Defective proteins also have very short half-lives, so the cell clears them fast.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "glutamato-coletor",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Cadeia causal (aminoácidos entregam o grupo ao α-cetoglutarato, o nitrogênio converge no glutamato), lacuna de uma palavra no aceptor, frente de 23 palavras, verso curto. A semelhança de raiz 'glutarato/glutamato' é conhecimento da matéria dentro de uma cadeia, o caso que a rubrica não reprova.",
+   "resolucao": "ok"
+  },
+  {
+   "key": "transaminacao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura errada para o card: u2bq04-s48 é o esquema da bicicleta de Krebs (glutamato, NH4+, fumarato, malato, NADH, 3 ATP), não a transaminação; Davi reprova imagem que mostra outra coisa. A figura certa é a lâmina 36 (glutamato + oxaloacetato ⇌ aspartato + α-cetoglutarato, aspartato aminotransferase), recortada sem o título. A s48 é a figura que falta no card bicicleta.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Transamination</b> only swaps an amino group between an amino acid and an α-keto acid, so it is {{c1::reversible}} and releases no free ammonia",
+   "verso": "The amino group rides on pyridoxal phosphate (vitamin B6) between the two substrates.<br>Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate.<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura nova u2bq04-s36.png recortada sem título"
+  },
+  {
+   "key": "glutamina-2n",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Duas ideias na frente (síntese com ATP e o porquê do transporte); a glutamina sintetase com ATP é detalhe que o verso comporta, e a frente fica mais curta. Falta no verso o vizinho que confunde, a alanina com 1 N, e o item de monitoria B (glutamina sintetase não usa B6).",
+   "padroes": [
+    "tamanho-card",
+    "verso"
+   ],
+   "frente": "<b>Peripheral tissues</b> ship ammonia to the liver mostly as <b>glutamine</b> because it is nontoxic and carries {{c1::two}} nitrogens",
+   "verso": "Glutamine synthetase adds free ammonia to glutamate using ATP and needs no vitamin B6.<br>Alanine carries only one nitrogen, plus carbon for glucose.<br>In the liver and kidney, glutaminase frees the ammonia again.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "gdh",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Card descritivo de enzima: 'GDH oxidatively deaminates glutamate, releasing NH4+' diz o que ela faz, mas não onde isso se encaixa no processo (a mesma falha do Anti 1791631346241). A raiz 'glutamate' está escrita na frente. Situar na ureia (um dos dois N) dá o porquê e deixa a lacuna no elo da cadeia.",
+   "padroes": [
+    "nao-ensina",
+    "resposta-visivel"
+   ],
+   "frente": "Of the two nitrogens of urea, one is released as free ammonium when {{c1::glutamate dehydrogenase}} oxidizes glutamate in <b>liver mitochondria</b>",
+   "verso": "The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup>.<br>The other nitrogen of urea comes from aspartate.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "argininossuccinato",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A figura u2bq04-s46 é o recorte da lâmina com as marcações do professor (caixas azuis em NH4+/HCO3-, aspartato, ureia e arginina; caixa verde em ATP→AMP; círculo no fumarato), e mostra o ciclo todo quando o card cobra uma etapa. Marcação de slide é defeito de imagem. Também: a frente já mostra 'arginine and fumarate', que são as lacunas do AnKing argininosuccinase, e a resposta é a deste outro card; tirar a segunda metade da frente.",
+   "padroes": [
+    "imagem",
+    "repeticao"
+   ],
+   "frente": "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
+   "verso": "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-ciclo-ureia-limpo.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura u2bq04-ciclo-ureia-limpo.png sem título e sem molduras, rótulo FUMARATO refeito"
+  },
+  {
+   "key": "bicicleta",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Sem figura em conteúdo que se desenha: dois ciclos ligados por fumarato/oxaloacetato, NADH e 3 ATP. A lâmina 48 (u2bq04-s48.png, limpa, focal) hoje está no card errado (transaminacao) e é exatamente o esquema deste card.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "The fumarate released by the <b>urea cycle</b> returns to malate and oxaloacetate, and that oxidation yields {{c1::NADH}}, which pays back part of the 4 ATP spent per urea",
+   "verso": "Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles.<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura s48 movida para este card"
+  },
+  {
+   "key": "custo-ureia",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Número com a conta da fonte (Modelo 'Scar formation'): a frente diz de onde vêm os NADH, a lacuna é o saldo e o verso mostra os 4 ATP gastos, iguais à monitoria A p. 4 e B p. 4. A resposta '2' sai por aritmética para quem sabe que a ureia sai de 2 aminoácidos, o que é conhecimento. Está no topo do risco de leech (números 4, 6, 2, 1 no mesmo ciclo).",
+   "resolucao": "ok"
+  },
+  {
+   "key": "cps-deficiencia",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Cadeia agente → efeito (sem CPS-I a amônia não é fixada, amônia sobe e ureia cai), o que a P3 composta p. 11 pede; lacuna única em 'urea'; clínica só como exemplo do mecanismo; verso traz OTC como o vizinho.",
+   "resolucao": "ok"
+  },
+  {
+   "key": "pku",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Enzima ausente → substrato e fenilpiruvato acumulam → dano ao cérebro; um card clínico só, com a associação de sempre. Verso com a tirosina que passa a ser essencial. Sugestão opcional: trocar 'Autosomal recessive' por uma linha dizendo que a fenilalanina bloqueada desvia por transaminação para fenilpiruvato (fenilcetona), que dá o nome à doença.",
+   "resolucao": "ok"
+  },
+  {
+   "key": "alt-ast",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A lacuna 'liver' sai por exclusão: 'muscle or heart' estão escritos logo depois; a parte que se decora é a relação (enzima intracelular → dano tecidual), que a lacuna não cobra. As siglas estão expandidas, o que é bom.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel"
+   ],
+   "frente": "Because <b>ALT</b> and <b>AST</b> (alanine and aspartate aminotransferases) work <u>inside</u> liver, muscle and heart cells, a high level in the blood means {{c1::tissue damage}}",
+   "verso": "ALT is cytosolic and more specific for liver.<br>AST is also mitochondrial and abundant in heart and muscle.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "nag-arginina",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Frase torta ('boosts the making of the obligate activator of... N-acetylglutamate') e a frente copia o AnKing nag ('NAG is an obligate activator of CPS I'), então a resposta é a mesma do outro card e uma entrega a outra. O que a lâmina 60 e a monitoria A p. 6 acrescentam é a arginina ativar a NAG sintase: a lacuna deve estar na arginina. O 'it' do verso é ambíguo.",
+   "padroes": [
+    "escrita",
+    "repeticao",
+    "lacuna-ruim"
+   ],
+   "frente": "A protein-rich meal raises liver {{c1::arginine}}, which activates the enzyme that makes <b>N-acetylglutamate</b>, the activator of carbamoyl phosphate synthetase I",
+   "verso": "So urea output follows the amount of amino acid being broken down.<br>Glucagon in fasting also raises N-acetylglutamate.<br><br>",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "pool",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "ciclo-citosol",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "cps1-etapa",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "cps1-limitante",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "plp",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "nitrogenados",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "sintese-11",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "lactente",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "endopeptidases",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "bloqueios",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  },
+  {
+   "key": "alanina-pk",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (texto dele, ajustado só onde o gate pediu)",
+   "resolucao": "ok"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "custo-ureia",
+   "posicao": 1,
+   "criterio": "composta",
+   "organizador_que_absorve": "Organizador 'ATP account of one urea': CPS-I {{c1::2}} ATP; argininosuccinate synthetase {{c1::2}} ATP equivalents (ATP→AMP); 2 NADH (glutamate dehydrogenase and malate) return {{c1::6}} ATP; saldo +2 por ureia, 1 por aminoácido no verso. O avulso vira a linha final desse organizador.",
+   "resolucao": "absorvido pelos organizadores ciclo-citosol, bloqueios e pelas correções do revisor"
+  },
+  {
+   "key": "otc",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador 'Urea cycle in order' (proposto em completude, L46): AnKing otc tem 4 lacunas (c1 a c4) numa etapa; junto de argininosuccinase e arginase forma o cruzamento enzima × produto (5 enzimas, 5 produtos).",
+   "resolucao": "absorvido pelos organizadores ciclo-citosol, bloqueios e pelas correções do revisor"
+  },
+  {
+   "key": "argininossuccinato",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "O mesmo organizador do ciclo em ordem (metade citosólica: sintetase, liase, arginase, cada um com o produto na lacuna).",
+   "resolucao": "absorvido pelos organizadores ciclo-citosol, bloqueios e pelas correções do revisor"
+  },
+  {
+   "key": "alt-ast",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador 'Transaminases': {{c1::ALT}}: glutamato + piruvato ⇌ α-cetoglutarato + alanina, citosólica, mais específica do fígado; {{c1::AST}}: glutamato + oxaloacetato ⇌ α-cetoglutarato + aspartato, também mitocondrial, coração e músculo. ALT × AST aparece em cinco cards (alt-ast, transaminacao, ALT piruvato→alanina, alanina no fígado, P3 V/F) e troca de lado com facilidade.",
+   "resolucao": "absorvido pelos organizadores ciclo-citosol, bloqueios e pelas correções do revisor"
+  },
+  {
+   "key": "glutamina-2n",
+   "posicao": 5,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador 'Carregadores de amônia ao fígado': alanina (1 N, leva também carbono para glicose) × glutamina (2 N, glutamina sintetase gasta ATP); o card de 'two nitrogens' convive com 1791729322112 e 1791729321990 sem discriminador.",
+   "resolucao": "absorvido pelos organizadores ciclo-citosol, bloqueios e pelas correções do revisor"
+  },
+  {
+   "key": "pah-bh4",
+   "posicao": 6,
+   "criterio": "composta",
+   "organizador_que_absorve": "AnKing com 4 lacunas (fenilalanina, tirosina, enzima, BH4): organizador da via 'fenilalanina → tirosina → homogentisato → fumarato e acetoacetato' (lâmina 52) com o bloqueio de PKU e de alcaptonúria em cada passo.",
+   "resolucao": "absorvido pelos organizadores ciclo-citosol, bloqueios e pelas correções do revisor"
+  }
+ ],
+ "deck": {
+  "media_palavras": 31,
+  "frente_media": 19.5,
+  "verso_media": 11.5,
+  "autoral_frente_media": 22.9,
+  "cards_com_figura": 15,
+  "notas": 32,
+  "autorais": 19,
+  "corrigir": 13,
+  "graves": 7,
+  "leves": 6,
+  "faltas": 11,
+  "observacao_figuras": "12 AnKing e 3 autorais com figura (15 de 32 notas). A figura do ciclo da ureia 90c36d4a82c3c9e712a85a6cf310cc6b.webp aparece em 7 notas AnKing (texto e figura mantidos pela regra); nos autorais, nenhuma figura se repete, mas a s48 está no card errado e a s46 tem marcação de slide."
+ },
+ "plan_hash_final": "9e914f965dae2b06"
+}

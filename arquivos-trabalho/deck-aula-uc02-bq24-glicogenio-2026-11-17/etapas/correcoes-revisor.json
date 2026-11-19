@@ -1,0 +1,50 @@
+{
+ "figado-musculo": [
+  "<b>Liver</b> glycogen is broken down to keep {{c1::blood glucose}} up for the whole body, whereas <b>muscle</b> glycogen only feeds the fibers that hold it",
+  "Liver keeps 50 to 100 g, about 10% of its mass.<br>Muscle keeps about 2% of its mass, but its large total mass holds more glycogen than the liver.<br><br>"
+ ],
+ "pontas": [
+  "Because glycogen's only <u>C1 end</u> is tied to <b>glycogenin</b>, synthase and phosphorylase can act only at the many free <u>C4 ends</u>, called {{c1::non-reducing}} ends",
+  "Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once.<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "udp-glicose": [
+  "Glucose-1-phosphate cannot form the <b>glycosidic bond</b> by itself, so it is activated with UTP into {{c1::UDP-glucose}}, and hydrolysis of the released pyrophosphate makes this step irreversible",
+  "The released pyrophosphate is split into 2 Pi, which pulls the reaction forward.<br>The enzyme is UDP-glucose pyrophosphorylase.<br><br>"
+ ],
+ "ramificadora": [
+  "When a <b>linear chain</b> reaches 12 to 14 residues, the {{c1::branching enzyme}} moves a block inward with an α-1,6 bond, creating a new non-reducing end",
+  "More branches make glycogen more soluble and give more ends for synthesis and breakdown at once.<br><br><img src=\"u2bq05-s20.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "glicogenina": [
+  "<b>Glycogen synthase</b> can only lengthen an existing chain, so each new particle starts on {{c1::glycogenin}}, which attaches the first glucoses to one of its own tyrosines",
+  "After about 6 to 8 residues the synthase takes over.<br>Without glycogenin-1, muscle and heart cells are left with almost no glycogen.<br><br><img src=\"u2bq05-s21.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "custo-sintese": [
+  "Storing one <b>glucose</b> as glycogen costs {{c1::2}} ATP, paid before the glucose joins the chain",
+  "One ATP phosphorylates the glucose (hexokinase) and one regenerates the UTP spent on UDP-glucose (UDP + ATP gives UTP + ADP).<br>Breakdown spends no ATP, because phosphorolysis gives glucose-1-phosphate directly.<br><br>"
+ ],
+ "alosteria-tecido": [
+  "<b>Liver</b> phosphorylase is switched off by high {{c1::glucose}}, whereas <b>muscle</b> phosphorylase reads the energy signal and is switched on by AMP",
+  "Liver glycogen exists to supply the blood, so blood glucose is its signal, and AMP barely changes in the liver.<br>Muscle glycogen feeds its own contraction, and AMP rises when ATP is spent.<br><br>"
+ ],
+ "cascata": [
+  "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to glycogen breakdown in the hepatocyte, in order:<br><br><u>Second messenger</u> made by adenylyl cyclase: {{c1::cyclic AMP}}<br><u>Kinase it activates</u>: {{c1::protein kinase A}}<br><u>Kinase that then</u> converts phosphorylase b to a: {{c1::phosphorylase kinase}}</div>",
+  "Each step is an enzyme, so the signal is amplified at every level.<br>Epinephrine starts the same cascade in muscle.<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "inibidor-1": [
+  "During fasting or exercise, protein kinase A phosphorylates <b>inhibitor-1</b>, which then blocks {{c1::protein phosphatase 1}} and keeps the breakdown enzymes phosphorylated",
+  "PKA also pulls PP1 away from the glycogen particle, so synthase and phosphorylase stay in the state PKA set.<br>Insulin does the reverse and activates PP1.<br><br>"
+ ],
+ "g6p-pp1": [
+  "After a meal, accumulating glucose-6-phosphate directly activates {{c1::protein phosphatase 1}}, which dephosphorylates and switches on <b>glycogen synthase</b>",
+  "This allosteric switch adds to insulin, so a high glucose load alone favors storage.<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "efeito-oposto": [
+  "When glucagon phosphorylates the enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis never run together as a {{c1::futile cycle}}",
+  "Insulin does the opposite through dephosphorylation of both enzymes.<br>Protein kinase A (PKA) is the shared switch: it activates phosphorylase kinase and phosphorylates synthase.<br><br>"
+ ],
+ "hers-mcardle": [
+  "<b>Muscle</b> phosphorylase deficiency, which only limits exercise, is {{c1::McArdle}} disease, whereas <b>liver</b> phosphorylase deficiency, which threatens fasting glucose, is {{c1::Hers}} disease",
+  "Muscle and liver phosphorylase are isoenzymes from different genes.<br>In McArdle the normal liver enzyme keeps blood glucose up.<br><br>"
+ ]
+}

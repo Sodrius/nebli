@@ -1,0 +1,34 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "§2 sem clínica salvo o que a aula ensina: a aula de depuração usa casos (uremia, encefalopatia hepática, diabetes, DPOC, DRC) como exemplos do princípio P = produção/clearance; o card ensina o princípio e o caso vai no verso, sem conduta nem diagnóstico.",
+   "§3: o slide não está no Drive pessoal; está no Drive da turma (Histologia › Aula Extra - Funções de Depuração), que é Drive e vale como fonte da aula; sem transcrição, o roteiro é a fala escrita nas lâminas.",
+   "§4: o AnKing de clearance renal (UV/P, creatinina ≈ TFG, PAH ≈ fluxo plasmático renal) entra a serviço dos itens; fármaco (ajuste de dose) só como consequência do princípio."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "B6, Anti 1794508483284 ('parar de escrever como fórmula matemática'): clearance = MR/P e P = MP/CLR viram frases ('a concentração sobe quando o rim depura mais devagar do que o corpo produz'), não fórmulas na frente.",
+   "A1b: 'creatinine clearance ≈ GFR' descreve; o card explica que a creatinina é filtrada e quase não é reabsorvida nem secretada, por isso seu clearance estima a filtração."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Pergunta 1: a aula ensina o conceito de clearance e o que acontece quando ele cai (soluto não regulado sobe, regulado provoca adaptação); os casos clínicos do começo são exemplo que ilustra o princípio, e o bloco de defeitos aplica a relação recíproca P × CLR.",
+   "§3b: a aula é de Zatz (fisiologia renal) dentro da Bioquímica; ler as provas da UC02 inteiras atrás de clearance, ureia e amônia."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Lista v2: 57 lâminas, várias repetem o painel dos casos (3-12) com destaques diferentes; cada uma vai a item ou a laminas_sem_conteudo com o motivo 'repete a L3 com outro destaque'.",
+   "Etapas travadas: esta corrida espera o fim dos lipídios para buscar, e o banco não tem questão marcada com a aula (busca nas provas da UC por clearance)."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "6a1ec5645f85d8bc52de9411b5e24e7c26e2f3bfc5bbc713b50977d476b48212",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "eb1974a65035a75b4730c1758a159a0b752d228e3a0dd74b3308602bf9de4c97"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
+  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "guias_aprendizados": {}
+}

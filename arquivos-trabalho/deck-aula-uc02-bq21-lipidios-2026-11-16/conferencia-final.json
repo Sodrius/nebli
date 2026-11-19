@@ -1,0 +1,40 @@
+{
+ "em": "2026-11-17",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::15 Metabolismo de lipídios",
+ "notas_com_tag_da_aula": 90,
+ "cards_novos": 55,
+ "associadas": 41,
+ "itens_da_lista": 112,
+ "itens_sem_card": [],
+ "itens_fora_com_motivo": [
+  "M19 (termogênese do adiposo marrom: outra aula)"
+ ],
+ "cores": {
+  "verde": 22,
+  "azul": 26,
+  "rosa": 7
+ },
+ "leitura_do_deck_vivo": [
+  {
+   "pergunta": "as frentes, lidas na ordem, contam a aula?",
+   "resposta": "sim: por que guardar gordura → lipólise por AMPc/PKA e lipases → destino do glicerol → ativação, carnitina, β-oxidação → rendimento (palmitato 129 ATP clássico, 106 atual no verso) → corpos cetônicos (oxaloacetato, fígado que exporta, cetoacidose) → síntese (citrato, enzima málica, ACC, sintase, palmitato, alongamento) → triacilglicerol → regulação insulina × glucagon, malonil-CoA × CAT I → exercícios"
+  },
+  {
+   "pergunta": "clínica?",
+   "resposta": "0% medido no gate 10; cetoacidose como mecanismo (ácidos consomem bicarbonato), deficiências de MCAD/carnitina e fármacos fora"
+  },
+  {
+   "pergunta": "figura repetida?",
+   "resposta": "não: figuras do AnKing repetidas ficaram num card só (STRIP_IMG); figuras da aula cada uma num card"
+  },
+  {
+   "pergunta": "duplicação com a UC03 Integração?",
+   "resposta": "cards de integração já vivos entraram associados (41), sem cópia nova; autorais só onde a aula pede o porquê"
+  }
+ ],
+ "retirados": [],
+ "pendencias": [
+  "Tabs em geração",
+  "gates com Anki depois dos Tabs"
+ ]
+}

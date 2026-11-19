@@ -1,0 +1,566 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Bioquímica e biologia molecular",
+  "aula": "05",
+  "slug": "bioq-24-glicogenio"
+ },
+ "gerado_em": "2026-11-17 03:45",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/05 - Metabolismo do glicogênio",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 1
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Aula 04 - Metabolismo de Glicogênio",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: bioq-24-glicogenio)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/05 - Metabolismo do glicogênio/Metabolismo do glicogênio - Etapas 1 a 3.pdf",
+   "tamanho": 2094287,
+   "local": "fontes/aula/Metabolismo do glicogênio - Etapas 1 a 3.pdf",
+   "texto": "fontes/aula/Metabolismo do glicogênio - Etapas 1 a 3.txt",
+   "paginas": 34,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina",
+   "caracteres": 64710
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/05 - Metabolismo do glicogênio/Metabolismo do glicogênio - slides.pdf",
+   "tamanho": 3657016,
+   "local": "fontes/aula/Metabolismo do glicogênio - slides.pdf",
+   "texto": "fontes/aula/Metabolismo do glicogênio - slides.txt",
+   "paginas": 41,
+   "estado": "lido",
+   "motivo": "slide pessoal, 41 lâminas lidas (texto e figuras)",
+   "caracteres": 7016,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "uc",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/Apostila bioquímica UC02 - não autoral.pdf",
+   "tamanho": 455691,
+   "local": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.pdf",
+   "texto": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "apostila p. 9-10: 12 exercícios de glicogênio (respondidos no gabarito da monitoria, F23)",
+   "caracteres": 10348
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 47187
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 2810
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "p. 23 lida: tecido adiposo, glicogênio citado só como reserva; não da aula",
+   "caracteres": 53018
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 1643
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 458
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 12329
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 4422
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "p. 11-14: caso de deficiência de glicogenina-1, V/F de fosforilase quinase, glicose-6-fosfatase no músculo, GSK3, glicogênio × lipídio",
+   "caracteres": 20690
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 1173
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 19990
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem glicogênio na busca de 6 termos",
+   "caracteres": 16215
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Aula 04 - Metabolismo de Glicogênio/Metabolismo de Glicogênio.pdf",
+   "tamanho": 3789033,
+   "local": "fontes/aula/Metabolismo de Glicogênio.pdf",
+   "texto": "fontes/aula/Metabolismo de Glicogênio.txt",
+   "paginas": 41,
+   "estado": "descartado",
+   "motivo": "duplicata do slide pessoal (mesmo PDF da turma, 41 lâminas)",
+   "caracteres": 6984
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Exercícios de Bioquímica I.pdf",
+   "tamanho": 482656,
+   "local": ".cache/fontes/UC02/4ebeb8e876e8-Exercícios de Bioquímica I.pdf",
+   "texto": ".cache/fontes/UC02/4ebeb8e876e8-Exercícios de Bioquímica I.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "mesmo PDF da apostila (F3)",
+   "caracteres": 10348
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Exercícios de Bioquímica II.pdf",
+   "tamanho": 133613,
+   "local": ".cache/fontes/UC02/cea1f810ecca-Exercícios de Bioquímica II.pdf",
+   "texto": ".cache/fontes/UC02/cea1f810ecca-Exercícios de Bioquímica II.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "questões 3 e 5: insulina inibe GSK3 e induz hexoquinase II; glicogênio mais rápido que lipídio",
+   "caracteres": 5163
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Liao - Bioquímica.pdf",
+   "tamanho": 7574887,
+   "local": ".cache/fontes/UC02/e9feb698a380-Liao - Bioquímica.pdf",
+   "texto": ".cache/fontes/UC02/e9feb698a380-Liao - Bioquímica.txt",
+   "paginas": 49,
+   "estado": "lido",
+   "motivo": "Liao p. 41-49: estrutura, síntese (G6P→G1P, UDP-glicose, ramificação 12-14 resíduos), degradação e regulação",
+   "caracteres": 27469
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoácidos.pdf",
+   "tamanho": 74095,
+   "local": ".cache/fontes/UC02/874c6313b755-Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoá.pdf",
+   "texto": ".cache/fontes/UC02/874c6313b755-Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoá.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 4190
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo de Lipídeos.pdf",
+   "tamanho": 133581,
+   "local": ".cache/fontes/UC02/da78af20fe34-Monitoria - Gabarito dos Exercícios de Metabolismo de Lipíde.pdf",
+   "texto": ".cache/fontes/UC02/da78af20fe34-Monitoria - Gabarito dos Exercícios de Metabolismo de Lipíde.txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 12696
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo do Glicogênio.pdf",
+   "tamanho": 106280,
+   "local": ".cache/fontes/UC02/5722a13a4985-Monitoria - Gabarito dos Exercícios de Metabolismo do Glicog.pdf",
+   "texto": ".cache/fontes/UC02/5722a13a4985-Monitoria - Gabarito dos Exercícios de Metabolismo do Glicog.txt",
+   "paginas": 4,
+   "estado": "lido",
+   "motivo": "gabarito dos 12 exercícios de glicogênio lido inteiro",
+   "caracteres": 9232
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Via das Pentoses.pdf",
+   "tamanho": 82372,
+   "local": ".cache/fontes/UC02/a587839cd554-Monitoria - Gabarito dos Exercícios de Via das Pentoses.pdf",
+   "texto": ".cache/fontes/UC02/a587839cd554-Monitoria - Gabarito dos Exercícios de Via das Pentoses.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 5107
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Aminoácidos (A).pdf",
+   "tamanho": 3862256,
+   "local": ".cache/fontes/UC02/163e339f1431-Monitoria - Metabolismo de Aminoácidos (A).pdf",
+   "texto": ".cache/fontes/UC02/163e339f1431-Monitoria - Metabolismo de Aminoácidos (A).txt",
+   "paginas": 8,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 15838
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Aminoácidos (B).pdf",
+   "tamanho": 4458962,
+   "local": ".cache/fontes/UC02/c30f97d7e195-Monitoria - Metabolismo de Aminoácidos (B).pdf",
+   "texto": ".cache/fontes/UC02/c30f97d7e195-Monitoria - Metabolismo de Aminoácidos (B).txt",
+   "paginas": 8,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 14820
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Glicogênio (A).pdf",
+   "tamanho": 3463002,
+   "local": ".cache/fontes/UC02/622111ba4a3c-Monitoria - Metabolismo de Glicogênio (A).pdf",
+   "texto": ".cache/fontes/UC02/622111ba4a3c-Monitoria - Metabolismo de Glicogênio (A).txt",
+   "paginas": 9,
+   "estado": "lido",
+   "motivo": "monitoria de glicogênio lida inteira (9 p.)",
+   "caracteres": 16218
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Lipídeos (A).pdf",
+   "tamanho": 5395995,
+   "local": ".cache/fontes/UC02/fc06c18bbfde-Monitoria - Metabolismo de Lipídeos (A).pdf",
+   "texto": ".cache/fontes/UC02/fc06c18bbfde-Monitoria - Metabolismo de Lipídeos (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 10946
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Lipídeos (B).pdf",
+   "tamanho": 133581,
+   "local": ".cache/fontes/UC02/b67c6f960f99-Monitoria - Metabolismo de Lipídeos (B).pdf",
+   "texto": ".cache/fontes/UC02/b67c6f960f99-Monitoria - Metabolismo de Lipídeos (B).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 12696
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (A).pdf",
+   "tamanho": 1082210,
+   "local": ".cache/fontes/UC02/60b7c06dc7f6-Monitoria - Via das Pentoses (A).pdf",
+   "texto": ".cache/fontes/UC02/60b7c06dc7f6-Monitoria - Via das Pentoses (A).txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 10058
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (B).pdf",
+   "tamanho": 2510388,
+   "local": ".cache/fontes/UC02/dbd8b253ae9f-Monitoria - Via das Pentoses (B).pdf",
+   "texto": ".cache/fontes/UC02/dbd8b253ae9f-Monitoria - Via das Pentoses (B).txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 5708
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (C).pdf",
+   "tamanho": 1059453,
+   "local": ".cache/fontes/UC02/eef764f4d7b7-Monitoria - Via das Pentoses (C).pdf",
+   "texto": ".cache/fontes/UC02/eef764f4d7b7-Monitoria - Via das Pentoses (C).txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "material de outra aula da pista B (pentoses, lipídios, aminoácidos)",
+   "caracteres": 5516
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Bibliografia Básica/Lehninger - Princípios de Bioquímica.pdf",
+   "tamanho": 65247414,
+   "local": null,
+   "texto": "fontes/lehninger-15-resumos.txt",
+   "paginas": 0,
+   "estado": "lido",
+   "motivo": "Lehninger cap. 15, resumos 15.4 e 15.5 (PDF 649-650, 656-657) extraídos e lidos; o resumo 15.5 diz \"no músculo, a insulina estimula a degradação do glicogênio\", erro de digitação do livro (é adrenalina)"
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Bibliografia Básica/Marzzoco - Bioquímica Básica.pdf",
+   "tamanho": 60429970,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "referência é o Lehninger cap. 15; Marzzoco não usado"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "glicogênio",
+   "glycogen",
+   "fosforilase",
+   "glicogenina",
+   "glicogênio sintase",
+   "McArdle"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "9",
+    "termos": [
+     "glicogênio",
+     "fosforilase"
+    ],
+    "trecho": " Exercícios Metabolismo de Glicogênio 1. As duas extremidades do glicogênio são idênticas? Todas as ligações glicosídicas encontradas no glicogênio são do tipo α-1-4 ou α-1-6. Correto? 2"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "10",
+    "termos": [
+     "glicogênio",
+     "fosforilase",
+     "McArdle"
+    ],
+    "trecho": "6. Há gasto de ATP para a síntese de glicogênio a partir de glicose, explique? 7. Verificar os diferentes transportadores de glicose e sua dependência de insulina. Verificar também se são independ"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "23",
+    "termos": [
+     "glicogênio"
+    ],
+    "trecho": "de energia, sob a forma de triglicerídeos (a energia também pode ser acumulada sob a forma de glicogênio nos músculos esqueléticos e nas células hepáticas); • Outras funções são o modelamento da superfície corporal, o isolamento térmico, o "
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "11",
+    "termos": [
+     "glicogênio",
+     "glicogenina",
+     "glicogênio sintase"
+    ],
+    "trecho": "ixa de ureia. (O Concentraçõe baixas de ureia e amônia. CASO CLÍNICO. Deficiência de glicogenina-1 levando à depleção de glicogênio nas Fibras musculares esqueléticas e miócitos cardíacos. Este caso clínico foi extraído do artigo de Moslemi"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "12",
+    "termos": [
+     "glicogênio"
+    ],
+    "trecho": "glicólise no fígado O As reações catalisadas por transaminases são O irreversíveis. A degradação de glicogênio hepático é dá maior em B que em A. Acurva | representa a intensidade da formação de glicose a partir de 0 aminoacidos glicogénico"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "13",
+    "termos": [
+     "glicogênio"
+    ],
+    "trecho": "partato amino transferase em excesso no dd sangue pode significar lesão hepática. O glicogênio é considerado mais eficiente que lipídios para armazenamento de energia pois pode ser degradado rapidamente. A curva V pode representar a ativaçã"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "14",
+    "termos": [
+     "glicogênio",
+     "fosforilase"
+    ],
+    "trecho": "tica Ema, a síntese de hexoquinase Il e de fosfofrutoquinase á aumentada e atividade de glicogênio-quinase sintase (GSK3) é diminuída em resposta ao aumento de insulina no sangue. A curva VI representa a concentração de glucagon. ry "
+   }
+  ],
+  "em": "2026-11-19 12:33"
+ },
+ "referencia": {
+  "livro": "Lehninger, Princípios de Bioquímica",
+  "secao": "cap. 15.4-15.5, Metabolismo do glicogênio nos animais e sua regulação coordenada"
+ }
+}

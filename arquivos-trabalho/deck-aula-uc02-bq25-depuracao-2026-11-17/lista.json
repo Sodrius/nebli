@@ -1,0 +1,487 @@
+{
+ "versao": 2,
+ "o_que_a_aula_ensina": "O conceito de depuração (clearance): a capacidade de um órgão remover uma substância do plasma é a inclinação da reta massa removida × concentração plasmática (MR/P), tem dimensão de fluxo (mL/min) e vale para rim, fígado, pulmão e células; no estado estacionário P = produção/clearance, então quando o clearance cai a concentração sobe; o rim é o único órgão cujo clearance se mede direto (U×V/P), e a creatinina estima a filtração; soluto não regulado (ureia, creatinina, ácido úrico) simplesmente sobe, soluto regulado (Na, K, H+, glicose, CO2, NH3) dispara adaptação, possível só se a perda é lenta.",
+ "onde_se_encaixa": "Usa a ureia e a amônia do metabolismo de aminoácidos e a glicose da insulina; prepara fisiologia renal, hepática e farmacocinética (UC19).",
+ "o_que_lembrar": "CLR = MR/P em mL/min; P = produção/CLR (relação recíproca); clearance renal = U×V/P; creatinina ≈ TFG, PAH ≈ fluxo plasmático renal; regulado × não regulado; adaptação só se a perda é lenta.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "motivacao",
+   "titulo": "Casos de retenção: o que têm em comum"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Conceito e medida do clearance"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Clearance no estado estacionário e no rim"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Defeitos de depuração: regulado × não regulado e adaptação"
+  },
+  {
+   "id": "B5",
+   "papel": "exemplo",
+   "ilustra": "B4",
+   "titulo": "Exemplos: DPOC, cirrose, diabetes, doença renal crônica"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "saber": "Depurar substâncias potencialmente tóxicas é uma função vital de vários órgãos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem remoção, produtos do metabolismo se acumulam e intoxicam"
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "Caso 1: uremia (ureia 460 mg/dL) em insuficiência renal; caso 2: amônia alta em cirrose; caso 3: hiperglicemia; caso 4: CO2 retido na doença pulmonar",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "cada órgão falho deixa acumular a substância que ele depurava"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B1",
+   "saber": "Pergunta: o que os casos têm em comum (retenção por falta de depuração)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a falha de um órgão depurador acumula sua substância"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B1",
+   "saber": "Em cada caso faliu um depurador: rins (ureia), fígado (NH3), células dependentes de insulina (glicose), pulmões (CO2)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a substância retida aponta o órgão que falhou"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B1",
+   "saber": "Pulmões depuram CO2; fígado NH3, derivados do heme e fármacos; músculo, hepatócito e adipócito depuram glicose; rins ureia, creatinina, Na, K, fósforo e fármacos",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "vários órgãos mantêm a homeostase removendo substâncias diferentes"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "saber": "Para comparar órgãos é preciso medir a capacidade de depuração de cada um",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "massa removida sozinha não compara órgãos"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "saber": "Depuração é o mesmo que clearance (limpeza)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "nome técnico usado em fisiologia e farmacologia"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "saber": "Analogia: o clearance do rio Pinheiros é o volume de água que fica limpo por unidade de tempo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "mede-se volume limpo, não massa retirada"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "saber": "A capacidade não pode ser a massa removida, porque ela varia com a concentração plasmática",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "com mais soluto no plasma o mesmo órgão remove mais"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B2",
+   "saber": "Um órgão mais eficiente remove mais massa com a mesma concentração",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a eficiência é a massa removida por unidade de concentração"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B2",
+   "saber": "A capacidade de depuração é a inclinação da reta massa removida × concentração plasmática (MR/P)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a inclinação não depende da concentração"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B2",
+   "saber": "Clearance = taxa de remoção (mg/min) dividida pela concentração plasmática (mg/mL)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "normaliza a remoção pela oferta"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B2",
+   "saber": "O clearance tem dimensão de fluxo (mL/min): é o volume de plasma inteiramente limpo da substância por minuto",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "mg/min dividido por mg/mL dá mL/min"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B2",
+   "saber": "O clearance tem de ser proporcional às dimensões da estrutura a ser depurada (casa × galpão; vila × metrópole)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "estrutura maior exige mais volume limpo por minuto"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B2",
+   "saber": "A concentração plasmática cai mais rápido quanto maior o clearance e mais devagar quanto maior o volume de distribuição (P = P0·10^(−CLR/V·t))",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a mesma remoção dilui-se num volume maior"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B2",
+   "saber": "Clearance vale para qualquer estrutura que remova substâncias do plasma, endógenas ou exógenas: fígado, células, rins",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "conceito geral de remoção"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B2",
+   "saber": "Clearances típicos: amônia (fígado) ~700 mL/min, CO2 (pulmões) ~500, glicose metabólica ~350, creatinina ~120, ureia ~40, sódio 0,0007, glicose renal 0",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o clearance é propriedade de cada órgão para cada soluto"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B3",
+   "saber": "No estado estacionário a massa removida iguala a massa produzida, então P = produção/clearance",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o que entra tem de sair para a concentração ficar estável"
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B3",
+   "saber": "P e clearance têm relação recíproca (hipérbole): metade do clearance dobra a concentração",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "produção constante dividida por clearance menor"
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B3",
+   "saber": "Medir o clearance pede a massa removida, que é difícil de medir na maioria dos órgãos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a concentração plasmática se mede fácil, mas a massa removida não"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B3",
+   "saber": "Rins e fígado são os grandes órgãos excretores",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "removem a maior parte dos solutos indesejáveis"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B3",
+   "saber": "O rim é o único órgão excretor cujo clearance se mede diretamente, porque a urina coletada dá a massa removida",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "massa removida = concentração urinária × fluxo urinário"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B3",
+   "saber": "Clearance renal = U × V / P",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "U×V é a massa excretada por minuto"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B3",
+   "saber": "Clearances renais típicos: PAH ~600 mL/min (= fluxo plasmático renal), creatinina ~120 (≈ filtração glomerular), ureia 40, fósforo 20, potássio 10, cálcio 1,5, sódio 0,0007, albumina ~0, glicose 0",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o que é secretado se aproxima do fluxo plasmático; o filtrado e não reabsorvido, da filtração; o reabsorvido fica bem abaixo"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B3",
+   "saber": "Na prática clínica só se mede o clearance de creatinina, para estimar a filtração glomerular e a função renal",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a creatinina é filtrada e quase não reabsorvida"
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B4",
+   "saber": "Com clearance renal ou hepático reduzido os fármacos ficam mais tempo no corpo e a dose tem de ser reduzida",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a eliminação mais lenta acumula o fármaco"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B4",
+   "saber": "Substâncias eliminadas pelo órgão defeituoso podem ter a concentração aumentada",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "com produção constante, menos remoção acumula a substância no plasma"
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B4",
+   "saber": "A concentração plasmática sobe conforme o clearance cai, de forma recíproca",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "hipérbole: queda grande do clearance no fim eleva muito P"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B4",
+   "saber": "Soluto não regulado (ureia, creatinina, ácido úrico) simplesmente sobe quando o clearance cai",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "nada no corpo corrige sua concentração"
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B4",
+   "saber": "Solutos regulados: sódio, potássio, cálcio, glicose, H+",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "há sensor e resposta que os mantêm"
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B5",
+   "saber": "Soluto regulado com clearance em queda provoca adaptação: na DPOC o CO2 retido leva a taquipneia e hipertrofia muscular",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o corpo tenta restaurar o clearance perdido"
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B5",
+   "saber": "Na cirrose a NH3 retida causa encefalopatia; a adaptação é hipertrofia do parênquima restante e aumento da capacidade intrínseca",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o órgão remanescente trabalha mais"
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B5",
+   "saber": "Diabetes é deficiência do clearance metabólico de glicose pelas células: no tipo 1 não há adaptação (falta insulina), no tipo 2 há resistência à insulina",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a glicose depende da insulina para entrar nas células"
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B5",
+   "saber": "Na doença renal crônica o H+ retido causa acidose, desmineralização óssea e alteração cardíaca; o rim restante gera mais bicarbonato",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "adaptação intrínseca do parênquima restante"
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B5",
+   "saber": "Na doença renal crônica o K+ retido causa arritmias; o rim restante aumenta a capacidade de excretar K+",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada néfron restante excreta mais"
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B5",
+   "saber": "Adaptação cruzada: na doença renal crônica a acidose é compensada pelos pulmões, que hiperventilam para baixar a pCO2",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "outro órgão compensa o que falha"
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B5",
+   "saber": "Adaptação cruzada do K+ na doença renal crônica: aumento do clearance de K+ por outra via (intestino)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "outro órgão excretor assume parte"
+  },
+  {
+   "id": "L56",
+   "fonte": "lamina",
+   "ref": "56",
+   "bloco": "B4",
+   "saber": "Adaptações só ocorrem se a perda do clearance for lenta; na lesão renal aguda, hepatite fulminante ou insuficiência respiratória aguda não há tempo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a hipertrofia e a mudança de capacidade levam tempo"
+  },
+  {
+   "id": "M1",
+   "fonte": "livro",
+   "ref": "Berne & Levy cap. 32 p. 584-585 (PDF)",
+   "arquivo": "F40",
+   "paginas": [
+    584,
+    585
+   ],
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Depuração renal vem do balanço de massa (Fick): Pa×D = U×V, então D = U×V/P, o volume de plasma inteiramente livre da substância por minuto",
+   "fora": "",
+   "porque": "o que entra pela artéria sai pela urina ou pela veia; a parte da urina define a depuração"
+  },
+  {
+   "id": "M2",
+   "fonte": "livro",
+   "ref": "Berne & Levy cap. 32 p. 586-587 (PDF)",
+   "arquivo": "F40",
+   "paginas": [
+    586,
+    587
+   ],
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "A depuração de uma substância livremente filtrada e não reabsorvida nem secretada (inulina; creatinina na prática) mede a filtração glomerular",
+   "fora": "",
+   "porque": "tudo o que é filtrado sai na urina, então a depuração iguala o volume filtrado"
+  },
+  {
+   "id": "M3",
+   "fonte": "livro",
+   "ref": "Berne & Levy cap. 32 p. 585 (PDF)",
+   "arquivo": "F40",
+   "paginas": [
+    585
+   ],
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "Exemplo do livro: urina com 100 mg/mL a 1 mL/min e plasma com 1 mg/mL dão depuração de 100 mL/min",
+   "fora": "",
+   "porque": "100 mg/min removidos dividem-se por 1 mg/mL de plasma: 100 mL limpos por minuto"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "4": "repete o painel dos casos da L3 com outro destaque",
+  "5": "repete o painel dos casos da L3 com outro destaque",
+  "6": "repete o painel dos casos da L3 com outro destaque",
+  "7": "repete o painel dos casos da L3 com outro destaque",
+  "8": "repete o painel dos casos da L3 com outro destaque",
+  "9": "repete o painel dos casos da L3 com outro destaque",
+  "10": "repete o painel dos casos da L3 com outro destaque",
+  "12": "repete o painel dos casos da L3 com outro destaque",
+  "18": "repete a foto do rio da L17",
+  "19": "repete a pergunta da L15",
+  "26": "figura de casa e galpão que ilustra a L25",
+  "27": "foto de vila que ilustra a L25",
+  "28": "foto de metrópole que ilustra a L25",
+  "35": "título com fígado, células, rins e farmacocinética (repete L30)",
+  "41": "título do bloco de defeitos",
+  "42": "pergunta que abre L43–L46",
+  "47": "pergunta que abre L48",
+  "57": "fim"
+ },
+ "paginas_sem_conteudo": {},
+ "trechos": {
+  "F40": "584-587"
+ }
+}

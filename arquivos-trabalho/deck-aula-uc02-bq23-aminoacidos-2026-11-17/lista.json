@@ -1,0 +1,916 @@
+{
+ "versao": 2,
+ "o_que_a_aula_ensina": "Por que precisamos repor aminoácidos (não há estoque de proteína, parte se oxida, 11 dos 20 são sintetizados), como se mede pelo balanço de nitrogênio, como a proteína da dieta é digerida e a endógena degradada (proteassomo, catepsinas), e para onde vão o grupo amino e o esqueleto de carbono: transaminação ao α-cetoglutarato (PLP), glutamato desidrogenase liberando NH4+, glutamina e alanina levando a amônia ao fígado, ciclo da ureia (CPS-I, OTC, argininossuccinato, arginase), seu custo e a bicicleta de Krebs, regulação por N-acetilglutamato, aminoácidos glicogênicos e cetogênicos, ALT/AST como sinal de lesão e doenças por enzima faltante (fenilcetonúria).",
+ "onde_se_encaixa": "Usa Krebs e gliconeogênese da UC01 e lipídios (cetogênicos); prepara depuração (ureia, amônia) e glicogênio/jejum; a ureia é o que o rim depura.",
+ "o_que_lembrar": "Transaminação com PLP; glutamato desidrogenase; glutamina (2N) e alanina; ureia com um N do NH4+ e outro do aspartato; CPS-I ativada por NAG; 4 ATP e bicicleta de Krebs; glicogênico × cetogênico.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Por que repor aminoácidos: essenciais, balanço de nitrogênio"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Digestão e degradação de proteínas"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Destino do grupo amino: transaminação, glutamato, glutamina e alanina"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Ciclo da ureia, custo e regulação"
+  },
+  {
+   "id": "B5",
+   "papel": "principio",
+   "titulo": "Destino do esqueleto de carbono: glicogênicos e cetogênicos"
+  },
+  {
+   "id": "B6",
+   "papel": "exemplo",
+   "ilustra": "B4",
+   "titulo": "Doenças e ALT/AST como exemplos de enzima faltante ou que vaza"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "saber": "Mesmo com síntese e degradação contínuas de proteína é preciso repor aminoácidos pela dieta",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "nem tudo o que é degradado é reaproveitado"
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "Os aminoácidos nunca são reaproveitados totalmente: parte é oxidada, a gliconeogênese usa os glicogênicos e há perdas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "por isso a dieta repõe a fração perdida"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "Cerca de 400 g/dia de proteína são degradados e 300-350 g reciclados; a ingestão recomendada é ~100 g/dia (ex.: 400 g de carne ou 8 ovos)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "50-100 g/dia não se reciclam e saem"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "Dois ciclos endógenos do nitrogênio (ingestão/excreção e degradação/síntese proteica) passam pelo pool de aminoácidos livres",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o pool é a ponte entre entrada, saída e reciclagem"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "Balanço de nitrogênio = N ingerido − N excretado; a maior parte sai como ureia na urina (~90%)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ureia carrega quase todo o nitrogênio excretado"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "Balanço zero na dieta adequada; positivo no crescimento, gestação e recuperação; negativo em jejum, doença, dieta pobre ou falta de essencial; excesso de proteína vira gordura",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "sem estoque de proteína, o balanço segue o que o corpo constrói ou perde"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "Pool de aminoácidos livres: entra da dieta e da proteína corporal, sai para proteínas, compostos nitrogenados, energia, glicose, gordura e ureia",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "esqueleto e nitrogênio seguem caminhos separados"
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B1",
+   "saber": "Conteúdo proteico varia por alimento (carnes e ovos mais que vegetais)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "vegetal exige mais volume para a mesma proteína"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B1",
+   "saber": "A necessidade de aminoácidos por kg é maior no lactente que no adulto",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "crescimento consome mais"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B1",
+   "saber": "Essenciais: fenilalanina, histidina, isoleucina, leucina, lisina, metionina, treonina, triptofano, valina; os demais o corpo sintetiza",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "não temos vias para sintetizar os essenciais"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B1",
+   "saber": "Humanos sintetizam só 11 dos 20 aminoácidos e não têm reserva de aminoácidos, por isso precisam dos exógenos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem estoque nem via de síntese, só a dieta repõe"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B1",
+   "saber": "Efeito complementar: combinar numa refeição proteínas com falta de essenciais diferentes (arroz e feijão), importante em dietas vegetarianas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada proteína supre o que falta na outra"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B1",
+   "saber": "Kwashiorkor: falta de proteína, edema por albumina baixa; marasmo: falta de calorias e proteína",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "sem albumina a pressão oncótica cai"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B5",
+   "saber": "Mapa: o esqueleto dos aminoácidos entra no metabolismo como piruvato, acetil-CoA ou intermediários do Krebs",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada esqueleto entra num ponto diferente"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B5",
+   "saber": "Aminoácidos glicogênicos dão piruvato ou intermediários do Krebs e podem virar glicose; cetogênicos dão acetil-CoA ou acetoacetil-CoA",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "acetil-CoA não volta a oxaloacetato"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B3",
+   "saber": "Oxidação de aminoácidos: o grupo amino sai como amônia → ureia, e o α-cetoácido vira CO2 + H2O, glicose ou corpos cetônicos",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "nitrogênio e carbono se separam primeiro"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "saber": "A degradação de proteínas endógenas é regulada, cada proteína tem meia-vida própria",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "controla a quantidade de enzimas"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "saber": "Endopeptidases (pepsina, tripsina, quimotripsina, elastase) cortam dentro da cadeia; exopeptidases (carboxipeptidases A e B, aminopeptidase) cortam as pontas",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a ação combinada reduz a proteína a aminoácidos"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B2",
+   "saber": "Proteases hidrolisam a ligação peptídica, consumindo água",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a ligação peptídica é uma amida"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B2",
+   "saber": "Proteínas são digeridas no estômago e no intestino, com enzimas do estômago, do pâncreas e do intestino",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "várias fontes de protease"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B2",
+   "saber": "Aminoácidos são absorvidos por transporte ativo seletivo por grupo (neutros, ácidos, básicos)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "transportadores acoplados ao Na+"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B2",
+   "saber": "Quimotripsina corta após aromáticos; carboxipeptidase pela ponta C-terminal; aminopeptidase da borda em escova pela N-terminal; di e tripeptidases no enterócito",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "especificidade de cada protease"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B3",
+   "saber": "Destinos dos aminoácidos absorvidos: síntese de proteínas, de compostos nitrogenados (purinas), de outros aminoácidos (transaminação) e catabolismo (desaminação)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o mesmo aminoácido pode construir ou ser queimado"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B3",
+   "saber": "No período absortivo o excesso de aminoácidos vai ao fígado, vira proteína, glicose, glicogênio ou gordura",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "insulina favorece síntese e armazenamento"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B3",
+   "saber": "No jejum as proteínas musculares são mobilizadas e saem como alanina e glutamina para o fígado fazer glicose",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "glucagon e cortisol estimulam a proteólise"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B2",
+   "saber": "Meias-vidas variam de minutos (ornitina descarboxilase) a meses (hemoglobina 120 dias)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "enzimas reguladoras duram pouco"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B2",
+   "saber": "Proteínas endógenas (3/4 dos aminoácidos) são degradadas por catepsinas lisossomais e pelo sistema ubiquitina-proteassomo; as da dieta (1/4) no tubo digestivo",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "duas maquinarias intracelulares: lisossomo e proteassomo marcado por ubiquitina"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B2",
+   "saber": "O proteassomo reconhece a ubiquitina ligada à proteína e a quebra em peptídeos curtos",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a ubiquitina é a etiqueta de destruição"
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B3",
+   "saber": "O grupo amino da maioria dos aminoácidos é coletado como glutamato, passando ao α-cetoglutarato",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "concentrar o N num só aminoácido facilita o descarte"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B3",
+   "saber": "Transaminases: aspartato aminotransferase troca o amino do glutamato com o oxaloacetato, formando aspartato e α-cetoglutarato",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a reação é reversível e só troca o grupo de lugar"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B3",
+   "saber": "Transaminases atuam no citosol e na mitocôndria com a coenzima piridoxal-fosfato (vitamina B6)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o PLP carrega o grupo amino temporariamente"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B3",
+   "saber": "A vitamina B6 está em cereais, nozes, gema e carnes",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "deficiência é rara"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B3",
+   "saber": "O glutamato vira aspartato (transaminação) ou amônia (desaminação no fígado), os dois precursores da ureia",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "um nitrogênio da ureia vem de cada um"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B3",
+   "saber": "A glutaminase libera NH4+ da glutamina no fígado, rim e astrócitos; a glutamato desidrogenase libera NH4+ do glutamato na mitocôndria hepática",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "são as duas fontes de amônio livre"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B3",
+   "saber": "Ciclo glicose-alanina: o músculo transamina piruvato a alanina, o fígado a devolve como glicose",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "leva nitrogênio e carbono ao fígado sem amônia livre"
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B3",
+   "saber": "A amônia é tóxica, então vai ao fígado como glutamina (glutamina sintetase, gasta ATP) ou alanina; no rim a glutaminase ajuda o equilíbrio ácido-base",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "glutamina e alanina são atóxicas e atravessam membranas"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B3",
+   "saber": "O grupo amino passa indiretamente ao glutamato ou ao NH4+, conforme o aminoácido",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "todos os grupos amino convergem para o glutamato antes de virar ureia"
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B3",
+   "saber": "Glutamato desidrogenase: glutamato + NAD(P)+ + H2O → α-cetoglutarato + NH4+ + NAD(P)H",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "desaminação oxidativa regenera o aceptor"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B4",
+   "saber": "Ciclo da ureia: CPS-I faz carbamoil-fosfato (mitocôndria), OTC dá citrulina, argininossuccinato sintetase junta aspartato (citosol), liase libera fumarato e arginina, arginase dá ureia; gasta 4 ATP",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "um N vem do NH4+, outro do aspartato"
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B4",
+   "saber": "Bicicleta de Krebs: o fumarato volta a malato e oxaloacetato no ciclo de Krebs, refazendo aspartato",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o fumarato do ciclo da ureia volta ao Krebs e refaz o oxaloacetato do aspartato"
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B4",
+   "saber": "A volta do fumarato a oxaloacetato gera NADH (~3 ATP), que compensa parte dos 4 ATP da ureia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o NADH gerado na volta do fumarato vira ATP na cadeia respiratória"
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B5",
+   "saber": "Pontos de entrada: piruvato (Ala, Gly, Ser, Cys, Thr, Trp), acetil-CoA (Leu, Lys, Phe, Tyr, Trp, Ile, Thr), α-cetoglutarato (Glu, Gln, Arg, Pro, His), succinil-CoA (Ile, Met, Thr, Val), fumarato (Phe, Tyr, Asp), oxaloacetato (Asp, Asn)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "seis produtos levam os 20 esqueletos ao Krebs"
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B6",
+   "saber": "Tabela de doenças hereditárias do catabolismo de aminoácidos (acidemias, fenilcetonúria, alcaptonúria) com a enzima defeituosa",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada uma é uma enzima faltante"
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B6",
+   "saber": "Fenilcetonúria: autossômica recessiva, falta a fenilalanina hidroxilase, que converte fenilalanina em tirosina",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a via principal da fenilalanina fica bloqueada"
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B6",
+   "saber": "Via da fenilalanina: fenilalanina → tirosina → homogentisato → fumarato e acetoacetato",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "fenilalanina é glicogênica e cetogênica"
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B6",
+   "saber": "Consequência metabólica da PKU: fenilalanina e fenilpiruvato acumulam",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a via alternativa produz fenilcetonas"
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B6",
+   "saber": "Deficiência de carbamoil-fosfato sintetase ou de ornitina transcarbamoilase acumula amônia",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "o ciclo para no começo e o NH4+ não é fixado"
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B6",
+   "saber": "Na PKU a fenilalanina e o fenilpiruvato cruzam a barreira hematoencefálica e causam retardo mental; a tirosina fica deficiente",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "excesso tóxico e falta do produto"
+  },
+  {
+   "id": "L56",
+   "fonte": "lamina",
+   "ref": "56",
+   "bloco": "B6",
+   "saber": "PKU bloqueia fenilalanina hidroxilase (com tetra-hidrobiopterina); alcaptonúria bloqueia homogentisato dioxigenase, mais adiante",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "cada bloqueio acumula o substrato anterior"
+  },
+  {
+   "id": "L57",
+   "fonte": "lamina",
+   "ref": "57",
+   "bloco": "B6",
+   "saber": "PKU: fenilalanina sérica alta",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "marca laboratorial"
+  },
+  {
+   "id": "L58",
+   "fonte": "lamina",
+   "ref": "58",
+   "bloco": "B6",
+   "saber": "Doenças do ciclo da ureia por enzima (hiperamonemia tipo I e II, citrulinemia, acidúria argininossuccínica, argininemia)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada bloqueio acumula o substrato anterior e amônia"
+  },
+  {
+   "id": "L59",
+   "fonte": "lamina",
+   "ref": "59",
+   "bloco": "B6",
+   "saber": "ALT (citosólica, GPT) e AST (mitocondrial, GOT) no sangue indicam lesão do tecido que as contém (fígado, músculo, coração)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "são enzimas intracelulares que vazam quando a célula se rompe"
+  },
+  {
+   "id": "L60",
+   "fonte": "lamina",
+   "ref": "60",
+   "bloco": "B4",
+   "saber": "N-acetilglutamato ativa alostericamente a CPS-I; a arginina ativa a N-acetilglutamato sintase",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "muito aminoácido degradado → mais arginina → mais ureia"
+  },
+  {
+   "id": "M1",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 1",
+   "arquivo": "F25",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "Não há estoque de proteína: o excesso de aminoácidos é desaminado e o esqueleto vira gordura ou energia; proteína extra não vira músculo sem estímulo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "toda proteína tem função; não existe proteína de reserva"
+  },
+  {
+   "id": "M2",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 1-2",
+   "arquivo": "F25",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B3",
+   "saber": "No jejum, glucagon e TNF ativam ubiquitinação e proteassomo no músculo; os aminoácidos saem como alanina (1 N) e glutamina (2 N)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "transportes atóxicos de nitrogênio ao fígado"
+  },
+  {
+   "id": "M3",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 2",
+   "arquivo": "F25",
+   "paginas": [
+    2
+   ],
+   "bloco": "B3",
+   "saber": "Glutamina sintetase junta NH3 ao glutamato gastando ATP; o NH3 vem de outro glutamato pela glutamato desidrogenase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a glutamina leva dois nitrogênios"
+  },
+  {
+   "id": "M4",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 2-3",
+   "arquivo": "F25",
+   "paginas": [
+    2,
+    3
+   ],
+   "bloco": "B6",
+   "saber": "ALT forma alanina do piruvato com PLP; ALT e AST no sangue indicam lesão hepática ou muscular",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "enzimas intracelulares vazam com a lesão"
+  },
+  {
+   "id": "M5",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 3-4",
+   "arquivo": "F25",
+   "paginas": [
+    3,
+    4
+   ],
+   "bloco": "B4",
+   "saber": "Ureia: um N do amônio livre (glutaminase ou glutamato desidrogenase), outro do aspartato; carbamoil-fosfato → citrulina → argininossuccinato → arginina → ureia + ornitina",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "um nitrogênio vem do amônio livre e o outro do aspartato, e a ornitina é reciclada"
+  },
+  {
+   "id": "M6",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 4",
+   "arquivo": "F25",
+   "paginas": [
+    4
+   ],
+   "bloco": "B4",
+   "saber": "Saldo: 4 ATP gastos e 2 NADH (glutamato desidrogenase e malato) devolvem ~6 ATP, saldo positivo de 2 ATP por ureia",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a bicicleta de Krebs paga o ciclo"
+  },
+  {
+   "id": "M7",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 5",
+   "arquivo": "F25",
+   "paginas": [
+    5
+   ],
+   "bloco": "B6",
+   "saber": "PKU detectada no teste do pezinho; dieta sem fenilalanina permite desenvolvimento normal",
+   "tipo": "T7",
+   "fora": "não dado na aula: diagnóstico e conduta da PKU (bioquímica sem clínica); o mecanismo fica em L51-L55",
+   "porque": ""
+  },
+  {
+   "id": "M8",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 6",
+   "arquivo": "F25",
+   "paginas": [
+    6
+   ],
+   "bloco": "B4",
+   "saber": "Arginina estimula a N-acetilglutamato sintase; dieta rica em proteína aumenta a ureia, pobre diminui",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o ciclo acompanha o fluxo de aminoácidos"
+  },
+  {
+   "id": "M9",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 6-7",
+   "arquivo": "F25",
+   "paginas": [
+    6,
+    7
+   ],
+   "bloco": "B1",
+   "saber": "Balanço positivo no crescimento e gestação, negativo no jejum e doença; 50-100 g/dia de proteína não são reciclados",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "sem estoque de proteína, o balanço reflete construir ou perder tecido"
+  },
+  {
+   "id": "M10",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 1-2",
+   "arquivo": "F26",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B3",
+   "saber": "3-4 g de proteína/kg/dia degradados, 80-90% reciclados; glutamina sintetase gasta 1 ATP; glutamato desidrogenase reduz NAD+ ou NADP+",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a maior parte é reciclada e o nitrogênio restante sai como ureia"
+  },
+  {
+   "id": "M11",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 3-4",
+   "arquivo": "F26",
+   "paginas": [
+    3,
+    4
+   ],
+   "bloco": "B4",
+   "saber": "CPS-I (2 ATP) na mitocôndria, OTC, argininossuccinato sintase (ATP → AMP), liase, arginase; saldo +2 ATP por ureia, 1 ATP por aminoácido",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "conta do ciclo com a bicicleta"
+  },
+  {
+   "id": "M12",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 5-8",
+   "arquivo": "F26",
+   "paginas": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "bloco": "B3",
+   "saber": "Questões: jejum leva alanina e glutamina do músculo ao fígado; glutamina sintetase não usa B6; ureia começa na mitocôndria e termina no citosol do hepatócito; deficiência do ciclo dá hiperamonemia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as respostas da monitoria reforçam transporte, enzimas e compartimentos"
+  },
+  {
+   "id": "M13",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 1-2",
+   "arquivo": "F21",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B4",
+   "saber": "Glucagon inibe glicólise (F2,6BP baixa), ativa gliconeogênese; alanina inibe piruvato quinase; glucagon aumenta NAG e o ciclo da ureia; diabético perde proteína muscular",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "jejum hormonal acelera proteólise e ureia"
+  },
+  {
+   "id": "M14",
+   "fonte": "exercicio",
+   "ref": "Exercícios de Bioquímica II p. 1-3",
+   "arquivo": "F19",
+   "paginas": [
+    1,
+    2,
+    3
+   ],
+   "bloco": "B3",
+   "saber": "Alanina e glutamina são os mais abundantes no sangue e levam o N ao fígado; alanina é glicogênica; ALT/AST indicam lesão; os 2 N da ureia vêm do NH4+ e do aspartato",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "alanina e glutamina carregam o nitrogênio de forma atóxica ao fígado"
+  },
+  {
+   "id": "M15",
+   "fonte": "apostila",
+   "ref": "Apostila p. 8",
+   "arquivo": "F3",
+   "paginas": [
+    8
+   ],
+   "bloco": "B1",
+   "saber": "Exercícios de aminoácidos da apostila (ingestão diária, dietas e balanço, glucagon, diabetes, ALT/AST)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "respondidos no gabarito da monitoria"
+  },
+  {
+   "id": "M16",
+   "fonte": "prova",
+   "ref": "P3 composta p. 11",
+   "arquivo": "F13",
+   "paginas": [
+    11
+   ],
+   "bloco": "B4",
+   "saber": "Bicicleta de Krebs compensa o ATP da ureia porque o fumarato vira malato e oxaloacetato gerando NADH; deficiência de CPS-I dá amônia alta e ureia baixa",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o NADH volta como ATP; sem CPS-I o NH4+ não é fixado"
+  },
+  {
+   "id": "M17",
+   "fonte": "prova",
+   "ref": "P3 composta p. 12-15",
+   "arquivo": "F13",
+   "paginas": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "bloco": "B3",
+   "saber": "V/F: alanina e glutamina são os mais abundantes e levam aminas ao fígado; alanina leva amina e carbono (como lactato) do músculo; transaminases são reversíveis; ALT/AST no sangue indicam lesão; os 2 N da ureia vêm do amônio e do aspartato",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada afirmativa testa transporte de amina, reversibilidade e origem do N da ureia"
+  },
+  {
+   "id": "M18",
+   "fonte": "exercicio",
+   "ref": "Liao p. 24-31",
+   "arquivo": "F20",
+   "paginas": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "bloco": "B3",
+   "saber": "Degradação de aminoácidos no Liao: glutamina sintetase, ALT com PLP, transaminases no sangue como lesão, reversão da transaminação no fígado",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a sequência do Liao repete a da aula com transaminases e ureia"
+  },
+  {
+   "id": "M19",
+   "fonte": "livro",
+   "ref": "Lehninger resumo 18.1 (PDF 734)",
+   "arquivo": "F33",
+   "paginas": [
+    734
+   ],
+   "bloco": "B3",
+   "saber": "Grupo amino transferido ao α-cetoglutarato (PLP); glutamato desidrogenase libera NH4+ na mitocôndria hepática; glutamina e alanina levam a amônia ao fígado; ciclo glicose-alanina",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o grupo amino é coletado no glutamato e liberado como amônio no fígado"
+  },
+  {
+   "id": "M20",
+   "fonte": "livro",
+   "ref": "Lehninger resumo 18.2 (PDF 740)",
+   "arquivo": "F33",
+   "paginas": [
+    740
+   ],
+   "bloco": "B4",
+   "saber": "Ciclo da ureia converte oxaloacetato em fumarato e é regulado pela síntese das enzimas e pela regulação alostérica da CPS-I",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o ciclo da ureia e o Krebs dividem oxaloacetato e fumarato"
+  },
+  {
+   "id": "M21",
+   "fonte": "livro",
+   "ref": "Lehninger resumo 18.3 (PDF 755)",
+   "arquivo": "F33",
+   "paginas": [
+    755
+   ],
+   "bloco": "B5",
+   "saber": "Esqueletos entram no Krebs por acetil-CoA, α-cetoglutarato, succinil-CoA, fumarato e oxaloacetato; piruvato vem de Ala, Cys, Gly, Ser, Thr, Trp; fenilalanina hidroxilase usa tetra-hidrobiopterina",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "os vinte esqueletos convergem em seis intermediários do Krebs"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "18": "título 'degradação de proteínas' com figura repetida da L17",
+  "23": "figura da mucosa, repete L22",
+  "26": "link para capítulo de pancreatite",
+  "33": "repete a L17",
+  "35": "repete a L34",
+  "43": "link para figura do ciclo glutamato-GABA-glutamina",
+  "61": "link de artigo",
+  "62": "link de vídeo"
+ },
+ "paginas_sem_conteudo": {
+  "F20": {},
+  "F25": {
+   "8": "referências"
+  }
+ },
+ "trechos": {
+  "F3": "8",
+  "F13": "11-15",
+  "F19": "1-3",
+  "F20": "24-31",
+  "F21": "1-2",
+  "F25": "1-8",
+  "F26": "1-8",
+  "F33": "734,740,755"
+ }
+}

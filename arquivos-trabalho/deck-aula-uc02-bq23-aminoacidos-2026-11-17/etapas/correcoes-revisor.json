@@ -1,0 +1,54 @@
+{
+ "sem-estoque": [
+  "With <b>no store</b> of protein and some amino acids oxidized every day, an adult must eat about {{c1::50 to 100}} g of protein to replace the nitrogen lost",
+  "About 400 g of body protein are broken down daily and 300 to 350 g are recycled.<br>Amino acids eaten beyond need are deaminated and their carbon is stored as fat or burned.<br><br>"
+ ],
+ "complementar": [
+  "<b>Rice</b> is short of {{c1::lysine}} and <b>beans</b> of {{c1::methionine}}, so eating them in the <u>same meal</u> supplies every essential amino acid",
+  "This is the <b>complementary effect</b>, vital in vegetarian diets, whose proteins are less abundant and less digestible.<br><br>"
+ ],
+ "esqueleto": [
+  "A <b>ketogenic</b> amino acid cannot make glucose because its carbon skeleton ends as {{c1::acetyl-CoA}}, which <u>cannot be turned back into oxaloacetate</u>",
+  "Glucogenic amino acids give pyruvate or a Krebs intermediate, so their carbon can become glucose.<br>Leucine and lysine are the only purely ketogenic ones.<br><br><img src=\"u2bq04-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "absorcao": [
+  "Free amino acids enter the <b>enterocyte</b> on group-specific carriers (neutral, acidic, basic) driven by the {{c1::sodium}} gradient",
+  "Because the carriers need that gradient, absorption is secondary active transport, kept up by the Na<sup>+</sup>/K<sup>+</sup> pump.<br>Di- and tripeptides use a separate H<sup>+</sup>-coupled carrier.<br><br>"
+ ],
+ "proteases": [
+  "<b>Protein digestion</b>, enzymes that cut from the chain ends:<br><br>From the C-terminal end: {{c1::carboxypeptidase}}<br>From the N-terminal end, on the brush border: {{c1::aminopeptidase}}",
+  "Di- and tripeptides are finished inside the enterocyte by intracellular peptidases.<br>Endopeptidases such as trypsin, chymotrypsin and elastase cut inside the chain first.<br><br>"
+ ],
+ "meia-vida": [
+  "<b>Regulatory enzymes</b> such as ornithine decarboxylase last minutes while hemoglobin lasts 120 days, because a short {{c1::half-life}} lets the cell change an enzyme's level quickly",
+  "Half-life is the time for half of the molecules to be degraded.<br>Defective proteins also have very short half-lives, so the cell clears them fast.<br><br>"
+ ],
+ "transaminacao": [
+  "<b>Transamination</b> only swaps an amino group between an amino acid and an α-keto acid, so it is {{c1::reversible}} and releases no free ammonia",
+  "The amino group rides on pyridoxal phosphate (vitamin B6) between the two substrates.<br>Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate.<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "glutamina-2n": [
+  "<b>Peripheral tissues</b> ship ammonia to the liver mostly as <b>glutamine</b> because it is nontoxic and carries {{c1::two}} nitrogens",
+  "Glutamine synthetase adds free ammonia to glutamate using ATP and needs no vitamin B6.<br>Alanine carries only one nitrogen, plus carbon for glucose.<br>In the liver and kidney, glutaminase frees the ammonia again.<br><br>"
+ ],
+ "gdh": [
+  "Of the two nitrogens of urea, one is released as free ammonium when {{c1::glutamate dehydrogenase}} oxidizes glutamate in <b>liver mitochondria</b>",
+  "The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup>.<br>The other nitrogen of urea comes from aspartate.<br><br>"
+ ],
+ "argininossuccinato": [
+  "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
+  "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-ciclo-ureia-limpo.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "bicicleta": [
+  "The fumarate released by the <b>urea cycle</b> returns to malate and oxaloacetate, and that oxidation yields {{c1::NADH}}, which pays back part of the 4 ATP spent per urea",
+  "Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles.<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "alt-ast": [
+  "Because <b>ALT</b> and <b>AST</b> (alanine and aspartate aminotransferases) work <u>inside</u> liver, muscle and heart cells, a high level in the blood means {{c1::tissue damage}}",
+  "ALT is cytosolic and more specific for liver.<br>AST is also mitochondrial and abundant in heart and muscle.<br><br>"
+ ],
+ "nag-arginina": [
+  "A protein-rich meal raises liver {{c1::arginine}}, which activates the enzyme that makes <b>N-acetylglutamate</b>, the activator of carbamoyl phosphate synthetase I",
+  "So urea output follows the amount of amino acid being broken down.<br>Glucagon in fasting also raises N-acetylglutamate.<br><br>"
+ ]
+}

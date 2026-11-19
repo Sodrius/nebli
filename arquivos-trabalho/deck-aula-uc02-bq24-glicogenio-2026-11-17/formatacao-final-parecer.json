@@ -1,0 +1,216 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "claude-sonnet-gate12-u2bq05-20261119-1200"
+ },
+ "cards": {
+  "figado-musculo": {
+   "nid": 1795103835089,
+   "sha256": "aaecec792b26e88ba1957ed1bcbaca765e17f0d99f169ed746c216d0a0fcf560",
+   "cards": [
+    1795103835089
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'blood glucose' (2 palavras), única, sem resposta na frente. Negrito em Liver e muscle separa os dois tecidos. Verso em 2 linhas com o porquê (massa total), sem hífen nem travessão.",
+   "imagem_vista": false
+  },
+  "pontas": {
+   "nid": 1795103835335,
+   "sha256": "58a044df070e38fbf50947d540e988128d9c6f909e629d71c82f395af74f98e4",
+   "cards": [
+    1795103835335
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'non-reducing' curta e única; sublinhado em C1 end e C4 ends e negrito em glycogenin são o que discrimina. Verso de 1 linha acima da imagem. Figura s7 aberta: focal, legível, sem corte; tem anotação PT do slide ('Extremidade redutora') que é rótulo da lâmina, não legenda de bastidor.",
+   "imagem_vista": true
+  },
+  "fosforolise": {
+   "nid": 1795103835840,
+   "sha256": "60128a5d7a1931668991a1a80273c7320ddde57e06a4fac1df042256844141a4",
+   "cards": [
+    1795103835840
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna glucose-1-phosphate (1 palavra composta), única; a frente fala em 'phosphorylated', sem entregar o nome. Negrito só no agente. Verso de 2 linhas com o porquê (poupa ATP) e coenzima B6 com nome.",
+   "imagem_vista": false
+  },
+  "fosfoglicomutase": {
+   "nid": 1795103836089,
+   "sha256": "1456c51ff60d072a8a010fd998e4d1cd763198b249e66f42bf2b517ae7edadb4",
+   "cards": [
+    1795103836089
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna phosphoglucomutase única e curta; negrito no substrato. Verso de 1 linha com a reversibilidade, sem hífen, travessão ou ponto e vírgula.",
+   "imagem_vista": false
+  },
+  "udp-glicose": {
+   "nid": 1795103837712,
+   "sha256": "e7f0c6b6012cd285ca901009e60a8fec7bbd2a97a0f5672904986ad2d59ecc8a",
+   "cards": [
+    1795103837712
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna UDP-glucose única, sem resposta visível (só UTP aparece). Negrito em glycosidic bond. Verso em 3 linhas curtas com o destino do pirofosfato e a enzima.",
+   "imagem_vista": false
+  },
+  "ramificadora": {
+   "nid": 1795103838566,
+   "sha256": "b72296a275537be99a0a0a7f7337fd01bec45e34e28f51f3a1ad5a3c9a28c201",
+   "cards": [
+    1795103838566
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'branching enzyme' (2 palavras) única; negrito em linear chain. Verso de 1 linha acima da imagem. Figura s20 aberta: focal, legível, sem corte nem legenda; o rótulo Branching enzyme só aparece no verso.",
+   "imagem_vista": true
+  },
+  "glicogenina": {
+   "nid": 1795103838886,
+   "sha256": "d6e3b863caa92447a4da3339f576ef4a87fe88d22c32b92d3da2119a7342f6c4",
+   "cards": [
+    1795103838886
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna glycogenin única; negrito em Glycogen synthase (agente). Verso de 2 linhas acima da imagem. Figura s21 aberta: esquema do processo legível, sem texto cortado nem legenda de bastidor.",
+   "imagem_vista": true
+  },
+  "custo-sintese": {
+   "nid": 1795103839137,
+   "sha256": "2faf4d35f422c1e494d69a2013c4426aa84c89a8d6aac73570b724d884b00770",
+   "cards": [
+    1795103839137
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica '2', uma palavra; negrito em glucose. Verso de 3 linhas com o porquê do custo (hexoquinase e regeneração de UTP) e o contraste com a quebra. ATP, UTP, UDP são siglas de nucleotídeos de uso corrente.",
+   "imagem_vista": false
+  },
+  "alosteria-tecido": {
+   "nid": 1795103839386,
+   "sha256": "6d4712b9208e05e3a2e368969dca8d9f91b9589276e5601c2a57875c390841a0",
+   "cards": [
+    1795103839386
+   ],
+   "veredito": "aprovado",
+   "analise": "A frente diz 'reads the blood-sugar signal' e logo depois apaga 'glucose': blood sugar é glucose, então a resposta fica visível por contexto. Remover a expressão da frente e passar o raciocínio para o verso; o resto do formato está correto. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "<b>Liver</b> phosphorylase is switched off by high {{c1::glucose}}, whereas <b>muscle</b> phosphorylase reads the energy signal and is switched on by AMP",
+    "verso": "Liver glycogen exists to supply the blood, so blood glucose is its signal, and AMP barely changes in the liver.<br>Muscle glycogen feeds its own contraction, and AMP rises when ATP is spent.<br><br>"
+   }
+  },
+  "cascata": {
+   "nid": 1795103839636,
+   "sha256": "9b322785898cd702354f2e7ef88d17c5f340f3925843e587b0b469fa40d61d31",
+   "cards": [
+    1795103839636
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e 3 lacunas curtas; sublinhado nos eixos de cada linha, negrito só no hormônio do título. Verso de 2 linhas acima da imagem. Figura s32 aberta: cascata inteira legível, sem corte; cantos arredondados do slide são só moldura.",
+   "imagem_vista": true
+  },
+  "inibidor-1": {
+   "nid": 1795103839893,
+   "sha256": "dd9ad8cc13a13a656c5ee06ab21a9a0c8465650eb152744f7afea79e5cb5e0f4",
+   "cards": [
+    1795103839893
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'protein phosphatase 1' (3 palavras) única; negrito em inhibitor-1. As siglas PKA e PP1 do verso já têm o nome por extenso na frente. Verso de 2 linhas, sem hífen nem travessão.",
+   "imagem_vista": false
+  },
+  "pde": {
+   "nid": 1795103840140,
+   "sha256": "854985533177b29a85bf940ee570e17baa9f33ece2786524405d15c6b2b51282",
+   "cards": [
+    1795103840140
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna phosphodiesterase única e curta; negrito em glycogen breakdown. Verso de 1 linha. Sem sigla solta, sem travessão ou ponto e vírgula.",
+   "imagem_vista": false
+  },
+  "sensor-glicose": {
+   "nid": 1795103840389,
+   "sha256": "02d1e386d0c08932b4717b034e9fbdeb98f4ab7a7fa2329e5e7dfdfde8911d17",
+   "cards": [
+    1795103840389
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'glycogen synthase' (2 palavras) única; negrito em protein phosphatase 1, o agente. Verso de 1 linha com a consequência. Sem sigla sem nome.",
+   "imagem_vista": false
+  },
+  "g6p-pp1": {
+   "nid": 1795103841063,
+   "sha256": "ef52ec7187f8020c1129d74cff07bb49bd478cf384a2d58b4b925e8a8edc7f7e",
+   "cards": [
+    1795103841063
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'protein phosphatase 1' única; negrito em glycogen synthase. Verso de 1 linha acima da imagem. Figura s38 aberta: ciclo da sintase legível, focal, sem texto cortado nem legenda.",
+   "imagem_vista": true
+  },
+  "efeito-oposto": {
+   "nid": 1795103841312,
+   "sha256": "e73f8b2a24caa04828eff099d6a746e8fc07da0d4a5e4258587244e203a6cdf9",
+   "cards": [
+    1795103841312
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente correta (lacuna 'futile cycle', negrito em phosphorylase e synthase). No verso aparece a sigla PKA sem nome por extenso, e a frente não a menciona; sigla precisa vir com o nome. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "When glucagon phosphorylates the enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis never run together as a {{c1::futile cycle}}",
+    "verso": "Insulin does the opposite through dephosphorylation of both enzymes.<br>Protein kinase A (PKA) is the shared switch: it activates phosphorylase kinase and phosphorylates synthase.<br><br>"
+   }
+  },
+  "hexoquinase-ii": {
+   "nid": 1795103841564,
+   "sha256": "b599c3feb1b52feefff9661cb79a1cb9a5da81ef4c2f4a9453b78693ff4d8fc5",
+   "cards": [
+    1795103841565
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hexokinase II' única; negrito em Insulin. Verso de 1 linha com a sequência GLUT4, hexoquinase, sintase. Observação: na entrada nid=...564 e cards=[...565]; copiados como estão.",
+   "imagem_vista": false
+  },
+  "gierke-mecanismo": {
+   "nid": 1795103842166,
+   "sha256": "b7d8594d3ed3a674480bae04b2be171bc78ddc1902b2e07cd786e43508f507c6",
+   "cards": [
+    1795103842166
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna hypoglycemia (1 palavra), consequência do mecanismo explicado na frente; negrito em glucose-6-phosphatase. Verso de 1 linha com o porquê do acúmulo e da hepatomegalia.",
+   "imagem_vista": false
+  },
+  "glicogenoses": {
+   "nid": 1795103843089,
+   "sha256": "b790cb6c366adf8c8ec9def08d891a39bdf0ba2cfa8fd8c68fee1000f751fe8d",
+   "cards": [
+    1795103843089
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia, critério visível por linha e 3 lacunas de 1 palavra (Pompe, McArdle, Andersen). Negrito só no título. Verso de 1 linha, sem hífen.",
+   "imagem_vista": false
+  },
+  "hers-mcardle": {
+   "nid": 1795103843694,
+   "sha256": "15b579af13f1c853d3853edffea0a6545e84553153837eeac7dca8af958757e7",
+   "cards": [
+    1795103843694
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas de 1 palavra, cada uma amarrada ao critério visível (muscle limita exercício, liver ameaça glicemia); negrito em Muscle e liver separa os lados. Verso de 2 linhas com o porquê (isoenzimas de genes diferentes).",
+   "imagem_vista": false
+  },
+  "glicogenoses-raras": {
+   "nid": 1795103843940,
+   "sha256": "f7d56266303e488a3bbeb2fe5e1adb5f947f8d068a12aa3124fb9884d54d7ef3",
+   "cards": [
+    1795103843940
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e 2 lacunas curtas, critério por linha visível. Negrito só no título. Verso de 2 linhas com o porquê de cada tipo, sem hífen nem travessão.",
+   "imagem_vista": false
+  }
+ }
+}

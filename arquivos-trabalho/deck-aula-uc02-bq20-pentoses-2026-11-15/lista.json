@@ -1,0 +1,1409 @@
+{
+ "versao": 2,
+ "o_que_a_aula_ensina": "Como a célula desvia parte da glicose-6-fosfato para a via das pentoses-fosfato, no citosol, para produzir as duas coisas que a glicólise não dá: NADPH (poder redutor para biossíntese e para a defesa antioxidante) e ribose-5-fosfato (nucleotídeos e coenzimas). A fase oxidativa, irreversível e regulada na G6PD pela razão NADPH/NADP+, gera 2 NADPH e CO2; a fase não oxidativa, reversível, rearranja esqueletos de carbono (transcetolase e transaldolase) e liga a via à glicólise, de modo que a célula combina as fases conforme precise de ribose, de NADPH ou de NADPH e ATP. A segunda metade ensina radicais livres: como o O2 vira superóxido, peróxido e hidroxila, as defesas (SOD, catalase, glutationa peroxidase) e por que a glutationa só protege se o NADPH a mantiver reduzida.",
+ "onde_se_encaixa": "Continua a glicólise e a cadeia respiratória da UC01 (G6P, NADH × NADPH, vazamento de elétrons) e prepara a síntese de ácidos graxos e colesterol (aula de lipídios da UC02), que consomem o NADPH daqui; a ribose-5-P alimenta nucleotídeos (Biologia Molecular).",
+ "o_que_lembrar": "G6PD é o passo que decide e é freado pelo NADPH; 2 NADPH + CO2 + ribulose-5-P na fase oxidativa; transcetolase (2C, TPP) e transaldolase (3C) na não oxidativa reversível; os quatro modos por demanda; NADPH → glutationa redutase → GSH → peroxidase; sem NADPH a hemácia não se defende.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Destinos da G6P e o que a via entrega (NADPH, ribose-5-P, sem ATP)"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Fase oxidativa: G6PD, lactonase, 6-fosfogliconato desidrogenase"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Fase não oxidativa: transcetolase, transaldolase, reciclagem e conexão com a glicólise"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Modos da via conforme a demanda de NADPH, ribose-5-P e ATP"
+  },
+  {
+   "id": "B5",
+   "papel": "principio",
+   "titulo": "Regulação: G6PD e partilha da G6P com a glicólise e a lipogênese"
+  },
+  {
+   "id": "B6",
+   "papel": "principio",
+   "titulo": "Radicais livres, ERO e defesa pela glutationa mantida pelo NADPH"
+  },
+  {
+   "id": "B7",
+   "papel": "exemplo",
+   "ilustra": "B6",
+   "titulo": "Deficiência de G6PD: a hemácia sem NADPH"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "A glicose-6-fosfato tem três destinos: glicogênio (reserva), glicólise (energia) e via das pentoses (ribose-5-P e NADPH)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a G6P é o ponto de ramificação: o mesmo substrato segue para reserva, energia ou construção conforme o que a célula precisa"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "A via das pentoses entrega ribose-5-P para DNA/RNA, interconverte açúcares de 7, 5 e 4 carbonos e reduz NADP+ a NADPH para biossíntese e defesa antioxidante",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a via existe para construir e proteger, não para gerar energia: seus produtos são poder redutor e esqueleto de açúcar"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "A glicose entra na célula por GLUT (difusão facilitada) ou por SGLT (cotransporte com Na+, transporte ativo secundário)",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o SGLT usa o gradiente de Na+ para levar a glicose contra seu gradiente; o GLUT só deixa passar a favor dele"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "A via das pentoses funciona com glicose disponível, no estado alimentado (insulina), sobretudo em fígado, adiposo, mamária e eritrócito",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "com glicose sobrando e ATP alto, a célula pode desviar G6P para fazer NADPH e intermediários de síntese em vez de energia"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "A via ocorre no citosol de todas as células e tem fase oxidativa (G6P → ribulose-5-P + 2 NADPH + CO2) e não oxidativa (→ F6P e G3P), que podem ter velocidades diferentes",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "as duas fases são separáveis: uma produz NADPH, a outra só rearranja carbonos, por isso a célula liga uma sem a outra"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "A via converte G6P (6C) em ribose-5-fosfato (5C) liberando 1 CO2 e 2 NADPH; os açúcares podem voltar como F6P e G3P",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o carbono que sai como CO2 é o preço da oxidação que reduz o NADP+"
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B1",
+   "saber": "NADPH difere do NADH só por um fosfato a mais no carbono 2' da ribose da adenosina",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "esse fosfato é o rótulo que faz enzimas de biossíntese reconhecerem o NADPH e as de oxidação reconhecerem o NADH, separando os dois pools"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B1",
+   "saber": "O NADPH doa elétrons em biossínteses redutoras: ácidos graxos (acetil-CoA → palmitato), colesterol e prolina",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "construir cadeias reduzidas a partir de precursores oxidados exige elétrons, e o NADPH é a coenzima dessas reduções"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B6",
+   "saber": "No eritrócito o NADPH regenera a glutationa reduzida, que mantém as proteínas e a membrana protegidas da oxidação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o eritrócito não tem mitocôndria e depende da via das pentoses para o NADPH que recarrega a glutationa"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B1",
+   "saber": "A ribose-5-P vira PRPP e daí nucleotídeos, que formam ácidos nucleicos e coenzimas trifosfatadas",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a ribose-5-P é o esqueleto de açúcar de todo nucleotídeo; ativada por ATP (PRPP), recebe a base"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B1",
+   "saber": "Fase oxidativa dá NADPH (glutationa redutase, ácidos graxos, esteróis) e ribose-5-P (nucleotídeos); transcetolase e transaldolase devolvem pentoses a precursores",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o esquema mostra para onde vai cada produto, ligando a via à síntese e à defesa"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B3",
+   "saber": "A via se conecta à glicólise pela G6P na entrada e pela F6P e G3P na saída da fase não oxidativa (TC e TA)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "os intermediários compartilhados permitem que carbono entre e saia da via conforme a demanda"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B3",
+   "saber": "A F6P e o G3P formados podem seguir pela glicólise até piruvato ou voltar à via, e a glicólise pode fornecer G3P/F6P para fazer ribose",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "as reações compartilhadas são reversíveis, então o fluxo pode correr nos dois sentidos"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "saber": "Produtos da fase oxidativa: 2 NADPH, ribose-5-P e CO2 (6C → 5C + 1C); controlada pelas desidrogenases inibidas por NADPH, pela necessidade de ribose e pelo estresse oxidativo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a fase oxidativa é a parte regulada porque é a que consome a G6P de forma irreversível"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B3",
+   "saber": "Na fase não oxidativa isomerases, transcetolases e transaldolases interconvertem açúcares de 3 a 7 carbonos e todas as reações são reversíveis",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "como são reversíveis, a direção depende só das concentrações (ação de massas), e a mesma fase recicla pentoses ou faz pentoses"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B4",
+   "saber": "Quando a necessidade de NADPH e de ribose-5-P é igual, predomina a fase oxidativa: G6P → 2 NADPH + ribose-5-P",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a fase oxidativa já entrega os dois produtos na proporção 2:1, sem precisar de rearranjo"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B4",
+   "saber": "Quando a célula precisa mais de ribose-5-P que de NADPH (células em divisão), só a fase não oxidativa age, fazendo ribose a partir de F6P e G3P da glicólise",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a fase não oxidativa é reversível e não gera NADPH, então produz ribose sem acumular NADPH que inibiria a G6PD"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B4",
+   "saber": "Quando a necessidade de NADPH é maior (síntese de ácidos graxos), as duas fases agem: a ribose-5-P é reciclada a G6P e volta à fase oxidativa",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "reciclando as pentoses a hexoses, a mesma glicose passa várias vezes pela G6PD e rende mais NADPH"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B4",
+   "saber": "Quando a célula precisa de NADPH e ATP, as duas fases agem, mas o G3P segue a glicólise até piruvato gerando ATP",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "desviar o G3P para a glicólise troca reciclagem por energia"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B5",
+   "saber": "A G6PD é a etapa limitante: ativada por NADP+, fortemente inibida por NADPH (razão ~100:1 no citosol hepático, ambiente redutor) e também por acetil-CoA",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "consumir NADPH gera NADP+, que reativa a G6PD; o produto freia a própria produção, ajustando a via ao consumo"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B6",
+   "saber": "O NADPH protege contra espécies reativas de oxigênio porque mantém a glutationa (GSH) reduzida; mutações na G6PD tornam a célula sensível ao estresse oxidativo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a GSH se oxida ao neutralizar peróxido e só volta à forma ativa recebendo elétrons do NADPH"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B6",
+   "saber": "A glutationa reduzida mantém o ferro da hemoglobina como Fe2+, necessário para transportar O2",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "oxidado a Fe3+ (meta-hemoglobina) o heme não liga O2; a GSH impede essa oxidação"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B3",
+   "saber": "Destinos da fase não oxidativa: ribose-5-P para coenzimas (NAD+, FAD, CoA, ATP) e ácidos nucleicos; G6P, F6P e G3P reciclados na glicólise",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a fase não oxidativa é a ponte que leva o carbono para a síntese de nucleotídeos ou de volta ao metabolismo energético"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B1",
+   "saber": "A via começa na G6P, produz NADPH e ribose-5-P, não produz ATP e seus produtos finais são reaproveitados pela glicólise",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a energia da oxidação fica guardada como poder redutor (NADPH), não como ATP"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B3",
+   "saber": "Oxidar uma glicose inteira pela via das pentoses dá 6 CO2 + 12 NADPH; pela glicólise + Krebs + fosforilação oxidativa dá 6 CO2 + ~38 ATP via NADH",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o mesmo carbono pode virar ATP (NADH na cadeia) ou poder redutor (NADPH): o aceptor de elétrons decide o destino"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B1",
+   "saber": "NADH serve à produção de ATP e NADPH à biossíntese redutora; NAD+/NADH ≈ 1000 (pool oxidado) e NADP+/NADPH ≈ 0,1 (pool reduzido)",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "por o pool de NAD estar quase todo oxidado ele recebe elétrons do catabolismo; o de NADP, quase todo reduzido, doa elétrons à síntese"
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B1",
+   "saber": "A desoxirribose do DNA difere da ribose só pela falta da hidroxila no carbono 2'",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a via fornece ribose; a remoção do 2'-OH (ribonucleotídeo redutase, com NADPH) dá o açúcar do DNA"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B6",
+   "saber": "A glutationa é o tripeptídeo γ-Glu-Cys-Gly; o grupo SH da cisteína é o que doa elétrons, e a ligação Glu-Cys é pela γ-carboxila",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o tiol da cisteína se oxida (2 GSH → GSSG, ponte dissulfeto) ao reduzir o peróxido"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B6",
+   "saber": "Radical livre é toda espécie com um elétron desemparelhado no orbital externo; por isso tende a roubar elétron de outras moléculas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o orbital incompleto é instável; ao completá-lo à custa de outra molécula, cria um novo radical em cadeia"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B6",
+   "saber": "Radicais livres podem ser altamente reativos e gerar outras espécies reativas (oxidantes) em cadeia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada molécula atacada perde um elétron e vira radical, propagando a lesão"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B6",
+   "saber": "Reduzido um elétron por vez, o O2 vira superóxido (O2•−), peróxido de hidrogênio (H2O2), radical hidroxila (•OH) e por fim água",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a redução completa a água exige 4 elétrons de uma vez (complexo IV); cada elétron entregue sozinho deixa uma espécie reativa intermediária"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B6",
+   "saber": "Cerca de 0,2% do O2 reduzido na cadeia transportadora vira superóxido, e o H2O2 com Fe2+ gera radical hidroxila (reação de Fenton)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "elétrons que escapam da cadeia antes do complexo IV reduzem o O2 parcialmente; o ferro livre converte o peróxido no radical mais danoso"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B6",
+   "saber": "Superóxido vira H2O2; a glutationa peroxidase reduz H2O2 a água oxidando 2 GSH a GSSG; a glutationa redutase usa NADPH para refazer GSH a partir da G6PD",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "é uma cadeia de transferência de elétrons: G6P → NADPH → GSH → H2O2; se o NADPH falta, o peróxido acumula e vira hidroxila"
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B7",
+   "saber": "Na deficiência de G6PD, agentes que geram peróxido (primaquina, glicosídeos da fava) lisam hemácias porque elas não conseguem repor NADPH",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a hemácia só tem a via das pentoses como fonte de NADPH; com G6PD baixa, a GSH não é regenerada e a membrana é peroxidada"
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B7",
+   "saber": "A deficiência de G6PD é frequente em áreas de malária porque o Plasmodium falciparum não completa o ciclo em hemácias com pouca defesa antioxidante",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "o parasita é mais sensível ao estresse oxidativo que o hospedeiro, então a mutação é selecionada onde há malária"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B6",
+   "saber": "A glutationa reduzida age como agente redutor: desfaz pontes dissulfeto de proteínas oxidadas, voltando ela mesma a GSSG",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "proteínas com SH oxidado perdem a função; a GSH devolve os SH e é depois regenerada pelo NADPH"
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B2",
+   "saber": "Fase oxidativa: G6PD (G6P → 6-fosfoglicono-δ-lactona + NADPH), lactonase (→ 6-fosfogliconato), 6-fosfogliconato desidrogenase (→ ribulose-5-P + NADPH + CO2), isomerase (→ ribose-5-P)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "as duas oxidações (1ª e 3ª reações) entregam um NADPH cada; a 3ª é também descarboxilação, por isso sai o CO2"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B6",
+   "saber": "No fagócito a NADPH oxidase (NOX) usa NADPH para fazer superóxido no fagossomo e a mieloperoxidase faz ácido hipocloroso que mata o patógeno",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "aqui o NADPH é gasto para produzir ERO de propósito; a mesma química que lesa a célula vira arma"
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B2",
+   "saber": "Equação da fase oxidativa: G6P + 2 NADP+ + H2O → ribose-5-P + CO2 + 2 NADPH + 2 H+",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "duas desidrogenases reduzem dois NADP+ e uma descarboxilação remove um carbono"
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B3",
+   "saber": "Seis G6P oxidadas dão 6 pentoses + 6 CO2 + 12 NADPH; as 6 pentoses refazem 5 G6P, e o saldo é uma glicose oxidada a 6 CO2 com 12 NADPH",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "reciclando 6 pentoses em 5 hexoses o ciclo repete, até todo carbono da glicose sair como CO2"
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B3",
+   "saber": "Transcetolase transfere 2 carbonos de uma cetose para uma aldose; transaldolase transfere 3 carbonos; isomerase e epimerase interconvertem pentoses",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "trocando blocos de 2 e 3 carbonos entre açúcares, a fase rearranja C5 + C5 em C7 + C3 e C7 + C3 em C6 + C4"
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B3",
+   "saber": "A fase não oxidativa regenera a pentose fosfato em intermediários da glicólise (ou o inverso) por transaldolases e transcetolases",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "é a fase que liga as pentoses ao resto do metabolismo do carbono"
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B5",
+   "saber": "O NADPH inibe a G6PD por competição com o NADP+",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "NADPH e NADP+ disputam o mesmo sítio; quando a razão NADPH/NADP+ sobe, a enzima fica ocupada pelo produto"
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B5",
+   "saber": "Na lipogênese o citrato sai da mitocôndria, vira acetil-CoA e malonil-CoA no citosol, e a síntese do ácido graxo consome o NADPH da via das pentoses",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o consumo de NADPH na síntese de ácido graxo libera NADP+ que ativa a G6PD, acoplando as duas vias"
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B5",
+   "saber": "Destino da G6P: NADPH/NADP+ alta → glicólise; ATP/ADP baixa → glicólise; ATP/ADP alta → via das pentoses",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "ATP alto inibe a PFK-1 e favorece a lipogênese, que gasta NADPH e libera a G6PD"
+  },
+  {
+   "id": "M1",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 1",
+   "bloco": "B1",
+   "saber": "Tecidos com via das pentoses ativa: síntese de ácidos graxos (fígado, adiposo, mamária lactante), de esteroides (adrenal, gônadas) e estresse oxidativo (eritrócito, córnea, cristalino)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada grupo de tecido consome um produto: lipogênese e esteroidogênese gastam NADPH em reduções; tecidos expostos a O2 gastam NADPH na glutationa",
+   "arquivo": "F30",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "M2",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 2-3",
+   "bloco": "B2",
+   "saber": "As duas oxidações da fase oxidativa são irreversíveis e é a fase que comete a G6P à via",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "têm grande ΔG negativo; por isso a regulação fica nelas (G6PD) e a fase não oxidativa fica livre para correr nos dois sentidos",
+   "arquivo": "F30",
+   "paginas": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "M3",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 3",
+   "bloco": "B2",
+   "saber": "A ribulose-5-P é isomerizada a ribose-5-P (fosfopentose isomerase) ou epimerizada a xilulose-5-P (epimerase), conforme a necessidade",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a ribose-5-P vai para nucleotídeos; a xilulose-5-P é a cetose doadora da transcetolase na reciclagem",
+   "arquivo": "F30",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "M4",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 4-5",
+   "bloco": "B3",
+   "saber": "A transcetolase requer tiamina pirofosfato (TPP) e faz X5P + R5P → S7P + G3P; a transaldolase faz S7P + G3P → F6P + E4P",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a TPP estabiliza o fragmento de 2 carbonos transferido, como na piruvato descarboxilase",
+   "arquivo": "F30",
+   "paginas": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "M5",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 5-6",
+   "bloco": "B3",
+   "saber": "Seis pentoses (5C) viram cinco hexoses (6C), que reiniciam a fase oxidativa, permitindo produzir NADPH indefinidamente",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "sem a reciclagem cada glicose daria só 2 NADPH e acumularia ribose",
+   "arquivo": "F30",
+   "paginas": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "M6",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 6",
+   "bloco": "B3",
+   "saber": "O G3P da via pode virar DHAP (triose-fosfato isomerase) e com ele F1,6-bisfosfato (aldolase), ou seguir a glicólise a piruvato",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a via usa as enzimas da glicólise e da gliconeogênese para levar o carbono para onde a célula precisa",
+   "arquivo": "F30",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "M7",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 6-7",
+   "bloco": "B5",
+   "saber": "A G6P é repartida: se a célula precisa de ATP vai à glicólise; se precisa de NADPH, o NADP+ ativa a G6PD e ela entra na via",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a mesma G6P é disputada por PFK-1 (via ATP) e G6PD (via NADP+); a necessidade do momento decide",
+   "arquivo": "F30",
+   "paginas": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "M8",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 7",
+   "bloco": "B4",
+   "saber": "Os quatro modos da via: só ribose (divisão), NADPH = ribose, NADPH > ribose (lipogênese) e NADPH + ATP",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada combinação de fases resolve uma proporção diferente de demanda",
+   "arquivo": "F30",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "M9",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 7-8",
+   "bloco": "B7",
+   "saber": "Sem NADPH pela G6PD baixa, a GSH não é regenerada, o H2O2 acumula e causa peroxidação lipídica da membrana e hemólise",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a membrana do eritrócito peroxidada se rompe; a hemácia não tem outra fonte de NADPH",
+   "arquivo": "F30",
+   "paginas": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "M10",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 8-9",
+   "bloco": "B6",
+   "saber": "ERO (superóxido, H2O2, hidroxila) vêm da cadeia respiratória, de peroxissomos e da NADPH oxidase; em excesso causam peroxidação lipídica, oxidação de proteínas, quebra de DNA e morte celular",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o dano é a perda de elétrons pelas biomoléculas: lipídios, proteínas e DNA oxidados perdem a função",
+   "arquivo": "F30",
+   "paginas": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "M11",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 9",
+   "bloco": "B6",
+   "saber": "No burst oxidativo, NOX faz superóxido, a SOD o converte em H2O2 e a mieloperoxidase faz HOCl",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada enzima transforma a ERO anterior numa mais microbicida dentro do fagossomo",
+   "arquivo": "F30",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "M12",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 10",
+   "bloco": "B6",
+   "saber": "O NADPH serve a biossíntese, defesa antioxidante (glutationa), NADPH oxidase e catalase",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "é o mesmo doador de elétrons para construir, para desfazer oxidantes e para fazer oxidantes de defesa",
+   "arquivo": "F30",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "M13",
+   "fonte": "monitoria",
+   "ref": "Monitoria A p. 10",
+   "bloco": "B3",
+   "saber": "Deficiência de tiamina e transcetolase com baixa afinidade por TPP (Wernicke-Korsakoff)",
+   "tipo": "T7",
+   "fora": "não dado na aula: clínica de tiamina não está no slide; o cofator TPP fica no card da transcetolase (M4)",
+   "porque": "",
+   "arquivo": "F30",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "M14",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 1",
+   "bloco": "B1",
+   "saber": "Esquema geral da via: G6P → NADPH (glutationa redutase, biossíntese redutora) e ribose-5-P (nucleotídeos), com transcetolase/transaldolase reciclando",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "repete a figura de Lehninger da lâmina 13",
+   "arquivo": "F31",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "M15",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 2 e 4 (Q1)",
+   "bloco": "B5",
+   "saber": "NADPH alto inibe a G6PD e por isso aumenta a G6P disponível para a glicólise",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a G6P que não entra na via fica para a glicólise; o produto freia a própria via",
+   "arquivo": "F31",
+   "paginas": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "M16",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 2 e 4 (Q2)",
+   "bloco": "B1",
+   "saber": "A via não produz ATP, ocorre no citosol (intracelular) e tem fase não oxidativa; o oxaloacetato só gera NADPH indo antes a glicose",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a energia vai para o NADPH; oxaloacetato → glicose (gliconeogênese) → G6P → via",
+   "arquivo": "F31",
+   "paginas": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "M17",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 3 (Q3-Q4)",
+   "bloco": "B3",
+   "saber": "Completar: transaldolase transfere 3 carbonos (S7P + G3P → E4P + F6P); transcetolase transfere 2",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "as duas enzimas da fase não oxidativa se distinguem pelo tamanho do bloco transferido",
+   "arquivo": "F31",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "M18",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 3 e 5 (Q5)",
+   "bloco": "B7",
+   "saber": "Deficiência de G6PD: menos NADPH, hemácia vulnerável a radicais, anemia hemolítica; vantagem: resistência à malária em heterozigotas e hemizigotos",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "o ambiente oxidante da hemácia deficiente é hostil ao Plasmodium",
+   "arquivo": "F31",
+   "paginas": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "M19",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 3 e 5 (Q6)",
+   "bloco": "B6",
+   "saber": "Radicais livres surgem pelo escape de elétrons da cadeia transportadora; o NADPH reduz a glutationa oxidada para que volte a reduzir os radicais",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "elétron que escapa reduz o O2 só parcialmente; a GSH regenerada pelo NADPH desfaz o produto",
+   "arquivo": "F31",
+   "paginas": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "M20",
+   "fonte": "monitoria",
+   "ref": "Monitoria C p. 1 e 3 (Q1)",
+   "bloco": "B1",
+   "saber": "Na via das pentoses a energia da oxidação da glicose fica toda como NADPH (não NADH nem ATP); a via produz ribose-5-P e NADPH, não NADP+",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o aceptor é o NADP+, que sai reduzido; vias anabólicas consomem esse NADPH",
+   "arquivo": "F32",
+   "paginas": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "M21",
+   "fonte": "monitoria",
+   "ref": "Monitoria C p. 1 e 3 (Q2)",
+   "bloco": "B5",
+   "saber": "O destino da G6P depende de ATP/ADP e NADPH/NADP+: ATP alto inibe a PFK-1 e favorece a síntese de ácido graxo, que gasta NADPH e libera as desidrogenases da via",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a carga energética e o consumo de NADPH decidem juntos para onde a G6P vai",
+   "arquivo": "F32",
+   "paginas": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "M22",
+   "fonte": "monitoria",
+   "ref": "Monitoria C p. 2 e 3 (Q3)",
+   "bloco": "B7",
+   "saber": "A peroxidação dos fosfolipídios da membrana rompe a hemácia; a glutationa redutase precisa do NADPH para desfazer a ponte dissulfeto da GSSG",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "GSSG → 2 GSH exige elétrons do NADPH; sem eles o peróxido não é removido",
+   "arquivo": "F32",
+   "paginas": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "M23",
+   "fonte": "monitoria",
+   "ref": "Monitoria C p. 2 e 3 (Q4)",
+   "bloco": "B3",
+   "saber": "Falso: dizer que a fase não oxidativa é irreversível; ela é reversível e permite canalizar açúcares entre a via e a glicólise nos dois sentidos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as reações compartilham intermediários e têm ΔG próximo de zero",
+   "arquivo": "F32",
+   "paginas": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "M24",
+   "fonte": "monitoria",
+   "ref": "Monitoria C p. 2 e 4 (Q5)",
+   "bloco": "B3",
+   "saber": "Reciclagem: ribulose-5-P → ribose-5-P (isomerase) e xilulose-5-P (epimerase); transcetolase e transaldolase dão F6P e E4P; nova transcetolase com X5P dá F6P + G3P; 2 G3P → F6P",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "é a sequência que faz 6 pentoses virarem 5 hexoses",
+   "arquivo": "F32",
+   "paginas": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "M25",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 1 (Q1, Q5)",
+   "bloco": "B3",
+   "saber": "Transaldolase transfere grupo aldol (3C), transcetolase grupo cetol (2C); compostos comuns à glicólise: G6P, F6P e G3P",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o nome da enzima diz o bloco: cetol 2C, aldol 3C",
+   "arquivo": "F24",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "M26",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 1 (Q2-Q4)",
+   "bloco": "B1",
+   "saber": "O aceptor dos elétrons é o NADP+ (sai NADPH), a via não produz ATP e ocorre no citosol",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a via é oxidativa mas guarda a energia em poder redutor",
+   "arquivo": "F24",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "M27",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 1-2 (Q6)",
+   "bloco": "B1",
+   "saber": "Fase oxidativa ativa em tecidos de síntese de lipídios, de síntese de nucleotídeos (medula óssea, epiderme, tumores) e de estresse oxidativo (hemácia)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o tecido usa o produto de que precisa",
+   "arquivo": "F24",
+   "paginas": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "M28",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 2 (Q7-Q8)",
+   "bloco": "B5",
+   "saber": "A G6PD é regulada alostericamente pelo NADPH; a fase não oxidativa é regulada por ação de massas",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "só a fase irreversível precisa de enzima regulada; a reversível segue as concentrações",
+   "arquivo": "F24",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "M29",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 2 (Q9)",
+   "bloco": "B4",
+   "saber": "Com a G6PD inibida (asbesto) ainda se faz ribose-5-P pela fase não oxidativa a partir de F6P e G3P da glicólise; sem nicotinamida (NAD+) não, porque a glicólise para",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a fase não oxidativa não depende da G6PD; a glicólise depende de NAD+ na gliceraldeído-3-P desidrogenase",
+   "arquivo": "F24",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "M30",
+   "fonte": "exercicio",
+   "ref": "Gabarito exercícios p. 2-3 (Q10-Q12)",
+   "bloco": "B6",
+   "saber": "O NADPH restaura a glutationa, que recebe elétrons dos radicais; radicais nascem de reações erradas na cadeia em que o elétron vai para outro composto que não a água",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem GSH os radicais atacam proteínas, lipídios, açúcares e ácidos nucleicos",
+   "arquivo": "F24",
+   "paginas": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "M31",
+   "fonte": "apostila",
+   "ref": "Apostila p. 3",
+   "bloco": "B2",
+   "saber": "Mapa da fase oxidativa com estruturas: G6P → 6-fosfoglicono-δ-lactona → 6-fosfogliconato → D-ribulose-5-P → D-ribose-5-P, com Mg2+ nas desidrogenases",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a lactona é um éster intramolecular que a lactonase abre; a descarboxilação tira o C1",
+   "arquivo": "F3",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "M32",
+   "fonte": "apostila",
+   "ref": "Apostila p. 4-5",
+   "bloco": "B1",
+   "saber": "Os 12 exercícios de pentoses da apostila (transaldolase/transcetolase, aceptor, produtos, compartimento, comuns à glicólise, tecidos, regulação, fases, asbesto, NADPH e radicais, vantagem da deficiência, radicais na cadeia)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada pergunta tem item próprio pelo gabarito da monitoria (M25-M30)",
+   "arquivo": "F3",
+   "paginas": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "M33",
+   "fonte": "resumo",
+   "ref": "Resumo P2 p. 27",
+   "bloco": "B1",
+   "saber": "A ribose-5-P serve a tecidos de renovação rápida (medula, pele, mucosa intestinal); nos outros o produto principal é o NADPH, usado contra radicais em eritrócitos e células oculares",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o produto principal muda com o tecido",
+   "arquivo": "F6",
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "id": "M34",
+   "fonte": "resumo",
+   "ref": "Resumo P2 p. 27",
+   "bloco": "B5",
+   "saber": "Sem NADP+ a via fica inoperante; a conversão de NADPH em NADP+ nas reduções biossintéticas estimula alostericamente a G6PD",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem aceptor de elétrons a primeira reação não ocorre",
+   "arquivo": "F6",
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "id": "M35",
+   "fonte": "resumo",
+   "ref": "Resumo P2 p. 28",
+   "bloco": "B3",
+   "saber": "Na fase não oxidativa, a transcetolase passa C1-C2 da xilulose-5-P à ribose-5-P (→ sedoeptulose-7-P + G3P) e a transaldolase leva 3C da S7P ao G3P (→ F6P + E4P)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a ordem das trocas é a que reconstrói hexoses",
+   "arquivo": "F6",
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "id": "M36",
+   "fonte": "resumo",
+   "ref": "Resumo P2 p. 28",
+   "bloco": "B7",
+   "saber": "A deficiência de G6PD é ligada ao X (homens mais afetados) e dá resistência à malária a heterozigotas e hemizigotos",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "o gene da G6PD está no cromossomo X",
+   "arquivo": "F6",
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "id": "M37",
+   "fonte": "prova",
+   "ref": "P2 bioquímica 2023 p. 2",
+   "bloco": "B5",
+   "saber": "Gabarito 'somente I': o aumento de NADPH aumenta a G6P disponível para a glicólise porque inibe a G6PD",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o NADPH ocupa o sítio do NADP+ na G6PD, então a G6P que não entra na via fica para a glicólise",
+   "arquivo": "F8",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "M38",
+   "fonte": "prova",
+   "ref": "P2 bioquímica 2023 p. 5",
+   "bloco": "B4",
+   "saber": "Fases por situação: jejum prolongado nenhuma; NADPH = ribose oxidativa; ATP para lipídio as duas; muito NADPH as duas; nucleotídeo para DNA não oxidativa",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "no jejum a glicose vai para o cérebro e não há lipogênese; nas outras, cada demanda liga a combinação de fases que a satisfaz",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "M39",
+   "fonte": "prova",
+   "ref": "P2 composta p. 6",
+   "bloco": "B7",
+   "saber": "A deficiência de G6PD causa anemia pelo desbalanço redox (falta de NADPH) que mata hemácias, não por bloqueio da glicólise ou do heme",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "G6P (substrato) não é G6PD (enzima); a falha é na via das pentoses",
+   "arquivo": "F9",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "M40",
+   "fonte": "prova",
+   "ref": "P2 composta p. 7",
+   "bloco": "B5",
+   "saber": "NADPH formado mais rápido que consumido aumenta a G6P para a glicólise porque inibe a G6PD (alternativa I)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as outras alternativas (G6Pase, hexoquinase, TAG) não têm relação com o NADPH",
+   "arquivo": "F9",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "M41",
+   "fonte": "exercicio",
+   "ref": "Liao p. 3-5",
+   "bloco": "B2",
+   "saber": "Fase oxidativa numerada: I G6PD, II lactonase, III 6-fosfogliconato desidrogenase (CO2), IV fosfopentose isomerase; G6P + 2 NADP+ + H2O → R5P + CO2 + 2 NADPH",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "duas desidrogenases, dois NADPH",
+   "arquivo": "F20",
+   "paginas": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "M42",
+   "fonte": "exercicio",
+   "ref": "Liao p. 6-7",
+   "bloco": "B3",
+   "saber": "Com epimerases, isomerases, transcetolase (2C, TPP) e transaldolase (3C) a fase não oxidativa sintetiza qualquer açúcar; 6 R5P regeneram 5 G6P",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "trocando blocos de 2 e 3 carbonos, o esqueleto pode ser montado do tamanho necessário",
+   "arquivo": "F20",
+   "paginas": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "M43",
+   "fonte": "exercicio",
+   "ref": "Liao p. 8",
+   "bloco": "B5",
+   "saber": "A via é regulada no passo de compromisso (G6PD) por NADPH; a fase não oxidativa por ação de massas; F6P, G3P e G6P ligam a via à glicólise",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o primeiro passo irreversível é o que se controla",
+   "arquivo": "F20",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "M44",
+   "fonte": "exercicio",
+   "ref": "Liao p. 9",
+   "bloco": "B6",
+   "saber": "Remoção de radicais: superóxido dismutase (O2•− → H2O2), glutationa peroxidase (H2O2 → H2O com 2 GSH → GSSG), glutationa redutase (GSSG → GSH com NADPH); fontes: NADPH oxidase, citocromo P450, Fenton",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada enzima passa os elétrons um degrau adiante, até a água",
+   "arquivo": "F20",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "M45",
+   "fonte": "livro",
+   "ref": "Lehninger 14.5 p. 575 (PDF 605)",
+   "bloco": "B1",
+   "saber": "Células em divisão rápida (medula, pele, mucosa intestinal, tumores) usam a ribose-5-P; fígado, adiposo, mamária lactante, adrenais e gônadas usam o NADPH; eritrócito, córnea e cristalino usam o NADPH contra radicais",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a via é a mesma; o produto aproveitado depende do tecido",
+   "arquivo": "F33",
+   "paginas": [
+    605
+   ]
+  },
+  {
+   "id": "M46",
+   "fonte": "livro",
+   "ref": "Lehninger Quadro 14-4 p. 576 (PDF 606)",
+   "bloco": "B7",
+   "saber": "Na deficiência de G6PD a maioria é assintomática; só oxidante (fava/divicina, primaquina, sulfa) faz lise; o parasita da malária morre num estresse oxidativo tolerável ao hospedeiro",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a doença é a soma do defeito genético com um oxidante externo",
+   "arquivo": "F33",
+   "paginas": [
+    606
+   ]
+  },
+  {
+   "id": "M47",
+   "fonte": "livro",
+   "ref": "Lehninger Quadro 14-4 p. 576 (PDF 606)",
+   "bloco": "B6",
+   "saber": "O H2O2 também é degradado a H2O e O2 pela catalase",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "catalase e glutationa peroxidase são as duas saídas do peróxido",
+   "arquivo": "F33",
+   "paginas": [
+    606
+   ]
+  },
+  {
+   "id": "M48",
+   "fonte": "livro",
+   "ref": "Lehninger 14.5 p. 577-578 (PDF 607-608)",
+   "bloco": "B3",
+   "saber": "Transcetolase passa C1-C2 da xilulose-5-P à ribose-5-P (sedoeptulose-7-P + G3P); transaldolase (como a aldolase) passa 3C da S7P ao G3P (F6P + eritrose-4-P); transcetolase de novo: E4P + X5P → F6P + G3P",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a sequência fecha 6 pentoses em 5 hexoses",
+   "arquivo": "F33",
+   "paginas": [
+    607,
+    608
+   ]
+  },
+  {
+   "id": "M49",
+   "fonte": "livro",
+   "ref": "Lehninger 14.5 p. 577 (PDF 607)",
+   "bloco": "B3",
+   "saber": "A transcetolase usa TPP para estabilizar o carbânion de 2 carbonos; a transaldolase usa uma Lys em base de Schiff",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "duas químicas diferentes para estabilizar o fragmento transferido",
+   "arquivo": "F33",
+   "paginas": [
+    607
+   ]
+  },
+  {
+   "id": "M50",
+   "fonte": "livro",
+   "ref": "Lehninger 14.5 p. 579 (PDF 609)",
+   "bloco": "B2",
+   "saber": "A 1ª e a 3ª reações da fase oxidativa têm grande ΔG negativo e são irreversíveis; as não oxidativas são reversíveis e também convertem hexoses em pentoses",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a irreversibilidade fixa a direção da fase oxidativa e o ponto de controle",
+   "arquivo": "F33",
+   "paginas": [
+    609
+   ]
+  },
+  {
+   "id": "M51",
+   "fonte": "livro",
+   "ref": "Lehninger 14.5 p. 580 (PDF 610)",
+   "bloco": "B5",
+   "saber": "Sem NADP+ a G6PD não age; quando a célula gasta NADPH em reduções, o NADP+ sobe e estimula alostericamente a G6PD, desviando G6P para a via",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a disponibilidade do aceptor é o sinal de demanda",
+   "arquivo": "F33",
+   "paginas": [
+    610
+   ]
+  },
+  {
+   "id": "Q0266",
+   "fonte": "prova",
+   "ref": "q-0266",
+   "bloco": "B7",
+   "saber": "Deficiência de G6PD vira anemia por desbalanço redox: sem redução de NADP+ a GSH não é refeita e a hemácia morre (D)",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "G6PD não é enzima da glicólise; sem NADPH a glutationa não neutraliza ERO"
+  },
+  {
+   "id": "Q0267",
+   "fonte": "prova",
+   "ref": "q-0267",
+   "bloco": "B5",
+   "saber": "NADPH alto: efeito ligado ao fluxo da G6P (inibição da G6PD) e à lipogênese, que usa NADPH como redutor",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o NADPH é o cofator da síntese de ácido graxo; quando sobra, a G6PD é freada"
+  },
+  {
+   "id": "Q0268",
+   "fonte": "prova",
+   "ref": "q-0268",
+   "bloco": "B4",
+   "saber": "Fases por situação: jejum nenhuma; NADPH = ribose oxidativa; ATP para lipídio as duas; muito NADPH as duas; nucleotídeo não oxidativa",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada demanda liga a combinação de fases que a satisfaz"
+  },
+  {
+   "id": "Q0291",
+   "fonte": "prova",
+   "ref": "q-0291",
+   "bloco": "B4",
+   "saber": "Só ribose-5-P: pelo ramo não oxidativo a partir de F6P + G3P da glicólise, no citosol, sem fazer NADPH; nenhum ATP é sintetizado (só 1 gasto na hexoquinase)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o ramo não oxidativo é reversível e não gera NADPH desnecessário"
+  },
+  {
+   "id": "M52",
+   "fonte": "monitoria",
+   "ref": "Monitoria B p. 2 (Q2d)",
+   "bloco": "B1",
+   "saber": "Oxaloacetato gera NADPH na via das pentoses só depois de virar glicose",
+   "tipo": "T1",
+   "fora": "outra aula: gliconeogênese (UC01 Bioquímica 16); a ideia já está em M16",
+   "porque": "",
+   "arquivo": "F31",
+   "paginas": [
+    2
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "capa do bloco de radicais (figura ilustrativa)",
+  "14": "título 'Analisando a via' com o mapa geral repetido das lâminas 13 e 15",
+  "19": "repete a lâmina 10",
+  "25": "repete a lâmina 2",
+  "32": "repete a lâmina 12",
+  "34": "repete a lâmina 15",
+  "35": "repete a lâmina 16",
+  "54": "repete a lâmina 24",
+  "55": "link para animação externa",
+  "56": "links de vídeos do e-aulas"
+ },
+ "paginas_sem_conteudo": {
+  "F17": {
+   "1": "mesmo PDF do slide pessoal (F2): repete a lâmina 1",
+   "2": "mesmo PDF do slide pessoal (F2): repete a lâmina 2",
+   "3": "mesmo PDF do slide pessoal (F2): repete a lâmina 3",
+   "4": "mesmo PDF do slide pessoal (F2): repete a lâmina 4",
+   "5": "mesmo PDF do slide pessoal (F2): repete a lâmina 5",
+   "6": "mesmo PDF do slide pessoal (F2): repete a lâmina 6",
+   "7": "mesmo PDF do slide pessoal (F2): repete a lâmina 7",
+   "8": "mesmo PDF do slide pessoal (F2): repete a lâmina 8",
+   "9": "mesmo PDF do slide pessoal (F2): repete a lâmina 9",
+   "10": "mesmo PDF do slide pessoal (F2): repete a lâmina 10",
+   "11": "mesmo PDF do slide pessoal (F2): repete a lâmina 11",
+   "12": "mesmo PDF do slide pessoal (F2): repete a lâmina 12",
+   "13": "mesmo PDF do slide pessoal (F2): repete a lâmina 13",
+   "14": "mesmo PDF do slide pessoal (F2): repete a lâmina 14",
+   "15": "mesmo PDF do slide pessoal (F2): repete a lâmina 15",
+   "16": "mesmo PDF do slide pessoal (F2): repete a lâmina 16",
+   "17": "mesmo PDF do slide pessoal (F2): repete a lâmina 17",
+   "18": "mesmo PDF do slide pessoal (F2): repete a lâmina 18",
+   "19": "mesmo PDF do slide pessoal (F2): repete a lâmina 19",
+   "20": "mesmo PDF do slide pessoal (F2): repete a lâmina 20",
+   "21": "mesmo PDF do slide pessoal (F2): repete a lâmina 21",
+   "22": "mesmo PDF do slide pessoal (F2): repete a lâmina 22",
+   "23": "mesmo PDF do slide pessoal (F2): repete a lâmina 23",
+   "24": "mesmo PDF do slide pessoal (F2): repete a lâmina 24",
+   "25": "mesmo PDF do slide pessoal (F2): repete a lâmina 25",
+   "26": "mesmo PDF do slide pessoal (F2): repete a lâmina 26",
+   "27": "mesmo PDF do slide pessoal (F2): repete a lâmina 27",
+   "28": "mesmo PDF do slide pessoal (F2): repete a lâmina 28",
+   "29": "mesmo PDF do slide pessoal (F2): repete a lâmina 29",
+   "30": "mesmo PDF do slide pessoal (F2): repete a lâmina 30",
+   "31": "mesmo PDF do slide pessoal (F2): repete a lâmina 31",
+   "32": "mesmo PDF do slide pessoal (F2): repete a lâmina 32",
+   "33": "mesmo PDF do slide pessoal (F2): repete a lâmina 33",
+   "34": "mesmo PDF do slide pessoal (F2): repete a lâmina 34",
+   "35": "mesmo PDF do slide pessoal (F2): repete a lâmina 35",
+   "36": "mesmo PDF do slide pessoal (F2): repete a lâmina 36",
+   "37": "mesmo PDF do slide pessoal (F2): repete a lâmina 37",
+   "38": "mesmo PDF do slide pessoal (F2): repete a lâmina 38",
+   "39": "mesmo PDF do slide pessoal (F2): repete a lâmina 39",
+   "40": "mesmo PDF do slide pessoal (F2): repete a lâmina 40",
+   "41": "mesmo PDF do slide pessoal (F2): repete a lâmina 41",
+   "42": "mesmo PDF do slide pessoal (F2): repete a lâmina 42",
+   "43": "mesmo PDF do slide pessoal (F2): repete a lâmina 43",
+   "44": "mesmo PDF do slide pessoal (F2): repete a lâmina 44",
+   "45": "mesmo PDF do slide pessoal (F2): repete a lâmina 45",
+   "46": "mesmo PDF do slide pessoal (F2): repete a lâmina 46",
+   "47": "mesmo PDF do slide pessoal (F2): repete a lâmina 47",
+   "48": "mesmo PDF do slide pessoal (F2): repete a lâmina 48",
+   "49": "mesmo PDF do slide pessoal (F2): repete a lâmina 49",
+   "50": "mesmo PDF do slide pessoal (F2): repete a lâmina 50",
+   "51": "mesmo PDF do slide pessoal (F2): repete a lâmina 51",
+   "52": "mesmo PDF do slide pessoal (F2): repete a lâmina 52",
+   "53": "mesmo PDF do slide pessoal (F2): repete a lâmina 53",
+   "54": "mesmo PDF do slide pessoal (F2): repete a lâmina 54",
+   "55": "mesmo PDF do slide pessoal (F2): repete a lâmina 55",
+   "56": "mesmo PDF do slide pessoal (F2): repete a lâmina 56"
+  },
+  "F1": {
+   "1": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "2": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "3": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "4": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "5": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "6": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "7": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "8": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "9": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "10": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "11": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "12": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "13": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "14": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "15": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "16": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "17": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "18": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "19": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "20": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "21": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "22": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "23": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "24": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "25": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "26": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "27": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "28": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "29": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)",
+   "30": "material NEBLI antigo (Etapas 1 a 3): confirma, não origina (MEMORY §3)"
+  },
+  "F8": {},
+  "F20": {
+   "4": "título 'A via das pentoses fosfato' com figura do fluxo; conteúdo em M41"
+  }
+ },
+ "trechos": {
+  "F3": "3-5",
+  "F6": "27-28",
+  "F8": "2,5",
+  "F9": "6-7",
+  "F20": "3-9",
+  "F24": "1-3",
+  "F30": "1-10",
+  "F31": "1-5",
+  "F32": "1-4",
+  "F33": "605-610"
+ }
+}

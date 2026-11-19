@@ -1,0 +1,855 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-19 revisor-unico bq24-glicogenio rev-sonnet-a7f3"
+ },
+ "plan_hash_revisado": "d51e5d2db506325e",
+ "completude": [
+  {
+   "item": "L2-L8 (B1)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "L14 (lâmina 14)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "L22, L32, M21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "M5-M13 monitoria A p. 3-9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "M24-M26 P3 p. 12-14, Exercícios II p. 1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "L41 lâmina 41 (tipos VII e VIII)",
+   "veredito": "falta",
+   "o_que_falta": "A tabela da lâmina 41 traz oito tipos (enzima defeituosa, órgão, glicogênio acumulado); o deck cobre I a VI. Faltam VII (fosfofrutoquinase muscular) e VIII (fosforilase quinase hepática), que o item L41 lista.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Glycogen storage diseases</b>, rarer types by the missing enzyme:<br><br>Muscle glycolytic enzyme, type VII: {{c1::phosphofructokinase}}<br>Enzyme that activates liver phosphorylase, type VIII: {{c1::phosphorylase kinase}}</div> Verso: Type VII blocks glycolysis in muscle, so glycogen piles up and exercise is limited like McArdle.<br>Type VIII leaves liver phosphorylase unactivated, so the liver keeps its glycogen.",
+   "resolucao": "aceita: organizador autoral glicogenoses-raras com o texto do revisor"
+  },
+  {
+   "item": "L32 / M21 gabarito ex. 11 p. 3-4 (proteína Gs)",
+   "veredito": "falta",
+   "o_que_falta": "A cascata do glucagon/adrenalina da lâmina 32 e do ex. 11 começa no receptor e na proteína Gs que ativa a adenilato ciclase; nenhum card do deck cobre esse passo (o autoral cascata começa no AMPc e o sh de adrenalina só cobre o receptor beta).",
+   "proposta": "AnKing nid 1461857237570 (NinjaNerd 15, HY 1): In the adenylyl cyclase mechanism of cellular signaling, the αs-GTP complex activates adenylyl cyclase, which catalyzes the conversion of ATP to cAMP.",
+   "resolucao": "aceita: AnKing 1461857237570 já tem cópia viva 1792240363843, associada por sh()"
+  },
+  {
+   "item": "varredura-anking.json secoes",
+   "veredito": "falta",
+   "o_que_falta": "A varredura só declara B&B, Bootcamp 01-03 e First Aid, mas busca/secoes traz também Physeo 07-09, NinjaNerd 13-15, Pixorize 23-24, Sketchy 08/09/17, OME GSD e Bootcamp 04-10, lidos pelo autor sem decisão registrada. HY sem decisão: 1461857237570 (entra, ver acima), 1462131799037 e 1477011497450 (cAMP/receptor beta, repetem o autoral cascata e o sh adrenalina: fora com motivo), 1462849092193 (insulina e glicogênio no músculo: repete sh 1791729316389), 1476660799254 (fosforilase usa Pi sem ATP: repete o autoral fosforolise).",
+   "proposta": "Acrescentar as seções a `secoes` e registrar as cinco decisões acima em `decisoes`.",
+   "resolucao": "aceita em parte: as cinco decisões registradas em decisoes; as seções de vídeo (Physeo, NinjaNerd, Pixorize, Sketchy, OME) e Bootcamp 04-10 (glicogenoses) não entram em secoes porque repetem as seções-texto ou trazem clínica"
+  }
+ ],
+ "cards": [
+  {
+   "key": "figado-musculo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "revisao_feedback": {
+    "sha256": "aaecec792b26e88ba1957ed1bcbaca765e17f0d99f169ed746c216d0a0fcf560",
+    "clareza": "Contexto (glicogênio do fígado × do músculo), ação (quebra) e alvo (a glicose do corpo todo) concretos; a lacuna é o que o fígado mantém.",
+    "lacunas": [
+     {
+      "resposta": "blood glucose",
+      "pista": "up for the whole body",
+      "alternativa": "blood pressure",
+      "porque_nao": "só a glicose do sangue é mantida pela quebra do glicogênio e serve ao corpo todo; pressão não sai do glicogênio"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Liver",
+       "funcao": "separa o tecido que exporta glicose do que a guarda para si"
+      },
+      {
+       "trecho": "muscle",
+       "funcao": "contraste com o fígado: o glicogênio muscular só serve à própria fibra"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "grave",
+   "problema": "Tapada a lacuna, \"fuels only the contraction of the fibers that hold it\" já descreve o músculo: a resposta sai pelo contexto (fibras, contração), sem saber a matéria. A lacuna ficou no lado que a frase já define, e o fígado, que é o que se decora, está só em negrito.",
+   "frente": "<b>Liver</b> glycogen is broken down to keep {{c1::blood glucose}} up for the whole body, whereas <b>muscle</b> glycogen only feeds the fibers that hold it",
+   "verso": "Liver keeps 50 to 100 g, about 10% of its mass.<br>Muscle keeps about 2% of its mass, but its large total mass holds more glycogen than the liver.<br><br>"
+  },
+  {
+   "key": "pontas",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "resposta-visivel",
+    "imagem",
+    "verso"
+   ],
+   "revisao_feedback": {
+    "sha256": "58a044df070e38fbf50947d540e988128d9c6f909e629d71c82f395af74f98e4",
+    "clareza": "Causa visível (a ponta C1 presa à glicogenina) explica onde as enzimas agem; a lacuna nomeia essas pontas.",
+    "lacunas": [
+     {
+      "resposta": "non-reducing",
+      "pista": "the many free C4 ends",
+      "alternativa": "growing ends",
+      "porque_nao": "a frente pede o nome químico das pontas C4 livres; 'growing' não vale para a fosforilase, que também age nelas"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glycogenin",
+       "funcao": "marca a âncora da única ponta C1, que é o porquê de o resto do trabalho ser nas pontas livres"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor; negrito em glycogenin e figura s7 recortada só no painel da cadeia",
+   "gravidade": "grave",
+   "problema": "Resposta por oposição/raiz: a frente traz \"reducing end\" em negrito e a lacuna é \"non-reducing\", que sai só por oposição. A figura (slide 7) traz um fragmento cortado (\"não redutora\") no topo à esquerda, dois painéis com rótulos repetidos. O verso é fato solto (tipo da ligação com a tirosina) e não explica o processo.",
+   "frente": "Because glycogen's only <u>C1 end</u> is tied to glycogenin, synthase and phosphorylase can act only at the many free <u>C4 ends</u>, called {{c1::non-reducing}} ends",
+   "verso": "Each branch adds one more non-reducing end, so many enzyme molecules work on one particle at once.<br><br><img src=\"u2bq05-s7.png\" style=\"width:100%;max-width:700px;height:auto\"><br><i>(recortar o painel direito do slide 7, com Nonreducing ends e Extremidade redutora, sem o fragmento cortado)</i>"
+  },
+  {
+   "key": "fosforolise",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "60128a5d7a1931668991a1a80273c7320ddde57e06a4fac1df042256844141a4",
+    "clareza": "Enzima, substrato (ligação α-1,4), agente (fosfato inorgânico no lugar da água) e consequência (G1P retida na célula) concretos; a frase explica o porquê e a lacuna cobre o produto. Aprovado sem ressalva.",
+    "lacunas": [
+     {
+      "resposta": "glucose-1-phosphate",
+      "pista": "cleaves the α-1,4 bond with inorganic phosphate instead of water",
+      "alternativa": "glucose-6-phosphate",
+      "porque_nao": "O fosfato inorgânico ataca a ligação α-1,4 e fica no C1 do resíduo liberado; a forma C6 só surge depois, pela fosfoglicomutase, que é outro card do deck."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Glycogen phosphorylase",
+       "funcao": "Nomeia a enzima já dada, para que a lacuna recaia no produto da fosforólise e não no agente."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Enzima, substrato (ligação α-1,4), agente (fosfato inorgânico no lugar da água) e consequência (G1P retida na célula) concretos; a frase explica o porquê e a lacuna cobre o produto. Aprovado sem ressalva."
+  },
+  {
+   "key": "fosfoglicomutase",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1456c51ff60d072a8a010fd998e4d1cd763198b249e66f42bf2b517ae7edadb4",
+    "clareza": "Substrato (G1P do glicogênio), condição (\"only after\") e ação (fosfato do C1 ao C6) explícitos; o verso acrescenta a reversibilidade que serve à síntese. Aprovado.",
+    "lacunas": [
+     {
+      "resposta": "phosphoglucomutase",
+      "pista": "moves its phosphate from carbon 1 to carbon 6",
+      "alternativa": "phosphoglucose isomerase",
+      "porque_nao": "A isomerase converte G6P em frutose-6-fosfato; a frente descreve o deslocamento do fosfato de C1 para C6, que só uma mutase faz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Glucose-1-phosphate",
+       "funcao": "Fixa o substrato que entra na reação; a enzima fica como alvo da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Substrato (G1P do glicogênio), condição (\"only after\") e ação (fosfato do C1 ao C6) explícitos; o verso acrescenta a reversibilidade que serve à síntese. Aprovado."
+  },
+  {
+   "key": "udp-glicose",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "verso"
+   ],
+   "revisao_feedback": {
+    "sha256": "e7f0c6b6012cd285ca901009e60a8fec7bbd2a97a0f5672904986ad2d59ecc8a",
+    "clareza": "Causa (G1P sem energia para a ligação) e consequência (ativação com UTP) concretas; a lacuna é o produto ativado.",
+    "lacunas": [
+     {
+      "resposta": "UDP-glucose",
+      "pista": "activated with UTP",
+      "alternativa": "glucose-6-phosphate",
+      "porque_nao": "a G6P não se forma com UTP e precede a G1P; só a UDP-glicose vem da G1P com UTP"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glycosidic bond",
+       "funcao": "aponta a ligação que a glicose não consegue formar sozinha, a razão da ativação"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "leve",
+   "problema": "Frente boa (causa: G1P sem energia, ativação por UTP, PPi irreversível). O verso é trivia (Nobel) e nome da enzima, não agrega processo; troque pelo porquê da irreversibilidade.",
+   "frente": "Glucose-1-phosphate cannot form the <b>glycosidic bond</b> by itself, so it is activated with UTP into {{c1::UDP-glucose}}, and hydrolysis of the released pyrophosphate makes this step irreversible",
+   "verso": "The released pyrophosphate is split into 2 Pi, which pulls the reaction forward.<br>The enzyme is UDP-glucose pyrophosphorylase.<br><br>"
+  },
+  {
+   "key": "ramificadora",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "tamanho"
+   ],
+   "revisao_feedback": {
+    "sha256": "b72296a275537be99a0a0a7f7337fd01bec45e34e28f51f3a1ad5a3c9a28c201",
+    "clareza": "Gatilho (cadeia linear com 12 a 14 resíduos), ação (bloco movido com α-1,6) e produto (nova ponta) concretos; a lacuna é a enzima.",
+    "lacunas": [
+     {
+      "resposta": "branching enzyme",
+      "pista": "moves a block inward with an α-1,6 bond",
+      "alternativa": "debranching enzyme",
+      "porque_nao": "a desramificadora quebra o α-1,6 e libera glicose; aqui a ligação é criada"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "linear chain",
+       "funcao": "indica o substrato e o gatilho do comprimento, que separa a ramificadora da sintase"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "leve",
+   "problema": "Frente com 32 palavras (acima do corte de ~28), com dois fatos empilhados (comprimento limite e efeito de nova ponta). Conteúdo e figura (s20) bons e focais; encurtar.",
+   "frente": "When a <b>linear chain</b> reaches 12 to 14 residues, the {{c1::branching enzyme}} moves a block inward with an α-1,6 bond, creating a new non-reducing end",
+   "verso": "More branches make glycogen more soluble and give more ends for synthesis and breakdown at once.<br><br><img src=\"u2bq05-s20.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  },
+  {
+   "key": "glicogenina",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "imagem"
+   ],
+   "revisao_feedback": {
+    "sha256": "d6e3b863caa92447a4da3339f576ef4a87fe88d22c32b92d3da2119a7342f6c4",
+    "clareza": "Condição (a sintase só alonga) explica a necessidade do iniciador; a lacuna é a proteína que inicia.",
+    "lacunas": [
+     {
+      "resposta": "glycogenin",
+      "pista": "attaches the first glucoses to one of its own tyrosines",
+      "alternativa": "glycogen synthase",
+      "porque_nao": "a sintase está escrita na frente e não começa cadeia; a tirosina própria é traço da glicogenina"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Glycogen synthase",
+       "funcao": "mostra a enzima que não consegue começar, a razão de existir o iniciador"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor; figura s21 sem a barra roxa",
+   "gravidade": "leve",
+   "problema": "Frente e verso bons (sintase só alonga, por isso precisa de iniciador; ausência causa falta de glicogênio no músculo e coração). A figura (s21) traz uma barra roxa do slide no canto superior direito: recortar sem a moldura.",
+   "frente": "<b>Glycogen synthase</b> can only lengthen an existing chain, so each new particle starts on {{c1::glycogenin}}, which attaches the first glucoses to one of its own tyrosines",
+   "verso": "After about 6 to 8 residues the synthase takes over.<br>Without glycogenin-1, muscle and heart cells are left with almost no glycogen.<br><br><img src=\"u2bq05-s21.png\" style=\"width:100%;max-width:700px;height:auto\"><br><i>(recortar s21 sem a barra roxa superior direita)</i>"
+  },
+  {
+   "key": "custo-sintese",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "revisao_feedback": {
+    "sha256": "2faf4d35f422c1e494d69a2013c4426aa84c89a8d6aac73570b724d884b00770",
+    "clareza": "Ação (guardar uma glicose) e custo concreto; a lacuna é o número.",
+    "lacunas": [
+     {
+      "resposta": "2",
+      "pista": "paid before the glucose joins the chain",
+      "alternativa": "1",
+      "porque_nao": "um ATP só pagaria a hexoquinase; a reposição do UTP custa o segundo, explicado no verso"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glucose",
+       "funcao": "situa a unidade cobrada: o custo é por glicose incorporada"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor; negrito em glucose",
+   "gravidade": "grave",
+   "problema": "Resposta visível: a frente lista as duas fontes de ATP (\"one for hexokinase and one to turn UDP back into UTP\"), logo o número 2 sai por contagem. Mover a conta para o verso e deixar a frente como fato-chave (T5).",
+   "frente": "Storing one glucose as glycogen costs {{c1::2}} ATP, paid before the glucose joins the chain",
+   "verso": "One ATP phosphorylates the glucose (hexokinase) and one regenerates the UTP spent on UDP-glucose (UDP + ATP gives UTP + ADP).<br>Breakdown spends no ATP, because phosphorolysis gives glucose-1-phosphate directly.<br><br>"
+  },
+  {
+   "key": "alosteria-tecido",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "duas-respostas",
+    "tamanho"
+   ],
+   "revisao_feedback": {
+    "sha256": "6d4712b9208e05e3a2e368969dca8d9f91b9589276e5601c2a57875c390841a0",
+    "clareza": "Dois tecidos e o regulador de cada um concretos; a lacuna é o efetor que desliga a enzima hepática, sem a palavra glicose na frente.",
+    "lacunas": [
+     {
+      "resposta": "glucose",
+      "pista": "is switched off by high",
+      "alternativa": "ATP",
+      "porque_nao": "ATP também inibe, mas o contraste com o AMP muscular e o verso (glicose do sangue como sinal) apontam o açúcar; ATP não é o sinal que o fígado lê"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Liver",
+       "funcao": "separa a enzima hepática da muscular"
+      },
+      {
+       "trecho": "muscle",
+       "funcao": "contraste que dá o regulador oposto (AMP)"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor; formatação final: correção do conferente aplicada",
+   "gravidade": "grave",
+   "problema": "Unicidade: no gabarito (ex. 12) ATP e G6P também inibem a fosforilase hepática, então \"switched off by ___\" admite mais de uma resposta; só a oração \"supply the blood\" empurra para glicose. Frente com 31 palavras; negrito só em Liver (muscle sem destaque, o contraste não se vê).",
+   "frente": "<b>Liver</b> phosphorylase reads the blood-sugar signal and is switched off by high {{c1::glucose}}, whereas <b>muscle</b> phosphorylase reads the energy signal and is switched on by AMP",
+   "verso": "Liver glycogen exists to supply the blood, so glucose is its signal, and AMP barely changes in the liver.<br>Muscle glycogen feeds its own contraction, and AMP rises when ATP is spent.<br><br>"
+  },
+  {
+   "key": "cascata",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "contexto",
+    "negrito"
+   ],
+   "revisao_feedback": {
+    "sha256": "9b322785898cd702354f2e7ef88d17c5f340f3925843e587b0b469fa40d61d31",
+    "clareza": "Hormônio, célula e alvo (quebra do glicogênio) concretos; cada linha descreve o papel do elo e a lacuna o nomeia.",
+    "lacunas": [
+     {
+      "resposta": "cyclic AMP",
+      "pista": "Second messenger made by adenylyl cyclase",
+      "alternativa": "calcium",
+      "porque_nao": "o cálcio não é feito pela adenilato ciclase"
+     },
+     {
+      "resposta": "protein kinase A",
+      "pista": "Kinase it activates",
+      "alternativa": "protein kinase C",
+      "porque_nao": "a PKC é ativada por DAG e cálcio, não pelo AMPc"
+     },
+     {
+      "resposta": "phosphorylase kinase",
+      "pista": "converts phosphorylase b to a",
+      "alternativa": "protein kinase A",
+      "porque_nao": "a PKA está na linha anterior e fosforila a quinase, não a fosforilase"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Glucagon",
+       "funcao": "nomeia o sinal que abre a cascata e situa no fígado"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "leve",
+   "problema": "Título não diz que o processo é a degradação do glicogênio (o card isolado fala só de \"signal in order\"); nenhum destaque separa os três níveis. A terceira lacuna (phosphorylase kinase) repete o radical de \"phosphorylase b to a\", mas é cadeia agente-ação-alvo e fica aceitável.",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Glucagon</b> signal to glycogen breakdown in the hepatocyte, in order:<br><br><u>Second messenger</u> made by adenylyl cyclase: {{c1::cyclic AMP}}<br><u>Kinase it activates</u>: {{c1::protein kinase A}}<br><u>Kinase that then</u> converts phosphorylase b to a: {{c1::phosphorylase kinase}}</div>",
+   "verso": "Each step is an enzyme, so the signal is amplified at every level.<br>Epinephrine starts the same cascade in muscle.<br><br><img src=\"u2bq05-s32.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  },
+  {
+   "key": "inibidor-1",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "lacuna-ruim",
+    "verso"
+   ],
+   "revisao_feedback": {
+    "sha256": "dd9ad8cc13a13a656c5ee06ab21a9a0c8465650eb152744f7afea79e5cb5e0f4",
+    "clareza": "Condição (jejum ou exercício), agente (PKA) e alvo concretos; a lacuna é a fosfatase bloqueada.",
+    "lacunas": [
+     {
+      "resposta": "protein phosphatase 1",
+      "pista": "keeps the breakdown enzymes phosphorylated",
+      "alternativa": "phosphodiesterase",
+      "porque_nao": "a fosfodiesterase desliga o AMPc, não desfosforila as enzimas"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "inhibitor-1",
+       "funcao": "destaca a proteína fosforilada pela PKA, o elo que explica o bloqueio"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "leve",
+   "problema": "A lacuna cai em \"inhibitor-1\", que a frente quase define (\"which then blocks PP1\"): nome genérico inferível. O que se decora é o alvo da PKA nesta via (PP1). Verso repete a frente (\"Without the phosphatase, the activated state lasts\").",
+   "frente": "During fasting or exercise, protein kinase A phosphorylates <b>inhibitor-1</b>, which then blocks {{c1::protein phosphatase 1}} and keeps the breakdown enzymes phosphorylated",
+   "verso": "PKA also pulls PP1 away from the glycogen particle, so synthase and phosphorylase stay in the state PKA set.<br>Insulin does the reverse and activates PP1.<br><br>"
+  },
+  {
+   "key": "pde",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "854985533177b29a85bf940ee570e17baa9f33ece2786524405d15c6b2b51282",
+    "clareza": "Objetivo (parar a quebra), agente (fosfodiesterase), ação (AMPc em AMP) e consequência (PKA inativa) concretos; o verso acrescenta a insulina. Aprovado.",
+    "lacunas": [
+     {
+      "resposta": "phosphodiesterase",
+      "pista": "converts cyclic AMP into AMP",
+      "alternativa": "adenylyl cyclase",
+      "porque_nao": "A adenilato ciclase faz o oposto (ATP em AMPc); a frente pede a enzima que remove o AMPc e leva a PKA ao estado inativo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glycogen breakdown",
+       "funcao": "Situa o processo que é interrompido (\"to stop\"), o contexto que separa esta enzima das que ligam a cascata."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Objetivo (parar a quebra), agente (fosfodiesterase), ação (AMPc em AMP) e consequência (PKA inativa) concretos; o verso acrescenta a insulina. Aprovado."
+  },
+  {
+   "key": "sensor-glicose",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "02d1e386d0c08932b4717b034e9fbdeb98f4ab7a7fa2329e5e7dfdfde8911d17",
+    "clareza": "Tecido (fígado), mecanismo (glicose liga a fosforilase a, expõe o fosfato à PP1) e consequência (PP1 livre ativa a sintase) concretos; o verso fecha o porquê sem hormônio. Aprovado.",
+    "lacunas": [
+     {
+      "resposta": "glycogen synthase",
+      "pista": "so the phosphatase is freed to activate",
+      "alternativa": "glycogen phosphorylase",
+      "porque_nao": "A PP1 desfosforila e inativa a fosforilase a; a frente diz que a fosfatase fica livre para ativar, o efeito oposto, que só a sintase desfosforilada cumpre."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "protein phosphatase 1",
+       "funcao": "Marca o agente que fica livre depois da exposição do fosfato; liga o sensor de glicose ao efeito na sintase."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Tecido (fígado), mecanismo (glicose liga a fosforilase a, expõe o fosfato à PP1) e consequência (PP1 livre ativa a sintase) concretos; o verso fecha o porquê sem hormônio. Aprovado."
+  },
+  {
+   "key": "g6p-pp1",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "precisao"
+   ],
+   "revisao_feedback": {
+    "sha256": "ef52ec7187f8020c1129d74cff07bb49bd478cf384a2d58b4b925e8a8edc7f7e",
+    "clareza": "Condição (G6P acumulada após a refeição) e efeito (sintase ligada) concretos; a lacuna é a enzima intermediária.",
+    "lacunas": [
+     {
+      "resposta": "protein phosphatase 1",
+      "pista": "dephosphorylates and switches on glycogen synthase",
+      "alternativa": "GSK3",
+      "porque_nao": "a GSK3 fosforila e desliga a sintase"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glycogen synthase",
+       "funcao": "marca o alvo final que a fosfatase liga"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "leve",
+   "problema": "Precisão: a frente restringe ao fígado (\"liver glucose-6-phosphate\"), mas a lâmina 38 e a monitoria dizem G6P ativa a PP1 sem restringir o tecido. Remover \"liver\". A relação PP1 ativada por glicose/G6P se cruza com o card sensor-glicose (risco de leech, ver abaixo).",
+   "frente": "After a meal, accumulating glucose-6-phosphate directly activates {{c1::protein phosphatase 1}}, which dephosphorylates and switches on <b>glycogen synthase</b>",
+   "verso": "This allosteric switch adds to insulin, so a high glucose load alone favors storage.<br><br><img src=\"u2bq05-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  },
+  {
+   "key": "efeito-oposto",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "lacuna-ruim",
+    "duas-respostas"
+   ],
+   "revisao_feedback": {
+    "sha256": "e73f8b2a24caa04828eff099d6a746e8fc07da0d4a5e4258587244e203a6cdf9",
+    "clareza": "Agente (glucagon), ação (fosforilação) e efeito oposto nas duas enzimas concretos; a lacuna nomeia o ciclo evitado.",
+    "lacunas": [
+     {
+      "resposta": "futile cycle",
+      "pista": "breakdown and synthesis never run together",
+      "alternativa": "feedback loop",
+      "porque_nao": "um laço de retroalimentação não descreve síntese e degradação simultâneas gastando ATP"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "phosphorylase",
+       "funcao": "a enzima ligada pela fosforilação"
+      },
+      {
+       "trecho": "synthase",
+       "funcao": "a enzima desligada pela mesma fosforilação, o par que dá o efeito oposto"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor; formatação final: correção do conferente aplicada",
+   "gravidade": "grave",
+   "problema": "Lacuna em adjetivo (\"futile\") inferível e com sinônimos (\"wasteful\", \"useless\"): resposta não única e cloze no lugar que Davi reprova (adjetivo). A relação a decorar é fosforilação ligando uma via e desligando a outra.",
+   "frente": "When glucagon phosphorylates the enzymes, <b>phosphorylase</b> turns on and <b>synthase</b> turns off, so breakdown and synthesis never run together as a {{c1::futile cycle}}",
+   "verso": "Insulin does the opposite through dephosphorylation of both enzymes.<br>PKA is the shared switch: it activates phosphorylase kinase and phosphorylates synthase.<br><br>"
+  },
+  {
+   "key": "hexoquinase-ii",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b599c3feb1b52feefff9661cb79a1cb9a5da81ef4c2f4a9453b78693ff4d8fc5",
+    "clareza": "Hormônio (insulina), tecido (músculo), mecanismo (induz a enzima que aprisiona a glicose como G6P) e cadeia GLUT4, hexoquinase II, sintase no verso. Aprovado.",
+    "lacunas": [
+     {
+      "resposta": "hexokinase II",
+      "pista": "traps the incoming glucose as glucose-6-phosphate",
+      "alternativa": "glucokinase",
+      "porque_nao": "A glicoquinase (hexoquinase IV) é a isoforma hepática; a frente diz músculo e a insulina induz a hexoquinase II nesse tecido (P3 p. 14)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Insulin",
+       "funcao": "Marca o hormônio indutor; a lacuna cobre a enzima induzida, de modo que o olhar vai do sinal ao alvo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Hormônio (insulina), tecido (músculo), mecanismo (induz a enzima que aprisiona a glicose como G6P) e cadeia GLUT4, hexoquinase II, sintase no verso. Aprovado."
+  },
+  {
+   "key": "gierke-mecanismo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b7d8594d3ed3a674480bae04b2be171bc78ddc1902b2e07cd786e43508f507c6",
+    "clareza": "Enzima ausente, o que o fígado ainda faz (G6P) e o que não pode (liberar glicose), com a consequência em jejum; verso explica o acúmulo. Aprovado como T7 (condição visível, achado na lacuna, mecanismo na frente); a doença é nomeada no AnKing Von Gierke.",
+    "lacunas": [
+     {
+      "resposta": "hypoglycemia",
+      "pista": "fasting brings severe",
+      "alternativa": "lactic acidosis / hepatomegaly",
+      "porque_nao": "Hepatomegalia vem do acúmulo de glicogênio, citada no verso; \"severe ... despite full stores\" no jejum aponta a glicose baixa, único efeito de não liberar glicose."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glucose-6-phosphatase",
+       "funcao": "Destaca a enzima ausente, ponto de partida do mecanismo, fora da lacuna que cobra a consequência."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Enzima ausente, o que o fígado ainda faz (G6P) e o que não pode (liberar glicose), com a consequência em jejum; verso explica o acúmulo. Aprovado como T7 (condição visível, achado na lacuna, mecanismo na frente); a doença é nomeada no AnKing Von Gierke."
+  },
+  {
+   "key": "glicogenoses",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b790cb6c366adf8c8ec9def08d891a39bdf0ba2cfa8fd8c68fee1000f751fe8d",
+    "clareza": "Título dá o eixo (enzima que falta), uma linha por doença com o achado visível e três lacunas em c1; lista parcial declarada e as outras três no verso. Aprovado (organizador de 3 lacunas, classificação da lâmina 41).",
+    "lacunas": [
+     {
+      "resposta": "Pompe",
+      "pista": "Lysosomal α-1,4-glucosidase, glycogen trapped in lysosomes:",
+      "alternativa": "Cori",
+      "porque_nao": "Cori é a falta da desramificadora citosólica com ramos curtos; a linha traz enzima lisossomal e glicogênio retido em lisossomos, que só cabe em Pompe."
+     },
+     {
+      "resposta": "McArdle",
+      "pista": "Muscle phosphorylase, cramps in intense exercise:",
+      "alternativa": "Hers",
+      "porque_nao": "Hers é a fosforilase hepática, com hipoglicemia de jejum; a linha diz fosforilase muscular e cãibra no exercício intenso, que só cabe em McArdle."
+     },
+     {
+      "resposta": "Andersen",
+      "pista": "Branching enzyme, long unbranched chains:",
+      "alternativa": "Cori",
+      "porque_nao": "Cori falha na desramificadora e deixa ramos externos curtos; a linha diz enzima ramificadora e cadeias longas sem ramo, o oposto estrutural."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Glycogen storage diseases",
+       "funcao": "Nomeia o eixo do organizador (enzima que falta) e situa o conjunto; as linhas ficam sem negrito, o que evita excesso, embora sublinhar a enzima de cada linha ajudasse."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "ok",
+   "problema": "aprovado: Título dá o eixo (enzima que falta), uma linha por doença com o achado visível e três lacunas em c1; lista parcial declarada e as outras três no verso. Aprovado (organizador de 3 lacunas, classificação da lâmina 41)."
+  },
+  {
+   "key": "hers-mcardle",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "padroes": [
+    "duas-respostas",
+    "nao-ensina"
+   ],
+   "revisao_feedback": {
+    "sha256": "15b579af13f1c853d3853edffea0a6545e84553153837eeac7dca8af958757e7",
+    "clareza": "Duas deficiências com tecido e consequência concretos; as lacunas são os nomes das doenças.",
+    "lacunas": [
+     {
+      "resposta": "McArdle",
+      "pista": "which only limits exercise",
+      "alternativa": "Pompe",
+      "porque_nao": "Pompe é α-1,4-glicosidase lisossomal, não fosforilase"
+     },
+     {
+      "resposta": "Hers",
+      "pista": "which threatens fasting glucose",
+      "alternativa": "Von Gierke",
+      "porque_nao": "Von Gierke é glicose-6-fosfatase, não fosforilase"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Muscle",
+       "funcao": "separa a isoenzima muscular"
+      },
+      {
+       "trecho": "liver",
+       "funcao": "separa a isoenzima hepática, o contraste do card"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   },
+   "resolucao": "aplicado: frente e verso do revisor",
+   "gravidade": "grave",
+   "problema": "A lacuna \"isoenzymes\" admite sinônimos (isozymes, isoforms, tissue-specific enzymes) e a frase \"the two are ___ from different genes\" define o termo. O card não nomeia Hers nem McArdle, que são o que se decora (L41, ex. 9). Reescrever com as duas doenças na lacuna e a isoenzima no verso. Sobrepõe o AnKing Hers (H de Hepatic), mas o autoral traz o desfecho clínico oposto.",
+   "frente": "<b>Muscle</b> phosphorylase deficiency, which only limits exercise, is {{c1::McArdle}} disease, whereas <b>liver</b> phosphorylase deficiency, which threatens fasting glucose, is {{c1::Hers}} disease",
+   "verso": "Muscle and liver phosphorylase are isoenzymes from different genes.<br>In McArdle the normal liver enzyme keeps blood glucose up.<br><br>"
+  },
+  {
+   "key": "glicogenoses-raras",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude (L41 tipos VII e VIII)",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "f7d56266303e488a3bbeb2fe5e1adb5f947f8d068a12aa3124fb9884d54d7ef3",
+    "clareza": "Título com o eixo (enzima que falta) e critério por linha (tecido e papel da enzima); a lacuna é a enzima.",
+    "lacunas": [
+     {
+      "resposta": "phosphofructokinase",
+      "pista": "Muscle glycolytic enzyme, type VII",
+      "alternativa": "hexokinase",
+      "porque_nao": "a lâmina 41 dá PFK para o tipo VII; a hexoquinase não tem glicogenose"
+     },
+     {
+      "resposta": "phosphorylase kinase",
+      "pista": "Enzyme that activates liver phosphorylase, type VIII",
+      "alternativa": "protein kinase A",
+      "porque_nao": "a PKA ativa a quinase, mas o tipo VIII da tabela é a fosforilase quinase"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Glycogen storage diseases",
+       "funcao": "nomeia o eixo do organizador"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, sobre o texto final corrigido (revisor-unico 4b)"
+   }
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "hers-mcardle",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Glycogen storage diseases by missing enzyme\" em dois cartões de 3 lacunas (I a VI): enzima e achado por linha, lacuna no nome da doença; o contraste Hers x McArdle fica numa linha do verso.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "transfere-3",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Debranching, step by step\": 4 resíduos restantes (fosforilase para), 3 transferidos (transferase), 1 liberado como glicose livre (α-1,6 glicosidase), com os números em linhas e lacunas só nas enzimas.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "glicose-livre",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Mesmo organizador da desramificação; o número one/three/four é par arbitrário sem ordem que o prenda quando está em três cards.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "para-4",
+   "posicao": 4,
+   "criterio": "composta",
+   "organizador_que_absorve": "Mesmo organizador da desramificação; o card cobra duas lacunas (fosforilase e G1P) com um número (4) vizinho dos cards do 3 e do 1.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "g6p-pp1",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Protein phosphatase 1\": ativada por insulina, glicose e G6P; inibida por glucagon/adrenalina via inibidor-1, lacuna no regulador. Absorve também sensor-glicose e inibidor-1.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "inibidor-1",
+   "posicao": 6,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Organizador da PP1 acima; o avulso fica se a lacuna passar a ser a PP1 (reescrita proposta).",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "andersen",
+   "posicao": 7,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador das glicogenoses (ramificadora x desramificadora, Andersen x Cori são gêmeos de nome: branching x debranching); o AnKing ABCD fica no verso.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  },
+  {
+   "key": "hers",
+   "posicao": 8,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador das glicogenoses; Hers x McArdle (H de hepática, M de muscular) numa linha de verso.",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores glicogenoses e glicogenoses-raras; desramificação fica nos três AnKing com figura"
+  }
+ ],
+ "deck": {
+  "media_palavras": 19.6,
+  "cards_com_figura": 25,
+  "cards_total": 39,
+  "reprovados_por_padrao": {
+   "resposta-visivel": 3,
+   "imagem": 2,
+   "verso": 3,
+   "tamanho": 2,
+   "duas-respostas": 3,
+   "contexto": 1,
+   "negrito": 1,
+   "lacuna-ruim": 2,
+   "precisao": 1,
+   "nao-ensina": 1
+  }
+ },
+ "plan_hash_final": "2bbb504964348ee7"
+}

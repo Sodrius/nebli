@@ -1,0 +1,684 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Bioquímica e biologia molecular",
+  "aula": "01",
+  "slug": "bioq-20-pentoses-radicais-livres"
+ },
+ "gerado_em": "2026-11-16 21:59",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/01 - Via das pentoses",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 1
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Aula 01 - Via das Pentoses",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: bioq-20-pentoses-radicais-livres)",
+   "caminho": "banco/questoes",
+   "existe": true,
+   "arquivos": 4
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/01 - Via das pentoses/Via das pentoses - Etapas 1 a 3.pdf",
+   "tamanho": 10935958,
+   "local": "fontes/aula/Via das pentoses - Etapas 1 a 3.pdf",
+   "texto": "fontes/aula/Via das pentoses - Etapas 1 a 3.txt",
+   "paginas": 30,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3), lido: só confirma, não origina (MEMORY §3); nada novo além do slide",
+   "caracteres": 59921
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/01 - Via das pentoses/Via das pentoses - slides.pdf",
+   "tamanho": 4849781,
+   "local": "fontes/aula/Via das pentoses - slides.pdf",
+   "texto": "fontes/aula/Via das pentoses - slides.txt",
+   "paginas": 56,
+   "estado": "lido",
+   "motivo": "slide da aula do Drive pessoal, 56 lâminas, lido inteiro",
+   "caracteres": 18354,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "uc",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/Apostila bioquímica UC02 - não autoral.pdf",
+   "tamanho": 455691,
+   "local": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.pdf",
+   "texto": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "apostila não autoral: p. 3 mapa da fase oxidativa, p. 4-5 os 12 exercícios de pentoses",
+   "caracteres": 10348
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "trechos da busca (p. 6 eosinófilo/peroxidase; p. 23 DNA recombinante) lidos: falso positivo, nada de pentoses",
+   "caracteres": 47187
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 composta 2022: sem pentoses (busca de 14 termos sem achado); histologia/anatomia",
+   "caracteres": 2810
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "lido",
+   "motivo": "resumo de veterano P2 p. 27-28: via das pentoses e G6PD, ponto a ponto",
+   "caracteres": 53018
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia 2023: outra matéria, sem pentoses na busca",
+   "caracteres": 1643
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "lido",
+   "motivo": "gabarito P2 bioquímica 2023 p. 5: fases por situação; p. 2 resp. I (NADPH inibe G6PD)",
+   "caracteres": 458
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "P2 composta p. 6-7: G6PD→anemia e NADPH alto→mais G6P para glicólise",
+   "caracteres": 12329
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia 2023: outra matéria, sem pentoses na busca",
+   "caracteres": 4422
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito: outra matéria, sem pentoses na busca",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito v2: outra matéria, sem pentoses na busca",
+   "caracteres": 423
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P3 composta p. 11 lida: bicicleta de Krebs (NADH × NADPH) é da aula de aminoácidos/ureia, outra aula da pista B",
+   "caracteres": 20690
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "P4 anatomia: outra matéria, sem pentoses na busca",
+   "caracteres": 1173
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4 composta online 108: busca de 14 termos sem achado de pentoses",
+   "caracteres": 19990
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: outra matéria, sem pentoses na busca",
+   "caracteres": 16215
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Aula 01 - Via das Pentoses/Via das Pentoses.pdf",
+   "tamanho": 5126608,
+   "local": "fontes/aula/Via das Pentoses.pdf",
+   "texto": "fontes/aula/Via das Pentoses.txt",
+   "paginas": 56,
+   "estado": "descartado",
+   "motivo": "duplicata exata do slide pessoal F2 (mesmo texto, 56 páginas, conferido); itens nas lâminas L*",
+   "caracteres": 18354
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Exercícios de Bioquímica I.pdf",
+   "tamanho": 482656,
+   "local": ".cache/fontes/UC02/4ebeb8e876e8-Exercícios de Bioquímica I.pdf",
+   "texto": ".cache/fontes/UC02/4ebeb8e876e8-Exercícios de Bioquímica I.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "Exercícios de Bioquímica I é o mesmo PDF da apostila F3 (texto idêntico, conferido por diff); itens ficam em F3",
+   "caracteres": 10348
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Exercícios de Bioquímica II.pdf",
+   "tamanho": 133613,
+   "local": ".cache/fontes/UC02/cea1f810ecca-Exercícios de Bioquímica II.pdf",
+   "texto": ".cache/fontes/UC02/cea1f810ecca-Exercícios de Bioquímica II.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "Exercícios II: só aminoácidos e glicogênio (lido), sem pentoses",
+   "caracteres": 5163
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Liao - Bioquímica.pdf",
+   "tamanho": 7574887,
+   "local": ".cache/fontes/UC02/e9feb698a380-Liao - Bioquímica.pdf",
+   "texto": ".cache/fontes/UC02/e9feb698a380-Liao - Bioquímica.txt",
+   "paginas": 49,
+   "estado": "lido",
+   "motivo": "Liao Bioquímica p. 3-9: pentoses e radicais livres",
+   "caracteres": 27469
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoácidos.pdf",
+   "tamanho": 74095,
+   "local": ".cache/fontes/UC02/874c6313b755-Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoá.pdf",
+   "texto": ".cache/fontes/UC02/874c6313b755-Monitoria - Gabarito dos Exercícios de Metabolismo de Aminoá.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "gabarito de aminoácidos: aula de aminoácidos (outra aula da pista B)",
+   "caracteres": 4190
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo de Lipídeos.pdf",
+   "tamanho": 133581,
+   "local": ".cache/fontes/UC02/da78af20fe34-Monitoria - Gabarito dos Exercícios de Metabolismo de Lipíde.pdf",
+   "texto": ".cache/fontes/UC02/da78af20fe34-Monitoria - Gabarito dos Exercícios de Metabolismo de Lipíde.txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "gabarito de lipídeos: aula de lipídios (outra aula da pista B)",
+   "caracteres": 12696
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Metabolismo do Glicogênio.pdf",
+   "tamanho": 106280,
+   "local": ".cache/fontes/UC02/5722a13a4985-Monitoria - Gabarito dos Exercícios de Metabolismo do Glicog.pdf",
+   "texto": ".cache/fontes/UC02/5722a13a4985-Monitoria - Gabarito dos Exercícios de Metabolismo do Glicog.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "gabarito de glicogênio: aula de glicogênio (outra aula da pista B)",
+   "caracteres": 9232
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Gabarito dos Exercícios de Via das Pentoses.pdf",
+   "tamanho": 82372,
+   "local": ".cache/fontes/UC02/a587839cd554-Monitoria - Gabarito dos Exercícios de Via das Pentoses.pdf",
+   "texto": ".cache/fontes/UC02/a587839cd554-Monitoria - Gabarito dos Exercícios de Via das Pentoses.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "gabarito da monitoria dos 12 exercícios de pentoses",
+   "caracteres": 5107
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Aminoácidos (A).pdf",
+   "tamanho": 3862256,
+   "local": ".cache/fontes/UC02/163e339f1431-Monitoria - Metabolismo de Aminoácidos (A).pdf",
+   "texto": ".cache/fontes/UC02/163e339f1431-Monitoria - Metabolismo de Aminoácidos (A).txt",
+   "paginas": 8,
+   "estado": "descartado",
+   "motivo": "monitoria aminoácidos A: outra aula da pista B",
+   "caracteres": 15838
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Aminoácidos (B).pdf",
+   "tamanho": 4458962,
+   "local": ".cache/fontes/UC02/c30f97d7e195-Monitoria - Metabolismo de Aminoácidos (B).pdf",
+   "texto": ".cache/fontes/UC02/c30f97d7e195-Monitoria - Metabolismo de Aminoácidos (B).txt",
+   "paginas": 8,
+   "estado": "descartado",
+   "motivo": "monitoria aminoácidos B: outra aula da pista B",
+   "caracteres": 14820
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Glicogênio (A).pdf",
+   "tamanho": 3463002,
+   "local": ".cache/fontes/UC02/622111ba4a3c-Monitoria - Metabolismo de Glicogênio (A).pdf",
+   "texto": ".cache/fontes/UC02/622111ba4a3c-Monitoria - Metabolismo de Glicogênio (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria glicogênio A: outra aula da pista B",
+   "caracteres": 16218
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Lipídeos (A).pdf",
+   "tamanho": 5395995,
+   "local": ".cache/fontes/UC02/fc06c18bbfde-Monitoria - Metabolismo de Lipídeos (A).pdf",
+   "texto": ".cache/fontes/UC02/fc06c18bbfde-Monitoria - Metabolismo de Lipídeos (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria lipídeos A: outra aula da pista B",
+   "caracteres": 10946
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Metabolismo de Lipídeos (B).pdf",
+   "tamanho": 133581,
+   "local": ".cache/fontes/UC02/b67c6f960f99-Monitoria - Metabolismo de Lipídeos (B).pdf",
+   "texto": ".cache/fontes/UC02/b67c6f960f99-Monitoria - Metabolismo de Lipídeos (B).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria lipídeos B: outra aula da pista B",
+   "caracteres": 12696
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (A).pdf",
+   "tamanho": 1082210,
+   "local": ".cache/fontes/UC02/60b7c06dc7f6-Monitoria - Via das Pentoses (A).pdf",
+   "texto": ".cache/fontes/UC02/60b7c06dc7f6-Monitoria - Via das Pentoses (A).txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "monitoria A: texto completo de pentoses e radicais livres",
+   "caracteres": 10058
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (B).pdf",
+   "tamanho": 2510388,
+   "local": ".cache/fontes/UC02/dbd8b253ae9f-Monitoria - Via das Pentoses (B).pdf",
+   "texto": ".cache/fontes/UC02/dbd8b253ae9f-Monitoria - Via das Pentoses (B).txt",
+   "paginas": 5,
+   "estado": "lido",
+   "motivo": "monitoria B: simulado 2024 com gabarito",
+   "caracteres": 5708
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Material de Estudos/Monitoria - Via das Pentoses (C).pdf",
+   "tamanho": 1059453,
+   "local": ".cache/fontes/UC02/eef764f4d7b7-Monitoria - Via das Pentoses (C).pdf",
+   "texto": ".cache/fontes/UC02/eef764f4d7b7-Monitoria - Via das Pentoses (C).txt",
+   "paginas": 4,
+   "estado": "lido",
+   "motivo": "monitoria C: simulado com gabarito",
+   "caracteres": 5516
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Bibliografia Básica/Lehninger - Princípios de Bioquímica.pdf",
+   "tamanho": 65247414,
+   "local": null,
+   "texto": "fontes/lehninger-14.5-pentoses.txt",
+   "paginas": 0,
+   "estado": "lido",
+   "motivo": "seção 14.5 (p. 575-580 do livro, 605-610 do PDF) extraída e lida"
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Bioquímica/Bibliografia Básica/Marzzoco - Bioquímica Básica.pdf",
+   "tamanho": 60429970,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Marzzoco: Lehninger 14.5 é a referência lida; monitoria A cita Lehninger como base"
+  },
+  {
+   "id": "F35",
+   "origem": "banco",
+   "categoria": "prova",
+   "original": "banco/questoes",
+   "local": null,
+   "texto": "fontes/banco-questoes.txt",
+   "paginas": 4,
+   "estado": "lido",
+   "motivo": "banco: q-0266, q-0267, q-0268, q-0291"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "pentose",
+   "NADPH",
+   "glicose-6-fosfato desidrogenase",
+   "G6PD",
+   "transcetolase",
+   "transaldolase",
+   "ribose",
+   "glutationa",
+   "radica",
+   "espécies reativas",
+   "superóxido",
+   "catalase",
+   "peroxid",
+   "oxidativ"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "3",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "ribose"
+    ],
+    "trecho": "phogluconate [Mg?* dehydrogenase [+ NADPH + H* co; cHoH =o da p-Ribulose HOOK 5-phosphate cH,0P0>\" phosphopentose | isomerase rie MM o-Ribose noon 5-phosphate neon cH,0P0}\" Mapas Via das Pentoses | "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "4",
+    "termos": [
+     "pentose",
+     "glicose-6-fosfato desidrogenase",
+     "transcetolase",
+     "transaldolase",
+     "ribose",
+     "oxidativ"
+    ],
+    "trecho": " Exercícios via das pentoses: 1. Deﬁnir transaldolase e transcetolase. Citar exemplos de reações catalisadas por cada tipo de enzima. 2. A via das pentoses é uma via oxidativa da "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "5",
+    "termos": [
+     "NADPH",
+     "G6PD",
+     "radica",
+     "oxidativ"
+    ],
+    "trecho": " 10. Como o NADPH atua para proteger dos radicais livres? 11. Qual seria a vantagem da deﬁciência da G6PD, teria alguma vantagem? 12. Como podem-se gerar radicais livres "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "6",
+    "termos": [
+     "peroxid"
+    ],
+    "trecho": "ovoides acidófilas, que se coram pela eosina, portanto; • A composição dos grânulos específicos é a seguinte: peroxidase (interação com o invasor e facilitação da sua destruição), proteína básica principal/MBP (destruição da membrana do inv"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "23",
+    "termos": [
+     "radica"
+    ],
+    "trecho": "ta a permeabilidade ao DNA exógeno; • DNA shooting: indução de poros pela introdução brusca e radical de plasmídeos acoplados a partículas de ouro na membrana plasmática. Essa introdução é realizada por meio de “tiros”. 4. Sequenciamento de"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "27",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "ribose",
+     "radica",
+     "oxidativ"
+    ],
+    "trecho": "cessos catabólicos, visando à formação de outros produtos; • Um desses processos é a via das pentoses-fosfato, em que a glicose 6- fosfato é transformada numa pentose-fosfato, esse último utilizado na síntese de RNA, DNA e coenzimas em teci"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "28",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "glicose-6-fosfato desidrogenase",
+     "transcetolase",
+     "transaldolase",
+     "ribose",
+     "oxidativ"
+    ],
+    "trecho": "2.1 Via das pentoses-fosfato: fase não oxidativa • Como mencionado, alguns tecidos priorizam a obtenção do aceptor NADPH. Nesse caso, a ribose 5- fosfato será reconvertida "
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "5",
+    "termos": [
+     "oxidativ"
+    ],
+    "trecho": "P2 Bioquímica UC2 5 R Nenhuma - oxidativa - as duas - as duas - não oxidativa "
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "6",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "glicose-6-fosfato desidrogenase"
+    ],
+    "trecho": "O Devido ao impacto causado na síntese de ácidos graxos, que necessita do NADPH gerado na via das pentoses. O Devido ao bloqueio da via glicolítica impossibilitando o metabolismo anaeróbio que ocorre nas hemácias. Logo após a refeição há o "
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "7",
+    "termos": [
+     "pentose",
+     "NADPH"
+    ],
+    "trecho": "DPH é o aumento de glicose-6-fosfato disponível para a glicólise? 1-0 NADPH inibe a glicose-6 fostato desidrogenase, primeira enzima da via das pentoses. Il- O NADPH inibe a glicose-6 fosfatase, enzima que converte glicose-6-fosfato em glic"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "11",
+    "termos": [
+     "NADPH"
+    ],
+    "trecho": "inina. O fumarato pode ser convertido a malato que quando convertido a oxaloacetato gera um NADPH.x. (O Atransaminase que leva a conversão de oxaloacetato a aspartato gera um NADPH.x 0 A degradação de argininosuccinato leva a geração de fum"
+   },
+   {
+    "arquivo": "F35",
+    "pagina": "q-0266",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "glicose-6-fosfato desidrogenase",
+     "G6PD",
+     "glutationa",
+     "radica",
+     "oxidativ"
+    ],
+    "trecho": "imica, deficiencia-enzimatica, g6pd, anemia, hemacia, nadph, estresse-oxidativo] aula: bioq-20-pentoses-radicais-livres nivel: dificil formato: MC conceito_central: \"Deficiência de glicose-6-fosfato desidrogenase e mecanismo de anemia hemol"
+   },
+   {
+    "arquivo": "F35",
+    "pagina": "q-0267",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "radica"
+    ],
+    "trecho": "--- id: 0267 tags: [bioquimica, via-pentoses, nadph, lipogenese, glicose] aula: bioq-20-pentoses-radicais-livres nivel: dificil formato: MC conceito_central: \"Função do NADPH em diferentes"
+   },
+   {
+    "arquivo": "F35",
+    "pagina": "q-0268",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "ribose",
+     "radica",
+     "oxidativ"
+    ],
+    "trecho": "--- id: 0268 tags: [bioquimica, via-pentoses, nadph, ribose, nucleotideos, estresse-oxidativo] aula: bioq-20-pentoses-radicais-livres nivel: dificil formato: discursiva conceito_central: \""
+   },
+   {
+    "arquivo": "F35",
+    "pagina": "q-0291",
+    "termos": [
+     "pentose",
+     "NADPH",
+     "transcetolase",
+     "transaldolase",
+     "ribose",
+     "radica",
+     "oxidativ"
+    ],
+    "trecho": "--- id: 291 tags: [via-pentoses, glicolise, nadph, energia-livre, regulacao-metabolica] aula: bioq-20-pentoses-radicais-livres nivel: dificil formato: discursiva conceito_centr"
+   }
+  ],
+  "em": "2026-11-16 21:59"
+ },
+ "referencia": {
+  "livro": "Lehninger, Princípios de Bioquímica (8ª ed., PDF da turma)",
+  "secao": "14.5 Oxidação da glicose pela via das pentoses-fosfato, com Quadro 14-4 (G6PD) e Fig. Q-1"
+ }
+}

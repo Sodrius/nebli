@@ -1,0 +1,38 @@
+{
+ "em": "2026-11-17",
+ "regra": "F-20261116-CLAUDE-03: HY 1-3 das seções do tema entram por padrão; fora só com motivo.",
+ "secoes": [
+  "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::05_Clearance",
+  "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::05_Clearance::Extra",
+  "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::03_Clearance_Renal_Plasma_and_Blood_Flow",
+  "#AK_Step1_v12::#FirstAid::05_Pharm::01_Pharmacokinetics_and_Pharmacodynamics::02_Pharmacokinetics::03_Clearance_(CL)",
+  "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::03_Renal_clearance::*Basics",
+  "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::09_Calculation_of_reabsorption_and_secretion_rate::*Renal_Clearance"
+ ],
+ "decisoes": {
+  "1474763194481": "fora: repete a cópia NEBLI viva 1794508481662 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1474763204239": "fora: repete a cópia NEBLI viva 1794508482071 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1474763375647": "fora: lacuna original de 5 palavras (effective renal plasma flow (eRPF)); o PAH entra no organizador renais-tipicos",
+  "1474763400180": "fora: repete 1474763375647 (PAH e fluxo plasmático renal) em forma de equação",
+  "1474763407997": "fora: não dado na aula: fluxo sanguíneo renal pelo hematócrito",
+  "1474763614010": "fora: repete a cópia NEBLI viva 1794508482683 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1474763631111": "fora: repete a cópia viva 1794508482683 (inulina mede TFG) em forma de equação",
+  "1525565689288": "entra",
+  "1474746797999": "fora: outra aula: composição do sangue e hematócrito (Histologia/Fisiologia)",
+  "1474746802754": "fora: outra aula: hematócrito (Histologia do sangue)",
+  "1474763232341": "fora: não dado na aula (fração do débito cardíaco para os rins); a aula dá o fluxo plasmático total",
+  "1474763386216": "fora: detalhe além da aula (PAH subestima o fluxo plasmático em ~10%)",
+  "1474763416138": "fora: outra aula: fração plasmática do sangue (hematócrito)",
+  "1474763658246": "fora: repete a cópia NEBLI viva 1794508483883 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1474763662554": "fora: repete a cópia NEBLI viva 1794508484202 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1475353380175": "entra",
+  "1520906706487": "fora: não dado na aula (função renal e idade)",
+  "1575660680597": "fora: repete a cópia NEBLI viva 1792241003542 (2026-uc03-patologia-13-envelhecimento)",
+  "1474763216543": "fora: repete a cópia NEBLI viva 1794508483034 (2026-uc19-farmacologia-02-farmacocinetica-i)",
+  "1474763220134": "fora: repete a cópia NEBLI viva 1794508483284 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1474763228918": "fora: o original usa símbolo (Cx > GFR); entra reescrito em frase como autoral secrecao, pelo pedido de Davi de não escrever como fórmula",
+  "1474763655156": "entra",
+  "1490066192922": "fora: repete a cópia NEBLI viva 1794508480409 (2026-uc19-farmacologia-02-farmacocinetica-i), associada por sh()",
+  "1474763212830": "entra"
+ }
+}

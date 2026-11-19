@@ -1,0 +1,434 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-17 rev-bq21-s55a"
+ },
+ "plan_hash_revisado": "9c558a0d25fd9add",
+ "completude": [
+  {
+   "item": "F-aula lâminas 3-93 (amostra: 5, 13, 15, 35, 44, 57, 63-65, 85)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "Monitoria A p. 1-6 e Gabarito p. 2-6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "UC02 P2 composta p. 6-7, P3 composta p. 12-13, P2 2023 p. 2, Liao p. 10-23",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "paginas_sem_conteudo e laminas_sem_conteudo",
+   "veredito": "ok",
+   "o_que_falta": "Conferidas as lâminas 2, 9, 23, 29, 37, 38, 45, 66, 69, 86-88: títulos, mapas e repetições; sem conteúdo perdido.",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "varredura-anking: seções fora de `secoes` (NinjaNerd 18-23, DirtyMedicine 08, Pixorize 18, Bootcamp 17-18)",
+   "veredito": "falta",
+   "o_que_falta": "Seções do tema ficaram fora de `secoes`. Quase todo HY delas já foi decidido, mas o HY 1 1476502637223 (1-3 dias de jejum, músculo e fígado passam de glicose para ácidos graxos livres) não tem decisão e liga L6 e L32. A cópia viva da UC03 Integração pode já cobrir.",
+   "proposta": "AnKing nid 1476502637223: 'During 1-3 days of starvation, the muscle and liver shift fuel use from glucose to free fatty acids'; entra se não houver cópia viva associada, senão registrar 'fora: repete a cópia viva'.",
+   "resolucao": "aceita: o HY 1476502637223 já tem cópia viva 1791647354794 (UC03 Integração I), associada por sh() às L6 e L32; as seções NinjaNerd, DirtyMedicine, Pixorize e Bootcamp 17-18 repetem HY já decididos"
+  }
+ ],
+ "cards": [
+  {
+   "key": "lipolise-pka",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cadeia hormônio, AMPc, PKA, alvo nomeado; lacuna única em perilipina; verso diz o que ela faz; figura s5 mostra a cascata inteira com perilipina e lipases rotuladas.",
+   "resolucao": ""
+  },
+  {
+   "key": "lipases-ordem",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "As três lacunas saem pela raiz da própria linha (triacylglycerol/triglyceride lipase; monoacylglycerol/monoacylglycerol lipase) e a terceira por eliminação; o card só lista nomes, sem dizer o que cada lipase deixa nem qual é regulada pela PKA; sem figura apesar da lâmina 5 rotular as enzimas.",
+   "padroes": [
+    "resposta-visivel",
+    "nao-ensina",
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Adipocyte lipolysis</b>, one lipase per fatty acid:<br><br>Adipose triglyceride lipase removes the first, leaving {{c1::diacylglycerol}}<br>Hormone-sensitive lipase removes the second, leaving {{c1::monoacylglycerol}}<br>The last lipase frees the third, leaving {{c1::glycerol}}</div>",
+   "verso": "Only hormone-sensitive lipase is switched on by PKA phosphorylation.<br>Free fatty acids leave on albumin and glycerol goes to the liver.<br><br><img src=\"u2bq02-s5.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); a figura s5 saiu do lipolise-pka e ficou só aqui"
+  },
+  {
+   "key": "glicerol-unico",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta por eliminação: a frente já nomeia os ácidos graxos como o que não vira glicose, e 'glycerol' repete a raiz de triacylglycerol; a lacuna cai no que se deduz, não no que se decora.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "Animals cannot turn fatty acids into glucose, because the pyruvate dehydrogenase step is irreversible and acetyl-CoA cannot go back to {{c1::pyruvate}}",
+   "verso": "Each Krebs turn takes in 2 carbons and releases 2 CO2, so acetyl-CoA gives no net oxaloacetate.<br>Only the glycerol of a triacylglycerol, and propionyl-CoA from odd-chain fatty acids, can feed gluconeogenesis.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); negrito no contexto e dehydrogenase sem a raiz do piruvato"
+  },
+  {
+   "key": "sintese-espelho",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Três ideias na frente (tipos de reação, coenzima, compartimento) e 'in reverse' é impreciso (enzimas e malonil-CoA diferentes); siglas FAD/NAD+/NADPH sem nome por extenso.",
+   "padroes": [
+    "tamanho",
+    "precisao",
+    "contexto-sigla"
+   ],
+   "frente": "<b>Fatty acid synthesis</b> mirrors β-oxidation, but it <u>reduces</u> with {{c1::NADPH}} where degradation oxidized with FAD and NAD+, and it runs in the cytosol",
+   "verso": "Separate compartments and carriers (CoA in degradation, ACP in synthesis) keep the two from running as a futile cycle.<br>NADPH is the reduced form of NADP+, the cytosolic reducing coenzyme.<br><br><img src=\"u2bq02-s39.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "ativacao-ppi",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Causa (ATP até AMP, PPi hidrolisado) e consequência (irreversível, 2 ATP) na frente; lacuna em pirofosfato responde ao exercício 2 da aula; verso situa a enzima. 29 palavras, no limite.",
+   "resolucao": ""
+  },
+  {
+   "key": "carnitina-cadeia-longa",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 34 palavras e duas ideias (carnitina e cadeias curta/média sem ela); a segunda cabe no verso.",
+   "padroes": [
+    "tamanho"
+   ],
+   "frente": "Long-chain acyl groups cross the <b>inner mitochondrial membrane</b> only after being moved onto {{c1::carnitine}}, so without it they cannot be oxidized",
+   "verso": "Short and medium chains enter the matrix without carnitine.<br>Carnitine acyltransferase I forms acylcarnitine outside, a translocase carries it in, and carnitine acyltransferase II gives the acyl back to CoA.<br><br><img src=\"u2bq02-s13.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "beta-ox-etapas",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 45 palavras (corte ~28) e linhas que repetem o radical da resposta (water, hydration; removes H, dehydrogenation). Dar substrato → produto como critério troca a pista lexical por conhecimento e encurta.",
+   "padroes": [
+    "tamanho",
+    "resposta-visivel"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>β-oxidation</b>, one turn:<br><br>Acyl-CoA → trans-enoyl-CoA, using FAD: {{c1::dehydrogenation}}<br>→ β-hydroxyacyl-CoA: {{c1::hydration}}<br>→ β-ketoacyl-CoA, using NAD+: {{c1::oxidation}}<br>→ acetyl-CoA + shorter acyl-CoA, using CoA: thiolysis</div>",
+   "verso": "Each turn shortens the chain by 2 carbons and yields 1 FADH2, 1 NADH and 1 acetyl-CoA.<br>It consumes CoA, FAD, NAD+ and water.<br><br><img src=\"u2bq02-s15.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); título sem a palavra da resposta (oxidation)"
+  },
+  {
+   "key": "palmitato-atp",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Ponto e vírgula na frente (regra do pipeline); 131 e a ativação de 2 ATP já dão 129 por subtração; siglas sem nome.",
+   "padroes": [
+    "escrita",
+    "resposta-visivel"
+   ],
+   "frente": "<b>Palmitate</b> oxidation nets {{c1::129}} ATP in the classic count (NADH = 3, FADH2 = 2 ATP), after the 2 ATP spent on activation",
+   "verso": "β-oxidation gives 7 NADH and 7 FADH2, and the 8 acetyl-CoA give 24 NADH, 8 FADH2 and 8 GTP in the Krebs cycle: 131 ATP before activation.<br>With the current count (2.5 and 1.5 ATP) the net is 106 ATP.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "estearato-dnp",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta visível por aritmética: '9 GTP ... minus 2' entrega o 7; a lacuna cobra uma conta, não o que o desacoplador deixa de fazer.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "With the uncoupler <b>2,4-dinitrophenol</b>, the respiratory chain keeps running but makes no ATP, so oxidizing stearate yields only the {{c1::GTP}} of the Krebs cycle, minus the ATP spent on activation",
+   "verso": "Stearate gives 9 acetyl-CoA, so 9 GTP minus 2 for activation leaves a net of 7 ATP.<br>Without O2 or with oligomycin alone the chain stops, NADH piles up and the net is −2 ATP.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "oaa-equilibrio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Condição necessária explicada (acetil-CoA só condensa com oxaloacetato), lacuna única; verso liga ao desvio para corpos cetônicos no jejum.",
+   "resolucao": ""
+  },
+  {
+   "key": "figado-nao-usa",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A figura (s35) recorta só o painel do fígado (formação); a lacuna cobra a transferase, que só aparece no painel de aproveitamento (músculo e coração) da mesma lâmina. A figura não mostra a estrutura cobrada. Nome também varia (β-cetoacil-CoA transferase na lâmina).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>The liver</b> makes ketone bodies but exports them instead of burning them, because it lacks the {{c1::succinyl-CoA}} transferase that reactivates acetoacetate to acetoacetyl-CoA",
+   "verso": "Heart, muscle, kidney and, in long fasting, brain have the transferase (β-ketoacyl-CoA transferase) and turn acetoacetate back into 2 acetyl-CoA.<br><br>[figura: painel direito da lâmina 35, Aproveitamento de corpos cetônicos (músculo, coração), recortado de visual/lamina-35.png, largura 100%]",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura trocada pelo painel de aproveitamento da lâmina 35 (s35b)"
+  },
+  {
+   "key": "cetoacidose",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mecanismo ácido forte consome bicarbonato, sem clínica; lacuna única e verso com o rim e a reserva alcalina.",
+   "resolucao": ""
+  },
+  {
+   "key": "quando-onde",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Lacuna em local (citosol) sem o porquê; a causa na frente é do excesso calórico, não do lugar. Davi: localização sem porquê. Dois objetivos (quando e onde).",
+   "padroes": [
+    "nao-ensina",
+    "tamanho"
+   ],
+   "frente": "Fatty acid synthase and its NADPH supply sit in the {{c1::cytosol}}, so surplus acetyl-CoA from excess carbohydrate is made into fatty acids there",
+   "verso": "Liver and adipose cells do most of it; lactating mammary gland, kidney and nervous tissue also synthesize fatty acids.<br>The fatty acids are then stored as triacylglycerol.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); negrito no contexto"
+  },
+  {
+   "key": "cetogenicos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Critério (carbonos só chegam a acetil-CoA) explica por que nunca viram glicose; lacuna leucine e lysine, par curto de mesmo índice.",
+   "resolucao": ""
+  },
+  {
+   "key": "citrato-sai",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "ATP alto inibe a isocitrato desidrogenase, citrato sai levando acetil-CoA; verso diz por que o acetil-CoA não atravessa e o que a citrato liase faz.",
+   "resolucao": ""
+  },
+  {
+   "key": "enzima-malica",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Lançadeira com a volta que gera NADPH, lacuna única; figura s44 mostra a etapa 5 focal e legível.",
+   "resolucao": ""
+  },
+  {
+   "key": "acp",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mostra o que CoA e ACP têm em comum (braço de fosfopanteteína, tioéster, B5); lacuna de 3 palavras; verso dá o contraste degradação × síntese.",
+   "resolucao": ""
+  },
+  {
+   "key": "malonil-co2",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica que a descarboxilação do malonil dá a energia da condensação; lacuna única; verso separa o primer do malonil.",
+   "resolucao": ""
+  },
+  {
+   "key": "fas-reacoes",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Cada lacuna sai pela própria frase: 'reduced' → reduction (duas vezes a mesma resposta), 'water removed' → dehydration; NADPH também entrega a redução. Organizador só renomeia a ação.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Fatty acid synthase</b>, steps after condensation:<br><br>β-ketoacyl-ACP → β-hydroxyacyl-ACP: {{c1::reduction}}<br>→ enoyl-ACP, losing water: {{c1::dehydration}}<br>→ saturated acyl-ACP, 2 carbons longer: {{c1::reduction}}</div>",
+   "verso": "Both reductions use NADPH, so two NADPH are spent per turn.<br>The steps mirror β-oxidation in reverse order.<br><br><img src=\"u2bq02-s39.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura s39 retirada para não repetir a do sintese-espelho"
+  },
+  {
+   "key": "fas-complexo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mostra a cadeia presa à ACP até a tioesterase liberar palmitato; verso explica o limite de 16C. 30 palavras: aparar 'from site to site' se quiser. Leve: frente 30 palavras; sugestão 'In mammals one multienzyme fatty acid synthase holds the growing chain on its acyl carrier protein, adding 2 carbons per turn until the {{c1::thioesterase}} releases palmitate'.",
+   "resolucao": ""
+  },
+  {
+   "key": "palmitato-custo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente situa onde cada número nasce (malonil, reduções), verso dá a conta por volta; números 7 e 14 no mesmo índice. Entra no risco de leech numérico.",
+   "resolucao": ""
+  },
+  {
+   "key": "alongamento",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Localização (retículo liso) sem o porquê na frente nem no verso; o verso só repete as quatro reações. O porquê é a sintase parar em 16C.",
+   "padroes": [
+    "nao-ensina"
+   ],
+   "frente": "Fatty acid synthase stops at palmitate (16 carbons), so longer chains are built by elongases in the {{c1::smooth endoplasmic reticulum}}, using malonyl-CoA again",
+   "verso": "Elongases repeat condensation, reduction, dehydration and reduction, with CoA as carrier instead of ACP.<br>Some elongation also occurs in mitochondria.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); negrito no contexto"
+  },
+  {
+   "key": "g3p-adiposo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta pela frente: 'liver can also phosphorylate free glycerol' entrega glycerol kinase (verbo + raiz).",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "<b>Adipocytes</b> lack glycerol kinase, so the only source of their glycerol-3-phosphate is {{c1::dihydroxyacetone phosphate}} from glycolysis",
+   "verso": "The liver can also phosphorylate free glycerol.<br>So glycerol released by lipolysis goes to the liver instead of being reused in the adipocyte.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "tag-sintese",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Cadeia de intermediários (via com etapas espaciais) sem figura; as lâminas 60 e 61 mostram acilação e o ácido fosfatídico. img/cand/s59.png é só título, não serve.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Triacylglycerol synthesis</b>: two acyl-CoA esterify glycerol-3-phosphate into {{c1::phosphatidic acid}}, which loses its phosphate to diacylglycerol and takes a third acyl",
+   "verso": "Phosphatidic acid is also the branch point for membrane glycerophospholipids.<br><br>[figura: painel da lâmina 60 (glicerol-3-P → ácido fosfatídico), recortado sem o título do slide]",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura da lâmina 60 (s60)"
+  },
+  {
+   "key": "palmitoil-freio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Excesso de ácido graxo acumula palmitoil-CoA, que freia ACC e transportador de citrato; verso liga à insulina.",
+   "resolucao": ""
+  },
+  {
+   "key": "insulina-ativa",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Frente com 31 palavras; linhas 2 e 3 repetem o substrato na enzima (pyruvate → pyruvate dehydrogenase, citrate → citrate lyase). Descreve que a insulina ativa, não por quê.",
+   "padroes": [
+    "tamanho",
+    "resposta-visivel"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Insulin</b> pushes glucose carbon toward fatty acids by activating:<br><br>Glycolysis, its committed step: {{c1::phosphofructokinase-1}}<br>Acetyl-CoA formation in the matrix, releasing CO2: {{c1::pyruvate dehydrogenase}}<br>Acetyl-CoA release in the cytosol, spending ATP: {{c1::citrate lyase}}</div>",
+   "verso": "More acetyl-CoA reaches the cytosol and the pentose phosphate pathway and malic enzyme supply NADPH.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "anaerobio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Causa (FAD e NAD+ só regenerados pela cadeia) e consequência; lacuna em 2 palavras.",
+   "resolucao": ""
+  },
+  {
+   "key": "cerebro-hemacia",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Só metade do porquê é lacuna: a hemácia (sem mitocôndria) é contexto e 'brain' repete a raiz de blood-brain barrier. Pôr as duas causas no mesmo índice.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Red cells</b> cannot oxidize fatty acids because they lack {{c1::mitochondria}}, and the brain because long-chain fatty acids barely cross the {{c1::blood-brain barrier}}",
+   "verso": "So the brain uses glucose and, in prolonged fasting, ketone bodies.",
+   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+  },
+  {
+   "key": "deficit",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Condição hormonal leva à lipólise e à β-oxidação do TAG branco; caso da aula sem clínica; verso curto.",
+   "resolucao": ""
+  },
+  {
+   "key": "ciclo-futil",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Malonil-CoA bloqueia a CAT I e impede síntese e degradação simultâneas; lacuna única; verso cita hormônios e compartimentos.",
+   "resolucao": ""
+  },
+  {
+   "key": "colesterol-ldl",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Retroalimentação do colesterol captado sobre a HMG-CoA redutase e o que falha sem receptor; leve: expandir LDL e HMG-CoA por extenso.",
+   "resolucao": ""
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "lipases-ordem",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "o próprio organizador reescrito (lipase × produto), com a PKA no verso",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "palmitato-atp",
+   "posicao": 2,
+   "criterio": "composta",
+   "organizador_que_absorve": "organizador 'Palmitate balance' em 3 notas de 3 lacunas: β-oxidação (7 FADH2, 7 NADH), Krebs (24 NADH, 8 FADH2, 8 GTP), contagem clássica 129 × atual 106",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "palmitato-custo",
+   "posicao": 3,
+   "criterio": "composta",
+   "organizador_que_absorve": "mesmo organizador de balanço do palmitato (7 ATP, 14 NADPH ao lado dos números da degradação)",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "estearato-dnp",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "organizador condição × saldo de ATP do estearato (sem O2, oligomicina, DNP, os dois)",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "insulina-ativa",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "organizador regulador × alvo: ACC (citrato e insulina ativam; palmitoil-CoA e glucagon inibem), CAT I (malonil-CoA inibe), em 3 lacunas",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "ciclo-futil",
+   "posicao": 6,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "organizador regulador × alvo acima",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "palmitoil-freio",
+   "posicao": 7,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "organizador regulador × alvo acima",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "beta-ox-etapas",
+   "posicao": 8,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "ele mesmo; o AnKing tiolise e acil-desidrogenase ficam como avulsos com mecanismo próprio",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  },
+  {
+   "key": "fas-reacoes",
+   "posicao": 9,
+   "criterio": "familia",
+   "organizador_que_absorve": "organizador espelho degradação × síntese (sintese-espelho) com as 4 etapas lado a lado",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores existentes (beta-ox-etapas, fas-reacoes, insulina-ativa)"
+  }
+ ],
+ "deck": {
+  "media_palavras": 36.9,
+  "cards_com_figura": 14
+ },
+ "plan_hash_final": "7afabe2915fd9c9a"
+}

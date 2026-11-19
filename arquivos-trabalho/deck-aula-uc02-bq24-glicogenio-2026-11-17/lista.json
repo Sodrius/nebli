@@ -1,0 +1,898 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Por que o corpo guarda glicose como glicogênio (polímero ramificado, α-1,4 e α-1,6, muitas pontas não redutoras), como ele é feito (G6P → G1P pela fosfoglicomutase, UDP-glicose pela UDP-glicose pirofosforilase, glicogenina inicia, glicogênio sintase alonga, enzima ramificadora ramifica; 2 ATP por glicose) e quebrado (fosforólise pela glicogênio fosforilase até 4 resíduos da ramificação, enzima desramificadora transfere 3 e hidrolisa o α-1,6 liberando glicose livre; G6P vai à glicólise no músculo e vira glicose sanguínea no fígado pela glicose-6-fosfatase), e como síntese e degradação são reguladas de forma recíproca: hormônios (glucagon, adrenalina → AMPc → PKA → fosforilase quinase; insulina → PP1 e GSK3 inibida), alosteria diferente no músculo (AMP, Ca2+) e no fígado (glicose), e desligamento (fosfodiesterase, PP1). Glicogenoses como exemplo.",
+ "onde_se_encaixa": "Usa glicólise, gliconeogênese e sinalização por AMPc da UC01; liga com pentoses (destinos da G6P) e prepara integração do metabolismo (jejum × alimentado) e diabetes.",
+ "o_que_lembrar": "Pontas não redutoras = onde se faz e se quebra; UDP-glicose e 2 ATP; fosforólise dá G1P sem gastar ATP; desramificadora libera glicose livre; músculo sem glicose-6-fosfatase; fosforilase ativa fosforilada, sintase ativa desfosforilada; glucagon só no fígado, AMP e Ca2+ no músculo, glicose desliga a fosforilase hepática.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Por que guardar glicose como glicogênio: estrutura e papel no fígado e no músculo"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Degradação: fosforilase, fosfoglicomutase, desramificadora e destino da G6P"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Síntese: UDP-glicose, glicogenina, glicogênio sintase, enzima ramificadora e custo"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Regulação recíproca: hormônios, cascata do AMPc, PP1, GSK3 e alosteria por tecido"
+  },
+  {
+   "id": "B5",
+   "papel": "exemplo",
+   "ilustra": "B2",
+   "titulo": "Glicogenoses: a enzima que falta explica o que acumula e o que falta"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "saber": "A glicose-6-fosfato tem três destinos: glicogênio, glicólise (ATP) e via das pentoses (NADPH e ribose-5-fosfato)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o mesmo intermediário reparte a glicose conforme a necessidade da célula"
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "Carboidratos de reserva são polímeros de D-glicose: amido nas plantas (amiloplasto do tubérculo)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "polímero guarda muita glicose sem elevar a osmolaridade"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "Amido: amilose linear (α-1,4) e amilopectina ramificada (α-1,4 e α-1,6); celulose tem ligações β-1,4",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o tipo de ligação decide se a enzima humana consegue quebrar"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "Glicogênio do fígado (50-100 g, ~10% da massa) mantém a glicemia; o do músculo (~2% da massa) é reserva energética própria e cai após o exercício",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o tecido decide para quem a glicose do estoque vai"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "Cadeias de glicose em α-1,4 com ramificações em α-1,6",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a ramificação multiplica as pontas onde as enzimas agem"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "O glicogênio tem uma única extremidade redutora (C1, ligada à glicogenina) e muitas extremidades não redutoras, onde ocorrem síntese e degradação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "com a ponta redutora presa, a cadeia só cresce e encolhe pelas pontas não redutoras"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "Uso da glicose: células usam para energia; músculo guarda como glicogênio para uso próprio; fígado guarda para manter a glicemia",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada tecido tem um destino para a mesma glicose"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "saber": "Glicogênio ⇄ glicose-1-fosfato ⇄ glicose-6-fosfato (fosfoglicomutase): mesma ponte usada na síntese e na degradação",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a fosfoglicomutase é reversível e serve às duas vias"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "saber": "Glicogenólise: fosforilase dá G1P, fosfoglicomutase dá G6P; no músculo a G6P vai à glicólise (lactato ou CO2); no fígado a glicose-6-fosfatase libera glicose ao sangue",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "só o fígado tem a enzima que tira o fosfato"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "saber": "A glicogênio fosforilase quebra a α-1,4 com fosfato (fosforólise), com PLP como coenzima, liberando glicose-1-fosfato",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a glicose já sai fosforilada: não gasta ATP da hexoquinase e não escapa da célula"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "saber": "A fosfoglicomutase converte glicose-1-fosfato em glicose-6-fosfato",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a G6P é a forma que entra na glicólise, nas pentoses e na glicose-6-fosfatase"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "saber": "A fosforilase para a 4 resíduos da ramificação; a desramificadora (glicosil transferase e α-1,6 glicosidase, uma só enzima) transfere 3 resíduos e libera o último como glicose livre",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a fosforilase não alcança perto do ponto α-1,6"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B3",
+   "saber": "A síntese adiciona glicose às extremidades não redutoras usando uma forma ativada, a UDP-glicose, e gasta 2 ATP por glicose",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a glicose-1-fosfato sozinha não tem energia para formar a ligação"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B3",
+   "saber": "Glicose-1-fosfato + UTP → UDP-glicose + PPi (UDP-glicose pirofosforilase; Leloir, Nobel)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a hidrólise do pirofosfato torna a reação irreversível"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B3",
+   "saber": "A glicogênio sintase adiciona a glicose da UDP-glicose ao C-4 da ponta não redutora e só age sobre um iniciador de algumas glicoses",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "ela alonga, mas não começa uma cadeia do zero"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B3",
+   "saber": "A enzima ramificadora (1,4→1,6 transglicosilase) transfere um bloco da cadeia e cria uma ligação α-1,6",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ramificação aumenta solubilidade e pontas para síntese e degradação"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B3",
+   "saber": "A glicogenina tem atividade de glicosiltransferase: liga as primeiras glicoses a uma tirosina própria e fica presa à extremidade redutora",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem iniciador a sintase não começa"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B3",
+   "saber": "Síntese e degradação usam enzimas diferentes nos passos irreversíveis (sintase × fosforilase), com G1P e G6P em comum",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "vias separadas permitem regular uma sem a outra"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "saber": "Balanço: glicose + 2 ATP + glicogênio(n) → glicogênio(n+1) + 2 ADP + 2 Pi (hexoquinase e regeneração do UTP)",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "um ATP fosforila a glicose e outro refaz o UTP"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B4",
+   "saber": "Regulação do glicogênio: hormônios, alosteria e fosforilação, coordenando síntese e degradação",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "as duas vias têm de ser desligadas ao mesmo tempo que a outra liga"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B4",
+   "saber": "A resposta hormonal difere por tecido; efetores alostéricos sinalizam o estado energético; fosforilação reversível responde a insulina, adrenalina e glucagon",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o mesmo hormônio tem efeitos diferentes conforme os receptores do tecido"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B4",
+   "saber": "No fígado, glucagon estimula degradação do glicogênio e gliconeogênese; insulina estimula síntese",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o fígado ajusta a glicemia aos dois estados"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B4",
+   "saber": "Fosforilase b (desfosforilada, T) vira a (fosforilada, R) pela fosforilase quinase com ATP; a PP1 desfaz; AMP ativa a b no músculo e glicose inativa a a no fígado",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "fosforilação e alosteria somam sinais diferentes"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B4",
+   "saber": "Na fosforilase muscular, G6P e ATP favorecem o estado T e o AMP favorece o R; adrenalina e exercício ([AMP]) ativam a degradação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o AMP sobe quando o ATP é gasto na contração"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B4",
+   "saber": "O músculo não tem glicose-6-fosfatase, então a G6P do glicogênio fica na célula para gerar energia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem tirar o fosfato a glicose não sai pelo transportador"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B4",
+   "saber": "Fosforilase hepática: a forma a não responde ao AMP (que pouco oscila no fígado); glicose alta passa a fosforilase a ao estado T; glucagon a fosforila e ativa",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "no fígado o sinal é a glicemia, não a energia da célula"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B4",
+   "saber": "Cascata: glucagon (fígado) ou adrenalina (fígado e músculo) → adenilato ciclase → AMPc → PKA → fosforilase quinase → fosforilase a; a PKA também fosforila e inativa a sintase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada passo amplifica o sinal e a mesma quinase liga uma via e desliga a outra"
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "saber": "No exercício ou jejum, a PKA ativa um inibidor da PP1 e afasta a PP1 do glicogênio, então as enzimas ficam fosforiladas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem fosfatase o estado ativado da degradação dura"
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B4",
+   "saber": "Para parar a quebra, a fosfodiesterase transforma AMPc em AMP",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem AMPc a PKA volta ao estado inativo e a cascata para"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B4",
+   "saber": "Ativação da PP1 inativa a fosforilase e ativa a glicogênio sintase",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a mesma fosfatase inverte as duas vias"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B4",
+   "saber": "No fígado, glicose ligada à fosforilase a a passa ao estado T e expõe seu fosfato à PP1, que então fica livre para ativar a sintase",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a fosforilase funciona como sensor de glicose"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B4",
+   "saber": "A glicogênio sintase é inativada por fosforilação (GSK3, CKII, PKA) e ativada pela PP1; insulina inibe a GSK3 e ativa a PP1; glucagon e adrenalina inibem a PP1; glicose e G6P a ativam",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "vários sinais convergem na mesma enzima"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B4",
+   "saber": "Glicogênio sintase ativa (a) é desfosforilada e inativa (b) é fosforilada; a fosforilação tem efeitos opostos na síntese e na degradação",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "um só estímulo liga uma via e desliga a outra, evitando ciclo fútil"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B4",
+   "saber": "Insulina: GSK3 inativa, PKA inativa, fosfodiesterase ativa, PP1 ativa → fosforilase e fosforilase quinase inativas, sintase ativa",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "todos os ramos convergem na síntese"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B5",
+   "saber": "Glicogenoses: Von Gierke (glicose-6-fosfatase), Pompe (α-1,4-glicosidase lisossomal), Cori (desramificadora), Andersen (ramificadora), McArdle (fosforilase muscular), Hers (fosforilase hepática), VII (PFK muscular), VIII (fosforilase quinase)",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a enzima que falta decide o órgão afetado e o que acumula"
+  },
+  {
+   "id": "M1",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 1",
+   "arquivo": "F27",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "Ramificações geram muitas pontas não redutoras, frentes simultâneas de síntese e degradação, e tornam a mobilização mais rápida",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "mais pontas, mais enzimas trabalhando ao mesmo tempo"
+  },
+  {
+   "id": "M2",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 1",
+   "arquivo": "F27",
+   "paginas": [
+    1
+   ],
+   "bloco": "B3",
+   "saber": "Para entrar no glicogênio a glicose precisa do fosfato no C1: a fosfoglicomutase passa o fosfato do C6 ao C1; a hidrólise do PPi torna a formação da UDP-glicose irreversível",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ligação glicosídica parte do C1"
+  },
+  {
+   "id": "M3",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 2",
+   "arquivo": "F27",
+   "paginas": [
+    2
+   ],
+   "bloco": "B3",
+   "saber": "A glicogenina liga a primeira glicose pelo C1 (ponta redutora) e catalisa até ~6 resíduos; depois a glicogênio sintase alonga em α-1,4 e é o principal ponto de regulação da síntese",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a glicogenina não alcança os sítios depois de alguns resíduos"
+  },
+  {
+   "id": "M4",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 2",
+   "arquivo": "F27",
+   "paginas": [
+    2
+   ],
+   "bloco": "B3",
+   "saber": "A enzima ramificadora recorta um segmento da cadeia linear e o transfere para dentro com ligação α-1,6; cada ramo é uma nova ponta não redutora e aumenta a solubilidade",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "mais pontas e mais solubilidade"
+  },
+  {
+   "id": "M5",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 3",
+   "arquivo": "F27",
+   "paginas": [
+    3
+   ],
+   "bloco": "B2",
+   "saber": "A fosforólise usa Pi e não água, então a glicose sai como G1P, retida na célula e sem gastar ATP; a fosforilase só quebra α-1,4 e para a 4 resíduos da ramificação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ligação ao fosfato substitui a fosforilação pela hexoquinase"
+  },
+  {
+   "id": "M6",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 4",
+   "arquivo": "F27",
+   "paginas": [
+    4
+   ],
+   "bloco": "B2",
+   "saber": "A desramificadora transfere 3 glicoses para outra cadeia (α-1,4) e hidrolisa o α-1,6 restante, liberando glicose livre: o único momento em que sai glicose sem fosfato",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a quebra do ramo é hidrólise, não fosforólise"
+  },
+  {
+   "id": "M7",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 4-5",
+   "arquivo": "F27",
+   "paginas": [
+    4,
+    5
+   ],
+   "bloco": "B2",
+   "saber": "Destinos da G6P: fígado libera glicose pela glicose-6-fosfatase; músculo e cérebro não têm a enzima e usam na glicólise; outros tecidos podem mandar à via das pentoses (NADPH e ribose)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a presença da fosfatase define quem exporta glicose"
+  },
+  {
+   "id": "M8",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 5",
+   "arquivo": "F27",
+   "paginas": [
+    5
+   ],
+   "bloco": "B4",
+   "saber": "Insulina inibe a GSK3 e ativa a PP1, deixando a glicogênio sintase ativa; glucagon e adrenalina inibem a PP1; glicose e G6P ativam a PP1 alostericamente após a refeição",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a G6P acumulada liga a síntese sem hormônio"
+  },
+  {
+   "id": "M9",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 6",
+   "arquivo": "F27",
+   "paginas": [
+    6
+   ],
+   "bloco": "B4",
+   "saber": "A fosforilase quinase é ativada por hormônio (glucagon no fígado, adrenalina no fígado e no músculo) e, no músculo, por Ca2+ e AMP altos durante a contração; os mesmos sinais inibem a síntese e evitam ciclo fútil",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a contração libera Ca2+ e gasta ATP"
+  },
+  {
+   "id": "M10",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 7",
+   "arquivo": "F27",
+   "paginas": [
+    7
+   ],
+   "bloco": "B4",
+   "saber": "No jejum, o glucagon via PKA ativa a degradação, inibe a sintase e reduz a frutose-2,6-bisfosfato (PFK-2 menor, frutose-2,6-bisfosfatase maior), então o fígado para de consumir e exporta glicose",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o fígado deixa de usar glicose para poupá-la ao cérebro"
+  },
+  {
+   "id": "M11",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 8",
+   "arquivo": "F27",
+   "paginas": [
+    8
+   ],
+   "bloco": "B5",
+   "saber": "Von Gierke: sem glicose-6-fosfatase, hipoglicemia grave em jejum apesar do estoque; a G6P acumulada ativa a PP1 e a sintase, dando hepatomegalia",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "o fígado degrada o glicogênio mas não libera glicose"
+  },
+  {
+   "id": "M12",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 8-9",
+   "arquivo": "F27",
+   "paginas": [
+    8,
+    9
+   ],
+   "bloco": "B5",
+   "saber": "Cori: sem desramificadora, glicogênio com ramos externos curtos no fígado e no músculo e glicose produzida só em parte, quadro mais leve que Von Gierke",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a fosforilase para em cada ramificação"
+  },
+  {
+   "id": "M13",
+   "fonte": "apostila",
+   "ref": "monitoria A p. 9",
+   "arquivo": "F27",
+   "paginas": [
+    9
+   ],
+   "bloco": "B5",
+   "saber": "McArdle: sem fosforilase muscular, cãibras no início do exercício intenso e sem hipoglicemia em jejum, porque a isoforma hepática é normal",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "o músculo não usa o próprio glicogênio, mas o fígado mantém a glicemia"
+  },
+  {
+   "id": "M14",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 1 p. 1",
+   "arquivo": "F23",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "As duas extremidades são diferentes: a redutora está ligada à glicogenina, as não redutoras participam da síntese e degradação; a ligação tirosina-glicose não é α-1,4 nem α-1,6",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a glicogenina ancora a ponta redutora"
+  },
+  {
+   "id": "M15",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 2-3 p. 1",
+   "arquivo": "F23",
+   "paginas": [
+    1
+   ],
+   "bloco": "B4",
+   "saber": "Ordem da degradação: PKA (ATP) fosforila a fosforilase quinase, que (ATP) fosforila a fosforilase, que usa HPO4 2- para tirar G1P do glicogênio",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "duas quinases gastam ATP e a fosforilase usa fosfato inorgânico"
+  },
+  {
+   "id": "M16",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 4 p. 1-2",
+   "arquivo": "F23",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B4",
+   "saber": "Para interromper a degradação: ATP e G6P estabilizam a fosforilase b; insulina ativa a PP1, que desfosforila fosforilase e fosforilase quinase, e a fosfodiesterase remove o AMPc",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "falta de sinal e fosfatase devolvem as enzimas ao estado inativo"
+  },
+  {
+   "id": "M17",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 5-6 p. 2",
+   "arquivo": "F23",
+   "paginas": [
+    2
+   ],
+   "bloco": "B3",
+   "saber": "Síntese gasta 2 ATP por glicose: hexoquinase/glicoquinase fosforila a glicose e o UDP é refosforilado a UTP com ATP",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o custo vem da fosforilação da glicose e da regeneração do UTP"
+  },
+  {
+   "id": "M18",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 7 p. 2",
+   "arquivo": "F23",
+   "paginas": [
+    2
+   ],
+   "bloco": "B1",
+   "saber": "GLUT4 (músculo, coração, adiposo) depende de insulina; GLUT1 (barreira hematoencefálica, hemácia), GLUT2 (fígado, pâncreas) e GLUT3 (neurônio) não dependem",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "só os tecidos que guardam glicose sob comando da insulina usam GLUT4"
+  },
+  {
+   "id": "M19",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 8 p. 3",
+   "arquivo": "F23",
+   "paginas": [
+    3
+   ],
+   "bloco": "B4",
+   "saber": "Após refeição de carboidrato: GLUT4 leva glicose ao músculo (hexoquinase) e GLUT2 ao fígado (glicoquinase); no jejum só o fígado responde ao glucagon e exporta glicose pelo GLUT2",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o músculo não tem receptor de glucagon"
+  },
+  {
+   "id": "M20",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 9 p. 3",
+   "arquivo": "F23",
+   "paginas": [
+    3
+   ],
+   "bloco": "B5",
+   "saber": "Hers (fosforilase hepática) ameaça a vida por hipoglicemia de jejum; McArdle (muscular) só limita o exercício; duas doenças mostram duas isoenzimas codificadas por genes diferentes",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a função do glicogênio no tecido decide a gravidade"
+  },
+  {
+   "id": "M21",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 10-11 p. 3-4",
+   "arquivo": "F23",
+   "paginas": [
+    3,
+    4
+   ],
+   "bloco": "B4",
+   "saber": "Adrenalina: proteína Gs → adenilato ciclase → AMPc → PKA → fosforilase quinase → fosforilase; PKA também inativa a sintase. Insulina: PP1 e fosfodiesterase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a cascata amplifica o sinal e a mesma PKA coordena as duas vias"
+  },
+  {
+   "id": "M22",
+   "fonte": "exercicio",
+   "ref": "gabarito ex. 12 p. 4",
+   "arquivo": "F23",
+   "paginas": [
+    4
+   ],
+   "bloco": "B4",
+   "saber": "Faz sentido a fosforilase hepática ser inibida pela glicose e a muscular ativada pelo AMP: no fígado o glicogênio mantém a glicemia, no músculo dá energia rápida à contração",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o regulador alostérico é o sinal da função do tecido"
+  },
+  {
+   "id": "M23",
+   "fonte": "prova",
+   "ref": "P3 composta p. 11",
+   "arquivo": "F13",
+   "paginas": [
+    11
+   ],
+   "bloco": "B3",
+   "saber": "Deficiência de glicogenina-1: sem iniciador (priming), músculo e coração ficam sem reserva de glicogênio, com intolerância ao exercício e arritmia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a sintase não começa cadeia sem a glicogenina"
+  },
+  {
+   "id": "M24",
+   "fonte": "prova",
+   "ref": "P3 composta p. 12-13",
+   "arquivo": "F13",
+   "paginas": [
+    12,
+    13
+   ],
+   "bloco": "B1",
+   "saber": "V/F: o glicogênio é mais eficiente que o lipídio como reserva rápida porque é degradado depressa; degradação hepática maior no jejum",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "polímero hidrofílico com muitas pontas é mobilizado mais rápido"
+  },
+  {
+   "id": "M25",
+   "fonte": "prova",
+   "ref": "P3 composta p. 14",
+   "arquivo": "F13",
+   "paginas": [
+    14
+   ],
+   "bloco": "B4",
+   "saber": "V/F: fosforilase quinase mais ativa no jejum; músculo não expressa glicose-6-fosfatase (não exporta glicose); insulina aumenta hexoquinase II e PFK e diminui a GSK3",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o estado hormonal decide a forma de cada enzima"
+  },
+  {
+   "id": "M26",
+   "fonte": "exercicio",
+   "ref": "Exercícios de Bioquímica II p. 1 (Q3 e Q5)",
+   "arquivo": "F19",
+   "paginas": [
+    1
+   ],
+   "bloco": "B4",
+   "saber": "Insulina induz a síntese de hexoquinase II e inibe a GSK3; glicogênio é reserva mais rápida que lipídio",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "mais hexoquinase e sintase ativa favorecem guardar glicose"
+  },
+  {
+   "id": "M34",
+   "fonte": "apostila",
+   "ref": "apostila UC02 p. 9-10 (exercícios de glicogênio)",
+   "arquivo": "F3",
+   "paginas": [
+    9,
+    10
+   ],
+   "bloco": "B4",
+   "saber": "Os 12 exercícios cobram estrutura, enzimas da degradação com ATP/Pi, como parar a degradação, destinos da G1P, custo da síntese, GLUT, jejum × refeição, Hers × McArdle, insulina, adrenalina e alosteria por tecido",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "os enunciados apontam o que a aula espera reconstruir; as respostas estão em M14-M22"
+  },
+  {
+   "id": "M27",
+   "fonte": "livro",
+   "ref": "Liao p. 42",
+   "arquivo": "F20",
+   "paginas": [
+    42
+   ],
+   "bloco": "B1",
+   "saber": "Principal reserva de polissacarídeo animal, α-1,4 e α-1,6, muitas pontas não redutoras e uma redutora não livre",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "uma só ponta redutora presa e muitas pontas livres para as enzimas"
+  },
+  {
+   "id": "M28",
+   "fonte": "livro",
+   "ref": "Liao p. 43-45",
+   "arquivo": "F20",
+   "paginas": [
+    43,
+    44,
+    45
+   ],
+   "bloco": "B3",
+   "saber": "G6P → G1P pela fosfoglicomutase porque as ligações partem do C1; UDP-glicose e iniciação pela glicogenina; polimerização pela sintase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o C1 é o carbono que forma a ligação"
+  },
+  {
+   "id": "M29",
+   "fonte": "livro",
+   "ref": "Liao p. 46",
+   "arquivo": "F20",
+   "paginas": [
+    46
+   ],
+   "bloco": "B3",
+   "saber": "A ramificadora age quando a cadeia linear atinge ~12-14 resíduos",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o comprimento limite da cadeia linear dispara a ramificação"
+  },
+  {
+   "id": "M30",
+   "fonte": "livro",
+   "ref": "Liao p. 47",
+   "arquivo": "F20",
+   "paginas": [
+    47
+   ],
+   "bloco": "B2",
+   "saber": "Fosforólise nas pontas não redutoras até ~4 resíduos, depois as enzimas de desramificação",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a fosforilase deixa de reconhecer a cadeia curta"
+  },
+  {
+   "id": "M31",
+   "fonte": "livro",
+   "ref": "Liao p. 48-49",
+   "arquivo": "F20",
+   "paginas": [
+    48,
+    49
+   ],
+   "bloco": "B4",
+   "saber": "Síntese regulada na sintase (GSK3 inativa, PP1 ativa); degradação na fosforilase (fosforilase quinase ativa, PP1 inativa); cascata do glucagon pelo AMPc",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a fosforilação liga a degradação e desliga a síntese ao mesmo tempo"
+  },
+  {
+   "id": "M32",
+   "fonte": "livro",
+   "ref": "Lehninger 15.4 (PDF 649-650)",
+   "arquivo": "F33",
+   "paginas": [
+    649,
+    650
+   ],
+   "bloco": "B3",
+   "saber": "Glicogenina inicia com Tyr glicosilada e adiciona ~8 resíduos; partícula com camadas de cadeias de 12-14 resíduos; a desramificadora libera o resíduo α-1,6 como glicose livre; glicose-6-fosfatase do retículo libera glicose no fígado",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "partícula organizada em camadas a partir da glicogenina"
+  },
+  {
+   "id": "M33",
+   "fonte": "livro",
+   "ref": "Lehninger 15.5 (PDF 656-657)",
+   "arquivo": "F33",
+   "paginas": [
+    656,
+    657
+   ],
+   "bloco": "B4",
+   "saber": "PKA → fosforilase quinase → fosforilase b a; PP1 reverte; glicose na isoenzima hepática favorece desfosforilação; GSK3 inativa a sintase e a insulina bloqueia a GSK3; GLUT4; glucagon poupa glicose para o cérebro e a adrenalina no músculo dá ATP",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "hormônios coordenam fígado e músculo com fins diferentes"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "9": "pergunta 'por que estocar o glicogênio?' que abre a L10",
+  "15": "repete a figura da L10 com as setas trocadas",
+  "17": "repete a fosfoglicomutase da L13",
+  "31": "pergunta que abre a cascata da L32",
+  "33": "link de vídeo da cascata da PKA"
+ },
+ "paginas_sem_conteudo": {
+  "F20": {
+   "41": "capa da seção de glicogênio"
+  }
+ },
+ "trechos": {
+  "F3": "9-10",
+  "F13": "11-14",
+  "F19": "1",
+  "F20": "41-49",
+  "F23": "1-4",
+  "F27": "1-9",
+  "F33": "649,650,656,657"
+ }
+}
