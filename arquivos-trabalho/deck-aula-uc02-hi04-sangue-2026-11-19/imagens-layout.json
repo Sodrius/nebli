@@ -6,9 +6,9 @@
    "medidas": [
     {
      "width": 389.40625,
-     "height": 363.65625,
+     "height": 408.359375,
      "naturalWidth": 575,
-     "naturalHeight": 537,
+     "naturalHeight": 603,
      "available": 389,
      "overflow": false,
      "key": "hematocrito:Extra:0"
@@ -153,21 +153,6 @@
     }
    ]
   },
-  "granulos-neutrofilo-org:Extra": {
-   "sha256": "809b05b4b80279902a9b87bab23f245680f577998da8923f61522d35394bbc12",
-   "viewport": 390,
-   "medidas": [
-    {
-     "width": 389.40625,
-     "height": 423.03125,
-     "naturalWidth": 440,
-     "naturalHeight": 478,
-     "available": 389,
-     "overflow": false,
-     "key": "granulos-neutrofilo-org:Extra:0"
-    }
-   ]
-  },
   "ak1479267428229:Extra": {
    "sha256": "3701349602e62ab22d3ca698f9406502a623d4e06c2b83f1c264af12e817d932",
    "viewport": 390,
@@ -258,9 +243,9 @@
    "medidas": [
     {
      "width": 389.40625,
-     "height": 276.34375,
-     "naturalWidth": 186,
-     "naturalHeight": 132,
+     "height": 407.515625,
+     "naturalWidth": 860,
+     "naturalHeight": 900,
      "available": 389,
      "overflow": false,
      "key": "monocito-maior:Extra:0"
@@ -283,13 +268,13 @@
    ]
   },
   "medula-vermelha-amarela:Extra": {
-   "sha256": "21dc014a06b808d3d1e0522cf11f1b3329e7518635e7e965394a33cd2b75a1c6",
+   "sha256": "9ebb3670fa2e6be0740cfcb2de0d1d38af832b08393e118c372fc76f718298be",
    "viewport": 390,
    "medidas": [
     {
      "width": 389.40625,
-     "height": 122.828125,
-     "naturalWidth": 1100,
+     "height": 245.671875,
+     "naturalWidth": 550,
      "naturalHeight": 347,
      "available": 389,
      "overflow": false,
@@ -328,7 +313,7 @@
    ]
   },
   "nichos:Extra": {
-   "sha256": "4e5ffb0ea76398ce96cf54513fdaad95132f7b5a147e02ce401f0289d67de148",
+   "sha256": "e1cf6a2424ac408f7289d782ba6a451c5559155e53dda1d18234a0cf7d5282cd",
    "viewport": 390,
    "medidas": [
     {

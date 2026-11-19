@@ -4,7 +4,7 @@
   "Because blood reaches every tissue, it links distant organs<br>Clotting (hemostasis) also protects homeostasis, so it is not a separate answer here"
  ],
  "hematocrito": [
-  "",
+  "Centrifuged blood with anticoagulant settles by <b>density</b>, and the fraction of its volume taken by the red bottom layer of erythrocytes is the {{c1::hematocrit}}",
   "About 39 to 50% in men and 35 to 45% in women<br>A thin grey layer of leukocytes and platelets lies above it<br><br><img src=\"hi04-hematocrito.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "plasma-composicao": [
@@ -40,8 +40,8 @@
   "It is condensed as heterochromatin, so its genes are not transcribed"
  ],
  "granulos-neutrofilo-org": [
-  "",
-  "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
+  "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes"
  ],
  "eosinofilo-granulos": [
   "Eosinophil granules are large and stain with eosin because their central <b>crystalloid core</b> is made mostly of arginine-rich {{c1::major basic protein}}",
@@ -64,8 +64,8 @@
   "That explains their very variable life span, from days to years"
  ],
  "linfocitos-org": [
-  "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
-  "NK = natural killer<br>They look alike in smears and are told apart by surface molecules"
+  "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper and cytotoxic cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+  "NK = natural killer<br>They look alike in smears and are told apart by surface molecules<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells"
  ],
  "monocito-nao-terminal": [
   "Granulocytes are {{c1::terminal}} cells, but the monocyte can <b>still differentiate</b>: after a brief stay in blood it becomes a macrophage in the tissue",
@@ -80,7 +80,7 @@
   "The central purple granulomere stores the granules<br>Actin and myosin later retract the clot<br><br><img src=\"hi04-plaqueta.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "hemostasia-org": [
-  "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+  "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Primary aggregation on exposed collagen makes the {{c1::platelet plug}}<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
   "The clot then retracts by platelet actin and myosin and is removed by plasmin"
  ],
  "celulas-terminais": [
@@ -88,15 +88,15 @@
   "Hematopoiesis draws on stem and progenitor cells that stay undifferentiated in the marrow"
  ],
  "nichos": [
-  "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released in the vascular niche",
-  "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, next to the endosteum",
+  "Maturing cells are released in the vascular niche, near the sinusoids<br>The first exam (P1) marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
  ],
  "medula-estroma": [
   "The marrow stroma is a mesh of <b>reticular cells</b> and type III collagen crossed by {{c1::sinusoid}} capillaries",
   "Stromal cells and endothelium secrete the cytokines that drive hematopoiesis<br>Adipocytes make up about half of adult red marrow"
  ],
  "fatores-crescimento": [
-  "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
+  "Outside the cell, hematopoietic growth factors bind <b>membrane receptors</b> and, through {{c1::second messengers}}, switch on genes for proliferation, differentiation and maturation",
   "Early factors act on many lineages, late ones on a single lineage"
  ],
  "epo": [
@@ -104,11 +104,11 @@
   "In hypoxia, hypoxia-inducible factor HIF-1α escapes degradation and turns on the EPO gene<br>So lung disease raises the red-cell count"
  ],
  "tpo-regulacao": [
-  "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
+  "Thrombopoietin is made at a steady rate, and its free level is set by its {{c1::removal}} by <b>platelets</b>, so it rises when platelets are few",
   "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets"
  ],
  "g-csf": [
-  "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+  "<b>Infection</b> products such as lipopolysaccharide (LPS), interleukin-1 and tumor necrosis factor make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
   "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis"
  ],
  "fatores-transcricao": [
@@ -146,5 +146,17 @@
  "fatores-fonte-org": [
   "<div data-nebli-organizacao=\"true\"><b>Hematopoietic growth factors</b> by main source:<br><br>Kidney interstitial cells: {{c1::erythropoietin}}<br>Liver: {{c1::thrombopoietin}}<br>Endothelium, fibroblasts and macrophages, for the granulocyte series: {{c1::G-CSF}}</div>",
   "G-CSF = granulocyte colony-stimulating factor<br>They act on red cells, megakaryocytes and granulocytes"
+ ],
+ "nome-neutrofilo": [
+  "The most numerous leukocytes take up acid and basic dyes only weakly in their <b>specific granules</b>, so they are named for this {{c1::neutral}} staining",
+  "The first exam (P1) marked false that the name comes from neutralizing microbes"
+ ],
+ "medula-vermelha-amarela": [
+  "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
+  "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br>Clear round spaces in the section are adipocytes<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">"
+ ],
+ "perda-nucleo": [
+  "Losing the nucleus leaves room for more {{c1::hemoglobin}}, cuts the cell's own O2 use and makes it smaller and more <b>deformable</b>",
+  "A macrophage at the center of the erythroblastic island eats the extruded nuclei."
  ]
 }

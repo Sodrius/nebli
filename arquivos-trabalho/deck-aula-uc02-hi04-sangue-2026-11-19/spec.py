@@ -306,7 +306,7 @@ CARDS = [
  au("perda-nucleo", "Losing the nucleus leaves room for more hemoglobin, cuts the cell's own O2 use and makes it smaller and more {{c1::deformable}}",
     "A-aula", "B15", "por que a hemácia perde o núcleo", 141, "lâmina 54 da hematopoese e resumo P1",
     extra="A macrophage at the center of the erythroblastic island eats the extruded nuclei.",
-    itens=["F41p54", "F3p13", "F38p260"], lacuna=LAC('"advantages enucleation red cell"')),
+    itens=["F41p54", "F3p13", "F38p260"], duplicacao_ok="ganho: por que a hemácia perde o núcleo; o card da anemia pergunta o que falta ao tecido", lacuna=LAC('"advantages enucleation red cell"')),
  au("mieloide-org", ORG("<b>Granulocyte maturation</b>, in order:<br><br>First specific granules appear: {{c1::promyelocyte}}<br>Deeply notched nucleus: {{c1::metamyelocyte}}<br>Curved rod nucleus, last step before lobes: {{c1::band}}"),
     "V-pilar", "B15", "maturação mieloide", 141, "lâminas 49–50 da hematopoese, Junqueira, Liao e resumo P1", organizador=True,
     extra="Myeloblast, then myelocyte, come between<br>From myeloblast to blood takes about 11 days" + IMG("hi04-maturacao-mieloide.png"),
@@ -431,10 +431,10 @@ IMAGENS_VISTAS = {
  "hi04-sitios.png": "aula de hematopoese, lâmina 7: gráfico dos sítios (saco vitelino, fígado, baço, medula; esterno, vértebras, fêmur)",
  "hi04-nichos.png": "aula de hematopoese, lâmina 14: medula na tíbia com nicho vascular (sinusoide) e osteoblástico",
  "hi04-plaqueta.png": "lâmina 87: esquema da plaqueta com sistema canalicular, grânulos alfa e densos, microtúbulos e granulômero",
- "hi04-medula.png": "lâmina 91: desenho da medula com sinusoide e megacariócito e micrografia da medula com adipócitos",
+ "hi04-medula.png": "lâmina 91: micrografia da medula com adipócitos (espaços claros) entre células hematopoéticas",
  "hi04-neutrofilo-granulos.png": "lâmina 46: eletromicrografia do neutrófilo com grânulos específicos e azurófilos rotulados",
  "hi04-id-linfocito.png": "simulado questão 1: linfócito pequeno entre hemácias, sem rótulo",
- "hi04-id-monocito.png": "simulado questão 4: monócito com núcleo em rim, sem rótulo",
+ "hi04-id-monocito.png": "lâmina 82: monócito com núcleo em rim entre hemácias, recortado sem o título, o encarte e a marca d'água",
  "hi04-id-basofilo.png": "simulado questão 9: basófilo com grânulos escuros sobre o núcleo, sem rótulo",
 }
 REVISAO = {}

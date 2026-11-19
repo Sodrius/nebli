@@ -730,26 +730,26 @@
    "verso": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "figura_acao": "recortar sem o círculo vermelho e ampliar; ou trocar por eletromicrografia do Junqueira (fig. 12.7)",
    "revisao_feedback": {
-    "sha256": "d36485650cd1a390c9b0d3d42252514161a44effef1384de67ef8015e1474840",
-    "clareza": "Título nomeia a célula e o eixo; cada linha dá tamanho, número e conteúdo que separam um tipo do outro.",
+    "sha256": "eee86db23dc8b7fd123750fa1669a8c21fa622e5d00a24f278ab5d9834da09fd",
+    "clareza": "Título nomeia a célula e o eixo; cada linha dá tamanho, número e conteúdo; sem figura, o texto sozinho basta.",
     "lacunas": [
      {
       "resposta": "specific",
       "pista": "Small, numerous, antibacterial enzymes",
       "alternativa": "secondary",
-      "porque_nao": "Secondary é sinônimo de specific (slide 46) e conta como a mesma resposta; azurophilic e tertiary ficam excluídos por \"small, numerous\"."
+      "porque_nao": "Secondary é sinônimo de specific e conta como a mesma resposta; azurophilic e tertiary ficam excluídos por \"small, numerous\"."
      },
      {
       "resposta": "azurophilic",
       "pista": "Larger, fewer, true lysosomes",
       "alternativa": "primary",
-      "porque_nao": "Primary é sinônimo de azurophilic e vale como a mesma resposta; \"true lysosomes\" não descreve os específicos nem os terciários."
+      "porque_nao": "Primary é sinônimo de azurophilic e vale como a mesma resposta; \"true lysosomes\" não descreve os outros dois."
      },
      {
       "resposta": "tertiary",
       "pista": "Phosphatases and metalloproteinases",
       "alternativa": "secretory vesicles",
-      "porque_nao": "As vesículas secretoras carregam receptores de membrana e não estão no slide; só o grânulo terciário é citado com fosfatases e metaloproteinases."
+      "porque_nao": "Vesículas secretoras carregam receptores de membrana e não estão no slide; só o grânulo terciário é citado com essas enzimas."
      }
     ],
     "destaques": {
@@ -990,8 +990,8 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
    "verso": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules",
    "revisao_feedback": {
-    "sha256": "9bfe503275005313f29990041090600c60d40a08a4951889cf821ba060bfe917",
-    "clareza": "Título nomeia o eixo; cada linha dá a ação, com CD4 e CD8 explicados e o discriminante \"without priming\" sublinhado.",
+    "sha256": "790db8cec6d38cd7ddf3be340fd3fb0a495e158ee7c1eaa335640b476b821f86",
+    "clareza": "Título nomeia o eixo; cada linha dá a ação, e a linha T ficou curta, com \"need antigen priming\" contra \"without priming\" da NK.",
     "lacunas": [
      {
       "resposta": "B",
@@ -1001,22 +1001,22 @@
      },
      {
       "resposta": "T",
-      "pista": "need antigen priming",
+      "pista": "Helper and cytotoxic cells that need antigen priming",
       "alternativa": "NK",
-      "porque_nao": "As NK atuam sem sensibilização e estão na linha seguinte; precisar de priming caracteriza a T."
+      "porque_nao": "NK atua sem priming e está na linha seguinte; helper e citotóxica são tipos de T."
      },
      {
       "resposta": "NK",
-      "pista": "without priming",
+      "pista": "Lyse infected and tumor cells without priming",
       "alternativa": "CD8 T",
-      "porque_nao": "O linfócito T CD8 também mata células infectadas, mas precisa de priming; só \"without priming\" aponta para NK."
+      "porque_nao": "O T CD8 também lisa células infectadas, mas precisa de priming; só \"without priming\" aponta NK."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "Lymphocytes",
-       "funcao": "Destaca só o título; o discriminante da linha NK está sublinhado, não em negrito."
+       "funcao": "Destaca só o título; o discriminante \"priming\" não está em negrito."
       }
      ],
      "Extra": []
@@ -1146,20 +1146,20 @@
    "frente": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
    "verso": "The clot then retracts by platelet actin and myosin and is removed by plasmin",
    "revisao_feedback": {
-    "sha256": "b443986a2e9b5ec22075a79c2f5503876ac4320ac7b133972fb0ba070b603524",
-    "clareza": "Título nomeia o processo e a ordem; os elos plug, ADP e clot vão nas lacunas e ADP vem por extenso.",
+    "sha256": "05a8c1c99307ce1d05cd43daa743816513fa18b3537707d136f719ea02ff97b3",
+    "clareza": "Título nomeia o processo e a ordem; os elos platelet plug, ADP e clot vão nas lacunas, e ADP vem por extenso.",
     "lacunas": [
      {
-      "resposta": "plug",
-      "pista": "Stick to exposed collagen",
-      "alternativa": "activation",
-      "porque_nao": "Ativação plaquetária acompanha a adesão, mas o resultado que se decora é o tampão formado pelo aderir ao colágeno."
+      "resposta": "platelet plug",
+      "pista": "Primary aggregation on exposed collagen makes the",
+      "alternativa": "platelet aggregate",
+      "porque_nao": "Aggregate descreve o conjunto, mas o termo da aula é tampão plaquetário; platelet plug é a resposta, aggregate vale quase a mesma."
      },
      {
       "resposta": "ADP",
       "pista": "that recruits more platelets",
       "alternativa": "thromboxane",
-      "porque_nao": "O tromboxano A2 também recruta plaquetas, mas a fonte (Junqueira p. 252) cita o ADP liberado pelo tampão."
+      "porque_nao": "O tromboxano A2 também recruta plaquetas, mas a fonte (Junqueira p. 252) cita o ADP do tampão."
      },
      {
       "resposta": "clot",
@@ -1192,8 +1192,8 @@
    ],
    "figura_acao": "Recortar só o esquema, sem moldura vermelha nem linha de chamada cortada.",
    "revisao_feedback": {
-    "sha256": "5d94e1663f877fe8c83d6e0f355245d42eec037508b226857061977c919dd060",
-    "clareza": "Diz o que a medula vermelha faz, o que muda quando para de produzir e a cor resultante; alvo da lacuna é o tipo celular que a preenche.",
+    "sha256": "5010c6e105d67786018c72d0b12c16aec3f889d783a4608624829f66aea4ba9d",
+    "clareza": "Diz o que a medula vermelha faz e o que preenche a medula que para de produzir, com a cor resultante.",
     "lacunas": [
      {
       "resposta": "adipocytes",
@@ -1206,7 +1206,7 @@
      "Text": [
       {
        "trecho": "stops producing",
-       "funcao": "Destaca \"stops producing\", a condição que desencadeia a troca por gordura, ligando causa e resultado."
+       "funcao": "Destaca \"stops producing\", a condição que desencadeia a troca por gordura."
       }
      ],
      "Extra": []
@@ -1334,21 +1334,21 @@
    "verso": "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">",
    "figura_acao": "trocar o arquivo por recorte de img/cand/h014.png (x 200–870, y 350–780) que inclui Nicho Osteoblástico e Endósteo à direita",
    "revisao_feedback": {
-    "sha256": "658a0c066f43f96df0fc32a677726d74603436d2dd7b21c24cef07da87b55d43",
-    "clareza": "Diz o que acontece com a célula-tronco (ancorada e quiescente) e contrasta com a maturação no nicho vascular; figura agora mostra os dois nichos.",
+    "sha256": "05103170b07d94a659117c214101cc5b44fd7788ceca0f8c58139d6b116eff59",
+    "clareza": "Diz o que acontece com a célula-tronco (ancorada e quiescente) e a localização junto ao endósteo; o nicho vascular está no verso.",
     "lacunas": [
      {
       "resposta": "osteoblastic",
-      "pista": "Anchored to the matrix by adhesion molecules",
-      "alternativa": "endosteal",
-      "porque_nao": "Endosteal é o outro nome do nicho osteoblástico e vale como a mesma resposta; o vascular fica excluído porque aparece depois na frase."
+      "pista": "next to the endosteum",
+      "alternativa": "vascular",
+      "porque_nao": "O nicho vascular fica junto aos sinusoides e é onde as células maturam, não onde ficam quiescentes junto ao endósteo."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "quiescent",
-       "funcao": "Destaca \"quiescent\", a função que define este nicho em oposição ao vascular."
+       "funcao": "Destaca \"quiescent\", a função que define este nicho."
       }
      ],
      "Extra": []
@@ -1406,14 +1406,14 @@
    "frente": "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
    "verso": "Early factors act on many lineages, late ones on a single lineage",
    "revisao_feedback": {
-    "sha256": "946dc541d15dcf648e4d65080b9ea8e31c11d9e2e2784d1f7240ba8017393d34",
-    "clareza": "Descreve a via do fator de crescimento (receptor, mensageiro, genes) e contrasta fora da célula com o card dos fatores de transcrição.",
+    "sha256": "6f766d9489b0f340f34d2eb0201e7ef715952d063bf0c608540b3a4ac2674a58",
+    "clareza": "Descreve a via do fator de crescimento fora da célula e pede o elo intracelular, os segundos mensageiros.",
     "lacunas": [
      {
-      "resposta": "growth factors",
-      "pista": "Outside the cell, hematopoietic",
-      "alternativa": "cytokines",
-      "porque_nao": "Cytokines é a classe geral e abrange os fatores; a lista da aula chama de fatores de crescimento e é o termo do card vizinho."
+      "resposta": "second messengers",
+      "pista": "bind membrane receptors and, through",
+      "alternativa": "kinases",
+      "porque_nao": "Cinases fazem parte da via, mas a fonte (slide 28) cita segundo mensageiro entre receptor e ativação gênica."
      }
     ],
     "destaques": {
@@ -1477,21 +1477,21 @@
    "frente": "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
    "verso": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets",
    "revisao_feedback": {
-    "sha256": "d69baf033d2be3a5fe46d8a85273c911c31999084419c2548c4ea8630a97e067",
-    "clareza": "Explica a regulação por retroalimentação (produção constante, remoção pelas plaquetas) e pede o termo da aula, constitutivamente.",
+    "sha256": "5438ac4954e65f3f7aafd88bc90db0bbe62d90e9391342e2d6b465be9c51fca4",
+    "clareza": "Explica a regulação por retroalimentação: produção constante e nível livre definido pela remoção pelas plaquetas.",
     "lacunas": [
      {
-      "resposta": "constitutively",
-      "pista": "is made",
-      "alternativa": "continuously",
-      "porque_nao": "Continuously é sinônimo de constitutively e conta como a mesma resposta; o slide diz produção constitucional."
+      "resposta": "removal",
+      "pista": "is set by its",
+      "alternativa": "production",
+      "porque_nao": "A produção é constante, como a frase diz; o que define o nível livre é a remoção pelas plaquetas."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "removal",
-       "funcao": "Destaca \"removal\", o mecanismo de depuração que torna o TPO inverso à contagem de plaquetas."
+       "trecho": "platelets",
+       "funcao": "Destaca \"platelets\", o agente que remove o TPO e liga o nível à contagem."
       }
      ],
      "Extra": []
@@ -1513,14 +1513,14 @@
    "frente": "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
    "verso": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis",
    "revisao_feedback": {
-    "sha256": "80754db5918868e5ba6d8e9413ae0785dab2889e4b96fcae6f15fc39e081aa2e",
-    "clareza": "Diz o gatilho, as células produtoras e a série que o fator estimula; as siglas LPS e G-CSF vêm explicadas (LPS por extenso, G-CSF no verso).",
+    "sha256": "bc81b3e34a550bebbc13c434ab532d568bddbaf7c64309d3cd26b3c7071e604f",
+    "clareza": "Diz o gatilho (infecção, com LPS, IL-1 e TNF por extenso), as células produtoras e a série que o fator estimula.",
     "lacunas": [
      {
       "resposta": "G-CSF",
       "pista": "main stimulant of the granulocyte series",
       "alternativa": "GM-CSF",
-      "porque_nao": "GM-CSF também age em granulócitos mas não é o principal estimulante da série (o slide dá esse papel ao G-CSF)."
+      "porque_nao": "GM-CSF também age em granulócitos mas não é o principal estimulante da série, papel do G-CSF no slide."
      }
     ],
     "destaques": {
@@ -1697,21 +1697,21 @@
    "problema": "Aprovado: explica por que a hemácia perde o núcleo (mais hemoglobina, menos consumo de oxigênio, mais deformável). Leve: \"O2\" por extenso e negrito no gancho do verso.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "2d2401a56a5a8aa29cb8cf2594a4acb52707dcf6a2451a3f4c81fcf2d4042668",
-    "clareza": "Diz o efeito da perda do núcleo (espaço para hemoglobina, menor consumo de oxigênio, tamanho e deformabilidade); alvo é a última vantagem.",
+    "sha256": "d0c65a172524fc8300f08395048b0bcbbca3685d5c7eb8bd54ebce4f1c89acf0",
+    "clareza": "Explica por que a hemácia perde o núcleo (mais hemoglobina, menos consumo de O2, mais deformável); a lacuna é a primeira vantagem.",
     "lacunas": [
      {
-      "resposta": "deformable",
-      "pista": "smaller and more",
-      "alternativa": "flexible",
-      "porque_nao": "Flexible é sinônimo de deformable e conta como a mesma resposta; nenhuma outra propriedade segue \"smaller and more\"."
+      "resposta": "hemoglobin",
+      "pista": "leaves room for more",
+      "alternativa": "cytoplasm",
+      "porque_nao": "O espaço liberado é ocupado por hemoglobina; \"cytoplasm\" não é o ganho citado na aula."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "more hemoglobin",
-       "funcao": "Destaca \"more hemoglobin\", a primeira vantagem, que abre a cadeia de benefícios."
+       "trecho": "deformable",
+       "funcao": "Destaca \"deformable\", a última vantagem; o negrito não está no alvo da lacuna."
       }
      ],
      "Extra": []
@@ -1949,21 +1949,21 @@
    "problema": "Aprovado: contrasta a afinidade tintorial dos três granulócitos e explica a origem do nome, cobrindo a questão 3e da P1 2023; o radical neutral/neutrophil é a relação ensinada, não entrega vazia.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "7885ab2cda9255afc2f41982310de42f4a2b1a787800fd574ec4f94658d2bb32",
-    "clareza": "Contrasta a afinidade tintorial de eosinófilo, basófilo e neutrófilo e explica a origem do nome; o radical neutral/neutrophil é a relação ensinada.",
+    "sha256": "d8a8ae257fdc70ccd00e7eb233b9e0fb2906473176a533f7556a5bf147750f2a",
+    "clareza": "Identifica a célula pelo critério numérico (leucócito mais numeroso) e explica a origem do nome pela afinidade fraca dos grânulos específicos por corantes ácido e básico.",
     "lacunas": [
      {
       "resposta": "neutral",
-      "pista": "neutrophil specific granules stain",
-      "alternativa": "pink",
-      "porque_nao": "Pink é a cor do eosinófilo, cujo grânulo liga o corante ácido; o neutrófilo cora com tom neutro."
+      "pista": "named for this",
+      "alternativa": "weak",
+      "porque_nao": "Weak repete o \"only weakly\" da frase e descreve a coloração, não o termo que dá nome à célula; a frase pede o adjetivo do nome, neutral."
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "neutrophil",
-       "funcao": "Destaca \"neutrophil\", o objeto do nome; contrasta com os outros dois granulócitos."
+       "trecho": "specific granules",
+       "funcao": "Destaca os grânulos específicos, o local da afinidade tintorial fraca que explica o nome do neutrófilo."
       }
      ],
      "Extra": []
@@ -2313,9 +2313,15 @@
   "autorais_graves": 16,
   "profundidade_descreve": 16
  },
- "plan_hash_final": "c3e9be4ce6402e74",
+ "plan_hash_final": "b93cdc5f31090efb",
  "segunda_passada": {
   "execucao": "2026-11-19 18:24 revisor-unico-hi04-20261119-2",
   "plan_hash": "c3e9be4ce6402e74"
- }
+ },
+ "pos_instalacao": [
+  {
+   "em": "2026-11-19",
+   "o_que": "conferência independente de formatação final: 12 ajustes + 1 de unicidade aplicados por nebli.corrige e reconferidos (54/54); análise de lacuna e negrito refeita nos cards de texto alterado"
+  }
+ ]
 }

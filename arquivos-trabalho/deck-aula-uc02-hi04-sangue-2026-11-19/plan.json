@@ -2390,8 +2390,8 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "Eosinophil granules bind the acid dye and basophil granules the basic dye, whereas <b>neutrophil</b> specific granules stain {{c1::neutral}}, which names the cell",
-    "Extra": "The P1 marked false that the name comes from neutralizing microbes",
+    "Text": "The most numerous leukocytes take up acid and basic dyes only weakly in their <b>specific granules</b>, so they are named for this {{c1::neutral}} staining",
+    "Extra": "The first exam (P1) marked false that the name comes from neutralizing microbes",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2411,7 +2411,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c88962c9389c0e37",
+   "fields_hash": "2b18b552d3e79738",
    "cards": [
     {
      "n": 1,
@@ -2523,7 +2523,7 @@
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
-    "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2543,7 +2543,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "cab93a6a802a3997",
+   "fields_hash": "e683228121f4dce3",
    "cards": [
     {
      "n": 1,
@@ -3857,8 +3857,8 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
-    "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper and cytotoxic cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+    "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3878,7 +3878,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "299eeda12c564995",
+   "fields_hash": "f1b6b975e2466ec2",
    "cards": [
     {
      "n": 1,
@@ -4630,7 +4630,7 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Primary aggregation on exposed collagen makes the {{c1::platelet plug}}<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
     "Extra": "The clot then retracts by platelet actin and myosin and is removed by plasmin",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -4651,7 +4651,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c0929f49a85d6fe3",
+   "fields_hash": "10679b641fd7e457",
    "cards": [
     {
      "n": 1,
@@ -4706,7 +4706,7 @@
    ],
    "fields": {
     "Text": "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
-    "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br>Clear round spaces in the section are adipocytes<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4726,7 +4726,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e738d180a99cb50e",
+   "fields_hash": "bc12c17290cc2000",
    "cards": [
     {
      "n": 1,
@@ -5337,8 +5337,8 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released in the vascular niche",
-    "Extra": "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, next to the endosteum",
+    "Extra": "Maturing cells are released in the vascular niche, near the sinusoids<br>The first exam (P1) marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -5358,7 +5358,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "68dc04a5be114aba",
+   "fields_hash": "720b6e6db6a00c86",
    "cards": [
     {
      "n": 1,
@@ -5553,7 +5553,7 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
+    "Text": "Outside the cell, hematopoietic growth factors bind <b>membrane receptors</b> and, through {{c1::second messengers}}, switch on genes for proliferation, differentiation and maturation",
     "Extra": "Early factors act on many lineages, late ones on a single lineage",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5574,7 +5574,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "0a990d327f357e93",
+   "fields_hash": "52c9a88f164dcf42",
    "cards": [
     {
      "n": 1,
@@ -5783,7 +5783,7 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
+    "Text": "Thrombopoietin is made at a steady rate, and its free level is set by its {{c1::removal}} by <b>platelets</b>, so it rises when platelets are few",
     "Extra": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5804,7 +5804,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5b5a6f6be5761695",
+   "fields_hash": "dfcdc8d393386f57",
    "cards": [
     {
      "n": 1,
@@ -5857,7 +5857,7 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+    "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), interleukin-1 and tumor necrosis factor make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
     "Extra": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5878,7 +5878,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "24111a4a9917ddcf",
+   "fields_hash": "f6c4a5a727fdad27",
    "cards": [
     {
      "n": 1,
@@ -6715,7 +6715,7 @@
     1487469931164
    ],
    "motivo": "A-aula: lâmina 54 da hematopoese e resumo P1",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: por que a hemácia perde o núcleo; o card da anemia pergunta o que falta ao tecido",
    "itens": [
     "F41p54",
     "F3p13",
@@ -6736,7 +6736,7 @@
     "NEBLI::run::uc02-hi04-20261119a"
    ],
    "fields": {
-    "Text": "Losing the nucleus leaves room for <b>more hemoglobin</b>, cuts the cell's own O2 use and makes it smaller and more {{c1::deformable}}",
+    "Text": "Losing the nucleus leaves room for more {{c1::hemoglobin}}, cuts the cell's own O2 use and makes it smaller and more <b>deformable</b>",
     "Extra": "A macrophage at the center of the erythroblastic island eats the extruded nuclei.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -6757,7 +6757,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "61911cc68156d9a8",
+   "fields_hash": "5d7ddeee99c11fc9",
    "cards": [
     {
      "n": 1,
@@ -7575,7 +7575,7 @@
   "compartilhados_associados": 18,
   "creditos_removidos": 17
  },
- "selection_hash": "c3e9be4ce6402e74",
+ "selection_hash": "b93cdc5f31090efb",
  "anking_compartilhados": [
   {
    "key": "sh-1791647353546",

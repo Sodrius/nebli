@@ -1,0 +1,74 @@
+{
+ "cards": {
+  "nome-neutrofilo": {
+   "campos": {
+    "Text": "The most numerous leukocytes take up acid and basic dyes only weakly in their <b>specific granules</b>, so they are named for this {{c1::neutral}} staining",
+    "Extra": "The first exam (P1) marked false that the name comes from neutralizing microbes"
+   },
+   "sha256": "d8a8ae257fdc70ccd00e7eb233b9e0fb2906473176a533f7556a5bf147750f2a"
+  },
+  "granulos-neutrofilo-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
+    "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes"
+   },
+   "sha256": "eee86db23dc8b7fd123750fa1669a8c21fa622e5d00a24f278ab5d9834da09fd"
+  },
+  "linfocitos-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper and cytotoxic cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+    "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells"
+   },
+   "sha256": "790db8cec6d38cd7ddf3be340fd3fb0a495e158ee7c1eaa335640b476b821f86"
+  },
+  "hemostasia-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Primary aggregation on exposed collagen makes the {{c1::platelet plug}}<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+    "Extra": "The clot then retracts by platelet actin and myosin and is removed by plasmin"
+   },
+   "sha256": "05a8c1c99307ce1d05cd43daa743816513fa18b3537707d136f719ea02ff97b3"
+  },
+  "medula-vermelha-amarela": {
+   "campos": {
+    "Text": "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
+    "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br>Clear round spaces in the section are adipocytes<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "5010c6e105d67786018c72d0b12c16aec3f889d783a4608624829f66aea4ba9d"
+  },
+  "nichos": {
+   "campos": {
+    "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, next to the endosteum",
+    "Extra": "Maturing cells are released in the vascular niche, near the sinusoids<br>The first exam (P1) marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "05103170b07d94a659117c214101cc5b44fd7788ceca0f8c58139d6b116eff59"
+  },
+  "fatores-crescimento": {
+   "campos": {
+    "Text": "Outside the cell, hematopoietic growth factors bind <b>membrane receptors</b> and, through {{c1::second messengers}}, switch on genes for proliferation, differentiation and maturation",
+    "Extra": "Early factors act on many lineages, late ones on a single lineage"
+   },
+   "sha256": "6f766d9489b0f340f34d2eb0201e7ef715952d063bf0c608540b3a4ac2674a58"
+  },
+  "tpo-regulacao": {
+   "campos": {
+    "Text": "Thrombopoietin is made at a steady rate, and its free level is set by its {{c1::removal}} by <b>platelets</b>, so it rises when platelets are few",
+    "Extra": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets"
+   },
+   "sha256": "5438ac4954e65f3f7aafd88bc90db0bbe62d90e9391342e2d6b465be9c51fca4"
+  },
+  "g-csf": {
+   "campos": {
+    "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), interleukin-1 and tumor necrosis factor make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+    "Extra": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis"
+   },
+   "sha256": "bc81b3e34a550bebbc13c434ab532d568bddbaf7c64309d3cd26b3c7071e604f"
+  },
+  "perda-nucleo": {
+   "campos": {
+    "Text": "Losing the nucleus leaves room for more {{c1::hemoglobin}}, cuts the cell's own O2 use and makes it smaller and more <b>deformable</b>",
+    "Extra": "A macrophage at the center of the erythroblastic island eats the extruded nuclei."
+   },
+   "sha256": "d0c65a172524fc8300f08395048b0bcbbca3685d5c7eb8bd54ebce4f1c89acf0"
+  }
+ }
+}

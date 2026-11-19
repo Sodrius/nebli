@@ -1,0 +1,548 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-hi04-2026-11-19T18:29:45"
+ },
+ "cards": {
+  "conjuntivo-circulante": {
+   "nid": 1795123604348,
+   "sha256": "6badf2aa6612e5f27a8dd83fdc5e5ba5004126453c34d843569768d215e1595e",
+   "cards": [
+    1795123604350
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'plasma' única, negrito em connective tissue, verso curto com o volume."
+  },
+  "funcoes-org": {
+   "nid": 1795123604664,
+   "sha256": "24c1b4e0c42bd416778112092d79b62fa69a73a50b761bc396bb6d7cdc333f27",
+   "cards": [
+    1795123604664
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com três linhas, critério antes da lacuna, c1 único; verso explica por que hemostasia não é resposta separada."
+  },
+  "hematocrito": {
+   "nid": 1795123604918,
+   "sha256": "2138864d30bc58eee4576a788a35fa79446a8ada40345570bd2f6a40f040a873",
+   "cards": [
+    1795123604918
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura refeita com a base do tubo inteira e a chave da fração de hemácias à direita, legível; frente com lacuna 'hematocrit' única e negrito em density."
+  },
+  "plasma-composicao": {
+   "nid": 1795123605170,
+   "sha256": "f0fcbdb6728e3f9228ad5b783ef7998870ebdb4e7245236171006c09741aab22",
+   "cards": [
+    1795123605170
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas numéricas no mesmo índice com negrito em proteins; verso com porquê."
+  },
+  "proteinas-plasma-org": {
+   "nid": 1795123605418,
+   "sha256": "5b20f737c094ada15e6212664c4bb9020bb7eedda88489508339dd96c9e61d2e",
+   "cards": [
+    1795123605418
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Três linhas com papel visível e c1 único, negrito só no título, verso curto."
+  },
+  "trombina-fibrina": {
+   "nid": 1795123605668,
+   "sha256": "0130feaa9adfb2d10572f1bd3a1bf8c50cbb66b9891b1580568131b277140a61",
+   "cards": [
+    1795123605668
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Cadeia protrombina, trombina e fibrina com lacuna única 'fibrin', negrito em prothrombin."
+  },
+  "soro-plasma": {
+   "nid": 1795123605915,
+   "sha256": "37d50a34010715e614443cd4f4a02d737abc24600eae75f2ade6aaa40206d366",
+   "cards": [
+    1795123605915
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'serum' com mecanismo (fibrinogênio gasto), negrito em fibrinogen; figura de tubos legível, com moldura vermelha do slide que não atrapalha."
+  },
+  "romanowsky": {
+   "nid": 1795123606170,
+   "sha256": "1d2637acdc3b0f1aedf08ac45cd89a0162a11cd10ee0d857d0e14ff9afd9d27f",
+   "cards": [
+    1795123606170
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'eosin' única, negrito em Romanowsky, verso com termo azurophilic."
+  },
+  "membrana-hemacia": {
+   "nid": 1795123608248,
+   "sha256": "a5d45ba65c307783ee9ef2692800e67f4d07281345def9db8cb96e40aa6f199f",
+   "cards": [
+    1795123608248
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'spectrin' com mecanismo; figura do citoesqueleto rotulada e legível; início da frase sem sujeito explícito mas o fim traz 'red cells'."
+  },
+  "hemacia-acidofila": {
+   "nid": 1795123608492,
+   "sha256": "dd3d2143c72f9d48b222402263b1cfce04b45430ac07204f2fc09a9c95efd277",
+   "cards": [
+    1795123608493
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'acidophilic' com o porquê (proteína básica liga corante ácido), negrito em basic protein."
+  },
+  "anemia": {
+   "nid": 1795123609318,
+   "sha256": "19997edce8dd9d6baa98fda3d28803e8d8d552daf854b06d64ef754e7bb83818",
+   "cards": [
+    1795123609318
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hemoglobin' única, contexto 'red cell count is normal' elimina outras respostas, verso curto."
+  },
+  "bilirrubina": {
+   "nid": 1795123609567,
+   "sha256": "5818d32b9b75ecf754d32f7692fe0226984e634b98fa98015acaf3e750d4fe2c",
+   "cards": [
+    1795123609568
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'bilirubin' única, negrito em heme, verso curto."
+  },
+  "reticulocito-poucos": {
+   "nid": 1795123610319,
+   "sha256": "bd9fc5f6042aecc15e44a00171c547338cef965944338a07dfba37f0116e085f",
+   "cards": [
+    1795123610319
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica com porquê (cerca de um dia), negrito em about a day."
+  },
+  "granulocitos-org": {
+   "nid": 1795123610992,
+   "sha256": "e626c12dac13a8d3424ee4abfc3b48b65dd9ca866af015d58aef7e0093b4f2bf",
+   "cards": [
+    1795123610992
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas complementares no mesmo índice, negrito em Agranulocytes, verso diferencia granulócitos."
+  },
+  "neutrofilo-nucleo": {
+   "nid": 1795123611242,
+   "sha256": "39f1c08b701ada5ccea7ccc5b85d414adc608860541256e8b7dc6a0952c0024f",
+   "cards": [
+    1795123611242
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna '2 to 5' única, negrito em lobes, verso com porquê do desvio à esquerda."
+  },
+  "cromatina-sexual": {
+   "nid": 1795123611995,
+   "sha256": "f2130194a8b56758dd098b874ecf5014e5742a0a1df7157ce68ca9ecf697a8e8",
+   "cards": [
+    1795123611995
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'Barr body' única, negrito em drumstick, verso curto."
+  },
+  "nome-neutrofilo": {
+   "nid": 1795123612491,
+   "sha256": "d8a8ae257fdc70ccd00e7eb233b9e0fb2906473176a533f7556a5bf147750f2a",
+   "cards": [
+    1795123612491
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente sem a palavra 'neutrophil' (usa 'most numerous leukocytes'), então o radical não entrega; lacuna 'neutral' única induzida por 'acid and basic dyes only weakly', negrito em specific granules, sem figura."
+  },
+  "granulos-neutrofilo-org": {
+   "nid": 1795123613065,
+   "sha256": "eee86db23dc8b7fd123750fa1669a8c21fa622e5d00a24f278ab5d9834da09fd",
+   "cards": [
+    1795123613065
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sem figura, sem o círculo vermelho; organizador de três linhas com critério visível, c1 único e verso com sinonímia primário e secundário."
+  },
+  "diapedese": {
+   "nid": 1795123613318,
+   "sha256": "38cddef0fa7fe3b9e24af5c49a127f8a00b8a3d7e575626de06c14789766db54",
+   "cards": [
+    1795123613318
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'diapedesis' única, negrito em amoeboid, verso com quimiotaxia."
+  },
+  "eosinofilo-granulos": {
+   "nid": 1795123613817,
+   "sha256": "5ee27270c987ec3ea0188b220103b8ebe8f7a358a9554b2d6f2926359a5ec54c",
+   "cards": [
+    1795123613817
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'major basic protein' (3 palavras), negrito em crystalloid core, verso curto."
+  },
+  "identifica-granulocito-org": {
+   "nid": 1795123614635,
+   "sha256": "dad683795f7c54c6cddf25f5b923e011d37202c40245feed3e607031efe470a0",
+   "cards": [
+    1795123614635
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de identificação com critério visível, c1 único, negrito só no título."
+  },
+  "basofilo-aspecto": {
+   "nid": 1795123615492,
+   "sha256": "8a8526b1f285a6db8b751acaaf04d7179701045c0a661ab0fb086c52d652dd29",
+   "cards": [
+    1795123615492
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'basic' com o porquê (heparina ácida), negrito em heparin; micrografia focal, pequena (205 px) mas legível."
+  },
+  "basofilo-mastocito": {
+   "nid": 1795123616241,
+   "sha256": "4b85620b5a267948b1c212af4a8a0e0c75e6a78c531c7ab1dcaea092122bb286",
+   "cards": [
+    1795123616241
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'connective tissue' única com contraste, negrito em mast cells, verso curto."
+  },
+  "linfocito-funcional": {
+   "nid": 1795123616492,
+   "sha256": "903101cba3980f2978eed76549e402185ac6689e03da437f930bfd2f21aaf94c",
+   "cards": [
+    1795123616492
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'lymphocytes' única, negrito em functional cells, verso diferencia monócitos."
+  },
+  "linfocito-pequeno": {
+   "nid": 1795123617068,
+   "sha256": "e1a5c0c9d3bf9b5a84a4c279a802dc755f90182ac838f3d2119195a073e2b7df",
+   "cards": [
+    1795123617068
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'red cell' como régua de tamanho, negrito em small lymphocyte; micrografia focal e pequena (205 px) mas legível."
+  },
+  "linfocito-recircula": {
+   "nid": 1795123617818,
+   "sha256": "0708e83110493f247e2bf9ec199abf9a48de83dbc7e132e9bcfdec1da711ffc7",
+   "cards": [
+    1795123617818
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'lymphocytes' única por contraste, negrito em recirculate, verso curto."
+  },
+  "linfocitos-org": {
+   "nid": 1795123618068,
+   "sha256": "790db8cec6d38cd7ddf3be340fd3fb0a495e158ee7c1eaa335640b476b821f86",
+   "cards": [
+    1795123618068
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente encurtada (cerca de 28 palavras), CD4 e CD8 com extenso movidos ao verso; organizador com c1 único e sublinhado em without."
+  },
+  "monocito-nao-terminal": {
+   "nid": 1795123619143,
+   "sha256": "3070113b54d2aa657c220387e1f3fd6d18f7180d6efd1fc192795f7e9f7fd9e0",
+   "cards": [
+    1795123619143
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'terminal' com contraste e negrito em still differentiate; verso registra a divergência de fontes sobre o tempo no sangue."
+  },
+  "monocito-maior": {
+   "nid": 1795123619393,
+   "sha256": "64f189b04cc85d21ae7e3a6efec3d5c44962cc531e41faf1f1277a928e531f36",
+   "cards": [
+    1795123619394
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura nova de 860 px, monócito com núcleo em rim e hemácias vizinhas para comparar tamanho, nítida e focal; lacuna 'euchromatin' única."
+  },
+  "plaquetas-contagem": {
+   "nid": 1795123620144,
+   "sha256": "ebd03b187305d93d81510a3a597522f2f163d32f61e8a1525e75bfe275f8a736",
+   "cards": [
+    1795123620144
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna '150 to 450' única, sublinhado em about 10 days, verso curto."
+  },
+  "plaqueta-estrutura": {
+   "nid": 1795123620714,
+   "sha256": "5c456aed482ec9285dcf43ca77034fee75bd2f72f7967b1712bacb50fa2046be",
+   "cards": [
+    1795123620714
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hyalomere' única, negrito em marginal bundle; esquema rotulado legível."
+  },
+  "hemostasia-org": {
+   "nid": 1795123620969,
+   "sha256": "05a8c1c99307ce1d05cd43daa743816513fa18b3537707d136f719ea02ff97b3",
+   "cards": [
+    1795123620969
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Linha 1 agora 'Primary aggregation on exposed collagen makes the platelet plug', com lacuna 'platelet plug' que o critério induz; três lacunas c1, ADP explicado."
+  },
+  "medula-vermelha-amarela": {
+   "nid": 1795123621218,
+   "sha256": "5010c6e105d67786018c72d0b12c16aec3f889d783a4608624829f66aea4ba9d",
+   "cards": [
+    1795123621218
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura só da micrografia, grande e focal; o verso explica que os espaços claros redondos são adipócitos, o que dá sentido aos asteriscos. Lacuna 'adipocytes' única."
+  },
+  "celulas-terminais": {
+   "nid": 1795123621968,
+   "sha256": "19e2e974c62e6292a1068b6ba66476495acbd54c48c8d97636d5d24d9dafdd15",
+   "cards": [
+    1795123621968
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hematopoiesis' única, negrito em unable to divide."
+  },
+  "sitios-org": {
+   "nid": 1795123622217,
+   "sha256": "f572e4794686bdeac1877041e473e48e13edc896185cc727a2fd473a2f46d1cd",
+   "cards": [
+    1795123622217
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador por período com c1 único; gráfico rotulado legível."
+  },
+  "blasto-morfologia": {
+   "nid": 1795123623142,
+   "sha256": "5444ffeeb7a5de98173b7e88507879d079e4a3ca76f01fda67b2d6c1aad7edfe",
+   "cards": [
+    1795123623142
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'blast' única, negrito em lineage-specific, verso curto."
+  },
+  "nichos": {
+   "nid": 1795123623392,
+   "sha256": "05103170b07d94a659117c214101cc5b44fd7788ceca0f8c58139d6b116eff59",
+   "cards": [
+    1795123623393
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente sem o nicho vascular (agora só 'next to the endosteum'), então 'osteoblastic' não sai por oposição; 'P1' explicado como primeiro exame; figura de nichos rotulada legível."
+  },
+  "medula-estroma": {
+   "nid": 1795123623642,
+   "sha256": "8093fd79f2508cc79cb2a6978c4acd4af84f753e4959610d0ef7283cc0e735a7",
+   "cards": [
+    1795123623642
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'sinusoid' única, negrito em reticular cells, verso com função."
+  },
+  "sangue-periferico": {
+   "nid": 1795123623892,
+   "sha256": "86f672bc9f52ebcfde3efc383a4d018248eff2d1d5b70bf826514b98b9038dd6",
+   "cards": [
+    1795123623892
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'erythrocytes' única, negrito em peripheral blood, verso curto."
+  },
+  "fatores-crescimento": {
+   "nid": 1795123624144,
+   "sha256": "6f766d9489b0f340f34d2eb0201e7ef715952d063bf0c608540b3a4ac2674a58",
+   "cards": [
+    1795123624144
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna agora em 'second messengers', nome decorável e único; negrito em membrane receptors, verso curto."
+  },
+  "epo": {
+   "nid": 1795123624393,
+   "sha256": "84e689abb84a0075fc065a0b72a60685244b32fe29a2bb1df95f35d7538da029",
+   "cards": [
+    1795123624393
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'apoptosis' única, negrito em kidney, verso com HIF-1α explicado."
+  },
+  "tpo-regulacao": {
+   "nid": 1795123624967,
+   "sha256": "5438ac4954e65f3f7aafd88bc90db0bbe62d90e9391342e2d6b465be9c51fca4",
+   "cards": [
+    1795123624967
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'removal' com o mecanismo explícito, negrito em platelets, verso com TPO expandido."
+  },
+  "g-csf": {
+   "nid": 1795123625219,
+   "sha256": "bc81b3e34a550bebbc13c434ab532d568bddbaf7c64309d3cd26b3c7071e604f",
+   "cards": [
+    1795123625219
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Extensos de interleukin-1 e tumor necrosis factor agora na frente; lacuna 'G-CSF' única, negrito em Infection e sublinhado em granulocyte."
+  },
+  "fatores-transcricao": {
+   "nid": 1795123625470,
+   "sha256": "69e6b286c091250f98421ecde3a5814aba90cbb336b4bafa24d6601e315e7b38",
+   "cards": [
+    1795123625470
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'transcription' única, negrito em Inside the nucleus, verso curto."
+  },
+  "b12-folato": {
+   "nid": 1795123625719,
+   "sha256": "b7df27b2bfc83a5252411b64d555b98206ae482a83d8f72c93f61c6604209aab",
+   "cards": [
+    1795123625720
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'vitamin B12' única, negrito em DNA synthesis, verso curto."
+  },
+  "fatores-fonte-org": {
+   "nid": 1795123625968,
+   "sha256": "f716bcc13c1c96da13e16898e9583e2c6c0b7b84fe6536b1cb72c4c2489bdcf1",
+   "cards": [
+    1795123625968
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador por fonte com c1 único, sigla G-CSF explicada no verso."
+  },
+  "diferenciacao-geral": {
+   "nid": 1795123627641,
+   "sha256": "f2c267f375d147d24739916425a0d0232f02820be0f20caa13bc5ae22c7bdae8",
+   "cards": [
+    1795123627641
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'heterochromatic' única, negrito em nucleus shrinks, verso curto."
+  },
+  "eritroide-org": {
+   "nid": 1795123627893,
+   "sha256": "4035306e1ef2f78f8dafa7dd2a7fb50a05520d9ef7b756282a24a6e7472ffacf",
+   "cards": [
+    1795123627893
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador das etapas médias com critério visível, c1 único; figura rotulada legível."
+  },
+  "perda-nucleo": {
+   "nid": 1795123628142,
+   "sha256": "d0c65a172524fc8300f08395048b0bcbbca3685d5c7eb8bd54ebce4f1c89acf0",
+   "cards": [
+    1795123628142
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna agora em 'hemoglobin', nome único; 'deformable' ficou em negrito como pista, verso com o macrófago da ilhota."
+  },
+  "mieloide-org": {
+   "nid": 1795123628392,
+   "sha256": "23a37ae1203ab827da9c7cee4e2763176fc5d5a7379575046b76108267ae8fd7",
+   "cards": [
+    1795123628392
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador da maturação granulocítica com critério por linha; figura rotulada legível."
+  },
+  "desvio-esquerda": {
+   "nid": 1795123628713,
+   "sha256": "92a8642249b57eee4aedb7966c931872f333af6e47df97d974ebac851e5154d9",
+   "cards": [
+    1795123628713
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'left shift' única, negrito em immature forms."
+  },
+  "megacariocito-endomitose": {
+   "nid": 1795123628968,
+   "sha256": "366df10d22cde5e6ffbec120bee647fc64f0de3271178e20628e5f9e2909e3a7",
+   "cards": [
+    1795123628968
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'endomitosis' única, negrito em without dividing."
+  },
+  "proplaquetas": {
+   "nid": 1795123629220,
+   "sha256": "5d9653bb8d26a1b6656bb9988097340aa591a1dc52d9c32cd709ea419af2a890",
+   "cards": [
+    1795123629220
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'sinusoids' única, negrito em long processes."
+  },
+  "reserva-neutrofilos": {
+   "nid": 1795123629469,
+   "sha256": "d6ba144dee5718c842dd5db7cf1014ec858b1d477a7a5487fa568917ae49cb20",
+   "cards": [
+    1795123629469
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'reserve' única, negrito em waiting, verso com contraste."
+  }
+ }
+}

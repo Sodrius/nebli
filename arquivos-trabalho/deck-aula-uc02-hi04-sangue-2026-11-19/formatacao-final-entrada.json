@@ -195,10 +195,10 @@
     "nome-neutrofilo": {
       "nid": 1795123612491,
       "campos": {
-        "Text": "Eosinophil granules bind the acid dye and basophil granules the basic dye, whereas <b>neutrophil</b> specific granules stain {{c1::neutral}}, which names the cell",
-        "Extra": "The P1 marked false that the name comes from neutralizing microbes"
+        "Text": "The most numerous leukocytes take up acid and basic dyes only weakly in their <b>specific granules</b>, so they are named for this {{c1::neutral}} staining",
+        "Extra": "The first exam (P1) marked false that the name comes from neutralizing microbes"
       },
-      "sha256": "7885ab2cda9255afc2f41982310de42f4a2b1a787800fd574ec4f94658d2bb32",
+      "sha256": "d8a8ae257fdc70ccd00e7eb233b9e0fb2906473176a533f7556a5bf147750f2a",
       "cards": [
         1795123612491
       ],
@@ -208,13 +208,13 @@
       "nid": 1795123613065,
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
-        "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+        "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes"
       },
-      "sha256": "d36485650cd1a390c9b0d3d42252514161a44effef1384de67ef8015e1474840",
+      "sha256": "eee86db23dc8b7fd123750fa1669a8c21fa622e5d00a24f278ab5d9834da09fd",
       "cards": [
         1795123613065
       ],
-      "tem_imagem": true
+      "tem_imagem": false
     },
     "diapedese": {
       "nid": 1795123613318,
@@ -315,10 +315,10 @@
     "linfocitos-org": {
       "nid": 1795123618068,
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper (CD4) and cytotoxic (CD8) cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
-        "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules"
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper and cytotoxic cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+        "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells"
       },
-      "sha256": "9bfe503275005313f29990041090600c60d40a08a4951889cf821ba060bfe917",
+      "sha256": "790db8cec6d38cd7ddf3be340fd3fb0a495e158ee7c1eaa335640b476b821f86",
       "cards": [
         1795123618068
       ],
@@ -375,10 +375,10 @@
     "hemostasia-org": {
       "nid": 1795123620969,
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen: {{c1::plug}} (primary aggregation)<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Primary aggregation on exposed collagen makes the {{c1::platelet plug}}<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
         "Extra": "The clot then retracts by platelet actin and myosin and is removed by plasmin"
       },
-      "sha256": "b443986a2e9b5ec22075a79c2f5503876ac4320ac7b133972fb0ba070b603524",
+      "sha256": "05a8c1c99307ce1d05cd43daa743816513fa18b3537707d136f719ea02ff97b3",
       "cards": [
         1795123620969
       ],
@@ -388,9 +388,9 @@
       "nid": 1795123621218,
       "campos": {
         "Text": "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
-        "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">"
+        "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br>Clear round spaces in the section are adipocytes<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">"
       },
-      "sha256": "5d94e1663f877fe8c83d6e0f355245d42eec037508b226857061977c919dd060",
+      "sha256": "5010c6e105d67786018c72d0b12c16aec3f889d783a4608624829f66aea4ba9d",
       "cards": [
         1795123621218
       ],
@@ -435,10 +435,10 @@
     "nichos": {
       "nid": 1795123623392,
       "campos": {
-        "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released in the vascular niche",
-        "Extra": "The P1 marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+        "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, next to the endosteum",
+        "Extra": "Maturing cells are released in the vascular niche, near the sinusoids<br>The first exam (P1) marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
       },
-      "sha256": "658a0c066f43f96df0fc32a677726d74603436d2dd7b21c24cef07da87b55d43",
+      "sha256": "05103170b07d94a659117c214101cc5b44fd7788ceca0f8c58139d6b116eff59",
       "cards": [
         1795123623393
       ],
@@ -471,10 +471,10 @@
     "fatores-crescimento": {
       "nid": 1795123624144,
       "campos": {
-        "Text": "Outside the cell, hematopoietic {{c1::growth factors}} bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and maturation",
+        "Text": "Outside the cell, hematopoietic growth factors bind <b>membrane receptors</b> and, through {{c1::second messengers}}, switch on genes for proliferation, differentiation and maturation",
         "Extra": "Early factors act on many lineages, late ones on a single lineage"
       },
-      "sha256": "946dc541d15dcf648e4d65080b9ea8e31c11d9e2e2784d1f7240ba8017393d34",
+      "sha256": "6f766d9489b0f340f34d2eb0201e7ef715952d063bf0c608540b3a4ac2674a58",
       "cards": [
         1795123624144
       ],
@@ -495,10 +495,10 @@
     "tpo-regulacao": {
       "nid": 1795123624967,
       "campos": {
-        "Text": "Thrombopoietin is made {{c1::constitutively}} and its free level is set by <b>removal</b> by platelets, so it rises when platelets are few and megakaryocyte output increases",
+        "Text": "Thrombopoietin is made at a steady rate, and its free level is set by its {{c1::removal}} by <b>platelets</b>, so it rises when platelets are few",
         "Extra": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets"
       },
-      "sha256": "d69baf033d2be3a5fe46d8a85273c911c31999084419c2548c4ea8630a97e067",
+      "sha256": "5438ac4954e65f3f7aafd88bc90db0bbe62d90e9391342e2d6b465be9c51fca4",
       "cards": [
         1795123624967
       ],
@@ -507,10 +507,10 @@
     "g-csf": {
       "nid": 1795123625219,
       "campos": {
-        "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), IL-1 and TNF make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+        "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), interleukin-1 and tumor necrosis factor make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
         "Extra": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis"
       },
-      "sha256": "80754db5918868e5ba6d8e9413ae0785dab2889e4b96fcae6f15fc39e081aa2e",
+      "sha256": "bc81b3e34a550bebbc13c434ab532d568bddbaf7c64309d3cd26b3c7071e604f",
       "cards": [
         1795123625219
       ],
@@ -579,10 +579,10 @@
     "perda-nucleo": {
       "nid": 1795123628142,
       "campos": {
-        "Text": "Losing the nucleus leaves room for <b>more hemoglobin</b>, cuts the cell's own O2 use and makes it smaller and more {{c1::deformable}}",
+        "Text": "Losing the nucleus leaves room for more {{c1::hemoglobin}}, cuts the cell's own O2 use and makes it smaller and more <b>deformable</b>",
         "Extra": "A macrophage at the center of the erythroblastic island eats the extruded nuclei."
       },
-      "sha256": "2d2401a56a5a8aa29cb8cf2594a4acb52707dcf6a2451a3f4c81fcf2d4042668",
+      "sha256": "d0c65a172524fc8300f08395048b0bcbbca3685d5c7eb8bd54ebce4f1c89acf0",
       "cards": [
         1795123628142
       ],

@@ -1,0 +1,131 @@
+[
+ {
+  "nid": 1795123604918,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Centrifuged blood with anticoagulant settles by <b>density</b>, and the fraction of its volume taken by the red bottom layer of erythrocytes is the {{c1::hematocrit}}",
+   "Extra": "About 39 to 50% in men and 35 to 45% in women<br>A thin grey layer of leukocytes and platelets lies above it<br><br><img src=\"hi04-hematocrito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi04-sangue-2026-11-19/img/hi04-hematocrito.png"
+  ]
+ },
+ {
+  "nid": 1795123612491,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Neutrophil <b>specific granules</b> take up {{c1::neither}} the acid nor the basic dye well, which names the cell",
+   "Extra": "The first exam (P1) marked false that the name comes from neutralizing microbes"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123613065,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
+   "Extra": "Specific granules are also called secondary, and azurophilic ones primary<br>NADPH oxidase adds reactive oxygen species that kill engulfed microbes"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123618068,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Differentiate into plasma cells that make antibodies: {{c1::B}} cells<br>Helper and cytotoxic cells that need antigen priming: {{c1::T}} cells<br>Lyse infected and tumor cells <u>without</u> priming: {{c1::NK}} cells</div>",
+   "Extra": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123619393,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Monocytes are the <b>largest</b> leukocytes in a smear, with room for over two red cells, and their kidney-shaped nucleus looks pale because it is rich in {{c1::euchromatin}}",
+   "Extra": "Loose chromatin fits a cell that is not terminal<br><br><img src=\"hi04-id-monocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi04-sangue-2026-11-19/img/hi04-id-monocito.png"
+  ]
+ },
+ {
+  "nid": 1795123620969,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Primary aggregation on exposed collagen makes the {{c1::platelet plug}}<br>Release {{c1::ADP}} (adenosine diphosphate) that recruits more platelets: secondary aggregation<br>With fibrin, trap cells: {{c1::clot}}</div>",
+   "Extra": "The clot then retracts by platelet actin and myosin and is removed by plasmin"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123621218,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
+   "Extra": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br>Clear round spaces in the section are adipocytes<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi04-sangue-2026-11-19/img/hi04-medula.png"
+  ]
+ },
+ {
+  "nid": 1795123623392,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Anchored to the matrix by adhesion molecules, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, next to the endosteum",
+   "Extra": "Maturing cells are released in the vascular niche, near the sinusoids<br>The first exam (P1) marked false that the osteoblastic niche matures and releases blood cells<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123624144,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Outside the cell, hematopoietic growth factors bind <b>membrane receptors</b> and, through {{c1::second messengers}}, switch on genes for proliferation, differentiation and maturation",
+   "Extra": "Early factors act on many lineages, late ones on a single lineage"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123624967,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Thrombopoietin is made at a steady rate, and its free level is set by its {{c1::removal}} by <b>platelets</b>, so it rises when platelets are few",
+   "Extra": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123625219,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<b>Infection</b> products such as lipopolysaccharide (LPS), interleukin-1 and tumor necrosis factor make endothelium, fibroblasts and macrophages release the main stimulant of the <u>granulocyte</u> series, {{c1::G-CSF}}",
+   "Extra": "G-CSF = granulocyte colony-stimulating factor<br>It also activates neutrophils and delays their apoptosis"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795123628142,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Losing the nucleus leaves room for more {{c1::hemoglobin}}, cuts the cell's own O2 use and makes it smaller and more <b>deformable</b>",
+   "Extra": "A macrophage at the center of the erythroblastic island eats the extruded nuclei."
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ }
+]
