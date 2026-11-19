@@ -21,7 +21,7 @@
  ],
  "uv-pele": [
   "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone",
-  "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br>The lecture shows tanning beds advertised as about 1000 times stronger than sunlight.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "uvr-corte": [
   "To remove a thymine dimer, E. coli <b>UvrABC</b> excinuclease cuts the damaged strand {{c1::8}} nucleotides on the 5' side and {{c1::4}} on the 3' side",
@@ -53,7 +53,7 @@
  ],
  "f-receptora": [
   "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself",
-  "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population.<br><br><img src=\"u2bm01-s37.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population."
  ],
  "mcclintock": [
   "In the 1950s, <b>Barbara McClintock</b> showed in maize that genes can move within the genome, the discovery of {{c1::transposons}}",
@@ -74,5 +74,9 @@
  "sitio-especifico": [
   "Recombination that needs <b>long</b> matching sequences, paired by RecA, is {{c1::homologous}}, whereas swapping <b>short</b> sequences recognized by a recombinase, as in λ integration, is {{c1::site-specific}}",
   "RecA (Rad51 in eukaryotes) uses single-stranded DNA to find the matching molecule.<br>In site-specific recombination the recombinase, not long homology, selects the site, as the integrase does at attP and attB."
+ ],
+ "transposon-passivo": [
+  "Unlike a plasmid, a <b>transposon</b> has no {{c1::origin of replication}} of its own, so it is copied passively whenever the DNA it sits in is replicated",
+  "Plasmids are replicons because they carry their own origin.<br>Transposons are the simplest molecular parasites."
  ]
 }

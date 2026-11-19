@@ -1,0 +1,334 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "claude-sonnet-gate12-u2bm02-20261119-1"
+ },
+ "cards": {
+  "clone": {
+   "nid": 1795106518293,
+   "sha256": "b2102a1924f7143e08447d0ba0b712ddf1643c2200b0c070894e97aea0de72ce",
+   "cards": [
+    1795106518293
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'colony' de uma palavra; negrito só em molecular cloning (o universo); verso de uma linha com o porquê da cópia idêntica, sem hífen, travessão ou ponto e vírgula.",
+   "imagem_vista": false
+  },
+  "enzimas-celula": {
+   "nid": 1795106518530,
+   "sha256": "e08e5834bc5b38b7e4256406992e3ed3d0d20fba1098333caf0eabba618d1c37",
+   "cards": [
+    1795106518530
+   ],
+   "veredito": "aprovado",
+   "analise": "O verso só repete a frente (milhares de nucleotídeos por hora) e não agrega nada; o negrito está em 'DNA', palavra genérica que não discrimina. Negrito passa para o trecho que carrega a ideia e o verso ganha o como. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "DNA is easy to study: a <b>chosen region</b> can be isolated, obtained in large amounts and {{c1::sequenced}} at thousands of nucleotides per hour",
+    "verso": "A chosen region is isolated by cloning or PCR and then read by Sanger sequencing."
+   }
+  },
+  "usos": {
+   "nid": 1795106518784,
+   "sha256": "ced3f260f780d84ddbbd79fb70b924c39b3af3b1d69c759bddb59ed54f22f3c5",
+   "cards": [
+    1795106518784
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título em negrito, linha vazia e três lacunas c1 de uma palavra, cada uma com critério visível sem entregar a resposta; verso de três linhas diretas sem hífen.",
+   "imagem_vista": false
+  },
+  "dois-estagios": {
+   "nid": 1795106519031,
+   "sha256": "f3f596ff25eb3756fb9028c7defd31e221d9bfd556b32202baa09544bf4bf816",
+   "cards": [
+    1795106519031
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e três lacunas curtas (vector, transformation, transformant), critérios distintos; verso de duas linhas explica insert e vetor sem repetir a frente.",
+   "imagem_vista": false
+  },
+  "mullis": {
+   "nid": 1795106519282,
+   "sha256": "c3aba68cb9a4c0991f5ea73bd87c2ebb0f82783c8608f581e688be9553ff7980",
+   "cards": [
+    1795106519282
+   ],
+   "veredito": "aprovado",
+   "analise": "Sigla PCR com nome por extenso em negrito; lacuna única no sobrenome Mullis; verso de duas linhas curtas com Nobel e utilidade da amostra mínima.",
+   "imagem_vista": false
+  },
+  "taq": {
+   "nid": 1795106519532,
+   "sha256": "42f3924c15297248c062fb5c2cda5d15b16ba96d542b2a490ef3dfad8bd87e1d",
+   "cards": [
+    1795106519532
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'Taq'; negrito na pista (hot-spring bacterium). Figura u2bm02-s16 aberta: duas curvas de atividade (DNA pol I 38 C e Taq pol 72 C), focal, legível, sem fonte; texto acima da imagem.",
+   "imagem_vista": true
+  },
+  "taq-erro": {
+   "nid": 1795106519831,
+   "sha256": "4a97f410fcd57080d95d9426b507e3c065763c8abe5e236f386613a7f2663437",
+   "cards": [
+    1795106519831
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica única (20,000) sem pista na frase; negrito em Pfu e Taq, que se opõem; verso de duas linhas explica a exonuclease 3'→5' (revisão de leitura) e o vizinho.",
+   "imagem_vista": false
+  },
+  "bordas": {
+   "nid": 1795106520095,
+   "sha256": "6ef7e7e3f0eda7ad86ca7b2fd99d77b41f829fae1293b18b4f7a75f4b47d4a6b",
+   "cards": [
+    1795106520095
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'primers' única, resposta não aparece na frente; negrito em on both sides e sublinhado em already known, que discriminam; verso de duas linhas.",
+   "imagem_vista": false
+  },
+  "ciclo-temp": {
+   "nid": 1795106520333,
+   "sha256": "7ee1f338730eecebdcb1027369c071c774f8622d96dbd82d53d11ea316ddf2c7",
+   "cards": [
+    1795106520333
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com três lacunas de temperatura, uma por etapa; verso de três linhas com o porquê. Figura u2bm02-s20 aberta: ciclo desnaturação, anelamento, extensão com 25-35 ciclos, legível, focal, sem fonte, abaixo do texto.",
+   "imagem_vista": true
+  },
+  "dobra": {
+   "nid": 1795106520584,
+   "sha256": "cf831236e266270d49ad3e0629147f9f0f1fd7ba9e2db36243b5ed535b59698a",
+   "cards": [
+    1795106520584
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 2ⁿ com o porquê (molde) no negrito template; verso de duas linhas corretas (cópias delimitadas surgem no ciclo 3). Figura u2bm02-s25 aberta: amplicons por ciclo e tabela, legível e focal, sem legenda de fonte.",
+   "imagem_vista": true
+  },
+  "str": {
+   "nid": 1795106520832,
+   "sha256": "4a03aa8b8739b66bf30baf8061d0ec2cb900788b9c2fd3d446eca0e6ec3695e9",
+   "cards": [
+    1795106520832
+   ],
+   "veredito": "aprovado",
+   "analise": "PCR escrito por extenso com sigla; sublinhado em length differs between people induz a resposta; lacuna 'short tandem repeats' de três palavras; verso de uma linha com o porquê do padrão de bandas.",
+   "imagem_vista": false
+  },
+  "metilacao": {
+   "nid": 1795106521083,
+   "sha256": "a7c9ca9a42459731dee920f987be8d83b0977ee7df8828f0ee6cd5eb4f0bfc75",
+   "cards": [
+    1795106521083
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'methyl'; negrito em phage DNA, o alvo. Figura u2bm02-s29 aberta: metilação do GATATC que impede o corte e estrutura da adenina metilada, legível e focal, sem fonte; texto acima da imagem.",
+   "imagem_vista": true
+  },
+  "tipo-ii": {
+   "nid": 1795106521331,
+   "sha256": "b075a8f710534fa9abe8546f01fe698163ac24b0905f2a36e223207c98d7348b",
+   "cards": [
+    1795106521332
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'type II' de duas palavras, única, com o porquê (corte dentro do sítio palindrômico, extremidades previsíveis); negrito em restriction enzymes; verso de uma linha.",
+   "imagem_vista": false
+  },
+  "reto-coesivo": {
+   "nid": 1795106643556,
+   "sha256": "1241b2f4cb20a4fc3517e8fa0092761f47d1261e166dfaf6cad2dc86d92f6af6",
+   "cards": [
+    1795106643556
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'sticky' única, contraste blunt x sticky pelo eixo de simetria em negrito. Figura u2bm02-s34 aberta: palíndromo com pontos de clivagem fora do eixo e rótulos legíveis, sem fonte; verso de duas linhas com exemplos de enzimas.",
+   "imagem_vista": true
+  },
+  "nomenclatura": {
+   "nid": 1795106643884,
+   "sha256": "3b0e28afcd0a4cbf8d708c057f3c03158badf734fccb46a695cd88da5bf3d44b",
+   "cards": [
+    1795106643884
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única de duas palavras (Haemophilus influenzae), regra de nomenclatura explicada no verso de duas linhas; negrito só em HindIII.",
+   "imagem_vista": false
+  },
+  "gel": {
+   "nid": 1795106644133,
+   "sha256": "2c84d724bc3a0f55ae9362c3317e7b7e758366a014f669d1b98693af69c6c913",
+   "cards": [
+    1795106644133
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'positive' única com o porquê (fosfatos negativos); verso de duas linhas. Figura u2bm02-s38 aberta: cuba com poços, polos - e + e migração dos menores, legível e focal; a frase do próprio esquema fica dentro do desenho, não é legenda de fonte.",
+   "imagem_vista": true
+  },
+  "brometo": {
+   "nid": 1795106644379,
+   "sha256": "5449ad906910cd71a18593c35f1e95fe2356d7e76ff7e3205c4f040088ce9b8c",
+   "cards": [
+    1795106644379
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'UV', negrito em Ethidium bromide; verso de uma linha explicativa. Figura u2bm02-s40 aberta: estrutura do brometo e intercalação entre as bases em vermelho, legível, sem fonte, texto acima da imagem.",
+   "imagem_vista": true
+  },
+  "puc19": {
+   "nid": 1795106644630,
+   "sha256": "a9c33a9dc35b92daa3317b6b8530b24dbc6648011cd488bf0cffe46827af3b27",
+   "cards": [
+    1795106644630
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'restriction sites' de duas palavras, única; verso de duas linhas com a regra n sítios, n fragmentos e o caso EcoRI. Figura u2bm02-s42 aberta: gel com raias EcoRI, HindIII e BsaI e mapa do pUC19, rótulos legíveis, sem fonte.",
+   "imagem_vista": true
+  },
+  "mesma-enzima": {
+   "nid": 1795106644883,
+   "sha256": "89a379f24547511d7ee06e47554cd0b390f2d46317b2d1242ece3ac66a534b82",
+   "cards": [
+    1795106644883
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'recognition sequence' de duas palavras, única; negrito em restriction enzyme; verso de uma linha com o exemplo da insulina.",
+   "imagem_vista": false
+  },
+  "insulina": {
+   "nid": 1795106645130,
+   "sha256": "96bfb585e4e4af3a9e2129872ae74ca65104b6fa67f52f2348c20ce322d00c29",
+   "cards": [
+    1795106645131
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador em ordem com título, linha vazia e três lacunas c1 (DNA ligase, transformation, antibiotic), uma resposta cada; verso de duas linhas explica o pareamento das pontas EcoRI antes da ligase.",
+   "imagem_vista": false
+  },
+  "vetores": {
+   "nid": 1795106645383,
+   "sha256": "36cc2a5a0cbcdc5c712eba51038b5ef08f293eb4b5c58bc66ce89fadf877e6ab",
+   "cards": [
+    1795106645383
+   ],
+   "veredito": "aprovado",
+   "analise": "A sigla YAC é resposta de lacuna e nunca aparece com o nome por extenso (só BAC é expandida no verso), contra a regra de sigla com nome. Verso mantido em três linhas, com a expansão incluída. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, vector packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
+    "verso": "YAC is a yeast artificial chromosome, copied in yeast like its own chromosome.<br>Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA."
+   }
+  },
+  "ligase-grupos": {
+   "nid": 1795106645673,
+   "sha256": "50a1564e5c571a1b4100ff3eb99f5a7dd3156e1cb6fa128c52987b08358caf69",
+   "cards": [
+    1795106645673
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 3'-OH; negrito em 5'-phosphate contrapõe o outro grupo da ligação; verso de uma linha com o gasto de ATP.",
+   "imagem_vista": false
+  },
+  "pbr322": {
+   "nid": 1795106645932,
+   "sha256": "d63680190601282faedfcac6bd8f4c5c87437c8b2cb58f645dbd062ddde0eeaa",
+   "cards": [
+    1795106645932
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'antibiotic-resistance' única, negrito em pBR322; verso de duas linhas com o porquê de PstI e SalI. Figura u2bm02-s47 aberta: mapa do pBR322 com Ori, AmpR, TetR e EcoRI, PstI, SalI, focal e legível, sem fonte.",
+   "imagem_vista": true
+  },
+  "mapa": {
+   "nid": 1795106646181,
+   "sha256": "aa1085864a48af6302f55445794dbdde5f42e653a2d7b830a4040510aa603e17",
+   "cards": [
+    1795106646182
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'restriction map' de duas palavras, única; negrito em plasmid; verso de uma linha com o exemplo pBR322, sem imagem.",
+   "imagem_vista": false
+  },
+  "selecao": {
+   "nid": 1795106646433,
+   "sha256": "16e40ea1c60930d06fb061b173ae6469901a8649c717c545f5e803c73a177e39",
+   "cards": [
+    1795106646433
+   ],
+   "veredito": "aprovado",
+   "analise": "Figura u2bm02-s48-recorte aberta: o recorte corta o texto do topo ('DNA estranho (exógeno ou de interesse)') e o fim da última fileira de células, além de trazer o texto do livro vazando ao fundo e mostrar o processo inteiro, sem focar a seleção. Texto cortado e figura não focal reprovam; verso refeito sem imagem, mantendo as três linhas. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells that took up a {{c1::plasmid}}, with its resistance gene, grow into colonies",
+    "verso": "An empty vector also confers resistance, so recombinants are told apart by a second marker or by checking the insert.<br>Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic."
+   }
+  },
+  "lambda-meio": {
+   "nid": 1795106646682,
+   "sha256": "843ed0a01733af7ba4fd7f90c4f86281fef444b1a394ff2a24ee26a2cb72922a",
+   "cards": [
+    1795106646682
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'lytic'; negrito em nutrient-rich, o fator que decide o estado; verso de uma linha com o vizinho lisogênico e o meio pobre.",
+   "imagem_vista": false
+  },
+  "cos": {
+   "nid": 1795106646931,
+   "sha256": "2a5b38b34aee6d87c9e9d918b51bf523fea6a951cb2b871f8fc2fae5bd96d93e",
+   "cards": [
+    1795106646931
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'cos' com a função (circularizar) na frase; negrito em Phage λ; verso de uma linha. Figura u2bm02-s51 aberta: genoma linear de 48.500 pb com as pontas cos marcadas, legível e focal, sem fonte.",
+   "imagem_vista": true
+  },
+  "cacl2": {
+   "nid": 1795106647182,
+   "sha256": "5ba5427f5d26dbd79c3524aae2dd195e5caacb12e995335a11976b737be0771a",
+   "cards": [
+    1795106647182
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna 'calcium chloride' de duas palavras, única, no começo mas sem pista na frente; negrito em E. coli; verso de uma linha com rendimento.",
+   "imagem_vista": false
+  },
+  "outros-metodos": {
+   "nid": 1795106647431,
+   "sha256": "3a67b8f5302f6b5dbcd077522c6f050556da801c47e9bdc35fae84e2ad4ff21e",
+   "cards": [
+    1795106647431
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e duas lacunas de uma palavra, critério visível por linha; verso de duas linhas sem hífen.",
+   "imagem_vista": false
+  },
+  "ddntp": {
+   "nid": 1795106647748,
+   "sha256": "d96e0aa3f423a75bd401327eeb778403edd63b55156f4d3a9ceaba3aec04f975",
+   "cards": [
+    1795106647748
+   ],
+   "veredito": "aprovado",
+   "analise": "Sigla ddNTP com nome por extenso; lacuna 3'-OH única com o porquê da terminação; verso de uma linha com a separação por tamanho.",
+   "imagem_vista": false
+  },
+  "sanger-auto": {
+   "nid": 1795106648006,
+   "sha256": "464df4645bde8428defe974e0e958f6a543e0c619fa79b292d2dca0f507c9ef2",
+   "cards": [
+    1795106648006
+   ],
+   "veredito": "aprovado",
+   "analise": "A frase termina em 'the color at the end of each fragment', o que entrega a resposta fluorophore pelo contexto (cor e fluorescência são a mesma ideia), contra a regra de resposta invisível. Reescrita sem 'color'; negrito e sublinhado mantidos. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the last base of every fragment can be read in the same run",
+    "verso": "The manual method used four tubes, one ddNTP each, read side by side on a gel."
+   }
+  }
+ }
+}

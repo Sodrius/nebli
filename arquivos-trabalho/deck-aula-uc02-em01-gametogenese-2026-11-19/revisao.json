@@ -1,0 +1,2210 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-19T13:50-03:00 rev-em01-c7a41f"
+ },
+ "plan_hash_revisado": "4a3bb9e3e9d616ba",
+ "completude": [
+  {
+   "item": "L14, L15 (túbulos seminíferos)",
+   "veredito": "falta",
+   "o_que_falta": "Nenhum card diz onde ocorre a espermatogênese (L14 'ocorre nos túbulos seminíferos'; L15 mostra o corte dos túbulos). O AnKing do Bootcamp da própria seção cobre isso e ficou sem decisão na varredura (sem nota de rendimento).",
+   "proposta": "AnKing 1462935673020 (Bootcamp Gametogenesis: 'Where in the testis does spermatogenesis occur? Seminiferous tubules'), entrar com a figura do corte de túbulos da lâmina 15 (u2em01-s15a.png) se o original não tiver figura.",
+   "resolucao": "aceita: AnKing 1462935673020 (tubulos)"
+  },
+  {
+   "item": "F19 p. 10-11; F14 p. 13 (assertiva correta sobre Sertoli); M21, M17; F18 p. 2 (questão 11, estrutura 7)",
+   "veredito": "falta",
+   "o_que_falta": "Células de Sertoli, barreira hematotesticular, Leydig e o papel de LH e FSH não têm card, embora a P4 composta (p. 13) peça 'Sertoli essencial à espermatogênese e à espermiogênese' e a Liao p. 10-11 explique. O item M21 foi alocado só ao card da espermiogênese, que não toca nisso.",
+   "proposta": "Frente: <b>Sertoli cells</b> nurse the developing sperm inside the seminiferous tubules, and <u>tight junctions</u> between them form the {{c1::blood-testis barrier}} || Verso: FSH acts on Sertoli cells to help spermatids mature.<br>LH acts on Leydig cells in the interstitium, which make testosterone.",
+   "proposta_campos": {
+    "Text": "<b>Sertoli cells</b> nurse the developing sperm inside the seminiferous tubules, and <u>tight junctions</u> between them form the {{c1::blood-testis barrier}}",
+    "Extra": "FSH acts on Sertoli cells to help spermatids mature.<br>LH acts on Leydig cells in the interstitium, which make testosterone."
+   },
+   "resolucao": "aceita: autoral sertoli",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "1fbb857adcc0c3c9c70aecf91753d6b49add2e4e0d8b61492c5463d551c10f74",
+    "clareza": "Contexto (túbulo seminífero, espermatogênese), agente (células de Sertoli), ação (sustentar e vedar com junções oclusivas) e alvo (barreira) concretos, em ordem natural.",
+    "lacunas": [
+     {
+      "resposta": "blood-testis barrier",
+      "pista": "tight junctions between them form the",
+      "alternativa": "blood-brain barrier",
+      "porque_nao": "A barreira hematoencefálica é de outro órgão; a frase situa as células de Sertoli nos túbulos seminíferos, e as junções entre elas formam a barreira hematotesticular, que o verso reforça com FSH e LH."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sertoli cells",
+       "funcao": "Nomeia as células e o contexto do túbulo, o universo da frase, sem entrar na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "F19 p. 5-7; F18 p. 1 (questão 3); M19, M11",
+   "veredito": "falta",
+   "o_que_falta": "Folículo primordial × primário (questão 3 dos exercícios e Liao p. 5-7): a lista tem M19, mas só o AnKing de 'primary from primordial' o toca e não diz o que muda (células planas × cúbicas, início da zona pelúcida).",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Early follicle stages</b>, by the cells around the oocyte:<br><br><b>Flat</b> follicular cells: {{c1::primordial}} follicle<br><b>Cuboidal</b> follicular cells and a new zona pellucida: {{c1::primary}} follicle</div> || Verso: Primordial follicles wait for years with their oocyte stopped in prophase I.<br>The antral follicle comes next, when the granulosa cells form a fluid-filled antrum under FSH.",
+   "proposta_campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Early follicle stages</b>, by the cells around the oocyte:<br><br><b>Flat</b> follicular cells: {{c1::primordial}} follicle<br><b>Cuboidal</b> follicular cells and a new zona pellucida: {{c1::primary}} follicle</div>",
+    "Extra": "Primordial follicles wait for years with their oocyte stopped in prophase I.<br>The antral follicle comes next, when the granulosa cells form a fluid-filled antrum under FSH."
+   },
+   "resolucao": "aceita: organizador foliculo-inicial",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "b1ca0c4703911299b9e6cfac7aef0dd254e1f18f261bf44c26aeed518a8dc018",
+    "clareza": "Título diz o eixo (estágios iniciais do folículo pelo aspecto das células ao redor do ovócito) e cada linha traz o critério em negrito antes da lacuna; duas lacunas no mesmo índice.",
+    "lacunas": [
+     {
+      "resposta": "primordial",
+      "pista": "Flat follicular cells:",
+      "alternativa": "secondary",
+      "porque_nao": "O folículo secundário (antral) tem granulosa espessa e antro, não células planas; a pista 'flat' (pavimentosas) só vale para o folículo primordial."
+     },
+     {
+      "resposta": "primary",
+      "pista": "Cuboidal follicular cells and a new zona pellucida:",
+      "alternativa": "antral",
+      "porque_nao": "O folículo antral vem depois, com granulosa espessa e antro; células cúbicas com o início da zona pelúcida marcam o folículo primário, segundo a Liao."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Early follicle stages",
+       "funcao": "Título que nomeia o eixo (estágios iniciais do folículo) sem repetir nome de linha."
+      },
+      {
+       "trecho": "Flat",
+       "funcao": "Marca o formato achatado das células, o critério que separa o folículo primordial."
+      },
+      {
+       "trecho": "Cuboidal",
+       "funcao": "Marca o formato cúbico das células, o critério que separa o folículo primário."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "F19 p. 15-17; F18 p. 1 (questão 5); F14 p. 13; M22",
+   "veredito": "falta",
+   "o_que_falta": "Função da tuba uterina (questão 5 dos exercícios; P4 p. 13: batimento ciliar, muco e motilidade conduzem o ovócito II ou o embrião): M22 foi alocado só à capacitação e à ampola, nenhum card diz como a tuba conduz.",
+   "proposta": "Frente: After ovulation, the <b>uterine tube</b> carries the oocyte, and later the embryo, toward the uterus by {{c1::ciliary beating}}, mucus production and muscle motility || Verso: Rising estradiol around ovulation boosts all three activities.<br>Fertilization happens in the ampulla of the tube, where the sperm are also capacitated.",
+   "proposta_campos": {
+    "Text": "After ovulation, the <b>uterine tube</b> carries the oocyte, and later the embryo, toward the uterus by {{c1::ciliary beating}}, mucus production and muscle motility",
+    "Extra": "Rising estradiol around ovulation boosts all three activities.<br>Fertilization happens in the ampulla of the tube, where the sperm are also capacitated."
+   },
+   "resolucao": "aceita: autoral tuba",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "4abd75b0606aaab820f6515d99995f168d35e5517807e6b011627e3a851cec5a",
+    "clareza": "Contexto (pós-ovulação, tuba uterina), agente (tuba), ação (conduzir o ovócito e o embrião) e meios concretos; lista de três meios com um deles na lacuna.",
+    "lacunas": [
+     {
+      "resposta": "ciliary beating",
+      "pista": "carries the oocyte, and later the embryo, toward the uterus by",
+      "alternativa": "peristalsis",
+      "porque_nao": "A motilidade muscular já está escrita como 'muscle motility', o que seria o peristaltismo; a lacuna cobra o terceiro meio, o batimento ciliar, que a Liao e a P4 listam ao lado de muco e motilidade."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "uterine tube",
+       "funcao": "Nomeia o órgão e o contexto, o universo da frase, sem entrar na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "L31, L33, L34, L37 (N e C do zigoto; F2 slides 66, 70-73, 78-79)",
+   "veredito": "falta",
+   "o_que_falta": "As lâminas dão N e C a cada passo (espermatozoide N=23, C=23; pró-núcleo depois da fase S N=23, C=46; telófase da 1ª clivagem N=46, C=46) e L34 e L37 foram alocadas aos cards pronucleos e clivagem, que não cobram esses números; o n-c só cobra ovócito I (46/92) e II (23/46).",
+   "proposta": "Frente: At the telophase of the zygote's first mitosis, each nucleus has 46 chromosomes and {{c1::46}} chromatids, because the <b>sister chromatids</b> have already separated || Verso: Before this, each pronucleus replicated its DNA and held 23 chromosomes with 46 chromatids.<br>The sperm nucleus enters with 23 chromosomes and 23 chromatids.<br><br><img src=\"u2em01-s37b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "proposta_campos": {
+    "Text": "At the telophase of the zygote's first mitosis, each nucleus has 46 chromosomes and {{c1::46}} chromatids, because the <b>sister chromatids</b> have already separated",
+    "Extra": "Before this, each pronucleus replicated its DNA and held 23 chromosomes with 46 chromatids.<br>The sperm nucleus enters with 23 chromosomes and 23 chromatids.<br><br><img src=\"u2em01-s37b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   },
+   "resolucao": "aceita: autoral zigoto-nc",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "a60c49efc7fcd1979d80522be0e923718d67247cc3c6fee5d45e84864f34a137",
+    "clareza": "Contexto (telófase da primeira mitose do zigoto), agente (núcleos filhos), causa (cromátides irmãs já separadas) e resultado numérico em frase única.",
+    "lacunas": [
+     {
+      "resposta": "46",
+      "pista": "each nucleus has 46 chromosomes and",
+      "alternativa": "92",
+      "porque_nao": "92 cromátides é o valor antes da divisão (metáfase); na telófase as cromátides irmãs já se separaram, então cada núcleo filho tem uma cromátide por cromossomo, 46, como diz a lâmina 37."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sister chromatids",
+       "funcao": "Marca as cromátides irmãs, a causa de o número cair de 92 para 46, que guia o raciocínio da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "F19 p. 8-9; F14 p. 5 (opções erradas sobre corpo lúteo e tecas); M20, M13",
+   "veredito": "falta",
+   "o_que_falta": "Origem do corpo lúteo: M20 e M13 citam granulosa e teca interna formando o corpo lúteo (P4 p. 5 traz 'células da corona formam o corpo lúteo' como errada), mas nenhum card diz isso; a varredura marcou o HY 1462993044137 como 'fora' por ser ciclo ovariano, enquanto a lista tem o item.",
+   "proposta": "Frente: After the oocyte leaves at ovulation, the <b>granulosa</b> and <b>theca interna</b> cells left behind become the {{c1::corpus luteum}}, which secretes progesterone || Verso: The corona radiata leaves with the oocyte, so it cannot form the corpus luteum.",
+   "proposta_campos": {
+    "Text": "After the oocyte leaves at ovulation, the <b>granulosa</b> and <b>theca interna</b> cells left behind become the {{c1::corpus luteum}}, which secretes progesterone",
+    "Extra": "The corona radiata leaves with the oocyte, so it cannot form the corpus luteum."
+   },
+   "resolucao": "aceita: autoral corpo-luteo",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "ed69652301d34bcb5caee24f49ec5880fb7071a50c9b6d9794a53c22f32d3fcc",
+    "clareza": "Contexto (ovulação, ovário), agentes (células que ficam), ação (tornam-se corpo lúteo) e produto (progesterona) em frase única, em ordem natural.",
+    "lacunas": [
+     {
+      "resposta": "corpus luteum",
+      "pista": "cells left behind become the",
+      "alternativa": "corpus albicans",
+      "porque_nao": "O corpo albicans é a cicatriz em que o corpo lúteo se transforma se não houver gravidez; a frase pede a glândula formada logo depois da ovulação que secreta progesterona, o corpo lúteo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "granulosa",
+       "funcao": "Marca a granulosa, uma das camadas que ficam no ovário e formam a glândula, que guia a recuperação."
+      },
+      {
+       "trecho": "theca interna",
+       "funcao": "Marca a teca interna, a segunda camada que forma a glândula e a que separa a origem do corpo lúteo da corona radiata."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "L10 (F2 slide 21); F19 p. 6; F14 p. 5 e F24 p. 4",
+   "veredito": "falta",
+   "o_que_falta": "A figura da lâmina 10 rotula tecas externa e interna, antro, corona radiata, zona pelúcida e cumulus oophorus, e L10 foi alocada só ao card n-c (N e C). Teca interna (estrogênio com a granulosa) e teca externa (separa folículos) caem na P4 ('tecas externas produzem progesterona', errada) e não têm card.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Growing follicle</b>, layers outside the granulosa:<br><br>Connective layer that <b>separates</b> follicles: {{c1::theca externa}}<br>Layer that <b>with the granulosa</b> makes estrogens: {{c1::theca interna}}</div> || Verso: The mound of follicular cells that holds the oocyte inside the antrum is the cumulus oophorus.<br><br><img src=\"u2em01-s10b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "proposta_campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Growing follicle</b>, layers outside the granulosa:<br><br>Connective layer that <b>separates</b> follicles: {{c1::theca externa}}<br>Layer that <b>with the granulosa</b> makes estrogens: {{c1::theca interna}}</div>",
+    "Extra": "The mound of follicular cells that holds the oocyte inside the antrum is the cumulus oophorus.<br><br><img src=\"u2em01-s10b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   },
+   "resolucao": "aceita: organizador tecas",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "eb81e49874adf7cea08f29082e2ed86af554fd21309defec2b8ef9d75c15077b",
+    "clareza": "Título diz o eixo (camadas fora da granulosa) e cada linha traz o critério funcional em negrito antes da lacuna; duas lacunas no mesmo índice, sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "theca externa",
+      "pista": "Connective layer that separates follicles:",
+      "alternativa": "theca interna",
+      "porque_nao": "A teca interna é a camada endócrina que, com a granulosa, secreta estrogênios; a que apenas separa os folículos entre si, segundo a Liao, é a externa."
+     },
+     {
+      "resposta": "theca interna",
+      "pista": "Layer that with the granulosa makes estrogens:",
+      "alternativa": "theca externa",
+      "porque_nao": "A teca externa é a camada de tecido conjuntivo que separa os folículos; a que secreta estrogênios junto com a granulosa é a interna, segundo a Liao p. 6."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Growing follicle",
+       "funcao": "Título que nomeia o eixo (camadas fora da granulosa) sem repetir nome de linha."
+      },
+      {
+       "trecho": "separates",
+       "funcao": "Marca a função de separar folículos, o critério que leva à teca externa."
+      },
+      {
+       "trecho": "with the granulosa",
+       "funcao": "Marca a associação com a granulosa na síntese de estrogênios, o critério que leva à teca interna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "F18 p. 1 (questão 7); M11, M17",
+   "veredito": "falta",
+   "o_que_falta": "Questão 7 dos exercícios: onde o espermatozoide adquire mobilidade e capacidade de fertilizar. O card capacitacao diz que não é no epidídimo, mas nenhum diz que a mobilidade vem do epidídimo; o AnKing do epidídimo diz só 'maturation and storage'.",
+   "proposta": "Frente: <div data-nebli-organizacao=\"true\"><b>Sperm</b> gain two abilities in two places:<br><br>Motility: {{c1::epididymis}}<br>Fertilizing ability, called capacitation: {{c1::female tract}}</div> || Verso: Sperm leave the epididymis able to move but not yet able to fertilize.<br>The membrane changes of capacitation come later, over 7 to 12 hours in the female tract.",
+   "proposta_campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Sperm</b> gain two abilities in two places:<br><br>Motility: {{c1::epididymis}}<br>Fertilizing ability, called capacitation: {{c1::female tract}}</div>",
+    "Extra": "Sperm leave the epididymis able to move but not yet able to fertilize.<br>The membrane changes of capacitation come later, over 7 to 12 hours in the female tract."
+   },
+   "resolucao": "aceita: organizador onde-capacidades",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "0068dc564668544c4244c0d412cce36d61643374d7a4b2518bfc278aa5f939f2",
+    "clareza": "Título diz o eixo (duas habilidades, dois lugares); linhas em pé com a habilidade antes da lacuna e dois lugares como respostas distintas.",
+    "lacunas": [
+     {
+      "resposta": "epididymis",
+      "pista": "Motility:",
+      "alternativa": "testis",
+      "porque_nao": "O espermatozoide sai do testículo ainda imaturo; a aula e a P4 dizem que a maturação ocorre no epidídimo, onde ganha mobilidade, enquanto a capacitação é a outra linha."
+     },
+     {
+      "resposta": "female tract",
+      "pista": "Fertilizing ability, called capacitation:",
+      "alternativa": "epididymis",
+      "porque_nao": "A P4 marca como incorreto que os espermatozoides sejam capacitados no epidídimo; a capacitação, que dá a capacidade de fertilizar, ocorre no trato reprodutor feminino."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sperm",
+       "funcao": "Título que nomeia o eixo (duas habilidades do espermatozoide) sem repetir nome de linha."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "F24 p. 4 (IMO, oócitos entram em diplóteno)",
+   "veredito": "falta",
+   "o_que_falta": "O resumo 2026 diz que os oócitos entram em diplóteno mediados pelo Inibidor de Maturação do Oócito: é o único porquê da parada em prófase I nas fontes, e nenhum card o dá (prioridade baixa; fonte é resumo de veterano).",
+   "proposta": "Frente: Primary oocytes stay stopped in diplotene under the action of {{c1::oocyte maturation inhibitor}} until the <b>LH surge</b> lets them resume meiosis || Verso: The arrest begins in fetal life and can last for decades.<br>The LH surge of each cycle releases one oocyte from it.",
+   "proposta_campos": {
+    "Text": "Primary oocytes stay stopped in diplotene under the action of {{c1::oocyte maturation inhibitor}} until the <b>LH surge</b> lets them resume meiosis",
+    "Extra": "The arrest begins in fetal life and can last for decades.<br>The LH surge of each cycle releases one oocyte from it."
+   },
+   "resolucao": "aceita: autoral imo",
+   "revisao_feedback_se_aplicado": {
+    "sha256": "d69ce98e0ccfa9f59b8eb7d361151efb2773a4e97453076d7c06ae5d5da6eb8b",
+    "clareza": "Contexto (ovócito primário, diplóteno), causa (inibidor) e liberação (pico de LH) em ordem natural; a lacuna é o agente que explica a parada.",
+    "lacunas": [
+     {
+      "resposta": "oocyte maturation inhibitor",
+      "pista": "Primary oocytes stay stopped in diplotene under the action of",
+      "alternativa": "progesterone",
+      "porque_nao": "A progesterona vem do corpo lúteo e não existe na vida fetal, quando começa a parada; o resumo atribui a parada ao inibidor de maturação do oócito, e a frase contrasta com o pico de LH que a encerra."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "LH surge",
+       "funcao": "Marca o gatilho que encerra a parada, o contraste com o inibidor que guia a lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "item": "F24 p. 4 (espermatogônias tipo A e B); M28",
+   "veredito": "ok",
+   "o_que_falta": "Conferido: tipos A (reposição) e B (meiose) são só duas letras arbitrárias, par sem mecanismo e candidato a leech; ficam fora com motivo. A cronologia (oogônias 5ª semana, ovócitos I no 3º mês, pico no 7º) está no verso do meiose-sexos e conflita com a monitoria (pico na 20ª semana), então não se deve duplicar.",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "HY 1462935652670 (diploid sperm becomes haploid after meiosis I)",
+   "veredito": "ok",
+   "o_que_falta": "Motivo 'lacuna original longa' é fraco, mas a relação está coberta: esperm-2 diz no verso 'diploid to haploid' e ovulacao-meiose1 traz (diploid) e (haploid) na frente. Aceitar.",
+   "proposta": "",
+   "resolucao": "ok"
+  },
+  {
+   "item": "páginas sorteadas: F2 L8, L10, L28, L36; F22 p. 4-5; F14 p. 6 e 10; F18 p. 1; F19 p. 5-9",
+   "veredito": "ok",
+   "o_que_falta": "paginas_sem_conteudo e laminas_sem_conteudo conferidas: as marcadas como vazias estão certas (capas, repetições, F24 p. 6 de implantação); L35, L36 e L39 são esquemas sem texto cobertos por pronucleos, n-c e clivagem. As faltas acima são todas relações que a página ensina e que a alocação do item não fez nenhum card cobrar.",
+   "proposta": "",
+   "resolucao": "ok"
+  }
+ ],
+ "cards": [
+  {
+   "key": "pgc",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Origem e trajeto em ordem com lacuna no nome da população; verso dá semanas e destino por sexo e a figura mostra a PGC e a crista genital.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "bac714cdf1433b8c2a812dae73549d6de53029cc7b32f3ca23b27389b4cf9cb7",
+    "clareza": "Contexto de embriologia dado na própria frase (saco vitelino, crista genital); agente (células que originam os gametas), ação (aparecem fora do embrião e migram) e alvo (crista genital) em ordem natural, sem sigla nem ponto e vírgula.",
+    "lacunas": [
+     {
+      "resposta": "primordial germ cells",
+      "pista": "first appear outside the embryo in the yolk sac wall and migrate to the genital ridge",
+      "alternativa": "germ cells",
+      "porque_nao": "'germ cells' é só a classe geral; a pista descreve as células que surgem na parede do saco vitelino e migram até a crista genital, que a aula nomeia como PGCs, e a lacuna cobra esse nome específico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "yolk sac",
+       "funcao": "Marca onde as células aparecem primeiro, a pista que separa as primordiais de qualquer outra célula germinativa e leva ao nome."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "meiose-sexos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "O verso só repete um número (semanas 12–20) e não explica a diferença: faltam a espera de anos em prófase I e a continuidade da meiose masculina. 'keep dividing' é vago (mitose ou meiose?).",
+   "padroes": [
+    "verso",
+    "escrita"
+   ],
+   "frente": "Female germ cells enter meiosis in <b>fetal life</b> and stop at prophase I, whereas male germ cells begin meiosis only at {{c1::puberty}} and then continue without pausing",
+   "verso": "Female germ cells replicate their DNA in weeks 12 to 20, then wait in prophase I until puberty.<br>Male meiosis never pauses once it starts, so sperm are made continuously.<br><br><img src=\"u2em01-s3b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "0b2587cad4b7a27dcdc4182153f706ecb2c45b8a33637ca06f83d0bd576cf5b4",
+    "clareza": "Contraste feminino × masculino com contexto de células germinativas e meiose; a ação masculina agora diz 'continue without pausing', sem ambiguidade; verso dá a espera em prófase I e a continuidade masculina.",
+    "lacunas": [
+     {
+      "resposta": "puberty",
+      "pista": "male germ cells begin meiosis only at",
+      "alternativa": "birth",
+      "porque_nao": "'birth' é a alternativa plausível, mas a meiose masculina só começa com o eixo hormonal da puberdade; o 'only at' contrasta com o início fetal feminino e a aula marca o início masculino na puberdade."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fetal life",
+       "funcao": "Marca o início fetal feminino, o termo de contraste que faz o aluno buscar o momento masculino diferente (puberdade)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "0b2587cad4b7a27dcdc4182153f706ecb2c45b8a33637ca06f83d0bd576cf5b4",
+    "clareza": "Contraste feminino × masculino com contexto de células germinativas e meiose; a ação masculina agora diz 'continue without pausing', sem ambiguidade; verso dá a espera em prófase I e a continuidade masculina.",
+    "lacunas": [
+     {
+      "resposta": "puberty",
+      "pista": "male germ cells begin meiosis only at",
+      "alternativa": "birth",
+      "porque_nao": "'birth' é a alternativa plausível, mas a meiose masculina só começa com o eixo hormonal da puberdade; o 'only at' contrasta com o início fetal feminino e a aula marca o início masculino na puberdade."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fetal life",
+       "funcao": "Marca o início fetal feminino, o termo de contraste que faz o aluno buscar o momento masculino diferente (puberdade)."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "n-c",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Causa (replicação) leva ao número; a lacuna é o resultado do raciocínio e o verso dá o valor depois da meiose I.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "f571796760e2abae1f8e0de06894aafecf02d09f0d425db3511859d85e5d509c",
+    "clareza": "Contexto celular dado (ovócito primário em prófase I); a causa (DNA já replicado) está na frase e leva ao número; contraste cromossomos × cromátides explícito, sem sigla obscura.",
+    "lacunas": [
+     {
+      "resposta": "92",
+      "pista": "has already replicated its DNA, so it holds 46 chromosomes but",
+      "alternativa": "46",
+      "porque_nao": "46 é o número de cromossomos já escrito na frase; depois da replicação cada cromossomo tem duas cromátides irmãs, então o total de cromátides dobra para 92."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "chromatids",
+       "funcao": "Aponta a unidade que a replicação dobra, evitando responder 46 e dirigindo o olhar à diferença entre cromossomos e cromátides."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "crossing",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente e lacuna estão boas (negrito em homólogos fora da lacuna, consequência dita). Falta figura: a lâmina 6 mostra os homólogos pareados e recombinados, que é o conceito que se desenha.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "In prophase I, paired <b>homologous chromosomes</b> exchange segments by {{c1::crossing over}}, so each gamete carries new combinations of alleles",
+   "verso": "Meiosis I then separates the homologs, and meiosis II the sister chromatids.<br><br><img src=\"u2em01-s6b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "eccffe831d406802dbe27bda8ed4523a845dc5c2d3cb684354f8f995ca9524d2",
+    "clareza": "Contexto de meiose (prófase I) e quem troca segmentos estão na frase; a consequência (novas combinações de alelos) completa a cadeia; sem sigla nem ponto e vírgula.",
+    "lacunas": [
+     {
+      "resposta": "crossing over",
+      "pista": "paired homologous chromosomes exchange segments by",
+      "alternativa": "sister chromatid exchange",
+      "porque_nao": "A troca entre cromátides irmãs não cria combinações novas de alelos, e a frente exige homólogos pareados, em negrito; só a troca entre homólogos é o crossing over que gera variabilidade."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "homologous chromosomes",
+       "funcao": "Marca quem troca segmentos, o par de homólogos, que separa a recombinação real da troca entre cromátides irmãs e leva ao nome crossing over."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "eccffe831d406802dbe27bda8ed4523a845dc5c2d3cb684354f8f995ca9524d2",
+    "clareza": "Contexto de meiose (prófase I) e quem troca segmentos estão na frase; a consequência (novas combinações de alelos) completa a cadeia; sem sigla nem ponto e vírgula.",
+    "lacunas": [
+     {
+      "resposta": "crossing over",
+      "pista": "paired homologous chromosomes exchange segments by",
+      "alternativa": "sister chromatid exchange",
+      "porque_nao": "A troca entre cromátides irmãs não cria combinações novas de alelos, e a frente exige homólogos pareados, em negrito; só a troca entre homólogos é o crossing over que gera variabilidade."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "homologous chromosomes",
+       "funcao": "Marca quem troca segmentos, o par de homólogos, que separa a recombinação real da troca entre cromátides irmãs e leva ao nome crossing over."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "atresia",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "As fontes divergem e o card não avisa: slide dá ~7 milhões ao nascer; monitoria dá pico de 6–7 milhões na 20ª semana e 1–2 milhões ao nascer; puberdade 400 mil (slide) × 300–400 mil (monitoria). Quem abre o slide vê conflito com 'peak at about 7 million in mid-fetal life'.",
+   "padroes": [
+    "precisao",
+    "verso"
+   ],
+   "frente": "Germ cells peak at about 7 million in mid-fetal life, but atresia goes on through childhood, leaving only about {{c1::400,000}} primordial follicles at <b>puberty</b>",
+   "verso": "The slide gives about 7 million at birth, while the monitoria gives a peak of 6 to 7 million at week 20 and 1 to 2 million at birth.<br>All follicles a woman will ever have are already formed before birth.",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "1a3ef68df9a0d331c8cac09cfddaca47470121b90c82dc51edd11752910e4088",
+    "clareza": "Contexto claro (células germinativas, atresia, folículos primordiais, puberdade); a causa do declínio (atresia) está na frase e a lacuna é o número final. O pico de 7 milhões em vida fetal segue a monitoria, mas o slide fala em 7 milhões ao nascer.",
+    "lacunas": [
+     {
+      "resposta": "400,000",
+      "pista": "atresia goes on through childhood, leaving only about",
+      "alternativa": "300,000",
+      "porque_nao": "A monitoria dá faixa de 300 a 400 mil e o slide 400.000; a frente usa 'about' e o verso reconcilia as fontes, então 400,000 é o valor do slide e 300 mil só o piso da faixa, que o verso passa a mostrar."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "puberty",
+       "funcao": "Marca o momento da medida, que separa este número dos valores de nascimento e do pico fetal na mesma frase."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "1a3ef68df9a0d331c8cac09cfddaca47470121b90c82dc51edd11752910e4088",
+    "clareza": "Contexto claro (células germinativas, atresia, folículos primordiais, puberdade); a causa do declínio (atresia) está na frase e a lacuna é o número final. O pico de 7 milhões em vida fetal segue a monitoria, mas o slide fala em 7 milhões ao nascer.",
+    "lacunas": [
+     {
+      "resposta": "400,000",
+      "pista": "atresia goes on through childhood, leaving only about",
+      "alternativa": "300,000",
+      "porque_nao": "A monitoria dá faixa de 300 a 400 mil e o slide 400.000; a frente usa 'about' e o verso reconcilia as fontes, então 400,000 é o valor do slide e 300 mil só o piso da faixa, que o verso passa a mostrar."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "puberty",
+       "funcao": "Marca o momento da medida, que separa este número dos valores de nascimento e do pico fetal na mesma frase."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "lh",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Agente → ação → efeito (LH retoma a meiose parada) com o nome na lacuna; verso acrescenta colagenase e prostaglandinas da ovulação.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "8f6eaf6a80685ed7c24e0caa8c5cf2640a6c331abb14e911804aae247f8f550b",
+    "clareza": "Contexto (pico no meio do ciclo, folículo dominante, ovócito primário); agente, ação e alvo concretos, hormônio por extenso, sem sigla obscura nem ponto e vírgula; reproduz a assertiva correta da P4.",
+    "lacunas": [
+     {
+      "resposta": "luteinizing hormone",
+      "pista": "acting on the dominant follicle makes the primary oocyte finish meiosis I",
+      "alternativa": "FSH",
+      "porque_nao": "O FSH recruta o folículo e forma o antro; só o pico de LH no meio do ciclo faz o ovócito primário terminar a meiose I e avançar até metáfase II, como diz a assertiva correta da P4."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "dominant follicle",
+       "funcao": "Indica o alvo do hormônio, o único folículo que responde ao pico, de modo que o olhar vá ao par hormônio e folículo dominante."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "um-gameta",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Responde ao porquê de um gameta só (divisão desigual guarda o citoplasma) com a lacuna no produto descartado.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "9c17ea55d4a2bb57f24379d736cbf330b3447695dacdc86d56922a71242dcaf8",
+    "clareza": "Contexto (ovogênese), causa (citocinese desigual nas duas divisões) e consequência (um óvulo em vez de quatro) em ordem natural; a lacuna é o nome do descarte; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "polar bodies",
+      "pista": "discarding the extra chromosome sets in",
+      "alternativa": "small cells",
+      "porque_nao": "'small cells' descreve o tamanho mas não nomeia a estrutura; a frase pede o nome do descarte, corpúsculos polares, que a aula, o verso e os exercícios usam, e o termo técnico é o que se recupera."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Oogenesis",
+       "funcao": "Define o processo em foco e o separa da espermatogênese, que dá quatro células, para o contraste um × quatro guiar a resposta."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "estruturas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Organizador em pé com função visível por camada e figura rotulada da lâmina 11 no verso; 37 palavras vêm das três linhas, no padrão dos Modelos T4.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "2a797943d9bd65c631a11462850039c8d3ed92136a9459b3a2f80cd1dbf25bb4",
+    "clareza": "Título nomeia o eixo (camadas ao redor do ovócito ovulado, de fora para dentro); cada linha traz a função da camada antes da lacuna; três lacunas no mesmo índice, dentro do limite, sem sigla obscura.",
+    "lacunas": [
+     {
+      "resposta": "corona radiata",
+      "pista": "Follicular cells, the first barrier the sperm crosses:",
+      "alternativa": "cumulus oophorus",
+      "porque_nao": "O cumulus oophorus é o termo do folículo antes da ovulação; a linha pede a camada de células foliculares que o ovócito ovulado carrega e que o espermatozoide cruza primeiro, a corona radiata."
+     },
+     {
+      "resposta": "zona pellucida",
+      "pista": "Glycoprotein coat that binds sperm of the same species:",
+      "alternativa": "plasma membrane",
+      "porque_nao": "A membrana plasmática do ovócito também liga o espermatozoide, mas não é um envoltório externo de glicoproteínas; a camada que reconhece a espécie é a zona pelúcida."
+     },
+     {
+      "resposta": "perivitelline space",
+      "pista": "Gap that holds the polar bodies:",
+      "alternativa": "zona pellucida",
+      "porque_nao": "A zona pelúcida é uma camada sólida de glicoproteínas; o vão que guarda os corpúsculos polares fica entre ela e a membrana do ovócito, o espaço perivitelino."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Around the ovulated oocyte",
+       "funcao": "Título que nomeia o eixo (camadas do ovócito ovulado) e fixa a ordem de fora para dentro, sem repetir nome de linha."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "granulosa-zp",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Negrito em 'zona pellucida' (ideia secundária, outro card do deck) e nenhum destaque no que induz a lacuna ('feed it'); o verso não diz o que as junções fazem.",
+   "padroes": [
+    "negrito",
+    "verso"
+   ],
+   "frente": "<b>Follicular (granulosa) cells</b> surround the growing oocyte and <u>feed it</u> through {{c1::gap junctions}}, while helping it build the zona pellucida",
+   "verso": "Gap junctions pass nutrients and signals straight from the granulosa cells into the oocyte.<br>Most zona glycoproteins (ZP1, ZP2, ZP3) are made by the oocyte itself.",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "547af366e9b623b3f87ee42c6b938057c5192f63dfd7e64e04596d139ee67c4e",
+    "clareza": "Agente e universo em negrito, ação que leva à lacuna sublinhada, alvo (ovócito) e zona citada só como contexto; verso explica o que as junções transportam.",
+    "lacunas": [
+     {
+      "resposta": "gap junctions",
+      "pista": "surround the growing oocyte and feed it through",
+      "alternativa": "adherens junctions",
+      "porque_nao": "Junções aderentes só ancoram as células e não deixam passar nutrientes; só os canais das junções comunicantes levam nutrientes e sinais da granulosa ao ovócito, que é o que 'feed it through' pede."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Follicular (granulosa) cells",
+       "funcao": "Nomeia o agente e o universo da frase, as células que cercam o ovócito, deixando a ação que leva à lacuna marcada com sublinhado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "aaac3ffac98cf14d00205124cc47c66bcabadc3c1145e05613e6a788aea586c0",
+    "clareza": "Agente e universo em negrito, ação que leva à lacuna sublinhada, alvo (ovócito) e zona citada só como contexto; verso explica o que as junções transportam.",
+    "lacunas": [
+     {
+      "resposta": "gap junctions",
+      "pista": "surround the growing oocyte and feed it through",
+      "alternativa": "adherens junctions",
+      "porque_nao": "Junções aderentes só ancoram as células e não deixam passar nutrientes; só os canais das junções comunicantes levam nutrientes e sinais da granulosa ao ovócito, que é o que 'feed it through' pede."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Follicular (granulosa) cells",
+       "funcao": "Nomeia o agente e o universo da frase, as células que cercam o ovócito, deixando a ação que leva à lacuna marcada com sublinhado."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "ovulado",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A lâmina 13 diz que a ovulação libera 'ovócito primário' e o card diz secundário (certo, conforme monitoria, AnKing e P4); o verso não resolve o conflito para quem abre o slide.",
+   "padroes": [
+    "precisao",
+    "verso"
+   ],
+   "frente": "What leaves the ovary at <b>ovulation</b> is a {{c1::secondary oocyte}}, not an ovum, because meiosis II is completed only if a sperm enters",
+   "verso": "The first polar body is already formed, so meiosis I is over.<br>The second appears only at fertilization.<br>Lecture slide 13 calls it \"primary oocyte\", but after meiosis I the cell is secondary.",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "d51c84ca1dcb714edef890efa4035d54d8dd36cd01433008c84b2c9f7d3e0150",
+    "clareza": "Contexto (ovulação), causa (meiose II só termina com a entrada do espermatozoide) e correção de um erro comum ('not an ovum') numa frase única; sigla II é algarismo romano de meiose II, sem ambiguidade.",
+    "lacunas": [
+     {
+      "resposta": "secondary oocyte",
+      "pista": "not an ovum, because meiosis II is completed only if a sperm enters",
+      "alternativa": "primary oocyte",
+      "porque_nao": "Na ovulação a meiose I já terminou e o primeiro corpúsculo polar já saiu, então a célula é secundária; o slide 13 diz 'primário', mas a monitoria e a P4 dizem ovócito II."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "ovulation",
+       "funcao": "Fixa o momento em que a célula é observada, a pista de tempo que leva ao estágio secundário parado em metáfase II."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "d51c84ca1dcb714edef890efa4035d54d8dd36cd01433008c84b2c9f7d3e0150",
+    "clareza": "Contexto (ovulação), causa (meiose II só termina com a entrada do espermatozoide) e correção de um erro comum ('not an ovum') numa frase única; sigla II é algarismo romano de meiose II, sem ambiguidade.",
+    "lacunas": [
+     {
+      "resposta": "secondary oocyte",
+      "pista": "not an ovum, because meiosis II is completed only if a sperm enters",
+      "alternativa": "primary oocyte",
+      "porque_nao": "Na ovulação a meiose I já terminou e o primeiro corpúsculo polar já saiu, então a célula é secundária; o slide 13 diz 'primário', mas a monitoria e a P4 dizem ovócito II."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "ovulation",
+       "funcao": "Fixa o momento em que a célula é observada, a pista de tempo que leva ao estágio secundário parado em metáfase II."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "espermiogenese",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Linha 2 ('Chromatin packed and water removed … nuclear condensation') tem a lacuna dita pela própria pista (resposta visível por sinônimo); frente com 42 palavras; sem figura apesar de a lâmina 17 trazer o esquema da espermiogênese.",
+   "padroes": [
+    "resposta-visivel",
+    "tamanho-card",
+    "imagem",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Spermiogenesis</b> builds three parts:<br><br><b>Golgi</b> enzyme cap to cross the egg coats: {{c1::acrosome}}<br><b>Mitochondria</b> at the tail base, energy to swim: {{c1::midpiece}}<br>Motor grown from the <b>centriole</b>: {{c1::flagellum}}</div>",
+   "verso": "The nucleus loses water and RNA and condenses into a small, light head.<br>Most of the cytoplasm is discarded.<br><br><img src=\"u2em01-s17a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "0ed978b3222a3d73134f6110018ab5c40492893e8959b3b56f9dd5f3259944c5",
+    "clareza": "Título diz o eixo (três partes construídas na espermiogênese); cada linha traz a origem ou função em negrito no fragmento que separa a linha e a lacuna no nome da estrutura; a condensação nuclear foi para o verso.",
+    "lacunas": [
+     {
+      "resposta": "acrosome",
+      "pista": "Golgi enzyme cap to cross the egg coats:",
+      "alternativa": "Golgi apparatus",
+      "porque_nao": "O Golgi aparece em negrito como origem; a estrutura que forma o capuz de enzimas para cruzar as camadas do ovócito é o acrossomo, não o Golgi."
+     },
+     {
+      "resposta": "midpiece",
+      "pista": "Mitochondria at the tail base, energy to swim:",
+      "alternativa": "neck",
+      "porque_nao": "O pescoço liga cabeça e cauda mas não carrega as mitocôndrias; a pista 'at the tail base' com energia para nadar aponta a peça intermediária."
+     },
+     {
+      "resposta": "flagellum",
+      "pista": "Motor grown from the centriole",
+      "alternativa": "tail",
+      "porque_nao": "'tail' é o nome comum da mesma estrutura, não uma resposta diferente; a pista 'grown from the centriole' leva ao nome técnico da aula, flagelo, que é o que se recupera."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Spermiogenesis",
+       "funcao": "Título que nomeia o processo e fixa o eixo da lista, sem repetir nome de linha."
+      },
+      {
+       "trecho": "Golgi",
+       "funcao": "Marca a origem do capuz de enzimas, o fragmento que separa esta linha das outras e leva ao acrossomo."
+      },
+      {
+       "trecho": "Mitochondria",
+       "funcao": "Marca as mitocôndrias, o fragmento que separa esta linha e leva à peça intermediária."
+      },
+      {
+       "trecho": "centriole",
+       "funcao": "Marca o centríolo, a origem do flagelo, o fragmento que separa esta linha e leva ao nome."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "0ed978b3222a3d73134f6110018ab5c40492893e8959b3b56f9dd5f3259944c5",
+    "clareza": "Título diz o eixo (três partes construídas na espermiogênese); cada linha traz a origem ou função em negrito no fragmento que separa a linha e a lacuna no nome da estrutura; a condensação nuclear foi para o verso.",
+    "lacunas": [
+     {
+      "resposta": "acrosome",
+      "pista": "Golgi enzyme cap to cross the egg coats:",
+      "alternativa": "Golgi apparatus",
+      "porque_nao": "O Golgi aparece em negrito como origem; a estrutura que forma o capuz de enzimas para cruzar as camadas do ovócito é o acrossomo, não o Golgi."
+     },
+     {
+      "resposta": "midpiece",
+      "pista": "Mitochondria at the tail base, energy to swim:",
+      "alternativa": "neck",
+      "porque_nao": "O pescoço liga cabeça e cauda mas não carrega as mitocôndrias; a pista 'at the tail base' com energia para nadar aponta a peça intermediária."
+     },
+     {
+      "resposta": "flagellum",
+      "pista": "Motor grown from the centriole",
+      "alternativa": "tail",
+      "porque_nao": "'tail' é o nome comum da mesma estrutura, não uma resposta diferente; a pista 'grown from the centriole' leva ao nome técnico da aula, flagelo, que é o que se recupera."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Spermiogenesis",
+       "funcao": "Título que nomeia o processo e fixa o eixo da lista, sem repetir nome de linha."
+      },
+      {
+       "trecho": "Golgi",
+       "funcao": "Marca a origem do capuz de enzimas, o fragmento que separa esta linha das outras e leva ao acrossomo."
+      },
+      {
+       "trecho": "Mitochondria",
+       "funcao": "Marca as mitocôndrias, o fragmento que separa esta linha e leva à peça intermediária."
+      },
+      {
+       "trecho": "centriole",
+       "funcao": "Marca o centríolo, a origem do flagelo, o fragmento que separa esta linha e leva ao nome."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "cabeca",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "(1) Lacuna não única: 'outer and inner nuclear membranes' também serve (e a frase diz 'over its nucleus'); (2) descritivo de anatomia, o porquê só aparece no verso; (3) figura s18b tem marcas de slide (círculo azul, chave vermelha, 'Irene' com a mão, título) e rótulos de linha vazios; (4) ZP2/ZP3 sem explicar.",
+   "padroes": [
+    "lacuna-ruim",
+    "duas-respostas",
+    "imagem",
+    "contexto-sigla"
+   ],
+   "frente": "Over its nucleus, the sperm head has <b>three</b> lipid bilayers: the plasma membrane and the outer and inner membranes of the <u>enzyme-filled</u> {{c1::acrosome}}",
+   "verso": "Its surface carries receptors for the zona proteins ZP3 and ZP2.<br>In the acrosome reaction the outer acrosomal membrane fuses with the plasma membrane, exposing the inner one.<br><br><img src=\"u2em01-s18c.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "fa24ce745113b47b27a9e0329594e687bc544d2aaa34791aee4f8dc1c58aa82c",
+    "clareza": "Contexto (cabeça do espermatozoide) e contagem de bicamadas claros; 'enzyme-filled' separa o acrossomo do envoltório nuclear; ZP3 e ZP2 aparecem no verso já definidos como proteínas da zona.",
+    "lacunas": [
+     {
+      "resposta": "acrosome",
+      "pista": "the outer and inner membranes of the enzyme-filled",
+      "alternativa": "nucleus",
+      "porque_nao": "O núcleo tem envoltório de duas membranas, mas não é 'enzyme-filled'; a pista de enzimas e a posição sobre o núcleo apontam o acrossomo, cujo conteúdo enzimático a aula chama de conteúdo acrossomal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "three",
+       "funcao": "Marca o número de bicamadas, o dado que se retém e que separa a cabeça do espermatozoide de uma membrana simples."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "fa24ce745113b47b27a9e0329594e687bc544d2aaa34791aee4f8dc1c58aa82c",
+    "clareza": "Contexto (cabeça do espermatozoide) e contagem de bicamadas claros; 'enzyme-filled' separa o acrossomo do envoltório nuclear; ZP3 e ZP2 aparecem no verso já definidos como proteínas da zona.",
+    "lacunas": [
+     {
+      "resposta": "acrosome",
+      "pista": "the outer and inner membranes of the enzyme-filled",
+      "alternativa": "nucleus",
+      "porque_nao": "O núcleo tem envoltório de duas membranas, mas não é 'enzyme-filled'; a pista de enzimas e a posição sobre o núcleo apontam o acrossomo, cujo conteúdo enzimático a aula chama de conteúdo acrossomal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "three",
+       "funcao": "Marca o número de bicamadas, o dado que se retém e que separa a cabeça do espermatozoide de uma membrana simples."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "capacitacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Mecanismo e local na frente, nome na lacuna; verso desfaz o erro clássico (não é no epidídimo) e liga à reação acrossômica.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "22fc7bbeea88cc512de2fc23f0c035c668096c3ffdad54e102a9147caed1c186",
+    "clareza": "Contexto claro (espermatozoide recém-ejaculado, trato feminino, 7 a 12 horas); mecanismo (remove colesterol, fluidifica a membrana) e consequência (poder fundir); sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "capacitation",
+      "pista": "cannot fertilize until, over 7 to 12 hours in the female tract",
+      "alternativa": "maturation",
+      "porque_nao": "A maturação do espermatozoide acontece no epidídimo; a frase situa o processo no trato feminino e diz que ele remove colesterol, o que só a capacitação faz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "female tract",
+       "funcao": "Localiza o processo no trato feminino, a pista que separa a capacitação da maturação epididimária e leva ao nome."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "hialuronidase",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Etapa espacial da fertilização sem figura, embora a lâmina 24 traga exatamente a penetração na corona com a liberação da enzima; o verso fala do próximo passo (acrossomo intacto) sem ligar ao card.",
+   "padroes": [
+    "imagem",
+    "verso"
+   ],
+   "frente": "Sperm cross the <b>corona radiata</b> by releasing {{c1::hyaluronidase}}, which breaks the hyaluronic acid that holds the follicular cells together",
+   "verso": "Digesting that hyaluronic-acid matrix opens a path through the corona to the zona pellucida.<br>The acrosome is still intact when the sperm first touches the zona.<br><br><img src=\"u2em01-s24b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "059c44a806e55e06b560e58fd015465f78a1ec1695007c08a69c85a3392f60f8",
+    "clareza": "Contexto (corona radiata), agente (espermatozoide), enzima e alvo (ácido hialurônico entre as células foliculares) concretos; a relação substrato → enzima é do tipo aprovado por Davi (queratina → queratinase).",
+    "lacunas": [
+     {
+      "resposta": "hyaluronidase",
+      "pista": "an enzyme that digests the matrix holding the follicular cells together",
+      "alternativa": "acrosin",
+      "porque_nao": "A acrosina digere a zona pelúcida depois da reação acrossômica; a pista 'hyaluronic acid' entre as células foliculares aponta a enzima da corona radiata, a hialuronidase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "corona radiata",
+       "funcao": "Delimita o alvo da enzima, a camada de células foliculares, o que separa esta etapa da digestão posterior da zona pelúcida."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "c4baf98d570c31da7cb23bd3c9a048583faac27ed0e7dd125d1688e6024febed",
+    "clareza": "Contexto (corona radiata), agente (espermatozoide), enzima e alvo (ácido hialurônico entre as células foliculares) concretos; a relação substrato → enzima é do tipo aprovado por Davi (queratina → queratinase).",
+    "lacunas": [
+     {
+      "resposta": "hyaluronidase",
+      "pista": "which breaks the hyaluronic acid that holds the follicular cells together",
+      "alternativa": "acrosin",
+      "porque_nao": "A acrosina digere a zona pelúcida depois da reação acrossômica; a pista 'hyaluronic acid' entre as células foliculares aponta a enzima da corona radiata, a hialuronidase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "corona radiata",
+       "funcao": "Delimita o alvo da enzima, a camada de células foliculares, o que separa esta etapa da digestão posterior da zona pelúcida."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "zp3",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Sem figura: a lâmina 25 (segundo painel) mostra o primeiro contato com a zona e o 'Receptor para ZP3' rotulado. Também entra no risco de leech do par ZP2 × ZP3.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "Binding of the sperm to {{c1::ZP3}}, a zona pellucida glycoprotein that only sperm of the same species recognize, triggers the <b>acrosome reaction</b>",
+   "verso": "Removing the zona can let sperm of another species fertilize the egg.<br><br><img src=\"u2em01-s25b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "588c612607ec40d3a10fe64eab076f10d641423c3a5696675812ec9e2dbc75e3",
+    "clareza": "ZP3 definida na própria frase como glicoproteína da zona; o reconhecimento espécie-específico e o efeito (reação acrossômica) dão o contexto; sem ponto e vírgula.",
+    "lacunas": [
+     {
+      "resposta": "ZP3",
+      "pista": "a zona pellucida glycoprotein that only sperm of the same species recognize, triggers the acrosome reaction",
+      "alternativa": "ZP2",
+      "porque_nao": "A ZP2 interage com o espermatozoide depois da reação acrossômica, pela membrana interna; a pista 'triggers the acrosome reaction' e o reconhecimento espécie-específico apontam a ZP3, que atua antes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "acrosome reaction",
+       "funcao": "Nomeia o efeito que a ligação desencadeia, o discriminador temporal que separa a ZP3 (antes da reação) da ZP2 (depois)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "588c612607ec40d3a10fe64eab076f10d641423c3a5696675812ec9e2dbc75e3",
+    "clareza": "ZP3 definida na própria frase como glicoproteína da zona; o reconhecimento espécie-específico e o efeito (reação acrossômica) dão o contexto; sem ponto e vírgula.",
+    "lacunas": [
+     {
+      "resposta": "ZP3",
+      "pista": "a zona pellucida glycoprotein that only sperm of the same species recognize, triggers the acrosome reaction",
+      "alternativa": "ZP2",
+      "porque_nao": "A ZP2 interage com o espermatozoide depois da reação acrossômica, pela membrana interna; a pista 'triggers the acrosome reaction' e o reconhecimento espécie-específico apontam a ZP3, que atua antes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "acrosome reaction",
+       "funcao": "Nomeia o efeito que a ligação desencadeia, o discriminador temporal que separa a ZP3 (antes da reação) da ZP2 (depois)."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "calcio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Cadeia causal curta com a lacuna no íon; se a zp2 receber o painel direito da lâmina 27, aqui basta recortar o painel esquerdo (hidrólise pontual) para não repetir a figura.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "e9bd8613966391836645ab3dd41b4cbc9d58517339abc51b204d40c1577307cb",
+    "clareza": "Contexto (reação acrossômica), cadeia curta: aumento de cálcio → fusão da membrana plasmática com a acrossomal externa → acrosina digere a zona; sem sigla e sem ponto e vírgula.",
+    "lacunas": [
+     {
+      "resposta": "calcium",
+      "pista": "fuses the sperm plasma membrane with the outer acrosomal membrane",
+      "alternativa": "sodium",
+      "porque_nao": "O sódio despolariza a membrana mas não dispara a fusão exocítica do acrossomo; a aula diz aumento de Ca++ e a pista da fusão com a membrana acrossomal externa é a exocitose dependente de cálcio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "acrosome reaction",
+       "funcao": "Dá o nome da etapa em que o aumento ocorre, a pista de contexto que evita confundir com a onda de cálcio do ovócito."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "zp2",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Sem figura: a lâmina 27 (painel direito) mostra 'Receptor para ZP2' na membrana interna; é o conceito exato do card. Só a ordem temporal separa ZP2 de ZP3 (risco de leech); o verso passa a dar o contraste. Recortar o painel direito aqui e o esquerdo no card 'calcio'.",
+   "padroes": [
+    "imagem",
+    "verso"
+   ],
+   "frente": "After the acrosome reaction, the exposed <b>inner acrosomal membrane</b> binds {{c1::ZP2}}, holding the sperm while it digests its way through the zona",
+   "verso": "This inner membrane is the one that approaches the oocyte.<br>ZP3 acts before the acrosome reaction and ZP2 after it.<br><br><img src=\"u2em01-s27b-direita.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "34900179aaeaa5091c586fe60b7dca9bf5b929b1c898290d1e246837c149ac2e",
+    "clareza": "Contexto temporal claro (depois da reação acrossômica), agente (membrana acrossomal interna exposta) e consequência (segura o espermatozoide enquanto digere a zona); ZP2 sem expansão na frente.",
+    "lacunas": [
+     {
+      "resposta": "ZP2",
+      "pista": "After the acrosome reaction, the exposed inner acrosomal membrane binds",
+      "alternativa": "ZP3",
+      "porque_nao": "A ZP3 liga o espermatozoide intacto e dispara a reação; depois dela a membrana interna exposta interage com ZP2, e 'After the acrosome reaction' marca essa ordem na frente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "inner acrosomal membrane",
+       "funcao": "Aponta a membrana exposta depois da reação, que carrega o receptor de ZP2 e separa esta etapa da ligação inicial à ZP3."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "34900179aaeaa5091c586fe60b7dca9bf5b929b1c898290d1e246837c149ac2e",
+    "clareza": "Contexto temporal claro (depois da reação acrossômica), agente (membrana acrossomal interna exposta) e consequência (segura o espermatozoide enquanto digere a zona); ZP2 sem expansão na frente.",
+    "lacunas": [
+     {
+      "resposta": "ZP2",
+      "pista": "After the acrosome reaction, the exposed inner acrosomal membrane binds",
+      "alternativa": "ZP3",
+      "porque_nao": "A ZP3 liga o espermatozoide intacto e dispara a reação; depois dela a membrana interna exposta interage com ZP2, e 'After the acrosome reaction' marca essa ordem na frente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "inner acrosomal membrane",
+       "funcao": "Aponta a membrana exposta depois da reação, que carrega o receptor de ZP2 e separa esta etapa da ligação inicial à ZP3."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "izumo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Sem figura (a lâmina 28 traz a fusão com as proteínas de reconhecimento rotuladas); IZUMO1 e JUNO aparecem sem nenhuma âncora de memória (par arbitrário, risco de leech).",
+   "padroes": [
+    "imagem",
+    "contexto-sigla"
+   ],
+   "frente": "Membrane fusion depends on the sperm protein IZUMO1 binding the oocyte receptor {{c1::JUNO}}, which is then shed so <b>no second sperm</b> can fuse",
+   "verso": "IZUMO1 is named for a Japanese marriage shrine and JUNO for the Roman goddess of marriage.<br>Several sperm may cross the zona, but only one fuses with the oocyte membrane.<br><br><img src=\"u2em01-s28b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "592354f31fe9f812c9b60ce97cd75c73ba9adb126edc36dfd325920edf7946d8",
+    "clareza": "Contexto (fusão das membranas dos gametas), par ligante-receptor e consequência (receptor liberado, nenhum segundo espermatozoide funde); IZUMO1 e JUNO são nomes próprios, não siglas, mas não são explicados.",
+    "lacunas": [
+     {
+      "resposta": "JUNO",
+      "pista": "Membrane fusion depends on the sperm protein IZUMO1 binding the oocyte receptor",
+      "alternativa": "CD9",
+      "porque_nao": "O CD9 do ovócito ajuda a fusão, mas não é o receptor que se liga ao IZUMO1; a pista 'oocyte receptor' ligado ao IZUMO1 do espermatozoide é o JUNO."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "IZUMO1",
+       "funcao": "proteína do espermatozoide que separa o ligante do receptor e guia a recuperação para JUNO"
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "0c2b4b21943c00c4b029ce7964c1eac9d682634342fb58f8215e6a19cc01bcfd",
+    "clareza": "Contexto (fusão das membranas dos gametas), par ligante-receptor e consequência (receptor liberado, nenhum segundo espermatozoide funde); IZUMO1 e JUNO são nomes próprios, não siglas, mas não são explicados.",
+    "lacunas": [
+     {
+      "resposta": "JUNO",
+      "pista": "Membrane fusion depends on the sperm protein IZUMO1 binding the oocyte receptor",
+      "alternativa": "CD9",
+      "porque_nao": "O CD9 do ovócito ajuda a fusão, mas não é o receptor que se liga ao IZUMO1; a pista 'oocyte receptor' ligado ao IZUMO1 do espermatozoide é o JUNO."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "no second sperm",
+       "funcao": "Marca a consequência do desligamento do receptor, a razão de o par importar; liga o card ao bloqueio da polispermia."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "cortical",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "O verso diz que a despolarização 'adds little' mas a figura (lâmina 29) lista 'mudança no potencial de membrana' como bloqueio; sem a explicação o aluno vê contradição. ZP2/ZP3 sem expansão.",
+   "padroes": [
+    "verso",
+    "precisao",
+    "contexto-sigla"
+   ],
+   "frente": "After fusion, a <b>calcium wave</b> makes the oocyte release its {{c1::cortical granules}}, whose enzymes alter the zona proteins ZP2 and ZP3 so no other sperm can bind",
+   "verso": "This cortical reaction is the main block to polyspermy in humans.<br>The slide also lists a change in membrane potential, but in humans its role is small and debated.<br><br><img src=\"u2em01-s29b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "bde87ec1b825e475d3c3a5b5c471fabde2a8d4938b81fee61bd16e9d0db77f72",
+    "clareza": "Cadeia causal clara e ZP2 e ZP3 agora definidas como proteínas da zona; o verso resolve a diferença entre o texto e a figura da lâmina.",
+    "lacunas": [
+     {
+      "resposta": "cortical granules",
+      "pista": "makes the oocyte release its",
+      "alternativa": "secretory vesicles",
+      "porque_nao": "'secretory vesicles' descreve o mesmo objeto em termos genéricos; a frase pede o nome usado na aula, grânulos corticais, pistado pela onda de cálcio após a fusão e pela ação sobre ZP2 e ZP3."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "calcium wave",
+       "funcao": "Nomeia o gatilho que dispara a exocitose, a pista causal que liga a fusão dos gametas à liberação dos grânulos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "bde87ec1b825e475d3c3a5b5c471fabde2a8d4938b81fee61bd16e9d0db77f72",
+    "clareza": "Cadeia causal clara e ZP2 e ZP3 agora definidas como proteínas da zona; o verso resolve a diferença entre o texto e a figura da lâmina.",
+    "lacunas": [
+     {
+      "resposta": "cortical granules",
+      "pista": "makes the oocyte release its",
+      "alternativa": "secretory vesicles",
+      "porque_nao": "'secretory vesicles' descreve o mesmo objeto em termos genéricos; a frase pede o nome usado na aula, grânulos corticais, pistado pela onda de cálcio após a fusão e pela ação sobre ZP2 e ZP3."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "calcium wave",
+       "funcao": "Nomeia o gatilho que dispara a exocitose, a pista causal que liga a fusão dos gametas à liberação dos grânulos."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "triploide",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna fácil demais: 'adds a third chromosome set … a {{triploid}} zygote' é definição, e 'polyploid' também serve. Melhor cobrar o número que a causa produz.",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel"
+   ],
+   "frente": "<b>Polyspermy</b> must be blocked: a second sperm adds a <u>third</u> chromosome set, so the zygote would carry {{c1::69}} chromosomes instead of 46 and cannot develop",
+   "verso": "A zygote with 69 chromosomes is triploid (3n).<br>It needs exactly two sets, one from each parent.",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "af36cad693393d90b4ce3fee565cd866daa672ef6e3af563e2dba257ede3e257",
+    "clareza": "Causa (segundo espermatozoide) e consequência (69 cromossomos, inviável) na mesma frase; a lacuna é um número obtido por raciocínio (3 × 23); verso nomeia triploidia e o requisito de dois conjuntos.",
+    "lacunas": [
+     {
+      "resposta": "69",
+      "pista": "a second sperm adds a third chromosome set, so the zygote would carry",
+      "alternativa": "92",
+      "porque_nao": "92 corresponderia a quatro conjuntos de 23, não a três; com um conjunto extra de um segundo espermatozoide o total é 69, e o 46 normal já está escrito na frase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Polyspermy",
+       "funcao": "Nomeia o evento que se quer evitar e ancora o raciocínio, deixando o número de cromossomos como o que se recupera."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "af36cad693393d90b4ce3fee565cd866daa672ef6e3af563e2dba257ede3e257",
+    "clareza": "Causa (segundo espermatozoide) e consequência (69 cromossomos, inviável) na mesma frase; a lacuna é um número obtido por raciocínio (3 × 23); verso nomeia triploidia e o requisito de dois conjuntos.",
+    "lacunas": [
+     {
+      "resposta": "69",
+      "pista": "a second sperm adds a third chromosome set, so the zygote would carry",
+      "alternativa": "92",
+      "porque_nao": "92 corresponderia a quatro conjuntos de 23, não a três; com um conjunto extra de um segundo espermatozoide o total é 69, e o 46 normal já está escrito na frase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Polyspermy",
+       "funcao": "Nomeia o evento que se quer evitar e ancora o raciocínio, deixando o número de cromossomos como o que se recupera."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "pronucleos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Lacuna não única (ovum, gamete, pronucleus) e conflito de nome com o AnKing meiose-ii-fim (ovum); sem figura apesar das lâminas 31–34 (pró-núcleos rotulados).",
+   "padroes": [
+    "duas-respostas",
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "<b>Sperm entry</b> activates the oocyte to finish meiosis II, and the egg and sperm nuclei, each with 23 chromosomes, stay apart as {{c1::pronuclei}} until the first mitosis",
+   "verso": "The oocyte releases the second polar body and its nucleus becomes the female pronucleus.<br>Each pronucleus replicates its DNA before they meet, and the first cleavage begins.<br><br><img src=\"u2em01-s34a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "4fc375a9797d147ad7ab327f2b8aefa17ec72488453deda636a51fec20923fa1",
+    "clareza": "Cadeia clara (entrada → fim da meiose II → dois núcleos haploides separados até a primeira mitose) e a lacuna é o nome do estágio, definido por dois traços na frente.",
+    "lacunas": [
+     {
+      "resposta": "pronuclei",
+      "pista": "the egg and sperm nuclei, each with 23 chromosomes, stay apart as",
+      "alternativa": "haploid nuclei",
+      "porque_nao": "'haploid nuclei' descreve mas não nomeia: a frase pergunta pelo nome do estágio em que os dois núcleos ficam separados antes da primeira mitose, que a aula chama de pró-núcleos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sperm entry",
+       "funcao": "Nomeia o gatilho da ativação do ovócito, o ponto de partida da cadeia que termina nos pró-núcleos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "4fc375a9797d147ad7ab327f2b8aefa17ec72488453deda636a51fec20923fa1",
+    "clareza": "Cadeia clara (entrada → fim da meiose II → dois núcleos haploides separados até a primeira mitose) e a lacuna é o nome do estágio, definido por dois traços na frente.",
+    "lacunas": [
+     {
+      "resposta": "pronuclei",
+      "pista": "the egg and sperm nuclei, each with 23 chromosomes, stay apart as",
+      "alternativa": "haploid nuclei",
+      "porque_nao": "'haploid nuclei' descreve mas não nomeia: a frase pergunta pelo nome do estágio em que os dois núcleos ficam separados antes da primeira mitose, que a aula chama de pró-núcleos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sperm entry",
+       "funcao": "Nomeia o gatilho da ativação do ovócito, o ponto de partida da cadeia que termina nos pró-núcleos."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "clivagem",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "(1) Lacuna em adjetivo inferível ('smaller'); (2) o verso diz mórula em ~72 h e o AnKing morula-dia do mesmo deck diz dia 4: contradição interna sem aviso.",
+   "padroes": [
+    "lacuna-ruim",
+    "precisao"
+   ],
+   "frente": "Repeated mitoses that divide the zygote into ever smaller <b>blastomeres</b>, without growth inside the zona pellucida, are called {{c1::cleavage}}",
+   "verso": "Cell number rises while the embryo's total size stays about the same.<br>The lecture dates the morula at about 72 hours, while AnKing counts day 4 after fertilization.<br><br><img src=\"u2em01-s22a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "d1ec1b5c95344827c4d3aa14c0dc4d309d9e33e7f9cc81cde5312297f6ee5016",
+    "clareza": "Define o processo por traços observáveis (mitoses repetidas, blastômeros menores, sem crescimento, dentro da zona) e a lacuna é o nome do processo; o verso reconcilia 72 horas e dia 4.",
+    "lacunas": [
+     {
+      "resposta": "cleavage",
+      "pista": "without growth inside the zona pellucida, are called",
+      "alternativa": "mitosis",
+      "porque_nao": "A mitose é o tipo de divisão e já está na frase como 'repeated mitoses'; o nome do conjunto de divisões sem crescimento que reduz os blastômeros é clivagem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blastomeres",
+       "funcao": "Nomeia as células que ficam menores, o traço observável que define a clivagem, sem entrar na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "d1ec1b5c95344827c4d3aa14c0dc4d309d9e33e7f9cc81cde5312297f6ee5016",
+    "clareza": "Define o processo por traços observáveis (mitoses repetidas, blastômeros menores, sem crescimento, dentro da zona) e a lacuna é o nome do processo; o verso reconcilia 72 horas e dia 4.",
+    "lacunas": [
+     {
+      "resposta": "cleavage",
+      "pista": "without growth inside the zona pellucida, are called",
+      "alternativa": "mitosis",
+      "porque_nao": "A mitose é o tipo de divisão e já está na frase como 'repeated mitoses'; o nome do conjunto de divisões sem crescimento que reduz os blastômeros é clivagem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blastomeres",
+       "funcao": "Nomeia as células que ficam menores, o traço observável que define a clivagem, sem entrar na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "genoma",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna longa e quase entregue: a frase é a definição de 'embryonic genome activation' (radical embryo/genes). O que se decora é o estágio em que isso acontece (Liao: 4 a 8 células).",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel"
+   ],
+   "frente": "During cleavage the embryo first lives on maternal mRNA and proteins stored in the oocyte, and around the {{c1::4- to 8-cell}} stage it starts transcribing its own <b>genes</b>",
+   "verso": "The embryo now makes its own proteins instead of using those stored in the oocyte.",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "47379d628a50469184d063dd24ac35b786ca90e7039b1ed1edc2fc68282e835d",
+    "clareza": "Mostra a sequência (reservas maternas primeiro, genoma próprio depois) e a lacuna é o estágio em que a troca ocorre, dado da Liao.",
+    "lacunas": [
+     {
+      "resposta": "4- to 8-cell",
+      "pista": "embryo first lives on maternal mRNA and proteins stored in the oocyte, and around the",
+      "alternativa": "8- to 16-cell",
+      "porque_nao": "A Liao situa a ativação do genoma embrionário entre 4 e 8 células; 8 a 16 células já é a compactação, outra etapa do deck, e a frase contrasta com o período de reservas maternas que a precede."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "genes",
+       "funcao": "Destaca o que passa a ser transcrito, o genoma próprio do embrião, o contraste com o mRNA materno que guia a lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "d20247a0c92e0368b677da822dd49ac6ff585657fb333b491c338b1cbdd0c278",
+    "clareza": "Mostra a sequência (reservas maternas primeiro, genoma próprio depois) e a lacuna é o estágio em que a troca ocorre, dado da Liao.",
+    "lacunas": [
+     {
+      "resposta": "4- to 8-cell",
+      "pista": "embryo first lives on maternal mRNA and proteins stored in the oocyte, and around the",
+      "alternativa": "8- to 16-cell",
+      "porque_nao": "A Liao situa a ativação do genoma embrionário entre 4 e 8 células; 8 a 16 células já é a compactação, outra etapa do deck, e a frase contrasta com o período de reservas maternas que a precede."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "genes",
+       "funcao": "Destaca o que passa a ser transcrito, o genoma próprio do embrião, o contraste com o mRNA materno que guia a lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "blastocele",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Sem figura: a lâmina 42 traz o diagrama da bomba de Na+, da junção oclusiva e da blastocele, exatamente o mecanismo do card.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "Outer blastomeres pump <b>sodium</b> inward and water follows, opening a fluid cavity, the {{c1::blastocoel}}, that turns the morula into a blastocyst",
+   "verso": "Fluid enters through the zona around days 4 to 5.<br><br><img src=\"u2em01-s42a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "2c271d714f779282f4d7d8e7318a6aba9ab4d3e02494b9bef66d1236fd447b8b",
+    "clareza": "Cadeia clara (células externas bombeiam sódio → água segue → cavidade → blastocisto) com contexto de embrião inicial; a relação mecanismo → estrutura é a do Modelo T2.",
+    "lacunas": [
+     {
+      "resposta": "blastocoel",
+      "pista": "Outer blastomeres pump sodium inward and water follows, opening a fluid cavity",
+      "alternativa": "blastocyst cavity",
+      "porque_nao": "'blastocyst cavity' é só outro nome da mesma estrutura, não uma resposta diferente; a pista do bombeamento de sódio e da cavidade de fluido leva ao nome que a aula usa, blastocele."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sodium",
+       "funcao": "Marca o íon bombeado que arrasta a água, o elo causal entre as células externas e a cavidade, e guia o olhar ao mecanismo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "2c271d714f779282f4d7d8e7318a6aba9ab4d3e02494b9bef66d1236fd447b8b",
+    "clareza": "Cadeia clara (células externas bombeiam sódio → água segue → cavidade → blastocisto) com contexto de embrião inicial; a relação mecanismo → estrutura é a do Modelo T2.",
+    "lacunas": [
+     {
+      "resposta": "blastocoel",
+      "pista": "Outer blastomeres pump sodium inward and water follows, opening a fluid cavity",
+      "alternativa": "blastocyst cavity",
+      "porque_nao": "'blastocyst cavity' é só outro nome da mesma estrutura, não uma resposta diferente; a pista do bombeamento de sódio e da cavidade de fluido leva ao nome que a aula usa, blastocele."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sodium",
+       "funcao": "Marca o íon bombeado que arrasta a água, o elo causal entre as células externas e a cavidade, e guia o olhar ao mecanismo."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "compactacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Mecanismo → consequência (compactação permite a cavitação) com a lacuna no tipo de junção; verso dá o par (comunicantes nas internas) e a figura da lâmina 43.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "b06de6fc2cc310f4c9b2b9ad0e288b51ee34225a0e1e65279c23dc30d4511349",
+    "clareza": "Contexto (compactação), agente (adesão por E-caderina e junções entre células externas), ação (vedar o embrião) e consequência (retém o fluido bombeado depois) em uma frase.",
+    "lacunas": [
+     {
+      "resposta": "tight junctions",
+      "pista": "between the outer blastomeres seal the embryo, so fluid pumped in later is retained",
+      "alternativa": "gap junctions",
+      "porque_nao": "As gap junctions comunicam as células internas e estão no verso; só as junções oclusivas vedam o espaço entre as células externas e retêm o fluido da cavitação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "compaction",
+       "funcao": "Nomeia a etapa em foco, o contexto que situa a vedação entre as células externas antes da cavitação."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "mci-trofo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Resposta por complemento (trofoectoderme já está escrita e em negrito, o aluno deduz a outra) e negrito no que não se recupera; a figura s44b traz coração azul e texto fantasma da lâmina.",
+   "padroes": [
+    "resposta-visivel",
+    "negrito",
+    "imagem"
+   ],
+   "frente": "In the blastocyst, the {{c1::inner cell mass}} forms the <b>embryo proper</b>, while the {{c1::trophectoderm}} forms the <b>embryonic part of the placenta</b>, though both share one genome",
+   "verso": "Inner or outer position during compaction decides each cell's fate.<br><br><img src=\"u2em01-s44b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas; negrito reduzido a placenta (gate de excesso)",
+   "revisao_feedback": {
+    "sha256": "12fad47cc1ca3e5d7ad3412789cdb8f06d1fa34b7433fc0721593e0501fb4552",
+    "clareza": "Par de populações do blastocisto, cada uma com o destino visível em negrito; as duas lacunas no mesmo índice se recuperam juntas (C4b) e nenhuma está escrita na frase.",
+    "lacunas": [
+     {
+      "resposta": "inner cell mass",
+      "pista": "forms the embryo proper",
+      "alternativa": "embryoblast",
+      "porque_nao": "'embryoblast' é sinônimo da massa celular interna e serve; a aula usa massa celular interna, e a pista 'embryo proper' leva ao conjunto de células internas do blastocisto."
+     },
+     {
+      "resposta": "trophectoderm",
+      "pista": "forms the embryonic part of the placenta",
+      "alternativa": "trophoblast",
+      "porque_nao": "'trophoblast' é o derivado usado depois da implantação e serve como sinônimo; a lâmina usa trofoectoderme para a camada externa do blastocisto, e a pista 'embryonic part of the placenta' vale para o destino dessa camada."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "embryo proper",
+       "funcao": "marca o destino que identifica a massa celular interna"
+      },
+      {
+       "trecho": "placenta",
+       "funcao": "marca o destino que identifica a trofoectoderme"
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "12fad47cc1ca3e5d7ad3412789cdb8f06d1fa34b7433fc0721593e0501fb4552",
+    "clareza": "Par de populações do blastocisto, cada uma com o destino visível em negrito; as duas lacunas no mesmo índice se recuperam juntas (C4b) e nenhuma está escrita na frase.",
+    "lacunas": [
+     {
+      "resposta": "inner cell mass",
+      "pista": "forms the embryo proper",
+      "alternativa": "embryoblast",
+      "porque_nao": "'embryoblast' é sinônimo da massa celular interna e serve; a aula usa massa celular interna, e a pista 'embryo proper' leva ao conjunto de células internas do blastocisto."
+     },
+     {
+      "resposta": "trophectoderm",
+      "pista": "forms the embryonic part of the placenta",
+      "alternativa": "trophoblast",
+      "porque_nao": "'trophoblast' é o derivado usado depois da implantação e serve como sinônimo; a lâmina usa trofoectoderme para a camada externa do blastocisto, e a pista 'embryonic part of the placenta' vale para o destino dessa camada."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "embryo proper",
+       "funcao": "Marca o destino da população interna, o atributo que leva ao nome massa celular interna."
+      },
+      {
+       "trecho": "embryonic part of the placenta",
+       "funcao": "Marca o destino da população externa, o critério que leva ao nome trofoectoderme."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "eclosao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna em termo definido pela própria frase ('break out of … called hatching'); sem figura (lâmina 44 traz o esquema da eclosão).",
+   "padroes": [
+    "lacuna-ruim",
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "To implant, the blastocyst must <b>hatch</b> out of its {{c1::zona pellucida}}, a coat that is <u>anti-adhesive</u>",
+   "verso": "The zona also keeps the embryo from implanting too early in the uterine tube.<br>Hatching comes after the blastocyst has formed and before implantation begins.<br><br><img src=\"u2em01-s44a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor com as figuras recortadas",
+   "revisao_feedback": {
+    "sha256": "cafbfa74d0d1524731db16ebaf6f2339b89eda8da209e2017dfacbfdd584df5c",
+    "clareza": "Causa e contexto claros (para implantar, a zona anti-aderente precisa ser deixada) e a lacuna é a estrutura que o blastocisto abandona, um nome que se decora; verso dá a outra função da zona.",
+    "lacunas": [
+     {
+      "resposta": "zona pellucida",
+      "pista": "must hatch out of its",
+      "alternativa": "endometrium",
+      "porque_nao": "O blastocisto não sai do endométrio, ele implanta nele; o que precisa abandonar é o envoltório anti-aderente que o cerca, que é a zona pelúcida."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hatch",
+       "funcao": "Marca a ação de sair do envoltório, o evento que a aula chama de eclosão e que precede a implantação."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "cafbfa74d0d1524731db16ebaf6f2339b89eda8da209e2017dfacbfdd584df5c",
+    "clareza": "Causa e contexto claros (para implantar, a zona anti-aderente precisa ser deixada) e a lacuna é a estrutura que o blastocisto abandona, um nome que se decora; verso dá a outra função da zona.",
+    "lacunas": [
+     {
+      "resposta": "zona pellucida",
+      "pista": "must hatch out of its",
+      "alternativa": "endometrium",
+      "porque_nao": "O blastocisto não sai do endométrio, ele implanta nele; o que precisa abandonar é o envoltório anti-aderente que o cerca, que é a zona pelúcida."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hatch",
+       "funcao": "Marca a ação de sair do envoltório, o evento que a aula chama de eclosão e que precede a implantação."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "preso-profase",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura do AnKing repetida: oogenia (6456fe…) em 5 notas; a figura panorâmica serve a vários passos e aqui não aponta o que a lacuna cobra. Não consegui abrir a figura original (mídia do AnKing fora da corrida); a decisão vem da contagem do revisor-entrada. Trocar por prófase I com cromossomos duplicados (lâmina 5, painel de cima); manter a original nos dois cards em que ela é o ponto (oogonia e ovulacao-meiose1; esperm-1 e esperm-4).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div><b>Primary oocytes</b> are arrested in <b>prophase I</b> of meiosis I for years until {{c1::ovulation}}</div>",
+   "verso": "<img src=\"u2em01-s5a.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "ajustado: em vez de editar a cópia AnKing, a figura repetida sai desta nota (STRIP_IMG) e fica só na primeira"
+  },
+  {
+   "key": "metafase-ii",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura do AnKing repetida: oogenia (6456fe…) em 5 notas; a figura panorâmica serve a vários passos e aqui não aponta o que a lacuna cobra. Não consegui abrir a figura original (mídia do AnKing fora da corrida); a decisão vem da contagem do revisor-entrada. Trocar por recorte do ovócito II parado em metáfase II da lâmina 11 (região diferente da usada em estruturas); manter a original nos dois cards em que ela é o ponto (oogonia e ovulacao-meiose1; esperm-1 e esperm-4).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div><b>Secondary oocytes</b> are arrested in <b>metaphase II</b> of meiosis II until {{c1::fertilization}}</div>",
+   "verso": "<img src=\"u2em01-s11b-recorte.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "ajustado: em vez de editar a cópia AnKing, a figura repetida sai desta nota (STRIP_IMG) e fica só na primeira"
+  },
+  {
+   "key": "meiose-ii-fim",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura do AnKing repetida: oogenia (6456fe…) em 5 notas; a figura panorâmica serve a vários passos e aqui não aponta o que a lacuna cobra. Não consegui abrir a figura original (mídia do AnKing fora da corrida); a decisão vem da contagem do revisor-entrada. Trocar por telófase II com pró-núcleo feminino e 2º corpúsculo polar (lâmina 31, painel de baixo); manter a original nos dois cards em que ela é o ponto (oogonia e ovulacao-meiose1; esperm-1 e esperm-4).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div>After <b>fertilization</b>, the <b>secondary oocyte</b> completes {{c1::meiosis II}} to form a(n) {{c2::ovum}} </div>",
+   "verso": "<img src=\"u2em01-s31b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "ajustado: em vez de editar a cópia AnKing, a figura repetida sai desta nota (STRIP_IMG) e fica só na primeira"
+  },
+  {
+   "key": "esperm-2",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura do AnKing repetida: espermatogênese (ef023d…) em 4 notas; a figura panorâmica serve a vários passos e aqui não aponta o que a lacuna cobra. Não consegui abrir a figura original (mídia do AnKing fora da corrida); a decisão vem da contagem do revisor-entrada. Trocar por recorte da coluna masculina da lâmina 3 na meiose I (região diferente da usada em meiose-sexos); manter a original nos dois cards em que ela é o ponto (oogonia e ovulacao-meiose1; esperm-1 e esperm-4).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div>After the <b>primary spermatocyte</b> has been formed, it undergoes {{c1::meiosis I}} to become a(n) {{c2::secondary spermatocyte}}</div>",
+   "verso": "<div>At this stage, the spermatocyte goes from <b>diploid</b> to <b>haploid</b></div><br><div><img src=\"u2em01-s3b-macho-meiose1.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "ajustado: em vez de editar a cópia AnKing, a figura repetida sai desta nota (STRIP_IMG) e fica só na primeira"
+  },
+  {
+   "key": "esperm-3",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "Figura do AnKing repetida: espermatogênese (ef023d…) em 4 notas; a figura panorâmica serve a vários passos e aqui não aponta o que a lacuna cobra. Não consegui abrir a figura original (mídia do AnKing fora da corrida); a decisão vem da contagem do revisor-entrada. Trocar por recorte da coluna masculina da lâmina 3 na meiose II até espermátides; manter a original nos dois cards em que ela é o ponto (oogonia e ovulacao-meiose1; esperm-1 e esperm-4).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<div>After the <b>secondary spermatocyte</b> has been formed, it undergoes {{c1::meiosis II}} to become a(n) {{c2::spermatid}}</div>",
+   "verso": "<img src=\"u2em01-s3b-macho-meiose2.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "ajustado: em vez de editar a cópia AnKing, a figura repetida sai desta nota (STRIP_IMG) e fica só na primeira"
+  },
+  {
+   "key": "morula-dia",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "problema": "O AnKing diz mórula no dia 4; a lâmina 40 e a monitoria dizem ~72 horas. Sem aviso, o aluno que estuda os dois decora números diferentes (e o autoral clivagem agora cita as duas). Preservar o original e usar o campo Lecture Notes.",
+   "padroes": [
+    "precisao"
+   ],
+   "frente": "On which day(s) following fertilization is the <b>morula</b> formed?<br><br><div>{{c1::4}}</div>",
+   "verso": "- Day<b> FOUR </b>= <b>MOR</b>ula<br><br>- Day <b>0</b>: Fertilization<br>- Day <b>1</b>: Zygote<br>- Day <b>4</b>: Morula<br>- Day <b>5</b>: Blastocyst<br>- Day <b>6-10</b>: Implantation<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"5f22beea8a528ce97b114b8b042350cf.webp\">",
+   "lecture_notes": "Lecture (Profa. Marilene, slide 40): morula about 72 hours after fertilization (day 3). AnKing counts day 4.",
+   "resolucao": "ajustado: a contradição foi resolvida no verso do autoral clivagem; a cópia AnKing não foi alterada"
+  },
+  {
+   "key": "sertoli",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "c093a4f2a90759a3ecabf6274ae614693ef0281bd00eba70198f76f140298dcf",
+    "clareza": "Células, local e junções concretos; a lacuna é a barreira que as junções formam.",
+    "lacunas": [
+     {
+      "resposta": "blood-testis barrier",
+      "pista": "tight junctions between them form the",
+      "alternativa": "basement membrane",
+      "porque_nao": "a membrana basal não é formada por junções entre células de Sertoli"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sertoli cells",
+       "funcao": "agente do card, que nutre e forma a barreira"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "foliculo-inicial",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "a39dc9a97ad47c4c3fbe96ae3b1b30a9c2dc3c05df7f78e7dcd9ee433725b9c9",
+    "clareza": "Forma das células foliculares por linha decide o estágio; lacuna no nome.",
+    "lacunas": [
+     {
+      "resposta": "primordial",
+      "pista": "Flat follicular cells:",
+      "alternativa": "primary",
+      "porque_nao": "primário tem células cúbicas, como a linha seguinte diz"
+     },
+     {
+      "resposta": "primary",
+      "pista": "Cuboidal follicular cells and a new zona pellucida:",
+      "alternativa": "secondary",
+      "porque_nao": "secundário (antral) já tem antro, não citado na linha"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Early follicle stages",
+       "funcao": "nomeia o eixo (estágio inicial) e guia a recuperação para o nome do folículo em cada linha"
+      },
+      {
+       "trecho": "Flat",
+       "funcao": "a forma achatada guia a recuperação para o estágio mais inicial, o primordial"
+      },
+      {
+       "trecho": "Cuboidal",
+       "funcao": "a forma cúbica guia a recuperação para o estágio seguinte, o primário"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "tuba",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "4abd75b0606aaab820f6515d99995f168d35e5517807e6b011627e3a851cec5a",
+    "clareza": "Órgão, função e mecanismos concretos; a lacuna é o principal mecanismo de transporte.",
+    "lacunas": [
+     {
+      "resposta": "ciliary beating",
+      "pista": "carries the oocyte, and later the embryo, toward the uterus by",
+      "alternativa": "peristalsis",
+      "porque_nao": "a contração muscular já aparece como motilidade; o primeiro mecanismo citado é o ciliar"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "uterine tube",
+       "funcao": "situa o órgão e guia a recuperação para o mecanismo que move o ovócito dentro dele"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "zigoto-nc",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "a60c49efc7fcd1979d80522be0e923718d67247cc3c6fee5d45e84864f34a137",
+    "clareza": "Momento (telófase da 1ª mitose) e causa (cromátides separadas) concretos; a lacuna é o número.",
+    "lacunas": [
+     {
+      "resposta": "46",
+      "pista": "each nucleus has 46 chromosomes and",
+      "alternativa": "92",
+      "porque_nao": "92 seria antes da anáfase, com cromátides ainda unidas"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sister chromatids",
+       "funcao": "o elo que explica por que o número de cromátides caiu"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "corpo-luteo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "ed69652301d34bcb5caee24f49ec5880fb7071a50c9b6d9794a53c22f32d3fcc",
+    "clareza": "Células que ficam após a ovulação e o produto concretos; a lacuna é a estrutura formada.",
+    "lacunas": [
+     {
+      "resposta": "corpus luteum",
+      "pista": "cells left behind become the",
+      "alternativa": "corpus albicans",
+      "porque_nao": "o corpo albicans é a cicatriz que se forma depois, sem secretar progesterona"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "granulosa",
+       "funcao": "uma das duas camadas que formam o corpo lúteo"
+      },
+      {
+       "trecho": "theca interna",
+       "funcao": "a outra camada que o forma"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "tecas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "4677441f94d4f7a6d862b1e025e383678429505edc1ee4524b2fc75555375d95",
+    "clareza": "Função por linha distingue as tecas; a lacuna é o nome.",
+    "lacunas": [
+     {
+      "resposta": "theca externa",
+      "pista": "Connective capsule of the follicle:",
+      "alternativa": "stroma",
+      "porque_nao": "estroma é o tecido geral do ovário, não a camada do folículo"
+     },
+     {
+      "resposta": "theca interna",
+      "pista": "Layer that with the granulosa makes estrogens:",
+      "alternativa": "granulosa",
+      "porque_nao": "a granulosa está na própria linha como parceira, então não é a resposta"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Growing follicle",
+       "funcao": "nomeia o eixo (camadas do folículo) e guia a recuperação para as tecas"
+      },
+      {
+       "trecho": "Connective capsule",
+       "funcao": "a cápsula conjuntiva externa guia a recuperação para a teca externa"
+      },
+      {
+       "trecho": "with the granulosa",
+       "funcao": "a parceria com a granulosa na síntese de estrogênio guia a recuperação para a teca interna"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "onde-capacidades",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "37f064dbfb019e90e84790e6d39515cd2c7dad816f96c767b0c02b9cfe3a09b5",
+    "clareza": "Capacidade por linha e local na lacuna, contraste entre testículo, epidídimo e trato feminino.",
+    "lacunas": [
+     {
+      "resposta": "epididymis",
+      "pista": "Motility:",
+      "alternativa": "testis",
+      "porque_nao": "no testículo o espermatozoide ainda não se move"
+     },
+     {
+      "resposta": "female tract",
+      "pista": "Fertilizing ability, called capacitation:",
+      "alternativa": "epididymis",
+      "porque_nao": "a P4 marca como errado capacitar no epidídimo"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sperm",
+       "funcao": "nomeia o sujeito e guia a recuperação para os dois locais de maturação do espermatozoide"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "imo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "74332cc8caf9693f8a89ee299e7190da04acd62ab205786e04f9ff4ac3c56d68",
+    "clareza": "Estado (diplóteno), agente na lacuna e sinal que libera (LH) concretos.",
+    "lacunas": [
+     {
+      "resposta": "oocyte maturation inhibitor",
+      "pista": "stay stopped in diplotene under the action of",
+      "alternativa": "LH",
+      "porque_nao": "o LH está na frente como o sinal que libera, não o que mantém a parada"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "luteinizing hormone (LH) surge",
+       "funcao": "sinal que encerra a parada e guia a recuperação para o fator oposto, o inibidor que a mantém"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "quatro-um",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo Revisor Mestre",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "9fc92a2d90d637910fe25737d913aba1b1f2dfe87dc4e528d8c531212eb0c05c",
+    "clareza": "Contraste 4 × 1 e o mecanismo (divisão do citoplasma) concretos; lacuna no modo de dividir.",
+    "lacunas": [
+     {
+      "resposta": "equally",
+      "pista": "spermatogenesis splits the cytoplasm",
+      "alternativa": "unequally",
+      "porque_nao": "desigual é o que acontece na oogênese, citada como o contraste"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "oogenesis",
+       "funcao": "marca o lado do contraste que guarda o citoplasma e guia a recuperação para a divisão igual do outro lado"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo do Revisor Mestre"
+   }
+  },
+  {
+   "key": "ciclo-clivagem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo Revisor Mestre",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "9759567d1d81359a515f2097e14e3f1b5666f53fd17575f5dc87951121b59603",
+    "clareza": "Mecanismo (sem fases de crescimento) e consequência (célula menor) concretos; lacuna nas fases puladas.",
+    "lacunas": [
+     {
+      "resposta": "G1 and G2",
+      "pista": "skipping the growth phases",
+      "alternativa": "S phase",
+      "porque_nao": "a fase de síntese é justamente a que se mantém, citada como cópia do DNA"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cell size",
+       "funcao": "a consequência que guia a recuperação para as fases de crescimento que faltam"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo do Revisor Mestre"
+   }
+  },
+  {
+   "key": "morula",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo Revisor Mestre",
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
+   "revisao_feedback": {
+    "sha256": "83c16f02a916cd219753e346a0ed7fa864750ad5af3261a80bf08f6f5cef34d0",
+    "clareza": "Tempo (72 h) e estrutura (mórula) concretos; lacuna na forma que a distingue do blastocisto.",
+    "lacunas": [
+     {
+      "resposta": "morula",
+      "pista": "cleavage has made a solid ball of blastomeres, the",
+      "alternativa": "blastocyst",
+      "porque_nao": "o blastocisto tem cavidade com fluido, e a frente diz que ela ainda não apareceu"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "solid",
+       "funcao": "a forma maciça guia a recuperação para o estágio antes da cavidade, a mórula"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo do Revisor Mestre"
+   }
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "preso-profase",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "<b>Oocyte meiotic arrests</b><br><br>Stopped in <b>prophase I</b> from fetal life: {{c1::primary}} oocyte<br>Stopped in <b>metaphase II</b> after ovulation: {{c1::secondary}} oocyte, released by {{c2::fertilization}}  (cobre preso-profase, metafase-ii, ovulado, lh e meiose-sexos, cinco cards que cobram qual estágio para onde e até quê)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "n-c",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "<b>Chromosomes and chromatids by stage</b><br><br>Primary oocyte in prophase I: 46 chromosomes, {{c1::92}} chromatids<br>Secondary oocyte after meiosis I: 23 chromosomes, {{c1::46}} chromatids<br>Zygote nucleus at the first telophase: 46 chromosomes, {{c1::46}} chromatids  (etapa × contagem, quatro pares com a falta proposta)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "zp2",
+   "posicao": 3,
+   "criterio": "familia",
+   "organizador_que_absorve": "<b>Gamete contact, in order</b><br><br>Intact sperm binds zona protein {{c1::ZP3}}, which triggers the acrosome reaction<br>Reacted sperm binds zona protein {{c1::ZP2}} through its inner acrosomal membrane<br>Membrane fusion: sperm IZUMO1 binds oocyte {{c1::JUNO}}  (absorve zp2, zp3 e izumo; os avulsos ficam com o discriminador)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "zp3",
+   "posicao": 4,
+   "criterio": "familia",
+   "organizador_que_absorve": "o mesmo organizador \"Gamete contact, in order\" (ZP3 antes da reação, ZP2 depois)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "izumo",
+   "posicao": 5,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "o mesmo organizador \"Gamete contact, in order\" (par IZUMO1 × JUNO sem mecanismo na frente; o verso traz o mnemônico dos nomes)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "morula-dia",
+   "posicao": 6,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "<b>Early embryo after fertilization</b><br><br>Day 1: {{c1::zygote}}<br>About 72 hours (day 3 to 4): {{c1::morula}}<br>Day 5: {{c1::blastocyst}}  (estágio × tempo, com números que divergem entre lâmina e AnKing; absorve morula-dia e a linha de tempo do verso de clivagem e blastocele)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "atresia",
+   "posicao": 7,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "<b>Primordial follicles by age</b> (monitoria)<br><br>Fetal peak, week 20: {{c1::6 to 7 million}}<br>Birth: {{c1::1 to 2 million}}<br>Puberty: {{c1::300 to 400 thousand}}  (números sem mecanismo e com a divergência do slide, que dá 7 milhões ao nascer; só vale com o verso reconciliado)",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  },
+  {
+   "key": "metafase-ii",
+   "posicao": 8,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "o organizador \"Oocyte meiotic arrests\" (avulso AnKing sem mecanismo próprio, a figura panorâmica repetida); pode ficar como avulso, o AnKing é original preservado",
+   "resolucao": "absorvido pelos organizadores propostos pelo revisor e pelas correções aplicadas"
+  }
+ ],
+ "deck": {
+  "media_palavras": 30.7,
+  "cards_com_figura": 30
+ },
+ "plan_hash_final": "45a5b6ef61d0e959"
+}

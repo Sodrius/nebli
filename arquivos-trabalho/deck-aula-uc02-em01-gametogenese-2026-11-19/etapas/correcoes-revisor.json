@@ -1,1 +1,98 @@
-{}
+{
+ "meiose-sexos": [
+  "Female germ cells enter meiosis in <b>fetal life</b> and stop at prophase I, whereas male germ cells begin meiosis only at {{c1::puberty}} and then continue without pausing",
+  "Female germ cells replicate their DNA in weeks 12 to 20, then wait in prophase I until puberty.<br>Male meiosis never pauses once it starts, so sperm are made continuously.<br><br><img src=\"u2em01-s3b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "crossing": [
+  "In prophase I, paired <b>homologous chromosomes</b> exchange segments by {{c1::crossing over}}, so each gamete carries new combinations of alleles",
+  "Meiosis I then separates the homologs, and meiosis II the sister chromatids.<br><br><img src=\"u2em01-s6b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "atresia": [
+  "Germ cells peak at about 7 million in mid-fetal life, but atresia goes on through childhood, leaving only about {{c1::400,000}} primordial follicles at <b>puberty</b>",
+  "The slide gives about 7 million at birth, while the monitoria gives a peak of 6 to 7 million at week 20 and 1 to 2 million at birth.<br>All follicles a woman will ever have are already formed before birth."
+ ],
+ "granulosa-zp": [
+  "<b>Follicular (granulosa) cells</b> surround the growing oocyte and <u>feed it</u> through {{c1::gap junctions}}, while helping it build the zona pellucida",
+  "Most zona glycoproteins (ZP1, ZP2, ZP3) are made by the oocyte itself, so the granulosa cells only help."
+ ],
+ "ovulado": [
+  "What leaves the ovary at <b>ovulation</b> is a {{c1::secondary oocyte}}, not an ovum, because meiosis II is completed only if a sperm enters",
+  "The first polar body is already formed, so meiosis I is over.<br>The second appears only at fertilization.<br>Lecture slide 13 calls it \"primary oocyte\", but after meiosis I the cell is secondary."
+ ],
+ "espermiogenese": [
+  "<div data-nebli-organizacao=\"true\"><b>Spermiogenesis</b> builds three parts:<br><br><b>Golgi</b> enzyme cap to cross the egg coats: {{c1::acrosome}}<br><b>Mitochondria</b> at the tail base, energy to swim: {{c1::midpiece}}<br>Motor grown from the <b>centriole</b>: {{c1::flagellum}}</div>",
+  "The nucleus loses water and RNA and condenses into a small, light head.<br>Most of the cytoplasm is discarded.<br><br><img src=\"u2em01-s17a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "cabeca": [
+  "Over its nucleus, the sperm head has <b>three</b> lipid bilayers: the plasma membrane and the outer and inner membranes of the <u>enzyme-filled</u> {{c1::acrosome}}",
+  "Its surface carries receptors for the zona proteins ZP3 and ZP2.<br>In the acrosome reaction the outer acrosomal membrane fuses with the plasma membrane, exposing the inner one.<br><br><img src=\"u2em01-s18c.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "hialuronidase": [
+  "Sperm cross the <b>corona radiata</b> by releasing {{c1::hyaluronidase}}, an enzyme that digests the matrix holding the follicular cells together",
+  "The matrix is hyaluronic acid, so digesting it opens a path through the corona to the zona pellucida.<br>The acrosome is still intact when the sperm first touches the zona.<br><br><img src=\"u2em01-s24b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "zp3": [
+  "Binding of the sperm to {{c1::ZP3}}, a zona pellucida glycoprotein that only sperm of the same species recognize, triggers the <b>acrosome reaction</b>",
+  "Removing the zona can let sperm of another species fertilize the egg.<br><br><img src=\"u2em01-s25b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "zp2": [
+  "After the acrosome reaction, the exposed <b>inner acrosomal membrane</b> binds {{c1::ZP2}}, holding the sperm while it digests its way through the zona",
+  "This inner membrane is the one that approaches the oocyte.<br>ZP3 acts before the acrosome reaction and ZP2 after it.<br><br><img src=\"u2em01-s27b-direita.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "izumo": [
+  "Membrane fusion depends on the sperm protein <b>IZUMO1</b> binding the oocyte receptor {{c1::JUNO}}, which is then shed so no second sperm can fuse",
+  "Several sperm may cross the zona, but only one fuses with the oocyte membrane.<br><br><img src=\"u2em01-s28b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "cortical": [
+  "After fusion, a <b>calcium wave</b> makes the oocyte release its {{c1::cortical granules}}, whose enzymes alter the zona proteins ZP2 and ZP3 so no other sperm can bind",
+  "This cortical reaction is the main block to polyspermy in humans.<br>The slide also lists a change in membrane potential, but in humans its role is small and debated.<br><br><img src=\"u2em01-s29b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "triploide": [
+  "<b>Polyspermy</b> must be blocked: a second sperm adds a <u>third</u> chromosome set, so the zygote would carry {{c1::69}} chromosomes instead of 46 and cannot develop",
+  "A zygote with 69 chromosomes is triploid (3n).<br>It needs exactly two sets, one from each parent."
+ ],
+ "pronucleos": [
+  "<b>Sperm entry</b> activates the oocyte to finish meiosis II, and the egg and sperm nuclei, each with 23 chromosomes, stay apart as {{c1::pronuclei}} until the first mitosis",
+  "The oocyte releases the second polar body and its nucleus becomes the female pronucleus.<br>Each pronucleus replicates its DNA before they meet, and the first cleavage begins.<br><br><img src=\"u2em01-s34a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "clivagem": [
+  "Repeated mitoses that divide the zygote into ever smaller <b>blastomeres</b>, without growth inside the zona pellucida, are called {{c1::cleavage}}",
+  "Cell number rises while the embryo's total size stays about the same.<br>The lecture dates the morula at about 72 hours, while AnKing counts day 4 after fertilization.<br><br><img src=\"u2em01-s22a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "genoma": [
+  "During cleavage the embryo first lives on maternal mRNA and proteins stored in the oocyte, and around the {{c1::4- to 8-cell}} stage it starts transcribing its own <b>genes</b>",
+  "The stored supplies run out, so from this stage on the embryo must make its own."
+ ],
+ "blastocele": [
+  "Outer blastomeres pump <b>sodium</b> inward and water follows, opening a fluid cavity, the {{c1::blastocoel}}, that turns the morula into a blastocyst",
+  "Fluid enters through the zona around days 4 to 5.<br><br><img src=\"u2em01-s42a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "mci-trofo": [
+  "In the blastocyst, the {{c1::inner cell mass}} forms the <b>embryo proper</b>, while the {{c1::trophectoderm}} forms the embryonic part of the <b>placenta</b>, though both share one genome",
+  "Inner or outer position during compaction decides each cell's fate.<br><br><img src=\"u2em01-s44b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "eclosao": [
+  "To implant, the blastocyst must <b>hatch</b> out of its {{c1::zona pellucida}}, a coat that is <u>anti-adhesive</u>",
+  "The zona also keeps the embryo from implanting too early in the uterine tube.<br>Hatching comes after the blastocyst has formed and before implantation begins.<br><br><img src=\"u2em01-s44a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "imo": [
+  "Primary oocytes stay stopped in diplotene under the action of {{c1::oocyte maturation inhibitor}} until the <b>luteinizing hormone (LH) surge</b> lets them resume meiosis",
+  "The arrest begins in fetal life and can last for decades.<br>The LH surge of each cycle releases one oocyte from it."
+ ],
+ "tecas": [
+  "<div data-nebli-organizacao=\"true\"><b>Growing follicle</b>, layers outside the granulosa:<br><br><b>Connective capsule</b> of the follicle: {{c1::theca externa}}<br>Layer that <b>with the granulosa</b> makes estrogens: {{c1::theca interna}}</div>",
+  "The mound of follicular cells that holds the oocyte inside the antrum is the cumulus oophorus.<br><br><img src=\"u2em01-s10b.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "foliculo-inicial": [
+  "<div data-nebli-organizacao=\"true\"><b>Early follicle stages</b>, by the cells around the oocyte:<br><br><b>Flat</b> follicular cells: {{c1::primordial}} follicle<br><b>Cuboidal</b> follicular cells and a new zona pellucida: {{c1::primary}} follicle</div>",
+  "Primordial follicles wait for years with their oocyte stopped in prophase I.<br>The antral follicle comes next, when the granulosa cells form a fluid-filled antrum under follicle-stimulating hormone (FSH)."
+ ],
+ "sertoli": [
+  "<b>Sertoli cells</b> nurse the developing sperm inside the seminiferous tubules, and <u>tight junctions</u> between them form the {{c1::blood-testis barrier}}",
+  "Follicle-stimulating hormone (FSH) acts on Sertoli cells to help spermatids mature.<br>Luteinizing hormone (LH) acts on Leydig cells in the interstitium, which make testosterone."
+ ],
+ "morula": [
+  "About 72 hours after fertilization, cleavage has made a <b>solid</b> ball of blastomeres, the {{c1::morula}}, before any fluid cavity appears",
+  "The fluid cavity that comes next makes it a blastocyst."
+ ]
+}

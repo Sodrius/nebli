@@ -51,6 +51,17 @@ A = [
  ('compactacao', 'T1', 'mecanismo (junções) explica a retenção de fluido', 'receptor e tropismo viraram junções oclusivas'),
  ('blastocele', 'T2', 'etapa (bomba de sódio, água) com o produto na lacuna', 'Dicer virou blastocele'),
  ('mci-trofo', 'T3', 'duas populações pelo destino, lacuna na massa interna', 'ectotrix e endotrix viraram MCI e trofoectoderme'),
+ ('sertoli', 'T1', 'mecanismo (junções oclusivas) leva à barreira na lacuna', 'receptor e tropismo viraram Sertoli e barreira'),
+ ('foliculo-inicial', 'T4', 'forma das células por linha, lacuna no estágio', 'mecanismos de RNA viraram estágios do folículo'),
+ ('tuba', 'T1', 'função (levar o ovócito) com o mecanismo na lacuna', 'receptor e tropismo viraram batimento ciliar'),
+ ('zigoto-nc', 'T5', 'número situado pela separação das cromátides', '75% virou 46 cromátides'),
+ ('corpo-luteo', 'T2b', 'processo (células que ficam) com o resultado na lacuna', 'fusão das pregas virou corpo lúteo'),
+ ('tecas', 'T4', 'função por linha, lacuna na teca', 'mecanismos de RNA viraram tecas'),
+ ('onde-capacidades', 'T4', 'capacidade por linha, lacuna no local', 'mecanismos de RNA viraram locais de maturação'),
+ ('imo', 'T1', 'agente que mantém a parada, lacuna no inibidor', 'receptor e tropismo viraram inibidor de maturação'),
+ ('quatro-um', 'T1', 'mecanismo (divisão do citoplasma) explica o número de gametas', 'receptor e tropismo viraram divisão do citoplasma'),
+ ('ciclo-clivagem', 'T1', 'mecanismo (sem fases de crescimento) explica o tamanho', 'receptor e tropismo viraram fases do ciclo'),
+ ('morula', 'T5', 'fato situado no tempo com a forma na lacuna', '75% virou bola maciça'),
  ('eclosao', 'T1', 'causa (ZP antiadesiva) explica a eclosão', 'receptor e tropismo viraram eclosão'),
 ]
 L = ["# REVISÃO DOS AUTORAIS — 24 Gametogênese e fertilização (UC02 P3)", "", "Cada autoral é filho de um Modelo elogiado do seu tipo (MODELOS-AUTORAL Parte D).", ""]

@@ -1,0 +1,556 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "12",
+  "slug": "embrio-02-blastocisto-gastrulacao"
+ },
+ "gerado_em": "2026-11-19 13:36",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/12 - Embriologia II e III",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: embrio-02-blastocisto-gastrulacao)",
+   "caminho": "banco/questoes",
+   "existe": true,
+   "arquivos": 1
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/12 - Embriologia II e III/Embriologia II e III - Etapas 1 a 3 - ML.pdf",
+   "tamanho": 1621942,
+   "local": "fontes/aula/Embriologia II e III - Etapas 1 a 3 - ML.pdf",
+   "texto": "fontes/aula/Embriologia II e III - Etapas 1 a 3 - ML.txt",
+   "paginas": 35,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina",
+   "caracteres": 62059
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/12 - Embriologia II e III/Embriologia II e III - slides - ML.pdf",
+   "tamanho": 19913547,
+   "local": "fontes/aula/Embriologia II e III - slides - ML.pdf",
+   "texto": "fontes/aula/Embriologia II e III - slides - ML.txt",
+   "paginas": 38,
+   "estado": "lido",
+   "motivo": "slide pessoal da Profa. Marilene (gastrulação e neurulação), 38 páginas lidas",
+   "caracteres": 8922,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "p. 3: diferenciação celular e células-tronco (outra aula)",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "p. 10: epitélios (outra aula)",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem gastrulação ou implantação na busca de 7 termos",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "P4 composta: p. 1 e 2 (derivados dos folhetos, definição de gastrulação), p. 9 e 13 (trofoblasto, hCG, notocorda e placa neural, figura do implante)",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "lido",
+   "motivo": "P4 histologia: p. 1 (gastrulação e folhetos), 3 (implantação e decidualização), 10 e 12 (trofoblasto); demais páginas repetem a P4 composta ou são de outras aulas",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação/Blástula e Gastrulação (TA).pdf",
+   "tamanho": 2989963,
+   "local": "fontes/aula/Blástula e Gastrulação (TA).pdf",
+   "texto": "fontes/aula/Blástula e Gastrulação (TA).txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "aula da outra turma (TA), sobre zigoto e protaminas",
+   "caracteres": 7159
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação/Blástula e Gastrulação (TB).pdf",
+   "tamanho": 19913547,
+   "local": "fontes/aula/Blástula e Gastrulação (TB).pdf",
+   "texto": "fontes/aula/Blástula e Gastrulação (TB).txt",
+   "paginas": 38,
+   "estado": "descartado",
+   "motivo": "mesmo slide da Profa. Marilene da turma (TB), idêntico ao F2",
+   "caracteres": 8922
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação/Origami do Embrião.pdf",
+   "tamanho": 4385917,
+   "local": "fontes/aula/Origami do Embrião.pdf",
+   "texto": "fontes/aula/Origami do Embrião.txt",
+   "paginas": 30,
+   "estado": "descartado",
+   "motivo": "origami do embrião da outra turma (mesmo texto do TA)",
+   "caracteres": 11020
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Exercícios de Embriologia I.pdf",
+   "tamanho": 206468,
+   "local": ".cache/fontes/UC02/d59f5fc465b0-Exercícios de Embriologia I.pdf",
+   "texto": ".cache/fontes/UC02/d59f5fc465b0-Exercícios de Embriologia I.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "exercícios de gametogênese (Embriologia I)",
+   "caracteres": 1304
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Liao - Embriologia.pdf",
+   "tamanho": 3869232,
+   "local": ".cache/fontes/UC02/3c1fd92c1a0a-Liao - Embriologia.pdf",
+   "texto": ".cache/fontes/UC02/3c1fd92c1a0a-Liao - Embriologia.txt",
+   "paginas": 50,
+   "estado": "lido",
+   "motivo": "Liao p. 33-44: implantação (fases, decídua, sinciciotrofoblasto, hCG, vilosidades) e gastrulação (linha primitiva, folhetos)",
+   "caracteres": 27501
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Embriologia (A).pdf",
+   "tamanho": 84878,
+   "local": ".cache/fontes/UC02/2f04213f45e3-Monitoria - Embriologia (A).pdf",
+   "texto": ".cache/fontes/UC02/2f04213f45e3-Monitoria - Embriologia (A).txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "pontos de estudo da monitoria: ativação do genoma, compactação, blastocisto, ZP, implantação (aposição, adesão, invasão, trofoblasto, disco bidérmico)",
+   "caracteres": 1165
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Embriologia (B).pdf",
+   "tamanho": 293632,
+   "local": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).pdf",
+   "texto": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).txt",
+   "paginas": 1,
+   "estado": "descartado",
+   "motivo": "mapa mental escaneado ilegível no OCR",
+   "caracteres": 990
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Gametogênese e Fecundação (A).pdf",
+   "tamanho": 17327,
+   "local": ".cache/fontes/UC02/5988257219cf-Monitoria - Gametogênese e Fecundação (A).pdf",
+   "texto": ".cache/fontes/UC02/5988257219cf-Monitoria - Gametogênese e Fecundação (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de gametogênese (Embriologia I)",
+   "caracteres": 13154
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Gastrulação e Neurulação (A).pdf",
+   "tamanho": 15801,
+   "local": ".cache/fontes/UC02/566ffd303877-Monitoria - Gastrulação e Neurulação (A).pdf",
+   "texto": ".cache/fontes/UC02/566ffd303877-Monitoria - Gastrulação e Neurulação (A).txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "monitoria de gastrulação e neurulação, p. 1-3 desta aula; p. 3-7 de neurulação vão para Embriologia III",
+   "caracteres": 10784
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Resumo Embriologia 2026, parte I.pdf",
+   "tamanho": 59253,
+   "local": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.pdf",
+   "texto": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "resumo parte I (Embriologia I), já usado lá",
+   "caracteres": 10696
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Resumo Embriologia 2026, parte II.pdf",
+   "tamanho": 41445,
+   "local": ".cache/fontes/UC02/01b5cfcc20de-Resumo Embriologia 2026, parte II.pdf",
+   "texto": ".cache/fontes/UC02/01b5cfcc20de-Resumo Embriologia 2026, parte II.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "resumo parte II p. 1 (gastrulação, notocorda, vilosidades) e p. 2-3 (folhetos); neurulação e defeitos vão para a III, clínica fora",
+   "caracteres": 6418
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Bibliografia Básica/Langman - Embriologia.pdf",
+   "tamanho": 44664056,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Langman sem texto extraível"
+  },
+  {
+   "id": "F28",
+   "origem": "banco",
+   "categoria": "prova",
+   "original": "banco/questoes",
+   "local": null,
+   "texto": "fontes/banco-questoes.txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "banco q-0271: derivados dos três folhetos"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "gastrulação",
+   "linha primitiva",
+   "epiblasto",
+   "implantação",
+   "sinciciotrofoblasto",
+   "folhetos",
+   "notocorda"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "9",
+    "termos": [
+     "folhetos"
+    ],
+    "trecho": "s. • Células tronco pluripotentes ou embrionárias: responsáveis pela geração de células dos 3 folhetos embrionários (ecto, endo e mesoderma); • Células tronco multipotentes: responsáveis pela geração de um número limitado de células adultas"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "3",
+    "termos": [
+     "folhetos"
+    ],
+    "trecho": "timas são capazes de a)( ) Células tronco tot tem maior potencialidade do que as originar os três folhetos embrionários.. - em BIT JA diferenciação celular € um processo dinâmico que ocorre somente durante o des JOA celular 6 proporcional a"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "10",
+    "termos": [
+     "folhetos"
+    ],
+    "trecho": "de muco no intestino e traqueia. 3.1 Epitélios de revestimento • Disposição das células em folhetos, que recobrem a superfície externa do corpo, cavidades internas, lúmen dos vasos sanguíneos e órgãos ocos, tubos. São subclassificados de ac"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "1",
+    "termos": [
+     "notocorda"
+    ],
+    "trecho": "Você deve selecionar pelo menos 1 opção. (O crista neural, epiderme, intestino x O músculo, epiderme, notocorda x, O epiderme, intestino, sangue @Qporiderme, notocorda e intestino Assinale a alternativa CORRETA: | (D Você deve selecionar pe"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "2",
+    "termos": [
+     "gastrulação",
+     "linha primitiva",
+     "folhetos"
+    ],
+    "trecho": "Podemos definir gastrulação como: 0) Você deve selecionar pelo menos 1 opção. @ formação dos três folhetos embrionários O formação da linha primitiva O migração de células da e"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "9",
+    "termos": [
+     "linha primitiva",
+     "sinciciotrofoblasto",
+     "notocorda"
+    ],
+    "trecho": "á relacionada com a indução neural, ou seja, formação da placa neural? O nó primitivo @ notocorda O linha primitiva O somito "
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "13",
+    "termos": [
+     "implantação",
+     "sinciciotrofoblasto"
+    ],
+    "trecho": "s, espermátides e células de Sertoli.g Assinale a alternativa CORRETA: (0) Você deve selecionar pelo menos 1 opção. O Em humanos a implantação embrionária é do tipo superficial porque o embrião não penetra completamente na mucosa uterina. x"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "1",
+    "termos": [
+     "gastrulação",
+     "linha primitiva",
+     "folhetos",
+     "notocorda"
+    ],
+    "trecho": "n Células satélites Oligodendrócitos OO0B88880 Microglia Sistema Nervoso Central ®BOO0O008 Podemos definir gastrulação como: (Q Você deve selecionar pelo menos 1 opção. (O formação da linha primitiva (O formação dos três folhetos embrionári"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "3",
+    "termos": [
+     "implantação"
+    ],
+    "trecho": "ssinale a alternativa CORRETA: © Você deve selecionar pelo menos 1 opção. (O Em humanos a implantação embrionária é do tipo superficial porque o embrião não penetra completamente na mucosa uterina. © Para que ocorra a implantação, a mucosa "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "8",
+    "termos": [
+     "linha primitiva",
+     "notocorda"
+    ],
+    "trecho": "ural? (9 Você deve selecionar pelo menos 1 opção. © notocorda O somito O nóprimitivo O linha primitiva A barreira hemato-encefálica é composta por: © Você deve selecionar pelo menos 1 opção. O Endotélio, Cél. de Schwann, oligodendrócitos. ("
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "10",
+    "termos": [
+     "implantação"
+    ],
+    "trecho": " coriônica 11 ” Não tem função nutricionalem mamíferos 3 ” Expõe moléculas de adesão para a implantação embrionária 8 Vai permitir o crescimento do embrião no meio aquoso 4 Responsável pelo sangue no espaço pré-interviloso 10 Camada-chave p"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "11",
+    "termos": [
+     "linha primitiva"
+    ],
+    "trecho": "fertilização. Durante a neurulação: O involução das células da endoderme. O ocorre a formação da linha primitiva. O involução e migração das células da ectoderme. © espessamento da ectoderme e formação da placa neural. "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "12",
+    "termos": [
+     "sinciciotrofoblasto"
+    ],
+    "trecho": "erino. (O 4 indica o mesoderma extraembrionário. O 6indica a 0 saco vitelino. © indica o sinciciotrofoblasto. Analisando a imagem abaixo, assinale a alternativa correta: (O Apresença de três túnicas bem evidentes na parede deste vaso é indi"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "14",
+    "termos": [
+     "sinciciotrofoblasto"
+    ],
+    "trecho": "ilosidades coriônicas se deve a uma ação do FSH e LH hipofisários. (O A produção de gonadotrofina coriônica pelo sinciciotrofoblasto só se inicia após a o fechamento do corpo do embrião. © Otrofoblasto do blastocisto se diferencia em citotr"
+   },
+   {
+    "arquivo": "F28",
+    "pagina": "q-0271",
+    "termos": [
+     "gastrulação",
+     "notocorda"
+    ],
+    "trecho": "ologia, derivados-embrionarios, ectoderme, mesoderme, endoderme] aula: embrio-02-blastocisto-gastrulacao nivel: medio formato: MC conceito_central: \"Identificação correta dos derivados das três camadas germinativas\" gabarito: A armadilha: \""
+   }
+  ],
+  "em": "2026-11-19 13:37"
+ },
+ "referencia": {
+  "livro": "Moore, Embriologia Básica (bibliografia do slide); usados Liao e monitoria",
+  "secao": "segunda e terceira semanas"
+ }
+}

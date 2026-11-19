@@ -297,9 +297,9 @@
    ],
    "frente": "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone",
    "verso": "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor; linha da lâmina 22 acrescentada ao verso; Revisor Mestre F01: ajuste aceito",
+   "resolucao": "aplicado: frente e verso do revisor; linha da lâmina 22 acrescentada ao verso; Revisor Mestre F01: ajuste aceito; formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "bb81bf8d5922b0b378b27c4a7512f9a6f9a980745e798579aaa22041b7f0af9c",
+    "sha256": "6d7697dca65f0de2e44cb15d3f14086189ac0556777a26f443106adc768155cb",
     "clareza": "Contexto: UV solar que chega à pele; contraste entre UV-B na epiderme e UV-A na derme, cada um ligado ao seu comprimento de onda, com UV-C retida pelo ozônio. O card se lê sozinho.",
     "lacunas": [
      {
@@ -643,9 +643,9 @@
    ],
    "frente": "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself",
    "verso": "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population.<br><br><img src=\"u2bm01-s37.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "resolucao": "aplicado: frente e verso do revisor; formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "f798382b0dc783af7da29533660e43940119146e40022b7ef3861146fc234f96",
+    "sha256": "f0e4487fac6896a65e6eed647f71b5f05091d6bb8141465d105c6bdde3c0240e",
     "clareza": "Contexto: conjugação bacteriana do plasmídeo de fertilidade; agente: a célula receptora; ação: receber uma fita e reconstruir o plasmídeo; resultado: vira doadora, visível na frente. A lacuna cobra o mecanismo.",
     "lacunas": [
      {
@@ -982,9 +982,9 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo revisor na completude; texto dele",
-   "resolucao": "ok",
+   "resolucao": "ok; formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "a4ddd9a0c6c9c7b1cf85034cd4a9a750c2e57d4f9e3e4d84f2968a7bec448b0e",
+    "sha256": "813d15511e90cd1787aa4a4c0cb56196b4803e21afd5db8022cd7d3637754e53",
     "clareza": "Contraste com o plasmídeo e consequência (cópia passiva) concretos; a lacuna é o que falta ao transposon.",
     "lacunas": [
      {
@@ -1192,5 +1192,5 @@
   "media_palavras": 41.5,
   "cards_com_figura": 11
  },
- "plan_hash_final": "c67a2df48574f80c"
+ "plan_hash_final": "ef30fdf53e1b7ba0"
 }

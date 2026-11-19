@@ -1,0 +1,405 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Implantação do blastocisto (progesterona e decídua, janela de implantação, aposição, adesão e invasão, trofoblasto em citotrofoblasto e sinciciotrofoblasto que invade, abre capilares e faz hCG, vilosidades coriônicas, disco bilaminar com epiblasto e hipoblasto) e gastrulação: reorganização do epiblasto que traz precursores de endoderma e mesoderma para dentro, linha primitiva e nó primitivo como porta de entrada, epiblasto formando os três folhetos (ectoderma fica, mesoderma no meio, endoderma substitui o hipoblasto), hipoblasto deslocado para tecidos extraembrionários, e as subdivisões do mesoderma (paraxial → somitos: vértebras, costelas, músculo esquelético, derme; intermediário → rins e gônadas; lateral → vasos, sangue, serosas e anexos) com os derivados de cada folheto.",
+ "onde_se_encaixa": "Continua a Embriologia I (blastocisto); prepara a Embriologia III (notocorda, neurulação, dobramentos) e a histologia e anatomia de cada órgão pela origem.",
+ "o_que_lembrar": "Tudo do embrião vem do epiblasto; a linha primitiva é a porta de entrada; o hipoblasto vira saco vitelino; sinciciotrofoblasto invade e faz hCG; ectoderma: pele, SNC, crista neural; mesoderma: músculo, osso, rim, sangue; endoderma: tubo digestório e respiratório.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Implantação e disco bilaminar"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Gastrulação: linha primitiva e formação dos três folhetos"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Destino dos folhetos e subdivisões do mesoderma"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L1",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B2",
+   "saber": "Gastrulação é o evento mais importante da vida (Wolpert), porque organiza o plano do corpo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem gastrulação não há folhetos nem eixos"
+  },
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "saber": "Gastrulação reorganiza as células da blástula: elas assumem novas posições, o plano do corpo se estabelece por morfogênese e sinalização, precursores de endoderma e mesoderma vão para dentro e os de pele e sistema nervoso ficam fora",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a posição final decide o destino"
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B2",
+   "saber": "Eventos da gastrulação: início da morfogênese, linha primitiva, notocorda (indução da neurulação), folhetos e orientação dos eixos, por movimentos celulares coordenados",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada evento prepara o seguinte"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B2",
+   "saber": "O desenvolvimento combina divisão, morfogênese e diferenciação, em sequência: gastrulação, neurulação, dobramento do corpo, fechamento do tubo endodérmico e expansão do âmnio",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a forma do corpo se monta antes dos órgãos"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B2",
+   "saber": "O epiblasto gera os três folhetos (ectoderma, mesoderma, endoderma); o hipoblasto forma tecidos extraembrionários",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "só o epiblasto contribui para o corpo do embrião"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B2",
+   "saber": "As células do epiblasto entram pela linha primitiva; o nó primitivo fica na extremidade anterior dela",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a linha marca o eixo cefalocaudal"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B2",
+   "saber": "Células do epiblasto que migram para o espaço do meio formam o mesoderma; as que entram na camada do hipoblasto formam o endoderma; as que ficam formam o ectoderma; o hipoblasto é deslocado lateralmente",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o lugar onde a célula para decide o folheto"
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "saber": "Disco bilaminar entre o âmnio (sobre o epiblasto) e o saco vitelino (sob o hipoblasto); na gastrulação o epiblasto migra para o espaço entre as camadas e para dentro do hipoblasto",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "as cavidades ficam dos dois lados do disco"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B3",
+   "saber": "Subdivisões do mesoderma: notocorda (axial), paraxial (somitos), intermediário e lateral (somático e visceral); somitos formam vértebras, costelas, derme e músculo esquelético",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a distância da linha média decide o destino"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "saber": "Destinos: paraxial → músculo, esqueleto e derme; intermediário → rins e gônadas; lateral → sistema vascular e hematopoiético, pleura e peritônio, anexos extraembrionários",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada faixa do mesoderma forma um grupo de tecidos"
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B2",
+   "saber": "Modelo de origami: ectoderma (azul), mesoderma (vermelho), endoderma (amarelo), pregas neurais e ectoderma de superfície",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "as cores marcam o folheto de cada estrutura"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B3",
+   "saber": "No corte do embrião: tubo neural, notocorda, mesoderma intermediário, mesoderma lateral e esplancnopleura",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a posição transversal mostra os derivados"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B3",
+   "saber": "Mesoderma intermediário, somitos e placa do mesoderma lateral (somático e visceral) lado a lado",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "da linha média para fora muda o destino do mesoderma"
+  },
+  {
+   "id": "M1",
+   "fonte": "apostila",
+   "ref": "monitoria gastrulação p. 1",
+   "arquivo": "F24",
+   "paginas": [
+    1
+   ],
+   "bloco": "B2",
+   "saber": "Na gastrulação as células mudam de posição, o embrião ganha organização espacial, surgem os folhetos e os eixos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "é a passagem de um conjunto de células a um plano de corpo"
+  },
+  {
+   "id": "M2",
+   "fonte": "apostila",
+   "ref": "monitoria gastrulação p. 1-2",
+   "arquivo": "F24",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B3",
+   "saber": "Ectoderma (fora): epiderme, sistema nervoso, crista neural; mesoderma (meio): notocorda, músculo, rins, sangue, vasos, gônadas, derme, esqueleto; endoderma (dentro): tubo digestório, faringe, tubo respiratório",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a camada indica a posição e o destino"
+  },
+  {
+   "id": "M3",
+   "fonte": "apostila",
+   "ref": "monitoria gastrulação p. 2",
+   "arquivo": "F24",
+   "paginas": [
+    2
+   ],
+   "bloco": "B2",
+   "saber": "Epiblasto que fica em cima → ectoderma; que migra para o meio → mesoderma; que substitui o hipoblasto → endoderma; hipoblasto deslocado → vesícula vitelínica; linha primitiva como porta de entrada e nó primitivo na ponta anterior",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a migração pela linha primitiva distribui as células"
+  },
+  {
+   "id": "M4",
+   "fonte": "apostila",
+   "ref": "monitoria gastrulação p. 2-3",
+   "arquivo": "F24",
+   "paginas": [
+    2,
+    3
+   ],
+   "bloco": "B2",
+   "saber": "Movimentos celulares: invaginação, ingressão, involução, epibolia, intercalação, extensão convergente; eventos associados preparam neurulação e dobramento",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "as células mudam de forma e posição de modo coordenado"
+  },
+  {
+   "id": "M5",
+   "fonte": "livro",
+   "ref": "Liao p. 33-35",
+   "arquivo": "F20",
+   "paginas": [
+    33,
+    34,
+    35
+   ],
+   "bloco": "B1",
+   "saber": "Implantação a partir do 7º dia; a progesterona do corpo lúteo transforma o endométrio (decídua com células deciduais imunes e endócrinas); implantação intersticial na janela de receptividade, sincronizada com a saída da ZP",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o útero só aceita o embrião num período curto"
+  },
+  {
+   "id": "M6",
+   "fonte": "livro",
+   "ref": "Liao p. 36-38",
+   "arquivo": "F20",
+   "paginas": [
+    36,
+    37,
+    38
+   ],
+   "bloco": "B1",
+   "saber": "Fases: aposição (sinais trocados), adesão (ligantes e receptores), invasão (sinciciotrofoblasto invade o estroma); o trofoblasto se divide em citotrofoblasto (proliferação) e sinciciotrofoblasto (fusão); disco bilaminar com epiblasto colunar e hipoblasto cúbico",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o contato dispara a diferenciação do trofoblasto"
+  },
+  {
+   "id": "M7",
+   "fonte": "livro",
+   "ref": "Liao p. 39-40",
+   "arquivo": "F20",
+   "paginas": [
+    39,
+    40
+   ],
+   "bloco": "B1",
+   "saber": "O sinciciotrofoblasto abre capilares maternos, forma lacunas com sangue e produz hCG, que impede a menstruação; o citotrofoblasto e o mesoderma formam as vilosidades coriônicas e as de ancoragem",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o embrião precisa manter o corpo lúteo e se nutrir"
+  },
+  {
+   "id": "M8",
+   "fonte": "livro",
+   "ref": "Liao p. 42-44",
+   "arquivo": "F20",
+   "paginas": [
+    42,
+    43,
+    44
+   ],
+   "bloco": "B2",
+   "saber": "Linha primitiva como fenda no epiblasto; células mudam de cúbicas para em garrafa e mesenquimais; hipoblasto deslocado forma a vesícula vitelínica; ectoderme pele, SNC e crista neural; mesoderme notocorda, músculo, rins, sangue; endoderme faringe, tubo digestivo e respiratório",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a transição epitélio-mesênquima permite a migração"
+  },
+  {
+   "id": "M9",
+   "fonte": "apostila",
+   "ref": "monitoria Embriologia (A)",
+   "arquivo": "F21",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "Pontos cobrados: ativação do genoma, compactação, blastocisto, funções da ZP, chegada ao útero, decidualização e receptividade, aposição e adesão, diferenciação e invasão do trofoblasto com hCG, disco bidérmico, âmnio, saco vitelino, mesoderma extraembrionário, lacunas e vilosidades",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o roteiro do curso inclui a implantação"
+  },
+  {
+   "id": "M10",
+   "fonte": "resumo",
+   "ref": "resumo 2026 parte II p. 1",
+   "arquivo": "F26",
+   "paginas": [
+    1
+   ],
+   "bloco": "B2",
+   "saber": "Linha primitiva no epiblasto; células invaginam e substituem o hipoblasto, formando endoderme, mesoderme e ectoderme; nó primitivo forma a notocorda; membranas bucofaríngea e cloacal sem mesoderme; vilosidades primárias, secundárias (mesoderma) e terciárias (vasos)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "as regiões sem mesoderme viram as membranas que se rompem"
+  },
+  {
+   "id": "M11",
+   "fonte": "prova",
+   "ref": "P4 composta p. 1-2; P4 histologia p. 1; banco q-0271",
+   "arquivo": "F14",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B3",
+   "saber": "Gastrulação é a formação dos três folhetos; derivados de ecto, meso e endoderma respectivamente: crista neural, músculo esquelético, epitélio intestinal (ou epiderme, notocorda, intestino)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "músculo esquelético vem do mesoderma paraxial, não do ectoderma"
+  },
+  {
+   "id": "M14",
+   "fonte": "prova",
+   "ref": "q-0271",
+   "arquivo": "F28",
+   "paginas": [],
+   "bloco": "B3",
+   "saber": "Derivados de ecto, meso e endoderma respectivamente: crista neural, músculo esquelético e epitélio intestinal (gabarito A)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "músculo esquelético vem dos miótomos do mesoderma paraxial"
+  },
+  {
+   "id": "M12",
+   "fonte": "prova",
+   "ref": "P4 composta p. 9 e 13; P4 histologia p. 3, 10 e 12",
+   "arquivo": "F14",
+   "paginas": [
+    9,
+    13
+   ],
+   "bloco": "B1",
+   "saber": "O trofoblasto se diferencia em cito e sinciciotrofoblasto após aderir ao epitélio; o sinciciotrofoblasto produz hCG cedo; implantação humana é intersticial, com decidualização; o diálogo molecular começa antes da implantação; na figura, 3 é o sinciciotrofoblasto",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a invasão depende do sinciciotrofoblasto"
+  },
+  {
+   "id": "M13",
+   "fonte": "prova",
+   "ref": "P4 histologia p. 3, 10 e 12",
+   "arquivo": "F15",
+   "paginas": [
+    3,
+    10,
+    12
+   ],
+   "bloco": "B1",
+   "saber": "A janela de implantação é um estado do endométrio, não do trofoblasto; implantação só em certa fase do ciclo; o citotrofoblasto é fonte do sincício; o sinciciotrofoblasto invade, produz hCG e forma o espaço interviloso",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a receptividade depende da progesterona"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "5": "repete a sequência de eventos da L4",
+  "38": "bibliografia (Moore) e encerramento",
+  "10": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "11": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "12": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "13": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "14": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "15": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "16": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "17": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "18": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "19": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "20": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "21": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "24": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "25": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "26": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "27": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "28": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "29": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "30": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "31": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "32": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "33": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)",
+  "34": "outra aula: Embriologia III (notocorda, neurulação, crista neural ou dobramentos)"
+ },
+ "paginas_sem_conteudo": {
+  "F20": {
+   "41": "página em branco"
+  }
+ },
+ "trechos": {
+  "F24": "1-3",
+  "F20": "33-44",
+  "F21": "1",
+  "F26": "1",
+  "F14": "1,2,9,13",
+  "F15": "3,10,12"
+ }
+}

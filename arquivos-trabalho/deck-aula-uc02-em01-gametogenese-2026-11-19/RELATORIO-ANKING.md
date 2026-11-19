@@ -36,7 +36,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="6456fe4c5091adf4a8b14fc210770b16.webp">
+
 ```
 
 ## ovulacao-meiose1 — fonte 1462984460832
@@ -60,7 +60,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="6456fe4c5091adf4a8b14fc210770b16.webp">
+
 ```
 
 ## dominante — fonte 1462984581013
@@ -108,7 +108,7 @@ Antes:
 ```
 Depois:
 ```html
-- Lasts 70-85 days - AKA dominant follicle <br><br><img style="width:100%;max-width:700px;height:auto" src="fd746e966548e4625787e42345e0ed69.jpg"><img style="width:100%;max-width:700px;height:auto" src="ecda27a1e0a26f0b9f3ef53c6e2c4560.webp"><img style="width:100%;max-width:700px;height:auto" src="7124c9abaecbca8b6deab8b5da1df88f.webp">
+- Lasts 70-85 days - AKA dominant follicle <br><br><img style="width:100%;max-width:700px;height:auto" src="fd746e966548e4625787e42345e0ed69.jpg"><img style="width:100%;max-width:700px;height:auto" src="ecda27a1e0a26f0b9f3ef53c6e2c4560.webp">
 ```
 
 ## metafase-ii — fonte 1462984522924
@@ -121,7 +121,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="6456fe4c5091adf4a8b14fc210770b16.webp">
+
 ```
 
 ## unidade-folicular — fonte 1462984377331
@@ -158,7 +158,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>Lasts ~13-50 years until ovulation </div><br><div><img style="width:100%;max-width:700px;height:auto" src="26539505b82806cd9eb7280986785ed5.jpg"></div><img style="width:100%;max-width:700px;height:auto" src="9981b201af440d7945861802063151af.webp"></div><img style="width:100%;max-width:700px;height:auto" src="7124c9abaecbca8b6deab8b5da1df88f.webp"></div></span></i>
+<div>Lasts ~13-50 years until ovulation </div><br><div><img style="width:100%;max-width:700px;height:auto" src="26539505b82806cd9eb7280986785ed5.jpg"></div><img style="width:100%;max-width:700px;height:auto" src="9981b201af440d7945861802063151af.webp"></div></div></span></i>
 ```
 
 ## esperm-1 — fonte 1462935563125
@@ -206,7 +206,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>At this stage, the spermatocyte goes from <b>diploid</b> to <b>haploid</b></div><br><div><img style="width:100%;max-width:700px;height:auto" src="ef023d8d2c6448c2fb9c2b9737b310ef.webp">
+<div>At this stage, the spermatocyte goes from <b>diploid</b> to <b>haploid</b></div><br><div>
 ```
 
 ## esperm-3 — fonte 1462935608373
@@ -230,7 +230,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="ef023d8d2c6448c2fb9c2b9737b310ef.webp">
+
 ```
 
 ## esperm-4 — fonte 1462935620453
@@ -254,7 +254,20 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="ef023d8d2c6448c2fb9c2b9737b310ef.webp">
+
+```
+
+## tubulos — fonte 1462935673020
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="464c0408c96487ce10cd2d93599d15bb.webp" width="674"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://openstax.org/k12/anatomy-and-physiology">OpenStax</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="464c0408c96487ce10cd2d93599d15bb.webp">
 ```
 
 ## epididimo — fonte 1462935686800
@@ -306,7 +319,7 @@ Antes:
 ```
 Depois:
 ```html
-<img style="width:100%;max-width:700px;height:auto" src="6456fe4c5091adf4a8b14fc210770b16.webp">
+
 ```
 
 ## morula-dia — fonte 1405189423019

@@ -1,0 +1,815 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "O que é DNA recombinante e clonagem molecular (inserto + vetor → transformação → clone de células idênticas), para que serve (insulina, hormônio de crescimento, vacinas, forense, diagnóstico), como a PCR amplifica uma sequência conhecida nas bordas (molde, primers, dNTPs, Taq termoestável sem revisão; desnaturação, anelamento, extensão; 2^n cópias), como as enzimas de restrição (defesa bacteriana com metilação do próprio DNA; tipo II corta no sítio palindrômico; corte reto ou coesivo; nomenclatura) e a ligase constroem o DNA rec, como os fragmentos são vistos na eletroforese em agarose com brometo de etídio, que vetores existem (plasmídeo com origem e resistência, fago lambda com sítio cos, cosmídeo, BAC, YAC) e como a bactéria é transformada (CaCl2 e choque térmico, eletroporação, biobalística); e o sequenciamento de Sanger por ddNTP.",
+ "onde_se_encaixa": "Usa replicação, polimerases, plasmídeos e fagos (aula de mutação e DNA móvel); prepara diagnóstico molecular, farmacologia de biológicos e genética.",
+ "o_que_lembrar": "Mesma enzima de restrição = mesmas pontas coesivas; ligase sela; vetor tem origem e marcador de resistência; PCR precisa conhecer as bordas e de Taq termoestável; 2^n; ddNTP sem 3'-OH para a síntese; menores migram mais no gel.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "DNA recombinante e clonagem molecular: o que é e para que serve"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "PCR: componentes, Taq, ciclos e amplificação exponencial"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Enzimas de restrição, eletroforese e construção do DNA rec"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Vetores, transformação e sequenciamento"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "Clone vem da colônia bacteriana de células idênticas à inicial; a clonagem molecular isola e propaga moléculas de DNA idênticas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada célula transformada se divide e copia o mesmo DNA"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "O DNA é fácil de analisar: regiões específicas podem ser isoladas, obtidas em grande quantidade e sequenciadas a milhares de nucleotídeos por hora",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "as técnicas usam as próprias enzimas da célula"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "Usos do DNA rec: estudar replicação e expressão, culturas microbianas que produzem insulina humana, hormônio de crescimento, vacinas e enzimas industriais",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a bactéria expressa o gene humano que recebeu"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "Também serve para sequenciar genes, investigação forense e de paternidade e diagnóstico de doenças genéticas e infecciosas pela análise direta do DNA",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a sequência do DNA identifica pessoas e patógenos"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "DNA rec pode gerar organismo quimérico, com material genético de outro organismo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o gene de uma espécie passa a funcionar em outra"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "Clonagem em 2 estágios: o inserto é ligado a um vetor formando o DNA rec, que é introduzido numa célula hospedeira por transformação (célula transformante)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o vetor leva o inserto para dentro e faz a célula copiá-lo"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "saber": "A PCR (Kary Mullis, 1983) é um método in vitro rápido e sensível que amplifica seletivamente uma sequência definida de DNA de uma amostra complexa",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "só a região entre os primers é copiada"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "saber": "Kary Mullis recebeu o Nobel de Química de 1993 por inventar a PCR",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a técnica revolucionou a biologia molecular"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "saber": "A síntese na PCR precisa de molde, iniciador (primer), nucleotídeos e polimerase, que adiciona ao 3'-OH do primer",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a polimerase só alonga uma ponta já pareada"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "saber": "A eficiência da PCR aumentou com a DNA polimerase termoestável de bactérias de gêiseres: a Taq polimerase de Thermus aquaticus",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a enzima sobrevive à desnaturação a 95 °C de cada ciclo"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "saber": "A Taq não tem exonuclease 3'→5' de revisão e erra cerca de 1 em 2×10⁴ bases; Pwo e Pfu de arqueias têm revisão e erram muito menos",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "sem revisão o nucleotídeo errado fica"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "saber": "A DNA pol I tem atividade máxima perto de 38 °C e a Taq perto de 72 °C",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "cada enzima é adaptada à temperatura do seu organismo"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "saber": "A PCR exige conhecer as sequências que flanqueiam o alvo, porque os primers pareiam com elas, e a DNA pol copia a região entre eles",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem sequência conhecida não há primer"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B2",
+   "saber": "A PCR é replicação in vitro com alternância de temperatura a cada ciclo: desnaturação, anelamento e polimerização",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada temperatura favorece uma etapa"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "saber": "A mistura da PCR tem dsDNA molde, um par de primers de fita simples, os 4 dNTPs e uma DNA polimerase",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada componente cumpre uma função da replicação"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "saber": "Ciclo: desnaturação 93-95 °C, anelamento 37-65 °C, extensão 72 °C, repetido 25-35 vezes",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a temperatura muda para separar, parear e alongar"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B2",
+   "saber": "Desnaturação 30 s a 1 min; anelamento depende da Tm do primer; extensão 1 min mais 30 s por 500 pb",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o tempo de extensão segue o tamanho do produto"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B2",
+   "saber": "Esquema: amostra de DNA, desnaturação a 95 °C, primers e polimerase na região alvo",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a figura mostra o primeiro ciclo sobre o alvo"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B2",
+   "saber": "Primeiro ciclo: 95 °C desnatura, 60 °C anela os primers, 72 °C polimeriza, gerando 2 cópias do alvo",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada fita separada serve de molde para uma nova"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B2",
+   "saber": "O número de cópias dobra a cada ciclo: 2ⁿ",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada cópia nova vira molde no ciclo seguinte"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B2",
+   "saber": "Partindo de uma molécula, após 30 ciclos há cerca de 10⁹ moléculas",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "2³⁰ é cerca de um bilhão"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B3",
+   "saber": "Ferramentas da clonagem de genes: enzimas de restrição, vetores e DNA ligases",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cortar o DNA, carregar o inserto e colar as pontas"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B3",
+   "saber": "Enzimas de restrição foram descobertas porque certos fagos não crescem em algumas linhagens bacterianas: nucleases da bactéria clivam o DNA viral",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a restrição limita quais fagos infectam"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B3",
+   "saber": "Restrição é defesa bacteriana que degrada DNA estranho; a bactéria protege o próprio DNA metilando bases específicas (modificação)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a enzima não corta o sítio metilado"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B3",
+   "saber": "A metilação de bases no sítio impede o reconhecimento e a clivagem, protegendo o DNA do hospedeiro",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o grupo metil altera o sítio que a enzima lê"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B3",
+   "saber": "Enzimas de restrição são endonucleases bacterianas que reconhecem sequências específicas e cortam as duas fitas (hidrólise da fosfodiéster); há mais de 1000",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada enzima tem seu próprio sítio"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B3",
+   "saber": "As do tipo II, as mais usadas no DNA rec, cortam no próprio sítio de reconhecimento, que é palindrômico",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cortar sempre no mesmo lugar dá fragmentos previsíveis"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B3",
+   "saber": "HaeIII e EcoRV fazem corte reto; EcoRI e HhaI fazem corte desalinhado",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o lugar do corte em cada fita define o tipo de ponta"
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B3",
+   "saber": "O corte desalinhado deixa pontas de fita simples complementares",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as pontas soltas podem parear de novo"
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B3",
+   "saber": "Sequência palindrômica: as duas fitas lidas no sentido 5'→3' são iguais, com eixo de simetria entre os pontos de clivagem",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a enzima dimérica reconhece as duas metades iguais"
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B3",
+   "saber": "Nomenclatura: gênero (1 letra) + espécie (2 letras) + linhagem e ordem de descoberta; EcoRI de E. coli com fator RI, HindIII de Haemophilus influenzae d",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o nome conta de que bactéria a enzima veio"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B3",
+   "saber": "Exemplos: BamHI (Bacillus amyloliquefaciens), EcoRI (E. coli), HaeIII (Haemophilus aegyptius), HhaI (H. haemolyticus), XhoI (Xanthomonas holcicola)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada nome aponta o organismo de origem"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B3",
+   "saber": "Fragmentos de restrição são separados por eletroforese em agarose: migram pelo tamanho e pela carga, os menores mais longe",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o gel retarda mais as moléculas grandes"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B3",
+   "saber": "Na eletroforese em gel de agarose o DNA aplicado no poço migra em direção ao polo positivo",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o fosfato dá carga negativa ao DNA"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B3",
+   "saber": "Preparação do gel, corrida no campo elétrico e coloração revelam as bandas de DNA",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "as bandas mostram o tamanho dos fragmentos"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B3",
+   "saber": "O brometo de etídio se intercala entre as bases do DNA e o torna visível",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "fluoresce quando ligado ao DNA"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B3",
+   "saber": "O gel corado com brometo de etídio é fotografado no transiluminador de luz UV",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a UV excita o corante intercalado"
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B3",
+   "saber": "Gel do plasmídeo pUC19 cortado com EcoRI, HindIII e combinações, comparado com escada de 1 kb: cada enzima gera um padrão de bandas",
+   "tipo": "T6",
+   "fora": "",
+   "porque": "o número de bandas revela quantos sítios a enzima tem"
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B3",
+   "saber": "Uma enzima de restrição reconhece uma só sequência, então DNAs de origens diferentes cortados por ela têm as mesmas pontas de fita simples",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ponta depende só do sítio, não do organismo"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B3",
+   "saber": "Fragmentos de dois organismos (bactéria e homem) pareiam pelas pontas e, selados pela DNA ligase, ficam ligados permanentemente",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a ligase refaz a fosfodiéster entre eles"
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B4",
+   "saber": "Vetores de clonagem: plasmídeo, bacteriófago, cosmídeo, cromossomo artificial de bactéria (BAC) e de levedura (YAC); a ligase une fragmento e vetor",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "vetores diferentes carregam insertos de tamanhos diferentes"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B3",
+   "saber": "A DNA ligase une fragmentos ao vetor cortado e requer um 3'-OH livre numa fita e um 5'-fosfato na outra",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ligação fosfodiéster junta esses dois grupos"
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B4",
+   "saber": "Plasmídeo pBR322: origem de replicação (Ori), resistência a ampicilina e a tetraciclina, sítios EcoRI, PstI, SalI",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o inserto num gene de resistência o inativa e marca o clone"
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B4",
+   "saber": "Clonagem em bactérias: inserto ligado ao plasmídeo, introdução na célula e seleção das que cresceram no antibiótico",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "só a bactéria com o plasmídeo resiste"
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B4",
+   "saber": "Plasmídeo: DNA dupla fita pequeno com o necessário para replicar e pelo menos um gene de resistência; fago lambda é vetor muito usado",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "replicar e ser selecionado são as duas exigências do vetor"
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B4",
+   "saber": "Fago: no estado lítico o DNA fica independente; no lisogênico integra como profago; meio rico favorece o lítico e meio pobre o lisogênico",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o fago escolhe pela condição do hospedeiro"
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B4",
+   "saber": "O fago lambda tem DNA linear dupla fita de ~48.500 pb com pontas de fita simples de ~12 nt complementares (sítio cos) que o circularizam na célula",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as pontas complementares pareiam ao entrar na célula"
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B4",
+   "saber": "E. coli fica competente para transformação em CaCl2 1 mM gelado com choque térmico a 42 °C, que aumenta os poros da membrana",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a membrana fica permeável ao DNA"
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B4",
+   "saber": "O CaCl2 dá eficiência de 10⁵ a 10⁷ transformantes por µg de plasmídeo",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "eficiência é contada por micrograma de DNA"
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B4",
+   "saber": "A eletroporação induz poros por descargas elétricas de baixa intensidade e aumenta o rendimento da transformação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o campo elétrico abre a membrana por instantes"
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B4",
+   "saber": "Na biobalística (DNA shooting), plasmídeos ligados a partículas de ouro são disparados contra as células",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a partícula atravessa a membrana carregando o DNA"
+  },
+  {
+   "id": "M1",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 21",
+   "arquivo": "F4",
+   "paginas": [
+    21
+   ],
+   "bloco": "B3",
+   "saber": "Clonagem: inserto + vetor = DNA rec, transformação, transformante; ferramentas restrição, vetor e ligase; restrição descoberta por fagos que não sobreviviam, DNA próprio protegido por metilação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a bactéria marca o próprio DNA para não cortá-lo"
+  },
+  {
+   "id": "M2",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 22",
+   "arquivo": "F4",
+   "paginas": [
+    22
+   ],
+   "bloco": "B3",
+   "saber": "Corte reto dá pontas abruptas e desalinhado dá coesivas; o sítio usado não pode comprometer a origem nem a resistência; a ligase usa ATP (AMP + 2 P); mapa de restrição localiza os sítios no plasmídeo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o vetor precisa continuar replicando e sendo selecionado"
+  },
+  {
+   "id": "M3",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 23",
+   "arquivo": "F4",
+   "paginas": [
+    23
+   ],
+   "bloco": "B4",
+   "saber": "Sanger: o ddNTP sem OH em 3' impede a próxima ligação fosfodiéster e interrompe a síntese; o automático usa um fluoróforo por ddNTP, laser e programa",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem 3'-OH a polimerase não tem onde ligar o próximo nucleotídeo"
+  },
+  {
+   "id": "M4",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 24",
+   "arquivo": "F4",
+   "paginas": [
+    24
+   ],
+   "bloco": "B2",
+   "saber": "PCR: Taq termoestável sem exonuclease erra mais; primers exigem as sequências adjacentes; 2ⁿ cópias; as primeiras cópias puras do alvo surgem no ciclo 3",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "só a partir do terceiro ciclo há fitas com as duas pontas definidas pelos primers"
+  },
+  {
+   "id": "M5",
+   "fonte": "prova",
+   "ref": "P1 composta 2022 p. 2",
+   "arquivo": "F5",
+   "paginas": [
+    2
+   ],
+   "bloco": "B3",
+   "saber": "Questão: esquematizar a produção de insulina recombinante com o gene (2,3 kb) de pontas coesivas para EcoRI: cortar o vetor com EcoRI, ligar, transformar, selecionar e expressar",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a mesma enzima gera pontas complementares no gene e no vetor"
+  },
+  {
+   "id": "M6",
+   "fonte": "exercicio",
+   "ref": "estudo dirigido p. 1",
+   "arquivo": "F18",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "Aplicações: insulina, hormônio de crescimento, vacinas, diagnóstico (PCR detecta patógenos cedo), forense e paternidade, transgênicos, sequenciamento e DNA antigo; enzimas de restrição reconhecem palíndromos de 4 a 8 pb",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o reconhecimento curto e simétrico permite cortes previsíveis"
+  },
+  {
+   "id": "M7",
+   "fonte": "exercicio",
+   "ref": "estudo dirigido p. 2",
+   "arquivo": "F18",
+   "paginas": [
+    2
+   ],
+   "bloco": "B3",
+   "saber": "Inserto e vetor cortados pela mesma enzima ficam com pontas complementares que pareiam e a ligase sela; a Taq é ideal por ser termoestável e continuar ativa após cada desnaturação a 95 °C",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a enzima não precisa ser reposta a cada ciclo"
+  },
+  {
+   "id": "M8",
+   "fonte": "livro",
+   "ref": "Liao p. 15",
+   "arquivo": "F21",
+   "paginas": [
+    15
+   ],
+   "bloco": "B2",
+   "saber": "A PCR é a reação de uma DNA polimerase alongando o 3'-OH a partir de um primer específico da região flanqueadora; usa a Taq, ótima perto de 72 °C e sem edição 3'→5'",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o primer define onde começa a cópia"
+  },
+  {
+   "id": "M9",
+   "fonte": "livro",
+   "ref": "Liao p. 16",
+   "arquivo": "F21",
+   "paginas": [
+    16
+   ],
+   "bloco": "B2",
+   "saber": "Etapas: desnaturação (alta temperatura separa as fitas), anelamento (temperatura cai e os primers pareiam), extensão (temperatura ótima da Taq)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada mudança de temperatura liga uma etapa"
+  },
+  {
+   "id": "M10",
+   "fonte": "livro",
+   "ref": "Liao p. 17",
+   "arquivo": "F21",
+   "paginas": [
+    17
+   ],
+   "bloco": "B2",
+   "saber": "A quantidade cresce exponencialmente (2ⁿ); no 4º ciclo metade das cópias já é só o alvo; amplificação seguida de gel identifica se a sequência está na amostra",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "só há banda se os primers acharam o alvo"
+  },
+  {
+   "id": "M11",
+   "fonte": "livro",
+   "ref": "Liao p. 18",
+   "arquivo": "F21",
+   "paginas": [
+    18
+   ],
+   "bloco": "B1",
+   "saber": "Identificação forense pelo CODIS usa 13 loci STR (repetições curtas muito polimórficas) amplificados por PCR multiplex e separados em gel",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada pessoa tem um conjunto próprio de tamanhos de repetição"
+  },
+  {
+   "id": "M12",
+   "fonte": "livro",
+   "ref": "Liao p. 19-20",
+   "arquivo": "F21",
+   "paginas": [
+    19,
+    20
+   ],
+   "bloco": "B4",
+   "saber": "Sanger manual: primer marcado, quatro tubos com os 4 dNTPs e um ddNTP diferente em cada; os fragmentos param em pontos variados e o gel lado a lado lê a sequência dos mais curtos aos mais longos",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada tubo revela as posições de uma base"
+  },
+  {
+   "id": "M13",
+   "fonte": "livro",
+   "ref": "Liao p. 21",
+   "arquivo": "F21",
+   "paginas": [
+    21
+   ],
+   "bloco": "B4",
+   "saber": "Sequenciamento automático: um fluoróforo de cor diferente em cada ddNTP, um único tubo, leitura das cores por fotocélulas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a cor identifica a base em que cada fragmento terminou"
+  },
+  {
+   "id": "M14",
+   "fonte": "livro",
+   "ref": "Liao p. 22-23",
+   "arquivo": "F21",
+   "paginas": [
+    22,
+    23
+   ],
+   "bloco": "B1",
+   "saber": "DNA rec produz organismos quiméricos; clonagem em dois estágios (inserto ligado ao vetor, vetor introduzido na hospedeira) e precisa de restrição, vetor e ligase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o vetor é o que replica o inserto na célula"
+  },
+  {
+   "id": "M15",
+   "fonte": "livro",
+   "ref": "Liao p. 24",
+   "arquivo": "F21",
+   "paginas": [
+    24
+   ],
+   "bloco": "B3",
+   "saber": "Corte reto no eixo de simetria dá pontas abruptas, desfavoráveis à ligação; corte desalinhado fora do eixo dá pontas coesivas, propícias ao DNA rec",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "pontas que pareiam facilitam a ligase"
+  },
+  {
+   "id": "M16",
+   "fonte": "livro",
+   "ref": "Liao p. 25",
+   "arquivo": "F21",
+   "paginas": [
+    25
+   ],
+   "bloco": "B4",
+   "saber": "Fagos carregam insertos longos e plasmídeos fragmentos pequenos, inseridos sem danificar a origem nem o gene de resistência",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o vetor tem de continuar replicando e selecionável"
+  },
+  {
+   "id": "M17",
+   "fonte": "livro",
+   "ref": "Liao p. 26",
+   "arquivo": "F21",
+   "paginas": [
+    26
+   ],
+   "bloco": "B4",
+   "saber": "Transformação: CaCl2 e choque térmico, eletroporação (mais cara) e biobalística com ouro",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "todos abrem poros para o DNA entrar"
+  },
+  {
+   "id": "M18",
+   "fonte": "livro",
+   "ref": "Zaha cap. 16, resumo (PDF 367)",
+   "arquivo": "F23",
+   "paginas": [
+    367
+   ],
+   "bloco": "B4",
+   "saber": "Clonagem usa restrição, ligase e polimerase; vetores (plasmídeos, fagos, cosmídeos, cromossomos artificiais) servem a clonar, selecionar e expressar; bibliotecas genômica e de cDNA; PCR; hibridização e sequenciamento",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada vetor cabe num tamanho de inserto e num hospedeiro"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa com sumário da aula (cada tópico vira item próprio)",
+  "2": "repete o sumário da L1",
+  "9": "link de vídeo",
+  "13": "repete a figura da L12 com a ligação formada"
+ },
+ "paginas_sem_conteudo": {
+  "F21": {
+   "14": "capa da seção"
+  }
+ },
+ "trechos": {
+  "F4": "21-24",
+  "F5": "2",
+  "F18": "1-2",
+  "F21": "14-26",
+  "F23": "367"
+ }
+}

@@ -1,35 +1,320 @@
 {
-  "revisor": {"papel": "independente", "execucao": "claude-sonnet-gate12-u2bm01-20261119-1200"},
-  "cards": {
-    "tipos-mutacao": {"nid": 1795105946059, "sha256": "c569ab38ae6132220c44a8bdf7e01c84e659fdbb37c341750ea844a47a7ad15c", "cards": [1795105946060], "veredito": "aprovado", "analise": "Organizador com título (negrito só em Mutations), linha vazia, três lacunas c1 curtas, cada linha com critério visível sem entregar a resposta. Verso de duas linhas, sem hífen, travessão nem ponto e vírgula.", "imagem_vista": false},
-    "fase-leitura": {"nid": 1795105946311, "sha256": "41174d1049d3c17be5422d06d40d04f2e03b02bfe92e8e3b3cc97702357a8b64", "cards": [1795105946311], "veredito": "aprovado", "analise": "Lacuna única de duas palavras (reading frame) no fim; negrito só em deletion, que discrimina. Verso de duas linhas acima da imagem. Figura do slide 4 focal e legível (alelo normal x deleção de uma base), sem legenda de bastidor nem texto cortado.", "imagem_vista": true},
-    "rara": {"nid": 1795105946562, "sha256": "2a2f228e3cd35eb4fe9d19ecbe0dfdcc2e0ca530e4046201371a5de414eeda65", "cards": [1795105946562], "veredito": "aprovado", "analise": "Lacuna de uma palavra (billion), única, sem resposta visível; negrito só em Spontaneous mutations. Verso de uma linha com o porquê (exonuclease 3'→5'). Sem pontuação proibida.", "imagem_vista": false},
-    "mal-pareamento": {"nid": 1795105946885, "sha256": "6c7de0ba137e9f8636e02133772e4a30951c71e454996aa3a2cbd8c84800cd84", "cards": [1795105946885], "veredito": "aprovado", "analise": "Lacuna de duas palavras (newly synthesized), única; negrito em mismatch repair, o agente. Verso de duas linhas com o porquê da escolha da fita. Formatação correta.", "imagem_vista": false},
-    "selecao": {"nid": 1795105947133, "sha256": "c3a17cab4595ba416589692b19bba8af9e8446c9857e871c033c41272ab29501", "cards": [1795105947133], "veredito": "aprovado", "analise": "Lacuna de duas palavras (natural selection), única; negrito só em evolution. Verso de uma linha. Sem hífen inicial, travessão ou ponto e vírgula.", "imagem_vista": false},
-    "espontanea-induzida": {"nid": 1795105947388, "sha256": "559ab30c276e890d5e50458d7794f02d9e649bf4a1ab8e736635b3731187681f", "cards": [1795105947388], "veredito": "aprovado", "analise": "Duas lacunas no mesmo índice c1 (par que se opõe), curtas e únicas; negrito só em ionizing radiation. Verso de duas linhas com exemplos de mutágenos. Formatação correta.", "imagem_vista": false},
-    "timina-uracila": {"nid": 1795105947637, "sha256": "0ee16d56d1325921c60d9c305a548be152b44c4a81500000000000000000000", "cards": [1795105947638], "veredito": "aprovado", "analise": "Lacuna de uma enzima (uracil-DNA glycosylase, termo composto único); negrito só em thymine. Verso de uma linha com o que vem depois (reparo por excisão de base). Formatação correta.", "imagem_vista": false},
-    "5bu": {"nid": 1795105947887, "sha256": "fdf0c7001de452180ba781bd32dd31fc11e1836c8745dafe01161fefb111ee8a", "cards": [1795105947887], "veredito": "aprovado", "analise": "Lacuna de uma palavra (guanine), única; negrito em 5-Bromouracil. Verso de duas linhas com a consequência A-T para G-C e vizinhos. Sem pontuação proibida.", "imagem_vista": false},
-    "uv-pele": {"nid": 1795105948137, "sha256": "bb81bf8d5922b0b378b27c4a7512f9a6f9a980745e798579aaa22041b7f0af9c", "cards": [1795105948137], "veredito": "corrigir", "analise": "Frente correta (UV-B e UV-A em c1, negrito em shorter/longer-wavelength). Figura do slide 16 mostra UV-A e UV-B em epiderme e derme, legível, sem legenda. Defeito no verso: a linha 'The lecture shows tanning beds...' é referência de bastidor da aula, não ensina nada e a figura nem mostra camas de bronzeamento; remover.", "imagem_vista": true, "correcao": {"frente": "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone", "verso": "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">"}},
-    "uvr-corte": {"nid": 1795105948386, "sha256": "34410160ad51455587af69bb0f2b14d7112c73f785e65cd923926f19bafcc55f", "cards": [1795105948386], "veredito": "aprovado", "analise": "Duas lacunas numéricas curtas (8 e 4) no mesmo índice, únicas; negrito só em UvrABC. Verso de duas linhas com o mecanismo (reconhece, corta, helicase, polimerase I). Formatação correta.", "imagem_vista": false},
-    "pola1": {"nid": 1795105948962, "sha256": "4cbd140128742ca269115fc6f2445d0ec64b9ef43361b1193f60668df07f329a", "cards": [1795105948962], "veredito": "aprovado", "analise": "Lacuna de três palavras (DNA polymerase I) no fim, única; negrito só em polA1. Verso de duas linhas com porquê e domínio separado. Formatação correta.", "imagem_vista": false},
-    "humano-29": {"nid": 1795105949212, "sha256": "f3a05c0d607b0a9b87da43cbcdb8c84800cd84f3a05c0d607b0a9b87da43cbcd", "cards": [1795105949212], "veredito": "aprovado", "analise": "Lacuna numérica única (29); negrito em helicase. Verso de uma linha acima da imagem. Figura do slide 21 mostra o fragmento de 29 mer e as quatro etapas, legível, sem legenda de bastidor; o topo está levemente cortado mas sem texto perdido.", "imagem_vista": true},
-    "xp": {"nid": 1795105949710, "sha256": "d6bb1d2eca49bd9086224f15ddbdd2cfe03c61df50d00a9ed9b922aed5251898", "cards": [1795105949711], "veredito": "aprovado", "analise": "Lacuna de duas palavras (skin cancer), única; negrito em xeroderma pigmentosum, o objeto. Verso de duas linhas com herança e lição. Sem pontuação proibida.", "imagem_vista": false},
-    "sos-genes": {"nid": 1795105949963, "sha256": "ca371c39c845ee6fd1b24717291cb6b31cea84c0f1587e1cbef8a708260f7af0", "cards": [1795105949964], "veredito": "aprovado", "analise": "Organizador com título, linha vazia e três lacunas c1 (uvrA e uvrB, recA, umuC e umuD) com a função visível; negrito só em SOS response. Verso de três linhas. Formatação correta.", "imagem_vista": false},
-    "fotoliase": {"nid": 1795105950212, "sha256": "72c8299640e5e28f219692d2b4116cbb02629c7b5d29d4241bacdff2630f2a98", "cards": [1795105950212], "veredito": "aprovado", "analise": "Lacuna de uma palavra (photolyase), única; negrito em folate-derived chromophore. Verso de duas linhas acima da imagem. Figura do slide 29 mostra as quatro etapas, legível e focal; apenas a palavra 'cruzadas' do passo 3 está cortada na borda direita, defeito menor sem efeito no card.", "imagem_vista": true},
-    "tres-reparos": {"nid": 1795105950461, "sha256": "585645e4ae59f3f607e9cae1a81e185b0ad0bf59042855d5698b75a3cfcd00c4", "cards": [1795105950461], "veredito": "aprovado", "analise": "Organizador com título, linha vazia e três lacunas c1 curtas; cada linha dá o critério (enzimas) sem entregar a resposta. Negrito só em DNA repair. Verso de três linhas com o porquê de cada via.", "imagem_vista": false},
-    "mgmt": {"nid": 1795105950783, "sha256": "907d731eba70c389132b1cf975043aa42ccec5062739fbe140ba403f110b0370", "cards": [1795105950783], "veredito": "aprovado", "analise": "Lacuna de uma palavra (cysteine), única; negrito em O6-methylguanine. Verso de uma linha acima da imagem. Figura do slide 31 mostra a transferência do metil para Cys-SH, focal e legível, sem legenda.", "imagem_vista": true},
-    "dna-movel": {"nid": 1795105951033, "sha256": "8327772a977eea00d490026cf52d9d95a41fe3e7a219121b312fa4acc3d88313", "cards": [1795105951034], "veredito": "aprovado", "analise": "Organizador com título, linha vazia e três lacunas c1 de uma palavra, cada linha com critério distinto. Negrito só em Mobile DNA. Verso de duas linhas. Linhas um pouco longas, mas sem defeito de formatação.", "imagem_vista": false},
-    "f-receptora": {"nid": 1795105951285, "sha256": "f798382b0dc783af7da29533660e43940119146e40022b7ef3861146fc234f96", "cards": [1795105951285], "veredito": "corrigir", "analise": "Frente correta (lacuna one strand, negrito em recipient). Defeito na figura do slide 37: faixa de 1366x196 px reduzida a 700 px deixa os rótulos ilegíveis e o rótulo inferior esquerdo da célula F- está cortado. Sem figura legível, o verso fica só com texto, que já explica o mecanismo.", "imagem_vista": true, "correcao": {"frente": "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself", "verso": "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population."}},
-    "mcclintock": {"nid": 1795105951539, "sha256": "678f868b037849a3b8c02519f3a86149ee794429e42d18df5fdc104dc9af15a5", "cards": [1795105951539], "veredito": "aprovado", "analise": "Lacuna de uma palavra (transposons), única; negrito em Barbara McClintock. Verso de duas linhas. Sem pontuação proibida nem hífen inicial.", "imagem_vista": false},
-    "genoma-45": {"nid": 1795105951786, "sha256": "a5b25e9fd06406527c90231dc7c37254d02b95bf803c22cb84dee781f9b0e89d", "cards": [1795105951786], "veredito": "aprovado", "analise": "Lacuna numérica única (45); negrito em human genome. Verso de uma linha. Formatação correta.", "imagem_vista": false},
-    "transposon-passivo": {"nid": 1795105952391, "sha256": "a4ddd9a0c6c9c7b1cf85034cd4a9a750c2e57d4f9e3e4d84f2968a7bec448b0e", "cards": [1795105952391], "veredito": "corrigir", "analise": "Frente correta (lacuna origin of replication, negrito em transposon). Defeito no verso: 'Slide 40 calls transposons...' é referência de bastidor da aula; trocar por enunciado direto do fato.", "imagem_vista": false, "correcao": {"frente": "Unlike a plasmid, a <b>transposon</b> has no {{c1::origin of replication}} of its own, so it is copied passively whenever the DNA it sits in is replicated", "verso": "Plasmids are replicons because they carry their own origin.<br>Transposons are the simplest molecular parasites."}},
-    "repeticoes-diretas": {"nid": 1795105952961, "sha256": "beb7c48c143c7bc4fabe0b158d156ac9761eaf1bb1be44fee20acbe68852c72f", "cards": [1795105952961], "veredito": "aprovado", "analise": "Lacuna de duas palavras (direct repeats), única; negrito em staggered cut. Verso de uma linha acima da imagem. Figura do slide 42 mostra corte escalonado e repetições diretas, focal e legível; o rótulo Transposon fica parcialmente coberto pelo quadro da própria figura, sem prejuízo.", "imagem_vista": true},
-    "retro": {"nid": 1795105953209, "sha256": "17e7ede9e4517e17eadc4f69546cba889f5875af1c5cf5f154260afe29d2c485", "cards": [1795105953209], "veredito": "aprovado", "analise": "Lacuna de duas palavras (reverse transcriptase), única; negrito em retrotransposons. Verso de uma linha acima da imagem. Figura do slide 43 mostra o recorte e inserção do transposon e a disrupção do gene, legível, sem legenda de bastidor.", "imagem_vista": true},
-    "silenciamento": {"nid": 1795105953462, "sha256": "707ab4b405f8ec6764720b97e969f537db205830d35b849da1ef990a06b7e34b", "cards": [1795105953462], "veredito": "aprovado", "analise": "Lacuna de duas palavras (DNA methylation) no fim, única entre três mecanismos listados; negrito em transposition. Verso de duas linhas com o porquê. Formatação correta.", "imagem_vista": false},
-    "genes-liticos": {"nid": 1795105953962, "sha256": "d7ae9e37a5c35148e06f7ce94e6336854f7e4b91ec347d0a091dbf0956e328e7", "cards": [1795105953962], "veredito": "aprovado", "analise": "Organizador com título, linha vazia e três lacunas c1 de uma palavra (regulatory, replication, capsid), uma por grupo de genes. Negrito só em Phage lytic cycle. Verso de duas linhas.", "imagem_vista": false},
-    "imunidade": {"nid": 1795105954212, "sha256": "ec8725e69ccb777f06de44e62befeee2a6f9497ea701fef5af52be978a792216", "cards": [1795105954212], "veredito": "aprovado", "analise": "Lacuna de uma palavra (immunity), única; negrito em prophage. Verso de uma linha. Sigla e símbolo λ explicados no contexto. Formatação correta.", "imagem_vista": false},
-    "lambda-att": {"nid": 1795105954463, "sha256": "7d3ccac3cb4181e38dd1739db0081afafd6f4fbcec0446a7df52f05a26c50cb8", "cards": [1795105954463], "veredito": "aprovado", "analise": "Lacuna de uma palavra (attB), única, com attP visível como par; negrito em gal. Verso de uma linha acima da imagem. Figura do slide 48 mostra attP, attB, integração e excisão, focal e legível, sem legenda.", "imagem_vista": true},
-    "sitio-especifico": {"nid": 1795105954785, "sha256": "acbc9edf7faac258770875dc1055e7571ee7c595458e430da3df21924ce8be96", "cards": [1795105954785], "veredito": "aprovado", "analise": "Duas lacunas c1 (homologous, site-specific) em par que se opõe, com negrito em long e short, que discriminam. Verso de duas linhas. Formatação correta.", "imagem_vista": false},
-    "profago-uv": {"nid": 1795105955036, "sha256": "bd98a57f55a18265ea3b813324e03b653d2e57a76b18d0483eaa5bc9c5b6cb73", "cards": [1795105955037], "veredito": "aprovado", "analise": "Lacuna de uma palavra (RecA), única; negrito em UV damage. Verso de duas linhas com o porquê e o vizinho (resposta SOS). Sem pontuação proibida.", "imagem_vista": false}
+ "revisor": {
+  "papel": "independente",
+  "execucao": "claude-sonnet-gate12-u2bm01-20261119-1200"
+ },
+ "cards": {
+  "tipos-mutacao": {
+   "nid": 1795105946059,
+   "sha256": "c569ab38ae6132220c44a8bdf7e01c84e659fdbb37c341750ea844a47a7ad15c",
+   "cards": [
+    1795105946060
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título (negrito só em Mutations), linha vazia, três lacunas c1 curtas, cada linha com critério visível sem entregar a resposta. Verso de duas linhas, sem hífen, travessão nem ponto e vírgula.",
+   "imagem_vista": false
+  },
+  "fase-leitura": {
+   "nid": 1795105946311,
+   "sha256": "41174d1049d3c17be5422d06d40d04f2e03b02bfe92e8e3b3cc97702357a8b64",
+   "cards": [
+    1795105946311
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna única de duas palavras (reading frame) no fim; negrito só em deletion, que discrimina. Verso de duas linhas acima da imagem. Figura do slide 4 focal e legível (alelo normal x deleção de uma base), sem legenda de bastidor nem texto cortado.",
+   "imagem_vista": true
+  },
+  "rara": {
+   "nid": 1795105946562,
+   "sha256": "2a2f228e3cd35eb4fe9d19ecbe0dfdcc2e0ca530e4046201371a5de414eeda65",
+   "cards": [
+    1795105946562
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (billion), única, sem resposta visível; negrito só em Spontaneous mutations. Verso de uma linha com o porquê (exonuclease 3'→5'). Sem pontuação proibida.",
+   "imagem_vista": false
+  },
+  "mal-pareamento": {
+   "nid": 1795105946885,
+   "sha256": "6c7de0ba137e9f8636e02133772e4a30951c71e454996aa3a2cbd8c84800cd84",
+   "cards": [
+    1795105946885
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (newly synthesized), única; negrito em mismatch repair, o agente. Verso de duas linhas com o porquê da escolha da fita. Formatação correta.",
+   "imagem_vista": false
+  },
+  "selecao": {
+   "nid": 1795105947133,
+   "sha256": "c3a17cab4595ba416589692b19bba8af9e8446c9857e871c033c41272ab29501",
+   "cards": [
+    1795105947133
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (natural selection), única; negrito só em evolution. Verso de uma linha. Sem hífen inicial, travessão ou ponto e vírgula.",
+   "imagem_vista": false
+  },
+  "espontanea-induzida": {
+   "nid": 1795105947388,
+   "sha256": "559ab30c276e890d5e50458d7794f02d9e649bf4a1ab8e736635b3731187681f",
+   "cards": [
+    1795105947388
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice c1 (par que se opõe), curtas e únicas; negrito só em ionizing radiation. Verso de duas linhas com exemplos de mutágenos. Formatação correta.",
+   "imagem_vista": false
+  },
+  "timina-uracila": {
+   "nid": 1795105947637,
+   "sha256": "0ee16d56d1325921c60d9c305a548be152b44c4a81ca400adeeb726f2d334f18",
+   "cards": [
+    1795105947638
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma enzima (uracil-DNA glycosylase, termo composto único); negrito só em thymine. Verso de uma linha com o que vem depois (reparo por excisão de base). Formatação correta.",
+   "imagem_vista": false
+  },
+  "5bu": {
+   "nid": 1795105947887,
+   "sha256": "fdf0c7001de452180ba781bd32dd31fc11e1836c8745dafe01161fefb111ee8a",
+   "cards": [
+    1795105947887
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (guanine), única; negrito em 5-Bromouracil. Verso de duas linhas com a consequência A-T para G-C e vizinhos. Sem pontuação proibida.",
+   "imagem_vista": false
+  },
+  "uv-pele": {
+   "nid": 1795105948137,
+   "sha256": "6d7697dca65f0de2e44cb15d3f14086189ac0556777a26f443106adc768155cb",
+   "cards": [
+    1795105948137
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente correta (UV-B e UV-A em c1, negrito em shorter/longer-wavelength). Figura do slide 16 mostra UV-A e UV-B em epiderme e derme, legível, sem legenda. Defeito no verso: a linha 'The lecture shows tanning beds...' é referência de bastidor da aula, não ensina nada e a figura nem mostra camas de bronzeamento; remover. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone",
+    "verso": "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">"
+   }
+  },
+  "uvr-corte": {
+   "nid": 1795105948386,
+   "sha256": "34410160ad51455587af69bb0f2b14d7112c73f785e65cd923926f19bafcc55f",
+   "cards": [
+    1795105948386
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas numéricas curtas (8 e 4) no mesmo índice, únicas; negrito só em UvrABC. Verso de duas linhas com o mecanismo (reconhece, corta, helicase, polimerase I). Formatação correta.",
+   "imagem_vista": false
+  },
+  "pola1": {
+   "nid": 1795105948962,
+   "sha256": "4cbd140128742ca269115fc6f2445d0ec64b9ef43361b1193f60668df07f329a",
+   "cards": [
+    1795105948962
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de três palavras (DNA polymerase I) no fim, única; negrito só em polA1. Verso de duas linhas com porquê e domínio separado. Formatação correta.",
+   "imagem_vista": false
+  },
+  "humano-29": {
+   "nid": 1795105949212,
+   "sha256": "f3a05c0d607b0a9b87da43cbcdb8c80b5b11dba9fd4b5a33d67f77d35f5058ee",
+   "cards": [
+    1795105949212
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica única (29); negrito em helicase. Verso de uma linha acima da imagem. Figura do slide 21 mostra o fragmento de 29 mer e as quatro etapas, legível, sem legenda de bastidor; o topo está levemente cortado mas sem texto perdido.",
+   "imagem_vista": true
+  },
+  "xp": {
+   "nid": 1795105949710,
+   "sha256": "d6bb1d2eca49bd9086224f15ddbdd2cfe03c61df50d00a9ed9b922aed5251898",
+   "cards": [
+    1795105949711
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (skin cancer), única; negrito em xeroderma pigmentosum, o objeto. Verso de duas linhas com herança e lição. Sem pontuação proibida.",
+   "imagem_vista": false
+  },
+  "sos-genes": {
+   "nid": 1795105949963,
+   "sha256": "ca371c39c845ee6fd1b24717291cb6b31cea84c0f1587e1cbef8a708260f7af0",
+   "cards": [
+    1795105949964
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e três lacunas c1 (uvrA e uvrB, recA, umuC e umuD) com a função visível; negrito só em SOS response. Verso de três linhas. Formatação correta.",
+   "imagem_vista": false
+  },
+  "fotoliase": {
+   "nid": 1795105950212,
+   "sha256": "72c8299640e5e28f219692d2b4116cbb02629c7b5d29d4241bacdff2630f2a98",
+   "cards": [
+    1795105950212
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (photolyase), única; negrito em folate-derived chromophore. Verso de duas linhas acima da imagem. Figura do slide 29 mostra as quatro etapas, legível e focal; apenas a palavra 'cruzadas' do passo 3 está cortada na borda direita, defeito menor sem efeito no card.",
+   "imagem_vista": true
+  },
+  "tres-reparos": {
+   "nid": 1795105950461,
+   "sha256": "585645e4ae59f3f607e9cae1a81e185b0ad0bf59042855d5698b75a3cfcd00c4",
+   "cards": [
+    1795105950461
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e três lacunas c1 curtas; cada linha dá o critério (enzimas) sem entregar a resposta. Negrito só em DNA repair. Verso de três linhas com o porquê de cada via.",
+   "imagem_vista": false
+  },
+  "mgmt": {
+   "nid": 1795105950783,
+   "sha256": "907d731eba70c389132b1cf975043aa42ccec5062739fbe140ba403f110b0370",
+   "cards": [
+    1795105950783
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (cysteine), única; negrito em O6-methylguanine. Verso de uma linha acima da imagem. Figura do slide 31 mostra a transferência do metil para Cys-SH, focal e legível, sem legenda.",
+   "imagem_vista": true
+  },
+  "dna-movel": {
+   "nid": 1795105951033,
+   "sha256": "8327772a977eea00d490026cf52d9d95a41fe3e7a219121b312fa4acc3d88313",
+   "cards": [
+    1795105951034
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e três lacunas c1 de uma palavra, cada linha com critério distinto. Negrito só em Mobile DNA. Verso de duas linhas. Linhas um pouco longas, mas sem defeito de formatação.",
+   "imagem_vista": false
+  },
+  "f-receptora": {
+   "nid": 1795105951285,
+   "sha256": "f0e4487fac6896a65e6eed647f71b5f05091d6bb8141465d105c6bdde3c0240e",
+   "cards": [
+    1795105951285
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente correta (lacuna one strand, negrito em recipient). Defeito na figura do slide 37: faixa de 1366x196 px reduzida a 700 px deixa os rótulos ilegíveis e o rótulo inferior esquerdo da célula F- está cortado. Sem figura legível, o verso fica só com texto, que já explica o mecanismo. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": true,
+   "correcao": {
+    "frente": "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself",
+    "verso": "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population."
+   }
+  },
+  "mcclintock": {
+   "nid": 1795105951539,
+   "sha256": "678f868b037849a3b8c02519f3a86149ee794429e42d18df5fdc104dc9af15a5",
+   "cards": [
+    1795105951539
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (transposons), única; negrito em Barbara McClintock. Verso de duas linhas. Sem pontuação proibida nem hífen inicial.",
+   "imagem_vista": false
+  },
+  "genoma-45": {
+   "nid": 1795105951786,
+   "sha256": "a5b25e9fd06406527c90231dc7c37254d02b95bf803c22cb84dee781f9b0e89d",
+   "cards": [
+    1795105951786
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica única (45); negrito em human genome. Verso de uma linha. Formatação correta.",
+   "imagem_vista": false
+  },
+  "transposon-passivo": {
+   "nid": 1795105952391,
+   "sha256": "813d15511e90cd1787aa4a4c0cb56196b4803e21afd5db8022cd7d3637754e53",
+   "cards": [
+    1795105952391
+   ],
+   "veredito": "aprovado",
+   "analise": "Frente correta (lacuna origin of replication, negrito em transposon). Defeito no verso: 'Slide 40 calls transposons...' é referência de bastidor da aula; trocar por enunciado direto do fato. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
+   "imagem_vista": false,
+   "correcao": {
+    "frente": "Unlike a plasmid, a <b>transposon</b> has no {{c1::origin of replication}} of its own, so it is copied passively whenever the DNA it sits in is replicated",
+    "verso": "Plasmids are replicons because they carry their own origin.<br>Transposons are the simplest molecular parasites."
+   }
+  },
+  "repeticoes-diretas": {
+   "nid": 1795105952961,
+   "sha256": "beb7c48c143c7bc4fabe0b158d156ac9761eaf1bb1be44fee20acbe68852c72f",
+   "cards": [
+    1795105952961
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (direct repeats), única; negrito em staggered cut. Verso de uma linha acima da imagem. Figura do slide 42 mostra corte escalonado e repetições diretas, focal e legível; o rótulo Transposon fica parcialmente coberto pelo quadro da própria figura, sem prejuízo.",
+   "imagem_vista": true
+  },
+  "retro": {
+   "nid": 1795105953209,
+   "sha256": "17e7ede9e4517e17eadc4f69546cba889f5875af1c5cf5f154260afe29d2c485",
+   "cards": [
+    1795105953209
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (reverse transcriptase), única; negrito em retrotransposons. Verso de uma linha acima da imagem. Figura do slide 43 mostra o recorte e inserção do transposon e a disrupção do gene, legível, sem legenda de bastidor.",
+   "imagem_vista": true
+  },
+  "silenciamento": {
+   "nid": 1795105953462,
+   "sha256": "707ab4b405f8ec6764720b97e969f537db205830d35b849da1ef990a06b7e34b",
+   "cards": [
+    1795105953462
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de duas palavras (DNA methylation) no fim, única entre três mecanismos listados; negrito em transposition. Verso de duas linhas com o porquê. Formatação correta.",
+   "imagem_vista": false
+  },
+  "genes-liticos": {
+   "nid": 1795105953962,
+   "sha256": "d7ae9e37a5c35148e06f7ce94e6336854f7e4b91ec347d0a091dbf0956e328e7",
+   "cards": [
+    1795105953962
+   ],
+   "veredito": "aprovado",
+   "analise": "Organizador com título, linha vazia e três lacunas c1 de uma palavra (regulatory, replication, capsid), uma por grupo de genes. Negrito só em Phage lytic cycle. Verso de duas linhas.",
+   "imagem_vista": false
+  },
+  "imunidade": {
+   "nid": 1795105954212,
+   "sha256": "ec8725e69ccb777f06de44e62befeee2a6f9497ea701fef5af52be978a792216",
+   "cards": [
+    1795105954212
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (immunity), única; negrito em prophage. Verso de uma linha. Sigla e símbolo λ explicados no contexto. Formatação correta.",
+   "imagem_vista": false
+  },
+  "lambda-att": {
+   "nid": 1795105954463,
+   "sha256": "7d3ccac3cb4181e38dd1739db0081afafd6f4fbcec0446a7df52f05a26c50cb8",
+   "cards": [
+    1795105954463
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (attB), única, com attP visível como par; negrito em gal. Verso de uma linha acima da imagem. Figura do slide 48 mostra attP, attB, integração e excisão, focal e legível, sem legenda.",
+   "imagem_vista": true
+  },
+  "sitio-especifico": {
+   "nid": 1795105954785,
+   "sha256": "acbc9edf7faac258770875dc1055e7571ee7c595458e430da3df21924ce8be96",
+   "cards": [
+    1795105954785
+   ],
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1 (homologous, site-specific) em par que se opõe, com negrito em long e short, que discriminam. Verso de duas linhas. Formatação correta.",
+   "imagem_vista": false
+  },
+  "profago-uv": {
+   "nid": 1795105955036,
+   "sha256": "bd98a57f55a18265ea3b813324e03b653d2e57a76b18d0483eaa5bc9c5b6cb73",
+   "cards": [
+    1795105955037
+   ],
+   "veredito": "aprovado",
+   "analise": "Lacuna de uma palavra (RecA), única; negrito em UV damage. Verso de duas linhas com o porquê e o vizinho (resposta SOS). Sem pontuação proibida.",
+   "imagem_vista": false
   }
+ }
 }

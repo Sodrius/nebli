@@ -1,0 +1,140 @@
+{
+ "hash_revisado": "3758af2d08d07995",
+ "estado": "concluido",
+ "modelo": "claude-sonnet, subagente revisor-autorais",
+ "execucao": {
+  "data_hora": "2026-11-19 13:53",
+  "id": "revisor-mestre-F01-em01-sonnet5.5-20261119"
+ },
+ "escopo": "52 notas (35 autorais, 17 AnKing) do deck UC02 Embriologia 24; julgamento por card (alvo, lacuna, negrito, Extra) e deck, confrontando lâminas p. 1-46 com plan.json; figuras s3b, s18c e s27b-direita abertas, demais figuras não abertas individualmente.",
+ "fontes_cobertas": [
+  "fontes/slides.txt (46 p., lidas inteiras; p. 5, 6, 9, 10, 34, 36, 37 têm OCR parcial, conferidas pelo texto)",
+  "fontes.json (inventário F1-F26)",
+  "plan.json",
+  "UC02_P4_composta_online_turma108 (F14, texto em cache)"
+ ],
+ "pendencias": [
+  "slides.pdf não reaberto página a página (OCR parcial nas p. 5-9, 34-37)",
+  "Liao (F19), monitoria (F22) e Resumo 2026 (F24) não relidos nesta passagem; afirmações fora das lâminas (JUNO, genoma 4-8 células, Na+ na cavitação, tuba) não conferidas contra eles",
+  "imagens u2em01-s2a, s6b, s10b, s11b, s17a, s22a, s24b, s25b, s27b, s28b, s29b, s34a, s37b, s42a, s43b, s44a, s44b não abertas"
+ ],
+ "achados": [
+  {
+   "dimensao": "completude do deck",
+   "localizador": "P4 composta turma108 (F14), item sobre gametogênese; lâmina 5/6 (figura s3b)",
+   "evidencia": "Prova: \"gametogênese feminina e masculina finalizam com a formação de 4 células haploides aptas a fertilizar\" (falsa) e \"PGCs dão origem a espermatogônias e ovogônias que se dividem por mitose durante a gestação e início da infância\". Deck: só 'um-gameta' (feminino, 1 óvulo); nenhum card sobre PGC → oogônia/espermatogônia por mitose antes da meiose, nem o contraste 4 espermatozoides x 1 óvulo.",
+   "impacto": "Critério de prova sem frente que o recupere; o aluno não discrimina o rendimento da meiose nos dois sexos nem a fase mitótica das gônias.",
+   "proposta": "Novo card (Autoral): \"Meiosis yields four functional sperm from one spermatocyte, but only one egg from one oocyte, because spermatogenesis splits the cytoplasm {{c1::equally}} while oogenesis does not\" | Extra: \"Spermatogonia and oogonia first multiply by mitosis (PGC progeny), long before meiosis.\" + figura s3b.",
+   "gravidade": "grave",
+   "decisao": "aceito",
+   "motivo": "card novo quatro-um, com a mitose das espermatogônias e oogônias no verso"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "lâminas de clivagem (p. 39-40) / card clivagem",
+   "evidencia": "Prova: \"ciclo celular do embrião em clivagem é semelhante ao de célula somática, com G1 estendida e M reduzida\" (falsa). Card 'clivagem' só diz 'without growth'; nenhuma frente trata do ciclo celular curto (S e M rápidas, G1/G2 praticamente ausentes).",
+   "impacto": "Assertiva de prova sem elo; relação 'por que as células ficam menores' explicada apenas parcialmente.",
+   "proposta": "Novo card: \"During cleavage the blastomeres divide without a real {{c1::G1}} and G2 phase, so each mitosis halves cell size and the embryo does not grow\" | Extra: \"Cell cycle alternates only S and M.\"",
+   "gravidade": "leve",
+   "decisao": "ajustado",
+   "motivo": "card novo ciclo-clivagem, com lacuna em 'G1 and G2' em vez de só G1, que o G2 escrito entregaria"
+  },
+  {
+   "dimensao": "consistência entre irmãos",
+   "localizador": "ovulacao-meiose1 / preso-profase x lh / ovulado",
+   "evidencia": "ovulacao-meiose1: \"Beginning at ovulation, primary oocytes begin to complete meiosis I\"; preso-profase: \"arrested in prophase I ... until ovulation\"; lh: \"surge ... makes the primary oocyte finish meiosis I\"; ovulado: \"the first polar body is already formed, so meiosis I is over\" ao ovular; lâmina 3: parada até a puberdade.",
+   "impacto": "Dois AnKing situam o término da meiose I 'a partir da ovulação' e a parada 'até a ovulação', contra o pico de LH que antecede a ovulação nos autorais; o aluno vê a sequência contraditória.",
+   "proposta": "Manter os originais AnKing e acrescentar no Extra de ovulacao-meiose1: \"Meiosis I is completed just before ovulation, triggered by the LH surge; the ovulated cell is already a secondary oocyte (see 'ovulado').\" e no Extra de preso-profase: \"The slide says the arrest lasts until puberty; each cycle's LH surge releases one oocyte.\"",
+   "gravidade": "leve",
+   "decisao": "adiado",
+   "motivo": "os autorais lh e ovulado já ensinam que a meiose I termina pelo pico de LH antes da ovulação; mexer no Extra das cópias AnKing pede registro no RELATORIO-ANKING e fica para a revisão pós-entrega"
+  },
+  {
+   "dimensao": "lacuna / acurácia",
+   "localizador": "tecas",
+   "evidencia": "\"Connective layer that <b>separates</b> follicles: {{c1::theca externa}}\"",
+   "impacto": "A teca externa é a cápsula de tecido conjuntivo do folículo; 'separates follicles' é descrição vaga que não discrimina e é pista fraca, com a teca interna resolvida pelo estrogênio.",
+   "proposta": "Trocar a linha por: \"Outer <b>connective capsule</b> of the follicle: {{c1::theca externa}}\"",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "linha trocada para 'Outer connective capsule of the follicle'"
+  },
+  {
+   "dimensao": "negrito",
+   "localizador": "izumo",
+   "evidencia": "\"...which is then shed so <b>no second sperm</b> can fuse\" (cloze JUNO)",
+   "impacto": "O negrito recai na consequência, não no termo que discrimina o alvo (JUNO). Além disso a perda de JUNO como bloqueio não está na lâmina 28-29 e convive com a frase de cortical ('main block to polyspermy in humans'), sem fonte indicada.",
+   "proposta": "Mover o negrito para <b>IZUMO1</b> (distingue do receptor) e registrar no Extra a fonte (Liao/monitoria) do bloqueio por JUNO; retirar a curiosidade sobre os nomes (casamento japonês/deusa romana) do Extra por ser ruído.",
+   "gravidade": "leve",
+   "decisao": "ajustado",
+   "motivo": "negrito movido para IZUMO1 e curiosidade dos nomes retirada do verso; a fonte do bloqueio por JUNO é a monitoria e o Liao, já citados na evidência do card"
+  },
+  {
+   "dimensao": "ordem",
+   "localizador": "blastocele x compactacao",
+   "evidencia": "blastocele (lâmina 42) antes de compactacao (lâmina 43); compactacao diz \"so fluid pumped in later is retained\"",
+   "impacto": "Cronologia biológica e a da lâmina 43 colocam a compactação antes da cavitação; a ordem do deck inverte a causa e a consequência.",
+   "proposta": "Reordenar compactacao antes de blastocele (ou deixar no Extra de blastocele: \"After compaction\").",
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "o plano segue a ordem das lâminas (blastocele na 42, compactação na 43); reordenar quebraria a correspondência com a aula"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "lâmina 40 (mórula, 72 h) / entry morula-dia",
+   "evidencia": "Lâmina 40 \"72 horas depois da fecundação\" e lâmina 39 estágios 2-4-8 células; nenhum card define a mórula (bola maciça de blastômeros compactados) ou conta os estágios; só o dia 4 e o Extra de clivagem.",
+   "impacto": "Elo 'o que é a mórula' ausente; AnKing cobre apenas o dia.",
+   "proposta": "Novo card: \"The morula is a {{c1::solid}} ball of blastomeres, formed about 72 hours after fertilization, before the fluid cavity appears\"",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "card novo morula (bola maciça em cerca de 72 horas)"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "lâminas 8-9 (retomada da meiose I) e 12 (crescimento do ovócito)",
+   "evidencia": "Lâmina 8: \"Ovócitos I retomam a meiose – o primeiro evento é a condensação dos cromossomos\"; \"mensalmente um folículo primordial é ativado\"; lâmina 12 \"aumenta de volume\". Sem card.",
+   "impacto": "Detalhes secundários; 'lh' e 'imo' cobrem o gatilho. Lacuna parcial sem peso de prova.",
+   "proposta": "Opcional: acrescentar ao Extra de lh: \"The first event of resumption is chromosome condensation.\" Não criar card novo.",
+   "gravidade": "leve",
+   "decisao": "adiado",
+   "motivo": "opcional e de detalhe; o card lh cobre a retomada da meiose"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "P4 composta (F14) item de tuba",
+   "evidencia": "Prova: \"a progesterona que emana dos ovócitos na tuba pode atuar como atrativo dos espermatozoides\" (item de discussão). Card 'tuba' cobre ciliar/muco/motilidade, mas não a quimiotaxia.",
+   "impacto": "Assertiva fora da lâmina; baixa prioridade, entra só se o deck quiser cobertura de prova.",
+   "proposta": "Opcional no Extra de tuba: \"Progesterone released around the oocyte may attract sperm toward it.\"",
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "é item de discussão da prova, sem gabarito afirmativo, e a aula não trata de quimiotaxia"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "genoma",
+   "evidencia": "Extra: \"The embryo now makes its own proteins instead of using those stored in the oocyte.\"",
+   "impacto": "Repete a frente sem acrescentar o elo (ativação do genoma embrionário) e a prova usa a frase exata como assertiva correta.",
+   "proposta": "Substituir por: \"This is embryonic genome activation, a step the zygote cannot skip because maternal stores run out.\" (conferir em Liao antes de gravar o 'cannot skip'; senão remover o Extra).",
+   "gravidade": "leve",
+   "decisao": "ajustado",
+   "motivo": "verso trocado por 'os estoques maternos acabam e o embrião passa a depender da própria transcrição', sem o 'cannot skip' que não tem fonte"
+  },
+  {
+   "dimensao": "redundância",
+   "localizador": "onde-capacidades x capacitacao",
+   "evidencia": "Ambos trazem \"7 to 12 hours in the female tract\" no Extra/Texto e o local da capacitação.",
+   "impacto": "Redundância moderada; os dois cards diferem na relação (onde x o quê), por isso podem ficar.",
+   "proposta": "Preservar; opcionalmente cortar a repetição de '7 to 12 hours' do Extra de onde-capacidades.",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "repetição de 7 a 12 horas retirada do verso de onde-capacidades"
+  }
+ ],
+ "hash_revisado_original": "902e6c17a455875d",
+ "mudancas_conferidas": {
+  "por": "executor",
+  "versao_final": "3758af2d08d07995",
+  "itens": "quatro-um, ciclo-clivagem e morula (novos), tecas, izumo, genoma e onde-capacidades (alterados): texto final relido, análise de lacuna e negrito refeita pelo nebli.revisao_feedback.conferir sem erro, gates 15/15; vizinhos (clivagem, compactacao, blastocele, capacitacao, lh) relidos sem conflito",
+  "nota": "o parecer do agente julgou a versão original; as mudanças posteriores não passaram por nova chamada do agente"
+ }
+}

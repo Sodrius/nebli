@@ -248,9 +248,9 @@
    ],
    "frente": "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the color at the end of each fragment tells which base stopped it",
    "verso": "The manual method used four tubes, one ddNTP each, read side by side on a gel.",
-   "resolucao": "aplicado: frente e verso do revisor",
+   "resolucao": "aplicado: frente e verso do revisor; formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "4bb311c0daa0c1073d101b7ece0c6604d67138cf0849760fc3b6cc08579d8a79",
+    "sha256": "464df4645bde8428defe974e0e958f6a543e0c619fa79b292d2dca0f507c9ef2",
     "clareza": "Método e vantagem (um tubo só) explícitos, ddNTP por extenso, causa (cor própria) e efeito (cor identifica a base) concretos.",
     "lacunas": [
      {
@@ -1007,9 +1007,9 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, plasmid packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
    "verso": "Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA.",
-   "resolucao": "aplicado: frente e verso do revisor; plasmid packaged virou vector packaged (resposta visível)",
+   "resolucao": "aplicado: frente e verso do revisor; plasmid packaged virou vector packaged (resposta visível); formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "27bf363de208fcc70824448d757093e8b235bcf91b17bcd3899519a4bf312462",
+    "sha256": "36cc2a5a0cbcdc5c712eba51038b5ef08f293eb4b5c58bc66ce89fadf877e6ab",
     "clareza": "Organizador com eixo (tamanho do inserto) e critério numérico por linha, tirado de Zaha cap. 16; fago λ e BAC ficam no verso.",
     "lacunas": [
      {
@@ -1172,16 +1172,16 @@
    ],
    "frente": "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells carrying the {{c1::recombinant plasmid}}, with its resistance gene, grow into colonies",
    "verso": "Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic.<br><br><img src=\"u2bm02-s48-recorte.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor; figura s48 recortada sem moldura",
+   "resolucao": "aplicado: frente e verso do revisor; figura s48 recortada sem moldura; Revisor Mestre F01: ajuste aceito; formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "aab0b73ca7d572bdedac9744b1c3e0cd87771a0fc084aded1dae991a92f64182",
+    "sha256": "16e40ea1c60930d06fb061b173ae6469901a8649c717c545f5e803c73a177e39",
     "clareza": "Etapa (plaquear em antibiótico), agente (plasmídeo com gene de resistência) e efeito (só ele forma colônia) concretos; \"plated on agar\" precisa o meio.",
     "lacunas": [
      {
-      "resposta": "recombinant plasmid",
-      "pista": "with its resistance gene",
-      "alternativa": "genomic DNA",
-      "porque_nao": "O DNA cromossômico não confere resistência por si; a frente fala do plasmídeo com o gene de resistência."
+      "resposta": "plasmid",
+      "pista": "so only cells that took up a",
+      "alternativa": "recombinant plasmid",
+      "porque_nao": "o vetor vazio também dá resistência, então o antibiótico seleciona qualquer plasmídeo"
      }
     ],
     "destaques": {
@@ -1498,16 +1498,16 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo revisor na completude",
-   "resolucao": "ok",
+   "resolucao": "ok; Revisor Mestre F01: ajuste aceito",
    "revisao_feedback": {
-    "sha256": "97ead5a13073b49c3844dc94683b71cc817c6714b72e35026285e63da688e2f1",
+    "sha256": "a9c33a9dc35b92daa3317b6b8530b24dbc6648011cd488bf0cffe46827af3b27",
     "clareza": "Leitura do gel com o porquê (plasmídeo circular cortado em n sítios dá n fragmentos).",
     "lacunas": [
      {
-      "resposta": "two",
-      "pista": "cut with EcoRI and HindIII together shows two bands",
-      "alternativa": "one",
-      "porque_nao": "um sítio só linearizaria o plasmídeo e daria uma banda"
+      "resposta": "restriction sites",
+      "pista": "tells how many",
+      "alternativa": "fragments",
+      "porque_nao": "fragmentos são as bandas vistas; o que elas revelam é quantos sítios foram cortados"
      }
     ],
     "destaques": {
@@ -1528,23 +1528,23 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo revisor na completude",
-   "resolucao": "ok",
+   "resolucao": "ok; Revisor Mestre F01: ajuste aceito",
    "revisao_feedback": {
-    "sha256": "c98da8563cd3efd87397c5b3c521dc1ef4515de4997dd132704bed3dd24175ef",
+    "sha256": "aa1085864a48af6302f55445794dbdde5f42e653a2d7b830a4040510aa603e17",
     "clareza": "Consequência (escolher a enzima sem danificar a origem ou a resistência) explica o mapa.",
     "lacunas": [
      {
-      "resposta": "order",
-      "pista": "of restriction sites in a plasmid",
-      "alternativa": "size",
-      "porque_nao": "o mapa localiza e ordena os sítios; o tamanho dos fragmentos é lido no gel"
+      "resposta": "restriction map",
+      "pista": "shown by its",
+      "alternativa": "gel",
+      "porque_nao": "o gel mostra tamanhos; a localização de cada corte no plasmídeo é o mapa de restrição"
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "restriction map",
-       "funcao": "nomeia o objeto do card, que é o mapa e não o gel"
+       "trecho": "plasmid",
+       "funcao": "situa o mapa num plasmídeo vetor, que é o objeto mapeado"
       }
      ],
      "Extra": []
@@ -1558,23 +1558,23 @@
    "profundidade": "explica",
    "gravidade": "",
    "problema": "card proposto pelo revisor na completude",
-   "resolucao": "ok",
+   "resolucao": "ok; Revisor Mestre F01: ajuste aceito; formatação final: correção do conferente aplicada",
    "revisao_feedback": {
-    "sha256": "c482ec6fa9bde2b7e1e43efdb9b88d331c62ef230975b96e4dd2d0f09dec9f14",
+    "sha256": "e08e5834bc5b38b7e4256406992e3ed3d0d20fba1098333caf0eabba618d1c37",
     "clareza": "Causa (enzimas da própria célula) explica por que o DNA é fácil de manipular.",
     "lacunas": [
      {
-      "resposta": "enzymes",
-      "pista": "because they reuse the cell's own",
-      "alternativa": "machinery",
-      "porque_nao": "maquinaria é vago; a aula fala das enzimas (restrição, ligase, polimerase)"
+      "resposta": "sequenced",
+      "pista": "at thousands of nucleotides per hour",
+      "alternativa": "amplified",
+      "porque_nao": "amplificar já está na frente; a velocidade em nucleotídeos por hora é da leitura da sequência"
      }
     ],
     "destaques": {
      "Text": [
       {
-       "trecho": "Recombinant DNA",
-       "funcao": "situa o card nas técnicas de DNA recombinante"
+       "trecho": "chosen region",
+       "funcao": "aponta que a técnica age sobre uma região escolhida, o que leva à leitura da sequência"
       }
      ],
      "Extra": []
@@ -1638,5 +1638,5 @@
   "media_palavras": 39.3,
   "cards_com_figura": 7
  },
- "plan_hash_final": "3e941f15f815ef37"
+ "plan_hash_final": "9d077d6136bdc3ac"
 }

@@ -1,0 +1,459 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Segunda metade da aula da Profa. Marilene: notocorda (mesoderma axial, processo notocordal, eixo de apoio, núcleo pulposo) e sua indução do ectoderma em placa neural; neurulação (placa, pregas e sulco neural, fechamento do tubo neural em zíper com neuroporos, perda da conexão com o ectoderma, ácido fólico e defeitos do tubo neural); crista neural (transição epitélio-mesênquima, migração dorso-ventral, divisões craniocaudais e derivados cranial, de tronco e cardíaco); domínios do embrião e somitos; dobramentos céfalo-caudal e lateral que tornam o disco tridimensional, mesoderma lateral somático e visceral, fechamento do tubo endodérmico com boca e ânus, membrana bucofaríngea e expansão do âmnio.",
+ "onde_se_encaixa": "Continua a Embriologia II (gastrulação e folhetos); prepara neuroanatomia (UC07), histologia do sistema nervoso e do tubo digestório e a origem de cada órgão.",
+ "o_que_lembrar": "A notocorda induz a placa neural; as pregas se fundem e o tubo neural se fecha como um zíper (falha = defeito do tubo neural); a crista neural sai das bordas por EMT e forma SNP, melanócitos, medula da adrenal e face; o dobramento céfalo-caudal e o lateral fecham o corpo e fazem do endoderma o tubo digestório.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Notocorda e indução neural"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Neurulação: placa, pregas e fechamento do tubo neural"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Crista neural, domínios e somitos"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Dobramento do corpo e tubo endodérmico"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "saber": "A neurulação forma o tubo neural",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "é o primeiro passo do sistema nervoso central"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B1",
+   "saber": "Notocorda: mesoderma axial pelo processo notocordal (células pré-cordais), extensão máxima no 20º dia, tubo sólido no 24º, resto vira núcleo pulposo; funções: eixo rígido de apoio, precursor da coluna (discos), indução da placa neural",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "um bastão axial temporário organiza o eixo e sinaliza ao ectoderma"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B1",
+   "saber": "A notocorda induz o ectoderma acima dela a formar a placa neural, por volta do 18º dia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem o sinal da notocorda o ectoderma vira epiderme"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "saber": "Placa neural vista no embrião de 20 dias; a linha primitiva desaparece até o dia 25",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a gastrulação termina enquanto a neurulação avança"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "saber": "As dobras (pregas) neurais da periferia da placa se elevam e o tubo neural se fecha, perdendo a conexão com o ectoderma de revestimento",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "as bordas se encontram na linha média e o tubo se internaliza"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "saber": "As extremidades livres do tubo neural expressam proteínas que ligam ácido fólico",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o folato participa do fechamento, por isso a falta dele causa defeito"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "saber": "Fechamento do tubo neural entre os dias 24 e 26 forma o SNC com as vesículas encefálicas; falhas no fechamento são os defeitos do tubo neural (DTN)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o tubo aberto não forma encéfalo ou medula normais"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B3",
+   "saber": "Células da crista neural migram por transição epitélio-mesênquima, junto com o dobramento lateral e o fechamento do tubo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "perder as junções epiteliais permite migrar"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B3",
+   "saber": "A crista migra do dorso para a região ventrolateral, em quatro divisões craniocaudais: cranial, vagal, tronco e lombossacral",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a origem ao longo do eixo decide o destino"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B3",
+   "saber": "Derivados da crista cranial (conjuntivo, cartilagem e osso da face, melanócitos, ossículos, neurônios e glia periféricos, leptomeninges, timo, odontoblastos), do tronco (SNP, leptomeninges da medula, medula da adrenal, melanócitos) e cardíaca (septo aorticopulmonar, parede das grandes artérias, células parafoliculares, cartilagens da laringe); o corpo se divide em domínios e subdomínios",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "uma população migratória multipotente dá tecidos em todo o corpo"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B3",
+   "saber": "Linhagem neural: epiblasto → ectoderma → neuroectoderma → progenitores neurais",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada passo restringe o destino"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B4",
+   "saber": "Concomitante ao tubo neural, o embrião sofre dobramento céfalo-caudal e lateral",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o disco plano vira corpo tubular"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B4",
+   "saber": "A cavidade amniótica fica dorsal ao embrião; no dobramento céfalo-caudal o embrião se curva ventralmente",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o crescimento mais rápido do tubo neural curva as pontas para baixo"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B4",
+   "saber": "Pregas cranial e caudal (corte sagital) dão tridimensionalidade ao embrião",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as extremidades se aproximam ventralmente"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B4",
+   "saber": "No dobramento lateral as pregas laterais fecham o corpo na região do ventre",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as bordas do disco se encontram na linha média ventral"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B4",
+   "saber": "Com o dobramento lateral uma folha do mesoderma lateral se curva dorsalmente e a outra ventralmente",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o celoma separa a folha somática da visceral"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B4",
+   "saber": "O endoderma fica ventral ao mesoderma",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o dobramento leva o endoderma para dentro"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B4",
+   "saber": "Durante o dobramento o endoderma forma um tubo que origina o tubo digestório, da boca ao ânus",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o fechamento ventral transforma a camada em tubo"
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B4",
+   "saber": "Não há mesoderma na região cloacal nem na placa precordal; ali ectoderma e endoderma se tocam e formam a membrana bucofaríngea e o estomodeu (boca primitiva)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem mesoderma no meio, as duas camadas formam uma membrana que depois se rompe"
+  },
+  {
+   "id": "M1",
+   "fonte": "apostila",
+   "ref": "monitoria p. 3",
+   "arquivo": "F24",
+   "paginas": [
+    3
+   ],
+   "bloco": "B1",
+   "saber": "Notocorda deriva do mesoderma axial; temporária e essencial; 20º dia extensão máxima, 24º tubo sólido, núcleo pulposo; apoio, coluna e indução; ponto de prova: induz o ectoderma a formar a placa neural",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "é o organizador do eixo: dá apoio e manda o sinal que cria a placa neural"
+  },
+  {
+   "id": "M2",
+   "fonte": "apostila",
+   "ref": "monitoria p. 3-4",
+   "arquivo": "F24",
+   "paginas": [
+    3,
+    4
+   ],
+   "bloco": "B2",
+   "saber": "Sequência: notocorda → indução → placa neural → pregas neurais → sulco neural → tubo neural → SNC; placa = ectoderma dorsal espessado, cujas bordas se elevam em pregas com o sulco entre elas",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada passo é a forma seguinte da mesma placa"
+  },
+  {
+   "id": "M3",
+   "fonte": "apostila",
+   "ref": "monitoria p. 4",
+   "arquivo": "F24",
+   "paginas": [
+    4
+   ],
+   "bloco": "B2",
+   "saber": "Fechamento começa por volta do 22º dia numa região intermediária e segue como zíper para as extremidades; neuroporo cranial fecha por volta do 25º dia, caudal no 27º-28º; ácido fólico essencial; DTN: anencefalia, espinha bífida, encefalocele; suplementação reduz o risco",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o último ponto a fechar é o mais vulnerável"
+  },
+  {
+   "id": "M4",
+   "fonte": "apostila",
+   "ref": "monitoria p. 4-5",
+   "arquivo": "F24",
+   "paginas": [
+    4,
+    5
+   ],
+   "bloco": "B3",
+   "saber": "Crista neural: células das bordas da placa sofrem EMT e migram; derivados cranial, tronco e cardíaca; o endotélio dos vasos é mesodérmico, não da crista; a crista é uma população migratória multipotente",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "multipotência mais migração explicam derivados espalhados"
+  },
+  {
+   "id": "M5",
+   "fonte": "apostila",
+   "ref": "monitoria p. 5",
+   "arquivo": "F24",
+   "paginas": [
+    5
+   ],
+   "bloco": "B3",
+   "saber": "Domínios e subdomínios; subdivisões do mesoderma (notocorda, paraxial com somitos, intermediário, lateral somático e visceral); somitos: blocos segmentados do paraxial ao lado do tubo neural, dão vértebras, costelas, derme e músculo esquelético",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a posição ao lado do eixo decide o destino"
+  },
+  {
+   "id": "M6",
+   "fonte": "apostila",
+   "ref": "monitoria p. 5-7",
+   "arquivo": "F24",
+   "paginas": [
+    5,
+    6,
+    7
+   ],
+   "bloco": "B4",
+   "saber": "Dobramento junto ao fechamento do tubo neural; âmnion já existe antes da gastrulação e se expande envolvendo o corpo; céfalo-caudal curva ventralmente; lateral fecha o ventre, endoderma ventral; tubo endodérmico com boca e ânus; placa precordal e região cloacal sem mesoderma, membrana bucofaríngea e estomodeu; os processos se sobrepõem no tempo",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o disco plano vira um corpo tubular dentro do âmnion"
+  },
+  {
+   "id": "M7",
+   "fonte": "livro",
+   "ref": "Liao p. 46-47",
+   "arquivo": "F20",
+   "paginas": [
+    46,
+    47
+   ],
+   "bloco": "B2",
+   "saber": "Processo notocordal a partir da fosseta primitiva, inicialmente oco, depois maciço; notocorda induz espessamento do ectoderma em placa neural; pregas se elevam, se unem e o tubo perde contato com o ectoderma; a crista migra pelo mesoderma; fechamento segue para as extremidades, primeiro a cranial",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a fusão das pregas libera a crista"
+  },
+  {
+   "id": "M8",
+   "fonte": "livro",
+   "ref": "Liao p. 48",
+   "arquivo": "F20",
+   "paginas": [
+    48
+   ],
+   "bloco": "B3",
+   "saber": "Tubo neural em domínios (precursor encefálico, precursor da medula); mesoderma axial, paraxial (somitos: esqueleto axial, derme, músculos), intermediário (rins, gônadas), lateral somático e visceral (vasos, sangue, pleura, peritônio, anexos)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada domínio recebe sinais próprios"
+  },
+  {
+   "id": "M9",
+   "fonte": "livro",
+   "ref": "Liao p. 49-50",
+   "arquivo": "F20",
+   "paginas": [
+    49,
+    50
+   ],
+   "bloco": "B4",
+   "saber": "Céfalo-caudal: de bastão a forma de C; lateral: fecha o ventre, folhas do mesoderma lateral dorsal e ventral; fechamento do tubo endodérmico separa o embrião do saco vitelino, que involui; boca na placa precordal e ânus na região cloacal; membrana bucofaríngea se rompe na 4ª semana; o âmnio se expande",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o tubo digestório nasce do dobramento lateral"
+  },
+  {
+   "id": "M10",
+   "fonte": "resumo",
+   "ref": "resumo 2026 parte II p. 2",
+   "arquivo": "F26",
+   "paginas": [
+    2
+   ],
+   "bloco": "B2",
+   "saber": "Pregas fundem-se na linha média; neuroporos cranial (dia 25) e caudal (dia 28) comunicam o tubo com o âmnion; anencefalia = neuroporo cranial aberto; espinha bífida = neuroporo caudal aberto; crista: glia, neurônios e gânglios periféricos, medula da suprarrenal, pia-máter e aracnoide, melanócitos; placoides cristalino e ótico",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o lugar que não fecha decide o defeito"
+  },
+  {
+   "id": "M11",
+   "fonte": "resumo",
+   "ref": "resumo 2026 parte II p. 2-3",
+   "arquivo": "F26",
+   "paginas": [
+    2,
+    3
+   ],
+   "bloco": "B3",
+   "saber": "Somitos a partir do 20º dia (cerca de 3 pares por dia, 44 pares); esclerótomo → vértebras e costelas, miótomo → músculo esquelético, dermátomo → derme; lateral somática → esqueleto apendicular, derme lateral, serosas parietais; esplâncnica → coração, vasos, músculo liso e estroma das vísceras; intermediário → rins e gônadas",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada parte do somito forma um tecido"
+  },
+  {
+   "id": "M12",
+   "fonte": "prova",
+   "ref": "P4 composta p. 9; P4 histologia p. 8",
+   "arquivo": "F14",
+   "paginas": [
+    9
+   ],
+   "bloco": "B1",
+   "saber": "A estrutura ligada à indução neural (formação da placa neural) é a notocorda (gabarito), não o nó primitivo, a linha primitiva ou o somito",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o sinal indutor vem do mesoderma axial"
+  },
+  {
+   "id": "M12b",
+   "fonte": "prova",
+   "ref": "P4 histologia p. 8",
+   "arquivo": "F15",
+   "paginas": [
+    8
+   ],
+   "bloco": "B1",
+   "saber": "Mesma questão da indução neural na P4 de histologia: notocorda (gabarito)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a mesma prova cobra a indução duas vezes, o que marca o ponto como central"
+  },
+  {
+   "id": "M13",
+   "fonte": "prova",
+   "ref": "P4 histologia p. 11",
+   "arquivo": "F15",
+   "paginas": [
+    11
+   ],
+   "bloco": "B2",
+   "saber": "Durante a neurulação ocorre espessamento do ectoderma e formação da placa neural (gabarito); involução do endoderma, linha primitiva e migração do ectoderma são da gastrulação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a neurulação começa pelo espessamento"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "outra aula: Embriologia II (implantação e gastrulação)",
+  "2": "outra aula: Embriologia II (implantação e gastrulação)",
+  "3": "outra aula: Embriologia II (implantação e gastrulação)",
+  "4": "outra aula: Embriologia II (implantação e gastrulação)",
+  "5": "outra aula: Embriologia II (implantação e gastrulação)",
+  "6": "outra aula: Embriologia II (implantação e gastrulação)",
+  "7": "outra aula: Embriologia II (implantação e gastrulação)",
+  "8": "outra aula: Embriologia II (implantação e gastrulação)",
+  "9": "outra aula: Embriologia II (implantação e gastrulação)",
+  "22": "outra aula: Embriologia II (implantação e gastrulação)",
+  "23": "outra aula: Embriologia II (implantação e gastrulação)",
+  "35": "outra aula: Embriologia II (implantação e gastrulação)",
+  "36": "outra aula: Embriologia II (implantação e gastrulação)",
+  "37": "outra aula: Embriologia II (implantação e gastrulação)",
+  "38": "outra aula: Embriologia II (implantação e gastrulação)",
+  "10": "título de seção (neurulação e dobramento do corpo) sem conteúdo",
+  "24": "repete a sequência de eventos (gastrulação a expansão do âmnion)",
+  "28": "repete a sequência de eventos",
+  "34": "repete a sequência de eventos e link do vídeo de origami"
+ },
+ "paginas_sem_conteudo": {
+  "F20": {
+   "45": "página em branco"
+  }
+ },
+ "trechos": {
+  "F24": "3-7",
+  "F20": "45-50",
+  "F26": "2-3",
+  "F14": "9",
+  "F15": "8,11"
+ }
+}

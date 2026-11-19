@@ -1,0 +1,471 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "12",
+  "slug": "embrio-03-neurulacao"
+ },
+ "gerado_em": "2026-11-19 13:47",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/12 - Embriologia II e III",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: embrio-03-neurulacao)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/12 - Embriologia II e III/Embriologia II e III - Etapas 1 a 3 - ML.pdf",
+   "tamanho": 1621942,
+   "local": "fontes/aula/Embriologia II e III - Etapas 1 a 3 - ML.pdf",
+   "texto": "fontes/aula/Embriologia II e III - Etapas 1 a 3 - ML.txt",
+   "paginas": 35,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina",
+   "caracteres": 62059
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/12 - Embriologia II e III/Embriologia II e III - slides - ML.pdf",
+   "tamanho": 19913547,
+   "local": "fontes/aula/Embriologia II e III - slides - ML.pdf",
+   "texto": "fontes/aula/Embriologia II e III - slides - ML.txt",
+   "paginas": 38,
+   "estado": "lido",
+   "motivo": "slide pessoal da Profa. Marilene, lâminas 11-21 e 24-34 desta aula",
+   "caracteres": 8922,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "P4 composta p. 9: a notocorda induz a placa neural; p. 1 e 2 são de folhetos (Embriologia II)",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "lido",
+   "motivo": "P4 histologia p. 1, 8 e 11: só repetem folhetos e gametogênese (Embriologia I e II); a assertiva de notocorda está na P4 composta",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação/Blástula e Gastrulação (TA).pdf",
+   "tamanho": 2989963,
+   "local": "fontes/aula/Blástula e Gastrulação (TA).pdf",
+   "texto": "fontes/aula/Blástula e Gastrulação (TA).txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "slides da outra turma (TA) sobre blástula e gastrulação; neurulação só como título na p. 15 e figura na p. 18, já cobertas pelas lâminas da Profa. Marilene",
+   "caracteres": 7159
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação/Blástula e Gastrulação (TB).pdf",
+   "tamanho": 19913547,
+   "local": "fontes/aula/Blástula e Gastrulação (TB).pdf",
+   "texto": "fontes/aula/Blástula e Gastrulação (TB).txt",
+   "paginas": 38,
+   "estado": "descartado",
+   "motivo": "mesmo slide da Profa. Marilene (F2)",
+   "caracteres": 8922
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 02 - Embriologia II: Blástula e Gastrulação/Origami do Embrião.pdf",
+   "tamanho": 4385917,
+   "local": "fontes/aula/Origami do Embrião.pdf",
+   "texto": "fontes/aula/Origami do Embrião.txt",
+   "paginas": 30,
+   "estado": "descartado",
+   "motivo": "apesar do nome, são slides da outra turma sobre fertilização, clivagem e compactação (Embriologia I e II), sem neurulação nem dobramento",
+   "caracteres": 11020
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Exercícios de Embriologia I.pdf",
+   "tamanho": 206468,
+   "local": ".cache/fontes/UC02/d59f5fc465b0-Exercícios de Embriologia I.pdf",
+   "texto": ".cache/fontes/UC02/d59f5fc465b0-Exercícios de Embriologia I.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 1304
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Liao - Embriologia.pdf",
+   "tamanho": 3869232,
+   "local": ".cache/fontes/UC02/3c1fd92c1a0a-Liao - Embriologia.pdf",
+   "texto": ".cache/fontes/UC02/3c1fd92c1a0a-Liao - Embriologia.txt",
+   "paginas": 50,
+   "estado": "lido",
+   "motivo": "Liao p. 46-50: notocorda, tubo neural, domínios, dobramentos e tubo endodérmico",
+   "caracteres": 27501
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Embriologia (A).pdf",
+   "tamanho": 84878,
+   "local": ".cache/fontes/UC02/2f04213f45e3-Monitoria - Embriologia (A).pdf",
+   "texto": ".cache/fontes/UC02/2f04213f45e3-Monitoria - Embriologia (A).txt",
+   "paginas": 1,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 1165
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Embriologia (B).pdf",
+   "tamanho": 293632,
+   "local": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).pdf",
+   "texto": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).txt",
+   "paginas": 1,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 990
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Gametogênese e Fecundação (A).pdf",
+   "tamanho": 17327,
+   "local": ".cache/fontes/UC02/5988257219cf-Monitoria - Gametogênese e Fecundação (A).pdf",
+   "texto": ".cache/fontes/UC02/5988257219cf-Monitoria - Gametogênese e Fecundação (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 13154
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Gastrulação e Neurulação (A).pdf",
+   "tamanho": 15801,
+   "local": ".cache/fontes/UC02/566ffd303877-Monitoria - Gastrulação e Neurulação (A).pdf",
+   "texto": ".cache/fontes/UC02/566ffd303877-Monitoria - Gastrulação e Neurulação (A).txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "monitoria de gastrulação e neurulação p. 3-7 (neurulação, crista neural, dobramentos)",
+   "caracteres": 10784
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Resumo Embriologia 2026, parte I.pdf",
+   "tamanho": 59253,
+   "local": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.pdf",
+   "texto": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de neurulação ou dobramento (busca de 7 termos ou material de outra aula)",
+   "caracteres": 10696
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Resumo Embriologia 2026, parte II.pdf",
+   "tamanho": 41445,
+   "local": ".cache/fontes/UC02/01b5cfcc20de-Resumo Embriologia 2026, parte II.pdf",
+   "texto": ".cache/fontes/UC02/01b5cfcc20de-Resumo Embriologia 2026, parte II.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "resumo 2026 parte II p. 1-3: notocorda, neuroporos, crista neural, somitos e mesoderme",
+   "caracteres": 6418
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Bibliografia Básica/Langman - Embriologia.pdf",
+   "tamanho": 44664056,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Langman sem texto extraível"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "neurulação",
+   "tubo neural",
+   "crista neural",
+   "notocorda",
+   "somito",
+   "dobramento",
+   "placa neural"
+  ],
+  "achados": [
+   {
+    "arquivo": "F14",
+    "pagina": "1",
+    "termos": [
+     "crista neural",
+     "notocorda"
+    ],
+    "trecho": "ectoderme, mesoderme e endoderme, respectivamente: (D Você deve selecionar pelo menos 1 opção. (O crista neural, epiderme, intestino x O músculo, epiderme, notocorda x, O epiderme, intestino, sangue @Qporiderme, notocorda e intestino Assina"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "2",
+    "termos": [
+     "neurulação",
+     "placa neural"
+    ],
+    "trecho": "ículas pinocíticas e são formados por células endoteliais unidas por junções de oclusão e lâmina basal contínua. Durante a neurulação: (D Você deve selecionar pelo menos 1 opção. O involução e migração das células da ectoderme. O ocorre a f"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "9",
+    "termos": [
+     "notocorda",
+     "somito",
+     "placa neural"
+    ],
+    "trecho": "a abaixo está relacionada com a indução neural, ou seja, formação da placa neural? O nó primitivo @ notocorda O linha primitiva O somito "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "1",
+    "termos": [
+     "crista neural",
+     "notocorda"
+    ],
+    "trecho": "erme, mesoderme e endoderme, respectivamente: © Você deve selecionar pelo menos 1 opção. O músculo, epiderme, notocorda O crista neural, epiderme, intestino © epiderme, notocorda e intestino O epiderme, intestino, sangue Assinale a alternat"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "8",
+    "termos": [
+     "notocorda",
+     "somito",
+     "placa neural"
+    ],
+    "trecho": "ural, ou seja, formação da placa neural? (9 Você deve selecionar pelo menos 1 opção. © notocorda O somito O nóprimitivo O linha primitiva A barreira hemato-encefálica é composta por: © Você deve selecionar pelo menos 1 opção. O Endotélio, C"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "11",
+    "termos": [
+     "neurulação",
+     "placa neural"
+    ],
+    "trecho": "om a formação de 4 células haplóides aptas a participar do processo de fertilização. Durante a neurulação: O involução das células da endoderme. O ocorre a formação da linha primitiva. O involução e migração das células da ectoderme. © espe"
+   }
+  ],
+  "em": "2026-11-19 13:47"
+ },
+ "referencia": {
+  "livro": "Moore, Embriologia Básica (bibliografia do slide); usados Liao e monitoria",
+  "secao": "terceira e quarta semanas"
+ }
+}

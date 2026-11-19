@@ -8,7 +8,7 @@
   "Each locus is a short unit repeated a different number of times in each person, so the PCR products give a personal band pattern on the gel (CODIS database)."
  ],
  "sanger-auto": [
-  "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the color at the end of each fragment tells which base stopped it",
+  "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the last base of every fragment can be read in the same run",
   "The manual method used four tubes, one ddNTP each, read side by side on a gel."
  ],
  "dois-estagios": [
@@ -49,15 +49,15 @@
  ],
  "vetores": [
   "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, vector packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
-  "Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA."
+  "YAC is a yeast artificial chromosome, copied in yeast like its own chromosome.<br>Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA."
  ],
  "pbr322": [
   "A plasmid vector such as <b>pBR322</b> needs an origin of replication, so it is copied, and an {{c1::antibiotic-resistance}} gene, so only cells carrying it grow in the drug",
   "An insert goes at a site that spares the origin, as EcoRI does.<br>PstI lies inside AmpR and SalI inside TetR, so an insert there inactivates that one resistance gene.<br><br><img src=\"u2bm02-s47.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "selecao": [
-  "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells carrying the {{c1::recombinant plasmid}}, with its resistance gene, grow into colonies",
-  "Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic.<br><br><img src=\"u2bm02-s48-recorte.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells that took up a {{c1::plasmid}}, with its resistance gene, grow into colonies",
+  "An empty vector also confers resistance, so recombinants are told apart by a second marker or by checking the insert.<br>Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic."
  ],
  "lambda-meio": [
   "In a <b>nutrient-rich</b> medium, phage λ keeps its DNA as an independent molecule inside the bacterium, the {{c1::lytic}} state",
@@ -74,5 +74,9 @@
  "outros-metodos": [
   "<div data-nebli-organizacao=\"true\">Getting <b>plasmid DNA</b> into bacteria, besides calcium chloride and heat shock:<br><br>Brief electric pulses open pores in the membrane: {{c1::electroporation}}<br>Gold particles coated with DNA are fired into cells: {{c1::biolistics}}</div>",
   "Both raise transformation yield above calcium chloride.<br>Biolistics is also called DNA shooting."
+ ],
+ "enzimas-celula": [
+  "DNA is easy to study: a <b>chosen region</b> can be isolated, obtained in large amounts and {{c1::sequenced}} at thousands of nucleotides per hour",
+  "A chosen region is isolated by cloning or PCR and then read by Sanger sequencing."
  ]
 }
