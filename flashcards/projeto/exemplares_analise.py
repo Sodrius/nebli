@@ -302,3 +302,9 @@ EXEMPLARES.update({int(k):v for k,v in _rodada12["exemplares"].items()})
 _rodada17 = json.loads(Path(__file__).with_name("analises-feedback-20261117.json").read_text())
 NOTAS.update({int(k):v for k,v in _rodada17["notas"].items()})
 EXEMPLARES.update({int(k):v for k,v in _rodada17["exemplares"].items()})
+
+
+# Rodada 19/11: evidência por nota e validação das versões elogiadas.
+_rodada19 = json.loads(Path(__file__).with_name("analises-feedback-20261119.json").read_text())
+NOTAS.update({int(k): v for k, v in _rodada19["notas"].items()})
+EXEMPLARES.update({int(k): v for k, v in _rodada19["exemplares"].items()})

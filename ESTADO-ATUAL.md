@@ -4,6 +4,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **19/11 — Codex: IOs restaurados e rodada de comentários parcialmente aplicada.** 322 máscaras recuperadas; referências ajustadas em 1.195 notas; zero mídia IO ausente na auditoria de 10.514 cards. Das 150 notas da rodada, 87 resolvidas e 63 em aberto, com 6 novas e 2 associações. Sync confirmado. Tabs pausados. Evidência e pendências em `arquivos-trabalho/comentarios-2026-11-19/RESULTADO.md`.
+
 - **19/11 — Codex: ajuste dos avulsos instalado** (18 cards, 1 associação, edição do receptor B dessuspensa). Virologia, CRISPR, nomenclatura do slide 74 e impressões hepáticas. Corrida `arquivos-trabalho/avulsos-doc-estudo-2026-11-19/retorno`. 14 Tabs gerados.
 
 - **19/11 — Codex: avulsos do Docs estudo instalados.** 17 cards (9 autorais, 3 AnKing, 5 Kenhub rosa), 6 associações; conferência em `arquivos-trabalho/avulsos-doc-estudo-2026-11-19/RESULTADO.md`. 12 Tabs gerados. Auditorias integrais de Contrastes e Fisiologia UC08 seguem abertas.

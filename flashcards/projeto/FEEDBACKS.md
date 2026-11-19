@@ -2083,3 +2083,10 @@ Davi, literal (19/11):
 > deixa isos para todas as conversas
 
 Aplicação: nenhuma conversa gera Tab (`nebli.explicacoes gerar`) para card novo ou refeito até Davi liberar; revoga, por ora, a F-20261115-CLAUDE-03 (“roda os tabs que faltam”). O gate do Tab fica “pendente por decisão de Davi” enquanto existir `config/tabs-pausados.json` (`nebli/gates.py`, o mesmo efeito do `NEBLI_SEM_TAB=1`, sem depender da variável); a entrega não espera Tab. Regra no CLAUDE.md (lido por toda conversa), no MEMORY §8, no pipeline (etapa 6) e no UC02-JANELAS. Para liberar: apagar `config/tabs-pausados.json`.
+
+
+## F-20261119-CODEX-03 — IOs que não aparecem
+
+Davi: “roda a correção de comentários conforem as skills” e “conserta todos os Ios que não estão aparecendo também”.
+
+Aplicação: confrontar a grafia das referências de mídia com o nome real na coleção, recuperar arquivos idênticos quando faltam e testar a sobreposição nos dois lados. O instalador do Kenhub gera máscaras com nomes em minúsculas e confere o nome devolvido pelo Anki. Caso 1792338878331 em MODELOS-AUTORAL §C5.

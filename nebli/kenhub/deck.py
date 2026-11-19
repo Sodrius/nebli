@@ -426,7 +426,8 @@ def _imagem_texto(e, base):
 
 
 def _overlay_arquivos(e, gerados, q, r, meta):
-    nq, nr = f"u7-{e['chave']}-Q{VERSAO_MIDIA}.png", f"u7-{e['chave']}-R{VERSAO_MIDIA}.png"
+    prefixo = f"u7-{e['chave']}".lower()
+    nq, nr = f"{prefixo}-q{VERSAO_MIDIA}.png", f"{prefixo}-r{VERSAO_MIDIA}.png"
     (gerados / nq).write_bytes(q)
     (gerados / nr).write_bytes(r)
     e["midia"].update({nq: gerados / nq, nr: gerados / nr})
@@ -818,7 +819,9 @@ def instalar(A, cur, entradas):
                 continue
             for nome, caminho in e["midia"].items():
                 if nome.startswith("u7-") or not A("retrieveMediaFile", filename=nome):
-                    A("storeMediaFile", filename=nome, data=base64.b64encode(Path(caminho).read_bytes()).decode())
+                    oficial = A("storeMediaFile", filename=nome, data=base64.b64encode(Path(caminho).read_bytes()).decode())
+                    if oficial != nome:
+                        raise ValueError(f"{e['chave']}: o Anki gravou {oficial!r}, mas o card usa {nome!r}")
             tags = [lesson_tag, f"NEBLI::ordem::{cur['short']}-{e['ordem']:03d}", f"NEBLI::run::{run}", "NEBLI::uc07",
                     f"NEBLI::escopo::{cur['modulo']}", f"NEBLI::chave::{e['chave']}", f"NEBLI::origem::{e['fonte']}",
                     f"NEBLI::cor::{lesson}::{e['cor']}"] + [f"NEBLI::estrutura::{c}" for c in e.get("cobre", [])] \

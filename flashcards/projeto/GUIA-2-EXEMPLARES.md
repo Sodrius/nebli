@@ -501,3 +501,12 @@ Estado aprovado: O cerebelo recebe a propriocepção {{c3::ipsilateral}} da {{c1
 ## Edição elogiada em 17/11
 
 **1793784423639** — Edição de Davi elogiada, preservada na frente com seus índices e negritos. O elogio não autoriza normalizar a versão aprovada; o aprendizado é a associação mastócito, receptor FcεRI e sensibilização, com mecanismo no Extra.
+
+
+## Rodada de 19/11
+
+- 1794499366660. A fala “melhorei” aprova a edição, que põe em evidência a condutância de cloreto e preserva a mnemônica Fre/nzodiazepines. O hash do evento X anterior diverge, por isso a evidência usada aqui é o elogio textual e o estado da nota.
+- 1794499367757. Preserva a frente aprovada e o gráfico. O verso agora explica como comparar a altura do platô e a concentração para metade do próprio efeito máximo.
+- 1794747092227. O X de 18/11 confirma pelo hash a versão conferida no fechamento de 17/11. Uma marcação nova continua exigindo avaliação própria.
+- 1794688532287. O X de 18/11 confirma pelo hash a versão conferida no fechamento de 17/11. Uma marcação nova continua exigindo avaliação própria.
+- 1792756972610. O X de 18/11 confirma pelo hash a versão conferida no fechamento de 17/11. Uma marcação nova continua exigindo avaliação própria.

@@ -346,6 +346,8 @@ Davi: “uma boa imagem tem pouca informação, mas direcionada em específico p
 **Anti — esquema desenhado.** ✗ `influenza-ha-na-20261031.png` (desenho do executor) → ✓ `mb58-na-slide134` (painel real).
 **Anti 1793472242503** (Davi: “imagem péssima, CARD ESTRANHO”): captura de quatro parágrafos de texto no lugar de uma curva.
 **Anti 1794495621569 — figura repetida** (Davi, 16/11: “trocar imagem, para não ficar repetindo entre cards”): o mesmo esquema dos seios em seis cards da aula 06. ✓ cada card de percurso com uma figura diferente: vista sagital do Kenhub (sagital inferior → veia cerebral magna → reto), vista superior (confluência → transversos), corte do seio sigmoide, veia jugular interna.
+**Anti 1792338878331 — figura sem seta ou rótulo.** “card todo zuado, não aparece o cloze”. ✗ A base abre, mas os campos apontam para máscaras ausentes ou com grafia diferente do arquivo. ✓ Confrontar os nomes exatos de pergunta e resposta com a mídia do Anki, verificar que cada máscara carrega por cima da base e conferir a ponta e o rótulo nos dois lados. Ao instalar, usar a grafia devolvida pelo Anki, que pode gravar o arquivo em minúsculas.
+
 **Exemplar de pedido 1792351070557 — percurso com figura que nomeia tudo** (Davi: “nesses cards que fala de percurso, dá para colocar imagem do kenhub indicando cada nome de cada estrutura que aparece no card e no comentário, para eu me guiar; faz isso para todos do deck”): figura de atlas com vários rótulos (`Referências::…::Kenhub::Atlas rotulado`) em que cada nome da frente e do verso aparece.
 **Regra de comando em IO (1792328884293):** Davi, 16/11: “PARA IO, O ‘E’, DE ESCRITA RUIM, SIGNIFICA TROCAR PRO KENHUB”. IO com figura de livro ou desenho e comando de escrita → a figura do Kenhub da mesma estrutura, com a máscara do Kenhub.
 **Anti 1792696996782 — imagem errada** (Davi: “IMAGEM ERRADA”): card da fossa romboide com a figura do bulbo superior destacado. ✓ figura em que a fossa romboide aparece nomeada (atlas do tronco encefálico, vista posterior).
@@ -434,6 +436,7 @@ Operação: identificar na figura real o achado, a estrutura ou o valor. Herdar:
 **Modelo 1790981521328** (“imagem top, esse card ficou muito bom”). `The inferior pancreaticoduodenal artery is the first branch of the {{c1::superior mesenteric}} artery` + figura do ramo
 **Modelo 1792081484462** (X). `Post-primary pulmonary TB favors the {{c1::apices}}, where oxygen tension is relatively high` + radiografia
 **Modelo 1791627547602** (“boa imagem”). `The {{c1::promoter}} is where {{c2::RNA polymerase II::polymerase}} and general transcription factors bind upstream of a gene` + figura do promotor
+**Exemplar 1794499367757** (“MELHOREI, APRENDE”). Três curvas de dose–resposta antecedem a pergunta sobre quais atingem a mesma eficácia máxima. O gráfico é indispensável para responder A e B. O verso explica a leitura pela altura do platô e pela concentração a meia resposta do próprio fármaco.
 Anti do tipo: **Anti 1790980914355** (descrição entrega a imagem); **Anti 1792244839896** (cloze cobre a estrutura); **Anti 1793472242503** (imagem de texto); **Anti 1792624458027** (gráfico sem figura).
 
 ## §T7. Associação clínica ou diagnóstica (um card por condição)
