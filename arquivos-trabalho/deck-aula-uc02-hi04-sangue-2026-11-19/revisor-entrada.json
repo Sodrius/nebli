@@ -1,0 +1,3600 @@
+[
+ {
+  "key": "conjuntivo-circulante",
+  "origem": "Autoral",
+  "frente_html": "Blood is a <b>connective tissue</b> whose cells float in a liquid extracellular matrix, the {{c1::plasma}}, moved through a closed system by the heart",
+  "verso_html": "Blood volume is about 7% of body weight.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "funcoes-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Blood</b> functions:<br><br>Carries O2, nutrients, hormones and wastes: {{c1::transport}}<br>Brings leukocytes and antibodies to tissues: {{c1::defense}}<br>Buffers pH, clots and distributes heat: {{c1::homeostasis}}</div>",
+  "verso_html": "Circulating through the whole body, it links distant organs.",
+  "lint": [
+   "sigla sem nome por extenso no card: O2"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "hematocrito",
+  "origem": "Autoral",
+  "frente_html": "Centrifuged blood with anticoagulant settles by <b>density</b>, and the fraction of its volume taken by the red bottom layer of erythrocytes is the {{c1::hematocrit}}",
+  "verso_html": "About 40 to 50% in men and 35 to 45% in women<br>A thin grey layer of leukocytes and platelets lies above it<br><br><img src=\"hi04-hematocrito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-hematocrito.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The hepatic clearance of a drug with: - high E (lidocaine) depends on {{c1:: blood flow }} - low E (warfarin) depends on {{c2:: enzyme activity }}",
+    "davi": "um card tem que fazer sentido sozinho isso do E não faz sentido sozinho",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "plasma-composicao",
+  "origem": "Autoral",
+  "frente_html": "Plasma is about 90% water with 7% proteins, and its small solutes <b>equilibrate</b> with interstitial fluid, so plasma composition mirrors the {{c1::extracellular}} fluid",
+  "verso_html": "The rest is salts and organic compounds such as glucose, amino acids and hormones.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   }
+  ]
+ },
+ {
+  "key": "proteinas-plasma-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Plasma proteins</b> by role:<br><br>Made in the liver, holds water in the vessels: {{c1::albumin}}<br>Gamma globulins: {{c1::antibodies}}<br>Converted into fibrin in the clot: {{c1::fibrinogen}}</div>",
+  "verso_html": "Lack of albumin causes generalized edema<br>Prothrombin is the other clotting protein",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Influenza</b> and sialic acid: {{c1::Hemagglutinin}}: <b>binds</b> it to {{c2::enter}} {{c1::Neuraminidase}}: <b>cleaves</b> it to {{c2::leave}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   }
+  ]
+ },
+ {
+  "key": "trombina-fibrina",
+  "origem": "Autoral",
+  "frente_html": "In clotting, <b>prothrombin</b> becomes thrombin, which converts soluble fibrinogen into {{c1::fibrin}}, whose polymerized net traps blood cells",
+  "verso_html": "Platelets and about 16 plasma proteins take part in the cascade.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"fibrin\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "soro-plasma",
+  "origem": "Autoral",
+  "frente_html": "Blood left to clot without anticoagulant uses up its <b>fibrinogen</b> in the clot, so the fluid left on top is {{c1::serum}}, not plasma",
+  "verso_html": "Plasma is collected with anticoagulant and keeps the clotting factors.<br><br><img src=\"hi04-soro-plasma.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-soro-plasma.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The hepatic clearance of a drug with: - high E (lidocaine) depends on {{c1:: blood flow }} - low E (warfarin) depends on {{c2:: enzyme activity }}",
+    "davi": "um card tem que fazer sentido sozinho isso do E não faz sentido sozinho",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "romanowsky",
+  "origem": "Autoral",
+  "frente_html": "In blood smears stained with <b>Romanowsky</b> mixtures such as Giemsa, acidophilic structures turn pink, basophilic ones blue, and those taking the purple {{c1::azures}} are called azurophilic",
+  "verso_html": "Eosin is the acid dye and methylene blue the basic one<br>A smear spreads a drop thin so cells lie apart",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.62
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
+    "davi": "card ruim",
+    "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
+    "semelhanca": 0.61
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.61
+   }
+  ]
+ },
+ {
+  "key": "ak1520729572199",
+  "origem": "AnKing",
+  "frente_html": "The typical normal values for a WBC differential (per USMLE) are:<div><br><div><div><div>Neutrophils (~ {{c1::60}}%)</div><div>Lymphocytes (~ {{c1::30}}%)</div><div>Monocytes (~ {{c1::6}}%)</div><div>Eosinophils (~ {{c1::3}}%)</div><div>Basophils (~ {{c1::1}}%)</div></div></div></div>",
+  "verso_html": "<b>N</b>ever <b>L</b>et <b>M</b>onkeys <b>E</b>at <b>B</b>ananas → WBCs from highest to lowest<br><br><img src=\"a28825ae0b8fb50df48fddaf889aa647.webp\" width=\"551\"><img src=\"fe5b7ca1ea637da274be316b836f6c7e.webp\" width=\"602\">",
+  "lint": [
+   "5 lacunas no mesmo índice",
+   "sigla sem nome por extenso no card: USMLE, WBC",
+   "sem negrito de contexto fora da lacuna"
+  ],
+  "figuras": [
+   {
+    "arquivo": "a28825ae0b8fb50df48fddaf889aa647.webp",
+    "notas_do_plano_com_esta_figura": 3
+   },
+   {
+    "arquivo": "fe5b7ca1ea637da274be316b836f6c7e.webp",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Clinical forms of paracoccidioidomycosis : - {{c1:: chronic adult }} form: about 90%, mostly men, lungs and mucosa - {{c2:: acute juvenile }} form: 3–5%, most severe, lymph nodes, liver and spleenc",
+    "davi": "pode melhorar ser mais profundo, ter um cloze num local melhor...",
+    "depois": "Clinical forms of <b>paracoccidioidomycosis</b>: - chronic (adult): a latent focus in the {{c1::<b>lungs</b>}} reactivates and reaches the mucosa - acute (juvenile): spreads to the {{c2::<b>reticuloendothelial</b>}} system, nodes, liver and spleen",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ak1480563877239",
+  "origem": "AnKing",
+  "frente_html": "<div><div><div>A normal <b>WBC count</b> is approximately {{c1::5}} - {{c1::10}} K/μL</div></div></div>",
+  "verso_html": "",
+  "lint": [
+   "sigla sem nome por extenso no card: WBC",
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Clinical forms of paracoccidioidomycosis : - {{c1:: chronic adult }} form: about 90%, mostly men, lungs and mucosa - {{c2:: acute juvenile }} form: 3–5%, most severe, lymph nodes, liver and spleenc",
+    "davi": "pode melhorar ser mais profundo, ter um cloze num local melhor...",
+    "depois": "Clinical forms of <b>paracoccidioidomycosis</b>: - chronic (adult): a latent focus in the {{c1::<b>lungs</b>}} reactivates and reaches the mucosa - acute (juvenile): spreads to the {{c2::<b>reticuloendothelial</b>}} system, nodes, liver and spleen",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1479265720028",
+  "origem": "AnKing",
+  "frente_html": "<b>Erythrocytes</b> (RBCs) carry O<sub>2</sub> to <u>tissues</u> and {{c2::CO<sub>2</sub>}} to <u>lungs</u>",
+  "verso_html": "",
+  "lint": [
+   "sigla sem nome por extenso no card: CO",
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "ak1479267245077",
+  "origem": "AnKing",
+  "frente_html": "<div>Do <u>erythrocytes</u> (RBCs) contain a <b>nucleus</b>? </div><br><div>{{c1::No (anucleate)}}</div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "ak1479267249308",
+  "origem": "AnKing",
+  "frente_html": "<div>Do <u>erythrocytes</u> (RBCs) contain organelles? </div><br><div>{{c1::No}}</div>",
+  "verso_html": "",
+  "lint": [
+   "sem negrito de contexto fora da lacuna",
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1479267251984",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Erythrocytes</b> are {{c1::biconcave}} in shape, with a <u>large surface area-to-volume ratio</u> for <b>rapid gas exchange</b>     </div>",
+  "verso_html": "<img alt=\"File:Erythrocytes.jpg\" src=\"68dcf60dd8ee1043d7641e1c201e254b.webp\" width=\"526\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "68dcf60dd8ee1043d7641e1c201e254b.webp",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "membrana-hemacia",
+  "origem": "Autoral",
+  "frente_html": "The biconcave shape is held by a <b>cytoskeleton</b> of {{c1::spectrin}} and actin anchored to the membrane, so its defects make spherical, fragile red cells",
+  "verso_html": "This is hereditary spherocytosis, cleared early by spleen macrophages<br><br><img src=\"hi04-membrana-hemacia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-membrana-hemacia.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "tamanho-card"
+    ],
+    "card": "Cytopathic effect includes: - {{c1::altered cell shape::a…}} - {{c1::loss of adhesion::l…}} - {{c1::lysis::l…}} - {{c2::membrane fusion::m…}} - {{c2::inclusion bodies::i…}} - {{c2::apoptosis::a…}}",
+    "davi": "excesso de clozes, seria melhor dividir / excesso de clozes, seria melhor dividir deixei bom agora, aprende",
+    "depois": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "hemacia-acidofila",
+  "origem": "Autoral",
+  "frente_html": "Red cells are packed with hemoglobin, a <b>basic protein</b>, so in smears they take up eosin and look {{c1::acidophilic}}",
+  "verso_html": "Hemoglobin carries O2 as oxyhemoglobin and CO2 as carbaminohemoglobin.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1479267257908",
+  "origem": "AnKing",
+  "frente_html": "<div>The average <u>life-span</u> of an <b>erythrocyte</b> is approximately {{c1::120 days}}</div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "{{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma",
+    "davi": "imagem péssima CARD ESTRANHO",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Até o {{c1::4º mês}} de vida intrauterina, a medula tem o comprimento da coluna; depois a coluna cresce {{c2::mais}}",
+    "davi": "cards do kenhub assim ficaram péssimos, olha onde está o cloze revisa todos os assim do kenhub, para ver se realmente estão de qualidade outro card ruim",
+    "depois": "Durante o <b>desenvolvimento</b>, a coluna cresce mais que a medula; as raízes lombossacrais se alongam e formam a {{c1::cauda equina}}.",
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.65
+   }
+  ]
+ },
+ {
+  "key": "ak1476661124964",
+  "origem": "AnKing",
+  "frente_html": "<div>After ~120 days, <b>red blood cells</b> are removed by <u>macrophages</u> of the {{c1::reticuloendothelial}}<b> system</b> </div>",
+  "verso_html": "<img src=\"3a35111470df6ac145ebfb635e652424.png\" width=\"965\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "3a35111470df6ac145ebfb635e652424.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "anemia",
+  "origem": "Autoral",
+  "frente_html": "Anemia means too little <b>functional</b> {{c1::hemoglobin}} for the tissues, from bleeding, low marrow output or faster destruction of red cells",
+  "verso_html": "The red cell count may even be normal if each cell carries little hemoglobin.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Vitamin K deficiency</b> may occur in {{c1::<b>newborns</b>}} due to <u>lack</u> of {{c1::<b>colonic bacteria</b>}} that normally synthesize vitamin K",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ak1478915642894",
+  "origem": "AnKing",
+  "frente_html": "<div>{{c1::Reticulocytes}} are <b>young RBCs</b> released from the bone marrow</div>",
+  "verso_html": "<img src=\"d0f9dd89453592512bca79d2708b394f.jpg\" alt=\"File:Brisk Extravascular Hemolytic Anemia (24467236849).jpg\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "d0f9dd89453592512bca79d2708b394f.jpg",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "ak1478915656264",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Reticulocytes</b> have a <u>bluish cytoplasm</u> on Wright-Giemsa stain due to presence of residual {{c1::ribosomal RNA}}</div>",
+  "verso_html": "<img src=\"d0f9dd89453592512bca79d2708b394f.jpg\" alt=\"File:Brisk Extravascular Hemolytic Anemia (24467236849).jpg\">",
+  "lint": [
+   "sigla sem nome por extenso no card: RNA",
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "d0f9dd89453592512bca79d2708b394f.jpg",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "reticulocito-poucos",
+  "origem": "Autoral",
+  "frente_html": "Reticulocytes stay only <b>about a day</b> in the blood before maturing, so normally they are just {{c1::0.5 to 2.5}}% of red cells",
+  "verso_html": "Many reticulocytes suggest the marrow is replacing lost cells, as after bleeding.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "ak1479267342960",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Leukocytes</b> (WBCs) are divided into {{c1::mononuclear}}<u> cells</u> and {{c2::granulocytes}} </div>",
+  "verso_html": "<div>- <u>Mononuclear cells</u>: monocytes, lymphocytes</div><br><div>- <u>Granulocytes</u>: neutrophils, eosinophils, basophils </div><br><div><img src=\"a28825ae0b8fb50df48fddaf889aa647.webp\" width=\"551\"><img src=\"fe5b7ca1ea637da274be316b836f6c7e.webp\" width=\"602\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "a28825ae0b8fb50df48fddaf889aa647.webp",
+    "notas_do_plano_com_esta_figura": 3
+   },
+   {
+    "arquivo": "fe5b7ca1ea637da274be316b836f6c7e.webp",
+    "notas_do_plano_com_esta_figura": 2
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "granulocitos-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Leukocytes</b> by specific granules:<br><br>Granules with a lobed nucleus: {{c1::granulocytes}}<br>No specific granules, regular nucleus: {{c1::agranulocytes}}</div>",
+  "verso_html": "Granulocytes: neutrophil, eosinophil, basophil<br>Agranulocytes: lymphocyte, monocyte<br>All have azurophilic granules, which are lysosomes",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "neutrofilo-nucleo",
+  "origem": "Autoral",
+  "frente_html": "The neutrophil nucleus has 2 to 5 lobes joined by thin chromatin threads, while a <b>young neutrophil</b>, whose nucleus is still a curved rod, is a {{c1::band}} cell",
+  "verso_html": "Lobes increase as the cell ages.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "cromatina-sexual",
+  "origem": "Autoral",
+  "frente_html": "In female neutrophils a small <b>drumstick</b> appendix on the nucleus is condensed, untranscribed sex chromatin, the {{c1::Barr body}}",
+  "verso_html": "It is one of the two female sex chromosomes, kept inactive as heterochromatin.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "granulos-neutrofilo-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Neutrophil granules</b>:<br><br>Small, numerous, antibacterial enzymes: {{c1::specific}} granules<br>Larger, fewer, true lysosomes: {{c1::azurophilic}} granules<br>Phosphatases and metalloproteinases: {{c1::tertiary}} granules</div>",
+  "verso_html": "NADPH oxidase adds reactive oxygen species that kill engulfed microbes.<br><br><img src=\"hi04-neutrofilo-granulos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-neutrofilo-granulos.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Paracoccidioidomycosis</b> starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "diapedese",
+  "origem": "Autoral",
+  "frente_html": "Leukocytes leave venules by actively squeezing between endothelial cells with <b>amoeboid</b> movements, a process called {{c1::diapedesis}}",
+  "verso_html": "They are guided by chemotaxis, moving toward higher concentrations of signals from the injured tissue.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "ak1479267428229",
+  "origem": "AnKing",
+  "frente_html": "<div><div>Which type of <u>leukocyte</u> has a <b>bilobulate nucleus</b>? </div><br><div>{{c1::Eosinophil}}</div></div>",
+  "verso_html": "<img src=\"74a5297a7d7a890ed0a542e4bff657a5.webp\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "74a5297a7d7a890ed0a542e4bff657a5.webp",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Type {{c2:: IV }} HSRs may occur via delayed-type hypersensitivity , which involves CD4 + T-cells",
+    "davi": "card do conteúdo errado",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "eosinofilo-granulos",
+  "origem": "Autoral",
+  "frente_html": "Eosinophil granules are large and stain with eosin because their <b>crystalloid core</b> is rich in {{c1::major basic protein}}, an arginine-rich protein",
+  "verso_html": "Its granules also hold eosinophil cationic protein and peroxidase, toxic to parasites.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"protein\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.85
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ak1479267441906",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Eosinophils</b> are highly <u>phagocytic</u> for {{c1::antigen-antibody}} complexes</div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Type {{c2:: IV }} HSRs may occur via delayed-type hypersensitivity , which involves CD4 + T-cells",
+    "davi": "card do conteúdo errado",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "ak1479267449622",
+  "origem": "AnKing",
+  "frente_html": "<div>The granules of <u>basophils</u> contain {{c1::heparin}} (anticoagulant) and {{c2::histamine}} (vasodilator) </div>",
+  "verso_html": "",
+  "lint": [
+   "sem negrito de contexto fora da lacuna",
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "About <u>two-thirds</u> of all saliva comes from the {{c1::<b>submandibular</b>}} glands",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "basofilo-aspecto",
+  "origem": "Autoral",
+  "frente_html": "Basophils are the <b>rarest</b> leukocytes, and their large granules of sulfated {{c1::heparin}} take the basic dye so densely that they hide the nucleus<br><img src=\"hi04-id-basofilo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "Less than 1% of leukocytes, which makes them hard to find in a smear.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-id-basofilo.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "ak1479267458173",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Basophils</b> mediate {{c1::allergic}} reactions</div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Type {{c2:: IV }} HSRs may occur via delayed-type hypersensitivity , which involves CD4 + T-cells",
+    "davi": "card do conteúdo errado",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Which <u>interleukin</u> is <i>primarily</i> responsible for <b>stimulating IgE production</b>? {{c1::IL-4}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "basofilo-mastocito",
+  "origem": "Autoral",
+  "frente_html": "Basophils act like tissue <b>mast cells</b>, binding IgE and releasing histamine, yet they arise from different {{c1::bone marrow}} precursors, so they are not the same cell",
+  "verso_html": "Basophils circulate, mast cells live in connective tissue.",
+  "lint": [
+   "sigla sem nome por extenso no card: IgE"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Which <u>interleukin</u> is <i>primarily</i> responsible for <b>stimulating IgE production</b>? {{c1::IL-4}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1479267508916",
+  "origem": "AnKing",
+  "frente_html": "<div>What <i>class</i> of cells have a <b>round, densely stained nucleus</b> with a <b>small amount of cytoplasm</b>? </div><br><div>{{c1::Lymphocytes}} (e.g., B cells, T cells, NK cells)</div>",
+  "verso_html": "<b>Macrophages</b> have <u>abundant cytoplasm</u> on the other hand<br><br><img src=\"1f31ed2492d1c151cf29f8308a7848d4.webp\" width=\"724\">",
+  "lint": [
+   "sigla sem nome por extenso no card: NK"
+  ],
+  "figuras": [
+   {
+    "arquivo": "1f31ed2492d1c151cf29f8308a7848d4.webp",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Systemic mycoses</b> - <i>Oval yeasts</i> in macrophages: {{c1::Histoplasma}} - Buds around a mother cell (<i>pilot wheel</i>): {{c1::Paracoccidioides}} - <i>Thick capsule</i> with India ink: {{c1::Cryptococcus}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "linfocito-pequeno",
+  "origem": "Autoral",
+  "frente_html": "A small lymphocyte is about the size of a <b>red cell</b>, with a round dark nucleus filling it and only a thin {{c1::blue}} rim of cytoplasm<br><img src=\"hi04-id-linfocito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "The nucleus may show a notch, which does not make it a monocyte.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-id-linfocito.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "linfocito-recircula",
+  "origem": "Autoral",
+  "frente_html": "Unlike other leukocytes, which die in the tissues, {{c1::lymphocytes}} <b>return</b> from tissues to the blood and recirculate, some living for years",
+  "verso_html": "That explains their very variable life span, from days to years.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "linfocitos-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by function:<br><br>Become plasma cells that make antibodies: {{c1::B}} cells<br>CD4 helpers and CD8 killers: {{c1::T}} cells<br>Kill infected and tumor cells without priming: {{c1::NK}} cells</div>",
+  "verso_html": "NK = natural killer<br>They look alike in smears and are told apart by surface molecules",
+  "lint": [
+   "sigla sem nome por extenso no card: CD4, CD8, NK"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Tregs</b> constitutively express {{c1::<b>CTLA-4</b>}}, which strips B7 from antigen-presenting cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "ak1479267380639",
+  "origem": "AnKing",
+  "frente_html": "<div>Which type of <u>leukocyte</u> has a <b>large, kidney shaped nucleus</b> with a \"<b>frosted</b> <b>glass</b>\" <b>cytoplasm</b>? </div><br><div>{{c1::Monocyte}}</div>",
+  "verso_html": "<img alt=\"File:Monocytes, a type of white blood cell (Giemsa stained).jpg\" src=\"9730da504892790dc0d52da0daec3230.jpg\" width=\"583\"><img src=\"a28825ae0b8fb50df48fddaf889aa647.webp\" width=\"551\">",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "9730da504892790dc0d52da0daec3230.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   },
+   {
+    "arquivo": "a28825ae0b8fb50df48fddaf889aa647.webp",
+    "notas_do_plano_com_esta_figura": 3
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "monocito-nao-terminal",
+  "origem": "Autoral",
+  "frente_html": "Unlike granulocytes, which are <b>terminal cells</b>, the monocyte is an {{c1::intermediate}} stage that circulates briefly and becomes a macrophage in the tissue",
+  "verso_html": "The book gives about 8 hours in blood, the slide about 20 hours.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "monocito-maior",
+  "origem": "Autoral",
+  "frente_html": "Monocytes are the <b>largest</b> leukocytes in a smear, room for over two red cells, and their kidney-shaped nucleus looks pale because the chromatin is {{c1::loose}}<br><img src=\"hi04-id-monocito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "verso_html": "Loose chromatin fits a cell that is not terminal.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-id-monocito.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1479267324516",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Platelets</b> (thrombocytes) are small cytoplasmic fragments derived from {{c1::megakaryocytes}}</div>",
+  "verso_html": "Megakaryocytes release platelets in the pulmonary circulation",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1479267329028",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Platelets</b> (thrombocytes) have a life span of {{c1::8}} to {{c1::10}} days</div>",
+  "verso_html": "pl<b>8</b>lets",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "{{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma",
+    "davi": "imagem péssima CARD ESTRANHO",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "plaqueta-estrutura",
+  "origem": "Autoral",
+  "frente_html": "A platelet has a pale blue {{c1::hyalomere}}, with a <b>marginal bundle</b> of microtubules, around a purple granulomere that stores its granules",
+  "verso_html": "Actin and myosin later retract the clot.<br><br><img src=\"hi04-plaqueta.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-plaqueta.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "hemostasia-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Platelets in hemostasis</b>, in order:<br><br>Stick to exposed collagen as a plug: {{c1::primary}} aggregation<br>Release ADP that recruits more platelets: {{c1::secondary}} aggregation<br>Fibrin net traps cells: {{c1::clot}}</div>",
+  "verso_html": "The clot then retracts by platelet actin and myosin and is removed by plasmin.",
+  "lint": [
+   "sigla sem nome por extenso no card: ADP"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "medula-vermelha-amarela",
+  "origem": "Autoral",
+  "frente_html": "Red marrow fills the spaces of spongy bone and makes blood cells, while marrow that <b>stops producing</b> fills with {{c1::adipocytes}} and becomes yellow",
+  "verso_html": "Yellow marrow keeps stem cells and can turn red again after bleeding<br>Marrow is sampled from the sternum or iliac crest, and the tibia in children<br><br><img src=\"hi04-medula.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-medula.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ak1480563880997",
+  "origem": "AnKing",
+  "frente_html": "<div><div><div>A <u>low</u> <b>WBC count</b> (&lt; 4500/mm<sup>3</sup>) is called {{c1::leukopenia}}</div></div></div>",
+  "verso_html": "",
+  "lint": [
+   "sigla sem nome por extenso no card: WBC",
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1480563883544",
+  "origem": "AnKing",
+  "frente_html": "A <u>high</u> <b>WBC count</b> (&gt; 11,000/mm<sup>3</sup>) is called {{c1::leukocytosis}}",
+  "verso_html": "&lt; 50,000/mm<sup>3</sup> may be reactive<br><br>&gt; 100,000/mm<sup>3</sup> is likely cancer",
+  "lint": [
+   "sigla sem nome por extenso no card: WBC"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "celulas-terminais",
+  "origem": "Autoral",
+  "frente_html": "Blood cells are highly specialized, short-lived and <b>unable to divide</b>, so they must be replaced continuously from undifferentiated {{c1::progenitor}} cells of the marrow",
+  "verso_html": "This continuous production is hematopoiesis.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "sitios-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Hematopoiesis</b> by period:<br><br>Embryo, first weeks: {{c1::yolk sac}}<br>Fetus, peak at 3 to 4 months: {{c1::liver}}<br>From birth on: {{c1::bone marrow}}</div>",
+  "verso_html": "Spleen and thymus also help in the fetus<br>In adults red marrow stays in sternum, vertebrae, ribs and skull<br><br><img src=\"hi04-sitios.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-sitios.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Até o {{c1::4º mês}} de vida intrauterina, a medula tem o comprimento da coluna; depois a coluna cresce {{c2::mais}}",
+    "davi": "cards do kenhub assim ficaram péssimos, olha onde está o cloze revisa todos os assim do kenhub, para ver se realmente estão de qualidade outro card ruim",
+    "depois": "Durante o <b>desenvolvimento</b>, a coluna cresce mais que a medula; as raízes lombossacrais se alongam e formam a {{c1::cauda equina}}.",
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.65
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.65
+   }
+  ]
+ },
+ {
+  "key": "ak1480558254326",
+  "origem": "AnKing",
+  "frente_html": "<b>Hematopoiesis </b>occurs via a stepwise maturation of <b>CD{{c1::34}}<sup>+</sup></b> hematopoietic stem cells",
+  "verso_html": "",
+  "lint": [
+   "sigla sem nome por extenso no card: CD34",
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1480563819782",
+  "origem": "AnKing",
+  "frente_html": "<div>The <u>CD34<sup>+</sup> hematopoietic stem cell</u> may differentiate into a(n) <b>{{c1::myeloid}}</b> or <b>{{c2::lymphoid}} stem cell</b></div>",
+  "verso_html": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" width=\"680\">",
+  "lint": [
+   "sigla sem nome por extenso no card: CD34",
+   "verso vazio"
+  ],
+  "figuras": [
+   {
+    "arquivo": "3cc3628727cfe2c485b0540e5caf20c4.jpg",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Tregs</b> constitutively express {{c1::<b>CTLA-4</b>}}, which strips B7 from antigen-presenting cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "blasto-morfologia",
+  "origem": "Autoral",
+  "frente_html": "Stem and progenitor cells look alike, like large lymphocytes, so the first cell with a <b>lineage-specific</b> look is the precursor, or {{c1::blast}}",
+  "verso_html": "Potency and self-renewal fall at each step while specialization rises.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "nichos",
+  "origem": "Autoral",
+  "frente_html": "Anchored to matrix near the bone, hematopoietic stem cells stay <b>quiescent</b> in the {{c1::osteoblastic}} niche, while maturing cells are released near the sinusoids of the vascular niche",
+  "verso_html": "The P1 marked false that the osteoblastic niche matures and releases blood cells.<br><br><img src=\"hi04-nichos.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-nichos.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "medula-estroma",
+  "origem": "Autoral",
+  "frente_html": "The marrow stroma is a mesh of <b>reticular cells</b> and type III collagen crossed by {{c1::sinusoid}} capillaries, and its cells secrete the cytokines that drive hematopoiesis",
+  "verso_html": "Adipocytes make up about half of adult red marrow.",
+  "lint": [
+   "sigla sem nome por extenso no card: III"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "fatores-crescimento",
+  "origem": "Autoral",
+  "frente_html": "Hematopoietic growth factors bind <b>membrane receptors</b> and, through second messengers, switch on genes for proliferation, differentiation and {{c1::maturation}}",
+  "verso_html": "Early factors act on many lineages, late ones on a single lineage.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "epo",
+  "origem": "Autoral",
+  "frente_html": "<b>Kidney</b> interstitial cells sense low blood {{c1::oxygen}} and release erythropoietin, which keeps red-cell precursors alive and drives hemoglobin synthesis",
+  "verso_html": "In hypoxia HIF-1α escapes degradation and turns on the EPO gene<br>So lung disease raises the red-cell count",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Renal clearance has three processes: - {{c1:: filtration }} and {{c2:: secretion }} add drug to the urine - {{c3:: reabsorption }} takes drug back",
+    "davi": "card ruim",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1520729160540",
+  "origem": "AnKing",
+  "frente_html": "<b>Thrombopoietin</b> <i>stimulates</i> {{c1::megakaryocyte}} proliferation and is <i>made</i> in the {{c1::liver}}",
+  "verso_html": "Megakaryocytes release platelets in the pulmonary circulation",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "tpo-regulacao",
+  "origem": "Autoral",
+  "frente_html": "Thrombopoietin is made at a constant rate and is <b>bound and removed</b> by platelets, so its free level, and megakaryocyte output, rise when platelets are {{c1::few}}",
+  "verso_html": "TPO = thrombopoietin, the main regulator of megakaryocytes and platelets.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An antiviral may block : - free {{c1:: virions }} - binding or {{c1:: entry }} - genome {{c2:: replication }} - viral protein function - {{c3:: assembly }} or release",
+    "davi": "card mal escrito quando coloco card mal escrito a ideia é boa, mas a aplicação é ruim",
+    "depois": "<b>Antiviral targets in the viral life cycle</b> Entry inhibitors block {{c1::entry}} into the host cell. Polymerase inhibitors block genome {{c1::replication}}. Protease inhibitors block virion {{c1::maturation}}.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "g-csf",
+  "origem": "Autoral",
+  "frente_html": "<b>Infection</b> products such as LPS, IL-1 and TNF make endothelium, fibroblasts and macrophages release {{c1::G-CSF}}, which multiplies and activates neutrophils",
+  "verso_html": "G-CSF = granulocyte colony-stimulating factor<br>It also delays neutrophil apoptosis",
+  "lint": [
+   "sigla sem nome por extenso no card: CSF, IL, LPS, TNF"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "fatores-transcricao",
+  "origem": "Autoral",
+  "frente_html": "<b>Lineage choice</b> is made by {{c1::transcription}} factors, which switch on the genes of one lineage and switch off those of the others",
+  "verso_html": "They act at every step, together with the growth factors outside the cell.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "In a LexA–Gal4 hybrid , LexA anchors the protein to DNA while the Gal4 {{c1:: activation }} domain turns on transcription",
+    "davi": "CARD RUIM",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
+    "davi": "(MODELOS-AUTORAL §A1)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "An activator has a DNA-binding domain and an {{c1::activation domain}} that recruits Mediator and RNA polymerase II",
+    "davi": "(MODELOS-AUTORAL §A1)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "b12-folato",
+  "origem": "Autoral",
+  "frente_html": "Red-cell maturation needs <b>DNA synthesis</b> and hemoglobin, so lack of vitamin B12, folic acid or {{c1::iron}} impairs it",
+  "verso_html": "B12 and folate feed DNA synthesis, iron goes into heme.",
+  "lint": [
+   "sigla sem nome por extenso no card: B12, DNA"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Vitamin K deficiency</b> may occur in {{c1::<b>newborns</b>}} due to <u>lack</u> of {{c1::<b>colonic bacteria</b>}} that normally synthesize vitamin K",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "ak1480563839363",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Myeloid stem cells</b> may differentiate into {{c1::erythroblasts}}, which mature into <b>RBCs</b></div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1480563845392",
+  "origem": "AnKing",
+  "frente_html": "<div><b>Myeloid stem cells</b> may differentiate into {{c1::myeloblasts}}, which mature into <b>granulocytes</b> </div>",
+  "verso_html": "e.g., neutrophils, basophils, eosinophils",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Tregs</b> constitutively express {{c1::<b>CTLA-4</b>}}, which strips B7 from antigen-presenting cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1480563853971",
+  "origem": "AnKing",
+  "frente_html": "<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::monoblasts}}, which mature into <b>monocytes</b></div></div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1480563859218",
+  "origem": "AnKing",
+  "frente_html": "<div><div><b>Myeloid stem cells</b> may differentiate into {{c1::megakaryoblasts}}, which mature into <b>megakaryocytes</b></div></div>",
+  "verso_html": "",
+  "lint": [
+   "verso vazio"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "diferenciacao-geral",
+  "origem": "Autoral",
+  "frente_html": "As blood cells mature, the <b>nucleus shrinks</b> and its chromatin {{c1::condenses}}, while the cytoplasm fills with the final product",
+  "verso_html": "Hemoglobin in red cells, specific granules in granulocytes.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "eritroide-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Erythroid maturation</b>, middle steps:<br><br>Smaller cell, blue cytoplasm full of ribosomes: {{c1::basophilic}} erythroblast<br>Hemoglobin plus RNA gives grey cytoplasm: {{c1::polychromatic}} erythroblast<br>Pink cytoplasm, pyknotic nucleus about to leave: {{c1::orthochromatic}} erythroblast</div>",
+  "verso_html": "Proerythroblast before, reticulocyte and red cell after<br>Mitoses occur only in the first stages<br><br><img src=\"hi04-maturacao-eritroide.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [
+   "frente com 31 palavras",
+   "sigla sem nome por extenso no card: RNA"
+  ],
+  "figuras": [
+   {
+    "arquivo": "hi04-maturacao-eritroide.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>jejunum</b> makes up the proximal {{c1::<b>two-fifths</b>}} of the small intestine beyond the duodenum",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "perda-nucleo",
+  "origem": "Autoral",
+  "frente_html": "Losing the nucleus leaves room for <b>more hemoglobin</b>, cuts the cell's own O2 use and makes it smaller and more {{c1::deformable}}",
+  "verso_html": "A macrophage at the center of the erythroblastic island eats the extruded nuclei.",
+  "lint": [
+   "sigla sem nome por extenso no card: O2"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.75
+   }
+  ]
+ },
+ {
+  "key": "mieloide-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Granulocyte maturation</b>, in order:<br><br>First specific granules appear: {{c1::promyelocyte}}<br>Deeply notched nucleus: {{c1::metamyelocyte}}<br>Curved rod nucleus, last step before lobes: {{c1::band}}</div>",
+  "verso_html": "Myeloblast, then myelocyte, come between<br>From myeloblast to blood takes about 11 days<br><br><img src=\"hi04-maturacao-mieloide.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi04-maturacao-mieloide.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "desvio-esquerda",
+  "origem": "Autoral",
+  "frente_html": "When infection or a growth factor speeds neutrophil release, <b>immature forms</b> such as band cells reach the blood, a {{c1::left shift}}",
+  "verso_html": "The marrow reserve is used up before maturation ends.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "megacariocito-endomitose",
+  "origem": "Autoral",
+  "frente_html": "Megakaryocytes replicate their DNA <b>without dividing</b>, by {{c1::endomitosis}}, becoming giant polyploid cells whose cytoplasm will form many platelets",
+  "verso_html": "Demarcation membranes outline each future platelet.",
+  "lint": [
+   "sigla sem nome por extenso no card: DNA"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "proplaquetas",
+  "origem": "Autoral",
+  "frente_html": "Megakaryocytes sit next to marrow {{c1::sinusoids}} and push <b>long processes</b> into their lumen, whose tips break off as platelets",
+  "verso_html": "Platelets are released continuously, not only when clotting is needed.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ }
+]

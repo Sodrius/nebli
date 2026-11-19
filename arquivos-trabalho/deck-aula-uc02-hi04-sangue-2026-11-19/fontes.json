@@ -1,0 +1,781 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "01",
+  "slug": "uc02-histologia-sangue"
+ },
+ "gerado_em": "2026-11-19 17:35",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/01 - Células do sangue",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 02 - Sangue",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: uc02-histologia-sangue)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/01 - Células do sangue/Células do sangue - Etapas 1 a 3 - FS.pdf",
+   "tamanho": 40693718,
+   "local": "fontes/aula/Células do sangue - Etapas 1 a 3 - FS.pdf",
+   "texto": "fontes/aula/Células do sangue - Etapas 1 a 3 - FS.txt",
+   "paginas": 46,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): confirma, nunca origina card (MEMORY §3); não usado como origem",
+   "caracteres": 87555
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/01 - Células do sangue/Células do sangue - slides - FS.pdf",
+   "tamanho": 14756624,
+   "local": "fontes/aula/Células do sangue - slides - FS.pdf",
+   "texto": "fontes/aula/Células do sangue - slides - FS.txt",
+   "paginas": 98,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 34663,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "resumo P2: as páginas achadas pela busca são de conjuntivo e cartilagem (citam leucócitos e medula de passagem); coberto pela aula de cada tecido",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (UC02_P2_anatomia_2023.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (UC02_P2_bioquimica_2023.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "P2 composta: a questão de sangue é de bioquímica (G6PD e anemia), outra aula; as demais são de conjuntivo",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia 2023: a página achada é de conjuntivo (leucócitos como transitórios), outra aula",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (UC02_P3_anatomia_gabarito.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (UC02_P3_anatomia_gabarito_v2.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (UC02_P3_composta_online_turma108.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (UC02_P4_anatomia_v2.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4: capilares sinusoides da medula e baço são da aula de circulatório e linfático",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: capilares e baço, outras aulas",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 02 - Sangue/Sangue.pdf",
+   "tamanho": 14755809,
+   "local": "fontes/aula/Sangue.pdf",
+   "texto": "fontes/aula/Sangue.txt",
+   "paginas": 98,
+   "estado": "descartado",
+   "motivo": "cópia das mesmas 98 lâminas da pasta pessoal (F2), mesmo texto",
+   "caracteres": 34663
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Monitoria - Adiposo (A).pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 23499
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Monitoria - Circulatório (A).pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 16970
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Monitoria - Conjuntivo (A).pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 21371
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Monitoria - Linfático (A).pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 17507
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Monitoria - Músculo (A).pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 6001
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Monitoria - Nervoso (A).pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 17571
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 5553
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia  IX.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 10379
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 3307
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 6618
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia IV.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 2825
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia V.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia VI.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 2310
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia VII.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 4634
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia VIII.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia X.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia XI.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Questões de Histologia XII.pdf); outra aula ou outra matéria da UC02",
+   "caracteres": 1172
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Kierzenbaum - Histologia.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "sem conteúdo de sangue ou hematopoese na busca (Ross - Histologia.pdf); outra aula ou outra matéria da UC02"
+  },
+  {
+   "id": "F41",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula Extra - Hematopoiese/Hematopoiese.pdf",
+   "tamanho": 10281601,
+   "local": "fontes/aula/Hematopoiese.pdf",
+   "texto": "fontes/aula/Hematopoiese.txt",
+   "paginas": 59,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 9323
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "hemácia",
+   "eritrócito",
+   "leucócito",
+   "neutrófilo",
+   "plaqueta",
+   "hematopo",
+   "medula óssea",
+   "reticulócito"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "3",
+    "termos": [
+     "hemácia",
+     "eritrócito",
+     "leucócito",
+     "plaqueta"
+    ],
+    "trecho": "mado hematócrito. Visualmente, o plasma corresponde ao líquido amarelo e menos denso do hematócrito; as hemácias correspondem à camada mais densa e vermelha; os leucócitos numa região intermediária e acinzentada; as plaquetas não são visíve"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "4",
+    "termos": [
+     "hemácia",
+     "eritrócito",
+     "leucócito",
+     "plaqueta",
+     "medula óssea"
+    ],
+    "trecho": "a, essa última capaz de formar uma rede através da captura de plaquetas, leucócitos e hemácias. O produto final é um tampão/coágulo. 1.2 Estudo das células do sangue • O estudo das células do sangue pode ser realizado pela técnica de esfreg"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "5",
+    "termos": [
+     "hemácia",
+     "eritrócito",
+     "leucócito",
+     "neutrófilo",
+     "medula óssea",
+     "reticulócito"
+    ],
+    "trecho": "globina madura no sangue, o que dificulta a oxigenação. Em alguns casos, o número de hemácias é normal, mas a quantidade de hemoglobina carregada é baixa. Em outros casos, a queda da concentração de hemoglobina deriva da utilização de hemác"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "6",
+    "termos": [
+     "leucócito",
+     "neutrófilo"
+    ],
+    "trecho": "Funcionalmente, apresentam alta mobilidade no processo de defesa do organismo por diapedese (leucócitos em geral) ou homing/endereçamento (direcionamento específico de leucócitos para o local da lesão). Seu mecanismo de defesa mais comum é "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "7",
+    "termos": [
+     "leucócito",
+     "neutrófilo",
+     "plaqueta",
+     "medula óssea"
+    ],
+    "trecho": "3.4 Leucócitos agranulócitos: Linfócitos • Como mencionado, os agranulócitos apresentam somente grânulos não específicos (lisossomos). Os linfócitos são capazes de "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "11",
+    "termos": [
+     "eritrócito",
+     "leucócito",
+     "plaqueta",
+     "hematopo",
+     "medula óssea"
+    ],
+    "trecho": "a hematopoese/hemocitopoese é o processo de produção e desenvolvimento das células sanguíneas (eritrócitos, leucócitos e plaquetas). Como mencionado em outras aulas, tais células apresentam como características comuns a alta especialização,"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "12",
+    "termos": [
+     "hemácia",
+     "eritrócito",
+     "leucócito",
+     "plaqueta",
+     "hematopo"
+    ],
+    "trecho": " desde as células precursoras/progenitoras. Produzida majoritariamente nos rins. Em situações de baixa oferta de O2, o número de hemácias é aumentado por estímulos à produção desse fator; • G-CSF: principal estimulante da produção, liberaçã"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "13",
+    "termos": [
+     "hemácia",
+     "eritrócito",
+     "leucócito",
+     "neutrófilo",
+     "plaqueta",
+     "medula óssea",
+     "reticulócito"
+    ],
+    "trecho": " estrutura e o fechamento da cromatina, e estrutura citoplasmática, sendo que nas hemácias ocorre acúmulo de Hb e nos granulócitos ocorre acúmulo de grânulos específicos; • Nesse contexto, vale mencionar o conceito de sangue periférico, car"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "3",
+    "termos": [
+     "hemácia",
+     "eritrócito",
+     "leucócito",
+     "plaqueta",
+     "medula óssea",
+     "reticulócito"
+    ],
+    "trecho": "C )Osm b)( ) Reticulócitos são eritrócitos imaturos, ‘recém-saidos da medula óssea, são normalmente encontrados no sangue em grandes ST) As hemácias são as células mais abundantes do sangue, por esta razão, seus precursores ocupam a maior p"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "16",
+    "termos": [
+     "leucócito",
+     "medula óssea"
+    ],
+    "trecho": "am-se RE granuloso, complexo golgiense e lisossomos bem desenvolvidos; • Apresentam como precursores os monócitos, leucócitos agranulócitos produzidos na medula óssea vermelha que se deslocam pela corrente sanguínea e atravessam capilares p"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "17",
+    "termos": [
+     "leucócito",
+     "medula óssea"
+    ],
+    "trecho": "fatores de atração dos Eosinófilos (ECF), sendo por isso responsáveis pela sinalização para leucócitos; • Apresentam como precursores células-tronco da medula óssea vermelha. De maneira análoga aos monócitos, esses precursores deslocam-se p"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "18",
+    "termos": [
+     "leucócito",
+     "medula óssea"
+    ],
+    "trecho": "s residentes encontram-se fibroblastos, mastócitos e macrófagos. Dentre as transitórias encontram-se plasmócitos e leucócitos. 3. Fibras • Formadas por polímeros e alongamento de proteínas, as fibras podem ser colágenas, reticulares ou elás"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "20",
+    "termos": [
+     "medula óssea"
+    ],
+    "trecho": "as, assim como nas fibras colágenas; • Abundantes em músculo liso, baço, nódulos linfáticos e medula óssea vermelha. A formação de redes se dá ao redor de órgãos do parênquima (predominância de células) como as glândulas endócrinas. Tais re"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "27",
+    "termos": [
+     "eritrócito",
+     "medula óssea"
+    ],
+    "trecho": "lizado na minimização dos prejuízos causados pelos radicais de oxigênio (oxidação de proteínas e lipídios) em eritrócitos e células oculares, por exemplo; • As enzimas utilizadas nessa nova via encontram-se no citosol; • O deslocamento da g"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "28",
+    "termos": [
+     "eritrócito"
+    ],
+    "trecho": "6-fosfato. 3. Deficiência de Glicose-6-fosfato desidrogenase • Caracterizada pela diminuição da atividade dessa desidrogenase nos eritrócitos, a doença em questão encontra-se ligada ao cromossomo X e, portanto, homens são mais suscetíveis. "
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "6",
+    "termos": [
+     "hemácia"
+    ],
+    "trecho": "ção de oxigênio. (O Devido ao desbalanço redox causado pela falta de NADPHque leva à morte das hemácias. O Devido a degradação acelerada de cadeia beta da hemoglobina. O Devido ao impacto causado na síntese de ácidos graxos, que necessita d"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "1",
+    "termos": [
+     "leucócito"
+    ],
+    "trecho": "roblastos quiescentes. @ Macrófagos do tecido conjuntivo possuem muitas vesículas carregadas com anticorpos. © Os leucócitos e plasmócitos são células transitórias do tecido conjuntivo. "
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "2",
+    "termos": [
+     "medula óssea"
+    ],
+    "trecho": "sóides) apresentam células endoteliais unidas por junções de oclusão, lâmina basal continua, e são encontrados na medula óssea, baço e figado. x scons wal (O Capilares sanguíneos são formados por células endoteliais unidas por junções comun"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "1",
+    "termos": [
+     "medula óssea"
+    ],
+    "trecho": "lulas endoteliais unidas por junções de oclusão, lâmina basal continua, e são encontrados na medula óssea, baço e fígado. (O Capilares sanguíneos são formados por células endoteliais unidas por junções comunicantes, lâmina basal contínua e "
+   }
+  ],
+  "em": "2026-11-19 17:36"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "Capítulos 12 (Células do Sangue) e 13 (Hemocitopoese), pdf 237-270"
+ }
+}

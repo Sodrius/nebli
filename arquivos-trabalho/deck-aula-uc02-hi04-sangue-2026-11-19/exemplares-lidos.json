@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "No sangue o deck fica no ciclo básico: anemia, leucocitose e desvio à esquerda entram só como o que a aula e a prova da P1 cobram, sem conduta.",
+   "O relato da aula 04 traz as divergências entre lâmina, monitoria, lista de questões e Junqueira (EPO, monócito, eosinófilo), com o card seguindo o livro."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Nos leucócitos, cada lacuna de identificação precisa de pista que exclua o vizinho mais parecido (linfócito × monócito, eosinófilo × basófilo), senão a alternativa cabe.",
+   "Nas sequências de maturação (eritroide, mieloide), o organizador cobra no máximo três etapas por nota e a pista de cada linha é a mudança que define a etapa."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "A aula 04 junta duas aulas da P1, células do sangue e hematopoese; o deck segue a ordem das lâminas de Sangue e depois as de Hematopoese.",
+   "As lâminas acumulativas de Sangue (tabela de produtos e funções e tabela de contagens repetidas) viram uma linha só cada."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A aula extra de Hematopoese não veio pela coleta automática; entrou à mão como arquivo da aula, com texto extraído, e cada página dela precisa de item ou motivo.",
+   "O Revisor Mestre F01 roda antes do apply também nesta aula, e a lista nova tem revisao_feedback 1, então a análise de lacuna e negrito é exigida no gate 11."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "b6e5e298d7d90bd4bce51726e379f6fda0b2412db846ef99b4193d53df2ce9e2",
+  "MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-03",
+ "guias_aprendizados": {}
+}

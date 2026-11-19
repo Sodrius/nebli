@@ -1,0 +1,2111 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "O sangue como conjuntivo especializado: plasma (composição, proteínas, soro × plasma, coagulação) e elementos figurados vistos no esfregaço (corantes de Romanowsky); hemácias (forma, hemoglobina, vida, maturação), os cinco leucócitos com morfologia, grânulos e função, e as plaquetas; e a hematopoese: sítios ao longo da vida, medula e nichos, fatores de crescimento (EPO, TPO, G-CSF) e a maturação das linhagens eritroide, mieloide e megacariocítica.",
+ "onde_se_encaixa": "Aulas 1 e 3 da P1 de Biologia Celular/Histologia da UC02; base para imunologia (UC03), fisiologia do sangue e patologia (anemias, leucemias).",
+ "o_que_lembrar": "Hematócrito e plasma; soro sem fibrinogênio; esfregaço e corantes; hemácia anucleada bicôncava e acidófila, 120 dias; reconhecer neutrófilo, eosinófilo, basófilo, linfócito, monócito e plaqueta; grânulos e funções; monócito vira macrófago; sítios da hematopoese; nicho vascular × osteoblástico; EPO, TPO, G-CSF; estágios de maturação; desvio à esquerda.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    4,
+    11
+   ],
+   "papel": "principio",
+   "titulo": "Sangue: definição, funções, hematócrito e plasma"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    12,
+    19
+   ],
+   "papel": "principio",
+   "titulo": "Coagulação e soro × plasma"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    20,
+    24
+   ],
+   "papel": "principio",
+   "titulo": "Esfregaço, coloração e contagens"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    25,
+    36
+   ],
+   "papel": "principio",
+   "titulo": "Hemácias"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    37,
+    41
+   ],
+   "papel": "principio",
+   "titulo": "Leucócitos: classificação"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    42,
+    53
+   ],
+   "papel": "principio",
+   "titulo": "Neutrófilos"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    54,
+    60
+   ],
+   "papel": "principio",
+   "titulo": "Eosinófilos"
+  },
+  {
+   "id": "B8",
+   "laminas": [
+    61,
+    69
+   ],
+   "papel": "principio",
+   "titulo": "Basófilos"
+  },
+  {
+   "id": "B9",
+   "laminas": [
+    70,
+    78
+   ],
+   "papel": "principio",
+   "titulo": "Linfócitos"
+  },
+  {
+   "id": "B10",
+   "laminas": [
+    79,
+    83
+   ],
+   "papel": "principio",
+   "titulo": "Monócitos"
+  },
+  {
+   "id": "B11",
+   "laminas": [
+    84,
+    90
+   ],
+   "papel": "principio",
+   "titulo": "Plaquetas"
+  },
+  {
+   "id": "B12",
+   "laminas": [
+    91,
+    98
+   ],
+   "papel": "resumo",
+   "titulo": "Medula óssea, leucocitose e questões"
+  },
+  {
+   "id": "B13",
+   "laminas": [
+    99,
+    120
+   ],
+   "papel": "principio",
+   "titulo": "Hematopoese: conceito, sítios e medula (F41 p. 1–25)"
+  },
+  {
+   "id": "B14",
+   "laminas": [
+    121,
+    140
+   ],
+   "papel": "principio",
+   "titulo": "Hematopoese: regulação, fatores de crescimento e de transcrição (F41 p. 26–47)"
+  },
+  {
+   "id": "B15",
+   "laminas": [
+    141,
+    160
+   ],
+   "papel": "principio",
+   "titulo": "Hematopoese: maturação das linhagens (F41 p. 48–59)"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Sangue é tecido conjuntivo que circula num compartimento fechado, movido pelas contrações do coração; é 7 a 8% do peso corporal",
+   "porque": "Células suspensas numa matriz líquida, o plasma, fazem dele um conjuntivo especializado",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Funções do sangue: transporte de O2, nutrientes, CO2 e resíduos; hormônios; células e agentes de defesa; homeostase (tampão, coagulação, temperatura)",
+   "porque": "Por circular por todo o corpo, o sangue liga órgãos distantes e redistribui calor e solutos",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Hematócrito: fração do volume ocupada pelas hemácias depois de centrifugar sangue com anticoagulante (homens 39–50%, mulheres 35–45%); leucócitos e plaquetas formam a camada fina acima",
+   "porque": "As hemácias são as mais densas e numerosas, então sedimentam no fundo e definem o hematócrito",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Plasma: 90% água, 7% proteínas, 1% sais, 2% compostos orgânicos; mantém pH e osmolaridade",
+   "porque": "A composição do plasma reflete a do líquido extracelular",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Proteínas do plasma: albumina (pressão osmótica), globulinas (gamaglobulinas = anticorpos), lipoproteínas, protrombina e fibrinogênio (coagulação)",
+   "porque": "Cada classe tem uma função: a albumina segura água no vaso, o fibrinogênio vira fibrina",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Coagulação: a protrombina vira trombina, que converte fibrinogênio em fibrina; a rede de fibrina prende hemácias e plaquetas",
+   "porque": "A cascata termina num polímero insolúvel que fecha o vaso",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Monômeros de fibrina polimerizam formando a rede do coágulo",
+   "porque": "O fibrinogênio solúvel vira polímero insolúvel",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Soro é o plasma sem os fatores de coagulação (fibrinogênio e protrombina), obtido do sangue que coagulou sem anticoagulante",
+   "porque": "No tubo sem anticoagulante o fibrinogênio é gasto no coágulo, então o líquido que sobra não tem fibrinogênio",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Células do sangue são examinadas em esfregaço: uma gota espalhada numa lâmina, com as células separadas",
+   "porque": "Espalhar a gota deixa as células em camada única",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Corantes de Romanowsky (Leishman, Wright, Giemsa): eosina cora estruturas acidófilas de rosa, azul de metileno as basófilas de azul e os azures as azurófilas de púrpura",
+   "porque": "Cada estrutura toma o corante de carga oposta à sua",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Contagens: hemácias 4–5,4 milhões/µL (mulher) e 4,6–6 (homem); leucócitos 3,5–10,5 mil; neutrófilos 50–70%, linfócitos ~25%, monócitos ~8%, eosinófilos 1–4%, basófilos <1%; plaquetas 150–450 mil",
+   "porque": "A ordem de abundância dos leucócitos ajuda a reconhecer o esfregaço e a ler o hemograma",
+   "fora": ""
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Hemácias são anucleadas e sem organelas: só membrana, citoesqueleto, hemoglobina e enzimas glicolíticas",
+   "porque": "Sem mitocôndrias, a energia vem da glicólise anaeróbia",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Hemácia em disco bicôncavo, ~7,5 µm, usada como régua histológica",
+   "porque": "A forma bicôncava aumenta a superfície em relação ao volume e facilita as trocas",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "A forma é mantida por proteínas do citoesqueleto ligadas à membrana (espectrina, anquirina, actina, banda 3); defeito delas causa esferocitose e eliptocitose hereditárias",
+   "porque": "Sem a rede de espectrina a membrana perde a forma bicôncava e a hemácia vira esfera frágil",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Hemoglobina transporta O2 (oxi-hemoglobina) e CO2 (carbamino-hemoglobina); a riqueza em hemoglobina, proteína básica, torna a hemácia acidófila",
+   "porque": "Uma proteína básica toma eosina",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Hemácias vivem ~120 dias e são digeridas pelos macrófagos, sobretudo no baço; anemia = menos hemácias ou hemoglobina (hemorragia, produção insuficiente, destruição acelerada)",
+   "porque": "Sem núcleo a célula não renova enzimas, envelhece e é retirada",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Maturação eritroide: proeritroblasto → eritroblasto basófilo → policromático → ortocromático (núcleo picnótico) → reticulócito → hemácia; mitoses só nos primeiros estágios",
+   "porque": "O citoplasma vai de basófilo (RNA) a acidófilo (hemoglobina) enquanto o núcleo encolhe e sai",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Hemácia consome glicose; a hemoglobina glicada (HbA1c) reflete a glicemia dos últimos meses",
+   "porque": "A glicose liga-se à hemoglobina durante toda a vida da hemácia",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B4",
+   "tipo": "T5",
+   "saber": "Sistemas de grupos sanguíneos ABO e Rh",
+   "porque": "",
+   "fora": "outra aula: grupos sanguíneos são da imunologia (UC03); a lâmina só cita o título"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Leucócitos defendem contra infecções e são atraídos por quimiotaxia; granulócitos (grânulos específicos, núcleo irregular) × agranulócitos (sem grânulos específicos, núcleo regular)",
+   "porque": "A presença de grânulos específicos separa as duas classes",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B5",
+   "tipo": "T4",
+   "saber": "Granulócitos: neutrófilo, eosinófilo, basófilo; agranulócitos: monócito, linfócito; 6.000–10.000/µL; alguns linfócitos vivem anos",
+   "porque": "O tipo de grânulo dá o nome a cada granulócito",
+   "fora": ""
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Inflamação aguda é marcada por neutrófilos; a crônica por linfócitos",
+   "porque": "Os neutrófilos chegam primeiro; os linfócitos sustentam a resposta prolongada",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Neutrófilos são os leucócitos mais numerosos; núcleo com 2 a 5 lóbulos; o jovem tem núcleo em bastonete; na mulher, o corpúsculo de Barr (X inativo) aparece como baqueta",
+   "porque": "Os lóbulos aumentam com a idade da célula; o X inativo condensado forma o apêndice",
+   "fora": ""
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B6",
+   "tipo": "T4",
+   "saber": "Três tipos de grânulo no neutrófilo: específicos (menores, numerosos, enzimas e peptídeos antimicrobianos), azurófilos (maiores, lisossomos) e terciários (fosfatases, metaloproteinases); NADPH oxidase gera radicais",
+   "porque": "Os lisossomos digerem o que foi fagocitado e a NADPH oxidase mata com espécies reativas de oxigênio",
+   "fora": ""
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Neutrófilos são móveis: deixam a circulação e migram para o conjuntivo atraídos por interleucinas e TNF",
+   "porque": "Citocinas do tecido lesado chamam e ativam a migração",
+   "fora": ""
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Diapedese é a saída ativa dos leucócitos entre as células endoteliais; homing é o endereçamento a um tecido",
+   "porque": "Movimentos ameboides passam a célula pela parede da vênula",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Neutrófilos são fagócitos ativos que reconhecem bactérias por receptores de superfície",
+   "porque": "Primeira linha de defesa contra bactérias e fungos",
+   "fora": ""
+  },
+  {
+   "id": "L56",
+   "fonte": "lamina",
+   "ref": "56",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Eosinófilo: núcleo bilobulado e grânulos grandes ovoides acidófilos (corados pela eosina); específicos com enzimas próprias e azurófilos lisossomos",
+   "porque": "A proteína básica principal do grânulo é rica em arginina e toma eosina",
+   "fora": ""
+  },
+  {
+   "id": "L58",
+   "fonte": "lamina",
+   "ref": "58",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Eosinófilos atuam em alergias, parasitoses por helmintos e inflamação crônica; modulam mediadores inflamatórios; aumentam em alergia e parasitose",
+   "porque": "Os grânulos liberam proteínas tóxicas ao parasita e fagocitam complexos antígeno-anticorpo",
+   "fora": ""
+  },
+  {
+   "id": "L63",
+   "fonte": "lamina",
+   "ref": "63",
+   "bloco": "B8",
+   "tipo": "T1",
+   "saber": "Basófilo: núcleo volumoso, retorcido, bilobado; grânulos grandes basófilos que encobrem o núcleo; menos de 1% dos leucócitos",
+   "porque": "Grânulos de heparina sulfatada tomam corante básico e escondem o núcleo",
+   "fora": ""
+  },
+  {
+   "id": "L64",
+   "fonte": "lamina",
+   "ref": "64",
+   "bloco": "B8",
+   "tipo": "T1",
+   "saber": "Basófilos, como mastócitos, têm receptores de IgE e liberam histamina nas reações alérgicas; basofilia em hipersensibilidade, viroses e inflamação crônica",
+   "porque": "A ligação do antígeno à IgE da superfície dispara a liberação dos grânulos",
+   "fora": ""
+  },
+  {
+   "id": "L68",
+   "fonte": "lamina",
+   "ref": "68",
+   "bloco": "B8",
+   "tipo": "T3",
+   "saber": "A função do basófilo é próxima à do mastócito: ativado por IgE, libera agentes vasoativos (hipersensibilidade, anafilaxia); são células de origens diferentes",
+   "porque": "Mesma função, precursores diferentes na medula",
+   "fora": ""
+  },
+  {
+   "id": "L71",
+   "fonte": "lamina",
+   "ref": "71",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Linfócitos são as principais células funcionais do sistema imune",
+   "porque": "Reconhecem moléculas estranhas e respondem por anticorpos ou por citotoxicidade",
+   "fora": ""
+  },
+  {
+   "id": "L73",
+   "fonte": "lamina",
+   "ref": "73",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Linfócito: núcleo esférico (às vezes com chanfradura) ocupando quase toda a célula, citoplasma escasso de discreta basofilia; o pequeno tem o tamanho de uma hemácia; vive de dias a anos",
+   "porque": "Cromatina condensada e pouco citoplasma deixam um anel azul fino em volta do núcleo escuro",
+   "fora": ""
+  },
+  {
+   "id": "L75",
+   "fonte": "lamina",
+   "ref": "75",
+   "bloco": "B9",
+   "tipo": "T4",
+   "saber": "Três tipos de linfócito: T, B e NK, distintos pelas moléculas de superfície; T citotóxico, helper e outros",
+   "porque": "Na lâmina são iguais; só os marcadores os separam",
+   "fora": ""
+  },
+  {
+   "id": "L77",
+   "fonte": "lamina",
+   "ref": "77",
+   "bloco": "B9",
+   "tipo": "T4",
+   "saber": "B produz imunoglobulinas (10–15%); CD4 ajuda B e ativa macrófagos (50–60%); CD8 faz lise celular (20–25%); NK faz lise sem estímulo prévio (~10%)",
+   "porque": "Cada subtipo tem uma tarefa na resposta imune",
+   "fora": ""
+  },
+  {
+   "id": "L79",
+   "fonte": "lamina",
+   "ref": "79",
+   "bloco": "B10",
+   "tipo": "T1",
+   "saber": "Monócito: núcleo ovoide, em rim ou U, excêntrico, cromatina frouxa e clara; citoplasma basófilo abundante com grânulos azurófilos finos",
+   "porque": "Cromatina frouxa por não ser célula terminal",
+   "fora": ""
+  },
+  {
+   "id": "L80",
+   "fonte": "lamina",
+   "ref": "80",
+   "bloco": "B10",
+   "tipo": "T2",
+   "saber": "Monócitos são precursores do sistema fagocitário mononuclear: circulam brevemente e, no tecido, viram macrófagos, apresentadores de antígeno e fagócitos mais eficientes que os neutrófilos",
+   "porque": "O monócito não é célula terminal: termina a diferenciação no tecido",
+   "fora": ""
+  },
+  {
+   "id": "L82",
+   "fonte": "lamina",
+   "ref": "82",
+   "bloco": "B10",
+   "tipo": "T1",
+   "saber": "Monócitos são os maiores leucócitos no esfregaço",
+   "porque": "15 a 22 µm, cabem mais de duas hemácias",
+   "fora": ""
+  },
+  {
+   "id": "L84",
+   "fonte": "lamina",
+   "ref": "84",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Plaquetas (trombócitos) são fragmentos citoplasmáticos anucleados, limitados por membrana, derivados dos megacariócitos",
+   "porque": "Um megacariócito poliploide fragmenta o citoplasma dentro do sinusoide",
+   "fora": ""
+  },
+  {
+   "id": "L86",
+   "fonte": "lamina",
+   "ref": "86",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Plaquetas vivem 10–12 dias; microtúbulos e microfilamentos regulam a forma",
+   "porque": "Feixe marginal de microtúbulos mantém o disco; actina e miosina retraem o coágulo",
+   "fora": ""
+  },
+  {
+   "id": "L87",
+   "fonte": "lamina",
+   "ref": "87",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Plaquetas vigiam os vasos, formam o tampão (agregação primária) e o coágulo e ajudam a reparar o tecido lesado",
+   "porque": "Aderem ao colágeno exposto e liberam ADP, que recruta mais plaquetas",
+   "fora": ""
+  },
+  {
+   "id": "L91",
+   "fonte": "lamina",
+   "ref": "91",
+   "bloco": "B12",
+   "tipo": "T1",
+   "saber": "Medula óssea vermelha nas cavidades dos ossos longos jovens e do osso esponjoso; a medula inativa é rica em adipócitos (amarela)",
+   "porque": "Com a idade a medula vermelha é substituída por gordura",
+   "fora": ""
+  },
+  {
+   "id": "L92",
+   "fonte": "lamina",
+   "ref": "92",
+   "bloco": "B12",
+   "tipo": "T3",
+   "saber": "Leucocitose = aumento do número de leucócitos; leucopenia = diminuição",
+   "porque": "Os nomes descrevem o desvio da contagem que o hemograma mostra",
+   "fora": ""
+  },
+  {
+   "id": "L95",
+   "fonte": "lamina",
+   "ref": "95",
+   "bloco": "B12",
+   "tipo": "T3",
+   "saber": "Questões V/F: soro e plasma diferem (F); diapedese é saída ativa por movimento ameboide (V); reticulócitos em grandes quantidades (F); albumina não é da coagulação (F); hemácia bicôncava e flexível (F a afirmativa que nega flexibilidade); linfócito não é granulócito (F); granulócitos não são intercambiáveis (F); quimiotaxia (V); grânulos explicam a coloração (V); monócitos são os maiores (V); plaquetas não são liberadas só sob necessidade (F)",
+   "porque": "As falsas trocam soro por plasma, contam reticulócitos demais e dão à albumina um papel de coagulação",
+   "fora": ""
+  },
+  {
+   "id": "F41p3",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 3",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Hematopoese é a produção e o desenvolvimento das células do sangue, que são especializadas, de vida limitada e sem capacidade de diferenciação, a partir de progenitoras indiferenciadas da medula",
+   "porque": "Células terminais de vida curta precisam ser repostas o tempo todo",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F41p5",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 5",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Na medula a célula-tronco hematopoética prolifera e se diferencia nas linhagens, sob fatores (EPO, G-CSF, GM-CSF, M-CSF, TPO) e nutrientes (B12, ácido fólico, ferro)",
+   "porque": "Fatores de crescimento decidem a linhagem; nutrientes permitem a síntese de DNA e hemoglobina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F41p7",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 7",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Sítios ao longo da vida: saco vitelino (embrião), fígado e baço (feto), medula óssea (a partir do fim da gestação); no adulto esterno, vértebras e ossos chatos",
+   "porque": "O órgão hematopoético muda conforme o feto forma fígado e depois osso",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F41p8",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 8",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Hematopoese fetal: o fígado é o principal sítio, produzindo hemácias, leucócitos e plaquetas; rim, timo e baço ajudam",
+   "porque": "O fígado funciona como órgão hematopoético antes da medula se formar",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F41p9",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 9",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Tecido hematopoético (~5% do peso) dentro das cavidades ósseas; a distribuição muda da infância para o adulto",
+   "porque": "A medula vermelha recua para o esqueleto axial com a idade",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F41p12",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 12",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Medula: células hematopoéticas + microambiente (endotélio, fibroblastos, adipócitos, células intersticiais, condrócitos, osteoblastos, osteoclastos)",
+   "porque": "O estroma dá os sinais e o suporte para a proliferação",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F41p14",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 14",
+   "bloco": "B13",
+   "tipo": "T3",
+   "saber": "Nicho vascular: maturação e liberação das células; nicho osteoblástico (endosteal): quiescência das células-tronco",
+   "porque": "Ancorada à matriz junto ao osso, a célula-tronco fica parada; perto do sinusoide amadurece e sai",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F41p16",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 16",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Coleta de medula: manúbrio esternal, crista ilíaca posterossuperior e anterior; tíbia em crianças",
+   "porque": "Locais de medula vermelha acessível à agulha",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F41p21",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 21",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "A hematopoese depende de microambiente: matriz do estroma, adesão por glicoproteínas e nichos específicos (eritroide, linfoide B)",
+   "porque": "Sem adesão ao nicho a célula-tronco não se mantém",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "id": "F41p25",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 25",
+   "bloco": "B13",
+   "tipo": "T5",
+   "saber": "Transplante de células-tronco hematopoéticas como aplicação clínica",
+   "porque": "",
+   "fora": "clínica (transplante), fora do ciclo básico; a lâmina só cita",
+   "arquivo": "F41",
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "id": "F41p28",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 28",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Fator de crescimento → receptor → segundo mensageiro → ativação gênica → proliferação, diferenciação, maturação e atividade funcional",
+   "porque": "O fator age por receptor e sinalização intracelular",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "id": "F41p29",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 29",
+   "bloco": "B14",
+   "tipo": "T4",
+   "saber": "Fatores por alvo: IL-1 e TNF no estroma; SCF, FLT3-L nas células-tronco; IL-3, GM-CSF, IL-6, G-CSF, TPO nas multipotentes; G-CSF, M-CSF, IL-5, EPO e TPO nas comprometidas",
+   "porque": "Os fatores precoces são multipotentes, os tardios específicos de linhagem",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "id": "F41p32",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 32",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "Eritropoetina: principal estímulo da série vermelha, age desde as progenitoras, 90% produzida no rim",
+   "porque": "O rim sente a falta de oxigênio e manda fazer hemácias",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "id": "F41p34",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 34",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "Trombopoetina: principal estímulo da série megacariocítica, produção constitutiva (fígado); nível regulado pela captação por plaquetas e megacariócitos",
+   "porque": "Mais plaquetas captam mais TPO, sobrando menos para estimular a medula",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "id": "F41p36",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 36",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "G-CSF: principal estímulo da série granulocítica (produção, liberação, ativação); feito por endotélio, fibroblastos, monócitos e macrófagos; induzido por IL-1β, TNF-α e LPS",
+   "porque": "A infecção estimula a fábrica de neutrófilos",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "id": "F41p38",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 38",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "Fatores de transcrição ativam genes da linhagem escolhida e desligam os das outras, em todas as etapas",
+   "porque": "Ligar uma linhagem é também desligar as alternativas",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "id": "F41p40",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 40",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Hipóxia aumenta a produção renal de eritropoetina",
+   "porque": "O rim responde à baixa oferta de O2",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "id": "F41p46",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 46",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Na doença pulmonar, a oferta reduzida de O2 aumenta o número de hemácias (via EPO)",
+   "porque": "Menos oxigênio → mais EPO → mais hemácias",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "id": "F41p48",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 48",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Diferenciação: núcleo com cromatina de aberta a fechada e tamanho decrescente; citoplasma acumula o produto (hemoglobina nos eritrócitos, grânulos específicos nos granulócitos)",
+   "porque": "A célula para de proliferar e passa a fabricar o produto final",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "id": "F41p50",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 50",
+   "bloco": "B15",
+   "tipo": "T4",
+   "saber": "Maturação mieloide: mieloblasto → promielócito → mielócito → metamielócito → bastonete → segmentado (neutrófilo, eosinófilo, basófilo)",
+   "porque": "Os grânulos específicos aparecem no promielócito/mielócito e o núcleo vai se dobrando",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "id": "F41p51",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 51",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Desvio à esquerda: formas jovens da série granulocítica no sangue (infecções, uso de fator de crescimento)",
+   "porque": "A demanda acelera a saída antes de a maturação terminar",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "id": "F41p52",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 52",
+   "bloco": "B15",
+   "tipo": "T4",
+   "saber": "Maturação eritroide: proeritroblasto → eritroblasto basófilo → policromatófilo → ortocromático → reticulócito → eritrócito",
+   "porque": "O citoplasma passa de basófilo a acidófilo enquanto a hemoglobina se acumula",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "id": "F41p54",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 54",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "A hemácia perde o núcleo: menor consumo de O2, mais hemoglobina, melhor relação superfície/volume, menor tamanho e maior deformabilidade",
+   "porque": "Sem núcleo sobra espaço para hemoglobina e a célula fica flexível",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "id": "F41p55",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 55",
+   "bloco": "B15",
+   "tipo": "T2",
+   "saber": "Maturação megacariocítica: replicação nuclear endomitótica, diferenciação citoplasmática e produção de plaquetas",
+   "porque": "Sem citocinese o megacariócito vira célula gigante poliploide",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "id": "F41p57",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 57",
+   "bloco": "B15",
+   "tipo": "T2",
+   "saber": "Megacariócito forma membranas invaginadas (de demarcação) e pró-plaquetas que se fragmentam no sinusoide",
+   "porque": "As membranas de demarcação delimitam cada futura plaqueta",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "id": "F41p59",
+   "fonte": "apostila",
+   "ref": "Noções de Hematopoese, lâmina 59",
+   "bloco": "B15",
+   "tipo": "T5",
+   "saber": "Conclusão: hematopoese altamente regulada",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "id": "F4p3",
+   "fonte": "prova",
+   "ref": "P1 composta 2023, p. 3",
+   "bloco": "B13",
+   "tipo": "T3",
+   "saber": "P1 2023: falsa: o nicho osteoblástico é onde há maturação e liberação (é o vascular); excesso de fator de crescimento ou infecção lança granulócitos imaturos (desvio à esquerda); V/F de células do sangue: monócitos são os maiores leucócitos, reticulócitos não estão em grande quantidade, hemácias não ocupam a maior parte da medula, o nome neutrófilo não vem de neutralizar, megacariócito e fatores; identificar elementos figurados",
+   "porque": "A prova cobra os nichos, o desvio à esquerda e erros comuns sobre as células",
+   "fora": "",
+   "arquivo": "F4",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F3p3",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 3",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Resumo P1: sangue como conjuntivo; hematócrito com camadas; diapedese ativa; transporte e equilíbrios",
+   "porque": "Camadas do hematócrito por densidade",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F3p4",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 4",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Resumo P1: protrombina → trombina → fibrina; esfregaço e corantes; soro sem fatores; hemácia acidófila pela hemoglobina básica",
+   "porque": "A hemoglobina básica toma eosina",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F3p5",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 5",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Resumo P1: anemias; ABO e Rh; leucócitos, granulócitos × agranulócitos, azurófilos = lisossomos",
+   "porque": "Todos os leucócitos têm grânulos azurófilos",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F3p6",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 6",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Resumo P1: grânulos do neutrófilo; homing; eosinófilo com MBP, peroxidase e proteína catiônica, ativado por IgG e IgA",
+   "porque": "As proteínas do grânulo atacam o parasita",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F3p7",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 7",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Resumo P1: linfócitos B, T, NK; monócito em ferradura vira macrófago; plaquetas de megacariócitos, ~10 dias, hialômero e granulômero",
+   "porque": "O monócito termina de se diferenciar no tecido",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F3p11",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 11",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Resumo P1: hematopoese primitiva (saco vitelino), fetal (fígado) e definitiva (medula)",
+   "porque": "O sítio muda com o desenvolvimento",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F3p12",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 12",
+   "bloco": "B14",
+   "tipo": "T3",
+   "saber": "Resumo P1: parênquima e estroma da medula; nicho vascular × endosteal; EPO e G-CSF",
+   "porque": "Nichos com funções opostas: um guarda a célula-tronco, o outro libera",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F3p13",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P1, p. 13",
+   "bloco": "B15",
+   "tipo": "T2",
+   "saber": "Resumo P1: maturação mieloide, eritroide e megacariocítica; sangue periférico × medula",
+   "porque": "Cada linhagem tem estágios próprios",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F25p1",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 1",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Monitoria: sangue é conjuntivo especializado; funções (transporte, coágulo, termorregulação, ácido-base, osmótico)",
+   "porque": "Circula por todo o corpo, então liga órgãos e equilibra o meio",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F25p2",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 2",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Monitoria: plasma 55% do sangue; soro sem fatores; hemácia anucleada, bicôncava, flexível, 120 dias, baço",
+   "porque": "Sem organelas a hemácia vive pouco",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F25p3",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 3",
+   "bloco": "B5",
+   "tipo": "T4",
+   "saber": "Monitoria: leucócitos são 1–2% do sangue; granulócitos × agranulócitos",
+   "porque": "A presença de grânulos específicos separa as duas classes",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F25p4",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 4",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Monitoria: neutrófilo 49–67%, 2–5 lóbulos, fagócito ativo, grânulos com colagenases e fosfolipases, azurófilos lisossomos",
+   "porque": "Os grânulos carregam as armas de matar e digerir bactérias",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F25p5",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 5",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Monitoria: eosinófilo bilobulado, 1–5%; diz que não é fagócito e que os grânulos têm histamina (o Junqueira: fagocita complexos antígeno-anticorpo; histamina é do basófilo e do mastócito)",
+   "porque": "O card segue o Junqueira; a divergência vai ao relato",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F25p6",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 6",
+   "bloco": "B8",
+   "tipo": "T1",
+   "saber": "Monitoria: basófilo raro (0–0,3%), grânulos basófilos que dificultam ver o núcleo, ativado por anticorpos, libera histamina, parecido com mastócito",
+   "porque": "Os grânulos de histamina explicam o papel na alergia",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F25p7",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 7",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Monitoria: linfócito 25–28%, núcleo esférico, T (celular), B (vira plasmócito, humoral), NK (inata)",
+   "porque": "Cada tipo responde de um modo: anticorpo, célula ou sem preparo prévio",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F25p8",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 8",
+   "bloco": "B10",
+   "tipo": "T1",
+   "saber": "Monitoria: monócito com núcleo em feijão, ~20 h no sangue, vira macrófago mais eficiente que o neutrófilo, ~9%",
+   "porque": "Não é célula terminal: amadurece no tecido como macrófago",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F25p9",
+   "fonte": "monitoria",
+   "ref": "Monitoria Sangue, p. 9",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Monitoria: plaquetas de megacariócitos poliploides (duplicam o DNA sem dividir), microtúbulos e microfilamentos, coágulo e reparo",
+   "porque": "A poliploidia dá citoplasma para muitas plaquetas",
+   "fora": "",
+   "arquivo": "F25",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F28p1",
+   "fonte": "exercicio",
+   "ref": "Questões orientadoras de células do sangue, p. 1–2",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Orientadoras: plasma × soro; albumina mantém a pressão oncótica; hemácia degradada por macrófagos (heme → bilirrubina, ferro reaproveitado); monócito vira macrófago; plaquetas de megacariócitos formam tampão; adipócitos reduzem a atividade da medula",
+   "porque": "O destino da hemoglobina: heme vira bilirrubina e o ferro é reciclado",
+   "fora": "",
+   "arquivo": "F28",
+   "paginas": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "F27p3",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia I, questões 14–21 (p. 1 e 3–4)",
+   "bloco": "B14",
+   "tipo": "T3",
+   "saber": "Questões 14–21: B12 na maturação eritroide; primitiva × definitiva; localização ao longo da vida; nicho osteoblástico (quiescência, adesão) × vascular (liberação); EPO e sua regulação; G-CSF; formas imaturas no sangue na alta demanda (a resposta 19 inverte o papel do HIF: o card segue o mecanismo correto)",
+   "porque": "A demanda acelera a saída antes de a maturação terminar",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "F29p1",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido sanguíneo, p. 1",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado 1–4: linfócito, basófilo, eosinófilo e monócito com critérios de identificação",
+   "porque": "Tamanho relativo à hemácia, forma do núcleo e grânulos identificam cada leucócito",
+   "fora": "",
+   "arquivo": "F29",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F29p9",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido sanguíneo, p. 9",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Gabarito 1–6: linfócito (núcleo esférico denso, tamanho de hemácia), basófilo (grânulos que escondem o núcleo), eosinófilo (grânulos rosa grandes, bilobulado), monócito (núcleo em rim, célula grande), neutrófilo (2–5 lóbulos, grânulos pequenos)",
+   "porque": "Tamanho relativo à hemácia, forma do núcleo e grânulos identificam cada leucócito",
+   "fora": "",
+   "arquivo": "F29",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F29p10",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido sanguíneo, p. 10",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Gabarito 7–13: plaquetas (pequenas, sem núcleo), linfócito com chanfradura × monócito (cabem 2,5 hemácias no monócito)",
+   "porque": "Tamanho relativo à hemácia, forma do núcleo e grânulos identificam cada leucócito",
+   "fora": "",
+   "arquivo": "F29",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F29p11",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido sanguíneo, p. 11",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Gabarito 11–14: monócito × linfócito, neutrófilo",
+   "porque": "Tamanho relativo à hemácia, forma do núcleo e grânulos identificam cada leucócito",
+   "fora": "",
+   "arquivo": "F29",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F29p12",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido sanguíneo, p. 12",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Gabarito 14–19: linfócito grande, eosinófilo, monócito, basófilo",
+   "porque": "Tamanho relativo à hemácia, forma do núcleo e grânulos identificam cada leucócito",
+   "fora": "",
+   "arquivo": "F29",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F17p1",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 1",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Laminário: hemácias, neutrófilo, eosinófilo, basófilo, linfócito, monócito e plaqueta",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F18p7",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 7",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Liao: hemácias anucleadas, sem organelas, glicólise, bicôncavas pelo citoesqueleto",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F18p8",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 8",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Liao: flexíveis, formadas na medula, ~120 dias",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F18p9",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 9",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Liao: leucócitos e quimiotaxia; granulócitos × agranulócitos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F18p10",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 10",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Liao: neutrófilos com núcleo lobulado e cromatina condensada, primeira linha de defesa",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F18p12",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 12",
+   "bloco": "B9",
+   "tipo": "T3",
+   "saber": "Liao: monócito com eucromatina (não terminal) × linfócito com heterocromatina",
+   "porque": "Cromatina frouxa = célula ainda ativa",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F18p13",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 13",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Liao: corpúsculo de Barr no neutrófilo de XX; bastonete precede o segmentado",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F18p14",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 14",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: diapedese por gradiente de citocinas e abertura entre células endoteliais",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F18p17",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 17",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Liao: linfócitos T, B e NK",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F18p18",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 18",
+   "bloco": "B10",
+   "tipo": "T1",
+   "saber": "Liao: monócito em U, eucromatina, precursor do macrófago",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "id": "F18p19",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 19",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Liao: megacariócito até 32n, plaquetas com grânulos e fibrina",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "id": "F18p36",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 36",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Liao: hematopoese a partir de uma célula-tronco hematopoética",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "id": "F18p37",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 37",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Liao: embrionária (saco vitelino), fetal (fígado), adulta (medula), adipócitos ocupando a medula com a idade",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "id": "F18p38",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 38",
+   "bloco": "B13",
+   "tipo": "T3",
+   "saber": "Liao: nicho endosteal (quiescência, G0) × vascular (diferenciação)",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "id": "F18p40",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 40",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "Liao: fatores de crescimento e de transcrição; EPO",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "id": "F18p42",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 42",
+   "bloco": "B15",
+   "tipo": "T4",
+   "saber": "Liao: diferenciação mieloide até segmentados",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "id": "F18p43",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 43",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "Liao: G-CSF e sua regulação",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "id": "F18p44",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 44",
+   "bloco": "B15",
+   "tipo": "T4",
+   "saber": "Liao: diferenciação eritroide",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "id": "F18p11",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 11",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Liao: eosinófilo com grânulos acidófilos e núcleo bilobulado; basófilo com grânulos basófilos que ocultam o núcleo",
+   "porque": "A cor dos grânulos separa os dois",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F18p15",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 15",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Liao: eosinófilos atraídos pela histamina, rompem membranas de parasitas e fagocitam complexos antígeno-anticorpo",
+   "porque": "Não são especializados em fagocitose de micróbios",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F18p16",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 16",
+   "bloco": "B8",
+   "tipo": "T1",
+   "saber": "Liao: basófilos raros, grânulos que obscurecem o núcleo, ativados por IgE",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F18p39",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 39",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Liao: célula-tronco pluripotente → progenitoras multipotentes → precursoras comprometidas → maduras",
+   "porque": "A potencialidade diminui a cada etapa",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "id": "F18p45",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 45",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Liao: na hipóxia o HIF-1α é estável e ativa o gene da EPO; com oxigênio normal é ubiquitinado e degradado; a EPO age pelo receptor JAK-2",
+   "porque": "O sensor de oxigênio liga a EPO quando falta O2",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "id": "F18p46",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 46",
+   "bloco": "B15",
+   "tipo": "T2",
+   "saber": "Liao: megacariócitos endomitóticos no nicho vascular emitem prolongamentos que se fragmentam em plaquetas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função da célula",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "id": "F38p238",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 238",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Junqueira: volume de sangue ~7% do peso; hematócrito 35–49% mulher, 40–54% homem; camada de leucócitos",
+   "porque": "Densidades diferentes separam as camadas",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    238
+   ]
+  },
+  {
+   "id": "F38p239",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 239",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Junqueira: albumina do fígado mantém a pressão osmótica, falta dela causa edema; gamaglobulinas são anticorpos; coloração dos esfregaços; reticulócitos 0,5–2,5%",
+   "porque": "A albumina segura água no vaso",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    239
+   ]
+  },
+  {
+   "id": "F38p240",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 240",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Junqueira: hemácia 7,5 µm, bicôncava, flexível, acidófila; espectrina e anquirina; 90% da glicose vai a lactato; reticulócito com RNA; hemoglobina A1, A2 e F; anemias",
+   "porque": "Sem núcleo a hemácia não renova proteínas",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    240
+   ]
+  },
+  {
+   "id": "F38p241",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 241",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Junqueira: 120 dias e baço; anemia falciforme; leucócitos granulócitos × agranulócitos, azurófilos = lisossomos",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    241
+   ]
+  },
+  {
+   "id": "F38p243",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 243",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Junqueira: neutrófilo 10–14 µm, 2–5 lóbulos, bastonete, cromatina sexual em raquete; grânulos específicos e azurófilos",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    243
+   ]
+  },
+  {
+   "id": "F38p244",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 244",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Junqueira: bastonetes aumentam com produção aumentada; neutrofilia em infecção bacteriana; neutrófilo é célula terminal, pouca síntese",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    244
+   ]
+  },
+  {
+   "id": "F38p245",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 245",
+   "bloco": "B7",
+   "tipo": "T1",
+   "saber": "Junqueira: eosinófilo bilobulado, grânulos com internum de proteína básica principal (acidofilia), proteína catiônica, peroxidase",
+   "porque": "A proteína básica rica em arginina é a acidofilia do grânulo",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    245
+   ]
+  },
+  {
+   "id": "F38p246",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 246",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: fagocitose pelo neutrófilo com pseudópodes, fagossomo, NADPH oxidase e pus; eosinófilo fagocita complexos antígeno-anticorpo e atua em parasitoses; corticoides baixam eosinófilos; basófilo com núcleo em S, grânulos metacromáticos de heparina e histamina, receptor de IgE",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    246
+   ]
+  },
+  {
+   "id": "F38p248",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 248",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Junqueira: linfócito pequeno 6–8 µm, núcleo esférico escuro, anel delgado de citoplasma azul; vida de dias a anos",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    248
+   ]
+  },
+  {
+   "id": "F38p249",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 249",
+   "bloco": "B10",
+   "tipo": "T1",
+   "saber": "Junqueira: linfócitos recirculam; monócito 15–22 µm, maior leucócito, núcleo em rim mais claro, citoplasma basófilo com azurófilos finos",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    249
+   ]
+  },
+  {
+   "id": "F38p251",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 251",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Junqueira: monócito → macrófago no tecido; plaquetas 2–4 µm de megacariócitos poliploides, ~10 dias; hialômero azul-claro e cromômero púrpura; grânulos alfa, delta e lambda",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    251
+   ]
+  },
+  {
+   "id": "F38p252",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 252",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Junqueira: hemostasia: agregação primária no colágeno, secundária pelo ADP, coagulação com fibrina, retração pela actina-miosina e remoção pela plasmina",
+   "porque": "ADP liberado pelas plaquetas recruta outras",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    252
+   ]
+  },
+  {
+   "id": "F38p254",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 254",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Junqueira: hemocitopoese mesoblástica (saco vitelino, dia 19), hepática (pico 3–4 meses) e medular (desde a clavícula no 2º mês); órgãos linfoides primários e secundários",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "id": "F38p255",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 255",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Junqueira: célula-tronco pluripotente → linhagens linfoide e mieloide → progenitoras multipotentes → precursoras (blastos, primeira morfologia própria)",
+   "porque": "A morfologia distinta só aparece no blasto",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    255
+   ]
+  },
+  {
+   "id": "F38p256",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 256",
+   "bloco": "B14",
+   "tipo": "T1",
+   "saber": "Junqueira: fatores multipotentes precoces e específicos tardios; potencial e autorrenovação diminuem ao longo da hemocitopoese",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    256
+   ]
+  },
+  {
+   "id": "F38p258",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 258",
+   "bloco": "B14",
+   "tipo": "T4",
+   "saber": "Junqueira tab. 13.2: G-CSF, GM-CSF, M-CSF, IL-3, EPO (células intersticiais do córtex renal), TPO; medula vermelha × amarela",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    258
+   ]
+  },
+  {
+   "id": "F38p259",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 259",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Junqueira: medula vermelha só no esterno, vértebras, costelas e díploe no adulto; amarela pode voltar a vermelha; estroma de células reticulares e fibras III, sinusoides; adipócitos ~50%; nichos",
+   "porque": "A amarela guarda células-tronco e volta a produzir sob demanda",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    259
+   ]
+  },
+  {
+   "id": "F38p260",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 260",
+   "bloco": "B15",
+   "tipo": "T2",
+   "saber": "Junqueira: ilhas eritroblásticas com macrófago central; proeritroblasto, eritroblastos e expulsão do núcleo; transferrina leva ferro",
+   "porque": "O macrófago central fagocita o núcleo expelido",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    260
+   ]
+  },
+  {
+   "id": "F38p261",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 261",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Junqueira: reticulócito com RNA (azul de cresil), ~1 dia no sangue; EPO de células intersticiais renais, estimulada por baixa tensão de O2; grânulos azurófilos e específicos feitos em dois estágios",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    261
+   ]
+  },
+  {
+   "id": "F38p263",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 263",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Junqueira: mieloblasto → promielócito (primeiros específicos) → mielócito → metamielócito → bastonete; ~11 dias",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    263
+   ]
+  },
+  {
+   "id": "F38p265",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 265",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Junqueira: compartimentos dos neutrófilos (medular, reserva, circulante, marginação); infecção lança formas jovens",
+   "porque": "Infecção encurta a reserva e solta formas jovens",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    265
+   ]
+  },
+  {
+   "id": "F38p267",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 267",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Junqueira: monócito vem da célula mieloide; promonócito; ~8 h no sangue; megacarioblasto poliploide (até 30×DNA)",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "id": "F38p268",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 12–13, pdf 268",
+   "bloco": "B15",
+   "tipo": "T1",
+   "saber": "Junqueira: megacariócito 35–100 µm junto aos sinusoides; membranas de demarcação formam a membrana das plaquetas; TPO do fígado é o principal regulador",
+   "porque": "Detalhe do livro que explica a morfologia ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    268
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "capa (figura)",
+  "3": "bibliografia (referência declarada: Junqueira caps. 12 e 13)",
+  "4": "definição de tecido, sem conteúdo do sangue",
+  "7": "repete L5 e L8 (composição)",
+  "9": "repete L8 (hemácias são 99% das células)",
+  "14": "cascata de coagulação em inglês, além da histologia (bioquímica e fisiologia; o essencial entra em L12–L13)",
+  "15": "título (plasma × soro)",
+  "17": "figura de tubos, repete L16",
+  "18": "figura sem texto",
+  "19": "repete L14",
+  "20": "título (células)",
+  "22": "repete L21",
+  "25": "título (hemácias)",
+  "27": "lâmina vazia",
+  "30": "repete L28–L29",
+  "36": "tabela de produtos e funções; cada linha entra no bloco de cada célula",
+  "37": "repete L38",
+  "39": "esquema que repete L38 e L40",
+  "43": "repete L42",
+  "44": "repete L42 (bastonete entra no item L42)",
+  "45": "repete L42 e L46",
+  "47": "repete L48",
+  "50": "repete L51",
+  "52": "figura sem texto",
+  "53": "repete L36",
+  "54": "lâmina vazia",
+  "55": "título (eosinófilos)",
+  "57": "repete L56 (texto de neutrófilo copiado)",
+  "59": "figura sem texto",
+  "60": "repete L36",
+  "61": "repete L24",
+  "62": "repete L24 (basófilos menos numerosos)",
+  "65": "figura sem texto",
+  "66": "lâmina vazia",
+  "67": "figura sem texto",
+  "69": "repete L36",
+  "70": "lâmina vazia",
+  "72": "repete L24",
+  "74": "repete L73 com citoplasma (entra no item L73)",
+  "76": "repete L75",
+  "78": "repete L36",
+  "81": "repete L36",
+  "83": "repete L24",
+  "85": "figura sem texto",
+  "88": "repete L87 (coagulação)",
+  "89": "figura do coágulo, entra no item L87",
+  "90": "repete L36",
+  "93": "resumo: repete L10–L24",
+  "94": "resumo em figura",
+  "96": "lâmina vazia",
+  "97": "lâmina vazia",
+  "98": "lâmina vazia"
+ },
+ "paginas_sem_conteudo": {
+  "F3": {
+   "8": "outra aula: diferenciação celular",
+   "9": "outra aula: diferenciação celular",
+   "10": "outra aula: diferenciação celular"
+  },
+  "F27": {
+   "2": "outra aula: questões 1–13 de diferenciação celular"
+  },
+  "F38": {
+   "237": "figura ou continuação de tabela sem texto novo",
+   "242": "figura ou continuação de tabela sem texto novo",
+   "247": "figura ou continuação de tabela sem texto novo",
+   "250": "figura ou continuação de tabela sem texto novo",
+   "253": "figura ou continuação de tabela sem texto novo",
+   "257": "figura ou continuação de tabela sem texto novo",
+   "262": "figura ou continuação de tabela sem texto novo",
+   "264": "figura ou continuação de tabela sem texto novo",
+   "266": "figura ou continuação de tabela sem texto novo",
+   "269": "figura ou continuação de tabela sem texto novo"
+  },
+  "F41": {
+   "1": "capa da aula extra",
+   "2": "objetivos da aula, sem conteúdo próprio",
+   "4": "figura de sangue periférico, sem texto",
+   "6": "repete H7 (primitiva × definitiva)",
+   "10": "figura sem texto",
+   "11": "figura sem texto",
+   "13": "figura de medula com adipócitos, entra no item H12",
+   "15": "pergunta que abre H16",
+   "17": "figura sem texto",
+   "18": "figura sem texto",
+   "19": "figura sem texto",
+   "20": "título (biópsia)",
+   "22": "título (nicho osteoblástico), entra em H14",
+   "23": "figura sem texto",
+   "24": "título (terapia de células-tronco)",
+   "26": "título (regulação)",
+   "27": "mapa de fatores de transcrição em sigla, detalhe além da aula (a ideia entra em H38)",
+   "30": "repete H31–H35 (órgãos produtores dos fatores)",
+   "31": "repete H32",
+   "33": "repete H34",
+   "35": "repete H36",
+   "37": "figura de ações do G-CSF, entra em H36",
+   "39": "figura sem texto",
+   "41": "figura de artigo sem texto",
+   "42": "figura sem texto",
+   "43": "figura sem texto",
+   "44": "repete H46",
+   "45": "repete H46",
+   "47": "título que abre H48",
+   "49": "repete H50",
+   "53": "pergunta que abre H54",
+   "56": "repete H55",
+   "58": "figura sem texto"
+  },
+  "F18": {
+   "41": "diferenciação em geral (cromatina condensa com a maturação), repete F41p48"
+  },
+  "F25": {},
+  "F29": {
+   "2": "figura do simulado",
+   "3": "figura do simulado",
+   "4": "figura do simulado",
+   "5": "figura do simulado",
+   "6": "figura do simulado",
+   "7": "figura do simulado",
+   "8": "figura do simulado",
+   "13": "continuação do gabarito (linfócito), coberta por p. 12"
+  }
+ },
+ "trechos": {
+  "F3": "3-13",
+  "F4": "3",
+  "F17": "1",
+  "F18": "7-19,35-46",
+  "F25": "1-9",
+  "F27": "1-4",
+  "F28": "1-2",
+  "F29": "1-13",
+  "F38": "237-270",
+  "F41": "1-59"
+ }
+}
