@@ -2074,3 +2074,12 @@ Aplicação: (1) lista versão 2 obrigatória: só escapa corrida com lista cong
 Davi: “conserta os comentários do anki todos e adicionar gates para tudo que sinalizei, especialmente negrito e escrita ruim”; “CORRIGE TODOS OS FEEDBACKS PENDENTES, SEJA COMENTÁRIOS SEJA COMANDO DE QWER, QUE DEIXO PARA VC SE GUIAR”; “aplica no fim, depois de deixar tudo pronto, porque estou suando o claude também”; “continua até o fim sem pedir permissão”.
 
 Regra no MODELOS-AUTORAL B3/C1 e GUIA-1; implementação em `nebli.revisao_feedback`, qualidade_comentarios, gates_v20 e rodada_comentarios. Parecer vinculado ao texto final, alternativa plausível por lacuna e função de cada destaque; comandos exigem evidência da dimensão cumprida. Propostas preparadas fora do Anki e comparação do vivo antes da janela final de escrita. Correção do executor não é aprovação de Davi.
+
+## F-20261119-CLAUDE-01 — Tabs pausados para os cards que estão sendo feitos agora
+
+Davi, literal (19/11):
+
+> não precisa rodar tabs para nenhum card sendo feito por agora
+> deixa isos para todas as conversas
+
+Aplicação: nenhuma conversa gera Tab (`nebli.explicacoes gerar`) para card novo ou refeito até Davi liberar; revoga, por ora, a F-20261115-CLAUDE-03 (“roda os tabs que faltam”). O gate do Tab fica “pendente por decisão de Davi” enquanto existir `config/tabs-pausados.json` (`nebli/gates.py`, o mesmo efeito do `NEBLI_SEM_TAB=1`, sem depender da variável); a entrega não espera Tab. Regra no CLAUDE.md (lido por toda conversa), no MEMORY §8, no pipeline (etapa 6) e no UC02-JANELAS. Para liberar: apagar `config/tabs-pausados.json`.

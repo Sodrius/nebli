@@ -7,9 +7,11 @@
 
 ## Pedido curto
 
-“Faz a aula X”, “continua”, `/deck-aula X` ou só o nome da aula = pipeline inteiro até o deck instalado (com os Tabs da aula, no padrão de grande profundidade) e relatado (MEMORY §8), sem plano para aprovar, sem parar no meio. Aulas em sequência até Davi pedir para parar; feedback que chegar vale para o deck seguinte. **Fila atual:** UC01 inteira (plano `flashcards/projeto/PLANO-GERACAO-UC01-UC02-2026-11-12.md`).
+“Faz a aula X”, “continua”, `/deck-aula X` ou só o nome da aula = pipeline inteiro até o deck instalado (sem Tabs por ora) e relatado (MEMORY §8), sem plano para aprovar, sem parar no meio. Aulas em sequência até Davi pedir para parar; feedback que chegar vale para o deck seguinte. **Fila atual:** UC01 inteira (plano `flashcards/projeto/PLANO-GERACAO-UC01-UC02-2026-11-12.md`).
 
 ## Limites que não mudam
+
+- **Tabs pausados (Davi, 19/11, F-20261119-CLAUDE-01):** “não precisa rodar tabs para nenhum card sendo feito por agora”. Nenhuma conversa roda `nebli.explicacoes gerar` até Davi liberar; o gate do Tab fica pendente por `config/tabs-pausados.json`.
 
 - Davi estuda no Anki enquanto o executor trabalha: nunca tocar a nota em tela nem irmãos; escrita só por `nebli.decks.escrita()`, numa janela curta; sync quando ele estiver ocioso; nada pesado no complemento (roda a cada 2 s).
 - Outro executor trabalha em paralelo: reivindicar a aula no ESTADO-ATUAL antes; não mexer no que ele reivindicou; reler antes de gravar.

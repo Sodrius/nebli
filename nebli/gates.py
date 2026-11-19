@@ -586,7 +586,7 @@ def final_review(run):
         return label, False
     data = json.loads(path.read_text(encoding="utf-8"))
     # Sem Tab (Codex depois): o Tab fica 'pendente' e nunca é declarado lido (EXECUCAO passo 6.3)
-    sem_tab = os.environ.get("NEBLI_SEM_TAB") == "1"
+    sem_tab = _sem_tab()
     feito = lambda k: (data.get(k, {}).get("ok") is True and str(data[k].get("evidencia", "")).strip()) or (
         sem_tab and k == "tab_lido_por_amostra" and str(data.get(k, {}).get("pendente", "")).strip())
     ok = all(feito(k) for k in REVISAO)
@@ -2280,6 +2280,11 @@ def author_volume_supported(plan):
         for e in authored)
 
 
+def _sem_tab():
+    """Tab fora da entrega: NEBLI_SEM_TAB=1 ou config/tabs-pausados.json (F-20261119-CLAUDE-01: "não precisa rodar tabs para nenhum card sendo feito por agora")."""
+    return os.environ.get("NEBLI_SEM_TAB") == "1" or (Path(__file__).resolve().parents[1] / "config" / "tabs-pausados.json").exists()
+
+
 def live_checks(plan, run=None):
     from nebli import ordem, rotulos
     from nebli.decks import Anki
@@ -2312,7 +2317,7 @@ def live_checks(plan, run=None):
                 not [n for n in call("deckNames") if n.startswith("NEBLI") and not rotulos.in_tree(n)
                      and rotulos.canonical(n) != "NEBLI Teste gestos"]))
     from nebli import explicacoes
-    if os.environ.get("NEBLI_SEM_TAB") == "1":  # F-20261015-CLAUDE-06: "não gera com tab ainda, vou pedir pro codex gerar depois"
+    if _sem_tab():  # F-20261015-CLAUDE-06 e F-20261119-CLAUDE-01: "não gera com tab ainda, vou pedir pro codex gerar depois"
         out.append(("Tab pendente por decisão de Davi (Codex gera depois)", True))
         return out
     try:

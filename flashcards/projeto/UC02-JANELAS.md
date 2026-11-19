@@ -18,7 +18,7 @@ Fora: Distúrbios da imunidade; Identificação de bactérias patogênicas (sem 
 2. Reivindicar a aula no ESTADO-ATUAL antes de abrir a corrida; não tocar em aula de outra janela; reler antes de gravar.
 3. `/deck-aula <aula>`: pipeline v20 inteiro, sem plano para aprovar, até instalado, suspenso e relatado; seguir para a próxima da pista até Davi mandar parar.
 4. Anki: Davi estuda enquanto as janelas trabalham. Escrita só por `nebli.decks.escrita()`, janela curta; se o complemento recusar (editor aberto, operação ativa), esperar e tentar de novo, nunca contornar. Não tocar a nota em tela. Sync só com Davi ocioso.
-5. Tabs: uma janela só roda `nebli.explicacoes gerar` por vez; se estiver ocupado, deixar “Tab pendente” no ESTADO-ATUAL.
+5. Tabs: **pausados desde 19/11 (F-20261119-CLAUDE-01)**; não gerar Tab para card nenhum. O gate do Tab fica pendente sozinho enquanto existir `config/tabs-pausados.json`.
 6. Commit por aula entregue, só dos arquivos da própria corrida (`git add -f` de spec, build, apply, lista, revisão, pareceres); nunca imagem do Kenhub nem `fontes/`. Arquivo de código com mudança de outra janela não entra no commit.
 
 ## Barra de qualidade (o que reprova um deck)
