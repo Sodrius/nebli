@@ -1,0 +1,60 @@
+{
+ "cards": {
+  "miofibroblasto": {
+   "campos": {
+    "Text": "During <b>wound repair</b>, myofibroblasts pull the wound edges together with contractile {{c1::actin and myosin}} filaments, like muscle",
+    "Extra": "This is wound contraction, which shrinks the area the scar must fill."
+   },
+   "sha256": "3a6edb9744cec59cebde243f6f9aa2ecf1c799871b2eac28a28dfecfeabe507d"
+  },
+  "infiltrado-agudo-cronico": {
+   "campos": {
+    "Text": "An infiltrate of <b>neutrophils</b> marks {{c1::acute}} inflammation, whereas <b>plasma cells</b>, lymphocytes and macrophages that persist for weeks mark {{c1::chronic}} inflammation",
+    "Extra": "Cells arrive in sequence: neutrophils within hours, plasma cells when the injury persists<br>Left: plasma cells. Right: neutrophils<br><br><img src=\"hi02-infiltrados.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "84820576b107b183c2570523d2d4319797f5e010a3c0aef3d03297efa80a0de2"
+  },
+  "leucocitos-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Leukocytes</b> in connective tissue:<br><br>Multilobed nucleus, first in acute inflammation: {{c1::neutrophil}}<br>Pink granules, called in by mast cells: {{c1::eosinophil}}<br>Round dark nucleus, thin rim of cytoplasm: {{c1::lymphocyte}}</div>",
+    "Extra": "Granulocytes have specific granules, while lymphocytes and monocytes do not.<br>A: neutrophils. B: eosinophils<br><br><img src=\"hi02-neutrofilos-eosinofilos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "3689fd63b2e04d6bf57c2f7b8a5b7e81ba761c8a153673afa7a361c0af7a237e"
+  },
+  "nodulos-linfaticos": {
+   "campos": {
+    "Text": "Because microbes most often enter through the gut, airways and urinary tract, their connective tissue holds <b>temporary clusters</b> of lymphocytes, plasma cells and macrophages called {{c1::lymphatic nodules}}",
+    "Extra": "Temporary structures that assemble where defense is needed<br>NL = lymphatic nodule<br><br><img src=\"hi02-nodulo-linfatico.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "4a8f8b3adc90dd9367b461358aae08d7c1990694df21b105de7c10b19cb739c9"
+  },
+  "colageno-classes-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Collagen types</b> by how they assemble:<br><br>Mesh of the basal lamina: type {{c1::IV}}<br>Anchoring fibrils under the basal lamina: type {{c1::VII}}<br>Links between banded fibrils: type {{c1::IX}}</div>",
+    "Extra": "Short links between fibrils: IX, XII and XIV (fibril-associated)<br>Other fibril-forming: II, III, V and XI<br>Transmembrane: XIII, XVII, XXIII and XXV"
+   },
+   "sha256": "43d406e739b882899352bce2eb3188c0c5dd4fe263f5c385f005c56c2ea30540"
+  },
+  "peptideo-registro": {
+   "campos": {
+    "Text": "<b>Procollagen</b> keeps its terminal {{c1::registration peptides}}, which keep it soluble so it cannot polymerize inside the fibroblast",
+    "Extra": "Procollagen peptidases cut them outside the cell, and tropocollagen then self-assembles.<br><br><img src=\"hi02-peptidase.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "0347ef3221a6fe2db0693f32c93fc9c07bf1c1389e20096b952a8c115da4ae58"
+  },
+  "reticulares": {
+   "campos": {
+    "Text": "<b>Reticular fibers</b> are thin type III collagen fibrils coated with sugars, which is why they are invisible in hematoxylin and eosin and turn black with {{c1::silver}}<br><img src=\"hi02-reticulares-prata.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "They form the soft scaffold of spleen, lymph nodes and red bone marrow<br>They are also PAS-positive (periodic acid-Schiff)"
+   },
+   "sha256": "f0c644d9c19c3998466ffba57a7a797f225c2272e464ab1928c2338d0c3c96d6"
+  },
+  "proteoglicano-glicoproteina": {
+   "campos": {
+    "Text": "A protein core carrying many long glycosaminoglycan chains, like a <b>bottle brush</b>, is a {{c1::proteoglycan}}. A protein with short branched sugar chains is a {{c1::glycoprotein}}",
+    "Extra": "Proteoglycans are 80 to 90% sugar and hold water<br>Glycoproteins such as fibronectin mainly mediate adhesion<br><br><img src=\"hi02-proteoglicano.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "367c3d745c4c90259fff068b49a2710481c9aa49cb0de9770b0300bdaac8e815"
+  }
+ }
+}

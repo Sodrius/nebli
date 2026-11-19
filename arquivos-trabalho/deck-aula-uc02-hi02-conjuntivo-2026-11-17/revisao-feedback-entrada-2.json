@@ -1,0 +1,96 @@
+{
+ "regra": "reanálise após reescrita",
+ "cards": {
+  "funcoes-protecao-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Connective tissue</b> also guards the body:<br><br>Shields adjacent tissues from damage: {{c1::protection}}<br>Fibroblasts and new vessels rebuild a wound: {{c1::repair}}<br>Mast cells and arriving leukocytes release mediators that dilate vessels: {{c1::inflammation}}</div>",
+    "Extra": "Repair and inflammation both depend on cells that live in or reach connective tissue"
+   },
+   "sha256": "bc3dae55a27a89017b250b9ee3521d299f3fcb63066206a3d20067b93d8ea3b8"
+  },
+  "mesenquima": {
+   "campos": {
+    "Text": "Fibroblasts, adipocytes, chondroblasts and osteoblasts all arise <b>locally</b>, in the embryonic connective tissue, from one undifferentiated {{c1::mesenchymal}} cell",
+    "Extra": "Macrophages, mast cells and plasma cells instead come from bone marrow stem cells.<br><br><img src=\"hi02-mesenquima.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "bbd144b112cd54bf8fd3745b8d55986e08fba44110fb2dfd957b02af079fcf81"
+  },
+  "fibrocito": {
+   "campos": {
+    "Text": "With little protein to export, a <b>resting</b> fibroblast shrinks: small, dark, elongated nucleus and little rough endoplasmic reticulum make it a {{c1::fibrocyte}}",
+    "Extra": "It turns back into an active fibroblast during wound repair<br><br><img src=\"hi02-fibrocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "9675d2330d725a97b396fccd59504cee50af79465c8664dcc3a4c4d41abc6bf4"
+  },
+  "fibroblasto-ativo": {
+   "campos": {
+    "Text": "The cytoplasm of the active fibroblast is full of rough endoplasmic reticulum for exporting collagen, so it takes up <b>hematoxylin</b> and is {{c1::basophilic}}",
+    "Extra": "It has a pale nucleus with a prominent nucleolus<br>It is spindle-shaped with long processes, the most common cell of connective tissue<br><br><img src=\"hi02-fibroblastos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "f9f381b289402a4847880025aa8db36493dd1cef1a461b0d24e3510184dbee6a"
+  },
+  "infiltrado-agudo-cronico": {
+   "campos": {
+    "Text": "An infiltrate of <b>neutrophils</b> marks {{c1::acute}} inflammation, whereas <b>plasma cells</b>, lymphocytes and macrophages that persist for weeks mark {{c2::chronic}} inflammation",
+    "Extra": "Cells arrive in sequence: neutrophils within hours, plasma cells when the injury persists<br><br><img src=\"hi02-infiltrados.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "838e9f47a01937ad247860a9ca976988c07e0d2b8fbf15ce118c882b88b28c27"
+  },
+  "plasmocito": {
+   "campos": {
+    "Text": "<b>Plasma cells</b> export antibodies, so their basophilic cytoplasm holds abundant rough endoplasmic reticulum and a pale perinuclear area where antibodies are finished and packaged: the {{c1::Golgi}}",
+    "Extra": "Antibodies are glycoproteins: made in the rough endoplasmic reticulum, glycosylated in the Golgi.<br><br><img src=\"hi02-plasmocitos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "999e1186f841246a12986e46ab19ccb77d9f230828125e6e5a9d0f10dbbf7745"
+  },
+  "granulocitos-agranulocitos": {
+   "campos": {
+    "Text": "<b>Leukocytes</b> with specific granules are neutrophils, eosinophils and {{c1::basophils}}, and those without them are lymphocytes and {{c1::monocytes}}",
+    "Extra": "Basophils carry histamine granules like mast cells"
+   },
+   "sha256": "a46bb2f785a14b51a759d87ac55cd7c49e3f2f8a0a76dd9d439f4cde06848c95"
+  },
+  "linfocitos-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by response:<br><br>Become plasma cells, humoral: {{c1::B}} cells<br>Kill virus-infected cells after priming, cellular: {{c1::T}} cells<br>Kill tumor cells without prior priming: {{c1::NK}} cells</div>",
+    "Extra": "NK means natural killer: innate, no prior stimulus needed<br>Lymphocytes are the only leukocytes that return to the blood"
+   },
+   "sha256": "77916abf2776a8602c26c85ed7a6a91aade14e5608ca67014e830450fbbb82a7"
+  },
+  "colageno-classes-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Collagen types</b> by how they assemble:<br><br>Thin mesh of the basal lamina: type {{c1::IV}}<br>Anchors the basal lamina to connective tissue: type {{c1::VII}}<br>Banded fibrils that resist tension, most abundant in tendon and skin: type {{c1::I}}</div>",
+    "Extra": "Short links between fibrils: IX, XII and XIV (fibril-associated)<br>Other fibril-forming: II, III, V and XI<br>Transmembrane: XIII, XVII, XXIII and XXV"
+   },
+   "sha256": "7f8f40db65c7d09985c741253f691fe07b8033c80d4993f09c596fa94ce5b78e"
+  },
+  "colageno-acidofilo": {
+   "campos": {
+    "Text": "In hematoxylin and eosin, <b>thick type I</b> collagen fibers take up the pink dye, so they are called {{c1::acidophilic}}, while thin reticular fibers stay invisible",
+    "Extra": "Eosin is an acid dye, so it binds the protein-rich collagen and looks pink<br>Reticular fibers need silver to show up<br><br><img src=\"hi02-colageno-rosa.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "1355743d7aacc9c237e0941721e4cdd5ef49849c2f53ec1bfe0a9b2724c4c116"
+  },
+  "fibras-elasticas-id": {
+   "campos": {
+    "Text": "<b>Dark, wavy</b> fibers among the pale pink collagen, seen without silver impregnation, are {{c1::elastic}} fibers<br><img src=\"hi02-elasticas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "They give resilience to skin, lungs and large arteries"
+   },
+   "sha256": "f7e36ccbc11d13a782c456d8ce19f53d7a50e3810b921e0b3ac55f5f43597bd7"
+  },
+  "substancia-hidrofila": {
+   "campos": {
+    "Text": "Ground substance glycosaminoglycans carry many <b>negative charges</b> that bind the most common ion of the matrix, {{c1::sodium}}, which drags water in, so the matrix is a hydrated gel",
+    "Extra": "The bound water resists compression and lets nutrients diffuse to the cells<br><br><img src=\"hi02-matriz-hidrofila.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "8d874f2141789bdc31d22f173d1164ac3dc96afbf4cb8ba80fd9993464704965"
+  },
+  "integrina-fibronectina": {
+   "campos": {
+    "Text": "Fibroblasts grip the matrix through {{c1::integrins}}, which bind <b>fibronectin</b> outside the cell and <b>actin</b> filaments inside",
+    "Extra": "The link transmits force and signals both ways, orienting the cell<br><br><img src=\"hi02-integrina-fibronectina.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "36fc2a1d15dc0adf207afb54146595b0693bda4fbc31d2f41b78231204b92524"
+  }
+ }
+}

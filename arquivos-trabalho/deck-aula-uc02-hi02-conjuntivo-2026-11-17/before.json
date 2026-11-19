@@ -1,0 +1,709 @@
+{
+ "decks_uc08": [
+  "NEBLI::Primeiro ano::Segundo semestre::UC08",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Esôfago, estômago e intestino delgado",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Intestino grosso e canal anal",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Vascularização das vísceras",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Intestinos",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade I",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade II",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Cavidade abdominal e peritônio",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Fígado, pâncreas e vias biliares",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular::Embriologia do digestório, fígado e pâncreas",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Digestão e absorção dos nutrientes",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Função hepatobiliar e secreção pancreática",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Secreção gástrica"
+ ],
+ "compartilhados": {
+  "1794420113380": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Reproductive::Reproductive_Physiology_+_Anatomy/Embryo",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::03_Cytoskeleton::Extra",
+    "#AK_Step1_v12::#B&B::22_Repro::01_Embryology::03_Germ_Layers",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::03_Neoplasia::02_Tumor_nomenclature::*Examples",
+    "#AK_Step1_v12::#FirstAid::15_Repro::01_Embryology::02_Embryologic_derivatives::02_Mesoderm::*Mesenchyme",
+    "#AK_Step1_v12::#FirstAid::15_Repro::01_Embryology::11_Umbilical_cord::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::General_Physiology::Cytoskeleton_Organelles",
+    "#AK_Step1_v12::#Physeo::11_Pathology::07_General_Pathology::08_Neoplasia",
+    "#AK_Step1_v12::^Systems::Reproductive::BGadds",
+    "NEBLI::2026-uc03-patologia-75-biologia-crescimento-tumores",
+    "NEBLI::cor::2026-uc03-patologia-75-biologia-crescimento-tumores::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-conceitos",
+    "NEBLI::ordem::pt75-11",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt75-20261110a",
+    "NEBLI::source::nid-1516246473563"
+   ],
+   "cards": {
+    "1794420113380": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Patologia::75 Biologia e crescimento dos tumores"
+   ]
+  },
+  "1791983680358": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::Monocyte",
+    "#AK_Other::AnKing_Image::AhmedK::Monocyte",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::07_Monocyte_and_Macrophage",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::05_Monocytes",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::09_Cytokines_from_Macrophages_&_Dendritic_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::07_Monocytes/Macrophages",
+    "#AK_Step1_v12::#SketchyImmunology::02_Innate_Immune_System::03_Phagocytes::01_Macrophages",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-patologia-47-inflamacao-granulomatosa",
+    "NEBLI::2026-uc03-patologia-62-inflamacao-cronica",
+    "NEBLI::cor::2026-uc03-patologia-62-inflamacao-cronica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-macrofago",
+    "NEBLI::ordem::pt62-10",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt62-20261014a",
+    "NEBLI::source::nid-1479267376848",
+    "NEBLI_comentario::pendente"
+   ],
+   "cards": {
+    "1791983680358": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Patologia::62 Inflamação crônica"
+   ]
+  },
+  "1791743341958": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity::Extra",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::07_Acute_and_Chronic_Inflammation::Extra",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::07_Monocyte_and_Macrophage",
+    "#AK_Step1_v12::#Bootcamp::Immunology::03_Inflammatory_Response::01_Acute_Inflammatory_Response",
+    "#AK_Step1_v12::#Bootcamp::Pathology::01_Inflammatory_Response::01_Acute_Inflammatory_Response",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::02_Inflammation::04_Acute_inflammation::*Macrophages",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::06_Macrophages::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::Free120",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::04_Innate_Immune_Response",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::09_Cytokines_from_Macrophages_&_Dendritic_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::07_Monocytes/Macrophages",
+    "#AK_Step1_v12::#SketchyImmunology::01_Components_of_the_Immune_System::01_Cells_of_the_Immune_System::01_Cells_of_the_Immune_System",
+    "#AK_Step1_v12::#SketchyImmunology::02_Innate_Immune_System::03_Phagocytes::01_Macrophages",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-imunologia-22-mecanismos-efetores",
+    "NEBLI::2026-uc03-imunologia-37-inflamacao-inicio-resolucao",
+    "NEBLI::compartilhado::im22n",
+    "NEBLI::cor::2026-uc03-imunologia-22-mecanismos-efetores::azul",
+    "NEBLI::cor::2026-uc03-imunologia-37-inflamacao-inicio-resolucao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-celulas-vasos",
+    "NEBLI::ordem::im22n-50",
+    "NEBLI::ordem::imuno37r-19",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-im37-20261011-codex",
+    "NEBLI::source::nid-1479267395454"
+   ],
+   "cards": {
+    "1791743341958": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Imunologia::37 Inflamação: início e resolução"
+   ]
+  },
+  "1791983686130": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::AnKing_Image::!Subjects::Immunology_&_Pathology::IgE_Dependent_Mast_Cells_Activation",
+    "#AK_Other::AnKing_Image::AhmedA::IgE_Dependent_Mast_Cells_Activation",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::bUaHbP",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::01_Innate_Immunity",
+    "#AK_Step1_v12::#B&B::13_Immunology::01_Basic_Immunology::03_B-cells",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::03_Mast_Cell",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::10_Mast_cells",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Immunology",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::06_Mast_Cells",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-patologia-62-inflamacao-cronica",
+    "NEBLI::cor::2026-uc03-patologia-62-inflamacao-cronica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::E-outras-celulas",
+    "NEBLI::ordem::pt62-43",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt62-20261014a",
+    "NEBLI::source::nid-1479267463438"
+   ],
+   "cards": {
+    "1791983686131": 3,
+    "1791983686130": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Patologia::62 Inflamação crônica"
+   ]
+  },
+  "1791743342082": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Immunology",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::bUaHbP",
+    "#AK_Step1_v12::#AMBOSS::ny07fi",
+    "#AK_Step1_v12::#B&B::13_Immunology::02_Clinical_Immunology::01_Hypersensitivity",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::06_Inflammation_Principles::Extra",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::03_Mast_Cell",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::02_Blood_Cells::04_Basophil",
+    "#AK_Step1_v12::#Bootcamp::Immunology::11_Hypersensitivities::01_Type_I_Hypersensitivity_Reactions",
+    "#AK_Step1_v12::#DirtyMedicine::04_Pathology::06_Hypersensitivity",
+    "#AK_Step1_v12::#FirstAid::02_Immunology::03_Immune_Responses::13_Hypersensitivity_types",
+    "#AK_Step1_v12::#FirstAid::02_Immunology::03_Immune_Responses::13_Hypersensitivity_types::01_Type_I_hypersensitivity",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::09_Basophils",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::10_Mast_cells",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::29",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::11_Hypersensitivity_Reactions",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::11_Hypersensitivity_Reactions",
+    "#AK_Step1_v12::#Pathoma::02_Inflammation::01_Acute_Inflammation::1",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::20_Hypersensitivity_Reactions",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::03_Other_Cell_Types::06_Mast_Cells",
+    "#AK_Step1_v12::#SketchyImmunology::01_Components_of_the_Immune_System::01_Cells_of_the_Immune_System::01_Cells_of_the_Immune_System",
+    "#AK_Step1_v12::#UWorld::COMLEX::25177",
+    "#AK_Step1_v12::#UWorld::COMLEX::26631",
+    "#AK_Step1_v12::#UWorld::Step::17853",
+    "#AK_Step1_v12::#UWorld::Step::2068",
+    "#AK_Step1_v12::^Systems::Immunology::HSRs",
+    "#AK_Step2_v12::#OME::03_Pediatrics::01_General_Pediatrics::02_Allergic_Reactions",
+    "NEBLI::2026-uc03-imunologia-37-inflamacao-inicio-resolucao",
+    "NEBLI::2026-uc03-imunologia-64-hipersensibilidade",
+    "NEBLI::compartilhado::hs64",
+    "NEBLI::cor::2026-uc03-imunologia-37-inflamacao-inicio-resolucao::azul",
+    "NEBLI::cor::2026-uc03-imunologia-37-inflamacao-inicio-resolucao::rosa",
+    "NEBLI::cor::2026-uc03-imunologia-64-hipersensibilidade::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B-celulas-vasos",
+    "NEBLI::ordem::hs64-21",
+    "NEBLI::ordem::imuno37r-20",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc03-imunologia-64-hipersensibilidade",
+    "NEBLI::run::uc03-im37-20261011-codex",
+    "NEBLI::source::nid-1487207084334"
+   ],
+   "cards": {
+    "1791743342083": 3,
+    "1791743342082": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Imunologia_ok::64 Reações de hipersensibilidade"
+   ]
+  },
+  "1791629587522": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Immunology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::G5aBlO",
+    "#AK_Step1_v12::#B&B::12_Hematology::03_White_Blood_Cells::05_Plasma_Cell_Disorders::Extra",
+    "#AK_Step1_v12::#Bootcamp::Immunology::06_B-cells::01_B-cells_-_Overview",
+    "#AK_Step1_v12::#FirstAid::02_Immunology::02_Cellular_Components::11_T-_and_B-cell_activation::02_B-cell_activation_and_class_switching::*B_Activation",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::13_B_cells::*Activation",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::15_Plasma_cells::*Basics",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::04_Pathology::26_Plasma_cell_dyscrasias::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::01_Introduction_to_Immunology",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::07_B_Cell_Maturation",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::08_B_Cell_Activation",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::01_Introduction_to_Immunology",
+    "#AK_Step1_v12::#Physeo::08_Immunology::01_Immunology::18_B_Cells",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::04_B_Cells_&_T_Cells::03_B_Cells-Overview",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::04_B_Cells_&_T_Cells::05_Plasma_B_Cells",
+    "#AK_Step1_v12::^Systems::Immunology::T/Bcells",
+    "NEBLI::2026-uc03-imunologia-49-ativacao-celulas-b",
+    "NEBLI::cor::2026-uc03-imunologia-49-ativacao-celulas-b::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-ontogenia",
+    "NEBLI::ordem::im49-05",
+    "NEBLI::origem::AnKing",
+    "NEBLI::retirado::duplicacao-20261026",
+    "NEBLI::run::uc03-im49-20261010a",
+    "NEBLI::source::nid-1486952603043"
+   ],
+   "cards": {
+    "1791629587522": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Imunologia_ok::49 Ativação de células B"
+   ]
+  },
+  "1791983685307": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::Card_Features::Needs_Histology_Image",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::12_Hematology::03_White_Blood_Cells::05_Plasma_Cell_Disorders",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::15_Plasma_cells::*Basics",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::04_Pathology::26_Plasma_cell_dyscrasias::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#OME::PreClinical::03_Immune::01_Immunology::02_Taxonomy_of_Immune_Cells",
+    "#AK_Step1_v12::#Physeo::11_Pathology::10_HemeOnc_Pathology::18_Plasma_Cell_Dyscrasias",
+    "#AK_Step1_v12::#Pixorize::02_Immunology::04_B_Cells_&_T_Cells::05_Plasma_B_Cells",
+    "#AK_Step1_v12::#SketchyPath::10_Myeloid_&_Lymphoid::02_Lymphoid_&_Plasma_Cell_Disorders::04_Plasma_Cell_Neoplasms",
+    "#AK_Step1_v12::#UWorld::COMLEX::26337",
+    "#AK_Step1_v12::#UWorld::Step::15466",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc03-patologia-62-inflamacao-cronica",
+    "NEBLI::cor::2026-uc03-patologia-62-inflamacao-cronica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::D-linfocitos-plasmocitos",
+    "NEBLI::ordem::pt62-40",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-pt62-20261014a",
+    "NEBLI::source::nid-1479267515372"
+   ],
+   "cards": {
+    "1791983685307": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P3::Patologia::62 Inflamação crônica"
+   ]
+  },
+  "1794896554812": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#B&B::08_Derm::01_General::02_Epithelial_Cells",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::01_Collagen_Types",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::09_Nephritic_Syndromes::06_Alport_Syndrome",
+    "#AK_Step1_v12::#DirtyMedicine::13_Nephrology/Renal::03_Nephritic_vs._Nephrotic_Syndromes",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::12_Collagen",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::32",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::02_Glomerular_Filtration",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::03_Pathology::09_Glomerular_Diseases_(Clinical_Medicine)",
+    "#AK_Step1_v12::#NinjaNerd::15_Respiratory::02_Physiology::09_External_Respiration:_Thickness_&_Surface_Area_of_Respiratory_Membrane",
+    "#AK_Step1_v12::#OME::PreClinical::Renal",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc02-histologia-01-tecidos-epiteliais",
+    "NEBLI::cor::2026-uc02-histologia-01-tecidos-epiteliais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi01-30",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-hi01-20261116a",
+    "NEBLI::source::nid-1468250262595"
+   ],
+   "cards": {
+    "1794896554812": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P1::Histologia::01 Tecidos epiteliais"
+   ]
+  },
+  "1794629468987": {
+   "tags": [
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::author::uc01-bq09-sintese-colageno",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-24",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc01-bq09-20261114a"
+   ],
+   "cards": {
+    "1794629468987": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629465487": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::ihaJd4",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::02_Collagen_Structure_Mutations_and_Wound_Healing",
+    "#AK_Step1_v12::#Bootcamp::Pharmacology::01_Pharmacodynamics::01_Protein_Structure_and_Function",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#UWorld::COMLEX::24359",
+    "#AK_Step1_v12::#UWorld::Step::1248",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-12",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250287632"
+   ],
+   "cards": {
+    "1794629465487": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629467437": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#UWorld::COMLEX::24358",
+    "#AK_Step1_v12::#UWorld::Step::1247",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-19",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250370572"
+   ],
+   "cards": {
+    "1794629467437": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629466587": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::ihaJd4",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::03_Other_Vitamins",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::09_Vitamin_C",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::31",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::37_Vitamin_C_-_Nutrition",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::01_Vitamins::15_Vitamin_C_(Ascorbic_Acid)_Biochemistry",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#UWorld::COMLEX::23424",
+    "#AK_Step1_v12::#UWorld::COMLEX::24358",
+    "#AK_Step1_v12::#UWorld::Step::1247",
+    "#AK_Step1_v12::#UWorld::Step::311",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-16",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250310013"
+   ],
+   "cards": {
+    "1794629466587": 3,
+    "1794629466588": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1793875230349": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Vitamins",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::Gu0Bs3",
+    "#AK_Step1_v12::#AMBOSS::ihaJd4",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::03_Other_Vitamins",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::01_Molecular::05_Translation::Extra",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::09_Wound_Healing_and_Scar",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::09_Vitamin_C",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::05_Nutrition::14_Vitamin_C",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::05_Nutrition::14_Vitamin_C::01_Function",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::31",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::28_Nutrition",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::37_Vitamin_C_-_Nutrition",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::01_Vitamins::15_Vitamin_C_(Ascorbic_Acid)_Biochemistry",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#SketchyBiochem::04_Vitamins/Minerals::01_Water_Soluble::09_Vitamin_C",
+    "#AK_Step1_v12::#UWorld::#UWSA2",
+    "#AK_Step1_v12::#UWorld::#UWSA3",
+    "#AK_Step1_v12::#UWorld::Step::6719",
+    "#AK_Step1_v12::#UWorld::Step::6818",
+    "#AK_Step1_v12::^Systems::Biochem::vitamins",
+    "NEBLI::2026-uc03-patologia-65-reparo-tecidual",
+    "NEBLI::cor::2026-uc03-patologia-65-reparo-tecidual::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::F-proliferativa",
+    "NEBLI::ordem::pt65-40",
+    "NEBLI::origem::AnKing",
+    "NEBLI::reavaliar::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::run::uc03-pt65-20261104a",
+    "NEBLI::source::nid-1476583833764"
+   ],
+   "cards": {
+    "1793875230350": 3,
+    "1793875230349": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II",
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P4::Patologia::65 Reparo tecidual e cicatrização"
+   ]
+  },
+  "1794688141996": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::02_Collagen_Structure_Mutations_and_Wound_Healing",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::09_Vitamin_C",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#UWorld::#UWSA2",
+    "#AK_Step1_v12::#UWorld::Step::6719",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-25",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250327871"
+   ],
+   "cards": {
+    "1794688141996": 3,
+    "1794688141997": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629467186": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS",
+    "#AK_Step1_v12::#AMBOSS::TPa6Vk",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::02_Collagen_Structure_Mutations_and_Wound_Healing",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::09_Vitamin_C",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NBME::16",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#SketchyPath::12_MSK_&_Derm::01_Bone::05_Congenital_Bone_Disorders:_Osteogenesis_Imperfecta,_Achondroplasia_&_Osteopetrosis",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-18",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250335702"
+   ],
+   "cards": {
+    "1794629467186": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629467687": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::wgahxP",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-20",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250346923"
+   ],
+   "cards": {
+    "1794629467687": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629467937": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::wgahxP",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::05_Ehlers-Danlos_Syndrome",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::#UWorld::COMLEX::24356",
+    "#AK_Step1_v12::#UWorld::Step::1245",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-21",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250377043"
+   ],
+   "cards": {
+    "1794629467937": 3,
+    "1794629467938": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629468386": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::wgahxP",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::01_Molecular::05_Translation::Extra",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::02_Collagen_Structure_Mutations_and_Wound_Healing",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::06_Menkes_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-22",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250383192"
+   ],
+   "cards": {
+    "1794629468386": 3,
+    "1794629468387": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  },
+  "1794629468737": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::GSaBa4",
+    "#AK_Step1_v12::#AMBOSS::wgahxP",
+    "#AK_Step1_v12::#B&B::07_Cell_Bio::03_Cellular_Biology::04_Connective_Tissue::Extra",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::09_Wound_Healing_and_Scar",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::03_Collagen_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::03_Connective_Tissue::06_Menkes_Disease",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::02_Cellular::13_Collagen_synthesis_and_structure",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::05_Biochem::02_Cellular_Biology::03_Connective_Tissue",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::02_Menkes_Disease",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::09_Collagen_Related_Disorders::04_Collagen_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::02_Cell_Biology::02_Parts_of_Cell::05_Collagen_(Overview_and_Synthesis)",
+    "#AK_Step1_v12::^Systems::Biochem::CellBio",
+    "NEBLI::2026-uc01-bioquimica-09-proteinas-ii",
+    "NEBLI::cor::2026-uc01-bioquimica-09-proteinas-ii::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq09",
+    "NEBLI::ordem::bq09-23",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq09-20261114a",
+    "NEBLI::source::nid-1468250390306"
+   ],
+   "cards": {
+    "1794629468737": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P1::Bioquímica::09 Proteínas II"
+   ]
+  }
+ },
+ "at": "2026-11-19T17:16:27.873700+00:00"
+}

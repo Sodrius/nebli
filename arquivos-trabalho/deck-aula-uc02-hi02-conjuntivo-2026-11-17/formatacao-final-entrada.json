@@ -1,0 +1,559 @@
+{
+  "cards": {
+    "funcoes-org": {
+      "nid": 1795108615055,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Connective tissue</b> functions:<br><br>Resists load so organs keep their shape: {{c1::support}}<br>Binds ions and growth factors in its matrix: {{c1::storage}}<br>Lets nutrients and wastes pass between blood and cells: {{c1::transport}}</div>",
+        "Extra": "Its abundant matrix is the scaffold, the reservoir and the route between blood and cells<br>It also protects neighbors and takes part in repair and inflammation, since fibroblasts and immune cells live in it"
+      },
+      "sha256": "64570a20188dfc77ee8b6500e34ff0a9617654d0222bc7f530885dcdaa42dda9",
+      "cards": [
+        1795108615056
+      ],
+      "tem_imagem": false
+    },
+    "funcoes-protecao-org": {
+      "nid": 1795108615305,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Connective tissue</b> also guards the body:<br><br>Shields adjacent tissues from damage: {{c1::protection}}<br>Fibroblasts and new vessels rebuild a wound: {{c1::repair}}<br>Mast cells and arriving leukocytes release mediators that dilate vessels: {{c1::inflammation}}</div>",
+        "Extra": "Repair and inflammation both depend on cells that live in or reach connective tissue"
+      },
+      "sha256": "bc3dae55a27a89017b250b9ee3521d299f3fcb63066206a3d20067b93d8ea3b8",
+      "cards": [
+        1795108615305
+      ],
+      "tem_imagem": false
+    },
+    "matriz-abundante": {
+      "nid": 1795108615554,
+      "campos": {
+        "Text": "<b>Connective tissue</b> cells sit far apart because they secrete abundant {{c1::extracellular matrix}}, made of fibers and ground substance, unlike epithelial cells, which touch",
+        "Extra": "It is also vascularized, and its vessels nourish the avascular epithelium above<br>Its cells have no junctions with each other, unlike epithelial cells"
+      },
+      "sha256": "8732d1fa3c53c7402d88eff94752ece29480941beba103b0cc5d774b48bbed91",
+      "cards": [
+        1795108615554
+      ],
+      "tem_imagem": false
+    },
+    "mesenquima": {
+      "nid": 1795108616055,
+      "campos": {
+        "Text": "Fibroblasts, adipocytes, chondroblasts and osteoblasts all arise <b>locally</b>, in the embryonic connective tissue, from one undifferentiated {{c1::mesenchymal}} cell",
+        "Extra": "Macrophages, mast cells and plasma cells instead come from bone marrow stem cells.<br><br><img src=\"hi02-mesenquima.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "bbd144b112cd54bf8fd3745b8d55986e08fba44110fb2dfd957b02af079fcf81",
+      "cards": [
+        1795108616055
+      ],
+      "tem_imagem": true
+    },
+    "residentes-transitorias": {
+      "nid": 1795108616305,
+      "campos": {
+        "Text": "Fibroblasts, macrophages and mast cells <b>stay</b> in connective tissue and are {{c1::resident}}. Leukocytes and plasma cells <b>arrive from blood</b> for defense and are {{c1::transient}}.",
+        "Extra": "Transient cells cross the vessel wall by diapedesis when the tissue is attacked<br><br><img src=\"hi02-celulas-conjuntivo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "9aca54b088d2a1182143c9031bc8282e387c58533ea279840c8e99b615febace",
+      "cards": [
+        1795108616305
+      ],
+      "tem_imagem": true
+    },
+    "fibrocito": {
+      "nid": 1795108616953,
+      "campos": {
+        "Text": "With little protein to export, a <b>resting</b> fibroblast shrinks: small, dark, elongated nucleus and little rough endoplasmic reticulum make it a {{c1::fibrocyte}}",
+        "Extra": "It turns back into an active fibroblast during wound repair<br><br><img src=\"hi02-fibrocito.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "9675d2330d725a97b396fccd59504cee50af79465c8664dcc3a4c4d41abc6bf4",
+      "cards": [
+        1795108616953
+      ],
+      "tem_imagem": true
+    },
+    "fibroblasto-ativo": {
+      "nid": 1795108617552,
+      "campos": {
+        "Text": "The cytoplasm of the active fibroblast is full of rough endoplasmic reticulum for exporting collagen, so it takes up <b>hematoxylin</b> and is {{c1::basophilic}}",
+        "Extra": "It has a pale nucleus with a prominent nucleolus<br>It is spindle-shaped with long processes, the most common cell of connective tissue<br><br><img src=\"hi02-fibroblastos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "f9f381b289402a4847880025aa8db36493dd1cef1a461b0d24e3510184dbee6a",
+      "cards": [
+        1795108617552
+      ],
+      "tem_imagem": true
+    },
+    "miofibroblasto": {
+      "nid": 1795108617832,
+      "campos": {
+        "Text": "During <b>wound repair</b>, myofibroblasts pull the wound edges together with contractile {{c1::actin and myosin}} filaments, like muscle",
+        "Extra": "This is wound contraction, which shrinks the area the scar must fill."
+      },
+      "sha256": "3a6edb9744cec59cebde243f6f9aa2ecf1c799871b2eac28a28dfecfeabe507d",
+      "cards": [
+        1795108617832
+      ],
+      "tem_imagem": false
+    },
+    "corante-vital": {
+      "nid": 1795108618432,
+      "campos": {
+        "Text": "After injection of a <b>vital dye</b> such as trypan blue, cells that store it as <u>blue cytoplasmic granules</u> are {{c1::macrophages}}",
+        "Extra": "They phagocytose the dye, so it marks them in the tissue<br>Blue granules beside the pancreatic duct show them here<br><br><img src=\"hi02-corante-vital.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "fbb1c3f92b09036832219b3b6f54dfe1ef65f96aba7f9c1e993383c164dc66f9",
+      "cards": [
+        1795108618432
+      ],
+      "tem_imagem": true
+    },
+    "fagocitose": {
+      "nid": 1795108618783,
+      "campos": {
+        "Text": "A <b>macrophage</b> binds a bacterium with surface receptors, engulfs it with pseudopods and forms a {{c1::phagosome}} that fuses with lysosomes to digest it",
+        "Extra": "Its cytoplasm is full of lysosomes, endosomes and vacuoles<br>It can be fixed in one place or wandering<br><br><img src=\"hi02-fagocitose.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "99e3c4bcc50a2e3958677cf72e3be01b3eef4a417ddd318ada19dac2bf7beb13",
+      "cards": [
+        1795108618783
+      ],
+      "tem_imagem": true
+    },
+    "celula-gigante": {
+      "nid": 1795108619033,
+      "campos": {
+        "Text": "Particles <b>too large</b> for one macrophage are surrounded by macrophages that fuse into a {{c1::multinucleated giant cell}}<br><img src=\"hi02-celula-gigante.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Huge cytoplasm with many nuclei at the periphery is how it is recognized<br>Macrophages that only cluster, without fusing, look epithelial and are called epithelioid cells"
+      },
+      "sha256": "77f85895b0cfbe8994f530135010ed44b0d8b8442bdb59689380e09978945398",
+      "cards": [
+        1795108619033
+      ],
+      "tem_imagem": true
+    },
+    "mastocito-metacromasia": {
+      "nid": 1795108619304,
+      "campos": {
+        "Text": "<b>Mast cell</b> granules are rich in sulfated glycosaminoglycans such as heparin, so they turn a blue basic dye purple: {{c1::metachromasia}}",
+        "Extra": "The nucleus is often hidden by the dark granules.<br><br><img src=\"hi02-mastocitos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "ec3ba47c3f4192923de89357a8713b8fb139f72f8bd29c8f07d1df46bf5eb1b1",
+      "cards": [
+        1795108619304
+      ],
+      "tem_imagem": true
+    },
+    "edema": {
+      "nid": 1795108619854,
+      "campos": {
+        "Text": "When mast-cell histamine makes <b>venules leaky</b>, plasma leaves the vessels and the tissue swells: {{c1::edema}}",
+        "Extra": "Vasodilation adds redness and heat<br>Pain and loss of function complete the five classic signs"
+      },
+      "sha256": "a328408919d4468bf06a9ab266224f4669e8219a0dc649d230d08ad2f586f7c1",
+      "cards": [
+        1795108619855
+      ],
+      "tem_imagem": false
+    },
+    "mastocito-mediadores-org": {
+      "nid": 1795108620105,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Mast cell</b> granule contents:<br><br>Makes venules leaky: {{c1::histamine}}<br>Anticoagulant glycosaminoglycan: {{c1::heparin}}<br>Draws pink-granulated leukocytes to the site: {{c1::eosinophil chemotactic factor}}</div>",
+        "Extra": "Eosinophils later inactivate the histamine<br>Leukotrienes are made on demand from membrane lipids, not stored"
+      },
+      "sha256": "44fc324116b6fe31ac48dd11bf48f6b1bbb866174dcf5c57cc7de1712e9a274d",
+      "cards": [
+        1795108620105
+      ],
+      "tem_imagem": false
+    },
+    "adipocito": {
+      "nid": 1795108620379,
+      "campos": {
+        "Text": "In the <b>adipocyte</b>, a single {{c1::lipid droplet}} fills the cell, leaving a thin rim of cytoplasm and pushing the flattened nucleus to the edge",
+        "Extra": "Adipocytes are richly vascularized, so each one lies next to a capillary<br><br><img src=\"hi02-adipocitos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "68573f4f1970ef25df8fa179a50cb4afa648c080d71bbeef87a3c5256f7e34c2",
+      "cards": [
+        1795108620379
+      ],
+      "tem_imagem": true
+    },
+    "infiltrado-agudo-cronico": {
+      "nid": 1795108620764,
+      "campos": {
+        "Text": "An infiltrate of <b>neutrophils</b> marks {{c1::acute}} inflammation, whereas <b>plasma cells</b>, lymphocytes and macrophages that persist for weeks mark {{c1::chronic}} inflammation",
+        "Extra": "Cells arrive in sequence: neutrophils within hours, plasma cells when the injury persists<br>Left: plasma cells. Right: neutrophils<br><br><img src=\"hi02-infiltrados.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "84820576b107b183c2570523d2d4319797f5e010a3c0aef3d03297efa80a0de2",
+      "cards": [
+        1795108620764,
+        1795108620765
+      ],
+      "tem_imagem": true
+    },
+    "plasmocito": {
+      "nid": 1795108621103,
+      "campos": {
+        "Text": "<b>Plasma cells</b> export antibodies, so their basophilic cytoplasm holds abundant rough endoplasmic reticulum and a pale perinuclear area where antibodies are finished and packaged: the {{c1::Golgi}}",
+        "Extra": "Antibodies are glycoproteins: made in the rough endoplasmic reticulum, glycosylated in the Golgi.<br><br><img src=\"hi02-plasmocitos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "999e1186f841246a12986e46ab19ccb77d9f230828125e6e5a9d0f10dbbf7745",
+      "cards": [
+        1795108621103
+      ],
+      "tem_imagem": true
+    },
+    "fagocitario-mononuclear-org": {
+      "nid": 1795108621630,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Monocyte-derived phagocytes</b> change name by tissue:<br><br>Lining liver sinusoids: {{c1::Kupffer}} cells<br>In the central nervous system: {{c1::microglia}}<br>Fused on bone surfaces: {{c1::osteoclasts}}</div>",
+        "Extra": "All come from monocytes<br>In the skin they are Langerhans cells"
+      },
+      "sha256": "9089ee94d73063e87a625601584d3c2ab6fa66eb8c6b8c0ab47f9bfe1a7c14b3",
+      "cards": [
+        1795108621630
+      ],
+      "tem_imagem": false
+    },
+    "leucocitos-org": {
+      "nid": 1795108621883,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Leukocytes</b> in connective tissue:<br><br>Multilobed nucleus, first in acute inflammation: {{c1::neutrophil}}<br>Pink granules, called in by mast cells: {{c1::eosinophil}}<br>Round dark nucleus, thin rim of cytoplasm: {{c1::lymphocyte}}</div>",
+        "Extra": "Granulocytes have specific granules, while lymphocytes and monocytes do not.<br>A: neutrophils. B: eosinophils<br><br><img src=\"hi02-neutrofilos-eosinofilos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "3689fd63b2e04d6bf57c2f7b8a5b7e81ba761c8a153673afa7a361c0af7a237e",
+      "cards": [
+        1795108621884
+      ],
+      "tem_imagem": true
+    },
+    "granulocitos-agranulocitos": {
+      "nid": 1795108622130,
+      "campos": {
+        "Text": "<b>Leukocytes</b> with specific granules are neutrophils, eosinophils and {{c1::basophils}}, and those without them are lymphocytes and {{c1::monocytes}}",
+        "Extra": "Basophils carry histamine granules like mast cells"
+      },
+      "sha256": "a46bb2f785a14b51a759d87ac55cd7c49e3f2f8a0a76dd9d439f4cde06848c95",
+      "cards": [
+        1795108622130
+      ],
+      "tem_imagem": false
+    },
+    "linfocito-id": {
+      "nid": 1795108622407,
+      "campos": {
+        "Text": "Small cells whose round, dark nucleus nearly fills them, with a <b>thin rim</b> of bluish cytoplasm, are {{c1::lymphocytes}}<br><img src=\"hi02-linfocito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "They are the only leukocytes that return to the blood"
+      },
+      "sha256": "6ab62f9e9cfba4dd010354755dfefffbf7d007e993a593f8df3b43b69d5cfbd0",
+      "cards": [
+        1795108622408
+      ],
+      "tem_imagem": true
+    },
+    "linfocitos-org": {
+      "nid": 1795108622762,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by response:<br><br>Become plasma cells, humoral: {{c1::B}} cells<br>Kill virus-infected cells after priming, cellular: {{c1::T}} cells<br>Kill tumor cells without prior priming: {{c1::NK}} cells</div>",
+        "Extra": "NK means natural killer: innate, no prior stimulus needed<br>Lymphocytes are the only leukocytes that return to the blood"
+      },
+      "sha256": "77916abf2776a8602c26c85ed7a6a91aade14e5608ca67014e830450fbbb82a7",
+      "cards": [
+        1795108622762
+      ],
+      "tem_imagem": false
+    },
+    "nodulos-linfaticos": {
+      "nid": 1795108623006,
+      "campos": {
+        "Text": "Because microbes most often enter through the gut, airways and urinary tract, their connective tissue holds <b>temporary clusters</b> of lymphocytes, plasma cells and macrophages called {{c1::lymphatic nodules}}",
+        "Extra": "Temporary structures that assemble where defense is needed<br>NL = lymphatic nodule<br><br><img src=\"hi02-nodulo-linfatico.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "4a8f8b3adc90dd9367b461358aae08d7c1990694df21b105de7c10b19cb739c9",
+      "cards": [
+        1795108623006
+      ],
+      "tem_imagem": true
+    },
+    "matriz-org": {
+      "nid": 1795108623254,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Extracellular matrix</b> of connective tissue:<br><br>Fibers that resist tension: {{c1::collagen}} fibers<br>Fibers that stretch and recoil: {{c1::elastic}} fibers<br>Hydrated gel between cells and fibers: {{c1::ground substance}}</div>",
+        "Extra": "Reticular fibers, thin type III collagen, belong to the collagen system."
+      },
+      "sha256": "efa1c09b85ca917cfea05ed36b0927ec1b99fa5d7d9e5f0f12a38bbda4507be6",
+      "cards": [
+        1795108623254
+      ],
+      "tem_imagem": false
+    },
+    "colageno-classes-org": {
+      "nid": 1795108624486,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Collagen types</b> by how they assemble:<br><br>Mesh of the basal lamina: type {{c1::IV}}<br>Anchoring fibrils under the basal lamina: type {{c1::VII}}<br>Links on the type II fibrils of cartilage: type {{c1::IX}}</div>",
+        "Extra": "Short links between fibrils: IX, XII and XIV (fibril-associated)<br>Other fibril-forming: II, III, V and XI<br>Transmembrane: XIII, XVII, XXIII and XXV"
+      },
+      "sha256": "ca243a09bded7332af6e1a286325ef65aeece1716bb2cef1714a2d7c739a7497",
+      "cards": [
+        1795108624486
+      ],
+      "tem_imagem": false
+    },
+    "colageno-64nm": {
+      "nid": 1795108625256,
+      "campos": {
+        "Text": "In electron micrographs, <b>collagen fibrils</b> show cross-bands every {{c1::64}} nm because tropocollagen molecules overlap in a staggered array",
+        "Extra": "Overlap and gap regions take up stain differently, giving light and dark bands<br>Lysyl oxidase cross-links lock this staggered packing<br><br><img src=\"hi02-colageno-me.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "f1530f2883e5e12a080ba4c7f0ed8a96931da96d8729dd1974b0115fe771e4c9",
+      "cards": [
+        1795108625257
+      ],
+      "tem_imagem": true
+    },
+    "colageno-acidofilo": {
+      "nid": 1795108625530,
+      "campos": {
+        "Text": "In hematoxylin and eosin, <b>thick type I</b> collagen fibers take up the pink dye, so they are called {{c1::acidophilic}}, while thin reticular fibers stay invisible",
+        "Extra": "Eosin is an acid dye, so it binds the protein-rich collagen and looks pink<br>Reticular fibers need silver to show up<br><br><img src=\"hi02-colageno-rosa.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "1355743d7aacc9c237e0941721e4cdd5ef49849c2f53ec1bfe0a9b2724c4c116",
+      "cards": [
+        1795108625530
+      ],
+      "tem_imagem": true
+    },
+    "peptideo-registro": {
+      "nid": 1795108626408,
+      "campos": {
+        "Text": "<b>Procollagen</b> keeps its terminal {{c1::registration peptides}}, which keep it soluble so it cannot polymerize inside the fibroblast",
+        "Extra": "Procollagen peptidases cut them outside the cell, and tropocollagen then self-assembles.<br><br><img src=\"hi02-peptidase.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "0347ef3221a6fe2db0693f32c93fc9c07bf1c1389e20096b952a8c115da4ae58",
+      "cards": [
+        1795108626408
+      ],
+      "tem_imagem": true
+    },
+    "colagenase": {
+      "nid": 1795108626786,
+      "campos": {
+        "Text": "<b>Type I fibrils</b> are very stable and turn over slowly, and their breakdown starts when specific enzymes, the {{c1::collagenases}}, cut the triple helix",
+        "Extra": "Other proteases then finish digesting the fragments"
+      },
+      "sha256": "8ce22c152b0935beba85fd287f844bead7b345d81ff4f2947d60c76d04f543ec",
+      "cards": [
+        1795108626786
+      ],
+      "tem_imagem": false
+    },
+    "reticulares": {
+      "nid": 1795108627056,
+      "campos": {
+        "Text": "<b>Reticular fibers</b> are thin type III collagen fibrils coated with sugars, which is why they are invisible in hematoxylin and eosin and turn black with {{c1::silver}}<br><img src=\"hi02-reticulares-prata.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "They form the soft scaffold of spleen, lymph nodes and red bone marrow<br>They are also PAS-positive (periodic acid-Schiff)"
+      },
+      "sha256": "f0c644d9c19c3998466ffba57a7a797f225c2272e464ab1928c2338d0c3c96d6",
+      "cards": [
+        1795108627056
+      ],
+      "tem_imagem": true
+    },
+    "fibras-elasticas-id": {
+      "nid": 1795108629108,
+      "campos": {
+        "Text": "<b>Dark, wavy</b> fibers among the pale pink collagen, seen without silver impregnation, are {{c1::elastic}} fibers<br><img src=\"hi02-elasticas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "They give resilience to skin, lungs and large arteries"
+      },
+      "sha256": "f7e36ccbc11d13a782c456d8ce19f53d7a50e3810b921e0b3ac55f5f43597bd7",
+      "cards": [
+        1795108629108
+      ],
+      "tem_imagem": true
+    },
+    "sistema-elastico": {
+      "nid": 1795108629424,
+      "campos": {
+        "Text": "<b>Elastic fibers</b> mature from microfibrils alone ({{c1::oxytalan}}) to microfibrils with scattered elastin ({{c1::elaunin}}) to an elastin core with a microfibril sheath",
+        "Extra": "Oxytalan fibers resist traction but do not stretch, so elasticity comes from elastin<br>The monitoria says more microfibrils mean more elasticity, but the book says the opposite"
+      },
+      "sha256": "e8ee9ead1cce4a177df166f8921ef30b24d983fa0e233c17f50cff605a6a6125",
+      "cards": [
+        1795108629424
+      ],
+      "tem_imagem": false
+    },
+    "hialuronidase": {
+      "nid": 1795108629682,
+      "campos": {
+        "Text": "Viscous ground substance is a <b>barrier</b> to microbes, so bacteria that secrete {{c1::hyaluronidase}} spread by breaking it down",
+        "Extra": "It is colorless and transparent, so it is not seen in routine sections."
+      },
+      "sha256": "15cae85d2ae0c6de484736eab0b3420513d462939c294c952b88e4f9f72ffc4c",
+      "cards": [
+        1795108629682
+      ],
+      "tem_imagem": false
+    },
+    "proteoglicano-glicoproteina": {
+      "nid": 1795108629929,
+      "campos": {
+        "Text": "A protein core carrying many long glycosaminoglycan chains, like a <b>bottle brush</b>, is a {{c1::proteoglycan}}. A protein with short branched sugar chains is a {{c1::glycoprotein}}",
+        "Extra": "Proteoglycans are 80 to 90% sugar and hold water<br>Glycoproteins such as fibronectin mainly mediate adhesion<br><br><img src=\"hi02-proteoglicano.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "367c3d745c4c90259fff068b49a2710481c9aa49cb0de9770b0300bdaac8e815",
+      "cards": [
+        1795108629929,
+        1795108629930
+      ],
+      "tem_imagem": true
+    },
+    "proteoglicano-golgi": {
+      "nid": 1795108630306,
+      "campos": {
+        "Text": "<b>Proteoglycan</b> sugar chains are started in the rough endoplasmic reticulum and finished and sulfated in the {{c1::Golgi}}, which gives the matrix its negative charge",
+        "Extra": "The protein core is made entirely in the rough endoplasmic reticulum"
+      },
+      "sha256": "62127d917814791b623541517d8a3af2ee805974903b7f3db7ffa09ecf37d2f8",
+      "cards": [
+        1795108630306
+      ],
+      "tem_imagem": false
+    },
+    "agregado-proteoglicano": {
+      "nid": 1795108630581,
+      "campos": {
+        "Text": "Many proteoglycans bound by <b>link proteins</b> to one long {{c1::hyaluronic acid}} molecule form a huge aggregate that traps water",
+        "Extra": "Hyaluronic acid is the only glycosaminoglycan that is not sulfated<br><br><img src=\"hi02-agregado-proteoglicano.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "6ca8fe7c45404252cef381f46f35bd53e1c6fc1e43a402e9c730ca7ca54cd255",
+      "cards": [
+        1795108630581
+      ],
+      "tem_imagem": true
+    },
+    "substancia-hidrofila": {
+      "nid": 1795108631016,
+      "campos": {
+        "Text": "Ground substance glycosaminoglycans carry many <b>negative charges</b> that bind the most common ion of the matrix, {{c1::sodium}}, which drags water in, so the matrix is a hydrated gel",
+        "Extra": "The bound water resists compression and lets nutrients diffuse to the cells<br><br><img src=\"hi02-matriz-hidrofila.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "8d874f2141789bdc31d22f173d1164ac3dc96afbf4cb8ba80fd9993464704965",
+      "cards": [
+        1795108631016
+      ],
+      "tem_imagem": true
+    },
+    "glicoproteinas-org": {
+      "nid": 1795108631279,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Multiadhesive glycoproteins</b> of the matrix:<br><br>Binds collagen and cell integrins in connective tissue: {{c1::fibronectin}}<br>Anchors epithelial cells to the basal lamina: {{c1::laminin}}</div>",
+        "Extra": "Both have separate binding sites for cells, collagen and heparan sulfate"
+      },
+      "sha256": "adb974607ce9740ab37b27cac2a9f5167fc26c303933f82e7a5b3ddfd0f1b947",
+      "cards": [
+        1795108631280
+      ],
+      "tem_imagem": false
+    },
+    "integrina-fibronectina": {
+      "nid": 1795108631531,
+      "campos": {
+        "Text": "Fibroblasts grip the matrix through {{c1::integrins}}, which bind <b>fibronectin</b> outside the cell and <b>actin</b> filaments inside",
+        "Extra": "The link transmits force and signals both ways, orienting the cell<br><br><img src=\"hi02-integrina-fibronectina.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "36fc2a1d15dc0adf207afb54146595b0693bda4fbc31d2f41b78231204b92524",
+      "cards": [
+        1795108631531
+      ],
+      "tem_imagem": true
+    },
+    "propriamente-dito-org": {
+      "nid": 1795108631829,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Connective tissue proper</b> by its fibers:<br><br>Many cells, thin fibers: {{c1::loose}}<br>Thick collagen bundles in one direction: dense {{c1::regular}}<br>Thick collagen bundles in every direction: dense {{c1::irregular}}</div>",
+        "Extra": "Regular is the same as modelado and irregular the same as não modelado, the terms used in class<br><br><img src=\"hi02-frouxo-denso-pele.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "6227c268d97c5eef16f02c408f2ee1fea5d5a272d21e427685b668d55e0757b8",
+      "cards": [
+        1795108631829
+      ],
+      "tem_imagem": true
+    },
+    "especializados-org": {
+      "nid": 1795108632130,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Specialized connective tissues</b> (besides cartilage, bone and blood):<br><br>Yellow and stretchy, in the ligamenta flava: {{c1::elastic}}<br>Silver-stained mesh of lymphoid organs: {{c1::reticular}}<br>Jelly of the umbilical cord: {{c1::mucous}}</div>",
+        "Extra": "Each is named for what dominates: elastin, reticular fibers or a hyaluronic acid jelly<br>Adipose and embryonic mesenchyme are also in this group"
+      },
+      "sha256": "2e8a99834a29f3c2714a973dfef0869520b56498a0d65d1dff4627c31ef09ac5",
+      "cards": [
+        1795108632131
+      ],
+      "tem_imagem": false
+    },
+    "frouxo-funcao": {
+      "nid": 1795108632758,
+      "campos": {
+        "Text": "Many cells and <b>thin fibers</b> make this connective tissue flexible but resistant only to small pressure and friction: {{c1::loose}} tissue",
+        "Extra": "It fills spaces between muscle fibers, supports epithelia and wraps vessels<br>Being well vascularized, it also feeds the epithelium above<br><br><img src=\"hi02-frouxo.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "e0f0a01ec91288a65748406443befa1ba35b818467757e35ff3cdbd2dfe59287",
+      "cards": [
+        1795108632758
+      ],
+      "tem_imagem": true
+    },
+    "denso-funcao": {
+      "nid": 1795108633030,
+      "campos": {
+        "Text": "<b>Dense</b> connective tissue has fewer cells than loose tissue because most of its abundant matrix is thick {{c1::collagen}} bundles, so it resists tension but bends less",
+        "Extra": "Its matrix is abundant, not scant: mostly collagen<br>Loose tissue is the opposite, with many cells and little matrix"
+      },
+      "sha256": "9ea94b1f9504ea29264e64adb1ebec61f6d3220c78735b00a379e7b1b3e3d851",
+      "cards": [
+        1795108633030
+      ],
+      "tem_imagem": false
+    },
+    "frouxo-denso-id": {
+      "nid": 1795108633558,
+      "campos": {
+        "Text": "In this skin section, the tissue packed between the epithelial pegs, right under the <b>epidermis</b>, is {{c1::loose}} connective tissue, and the pink tissue beside it is dense irregular<br><img src=\"hi02-frouxo-denso.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Count cells and look at fiber thickness first: loose has many cells and thin fibers, dense has thick bundles and few nuclei"
+      },
+      "sha256": "8e024bf09c4c3eaae409b26bbaa405b6df560d2bf056bace0001153ac390ebda",
+      "cards": [
+        1795108633558
+      ],
+      "tem_imagem": true
+    },
+    "denso-modelado": {
+      "nid": 1795108633832,
+      "campos": {
+        "Text": "In <b>tendons</b> fibroblasts lay collagen bundles parallel to the pull, a dense {{c1::regular}} tissue that resists force in one direction",
+        "Extra": "Nuclei of fibrocytes line up between the parallel bundles.<br><br><img src=\"hi02-denso-modelado.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "1de6661618474c8979f5911c926fcd7848a5544b81d2bd63b40b6a834b06c1e5",
+      "cards": [
+        1795108633832
+      ],
+      "tem_imagem": true
+    },
+    "denso-nao-modelado": {
+      "nid": 1795108634130,
+      "campos": {
+        "Text": "In the <b>dermis</b> and organ capsules collagen bundles run in every direction, a dense {{c1::irregular}} tissue that resists pull from any side",
+        "Extra": "Found also in nerve sheaths and the capsules of spleen, kidney and lymph nodes.<br><br><img src=\"hi02-denso-nao-modelado.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "237d53011db483fa9e19e5890447d36fde0cb395d882c10b227bbc9d14bec4ef",
+      "cards": [
+        1795108634130
+      ],
+      "tem_imagem": true
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

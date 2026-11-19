@@ -1,0 +1,47 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "§2 na aula de conjuntivo: o deck segue as quatro partes que a professora anuncia na lâmina 2 (conceitos, células, matriz, classificação), e o peso maior vai para células e matriz, que ocupam 45 das 67 lâminas.",
+   "§2 profundidade: cada célula residente entra pelo que faz e por que tem a morfologia que tem (RER do fibroblasto ativo, grânulos metacromáticos do mastócito, roda de carroça do plasmócito), não como lista de nomes.",
+   "§3 provas da UC: a P2 2023 e a composta da turma 108 cobram matriz abundante, vascularização, origem das células, plasmócito na inflamação crônica e a classificação frouxo/denso na lâmina; cada uma vira linha da lista com gabarito.",
+   "§5 clínica quase zero: as doenças do colágeno do Junqueira (Ehlers-Danlos, escorbuto, Marfan) ficam fora salvo como consequência de um mecanismo que a aula deu (hidroxilação dependente de vitamina C)."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "A1b aplicado ao colágeno: a frente diz por que um passo da síntese existe (o peptídio de registro mantém o procolágeno solúvel dentro da célula) e a lacuna fica no nome da etapa ou da enzima.",
+   "C4: os tipos de colágeno da lâmina 41 e a classificação da lâmina 55 viram organizadores de até 3 lacunas por nota, com critério concreto em cada linha, divididos em mais de uma nota quando a lista é maior.",
+   "C5 e E6: cards de lâmina usam as micrografias grandes do simulado de conjuntivo, com os traços que decidem sublinhados (fibras em várias direções, núcleos enfileirados), sem repetir a mesma figura em dois cards.",
+   "Para o conjuntivo, a regra de 17/11 pesa nos organizadores de classificação: se uma linha admite outro tipo de tecido ou fibra como resposta, a pista da linha precisa ser reescrita até só um caber."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "§1: o assunto é o tecido conjuntivo propriamente dito; adiposo, cartilagem, osso e sangue aparecem só como lugar na classificação, porque têm aula própria na UC02.",
+   "§3b item 1: além do banco, leio todas as provas de P1 a P4 da UC02 para achar as questões de conjuntivo que o banco não marcou com esta aula."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Etapas travadas: lista versão 2 com cada lâmina e cada página de cada trecho (resumo p. 15-23, monitoria inteira, simulado inteiro, Junqueira 110-137) com item ou motivo antes de qualquer busca no AnKing.",
+   "Revisor único confere completude por amostragem de páginas e julga cada autoral explica|descreve; falta achada volta à lista e é contada no relato.",
+   "Nesta aula o deck é instalado sem Tab: a regra de 19/11 deixa o gate do Tab pendente pelo arquivo de pausa, e o relato registra que os Tabs ficam para quando Davi liberar."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011",
+  "flashcards/projeto/GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
+  "config/revisor-autorais.md": "a0469ce8863d794f702c6ec5f9730bf039ced86a3c719af022cd2d65bdc1d367",
+  "flashcards/projeto/CALIBRACAO-QUALIDADE-2026-10-25.md": "c5fd640a834230132ca95ff7482963342d5334dd9ee8f0982dba180ee15d39c1"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "2cb6c64c05cc87460d0f123b557beb512478318d6c808482aabd58f3185855b1",
+  "MODELOS-AUTORAL.md": "7eb600472b00827631cb70b7645be5ca82299df129699fedc37a652c6050aaef"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "guias_aprendizados": {},
+ "releituras": [
+  {
+   "em": "2026-11-19",
+   "o_que": "diffs de c571372 (17/11: unicidade por lacuna, função de cada negrito, revisao_feedback) e 55743db (19/11: Tabs pausados) lidos inteiros nesta conversa; versões anteriores lidas inteiras antes"
+  }
+ ]
+}

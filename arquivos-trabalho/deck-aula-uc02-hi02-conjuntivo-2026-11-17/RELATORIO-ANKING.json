@@ -1,0 +1,370 @@
+{
+  "selection_hash": "fafffa7de00b367b",
+  "notas": [
+    {
+      "key": "ak1468250205492",
+      "source_nid": 1468250205492,
+      "fields_hash": "6d7e488985e5ad05350362b6bb67200a166e705681b918a07cbe94219604417d",
+      "source_hash": "e2a66447335a86a92a5b45722d2d5dcbe745f6bb96940b4b0051ba0287ba59eb",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468250234549",
+      "source_nid": 1468250234549,
+      "fields_hash": "c9e6a0cd3528e32cd0480460cc8478d6ff63adb0b554a388c7accb10553bce27",
+      "source_hash": "e88376d9fe876cd2e24c7ad7645f61d81ae5c148d5fc76592e85f5e9a8468b62",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468250242901",
+      "source_nid": 1468250242901,
+      "fields_hash": "9702e9584752b854d73fd5ddb33ad97ac8316b562671e0f11a8ccea6352f50fb",
+      "source_hash": "0ab87df5eeb8eb3d638571428c3257db863e3c975122f91cef7ff95f62d91825",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468250306701",
+      "source_nid": 1468250306701,
+      "fields_hash": "5627da550929c27449f97a4f1dc9ef1c892a04031d0b5e0fe4690a4853e9b8bf",
+      "source_hash": "243ee18b18f5f296c4d2037521240a1eeb44f2a7e27f6231cd5593dbf7e42cd7",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>- Collagen mRNA is first translated in the RER to preprocollagen</div><br><div>- Signal molecules direct it into the ER lumen, and the structure is now the \"pro-alpha chain\"</div><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<div>- Collagen mRNA is first translated in the RER to preprocollagen</div><br><div>- Signal molecules direct it into the ER lumen, and the structure is now the \"pro-alpha chain\"</div><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\">",
+          "motivo": "crédito da figura (Physeo) retirado de baixo da imagem (gate de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1468250399707",
+      "source_nid": 1468250399707,
+      "fields_hash": "39b7a3c53e44df3f377f211c70776181926b32dec5a9befd2d8bac9394c25bfb",
+      "source_hash": "e364e3cb411a826969b3fccc6a39c65d907666cbdf14d5b062af2597946b4ab0",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "Procollagen peptidase cuts the terminal peptides outside the cell, so tropocollagen self-assembles there.",
+          "motivo": "a figura era a mesma do card do preprocolágeno (Davi: não repetir figura); troquei por uma linha que explica por que a fibrila se forma fora da célula"
+        }
+      ]
+    },
+    {
+      "key": "ak1468250259504",
+      "source_nid": 1468250259504,
+      "fields_hash": "594660d1a5ccfbc9ac0f955d69737a1c1dcff2add6e58ad4a83f974b59d12feb",
+      "source_hash": "e73642a219bbc3b747b77e1cae1ad44cfc4c138d97a620379fe9f5910d59dec1",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468531878098",
+      "source_nid": 1468531878098,
+      "fields_hash": "7d662ceb0b3b0472598836a1f4205b8d312c9cb00986787a248ac6de6cb1074a",
+      "source_hash": "2dec60854e401362b83d21895310cd5063fca6ad2cdd867ba7703f3c3ce34540",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468531898082",
+      "source_nid": 1468531898082,
+      "fields_hash": "14882bfd3cdbf5146692219d52d9b671bf54ae183f40b4c0a450490d5777fc85",
+      "source_hash": "6c370e150c1e82d8c1ae112ff8eae641b89411cfa63d26e14780754946dd00ee",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468531904527",
+      "source_nid": 1468531904527,
+      "fields_hash": "b5fe242680240550cd0094624733d9c0a36bf1b30fcfb2062d81234965b4f012",
+      "source_hash": "b9f435513a7954ac76a865c744dbb3386d280ceacc91b7d1f47a023b7f8ec604",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1468531885671",
+      "source_nid": 1468531885671,
+      "fields_hash": "8016040a7d532927cf957dd5ec16e030e8cf74133cf94e976e5ca914b7571178",
+      "source_hash": "a8aea4cd4d25872149a0b9dc34ff5844ef0b0ba2d1be4bf4d77b49d8aa88ea83",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1794420113380",
+      "source_nid": 1516246473563,
+      "fields_hash": "ede6032b4789faac84e3c05f7dd020e89585308370846a86f075d6caddb9be78",
+      "source_hash": "94a5d7fee7d46c97da2ef1e09c7f22832d690b1ffb08be8052419882ef1bcfbb",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "The <b>mesenchyme</b> gives rise to <i>most</i> {{c1::<b>connective tissue</b>}}",
+          "depois": "The <b>mesenchyme</b> gives rise to <i>most</i> {{c1::connective tissue}}",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791983680358",
+      "source_nid": 1479267376848,
+      "fields_hash": "d2e854e7c66d9f9f3fd4f39317112693d04cf8287a20cc48c9afe071b6967d34",
+      "source_hash": "0c9803ad39d041db4cf3d4310c8b77c3f75533ad8bf183939144663fcff14acb",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a28825ae0b8fb50df48fddaf889aa647.webp\" width=\"551\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hem1Lymphocyte.jpg\">El*Falaf</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons; the supplementary image with overlays of the relevant areas was adapted from the image mentioned previously, licensed under <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a> </span></i>",
+          "depois": "<img src=\"a28825ae0b8fb50df48fddaf889aa647.webp\" width=\"551\"><br><br>- Monocytes leave the blood early in acute inflammation and become the dominant cell within about 48 h",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791743341958",
+      "source_nid": 1479267395454,
+      "fields_hash": "e572519a1a5a6bab0883d88ac142f303d7f9986900877c80451db9ad5fc76b5f",
+      "source_hash": "b0dbfdf6b279cfab7ef7217a2afa403707bdf719825d62537b8c0f20b8425954",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Macrophages</b> {{c1::phagocytose}} bacteria, cellular debris, and RBCs</div>",
+          "depois": "Macrophages phagocytose bacteria, cellular debris, and {{c1::senescent RBCs}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Gram stained section of a macrophage with ingested S epidermidis bacteria, seen as purple granules within its cytoplasm:<br><img src=\"4d0a513791d30c8e0d5adaa42fa41775.webp\" width=\"655\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Gram_stain_of_a_macrophage_with_ingested_S_epidermidis_bacteria.jpg\">Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  NoneMikael Häggström, M.D.</a>, CC0, via Wikimedia Commons</span></i>",
+          "depois": "Gram stained section of a macrophage with ingested S epidermidis bacteria, seen as purple granules within its cytoplasm:<br><img src=\"4d0a513791d30c8e0d5adaa42fa41775.webp\" width=\"655\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791983686130",
+      "source_nid": 1479267463438,
+      "fields_hash": "e73e7c326adb28a86564353e9a6a3c7e0e99d79c93a178bd5460bae8aeca9775",
+      "source_hash": "ed98b9bbab58f07870f9e388a356ff30050bc7a2bf11a5895662e12bac62e692",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Antigen cross-linking the bound IgE triggers degranulation<br><br><img src=\"nebli-0811-desgranulacao.png\" style=\"display:block;width:100%;max-width:950px;height:auto;margin:18px auto\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791743342082",
+      "source_nid": 1487207084334,
+      "fields_hash": "ef5c1e0238217e1741c91e84013b31fd18e747ac0dc4249d8d92ac187b3537b9",
+      "source_hash": "015154a75ca2810f55dd96ad1d903ff8925e11ccb85697f0c55efc1d47c09acc",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>The <u>immediate</u> response of <b>mast cell</b> and <b>basophil</b> activation is release of <b><i>preformed</i> </b>{{c1::<b>histamine</b>}}<b> granules</b> and {{c2::<b>tryptase</b>::marker of activation}}</div></div>",
+          "depois": "<b>Mast-cell degranulation</b> rapidly releases stored {{c1::histamine}} and {{c1::tryptase}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791629587522",
+      "source_nid": 1486952603043,
+      "fields_hash": "69e0b45122bc0e9a0799f34370d7bfd63800b4fd455f5ecf48e63a17efe61aa2",
+      "source_hash": "ff68761ad8eaed756610b0aa66d52b01533cfc43b467f4427fadde3216a0df86",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- They make large amounts of antibody but no longer present antigen",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791983685307",
+      "source_nid": 1479267515372,
+      "fields_hash": "6296ee3fe7d536ba307e02b90ce98e36527eb93e78d477226f4067dce9d5b8db",
+      "source_hash": "a128c6ee64cad7a849afa61f774580b6c5fcc61a29c3d3baed72f8a9caade929",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Abundant in chronic infiltrates where antigen persists<br><img src=\"pt62-plasmocitos.png\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794896554812",
+      "source_nid": 1468250262595,
+      "fields_hash": "fbd40f50b459da176ae93a4668a85c282be25cba02dbce41b6b973c931e71b1d",
+      "source_hash": "9ba84ae139b32c9cb6fcd4d7ae4b0aa6b7bebf013988dec8e95399846f88a1c7",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1794629465487",
+      "source_nid": 1468250287632,
+      "fields_hash": "bd3f53a4a4982c5859109ac4585bed30fc40f8a390ca19fd7eade782247d5c31",
+      "source_hash": "6c365e05439e57be88f0a2ada50cc2753c830e2f8cd19ebc98b557ac353a6213",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- X is often proline or lysine<br>- Y is often hydroxyproline or hydroxylysine<br><div>- Also have signal molecules</div><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "- X is often proline or lysine<br>- Y is often hydroxyproline or hydroxylysine<br><div>- Also have signal molecules</div><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629467437",
+      "source_nid": 1468250370572,
+      "fields_hash": "80d4a962bb5ff4bc08663d680f8a9efac26f5faa7ddf148394aaa34a395e374d",
+      "source_hash": "cd6cf104cc985efe228c25693895cc1b69ac70b0c12bf5f08474b4d5aa6c70d7",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629466587",
+      "source_nid": 1468250310013,
+      "fields_hash": "ed627f7cedfa9f020307b22ea54c18432cfcd5275eba903d45b4b62bb6780d29",
+      "source_hash": "5eccd3f33c8a677be5819292f05504c3c2867948c7dd84327ce69d4712acdb69",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "This step requires <b>vitamin C </b>(deficient in <u>scurvy</u>) and occurs in the RER<br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "This step requires <b>vitamin C </b>(deficient in <u>scurvy</u>) and occurs in the RER<br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793875230349",
+      "source_nid": 1476583833764,
+      "fields_hash": "1b5aa653d48e5de4f06baeffdfe3dcdec9708e8f940d4ea7ce77bf5bb9c0d086",
+      "source_hash": "488302b55b99b9beced428e7c84017337f1c5a3cb80bd0f086f3f7f9b6677efe",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><b>Vitamin </b>{{c2::<b>C</b>}} is necessary for {{c1::<u>hydroxylation</u>}} of <b>proline</b> and <b>lysine</b> in collagen synthesis</div></div></div>",
+          "depois": "<div><div><div><b>Vitamin </b>{{c2::C}} is necessary for {{c1::hydroxylation}} of <b>proline</b> and <b>lysine</b> in collagen synthesis</div></div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Via prolyl &amp; lysyl hydroxylases (vitamin C dependent)<br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "Via prolyl &amp; lysyl hydroxylases (vitamin C dependent)<br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><br>Vitamin C deficiency, or scurvy, weakens the collagen and so delays wound healing.<br>Zinc deficiency also delays healing, since collagenase needs zinc to swap type III for type I collagen.",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794688141996",
+      "source_nid": 1468250327871,
+      "fields_hash": "2da3f1ba4637417827dc9338189955d6c5c7fd6998310f18ac0e0c1f60cab7c7",
+      "source_hash": "75a923d0e17043c8523aa4872eeb52d93c3c9ee302450975fd597f690df900fe",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><div><u>Collagen Synthesis</u>: Following hydroxylation of proline and lysine, there is {{c1::<b>glycosylation</b>}} of pro-α-chain {{c2::<b>hydroxylysine</b>}} residues </div></div></div></div>",
+          "depois": "<u>Collagen Synthesis</u>: Following hydroxylation of proline and lysine, there is {{c1::glycosylation}} of pro-α-chain {{c2::hydroxylysine}} residues",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629467186",
+      "source_nid": 1468250335702,
+      "fields_hash": "b2e3b4e41c863ab8823f81de25abe871f0b3a2692a93fd2fe5b86b62c6c9d4a5",
+      "source_hash": "c9de0694970422c61c143d1f7cb8809760ec887d3618cb13b85b2b640537113e",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><div><u>Collagen Synthesis</u>: After <i>hydroxylation</i> and <i>glycosylation</i>, <b><u>hydrogen</u></b> and <b><u>disulfide</u></b> <b>bonds</b> help form a(n) {{c1::<b>triple</b> <b>helix</b>}} of <b>collagen α chains</b> (<b>procollagen</b>) </div></div></div></div>",
+          "depois": "<div><div><div><div><u>Collagen Synthesis</u>: After <i>hydroxylation</i> and <i>glycosylation</i>, <b><u>hydrogen</u></b> and <b><u>disulfide</u></b> <b>bonds</b> help form a(n) {{c1::triple helix}} of <b>collagen α chains</b> (<b>procollagen</b>) </div></div></div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- Problems forming the triple helix may be indicative of <b>osteogenesis imperfecta</b><br><br>- Glycine is swapped out with a bulkier amino acid causing steric hindrance that makes a faulty triple helix structure for type I collagen<br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "- Glycine is swapped out with a bulkier amino acid causing steric hindrance that makes a faulty triple helix structure for type I collagen",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629467687",
+      "source_nid": 1468250346923,
+      "fields_hash": "d5f27a888a9783ced0d38550b7a070089e7933fbc4f3365081f8b3a64cd5121a",
+      "source_hash": "5f7bb99565d45944bf99ea45a78f0d10a81f1d9c2325221879ca3e9d212e1d5f",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629467937",
+      "source_nid": 1468250377043,
+      "fields_hash": "06d7cadb3445a92fd7bdb5a115b42f15ba2a7e8fb087c10ce7278fc82d79e75c",
+      "source_hash": "3efc45105d37ea86613550b7e5115c8d2c9643fa53c92b55d4069ecdf4239c2e",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><div><u>Collagen Synthesis</u>: Once in the extracellular space, <u>cleavage</u> of disulfide-rich terminal regions of <b>procollagen</b> by {{c2::<u>procollagen peptidase</u>}} forms the <i>insoluble</i> {{c1::<b>tropocollagen</b>}} </div></div></div></div>",
+          "depois": "<div><div><div><div><u>Collagen Synthesis</u>: Once in the extracellular space, <u>cleavage</u> of disulfide-rich terminal regions of <b>procollagen</b> by {{c2::procollagen peptidase}} forms the <i>insoluble</i> {{c1::tropocollagen}} </div></div></div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>- These are individual triple helix alpha chain molecules that haven't been crosslinked at this point </div><br><div>- Problems with cleavage of procollagen to tropocollagen due to defects in procollagen peptidase result in <b>Ehlers-Danlos</b></div><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<div>- These are individual triple helix alpha chain molecules that haven't been crosslinked at this point </div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629468386",
+      "source_nid": 1468250383192,
+      "fields_hash": "c2cadc32f661f6337aae017dd15c83adf0854694697737ee477c63913f905858",
+      "source_hash": "4de06a83e6c32dc2983ca37aa42b8916fba4745db74fe1b47bdacc1df0b29aff",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>- This step is catalyzed by lysyl oxidase and is <b>deficient in Menkes disease</b></div><b><br>- Collagen fibrils</b> self assemble to form <b>collagen fibers<br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i></b>",
+          "depois": "<div>- This step is catalyzed by lysyl oxidase</div><b><br>- Collagen fibrils</b> self assemble to form <b>collagen fibers</b>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794629468737",
+      "source_nid": 1468250390306,
+      "fields_hash": "b13c1086d12da1179114949d5d610017b6ac29cd666390741710c352b5d3eba4",
+      "source_hash": "5e5b83701597fdae0959b0389e8e30380762af95305afebd2c820ae41514925a",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Formation of <b>lysine-hydroxylysine cross-linkages</b> (collagen synthesis) requires both {{c1::copper::cofactor}} and the enzyme {{c1::<i>lysyl oxidase</i>}}</div>",
+          "depois": "<div>Formation of <b>lysine-hydroxylysine cross-linkages</b> (collagen synthesis) requires both {{c1::copper::cofactor}} and the enzyme {{c1::lysyl oxidase}}</div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Copper deficiency leads to <b>Menkes</b> <b>disease</b><br><br><img src=\"536cae39cf98d97e758c9dde4d0ba3e2.webp\" width=\"854\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.<br></span></i><img src=\"595fba0c864742339a831db010ce00c8.jpg\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Tropocollagen_cross-linkage_lysyl_oxidase_(EN).svg\">Tropokollagen_Quervernetzung_Lysyl_Oxidase_(DE).svg: Sponk (talk)translated by Sponk</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</span></i>",
+          "depois": "",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

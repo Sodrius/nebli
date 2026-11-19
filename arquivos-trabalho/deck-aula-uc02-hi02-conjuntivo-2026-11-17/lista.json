@@ -1,0 +1,1973 @@
+{
+ "versao": 2,
+ "o_que_a_aula_ensina": "O tecido conjuntivo propriamente dito: um tecido vascularizado de células espalhadas numa matriz abundante que elas mesmas produzem; quem são as células residentes (fibroblasto, macrófago, mastócito, adipócito) e transitórias (leucócitos, plasmócito), de onde vêm e o que fazem; como é feita a matriz (colágenos, fibras reticulares e elásticas, substância fundamental hidrófila) e como a organização das fibras define frouxo, denso modelado e denso não modelado, reconhecidos na lâmina.",
+ "onde_se_encaixa": "Segunda aula de histologia da UC02 (P1), depois do epitélio que ele sustenta e nutre; base para adiposo, cartilagem, osso, sangue, inflamação e reparo (UC03) e para o estroma de todos os órgãos.",
+ "o_que_lembrar": "Matriz abundante e vascularização como definição; origem e função de cada célula; síntese do colágeno e por que só polimeriza fora; tipos de colágeno e de fibra; por que a substância fundamental é hidrófila; frouxo × denso e modelado × não modelado com a direção da força e os exemplos.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    1,
+    8
+   ],
+   "papel": "principio",
+   "titulo": "Conceitos gerais: funções e características"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    9,
+    37
+   ],
+   "papel": "principio",
+   "titulo": "Células residentes e transitórias"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    38,
+    53
+   ],
+   "papel": "principio",
+   "titulo": "Matriz extracelular: fibras e substância fundamental"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    54,
+    65
+   ],
+   "papel": "principio",
+   "titulo": "Classificação histológica"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    66,
+    67
+   ],
+   "papel": "resumo",
+   "titulo": "Resumo e bibliografia"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Funções do conjuntivo: manutenção da forma e suporte, proteção, reparo e inflamação, armazenamento de íons e fatores de crescimento, transporte (meio de troca entre sangue e células)",
+   "porque": "A matriz abundante sustenta e liga os órgãos, guarda fatores e é o caminho por onde nutrientes e células de defesa chegam aos tecidos",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Características do conjuntivo: vascularizado, com vários tipos de células e matriz extracelular abundante (fibras + substância fundamental), o oposto do epitélio",
+   "porque": "As células ficam espalhadas na matriz que produzem, então o tecido é sobretudo matriz; os vasos que ele traz nutrem também o epitélio avascular",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "tipo": "T6",
+   "saber": "Conjuntivo frouxo logo abaixo de um epitélio de transição, com células espaçadas e fibras finas",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "A célula mesenquimal indiferenciada origina fibroblastos, adipócitos, condroblastos, osteoblastos, músculo liso e endotélio",
+   "porque": "O conjuntivo vem do mesênquima; as células que ficam no local vêm dessa célula-tronco, as de defesa chegam da medula",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Células residentes (fibroblastos, macrófagos, mastócitos, adipócitos, células-tronco adultas) × transitórias (leucócitos e plasmócitos, que vêm do sangue para a defesa)",
+   "porque": "As residentes mantêm o tecido; as transitórias entram pela parede dos vasos quando há agressão",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "O fibroblasto é a célula mais comum do conjuntivo, sintetiza a matriz e modula sua atividade metabólica",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Fibrócito é o fibroblasto quiescente: menor, núcleo pequeno, escuro e alongado, pouco RER; volta a fibroblasto quando estimulado (cicatrização)",
+   "porque": "Com pouca síntese a célula reduz organelas e citoplasma; o estímulo de reparo reativa a síntese",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Fibroblasto ativo: fusiforme, prolongamentos, núcleo oval com nucléolo; sintetiza proteoglicanos, glicoproteínas, precursores de colágeno e fatores de crescimento; o miofibroblasto contrai a ferida",
+   "porque": "A intensa síntese proteica pede núcleo claro com nucléolo e RER abundante; o miofibroblasto tem actina e miosina para fechar a ferida",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "O fibroblasto ativo tem RER abundante (citoplasma basófilo) porque exporta colágeno e outras proteínas da matriz",
+   "porque": "Proteína de exportação é feita em ribossomos presos ao RER; muito RNA cora pela hematoxilina",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Ao ME, fibroblasto entre fibrilas de colágeno em corte transversal e longitudinal",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Macrófagos derivam de monócitos, que vêm da célula-tronco hematopoiética da medula, cruzam a parede de vênulas e amadurecem no conjuntivo",
+   "porque": "Por isso o macrófago não vem do mesênquima local: é a mesma célula do monócito em outro estágio",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Macrófagos formam o sistema fagocitário mononuclear; podem ser fixos ou móveis e têm lisossomos, endossomos e vacúolos bem visíveis",
+   "porque": "As organelas de digestão refletem a função de fagocitar e degradar o que entra no tecido",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Macrófagos que fagocitaram corante vital (azul tripan) aparecem com grânulos azuis perto de um ducto pancreático",
+   "porque": "O corante injetado acumula-se nos fagossomos, revelando quais células fagocitam",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Fagocitose pelo macrófago: receptor reconhece a bactéria, pseudópodes a englobam (fagossomo), que se funde a lisossomos e a degrada",
+   "porque": "Engolfamento por pseudópodes forma o fagossomo; a fusão com lisossomos traz as enzimas que digerem",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Macrófagos podem fundir-se em células gigantes multinucleadas (de corpo estranho) ou agrupar-se como células epitelioides",
+   "porque": "Partículas grandes demais para um macrófago só são cercadas por células fundidas",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Mastócitos participam da resposta imune e inflamatória e mostram metacromasia (grânulos mudam a cor do corante básico)",
+   "porque": "Os grânulos têm GAGs sulfatados muito ácidos (heparina) que mudam a cor do azul de toluidina para púrpura",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Grânulos do mastócito guardam histamina, heparina e leucotrienos e são liberados na reação de hipersensibilidade imediata",
+   "porque": "IgE presa ao mastócito liga o antígeno na reexposição e dispara a degranulação em minutos",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Mediadores do mastócito: histamina (vasodilatação e permeabilidade), heparina (anticoagulante), fator de atração dos eosinófilos (ECF) e leucotrienos; sinalizam para leucócitos",
+   "porque": "Cada mediador muda uma etapa da inflamação: vaso mais permeável, sinal para eosinófilos, contração lenta do músculo liso",
+   "fora": ""
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "Adipócitos: citoplasma tomado por lipídio, núcleo achatado na periferia, vascularização abundante",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Tecido adiposo unilocular (amarelo) × multilocular (marrom)",
+   "porque": "",
+   "fora": "outra aula: tecido adiposo, aula 03 da histologia, que trata dos dois tipos"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "No conjuntivo inflamado, infiltrado de plasmócitos indica inflamação crônica e de neutrófilos, inflamação aguda; eosinófilos também podem invadir",
+   "porque": "As células que chegam mudam com o tempo: neutrófilos nas primeiras horas, linfócitos e plasmócitos quando a agressão persiste",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Plasmócito: sintetiza imunoglobulinas (anticorpos), com RER e Golgi muito desenvolvidos (citoplasma basófilo)",
+   "porque": "Anticorpo é glicoproteína de exportação: feito no RER e glicosilado no Golgi",
+   "fora": ""
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "O núcleo do plasmócito é excêntrico, com cromatina em roda de carroça (grumos alternados com áreas claras)",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "A célula-tronco hematopoiética origina leucócitos, plasmócitos (via linfócito B), mastócitos e o monócito que vira macrófago, osteoclasto, micróglia e célula de Langerhans",
+   "porque": "Por isso as células de defesa do conjuntivo têm origem diferente do fibroblasto",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Leucócitos granulócitos: neutrófilo, eosinófilo e basófilo, na defesa contra microrganismos",
+   "porque": "Os grânulos específicos de cada um definem a função e a cor ao HE",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Neutrófilos (núcleo lobulado) e eosinófilos (grânulos rosa) no conjuntivo",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Leucócitos agranulócitos: linfócito e monócito",
+   "porque": "Sem grânulos específicos, o núcleo é o que os distingue (redondo × em rim)",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Linfócitos: núcleo redondo e escuro com pouco citoplasma",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Linfócitos B (resposta humoral, originam plasmócitos), T (resposta celular, matam células infectadas) e NK (resposta inata, matam células malignas sem estímulo prévio)",
+   "porque": "Cada tipo usa um mecanismo: anticorpo, contato com a célula infectada, morte sem sensibilização prévia",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "Nódulos linfáticos temporários (agregados de linfócitos, plasmócitos e macrófagos) aparecem no conjuntivo das paredes digestiva, urogenital e respiratória",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Matriz extracelular: fibras colágenas (colágeno I), reticulares (colágeno III) e elásticas (elastina), mais substância fundamental (proteoglicanos, glicoproteínas, íons); sistema colágeno × sistema elástico",
+   "porque": "As fibras dão resistência ou elasticidade; a substância fundamental preenche, hidrata e liga as células à matriz",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B3",
+   "tipo": "T5",
+   "saber": "Colágeno: proteína mais abundante dos mamíferos (25–30% do peso seco), sintetizada pelos fibroblastos; ~20 genes → ~25 cadeias → milhares de arranjos",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Tipos de colágeno: fibrilares (I, II, III, V, XI), associados a fibrilas (IX, XII, XIV), formador de rede (IV), de ancoragem (VII) e transmembrana (XIII, XVII…)",
+   "porque": "A forma de agregação define a função: fibrilas resistem à tração, rede filtra na lâmina basal, ancoragem prende a lâmina ao conjuntivo",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Ao ME, fibrilas de colágeno com estriação transversal (bandas a cada 64 nm)",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Síntese do colágeno I: cadeias alfa no RER (preprocolágeno → procolágeno), hidroxilação de prolina e lisina, glicosilação, tripla hélice, Golgi, exocitose; fora da célula a procolágeno peptidase forma tropocolágeno, que polimeriza em fibrilas reforçadas pela lisil oxidase",
+   "porque": "O procolágeno ainda com os peptídios de registro é solúvel e não polimeriza dentro da célula; só ao cortá-los, fora, as moléculas se juntam em fibrilas",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Fibras reticulares: colágeno III com muitos glicídios, argirófilas (coram em preto pela prata), formam o arcabouço de baço, linfonodo e medula óssea",
+   "porque": "Os açúcares abundantes ligam prata e PAS; finas e frouxas, formam rede flexível que sustenta células soltas",
+   "fora": ""
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Fibras reticulares em rede negra pela impregnação por prata",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Fibras elásticas: elastina hidrofóbica, não glicosilada, revestida por microfibrilas de glicoproteína (fibrilina); dão resiliência e elasticidade",
+   "porque": "Ligações cruzadas (desmosina) entre moléculas de elastina deixam a rede esticar e voltar como borracha",
+   "fora": ""
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Substância fundamental: preenche espaços, barreira à penetração de partículas; mistura aniônica (GAGs, proteoglicanos) e glicoproteínas multiadesivas, incolor e transparente; íon mais comum Na+, muito hidrófila",
+   "porque": "Cargas negativas atraem Na+, que traz água; o gel viscoso dificulta a passagem de microrganismos",
+   "fora": ""
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Proteoglicano (eixo proteico com GAGs lineares, forma de escova, mais carboidrato) × glicoproteína (proteína com cadeias ramificadas de açúcar, mais proteína)",
+   "porque": "A proporção de açúcar define o papel: proteoglicano hidrata e preenche, glicoproteína adere",
+   "fora": ""
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Agregado de proteoglicanos: GAGs (queratan e condroitinsulfato) presos a um eixo proteico, que se liga ao ácido hialurônico por proteína de ligação",
+   "porque": "Muitos proteoglicanos presos a uma só molécula de ácido hialurônico formam um agregado enorme que retém muita água",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "A matriz é hidrófila: GAGs negativos atraem Na+, que leva água de solvatação",
+   "porque": "A água presa dá volume e resistência à compressão ao tecido",
+   "fora": ""
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B3",
+   "tipo": "T5",
+   "saber": "Fibronectina e laminina são glicoproteínas multiadesivas da matriz, com sítios para células, colágeno e heparan",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Ancoragem célula–matriz: a integrina liga fibronectina (fora) e, por proteínas adaptadoras, o citoesqueleto de actina (dentro)",
+   "porque": "Essa ponte transmite força e sinais nos dois sentidos, orientando a célula na matriz",
+   "fora": ""
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Classificação: propriamente ditos (frouxo; denso modelado e não modelado) × especializados (elástico, reticular, mucoso, embrionário/mesenquimal, adiposo uni e multilocular); cartilagem, osso e sangue à parte",
+   "porque": "O nome reflete o componente que predomina ou a organização das fibras",
+   "fora": ""
+  },
+  {
+   "id": "L57",
+   "fonte": "lamina",
+   "ref": "57",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Frouxo: todos os elementos sem predomínio, fibroblastos e macrófagos, suporta pressão e atrito pequenos; preenche espaços, sustenta epitélios, envolve vasos; sob a epiderme e nas glândulas",
+   "porque": "Com fibras finas e muitas células é flexível e bem vascularizado, mas pouco resistente à tração",
+   "fora": ""
+  },
+  {
+   "id": "L59",
+   "fonte": "lamina",
+   "ref": "59",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Denso: menos células, predomínio de fibras colágenas, menos flexível e mais resistente à tensão; modelado ou não modelado",
+   "porque": "Mais colágeno e menos células dão resistência mecânica à custa de flexibilidade",
+   "fora": ""
+  },
+  {
+   "id": "L60",
+   "fonte": "lamina",
+   "ref": "60",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Na pele, o frouxo logo abaixo da epiderme (mais células, fibras finas) contrasta com o denso mais fundo (feixes grossos, poucas células)",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L61",
+   "fonte": "lamina",
+   "ref": "61",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Denso modelado: feixes colágenos paralelos, resistentes à tração numa só direção; tendões e ligamentos",
+   "porque": "O fibroblasto deposita as fibras alinhadas com a força que o tecido sofre",
+   "fora": ""
+  },
+  {
+   "id": "L62",
+   "fonte": "lamina",
+   "ref": "62",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Denso não modelado: feixes em arranjo aleatório, resistentes à tração em várias direções; derme, bainhas de nervos, cápsulas de baço, ovário, rim e linfonodo",
+   "porque": "Feixes em todas as direções formam uma trama que aguenta força vinda de qualquer lado",
+   "fora": ""
+  },
+  {
+   "id": "L63",
+   "fonte": "lamina",
+   "ref": "63",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Micrografia do denso não modelado: feixes ondulados em várias direções, núcleos dispersos",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L64",
+   "fonte": "lamina",
+   "ref": "64",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Micrografia do denso modelado: feixes paralelos com núcleos de fibroblastos enfileirados entre eles",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "Q0274",
+   "fonte": "prova",
+   "ref": "q-0274",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Colágeno IV da lâmina basal forma rede, não fibras espessas como o tipo I (afirmativa E é a incorreta); fibroblasto é a célula mais comum; tipo I dá resistência à tensão; reticulares em órgãos hematopoiéticos",
+   "porque": "O tipo de agregação do colágeno muda o que se vê ao microscópio: rede fina invisível × feixes grossos acidófilos",
+   "fora": "",
+   "arquivo": "banco"
+  },
+  {
+   "id": "Q0360",
+   "fonte": "prova",
+   "ref": "q-0360",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "GAGs ligam-se covalentemente a um eixo proteico formando proteoglicanos (V); colágeno é sintetizado pelo fibroblasto e termina a formação fora da célula (V); a matriz não é só colágeno e elastina (F)",
+   "porque": "A fibrila só se forma fora da célula, depois que a procolágeno peptidase corta os peptídios de registro",
+   "fora": "",
+   "arquivo": "banco"
+  },
+  {
+   "id": "Q0366",
+   "fonte": "prova",
+   "ref": "q-0366",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Fibras finas escuras e onduladas numa coloração especial identificam fibras elásticas (elastina)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "banco"
+  },
+  {
+   "id": "F5p15",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 15",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Resumo P2: conjuntivo vem do mesênquima (mesoderma); fibroblastos são as células mais comuns e sintetizam colágeno, elastina e substância fundamental",
+   "porque": "A célula mesenquimal migra e diferencia-se no local",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F5p16",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 16",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo P2: fibrócito (repouso) × fibroblasto (ativo); macrófagos vêm de monócitos e recebem nomes por tecido (Kupffer, Langerhans, osteoclasto); mastócitos com grânulos que encobrem o núcleo",
+   "porque": "A atividade de síntese muda a morfologia",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F5p17",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 17",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Resumo P2: mastócito com receptores de IgE, histamina, heparina, ECF; plasmócitos vêm de linfócitos B e concentram-se onde bactérias penetram e nas inflamações; leucócitos entram por diapedese",
+   "porque": "A IgE presa ao mastócito explica a resposta imediata",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F5p18",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 18",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Resumo P2: linfócitos B, T e NK; sinais da inflamação; adipócitos; residentes × transitórias; três tipos de fibra",
+   "porque": "Cada célula transitória chega pelo sangue para uma função de defesa",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "id": "F5p19",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 19",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Resumo P2: síntese do colágeno I (RER, hidroxilação, glicosilação, tripla hélice, procolágeno, tropocolágeno, lisil oxidase); colagenases iniciam a degradação",
+   "porque": "Cada etapa prepara a molécula para só polimerizar fora da célula",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "id": "F5p20",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 20",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Resumo P2: fibras reticulares (colágeno III, argirófilas); sistema elástico em três estágios: oxitalânicas, elaunínicas e elásticas",
+   "porque": "A quantidade de elastina depositada sobre as microfibrilas define elasticidade × resistência à tração",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "id": "F5p21",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 21",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Resumo P2: substância fundamental; GAGs de ácido urônico e hexosamina em eixo proteico (escova); hidrofilia por grupos ácidos que ligam Na+; agregados com ácido hialurônico",
+   "porque": "Cargas negativas e sulfato atraem cátions e água",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "id": "F5p22",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 22",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Resumo P2: glicoproteínas multiadesivas (fibronectina) e integrinas; frouxo × denso (não modelado na derme e cápsulas, modelado nos tendões)",
+   "porque": "A orientação das fibras acompanha a direção da força",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "id": "F8p1",
+   "fonte": "prova",
+   "ref": "P2 composta 108, p. 1",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P2: incorreta sobre o denso = 'matriz escassa' (o denso tem abundante matriz com colágeno, é pouco flexível e suporta tensão, encontrado na derme); lacunas: conjuntivo vascularizado, células sem junções, matriz de fibras e substância fundamental (água, proteoglicanos, glicoproteínas)",
+   "porque": "Matriz abundante é a definição do conjuntivo; no denso ela é ainda mais rica em colágeno",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F8p5",
+   "fonte": "prova",
+   "ref": "P2 composta 108, p. 5",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "P2: GAGs ligam-se covalentemente a eixo proteico (V); matriz não é só colágeno (F); plasmócitos derivam de linfócitos B (V)",
+   "porque": "Proteoglicano = eixo proteico + GAGs; o plasmócito é o linfócito B diferenciado",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F8p6",
+   "fonte": "prova",
+   "ref": "P2 composta 108, p. 6",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "P2: correta = plasmócitos participam da inflamação crônica; erradas: denso com apenas fibroblastos, macrófago secretando mediadores vasoativos (é o mastócito), mastócito com vesículas de anticorpos",
+   "porque": "Cada célula tem seu papel: mastócito libera mediadores, plasmócito produz anticorpos",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F9p1",
+   "fonte": "prova",
+   "ref": "P2 histologia 2023, p. 1",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "P2 2023: conjuntivo é vascularizado, com abundante matriz, suporta tensão, tem fibroblastos e macrófagos e participa da inflamação; incorreta = macrófagos com vesículas carregadas de anticorpos (isso é o plasmócito)",
+   "porque": "Vascularização e matriz abundante separam o conjuntivo do epitélio",
+   "fora": "",
+   "arquivo": "F9",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F9p5",
+   "fonte": "prova",
+   "ref": "P2 histologia 2023, p. 5",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "P2 2023: I e II corretas (proteoglicanos; colágeno termina fora da célula); lacunas: altamente vascularizado, fibroblasto, fibras colágenas e elásticas, glicoproteínas e íons sódio",
+   "porque": "O colágeno só vira fibrila fora da célula",
+   "fora": "",
+   "arquivo": "F9",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F9p7",
+   "fonte": "prova",
+   "ref": "P2 histologia 2023, p. 7",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "P2 2023: na pele, A = conjuntivo frouxo (sob a epiderme), B = denso não modelado (mais fundo)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F9",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F9p8",
+   "fonte": "prova",
+   "ref": "P2 histologia 2023, p. 8",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "P2 2023: o eixo da vilosidade é conjuntivo frouxo: mais células e menos matriz que o denso, células não justapostas como no epitélio, fibras proteicas",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F9",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F9p9",
+   "fonte": "prova",
+   "ref": "P2 histologia 2023, p. 9",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "P2 2023: a figura de conjuntivo com fibras finas escuras mostra elastina (fibras elásticas)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F9",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F17p2",
+   "fonte": "apostila",
+   "ref": "Apostila de lâminas UC2, p. 2",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Apostila: reconhecer fibroblasto e fibrócito no conjuntivo",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F17p3",
+   "fonte": "apostila",
+   "ref": "Apostila de lâminas UC2, p. 3",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Apostila: reconhecer macrófagos, célula gigante multinucleada, mastócito, denso não modelado, fibras colágenas, frouxo e denso modelado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F18p65",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 65",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Liao: conjuntivo engloba o propriamente dito, ósseo, sanguíneo e adiposo; funções de suporte, proteção, reparo, armazenamento e transporte; muito vascularizado, matriz abundante",
+   "porque": "A matriz e os vasos definem o tecido",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "id": "F18p66",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 66",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Liao: matriz = fibras colágenas e reticulares (sistema colágeno), elásticas (sistema elastina) e substância fundamental (proteoglicanos e glicoproteínas)",
+   "porque": "Dois sistemas de fibras e um gel",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "id": "F18p67",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 67",
+   "bloco": "B3",
+   "tipo": "T5",
+   "saber": "Liao: colágeno principal componente, sintetizado por fibroblastos, cadeias em tripla hélice",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "id": "F18p68",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 68",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Liao: fibras reticulares finas em rede (colágeno III e glicídios), em órgãos hematopoiéticos, argirófilas",
+   "porque": "Os açúcares associados ao colágeno III ligam os sais de prata e o PAS",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    68
+   ]
+  },
+  {
+   "id": "F18p69",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 69",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Liao: fibras elásticas de elastina hidrofóbica revestida por microfibrilas, elasticidade e resiliência",
+   "porque": "A rede volta à forma depois de deformada",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "id": "F18p70",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 70",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Liao: substância fundamental aniônica, proteoglicanos em torno de ácido hialurônico, Na+ e água de solvatação",
+   "porque": "As cargas negativas dos GAGs atraem Na+, que traz água de solvatação",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "id": "F18p71",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 71",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Liao: células vêm de células mesenquimais; residentes × transitórias",
+   "porque": "Origem e permanência no tecido separam os dois grupos",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    71
+   ]
+  },
+  {
+   "id": "F18p72",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 72",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Liao: fibroblasto sintetiza a matriz, RER e Golgi desenvolvidos, núcleo eucromático; fibrócito quiescente com heterocromatina",
+   "porque": "A síntese proteica define a morfologia",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "id": "F18p73",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 73",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: macrófagos vêm de monócitos (célula-tronco hematopoiética), fagocitam com pseudópodes e podem fundir-se em células gigantes",
+   "porque": "A fusão cerca partículas grandes",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "id": "F18p74",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 74",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Liao: mastócitos metacromáticos com grânulos de histamina, heparina e leucotrienos que sinalizam aos leucócitos",
+   "porque": "Os grânulos disparam a resposta",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "id": "F18p75",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 75",
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "Liao: adipócitos com citoplasma reduzido pela gotícula de lipídio",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    75
+   ]
+  },
+  {
+   "id": "F18p76",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 76",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Liao: leucócitos e plasmócitos são transitórios; predomínio de plasmócitos indica inflamação crônica, de neutrófilos inflamação aguda",
+   "porque": "O tipo de infiltrado data a inflamação",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "id": "F18p77",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 77",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Liao: plasmócitos vêm de linfócitos B, sintetizam imunoglobulinas, RER e Golgi evidentes, roda de carroça",
+   "porque": "Síntese de anticorpo pede RER e Golgi",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "id": "F18p78",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 78",
+   "bloco": "B2",
+   "tipo": "T5",
+   "saber": "Liao: leucócitos migram para o conjuntivo nas infecções; linfócitos como principais agentes",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "id": "F18p79",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 79",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Liao: classificação pelo componente predominante ou estrutura; especializados: elástico, mucoso, adiposo, reticular, embrionário; cartilagem, osso, sangue",
+   "porque": "O nome segue o componente que predomina ou a organização das fibras",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "id": "F18p80",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 80",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Liao: frouxo com todos os elementos, resiste a pressão e pequenos atritos, mais células que o denso",
+   "porque": "Poucas fibras, muita flexibilidade",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "id": "F18p81",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 81",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Liao: denso com menos células, predomínio de colágeno, modelado (paralelas, uma direção) × não modelado (várias direções)",
+   "porque": "A orientação das fibras segue a força",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "id": "F21p1",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 1",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Monitoria: funções do conjuntivo; matriz rica em colágeno (25–30% do peso seco) e a tabela dos tipos de colágeno (fibrilares I, II, III, V, XI; associados IX, XII, XIV; rede IV; ancoragem VII)",
+   "porque": "A tabela agrupa os colágenos pela forma que tomam",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F21p2",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 2",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Monitoria: fibras elásticas (mais microfibrilas, mais flexíveis segundo a monitoria), substância fundamental com Na+ e ácido hialurônico, fibras reticulares argirófilas",
+   "porque": "A monitoria afirma que mais microfibrilas aumentam a elasticidade; pelo Junqueira a elasticidade vem da elastina (as oxitalânicas, só microfibrilas, não são elásticas): o card segue o livro",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F21p3",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 3",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Monitoria: células vêm da célula mesenquimal; fibroblasto (RER, Golgi, eucromatina) e fibrócito reversível; mastócito metacromático; macrófago da linhagem hematopoiética, célula gigante",
+   "porque": "Atividade de síntese e origem explicam a morfologia",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F21p4",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 4",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Monitoria: transitórias (neutrófilo, eosinófilo, linfócito, plasmócito com roda de carroça); inflamação aguda neutrofílica × crônica plasmocítica; frouxo × denso modelado × não modelado com exemplos",
+   "porque": "O infiltrado indica a fase da inflamação",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F21p5",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 5",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Monitoria: especializados (elástico, reticular, mucoso, embrionário, adiposo) e cartilagem, osso e sangue",
+   "porque": "A classificação separa os propriamente ditos dos de propriedades especiais",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F21p6",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 6",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Monitoria Q1–Q4: substância fundamental formada por moléculas diferentes (não semelhantes); funções verdadeiras; reticulares de colágeno III (não I); GAGs negativos atraem água",
+   "porque": "As falsas trocam o tipo de colágeno ou a carga dos GAGs",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F21p7",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 7",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria Q5–Q7: frouxo com mais células e matriz pouco corada; denso não modelado resiste em várias direções",
+   "porque": "A orientação das fibras define a resistência",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F21p8",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 8",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Monitoria Q8–Q10 e gabarito: residentes, transitórias, macrófago vem do monócito, mastócito na resposta imediata",
+   "porque": "Origem e função de cada célula",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F21p9",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 9",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Monitoria prática: caracterizar as fibras (elásticas no mesentério, alvéolo e aorta; colágenas acidófilas; reticulares em prata)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F21p10",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 10",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Monitoria prática: reconhecer fibroblasto, mastócito e macrófago com partículas fagocitadas",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F21p11",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 11",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Monitoria prática: reconhecer neutrófilos, eosinófilos, linfócitos e plasmócitos",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F21p12",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 12",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Monitoria prática: reconhecer denso modelado, frouxo e denso não modelado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F21p13",
+   "fonte": "monitoria",
+   "ref": "Monitoria Conjuntivo, p. 13",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Gabarito da monitoria prática: fibras, células residentes e transitórias, tipos de conjuntivo e o queratinizado da pele",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F33p1",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 1",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q1–Q2: frouxo (muitas células, fibras dispersas) e denso modelado (fibras na mesma direção, núcleos enfileirados)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F33p2",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 2",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q3: denso não modelado (fibras e núcleos dispersos)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F33p3",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 3",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q4–Q5: frouxo e denso não modelado lado a lado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F33p4",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 4",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q6–Q8: denso não modelado, frouxo (1) × denso (2), denso modelado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F33p5",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 5",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q9–Q10: denso modelado; frouxo sob o epitélio × denso não modelado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F33p6",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 6",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado Q11: fibroblasto (núcleo alongado discoide em matriz eosinofílica)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F33p7",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 7",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado Q12: fibroblasto",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F33p8",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 8",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado Q13–Q14: fibroblasto; fibras reticulares só visíveis pela prata",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F33p9",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 9",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q15–Q16: denso não modelado; fibras elásticas finas e eosinofílicas",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F33p10",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 10",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q17: denso modelado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F33p11",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 11",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q18–Q21: fibroblasto, fibras colágenas grossas, frouxo, denso não modelado",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F33p12",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 12",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado Q22–Q23: denso modelado; fibras elásticas",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F33p13",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 13",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado Q24–Q26: fibroblasto e célula gigante multinucleada (citoplasma grande, vários núcleos na periferia)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F33p14",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 14",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Gabarito Q1–Q3: critérios de frouxo, denso modelado e não modelado",
+   "porque": "O gabarito escreve 'fibras cartilagíneas' no frouxo; são fibras colágenas (divergência registrada). Critério: número de células, direção das fibras e dos núcleos",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F33p15",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 15",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Gabarito Q4–Q9: frouxo × denso não modelado; denso modelado",
+   "porque": "O gabarito escreve 'fibras cartilagíneas' no frouxo; são fibras colágenas (divergência registrada). Critério: número de células, direção das fibras e dos núcleos",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F33p16",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 16",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Gabarito Q10–Q16: fibroblasto, reticulares pela prata, denso não modelado",
+   "porque": "O gabarito escreve 'fibras cartilagíneas' no frouxo; são fibras colágenas (divergência registrada). Critério: número de células, direção das fibras e dos núcleos",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F33p17",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 17",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Gabarito Q17–Q23: fibras elásticas finas eosinofílicas, colágenas grossas",
+   "porque": "O gabarito escreve 'fibras cartilagíneas' no frouxo; são fibras colágenas (divergência registrada). Critério: número de células, direção das fibras e dos núcleos",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F33p18",
+   "fonte": "exercicio",
+   "ref": "Simulado de tecido conjuntivo, p. 18",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Gabarito Q24–Q26: fibroblasto e célula gigante multinucleada",
+   "porque": "O gabarito escreve 'fibras cartilagíneas' no frouxo; são fibras colágenas (divergência registrada). Critério: número de células, direção das fibras e dos núcleos",
+   "fora": "",
+   "arquivo": "F33",
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "id": "F38p110",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 110",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: conjuntivo mantém a forma; fibroblastos originam-se localmente da célula mesenquimal, mastócitos, macrófagos e plasmócitos vêm da medula",
+   "porque": "Fibroblasto nasce no local; as células de defesa chegam pela medula e pelo sangue",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    110
+   ]
+  },
+  {
+   "id": "F38p111",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 111",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira fig. 5.1: linhagens das células do conjuntivo a partir da célula mesenquimal e da célula-tronco hematopoiética",
+   "porque": "Duas linhagens: mesenquimal local e hematopoiética da medula óssea",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    111
+   ]
+  },
+  {
+   "id": "F38p112",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 112",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Junqueira: fibroblasto ativo (núcleo grande, nucléolo, citoplasma basófilo, RER e Golgi) × fibrócito",
+   "porque": "Síntese ativa de matriz pede núcleo claro, nucléolo, RER e Golgi",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    112
+   ]
+  },
+  {
+   "id": "F38p113",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 113",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Junqueira: fibrócito pouco RER; fibroblastos raramente se dividem no adulto; na cicatrização fibrócitos voltam a fibroblastos e miofibroblastos contraem a ferida; macrófagos fagocitam corantes vitais",
+   "porque": "O reparo reativa a síntese e a contração",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "id": "F38p114",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 114",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: monócito → macrófago no tecido; sistema fagocitário mononuclear (Kupffer, micróglia, Langerhans, osteoclasto); células epitelioides e gigantes de corpo estranho",
+   "porque": "A mesma célula em estágios diferentes",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    114
+   ]
+  },
+  {
+   "id": "F38p115",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 115",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Junqueira: macrófago ativado e apresentação de antígeno; mastócitos na derme e tratos digestivo e respiratório, histamina e heparina, metacromasia pelos GAGs ácidos",
+   "porque": "Radicais ácidos mudam a cor do corante",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "id": "F38p116",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 116",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: mastócito do conjuntivo (heparina) × da mucosa (condroitin sulfato); origem na medula; receptor para IgE; anafilaxia; plasmócitos com citoplasma basófilo",
+   "porque": "IgE presa dispara a degranulação",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    116
+   ]
+  },
+  {
+   "id": "F38p117",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 117",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Junqueira: plasmócito com núcleo excêntrico em roda de carroça, abundante nas inflamações crônicas; vêm de linfócitos B; leucócitos entram por diapedese",
+   "porque": "Anticorpo como produto de exportação",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    117
+   ]
+  },
+  {
+   "id": "F38p118",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 118",
+   "bloco": "B2",
+   "tipo": "T7",
+   "saber": "Junqueira: inflamação (vermelhidão, edema, calor, dor, perda de função) por mediadores, quimiotaxia e diapedese",
+   "porque": "Mediadores aumentam fluxo e permeabilidade",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "id": "F38p119",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 119",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Junqueira: leucócitos não voltam ao sangue, exceto linfócitos; dois sistemas de fibras (colágeno e elástico); colágeno 30% do peso seco; grupos de colágeno por estrutura",
+   "porque": "A forma de agregação define o grupo",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    119
+   ]
+  },
+  {
+   "id": "F38p120",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 120",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Junqueira tab. 5.3: tipo I (tensão), II (pressão, cartilagem), III (órgãos expansíveis, argirófilo), IV (rede), VII (ancoragem); lisil oxidase e periodicidade de 64 nm",
+   "porque": "Cada tipo serve a uma exigência mecânica",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    120
+   ]
+  },
+  {
+   "id": "F38p121",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 121",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Junqueira figs. 5.15–5.17: fibrilas estriadas; tropocolágeno em tripla hélice que se sobrepõe em fibrilas, fibras e feixes",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "id": "F38p122",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 122",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: etapas da biossíntese (preprocolágeno, hidroxilação dependente de vitamina C, glicosilação, peptídios de registro mantêm o procolágeno solúvel); escorbuto e osteogênese imperfeita",
+   "porque": "Sem hidroxiprolina a tripla hélice fica instável",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "id": "F38p123",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 123",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira fig. 5.19: compartimentos intra e extracelular da síntese do colágeno, procolágeno peptidase e lisil oxidase",
+   "porque": "A polimerização só começa fora da célula",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "id": "F38p124",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 124",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Junqueira: renovação lenta pela colagenase; fibras de colágeno I birrefringentes, acidófilas (rosa na eosina, vermelhas no sirius red); reticulares finas, invisíveis no HE, pretas na prata",
+   "porque": "O arranjo paralelo das moléculas dá birrefringência",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "id": "F38p125",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 125",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Junqueira: reticulares PAS-positivas e argirófilas pelo alto teor de açúcar (6–12% de hexoses × 1% no colágeno I); abundantes em músculo liso, endoneuro e órgãos hematopoéticos",
+   "porque": "Mais açúcar ligado à fibra significa mais prata e mais PAS na coloração",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "id": "F38p126",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 126",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Junqueira figs. 5.22–5.23: rede de reticulares na adrenal pela prata; fibrilas reticulares finas × colágenas grossas ao ME",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "id": "F38p127",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 127",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: reticulares em órgãos que mudam de volume; sistema elástico em três estágios a partir das microfibrilas de fibrilina (oxitalânicas)",
+   "porque": "A fibrilina é o arcabouço onde a elastina se deposita",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    127
+   ]
+  },
+  {
+   "id": "F38p128",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 128",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Junqueira: elaunínicas e elásticas; oxitalânicas resistem à tração sem elasticidade; elastina com desmosina e isodesmosina; lâminas elásticas fenestradas; Marfan; substância fundamental lubrifica e é barreira",
+   "porque": "Ligações cruzadas tornam a elastina extensível",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    128
+   ]
+  },
+  {
+   "id": "F38p129",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 129",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Junqueira: GAGs (ácido urônico + hexosamina), todos sulfatados exceto o ácido hialurônico; proteoglicanos em escova, 80–90% carboidrato, ligam Na+ e água de solvatação; ligam fatores de crescimento",
+   "porque": "Grupos ácidos e sulfato atraem cátions e água",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    129
+   ]
+  },
+  {
+   "id": "F38p130",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 130",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Junqueira: síntese dos proteoglicanos no RER e Golgi; hialuronidase bacteriana facilita a invasão; glicoproteínas multiadesivas (fibronectina, laminina); integrinas ligam matriz e actina",
+   "porque": "Destruir o ácido hialurônico reduz a viscosidade que barra bactérias",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "id": "F38p131",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 131",
+   "bloco": "B3",
+   "tipo": "T5",
+   "saber": "Junqueira: estruturas da fibronectina e da laminina; fluido tissular semelhante ao plasma",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "id": "F38p132",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 132",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Junqueira figs. 5.32–5.34: laminina nas lâminas basais; integrina ligando matriz e actina",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "id": "F38p134",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 134",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Junqueira: frouxo (todos os elementos, fibroblastos e macrófagos, flexível) × denso (menos células, colágeno, resistente); não modelado (derme) × modelado (tendão, fibroblastos alinhados à força)",
+   "porque": "O fibroblasto orienta as fibras pela força",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "id": "F38p135",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 135",
+   "bloco": "B4",
+   "tipo": "T5",
+   "saber": "Junqueira: tendão com feixes primários e secundários e bainha com líquido semelhante ao sinovial",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "id": "F38p136",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 136",
+   "bloco": "B4",
+   "tipo": "T5",
+   "saber": "Junqueira: tecido elástico (ligamentos amarelos) e reticular (células reticulares em órgãos linfoides e hematopoéticos)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "id": "F38p137",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 137",
+   "bloco": "B4",
+   "tipo": "T5",
+   "saber": "Junqueira: tecido mucoso gelatinoso, rico em ácido hialurônico (geleia de Wharton do cordão umbilical)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "id": "F38p133",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 5, p. 133",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Junqueira: troca de fluido pelos capilares (pressão hidrostática × coloidosmótica) e edema",
+   "porque": "",
+   "fora": "não dado na aula: troca de fluido e edema são da fisiologia e da patologia; a aula só cita transporte como função",
+   "arquivo": "F38",
+   "paginas": [
+    133
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "sumário da aula",
+  "3": "figura dos quatro tecidos (tema da aula 01 de epitélio, sem conteúdo novo)",
+  "6": "micrografia de pele sem texto; o contraste frouxo × denso entra na L60",
+  "8": "repete L5 (características gerais)",
+  "10": "repete L9 (mesma figura, fibroblasto destacado)",
+  "27": "repete L11 (residentes × transitórias)",
+  "38": "repete L5 (características gerais, matriz destacada)",
+  "44": "repete L43 (síntese do colágeno, tripla hélice destacada)",
+  "54": "sumário da aula",
+  "56": "repete L55 (classificação, propriamente ditos destacados)",
+  "58": "micrografia de vilosidade sem texto (link do Yale); o frouxo da lâmina própria entra no item L57 e na prova F9 p. 8",
+  "65": "repete L63–L64 (denso não modelado × modelado)",
+  "66": "resumo: repete L4–L64",
+  "67": "bibliografia (referência declarada: Junqueira cap. 5)"
+ },
+ "paginas_sem_conteudo": {
+  "F8": {
+   "2": "outra aula: questões de epitélio (aula 01)",
+   "3": "outra aula: questões de epitélio (aula 01)",
+   "4": "outra aula: questões de epitélio (aula 01)"
+  },
+  "F9": {
+   "2": "outra aula: histogênese glandular (aula 01)",
+   "3": "outra aula: epitélio queratinizado (aula 01)",
+   "4": "outra aula: questões de epitélio (aula 01)",
+   "6": "outra aula: metástase (Interação epitélio-conjuntivo)"
+  },
+  "F5": {
+   "23": "início da aula de tecido adiposo (outra aula); a linha do tendão entra no item p. 22"
+  },
+  "F17": {},
+  "F18": {
+   "64": "título de seção (Tecido Conjuntivo)"
+  }
+ },
+ "trechos": {
+  "F5": "15-23",
+  "F8": "1-6",
+  "F9": "1-9",
+  "F17": "2-3",
+  "F18": "64-81",
+  "F21": "1-13",
+  "F33": "1-18",
+  "F38": "110-137"
+ }
+}

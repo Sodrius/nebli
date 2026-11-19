@@ -1,0 +1,966 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "O tecido adiposo como conjuntivo especializado em que o adipócito domina: de onde vem (célula mesenquimal → lipoblasto), os dois tipos e como reconhecê-los na lâmina (unilocular de gotícula única e núcleo achatado; multilocular de várias gotículas, núcleo central e muitas mitocôndrias); como o unilocular guarda e libera gordura (três origens do triglicerídeo, lipase lipoproteica no capilar, insulina × norepinefrina e lipase sensível a hormônio), suas funções e a função endócrina (leptina); obesidade hipertrófica × hiperplásica; e como o multilocular produz calor pela UCP-1, onde está e que ele existe no adulto.",
+ "onde_se_encaixa": "Terceira aula de histologia da UC02 (P2), logo depois do conjuntivo propriamente dito, de que é forma especializada; liga-se à bioquímica do metabolismo de lipídios e da cadeia respiratória, e à medula óssea amarela (hematopoese).",
+ "o_que_lembrar": "Unilocular × multilocular na lâmina e por quê; gotícula sem membrana e removida pelos solventes; lâmina basal e septos; três origens do triglicerídeo e LPL no capilar; insulina armazena, norepinefrina mobiliza; funções e ordem de mobilização; leptina; hipertrófica × hiperplásica; UCP-1 e calor; marrom no recém-nascido e no adulto; Myf5 e bege.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    1,
+    9
+   ],
+   "papel": "principio",
+   "titulo": "Definição, histogênese e classificação"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    10,
+    16
+   ],
+   "papel": "principio",
+   "titulo": "Unilocular: morfologia"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    17,
+    27
+   ],
+   "papel": "principio",
+   "titulo": "Unilocular: deposição e mobilização dos lipídios"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    28,
+    40
+   ],
+   "papel": "principio",
+   "titulo": "Unilocular: funções, distribuição e órgão endócrino"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    41,
+    43
+   ],
+   "papel": "exemplo",
+   "ilustra": "B4",
+   "titulo": "Unilocular e obesidade"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    44,
+    55
+   ],
+   "papel": "principio",
+   "titulo": "Multilocular: morfologia, termogênese e adulto"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    56,
+    58
+   ],
+   "papel": "resumo",
+   "titulo": "Diferenciação das linhagens, tabela-resumo e questões"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Tecido adiposo é forma especializada de conjuntivo em que predominam adipócitos; adipócitos isolados ou em grupos aparecem em todo conjuntivo frouxo",
+   "porque": "O estroma conjuntivo (fibras, vasos, nervos) continua entre as células; o adipócito só passou a dominar",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Histogênese: célula-tronco mesenquimal multipotente → fibroblasto ou lipoblasto; o lipoblasto acumula gotículas e vira adipócito unilocular (gotículas fundem-se) ou multilocular",
+   "porque": "Lipoblasto parece fibroblasto mas acumula gordura; a fusão das gotículas faz a célula unilocular",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Classificação: unilocular (amarelo/branco) × multilocular (marrom/pardo), pelo número de gotículas da célula",
+   "porque": "Uma gotícula guarda; várias gotículas e muitas mitocôndrias queimam",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Desenho: adipócito branco (uma gotícula LV, núcleo N achatado na borda) × marrom (várias gotículas, núcleo central, muitas mitocôndrias M)",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Unilocular: células grandes (50–150 µm), poliédricas no tecido por compressão, uma gotícula principal; ao ME há gotículas menores; nenhuma gotícula é envolta por membrana",
+   "porque": "A célula esférica fica poliédrica porque as vizinhas a comprimem; o lipídio fica em contato direto com o citosol",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Nos cortes comuns a gotícula é removida pelos solventes orgânicos, deixando um anel de citoplasma em volta de um espaço vazio; para ver o lipídio usa-se corte por congelação com Sudan",
+   "porque": "Álcool e xilol dissolvem o triglicerídio; a congelação evita os solventes",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "O unilocular tem septos de conjuntivo com vasos e nervos, de onde partem fibras reticulares (colágeno III) que sustentam os adipócitos; cada adipócito tem lâmina basal própria (BL)",
+   "porque": "Cada célula é ancorada individualmente, como um epitélio; os septos levam vasos e nervos a todas",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Função de reserva: triacilglicerol é armazenado sem água, com o dobro da densidade calórica de carboidratos e proteínas (9 × 4 kcal/g)",
+   "porque": "Por ser hidrofóbico, o lipídio não carrega água de hidratação, ao contrário do glicogênio",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Triacilglicerídeos viajam no sangue em lipoproteínas (quilomícron, VLDL)",
+   "porque": "Lipídio é insolúvel na água; a capa de proteína e fosfolipídio o carrega no plasma",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Origem 1: triglicerídeos da dieta chegam ao adipócito nos quilomícrons; a lipase lipoproteica do capilar libera ácidos graxos e glicerol, que entram e são reesterificados",
+   "porque": "Só ácidos graxos e glicerol atravessam a parede; a hidrólise é no capilar",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Origem 2: triglicerídeos feitos no fígado chegam como VLDL e sofrem a mesma lipase lipoproteica",
+   "porque": "Mesma enzima, outra lipoproteína",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Origem 3: o próprio adipócito sintetiza triglicerídeo a partir da glicose (lipogênese)",
+   "porque": "A glicose dá o glicerol-fosfato e o acetil-CoA dos ácidos graxos",
+   "fora": ""
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Lipogênese a partir da glicose é estimulada pela insulina e contrariada pelo glucagon",
+   "porque": "A insulina põe GLUT4 na membrana e sinaliza armazenar",
+   "fora": ""
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Lipólise: norepinefrina das terminações simpáticas → AMPc → lipase sensível a hormônio hidrolisa o triglicerídeo; ácidos graxos saem ligados à albumina e o glicerol vai ao fígado",
+   "porque": "Ácido graxo é insolúvel no plasma e precisa da albumina; o glicerol é solúvel",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Isolamento térmico: a gordura subcutânea tem baixa condutividade",
+   "porque": "Gordura conduz mal o calor, então a camada sob a pele retém o calor do corpo",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Panículo adiposo: camada subcutânea (hipoderme); no adulto sua distribuição é seletiva, regulada por hormônios sexuais e da adrenal (córtex)",
+   "porque": "Os hormônios decidem onde depositar, o que dá a modelação corporal",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Gordura subcutânea × visceral (mesentérica, omental, retroperitoneal)",
+   "porque": "A visceral é metabolicamente mais ativa e mais ligada a doença",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "A mobilização não é igual nos depósitos: primeiro subcutâneo, mesentério e retroperitônio; os coxins de mãos e pés resistem a longos jejuns",
+   "porque": "Os coxins têm papel mecânico, então o corpo os preserva",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "O tecido adiposo é órgão endócrino e imunológico: produz hormônios, fatores de crescimento e citocinas",
+   "porque": "As adipocinas comunicam o estoque de energia a outros órgãos",
+   "fora": ""
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Leptina: controle da composição corporal e do apetite, puberdade e reprodução, resposta imune, sensibilidade à insulina no músculo e fígado",
+   "porque": "A leptina é proporcional à massa de gordura e informa o hipotálamo sobre a reserva",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Funções do unilocular: reserva energética, isolamento térmico, proteção das vísceras, amortecimento (coxins), modelação corpórea, preenchimento e metabolismo (endócrino e imune)",
+   "porque": "Cada função decorre de onde a gordura está e do que o adipócito secreta",
+   "fora": ""
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Obesidade hipertrófica (adulto: adipócitos maiores, número fixo) × hiperplásica (criança: mais adipócitos); a superalimentação do recém-nascido prolifera precursores",
+   "porque": "No adulto quase não há novos adipócitos; na infância os precursores ainda se dividem",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Tecido adiposo magro tem macrófagos M2; no obeso infiltram macrófagos M1, com inflamação, menos adiponectina, mais leptina e TNF-α e resistência à insulina",
+   "porque": "O adipócito hipertrofiado atrai macrófagos inflamatórios cujas citocinas bloqueiam a sinalização da insulina",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Multilocular: várias gotículas lipídicas, mitocôndrias abundantes e vascularização abundante",
+   "porque": "A célula queima o próprio lipídio: precisa de muitas mitocôndrias, contato gotícula–mitocôndria e sangue para levar o calor",
+   "fora": ""
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Em humanos o multilocular tem localização bem determinada, sobretudo no recém-nascido (interescapular, pescoço, em torno dos grandes vasos)",
+   "porque": "O recém-nascido ainda não regula a temperatura pelo tremor",
+   "fora": ""
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Termogênese: norepinefrina → lipólise → oxidação dos ácidos graxos → calor",
+   "porque": "No marrom os ácidos graxos são oxidados na própria célula",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "A UCP-1 (termogenina) da membrana mitocondrial interna devolve os prótons à matriz sem passar pela ATP sintase: a energia vira calor, distribuído pela rede capilar",
+   "porque": "O gradiente de prótons é dissipado em vez de virar ATP",
+   "fora": ""
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B6",
+   "tipo": "T5",
+   "saber": "O estímulo nervoso no multilocular distribui sangue aquecido; termografia de morcego despertando da hibernação mostra o depósito quente",
+   "porque": "",
+   "fora": ""
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Acreditava-se que o multilocular só funcionasse nos primeiros meses; PET-CT mostrou função no adulto (sobe com o frio), perdida na obesidade",
+   "porque": "Adulto exposto ao frio ativa o marrom; o obeso tem menos marrom ativo",
+   "fora": ""
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Irisina, miocina do músculo em exercício (via PGC-1α), induz no branco um adipócito semelhante ao marrom, com UCP-1 (bege, 'browning')",
+   "porque": "O exercício acende a termogênese no próprio tecido branco",
+   "fora": ""
+  },
+  {
+   "id": "L56",
+   "fonte": "lamina",
+   "ref": "56",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Diferenciação: marrom vem de célula-tronco mesodérmica Myf5-positiva (mesma de onde vem o músculo; PRDM16, PGC-1α); branco de célula Myf5-negativa (PPARγ, C/EBP); o bege surge do pré-adipócito branco",
+   "porque": "As duas linhagens têm programas próprios: o marrom é parente do músculo",
+   "fora": ""
+  },
+  {
+   "id": "L57",
+   "fonte": "lamina",
+   "ref": "57",
+   "bloco": "B7",
+   "tipo": "T4",
+   "saber": "Tabela: branco (subcutâneo, mama, omento, mesentério, retroperitônio, órbita, medula; reserva, isolamento, hormônios; unilocular, 15–150 µm; PPARγ; sem UCP-1; pouca inervação) × marrom (recém-nascido e restos no adulto; calor; multilocular, 10–25 µm; PRDM16/PGC-1; UCP-1; muita inervação simpática)",
+   "porque": "Cada linha da tabela deriva de uma célula que guarda × outra que queima",
+   "fora": ""
+  },
+  {
+   "id": "L58",
+   "fonte": "lamina",
+   "ref": "58",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Questões V/F: é conjuntivo especializado na homeostase energética (V); é órgão endócrino (V); o pardo não tem função no adulto (F); produz hormônios mas não fatores de crescimento (F); branco e marrom de células diferentes (F); gotícula com membrana (F); mobilização influenciada por fatores neurais e hormonais (V); termogênese pela UCP (V); pardo induzível na termogênese adaptativa (V)",
+   "porque": "As falsas negam funções que a aula ensinou (marrom no adulto, fatores de crescimento) ou inventam membrana na gotícula",
+   "fora": ""
+  },
+  {
+   "id": "F8p1",
+   "fonte": "prova",
+   "ref": "P2 composta 108, p. 1",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "P2: correta = o metabolismo dos lipídios no tecido adiposo gera calor por termogênese; erradas: não importante na homeostase; branco e marrom de origens diferentes; marrom sem função no adulto; gotícula com membrana",
+   "porque": "A gotícula não tem membrana e o marrom funciona no adulto",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F8p5",
+   "fonte": "prova",
+   "ref": "P2 composta 108, p. 5",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "P2: figura A × B: A = adiposo branco, B = adiposo marrom; o tecido importante para a termogênese adaptativa é B (o marrom)",
+   "porque": "Reconhecer pelo número de gotículas e pela posição do núcleo",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F5p23",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 23",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Resumo P2: unilocular é amarelo pelos carotenos dissolvidos na gordura; forma o panículo, que muda com idade e hormônios; maior depósito de energia",
+   "porque": "O pigmento vem da dieta e se dissolve no lipídio",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "id": "F5p24",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 24",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Resumo P2: unilocular com lâmina basal, septos com fibras de colágeno III, grande vascularização, leptina e lipase lipoproteica; lipoblasto com gotículas que se fundem; multilocular pardo pela vascularização e mitocôndrias, sem crescimento no adulto, células poligonais com cristas longas",
+   "porque": "A cor parda vem dos citocromos das mitocôndrias e do sangue",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "id": "F5p25",
+   "fonte": "resumo",
+   "ref": "RESUMO_UC02_P2, p. 25",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Resumo P2: termogenina/UCP1 deixa os prótons voltarem sem ATP sintase; na histogênese do multilocular as células mesenquimais ficam epitelioides, como glândula endócrina cordonal, antes de acumular gordura",
+   "porque": "O arranjo epitelioide junto a capilares lembra glândula endócrina",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "id": "F19p1",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 1",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Monitoria: adiposo como conjuntivo especializado; célula-tronco mesenquimal → fibroblasto ou lipoblasto → adipócito; adipócito com núcleo periférico, lâmina basal, entre conjuntivo frouxo com vasos e nervos; multilocular com núcleos redondos e mais vasos, unilocular com núcleo achatado",
+   "porque": "A gotícula única empurra o núcleo",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F19p2",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 2",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Monitoria: reserva compacta por ser hidrofóbica; quilomícrons da dieta; LPL aderida ao endotélio hidrolisa e o adipócito reesterifica; VLDL do fígado; insulina estimula lipogênese; glucagon, adrenalina, cortisol e β-adrenérgicos estimulam a lipólise",
+   "porque": "Insulina armazena; os sinais de jejum e estresse mobilizam",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F19p3",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 3",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Monitoria: funções (isolamento, preenchimento na medula amarela, endócrina com leptina e resistência à leptina no obeso, imunológica, proteção mecânica, coxins, modelação corporal: visceral no homem, subcutânea na mulher)",
+   "porque": "Cada função vem do lugar onde o depósito está e do que o adipócito secreta",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F19p4",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 4",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Monitoria: marrom no recém-nascido, UCP1 dissipa energia como calor; involução com a idade; irisina do exercício forma tecido bege; obesidade hipertrófica × hiperplásica (até cerca de 5 anos)",
+   "porque": "O exercício induz UCP-1 no branco",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F19p5",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 5",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Monitoria Q1–Q4: há mais de um tipo de adiposo e ele tem outras funções (Q1 D incorreta); histogênese em lacunas; branco é bem vascularizado (falsa a afirmativa de pouca vascularização); três origens dos TAG, LPL e reesterificação",
+   "porque": "A reserva precisa de vasos para depositar e retirar",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F19p6",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 6",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria Q4–Q7: lipólise por norepinefrina e lipase sensível a hormônio; leptina proporcional à massa de gordura (b incorreta); mobilização diferente por depósito (d incorreta); hiperplásica tem efeito por toda a vida",
+   "porque": "Cada depósito tem prioridade própria na mobilização",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F19p7",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 7",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Monitoria Q8–Q9 e gabarito: marrom não está só no recém-nascido (b incorreta); termogênese em lacunas: norepinefrina, lipólise, oxidação, UCP-1, gradiente de prótons, H+, calor no lugar de ATP, rede capilar",
+   "porque": "A sequência do estímulo ao calor",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F19p8",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 8",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Monitoria prática: caracterizar células adiposas e classificar o tecido (figuras A–E)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F19p9",
+   "fonte": "monitoria",
+   "ref": "Monitoria Adiposo, p. 9",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Gabarito prático: A–C unilocular (tecido adiposo branco), D–F multilocular (tecido adiposo marrom)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F32p1",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia VI (simulado de adiposo), p. 1",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado 1–3: reconhecer adiposo branco (gotícula central, núcleo periférico, citoplasma fino) e marrom (eosinófilo pelas mitocôndrias, várias gotículas, núcleo central)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F32",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F32p2",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia VI (simulado de adiposo), p. 2",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado 4: branco com marrom ao redor, no mesmo campo",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F32",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F32p3",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia VI (simulado de adiposo), p. 3",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado 5–6: branco e marrom",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F32",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F32p4",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia VI (simulado de adiposo), p. 4",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado 7–9: marrom em volta de células brancas; branco com septo; marrom",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F32",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F32p5",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia VI (simulado de adiposo), p. 5",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado 10: reconhecer adiposo branco pela gotícula única e núcleo periférico",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F32",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F32p6",
+   "fonte": "exercicio",
+   "ref": "Questões de Histologia VI (simulado de adiposo), p. 6",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Gabarito: critérios de identificação; o marrom é eosinofílico por causa das mitocôndrias",
+   "porque": "Muitas mitocôndrias dão citoplasma rosa e granular",
+   "fora": "",
+   "arquivo": "F32",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F17p3",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 3",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Laminário: tecido adiposo unilocular com gotículas (G) e vasos (VS)",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F17p4",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 4",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Laminário: tecido adiposo multilocular, núcleos centrais e várias gotículas",
+   "porque": "",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F18p83",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 83",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: células-tronco mesenquimais multipotentes originam lipoblastos e fibroblastos; cada adipócito revestido individualmente por lâmina (basal)",
+   "porque": "Origem mesenquimal comum ao fibroblasto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "id": "F18p84",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 84",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Liao: amarelo (unilocular, adulto) × marrom (multilocular, recém-nascido, cor pelas mitocôndrias)",
+   "porque": "A cor parda vem das muitas mitocôndrias com citocromos e da rede de capilares",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "id": "F18p85",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 85",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Liao: unilocular poliédrico por compactação; gotículas menores ao ME; a gotícula não tem bicamada (não é vesícula), só envoltório proteico",
+   "porque": "Sem membrana, a lipase chega direto ao lipídio",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "id": "F18p86",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 86",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Liao: funções do unilocular (reserva sem água, três vias do TAG, isolamento, proteção, coxins, preenchimento da medula amarela, regulação endócrina e imune)",
+   "porque": "O lipídio sem água é reserva compacta, e a posição do depósito dá a função mecânica",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "id": "F18p87",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 87",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: depósitos subcutâneo e visceral; mobilização por norepinefrina, lipase sensível a hormônio, ácidos graxos na albumina",
+   "porque": "A visceral prejudica mais os órgãos",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    87
+   ]
+  },
+  {
+   "id": "F18p88",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 88",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Liao: multilocular com núcleo visível não achatado, muitas gotículas e mitocôndrias, muito vascularizado e inervado; encolhe com a idade",
+   "porque": "A inervação simpática direta liga o forno quando o corpo esfria",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "id": "F18p89",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 89",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Liao: UCP-1 desacopla o gradiente e gera calor no lugar de ATP; a vascularização distribui o calor",
+   "porque": "Prótons que voltam sem passar pela ATP sintase liberam a energia como calor",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "id": "F18p90",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 90",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Liao: o marrom também funciona no adulto (peso e glicemia), com perda de função na obesidade",
+   "porque": "O marrom ativo gasta ácido graxo e glicose; o obeso perde essa via de gasto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    90
+   ]
+  },
+  {
+   "id": "F18p91",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 91",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Liao: irisina do exercício induz UCP-1 no branco (browning), formando o bege",
+   "porque": "Uma miocina do exercício liga o programa termogênico no próprio branco",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "id": "F38p140",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 6, pdf 140",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Junqueira: adiposo é 20–25% do peso na mulher e 15–20% no homem; triglicerídeo rende 9,3 kcal/g × 4,1 do glicogênio; unilocular amarelo pelos carotenos da dieta; poliédrico por compressão; anel de citoplasma após os solventes; Sudan III em congelação; gotículas sem membrana; lâmina basal e vesículas de pinocitose; septos com fibras reticulares; vascularização muito abundante para o pouco citoplasma; ordem de mobilização dos depósitos",
+   "porque": "Mais capilar por volume de citoplasma que o músculo: a reserva precisa entrar e sair rápido",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    140
+   ]
+  },
+  {
+   "id": "F38p141",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 6, pdf 141",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: deposição e mobilização (quilomícron até 3 µm, 90% triglicerídeo; LPL produzida pelo adipócito e ligada ao endotélio; insulina acelera a síntese e a entrada de glicose; norepinefrina ativa a lipase sensível a hormônio; ácidos graxos na albumina, glicerol ao fígado); inervação simpática: no unilocular só nos vasos, no multilocular direto nas células; leptina (164 aminoácidos) age no hipotálamo diminuindo a ingestão e aumentando o gasto; lipoblasto parecido com fibroblasto, gotículas que se fundem",
+   "porque": "A inervação direta explica por que o marrom responde ao frio",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    141
+   ]
+  },
+  {
+   "id": "F38p142",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 6, pdf 142",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Junqueira: obesidade do adulto por mais triglicerídeo em cada adipócito, sem aumento de número; IMC; obesidade abdominal ligada a doenças; o multilocular é pardo pela vascularização e mitocôndrias ricas em citocromos",
+   "porque": "Mitocôndrias com citocromos têm cor avermelhada",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    142
+   ]
+  },
+  {
+   "id": "F38p143",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 6, pdf 143",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Junqueira: multilocular em local definido no feto e recém-nascido, não cresce, pouco no adulto; células menores, poligonais, muitas mitocôndrias de cristas longas; arranjo epitelioide junto a capilares; norepinefrina acelera lipólise e oxidação; termogenina (UCP1) dissipa o gradiente como calor; lipoma e lipossarcoma",
+   "porque": "Cristas longas = mais cadeia respiratória para oxidar",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "id": "F38p144",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 6, pdf 144",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: o calor aquece o sangue da rede capilar; despertar da hibernação; no humano a função se restringe aos primeiros meses; histogênese do multilocular por células mesenquimais epitelioides; não há neoformação após o nascimento nem transformação de um tipo no outro",
+   "porque": "O livro nega a transformação entre os tipos; a aula e a monitoria trazem o bege induzido pela irisina, achado mais recente",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    144
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "bibliografia (referência declarada: Junqueira cap. 6)",
+  "3": "sumário da aula",
+  "4": "título: forma especializada de conjuntivo (o conteúdo entra na L6)",
+  "5": "figura dos quatro tecidos (tema da aula 01, sem conteúdo novo)",
+  "8": "repete L9 (classificação)",
+  "11": "repete L12 (morfologia, acumulativa)",
+  "13": "repete L12 e L14 (acumulativa)",
+  "15": "repete L16 (lâmina basal, acumulativa)",
+  "19": "micrografias das lipoproteínas ao ME, sem texto (o transporte entra na L18)",
+  "21": "repete L20",
+  "23": "repete L24 (acumulativa)",
+  "26": "repete L24 (as três origens)",
+  "29": "repete L40 (lista acumulativa de funções)",
+  "30": "repete L40",
+  "32": "repete L40",
+  "35": "repete L40",
+  "36": "repete L40",
+  "39": "figura de órgãos-alvo das adipocinas, sem texto (entra na L37 e L38)",
+  "43": "charge sobre obesidade, sem conteúdo",
+  "44": "repete L9 (classificação)",
+  "46": "repete L45 com micrografias (a figura vai à L45)",
+  "48": "repete L47 (distribuição no recém-nascido)",
+  "49": "repete L47 e L50 (acumulativa)",
+  "53": "repete L47 (figura do feto) e L54"
+ },
+ "paginas_sem_conteudo": {
+  "F8": {
+   "2": "outra aula: questões de epitélio",
+   "3": "outra aula: questões de epitélio",
+   "4": "outra aula: questões de epitélio",
+   "6": "outra aula: conjuntivo",
+   "7": "outra aula: conjuntivo"
+  },
+  "F5": {
+   "23": "a primeira metade é do conjuntivo (tendões), o resto entra no item F5p23"
+  },
+  "F32": {
+   "7": "continuação do gabarito (itens 8–10), coberta por F32p6"
+  },
+  "F18": {
+   "82": "título de seção (Tecido Adiposo)"
+  },
+  "F19": {}
+ },
+ "trechos": {
+  "F5": "23-25",
+  "F8": "1-7",
+  "F17": "3-4",
+  "F18": "82-91",
+  "F19": "1-9",
+  "F32": "1-7",
+  "F38": "140-144"
+ }
+}

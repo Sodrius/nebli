@@ -1,0 +1,1881 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet revisor-autorais (subagente)",
+  "execucao": "2026-11-17 revisor-unico hi02 r1"
+ },
+ "plan_hash_revisado": "32133af05712a013",
+ "completude": [
+  {
+   "item": "F21 p.1 / L4",
+   "veredito": "falta",
+   "o_que_falta": "A lâmina 4 e a monitoria dão cinco funções; o organizador funcoes-org cobre três (suporte, armazenamento, transporte). Proteção e reparo/inflamação ficam numa frase de verso.",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>Connective tissue</b> also guards the body:<br><br>Shields adjacent tissues from damage: {{c1::protection}}<br>Fibroblasts and new vessels rebuild a wound: {{c1::repair}}<br>Resident and arriving immune cells act here: {{c1::inflammation}}</div> || verso: Repair and inflammation both depend on cells that live in the matrix and on its blood supply",
+   "resolucao": "aceita: card novo funcoes-protecao-org (proteção, reparo, inflamação)"
+  },
+  {
+   "item": "F38 p.120-121 / L42",
+   "veredito": "falta",
+   "o_que_falta": "Estriação transversal das fibrilas de colágeno a cada 64 nm ao microscópio eletrônico, pela sobreposição escalonada do tropocolágeno (Junqueira p.121, fig. 5.17; lâmina 42). Nenhum card diz o número nem o porquê.",
+   "proposta": "Text: In electron micrographs, collagen fibrils show cross-bands every {{c1::64}} nm because tropocollagen molecules overlap in a staggered array || Extra: The overlap and gap regions take up stain differently, giving light and dark bands<br>Lysyl oxidase cross-links lock this staggered packing",
+   "resolucao": "aceita: card novo colageno-64nm com eletromicrografia da lâmina 42"
+  },
+  {
+   "item": "F38 p.131-132 / L52",
+   "veredito": "falta",
+   "o_que_falta": "Laminina: a lâmina 52 e o resumo F5 p.22 dão fibronectina e laminina como glicoproteínas multiadesivas; só a fibronectina tem card (integrina-fibronectina).",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>Multiadhesive glycoproteins</b> of the matrix:<br><br>Binds collagen and cell integrins in connective tissue: {{c1::fibronectin}}<br>Anchors epithelial cells to the basal lamina: {{c1::laminin}}</div> || verso: Both have separate sites for cells, collagen and heparan sulfate",
+   "resolucao": "aceita: organizador novo glicoproteinas-org (fibronectina, laminina)"
+  },
+  {
+   "item": "F5 p.19 / F38 p.124",
+   "veredito": "falta",
+   "o_que_falta": "Renovação lenta do colágeno e degradação iniciada por colagenases (resumo F5 p.19 'Ps'; Junqueira p.124); só aparece como pista no verso do cofator zinco do compartilhado.",
+   "proposta": "Text: Collagen is renewed slowly because it is very stable, and its degradation starts when {{c1::collagenases}} cut the molecule || Extra: Other proteases then finish the job",
+   "resolucao": "aceita: card novo colagenase"
+  },
+  {
+   "item": "F5 p.18 / F38 p.118",
+   "veredito": "falta",
+   "o_que_falta": "Sinais da inflamação (vermelhidão, edema, calor, dor, perda de função) e o mecanismo vascular, no resumo F5 p.18 e no Junqueira p.118; o card infiltrado só trata aguda × crônica.",
+   "proposta": "Text: When mast-cell histamine makes venules leaky, plasma leaves the vessels and the tissue swells: {{c1::edema}} || Extra: Vasodilation adds redness and heat<br>Pain and loss of function complete the five classic signs",
+   "resolucao": "aceita: card novo edema"
+  },
+  {
+   "item": "F5 p.21 / F38 p.130",
+   "veredito": "falta",
+   "o_que_falta": "Síntese dos proteoglicanos: eixo proteico no RER, cadeias de GAG iniciadas no RER e terminadas e sulfatadas no Golgi (resumo F5 p.21; Junqueira p.130). Explica o sulfato que torna a matriz aniônica e hidrófila.",
+   "proposta": "Text: Proteoglycan chains are started in the rough endoplasmic reticulum and finished and sulfated in the {{c1::Golgi}}, which gives the matrix its negative charge || Extra: The protein core is made entirely in the rough endoplasmic reticulum",
+   "resolucao": "aceita: card novo proteoglicano-golgi"
+  },
+  {
+   "item": "F38 p.124 / F21 p.9 / F33 p.11",
+   "veredito": "falta",
+   "o_que_falta": "Fibras colágenas grossas são acidófilas (rosa na eosina), em contraste com as reticulares invisíveis no H&E; é o que as questões práticas cobram (F21 prática, F33 Q18-Q21). O IO só diz resistência à tração.",
+   "proposta": "Text: In H&E, thick type I collagen fibers stain {{c1::pink}} with eosin, so they are called acidophilic, while thin reticular fibers are invisible || Extra: Reticular fibers need silver to show up",
+   "resolucao": "aceita: card novo colageno-acidofilo, com a correção da segunda passada (lacuna em acidophilic)"
+  },
+  {
+   "item": "L21 / F38 p.114",
+   "veredito": "falta",
+   "o_que_falta": "Célula epitelioide (macrófagos que se agrupam sem fundir, só em condições patológicas) está na lâmina 21 e no Junqueira p.114; ausente do card da célula gigante.",
+   "proposta": "Acrescentar ao verso de celula-gigante: Macrophages that only cluster, without fusing, look epithelial and are called epithelioid cells",
+   "resolucao": "aceita: célula epitelioide acrescentada ao verso de celula-gigante"
+  },
+  {
+   "item": "F21 p.11 / L35",
+   "veredito": "falta",
+   "o_que_falta": "Reconhecer linfócito na prática (F21 prática 3D) e na lâmina 35: só há a linha de texto no leucocitos-org, sem figura; o IO de neutrófilo, eosinófilo e linfócito não existe no deck.",
+   "proposta": "Text: Small cells with a round, dark nucleus and a thin rim of cytoplasm, as in this section, are {{c1::lymphocytes}}<br><img figura da lâmina 35> || Extra: They are the only leukocytes that return to the blood",
+   "resolucao": "aceita: card novo linfocito-id com a figura da lâmina 35"
+  },
+  {
+   "item": "L32 / L34",
+   "veredito": "falta",
+   "o_que_falta": "Basófilo e monócito (lâminas 32 e 34) não aparecem em nenhum card próprio.",
+   "proposta": "Text: The granulocytes of connective tissue are neutrophil, eosinophil and {{c1::basophil}}, and the agranulocytes are lymphocyte and {{c1::monocyte}} || Extra: Granulocytes have specific granules, agranulocytes do not",
+   "resolucao": "aceita: card novo granulocitos-agranulocitos (basófilo e monócito)"
+  },
+  {
+   "item": "F8 p.1 / F9 p.8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "'Células sem junções' entra pelo verso novo de matriz-abundante; 'matriz escassa' do denso, pelo verso de denso-funcao.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "L5, L9, L11, L12-L16, L18-L20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "Conferidos contra a lâmina e o resumo F5 p.15-16: cada item tem card que faz reconstruir a relação (mesênquima local × medula, residentes × transitórias, fibroblasto × fibrócito, fagocitose em etapas).",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F5 p.15-22 (amostra p.17, p.19, p.20)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "Mastócito (histamina, heparina, ECF, IgE), plasmócito e linfócitos B/T/NK, síntese do colágeno em etapas e os três estágios do sistema elástico: tudo tem item na lista; o estágio elaunínico entra pela correção de sistema-elastico.",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F21 p.1-8 (monitoria)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "Questões teóricas Q1-Q10 conferidas: a divergência das microfibrilas está no verso de sistema-elastico e o gabarito 'fibras cartilagíneas' do simulado F33 não foi copiado para nenhum card (as fibras são colágenas; ok).",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F33 p.1-18 e F8/F9 (amostra)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "Leituras de lâmina (frouxo, denso modelado e não modelado, fibroblasto, reticular pela prata, elástica, célula gigante) têm card com figura ou IO; paginas_sem_conteudo de F8 p.2-4, F9 p.2-4 e p.6 conferidas: são de epitélio e metástase, nada de conjuntivo próprio que falte (a integrina da F9 p.6 já está no card integrina-fibronectina).",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F38 p.110-137 (amostra p.113, 116, 128, 133)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "Mastócito do conjuntivo (heparina) × da mucosa (condroitina) e Marfan ficam fora com motivo aceitável (lateral/clínica); p.133 corretamente fora.",
+   "resolucao": "ok, nada a fazer"
+  }
+ ],
+ "cards": [
+  {
+   "key": "funcoes-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Lista de três funções cujas linhas são quase sinônimos da lacuna (keeping shape/support, holding/storage, medium/transport): lacuna fácil e card que só enumera, sem o porquê. A lâmina 4 dá cinco funções; proteção e reparo/inflamação ficam só numa frase de verso (ver completude F21 p.1).",
+   "padroes": [
+    "nao-ensina",
+    "lacuna-ruim",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Connective tissue</b> functions:<br><br>Resists load so organs keep their shape: {{c1::support}}<br>Binds ions and growth factors in its matrix: {{c1::storage}}<br>Lets nutrients and wastes pass between blood and cells: {{c1::transport}}</div>",
+   "verso": "Its abundant matrix is the scaffold, the reservoir and the route between blood and cells<br>It also protects neighbors and takes part in repair and inflammation, since fibroblasts and immune cells live in it",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "64570a20188dfc77ee8b6500e34ff0a9617654d0222bc7f530885dcdaa42dda9",
+    "clareza": "Contexto claro (funções do conjuntivo); cada linha traz um verbo concreto (resiste à carga, liga íons, deixa passar nutrientes) e o alvo é o nome da função.",
+    "lacunas": [
+     {
+      "resposta": "support",
+      "pista": "Resists load so organs keep their shape",
+      "alternativa": "protection",
+      "porque_nao": "'Protection' não resiste à carga nem mantém a forma dos órgãos; a linha descreve o papel mecânico, que é o suporte."
+     },
+     {
+      "resposta": "storage",
+      "pista": "Binds ions and growth factors in its matrix",
+      "alternativa": "transport",
+      "porque_nao": "Transportar é mover substâncias; a linha diz que íons e fatores ficam retidos na matriz, ou seja, armazenados."
+     },
+     {
+      "resposta": "transport",
+      "pista": "Lets nutrients and wastes pass between blood and cells",
+      "alternativa": "support",
+      "porque_nao": "O verbo 'pass between blood and cells' descreve troca de substâncias, não sustentação mecânica, então só o transporte cabe."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Connective tissue",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "matriz-abundante",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Resposta visível: a frente repete 'matrix' (lint) e a lacuna é 'extracellular matrix'; a frase é tautológica (cells in a matrix, so the tissue is matrix) e não diz por que as células ficam afastadas. A prova F8 p.1 também cobra 'células sem junções', que nenhum card diz.",
+   "padroes": [
+    "resposta-visivel",
+    "nao-ensina",
+    "escrita"
+   ],
+   "frente": "<b>Connective tissue</b> cells sit far apart because they secrete abundant {{c1::extracellular matrix}}, made of fibers and ground substance, unlike epithelial cells, which touch",
+   "verso": "It is also vascularized, and its vessels nourish the avascular epithelium above<br>Its cells have no junctions with each other, unlike epithelial cells",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "8732d1fa3c53c7402d88eff94752ece29480941beba103b0cc5d774b48bbed91",
+    "clareza": "Contexto e contraste claros (células afastadas porque secretam matriz, ao contrário do epitélio); o alvo é a matriz extracelular, nomeada pela composição.",
+    "lacunas": [
+     {
+      "resposta": "extracellular matrix",
+      "pista": "made of fibers and ground substance",
+      "alternativa": "collagen",
+      "porque_nao": "Colágeno é só um tipo de fibra; a frente diz fibras e substância fundamental juntas, que é a matriz como um todo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Connective tissue",
+       "funcao": "Fixa o universo (conjuntivo) para o aluno contrastar com as células epiteliais que se tocam no fim da frase"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "mesenquima",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Origem local (mesenquimal) × medula no verso; lacuna de 1 palavra no nome que se decora, figura do Junqueira focal e legível. Sobrepõe-se ao compartilhado 1794420113380 (mesênquima dá o conjuntivo), mas a relação é a inversa e traz a lista de linhagens: pode conviver.",
+   "resolucao": "ok; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "revisao_feedback": {
+    "sha256": "bbd144b112cd54bf8fd3745b8d55986e08fba44110fb2dfd957b02af079fcf81",
+    "clareza": "Contexto claro (origem local das células do conjuntivo no tecido embrionário); a célula-mãe é nomeada como a indiferenciada do conjuntivo embrionário, o mesênquima.",
+    "lacunas": [
+     {
+      "resposta": "mesenchymal",
+      "pista": "embryonic connective tissue",
+      "alternativa": "stem",
+      "porque_nao": "'Stem cell' não é a célula do conjuntivo embrionário; a pista aponta a célula do tecido mesenquimal, que dá o adjetivo mesenquimal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "locally",
+       "funcao": "Destaca 'locally', que opõe a origem local dessas células à origem na medula dos macrófagos citada no verso"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "residentes-transitorias",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 29 palavras e ponto e vírgula implícito; as duas ideias cabem em duas frases curtas.",
+   "padroes": [
+    "tamanho"
+   ],
+   "frente": "<b>Fibroblasts, macrophages and mast cells</b> stay in connective tissue and are {{c1::resident}}. <b>Leukocytes and plasma cells</b> arrive from blood for defense and are {{c1::transient}}.",
+   "verso": "Transient cells cross the vessel wall by diapedesis when the tissue is attacked<br><br><img src=\"hi02-celulas-conjuntivo.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "9aca54b088d2a1182143c9031bc8282e387c58533ea279840c8e99b615febace",
+    "clareza": "Agentes concretos (fibroblastos, macrófagos, mastócitos × leucócitos, plasmócitos) e a ação que separa os grupos: ficar × chegar do sangue.",
+    "lacunas": [
+     {
+      "resposta": "resident",
+      "pista": "stay",
+      "alternativa": "permanent",
+      "porque_nao": "'Permanent' é sinônimo de 'resident' pelo sentido, e não de outro grupo; a pista 'stay in connective tissue' basta e o par resident × transient é o vocabulário da aula."
+     },
+     {
+      "resposta": "transient",
+      "pista": "arrive from blood",
+      "alternativa": "resident",
+      "porque_nao": "Os que chegam do sangue para defesa são o oposto dos que ficam; 'resident' fica excluído pelo verbo 'arrive'."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stay",
+       "funcao": "Destaca o verbo que define as residentes: ficam no tecido, o que conduz à palavra resident"
+      },
+      {
+       "trecho": "arrive from blood",
+       "funcao": "Destaca a origem sanguínea das transitórias, o traço que leva à palavra transient"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "fibrocito",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 32 palavras e o porquê (pouca síntese, poucas organelas) está só no verso; o IO do Kenhub repete a frase 'reativa na cicatrização'.",
+   "padroes": [
+    "tamanho",
+    "verso"
+   ],
+   "frente": "With little protein to export, a resting <b>fibroblast</b> shrinks: small, dark, elongated nucleus and little rough endoplasmic reticulum make it a {{c1::fibrocyte}}",
+   "verso": "It turns back into an active fibroblast during wound repair<br><br><img src=\"hi02-fibrocito.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "9675d2330d725a97b396fccd59504cee50af79465c8664dcc3a4c4d41abc6bf4",
+    "clareza": "Contexto e mecanismo claros (pouca proteína a exportar, célula encolhe), com traços de núcleo e RER; o alvo é o nome da forma em repouso.",
+    "lacunas": [
+     {
+      "resposta": "fibrocyte",
+      "pista": "small, dark, elongated nucleus",
+      "alternativa": "myofibroblast",
+      "porque_nao": "O miofibroblasto é ativo e rico em actina; a frente descreve célula em repouso com núcleo pequeno, escuro e alongado, o fibrócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "resting",
+       "funcao": "Destaca 'resting', o traço que separa o fibrócito do fibroblasto ativo e conduz ao nome da lacuna"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "fibroblasto-ativo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Exportar colágeno e substância fundamental explica o citoplasma basófilo; lacuna única no fim; figura com setas F focal. No limite de tamanho (27 palavras).",
+   "resolucao": "ok; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "revisao_feedback": {
+    "sha256": "f9f381b289402a4847880025aa8db36493dd1cef1a461b0d24e3510184dbee6a",
+    "clareza": "Causa e efeito claros (RER para exportar colágeno, logo o citoplasma capta hematoxilina); o alvo é o adjetivo tintorial.",
+    "lacunas": [
+     {
+      "resposta": "basophilic",
+      "pista": "takes up",
+      "alternativa": "granular",
+      "porque_nao": "'Granular' descreve o aspecto, não a coloração; a pista diz que capta hematoxilina, corante básico, o que define citoplasma basófilo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hematoxylin",
+       "funcao": "Destaca a hematoxilina, o corante básico cuja afinidade define o citoplasma basófilo da lacuna"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "miofibroblasto",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Actina e miosina explicam a contração; 'fibroblasts … myofibroblasts' repete a raiz mas a frente acrescenta a relação (cadeia causal aceita por Davi, como HDAC). Conceito não visual, sem figura é aceitável.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "3a6edb9744cec59cebde243f6f9aa2ecf1c799871b2eac28a28dfecfeabe507d",
+    "clareza": "Agente (miofibroblasto), ação (puxar as bordas da ferida) e mecanismo (filamentos contráteis como no músculo) concretos; o alvo é o par actina e miosina.",
+    "lacunas": [
+     {
+      "resposta": "actin and myosin",
+      "pista": "like muscle",
+      "alternativa": "tubulin and kinesin",
+      "porque_nao": "Microtúbulos e cinesina transportam cargas e não contraem como o músculo; a pista 'contractile ... like muscle' aponta os filamentos de actina e miosina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "wound repair",
+       "funcao": "Destaca o reparo da ferida, o contexto em que o fibroblasto se torna contrátil e puxa as bordas"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "corante-vital",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Lacuna em verbo ('phagocytose') que a própria frase completa (macrófago + corante + armazena): o que se decora é a célula que o corante marca. Figura boa (grânulos azuis perto do ducto), mas com título 'ÁCINOS PANCREÁTICOS' e 'DP' da fonte.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "After injection of a <b>vital dye</b> such as trypan blue, cells that store it as <u>blue cytoplasmic granules</u> are {{c1::macrophages}}",
+   "verso": "They phagocytose the dye, so it marks them in the tissue<br>Blue granules beside the pancreatic duct show them here<br><br><img src=\"hi02-corante-vital.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "fbb1c3f92b09036832219b3b6f54dfe1ef65f96aba7f9c1e993383c164dc66f9",
+    "clareza": "Agente (corante vital injetado), ação (armazenar em grânulos azuis) e alvo (a célula que o guarda) estão concretos.",
+    "lacunas": [
+     {
+      "resposta": "macrophages",
+      "pista": "cells that store it as",
+      "alternativa": "neutrophils",
+      "porque_nao": "Neutrófilos não armazenam o corante em grânulos azuis no citoplasma no conjuntivo; a pista descreve célula que o retém, o macrófago."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "vital dye",
+       "funcao": "Destaca o corante vital, o estímulo que o aluno associa à célula que o fagocita"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "fagocitose",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Verso com ponto e vírgula (regra de Davi). Frente é boa: receptor, pseudópodes, fagossomo, lisossomo.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "A <b>macrophage</b> binds a bacterium with surface receptors, engulfs it with pseudopods and forms a {{c1::phagosome}} that fuses with lysosomes to digest it",
+   "verso": "Its cytoplasm is full of lysosomes, endosomes and vacuoles<br>It can be fixed in one place or wandering<br><br><img src=\"hi02-fagocitose.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "99e3c4bcc50a2e3958677cf72e3be01b3eef4a417ddd318ada19dac2bf7beb13",
+    "clareza": "Sequência concreta (receptor, pseudópodes, fagossomo, lisossomo); o alvo é o produto da fagocitose.",
+    "lacunas": [
+     {
+      "resposta": "phagosome",
+      "pista": "engulfs it with pseudopods",
+      "alternativa": "lysosome",
+      "porque_nao": "O lisossomo aparece depois, quando o vacúolo se funde; a lacuna é a estrutura formada ao englobar a bactéria, o fagossomo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "macrophage",
+       "funcao": "Destaca o macrófago, a célula do processo, que situa a cadeia de etapas"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "celula-gigante",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Partícula grande demais → fusão em célula gigante; figura real sem rótulo, na frente, focal; lacuna de 3 palavras no nome. Só falta a célula epitelioide da lâmina 21 (ver completude).",
+   "resolucao": "ok",
+   "conferencia_pos": "aplicado ok; epitelioide entrou no verso",
+   "revisao_feedback": {
+    "sha256": "77f85895b0cfbe8994f530135010ed44b0d8b8442bdb59689380e09978945398",
+    "clareza": "Contexto claro (partícula grande demais para um macrófago) e ação (macrófagos se fundem); o alvo é a célula resultante.",
+    "lacunas": [
+     {
+      "resposta": "multinucleated giant cell",
+      "pista": "macrophages that fuse into a",
+      "alternativa": "epithelioid cell",
+      "porque_nao": "A célula epitelioide é agrupamento sem fusão; a frente diz que os macrófagos se fundem, o que dá a célula gigante multinucleada."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "too large",
+       "funcao": "Destaca a causa (partícula grande demais), a condição que desencadeia a fusão e conduz à resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "mastocito-metacromasia",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Sulfatação dos GAGs explica a metacromasia; lacuna única no fim; a figura mostra mastócitos com grânulos e é focal. Coerente com o Junqueira p.116.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "ec3ba47c3f4192923de89357a8713b8fb139f72f8bd29c8f07d1df46bf5eb1b1",
+    "clareza": "Causa e efeito claros (GAGs sulfatados mudam a cor do corante básico); o alvo é o nome do fenômeno.",
+    "lacunas": [
+     {
+      "resposta": "metachromasia",
+      "pista": "turn a blue basic dye purple",
+      "alternativa": "basophilia",
+      "porque_nao": "Basofilia é afinidade pelo corante básico, sem mudar a cor dele; a frente descreve a mudança de azul para púrpura, que é a metacromasia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Mast cell",
+       "funcao": "Destaca o mastócito, a célula cujos grânulos mudam a cor do corante"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "mastocito-mediadores-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta visível: 'Calls eosinophils to the site' → lacuna 'eosinophil chemotactic factor' (lint: raiz 'eosinophil' na frente). Heparin é inferível, mas o card ensina o conteúdo certo (grânulos pré-formados; leucotrienos no verso, de acordo com o Junqueira).",
+   "padroes": [
+    "resposta-visivel",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Mast cell</b> granule contents:<br><br>Makes venules leaky: {{c1::histamine}}<br>Anticoagulant glycosaminoglycan: {{c1::heparin}}<br>Draws pink-granulated leukocytes to the site: {{c1::eosinophil chemotactic factor}}</div>",
+   "verso": "Eosinophils later inactivate the histamine<br>Leukotrienes are made on demand from membrane lipids, not stored",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "44fc324116b6fe31ac48dd11bf48f6b1bbb866174dcf5c57cc7de1712e9a274d",
+    "clareza": "Contexto claro (conteúdo dos grânulos do mastócito) e uma função concreta por linha.",
+    "lacunas": [
+     {
+      "resposta": "histamine",
+      "pista": "Makes venules leaky",
+      "alternativa": "leukotrienes",
+      "porque_nao": "Leucotrienos não ficam estocados nos grânulos e o título é conteúdo dos grânulos; a linha pede o mediador pré-formado que torna vênulas permeáveis."
+     },
+     {
+      "resposta": "heparin",
+      "pista": "Anticoagulant glycosaminoglycan",
+      "alternativa": "chondroitin sulfate",
+      "porque_nao": "O sulfato de condroitina é GAG, mas o anticoagulante clássico dos grânulos é a heparina."
+     },
+     {
+      "resposta": "eosinophil chemotactic factor",
+      "pista": "Draws pink-granulated leukocytes to the site",
+      "alternativa": "histaminase",
+      "porque_nao": "Histaminase é a enzima dos eosinófilos; o fator do mastócito é o que os atrai."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Mast cell",
+       "funcao": "Destaca o mastócito, a célula dona dos grânulos, que fixa o universo das três linhas"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "adipocito",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Descritivo e de resposta evidente (lipid droplet → adipocyte), conceito visual sem figura (a lâmina 25 e a prática F21 p.11 F têm figura); o verso só diz que há vascularização. Pelo menos: frente pelo mecanismo, figura da L25 no verso e verso sem ponto e vírgula.",
+   "padroes": [
+    "imagem",
+    "nao-ensina",
+    "resposta-visivel"
+   ],
+   "frente": "In the <b>adipocyte</b>, a single {{c1::lipid droplet}} fills the cell, leaving a thin rim of cytoplasm and pushing the flattened nucleus to the edge",
+   "verso": "Adipocytes are richly vascularized, so each one lies next to a capillary<br><br><img src=\"hi02-adipocitos.png\" style=\"width:100%;max-width:850px;height:auto\"> (figura nova: recorte da lâmina 25 de fontes/slides.pdf)",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok; figura nova focal (adipócitos, rótulos C, N, V sem legenda no card: leve, aceitável)",
+   "revisao_feedback": {
+    "sha256": "68573f4f1970ef25df8fa179a50cb4afa648c080d71bbeef87a3c5256f7e34c2",
+    "clareza": "Contexto e estrutura claros (adipócito, uma gota ocupa a célula, núcleo achatado na borda); o alvo é a gota lipídica.",
+    "lacunas": [
+     {
+      "resposta": "lipid droplet",
+      "pista": "leaving a thin rim of cytoplasm",
+      "alternativa": "glycogen",
+      "porque_nao": "O glicogênio não forma uma gota única que empurra o núcleo; a frente descreve o conteúdo lipídico das gotas do adipócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "adipocyte",
+       "funcao": "Destaca o adipócito, a célula do universo da frase"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "infiltrado-agudo-cronico",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura com 139 px de altura no celular (três painéis lado a lado, 2130x759): ilegível; o painel C (eosinófilos) não serve à frente. As duas lacunas acute/chronic no mesmo índice são oposto de oposto (leech, ver risco).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "An infiltrate of <b>neutrophils</b> marks {{c1::acute}} inflammation, whereas plasma cells, lymphocytes and macrophages mark {{c1::chronic}} inflammation",
+   "verso": "Cells arrive in sequence: neutrophils within hours, plasma cells when the injury persists<br><br>(figura: empilhar os painéis A e B em largura total, sem o painel C)",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; depois da segunda passada: painéis A e B lado a lado, recortados ao centro: cerca de 310 px de altura a 390 px de largura; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "figura agora legível, mas A sobre B dá cerca de 840 px de altura no celular (710x1530): leve, reduzir a largura (p.ex. 70%) ou recortar cada painel em faixa mais baixa para caber sem rolar",
+   "revisao_feedback": {
+    "sha256": "84820576b107b183c2570523d2d4319797f5e010a3c0aef3d03297efa80a0de2",
+    "clareza": "Contexto claro (tipo de infiltrado na inflamação) com a pista de tempo na frente (persistem por semanas); as duas lacunas agora formam um só índice.",
+    "lacunas": [
+     {
+      "resposta": "acute",
+      "pista": "neutrophils",
+      "alternativa": "chronic",
+      "porque_nao": "Neutrófilos dominam nas primeiras horas, a inflamação aguda; 'chronic' fica excluído por esse tipo celular."
+     },
+     {
+      "resposta": "chronic",
+      "pista": "persist for weeks",
+      "alternativa": "granulomatous",
+      "porque_nao": "Persistir por semanas com plasmócitos e linfócitos é a inflamação crônica; 'granulomatous' é um padrão específico, não o termo geral da lâmina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neutrophils",
+       "funcao": "Destaca os neutrófilos, o tipo celular que identifica a inflamação aguda"
+      },
+      {
+       "trecho": "plasma cells",
+       "funcao": "Destaca os plasmócitos, o tipo celular que identifica a inflamação crônica"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "plasmocito",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Exportar anticorpos explica citoplasma basófilo e Golgi; lacuna 'Golgi' no fim, figura com setas focal e legível. 30 palavras, no limite; 'derived from B lymphocytes' já está no linfocitos-org e no compartilhado.",
+   "resolucao": "ok; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "revisao_feedback": {
+    "sha256": "999e1186f841246a12986e46ab19ccb77d9f230828125e6e5a9d0f10dbbf7745",
+    "clareza": "Causa e efeito claros (exporta anticorpos, citoplasma basófilo, RER); a pista 'finished and packaged' fecha a organela da lacuna.",
+    "lacunas": [
+     {
+      "resposta": "Golgi",
+      "pista": "where antibodies are finished and packaged",
+      "alternativa": "centrosome",
+      "porque_nao": "O centrossomo não completa nem empacota anticorpos; terminar e empacotar proteínas secretadas é função do Golgi."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Plasma cells",
+       "funcao": "Destaca os plasmócitos, o sujeito, que situa a célula antes do mecanismo de exportação"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "fagocitario-mononuclear-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Lista de nomes por tecido sem o fio que a explica (um monócito só) e verso com ponto e vírgula; o título deve carregar o porquê.",
+   "padroes": [
+    "organizador",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Monocyte-derived phagocytes</b> change name by tissue:<br><br>Lining liver sinusoids: {{c1::Kupffer}} cells<br>In the central nervous system: {{c1::microglia}}<br>Fused on bone surfaces: {{c1::osteoclasts}}</div>",
+   "verso": "All come from monocytes<br>In the skin they are Langerhans cells",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "9089ee94d73063e87a625601584d3c2ab6fa66eb8c6b8c0ab47f9bfe1a7c14b3",
+    "clareza": "Contexto claro (fagócitos derivados do monócito, nomeados por tecido) e uma localização concreta por linha.",
+    "lacunas": [
+     {
+      "resposta": "Kupffer",
+      "pista": "Lining liver sinusoids",
+      "alternativa": "Ito cells",
+      "porque_nao": "As células de Ito armazenam vitamina A; o título pede fagócito derivado do monócito, que no sinusoide hepático é a célula de Kupffer."
+     },
+     {
+      "resposta": "microglia",
+      "pista": "In the central nervous system",
+      "alternativa": "astrocytes",
+      "porque_nao": "Astrócitos não derivam de monócitos nem fagocitam como macrófago residente; a linha pede o fagócito do SNC."
+     },
+     {
+      "resposta": "osteoclasts",
+      "pista": "Fused on bone surfaces",
+      "alternativa": "osteoblasts",
+      "porque_nao": "Osteoblastos não se fundem nem são fagócitos; a fusão na superfície óssea é do osteoclasto."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Monocyte-derived phagocytes",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta (um monócito, nomes por tecido)"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "leucocitos-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Critério visível em cada linha (núcleo multilobulado, grânulos rosa, núcleo redondo); 3 lacunas; figura A/B de neutrófilos e eosinófilos focal. Basófilo e monócito ficam fora (completude, leve).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "3689fd63b2e04d6bf57c2f7b8a5b7e81ba761c8a153673afa7a361c0af7a237e",
+    "clareza": "Contexto claro (leucócitos no conjuntivo) e um traço morfológico ou funcional por linha, que identifica cada célula.",
+    "lacunas": [
+     {
+      "resposta": "neutrophil",
+      "pista": "Multilobed nucleus, first in acute inflammation",
+      "alternativa": "eosinophil",
+      "porque_nao": "O eosinófilo também é lobulado, mas é o segundo, atraído pelo mastócito; 'first in acute inflammation' é do neutrófilo."
+     },
+     {
+      "resposta": "eosinophil",
+      "pista": "Pink granules, called in by mast cells",
+      "alternativa": "neutrophil",
+      "porque_nao": "Neutrófilos não têm grânulos rosa característicos e não são chamados pelo fator do mastócito."
+     },
+     {
+      "resposta": "lymphocyte",
+      "pista": "Round dark nucleus, thin rim of cytoplasm",
+      "alternativa": "plasma cell",
+      "porque_nao": "O plasmócito tem núcleo excêntrico e citoplasma abundante; núcleo redondo escuro com pouco citoplasma é o linfócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Leukocytes",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "linfocitos-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Sigla NK sem o nome por extenso em lugar nenhum do card (lint); B e T são lacunas de uma letra, mas a função em cada linha as distingue.",
+   "padroes": [
+    "contexto-sigla",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Lymphocytes</b> by response:<br><br>Become plasma cells, humoral: {{c1::B}} cells<br>Kill virus-infected cells, cellular: {{c1::T}} cells<br>Kill tumor cells without prior priming: {{c1::NK}} cells</div>",
+   "verso": "NK means natural killer: innate, no prior stimulus needed<br>Lymphocytes are the only leukocytes that return to the blood",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "77916abf2776a8602c26c85ed7a6a91aade14e5608ca67014e830450fbbb82a7",
+    "clareza": "Contexto claro (linfócitos por tipo de resposta); a linha dos T agora exige ativação prévia, que a separa das NK.",
+    "lacunas": [
+     {
+      "resposta": "B",
+      "pista": "Become plasma cells, humoral",
+      "alternativa": "T",
+      "porque_nao": "Só os linfócitos B se diferenciam em plasmócitos na resposta humoral."
+     },
+     {
+      "resposta": "T",
+      "pista": "Kill virus-infected cells after priming, cellular",
+      "alternativa": "NK",
+      "porque_nao": "'After priming' exclui as NK, que matam sem ativação prévia, e a linha seguinte confirma isso."
+     },
+     {
+      "resposta": "NK",
+      "pista": "Kill tumor cells without prior priming",
+      "alternativa": "T",
+      "porque_nao": "Os T citotóxicos precisam de ativação prévia; 'without prior priming' exclui os T e deixa só as NK."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphocytes",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "nodulos-linfaticos",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Frase da lâmina 37 com uma palavra apagada: o porquê (entrada de microrganismos) está só no verso e a frente não induz o nome. Figura é varredura de livro com fio preto cruzando e rótulos NL/vilosidades (aceitável no verso, mas pode ser recortada).",
+   "padroes": [
+    "nao-ensina",
+    "escrita",
+    "imagem"
+   ],
+   "frente": "Because microbes most often enter through the gut, airways and urinary tract, their connective tissue holds <b>temporary clusters</b> of lymphocytes, plasma cells and macrophages called {{c1::lymphatic nodules}}",
+   "verso": "Temporary structures that assemble where defense is needed<br><br><img src=\"hi02-nodulo-linfatico.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "4a8f8b3adc90dd9367b461358aae08d7c1990694df21b105de7c10b19cb739c9",
+    "clareza": "Causa (entrada de microrganismos), lugar (intestino, vias aéreas, trato urinário), conteúdo (linfócitos, plasmócitos, macrófagos) e alvo concretos.",
+    "lacunas": [
+     {
+      "resposta": "lymphatic nodules",
+      "pista": "temporary clusters",
+      "alternativa": "Peyer patches",
+      "porque_nao": "As placas de Peyer são estruturas permanentes do intestino; a pista 'temporary clusters' no conjuntivo de vários órgãos é o nódulo linfático."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "temporary clusters",
+       "funcao": "Destaca o caráter temporário dos agregados, o traço que separa o nódulo linfático de órgãos linfoides fixos"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "matriz-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Três componentes com o critério de cada um (resiste à tração, estica e retorna, gel hidratado); 3 lacunas; verso põe as reticulares no sistema do colágeno.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "efa1c09b85ca917cfea05ed36b0927ec1b99fa5d7d9e5f0f12a38bbda4507be6",
+    "clareza": "Contexto claro (componentes da matriz) e a função concreta de cada um (resistir à tração, esticar e voltar, gel hidratado).",
+    "lacunas": [
+     {
+      "resposta": "collagen",
+      "pista": "Fibers that resist tension",
+      "alternativa": "reticular",
+      "porque_nao": "As reticulares são finas e formam arcabouço de órgãos; a linha pede a fibra que resiste à tração, o colágeno."
+     },
+     {
+      "resposta": "elastic",
+      "pista": "Fibers that stretch and recoil",
+      "alternativa": "collagen",
+      "porque_nao": "O colágeno resiste à tração sem esticar; esticar e voltar ao normal é da fibra elástica."
+     },
+     {
+      "resposta": "ground substance",
+      "pista": "Hydrated gel between cells and fibers",
+      "alternativa": "fibers",
+      "porque_nao": "Fibras não são gel; o gel hidratado entre células e fibras é a substância fundamental."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Extracellular matrix",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "colageno-classes-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Resposta visível por raiz nas três linhas (fibrils → fibril-forming, fibrils → fibril-associated, membrane → transmembrane), frente com 34 palavras e lista incompleta (a lâmina 41 dá cinco classes; faltam rede e ancoragem). Reescrito com os tipos IV, VII e IX nas lacunas, que não estão nos avulsos.",
+   "padroes": [
+    "resposta-visivel",
+    "tamanho",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Collagen types</b> by how they assemble:<br><br>Thin mesh of the basal lamina: type {{c1::IV}}<br>Anchors the basal lamina to connective tissue: type {{c1::VII}}<br>Short links between banded fibrils: type {{c1::IX}}</div>",
+   "verso": "Fibril-forming: I, II, III, V and XI, the banded fibrils that resist tension<br>Also fibril-associated: XII and XIV<br>Transmembrane: XIII, XVII, XXIII and XXV",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "ca243a09bded7332af6e1a286325ef65aeece1716bb2cef1714a2d7c739a7497",
+    "clareza": "Contexto claro (tipos de colágeno por montagem) e linhas curtas com pista única: rede da lâmina basal, ancoragem sob a lâmina e ligação às fibrilas de colágeno II da cartilagem.",
+    "lacunas": [
+     {
+      "resposta": "IV",
+      "pista": "Mesh of the basal lamina",
+      "alternativa": "III",
+      "porque_nao": "As fibras do tipo III formam arcabouço de órgãos; a rede da lâmina basal é do tipo IV."
+     },
+     {
+      "resposta": "VII",
+      "pista": "Anchoring fibrils under the basal lamina",
+      "alternativa": "IV",
+      "porque_nao": "O tipo IV forma a rede da própria lâmina; as fibrilas de ancoragem sob ela são do tipo VII."
+     },
+     {
+      "resposta": "IX",
+      "pista": "Links on the type II fibrils of cartilage",
+      "alternativa": "XII",
+      "porque_nao": "Os tipos XII e XIV se associam às fibrilas do tipo I; a pista cita as fibrilas do tipo II da cartilagem, às quais se liga o IX."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Collagen types",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "peptideo-registro",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Bom T1: os peptídios mantêm o procolágeno solúvel, por isso só polimeriza fora. Figura é o esquema inteiro do Junqueira (panorâmica); aceitável porque rotula os peptídios, mas um recorte da metade inferior (alinhamento, peptidase, fibrila) seria mais focal (leve, não reprova).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "0347ef3221a6fe2db0693f32c93fc9c07bf1c1389e20096b952a8c115da4ae58",
+    "clareza": "Causa clara (peptídios terminais mantêm o procolágeno solúvel, por isso não polimeriza dentro do fibroblasto); o alvo é o nome dos peptídios.",
+    "lacunas": [
+     {
+      "resposta": "registration peptides",
+      "pista": "keep it soluble",
+      "alternativa": "signal peptides",
+      "porque_nao": "O peptídio sinal é cortado no retículo e não mantém o procolágeno solúvel; os terminais do procolágeno são os peptídios de registro."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Procollagen",
+       "funcao": "Destaca o procolágeno, a molécula cujos terminais a lacuna nomeia"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "reticulares",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Verso com ponto e vírgula. Frente e figura (rede negra pela prata) corretas e focais.",
+   "padroes": [
+    "verso"
+   ],
+   "frente": "<b>Reticular fibers</b> are thin type III collagen fibrils coated with sugars, which is why they are invisible in hematoxylin and eosin and turn black with {{c1::silver}}<br><img src=\"hi02-reticulares-prata.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "They form the soft scaffold of spleen, lymph nodes and red bone marrow<br>They are also PAS-positive",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "f0c644d9c19c3998466ffba57a7a797f225c2272e464ab1928c2338d0c3c96d6",
+    "clareza": "Estrutura (fibrilas finas do tipo III com açúcares) e efeito (invisíveis na H&E, pretas com a prata) concretos; o alvo é o reagente.",
+    "lacunas": [
+     {
+      "resposta": "silver",
+      "pista": "turn black with",
+      "alternativa": "PAS",
+      "porque_nao": "A reação de PAS cora de magenta e não de preto; a frente diz que as fibras ficam pretas, o que é a impregnação pela prata."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Reticular fibers",
+       "funcao": "Destaca as fibras reticulares, o sujeito, que situa as três propriedades seguintes"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "fibras-elasticas-id",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "A figura mostra feixes escuros espessos entre colágeno rosa, e a frente diz 'Thin'; a fonte (Q0366) diz finas, mas o card deve combinar com a figura que traz. T6: pode descrever.",
+   "padroes": [
+    "imagem",
+    "precisao"
+   ],
+   "frente": "<b>Dark, wavy</b> fibers that branch among the pale pink collagen in this special stain are {{c1::elastic}} fibers<br><img src=\"hi02-elasticas.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "They give resilience to skin, lungs and large arteries.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "f7e36ccbc11d13a782c456d8ce19f53d7a50e3810b921e0b3ac55f5f43597bd7",
+    "clareza": "Figura e traços (escuras, onduladas, entre colágeno rosa claro) concretos, com 'sem prata' excluindo as reticulares; o alvo é o tipo de fibra.",
+    "lacunas": [
+     {
+      "resposta": "elastic",
+      "pista": "seen without silver impregnation",
+      "alternativa": "reticular",
+      "porque_nao": "As reticulares só aparecem pela impregnação pela prata; a frente exclui a prata, então 'reticular' não serve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Dark, wavy",
+       "funcao": "Destaca os traços visuais (escuras, onduladas) que levam à identificação da fibra"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "sistema-elastico",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Lista de três estágios dada completa na fonte (F5 p.20, Junqueira p.127-128), mas só oxitalânica está na lacuna e elaunínica não aparece; frente com 26 palavras mal ordenadas e verso com ponto e vírgula. Verso mantém a divergência da monitoria sem ponto e vírgula.",
+   "padroes": [
+    "organizador",
+    "verso",
+    "escrita"
+   ],
+   "frente": "Elastic fibers mature from microfibrils alone ({{c1::oxytalan}}) to microfibrils with scattered elastin ({{c1::elaunin}}) to an elastin core with a microfibril sheath",
+   "verso": "Oxytalan fibers resist traction but do not stretch, so elasticity comes from elastin<br>The monitoria says more microfibrils mean more elasticity, but the book says the opposite",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; negrito em Elastic fibers",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "e8ee9ead1cce4a177df166f8921ef30b24d983fa0e233c17f50cff605a6a6125",
+    "clareza": "Contexto claro (maturação das fibras elásticas) e composição concreta de cada estágio (só microfibrilas, elastina esparsa, núcleo de elastina).",
+    "lacunas": [
+     {
+      "resposta": "oxytalan",
+      "pista": "microfibrils alone",
+      "alternativa": "fibrillin",
+      "porque_nao": "Fibrilina é a proteína das microfibrilas, não o nome da fibra; o parêntese pede a fibra formada só por elas, a oxitalânica."
+     },
+     {
+      "resposta": "elaunin",
+      "pista": "microfibrils with scattered elastin",
+      "alternativa": "elastic",
+      "porque_nao": "Fibra elástica madura tem núcleo de elastina; elastina esparsa entre microfibrilas é o estágio elaunínico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Elastic fibers",
+       "funcao": "Destaca as fibras elásticas, o objeto cuja maturação a frase descreve"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "hialuronidase",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Barreira viscosa → bactéria que a degrada se espalha: cadeia agente-ação-efeito no molde de dermatófito/queratinase; lacuna única.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "15cae85d2ae0c6de484736eab0b3420513d462939c294c952b88e4f9f72ffc4c",
+    "clareza": "Causa e efeito claros (substância viscosa é barreira; bactéria que a degrada se espalha); o alvo é a enzima.",
+    "lacunas": [
+     {
+      "resposta": "hyaluronidase",
+      "pista": "bacteria that secrete",
+      "alternativa": "collagenase",
+      "porque_nao": "A colagenase degrada o colágeno; a frente fala da substância fundamental viscosa, rica em ácido hialurônico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "barrier",
+       "funcao": "Destaca a barreira, o papel da substância viscosa, que explica por que a enzima ajuda a invasão"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "proteoglicano-glicoproteina",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 31 palavras, duas lacunas espelho (proteoglycan × glycoprotein) no mesmo índice e verso com ponto e vírgula; separar os índices para cada nome ser cobrado sozinho.",
+   "padroes": [
+    "tamanho",
+    "verso"
+   ],
+   "frente": "A protein core carrying many long glycosaminoglycan chains, like a <b>bottle brush</b>, is a {{c1::proteoglycan}}. A protein with short branched sugar chains is a {{c2::glycoprotein}}",
+   "verso": "Proteoglycans are 80 to 90% sugar and hold water<br>Glycoproteins such as fibronectin mainly mediate adhesion<br><br><img src=\"hi02-proteoglicano.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "367c3d745c4c90259fff068b49a2710481c9aa49cb0de9770b0300bdaac8e815",
+    "clareza": "Contraste claro entre duas moléculas pela estrutura (eixo proteico com GAGs longas, escova × proteína com açúcares curtos e ramificados); os dois nomes estão num só índice.",
+    "lacunas": [
+     {
+      "resposta": "proteoglycan",
+      "pista": "long glycosaminoglycan chains",
+      "alternativa": "glycosaminoglycan",
+      "porque_nao": "O GAG é a cadeia; a frase fala de proteína que carrega as cadeias, que é o proteoglicano."
+     },
+     {
+      "resposta": "glycoprotein",
+      "pista": "short branched sugar chains",
+      "alternativa": "proteoglycan",
+      "porque_nao": "As cadeias curtas e ramificadas excluem o proteoglicano, que tem GAGs longas e lineares."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "bottle brush",
+       "funcao": "Destaca a imagem da escova, o traço visual que leva ao proteoglicano"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "agregado-proteoglicano",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura é fotografia de página escaneada, com cinza de fundo e três traços verdes de marcação do slide: regra do GUIA-4 (sem marcação de slide) e imagem borrada.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "Many proteoglycans bound by <b>link proteins</b> to one long {{c1::hyaluronic acid}} molecule form a huge aggregate that traps water",
+   "verso": "Hyaluronic acid is the only glycosaminoglycan that is not sulfated.<br><br>(figura: trocar pelo esquema limpo do Junqueira p.129 ou recortar sem os traços verdes)",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; depois da segunda passada: traços de marcação e fundo cinza da página clareados",
+   "conferencia_pos": "ainda falta (leve): restam três traços claros de marcação (junto ao eixo proteico e sob 'Proteína de ligação') e o fundo cinza da página escaneada; limpar os traços ou usar o esquema do Junqueira p.129",
+   "revisao_feedback": {
+    "sha256": "6ca8fe7c45404252cef381f46f35bd53e1c6fc1e43a402e9c730ca7ca54cd255",
+    "clareza": "Estrutura concreta (proteoglicanos ligados por proteínas de ligação a uma molécula longa) e consequência (retém água); o alvo é a molécula central.",
+    "lacunas": [
+     {
+      "resposta": "hyaluronic acid",
+      "pista": "one long",
+      "alternativa": "aggrecan",
+      "porque_nao": "O agrecano é um dos proteoglicanos do agregado, não a molécula central; a frente pede a que os liga, o ácido hialurônico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "link proteins",
+       "funcao": "Destaca as proteínas de ligação, o elo que prende os proteoglicanos à molécula central"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "substancia-hidrofila",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Figura com faixas pretas nas laterais e 'H2O' com 2 sobrescrito, desenho do slide; recortar as faixas. Frente boa (carga negativa, sódio, água).",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "Ground substance glycosaminoglycans carry many <b>negative charges</b> that bind {{c1::sodium}} ions, which drag water in, so the matrix is a hydrated gel",
+   "verso": "The bound water resists compression and lets nutrients diffuse to the cells.<br><br><img src=\"hi02-matriz-hidrofila.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "aplicado ok; faixas pretas removidas",
+   "revisao_feedback": {
+    "sha256": "8d874f2141789bdc31d22f173d1164ac3dc96afbf4cb8ba80fd9993464704965",
+    "clareza": "Causa e efeito claros (GAGs com cargas negativas ligam o íon mais comum da matriz, que puxa água); o alvo é o íon.",
+    "lacunas": [
+     {
+      "resposta": "sodium",
+      "pista": "the most common ion of the matrix",
+      "alternativa": "calcium",
+      "porque_nao": "O íon mais comum da matriz extracelular é o sódio; o cálcio também se liga a GAGs, mas não é o mais comum, que a frente pede."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "negative charges",
+       "funcao": "Destaca as cargas negativas, a causa que explica a ligação do íon e a retenção de água"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "integrina-fibronectina",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura de 991x466 a 389 px de largura no celular: rótulos com cerca de 5 px, ilegíveis; só o painel C (fibronectina, integrina, adaptadora, actina) serve ao card.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<b>Fibroblasts</b> grip the matrix through {{c1::integrins}}, which bind fibronectin outside the cell and actin filaments inside",
+   "verso": "The link transmits force and signals both ways, orienting the cell.<br><br>(figura: recortar o painel C)",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; depois da segunda passada: recorte do painel C alargado, rótulos inteiros; fragmentos dos painéis A e B apagados; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "conferencia_pos": "ainda falta (grave): o recorte do painel C cortou os rótulos na borda esquerda ('nectina', 'embrana plasmática'); alargar o recorte à esquerda para incluir 'Fibronectina' e 'Membrana plasmática' inteiros",
+   "revisao_feedback": {
+    "sha256": "36fc2a1d15dc0adf207afb54146595b0693bda4fbc31d2f41b78231204b92524",
+    "clareza": "Agente (fibroblasto), ação (prender-se à matriz) e alvo (receptor que liga fibronectina e actina) concretos.",
+    "lacunas": [
+     {
+      "resposta": "integrins",
+      "pista": "outside the cell",
+      "alternativa": "cadherins",
+      "porque_nao": "As caderinas ligam células entre si; a frente fala de ligar a matriz fora da célula e a actina dentro, o que é a integrina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fibronectin",
+       "funcao": "Destaca a fibronectina, o ligante externo da matriz que identifica a integrina"
+      },
+      {
+       "trecho": "actin",
+       "funcao": "Destaca a actina, o ligante interno do citoesqueleto que completa o papel da integrina"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "propriamente-dito-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Frente com 29 palavras, verso com termos em português no meio do card em inglês, e a figura pele frouxo+denso é a mesma foto cujo recorte superior vai no frouxo-funcao (repetição).",
+   "padroes": [
+    "tamanho",
+    "verso",
+    "imagem"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Connective tissue proper</b> by its fibers:<br><br>Many cells, thin fibers: {{c1::loose}}<br>Thick collagen bundles in one direction: dense {{c1::regular}}<br>Thick collagen bundles in every direction: dense {{c1::irregular}}</div>",
+   "verso": "Regular is the same as modelado and irregular the same as não modelado, the terms used in class<br><br><img src=\"hi02-frouxo-denso-pele.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "6227c268d97c5eef16f02c408f2ee1fea5d5a272d21e427685b668d55e0757b8",
+    "clareza": "Contexto claro (conjuntivo propriamente dito por fibras) e critério concreto por linha (células e fibras finas, feixes em uma direção, feixes em todas).",
+    "lacunas": [
+     {
+      "resposta": "loose",
+      "pista": "Many cells, thin fibers",
+      "alternativa": "reticular",
+      "porque_nao": "O reticular é especializado e não está nesta lista de propriamente dito; muitas células e fibras finas é o frouxo."
+     },
+     {
+      "resposta": "regular",
+      "pista": "Thick collagen bundles in one direction",
+      "alternativa": "irregular",
+      "porque_nao": "Feixes em uma só direção excluem o irregular, que tem feixes em todas as direções."
+     },
+     {
+      "resposta": "irregular",
+      "pista": "Thick collagen bundles in every direction",
+      "alternativa": "regular",
+      "porque_nao": "Feixes em todas as direções excluem o regular, que é paralelo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Connective tissue proper",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "especializados-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Lista de tipos sem o critério que os nomeia; 'yellow and stretchy → elastic' é quase sinônimo. A fonte nomeia pelo componente predominante (F18 p.79): dizer isso no verso.",
+   "padroes": [
+    "organizador",
+    "verso"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Specialized connective tissues</b> (besides cartilage, bone and blood):<br><br>Yellow and stretchy, in the ligamenta flava: {{c1::elastic}}<br>Silver-stained mesh of lymphoid organs: {{c1::reticular}}<br>Jelly of the umbilical cord: {{c1::mucous}}</div>",
+   "verso": "Each is named for what dominates: elastin, reticular fibers or a hyaluronic acid jelly<br>Adipose and embryonic mesenchyme are also in this group",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "2e8a99834a29f3c2714a973dfef0869520b56498a0d65d1dff4627c31ef09ac5",
+    "clareza": "Contexto claro (conjuntivos especializados, fora cartilagem, osso e sangue) e uma pista concreta por linha.",
+    "lacunas": [
+     {
+      "resposta": "elastic",
+      "pista": "Yellow and stretchy, in the ligamenta flava",
+      "alternativa": "reticular",
+      "porque_nao": "O reticular é malha de órgãos linfoides; amarelo e elástico nos ligamentos flavos é o tecido elástico."
+     },
+     {
+      "resposta": "reticular",
+      "pista": "Silver-stained mesh of lymphoid organs",
+      "alternativa": "elastic",
+      "porque_nao": "O elástico é amarelo e esticável; a malha corada pela prata nos órgãos linfoides é o reticular."
+     },
+     {
+      "resposta": "mucous",
+      "pista": "Jelly of the umbilical cord",
+      "alternativa": "embryonic",
+      "porque_nao": "O mesenquimático é embrionário e não gelatinoso; 'jelly' do cordão umbilical é o tecido mucoso."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Specialized connective tissues",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "frouxo-funcao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Frente com 30 palavras e duas ideias (composição→propriedade e onde fica); lacuna 'traction' é inferível por oposição a 'flexible'. A figura é o recorte superior da mesma foto do propriamente-dito-org: trocar (p.ex. eixo da vilosidade, F9 p.8).",
+   "padroes": [
+    "tamanho",
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "<b>Many cells and thin fibers</b> make this connective tissue flexible but resistant only to small pressure and friction: {{c1::loose}} tissue",
+   "verso": "It fills spaces between muscle fibers, supports epithelia and wraps vessels<br>Being well vascularized, it also feeds the epithelium above<br><br>(figura: outra foto de frouxo, não o recorte de hi02-frouxo-denso-pele)",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; depois da segunda passada: figura trocada pela segunda figura do simulado Q3 (conjuntivo frouxo, sem rótulo), que não aparece em outro card",
+   "conferencia_pos": "ainda falta (grave): hi02-frouxo mostra tecido denso (feixes rosa em todas as direções, com linhas de chamada e o número '2' do simulado), e é a mesma foto de hi02-denso-nao-modelado; o card é de conjuntivo frouxo e a figura é errada e repetida. Usar foto de frouxo (eixo da vilosidade, F9 p.8, ou o Kenhub kh-frouxo) sem a marcação",
+   "revisao_feedback": {
+    "sha256": "e0f0a01ec91288a65748406443befa1ba35b818467757e35ff3cdbd2dfe59287",
+    "clareza": "Causa e efeito claros (muitas células e fibras finas, flexível, resiste só a pouca pressão e atrito); o alvo é o tipo de tecido.",
+    "lacunas": [
+     {
+      "resposta": "loose",
+      "pista": "Many cells and ",
+      "alternativa": "dense",
+      "porque_nao": "O denso tem poucas células e feixes grossos, o oposto do descrito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "thin fibers",
+       "funcao": "Destaca as fibras finas, o traço que separa o frouxo do denso"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "denso-funcao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna 'flexible' sai por oposição ('less flexible but resists tension'); melhor cobrar o colágeno que explica a resistência e a prova (matriz escassa é a falsa, F8 p.1).",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "frente": "<b>Dense</b> connective tissue has fewer cells than loose tissue because most of its abundant matrix is thick {{c1::collagen}} bundles, so it resists tension but bends less",
+   "verso": "Its matrix is abundant, not scant: mostly collagen<br>Loose tissue is the opposite, with many cells and little matrix",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "9ea94b1f9504ea29264e64adb1ebec61f6d3220c78735b00a379e7b1b3e3d851",
+    "clareza": "Contraste claro com o frouxo (menos células, matriz abundante de feixes grossos) e consequência (resiste à tensão); o alvo é o componente da matriz.",
+    "lacunas": [
+     {
+      "resposta": "collagen",
+      "pista": "most of its abundant matrix is thick",
+      "alternativa": "elastic",
+      "porque_nao": "As fibras elásticas são finas e não formam feixes grossos; os feixes grossos do denso são de colágeno."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Dense",
+       "funcao": "Destaca o tecido denso, o universo, em oposição ao frouxo citado na mesma frase"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "frouxo-denso-id",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Os critérios (many cells and thin fibers; thick bundles and few nuclei) já estão na frente e entregam o nome sem olhar a figura (descrição entrega a imagem); mover o critério para o verso e apontar a posição na figura.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem"
+   ],
+   "frente": "In this skin section, the tissue packed between the epithelial pegs, right under the <b>epidermis</b>, is {{c1::loose}} connective tissue, and the pink tissue beside it is dense irregular<br><img src=\"hi02-frouxo-denso.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "verso": "Count cells and look at fiber thickness first: loose has many cells and thin fibers, dense has thick bundles and few nuclei",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback": {
+    "sha256": "8e024bf09c4c3eaae409b26bbaa405b6df560d2bf056bace0001153ac390ebda",
+    "clareza": "Figura e localização concretas (sob a epiderme, entre as cristas epiteliais) e contraste com o tecido rosa vizinho; o alvo é o tipo de tecido.",
+    "lacunas": [
+     {
+      "resposta": "loose",
+      "pista": "between the epithelial pegs",
+      "alternativa": "dense irregular",
+      "porque_nao": "O denso irregular é o tecido rosa citado depois na mesma frase; entre as cristas epiteliais, logo sob a epiderme, é o frouxo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "epidermis",
+       "funcao": "Destaca a epiderme, o ponto de referência que localiza o tecido frouxo logo abaixo"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "denso-modelado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Fibroblastos assentam feixes paralelos à tração → regular; figura de tendão focal. Cruza com denso-nao-modelado e o IO (leech, ver risco).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "1de6661618474c8979f5911c926fcd7848a5544b81d2bd63b40b6a834b06c1e5",
+    "clareza": "Agente (fibroblastos), ação (orientam os feixes paralelos à tração) e exemplo (tendão) concretos; o alvo é o nome do arranjo.",
+    "lacunas": [
+     {
+      "resposta": "regular",
+      "pista": "lay collagen bundles parallel to the pull",
+      "alternativa": "irregular",
+      "porque_nao": "Feixes paralelos a uma força excluem o irregular, em que os feixes se cruzam."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "tendons",
+       "funcao": "Destaca os tendões, o exemplo clássico que ancora o arranjo paralelo"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "denso-nao-modelado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Feixes em todas as direções resistem à tração de qualquer lado; figura focal. Cruza com denso-modelado (ver risco).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "237d53011db483fa9e19e5890447d36fde0cb395d882c10b227bbc9d14bec4ef",
+    "clareza": "Exemplo (derme e cápsulas) e arranjo (feixes em todas as direções) concretos; o alvo é o nome do arranjo.",
+    "lacunas": [
+     {
+      "resposta": "irregular",
+      "pista": "collagen bundles run in every direction",
+      "alternativa": "regular",
+      "porque_nao": "Feixes em todas as direções excluem o regular, que é paralelo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "dermis",
+       "funcao": "Destaca a derme, o exemplo clássico que ancora o arranjo em todas as direções"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "funcoes-protecao-org",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "Mesmo defeito do funcoes-org: lacuna quase sinônimo da linha (shields → protection, rebuild → repair) e card que enumera sem o porquê. Mantém a completude da lâmina 4; só reforçar os critérios.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json; análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "gravidade": "leve",
+   "padroes": [
+    "lacuna-ruim",
+    "nao-ensina"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Connective tissue</b> also guards the body:<br><br>Barrier that keeps injury and microbes from spreading to neighbors: {{c1::protection}}<br>Fibroblasts and new vessels refill a lesion: {{c1::repair}}<br>Mast cells and arriving leukocytes react to injury: {{c1::inflammation}}</div>",
+   "verso": "Repair and inflammation both depend on cells that live in or reach connective tissue",
+   "revisao_feedback": {
+    "sha256": "bc3dae55a27a89017b250b9ee3521d299f3fcb63066206a3d20067b93d8ea3b8",
+    "clareza": "Contexto claro (continuação das funções do conjuntivo) e uma ação concreta por linha; a terceira agora descreve mediadores que dilatam vasos, só a inflamação cabe.",
+    "lacunas": [
+     {
+      "resposta": "protection",
+      "pista": "Shields adjacent tissues from damage",
+      "alternativa": "support",
+      "porque_nao": "Sustentar mantém a forma; a linha fala de poupar tecidos vizinhos de lesão, o que é proteção."
+     },
+     {
+      "resposta": "repair",
+      "pista": "Fibroblasts and new vessels rebuild a wound",
+      "alternativa": "inflammation",
+      "porque_nao": "Reconstruir a ferida com fibroblastos e vasos novos é reparo; inflamação é a reação inicial, não a reconstrução."
+     },
+     {
+      "resposta": "inflammation",
+      "pista": "release mediators that dilate vessels",
+      "alternativa": "defense",
+      "porque_nao": "'Defense' é genérico e repete a proteção; mediadores que dilatam vasos descrevem especificamente a inflamação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Connective tissue",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "colageno-64nm",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Estriação de 64 nm explicada pela sobreposição escalonada do tropocolágeno; lacuna numérica única com unidade visível; verso liga à lisil oxidase; micrografia eletrônica real, focal (corte longitudinal e transversal), legível. Confere com Junqueira p.121.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "f1530f2883e5e12a080ba4c7f0ed8a96931da96d8729dd1974b0115fe771e4c9",
+    "clareza": "Contexto claro (microscopia eletrônica de fibrilas de colágeno) e causa concreta (moléculas de tropocolágeno sobrepostas); o alvo é o número.",
+    "lacunas": [
+     {
+      "resposta": "64",
+      "pista": "show cross-bands every",
+      "alternativa": "67",
+      "porque_nao": "O Junqueira cita 67 nm em outra passagem, mas a aula (lâmina 42) e a p.121 usam 64 nm; 67 é valor de edição antiga, não o da fonte da aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "collagen fibrils",
+       "funcao": "Destaca as fibrilas de colágeno, o objeto da microscopia, para o aluno situar a periodicidade"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "glicoproteinas-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cada linha traz a função distinta (colágeno e integrina no conjuntivo × lâmina basal) e a lacuna cai no nome; duas lacunas no mesmo índice, no limite de 3; classificação de fonte (lâmina 52, F5 p.22, Junqueira p.131-132).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "adb974607ce9740ab37b27cac2a9f5167fc26c303933f82e7a5b3ddfd0f1b947",
+    "clareza": "Contexto claro (glicoproteínas multiadesivas) e função concreta por linha (conjuntivo × lâmina basal).",
+    "lacunas": [
+     {
+      "resposta": "fibronectin",
+      "pista": "Binds collagen and cell integrins in connective tissue",
+      "alternativa": "laminin",
+      "porque_nao": "A laminina fica na lâmina basal; a linha localiza a molécula no conjuntivo, que é a fibronectina."
+     },
+     {
+      "resposta": "laminin",
+      "pista": "Anchors epithelial cells to the basal lamina",
+      "alternativa": "nidogen",
+      "porque_nao": "O nidogênio liga laminina ao colágeno IV; quem ancora as células epiteliais é a laminina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Multiadhesive glycoproteins",
+       "funcao": "Título em negrito que nomeia o eixo da lista e situa o card antes das linhas, sem ocupar o lugar da resposta"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "colagenase",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Estabilidade explica a renovação lenta e a lacuna cai na enzima que inicia a degradação; frase sem a raiz 'collagen' na frente; 27 palavras. Confere com F5 p.19 e Junqueira p.124.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "8ce22c152b0935beba85fd287f844bead7b345d81ff4f2947d60c76d04f543ec",
+    "clareza": "Contexto claro (fibrilas do tipo I estáveis, renovação lenta) e ação concreta (cortar a tripla hélice); o alvo é a enzima.",
+    "lacunas": [
+     {
+      "resposta": "collagenases",
+      "pista": "cut the triple helix",
+      "alternativa": "proteases",
+      "porque_nao": "As proteases comuns digerem os fragmentos depois; só as enzimas específicas que cortam a tripla hélice iniciam a degradação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Type I fibrils",
+       "funcao": "Destaca as fibrilas do tipo I, o objeto que a enzima degrada"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "edema",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Histamina → vênula permeável → plasma sai → inchaço: cadeia causal curta, verso fecha os cinco sinais. Lacuna 'edema' é quase sinônimo de 'swells' (aceitável: o que se decora é o nome do sinal), mas a ligação com o mastócito já aparece no organizador de mediadores.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "a328408919d4468bf06a9ab266224f4669e8219a0dc649d230d08ad2f586f7c1",
+    "clareza": "Cadeia causal curta (histamina, vênulas permeáveis, plasma sai, tecido incha); o alvo é o nome do sinal.",
+    "lacunas": [
+     {
+      "resposta": "edema",
+      "pista": "plasma leaves the vessels and the tissue swells",
+      "alternativa": "inflammation",
+      "porque_nao": "Inflamação é o processo todo; a frente descreve especificamente o acúmulo de líquido no tecido, que é o edema."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "venules leaky",
+       "funcao": "Destaca a permeabilidade das vênulas, o passo que causa a saída de plasma e leva ao edema"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "proteoglicano-golgi",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Processo em ordem (RER inicia, Golgi termina e sulfata) com a consequência (carga negativa) e lacuna única 'Golgi'; verso sem ponto e vírgula. Pequena imprecisão de leitura: 'which gives' pode ser lido como se o Golgi desse a carga, mas o contexto é sulfatação (não reprova).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "62127d917814791b623541517d8a3af2ee805974903b7f3db7ffa09ecf37d2f8",
+    "clareza": "Sequência concreta (cadeias iniciadas no RER, terminadas e sulfatadas em organela) e consequência (carga negativa); o alvo é a organela.",
+    "lacunas": [
+     {
+      "resposta": "Golgi",
+      "pista": "finished and sulfated in the",
+      "alternativa": "smooth endoplasmic reticulum",
+      "porque_nao": "O retículo liso não sulfata cadeias de GAG; a sulfatação terminal ocorre no Golgi."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Proteoglycan",
+       "funcao": "Destaca o proteoglicano, a molécula cujas cadeias são processadas"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "colageno-acidofilo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Lacuna 'pink' é adjetivo inferível a partir de 'eosin'; o que se decora é o termo 'acidophilic'. A figura traz fibras escuras finas entre o colágeno rosa, que parecem fibras elásticas e distraem.",
+   "resolucao": "aceita: frente e verso do parecer aplicados em revisao-aplicada.json (nota entre parênteses do verso retirada); análise de lacuna e negrito (regra 17/11): reescrita do revisor aplicada e reanalisada, conferir sem falha",
+   "gravidade": "leve",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "frente": "In hematoxylin and eosin, <b>thick type I</b> collagen fibers take up the pink dye, so they are called {{c1::acidophilic}}, while thin reticular fibers stay invisible",
+   "verso": "Eosin is an acid dye, so it binds the protein-rich collagen and looks pink<br>Reticular fibers need silver to show up<br><br><img src=\"hi02-colageno-rosa.png\" style=\"width:100%;max-width:850px;height:auto\"> (preferir recorte sem as fibras escuras finas)",
+   "revisao_feedback": {
+    "sha256": "1355743d7aacc9c237e0941721e4cdd5ef49849c2f53ec1bfe0a9b2724c4c116",
+    "clareza": "Contexto claro (H&E, fibras grossas do tipo I × reticulares finas); o alvo agora é o termo 'acidophilic', com a cor rosa como pista.",
+    "lacunas": [
+     {
+      "resposta": "acidophilic",
+      "pista": "take up the pink dye",
+      "alternativa": "basophilic",
+      "porque_nao": "Basofílica é afinidade por corante básico; as fibras captam a eosina, corante ácido, e por isso são acidófilas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "thick type I",
+       "funcao": "Destaca o colágeno grosso do tipo I, o traço que separa as fibras coráveis das reticulares finas"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "linfocito-id",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Leitura de figura (T6, pode descrever): esfregaço com um linfócito de núcleo redondo escuro e pouco citoplasma, focal e legível. Observação: a imagem é de esfregaço de sangue, não de corte de conjuntivo, e o linfócito também é lacuna do leucocitos-org (repetição tolerável, pois o card ganha a figura).",
+   "resolucao": "mantido descritivo de propósito: é leitura de lâmina (T6), o critério visual é a resposta pedida na prática; o verso dá o dado que distingue o linfócito dos outros leucócitos",
+   "revisao_feedback": {
+    "sha256": "6ab62f9e9cfba4dd010354755dfefffbf7d007e993a593f8df3b43b69d5cfbd0",
+    "clareza": "Traços morfológicos concretos (núcleo redondo escuro que quase enche a célula, borda fina de citoplasma azulado), com figura; o alvo é o tipo celular.",
+    "lacunas": [
+     {
+      "resposta": "lymphocytes",
+      "pista": "round, dark nucleus nearly fills them",
+      "alternativa": "monocytes",
+      "porque_nao": "O monócito tem núcleo reniforme e mais citoplasma; o núcleo redondo escuro que ocupa quase toda a célula é do linfócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "thin rim",
+       "funcao": "Destaca a borda fina de citoplasma, o traço que separa o linfócito de células com mais citoplasma"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "granulocitos-agranulocitos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave T5 em duas lacunas de um mesmo fato (granulócitos e agranulócitos são conjuntos fechados, cada lacuna única); verso dá o gancho do basófilo com o mastócito. Descritivo permitido em T5.",
+   "resolucao": "mantido: a frente carrega o critério que explica a divisão (presença de grânulos específicos), e o verso liga o basófilo ao mastócito",
+   "revisao_feedback": {
+    "sha256": "a46bb2f785a14b51a759d87ac55cd7c49e3f2f8a0a76dd9d439f4cde06848c95",
+    "clareza": "Contexto claro (classificação dos leucócitos pela presença de grânulos específicos); cada lacuna completa um conjunto pequeno e fechado.",
+    "lacunas": [
+     {
+      "resposta": "basophils",
+      "pista": "neutrophils, eosinophils and",
+      "alternativa": "mast cells",
+      "porque_nao": "Mastócitos são residentes do tecido, não leucócitos do sangue; o terceiro granulócito leucocitário é o basófilo."
+     },
+     {
+      "resposta": "monocytes",
+      "pista": "lymphocytes and",
+      "alternativa": "plasma cells",
+      "porque_nao": "Plasmócitos derivam de linfócitos B e não são classificados como leucócitos agranulócitos; o par completo é linfócito e monócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Leukocytes",
+       "funcao": "Fixa o universo (leucócitos) antes da divisão por grânulos, mas não conduz aos nomes da lacuna"
+      }
+     ],
+     "Extra": []
+    }
+   }
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "infiltrado-agudo-cronico",
+   "posicao": 1,
+   "criterio": "composta",
+   "organizador_que_absorve": "Dividir em c1 (acute) e c2 (chronic) no mesmo card, ou um organizador por tempo: 'Hours, neutrophils: acute' e 'Days to weeks, plasma cells and lymphocytes: chronic', cada linha com seu índice; leucocitos-org já traz a linha do neutrófilo.",
+   "resolucao": ""
+  },
+  {
+   "key": "proteoglicano-glicoproteina",
+   "posicao": 2,
+   "criterio": "familia",
+   "organizador_que_absorve": "Nomes espelho (proteoglycan × glycoprotein): índices c1/c2 separados e, no verso, 80-90% de açúcar × pouco açúcar; matriz-org absorve o 'ground substance' mas não o par.",
+   "resolucao": ""
+  },
+  {
+   "key": "colageno-classes-org",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Colágeno tipo × estrutura × tecido (I, II, III, IV, VII, IX) está espalhado em avulsos AnKing (I, II, III, IV) e neste organizador: um organizador único 'Collagen type by tissue' (osso/pele/tendão: I; cartilagem: II; reticulares: III; lâmina basal: IV), em duas notas de 3 lacunas, absorve os avulsos de tipo.",
+   "resolucao": ""
+  },
+  {
+   "key": "denso-nao-modelado",
+   "posicao": 4,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "propriamente-dito-org (loose/regular/irregular por direção das fibras) já cobre; o avulso fica só pelo mecanismo próprio, com o discriminador 'every direction' e as cápsulas de órgão no verso.",
+   "resolucao": ""
+  },
+  {
+   "key": "denso-modelado",
+   "posicao": 5,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "propriamente-dito-org; o IO do denso regular repete a mesma frase de tendão: manter só um deles com a figura do tendão.",
+   "resolucao": ""
+  },
+  {
+   "key": "linfocitos-org",
+   "posicao": 6,
+   "criterio": "composta",
+   "organizador_que_absorve": "B, T e NK são lacunas de uma letra cruzadas com função: manter o organizador, mas com o nome por extenso na linha (natural killer) fora da lacuna e o discriminador 'humoral/cellular/innate' em negrito.",
+   "resolucao": ""
+  },
+  {
+   "key": "sistema-elastico",
+   "posicao": 7,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Três nomes de estágio (oxitalânica, elaunínica, elástica) sem mecanismo próprio: o organizador de maturação proposto na correção, com a ordem cronológica visível, absorve o avulso.",
+   "resolucao": ""
+  },
+  {
+   "key": "residentes-transitorias",
+   "posicao": 8,
+   "criterio": "composta",
+   "organizador_que_absorve": "resident × transient no mesmo índice: dois índices (c1 e c2), ou organizador 'Who stays and who arrives' com a origem (mesênquima × medula) por linha.",
+   "resolucao": ""
+  },
+  {
+   "key": "especializados-org",
+   "posicao": 9,
+   "criterio": "familia",
+   "organizador_que_absorve": "'elastic' e 'reticular' já são respostas dos cards de fibra; o organizador de tecidos especializados repete as palavras com outro atributo: ligar cada linha ao componente que domina (elastina, fibra reticular, ácido hialurônico).",
+   "resolucao": ""
+  },
+  {
+   "key": "ak1468250234549",
+   "posicao": 10,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Colágeno I (osso, pele, tendão), II (cartilagem) e III (reticular): ver organizador 'Collagen type by tissue' proposto na posição 3.",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 34,
+  "cards_com_figura": 37
+ },
+ "plan_hash_final": "fafffa7de00b367b",
+ "segunda_passada": {
+  "execucao": "2026-11-17 revisor-unico hi02 r2",
+  "plan_hash": "016f74001a6c060d"
+ },
+ "pos_instalacao": [
+  {
+   "em": "2026-11-19",
+   "o_que": "conferência independente de formatação final: 9 ajustes aplicados por nebli.corrige e reconferidos (46/46); colageno-classes-org reescrito por unicidade da lacuna (IX); irmãos c2 vazios de infiltrado e proteoglicano ficam no Anki (cards vazios, suspensos); Revisor Mestre F01 não rodado: a regra apareceu depois da instalação"
+  }
+ ]
+}

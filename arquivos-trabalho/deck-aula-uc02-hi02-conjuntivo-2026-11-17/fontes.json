@@ -1,0 +1,1013 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "04",
+  "slug": "histo-04-tecido-conjuntivo"
+ },
+ "gerado_em": "2026-11-17 03:25",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/04 - Tecido conjuntivo",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 04 - Tecido Conjuntivo",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: histo-04-tecido-conjuntivo)",
+   "caminho": "banco/questoes",
+   "existe": true,
+   "arquivos": 3
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/04 - Tecido conjuntivo/Tecido conjuntivo - Etapas 1 a 3 - PPC.pdf",
+   "tamanho": 83217643,
+   "local": "fontes/aula/Tecido conjuntivo - Etapas 1 a 3 - PPC.pdf",
+   "texto": "fontes/aula/Tecido conjuntivo - Etapas 1 a 3 - PPC.txt",
+   "paginas": 47,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): confirma, nunca origina card (MEMORY §3); conteúdo coberto pelo slide e pelo Junqueira",
+   "caracteres": 105232
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/04 - Tecido conjuntivo/Tecido conjuntivo - slides - PPC.pdf",
+   "tamanho": 5774069,
+   "local": "fontes/aula/Tecido conjuntivo - slides - PPC.pdf",
+   "texto": "fontes/aula/Tecido conjuntivo - slides - PPC.txt",
+   "paginas": 67,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 11236,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "trechos achados (sangue, medula óssea) são das aulas de sangue e hematopoese; nada de conjuntivo próprio",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 2022 composta: DNA recombinante, diferenciação e sangue; nenhuma questão de conjuntivo",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de conjuntivo",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de conjuntivo",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de conjuntivo",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de conjuntivo",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "trechos achados (pericôndrio, condroblasto, colágeno do osso) são da aula de cartilagem e osso",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova de outra matéria (anatomia/bioquímica); a busca da UC não achou trecho de conjuntivo",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "trechos achados (estroma do linfonodo, barreira hematoencefálica, fibroblasto entre células do nervo) são de linfático e nervoso",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "trechos achados (estroma do linfonodo, nervo, BHE) são de linfático e nervoso",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 04 - Tecido Conjuntivo/Tecido Conjuntivo.pdf",
+   "tamanho": 5866753,
+   "local": "fontes/aula/Tecido Conjuntivo.pdf",
+   "texto": "fontes/aula/Tecido Conjuntivo.txt",
+   "paginas": 67,
+   "estado": "descartado",
+   "motivo": "idêntico às lâminas F2 (mesmo texto, conferido com cmp)",
+   "caracteres": 11236
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (adiposo); a de conjuntivo (F21) foi lida",
+   "caracteres": 23499
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (circulatório); a de conjuntivo (F21) foi lida",
+   "caracteres": 16970
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 21371
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (linfático); a de conjuntivo (F21) foi lida",
+   "caracteres": 17507
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (muscular); a de conjuntivo (F21) foi lida",
+   "caracteres": 6001
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (nervoso); a de conjuntivo (F21) foi lida",
+   "caracteres": 17571
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (sangue); a de conjuntivo (F21) foi lida",
+   "caracteres": 5553
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (sistema circulatório); o de conjuntivo (VII) foi lido"
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (diferenciação/fatores de crescimento); o de conjuntivo (VII) foi lido",
+   "caracteres": 10379
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (células do sangue); o de conjuntivo (VII) foi lido",
+   "caracteres": 3307
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (células do sangue); o de conjuntivo (VII) foi lido",
+   "caracteres": 6618
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (cartilagem e osso); o de conjuntivo (VII) foi lido",
+   "caracteres": 2825
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (epitélio de revestimento); o de conjuntivo (VII) foi lido"
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (tecido adiposo); o de conjuntivo (VII) foi lido",
+   "caracteres": 2310
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 4634
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (epitélio glandular); o de conjuntivo (VII) foi lido"
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (cardiovascular); o de conjuntivo (VII) foi lido"
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (linfático); o de conjuntivo (VII) foi lido"
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "simulado/questões de outra aula (tecido nervoso); o de conjuntivo (VII) foi lido",
+   "caracteres": 1172
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 1482814
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "bibliografia complementar; a referência da aula é o Junqueira (1º livro da lâmina 67), lido no capítulo 5 inteiro"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "bibliografia complementar; a referência da aula é o Junqueira (1º livro da lâmina 67), lido no capítulo 5 inteiro"
+  },
+  {
+   "id": "F41",
+   "origem": "banco",
+   "categoria": "prova",
+   "original": "banco/questoes",
+   "local": null,
+   "texto": "fontes/banco-questoes.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": ""
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "fibroblasto",
+   "fibrócito",
+   "macrófago",
+   "mastócito",
+   "plasmócito",
+   "colágeno",
+   "elastina",
+   "fibras elásticas",
+   "fibras reticulares",
+   "substância fundamental",
+   "proteoglicano",
+   "glicosaminoglicano",
+   "conjuntivo frouxo",
+   "conjuntivo denso",
+   "modelado",
+   "matriz extracelular",
+   "célula gigante"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "3",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "ciências causam edemas, portanto); • Globulinas: a e b (não imunes) participam da pressão osmótica e transporte de substâncias. Gamaglobulinas são secretadas pelos plasmócitos e também chamadas imunoglobulinas e apresentam função de anticor"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "4",
+    "termos": [
+     "macrófago"
+    ],
+    "trecho": " e organelas. As enzimas e o rendimento dos ciclos metabólicos tornam-se cada vez mais degradados: as hemácias são digeridas majoritariamente no baço pelos macrófagos. "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "6",
+    "termos": [
+     "mastócito"
+    ],
+    "trecho": "o pela liberação de histamina. A liberação dos grânulos com histamina se dá pelos mesmos estímulos que promovem a liberação dos grânulos pelos mastócitos. "
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "7",
+    "termos": [
+     "macrófago"
+    ],
+    "trecho": "os. O citoplasma apresenta caráter basófilo e os grânulos azurófilos são pequenos; • Funcionalmente, são precursores dos macrófagos e apresentam alta capacidade fagocitária. Os macrófagos são concebidos somente após a diapedese para o lúmen"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "11",
+    "termos": [
+     "colágeno",
+     "fibras reticulares"
+    ],
+    "trecho": " importância na hemocitopoese e será analisada de maneira mais detalhada; • A medula óssea vermelha é constituída por células e fibras reticulares (colágeno), que juntas formam uma rede. Essa última é percorrida por capilares sinusoides. Ne"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "12",
+    "termos": [
+     "fibroblasto",
+     "macrófago",
+     "colágeno",
+     "proteoglicano"
+    ],
+    "trecho": "ssim como a eritropoetina, também encontra receptores desde as células progenitoras. Produzidos majoritariamente por células endoteliais, fibroblastos e macrófagos; • Trombopoetina: principal estimulante da produção de megacariócitos, precu"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "7",
+    "termos": [
+     "colágeno",
+     "matriz extracelular"
+    ],
+    "trecho": "pelas próprias células e é composta de moléculas diversas e organizadas, capazes de formar estruturas como fibrilas de colágeno e membranas basais; • A relação entre a MEC e as células é bastante dinâmica: grande parte das moléculas da MEC "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "15",
+    "termos": [
+     "fibroblasto",
+     "colágeno",
+     "elastina",
+     "substância fundamental",
+     "proteoglicano",
+     "glicosaminoglicano",
+     "matriz extracelular"
+    ],
+    "trecho": "anguíneos e tecidos musculares, migrando de seu sítio de origem para os órgãos em desenvolvimento. 2. Células do tecido conjuntivo: fibroblastos • Originados a partir de células mesenquimais indiferenciadas, os fibroblastos se desenvolvem e"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "16",
+    "termos": [
+     "fibroblasto",
+     "fibrócito",
+     "macrófago",
+     "mastócito"
+    ],
+    "trecho": "inados fibrócitos; quando entram em estado ativo (síntese intensa), são denominados fibroblastos; • Os fibroblastos apresentam citoplasma abundante, basófilo, rico em prolongamentos e com retículo endoplasmático/complexo de Golgi bem desenv"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "17",
+    "termos": [
+     "plasmócito"
+    ],
+    "trecho": "renciar; • Apresentam receptores para Imunoglobulinas E na membrana. 2.3 Células do tecido conjuntivo: plasmócitos • Células grandes e ovoides com citoplasma basófilo, característica essa derivada da abundância de RE granuloso e Golgi. O nú"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "18",
+    "termos": [
+     "fibroblasto",
+     "macrófago",
+     "mastócito",
+     "plasmócito",
+     "colágeno",
+     "elastina"
+    ],
+    "trecho": "mente na medula óssea e deslocam-se para o TC a partir de determinados sinais. Dentre as residentes encontram-se fibroblastos, mastócitos e macrófagos. Dentre as transitórias encontram-se plasmócitos e leucócitos. 3. Fibras • Formadas por p"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "19",
+    "termos": [
+     "colágeno",
+     "proteoglicano"
+    ],
+    "trecho": "tropocolágenos. Cada monômero apresenta 3 subunidades/cadeias polipeptídicas em forma de tripla hélice; • A síntese mais compreendida é a do colágeno tipo I, tipo ma"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "20",
+    "termos": [
+     "fibroblasto",
+     "colágeno",
+     "elastina",
+     "fibras elásticas",
+     "fibras reticulares",
+     "proteoglicano"
+    ],
+    "trecho": "tem elasticidade, mas resistem à tração, enquanto as fibras elásticas são o oposto; • A elastina é uma glicoproteína produzida em fibroblastos e no músculo liso de vasos sanguíneos. Apresenta resistência à fervura, compostos ácidos e básico"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "21",
+    "termos": [
+     "colágeno",
+     "proteoglicano",
+     "glicosaminoglicano"
+    ],
+    "trecho": " tecidos e absorção de choques; • Os grupos ácidos dos proteoglicanos permitem a interação com aminoácidos do colágeno. Além disso, os proteoglicanos ligam-se a fatores de crescimento e interagem com células do TC; • A síntese do eixo prote"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "22",
+    "termos": [
+     "fibroblasto",
+     "macrófago",
+     "colágeno",
+     "proteoglicano",
+     "glicosaminoglicano",
+     "modelado"
+    ],
+    "trecho": "trato nos tecidos conjuntivos; • A fibronectina é uma glicoproteína famosa, sintetizada por fibroblastos e algumas células epiteliais, que participam da migração e adesão celulares pela interação com as células, colágeno e glicosaminoglican"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "24",
+    "termos": [
+     "colágeno"
+    ],
+    "trecho": " septos de tecido conjuntivo vascularizados e inervados. Desses septos partem fibras de colágeno tipo III, responsáveis pela sustentação das células adiposas; • Diferentemente do tecido cartilaginoso, o adiposo unilocular apresenta grande v"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "1",
+    "termos": [
+     "substância fundamental",
+     "proteoglicano",
+     "conjuntivo denso",
+     "matriz extracelular"
+    ],
+    "trecho": "uas células junções intercelulares. A matriz extracelular deste tecido é composta por e substância fundamental amorfa. Esta última é constituída principalmente por água, proteoglicanos, e Sobre o tecido adiposo assinale a afirmação correta:"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "2",
+    "termos": [
+     "matriz extracelular"
+    ],
+    "trecho": "Células epiteliais são unidas por fortes junções celulares e possuem abundante O O matriz extracelular. Epitélios são altamente vascularizados, por onde chegam o oxigênio e os a) O nutrientes para suas células. Microvilosidades são especial"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "3",
+    "termos": [
+     "matriz extracelular"
+    ],
+    "trecho": "uitas células. O É um tecido não vascularizado, com células justapostas. (O Éum tecido vascularizado, com abundante matriz extracelular. "
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "5",
+    "termos": [
+     "plasmócito",
+     "colágeno",
+     "proteoglicano",
+     "glicosaminoglicano",
+     "matriz extracelular"
+    ],
+    "trecho": "do tecido conjuntivo é formada somente por diferentes tipos de colágeno, criando combinações específicas. Ill - Plasmócitos são células derivadas de linfócitos B. (D Você deve selecionar pelo menos 1 opção. (O Somente a alternativa Il está "
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "6",
+    "termos": [
+     "fibroblasto",
+     "macrófago",
+     "mastócito",
+     "plasmócito",
+     "colágeno",
+     "conjuntivo denso"
+    ],
+    "trecho": "D Você deve selecionar pelo menos 1 opção. O Tecido conjuntivo denso possui apenas fibroblastos, responsáveis pela produção do colágeno. O Plasmócitos participam da resposta desencadeada na inflamação crônica. O Os macrófagos são responsáve"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "1",
+    "termos": [
+     "fibroblasto",
+     "fibrócito",
+     "macrófago",
+     "plasmócito",
+     "colágeno",
+     "matriz extracelular"
+    ],
+    "trecho": "izado, com abundante matriz extracelular, e suporta tensão. & É um tecido vascularizado, apresenta fibroblastos e macrófagos, e participa da resposta inflamatória. (O É um tecido formado por muitos tipos de células, e matriz extracelular fo"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "6",
+    "termos": [
+     "matriz extracelular"
+    ],
+    "trecho": "cinoma são as únicas células em um tumor capazes de produzir e secretar enzimas (metaloproteases de matriz extracelular) necessárias para o processo de invasão local. (O Oreconhecimento das características do tecido em que uma célula se enc"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "7",
+    "termos": [
+     "conjuntivo frouxo",
+     "conjuntivo denso",
+     "modelado"
+    ],
+    "trecho": "P2 Histologia 7 R A - Tecido conjuntivo frouxo; B - Tecido conjuntivo denso não modelado "
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "8",
+    "termos": [
+     "conjuntivo frouxo"
+    ],
+    "trecho": "P2 Histologia 8 R Tecido conjuntivo frouxo; Mais células e menos matriz que o TCD, células não justapostas como o epitelial e presença de fibras proteicas "
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "9",
+    "termos": [
+     "elastina",
+     "matriz extracelular"
+    ],
+    "trecho": "seus conhecimentos, qual componente da matriz extracelular pode ser evidenciado nesta imagem? R: Elastina Com relação as figuras abaixo assinale VERDADEIRO ou FALSO para cada afirmação: P2 Histologia "
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "4",
+    "termos": [
+     "fibroblasto"
+    ],
+    "trecho": "pelo menos 1 opção. (O formadas por um pericôndrio condrogênico interno e externo vascularizado, com fibroblastos e células osteoprogenitoras.y O Envolvem somente ossos compactos.x VT O O endósteo reveste cavidades internas de ossos, exclui"
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "5",
+    "termos": [
+     "colágeno"
+    ],
+    "trecho": "nas, enquanto o tecido ósseo secundário apresenta um arranjo lamelar das fibras de colágeno. No adulto, o osso primário pode ser encontrado nos alvéolos dentários e durante a formação do calo ósseo, nas fraturas. As setas apontam osteoblast"
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "6",
+    "termos": [
+     "fibroblasto",
+     "conjuntivo denso",
+     "matriz extracelular"
+    ],
+    "trecho": "indo todas as superfícies cartilaginosas. (O Apresenta uma camada fibrosa, nela se encontram fibroblastos que podem se diferenciar em condroblastos. Sobre a cartilagem hialina assinale VERDADEIRO ou FALSO: 0) Você deve selecionar 1 a 6 opçõ"
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "7",
+    "termos": [
+     "fibroblasto",
+     "conjuntivo denso",
+     "modelado"
+    ],
+    "trecho": "ócitos. Este é um tecido conjuntivo denso modelado e as células apontadas são 0 ao fibroblastos. Aseta aponta um fibroblasto, o que pode ser evidenciado pelo formato O na arredondado do núcleo dessas células. Trata-se de uma fibrocartilagem"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "2",
+    "termos": [
+     "macrófago"
+    ],
+    "trecho": "ção. (O Derivados da artéria central, as arteríolas penicilares nunca são embainhadas por macrófagos. >. O O baço pode ser dividido em Polpa Branca, Polpa Vermelha e Pelpa-esptênica. X (O Capilares de Endotélio Alto são típicos do bego. X \\"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "5",
+    "termos": [
+     "colágeno"
+    ],
+    "trecho": "a errada sobre linfonodos: (0) Você deve selecionar pelo menos 1 opção. O Estroma rico em colágeno do Tipo Ill (O Podemos identificar muitas figuras de mitose de linfócitos B nos centros germinativos.Z (O O manto dos nódulos é rico em linfó"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "6",
+    "termos": [
+     "fibras reticulares",
+     "conjuntivo denso"
+    ],
+    "trecho": "1 opção. O Endotélio e pés-terminais de astrócitos. (O Endotélio fenestrado, lâmina basal dupla e fibras reticulares. X O Endotélio, Cél. de Schwann, oligodendrécitos. X © Lamina basal, tec. Conjuntivo denso e pés-terminais de astrócitos. x"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "7",
+    "termos": [
+     "macrófago"
+    ],
+    "trecho": "izados. O Corpúsculos de Hassall podem ser encontrados em diversos órgão linfoides. v. (O Não há macrófagos no Timo. x. Avaliando a imagem abaixo, assinale a afirmação CORRETA: 0) Você deve selecionar pelo menos 1 opção. O Aseta verde apont"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "9",
+    "termos": [
+     "fibroblasto"
+    ],
+    "trecho": "@ Células satélites O Fibroblastos (O Células de Schwann O Astrécitos Fibrosos Assinale a alternativa CORRETA: (O A produção de gonadotrofina coriônica pelo sinciciotrofoblasto só "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "1",
+    "termos": [
+     "macrófago"
+    ],
+    "trecho": " possuem um endotélio contínuo, com lamina basal reforçada. (O Derivados da artéria central, as arteríolas penicilares nunca são embainhadas por macrófagos. "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "3",
+    "termos": [
+     "colágeno"
+    ],
+    "trecho": "s. OO Possui cápsula de tecido conj. Denso © O manto dos nódulos é rico em linfócitos B maduros. © Estroma rico em colágeno do Tipo Ill (O Podemos identificar muitas figuras de mitose de linfócitos B nos centros germinativos. Avaliando a im"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "5",
+    "termos": [
+     "macrófago"
+    ],
+    "trecho": "1 opção. © Corpúsculos de Hassall são compostos por células reticuloepiteliais e podem ser queratinizados. (O Não há macrófagos no Timo. © Otimo adulto é maior, mais ativo e desenvolvido do que o timo jovem. © Corpúsculos de Hassall podem s"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "6",
+    "termos": [
+     "fibroblasto"
+    ],
+    "trecho": "pontadas em azul: ® Células satélites O células de Schwann O Astrécitos Fibrosos O Fibroblastos Assinale a alternativa ERRADA: (O Oligodendrócitos podem promover a mielinização de diversos segmentos de axônios. (O Aespessura da bainha de mi"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "8",
+    "termos": [
+     "fibras reticulares",
+     "conjuntivo denso"
+    ],
+    "trecho": " basal, tec. Conjuntivo denso e pés-terminais de astrócitos. (O Endotélio fenestrado, lâmina basal dupla e fibras reticulares. Assinale a alternativa CORRETA (2) Você deve selecionar pelo menos 1 opção. pelúcida. © Ameiose é precoce na game"
+   },
+   {
+    "arquivo": "F41",
+    "pagina": "q-0274",
+    "termos": [
+     "fibroblasto",
+     "colágeno",
+     "fibras reticulares",
+     "substância fundamental",
+     "proteoglicano",
+     "conjuntivo frouxo",
+     "matriz extracelular"
+    ],
+    "trecho": "--- id: 0274 tags: [histologia-tecido-conjuntivo, colageno, fibroblasto, matriz-extracelular, tipos-colageno] aula: histo-04-tecido-conjuntivo nivel: medio formato: MC conceito_central: \"Papel do fibroblasto e d"
+   },
+   {
+    "arquivo": "F41",
+    "pagina": "q-0360",
+    "termos": [
+     "fibroblasto",
+     "colágeno",
+     "elastina",
+     "proteoglicano",
+     "glicosaminoglicano",
+     "matriz extracelular"
+    ],
+    "trecho": "inoglicanos ligam-se de forma covalente a um núcleo proteico formando proteoglicanos. II - O colageno e sintetizado por fibroblastos e termina sua formação no espaço extracelular. III - A matriz extracelular do tecido conjuntivo e formada s"
+   },
+   {
+    "arquivo": "F41",
+    "pagina": "q-0366",
+    "termos": [
+     "elastina",
+     "fibras elásticas",
+     "matriz extracelular"
+    ],
+    "trecho": "ina ou resorcina-fucsina que cora fibras elasticas em rosa-magenta-escuro). ## Gabarito Ver Explicacao ## Explicacao Resposta-modelo: Elastina (fibras elasticas) "
+   }
+  ],
+  "em": "2026-11-17 03:28"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "Capítulo 5, Tecido Conjuntivo (pdf 109-138)"
+ }
+}

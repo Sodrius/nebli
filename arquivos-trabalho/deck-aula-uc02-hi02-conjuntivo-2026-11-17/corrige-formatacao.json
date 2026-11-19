@@ -1,0 +1,101 @@
+[
+ {
+  "nid": 1795108617832,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "During <b>wound repair</b>, myofibroblasts pull the wound edges together with contractile {{c1::actin and myosin}} filaments, like muscle",
+   "Extra": "This is wound contraction, which shrinks the area the scar must fill."
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795108620764,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "An infiltrate of <b>neutrophils</b> marks {{c1::acute}} inflammation, whereas <b>plasma cells</b>, lymphocytes and macrophages that persist for weeks mark {{c1::chronic}} inflammation",
+   "Extra": "Cells arrive in sequence: neutrophils within hours, plasma cells when the injury persists<br>Left: plasma cells. Right: neutrophils<br><br><img src=\"hi02-infiltrados.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795108621883,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Leukocytes</b> in connective tissue:<br><br>Multilobed nucleus, first in acute inflammation: {{c1::neutrophil}}<br>Pink granules, called in by mast cells: {{c1::eosinophil}}<br>Round dark nucleus, thin rim of cytoplasm: {{c1::lymphocyte}}</div>",
+   "Extra": "Granulocytes have specific granules, while lymphocytes and monocytes do not.<br>A: neutrophils. B: eosinophils<br><br><img src=\"hi02-neutrofilos-eosinofilos.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795108623006,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Because microbes most often enter through the gut, airways and urinary tract, their connective tissue holds <b>temporary clusters</b> of lymphocytes, plasma cells and macrophages called {{c1::lymphatic nodules}}",
+   "Extra": "Temporary structures that assemble where defense is needed<br>NL = lymphatic nodule<br><br><img src=\"hi02-nodulo-linfatico.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi02-conjuntivo-2026-11-17/img/hi02-nodulo-linfatico.png"
+  ]
+ },
+ {
+  "nid": 1795108624486,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<div data-nebli-organizacao=\"true\"><b>Collagen types</b> by how they assemble:<br><br>Mesh of the basal lamina: type {{c1::IV}}<br>Anchoring fibrils under the basal lamina: type {{c1::VII}}<br>Links between banded fibrils: type {{c1::IX}}</div>",
+   "Extra": "Short links between fibrils: IX, XII and XIV (fibril-associated)<br>Other fibril-forming: II, III, V and XI<br>Transmembrane: XIII, XVII, XXIII and XXV"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795108625530,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "In hematoxylin and eosin, <b>thick type I</b> collagen fibers take up the pink dye, so they are called {{c1::acidophilic}}, while thin reticular fibers stay invisible",
+   "Extra": "Eosin is an acid dye, so it binds the protein-rich collagen and looks pink<br>Reticular fibers need silver to show up<br><br><img src=\"hi02-colageno-rosa.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi02-conjuntivo-2026-11-17/img/hi02-colageno-rosa.png"
+  ]
+ },
+ {
+  "nid": 1795108626408,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<b>Procollagen</b> keeps its terminal {{c1::registration peptides}}, which keep it soluble so it cannot polymerize inside the fibroblast",
+   "Extra": "Procollagen peptidases cut them outside the cell, and tropocollagen then self-assembles.<br><br><img src=\"hi02-peptidase.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final",
+  "media": [
+   "/Users/davisousa/NEBLI/arquivos-trabalho/deck-aula-uc02-hi02-conjuntivo-2026-11-17/img/hi02-peptidase.png"
+  ]
+ },
+ {
+  "nid": 1795108627056,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "<b>Reticular fibers</b> are thin type III collagen fibrils coated with sugars, which is why they are invisible in hematoxylin and eosin and turn black with {{c1::silver}}<br><img src=\"hi02-reticulares-prata.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "Extra": "They form the soft scaffold of spleen, lymph nodes and red bone marrow<br>They are also PAS-positive (periodic acid-Schiff)"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ },
+ {
+  "nid": 1795108629929,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "A protein core carrying many long glycosaminoglycan chains, like a <b>bottle brush</b>, is a {{c1::proteoglycan}}. A protein with short branched sugar chains is a {{c1::glycoprotein}}",
+   "Extra": "Proteoglycans are 80 to 90% sugar and hold water<br>Glycoproteins such as fibronectin mainly mediate adhesion<br><br><img src=\"hi02-proteoglicano.png\" style=\"width:100%;max-width:850px;height:auto\">"
+  },
+  "corrigido": false,
+  "motivo": "conferência independente de formatação final"
+ }
+]

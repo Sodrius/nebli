@@ -1,0 +1,470 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-hi02-2026-11-19T14:19:55"
+ },
+ "cards": {
+  "funcoes-org": {
+   "nid": 1795108615055,
+   "sha256": "64570a20188dfc77ee8b6500e34ff0a9617654d0222bc7f530885dcdaa42dda9",
+   "cards": [
+    1795108615056
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador em pé com título do eixo, três linhas com critério antes da lacuna, c1 único, negrito só no título; verso de duas linhas com o porquê."
+  },
+  "funcoes-protecao-org": {
+   "nid": 1795108615305,
+   "sha256": "bc3dae55a27a89017b250b9ee3521d299f3fcb63066206a3d20067b93d8ea3b8",
+   "cards": [
+    1795108615305
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Três linhas com critério visível e c1 único, negrito só no título, verso de uma linha; sem entrega pela raiz."
+  },
+  "matriz-abundante": {
+   "nid": 1795108615554,
+   "sha256": "8732d1fa3c53c7402d88eff94752ece29480941beba103b0cc5d774b48bbed91",
+   "cards": [
+    1795108615554
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'extracellular matrix' única, negrito em Connective tissue, contraste com epitélio e verso de duas linhas curtas."
+  },
+  "mesenquima": {
+   "nid": 1795108616055,
+   "sha256": "bbd144b112cd54bf8fd3745b8d55986e08fba44110fb2dfd957b02af079fcf81",
+   "cards": [
+    1795108616055
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'mesenchymal', negrito em locally; figura da célula mesenquimal com os derivados é focal, com rótulos no limite de legibilidade."
+  },
+  "residentes-transitorias": {
+   "nid": 1795108616305,
+   "sha256": "9aca54b088d2a1182143c9031bc8282e387c58533ea279840c8e99b615febace",
+   "cards": [
+    1795108616305
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice, negrito em stay e arrive from blood como discriminadores; figura rotulada que mostra as células."
+  },
+  "fibrocito": {
+   "nid": 1795108616953,
+   "sha256": "9675d2330d725a97b396fccd59504cee50af79465c8664dcc3a4c4d41abc6bf4",
+   "cards": [
+    1795108616953
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente com o porquê (pouca proteína a exportar) e lacuna única 'fibrocyte'; figura rotulada com fibrócito e fibroblasto, legível."
+  },
+  "fibroblasto-ativo": {
+   "nid": 1795108617552,
+   "sha256": "f9f381b289402a4847880025aa8db36493dd1cef1a461b0d24e3510184dbee6a",
+   "cards": [
+    1795108617552
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'basophilic', negrito em hematoxylin, mecanismo claro; micrografia com setas F, focal."
+  },
+  "miofibroblasto": {
+   "nid": 1795108617832,
+   "sha256": "3a6edb9744cec59cebde243f6f9aa2ecf1c799871b2eac28a28dfecfeabe507d",
+   "cards": [
+    1795108617832
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente reescrita com lacuna 'actin and myosin' (3 palavras) e 'myofibroblasts' visível, então a raiz deixou de entregar a resposta; negrito em wound repair e verso curto."
+  },
+  "corante-vital": {
+   "nid": 1795108618432,
+   "sha256": "fbb1c3f92b09036832219b3b6f54dfe1ef65f96aba7f9c1e993383c164dc66f9",
+   "cards": [
+    1795108618432
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sublinhado no atributo, lacuna 'macrophages' única, verso explica fagocitose do corante; micrografia com setas."
+  },
+  "fagocitose": {
+   "nid": 1795108618783,
+   "sha256": "99e3c4bcc50a2e3958677cf72e3be01b3eef4a417ddd318ada19dac2bf7beb13",
+   "cards": [
+    1795108618783
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'phagosome' única, negrito em macrophage; esquema rotulado legível e focal, sem entregar a resposta na frente."
+  },
+  "celula-gigante": {
+   "nid": 1795108619033,
+   "sha256": "77f85895b0cfbe8994f530135010ed44b0d8b8442bdb59689380e09978945398",
+   "cards": [
+    1795108619033
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura na frente sem texto, lacuna de três palavras, negrito em too large; verso explica reconhecimento e epitelioide."
+  },
+  "mastocito-metacromasia": {
+   "nid": 1795108619304,
+   "sha256": "ec3ba47c3f4192923de89357a8713b8fb139f72f8bd29c8f07d1df46bf5eb1b1",
+   "cards": [
+    1795108619304
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'metachromasia' com o porquê (GAG sulfatados), negrito em Mast cell; micrografia focal."
+  },
+  "edema": {
+   "nid": 1795108619854,
+   "sha256": "a328408919d4468bf06a9ab266224f4669e8219a0dc649d230d08ad2f586f7c1",
+   "cards": [
+    1795108619855
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'edema' única, negrito em venules leaky, verso de duas linhas com os sinais da inflamação."
+  },
+  "mastocito-mediadores-org": {
+   "nid": 1795108620105,
+   "sha256": "44fc324116b6fe31ac48dd11bf48f6b1bbb866174dcf5c57cc7de1712e9a274d",
+   "cards": [
+    1795108620105
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Três linhas com função antes da lacuna, c1 único, negrito só no título; verso diferencia leucotrienos."
+  },
+  "adipocito": {
+   "nid": 1795108620379,
+   "sha256": "68573f4f1970ef25df8fa179a50cb4afa648c080d71bbeef87a3c5256f7e34c2",
+   "cards": [
+    1795108620379
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'lipid droplet' única, negrito em adipocyte; micrografia grande, as letras C, N e V da fonte ficam sem legenda mas não prejudicam."
+  },
+  "infiltrado-agudo-cronico": {
+   "nid": 1795108620764,
+   "sha256": "84820576b107b183c2570523d2d4319797f5e010a3c0aef3d03297efa80a0de2",
+   "cards": [
+    1795108620764,
+    1795108620765
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "As lacunas acute e chronic agora estão no mesmo índice c1 e o verso diz 'Left: plasma cells. Right: neutrophils', coerente com os dois painéis com setas. Observação: a entrada lista duas notas de cartão (…764 e …765), verificar se sobrou um cartão c2 vazio."
+  },
+  "plasmocito": {
+   "nid": 1795108621103,
+   "sha256": "999e1186f841246a12986e46ab19ccb77d9f230828125e6e5a9d0f10dbbf7745",
+   "cards": [
+    1795108621103
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'Golgi' única, negrito em Plasma cells, mecanismo de exportação de anticorpos; micrografia com setas."
+  },
+  "fagocitario-mononuclear-org": {
+   "nid": 1795108621630,
+   "sha256": "9089ee94d73063e87a625601584d3c2ab6fa66eb8c6b8c0ab47f9bfe1a7c14b3",
+   "cards": [
+    1795108621630
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com três linhas e c1 único, negrito só no título, verso curto; 'All come from monocytes' segue o livro, embora a microglia tenha origem embrionária."
+  },
+  "leucocitos-org": {
+   "nid": 1795108621883,
+   "sha256": "3689fd63b2e04d6bf57c2f7b8a5b7e81ba761c8a153673afa7a361c0af7a237e",
+   "cards": [
+    1795108621884
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Verso agora legenda os painéis ('A: neutrophils. B: eosinophils'); organizador com c1 único, três linhas e negrito só no título; figura com setas nos dois tipos de granulócito."
+  },
+  "granulocitos-agranulocitos": {
+   "nid": 1795108622130,
+   "sha256": "a46bb2f785a14b51a759d87ac55cd7c49e3f2f8a0a76dd9d439f4cde06848c95",
+   "cards": [
+    1795108622130
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas complementares no mesmo índice, negrito em Leukocytes, verso de uma linha."
+  },
+  "linfocito-id": {
+   "nid": 1795108622407,
+   "sha256": "6ab62f9e9cfba4dd010354755dfefffbf7d007e993a593f8df3b43b69d5cfbd0",
+   "cards": [
+    1795108622408
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura focal de um linfócito, lacuna 'lymphocytes' única, negrito em thin rim; verso curto."
+  },
+  "linfocitos-org": {
+   "nid": 1795108622762,
+   "sha256": "77916abf2776a8602c26c85ed7a6a91aade14e5608ca67014e830450fbbb82a7",
+   "cards": [
+    1795108622762
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com c1 único, sigla NK explicada no verso, negrito só no título."
+  },
+  "nodulos-linfaticos": {
+   "nid": 1795108623006,
+   "sha256": "4a8f8b3adc90dd9367b461358aae08d7c1990694df21b105de7c10b19cb739c9",
+   "cards": [
+    1795108623006
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Verso explica NL e a figura saiu sem a linha horizontal e sem a borda; restam só traços discretos de texto no topo, sem prejudicar. Lacuna 'lymphatic nodules' única, negrito em temporary clusters."
+  },
+  "matriz-org": {
+   "nid": 1795108623254,
+   "sha256": "efa1c09b85ca917cfea05ed36b0927ec1b99fa5d7d9e5f0f12a38bbda4507be6",
+   "cards": [
+    1795108623254
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador do eixo com três linhas e c1 único; verso de uma linha."
+  },
+  "colageno-classes-org": {
+   "nid": 1795108624486,
+   "sha256": "ca243a09bded7332af6e1a286325ef65aeece1716bb2cef1714a2d7c739a7497",
+   "cards": [
+    1795108624486
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Terceira linha agora 'Links on the type II fibrils of cartilage: type IX', com resposta única (só o IX liga fibrilas de colágeno II); três lacunas c1 de numeral romano, negrito só no título, frente curta e verso em três linhas sem hífen."
+  },
+  "colageno-64nm": {
+   "nid": 1795108625256,
+   "sha256": "f1530f2883e5e12a080ba4c7f0ed8a96931da96d8729dd1974b0115fe771e4c9",
+   "cards": [
+    1795108625257
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna '64' com nm fora, negrito em collagen fibrils, verso explica as bandas; eletromicrografia pequena mas focal."
+  },
+  "colageno-acidofilo": {
+   "nid": 1795108625530,
+   "sha256": "1355743d7aacc9c237e0941721e4cdd5ef49849c2f53ec1bfe0a9b2724c4c116",
+   "cards": [
+    1795108625530
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura nova sem linhas nem número soltos: micrografia ampliada de colágeno rosa ondulado, focal e sem rótulos; fica um pouco borrada por ter sido ampliada. Frente com lacuna 'acidophilic' única e negrito em thick type I."
+  },
+  "peptideo-registro": {
+   "nid": 1795108626408,
+   "sha256": "0347ef3221a6fe2db0693f32c93fc9c07bf1c1389e20096b952a8c115da4ae58",
+   "cards": [
+    1795108626408
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura nova recortada na parte extracelular com a pró-colágeno peptidase rotulada e legível; só o cabeçalho 'Compartimento extracelular' ficou aparado no topo. Frente com lacuna 'registration peptides' única."
+  },
+  "colagenase": {
+   "nid": 1795108626786,
+   "sha256": "8ce22c152b0935beba85fd287f844bead7b345d81ff4f2947d60c76d04f543ec",
+   "cards": [
+    1795108626786
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'collagenases' única, negrito em Type I fibrils, verso de uma linha."
+  },
+  "reticulares": {
+   "nid": 1795108627056,
+   "sha256": "f0c644d9c19c3998466ffba57a7a797f225c2272e464ab1928c2338d0c3c96d6",
+   "cards": [
+    1795108627056
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "PAS agora por extenso no verso; frente com lacuna 'silver', negrito em Reticular fibers e micrografia com prata focal na frente."
+  },
+  "fibras-elasticas-id": {
+   "nid": 1795108629108,
+   "sha256": "f7e36ccbc11d13a782c456d8ce19f53d7a50e3810b921e0b3ac55f5f43597bd7",
+   "cards": [
+    1795108629108
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura na frente com seta, lacuna 'elastic' única, negrito em Dark, wavy; verso curto."
+  },
+  "sistema-elastico": {
+   "nid": 1795108629424,
+   "sha256": "e8ee9ead1cce4a177df166f8921ef30b24d983fa0e233c17f50cff605a6a6125",
+   "cards": [
+    1795108629424
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas em ordem de maturação no mesmo índice, negrito em Elastic fibers; a divergência entre monitoria e livro está registrada no verso."
+  },
+  "hialuronidase": {
+   "nid": 1795108629682,
+   "sha256": "15cae85d2ae0c6de484736eab0b3420513d462939c294c952b88e4f9f72ffc4c",
+   "cards": [
+    1795108629682
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hyaluronidase' única, negrito em barrier, verso curto explicando por que não se vê no corte."
+  },
+  "proteoglicano-glicoproteina": {
+   "nid": 1795108629929,
+   "sha256": "367c3d745c4c90259fff068b49a2710481c9aa49cb0de9770b0300bdaac8e815",
+   "cards": [
+    1795108629929,
+    1795108629930
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacunas proteoglycan e glycoprotein agora no mesmo índice c1, com bottle brush e short branched sugar chains como discriminadores; figura do bottle brush focal. Observação: a entrada lista duas notas de cartão (…929 e …930), verificar se sobrou um cartão c2 vazio."
+  },
+  "proteoglicano-golgi": {
+   "nid": 1795108630306,
+   "sha256": "62127d917814791b623541517d8a3af2ee805974903b7f3db7ffa09ecf37d2f8",
+   "cards": [
+    1795108630306
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'Golgi' única, negrito em Proteoglycan, verso explica a origem do núcleo proteico."
+  },
+  "agregado-proteoglicano": {
+   "nid": 1795108630581,
+   "sha256": "6ca8fe7c45404252cef381f46f35bd53e1c6fc1e43a402e9c730ca7ca54cd255",
+   "cards": [
+    1795108630581
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hyaluronic acid' única, negrito em link proteins; esquema rotulado do agregado legível."
+  },
+  "substancia-hidrofila": {
+   "nid": 1795108631016,
+   "sha256": "8d874f2141789bdc31d22f173d1164ac3dc96afbf4cb8ba80fd9993464704965",
+   "cards": [
+    1795108631016
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'sodium' única, negrito em negative charges, mecanismo cadeia carga, sódio e água; figura grande e clara."
+  },
+  "glicoproteinas-org": {
+   "nid": 1795108631279,
+   "sha256": "adb974607ce9740ab37b27cac2a9f5167fc26c303933f82e7a5b3ddfd0f1b947",
+   "cards": [
+    1795108631280
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de duas linhas com critério visível e c1 único; verso curto sem hífen."
+  },
+  "integrina-fibronectina": {
+   "nid": 1795108631531,
+   "sha256": "36fc2a1d15dc0adf207afb54146595b0693bda4fbc31d2f41b78231204b92524",
+   "cards": [
+    1795108631531
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'integrins' única, negrito em fibronectin e actin; esquema rotulado focal na ligação."
+  },
+  "propriamente-dito-org": {
+   "nid": 1795108631829,
+   "sha256": "6227c268d97c5eef16f02c408f2ee1fea5d5a272d21e427685b668d55e0757b8",
+   "cards": [
+    1795108631829
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com critério por linha, c1 único; figura de frouxo e denso com rótulos legíveis, mais alta que larga mas aceitável."
+  },
+  "especializados-org": {
+   "nid": 1795108632130,
+   "sha256": "2e8a99834a29f3c2714a973dfef0869520b56498a0d65d1dff4627c31ef09ac5",
+   "cards": [
+    1795108632131
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com três linhas e c1 único, verso explica o critério de nome e cita adiposo e mesenquimal."
+  },
+  "frouxo-funcao": {
+   "nid": 1795108632758,
+   "sha256": "e0f0a01ec91288a65748406443befa1ba35b818467757e35ff3cdbd2dfe59287",
+   "cards": [
+    1795108632758
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'loose' única, negrito em thin fibers, verso com função; micrografia pequena mas focal."
+  },
+  "denso-funcao": {
+   "nid": 1795108633030,
+   "sha256": "9ea94b1f9504ea29264e64adb1ebec61f6d3220c78735b00a379e7b1b3e3d851",
+   "cards": [
+    1795108633030
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'collagen' única, negrito em Dense, verso contrasta com o frouxo."
+  },
+  "frouxo-denso-id": {
+   "nid": 1795108633558,
+   "sha256": "8e024bf09c4c3eaae409b26bbaa405b6df560d2bf056bace0001153ac390ebda",
+   "cards": [
+    1795108633558
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura na frente sem seta, mas a descrição situa o tecido (entre as cristas epiteliais); lacuna 'loose' única, negrito em epidermis."
+  },
+  "denso-modelado": {
+   "nid": 1795108633832,
+   "sha256": "1de6661618474c8979f5911c926fcd7848a5544b81d2bd63b40b6a834b06c1e5",
+   "cards": [
+    1795108633832
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'regular' única, negrito em tendons, verso curto; micrografia focal que mostra feixes paralelos."
+  },
+  "denso-nao-modelado": {
+   "nid": 1795108634130,
+   "sha256": "237d53011db483fa9e19e5890447d36fde0cb395d882c10b227bbc9d14bec4ef",
+   "cards": [
+    1795108634130
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'irregular' única, negrito em dermis, verso curto; micrografia focal."
+  }
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "run_id": "uc02-hi02-20261117a",
+ "selection_hash": "2aaa8de3f66ca14b",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P1::Histologia::02 Tecido conjuntivo: células e matriz",
+ "notes": [
+  {
+   "key": "funcoes-org",
+   "nid": 1795108615055,
+   "cards": {
+    "1795108615056": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "funcoes-protecao-org",
+   "nid": 1795108615305,
+   "cards": {
+    "1795108615305": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "matriz-abundante",
+   "nid": 1795108615554,
+   "cards": {
+    "1795108615554": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-frouxo",
+   "nid": 1795108615804,
+   "cards": {
+    "1795108615804": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "mesenquima",
+   "nid": 1795108616055,
+   "cards": {
+    "1795108616055": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "residentes-transitorias",
+   "nid": 1795108616305,
+   "cards": {
+    "1795108616305": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-fibroblasto",
+   "nid": 1795108616707,
+   "cards": {
+    "1795108616707": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "fibrocito",
+   "nid": 1795108616953,
+   "cards": {
+    "1795108616953": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-fibrocito",
+   "nid": 1795108617253,
+   "cards": {
+    "1795108617253": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "fibroblasto-ativo",
+   "nid": 1795108617552,
+   "cards": {
+    "1795108617552": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "miofibroblasto",
+   "nid": 1795108617832,
+   "cards": {
+    "1795108617832": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "kh-macrofago",
+   "nid": 1795108618105,
+   "cards": {
+    "1795108618105": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "corante-vital",
+   "nid": 1795108618432,
+   "cards": {
+    "1795108618432": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "fagocitose",
+   "nid": 1795108618783,
+   "cards": {
+    "1795108618783": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "celula-gigante",
+   "nid": 1795108619033,
+   "cards": {
+    "1795108619033": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "mastocito-metacromasia",
+   "nid": 1795108619304,
+   "cards": {
+    "1795108619304": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-mastocito",
+   "nid": 1795108619554,
+   "cards": {
+    "1795108619554": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "edema",
+   "nid": 1795108619854,
+   "cards": {
+    "1795108619855": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "mastocito-mediadores-org",
+   "nid": 1795108620105,
+   "cards": {
+    "1795108620105": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "adipocito",
+   "nid": 1795108620379,
+   "cards": {
+    "1795108620379": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "infiltrado-agudo-cronico",
+   "nid": 1795108620764,
+   "cards": {
+    "1795108620765": {
+     "ord": 0,
+     "flag": 3
+    },
+    "1795108620764": {
+     "ord": 1,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "plasmocito",
+   "nid": 1795108621103,
+   "cards": {
+    "1795108621103": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-plasmaticas",
+   "nid": 1795108621383,
+   "cards": {
+    "1795108621383": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "fagocitario-mononuclear-org",
+   "nid": 1795108621630,
+   "cards": {
+    "1795108621630": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "leucocitos-org",
+   "nid": 1795108621883,
+   "cards": {
+    "1795108621884": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "granulocitos-agranulocitos",
+   "nid": 1795108622130,
+   "cards": {
+    "1795108622130": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "linfocito-id",
+   "nid": 1795108622407,
+   "cards": {
+    "1795108622408": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "linfocitos-org",
+   "nid": 1795108622762,
+   "cards": {
+    "1795108622762": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "nodulos-linfaticos",
+   "nid": 1795108623006,
+   "cards": {
+    "1795108623006": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "matriz-org",
+   "nid": 1795108623254,
+   "cards": {
+    "1795108623254": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468250205492",
+   "nid": 1795108623512,
+   "cards": {
+    "1795108623512": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468250234549",
+   "nid": 1795108623785,
+   "cards": {
+    "1795108623785": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468250242901",
+   "nid": 1795108624160,
+   "cards": {
+    "1795108624160": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "colageno-classes-org",
+   "nid": 1795108624486,
+   "cards": {
+    "1795108624486": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-fibras-colagenas",
+   "nid": 1795108624904,
+   "cards": {
+    "1795108624904": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "colageno-64nm",
+   "nid": 1795108625256,
+   "cards": {
+    "1795108625257": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "colageno-acidofilo",
+   "nid": 1795108625530,
+   "cards": {
+    "1795108625530": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468250306701",
+   "nid": 1795108625854,
+   "cards": {
+    "1795108625854": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468250399707",
+   "nid": 1795108626155,
+   "cards": {
+    "1795108626156": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "peptideo-registro",
+   "nid": 1795108626408,
+   "cards": {
+    "1795108626408": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "colagenase",
+   "nid": 1795108626786,
+   "cards": {
+    "1795108626786": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "reticulares",
+   "nid": 1795108627056,
+   "cards": {
+    "1795108627056": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468250259504",
+   "nid": 1795108627308,
+   "cards": {
+    "1795108627308": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-fibras-reticulares",
+   "nid": 1795108627609,
+   "cards": {
+    "1795108627609": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "ak1468531878098",
+   "nid": 1795108627882,
+   "cards": {
+    "1795108627882": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468531898082",
+   "nid": 1795108628158,
+   "cards": {
+    "1795108628159": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468531904527",
+   "nid": 1795108628408,
+   "cards": {
+    "1795108628408": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1468531885671",
+   "nid": 1795108628833,
+   "cards": {
+    "1795108628833": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "fibras-elasticas-id",
+   "nid": 1795108629108,
+   "cards": {
+    "1795108629108": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "sistema-elastico",
+   "nid": 1795108629424,
+   "cards": {
+    "1795108629424": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "hialuronidase",
+   "nid": 1795108629682,
+   "cards": {
+    "1795108629682": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "proteoglicano-glicoproteina",
+   "nid": 1795108629929,
+   "cards": {
+    "1795108629930": {
+     "ord": 0,
+     "flag": 3
+    },
+    "1795108629929": {
+     "ord": 1,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "proteoglicano-golgi",
+   "nid": 1795108630306,
+   "cards": {
+    "1795108630306": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "agregado-proteoglicano",
+   "nid": 1795108630581,
+   "cards": {
+    "1795108630581": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "substancia-hidrofila",
+   "nid": 1795108631016,
+   "cards": {
+    "1795108631016": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "glicoproteinas-org",
+   "nid": 1795108631279,
+   "cards": {
+    "1795108631280": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "integrina-fibronectina",
+   "nid": 1795108631531,
+   "cards": {
+    "1795108631531": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "propriamente-dito-org",
+   "nid": 1795108631829,
+   "cards": {
+    "1795108631829": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "especializados-org",
+   "nid": 1795108632130,
+   "cards": {
+    "1795108632131": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-tecido-reticular",
+   "nid": 1795108632379,
+   "cards": {
+    "1795108632379": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "frouxo-funcao",
+   "nid": 1795108632758,
+   "cards": {
+    "1795108632758": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "denso-funcao",
+   "nid": 1795108633030,
+   "cards": {
+    "1795108633030": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-denso",
+   "nid": 1795108633279,
+   "cards": {
+    "1795108633280": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "frouxo-denso-id",
+   "nid": 1795108633558,
+   "cards": {
+    "1795108633558": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "denso-modelado",
+   "nid": 1795108633832,
+   "cards": {
+    "1795108633832": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "denso-nao-modelado",
+   "nid": 1795108634130,
+   "cards": {
+    "1795108634130": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-irregular-denso",
+   "nid": 1795108634379,
+   "cards": {
+    "1795108634379": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-regular-denso",
+   "nid": 1795108634779,
+   "cards": {
+    "1795108634779": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  }
+ ],
+ "puxados_para_reavaliar": [
+  1793875230349
+ ],
+ "cards_tag_aula": 96,
+ "cards_new_lesson": 70,
+ "expected": 70,
+ "green": 30,
+ "blue": 29,
+ "pink": 11,
+ "compartilhados_tag": [
+  1794420113380,
+  1791983680358,
+  1791743341958,
+  1791983686130,
+  1791743342082,
+  1791629587522,
+  1791983685307,
+  1794896554812,
+  1794629468987,
+  1794629465487,
+  1794629467437,
+  1794629466587,
+  1793875230349,
+  1794688141996,
+  1794629467186,
+  1794629467687,
+  1794629467937,
+  1794629468386,
+  1794629468737
+ ],
+ "problems": [],
+ "at": "2026-11-19T17:17:28.498342+00:00",
+ "reposicao_pedida": 70
+}
