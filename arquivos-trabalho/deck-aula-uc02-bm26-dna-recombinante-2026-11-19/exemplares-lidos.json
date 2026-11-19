@@ -1,0 +1,50 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "§2 tudo da aula: o slide cobre clonagem molecular, PCR (Taq, ciclos, 2^n), enzimas de restrição (origem, metilação, palíndromo, corte reto × coesivo, nomenclatura), eletroforese, construção do DNA rec, vetores e transformação; o sequenciamento de Sanger vem do resumo P1 e do Liao, que fazem sentido com a aula.",
+   "§4: a UC03 Microbiologia 34 já tem cards de clonagem em plasmídeo, ligase e pUC18; entram associados por sh, e o AnKing de PCR, enzimas de restrição e Sanger vem antes de qualquer autoral."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "A1b: 'Taq polymerase is thermostable' descreve; o card explica que ela vem de bactéria de gêiser e por isso sobrevive à desnaturação a 95 °C de cada ciclo, sem precisar repor enzima.",
+   "B3 17/11: no card de corte coesivo, 'sticky' sai se a frente disser 'single-stranded overhangs that pair'; a lacuna fica no nome e a pista no mecanismo, e o revisor registra a alternativa 'blunt' e por que não serve."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Pergunta 1: a aula ensina como se isola, multiplica e lê um gene (restrição + ligase + vetor + transformação; PCR; sequenciamento) e para que serve (insulina, forense, diagnóstico).",
+   "Pergunta 3: daqui a um ano lembrar por que a mesma enzima de restrição permite juntar DNA de dois organismos, por que a PCR precisa de Taq e conhecer as bordas, e por que o ddNTP para a síntese."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Passo 2: o slide está no Drive pessoal e na turma (Aula 02 - Biotecnologia, mesmo pptx); a P1 2022 cobra a clonagem da insulina com EcoRI.",
+   "Gate 11: lista nova com revisao_feedback 1; cada lacuna e negrito dos autorais de técnica analisados com pista, alternativa e motivo."
+  ]
+ },
+ "guias_aprendizados": {
+  "MEMORY.md": [
+   "§2 tudo da aula: o slide cobre clonagem molecular, PCR (Taq, ciclos, 2^n), enzimas de restrição (origem, metilação, palíndromo, corte reto × coesivo, nomenclatura), eletroforese, construção do DNA rec, vetores e transformação; o sequenciamento de Sanger vem do resumo P1 e do Liao, que fazem sentido com a aula.",
+   "§4: a UC03 Microbiologia 34 já tem cards de clonagem em plasmídeo, ligase e pUC18; entram associados por sh, e o AnKing de PCR, enzimas de restrição e Sanger vem antes de qualquer autoral."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "A1b: 'Taq polymerase is thermostable' descreve; o card explica que ela vem de bactéria de gêiser e por isso sobrevive à desnaturação a 95 °C de cada ciclo, sem precisar repor enzima.",
+   "B3 17/11: no card de corte coesivo, 'sticky' sai se a frente disser 'single-stranded overhangs that pair'; a lacuna fica no nome e a pista no mecanismo, e o revisor registra a alternativa 'blunt' e por que não serve."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "Pergunta 1: a aula ensina como se isola, multiplica e lê um gene (restrição + ligase + vetor + transformação; PCR; sequenciamento) e para que serve (insulina, forense, diagnóstico).",
+   "Pergunta 3: daqui a um ano lembrar por que a mesma enzima de restrição permite juntar DNA de dois organismos, por que a PCR precisa de Taq e conhecer as bordas, e por que o ddNTP para a síntese."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Passo 2: o slide está no Drive pessoal e na turma (Aula 02 - Biotecnologia, mesmo pptx); a P1 2022 cobra a clonagem da insulina com EcoRI.",
+   "Gate 11: lista nova com revisao_feedback 1; cada lacuna e negrito dos autorais de técnica analisados com pista, alternativa e motivo."
+  ]
+ },
+ "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "leitura_sha256": {
+  "MEMORY.md": "b0872d90079ac6050f99732789dd0e8d724f757bd92677fc4c72a24055a7ae34",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "8e433382e789114c722a48453a1421f9dd8c7361f01003e07c79dccbec2a9c5a"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
+  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007"
+}

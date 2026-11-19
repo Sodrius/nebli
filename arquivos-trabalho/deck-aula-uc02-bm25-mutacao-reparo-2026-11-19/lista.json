@@ -1,0 +1,1058 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "O que é mutação (substituição, deleção, inserção; silenciosa, de sentido errado, sem sentido, mudança de fase), por que é rara (fidelidade e revisão das DNA polimerases), o que a causa (erro de replicação e elementos móveis; agentes induzidos: análogos de base como o 5-bromouracil, desaminação, alquilação da guanina, radiação UV que forma dímeros de timina), como a célula repara (excisão de nucleotídeos pela UvrABC com DNA polimerase I e ligase; fotoliase que desfaz o dímero com luz; metil-transferase suicida da O6-metilguanina; resposta SOS por RecA e proteólise do LexA; reparo por recombinação), o xeroderma pigmentoso como exemplo de reparo que falha, e o DNA móvel (plasmídeos replicons com resistência e conjugação pelo fator F; transposons IS e Tn que saltam por transposase; fago lambda lítico × lisogênico integrado em attB).",
+ "onde_se_encaixa": "Usa replicação e polimerases da UC01; prepara DNA recombinante (plasmídeos e fagos como vetores), genética, oncologia (carcinógenos e reparo) e microbiologia (resistência a antibióticos).",
+ "o_que_lembrar": "Deleção/inserção mudam a fase de leitura; pol III revisa (exonuclease 3'→5'); UV forma dímero de timina; UvrABC corta 12 nt (8 no 5', 4 no 3'), pol I preenche, ligase sela; fotoliase usa luz; metil-transferase se inativa; RecA cliva LexA e liga o SOS; plasmídeo = replicon; transposase corta e cola; lisogenia por attP × attB.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Mutação: tipos, efeito na proteína, por que é rara e o que a causa"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Lesões por UV e alquilação e os sistemas de reparo"
+  },
+  {
+   "id": "B3",
+   "papel": "exemplo",
+   "ilustra": "B2",
+   "titulo": "Câncer de pele e xeroderma pigmentoso: o reparo por excisão que falha"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "DNA móvel e recombinação: plasmídeos, conjugação, transposons, fago lambda"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "saber": "Mutações são trocas na sequência de bases: substituição de uma base, deleção de uma ou mais bases, inserção de bases na nova cópia",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada tipo muda a mensagem lida pelo ribossomo de um jeito diferente"
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "Uma substituição pode criar um códon de parada prematuro e gerar proteína truncada",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o ribossomo para de traduzir no códon de parada"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "A deleção de uma base desloca a fase de leitura e muda todos os aminoácidos seguintes",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "os códons são lidos de três em três a partir do início"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "A inserção de bases também desloca a fase de leitura a partir do ponto inserido",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o grupo de três bases seguinte deixa de ser o original"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "Mutações espontâneas são raras pela fidelidade da DNA polimerase III na replicação e pela edição da DNA polimerase I",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a polimerase revisa e corrige o nucleotídeo errado antes de seguir"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "Em Drosophila e E. coli ocorre cerca de 1 mutação a cada bilhão de bases replicadas",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a revisão das polimerases reduz o erro a esse nível"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "saber": "Mutações são muito raras (taxa de 1/10⁹) e a maioria é deletéria, eliminada pela seleção natural",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a maior parte das trocas atinge regiões que importam para a função",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B1",
+   "saber": "Anemia falciforme: uma substituição (GAG→GTG) troca glutamato por valina na globina β",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "um só aminoácido trocado altera a solubilidade da hemoglobina",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B1",
+   "saber": "Espontâneas vêm de erros de replicação e elementos móveis; induzidas vêm de agentes mutagênicos, como a radiação ionizante",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o agente externo eleva a taxa acima do nível basal",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B1",
+   "saber": "Análogos de base (5-bromouracil, 2-aminopurina, hipoxantina) incorporados por engano induzem mutações; a desaminação oxidativa também",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a base errada pareia com a parceira errada na replicação seguinte"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B1",
+   "saber": "O 5-bromouracil, análogo da timina, pelo bromo e pelo deslocamento eletrônico pareia com G em vez de A",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "na replicação seguinte o par A-T vira G-C"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "saber": "A radiação ultravioleta é causa importante de mutação no DNA",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "as bases absorvem a energia da UV"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "saber": "Chegam à superfície a UV-B (280-315 nm) e a UV-A (315-400 nm); a UV-C fica na camada de ozônio",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o ozônio absorve os comprimentos de onda mais curtos",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "saber": "A UV é absorvida diretamente pelas bases nitrogenadas e modifica sua estrutura",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a energia absorvida forma ligações novas entre bases vizinhas"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B2",
+   "saber": "A UV penetra a pele com profundidade diferente: a UV-B fica na epiderme e a UV-A chega à derme",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "comprimento de onda maior penetra mais fundo"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B2",
+   "saber": "Em excesso a UV forma dímeros de timina, cuja presença induz a expressão de enzimas de reparo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o dímero distorce a hélice e bloqueia replicação e transcrição"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B2",
+   "saber": "O complexo dos genes uvrABC é induzido, reconhece o dímero e corta 12 nucleotídeos: 8 do lado 5' e 4 do lado 3'",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o corte dos dois lados retira o trecho com a lesão"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "saber": "Depois do corte, a DNA polimerase I sintetiza o trecho retirado usando a fita oposta e a DNA ligase une as pontas",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a fita intacta serve de molde para refazer a lesada"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "saber": "Esquema: excisão de 12 bases pela excinuclease UvrABC, síntese pela DNA polimerase I, união pela ligase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "três enzimas em sequência restauram a fita"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B2",
+   "saber": "Em humanos a excinuclease retira um fragmento de 29 nucleotídeos, com ajuda da DNA helicase",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o sistema eucariótico corta mais longe da lesão",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "saber": "Excesso de UV sem mecanismo de reparo leva ao câncer de pele (carcinoma)",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "dímeros não reparados viram mutações em genes que controlam a divisão"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "saber": "O xeroderma pigmentoso, doença rara de pele, mostra que o câncer de pele está ligado ao sistema de reparo de DNA",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "sem reparo cada exposição ao sol acumula mutações"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B3",
+   "saber": "No xeroderma pigmentoso (autossômico recessivo) falta a enzima que corta o DNA perto dos dímeros, e o câncer de pele surge cedo em várias áreas",
+   "tipo": "T7",
+   "fora": "",
+   "porque": "a excisão de nucleotídeos não começa sem esse corte"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B2",
+   "saber": "Dano no DNA dispara a resposta SOS: a proteólise do repressor LexA libera a expressão dos genes SOS de reparo",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "sem o repressor ligado, os genes são muito transcritos"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B2",
+   "saber": "Genes induzidos na resposta SOS: recA, uvrA e uvrB, umuC e umuD, sulA, polB (DNA polimerase II)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o mesmo sinal liga várias vias de reparo ao mesmo tempo",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B2",
+   "saber": "A DNA fotoliase desfaz o dímero de ciclobutano usando a energia da luz absorvida e regenera as duas pirimidinas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "reverte a lesão diretamente, sem cortar o DNA"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B2",
+   "saber": "A fotoliase tem cofatores que absorvem luz (cromóforos), um deles derivado do ácido fólico",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o cromóforo capta a energia que quebra o anel"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B2",
+   "saber": "A O6-metilguanina é lesão altamente carcinogênica, corrigida por reparo direto",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a guanina metilada pareia com timina"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B2",
+   "saber": "A metil-guanina metil-transferase transfere o metil para uma cisteína própria e fica inativada",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada enzima corrige uma só lesão, é gasta no processo"
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B4",
+   "saber": "DNA móvel: fitas que se movem e se incorporam a genomas, como plasmídeos, transposons e partículas virais",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "os três trocam genes entre genomas ou posições"
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "saber": "Plasmídeos e outros elementos móveis dão a novas linhagens bacterianas capacidades que as células-mãe não tinham, formando intermediários quiméricos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o gene novo entra pronto, sem precisar surgir por mutação"
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B4",
+   "saber": "Plasmídeos são DNA circular extracromossômico de 2 a 100 kb",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "replicam fora do cromossomo"
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B4",
+   "saber": "Plasmídeos são replicons (origem de replicação própria), podem ser dispensados, carregam resistência a antibióticos, e o plasmídeo F passa por conjugação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "com origem própria se copiam e se espalham independentemente do cromossomo"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B4",
+   "saber": "Na conjugação o fator F passa da bactéria doadora para a receptora",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a receptora recebe o plasmídeo inteiro e vira doadora"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B4",
+   "saber": "A conjugação é troca de material genético entre dois organismos bacterianos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "bactérias trocam genes sem reprodução sexuada"
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B4",
+   "saber": "Barbara McClintock mostrou nos anos 1950, no milho, que genes se movem no genoma; foi rejeitada e depois premiada com o Nobel",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a ideia só foi aceita quando a biologia molecular a confirmou"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B4",
+   "saber": "Transposons (jumping genes) podem ser inserções simples (IS) ou complexos (Tn3, Tn5); só cerca de 1,1-1,4% do genoma codifica proteína",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o Tn carrega genes além dos de transposição"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B4",
+   "saber": "Tn3 confere resistência à ampicilina, Tn5 à canamicina e Tn2571 a vários antibióticos",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o transposon leva o gene de resistência para outro DNA"
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B4",
+   "saber": "Na inserção o transposon com repetições invertidas nas pontas entra num corte escalonado do sítio alvo; o preenchimento das falhas gera repetições diretas do alvo",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o corte desencontrado deixa trechos simples que são copiados",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B4",
+   "saber": "A transposase codificada pelo transposon o recorta e insere em novo local, podendo interromper um gene",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "inserir no meio de um gene destrói sua sequência",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B4",
+   "saber": "O vírus só se reproduz quando seu material genético (DNA ou RNA) está dentro da célula hospedeira",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "não tem maquinaria própria de síntese"
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B4",
+   "saber": "No ciclo lítico o vírus se multiplica e rompe a célula; no lisogênico se incorpora ao cromossomo como profago",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "integrado ele é copiado junto com a bactéria"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B4",
+   "saber": "O fago lambda se integra ao cromossomo em local específico (attB), perto do gene da galactose, por recombinação sítio-específica",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a integrase reconhece sequências próprias do fago e da bactéria"
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B4",
+   "saber": "A lisogenia se dá pela recombinação entre attP do fago e attB da bactéria",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "sequências curtas e específicas bastam para a troca",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B4",
+   "saber": "O DNA do lambda circulariza e se recombina com attB, ficando como profago entre os genes gal e bio",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a forma circular permite uma única troca integrar o genoma inteiro",
+   "arquivo": "F17"
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B4",
+   "saber": "Radiação UV induz o profago a sair e entrar no ciclo lítico, com síntese de proteínas virais e lise",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o dano ao DNA da bactéria sinaliza ao fago que deve escapar",
+   "arquivo": "F17"
+  },
+  {
+   "id": "M1",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 15",
+   "arquivo": "F4",
+   "paginas": [
+    15
+   ],
+   "bloco": "B1",
+   "saber": "Mutação espontânea (erro de replicação, elementos móveis, nível basal) × induzida (agente mutagênico, acima do basal); pol I edita e pol III revisa",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "as polimerases mantêm a taxa basal baixa"
+  },
+  {
+   "id": "M2",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 16",
+   "arquivo": "F4",
+   "paginas": [
+    16
+   ],
+   "bloco": "B2",
+   "saber": "A DNA polimerase III revisa a própria síntese pela exonuclease 3'→5', e o reparo de mal pareamentos percorre o DNA novo retirando nucleotídeos errados",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a informação está nas duas fitas, então a errada pode ser refeita pela outra"
+  },
+  {
+   "id": "M3",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 16",
+   "arquivo": "F4",
+   "paginas": [
+    16
+   ],
+   "bloco": "B2",
+   "saber": "Fotorreativação: a fotoliase liga o dímero e, com luz, quebra o anel ciclobutano; metil-transferase da O6-metilguanina não é reutilizada; RecA liga DNA fita simples e estimula a degradação do LexA, ligando os genes SOS",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada sistema reconhece um tipo de lesão"
+  },
+  {
+   "id": "M4",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 17",
+   "arquivo": "F4",
+   "paginas": [
+    17
+   ],
+   "bloco": "B2",
+   "saber": "Excisão: uvrABC reconhece o dímero, corta 12 bases (8 no 5', 4 no 3'), pol I preenche e ligase une; xeroderma por mutação de genes XP de reparo por excisão",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "sem o corte o dímero bloqueia replicação e expressão"
+  },
+  {
+   "id": "M5",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 17-18",
+   "arquivo": "F4",
+   "paginas": [
+    17,
+    18
+   ],
+   "bloco": "B4",
+   "saber": "Recombinação homóloga troca segmentos de DNA homólogos por quebra e religação; a RecA pareia as fitas e catalisa a troca formando heterodúplex, com hidrólise de ATP",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a RecA usa a fita simples para achar a sequência igual"
+  },
+  {
+   "id": "M6",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 18-19",
+   "arquivo": "F4",
+   "paginas": [
+    18,
+    19
+   ],
+   "bloco": "B4",
+   "saber": "Plasmídeos são epissomos ou replicons; conjugativos têm genes tra; bactérias F+ (doadoras) passam o plasmídeo F às F- (receptoras), que viram doadoras",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "os genes tra constroem a ponte de transferência"
+  },
+  {
+   "id": "M7",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 19",
+   "arquivo": "F4",
+   "paginas": [
+    19
+   ],
+   "bloco": "B4",
+   "saber": "Fagos: no ciclo lítico a bactéria transcreve genes iniciais, intermediários e tardios do fago até a lise; no lisogênico o genoma se integra",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada grupo de genes ativa o seguinte"
+  },
+  {
+   "id": "M8",
+   "fonte": "resumo",
+   "ref": "RESUMO UC02 P1 p. 20",
+   "arquivo": "F4",
+   "paginas": [
+    20
+   ],
+   "bloco": "B4",
+   "saber": "Transposons de DNA saltam por transposase; de RNA (retrotransposons) por transcriptase reversa; IS só com o necessário à transposição, Tn com outros genes; repetições terminais invertidas",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o intermediário define a enzima que faz o salto"
+  },
+  {
+   "id": "M9",
+   "fonte": "prova",
+   "ref": "P1 composta 2022 p. 2",
+   "arquivo": "F5",
+   "paginas": [
+    2
+   ],
+   "bloco": "B2",
+   "saber": "Questão: esquematize a UvrABC retirando dímeros de timina e cite outro mecanismo que os repara (fotoliase)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o examinador cobra as etapas da excisão e a reversão direta"
+  },
+  {
+   "id": "M10",
+   "fonte": "prova",
+   "ref": "q-0355",
+   "arquivo": "F24",
+   "paginas": [],
+   "bloco": "B2",
+   "saber": "UvrA reconhece a distorção, UvrBC cortam dos dois lados, UvrD retira o oligonucleotídeo, pol I preenche e ligase sela; a fotoliase reverte o dímero sem incisão",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a excisão remove a lesão e a fotoliase a desfaz no lugar"
+  },
+  {
+   "id": "M11",
+   "fonte": "exercicio",
+   "ref": "Exercícios de Biologia Molecular II p. 1",
+   "arquivo": "F19",
+   "paginas": [
+    1
+   ],
+   "bloco": "B2",
+   "saber": "O dímero não se encaixa na hélice e bloqueia replicação e expressão até ser removido; nos eucariotos saem 29 nucleotídeos com ajuda da helicase",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a distorção da hélice é o sinal que a UvrABC reconhece"
+  },
+  {
+   "id": "M12",
+   "fonte": "exercicio",
+   "ref": "Exercícios de Biologia Molecular II p. 2",
+   "arquivo": "F19",
+   "paginas": [
+    2
+   ],
+   "bloco": "B4",
+   "saber": "Mobiloma: conjunto de elementos móveis; plasmídeos com replicação autônoma carregam resistência; o vírus depende da maquinaria celular",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o vírus não tem ribossomo próprio"
+  },
+  {
+   "id": "M13",
+   "fonte": "exercicio",
+   "ref": "Exercícios de Biologia Molecular II p. 3",
+   "arquivo": "F19",
+   "paginas": [
+    3
+   ],
+   "bloco": "B4",
+   "saber": "No lisogênico o genoma do fago se integra por recombinação sítio-específica como profago, que impede outros fagos pela região de imunidade e depois pode entrar no lítico",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o repressor do profago bloqueia fagos iguais"
+  },
+  {
+   "id": "M14",
+   "fonte": "exercicio",
+   "ref": "Simulado UC02 p. 1 (Q1)",
+   "arquivo": "F20",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "Mutações são a matéria-prima da evolução, base da variabilidade genética",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem troca de bases não há variação para a seleção"
+  },
+  {
+   "id": "M15",
+   "fonte": "exercicio",
+   "ref": "Simulado UC02 p. 2 (Q2-5)",
+   "arquivo": "F20",
+   "paginas": [
+    2
+   ],
+   "bloco": "B1",
+   "saber": "Taxa baixa pela pol III e edição da pol I; três tipos de troca, anemia falciforme por substituição; 5-bromouracil pareia com G por bromo e deslocamento eletrônico",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o análogo de base engana a polimerase na replicação"
+  },
+  {
+   "id": "M16",
+   "fonte": "exercicio",
+   "ref": "Simulado UC02 p. 3 (Q6-9)",
+   "arquivo": "F20",
+   "paginas": [
+    3
+   ],
+   "bloco": "B2",
+   "saber": "UV forma dímeros de timina e induz enzimas de reparo; fotoliase não é excinuclease, liga o dímero no escuro e usa a luz para desfazê-lo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ligação não depende de luz, só a quebra do anel"
+  },
+  {
+   "id": "M17",
+   "fonte": "exercicio",
+   "ref": "Simulado UC02 p. 4 (Q10-12)",
+   "arquivo": "F20",
+   "paginas": [
+    4
+   ],
+   "bloco": "B2",
+   "saber": "Os três grandes mecanismos de reparo são reversão direta, excisão de base ou nucleotídeo e reparo de quebra de dupla fita; mutante polA1 (DNA polimerase I) é mais sensível à UV",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "sem a polimerase I a falha deixada pela excisão não é preenchida"
+  },
+  {
+   "id": "M18",
+   "fonte": "exercicio",
+   "ref": "Simulado UC02 p. 5 (Q13-17)",
+   "arquivo": "F20",
+   "paginas": [
+    5
+   ],
+   "bloco": "B2",
+   "saber": "A desaminação transforma C em U, e a uracila-DNA-glicosilase do reparo por excisão de base a remove; o DNA usa T para que esse U seja reconhecível como erro; quebra dupla por união homóloga ou não homóloga; RecA central na recombinação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "uma base que não deveria existir no DNA denuncia a lesão"
+  },
+  {
+   "id": "M19",
+   "fonte": "exercicio",
+   "ref": "Simulado UC02 p. 6 (Q18-20)",
+   "arquivo": "F20",
+   "paginas": [
+    6
+   ],
+   "bloco": "B4",
+   "saber": "V/F: replicons carregam resistência; bactérias trocam genes por conjugação; transposons replicam passivamente com o cromossomo; integração do fago no ciclo lisogênico entre attP e attB; plasmídeos têm replicação autônoma",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o transposon não tem origem de replicação própria"
+  },
+  {
+   "id": "M20",
+   "fonte": "livro",
+   "ref": "Liao p. 3",
+   "arquivo": "F21",
+   "paginas": [
+    3
+   ],
+   "bloco": "B1",
+   "saber": "Substituição silenciosa (mesmo aminoácido), de sentido errado (troca o aminoácido) ou sem sentido (códon de parada)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o código genético é degenerado"
+  },
+  {
+   "id": "M21",
+   "fonte": "livro",
+   "ref": "Liao p. 4",
+   "arquivo": "F21",
+   "paginas": [
+    4
+   ],
+   "bloco": "B2",
+   "saber": "Chegam UVA e UVB (UVC retida pelo ozônio); UVB só na epiderme, UVA até a derme; mutações raras pela precisão da pol III e exonuclease 3'→5' da pol I",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "comprimento de onda decide a profundidade"
+  },
+  {
+   "id": "M22",
+   "fonte": "livro",
+   "ref": "Liao p. 5",
+   "arquivo": "F21",
+   "paginas": [
+    5
+   ],
+   "bloco": "B2",
+   "saber": "Agente alquilante põe metil no oxigênio do carbono 6 da guanina; a O6-metilguanina passa a parear com timina",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a mudança de pareamento vira transição G→A"
+  },
+  {
+   "id": "M23",
+   "fonte": "livro",
+   "ref": "Liao p. 6",
+   "arquivo": "F21",
+   "paginas": [
+    6
+   ],
+   "bloco": "B2",
+   "saber": "A metil-transferase leva o metil para sua cisteína, fica inativa, é degradada e precisa ser sintetizada de novo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o sítio ativo não é regenerado"
+  },
+  {
+   "id": "M24",
+   "fonte": "livro",
+   "ref": "Liao p. 7",
+   "arquivo": "F21",
+   "paginas": [
+    7
+   ],
+   "bloco": "B2",
+   "saber": "Fotoliases com cofatores cromóforos usam a energia da luz para regenerar as timinas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a luz fornece a energia para quebrar o anel"
+  },
+  {
+   "id": "M25",
+   "fonte": "livro",
+   "ref": "Liao p. 8",
+   "arquivo": "F21",
+   "paginas": [
+    8
+   ],
+   "bloco": "B2",
+   "saber": "Excisão de nucleotídeos em cinco etapas: reconhecimento (UvrA2B), incisão (UvrBC, 8 nt no 5' e 4 no 3'), excisão (~12 nt; 29 em humanos), síntese pela pol I, ligação",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada etapa prepara o substrato da etapa seguinte"
+  },
+  {
+   "id": "M26",
+   "fonte": "livro",
+   "ref": "Liao p. 9",
+   "arquivo": "F21",
+   "paginas": [
+    9
+   ],
+   "bloco": "B2",
+   "saber": "Reparo por recombinação pós-replicação: a polimerase salta a lesão, deixa uma lacuna, e a RecA a preenche por recombinação com a cromátide-irmã",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "não há molde intacto na própria molécula"
+  },
+  {
+   "id": "M27",
+   "fonte": "livro",
+   "ref": "Liao p. 10",
+   "arquivo": "F21",
+   "paginas": [
+    10
+   ],
+   "bloco": "B2",
+   "saber": "SOS: a polimerase salta o dímero, a RecA se liga à lacuna e ativa a proteólise do LexA, o repressor ligado ao box SOS, e os genes SOS (incluindo uvrABC) são expressos",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o repressor removido libera muitos genes de uma vez"
+  },
+  {
+   "id": "M28",
+   "fonte": "livro",
+   "ref": "Liao p. 11",
+   "arquivo": "F21",
+   "paginas": [
+    11
+   ],
+   "bloco": "B4",
+   "saber": "Plasmídeos trazem adaptações ao ambiente, passam por conjugação e frequentemente carregam resistência a antibióticos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a resistência se espalha entre bactérias"
+  },
+  {
+   "id": "M29",
+   "fonte": "livro",
+   "ref": "Liao p. 12",
+   "arquivo": "F21",
+   "paginas": [
+    12
+   ],
+   "bloco": "B4",
+   "saber": "Transposons pulam por recortar e colar; as pontas têm repetições terminais invertidas (TIR); estão em quase todos os organismos, mais nos eucariotos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a transposase reconhece as repetições das pontas"
+  },
+  {
+   "id": "M30",
+   "fonte": "livro",
+   "ref": "Liao p. 13",
+   "arquivo": "F21",
+   "paginas": [
+    13
+   ],
+   "bloco": "B4",
+   "saber": "Ciclo lítico (reproduz e lisa) × lisogênico (integra e fica silente como profago); lambda recombina nos sítios att (attP × attB)",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o profago passa às células-filhas até ser induzido"
+  },
+  {
+   "id": "M31",
+   "fonte": "livro",
+   "ref": "Zaha cap. 7, resumo (PDF 170)",
+   "arquivo": "F23",
+   "paginas": [
+    170
+   ],
+   "bloco": "B2",
+   "saber": "Revisão da polimerase e mal pareamento corrigem erros de replicação; UV por fotorreativação, excisão de nucleotídeos ou recombinação; bases modificadas por excisão de bases; alquiladas por metil-transferase; SOS induz polimerases translesão sujeitas a erro; quebra dupla por recombinação ou união não homóloga",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada lesão tem uma via de reparo própria"
+  },
+  {
+   "id": "M32",
+   "fonte": "livro",
+   "ref": "Zaha cap. 8 (PDF 190)",
+   "arquivo": "F23",
+   "paginas": [
+    190
+   ],
+   "bloco": "B4",
+   "saber": "A integrase do lambda recombina attP e attB e integra o profago; a excisão pede uma excisionase junto com a integrase",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a mesma recombinase faz a reação de ida e de volta com uma proteína a mais"
+  },
+  {
+   "id": "M33",
+   "fonte": "livro",
+   "ref": "Zaha cap. 8, resumo (PDF 191)",
+   "arquivo": "F23",
+   "paginas": [
+    191
+   ],
+   "bloco": "B4",
+   "saber": "Recombinação homóloga usa RecA (Rad51 em eucariotos) para achar a molécula homóloga; a sítio-específica dispensa homologia extensa e usa recombinases em sequências curtas",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a homologia longa ou a sequência específica decide a via"
+  },
+  {
+   "id": "M34",
+   "fonte": "livro",
+   "ref": "Zaha cap. 9, resumo (PDF 210)",
+   "arquivo": "F23",
+   "paginas": [
+    210
+   ],
+   "bloco": "B4",
+   "saber": "Retrotransposons e alguns elementos de DNA copiam e colam (replicativa); transposons recortam e colam (não replicativa); a transposição causa mutações e gera variabilidade, e o genoma a silencia por metilação, histonas e RNAi",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "o mecanismo decide se o elemento se multiplica"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "22": "propaganda de câmara de bronzeamento que ilustra a exposição à UV da L23",
+  "32": "título do bloco de DNA móvel"
+ },
+ "paginas_sem_conteudo": {
+  "F20": {
+   "7": "gabarito das questões já em M14-M19",
+   "8": "gabarito das questões já em M14-M19",
+   "9": "gabarito das questões já em M14-M19",
+   "10": "gabarito das questões já em M14-M19",
+   "11": "gabarito das questões já em M14-M19",
+   "12": "gabarito das questões já em M14-M19"
+  },
+  "F21": {
+   "2": "capa da seção"
+  },
+  "F17": {
+   "1": "mesma lâmina 1 do slide pessoal, coberta pelo item L1 ou pelo motivo de laminas_sem_conteudo",
+   "2": "mesma lâmina 2 do slide pessoal, coberta pelo item L2 ou pelo motivo de laminas_sem_conteudo",
+   "3": "mesma lâmina 3 do slide pessoal, coberta pelo item L3 ou pelo motivo de laminas_sem_conteudo",
+   "4": "mesma lâmina 4 do slide pessoal, coberta pelo item L4 ou pelo motivo de laminas_sem_conteudo",
+   "5": "mesma lâmina 5 do slide pessoal, coberta pelo item L5 ou pelo motivo de laminas_sem_conteudo",
+   "6": "mesma lâmina 6 do slide pessoal, coberta pelo item L6 ou pelo motivo de laminas_sem_conteudo",
+   "7": "mesma lâmina 7 do slide pessoal, coberta pelo item L7 ou pelo motivo de laminas_sem_conteudo",
+   "8": "mesma lâmina 8 do slide pessoal, coberta pelo item L8 ou pelo motivo de laminas_sem_conteudo",
+   "9": "mesma lâmina 9 do slide pessoal, coberta pelo item L9 ou pelo motivo de laminas_sem_conteudo",
+   "10": "mesma lâmina 10 do slide pessoal, coberta pelo item L10 ou pelo motivo de laminas_sem_conteudo",
+   "11": "mesma lâmina 11 do slide pessoal, coberta pelo item L11 ou pelo motivo de laminas_sem_conteudo",
+   "12": "mesma lâmina 12 do slide pessoal, coberta pelo item L12 ou pelo motivo de laminas_sem_conteudo",
+   "13": "mesma lâmina 13 do slide pessoal, coberta pelo item L13 ou pelo motivo de laminas_sem_conteudo",
+   "14": "mesma lâmina 14 do slide pessoal, coberta pelo item L14 ou pelo motivo de laminas_sem_conteudo",
+   "15": "mesma lâmina 15 do slide pessoal, coberta pelo item L15 ou pelo motivo de laminas_sem_conteudo",
+   "16": "mesma lâmina 16 do slide pessoal, coberta pelo item L16 ou pelo motivo de laminas_sem_conteudo",
+   "17": "mesma lâmina 17 do slide pessoal, coberta pelo item L17 ou pelo motivo de laminas_sem_conteudo",
+   "18": "mesma lâmina 18 do slide pessoal, coberta pelo item L18 ou pelo motivo de laminas_sem_conteudo",
+   "19": "mesma lâmina 19 do slide pessoal, coberta pelo item L19 ou pelo motivo de laminas_sem_conteudo",
+   "20": "mesma lâmina 20 do slide pessoal, coberta pelo item L20 ou pelo motivo de laminas_sem_conteudo",
+   "21": "mesma lâmina 21 do slide pessoal, coberta pelo item L21 ou pelo motivo de laminas_sem_conteudo",
+   "22": "mesma lâmina 22 do slide pessoal, coberta pelo item L22 ou pelo motivo de laminas_sem_conteudo",
+   "23": "mesma lâmina 23 do slide pessoal, coberta pelo item L23 ou pelo motivo de laminas_sem_conteudo",
+   "24": "mesma lâmina 24 do slide pessoal, coberta pelo item L24 ou pelo motivo de laminas_sem_conteudo",
+   "25": "mesma lâmina 25 do slide pessoal, coberta pelo item L25 ou pelo motivo de laminas_sem_conteudo",
+   "26": "mesma lâmina 26 do slide pessoal, coberta pelo item L26 ou pelo motivo de laminas_sem_conteudo",
+   "27": "mesma lâmina 27 do slide pessoal, coberta pelo item L27 ou pelo motivo de laminas_sem_conteudo",
+   "28": "mesma lâmina 28 do slide pessoal, coberta pelo item L28 ou pelo motivo de laminas_sem_conteudo",
+   "29": "mesma lâmina 29 do slide pessoal, coberta pelo item L29 ou pelo motivo de laminas_sem_conteudo",
+   "30": "mesma lâmina 30 do slide pessoal, coberta pelo item L30 ou pelo motivo de laminas_sem_conteudo",
+   "31": "mesma lâmina 31 do slide pessoal, coberta pelo item L31 ou pelo motivo de laminas_sem_conteudo",
+   "32": "mesma lâmina 32 do slide pessoal, coberta pelo item L32 ou pelo motivo de laminas_sem_conteudo",
+   "33": "mesma lâmina 33 do slide pessoal, coberta pelo item L33 ou pelo motivo de laminas_sem_conteudo",
+   "34": "mesma lâmina 34 do slide pessoal, coberta pelo item L34 ou pelo motivo de laminas_sem_conteudo",
+   "35": "mesma lâmina 35 do slide pessoal, coberta pelo item L35 ou pelo motivo de laminas_sem_conteudo",
+   "36": "mesma lâmina 36 do slide pessoal, coberta pelo item L36 ou pelo motivo de laminas_sem_conteudo",
+   "37": "mesma lâmina 37 do slide pessoal, coberta pelo item L37 ou pelo motivo de laminas_sem_conteudo",
+   "38": "mesma lâmina 38 do slide pessoal, coberta pelo item L38 ou pelo motivo de laminas_sem_conteudo",
+   "39": "mesma lâmina 39 do slide pessoal, coberta pelo item L39 ou pelo motivo de laminas_sem_conteudo",
+   "40": "mesma lâmina 40 do slide pessoal, coberta pelo item L40 ou pelo motivo de laminas_sem_conteudo",
+   "41": "mesma lâmina 41 do slide pessoal, coberta pelo item L41 ou pelo motivo de laminas_sem_conteudo",
+   "42": "mesma lâmina 42 do slide pessoal, coberta pelo item L42 ou pelo motivo de laminas_sem_conteudo",
+   "43": "mesma lâmina 43 do slide pessoal, coberta pelo item L43 ou pelo motivo de laminas_sem_conteudo",
+   "44": "mesma lâmina 44 do slide pessoal, coberta pelo item L44 ou pelo motivo de laminas_sem_conteudo",
+   "45": "mesma lâmina 45 do slide pessoal, coberta pelo item L45 ou pelo motivo de laminas_sem_conteudo",
+   "46": "mesma lâmina 46 do slide pessoal, coberta pelo item L46 ou pelo motivo de laminas_sem_conteudo",
+   "47": "mesma lâmina 47 do slide pessoal, coberta pelo item L47 ou pelo motivo de laminas_sem_conteudo",
+   "48": "mesma lâmina 48 do slide pessoal, coberta pelo item L48 ou pelo motivo de laminas_sem_conteudo",
+   "49": "mesma lâmina 49 do slide pessoal, coberta pelo item L49 ou pelo motivo de laminas_sem_conteudo"
+  }
+ },
+ "trechos": {
+  "F4": "15-20",
+  "F5": "2",
+  "F19": "1-3",
+  "F20": "1-12",
+  "F21": "2-13",
+  "F23": "170,190,191,210"
+ }
+}

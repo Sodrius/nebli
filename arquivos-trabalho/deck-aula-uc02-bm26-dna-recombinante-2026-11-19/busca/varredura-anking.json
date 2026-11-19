@@ -1,0 +1,35 @@
+{
+ "em": "2026-11-19",
+ "regra": "F-20261116-CLAUDE-03: HY 1-3 das seções do tema entram por padrão; fora só com motivo.",
+ "secoes": [
+  "#AK_Step1_v12::#B&B::07_Cell_Bio::02_Laboratory_Techniques::01_PCR",
+  "#AK_Step1_v12::#B&B::07_Cell_Bio::02_Laboratory_Techniques::01_PCR::Extra",
+  "#AK_Step1_v12::#Bootcamp::Genetics::05_Laboratory_Techniques::01_Polymerase_Chain_Reaction",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::03_Laboratory_Techniques::01_PCR::*Polymerase_Chain_Reaction",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::03_Laboratory_Techniques::09_Molecular_cloning",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::03_Laboratory_Techniques::10_Gene_expression_modifications::*Transgenic_Strategies",
+  "#AK_Step1_v12::#B&B::07_Cell_Bio::02_Laboratory_Techniques::01_PCR",
+  "#AK_Step1_v12::#B&B::07_Cell_Bio::02_Laboratory_Techniques::01_PCR::Extra",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::03_Laboratory_Techniques::01_PCR::*Polymerase_Chain_Reaction",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::03_Laboratory_Techniques::09_Molecular_cloning"
+ ],
+ "decisoes": {
+  "1468605422972": "fora: repete a cópia NEBLI viva 1793199683179 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1468605428299": "fora: repete a cópia NEBLI viva 1793199683431 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1468605437554": "fora: repete a cópia NEBLI viva 1793199683781 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1468605476084": "fora: repete a cópia NEBLI viva 1793199684733 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1468605494779": "fora: repete a cópia NEBLI viva 1793199685307 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1506535130975": "fora: repete a cópia NEBLI viva 1793199686308 (2026-uc03-microbiologia-60-virologia-pratica)",
+  "1502154870583": "fora: repete a cópia NEBLI viva 1793199688233 (2026-uc03-microbiologia-60-virologia-pratica)",
+  "1467771853847": "fora: repete a cópia NEBLI viva 1792695024015 (2026-uc01-biologia-molecular-21-replicacao)",
+  "1468605447110": "fora: repete a cópia NEBLI viva 1793199684130 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1468605460088": "fora: repete a cópia NEBLI viva 1793199684480 (2026-uc03-microbiologia-60-virologia-pratica), associada por sh()",
+  "1468605486456": "fora: repete a cópia NEBLI viva 1793199685046 (2026-uc03-microbiologia-60-virologia-pratica)",
+  "1468549213267": "fora: repete a cópia NEBLI viva 1793199681607 (2026-uc03-microbiologia-60-virologia-pratica)",
+  "1468548523778": "fora: repete a cópia NEBLI viva 1791730478106 (2026-uc03-microbiologia-34-genetica-bacteriana), associada por sh()",
+  "1468549176064": "fora: repete a cópia NEBLI viva 1791730477635 (2026-uc03-microbiologia-34-genetica-bacteriana), associada por sh()",
+  "1468549172824": "fora: classe de enzima (exonuclease) sem item da aula",
+  "1468549185535": "fora: repete o autoral clone e o compartilhado 1791730478106 (DNA recombinante)",
+  "1468605737586": "fora: sistema Cre-lox não foi dado na aula"
+ }
+}

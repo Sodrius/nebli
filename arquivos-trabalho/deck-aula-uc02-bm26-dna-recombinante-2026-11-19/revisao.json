@@ -1,0 +1,1642 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet (subagente revisor-autorais)",
+  "execucao": "2026-11-19 revisor-bm26-r1"
+ },
+ "plan_hash_revisado": "275ba6a66e53557f",
+ "completude": [
+  {
+   "item": "M5 / F5 P1 composta 2022 p. 2",
+   "veredito": "falta",
+   "o_que_falta": "A questão pede esquematizar toda a rota da insulina recombinante (gene 2,3 kb com pontas EcoRI): nenhum card faz reconstruir a ordem inteira (cortar gene e vetor com EcoRI, ligar, transformar, selecionar, expressar); só há peças soltas.",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>Recombinant insulin in bacteria</b>, in order:<br><br>Gene and plasmid cut with the same enzyme, EcoRI, then sealed by: {{c1::DNA ligase}}<br>Recombinant plasmid enters E. coli by: {{c1::transformation}}<br>Cells with the plasmid are picked on: {{c1::antibiotic}}</div> | verso: The selected bacteria then express the human insulin gene.<br>Gene and vector share EcoRI sticky ends, so they pair before the ligase seals them.",
+   "resolucao": "aceita: organizador insulina"
+  },
+  {
+   "item": "L42 / slide 42 (T6)",
+   "veredito": "falta",
+   "o_que_falta": "Gel do pUC19 cortado com EcoRI, HindIII e combinações: o número de bandas revela quantos sítios cada enzima tem. Hoje só uma frase no verso do card gel, com figura que não mostra bandas.",
+   "proposta": "Frente: [figura da lâmina 42, recorte do gel e do mapa do pUC19] In this gel, pUC19 cut with EcoRI and HindIII together shows two bands because the two enzymes cut the circular plasmid at {{c1::two}} sites | verso: A circular plasmid cut at n sites gives n fragments, so the number of bands reveals the number of sites.<br>EcoRI alone gives one band: it only linearizes the plasmid.",
+   "resolucao": "aceita: autoral puc19 com a figura da lâmina 42"
+  },
+  {
+   "item": "F4 p. 22 (M2) mapa de restrição",
+   "veredito": "falta",
+   "o_que_falta": "Mapa de restrição (localização e ordem dos sítios no plasmídeo, que permite escolher as enzimas certas) só aparece como meia frase no resumo de M2; nenhum card o cobra.",
+   "proposta": "A <b>restriction map</b> shows the {{c1::order}} of restriction sites in a plasmid, so the right enzyme can be chosen to cut without damaging the origin or the resistance gene | verso: pBR322 is the example: EcoRI, PstI and SalI at known positions.",
+   "resolucao": "aceita: autoral mapa"
+  },
+  {
+   "item": "L4 / slide 4",
+   "veredito": "falta",
+   "o_que_falta": "DNA fácil de analisar (isolar regiões, obter em grande quantidade, sequenciar milhares de nucleotídeos por hora): citado como item de clone e usos, mas nenhum texto o diz. Menor prioridade.",
+   "proposta": "Recombinant DNA techniques isolate, amplify and sequence any DNA region quickly because they reuse the cell's own {{c1::enzymes}} | verso: Sequencing reads thousands of nucleotides per hour.",
+   "resolucao": "aceita: autoral enzimas-celula"
+  },
+  {
+   "item": "L7 / slide 7",
+   "veredito": "ok",
+   "o_que_falta": "Organismo quimérico coberto só pelo compartilhado 1791730478106 (DNA de duas fontes); aceitável, sem card próprio.",
+   "proposta": "",
+   "resolucao": "ok"
+  }
+ ],
+ "cards": [
+  {
+   "key": "clone",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Frase situa a origem do termo (colônia = células descendentes de uma só) e liga ao que a clonagem molecular reproduz; verso dá a causa (cada divisão copia o mesmo DNA). Lacuna única, sem radical visível.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "b2102a1924f7143e08447d0ba0b712ddf1643c2200b0c070894e97aea0de72ce",
+    "clareza": "Contexto claro: genética bacteriana, colônia, células idênticas e clonagem molecular de uma molécula de DNA; agente (célula que se divide) e alvo (DNA idêntico) concretos.",
+    "lacunas": [
+     {
+      "resposta": "colony",
+      "pista": "whose cells all descend from one cell",
+      "alternativa": "culture",
+      "porque_nao": "Uma cultura líquida pode ter várias linhagens; só colônia deriva de uma única célula, que é o critério dado na frente (descendem de uma célula)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "molecular cloning",
+       "funcao": "Nomeia o processo que o card reproduz para uma molécula de DNA e o separa da colônia bacteriana, onde está a lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "usos",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Linha da insulina diz \"human hormone\": o verso do próprio card lista hormônio do crescimento, então há segunda resposta correta (unicidade). \"secrete\" é impreciso (a aula diz produzir). Organizador só lista usos, sem o porquê (a sequência do DNA é específica) que está no item da lista.",
+   "padroes": [
+    "duas-respostas",
+    "precisao",
+    "nao-ensina"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Recombinant DNA technology</b>, main uses:<br><br>Bacteria carrying the human gene make the hormone that lowers blood glucose: {{c1::insulin}}<br>Linking a crime-scene DNA sample to a person: {{c1::forensics}}<br>Finding a pathogen or mutation by reading it directly in DNA: {{c1::diagnosis}}</div>",
+   "verso": "Growth hormone, vaccines and industrial enzymes are also made in bacteria.<br>Paternity tests use the same DNA profiles as forensics.<br>A DNA sequence is specific to a person or a pathogen, so reading it identifies them.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "ced3f260f780d84ddbbd79fb70b924c39b3af3b1d69c759bddb59ed54f22f3c5",
+    "clareza": "Organizador de usos com eixo no título e um critério concreto por linha (hormônio que baixa a glicose, amostra de cena de crime, patógeno lido no DNA); cada alvo tem uma só resposta.",
+    "lacunas": [
+     {
+      "resposta": "insulin",
+      "pista": "hormone that lowers blood glucose",
+      "alternativa": "growth hormone",
+      "porque_nao": "Hormônio do crescimento não baixa a glicemia (a frente fixa o efeito), e o verso o lista à parte; só a insulina cumpre o critério."
+     },
+     {
+      "resposta": "forensics",
+      "pista": "Linking a crime-scene DNA sample to a person",
+      "alternativa": "paternity testing",
+      "porque_nao": "Paternidade compara parentesco, não vincula amostra de cena de crime a uma pessoa, que é o critério escrito na linha."
+     },
+     {
+      "resposta": "diagnosis",
+      "pista": "reading it directly in DNA",
+      "alternativa": "sequencing",
+      "porque_nao": "Sequenciar é a técnica usada; a linha pede a finalidade de achar patógeno ou mutação, que é o diagnóstico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Recombinant DNA technology",
+       "funcao": "Título em negrito nomeia o universo do organizador; as linhas seguintes não levam negrito, para o olhar ir aos critérios."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "ced3f260f780d84ddbbd79fb70b924c39b3af3b1d69c759bddb59ed54f22f3c5",
+    "clareza": "Organizador de usos com eixo no título e um critério concreto por linha (hormônio que baixa a glicose, amostra de cena de crime, patógeno lido no DNA); cada alvo tem uma só resposta.",
+    "lacunas": [
+     {
+      "resposta": "insulin",
+      "pista": "hormone that lowers blood glucose",
+      "alternativa": "growth hormone",
+      "porque_nao": "Hormônio do crescimento não baixa a glicemia (a frente fixa o efeito), e o verso o lista à parte; só a insulina cumpre o critério."
+     },
+     {
+      "resposta": "forensics",
+      "pista": "Linking a crime-scene DNA sample to a person",
+      "alternativa": "paternity testing",
+      "porque_nao": "Paternidade compara parentesco, não vincula amostra de cena de crime a uma pessoa, que é o critério escrito na linha."
+     },
+     {
+      "resposta": "diagnosis",
+      "pista": "reading it directly in DNA",
+      "alternativa": "sequencing",
+      "porque_nao": "Sequenciar é a técnica usada; a linha pede a finalidade de achar patógeno ou mutação, que é o diagnóstico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Recombinant DNA technology",
+       "funcao": "Título em negrito nomeia o universo do organizador; as linhas seguintes não levam negrito, para o olhar ir aos critérios."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "str",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "A frente repete \"repeats\" (\"number of repeats\") e a lacuna é \"short tandem repeats\": radical visível entrega parte da resposta; \"multiplex\" é jargão e PCR está sem nome. Reescrita põe o atributo (comprimento varia) na frente e o mecanismo (número de repetições) no verso.",
+   "padroes": [
+    "resposta-visivel",
+    "contexto-sigla"
+   ],
+   "frente": "<b>Forensic DNA profiles</b> amplify by polymerase chain reaction (PCR) 13 loci whose <u>length differs between people</u>, the {{c1::short tandem repeats}}",
+   "verso": "Each locus is a short unit repeated a different number of times in each person, so the PCR products give a personal band pattern on the gel (CODIS database).",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "4a03aa8b8739b66bf30baf8061d0ec2cb900788b9c2fd3d446eca0e6ec3695e9",
+    "clareza": "Contexto forense e agente (PCR amplificando 13 loci) explícitos; o atributo observável (comprimento varia entre pessoas) leva ao nome; PCR escrito por extenso.",
+    "lacunas": [
+     {
+      "resposta": "short tandem repeats",
+      "pista": "length differs between people",
+      "alternativa": "microsatellites",
+      "porque_nao": "Microssatélite é sinônimo do mesmo conceito, não outra resposta; VNTR (minissatélite) não é o marcador do CODIS dado na aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Forensic DNA profiles",
+       "funcao": "Nomeia a aplicação (perfil forense) em que o marcador é usado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "4a03aa8b8739b66bf30baf8061d0ec2cb900788b9c2fd3d446eca0e6ec3695e9",
+    "clareza": "Contexto forense e agente (PCR amplificando 13 loci) explícitos; o atributo observável (comprimento varia entre pessoas) leva ao nome; PCR escrito por extenso.",
+    "lacunas": [
+     {
+      "resposta": "short tandem repeats",
+      "pista": "length differs between people",
+      "alternativa": "microsatellites",
+      "porque_nao": "Microssatélite é sinônimo do mesmo conceito, não outra resposta; VNTR (minissatélite) não é o marcador do CODIS dado na aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Forensic DNA profiles",
+       "funcao": "Nomeia a aplicação (perfil forense) em que o marcador é usado."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "ddntp",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Cadeia causal limpa (ddNTP sem 3'-OH, logo sem a próxima ligação fosfodiéster). Lacuna curta no grupo químico. Sugestão leve: a figura de Liao p. 19 (ddNTP × dNTP, com o OH marcado) cabe no verso e é a imagem focal que falta.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "d96e0aa3f423a75bd401327eeb778403edd63b55156f4d3a9ceaba3aec04f975",
+    "clareza": "ddNTP definido por extenso; agente (ddNTP), ação (interrompe a síntese) e alvo (a ligação com o próximo nucleotídeo) concretos.",
+    "lacunas": [
+     {
+      "resposta": "3'-OH",
+      "pista": "needed for the next phosphodiester bond",
+      "alternativa": "5'-phosphate",
+      "porque_nao": "O ddNTP mantém o 5'-trifosfato; é a falta do hidroxil 3' que impede a ligação com o nucleotídeo seguinte."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Sanger sequencing",
+       "funcao": "Situa o método; a lacuna fica no grupo químico que a frente não nomeia."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "sanger-auto",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna \"fluorescent\" sai pelo contexto (\"dye\", \"color\"; \"colored\" serviria); ddNTP sem nome por extenso. Reescrita explica por que um tubo basta, em contraste com os quatro tubos do verso; Liao p. 21 tem a figura do método automático (eletroferograma) para o verso.",
+   "padroes": [
+    "resposta-visivel",
+    "contexto-sigla",
+    "imagem"
+   ],
+   "frente": "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the color at the end of each fragment tells which base stopped it",
+   "verso": "The manual method used four tubes, one ddNTP each, read side by side on a gel.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "4bb311c0daa0c1073d101b7ece0c6604d67138cf0849760fc3b6cc08579d8a79",
+    "clareza": "Método e vantagem (um tubo só) explícitos, ddNTP por extenso, causa (cor própria) e efeito (cor identifica a base) concretos.",
+    "lacunas": [
+     {
+      "resposta": "fluorophore",
+      "pista": "carries its own",
+      "alternativa": "radioactive label",
+      "porque_nao": "O método manual usava marcador radioativo; a frente fala em cor lida no fragmento, o que só um fluoróforo produz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "automated",
+       "funcao": "Separa o método automático do manual descrito no verso."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "4bb311c0daa0c1073d101b7ece0c6604d67138cf0849760fc3b6cc08579d8a79",
+    "clareza": "Método e vantagem (um tubo só) explícitos, ddNTP por extenso, causa (cor própria) e efeito (cor identifica a base) concretos.",
+    "lacunas": [
+     {
+      "resposta": "fluorophore",
+      "pista": "carries its own",
+      "alternativa": "radioactive label",
+      "porque_nao": "O método manual usava marcador radioativo; a frente fala em cor lida no fragmento, o que só um fluoróforo produz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "automated",
+       "funcao": "Separa o método automático do manual descrito no verso."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "dois-estagios",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Linha 1 (\"carrier molecule the insert is joined to\") aceita \"plasmid\", que é um vetor: alternativa plausível; \"insert\" não é definido na frente nem no verso.",
+   "padroes": [
+    "duas-respostas",
+    "contexto-sigla"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Molecular cloning</b>, in two stages:<br><br>Insert joined to a plasmid or phage that carries it: {{c1::vector}}<br>Recombinant DNA entering the host cell: {{c1::transformation}}<br>Host cell that took it up: {{c1::transformant}}</div>",
+   "verso": "The insert is the DNA fragment of interest.<br>The vector replicates inside the host and carries the insert with it.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "f3f596ff25eb3756fb9028c7defd31e221d9bfd556b32202baa09544bf4bf816",
+    "clareza": "Organizador com eixo no título e critério por linha; \"insert\" é explicado no verso; cada linha pede um termo da aula (vetor, transformação, transformante).",
+    "lacunas": [
+     {
+      "resposta": "vector",
+      "pista": "plasmid or phage that carries it",
+      "alternativa": "carrier",
+      "porque_nao": "Carrier é só descrição genérica; a frente já cita plasmídeo e fago como exemplos, e o termo da aula é vetor."
+     },
+     {
+      "resposta": "transformation",
+      "pista": "Recombinant DNA entering the host cell",
+      "alternativa": "transfection",
+      "porque_nao": "Transfecção se usa em células eucarióticas; a aula dá transformação para a célula hospedeira bacteriana."
+     },
+     {
+      "resposta": "transformant",
+      "pista": "Host cell that took it up",
+      "alternativa": "transformed cell",
+      "porque_nao": "Célula transformada é sinônimo dado na lâmina para o mesmo termo, não outra resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Molecular cloning",
+       "funcao": "Título em negrito dá o eixo (os estágios da clonagem molecular)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "f3f596ff25eb3756fb9028c7defd31e221d9bfd556b32202baa09544bf4bf816",
+    "clareza": "Organizador com eixo no título e critério por linha; \"insert\" é explicado no verso; cada linha pede um termo da aula (vetor, transformação, transformante).",
+    "lacunas": [
+     {
+      "resposta": "vector",
+      "pista": "plasmid or phage that carries it",
+      "alternativa": "carrier",
+      "porque_nao": "Carrier é só descrição genérica; a frente já cita plasmídeo e fago como exemplos, e o termo da aula é vetor."
+     },
+     {
+      "resposta": "transformation",
+      "pista": "Recombinant DNA entering the host cell",
+      "alternativa": "transfection",
+      "porque_nao": "Transfecção se usa em células eucarióticas; a aula dá transformação para a célula hospedeira bacteriana."
+     },
+     {
+      "resposta": "transformant",
+      "pista": "Host cell that took it up",
+      "alternativa": "transformed cell",
+      "porque_nao": "Célula transformada é sinônimo dado na lâmina para o mesmo termo, não outra resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Molecular cloning",
+       "funcao": "Título em negrito dá o eixo (os estágios da clonagem molecular)."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "mullis",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "Lacuna em nome de pessoa (trivia): a frente só descreve e o verso dá o Nobel sem o porquê, o que reprova um T5 descritivo. PCR sem nome por extenso. Mantém-se o item (L10/L11) mas o verso passa a explicar o que a invenção permitiu.",
+   "padroes": [
+    "nao-ensina",
+    "contexto-sigla"
+   ],
+   "frente": "<b>Polymerase chain reaction (PCR)</b>, invented by Kary {{c1::Mullis}} in 1983, copies a chosen DNA sequence in vitro from a complex sample such as saliva or a hair",
+   "verso": "He received the 1993 Nobel Prize in Chemistry.<br>A tiny sample yields enough DNA for later manipulation and analysis, with no cells to grow.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "c3aba68cb9a4c0991f5ea73bd87c2ebb0f82783c8608f581e688be9553ff7980",
+    "clareza": "Técnica definida por extenso, inventor, data e tipo de amostra; o verso passa a dizer por que a PCR foi revolucionária.",
+    "lacunas": [
+     {
+      "resposta": "Mullis",
+      "pista": "invented by Kary",
+      "alternativa": "Kary Mullis (Nobel)",
+      "porque_nao": "Mullis é a única pessoa associada à invenção da PCR nas fontes; não há coinventor citado na aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Polymerase chain reaction (PCR)",
+       "funcao": "Nomeia a técnica por extenso e situa o card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "c3aba68cb9a4c0991f5ea73bd87c2ebb0f82783c8608f581e688be9553ff7980",
+    "clareza": "Técnica definida por extenso, inventor, data e tipo de amostra; o verso passa a dizer por que a PCR foi revolucionária.",
+    "lacunas": [
+     {
+      "resposta": "Mullis",
+      "pista": "invented by Kary",
+      "alternativa": "Kary Mullis (Nobel)",
+      "porque_nao": "Mullis é a única pessoa associada à invenção da PCR nas fontes; não há coinventor citado na aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Polymerase chain reaction (PCR)",
+       "funcao": "Nomeia a técnica por extenso e situa o card."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "taq",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Causa visível (sobrevive à desnaturação quase em ebulição) para o nome Taq; verso com origem e temperatura e gráfico da lâmina 16 que mostra os dois picos. Figura focal e legível, única no deck.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "42f3924c15297248c062fb5c2cda5d15b16ba96d542b2a490ef3dfad8bd87e1d",
+    "clareza": "Contexto (PCR, enzima de bactéria de fonte termal), ação (sobreviver à desnaturação a cada ciclo) e alvo (nome da polimerase) claros; PCR tem nome por extenso em mullis e nos compartilhados.",
+    "lacunas": [
+     {
+      "resposta": "Taq",
+      "pista": "hot-spring bacterium",
+      "alternativa": "Pfu",
+      "porque_nao": "Pfu vem de arqueia (Pyrococcus), não de bactéria de fonte termal, e a frente pede a bactéria Thermus aquaticus."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hot-spring bacterium",
+       "funcao": "Pista que só leva à Taq (Thermus aquaticus) sem repetir o nome; guia a recuperação do nome pela origem."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "taq-erro",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta visível por radical e oposição: a lacuna é \"proofreading\" e a frente diz \"Pfu and Pwo ... proofread\". Reescrita tira a palavra, mantém o mecanismo (sem exonuclease 3'→5') e cobra o número, e o verso nomeia a atividade.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Unlike <b>Pfu</b> and Pwo from archaea, <b>Taq</b> polymerase has no 3'→5' exonuclease, so a wrong nucleotide stays in the copy and it errs about once in {{c1::20,000}} bases",
+   "verso": "The 3'→5' exonuclease is the proofreading activity: it removes a mispaired nucleotide before synthesis continues.<br>Pfu and Pwo have it, so they err far less.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "4a97f410fcd57080d95d9426b507e3c065763c8abe5e236f386613a7f2663437",
+    "clareza": "Contraste Taq × Pfu/Pwo explícito, mecanismo (sem exonuclease, o erro fica) na frente e o número como lacuna.",
+    "lacunas": [
+     {
+      "resposta": "20,000",
+      "pista": "errs about once in",
+      "alternativa": "1,000,000",
+      "porque_nao": "Um milhão por base seria a taxa de polimerases com revisão; a aula dá 1 erro em 2×10⁴ para a Taq."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Pfu",
+       "funcao": "Marca a polimerase de arqueia com revisão, o contraste da frase."
+      },
+      {
+       "trecho": "Taq",
+       "funcao": "Marca a enzima cujo erro é o alvo do número."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "4a97f410fcd57080d95d9426b507e3c065763c8abe5e236f386613a7f2663437",
+    "clareza": "Contraste Taq × Pfu/Pwo explícito, mecanismo (sem exonuclease, o erro fica) na frente e o número como lacuna.",
+    "lacunas": [
+     {
+      "resposta": "20,000",
+      "pista": "errs about once in",
+      "alternativa": "1,000,000",
+      "porque_nao": "Um milhão por base seria a taxa de polimerases com revisão; a aula dá 1 erro em 2×10⁴ para a Taq."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Pfu",
+       "funcao": "Marca a polimerase de arqueia com revisão, o contraste da frase."
+      },
+      {
+       "trecho": "Taq",
+       "funcao": "Marca a enzima cujo erro é o alvo do número."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "bordas",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A lacuna \"flanking\" admite \"adjacent\" (palavra do próprio RESUMO), então há resposta equivalente e a indução cai. Mover a lacuna para primers (o que pareia com as bordas) e levar flanking ao verso.",
+   "padroes": [
+    "duas-respostas"
+   ],
+   "frente": "To amplify a region by PCR, the sequences <b>on both sides</b> of it must be <u>already known</u>, because the {{c1::primers}} that the polymerase extends are designed to pair with them",
+   "verso": "These are the flanking sequences.<br>The polymerase then copies only the stretch between the two primers.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "6ef7e7e3f0eda7ad86ca7b2fd99d77b41f829fae1293b18b4f7a75f4b47d4a6b",
+    "clareza": "Contexto (PCR), condição (sequências dos dois lados conhecidas) e razão (primers pareiam e a polimerase estende) explícitos; flanking vai ao verso.",
+    "lacunas": [
+     {
+      "resposta": "primers",
+      "pista": "that the polymerase extends",
+      "alternativa": "probes",
+      "porque_nao": "Sondas hibridizam para detectar e não são estendidas pela polimerase, que é o papel dado na frente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "on both sides",
+       "funcao": "Localiza as sequências conhecidas nos dois lados do alvo, o que explica os dois primers."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "6ef7e7e3f0eda7ad86ca7b2fd99d77b41f829fae1293b18b4f7a75f4b47d4a6b",
+    "clareza": "Contexto (PCR), condição (sequências dos dois lados conhecidas) e razão (primers pareiam e a polimerase estende) explícitos; flanking vai ao verso.",
+    "lacunas": [
+     {
+      "resposta": "primers",
+      "pista": "that the polymerase extends",
+      "alternativa": "probes",
+      "porque_nao": "Sondas hibridizam para detectar e não são estendidas pela polimerase, que é o papel dado na frente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "on both sides",
+       "funcao": "Localiza as sequências conhecidas nos dois lados do alvo, o que explica os dois primers."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "ciclo-temp",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Frente com 31 palavras (>28) por causa do cabeçalho; verso só acrescenta números, sem o porquê (calor separa, frio faz parear, 72 °C é o ótimo da Taq); faixas 93–95 e 37–65 convivem com os compartilhados 95/55/72, foco de confusão. Mantida a figura da lâmina 20 no verso.",
+   "padroes": [
+    "tamanho",
+    "verso",
+    "repeticao"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>PCR cycle</b>, temperature (°C):<br><br>Strands separate: {{c1::93 to 95}}<br>Primers pair: {{c1::37 to 65}}<br>Taq extends: {{c1::72}}</div>",
+   "verso": "Heat separates the strands, cooling lets the primers pair, and 72 °C is where Taq works best.<br>Pairing follows the primers' melting temperature, and the cycle runs 25 to 35 times.<br>Extension takes 1 minute plus 30 seconds per 500 base pairs.<br><br><img src=\"u2bm02-s20.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor; °C virou degrees Celsius (gate de símbolo)",
+   "revisao_feedback": {
+    "sha256": "7ee1f338730eecebdcb1027369c071c774f8622d96dbd82d53d11ea316ddf2c7",
+    "clareza": "Organizador em pé com o eixo no título e a etapa por linha; frente curta; o porquê de cada temperatura passa ao verso.",
+    "lacunas": [
+     {
+      "resposta": "93 to 95",
+      "pista": "Strands separate",
+      "alternativa": "95",
+      "porque_nao": "A faixa da lâmina é 93 a 95 °C; 95 isolado está dentro dela, mas o card pede a faixa da aula."
+     },
+     {
+      "resposta": "37 to 65",
+      "pista": "Primers pair",
+      "alternativa": "55",
+      "porque_nao": "55 °C cai na faixa e é o valor dos cards compartilhados; a faixa é a da lâmina 20 e depende do primer."
+     },
+     {
+      "resposta": "72",
+      "pista": "Taq extends",
+      "alternativa": "75",
+      "porque_nao": "A lâmina e o gráfico da Taq dão 72 °C como ótimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "PCR cycle",
+       "funcao": "Título em negrito dá o eixo do organizador."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "7ee1f338730eecebdcb1027369c071c774f8622d96dbd82d53d11ea316ddf2c7",
+    "clareza": "Organizador em pé com o eixo no título e a etapa por linha; frente curta; o porquê de cada temperatura passa ao verso.",
+    "lacunas": [
+     {
+      "resposta": "93 to 95",
+      "pista": "Strands separate",
+      "alternativa": "95",
+      "porque_nao": "A faixa da lâmina é 93 a 95 °C; 95 isolado está dentro dela, mas o card pede a faixa da aula."
+     },
+     {
+      "resposta": "37 to 65",
+      "pista": "Primers pair",
+      "alternativa": "55",
+      "porque_nao": "55 °C cai na faixa e é o valor dos cards compartilhados; a faixa é a da lâmina 20 e depende do primer."
+     },
+     {
+      "resposta": "72",
+      "pista": "Taq extends",
+      "alternativa": "75",
+      "porque_nao": "A lâmina e o gráfico da Taq dão 72 °C como ótimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "PCR cycle",
+       "funcao": "Título em negrito dá o eixo do organizador."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "dobra",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "A frente diz \"doubles each cycle\" e a lacuna é 2ⁿ: a fórmula sai do contexto. Conceito visual (ciclos 1–3 e tabela de cópias) sem figura, embora a lâmina 25 tenha a tabela ciclos × amplicons e a frase de 10⁹; falta também o \"50% de cópias puras após o 4º ciclo\" (Liao p. 17). Recorte do quadro branco da lâmina 25 no verso.",
+   "padroes": [
+    "resposta-visivel",
+    "imagem",
+    "verso"
+   ],
+   "frente": "Because every new copy serves as a <b>template</b> in the next cycle, one target molecule becomes {{c1::2ⁿ}} copies after n cycles",
+   "verso": "About 10⁹ molecules after 30 cycles.<br>Copies bounded on both ends by the primers first appear in cycle 3 and are half of all copies after cycle 4.<br><br><img src=\"u2bm02-s25.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor; figura s25 recortada",
+   "revisao_feedback": {
+    "sha256": "cf831236e266270d49ad3e0629147f9f0f1fd7ba9e2db36243b5ed535b59698a",
+    "clareza": "Causa (cada cópia vira molde) e resultado (2ⁿ cópias em n ciclos) explícitos, sem a palavra \"dobra\" que entrega a fórmula; figura da lâmina 25 no verso.",
+    "lacunas": [
+     {
+      "resposta": "2ⁿ",
+      "pista": "serves as a template in the next cycle",
+      "alternativa": "n²",
+      "porque_nao": "A frase descreve crescimento por duplicação, que só 2ⁿ expressa; n² não resulta de cada cópia virar molde."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "template",
+       "funcao": "Marca o motivo da duplicação: toda cópia nova serve de molde."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "cf831236e266270d49ad3e0629147f9f0f1fd7ba9e2db36243b5ed535b59698a",
+    "clareza": "Causa (cada cópia vira molde) e resultado (2ⁿ cópias em n ciclos) explícitos, sem a palavra \"dobra\" que entrega a fórmula; figura da lâmina 25 no verso.",
+    "lacunas": [
+     {
+      "resposta": "2ⁿ",
+      "pista": "serves as a template in the next cycle",
+      "alternativa": "n²",
+      "porque_nao": "A frase descreve crescimento por duplicação, que só 2ⁿ expressa; n² não resulta de cada cópia virar molde."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "template",
+       "funcao": "Marca o motivo da duplicação: toda cópia nova serve de molde."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "metilacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Causa (sítio metilado) → efeito (a enzima poupa o DNA da bactéria) com lacuna no grupo químico; figura 29 mostra o GATATC metilado e o grupo metila. Verso conta a descoberta pelos fagos. Possível sobreposição com o compartilhado 1791743763383 (restrição-modificação): conferir que a resposta dele difere.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "a7c9ca9a42459731dee920f987be8d83b0977ee7df8828f0ee6cd5eb4f0bfc75",
+    "clareza": "Agente (bactéria), ação (corta DNA de fago e poupa o próprio) e alvo (grupo metila no sítio) concretos; fago explicado pelo contexto.",
+    "lacunas": [
+     {
+      "resposta": "methyl",
+      "pista": "the same sites in its own DNA carry a",
+      "alternativa": "acetyl",
+      "porque_nao": "Acetilação não é a modificação protetora dada na lâmina 29; a figura mostra grupo metila."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "phage DNA",
+       "funcao": "Marca o DNA invasor cortado, em contraste com o DNA próprio protegido."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "tipo-ii",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Relação clara: tipo II corta no próprio sítio palindrômico, logo extremidades previsíveis; lacuna curta na classe. Verso com número de enzimas conhecidas.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "b075a8f710534fa9abe8546f01fe698163ac24b0905f2a36e223207c98d7348b",
+    "clareza": "Contexto (enzimas de restrição usadas em clonagem), propriedade (cortam no sítio palindrômico) e consequência (pontas previsíveis) concretas.",
+    "lacunas": [
+     {
+      "resposta": "type II",
+      "pista": "cut within their own palindromic recognition site",
+      "alternativa": "type I",
+      "porque_nao": "Tipo I corta longe do sítio de reconhecimento, o que a frase exclui ao dizer que cortam dentro do próprio sítio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "restriction enzymes",
+       "funcao": "Fixa o universo (enzimas de restrição usadas na clonagem)."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "reto-coesivo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Contraste por critério (corte no eixo × fora do eixo) com consequência (pontas que reparam) e figura 34 com eixo e pontos de clivagem. Verso lista as enzimas da lâmina 32. \"Sticky\" e \"cohesive\" são sinônimos, aceitável.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "1241b2f4cb20a4fc3517e8fa0092761f47d1261e166dfaf6cad2dc86d92f6af6",
+    "clareza": "Agente (enzima), ação (corta no eixo ou fora dele) e alvo (tipo de ponta) claros; as pontas são definidas por \"single-stranded overhangs\".",
+    "lacunas": [
+     {
+      "resposta": "sticky",
+      "pista": "single-stranded overhangs",
+      "alternativa": "blunt",
+      "porque_nao": "Pontas abruptas não têm fita simples pendente; a frase já as atribui ao corte no eixo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "axis of symmetry",
+       "funcao": "Critério que separa os dois tipos de corte e leva à ponta correta."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "nomenclatura",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Aplica a regra de nomenclatura (HindIII → H + in) e o verso dá a regra; fato de lâmina com relação visível. Atenção de leech: família Haemophilus (aegyptius, haemolyticus, influenzae); não acrescentar os outros pares.",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "3b0e28afcd0a4cbf8d708c057f3c03158badf734fccb46a695cd88da5bf3d44b",
+    "clareza": "Contexto (nome de enzima de restrição), regra (gênero + espécie + ordem) e alvo (bactéria de origem) concretos.",
+    "lacunas": [
+     {
+      "resposta": "Haemophilus influenzae",
+      "pista": "named after its source bacterium",
+      "alternativa": "Haemophilus aegyptius",
+      "porque_nao": "HaeIII vem de H. aegyptius; HindIII e o \"d\" da frase indicam H. influenzae."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "HindIII",
+       "funcao": "Marca o nome da enzima cuja origem a lacuna pede."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "gel",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "O verso fala de padrão de bandas do pUC19, mas a figura do card (lâmina 38) é o esquema de corrida, sem bandas de enzimas: texto e imagem não casam. Mover a frase para o card novo da lâmina 42 (ver completude) e deixar no verso o que a figura mostra.",
+   "padroes": [
+    "verso",
+    "imagem"
+   ],
+   "frente": "In <b>agarose gel electrophoresis</b> DNA runs toward the {{c1::positive}} pole because its phosphates are negative, and smaller fragments travel farther",
+   "verso": "DNA is loaded in the well at the negative pole.<br>The agarose mesh holds back large fragments more than small ones.<br><br><img src=\"u2bm02-s38.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "2c84d724bc3a0f55ae9362c3317e7b7e758366a014f669d1b98693af69c6c913",
+    "clareza": "Contexto (eletroforese em gel de agarose), causa (fosfatos negativos) e efeito (corre para o polo positivo; menores vão mais longe) explícitos.",
+    "lacunas": [
+     {
+      "resposta": "positive",
+      "pista": "its phosphates are negative",
+      "alternativa": "negative",
+      "porque_nao": "Fosfato negativo migra para o polo oposto; ir para o negativo contradiz a causa dada na frente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "agarose gel electrophoresis",
+       "funcao": "Nomeia a técnica. e orienta o olhar para o contexto antes da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "2c84d724bc3a0f55ae9362c3317e7b7e758366a014f669d1b98693af69c6c913",
+    "clareza": "Contexto (eletroforese em gel de agarose), causa (fosfatos negativos) e efeito (corre para o polo positivo; menores vão mais longe) explícitos.",
+    "lacunas": [
+     {
+      "resposta": "positive",
+      "pista": "its phosphates are negative",
+      "alternativa": "negative",
+      "porque_nao": "Fosfato negativo migra para o polo oposto; ir para o negativo contradiz a causa dada na frente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "agarose gel electrophoresis",
+       "funcao": "Nomeia a técnica. e orienta o olhar para o contexto antes da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "brometo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Conceito visual (intercalação entre pares de bases) sem figura, embora a lâmina 40 traga o painel do brometo entre as bases; recorte do painel direito vai ao verso. \"UV\" é sigla na lacuna: o verso passa a mostrar o transiluminador UV.",
+   "padroes": [
+    "imagem",
+    "contexto-sigla"
+   ],
+   "frente": "<b>Ethidium bromide</b> slips between stacked bases and fluoresces under {{c1::UV}} light, which makes the DNA bands visible in the gel",
+   "verso": "The gel is photographed on a UV transilluminator, where the dye between the bases glows.<br><br><img src=\"u2bm02-s40.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor; figura s40 recortada",
+   "revisao_feedback": {
+    "sha256": "5449ad906910cd71a18593c35f1e95fe2356d7e76ff7e3205c4f040088ce9b8c",
+    "clareza": "Agente (brometo de etídio), ação (intercala entre bases e fluoresce) e alvo (bandas de DNA no gel) concretos.",
+    "lacunas": [
+     {
+      "resposta": "UV",
+      "pista": "fluoresces under",
+      "alternativa": "blue light",
+      "porque_nao": "A aula mostra o transiluminador de luz UV (lâmina 41); luz azul não consta das fontes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Ethidium bromide",
+       "funcao": "Nomeia o corante cujo mecanismo é a relação do card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "5449ad906910cd71a18593c35f1e95fe2356d7e76ff7e3205c4f040088ce9b8c",
+    "clareza": "Agente (brometo de etídio), ação (intercala entre bases e fluoresce) e alvo (bandas de DNA no gel) concretos.",
+    "lacunas": [
+     {
+      "resposta": "UV",
+      "pista": "fluoresces under",
+      "alternativa": "blue light",
+      "porque_nao": "A aula mostra o transiluminador de luz UV (lâmina 41); luz azul não consta das fontes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Ethidium bromide",
+       "funcao": "Nomeia o corante cujo mecanismo é a relação do card."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "mesma-enzima",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Lacuna \"same\" sai do contexto (\"the enzyme, not the organism\"); \"can be joined only after\" é absoluto falso (pontas compatíveis de enzimas diferentes também ligam); frente com 33 palavras. Conferir ainda a repetição com o compartilhado 1791730477085 (mesma enzima e ligase), de alvo igual.",
+   "padroes": [
+    "resposta-visivel",
+    "precisao",
+    "tamanho",
+    "repeticao"
+   ],
+   "frente": "The sticky ends a <b>restriction enzyme</b> leaves depend only on its {{c1::recognition sequence}}, so human and bacterial DNA cut by the same enzyme pair with each other",
+   "verso": "For insulin, the gene with EcoRI ends goes into a vector opened with EcoRI.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "89a379f24547511d7ee06e47554cd0b390f2d46317b2d1242ece3ac66a534b82",
+    "clareza": "Causa (a ponta depende só do sítio) e consequência (DNA de origens diferentes pareia) explícitas; enzima de restrição definida pelo contexto.",
+    "lacunas": [
+     {
+      "resposta": "recognition sequence",
+      "pista": "depend only on its",
+      "alternativa": "cutting position",
+      "porque_nao": "A posição do corte também define a ponta; mas a frase diz que dependem só do sítio que a enzima reconhece, que é a sequência de reconhecimento."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "restriction enzyme",
+       "funcao": "Fixa o agente cujo sítio determina a ponta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "89a379f24547511d7ee06e47554cd0b390f2d46317b2d1242ece3ac66a534b82",
+    "clareza": "Causa (a ponta depende só do sítio) e consequência (DNA de origens diferentes pareia) explícitas; enzima de restrição definida pelo contexto.",
+    "lacunas": [
+     {
+      "resposta": "recognition sequence",
+      "pista": "depend only on its",
+      "alternativa": "cutting position",
+      "porque_nao": "A posição do corte também define a ponta; mas a frase diz que dependem só do sítio que a enzima reconhece, que é a sequência de reconhecimento."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "restriction enzyme",
+       "funcao": "Fixa o agente cujo sítio determina a ponta."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "vetores",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "grave",
+   "problema": "A lacuna YAC é sigla cujo nome por extenso está na linha (\"Artificial chromosome of yeast\"): aceita as duas formas e é tautologia. Título \"from small to very large\" sem o critério numérico, e a lista da lâmina 45 (5 vetores) fica incompleta sem aviso. Critérios de tamanho vêm de Zaha cap. 16.",
+   "padroes": [
+    "lacuna-ruim",
+    "organizador",
+    "precisao"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, plasmid packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
+   "verso": "Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA.",
+   "resolucao": "aplicado: frente e verso do revisor; plasmid packaged virou vector packaged (resposta visível)",
+   "revisao_feedback": {
+    "sha256": "27bf363de208fcc70824448d757093e8b235bcf91b17bcd3899519a4bf312462",
+    "clareza": "Organizador com eixo (tamanho do inserto) e critério numérico por linha, tirado de Zaha cap. 16; fago λ e BAC ficam no verso.",
+    "lacunas": [
+     {
+      "resposta": "plasmid",
+      "pista": "Under 10 kb, circular DNA copied in bacteria",
+      "alternativa": "phage λ",
+      "porque_nao": "O fago λ é vírus e carrega 9 a 23 kb; a linha diz DNA circular copiado em bactéria."
+     },
+     {
+      "resposta": "cosmid",
+      "pista": "vector packaged in a phage head",
+      "alternativa": "phage λ",
+      "porque_nao": "O cosmídeo é plasmídeo com sítios cos empacotado; a linha diz plasmídeo."
+     },
+     {
+      "resposta": "YAC",
+      "pista": "carried in yeast",
+      "alternativa": "yeast artificial chromosome",
+      "porque_nao": "Mesmo conceito escrito por extenso, não outra resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cloning vectors",
+       "funcao": "Título em negrito dá o eixo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "27bf363de208fcc70824448d757093e8b235bcf91b17bcd3899519a4bf312462",
+    "clareza": "Organizador com eixo (tamanho do inserto) e critério numérico por linha, tirado de Zaha cap. 16; fago λ e BAC ficam no verso.",
+    "lacunas": [
+     {
+      "resposta": "plasmid",
+      "pista": "Under 10 kb, circular DNA copied in bacteria",
+      "alternativa": "phage λ",
+      "porque_nao": "O fago λ é vírus e carrega 9 a 23 kb; a linha diz DNA circular copiado em bactéria."
+     },
+     {
+      "resposta": "cosmid",
+      "pista": "plasmid packaged in a phage head",
+      "alternativa": "phage λ",
+      "porque_nao": "O cosmídeo é plasmídeo com sítios cos empacotado; a linha diz plasmídeo."
+     },
+     {
+      "resposta": "YAC",
+      "pista": "carried in yeast",
+      "alternativa": "yeast artificial chromosome",
+      "porque_nao": "Mesmo conceito escrito por extenso, não outra resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cloning vectors",
+       "funcao": "Título em negrito dá o eixo."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "ligase-grupos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "analise": "Mecanismo da ligase com o par 3'-OH + 5'-fosfato; negrito no grupo visível dirige ao complementar; verso com ATP → AMP + pirofosfato (RESUMO p. 22). Figura da lâmina 46 poderia entrar (leve).",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "50a1564e5c571a1b4100ff3eb99f5a7dd3156e1cb6fa128c52987b08358caf69",
+    "clareza": "Agente (DNA ligase), ação (sela fragmento no vetor cortado) e alvo (grupos 3'-OH e 5'-fosfato na ligação fosfodiéster) concretos.",
+    "lacunas": [
+     {
+      "resposta": "3'-OH",
+      "pista": "the other a 5'-phosphate",
+      "alternativa": "5'-OH",
+      "porque_nao": "A ligase exige 3'-OH numa fita e fosfato 5' na outra; um 5'-OH impediria a ligação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "5'-phosphate",
+       "funcao": "Destaca a metade visível do par, que leva por simetria ao 3'-OH."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "pbr322",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "O verso diz que EcoRI, PstI e SalI ficam \"away from both\" (origem e resistência), mas a figura do próprio card mostra PstI dentro de AmpR e SalI dentro de TetR: contradição visível. Frente com 31 palavras.",
+   "padroes": [
+    "precisao",
+    "imagem",
+    "tamanho"
+   ],
+   "frente": "A plasmid vector such as <b>pBR322</b> needs an origin of replication, so it is copied, and an {{c1::antibiotic-resistance}} gene, so only cells carrying it grow in the drug",
+   "verso": "An insert goes at a site that spares the origin, as EcoRI does.<br>PstI lies inside AmpR and SalI inside TetR, so an insert there inactivates that one resistance gene.<br><br><img src=\"u2bm02-s47.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "d63680190601282faedfcac6bd8f4c5c87437c8b2cb58f645dbd062ddde0eeaa",
+    "clareza": "Contexto (plasmídeo vetor pBR322), exigências (origem copia, gene seleciona) e consequência (só quem tem o plasmídeo cresce) concretos; frase de 28 palavras.",
+    "lacunas": [
+     {
+      "resposta": "antibiotic-resistance",
+      "pista": "only cells carrying it grow in the drug",
+      "alternativa": "selectable marker",
+      "porque_nao": "É o mesmo conceito em termo geral; a aula diz gene de resistência a antibiótico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "pBR322",
+       "funcao": "Nomeia o plasmídeo da figura do verso."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "d63680190601282faedfcac6bd8f4c5c87437c8b2cb58f645dbd062ddde0eeaa",
+    "clareza": "Contexto (plasmídeo vetor pBR322), exigências (origem copia, gene seleciona) e consequência (só quem tem o plasmídeo cresce) concretos; frase de 28 palavras.",
+    "lacunas": [
+     {
+      "resposta": "antibiotic-resistance",
+      "pista": "only cells carrying it grow in the drug",
+      "alternativa": "selectable marker",
+      "porque_nao": "É o mesmo conceito em termo geral; a aula diz gene de resistência a antibiótico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "pBR322",
+       "funcao": "Nomeia o plasmídeo da figura do verso."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "selecao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Figura da lâmina 48 é página de livro escaneada: moldura azul e texto vazado da página ao fundo (defeito de imagem); recorte da faixa inferior (seleção e colônias) resolve. \"spread on the antibiotic\" é impreciso (meio com antibiótico). Parte da ideia já está no verso do compartilhado 1791730477384.",
+   "padroes": [
+    "imagem",
+    "precisao"
+   ],
+   "frente": "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells carrying the {{c1::recombinant plasmid}}, with its resistance gene, grow into colonies",
+   "verso": "Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic.<br><br><img src=\"u2bm02-s48-recorte.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor; figura s48 recortada sem moldura",
+   "revisao_feedback": {
+    "sha256": "aab0b73ca7d572bdedac9744b1c3e0cd87771a0fc084aded1dae991a92f64182",
+    "clareza": "Etapa (plaquear em antibiótico), agente (plasmídeo com gene de resistência) e efeito (só ele forma colônia) concretos; \"plated on agar\" precisa o meio.",
+    "lacunas": [
+     {
+      "resposta": "recombinant plasmid",
+      "pista": "with its resistance gene",
+      "alternativa": "genomic DNA",
+      "porque_nao": "O DNA cromossômico não confere resistência por si; a frente fala do plasmídeo com o gene de resistência."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antibiotic",
+       "funcao": "Marca o agente de seleção que mata as células sem plasmídeo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "aab0b73ca7d572bdedac9744b1c3e0cd87771a0fc084aded1dae991a92f64182",
+    "clareza": "Etapa (plaquear em antibiótico), agente (plasmídeo com gene de resistência) e efeito (só ele forma colônia) concretos; \"plated on agar\" precisa o meio.",
+    "lacunas": [
+     {
+      "resposta": "recombinant plasmid",
+      "pista": "with its resistance gene",
+      "alternativa": "genomic DNA",
+      "porque_nao": "O DNA cromossômico não confere resistência por si; a frente fala do plasmídeo com o gene de resistência."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antibiotic",
+       "funcao": "Marca o agente de seleção que mata as células sem plasmídeo."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "lambda-meio",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Resposta por oposição: \"lytic in a ___ medium and lysogenic in a poor one\" entrega \"rich\". Reescrita pergunta o estado pela condição e deixa o outro estado no verso.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "In a <b>nutrient-rich</b> medium, phage λ keeps its DNA as an independent molecule inside the bacterium, the {{c1::lytic}} state",
+   "verso": "In a poor medium, such as E. coli in soil, the DNA integrates into the bacterial chromosome as a prophage, the lysogenic state.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "843ed0a01733af7ba4fd7f90c4f86281fef444b1a394ff2a24ee26a2cb72922a",
+    "clareza": "Condição (meio rico), comportamento (DNA independente na bactéria) e nome do estado; o estado oposto fica só no verso.",
+    "lacunas": [
+     {
+      "resposta": "lytic",
+      "pista": "independent molecule inside the bacterium",
+      "alternativa": "lysogenic",
+      "porque_nao": "No estado lisogênico o DNA integra o cromossomo como profago, o que contradiz \"molécula independente\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "nutrient-rich",
+       "funcao": "Marca a condição do meio que seleciona o estado lítico."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "843ed0a01733af7ba4fd7f90c4f86281fef444b1a394ff2a24ee26a2cb72922a",
+    "clareza": "Condição (meio rico), comportamento (DNA independente na bactéria) e nome do estado; o estado oposto fica só no verso.",
+    "lacunas": [
+     {
+      "resposta": "lytic",
+      "pista": "independent molecule inside the bacterium",
+      "alternativa": "lysogenic",
+      "porque_nao": "No estado lisogênico o DNA integra o cromossomo como profago, o que contradiz \"molécula independente\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "nutrient-rich",
+       "funcao": "Marca a condição do meio que seleciona o estado lítico."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "cos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "grave",
+   "problema": "Conceito visual (DNA linear que circulariza pelas pontas cos) sem figura; a lâmina 51 tem a barra de 48.500 pb com o sítio cos (recorte só da barra, sem os tópicos). Verso \"genome encodes about 50 proteins\" é fato solto; trocar pela ligação com as pontas coesivas já vistas.",
+   "padroes": [
+    "imagem",
+    "verso"
+   ],
+   "frente": "<b>Phage λ</b> DNA is linear, about 48,500 bp, but its complementary 12-nucleotide single-stranded ends, the {{c1::cos}} sites, pair after injection and circularize it",
+   "verso": "Complementary single-stranded ends pair exactly like the sticky ends cut by EcoRI.<br><br><img src=\"u2bm02-s51.png\" style=\"width:100%;max-width:700px;height:auto\">",
+   "resolucao": "aplicado: frente e verso do revisor; figura s51 recortada",
+   "revisao_feedback": {
+    "sha256": "2a5b38b34aee6d87c9e9d918b51bf523fea6a951cb2b871f8fc2fae5bd96d93e",
+    "clareza": "Agente (DNA do fago λ), ação (extremidades complementares pareiam e circularizam) e nome (sítios cos) concretos.",
+    "lacunas": [
+     {
+      "resposta": "cos",
+      "pista": "12-nucleotide single-stranded ends",
+      "alternativa": "sticky ends",
+      "porque_nao": "Sticky ends é o termo geral; a frase pede o nome específico dessas pontas no fago λ."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Phage λ",
+       "funcao": "Nomeia o fago cuja extremidade a lacuna pede."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "2a5b38b34aee6d87c9e9d918b51bf523fea6a951cb2b871f8fc2fae5bd96d93e",
+    "clareza": "Agente (DNA do fago λ), ação (extremidades complementares pareiam e circularizam) e nome (sítios cos) concretos.",
+    "lacunas": [
+     {
+      "resposta": "cos",
+      "pista": "12-nucleotide single-stranded ends",
+      "alternativa": "sticky ends",
+      "porque_nao": "Sticky ends é o termo geral; a frase pede o nome específico dessas pontas no fago λ."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Phage λ",
+       "funcao": "Nomeia o fago cuja extremidade a lacuna pede."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "cacl2",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Lacuna \"heat shock\" sai de \"42-degree\" (e \"chilling then\"): acerta-se pelo contexto. Mover a lacuna para o sal e manter o choque na frase.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "frente": "Ice-cold {{c1::calcium chloride}} followed by a 42 °C heat shock opens pores in the <b>E. coli</b> membrane, making the cells competent to take up plasmid DNA",
+   "verso": "This yields 10⁵ to 10⁷ transformants per microgram of plasmid.",
+   "resolucao": "aplicado: frente e verso do revisor; 42 °C virou 42-degree",
+   "revisao_feedback": {
+    "sha256": "5ba5427f5d26dbd79c3524aae2dd195e5caacb12e995335a11976b737be0771a",
+    "clareza": "Agente (CaCl₂ gelado e choque térmico), efeito (poros) e consequência (célula competente para plasmídeo) concretos.",
+    "lacunas": [
+     {
+      "resposta": "calcium chloride",
+      "pista": "Ice-cold",
+      "alternativa": "magnesium chloride",
+      "porque_nao": "A lâmina 52 e o RESUMO dão CaCl₂ 1 mM gelado; outro sal não consta das fontes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "E. coli",
+       "funcao": "Nomeia o hospedeiro da transformação."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "5ba5427f5d26dbd79c3524aae2dd195e5caacb12e995335a11976b737be0771a",
+    "clareza": "Agente (CaCl₂ gelado e choque térmico), efeito (poros) e consequência (célula competente para plasmídeo) concretos.",
+    "lacunas": [
+     {
+      "resposta": "calcium chloride",
+      "pista": "Ice-cold",
+      "alternativa": "magnesium chloride",
+      "porque_nao": "A lâmina 52 e o RESUMO dão CaCl₂ 1 mM gelado; outro sal não consta das fontes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "E. coli",
+       "funcao": "Nomeia o hospedeiro da transformação."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "outros-metodos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Título \"other ways\" não diz outros em relação a quê quando o card é lido sozinho.",
+   "padroes": [
+    "contexto-sigla",
+    "organizador"
+   ],
+   "frente": "<div data-nebli-organizacao=\"true\">Getting <b>plasmid DNA</b> into bacteria, besides calcium chloride and heat shock:<br><br>Brief electric pulses open pores in the membrane: {{c1::electroporation}}<br>Gold particles coated with DNA are fired into cells: {{c1::biolistics}}</div>",
+   "verso": "Both raise transformation yield above calcium chloride.<br>Biolistics is also called DNA shooting.",
+   "resolucao": "aplicado: frente e verso do revisor",
+   "revisao_feedback": {
+    "sha256": "3a67b8f5302f6b5dbcd077522c6f050556da801c47e9bdc35fae84e2ad4ff21e",
+    "clareza": "Organizador com eixo explícito (outros métodos além de CaCl₂ e choque), critério mecânico por linha, duas lacunas.",
+    "lacunas": [
+     {
+      "resposta": "electroporation",
+      "pista": "Brief electric pulses open pores",
+      "alternativa": "transfection",
+      "porque_nao": "Transfecção é termo geral e eucariótico; pulso elétrico que abre poros é eletroporação."
+     },
+     {
+      "resposta": "biolistics",
+      "pista": "Gold particles coated with DNA are fired",
+      "alternativa": "DNA shooting",
+      "porque_nao": "Sinônimo dado na lâmina 55 e no verso para o mesmo método."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "plasmid DNA",
+       "funcao": "Marca a carga transferida nos três métodos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "revisao_feedback_se_aplicado": {
+    "sha256": "3a67b8f5302f6b5dbcd077522c6f050556da801c47e9bdc35fae84e2ad4ff21e",
+    "clareza": "Organizador com eixo explícito (outros métodos além de CaCl₂ e choque), critério mecânico por linha, duas lacunas.",
+    "lacunas": [
+     {
+      "resposta": "electroporation",
+      "pista": "Brief electric pulses open pores",
+      "alternativa": "transfection",
+      "porque_nao": "Transfecção é termo geral e eucariótico; pulso elétrico que abre poros é eletroporação."
+     },
+     {
+      "resposta": "biolistics",
+      "pista": "Gold particles coated with DNA are fired",
+      "alternativa": "DNA shooting",
+      "porque_nao": "Sinônimo dado na lâmina 55 e no verso para o mesmo método."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "plasmid DNA",
+       "funcao": "Marca a carga transferida nos três métodos."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "insulina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "96bfb585e4e4af3a9e2129872ae74ca65104b6fa67f52f2348c20ce322d00c29",
+    "clareza": "Organizador da rota real (P1 2022) com a etapa por linha e o agente na lacuna.",
+    "lacunas": [
+     {
+      "resposta": "DNA ligase",
+      "pista": "then sealed by:",
+      "alternativa": "DNA polymerase",
+      "porque_nao": "a polimerase sintetiza fita nova; quem sela a fosfodiéster entre inserto e vetor é a ligase"
+     },
+     {
+      "resposta": "transformation",
+      "pista": "Recombinant plasmid enters E. coli by:",
+      "alternativa": "transduction",
+      "porque_nao": "transdução usa fago; a rota da aula é a transformação com CaCl2"
+     },
+     {
+      "resposta": "antibiotic",
+      "pista": "Cells with the plasmid are picked on:",
+      "alternativa": "selective medium",
+      "porque_nao": "meio seletivo é genérico; a aula seleciona pelo antibiótico do gene de resistência"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Recombinant insulin in bacteria",
+       "funcao": "situa o organizador na produção de insulina, a questão da prova"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "puc19",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "97ead5a13073b49c3844dc94683b71cc817c6714b72e35026285e63da688e2f1",
+    "clareza": "Leitura do gel com o porquê (plasmídeo circular cortado em n sítios dá n fragmentos).",
+    "lacunas": [
+     {
+      "resposta": "two",
+      "pista": "cut with EcoRI and HindIII together shows two bands",
+      "alternativa": "one",
+      "porque_nao": "um sítio só linearizaria o plasmídeo e daria uma banda"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "pUC19",
+       "funcao": "nomeia o plasmídeo do gel"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "mapa",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "c98da8563cd3efd87397c5b3c521dc1ef4515de4997dd132704bed3dd24175ef",
+    "clareza": "Consequência (escolher a enzima sem danificar a origem ou a resistência) explica o mapa.",
+    "lacunas": [
+     {
+      "resposta": "order",
+      "pista": "of restriction sites in a plasmid",
+      "alternativa": "size",
+      "porque_nao": "o mapa localiza e ordena os sítios; o tamanho dos fragmentos é lido no gel"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "restriction map",
+       "funcao": "nomeia o objeto do card, que é o mapa e não o gel"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  },
+  {
+   "key": "enzimas-celula",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo revisor na completude",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "c482ec6fa9bde2b7e1e43efdb9b88d331c62ef230975b96e4dd2d0f09dec9f14",
+    "clareza": "Causa (enzimas da própria célula) explica por que o DNA é fácil de manipular.",
+    "lacunas": [
+     {
+      "resposta": "enzymes",
+      "pista": "because they reuse the cell's own",
+      "alternativa": "machinery",
+      "porque_nao": "maquinaria é vago; a aula fala das enzimas (restrição, ligase, polimerase)"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Recombinant DNA",
+       "funcao": "situa o card nas técnicas de DNA recombinante"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo da falta do revisor"
+   }
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "ciclo-temp",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "o próprio ciclo-temp (93–95 / 37–65 / 72) como único card de números; 72 e 38 do gráfico da Taq ficam só no verso de taq; compartilhados 95/55/72 já cobrem as etapas",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  },
+  {
+   "key": "nomenclatura",
+   "posicao": 2,
+   "criterio": "familia",
+   "organizador_que_absorve": "não ampliar para os cinco pares da lâmina 36 (três são Haemophilus); manter só HindIII e a regra de nomes, com os outros no verso",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  },
+  {
+   "key": "taq",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "enzima × temperatura ótima (Taq 72, pol I 38) fica no verso com o gráfico; lacuna só no nome",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  },
+  {
+   "key": "reto-coesivo",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "organizador enzima × tipo de corte (HaeIII, EcoRV retos; EcoRI, HhaI desalinhados) com 3 lacunas, no lugar das quatro enzimas só no verso",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  },
+  {
+   "key": "vetores",
+   "posicao": 5,
+   "criterio": "familia",
+   "organizador_que_absorve": "organizador por tamanho de inserto (plasmídeo, cosmídeo, YAC) com fago λ e BAC no verso",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  },
+  {
+   "key": "mullis",
+   "posicao": 6,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "1983 e 1993 e o nome só no verso; um card, sem datas na lacuna",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  },
+  {
+   "key": "pbr322",
+   "posicao": 7,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "a figura do plasmídeo com Ori, AmpR, TetR e os sítios, sem card avulso por par gene × enzima",
+   "resolucao": "absorvido pelas correções do revisor e pelos organizadores ciclo-temp, vetores e insulina"
+  }
+ ],
+ "deck": {
+  "media_palavras": 39.3,
+  "cards_com_figura": 7
+ },
+ "plan_hash_final": "3e941f15f815ef37"
+}

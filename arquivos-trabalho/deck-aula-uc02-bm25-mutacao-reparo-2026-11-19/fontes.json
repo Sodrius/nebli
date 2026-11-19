@@ -1,0 +1,467 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Bioquímica e biologia molecular",
+  "aula": "02",
+  "slug": "biomol-25-mutacao-reparo-recombinacao"
+ },
+ "gerado_em": "2026-11-19 12:47",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/02 - DNA mutação, lesão e reparo",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 1
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Aula 01 - Mutação e Reparo de DNA",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: biomol-25-mutacao-reparo-recombinacao)",
+   "caminho": "banco/questoes",
+   "existe": true,
+   "arquivos": 1
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/02 - DNA mutação, lesão e reparo/DNA mutação, lesão e reparo - Etapas 1 a 3.pdf",
+   "tamanho": 2048377,
+   "local": "fontes/aula/DNA mutação, lesão e reparo - Etapas 1 a 3.pdf",
+   "texto": "fontes/aula/DNA mutação, lesão e reparo - Etapas 1 a 3.txt",
+   "paginas": 31,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina",
+   "caracteres": 69590
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/02 - DNA mutação, lesão e reparo/DNA, mutação, lesão e reparo - slides.pptx",
+   "tamanho": 11261007,
+   "local": "fontes/aula/DNA, mutação, lesão e reparo - slides.pptx",
+   "texto": "fontes/aula/DNA, mutação, lesão e reparo - slides.txt",
+   "paginas": 49,
+   "estado": "lido",
+   "motivo": "slide pessoal (pptx), 49 lâminas lidas",
+   "caracteres": 64525,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "uc",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/Apostila bioquímica UC02 - não autoral.pdf",
+   "tamanho": 455691,
+   "local": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.pdf",
+   "texto": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "apostila de bioquímica: sem mutação, reparo ou DNA móvel (busca de 7 termos)",
+   "caracteres": 10348
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "lido",
+   "motivo": "p. 15-20 (aula 1 mutação e reparo; aula 2 recombinação e DNA móvel) lidas; p. 10 é epigenética e p. 22-23 DNA recombinante, de outras aulas",
+   "caracteres": 47187
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "p. 2: questão de UvrABC e outro mecanismo de reparo do dímero",
+   "caracteres": 2810
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 53018
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 1643
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 458
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 12329
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 4422
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "p. 11 só cita mutação missense da glicogenina (aula de glicogênio)",
+   "caracteres": 20690
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 1173
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 19990
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem mutação, reparo ou DNA móvel na busca de 7 termos",
+   "caracteres": 16215
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Aula 01 - Mutação e Reparo de DNA/Mutação e Reparo de DNA.pdf",
+   "tamanho": 4730829,
+   "local": "fontes/aula/Mutação e Reparo de DNA.pdf",
+   "texto": "fontes/aula/Mutação e Reparo de DNA.txt",
+   "paginas": 49,
+   "estado": "lido",
+   "motivo": "PDF da turma das mesmas 49 lâminas; o OCR completa as lâminas de imagem (8, 9, 10, 14, 21, 27, 42, 43, 47-49)",
+   "caracteres": 12627
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Exercícios de Biologia Molecular I.pdf",
+   "tamanho": 73367,
+   "local": ".cache/fontes/UC02/ffb05394626f-Exercícios de Biologia Molecular I.pdf",
+   "texto": ".cache/fontes/UC02/ffb05394626f-Exercícios de Biologia Molecular I.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "estudo dirigido de DNA recombinante (outra aula)",
+   "caracteres": 4466
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Exercícios de Biologia Molecular II.pdf",
+   "tamanho": 282584,
+   "local": ".cache/fontes/UC02/6319ed03af74-Exercícios de Biologia Molecular II.pdf",
+   "texto": ".cache/fontes/UC02/6319ed03af74-Exercícios de Biologia Molecular II.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "p. 1-3: reparo UvrABC, elementos móveis, plasmídeos, ciclo lítico e lisogênico",
+   "caracteres": 3897
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Exercícios de Biologia Molecular III.pdf",
+   "tamanho": 1695446,
+   "local": ".cache/fontes/UC02/952e48944617-Exercícios de Biologia Molecular III.pdf",
+   "texto": ".cache/fontes/UC02/952e48944617-Exercícios de Biologia Molecular III.txt",
+   "paginas": 12,
+   "estado": "lido",
+   "motivo": "simulado de 2024 desta aula, 20 questões com gabarito (p. 1-12); o gabarito da Q10 atribui a sensibilidade do polA1 à falta de exonuclease 3'→5', mas polA1 perde a atividade polimerase da pol I",
+   "caracteres": 10415
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Liao - Biologia Molecular.pdf",
+   "tamanho": 2039456,
+   "local": ".cache/fontes/UC02/9439e67c3baf-Liao - Biologia Molecular.pdf",
+   "texto": ".cache/fontes/UC02/9439e67c3baf-Liao - Biologia Molecular.txt",
+   "paginas": 26,
+   "estado": "lido",
+   "motivo": "Liao p. 2-13: mutação, danos, reparos (alquilação, fotoliase, excisão, recombinação, SOS) e DNA móvel; p. 14-26 são PCR e DNA recombinante (outra aula)",
+   "caracteres": 14137
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Bibliografia Básica/Watson - Biologia Molecular do Gene.pdf",
+   "tamanho": 67094244,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Watson escaneado sem texto; a referência usada é o Zaha (bibliografia básica da turma)"
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Bibliografia Básica/Zaha - Biologia Molecular.pdf",
+   "tamanho": 33540974,
+   "local": null,
+   "texto": "fontes/zaha-cap7-9.txt",
+   "paginas": 0,
+   "estado": "lido",
+   "motivo": "Zaha cap. 7-9 extraídos (fontes/zaha-cap7-9.txt); lidos os resumos (PDF 170, 191, 210) e a integração do lambda (PDF 190)"
+  },
+  {
+   "id": "F24",
+   "origem": "banco",
+   "categoria": "prova",
+   "original": "banco/questoes",
+   "local": null,
+   "texto": "fontes/banco-questoes.txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "banco q-0355: UvrABC e fotoliase"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "mutação",
+   "reparo de DNA",
+   "dímero de timina",
+   "transposon",
+   "plasmídeo",
+   "lisogênico",
+   "xeroderma"
+  ],
+  "achados": [
+   {
+    "arquivo": "F4",
+    "pagina": "10",
+    "termos": [
+     "mutação"
+    ],
+    "trecho": "lar se estiverem envolvidas na expressão gênica da célula. Tais proteínas derivam de uma mutação no gene prinp, que participa da diferenciação de neurônios. Nessa mutação, as proteínas sofrem um enovelamento errôneo, que passa a ser transmi"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "15",
+    "termos": [
+     "mutação"
+    ],
+    "trecho": "Aula 1 – Mutação e Reparação de DNA 1. Considerações iniciais • Mutações são modificações alheias à recombinação na informação genética capazes de promover alterações "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "17",
+    "termos": [
+     "mutação",
+     "xeroderma"
+    ],
+    "trecho": " Deficiência de pigmentação de caráter autossômico recessivo; • Tal doença se expressa por meio da mutação dos genes: XPA, ERCC3, XPC, ERCC2, DDB2, ERCC4 e ERCC5, que codificam enzimas de reparo do DNA por excisão; • Nesse sentido, a degrad"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "18",
+    "termos": [
+     "transposon",
+     "plasmídeo"
+    ],
+    "trecho": "ndo esses então chamados epissomos. • Dentre os tipos de elementos móveis estão os plasmídeos, os bacteriófagos e os transposons. 3.1 Plasmídeos • Elementos dissociados dos cromossomos e considerados epissomos ou replicons (replicação autôn"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "19",
+    "termos": [
+     "plasmídeo",
+     "lisogênico"
+    ],
+    "trecho": "• Ps: durante a divisão celular, a segregação dos plasmídeos é realizada por sistemas de partição que, através de sequência nucleotídicas (sítios par), distribuem quantidades semelhantes de plasmídeos para "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "20",
+    "termos": [
+     "transposon"
+    ],
+    "trecho": "5. Transposons • Segmentos de DNA com propriedade de transposição, ou capacidade de movimentação no cromossomo ou entre cromossomos ou entre genomas. Presentes em"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "22",
+    "termos": [
+     "plasmídeo",
+     "lisogênico"
+    ],
+    "trecho": "s de resistência. 1.4 Vetores para a clonagem • Dentre os vetores para a clonagem, destacam-se fagos e plasmídeos, explicitados na aula anterior; • Plasmídeos: moléculas de DNA circulares de dupla fita, que apresentam ao menos um gene de re"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "23",
+    "termos": [
+     "plasmídeo"
+    ],
+    "trecho": "bilidade ao DNA exógeno; • DNA shooting: indução de poros pela introdução brusca e radical de plasmídeos acoplados a partículas de ouro na membrana plasmática. Essa introdução é realizada por meio de “tiros”. 4. Sequenciamento de DNA • Apre"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "2",
+    "termos": [
+     "mutação"
+    ],
+    "trecho": " de produção de insulina recombinante viável indicando os participantes moleculares. Insulina (2,3 kb) Mutação e Reparo: a) Esquematize a atividade da UVRabc para retirada de dímeros de timina. b) qual outro mecanismo você conhece que repar"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "11",
+    "termos": [
+     "mutação"
+    ],
+    "trecho": " músculo deltoide e do endomiocárdio. Análise por microscopia revelaram níveis reduzidos de glicogênio em tecidos. Análise moleculares revelaram uma mutação missense (Thr83Met) na glicogenina-1 e o acúmulo de proteína de glicogenina-1 defei"
+   },
+   {
+    "arquivo": "F24",
+    "pagina": "q-0355",
+    "termos": [
+     "mutação",
+     "dímero de timina",
+     "xeroderma"
+    ],
+    "trecho": "--- id: 355 tags: [reparo-dna, mutacao, transcricao, dna-recombinante, regulacao-genica] aula: biomol-25-mutacao-reparo-recombinacao nivel: dificil formato: discursiva conceito_centra"
+   }
+  ],
+  "em": "2026-11-19 12:47"
+ },
+ "referencia": {
+  "livro": "Zaha, Biologia Molecular Básica",
+  "secao": "cap. 7 Mutação e reparação do DNA; cap. 8 Recombinação; cap. 9 Elementos genéticos móveis"
+ }
+}

@@ -1,0 +1,538 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "11",
+  "slug": "embrio-01-gametogenese-fertilizacao"
+ },
+ "gerado_em": "2026-11-19 13:16",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/11 - Embriologia I",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 01 - Embriologia I: Gametogênese e Fecundação",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: embrio-01-gametogenese-fertilizacao)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/11 - Embriologia I/Embriologia I - Etapas 1 a 3- ML.pdf",
+   "tamanho": 2030457,
+   "local": "fontes/aula/Embriologia I - Etapas 1 a 3- ML.pdf",
+   "texto": "fontes/aula/Embriologia I - Etapas 1 a 3- ML.txt",
+   "paginas": 35,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina",
+   "caracteres": 65775
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/11 - Embriologia I/Embriologia I - slides - ML.pdf",
+   "tamanho": 21412223,
+   "local": "fontes/aula/Embriologia I - slides - ML.pdf",
+   "texto": "fontes/aula/Embriologia I - slides - ML.txt",
+   "paginas": 46,
+   "estado": "lido",
+   "motivo": "slide pessoal da Profa. Marilene (ML), 46 páginas com 2 lâminas cada, lidas",
+   "caracteres": 10648,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "resumo P1 sem embriologia na busca de 8 termos",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "p. 9 só cita flagelo do espermatozoide em histologia de cílios, não desta aula",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem embriologia na busca de 8 termos",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "P4 composta online: p. 1, 5, 6, 10, 12 e 13 têm assertivas de gametogênese, ovulação, fertilização, capacitação e compactação; p. 9 é implantação e neurulação (Embriologia II e III)",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "lido",
+   "motivo": "P4 histologia: p. 4, 5, 8 e 11 repetem as mesmas assertivas de fertilização e compactação; p. 7 e 14 são timo e implantação",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 01 - Embriologia I: Gametogênese e Fecundação/Gametogênese e Fecundação (TA).pdf",
+   "tamanho": 3782076,
+   "local": "fontes/aula/Gametogênese e Fecundação (TA).pdf",
+   "texto": "fontes/aula/Gametogênese e Fecundação (TA).txt",
+   "paginas": 30,
+   "estado": "descartado",
+   "motivo": "aula da outra turma (Profa. Irene Yan, TA); a aula de Davi é a da Profa. Marilene (F2/F17)",
+   "caracteres": 14563
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Aula 01 - Embriologia I: Gametogênese e Fecundação/Gametogênese e Fecundação (TB).pdf",
+   "tamanho": 21413562,
+   "local": "fontes/aula/Gametogênese e Fecundação (TB).pdf",
+   "texto": "fontes/aula/Gametogênese e Fecundação (TB).txt",
+   "paginas": 46,
+   "estado": "descartado",
+   "motivo": "mesmo slide da Profa. Marilene da turma (TB), idêntico ao F2",
+   "caracteres": 10648
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Exercícios de Embriologia I.pdf",
+   "tamanho": 206468,
+   "local": ".cache/fontes/UC02/d59f5fc465b0-Exercícios de Embriologia I.pdf",
+   "texto": ".cache/fontes/UC02/d59f5fc465b0-Exercícios de Embriologia I.txt",
+   "paginas": 2,
+   "estado": "lido",
+   "motivo": "exercícios de gametogênese (Profa. Estela), 11 questões",
+   "caracteres": 1304
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Liao - Embriologia.pdf",
+   "tamanho": 3869232,
+   "local": ".cache/fontes/UC02/3c1fd92c1a0a-Liao - Embriologia.pdf",
+   "texto": ".cache/fontes/UC02/3c1fd92c1a0a-Liao - Embriologia.txt",
+   "paginas": 50,
+   "estado": "lido",
+   "motivo": "Liao p. 3-31: gametogênese, ovogênese, espermatogênese, fecundação, compactação, blastocisto, funções da ZP; p. 32-50 são implantação, gastrulação e neurulação (Embriologia II e III)",
+   "caracteres": 27501
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Embriologia (A).pdf",
+   "tamanho": 84878,
+   "local": ".cache/fontes/UC02/2f04213f45e3-Monitoria - Embriologia (A).pdf",
+   "texto": ".cache/fontes/UC02/2f04213f45e3-Monitoria - Embriologia (A).txt",
+   "paginas": 1,
+   "estado": "descartado",
+   "motivo": "pontos de estudo de implantação (Embriologia II)",
+   "caracteres": 1165
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Embriologia (B).pdf",
+   "tamanho": 293632,
+   "local": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).pdf",
+   "texto": ".cache/fontes/UC02/0646d43f947f-Monitoria - Embriologia (B).txt",
+   "paginas": 1,
+   "estado": "descartado",
+   "motivo": "imagem escaneada ilegível no OCR (mapa mental), sem texto aproveitável",
+   "caracteres": 990
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Gametogênese e Fecundação (A).pdf",
+   "tamanho": 17327,
+   "local": ".cache/fontes/UC02/5988257219cf-Monitoria - Gametogênese e Fecundação (A).pdf",
+   "texto": ".cache/fontes/UC02/5988257219cf-Monitoria - Gametogênese e Fecundação (A).txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "monitoria de gametogênese e fecundação lida inteira (7 p.)",
+   "caracteres": 13154
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Monitoria - Gastrulação e Neurulação (A).pdf",
+   "tamanho": 15801,
+   "local": ".cache/fontes/UC02/566ffd303877-Monitoria - Gastrulação e Neurulação (A).pdf",
+   "texto": ".cache/fontes/UC02/566ffd303877-Monitoria - Gastrulação e Neurulação (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de gastrulação e neurulação (Embriologia II e III)",
+   "caracteres": 10784
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Resumo Embriologia 2026, parte I.pdf",
+   "tamanho": 59253,
+   "local": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.pdf",
+   "texto": ".cache/fontes/UC02/79a190425c63-Resumo Embriologia 2026, parte I.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "resumo 2026 parte I, p. 2-4 (meiose, anomalias cromossômicas, ovogênese e espermatogênese) e p. 5-7 lidas",
+   "caracteres": 10696
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Material de Estudos/Resumo Embriologia 2026, parte II.pdf",
+   "tamanho": 41445,
+   "local": ".cache/fontes/UC02/01b5cfcc20de-Resumo Embriologia 2026, parte II.pdf",
+   "texto": ".cache/fontes/UC02/01b5cfcc20de-Resumo Embriologia 2026, parte II.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "resumo 2026 parte II: implantação e gastrulação (Embriologia II)",
+   "caracteres": 6418
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Embriologia/Bibliografia Básica/Langman - Embriologia.pdf",
+   "tamanho": 44664056,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Langman sem texto extraível; Liao e monitoria cobrem a aula"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "gametogênese",
+   "ovócito",
+   "espermatozoide",
+   "fecundação",
+   "zona pelúcida",
+   "reação acrossômica",
+   "polispermia",
+   "blastocisto"
+  ],
+  "achados": [
+   {
+    "arquivo": "F5",
+    "pagina": "9",
+    "termos": [
+     "espermatozoide"
+    ],
+    "trecho": " apresentam estruturas semelhantes aos cílios, mas são mais longos e apresentam-se de maneira única. Encontrados somente em espermatozoides, realizam movimentos de batimento por flexão. "
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "1",
+    "termos": [
+     "gametogênese"
+    ],
+    "trecho": "em o zigoto passa a sintetizar suas próprias proteínas devido a ativação de seu genoma. O Apartir da puberdade a gametogênese feminina e masculina são similares em todos os aspectos. O Ociclo celular de um embrião na fase de clivagem é seme"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "5",
+    "termos": [
+     "ovócito",
+     "zona pelúcida"
+    ],
+    "trecho": "rmônio luteinizante (LH) sobre o folículo dominante induz a finalização da primeira divisão meiótica no ovócito e, entrada na segunda fase até a metáfase. (O Ascélulas da coroa radiada, aderidas ao ovócito após a ovulação formam o corpo lút"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "6",
+    "termos": [
+     "ovócito",
+     "espermatozoide",
+     "zona pelúcida",
+     "reação acrossômica"
+    ],
+    "trecho": "tá se formando. x O Aligação e fusão das membranas plasmáticas do espermatozóide e do ovócito desencadeia uma cascata bioquímica que leva à reação acrossômica. (O Afinalização da meiose para a formação do óvulo ocorre no momento da ovulação"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "9",
+    "termos": [
+     "blastocisto"
+    ],
+    "trecho": "ciotrofoblasto se organizam camadas ao redor das glândulas uterinas. e O trofoblasto do blastocisto se diferencia em citotrofoblasto e sinciciotrofoblasto após aderir ao epitélio uterino. / O Cório é por definição a fusão do 3º folheto germ"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "10",
+    "termos": [
+     "gametogênese",
+     "ovócito",
+     "espermatozoide",
+     "fecundação",
+     "zona pelúcida"
+    ],
+    "trecho": "e e são essenciais para a modificação da ZP3, hidrólise da ZP2 e mudança estrutural da zona pelúcida. @ Ameiose é precoce na gametogênese feminina se iniciando ainda na vida intrauterina./ © Amulher durante sua vida fértil poderá ovular até"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "12",
+    "termos": [
+     "zona pelúcida",
+     "blastocisto"
+    ],
+    "trecho": "uito importante na diferenciação das células que vão dar origem ao corpo do embrião. 0 A eclosão do embrião de sua zona pelúcida é uma fase vital para a formação do blastocisto. © Moléculas de adesão são importantes na compactação da mórula"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "13",
+    "termos": [
+     "ovócito",
+     "espermatozoide",
+     "reação acrossômica"
+    ],
+    "trecho": "deve selecionar pelo menos 1 opção. (O Segundo estudos recentes, a progesterona que emana dos ovócitos Il na tuba uterina pode atuar como molécula de atração para os espermatozoides. (O O batimento ciliar, a produção de muco e a motilidade "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "4",
+    "termos": [
+     "ovócito",
+     "espermatozoide",
+     "zona pelúcida",
+     "reação acrossômica"
+    ],
+    "trecho": "le a alternativa CORRETA: © Aligação e fusão das membranas plasmáticas do espermatozóide e do ovócito desencadeia uma cascata bioquímica que leva à reação acrossômica (O O óvulo formado é conduzido pela tuba uterina para ser fertilizado ou "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "5",
+    "termos": [
+     "ovócito",
+     "espermatozoide",
+     "zona pelúcida",
+     "reação acrossômica",
+     "blastocisto"
+    ],
+    "trecho": " ciliar, a produção de muco e a motilidade da tuba uterina após a ovulação auxiliam a condução do ovócito Il ou do embrião para a cavidade uterina. (O Atuba uterina é um órgão com função condutora e que participa dos processos de capacitaçã"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "7",
+    "termos": [
+     "ovócito",
+     "espermatozoide",
+     "fecundação",
+     "zona pelúcida"
+    ],
+    "trecho": "Aligação entre moléculas presentes nas membranas acrossomal e plasmática (espermatozoide e ovócito) é vital para sinalizar mecanismos de fusão de membranas. © Aligação espermatozoide e zona pelúcida (ZP2 e ZP3) permite a capacitação do espe"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "8",
+    "termos": [
+     "gametogênese",
+     "ovócito",
+     "espermatozoide"
+    ],
+    "trecho": "res. Assinale a alternativa CORRETA (2) Você deve selecionar pelo menos 1 opção. pelúcida. © Ameiose é precoce na gametogênese feminina se iniciando ainda na vida intrauterina. © Ofolículo primordial se forma a cada ciclo ovariano pela dife"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "11",
+    "termos": [
+     "gametogênese"
+    ],
+    "trecho": "e um indivíduo adulto com a fase G1 estendida e a M reduzida. (O Apartir da puberdade a gametogênese feminina e masculina são similares em todos os aspectos. © Durante a fase de clivagem o zigoto passa a sintetizar suas próprias proteínas d"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "14",
+    "termos": [
+     "blastocisto"
+    ],
+    "trecho": "otrofina coriônica pelo sinciciotrofoblasto só se inicia após a o fechamento do corpo do embrião. © Otrofoblasto do blastocisto se diferencia em citotrofoblasto e sinciciotrofoblasto após aderir ao epitélio uterino. (O As células do sincici"
+   }
+  ],
+  "em": "2026-11-19 13:17"
+ },
+ "referencia": {
+  "livro": "Moore/Langman (bibliografia da turma); usado o Liao e a monitoria por o Langman não ter texto",
+  "secao": "gametogênese e primeira semana"
+ }
+}

@@ -1,0 +1,918 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "De onde vêm os gametas (PGCs migram à crista genital; XX → ovócitos, XY → espermatozoides), por que a meiose difere na mulher (começa na vida fetal, para em diplóteno da prófase I até a puberdade, retoma com o LH, para em metáfase II até a fertilização, 1 gameta e corpúsculos polares) e no homem (contínua desde a puberdade, 4 espermátides, espermiogênese e maturação no epidídimo), como o folículo e o ovócito crescem (granulosa, zona pelúcida com ZP1-3, tecas, corona radiata, grânulos corticais), e como ocorre a fertilização: capacitação no trato feminino, travessia da corona (hialuronidase), ligação a ZP3, reação acrossômica por Ca2+ (acrosina), ZP2, fusão das membranas, bloqueio da polispermia por reação cortical e de zona, término da meiose II, pró-núcleos e zigoto 2n; depois clivagem, mórula, compactação, cavitação, blastocisto (massa celular interna × trofoectoderme) e eclosão antes da implantação.",
+ "onde_se_encaixa": "Usa meiose e divisão celular (UC01) e histologia do ovário e testículo; prepara Embriologia II (implantação, gastrulação) e reprodução/endocrinologia.",
+ "o_que_lembrar": "Ovócito I parado em diplóteno até a puberdade; ovulação libera ovócito II parado em metáfase II; capacitação remove colesterol; ZP3 dispara a reação acrossômica; reação cortical bloqueia a polispermia; 2n restaurado no zigoto; mórula ~72 h, blastocisto 4º-5º dia; MCI vira embrião e trofoectoderme vira placenta.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "papel": "principio",
+   "titulo": "Origem dos gametas e meiose diferente na mulher e no homem"
+  },
+  {
+   "id": "B2",
+   "papel": "principio",
+   "titulo": "Ovogênese, folículo e estruturas ao redor do ovócito"
+  },
+  {
+   "id": "B3",
+   "papel": "principio",
+   "titulo": "Espermatogênese, espermiogênese e capacitação"
+  },
+  {
+   "id": "B4",
+   "papel": "principio",
+   "titulo": "Fertilização: barreiras, reação acrossômica, fusão e bloqueio da polispermia"
+  },
+  {
+   "id": "B5",
+   "papel": "principio",
+   "titulo": "Do zigoto ao blastocisto: clivagem, compactação, cavitação e eclosão"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "saber": "Os gametas vêm das células germinativas primordiais (PGCs), vistas na 4ª semana, que migram para a crista genital; XX forma ovários e ovócitos, XY testículos e espermatozoides",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a linhagem germinativa fica separada das células somáticas para transmitir o genoma"
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "saber": "A meiose é diferente entre mulher e homem: na mulher as PGCs param em diplóteno da prófase I; ao nascer há ~7 milhões de folículos primordiais e na puberdade restam ~400 mil",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a maioria dos folículos degenera antes da puberdade"
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "saber": "Entre a 12ª e a 20ª semana do embrião feminino as células germinativas entram em fase S (replicam o DNA) e iniciam a meiose",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a meiose feminina começa ainda na vida fetal"
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "saber": "O ovócito em prófase I tem cromossomos duplicados e pouco condensados: N=46, C=92",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "o DNA já foi replicado antes da prófase"
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "saber": "Na prófase I os cromossomos homólogos pareiam e recombinam",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a recombinação gera a variabilidade dos gametas"
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "saber": "A divisão é interrompida na prófase I e a célula permanece assim até a puberdade; a menina nasce com ~7 milhões de folículos primordiais",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o ovócito fica décadas parado esperando o sinal hormonal"
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B2",
+   "saber": "A partir da puberdade, a cada mês um folículo primordial quiescente é ativado; o folículo maduro tem ~2,5 cm e o ovócito I retoma a meiose condensando os cromossomos",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o sinal do ciclo reativa um folículo por vez"
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "saber": "Na meiose I do ovócito os homólogos se separam",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a separação dos homólogos reduz a ploidia"
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "saber": "Após a meiose I o ovócito tem N=23, C=46; o folículo tem tecas externa e interna, zona pelúcida e cumulus oophorus",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o ovócito II já é haploide mas com cromátides duplicadas"
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B2",
+   "saber": "O ovócito II avança para a meiose II e PARA em metáfase II; ao redor: zona pelúcida, espaço perivitelino, corona radiata e grânulos corticais",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a meiose II só termina se houver fertilização"
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "saber": "O ovócito cresce, é rodeado por células foliculares (granulosa) que auxiliam sua maturação e, com ele, sintetizam a zona pelúcida",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as células do folículo nutrem e sinalizam ao ovócito"
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "saber": "A ovulação libera um ovócito cuja meiose II ainda não terminou; a zona pelúcida é barreira física e molecular de proteínas extracelulares, em especial ZP3 e ZP2 (e ZP1)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o que se ovula ainda não terminou a meiose e não é óvulo"
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B3",
+   "saber": "No embrião masculino as PGCs diferenciam-se e formam o testículo; a espermatogênese ocorre nos túbulos seminíferos",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a linhagem masculina espera a puberdade para entrar em meiose"
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B3",
+   "saber": "Corte de túbulos seminíferos no testículo mostra a linhagem espermatogênica",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "a sequência de células vai da base ao lúmen"
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B3",
+   "saber": "Os espermatozoides amadurecem no epidídimo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "saem do testículo ainda sem capacidade plena de fertilizar"
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B3",
+   "saber": "Na diferenciação do espermatozoide o núcleo perde água e RNAs, alonga e condensa; no citoplasma o Golgi forma o acrossomo, mitocôndrias se concentram perto do flagelo e forma-se o flagelo",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada mudança torna a célula leve, móvel e capaz de atravessar barreiras"
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B3",
+   "saber": "O espermatozoide é como um míssil teleguiado: mitocôndria = combustível, flagelo = motor, núcleo e acrossomo = ogiva; a cabeça tem 3 bicamadas (membrana plasmática e membranas externa e interna do acrossomo)",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada parte cumpre uma função na chegada ao ovócito"
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B3",
+   "saber": "A cabeça do espermatozoide tem receptores para ZP3 e ZP2; no trato feminino ele sofre modificações iônicas e metabólicas (capacitação)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "os receptores ligam a espécie certa"
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B3",
+   "saber": "Capacitação (7-12 h) no trato feminino: remoção de colesterol aumenta a fluidez da membrana e modifica suas proteínas, o que facilita reconhecer a ZP e fundir-se com o ovócito",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a membrana fluida pode se fundir na reação acrossômica"
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B4",
+   "saber": "Os grânulos corticais são vesículas exocíticas sob a membrana do ovócito que impedem a polispermia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "seu conteúdo modifica a zona pelúcida depois da fusão"
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B5",
+   "saber": "Imagens de embrião humano in vitro nos primeiros estágios",
+   "tipo": "T6",
+   "fora": "",
+   "porque": "a fertilização in vitro permite ver as clivagens"
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B4",
+   "saber": "O espermatozoide atravessa a corona radiata liberando hialuronidase, que atua nas junções entre as células foliculares",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a enzima desfaz a matriz de ácido hialurônico que une as células"
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B4",
+   "saber": "Após atravessar a corona, o primeiro contato com a zona pelúcida ocorre com o acrossomo ainda intacto",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a reação acrossômica só é disparada pela ZP"
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B4",
+   "saber": "O aumento de Ca2+ promove a fusão da membrana plasmática do espermatozoide com a membrana externa do acrossomo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o cálcio dispara a exocitose do acrossomo"
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B4",
+   "saber": "Na reação acrossômica o conteúdo (acrosina e outras enzimas) faz hidrólise pontual da ZP, e a ZP2 interage com seu receptor na membrana interna do acrossomo",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o espermatozoide abre caminho só onde está"
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B4",
+   "saber": "Mais de um espermatozoide pode atravessar a ZP, mas só um deve fundir-se à membrana do ovócito por proteínas de reconhecimento espécie-específicas",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a fusão é o passo que admite um único genoma paterno"
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B4",
+   "saber": "Bloqueios à polispermia: reação da zona cortical (exocitose dos grânulos corticais), modificação de ZP3 e ZP2 e mudança no potencial de membrana",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "um segundo espermatozoide daria zigoto triploide inviável"
+  },
+  {
+   "id": "L30",
+   "fonte": "lamina",
+   "ref": "30",
+   "bloco": "B4",
+   "saber": "A alteração da zona pelúcida após a reação cortical bloqueia a polispermia",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ZP modificada não liga mais espermatozoides"
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B4",
+   "saber": "Após a fusão o ovócito termina a meiose II, forma o pró-núcleo feminino e o 2º corpúsculo polar",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a entrada do espermatozoide ativa o ovócito"
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B4",
+   "saber": "Os pró-núcleos passam por alterações que precedem a fusão do material genético",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "cada pró-núcleo replica seu DNA antes da primeira mitose"
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B4",
+   "saber": "Cada pró-núcleo humano tem 23 cromossomos (N=23) e começa a fase S da primeira clivagem",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a soma restaura 46 no zigoto"
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "saber": "Cada pró-núcleo tem cromossomos duplicados e pouco condensados (N=23, C=46); os corpúsculos polares ficam no espaço perivitelino",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "replicam antes de se juntar"
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B5",
+   "saber": "Na telófase da 1ª clivagem do zigoto os núcleos têm N=46, C=46",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "a primeira mitose separa as cromátides"
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B5",
+   "saber": "O zigoto com os dois pró-núcleos fica dentro da zona pelúcida",
+   "tipo": "T6",
+   "fora": "",
+   "porque": "a ZP envolve o embrião durante a clivagem"
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B5",
+   "saber": "Cerca de 72 horas depois da fecundação o embrião é uma mórula",
+   "tipo": "T5",
+   "fora": "",
+   "porque": "várias clivagens sem crescimento do volume total"
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B5",
+   "saber": "Entre o 4º e o 5º dia após a fecundação, fluido penetra através da ZP",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as células externas bombeiam sódio e a água segue"
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B5",
+   "saber": "A entrada de fluido forma a blastocele",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a cavidade transforma a mórula em blastocisto"
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B5",
+   "saber": "Na compactação as junções intercelulares são reforçadas, o que permite a cavitação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "células seladas retêm o fluido bombeado"
+  },
+  {
+   "id": "L44",
+   "fonte": "lamina",
+   "ref": "44",
+   "bloco": "B5",
+   "saber": "Após várias mitoses distinguem-se, com o mesmo genoma, a massa celular interna (embrião propriamente dito) e a trofoectoderme (porção embrionária da placenta); o blastocisto eclode da ZP",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a posição interna ou externa decide o destino"
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B5",
+   "saber": "Após a eclosão o blastocisto inicia a implantação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "sem a ZP antiadesiva o trofoblasto pode aderir ao endométrio"
+  },
+  {
+   "id": "M1",
+   "fonte": "apostila",
+   "ref": "monitoria p. 1",
+   "arquivo": "F22",
+   "paginas": [
+    1
+   ],
+   "bloco": "B1",
+   "saber": "PGCs vistas na 4ª semana na parede do saco vitelino migram entre a 4ª e a 6ª semana à crista genital; a linhagem germinativa fica reservada para os gametas",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "só ela transmite o genoma à geração seguinte"
+  },
+  {
+   "id": "M2",
+   "fonte": "apostila",
+   "ref": "monitoria p. 2",
+   "arquivo": "F22",
+   "paginas": [
+    2
+   ],
+   "bloco": "B1",
+   "saber": "Meiose feminina começa na vida fetal e para em diplóteno (dictióteno) até a puberdade; masculina começa na puberdade e é contínua; pico de 6-7 milhões na 20ª semana, 1-2 milhões ao nascer, 300-400 mil na puberdade",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a atresia elimina a maioria dos folículos"
+  },
+  {
+   "id": "M3",
+   "fonte": "apostila",
+   "ref": "monitoria p. 2-3",
+   "arquivo": "F22",
+   "paginas": [
+    2,
+    3
+   ],
+   "bloco": "B2",
+   "saber": "Pouco antes da ovulação o ovócito primário completa a meiose I (ovócito secundário e 1º corpúsculo polar) e para em metáfase II; a meiose II só termina se houver fertilização (2º corpúsculo polar)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "o que se ovula é o ovócito secundário"
+  },
+  {
+   "id": "M4",
+   "fonte": "apostila",
+   "ref": "monitoria p. 3",
+   "arquivo": "F22",
+   "paginas": [
+    3
+   ],
+   "bloco": "B2",
+   "saber": "Ao redor do ovócito: corona radiata (primeira barreira), zona pelúcida (ZP1-3, sintetizada principalmente pelo ovócito, reconhecimento espécie-específico e bloqueio da polispermia), espaço perivitelino (corpúsculos polares) e grânulos corticais",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "cada camada cumpre uma etapa da fertilização"
+  },
+  {
+   "id": "M5",
+   "fonte": "apostila",
+   "ref": "monitoria p. 3-4",
+   "arquivo": "F22",
+   "paginas": [
+    3,
+    4
+   ],
+   "bloco": "B3",
+   "saber": "Espermatogênese contínua desde a puberdade; maturação no epidídimo: núcleo perde água e RNA, alonga e condensa; Golgi forma o acrossomo com acrosina; mitocôndrias na peça intermediária; flagelo",
+   "tipo": "T4",
+   "fora": "",
+   "porque": "o núcleo leva o DNA, o acrossomo abre caminho, as mitocôndrias dão energia e o flagelo move"
+  },
+  {
+   "id": "M6",
+   "fonte": "apostila",
+   "ref": "monitoria p. 4-5",
+   "arquivo": "F22",
+   "paginas": [
+    4,
+    5
+   ],
+   "bloco": "B4",
+   "saber": "Etapas: capacitação (7-12 h, colesterol removido), corona radiata (hialuronidase), contato com a ZP (ZP3, acrossomo intacto), reação acrossômica (Ca2+, fusão da membrana plasmática com a externa do acrossomo, acrosina), interação com ZP2, fusão das membranas",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada etapa prepara a seguinte até a fusão das membranas"
+  },
+  {
+   "id": "M7",
+   "fonte": "apostila",
+   "ref": "monitoria p. 5",
+   "arquivo": "F22",
+   "paginas": [
+    5
+   ],
+   "bloco": "B4",
+   "saber": "Polispermia daria material genético extra e zigoto inviável; em humanos o principal bloqueio é a reação cortical que modifica a ZP (ZP2, ZP3); a despolarização tem papel pequeno e controverso",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ZP modificada vira barreira contra novos espermatozoides"
+  },
+  {
+   "id": "M8",
+   "fonte": "apostila",
+   "ref": "monitoria p. 5-6",
+   "arquivo": "F22",
+   "paginas": [
+    5,
+    6
+   ],
+   "bloco": "B4",
+   "saber": "A entrada do espermatozoide ativa o ovócito, que completa a meiose II e forma o pró-núcleo feminino; o masculino se reorganiza; cada um com 23 cromossomos; restaura-se 2n e começa a fase S da 1ª clivagem",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a união restaura o número diploide"
+  },
+  {
+   "id": "M9",
+   "fonte": "apostila",
+   "ref": "monitoria p. 6",
+   "arquivo": "F22",
+   "paginas": [
+    6
+   ],
+   "bloco": "B5",
+   "saber": "Clivagens mitóticas aumentam o número de blastômeros sem aumentar o tamanho dentro da ZP; ~72 h mórula; compactação reforça junções e prepara a cavitação; 4º-5º dia blastocele e blastocisto com massa celular interna (embrião) e trofoectoderme (placenta)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "mesmo genoma, destinos diferentes pela posição"
+  },
+  {
+   "id": "M10",
+   "fonte": "apostila",
+   "ref": "monitoria p. 6-7",
+   "arquivo": "F22",
+   "paginas": [
+    6,
+    7
+   ],
+   "bloco": "B5",
+   "saber": "O blastocisto precisa sair da zona pelúcida (eclosão) para implantar no endométrio",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ZP é antiadesiva e impede a adesão ao útero"
+  },
+  {
+   "id": "M11",
+   "fonte": "exercicio",
+   "ref": "exercícios de gametogênese p. 1-2",
+   "arquivo": "F18",
+   "paginas": [
+    1,
+    2
+   ],
+   "bloco": "B2",
+   "saber": "Questões: fases temporais da meiose feminina, por que a ovogênese gera uma só célula, folículo primordial × primário, ovulação, tuba uterina, espermiogênese, onde o espermatozoide ganha mobilidade, capacidade de passar a ZP e de fertilizar, reação cortical e de zona",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "as respostas estão nas monitorias e no Liao"
+  },
+  {
+   "id": "M12",
+   "fonte": "prova",
+   "ref": "P4 composta p. 1",
+   "arquivo": "F14",
+   "paginas": [
+    1
+   ],
+   "bloco": "B5",
+   "saber": "Assertiva correta: na fase de clivagem o zigoto passa a sintetizar suas próprias proteínas por ativação de seu genoma; erradas: gametogênese feminina e masculina iguais, 4 células haploides aptas nas duas, implantação na fase de mórula",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o genoma embrionário é ativado entre 4 e 8 células"
+  },
+  {
+   "id": "M13",
+   "fonte": "prova",
+   "ref": "P4 composta p. 5",
+   "arquivo": "F14",
+   "paginas": [
+    5
+   ],
+   "bloco": "B2",
+   "saber": "Assertiva correta: o LH sobre o folículo dominante induz o término da meiose I e a entrada na meiose II até a metáfase; erradas: corona radiata formando o corpo lúteo, ovulação de óvulo haploide",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o pico de LH reativa a meiose parada"
+  },
+  {
+   "id": "M30",
+   "fonte": "prova",
+   "ref": "P4 histologia p. 4, 5, 7, 8 e 11",
+   "arquivo": "F15",
+   "paginas": [
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "bloco": "B4",
+   "saber": "A P4 de histologia repete as assertivas da composta: fusão das membranas não dispara a reação acrossômica, remoção da ZP permite outra espécie, Ca2+ na fertilização, compactação e blastocisto, meiose feminina intrauterina",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as mesmas afirmativas caem em provas diferentes"
+  },
+  {
+   "id": "M14",
+   "fonte": "prova",
+   "ref": "P4 composta p. 6 e p. 10",
+   "arquivo": "F14",
+   "paginas": [
+    6,
+    10
+   ],
+   "bloco": "B4",
+   "saber": "Assertivas: remover a zona pelúcida pode permitir fertilização por espermatozoides de outra espécie (correta); fecundação no terço distal da tuba; Ca2+ importante; a ligação a ZP2/ZP3 não é a capacitação (incorreta); a membrana que se aproxima do ovócito é a acrossomal interna",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ZP faz o reconhecimento espécie-específico"
+  },
+  {
+   "id": "M15",
+   "fonte": "prova",
+   "ref": "P4 composta p. 10; P4 histologia p. 8",
+   "arquivo": "F14",
+   "paginas": [
+    10
+   ],
+   "bloco": "B1",
+   "saber": "Assertiva correta: a meiose é precoce na gametogênese feminina, iniciando-se na vida intrauterina; erradas: folículo primordial formado a cada ciclo, grânulos corticais no espermatozoide",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "todos os folículos já existem ao nascer"
+  },
+  {
+   "id": "M16",
+   "fonte": "prova",
+   "ref": "P4 composta p. 12; P4 histologia p. 5",
+   "arquivo": "F14",
+   "paginas": [
+    12
+   ],
+   "bloco": "B5",
+   "saber": "Assertivas: fluido do blastocisto entra por ação das células superficiais com transporte de sódio; junções comunicantes importantes na diferenciação; moléculas de adesão na compactação; junções oclusivas separam meio interno e externo; a eclosão não desencadeia o blastocisto (incorreta)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o blastocisto se forma antes da eclosão"
+  },
+  {
+   "id": "M17",
+   "fonte": "prova",
+   "ref": "P4 composta p. 13",
+   "arquivo": "F14",
+   "paginas": [
+    13
+   ],
+   "bloco": "B3",
+   "saber": "Assertivas: progesterona pode atrair espermatozoides; tuba conduz e participa da capacitação; capacitação torna apto à reação acrossômica; espermatozoides NÃO são capacitados no epidídimo (incorreta); Sertoli essencial à espermatogênese; no epidídimo ganham maturação",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a capacitação depende do trato feminino"
+  },
+  {
+   "id": "M18",
+   "fonte": "livro",
+   "ref": "Liao p. 3-4",
+   "arquivo": "F19",
+   "paginas": [
+    3,
+    4
+   ],
+   "bloco": "B1",
+   "saber": "CGPs migram pelo mesentério do intestino primitivo até a crista gonadal; em XY o gene SRY as converte em espermatogônias, em XX formam-se ovogônias",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o sexo cromossômico decide a linhagem"
+  },
+  {
+   "id": "M19",
+   "fonte": "livro",
+   "ref": "Liao p. 5-7",
+   "arquivo": "F19",
+   "paginas": [
+    5,
+    6,
+    7
+   ],
+   "bloco": "B2",
+   "saber": "Folículo primordial (pavimentoso) → primário (cúbico, ZP) → antral (granulosa espessa, antro pelo FSH, tecas, estrogênio) → pré-ovulatório (receptores de LH, completa a meiose I)",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "cada estágio prepara o ovócito e produz hormônio"
+  },
+  {
+   "id": "M20",
+   "fonte": "livro",
+   "ref": "Liao p. 8-9",
+   "arquivo": "F19",
+   "paginas": [
+    8,
+    9
+   ],
+   "bloco": "B2",
+   "saber": "Citocineses desiguais dão 1 óvulo e corpúsculos polares; na ovulação o LH induz colagenase e prostaglandinas; granulosa e teca interna formam o corpo lúteo (progesterona)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a divisão desigual guarda o citoplasma num só gameta"
+  },
+  {
+   "id": "M21",
+   "fonte": "livro",
+   "ref": "Liao p. 10-13",
+   "arquivo": "F19",
+   "paginas": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "bloco": "B3",
+   "saber": "Túbulos seminíferos com Sertoli (barreira hematotesticular, apoio) e Leydig no interstício (testosterona sob LH); FSH sobre Sertoli; espermiogênese condensa a cromatina, forma acrossomo, elimina citoplasma, forma cauda e posiciona mitocôndrias",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a espermátide vira célula móvel e enxuta"
+  },
+  {
+   "id": "M22",
+   "fonte": "livro",
+   "ref": "Liao p. 15-17",
+   "arquivo": "F19",
+   "paginas": [
+    15,
+    16,
+    17
+   ],
+   "bloco": "B4",
+   "saber": "Fecundação no terço distal da tuba (ampola); a tuba transporta e, sob estradiol, aumenta motilidade, cílios e muco; capacitação: perda das moléculas do plasma seminal e hiperativação na tuba",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "o trato feminino prepara o espermatozoide"
+  },
+  {
+   "id": "M23",
+   "fonte": "livro",
+   "ref": "Liao p. 18-19",
+   "arquivo": "F19",
+   "paginas": [
+    18,
+    19
+   ],
+   "bloco": "B4",
+   "saber": "ZP1-4, com ZP3 ligando espécie-especificamente; a ligação à ZP3 induz influxo de Ca2+ e reação acrossômica, expondo a membrana interna com receptores para ZP2 e IZUMO1",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a ZP3 é o sinal que dispara o acrossomo"
+  },
+  {
+   "id": "M24",
+   "fonte": "livro",
+   "ref": "Liao p. 20-22",
+   "arquivo": "F19",
+   "paginas": [
+    20,
+    21,
+    22
+   ],
+   "bloco": "B4",
+   "saber": "IZUMO1 do espermatozoide liga-se a JUNO do ovócito e media a fusão; JUNO é degradado depois; a onda de Ca2+ dispara a reação cortical (grânulos corticais) e de zona (modifica ZP3 e hidrolisa ZP2)",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "um receptor que some e uma ZP alterada impedem novos espermatozoides"
+  },
+  {
+   "id": "M25",
+   "fonte": "livro",
+   "ref": "Liao p. 23-24",
+   "arquivo": "F19",
+   "paginas": [
+    23,
+    24
+   ],
+   "bloco": "B4",
+   "saber": "O ovócito II termina a meiose II e vira óvulo; pró-núcleos se mesclam, cromossomos duplicam e começa a primeira mitose (zigoto); depois 2, 4, 8, 16, 32 células até a mórula",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "a primeira mitose já é do zigoto"
+  },
+  {
+   "id": "M26",
+   "fonte": "livro",
+   "ref": "Liao p. 26-28",
+   "arquivo": "F19",
+   "paginas": [
+    26,
+    27,
+    28
+   ],
+   "bloco": "B5",
+   "saber": "Clivagem sem crescimento; genoma embrionário ativado entre 4 e 8 células; compactação entre 8 e 16 células: E-caderinas, junções oclusivas externas, gap junctions internas, polaridade",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "as junções definem dentro e fora"
+  },
+  {
+   "id": "M27",
+   "fonte": "livro",
+   "ref": "Liao p. 29-31",
+   "arquivo": "F19",
+   "paginas": [
+    29,
+    30,
+    31
+   ],
+   "bloco": "B5",
+   "saber": "No 5º dia, bombas Na+/K+ das células externas puxam sódio e água forma a blastocele; trofoblasto e massa celular interna; o blastocisto rompe a ZP (enzimas e contração) para implantar; a ZP impede polispermia, mantém os blastômeros juntos e evita implantação na tuba",
+   "tipo": "T1",
+   "fora": "",
+   "porque": "a ZP protege até o momento de implantar"
+  },
+  {
+   "id": "M28",
+   "fonte": "resumo",
+   "ref": "resumo embriologia 2026 p. 2-4",
+   "arquivo": "F24",
+   "paginas": [
+    2,
+    3,
+    4
+   ],
+   "bloco": "B1",
+   "saber": "Meiose I reducional (homólogos, crossing over) × meiose II equacional; ovogênese: oogônias na 5ª semana, ovócitos I no 3º mês, pico no 7º mês, diplóteno; espermatogônias A (reposição) e B (meiose) na puberdade",
+   "tipo": "T3",
+   "fora": "",
+   "porque": "a meiose I separa homólogos e a II cromátides"
+  },
+  {
+   "id": "M29",
+   "fonte": "resumo",
+   "ref": "resumo embriologia 2026 p. 5",
+   "arquivo": "F24",
+   "paginas": [
+    5
+   ],
+   "bloco": "B4",
+   "saber": "Fertilização na ampola: penetração da corona, da zona pelúcida por enzimas acrossomais, fusão e liberação do pró-núcleo; reação zonal impede a polispermia; o ovócito II termina a meiose II",
+   "tipo": "T2",
+   "fora": "",
+   "porque": "as três fases seguem as barreiras ao redor do ovócito"
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa e pergunta de abertura (de onde vêm os gametas), respondida na L2",
+  "23": "repete imagens de embrião in vitro da L22",
+  "35": "esquema sem texto da fusão dos pró-núcleos, coberto por L33-L34",
+  "36": "esquema sem texto da metáfase da 1ª clivagem, coberto por L37",
+  "39": "imagens de clivagem sem texto, cobertas por L40",
+  "45": "repete a L44 (massa celular interna e trofoectoderme)"
+ },
+ "paginas_sem_conteudo": {
+  "F24": {
+   "1": "capa do resumo, sem conteúdo da aula",
+   "6": "implantação e segunda semana (Embriologia II)",
+   "7": "notas vazias"
+  },
+  "F19": {
+   "14": "página em branco",
+   "25": "capa de seção"
+  },
+  "F15": {
+   "7": "timo e Hassall na mesma página; a assertiva de fertilização dela está no M30"
+  }
+ },
+ "trechos": {
+  "F14": "1,5,6,10,12,13",
+  "F18": "1-2",
+  "F19": "3-31",
+  "F22": "1-7",
+  "F24": "1-7",
+  "F15": "4,5,7,8,11"
+ }
+}

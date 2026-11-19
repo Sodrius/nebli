@@ -1,0 +1,78 @@
+{
+ "fase-leitura": [
+  "Because codons are read three bases at a time, a single-base <b>deletion</b> changes every codon after it by shifting the {{c1::reading frame}}",
+  "Glu His Leu Trp Gly becomes Glu His His Gly Glu after one base is lost.<br>An insertion shifts the frame the same way.<br><br><img src=\"u2bm01-s4.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "selecao": [
+  "Most mutations that change a function are harmful, so carriers are eliminated by {{c1::natural selection}}, while the rare useful ones supply the variability for <b>evolution</b>",
+  "That is why the mutation rate is kept low but never zero."
+ ],
+ "espontanea-induzida": [
+  "Mutations from replication errors or mobile elements at the basal rate are called {{c1::spontaneous}}, whereas those raised above it by agents such as <b>ionizing radiation</b> are called {{c1::induced}}",
+  "Physical mutagens such as X-rays and alpha rays are typical inducers.<br>Chemical mutagens include base analogs, such as 5-bromouracil."
+ ],
+ "timina-uracila": [
+  "Because cytosine spontaneously deaminates to uracil, DNA uses <b>thymine</b> instead, so any uracil in DNA is recognized as damage and removed by the enzyme {{c1::uracil-DNA glycosylase}}",
+  "The glycosylase starts base excision repair, and the gap is then filled and sealed."
+ ],
+ "5bu": [
+  "<b>5-Bromouracil</b> is built into DNA in place of thymine, but its bromine shifts its electrons so that it later mispairs with {{c1::guanine}}",
+  "At the next replication an A-T pair becomes G-C.<br>2-aminopurine and hypoxanthine are other base analogs that also mispair."
+ ],
+ "uv-pele": [
+  "Of the ultraviolet light reaching the ground, <b>shorter-wavelength</b> {{c1::UV-B}} stops in the epidermis, <b>longer-wavelength</b> {{c1::UV-A}} reaches the dermis, and UV-C is absorbed by ozone",
+  "UV-B is 280 to 315 nm and UV-A 315 to 400 nm.<br>Longer wavelengths penetrate deeper.<br>The lecture shows tanning beds advertised as about 1000 times stronger than sunlight.<br><br><img src=\"u2bm01-s16.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "uvr-corte": [
+  "To remove a thymine dimer, E. coli <b>UvrABC</b> excinuclease cuts the damaged strand {{c1::8}} nucleotides on the 5' side and {{c1::4}} on the 3' side",
+  "The two cuts free a 12-nucleotide piece.<br>UvrA recognizes the distortion, UvrB and UvrC make the cuts, a helicase removes the piece and DNA polymerase I refills it from the intact strand."
+ ],
+ "pola1": [
+  "E. coli <b>polA1</b> mutants are hypersensitive to UV because the gap left after a thymine dimer is cut out is filled poorly without active {{c1::DNA polymerase I}}",
+  "The mutation removes the polymerase activity of DNA polymerase I, so the gap left by UvrABC stays open.<br>It keeps its 5'→3' exonuclease, which sits in a separate domain."
+ ],
+ "humano-29": [
+  "Human excision repair, helped by a <b>helicase</b>, removes a piece of about {{c1::29}} nucleotides, much longer than the 12 of the E. coli UvrABC excinuclease",
+  "DNA polymerase then fills the gap and DNA ligase seals it, as in bacteria.<br><br><img src=\"u2bm01-s21.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "sos-genes": [
+  "<div data-nebli-organizacao=\"true\"><b>SOS response</b>, examples of genes switched on once the repressor LexA is cleaved:<br><br>Excinuclease subunits that recognize the dimer: {{c1::uvrA and uvrB}}<br>Protein that pairs DNA strands and triggers LexA cleavage: {{c1::recA}}<br>Subunits of the error-prone bypass DNA polymerase: {{c1::umuC and umuD}}</div>",
+  "All share a LexA operator, so one signal switches them on together.<br>The bypass polymerase keeps replication going at the cost of new mutations.<br>sulA, which delays cell division, and polB (DNA polymerase II) are also induced."
+ ],
+ "fotoliase": [
+  "Instead of cutting DNA, {{c1::photolyase}} binds a thymine dimer in the dark and uses light absorbed by its <b>folate-derived chromophore</b> to split it back into two thymines",
+  "This is direct reversal, with no excision.<br>Placental mammals, humans included, have lost photolyase.<br><br><img src=\"u2bm01-s29.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "mgmt": [
+  "<b>O6-methylguanine</b> mispairs with thymine, but a methyltransferase reverses it directly by moving the methyl group onto its own {{c1::cysteine}}, which inactivates the enzyme",
+  "Each enzyme fixes a single lesion and is then degraded, so the cell must keep making new ones.<br><br><img src=\"u2bm01-s31.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "dna-movel": [
+  "<div data-nebli-organizacao=\"true\"><b>Mobile DNA</b>, elements that move between or within genomes:<br><br>Circular, with its own origin of replication, outside the chromosome: {{c1::plasmid}}<br>No origin of its own, jumps and is copied passively with the chromosome: {{c1::transposon}}<br>Viral genome integrated into the bacterial chromosome: {{c1::prophage}}</div>",
+  "Together they are the mobilome of a genome.<br>They let bacteria gain new genes without waiting for mutation."
+ ],
+ "f-receptora": [
+  "In conjugation, a <b>recipient</b> cell takes in {{c1::one strand}} of the fertility (F) plasmid through the pilus and, after rebuilding the plasmid, becomes a donor itself",
+  "Both cells rebuild the complementary strand, so the donor keeps its plasmid and the recipient ends up with its own whole copy.<br>That is how an F plasmid spreads through a bacterial population.<br><br><img src=\"u2bm01-s37.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "mcclintock": [
+  "In the 1950s, <b>Barbara McClintock</b> showed in maize that genes can move within the genome, the discovery of {{c1::transposons}}",
+  "Her idea was rejected for decades, and molecular biologists confirmed it in the late 1970s.<br>She received the Nobel Prize in 1983."
+ ],
+ "repeticoes-diretas": [
+  "A transposon enters a <b>staggered cut</b> at the target site, and filling the single-stranded gaps on both sides creates short {{c1::direct repeats}} of the target sequence",
+  "Each end of the transposon itself carries inverted repeats, which the transposase recognizes.<br><br><img src=\"u2bm01-s42.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "retro": [
+  "Most DNA transposons are cut out and pasted elsewhere, whereas <b>retrotransposons</b> are copied through an RNA intermediate that {{c1::reverse transcriptase}} turns back into DNA, so their number grows",
+  "Landing inside a gene, either kind can disrupt it and cause a mutation.<br><br><img src=\"u2bm01-s43.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "lambda-att": [
+  "Phage λ integrates at a specific site next to the E. coli <b>gal</b> genes because its integrase recombines the phage attP site with the bacterial {{c1::attB}} site",
+  "Leaving the chromosome needs a second protein, an excisionase, working with the integrase.<br><br><img src=\"u2bm01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "sitio-especifico": [
+  "Recombination that needs <b>long</b> matching sequences, paired by RecA, is {{c1::homologous}}, whereas swapping <b>short</b> sequences recognized by a recombinase, as in λ integration, is {{c1::site-specific}}",
+  "RecA (Rad51 in eukaryotes) uses single-stranded DNA to find the matching molecule.<br>In site-specific recombination the recombinase, not long homology, selects the site, as the integrase does at attP and attB."
+ ]
+}

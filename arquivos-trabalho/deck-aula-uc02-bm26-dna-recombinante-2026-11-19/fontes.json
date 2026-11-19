@@ -1,0 +1,456 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Bioquímica e biologia molecular",
+  "aula": "03",
+  "slug": "biomol-26-dna-recombinante-pcr"
+ },
+ "gerado_em": "2026-11-19 13:06",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/03 - DNA recombinante",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 1
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Aula 02 - Biotecnologia",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: biomol-26-dna-recombinante-pcr)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/03 - DNA recombinante/DNA recombinante - Etapas 1 a 3.pdf",
+   "tamanho": 2629776,
+   "local": "fontes/aula/DNA recombinante - Etapas 1 a 3.pdf",
+   "texto": "fontes/aula/DNA recombinante - Etapas 1 a 3.txt",
+   "paginas": 33,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): só confirma, não origina",
+   "caracteres": 62097
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/03 - DNA recombinante/tec do DNA recombinante 20234 (1).pptx",
+   "tamanho": 12962944,
+   "local": "fontes/aula/tec do DNA recombinante 20234 (1).pptx",
+   "texto": "fontes/aula/tec do DNA recombinante 20234 (1).txt",
+   "paginas": 55,
+   "estado": "descartado",
+   "motivo": "mesmo pptx do slide da turma (F17), texto idêntico",
+   "caracteres": 74327
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "uc",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Bioquímica e biologia molecular/Apostila bioquímica UC02 - não autoral.pdf",
+   "tamanho": 455691,
+   "local": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.pdf",
+   "texto": ".cache/fontes/UC02/8e0e661dc368-Apostila bioquímica UC02 - não autoral.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "apostila de bioquímica: sem DNA recombinante",
+   "caracteres": 10348
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "lido",
+   "motivo": "p. 21-24: DNA rec, enzimas de restrição, vetores, ligase, transformação, sequenciamento de Sanger e PCR; p. 18-20 são da aula de mutação e DNA móvel",
+   "caracteres": 47187
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "p. 2: questão de produção de insulina recombinante com EcoRI",
+   "caracteres": 2810
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "p. 18 e 22 lidas: imunologia e tecido conjuntivo, a busca casou palavras soltas",
+   "caracteres": 53018
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 1643
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 458
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 12329
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 4422
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 423
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "p. 13 lida: afirmativas de metabolismo (glicogênio, ureia), não desta aula",
+   "caracteres": 20690
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 1173
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 19990
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "prova da UC02 sem DNA recombinante na busca de 7 termos",
+   "caracteres": 16215
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Aula 02 - Biotecnologia/Biotecnologia.pptx",
+   "tamanho": 12962944,
+   "local": "fontes/aula/Biotecnologia.pptx",
+   "texto": "fontes/aula/Biotecnologia.txt",
+   "paginas": 55,
+   "estado": "lido",
+   "motivo": "slide da turma (Aula 02 - Biotecnologia), 55 lâminas lidas; é a fonte das lâminas",
+   "caracteres": 74327,
+   "slides": true
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Exercícios de Biologia Molecular I.pdf",
+   "tamanho": 73367,
+   "local": ".cache/fontes/UC02/ffb05394626f-Exercícios de Biologia Molecular I.pdf",
+   "texto": ".cache/fontes/UC02/ffb05394626f-Exercícios de Biologia Molecular I.txt",
+   "paginas": 2,
+   "estado": "lido",
+   "motivo": "estudo dirigido de DNA recombinante (2 p.): aplicações, enzimas de restrição, ferramentas, Taq",
+   "caracteres": 4466
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Exercícios de Biologia Molecular II.pdf",
+   "tamanho": 282584,
+   "local": ".cache/fontes/UC02/6319ed03af74-Exercícios de Biologia Molecular II.pdf",
+   "texto": ".cache/fontes/UC02/6319ed03af74-Exercícios de Biologia Molecular II.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "exercícios de mutação e DNA móvel (outra aula)",
+   "caracteres": 3897
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Exercícios de Biologia Molecular III.pdf",
+   "tamanho": 1695446,
+   "local": ".cache/fontes/UC02/952e48944617-Exercícios de Biologia Molecular III.pdf",
+   "texto": ".cache/fontes/UC02/952e48944617-Exercícios de Biologia Molecular III.txt",
+   "paginas": 12,
+   "estado": "descartado",
+   "motivo": "simulado de mutação e reparo (outra aula)",
+   "caracteres": 10415
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Material de Estudos/Liao - Biologia Molecular.pdf",
+   "tamanho": 2039456,
+   "local": ".cache/fontes/UC02/9439e67c3baf-Liao - Biologia Molecular.pdf",
+   "texto": ".cache/fontes/UC02/9439e67c3baf-Liao - Biologia Molecular.txt",
+   "paginas": 26,
+   "estado": "lido",
+   "motivo": "Liao p. 14-26: PCR, STR/CODIS, Sanger manual e automático, DNA rec, clonagem, transformação; p. 2-13 são da aula anterior",
+   "caracteres": 14137
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Bibliografia Básica/Watson - Biologia Molecular do Gene.pdf",
+   "tamanho": 67094244,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Watson escaneado sem texto; referência é o Zaha"
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Biologia Molecular/Bibliografia Básica/Zaha - Biologia Molecular.pdf",
+   "tamanho": 33540974,
+   "local": null,
+   "texto": "fontes/zaha-cap16.txt",
+   "paginas": 0,
+   "estado": "lido",
+   "motivo": "Zaha cap. 16 extraído (fontes/zaha-cap16.txt); lido o resumo (PDF 367)"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "DNA recombinante",
+   "enzima de restrição",
+   "PCR",
+   "sequenciamento",
+   "clonagem",
+   "plasmídeo",
+   "Taq"
+  ],
+  "achados": [
+   {
+    "arquivo": "F4",
+    "pagina": "18",
+    "termos": [
+     "plasmídeo"
+    ],
+    "trecho": " de forma independente desses, sendo esses então chamados epissomos. • Dentre os tipos de elementos móveis estão os plasmídeos, os bacteriófagos e os transposons. 3.1 Plasmídeos • Elementos dissociados dos cromossomos e considerados epissom"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "19",
+    "termos": [
+     "plasmídeo"
+    ],
+    "trecho": "• Ps: durante a divisão celular, a segregação dos plasmídeos é realizada por sistemas de partição que, através de sequência nucleotídicas (sítios par), distribuem quantidades semelhantes de plasmídeos para "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "20",
+    "termos": [
+     "DNA recombinante",
+     "clonagem"
+    ],
+    "trecho": "antibiótico ampicilina, Tn5 confere resistência a kanamycin, Tn2571 confere resistência a multiplos antibióticos. Aulas 3 e 4 – Técnicas do DNA recombinante 1. Considerações iniciais • A tecnologia do DNA recombinante objetiva o isolamento "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "21",
+    "termos": [
+     "clonagem"
+    ],
+    "trecho": "r encontrado em organismos com material genético que não o seu original. 1.1 Estágios da clonagem molecular • Um fragmento do DNA de interesse, denominado inserto, é ligado à outra molécula de DNA, denominada vetor. O conjunto representa o "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "22",
+    "termos": [
+     "enzima de restrição",
+     "clonagem",
+     "plasmídeo"
+    ],
+    "trecho": "na extremidade 5’; • A formação da ligação fosfodiéster se dá pela degradação do ATP em AMP+2P. 2. Mapa de restrição • Como mencionado, cada enzima de restrição reconhece um sítio específico no vetor. Em plasmídeos, a localização e a ordem "
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "23",
+    "termos": [
+     "PCR",
+     "sequenciamento",
+     "plasmídeo"
+    ],
+    "trecho": "tando os fluoróforos. A luz emitida é coletada e o padrão é analisado junto a um programa de sequenciamento. 5. Reação Polimerásica em Cadeia (PCR) • Realização de cópias de DNA “in vitro” através da utilização de elementos do processo de r"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "24",
+    "termos": [
+     "PCR",
+     "Taq"
+    ],
+    "trecho": "pos de polimerases, capazes de realizar essa atividade, foram descobertas e utilizadas; 6. Funcionamento da PCR • Inicialmente, as sequências adjacentes (SRTs) à região que será amplificada devem ser conhecidas para elaboração dos primers. "
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "2",
+    "termos": [
+     "DNA recombinante"
+    ],
+    "trecho": "ar do Gene - Prov 23, Use somente 0 espaço reservado a cada questão. nº USP Nome completo: DNA Recombinante: A produção de insulina por técnicas de DNA recombinante é factível. Você detectou esta oportunidade, decido investir em biotecnolog"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "18",
+    "termos": [
+     "Taq"
+    ],
+    "trecho": " (colágeno não fibrilar) ou ancoram fibrilas à lâmina basal; • A síntese de colágeno ocorre em diferentes tipos de célula do tecido conjuntivo (destaque para os fibroblastos), sendo os monômeros denominados "
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "22",
+    "termos": [
+     "Taq"
+    ],
+    "trecho": "iais e envolvimento de vasos sanguíneos. Apresenta proporções equilibradas de todos os componentes do TC, com destaque para fibroblastos e macrófagos. Apresenta consistência delicada, flexibilidade e vascularização. • Tecido conjuntivo prop"
+   },
+   {
+    "arquivo": "F13",
+    "pagina": "13",
+    "termos": [
+     "PCR"
+    ],
+    "trecho": "damente. A curva V pode representar a ativação do receptor acoplado a proteína-G TA (GPCR) que muda de conformação após se ligar ao glucagon. A produção de adenosina monofosfato cíclico (cAMP) é maior em C que ne Vá ema. A maior atividade d"
+   }
+  ],
+  "em": "2026-11-19 13:07"
+ },
+ "referencia": {
+  "livro": "Zaha, Biologia Molecular Básica",
+  "secao": "cap. 16 Técnicas de biologia molecular"
+ }
+}

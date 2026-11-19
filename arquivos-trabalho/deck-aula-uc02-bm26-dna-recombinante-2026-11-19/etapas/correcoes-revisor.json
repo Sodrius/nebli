@@ -1,0 +1,78 @@
+{
+ "usos": [
+  "<div data-nebli-organizacao=\"true\"><b>Recombinant DNA technology</b>, main uses:<br><br>Bacteria carrying the human gene make the hormone that lowers blood glucose: {{c1::insulin}}<br>Linking a crime-scene DNA sample to a person: {{c1::forensics}}<br>Finding a pathogen or mutation by reading it directly in DNA: {{c1::diagnosis}}</div>",
+  "Growth hormone, vaccines and industrial enzymes are also made in bacteria.<br>Paternity tests use the same DNA profiles as forensics.<br>A DNA sequence is specific to a person or a pathogen, so reading it identifies them."
+ ],
+ "str": [
+  "<b>Forensic DNA profiles</b> amplify by polymerase chain reaction (PCR) 13 loci whose <u>length differs between people</u>, the {{c1::short tandem repeats}}",
+  "Each locus is a short unit repeated a different number of times in each person, so the PCR products give a personal band pattern on the gel (CODIS database)."
+ ],
+ "sanger-auto": [
+  "In <b>automated</b> Sanger sequencing, <u>one tube</u> is enough because each dideoxynucleotide (ddNTP) carries its own {{c1::fluorophore}}, so the color at the end of each fragment tells which base stopped it",
+  "The manual method used four tubes, one ddNTP each, read side by side on a gel."
+ ],
+ "dois-estagios": [
+  "<div data-nebli-organizacao=\"true\"><b>Molecular cloning</b>, in two stages:<br><br>Insert joined to a plasmid or phage that carries it: {{c1::vector}}<br>Recombinant DNA entering the host cell: {{c1::transformation}}<br>Host cell that took it up: {{c1::transformant}}</div>",
+  "The insert is the DNA fragment of interest.<br>The vector replicates inside the host and carries the insert with it."
+ ],
+ "mullis": [
+  "<b>Polymerase chain reaction (PCR)</b>, invented by Kary {{c1::Mullis}} in 1983, copies a chosen DNA sequence in vitro from a complex sample such as saliva or a hair",
+  "He received the 1993 Nobel Prize in Chemistry.<br>A tiny sample yields enough DNA for later manipulation and analysis, with no cells to grow."
+ ],
+ "taq-erro": [
+  "Unlike <b>Pfu</b> and Pwo from archaea, <b>Taq</b> polymerase has no 3'→5' exonuclease, so a wrong nucleotide stays in the copy and it errs about once in {{c1::20,000}} bases",
+  "The 3'→5' exonuclease is the proofreading activity: it removes a mispaired nucleotide before synthesis continues.<br>Pfu and Pwo have it, so they err far less."
+ ],
+ "bordas": [
+  "To amplify a region by PCR, the sequences <b>on both sides</b> of it must be <u>already known</u>, because the {{c1::primers}} that the polymerase extends are designed to pair with them",
+  "These are the flanking sequences.<br>The polymerase then copies only the stretch between the two primers."
+ ],
+ "ciclo-temp": [
+  "<div data-nebli-organizacao=\"true\"><b>PCR cycle</b>, temperature in degrees Celsius:<br><br>Strands separate: {{c1::93 to 95}}<br>Primers pair: {{c1::37 to 65}}<br>Taq extends: {{c1::72}}</div>",
+  "Heat separates the strands, cooling lets the primers pair, and 72 °C is where Taq works best.<br>Pairing follows the primers' melting temperature, and the cycle runs 25 to 35 times.<br>Extension takes 1 minute plus 30 seconds per 500 base pairs.<br><br><img src=\"u2bm02-s20.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "dobra": [
+  "Because every new copy serves as a <b>template</b> in the next cycle, one target molecule becomes {{c1::2ⁿ}} copies after n cycles",
+  "About 10⁹ molecules after 30 cycles.<br>Copies bounded on both ends by the primers first appear in cycle 3 and are half of all copies after cycle 4.<br><br><img src=\"u2bm02-s25.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "gel": [
+  "In <b>agarose gel electrophoresis</b> DNA runs toward the {{c1::positive}} pole because its phosphates are negative, and smaller fragments travel farther",
+  "DNA is loaded in the well at the negative pole.<br>The agarose mesh holds back large fragments more than small ones.<br><br><img src=\"u2bm02-s38.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "brometo": [
+  "<b>Ethidium bromide</b> slips between stacked bases and fluoresces under {{c1::UV}} light, which makes the DNA bands visible in the gel",
+  "The gel is photographed on a UV transilluminator, where the dye between the bases glows.<br><br><img src=\"u2bm02-s40.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "mesma-enzima": [
+  "The sticky ends a <b>restriction enzyme</b> leaves depend only on its {{c1::recognition sequence}}, so human and bacterial DNA cut by the same enzyme pair with each other",
+  "For insulin, the gene with EcoRI ends goes into a vector opened with EcoRI."
+ ],
+ "vetores": [
+  "<div data-nebli-organizacao=\"true\"><b>Cloning vectors</b>, by insert size:<br><br>Under 10 kb, circular DNA copied in bacteria: {{c1::plasmid}}<br>35 to 50 kb, vector packaged in a phage head: {{c1::cosmid}}<br>100 to 1,000 kb, carried in yeast: {{c1::YAC}}</div>",
+  "Phage λ (inserts of 9 to 23 kb) and bacterial artificial chromosomes (BAC) are also used.<br>Libraries of many clones can hold a whole genome or its cDNA."
+ ],
+ "pbr322": [
+  "A plasmid vector such as <b>pBR322</b> needs an origin of replication, so it is copied, and an {{c1::antibiotic-resistance}} gene, so only cells carrying it grow in the drug",
+  "An insert goes at a site that spares the origin, as EcoRI does.<br>PstI lies inside AmpR and SalI inside TetR, so an insert there inactivates that one resistance gene.<br><br><img src=\"u2bm02-s47.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "selecao": [
+  "After transformation, bacteria are plated on agar with <b>antibiotic</b>, so only cells carrying the {{c1::recombinant plasmid}}, with its resistance gene, grow into colonies",
+  "Each colony is a clone of one transformed cell.<br>Cells that took up no plasmid die on the antibiotic.<br><br><img src=\"u2bm02-s48-recorte.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "lambda-meio": [
+  "In a <b>nutrient-rich</b> medium, phage λ keeps its DNA as an independent molecule inside the bacterium, the {{c1::lytic}} state",
+  "In a poor medium, such as E. coli in soil, the DNA integrates into the bacterial chromosome as a prophage, the lysogenic state."
+ ],
+ "cos": [
+  "<b>Phage λ</b> DNA is linear, about 48,500 bp, but its complementary 12-nucleotide single-stranded ends, the {{c1::cos}} sites, pair after injection and circularize it",
+  "Complementary single-stranded ends pair exactly like the sticky ends cut by EcoRI.<br><br><img src=\"u2bm02-s51.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "cacl2": [
+  "Ice-cold {{c1::calcium chloride}} followed by a 42-degree heat shock opens pores in the <b>E. coli</b> membrane, making the cells competent to take up plasmid DNA",
+  "This yields 10⁵ to 10⁷ transformants per microgram of plasmid."
+ ],
+ "outros-metodos": [
+  "<div data-nebli-organizacao=\"true\">Getting <b>plasmid DNA</b> into bacteria, besides calcium chloride and heat shock:<br><br>Brief electric pulses open pores in the membrane: {{c1::electroporation}}<br>Gold particles coated with DNA are fired into cells: {{c1::biolistics}}</div>",
+  "Both raise transformation yield above calcium chloride.<br>Biolistics is also called DNA shooting."
+ ]
+}

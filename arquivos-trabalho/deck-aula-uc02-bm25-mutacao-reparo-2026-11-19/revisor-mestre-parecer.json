@@ -1,0 +1,420 @@
+{
+ "hash_revisado": "6245dcbaef89ce31",
+ "estado": "concluido",
+ "modelo": "claude-sonnet, subagente revisor-autorais",
+ "execucao": "2026-11-19T13:30:40 rm-bm25-sonnet-01",
+ "escopo": "35 cards da entrada (30 autorais, 5 AnKing preservados), 11 figuras img/u2bm01-*, lista.json (49 lâminas, M1-M34), confronto fonte->relação->frente nos blocos B1 a B4; ordem, redundância e organizadores",
+ "fontes_cobertas": [
+  "revisor-mestre-entrada.json (cards e exemplos de feedback)",
+  "lista.json",
+  "fontes/slides.txt (49 lâminas)",
+  "visual/lamina-08.png",
+  "img/u2bm01-s4,s16,s21,s29,s31,s37,s42,s43,s48",
+  "spec.py (só para mapear itens e cartões compartilhados)"
+ ],
+ "pendencias": [
+  "Cartões compartilhados (kind sh) não estão na entrada; sua redação e cobertura (inclui L3, M20, L41 e excisão em etapas) não foram auditadas.",
+  "fontes/slides.pdf e figuras s26 e s28 (não referenciadas pelos cards da entrada) não foram abertas; lâminas 8 a 10 e 27 sem texto extraído, só a 8 foi vista.",
+  "Resumo/Liao/simulado citados no spec (F4,F5,F19-F24) não foram relidos; M1-M34 foram conferidos apenas pela lista.",
+  "Exemplos de feedback: só um bom (organizador do trajeto da bile); as analogias com 'acerto por contexto' são inferência, não rótulo de Davi para estes cards."
+ ],
+ "avaliacao_cards": [
+  {
+   "id": "tipos-mutacao",
+   "julgamento": "bom",
+   "nota": "alvo claro; organizador no formato aprovado (c1 repetido); Extra com exemplo e fase de leitura"
+  },
+  {
+   "id": "fase-leitura",
+   "julgamento": "bom",
+   "nota": "mecanismo explícito (códons de três em três); cloze não óbvio; figura s4 legível e coerente"
+  },
+  {
+   "id": "rara",
+   "julgamento": "bom",
+   "nota": "pol III e pol I como causa; Extra define a revisão 3→5"
+  },
+  {
+   "id": "mal-pareamento",
+   "julgamento": "bom",
+   "nota": "alvo e alternativa claros; ver achado editorial opcional"
+  },
+  {
+   "id": "selecao",
+   "julgamento": "defeito",
+   "nota": "ver achado: premissa factual imprecisa"
+  },
+  {
+   "id": "espontanea-induzida",
+   "julgamento": "incerto",
+   "nota": "binário por contexto"
+  },
+  {
+   "id": "timina-uracila",
+   "julgamento": "bom",
+   "nota": "explica o porquê de T no DNA e liga ao BER"
+  },
+  {
+   "id": "5bu",
+   "julgamento": "bom",
+   "nota": "mecanismo (bromo desloca elétrons) na frente; Extra fecha A-T para G-C"
+  },
+  {
+   "id": "uv-pele",
+   "julgamento": "defeito",
+   "nota": "Extra com cifra de propaganda e frente contraditória"
+  },
+  {
+   "id": "uvr-corte",
+   "julgamento": "bom",
+   "nota": "números 8 e 4 corretos e vinculados ao lado 5' e 3'"
+  },
+  {
+   "id": "pol-ligase",
+   "julgamento": "bom",
+   "nota": "AnKing original preservado; Extra com figura explica o conjunto da excisão"
+  },
+  {
+   "id": "pola1",
+   "julgamento": "bom",
+   "nota": "porquê explícito; ajuste menor em never"
+  },
+  {
+   "id": "humano-29",
+   "julgamento": "bom",
+   "nota": "contraste 12 x 29 útil; figura legível"
+  },
+  {
+   "id": "uv-carcinogenese",
+   "julgamento": "bom",
+   "nota": "AnKing original preservado"
+  },
+  {
+   "id": "xp",
+   "julgamento": "incerto",
+   "nota": "cloze por contexto"
+  },
+  {
+   "id": "sos-genes",
+   "julgamento": "bom",
+   "nota": "organizador correto, rótulos funcionais não ecoam as respostas, Extra completa sulA e polB"
+  },
+  {
+   "id": "fotoliase",
+   "julgamento": "bom",
+   "nota": "mecanismo e cromóforo corretos; figura s29 legível"
+  },
+  {
+   "id": "tres-reparos",
+   "julgamento": "incerto",
+   "nota": "pistas ecoam respostas"
+  },
+  {
+   "id": "mgmt",
+   "julgamento": "bom",
+   "nota": "mecanismo suicida explicado; Extra diz por que a célula precisa de novas enzimas"
+  },
+  {
+   "id": "dna-movel",
+   "julgamento": "bom",
+   "nota": "organizador correto; ver vazamento com transposon-passivo"
+  },
+  {
+   "id": "f-receptora",
+   "julgamento": "bom",
+   "nota": "alvo \"one strand\" discrimina bem; pequenos ajustes"
+  },
+  {
+   "id": "mcclintock",
+   "julgamento": "incerto",
+   "nota": "cloze na resposta já dada pelo contexto"
+  },
+  {
+   "id": "genoma-45",
+   "julgamento": "bom",
+   "nota": "números corretos (45% e 1-1,5%); Extra coerente"
+  },
+  {
+   "id": "jumping",
+   "julgamento": "bom",
+   "nota": "AnKing original preservado"
+  },
+  {
+   "id": "transposon-passivo",
+   "julgamento": "bom",
+   "nota": "porquê explícito; ver redundância"
+  },
+  {
+   "id": "resistencia-transposicao",
+   "julgamento": "bom",
+   "nota": "AnKing original preservado"
+  },
+  {
+   "id": "repeticoes-diretas",
+   "julgamento": "bom",
+   "nota": "mecanismo e alternativa (inverted) bons; figura s42 legível"
+  },
+  {
+   "id": "retro",
+   "julgamento": "incerto",
+   "nota": "cloze com definição ecoada; figura cobre só metade"
+  },
+  {
+   "id": "silenciamento",
+   "julgamento": "defeito",
+   "nota": "Extra repete a frente sem mecanismo"
+  },
+  {
+   "id": "litico",
+   "julgamento": "bom",
+   "nota": "AnKing original preservado (texto original impreciso sobre integração, sem ação)"
+  },
+  {
+   "id": "genes-liticos",
+   "julgamento": "bom",
+   "nota": "organizador com ordem biológica que ajuda a deduzir sem trivializar; Extra explica a cascata"
+  },
+  {
+   "id": "imunidade",
+   "julgamento": "bom",
+   "nota": "alvo e mecanismo (mesmo repressor) corretos"
+  },
+  {
+   "id": "lambda-att",
+   "julgamento": "incerto",
+   "nota": "attB deduzível por nome; figura s48 legível"
+  },
+  {
+   "id": "sitio-especifico",
+   "julgamento": "incerto",
+   "nota": "binário por contexto"
+  },
+  {
+   "id": "profago-uv",
+   "julgamento": "incerto",
+   "nota": "cloze por contexto e elo RecA fora da frente"
+  }
+ ],
+ "achados": [
+  {
+   "dimensao": "correcao factual",
+   "localizador": "selecao",
+   "evidencia": "Frente: 'Most new mutations hit sequences that matter and are removed by natural selection'. A lâmina 8 diz 'a maioria das mutações é deletéria', mas a premissa 'atingem sequências que importam' é a justificativa da lista (L8), não da fonte; no genoma humano a maior parte das mutações novas cai em DNA sem função e é neutra. Extra 'rate kept low but never zero' é teleológico.",
+   "impacto": "Pode fixar afirmação imprecisa que o aluno repete na prova; cloze 'natural selection' é pouco discriminativo.",
+   "proposta": "Reescrever fiel à lâmina: 'Most mutations that change function are harmful, so carriers are removed by {{c1::natural selection}}, while rare useful ones supply the variability for evolution'. Extra: selection on fidelity keeps the rate low; zero would remove variability.",
+   "gravidade": "media",
+   "natureza": "correcao factual",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "correcao factual",
+   "localizador": "uv-pele (Extra)",
+   "evidencia": "Extra: 'Tanning beds can deliver UV about 1000 times more intense than sunlight', copiado da lâmina 22 (propaganda de câmara de bronzeamento, já marcada na lista como sem conteúdo). A lista não tem item para isso e o número não tem base científica sólida.",
+   "impacto": "Cifra de propaganda entra no cartão como fato; sem item da lista que a justifique.",
+   "proposta": "Remover a frase (a lista trata a lâmina 22 como ilustração) ou atribuí-la: 'the slide claims'.",
+   "gravidade": "media",
+   "natureza": "correcao factual",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "uv-pele",
+   "evidencia": "Frente: 'Of the UV that reaches the ground ... UV-C is held back by the ozone layer' (UV-C não chega ao solo, contradição interna). Dois clozes c1 binários UV-B/UV-A com dicas shorter/longer: 50% de acerto por exclusão, padrão do exemplo 1792677737476 (binário, acerto por contexto), embora aqui a ordem de comprimento de onda precise ser sabida. Extra explica bem (comprimento maior penetra mais) e a figura s16 está legível.",
+   "impacto": "Redação contraditória e pista binária; o aprendizado real (qual UV chega à derme) fica parcialmente adivinhável.",
+   "proposta": "'Of the UV that penetrates the atmosphere...' ou 'UV-C is absorbed by ozone before reaching the ground'; manter um só cloze (UV-A reaches the dermis) com UV-B dado.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "o par UV-B × UV-A com dois clozes foi aprovado pelo revisor único; reavaliar com feedback de Davi"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "espontanea-induzida",
+   "evidencia": "Dois clozes c1 ('spontaneous'/'induced'): 'basal rate' leva a spontaneous e 'raised above it by agents' leva a induced; é o par binário com definição ecoada (exemplo 1792677737476, 'acerto por contexto'). Extra só lista exemplos (X-rays, 5-bromouracil), sem explicar por quê.",
+   "impacto": "Recuperação por vocabulário, não por conhecimento; Extra sem mecanismo.",
+   "proposta": "Esconder só 'induced' (spontaneous dado), ou pedir o tipo a partir do exemplo ('ionizing radiation raises the rate: {{c1::induced}}'); Extra: o agente eleva a taxa acima do erro basal de replicação.",
+   "gravidade": "baixa",
+   "natureza": "preferência explícita de Davi (analogia)",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "tres-reparos",
+   "evidencia": "Organizador com pistas que ecoam as respostas: 'Rejoin a broken double helix' -> 'double-strand break repair', 'Cut out ... ' -> 'excision'. Davi marcou 'acerto por contexto' em organizador (1792677737476). O formato e o título estão corretos (modelo do 'lindo card').",
+   "impacto": "O card exercita casar sinônimo, não lembrar a classificação.",
+   "proposta": "Trocar as pistas pelo exemplo/enzima: 'Photolyase and O6-methylguanine methyltransferase: {{c1::direct reversal}}', 'UvrABC and glycosylases: {{c1::excision}}', 'RecA or end joining: {{c1::double-strand break}} repair', movendo as descrições para o Extra.",
+   "gravidade": "media",
+   "natureza": "preferência explícita de Davi (analogia)",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "xp",
+   "evidencia": "Cloze 'skin cancer' no fim de uma cadeia que já diz sun exposure, dimers, mutations, early: recuperável por contexto sem saber XP. Redação 'enzymes ... are missing': na XP são defeituosas (lâmina 25: 'defeitos na enzima'), e há variante sem defeito de excisão (XP-V).",
+   "impacto": "Alvo fraco: o que XP ensina é o defeito de excisão, que aparece como pista e não como resposta.",
+   "proposta": "'In xeroderma pigmentosum, unrepaired thymine dimers cause early skin cancer because {{c1::nucleotide excision repair}} is defective'; trocar 'missing' por 'defective'.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "alvo",
+   "localizador": "mcclintock",
+   "evidencia": "O cloze foi movido para 'transposons', que a própria frase define ('genes can move within the genome'). O fato novo (McClintock, milho, anos 1950) ficou como pista; Extra só cronologia, sem por quê.",
+   "impacto": "Cartão de baixo valor, resposta já dada pelo contexto.",
+   "proposta": "Voltar o cloze para 'McClintock' (ou 'maize') com a pista 'jumping genes, 1950s'; ou rebaixar a R-detalhe sem card.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "retro",
+   "evidencia": "'copied through an RNA intermediate that {{c1::reverse transcriptase}} turns back into DNA': a definição da enzima está na frase. A figura s43 mostra só o corta e cola de transposon de DNA (metade do contraste); 'Most DNA transposons' é cauteloso, mas a lâmina/M34 admite DNA transposons que copiam e colam.",
+   "impacto": "Acerto por contexto; imagem ilustra só a primeira metade.",
+   "proposta": "Esconder 'copy and paste' vs 'cut and paste' ou o intermediário (RNA); Extra pode dizer que a figura mostra apenas o recorta e cola.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "lambda-att",
+   "evidencia": "'integrates ... because its integrase recombines attP with the bacterial {{c1::attB}}': attB sai do par attP/bacterial. 'because' é circular (integra no sítio porque recombina no sítio). Figura s48 legível e correta (gal, bio, attP/attB).",
+   "impacto": "Acerto por mnemônico de nome, não por entender a especificidade do sítio.",
+   "proposta": "Perguntar a posição: 'integrase recombines attP with attB, so λ always lands between the {{c1::gal}} and bio genes'.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "sitio-especifico",
+   "evidencia": "Dois clozes binários (homologous/site-specific) com pistas 'long matching sequences' e 'short sequences recognized by a recombinase': cada pista decide o termo; alinha-se ao exemplo 1792677737476. Também repete a RecA do cartão compartilhado 'RecA na recombinação homóloga'.",
+   "impacto": "Distinção que a aula cobra fica adivinhável por vocabulário.",
+   "proposta": "Cloze único em 'RecA' ou 'recombinase' (RecA: homóloga; integrase: site-specific), mantendo os termos na frente.",
+   "gravidade": "media",
+   "natureza": "preferência explícita de Davi (analogia)",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "pista e cloze",
+   "localizador": "profago-uv",
+   "evidencia": "Cloze 'lytic': 'the prophage leaves the chromosome' já implica o ciclo lítico (binário lytic/lysogenic). A frente diz que o dano 'cleaves the λ repressor', pulando o elo RecA, que só aparece no Extra; a clivagem é autoproteólise estimulada por RecA ativada.",
+   "impacto": "Card fácil por contexto e com mecanismo incompleto, justo o elo que liga este tema ao SOS (L26/L49).",
+   "proposta": "'UV damage activates {{c1::RecA}}, which promotes cleavage of the λ repressor, so the prophage leaves the chromosome and enters the lytic cycle'.",
+   "gravidade": "media",
+   "natureza": "ajuste editorial",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "extra",
+   "localizador": "silenciamento",
+   "evidencia": "Extra repete a frente ('Transposition creates variability ... Silencing keeps the elements in check'), sem o porquê; Davi pede 'comentário tem que explicar pq' (1792695030040). Cloze 'DNA methylation' sai por eliminação da lista de três.",
+   "impacto": "Extra sem informação nova.",
+   "proposta": "Extra: methylation and histone marks keep the element's DNA closed, so no transposase or reverse transcriptase is made; RNAi degrades its transcripts.",
+   "gravidade": "media",
+   "natureza": "preferência explícita de Davi",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "correcao factual",
+   "localizador": "pola1",
+   "evidencia": "'the gap ... is never filled without active DNA polymerase I': polA1 é hipersensível, não incapaz; outras polimerases preenchem de forma ineficiente. O resto (perde atividade polimerase, mantém 5'→3' exonuclease) está correto.",
+   "impacto": "'never' superestima.",
+   "proposta": "Trocar 'never filled' por 'is filled poorly'.",
+   "gravidade": "baixa",
+   "natureza": "correcao factual",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "extra",
+   "localizador": "mal-pareamento",
+   "evidencia": "Extra: 'The older strand is the template, so the information ... is still in the DNA'. Falta dizer como a célula distingue a fita nova (em E. coli, GATC hemimetilado). A frente é correta e a pista 'newly synthesized' tem alternativa plausível boa.",
+   "impacto": "Mecanismo do reconhecimento de fita ausente, opcional (a fonte não o traz).",
+   "proposta": "Acrescentar uma linha: in E. coli the new strand is not yet methylated at GATC, which marks it for cutting.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "aceito",
+   "motivo": "proposta aplicada no texto final; revisao_feedback refeito sobre o texto final e conferido"
+  },
+  {
+   "dimensao": "extra",
+   "localizador": "humano-29",
+   "evidencia": "Extra só diz que a polimerase e a ligase fecham como em bactérias; não explica por que o fragmento humano é maior. Figura s21 legível (29-mer, helicase, polimerase, ligase), mas cortada à esquerda e rotula pol ε, que a frente não menciona.",
+   "impacto": "Cartão numérico sem porquê; sem perda de correção.",
+   "proposta": "Opcional: nota de que o sistema eucariótico remove um fragmento maior (~24-32 nt). Manter figura.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "redundancia",
+   "localizador": "dna-movel / transposon-passivo",
+   "evidencia": "A pista do transposon em dna-movel ('No origin of its own, jumps and is copied passively with the chromosome') entrega a resposta de transposon-passivo ('no origin of replication of its own ... copied passively'); o plasmídeo ter origem própria também aparece em dois cartões compartilhados. Extra de transposon-passivo cita 'Slide 40', referência de aula que não ajuda a recuperar.",
+   "impacto": "Vazamento entre irmãos reduz o esforço de recuperação.",
+   "proposta": "Em dna-movel descrever o transposon pelo salto/transposase (formulação do spec original) e tirar 'Slide 40' do Extra.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "f-receptora",
+   "evidencia": "Figura s37 recortada: rótulo inferior do cromossomo cortado; só aparece o painel superior. Frente: 'through the pilus' simplifica a passagem por ponte de conjugação (a figura mostra ponte). Cloze 'one strand' tem boas alternativas e o Extra explica a refeitura da fita.",
+   "impacto": "Detalhe visual e de terminologia sem prejuízo ao alvo.",
+   "proposta": "Dizer 'through the conjugation bridge' ou 'pilus contact'; recortar a figura inteira se possível.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "mgmt",
+   "evidencia": "Figura s31 de baixa resolução, mas legível (Cys-SH ativa e Cys-S-CH3 inativa; O6-metilguanina -> guanina) e coerente com o cloze 'cysteine'.",
+   "impacto": "Nenhum, apenas registrado como limitação.",
+   "proposta": "Preservar.",
+   "gravidade": "baixa",
+   "natureza": "limitação",
+   "decisao": "rejeitado",
+   "motivo": "o próprio achado pede preservar o card"
+  },
+  {
+   "dimensao": "deck: ordem",
+   "localizador": "tres-reparos",
+   "evidencia": "Ordenado pela lâmina 28 (sai depois de UvrABC, pol I, XP e SOS e logo antes de fotoliase/MGMT). O organizador dos três modos de reparo vem depois de excisão estar quase toda ensinada.",
+   "impacto": "Organizador perde a função de preparar o encaixe; não há erro factual.",
+   "proposta": "Mover para abrir o bloco B2 (antes de uv-pele/uvr-corte) ou, se permanecer, assumir que é síntese.",
+   "gravidade": "baixa",
+   "natureza": "ajuste editorial",
+   "decisao": "adiado",
+   "motivo": "ajuste editorial opcional ou cloze já aprovado pelo revisor único; piloto consultivo, reavaliar na revisão pós-entrega"
+  },
+  {
+   "dimensao": "deck: cobertura",
+   "localizador": "L18-L20 / M10 / M25 (excisão por etapas)",
+   "evidencia": "A sequência 'UvrA reconhece, UvrBC cortam, UvrD retira, pol I preenche, ligase sela' (M10/M25) aparece só no Extra de uvr-corte; a lâmina 20 pede 'mostre esquematicamente'. O cartão compartilhado 'excinuclease reconhece e corta o dímero' (1791730470358) e pol-ligase não foram lidos aqui, então a cobertura viva ficou sem confirmação.",
+   "impacto": "Possível lacuna: nenhum card recupera a ordem e os papéis de UvrA, UvrBC, UvrD.",
+   "proposta": "Conferir o texto vivo dos compartilhados; se faltar, organizador T2 (c1: UvrA, UvrBC, helicase, DNA polymerase I, DNA ligase) ligado a L18-L20, M10, M25.",
+   "gravidade": "baixa",
+   "natureza": "cobertura (incerto)",
+   "decisao": "rejeitado",
+   "motivo": "a excisão em etapas já tem cards: uvr-corte, AnKing pol-ligase e compartilhados 1791730470358 e 1791730470233"
+  }
+ ]
+}
