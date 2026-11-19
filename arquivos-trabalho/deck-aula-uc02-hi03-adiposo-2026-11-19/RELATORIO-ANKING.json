@@ -1,0 +1,265 @@
+{
+  "selection_hash": "84eb03a961cba493",
+  "notas": [
+    {
+      "key": "ak1475966763156",
+      "source_nid": 1475966763156,
+      "fields_hash": "9f5d44534660af167a1c6d1c645426b7e7a43e7faeb67e7c66d21bad9355b8d5",
+      "source_hash": "82a263dc418d2aff983d25b3134af79aefc360485767c1796cd63e167f051cd3",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and chylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides stored</b><b> in adipocytes:</b> hormone-sensitive lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br><br><img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"709\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and chylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides stored</b><b> in adipocytes:</b> hormone-sensitive lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br><br><img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"709\">",
+          "motivo": "crédito da figura (Physeo) retirado de baixo da imagem (gate de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1475966765801",
+      "source_nid": 1475966765801,
+      "fields_hash": "3f8eedc7e2f9b1677f6942c549a576656a9eed7bb521ca35883f19015d95b0e6",
+      "source_hash": "887d008629a4c15e3b547a8f55c85d50ca09fddecb60e6efc7c7a7cf2078d625",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Lipoprotein lipase</b> (LPL) is regulated via <u>positive feedback</u> by {{c1::<b>insulin</b>}} and {{c2::<b>apolipoprotein C-II</b>}}</div></div>",
+          "depois": "<b>Lipoprotein lipase</b> (LPL) is activated, by <u>positive feedback</u>, by {{c1::insulin}} and by {{c2::apolipoprotein C-II}}",
+          "motivo": "negrito retirado de dentro das lacunas (regra de forma); texto igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"723\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"723\">",
+          "motivo": "crédito da figura (Physeo) retirado de baixo da imagem (gate de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794896366007",
+      "source_nid": 1475966610961,
+      "fields_hash": "10d4113ae8adcec1e01c09837e587d28d180ae955de8ec93215f72c4c27b8875",
+      "source_hash": "d0c28cc793cbb7081eeef45136665683173990553dcef69ac31abae483609a74",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>The <b>triglycerides</b> inside the <u>chylomicron</u> are broken down into {{c1::<b>fatty acids</b>}} by <i>lipoprotein lipase</i> in the vicinity of the adipocytes (or peripheral tissue)</div></div></div>",
+          "depois": "<div><div><div>The <b>triglycerides</b> inside the <u>chylomicron</u> are broken down into {{c1::fatty acids}} by <i>lipoprotein lipase</i> in the vicinity of the adipocytes (or peripheral tissue)</div></div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"552\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794896363163",
+      "source_nid": 1472668212125,
+      "fields_hash": "b780da4dc8833a5737ac87bbddcb71c444d434c4c9c25e85f34965af7fd58c20",
+      "source_hash": "90a49e56488e69b417d835fe9648e4309baf454e31eb826301dd20e8e4deda2c",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1791054011372",
+      "source_nid": 1462128186045,
+      "fields_hash": "13e4104f5b7b2921c1750f0835ddd8ea81d800136a0b33345ce06dde3a091a5f",
+      "source_hash": "e20456c9b75db47489b736ca29e5ffcb586f90120566a25fb8bbb2d1dcddc16b",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration",
+          "depois": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729320214",
+      "source_nid": 1462128243453,
+      "fields_hash": "f0ccdce4dfb59555245d6af1c22f3c984c6b86fc567959806467c2c597cb0823",
+      "source_hash": "3eb61a37a7236776ecafc2107fe818f101e8cbd18e8181dfd7d963b620b3ac49",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1791729320636",
+      "source_nid": 1462131831506,
+      "fields_hash": "5099f2951a3cf71f70f5ebbe9e39e7bc036bf3c25c6ab916e5096ec9a5558055",
+      "source_hash": "86f6cbe360151f19094ef68a303ad59c2bde34f370b496f00aaa3d7bde1061b2",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Glucagon</b> causes {{c1::decreased}} <b>fatty</b> <b>acid</b> <b>synthesis</b> and {{c1::increased}} <b>lipolysis</b>, which shunts substrates towards gluconeogenesis</div>",
+          "depois": "Glucagon {{c1::decreases}} hepatic <b>fatty acid synthesis</b> and {{c1::increases}} adipose <b>lipolysis</b>, so fatty acids replace glucose as fuel",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Only the glycerol from lipolysis is a gluconeogenic substrate",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647349946",
+      "source_nid": 1475982732554,
+      "fields_hash": "eb8804e759aa68c328eb23e0c94f95b15d5ce7a885a451fa2d886b51e9f5b0c4",
+      "source_hash": "2c9a18035715edf5645016dbc483d4333f1a35247cb460f434012f5a312a02dc",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<b>- T</b><b>riglycerides i</b><b>n chylomicrons and VLDLs:</b> Lipoprotein lipase (LPL)<br><b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and cylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"579\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "- It releases fatty acids and glycerol into the blood<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"579\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647350071",
+      "source_nid": 1475982737323,
+      "fields_hash": "bae4f87c8ffa3299d84178ab98a4ff4e41f7ef3af4c6a492217dc584edec8fe5",
+      "source_hash": "97933b4550b27d00282ffeeaf383f7903da0bcf2d1f4a070f870b220bef6fcb3",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"508\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"508\"><br><br>- Through cAMP and PKA",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647350296",
+      "source_nid": 1475982741557,
+      "fields_hash": "46892dc71e8fef1570c2c49e791e9859a0f8ea3484ec0ff9e22c6a04b9408815",
+      "source_hash": "2dcb89f73999f942da12179e8b6b51dd564f42562f6e5ac436359bc51f42cc85",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Hormone sensitive lipase</b> is regulated via <u>negative feedback</u> by {{c1::<b>insulin</b>}}</div></div>",
+          "depois": "<div><div>{{c1::<b>Insulin</b>}} <u>inhibits</u> <b>hormone-sensitive lipase</b> in adipose tissue</div></div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"764\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"764\"><br><br>- Insulin dephosphorylates the lipase, blocking triacylglycerol breakdown",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647350421",
+      "source_nid": 1475982746310,
+      "fields_hash": "7e1a1934aea433644fea980a2aff184c1675076dde7beed1573b0f29ba2f6bc4",
+      "source_hash": "b2c59ba3499517018d384b62d996c37e42db0dbb5d246d425c6e1b624ba71c71",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Via the enzyme <b>glycerol kinase</b><br><br><img src=\"095374cac6d4d9c4ca8347d72ac3b0ca.jpg\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Gluconeogenesis.png\">Boumphreyfr</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span>",
+          "depois": "Glycerol enters as dihydroxyacetone phosphate<br><br><img src=\"095374cac6d4d9c4ca8347d72ac3b0ca.jpg\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794828452294",
+      "source_nid": 1520718315885,
+      "fields_hash": "36c889c4d5d5021820ed9e452255086e3fcab7b5f81a8bdbe747acc7df084904",
+      "source_hash": "f2b4d4673e2872fde966a480d3abcd8b6d32a1f92dcb37959b6f9e1d84180742",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Activation of which sympathetic receptor leads to <u>increased lipolysis</u>, <u>increased thermogenesis</u> in skeletal muscle, and <u>increased bladder relaxation</u>?<br><br><div>{{c1::β<sub>3</sub>}}</div>",
+          "depois": "Que receptor simpático causa <u>lipólise</u>, <u>termogênese</u> no músculo esquelético e <u>relaxamento da bexiga</u>?<br><br>{{c1::β<sub>3</sub>}}",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "This is a G<sub>s</sub> linked receptor<br>",
+          "depois": "This is a G<sub>s</sub> linked receptor",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792241678272",
+      "source_nid": 1482022023195,
+      "fields_hash": "6d76506394eecced5c3590316fd6bc6213f5f9f21df2c2749668702668b72df8",
+      "source_hash": "f9679e19e2db935373ccf72377ea9429b990cacadbceade89746e94804de709c",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Its levels follow fat mass",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792241680348",
+      "source_nid": 1578537123614,
+      "fields_hash": "c110409568a1008126428c99fd2f33b24ff500a2e783c19421d92c6d7bea2af4",
+      "source_hash": "43260285bba8e03f3b4c458bc0c0f1695640f81997a4114069d428740e5ff7d7",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Due to <b>increased adipose tissue </b>and <u>leptin resistance</u>",
+          "depois": "Due to <b>increased adipose tissue </b>and <u>leptin resistance</u><br><br>- They are leptin resistant, not leptin deficient",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647352594",
+      "source_nid": 1474253588459,
+      "fields_hash": "c8b444db2b422bff11cd2d9024c0108a1c5fd4ef7b4d80803ae69e71907791dd",
+      "source_hash": "4efe1d6073c4934972b6bd271ab47661bd18e1bfc2996f870fd344e5236b2691",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src=\"2eed8664c632d4f203fb220ab9fd1521.webp\" width=\"1097\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src=\"2eed8664c632d4f203fb220ab9fd1521.webp\" width=\"1097\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794547303708",
+      "source_nid": 1474253617396,
+      "fields_hash": "cf406ef328828d56bbcaeaa49ecc3f974daac56863526369aaad97d02d73093c",
+      "source_hash": "a550b7e84c089ea117b39349db935dffce53e7726943b3df25cde47d17bd1b70",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Uncoupling agents</b> cause a(n) {{c1::<u>decreased</u>}} <b>proton</b> <b>gradient</b> and a <u>block</u> of <b>ATP synthesis</b> </div>",
+          "depois": "<div><b>Uncoupling agents</b> cause a(n) {{c1::decreased}} <b>proton</b> <b>gradient</b> and a <u>block</u> of <b>ATP synthesis</b> </div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "With uncoupling agents, <b>electron transport</b> <u>continues</u><br><br><div><table border=\"1\" class=\"one\"><tbody><tr><td colspan=\"4\"><b>Inhibitors of the TCA cycle and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>",
+          "depois": "With uncoupling agents, <b>electron transport</b> <u>continues</u><br><br><div><table border=\"1\" class=\"one\"><tbody><tr><td colspan=\"4\"><b>Oxidative phosphorylation blockers and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794547306107",
+      "source_nid": 1474253628743,
+      "fields_hash": "f562f4363d80fe7c9377b96b4214cfb0e9b5ace498b003db1f34ed06e08b35b2",
+      "source_hash": "519068e95b65b912fe1465b74c4df7fcd59d8d4a9a9b9031883ec81ddb969d8c",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "With no gradient to push against, the chain runs faster, but no ATP is made.",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

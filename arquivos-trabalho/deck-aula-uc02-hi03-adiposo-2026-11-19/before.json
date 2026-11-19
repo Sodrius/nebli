@@ -1,0 +1,776 @@
+{
+ "decks_uc08": [
+  "NEBLI::Primeiro ano::Segundo semestre::UC08",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Esôfago, estômago e intestino delgado",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Intestino grosso e canal anal",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Anatomia::Vascularização das vísceras",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Estrutura do estômago",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Biologia Tecidual::Intestinos",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade I",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P1::Fisiologia::Motilidade II",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Cavidade abdominal e peritônio",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Anatomia::Fígado, pâncreas e vias biliares",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Biologia Celular::Embriologia do digestório, fígado e pâncreas",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Digestão e absorção dos nutrientes",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Função hepatobiliar e secreção pancreática",
+  "NEBLI::Primeiro ano::Segundo semestre::UC08::P2::Fisiologia::Secreção gástrica"
+ ],
+ "compartilhados": {
+  "1795108620379": {
+   "tags": [
+    "NEBLI::2026-uc02-histologia-02-tecido-conjuntivo",
+    "NEBLI::author::uc02-hi02-adipocito",
+    "NEBLI::cor::2026-uc02-histologia-02-tecido-conjuntivo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi02-25",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi02-20261117a"
+   ],
+   "cards": {
+    "1795108620379": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P1::Histologia::02 Tecido conjuntivo: células e matriz"
+   ]
+  },
+  "1794896366007": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::05_Lipids::01_Lipid_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::02_Lipid_Digestion_and_Absorption",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::06_Lipid_Transport:_Triglyceride_and_Cholesterol_Import_to_Liver",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#DirtyMedicine::05_Pharmacology::16_Lipid_Lowering_Agents_(Cholesterol_Drugs)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::43_Lipid_transport",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#NinjaNerd::06_Cardiovascular::03_Pathology::13_Hyperlipidemia",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::04_Lipids::01_Chylomicron_Metabolism",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::23_Dyslipidemias_(deprecated)::01_Apolipoproteins",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-90",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475966610961"
+   ],
+   "cards": {
+    "1794896366007": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::15 Metabolismo de lipídios"
+   ]
+  },
+  "1794896363163": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Pharmacology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::06_Lipid_Transport:_Triglyceride_and_Cholesterol_Import_to_Liver",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#FirstAid::07_Cardiovascular::05_Pharm::09_Lipid-lowering_Agents::*Lipid_Physiology",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::18_Fatty_Acid_Synthesis:_Part_1",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::20_Triglyceride_Synthesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::15_Adrenal_Medulla:_(Catecholamines)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#Physeo::09_Pharm::10_Cardiac::09_Statins",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::^Systems::Cardio::Pharmacology",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-70",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1472668212125"
+   ],
+   "cards": {
+    "1794896363163": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::15 Metabolismo de lipídios"
+   ]
+  },
+  "1791054011372": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Endocrine::Endocrine_Physiology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS",
+    "#AK_Step1_v12::#AMBOSS::9VaN9j",
+    "#AK_Step1_v12::#AMBOSS::hXacBQ",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::01_Glucose::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::01_Insulin",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::05_Insulin_Medications::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#Bootcamp::Endocrinology::07_Pancreas::02_Insulin_Physiology",
+    "#AK_Step1_v12::#Bootcamp::Microbiology::39_Antivirals::07_Additional_Antiretroviral_Therapies",
+    "#AK_Step1_v12::#Costanzo::Endocrine::09_Endocrine_Pancreas",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::10_Insulin",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::10_Insulin::02_Function",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::13_Glycogenesis",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::18_Pancreas:_Insulin_Function",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::19_Pancreas:_Overview",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::02_Diabetes",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::05_Insulin_&_Glucagon",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::06_Gluconeogenesis",
+    "#AK_Step1_v12::#SketchyPharm::05_GI_&_Endocrine::02_Diabetes::01_Insulin,_Sulfonylureas,_Meglitinides,_GLP-1_Agonists,_DPP-4_Inhibitors",
+    "#AK_Step1_v12::#SketchyPhysiology::04_Endocrine_Physiology::02_Endocrine_Pancreas::01_Insulin",
+    "#AK_Step1_v12::#UWorld::COMLEX::23959",
+    "#AK_Step1_v12::#UWorld::COMLEX::24466",
+    "#AK_Step1_v12::#UWorld::Step::1355",
+    "#AK_Step1_v12::#UWorld::Step::6693",
+    "#AK_Step1_v12::#UWorld::Step::847",
+    "#AK_Step1_v12::^Systems::Endocrine::Physiology",
+    "#AK_Step2_v12::#Bootcamp::Medicine::05_Endocrinology::01_Disorders_of_Glucose_Metabolism::01_Diabetes_Mellitus_Fundamentals",
+    "NEBLI::2026-uc01-bioquimica-28-glicolise",
+    "NEBLI::2026-uc01-fisiologia-07-sistemas-transporte-membrana",
+    "NEBLI::2026-uc02-bioquimica-05-metabolismo-glicogenio",
+    "NEBLI::2026-uc03-bioquimica-10-acao-hormonal",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::2026-uc03-grand-round-21-diabetes",
+    "NEBLI::2026-uc21-dic-05-insuficiencia-metabolica",
+    "NEBLI::compartilhado::bq10",
+    "NEBLI::compartilhado::bq10n",
+    "NEBLI::compartilhado::bq25",
+    "NEBLI::compartilhado::bq28c",
+    "NEBLI::compartilhado::bq33",
+    "NEBLI::compartilhado::dic05",
+    "NEBLI::compartilhado::fi07",
+    "NEBLI::compartilhado::u2bq05",
+    "NEBLI::cor::2026-uc01-bioquimica-28-glicolise::azul",
+    "NEBLI::cor::2026-uc01-fisiologia-07-sistemas-transporte-membrana::azul",
+    "NEBLI::cor::2026-uc02-bioquimica-05-metabolismo-glicogenio::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-10-acao-hormonal::verde",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::verde",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::cor::2026-uc03-grand-round-21-diabetes::azul",
+    "NEBLI::cor::2026-uc03-grand-round-21-diabetes::verde",
+    "NEBLI::cor::2026-uc21-dic-05-insuficiencia-metabolica::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-metabolismo-dm1",
+    "NEBLI::ordem::bq10-30",
+    "NEBLI::ordem::bq10n-33",
+    "NEBLI::ordem::bq25-18",
+    "NEBLI::ordem::bq28c-16",
+    "NEBLI::ordem::bq33-37",
+    "NEBLI::ordem::dic05-21",
+    "NEBLI::ordem::fi07-27",
+    "NEBLI::ordem::gr02-31",
+    "NEBLI::ordem::u2bq05-12",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-gr02-20261003a",
+    "NEBLI::source::nid-1462128186045"
+   ],
+   "cards": {
+    "1791054011374": 3,
+    "1791054011373": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Grand Round::21 Grand Round 2 (diabetes)"
+   ]
+  },
+  "1791729320214": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Endocrine::Endocrine_Physiology",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hXacBQ",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::13_Exercise_and_Starvation::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::01_Insulin",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::04_Type_II_Diabetes::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::05_Insulin_Medications",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#Bootcamp::Endocrinology::07_Pancreas::03_Diabetes_Mellitus",
+    "#AK_Step1_v12::#Costanzo::Endocrine::09_Endocrine_Pancreas",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::10_Insulin",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::10_Insulin::02_Function",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::18_Pancreas:_Insulin_Function",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::19_Pancreas:_Overview",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::02_Pathology::10_Obesity_&_Metabolic_Syndrome",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::05_Insulin_&_Glucagon",
+    "#AK_Step1_v12::#Physeo::09_Pharm::07_Endocrine::01_Insulin_Preparations",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#SketchyPharm::05_GI_&_Endocrine::02_Diabetes::01_Insulin,_Sulfonylureas,_Meglitinides,_GLP-1_Agonists,_DPP-4_Inhibitors",
+    "#AK_Step1_v12::#SketchyPhysiology::04_Endocrine_Physiology::02_Endocrine_Pancreas::01_Insulin",
+    "#AK_Step1_v12::^Systems::Endocrine::Physiology",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::compartilhado::u2bq02",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-periodo-absortivo",
+    "NEBLI::ordem::bq33-36",
+    "NEBLI::ordem::u2bq02-78",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq33-20261011a",
+    "NEBLI::source::nid-1462128243453"
+   ],
+   "cards": {
+    "1791729320214": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::33 Integração metabólica II"
+   ]
+  },
+  "1791729320636": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Endocrine::Endocrine_Physiology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::zWarLj",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::03_Gluconeogenesis::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::13_Exercise_and_Starvation",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::02_Glucagon_&_Hypoglycemia::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::03_Type_I_Diabetes",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::04_Regulation_of_Phosphofructokinase",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::15_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::17_Ketones:_Ketoacidosis_Review_and_Ketogenolysis",
+    "#AK_Step1_v12::#Costanzo::Endocrine::09_Endocrine_Pancreas",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::09_Glucagon",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::09_Glucagon::02_Function",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::17_Regulation_of_Gluconeogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::32_Cholesterol_Metabolism",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::17_Pancreas:_Glucagon_Function",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::19_Pancreas:_Overview",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::05_Insulin_&_Glucagon",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::06_Diabetes",
+    "#AK_Step1_v12::#SketchyPath::07_Endocrine::03_Diabetes::02_Diabetic_Ketoacidosis_(DKA)_&_Hyperosmolar_Hyperglycemic_State_(HHS)",
+    "#AK_Step1_v12::^Systems::Endocrine::Physiology",
+    "#PANCE::ENDO::diabetes",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc03-bioquimica-10-acao-hormonal",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::compartilhado::bq10n",
+    "NEBLI::compartilhado::u2bq02",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-10-acao-hormonal::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::D-periodo-pos-absortivo",
+    "NEBLI::ordem::bq10n-81",
+    "NEBLI::ordem::bq33-43",
+    "NEBLI::ordem::u2bq02-74",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq33-20261011a",
+    "NEBLI::source::nid-1462131831506"
+   ],
+   "cards": {
+    "1791729320636": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::33 Integração metabólica II"
+   ]
+  },
+  "1791647349946": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::02_Gluconeogenesis:_Starting_Substrates",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::05_Introduction_to_Lipid_Transport_Proteins_and_Enzymes:_Enzymes_and_Apolipoproteins",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Breakdown",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::06_Growth_Hormone",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::15_Adrenal_Medulla:_(Catecholamines)",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::01_Triglyceride_Catabolism_Beta_Oxidation_Even-Chain_Fatty_Acids",
+    "#AK_Step1_v12::#UWorld::COMLEX::25772",
+    "#AK_Step1_v12::#UWorld::Step::11917",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::compartilhado::bq33",
+    "NEBLI::compartilhado::u2bq02",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::verde",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-figado",
+    "NEBLI::ordem::bq25-45",
+    "NEBLI::ordem::bq33-50",
+    "NEBLI::ordem::u2bq02-04",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq25-20261010a",
+    "NEBLI::source::nid-1475982732554"
+   ],
+   "cards": {
+    "1791647349946": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::25 Integração metabólica I"
+   ]
+  },
+  "1791647350071": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Breakdown",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::18_Fatty_Acid_Synthesis:_Part_1",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::15_Adrenal_Medulla:_(Catecholamines)",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::01_Triglyceride_Catabolism_Beta_Oxidation_Even-Chain_Fatty_Acids",
+    "#AK_Step1_v12::#UWorld::Step::11917",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::compartilhado::u2bq02",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-figado",
+    "NEBLI::ordem::bq25-46",
+    "NEBLI::ordem::u2bq02-07",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq25-20261010a",
+    "NEBLI::source::nid-1475982737323"
+   ],
+   "cards": {
+    "1791647350071": 3,
+    "1791647350073": 3,
+    "1791647350072": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::25 Integração metabólica I"
+   ]
+  },
+  "1791647350296": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Breakdown",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#UWorld::Step::11917",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::compartilhado::bq33",
+    "NEBLI::compartilhado::u2bq02",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-figado",
+    "NEBLI::ordem::bq25-47",
+    "NEBLI::ordem::bq33-51",
+    "NEBLI::ordem::u2bq02-79",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq25-20261010a",
+    "NEBLI::source::nid-1475982741557"
+   ],
+   "cards": {
+    "1791647350296": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::25 Integração metabólica I"
+   ]
+  },
+  "1791729321012": {
+   "tags": [
+    "NEBLI::2026-uc01-bioquimica-05-estrutura-lipideos",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::author::uc03-bq33-ag-albumina",
+    "NEBLI::compartilhado::bq05",
+    "NEBLI::cor::2026-uc01-bioquimica-05-estrutura-lipideos::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::feedback::negrito-20261022",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::D-periodo-pos-absortivo",
+    "NEBLI::ordem::bq05-29",
+    "NEBLI::ordem::bq33-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc03-bq33-20261011a",
+    "NEBLI::verso-sem-hifen-2026-11-16"
+   ],
+   "cards": {
+    "1791729321012": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::33 Integração metabólica II"
+   ]
+  },
+  "1791647350421": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::03_Gluconeogenesis",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::13_Exercise_and_Starvation",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::02_Gluconeogenesis:_Starting_Substrates",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Breakdown",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::16_Gluconeogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::17_Pancreas:_Glucagon_Function",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::19_Pancreas:_Overview",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::03_Gluconeogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::01_Triglyceride_Catabolism_Beta_Oxidation_Even-Chain_Fatty_Acids",
+    "#AK_Step1_v12::#UWorld::COMLEX::24998",
+    "#AK_Step1_v12::#UWorld::Step::1889",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc01-bioquimica-16-gliconeogenese",
+    "NEBLI::2026-uc01-bioquimica-27-introducao-metabolismo",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::2026-uc03-bioquimica-33-integracao-metabolica-ii",
+    "NEBLI::compartilhado::bq16g",
+    "NEBLI::compartilhado::bq27c",
+    "NEBLI::compartilhado::bq33",
+    "NEBLI::compartilhado::u2bq02",
+    "NEBLI::cor::2026-uc01-bioquimica-16-gliconeogenese::azul",
+    "NEBLI::cor::2026-uc01-bioquimica-27-introducao-metabolismo::azul",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::verde",
+    "NEBLI::cor::2026-uc03-bioquimica-33-integracao-metabolica-ii::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-figado",
+    "NEBLI::ordem::bq16g-17",
+    "NEBLI::ordem::bq25-48",
+    "NEBLI::ordem::bq27c-18",
+    "NEBLI::ordem::bq33-56",
+    "NEBLI::ordem::u2bq02-09",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq25-20261010a",
+    "NEBLI::source::nid-1475982746310"
+   ],
+   "cards": {
+    "1791647350421": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::25 Integração metabólica I"
+   ]
+  },
+  "1794828452294": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Pharmacology",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::feakyj",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::11_Urinary_Incontinence::01_Micturition_Overview",
+    "#AK_Step1_v12::#Bootcamp::Pharmacology::01_Pharmacodynamics::07_Membrane_Proteins",
+    "#AK_Step1_v12::#Bootcamp::Pharmacology::01_Pharmacodynamics::08_Receptor_Physiology",
+    "#AK_Step1_v12::#Bootcamp::Pharmacology::03_Autonomic_System::04_Autonomic_System_Summary",
+    "#AK_Step1_v12::#Costanzo::Autonomic::Overview",
+    "#AK_Step1_v12::#FirstAid::05_Pharm::02_Autonomic_Drugs::01_Autonomic_receptors::*Adrenergic_Receptors::B3",
+    "#AK_Step1_v12::#FirstAid::05_Pharm::02_Autonomic_Drugs::03_Micturition_control::*Pharm",
+    "#AK_Step1_v12::#FirstAid::05_Pharm::02_Autonomic_Drugs::05_G-protein-linked_second_messengers::*Adrenergic::B3",
+    "#AK_Step1_v12::#FirstAid::05_Pharm::02_Autonomic_Drugs::15_beta-blockers",
+    "#AK_Step1_v12::#FirstAid::05_Pharm::02_Autonomic_Drugs::15_beta-blockers::02_Selectivity::*B_Agonists::B3_Agonists::Nebivolol",
+    "#AK_Step1_v12::#FirstAid::14_Renal::04_Pathology::08_Urinary_incontinence::*Pharm",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::11_Autonomic_Pharmacology_(Adrenergic_Antagonists)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::12_Autonomic_Pharmacology_(Adrenergic_Agonists)",
+    "#AK_Step1_v12::#NinjaNerd::12_Neurology::02_Physiology::43_Adrenergic_Receptors",
+    "#AK_Step1_v12::#OME_banner::Clinical::01_Cardiology::08_Hypertension",
+    "#AK_Step1_v12::#Pixorize::03_Pharmacology::01_General_Pharm::07_Beta-3_(Adrenergic)_Receptors",
+    "#AK_Step1_v12::#SketchyPharm::01_Autonomic_Drugs::02_Sympathetic::04_Beta_Blockers",
+    "NEBLI::2026-uc07-fisiologia-05-sistemas-neurovegetativos",
+    "NEBLI::cor::2026-uc07-fisiologia-05-sistemas-neurovegetativos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-uc07f05",
+    "NEBLI::ordem::uc07f05-52",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc07-fi05-20261115a",
+    "NEBLI::source::nid-1520718315885"
+   ],
+   "cards": {
+    "1794828452294": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC07::P1::Fisiologia::05 Sistemas neurovegetativos"
+   ]
+  },
+  "1792241678272": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_GI::GI_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hdacpj",
+    "#AK_Step1_v12::#B&B::16_Neuro::02_Nervous_System_Structures::10_Thalamus_Hypothalamus_Limbic_System",
+    "#AK_Step1_v12::#Bootcamp::Neurology::23_Diencephalon::02_Hypothalamic_Nuclei",
+    "#AK_Step1_v12::#Costanzo::GI::01_Structure_of_GI_Tract",
+    "#AK_Step1_v12::#Costanzo::GI::02_GI_Regulatory_Substances",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::13_Appetite_regulation::02_Leptin",
+    "#AK_Step1_v12::#FirstAid::09_Gastrointestinal::03_Physiology::01_Gastrointestinal_regulatory_substances::*Leptin",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Physeo::03_Physiology::05_GI::06_Satiety_&_Hunger",
+    "#AK_Step1_v12::#UWorld::COMLEX::25396",
+    "#AK_Step1_v12::#UWorld::COMLEX::26150",
+    "#AK_Step1_v12::#UWorld::Step::15201",
+    "#AK_Step1_v12::#UWorld::Step::8425",
+    "#AK_Step1_v12::^Systems::GI::physiology",
+    "NEBLI::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea",
+    "NEBLI::cor::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-leptina-adipocinas",
+    "NEBLI::ordem::bq16n-18",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq16-20261017a",
+    "NEBLI::source::nid-1482022023195"
+   ],
+   "cards": {
+    "1792241678272": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P1::Bioquímica::16 Regulação hormonal e massa corpórea"
+   ]
+  },
+  "1792241680348": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Endocrine::Endocrine_Pathology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hdacpj",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::13_Appetite_regulation",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::13_Appetite_regulation::02_Leptin",
+    "#AK_Step1_v12::#FirstAid::09_Gastrointestinal::03_Physiology::01_Gastrointestinal_regulatory_substances::*Leptin",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::02_Pathology::10_Obesity_&_Metabolic_Syndrome",
+    "#AK_Step1_v12::#OME::PreClinical::Endocrine",
+    "#AK_Step1_v12::#UWorld::COMLEX::25396",
+    "#AK_Step1_v12::#UWorld::COMLEX::26150",
+    "#AK_Step1_v12::#UWorld::Step::15201",
+    "#AK_Step1_v12::#UWorld::Step::8425",
+    "#AK_Step1_v12::^Systems::Endocrine::AKadds",
+    "NEBLI::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea",
+    "NEBLI::cor::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::C-leptina-adipocinas",
+    "NEBLI::ordem::bq16n-22",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq16-20261017a",
+    "NEBLI::source::nid-1578537123614"
+   ],
+   "cards": {
+    "1792241680349": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P1::Bioquímica::16 Regulação hormonal e massa corpórea"
+   ]
+  },
+  "1794791971444": {
+   "tags": [
+    "NEBLI::2026-uc02-anatomia-02-ossos",
+    "NEBLI::cor::2026-uc02-anatomia-02-ossos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-esqueleto-e-funcoes",
+    "NEBLI::ordem::u2an02-08",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::lote::007",
+    "NEBLI::referencia-externa::modulo::sistemas-corporais",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::histology-bone-marrow",
+    "NEBLI::run::uc02-an02-20261115a",
+    "NEBLI::source::nid-1792603707387"
+   ],
+   "cards": {
+    "1794791971444": 5
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Anatomia::08 Generalidades dos ossos"
+   ]
+  },
+  "1791593465568": {
+   "tags": [
+    "NEBLI::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea",
+    "NEBLI::2026-uc03-grand-round-21-diabetes",
+    "NEBLI::author::uc08-gr02-tnf-insulina",
+    "NEBLI::compartilhado::bq16n",
+    "NEBLI::cor::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea::azul",
+    "NEBLI::cor::2026-uc03-grand-round-21-diabetes::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::feedback::negrito-20261022",
+    "NEBLI::objetivo::D-dm2-resistencia",
+    "NEBLI::ordem::bq16n-15",
+    "NEBLI::ordem::gr02-47",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc03-gr02-20261003a",
+    "NEBLI::verso-sem-hifen-2026-11-16"
+   ],
+   "cards": {
+    "1791593465568": 4
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Grand Round::21 Grand Round 2 (diabetes)"
+   ]
+  },
+  "1791647352594": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::QgauEP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::09_Electron_Transport_Chain::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::09_Electron_Transport_Chain",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::10_Clinical_Implications_of_the_Electron_Transport_Chain",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::14_Electron_transport_chain_and_oxidative_phosphorylation::*Poisons::Uncoupling_Agents::Thermogenin",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Electron_Transport_Chain",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::05_ETC",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::03_Electron_Transport_Chain_(ETC)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::12_Electron_Transport_Chain_&_Oxidative_Phosphorylation",
+    "#AK_Step1_v12::#UWorld::COMLEX::23933",
+    "#AK_Step1_v12::#UWorld::Step::821",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc01-bioquimica-18-cadeia-respiratoria",
+    "NEBLI::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea",
+    "NEBLI::2026-uc03-bioquimica-25-integracao-metabolica-i",
+    "NEBLI::compartilhado::bq16",
+    "NEBLI::compartilhado::bq16n",
+    "NEBLI::compartilhado::bq18",
+    "NEBLI::cor::2026-uc01-bioquimica-18-cadeia-respiratoria::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-16-regulacao-hormonal-massa-corporea::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::azul",
+    "NEBLI::cor::2026-uc03-bioquimica-25-integracao-metabolica-i::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::E-adiposo-cerebro-rim-sangue",
+    "NEBLI::ordem::bq16-25",
+    "NEBLI::ordem::bq16n-23",
+    "NEBLI::ordem::bq18-89",
+    "NEBLI::ordem::bq25-63",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc03-bq25-20261010a",
+    "NEBLI::source::nid-1474253588459"
+   ],
+   "cards": {
+    "1791647352595": 4,
+    "1791647352594": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Segundo semestre::UC03::P2::Bioquímica::25 Integração metabólica I"
+   ]
+  },
+  "1794547303708": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::QgauEP",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::09_Electron_Transport_Chain",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::09_Electron_Transport_Chain",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::10_Clinical_Implications_of_the_Electron_Transport_Chain",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::14_Electron_transport_chain_and_oxidative_phosphorylation::*Poisons::Uncoupling_Agents::Basics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::03_Electron_Transport_Chain_(ETC)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::12_Electron_Transport_Chain_&_Oxidative_Phosphorylation",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc01-bioquimica-18-cadeia-respiratoria",
+    "NEBLI::cor::2026-uc01-bioquimica-18-cadeia-respiratoria::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq18",
+    "NEBLI::ordem::bq18-88",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq18-20261113a",
+    "NEBLI::source::nid-1474253617396"
+   ],
+   "cards": {
+    "1794547303708": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P3::Bioquímica::18 Cadeia respiratória"
+   ]
+  },
+  "1794547306107": {
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::09_Electron_Transport_Chain",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::10_Clinical_Implications_of_the_Electron_Transport_Chain",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::14_Electron_transport_chain_and_oxidative_phosphorylation::*Poisons::Uncoupling_Agents::Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::03_Electron_Transport_Chain_(ETC)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::12_Electron_Transport_Chain_&_Oxidative_Phosphorylation",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc01-bioquimica-18-cadeia-respiratoria",
+    "NEBLI::cor::2026-uc01-bioquimica-18-cadeia-respiratoria::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-bq18",
+    "NEBLI::ordem::bq18-100",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc01-bq18-20261113a",
+    "NEBLI::source::nid-1474253628743"
+   ],
+   "cards": {
+    "1794547306107": 3
+   },
+   "decks": [
+    "NEBLI::Primeiro ano::Primeiro semestre::UC01::P3::Bioquímica::18 Cadeia respiratória"
+   ]
+  }
+ },
+ "at": "2026-11-19T20:32:47.193864+00:00"
+}

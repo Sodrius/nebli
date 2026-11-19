@@ -1,0 +1,1572 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet revisor-autorais (subagente)",
+  "execucao": "2026-11-19 17:26 rev-hi03-ac84a8"
+ },
+ "plan_hash_revisado": "ac84a881b58487ec",
+ "completude": [
+  {
+   "item": "F38p141 (fim) e figura 6.4 (pdf 142); L58 Q6",
+   "veredito": "falta",
+   "o_que_falta": "Reversibilidade: ao mobilizar a gordura o adipocito maduro volta a ter so algumas gotas (estagio de lipoblasto, setas nos dois sentidos) e, no jejum muito longo, o unilocular perde quase toda a gordura e fica poligonal ou fusiforme; lipoblastos surgem no embriao (V na questao 6 da aula). So a figura do card lipoblasto mostra as setas, sem texto.",
+   "proposta": "Extra do card lipoblasto: Lipoblasts arise in the embryo<br>When fat is mobilized, a mature adipocyte can return to a stage with only a few small droplets (two-way arrows)",
+   "resolucao": "aceita: linha no verso de lipoblasto (volta a poucas gotículas na mobilização)"
+  },
+  {
+   "item": "L42 (lamina 42, figura)",
+   "veredito": "falta",
+   "o_que_falta": "A lamina mostra a cascata inteira: adipocinas alteradas (menos adiponectina, mais leptina, resistina, TNF-alfa, IL-6) levam o musculo a captar menos glicose e o figado a produzir mais glicose, e o cerebro a gastar menos e comer mais, ate a resistencia insulinica sistemica. O card macrofagos-m1 cobre so o macrofago.",
+   "proposta": "Text: In obesity, altered adipokines lower glucose uptake in {{c1::muscle}} and raise glucose output from the {{c1::liver}}, so insulin resistance becomes systemic | Extra: Adiponectin falls while leptin, TNF-α and IL-6 rise<br>The brain is also told to spend less energy and eat more | figura: recorte inferior da lamina 42, sem o texto da lamina",
+   "resolucao": "aceita: card novo adipocinas-sistemica"
+  },
+  {
+   "item": "F5 p. 23 e F38 pdf 140 (carotenos)",
+   "veredito": "falta",
+   "o_que_falta": "O amarelo do unilocular por carotenos dissolvidos na gordura so aparece como linha de verso do card da cor parda; item central do resumo ficou so no Extra.",
+   "proposta": "Organizador de cor (ver correcao de cor-parda): Unilocular, from diet pigment dissolved in the lipid: {{c1::carotenes}} / Multilocular, from heme proteins of its many mitochondria: {{c1::cytochromes}}",
+   "resolucao": "aceita: organizador de cor (carotenos × citocromos) em cor-parda"
+  },
+  {
+   "item": "F5 p. 23 e F38 pdf 140 (renovacao continua)",
+   "veredito": "falta",
+   "o_que_falta": "Os triglicerideos do adiposo nao sao deposito estavel: renovam-se continuamente sob estimulo nervoso e hormonal (Junqueira e resumo p. 23). Nenhum card diz.",
+   "proposta": "Extra do card norepinefrina-lipolise: Stored triglyceride is not a fixed deposit: it is renewed continuously under nervous and hormonal control",
+   "resolucao": "aceita: linha no verso de norepinefrina-lipolise (renovação contínua)"
+  },
+  {
+   "item": "F38 pdf 140",
+   "veredito": "falta",
+   "o_que_falta": "Proporcao do adiposo no peso corporal (20-25% na mulher, 15-20% no homem), presente na lista e sem card.",
+   "proposta": "Text: Adipose tissue makes up about {{c1::20-25}}% of body weight in women, against 15 to 20% in men | Extra: The difference tracks sex-hormone control of where fat is deposited (subcutaneous in women)",
+   "resolucao": "aceita: card novo peso-corporal"
+  },
+  {
+   "item": "L6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: especializado; conjuntivo frouxo com adipocitos isolados no Extra",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "L12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: poliedrico, sem-membrana",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "L14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: solventes",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "L55",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: irisina-bege",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F8p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: sem-membrana, marrom-adulto, myf5, ucp1-calor",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F8p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: id-branco, id-marrom",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F32p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: id-branco, id-marrom",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F32p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: id-misto",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F5p24",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: cor-parda, lamina-septos, multilocular",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F5p25",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: ucp1-calor, epitelioide",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F19p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: vascularizacao, lpl-capilar",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F19p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: norepinefrina, leptina, mobilizacao, hipertrofica",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F38p143",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: multilocular, ucp1-calor",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F38p144",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "coberto por: hibernacao, irisina-bege",
+   "resolucao": "ok, nada a fazer"
+  },
+  {
+   "item": "F8 p. 7 (paginas_sem_conteudo)",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "A lista marca a pagina como conjuntivo; ela traz questoes de bioquimica (gliconeogenese de acidos graxos, glicerol, ATP no desacoplador), sem conteudo novo de histologia do adiposo e coberto pela bioquimica e pelos cards associados. Sem perda.",
+   "resolucao": "ok, nada a fazer"
+  }
+ ],
+ "cards": [
+  {
+   "key": "especializado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica por que o adiposo e conjuntivo (septos com fibras, vasos e nervos entre os adipocitos); lacuna unica e curta; verso de uma linha. O negrito fica no sujeito e nao no septo que decide a resposta (ajuste opcional).",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "bcfa1aad5da90532479a7c021f095f97390c81f3806ef50c9ceed8a977ab31ff",
+    "clareza": "Contexto claro (tecido adiposo), agente (adipocitos que dominam), acao (septos com fibras, vasos e nervos correm entre eles) e alvo (classificar como conjuntivo especializado), com o porque na propria frente.",
+    "lacunas": [
+     {
+      "resposta": "connective",
+      "pista": "septa with fibers, vessels and nerves run between them",
+      "alternativa": "epithelial",
+      "porque_nao": "Epithelium is made of cells joined together with almost no stroma between them, whereas fibers, vessels and nerves between the cells describe a connective tissue."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Adipocytes",
+       "funcao": "Marca o sujeito da frase (o tipo celular dominante) e situa o leitor; nao discrimina a resposta, que depende dos septos descritos logo depois."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "lipoblasto",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente descreve o lipoblasto pelo que ele faz (parece fibroblasto, enche de gotas que se fundem); lacuna unica. O radical lipid/lipoblast ajuda, mas o card ensina a cadeia (precursor, gotas, fusao).",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "9c924e05cb36423ecf86f823b37183c306f8111ca45475195edef0e7f64af72b",
+    "clareza": "Contexto de histogenese do adiposo, agente (celula mesenquimal), acao (acumular gotas que se fundem) e alvo (nomear o precursor) estao concretos na frase.",
+    "lacunas": [
+     {
+      "resposta": "lipoblast",
+      "pista": "looks like a fibroblast but fills with small lipid droplets",
+      "alternativa": "preadipocyte",
+      "porque_nao": "Preadipocyte is a generic modern term; the lesson and Junqueira name this fibroblast-like fat-filling precursor lipoblast, which is the term the aula and the exam use."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mesenchymal cell",
+       "funcao": "Destaca o tipo de celula de partida da cadeia (mesenquimal), separando-a do fibroblasto e do adipocito maduro."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "classificacao-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Verso tem ponto e virgula (regra de Davi); resto do organizador esta bom (titulo com eixo, 2 lacunas, criterio por linha). Cor ja dada nas linhas, entao a lacuna cobra o termo de gotas e nao a cor.",
+   "padroes": [
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "c47c95229384a5f113e0ebe5eea28e3ca848dc1d360a6333016ff03a9f4b1ba5",
+    "clareza": "O titulo nomeia o eixo (gotas), cada linha traz o criterio visivel (uma gota; varias gotas e mitocondrias) e a cor, e a lacuna pede o termo histologico de cada tipo.",
+    "lacunas": [
+     {
+      "resposta": "unilocular",
+      "pista": "One droplet fills the cell, yellow or white:",
+      "alternativa": "white adipose tissue",
+      "porque_nao": "Yellow or white is already printed in that line, so the blank asks for the droplet-count term and white adipose tissue would repeat what the line already says."
+     },
+     {
+      "resposta": "multilocular",
+      "pista": "Many small droplets and many mitochondria, brown:",
+      "alternativa": "multilocular fat",
+      "porque_nao": "The line names the brown color and mitochondria, so the blank is the droplet term; brown fat would repeat the visible color."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Adipose tissue",
+       "funcao": "Marca o titulo do organizador e situa o eixo (adiposo classificado pelas gotas); as linhas ficam sem negrito para nao competir."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "One droplet stores fat, while many droplets beside mitochondria burn it<br><br><img src=\"hi03-branco-marrom-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "poliedrico",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Alternativa polygonal tambem serve para polyhedral (o deck usa polygonal para o marrom). Cobrar a causa (compressao reciproca) deixa a resposta unica.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "443cf88b2abbfcee2b7ebb1e4326280738c1fa39e94ed6bfe99ac13d33a31761",
+    "clareza": "Contexto (adipocitos uniloculares), agente (compressao mutua), acao (deformar a esfera) e alvo (nome da forma).",
+    "lacunas": [
+     {
+      "resposta": "polyhedral",
+      "pista": "mutual compression makes them",
+      "alternativa": "polygonal",
+      "porque_nao": "Polygonal is a near term and the deck uses it for brown cells; polyhedral is the 3D term the source gives, so a reader could also answer polygonal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "compression",
+       "funcao": "Marca compression, a causa da forma, fio do porque."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "Isolated unilocular adipocytes are spherical, but in the tissue <b>mutual</b> {{c1::compression}} makes them polyhedral",
+   "verso": "Each cell is 50 to 150 µm across, many times a red blood cell",
+   "conferencia_pos": "aplicado ok",
+   "revisao_feedback_problema": "polygonal tambem serve. Reescrita: Text = Isolated unilocular adipocytes are spherical, but in the tissue mutual <b>compression</b> makes them {{c1::polyhedral::flat-faced shape}}",
+   "revisao_feedback_problema_decisao": "mantido: polygonal é sinônimo da resposta"
+  },
+  {
+   "key": "sem-membrana",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "A frente quase se completa sozinha (wrapped by a ___ -> membrane) e o verso nao diz o que existe no lugar da membrana. Acrescentar o envoltorio proteico e a consequencia (a lipase chega direto) no verso.",
+   "padroes": [
+    "resposta-visivel",
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "37a40b4e3fdba587833e70d582e797c38cbe36c0da65f75f7f87d7f0d5c5e8cd",
+    "clareza": "Contexto (gotícula lipidica do adipocito), agente (a gotícula), acao (nao ser envolta) e alvo (a estrutura ausente), com a consequencia para o citosol na frase.",
+    "lacunas": [
+     {
+      "resposta": "membrane",
+      "pista": "is not wrapped by a",
+      "alternativa": "bilayer",
+      "porque_nao": "Bilayer and membrane name the same missing structure, so the alternative is the same answer; the exam wording is membrane."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lipid droplet",
+       "funcao": "Marca o objeto da afirmacao (a gotícula lipidica), cuja membrana o aluno deve negar."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Only a protein coat surrounds the droplet, so lipase reaches the triglyceride directly<br>Electron microscopy shows smaller droplets too, none membrane-bound",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "id-branco",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "T6 com figura real e focal, bom. Falta dizer no verso que unilocular e o branco (a prova pergunta branco x marrom) e por que o nucleo fica na borda.",
+   "padroes": [
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "e207ede2a30699551a07fdfbc9f05ae4dfcabb846f50830e167de204beddde63",
+    "clareza": "Leitura de figura com criterios visiveis (celulas vazias em espuma, nucleo achatado na borda) e alvo claro (nomear o tecido); a figura fica na frente.",
+    "lacunas": [
+     {
+      "resposta": "unilocular",
+      "pista": "flattened nucleus pushed to the edge",
+      "alternativa": "white adipose tissue",
+      "porque_nao": "White adipose tissue is the exam wording for the same tissue, so it also serves; the verso must carry that equivalence to avoid a missed card."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "soap foam",
+       "funcao": "Destaca a imagem-guia da espuma de sabao, que resume o aspecto de celulas grandes e aparentemente vazias lado a lado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Unilocular is the white (yellow) adipose tissue<br>The single large droplet pushes the nucleus to the edge, leaving a thin rim of cytoplasm",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "solventes",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica por que a celula parece vazia (solvente remove o triglicerideo); figura focal; verso traz Sudan em corte congelado. Negrito em routine sections separa de corte congelado.",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "3f542a46eb1902b4e64eb5aa0ef7bf921d4d5e34e178e6a37323479590217844",
+    "clareza": "Contexto (corte histologico de rotina), agente (solventes organicos), acao (remover o triglicerideo) e consequencia (anel de citoplasma ao redor de espaco vazio) bem concretos.",
+    "lacunas": [
+     {
+      "resposta": "solvents",
+      "pista": "organic",
+      "alternativa": "alcohol",
+      "porque_nao": "Alcohol is one specific solvent, while the front says organic ___ in the plural class; the lesson names solvents as the class, so a single example does not answer it."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "routine sections",
+       "funcao": "Marca o tipo de preparo (corte de rotina), o que separa este caso do corte por congelacao explicado no verso."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "vascularizacao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Lacuna em verbo (deposited) com alternativa stored que tambem serve; o verso cita a monitoria, meta-referencia que nao faz sentido meses depois. Lacuna deve ficar no nome (capillaries).",
+   "padroes": [
+    "lacuna-ruim",
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "ffab759d1ede1ae48836995eaa38851397aa542981a108ea4082c65607011d3f",
+    "clareza": "Contexto (tecido adiposo unilocular), agente (a gordura que entra e sai rapido), acao (exigir muitos capilares) e alvo (a rede capilar), com o porque na frase.",
+    "lacunas": [
+     {
+      "resposta": "capillaries",
+      "pista": "far more",
+      "alternativa": "blood vessels",
+      "porque_nao": "Blood vessels is the broader class and the front plus verso fix capillary volume per cytoplasm, so a reader answering vessels gives the right idea in a looser word."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "deposited and removed quickly",
+       "funcao": "Marca a causa (depositar e retirar rapido), que explica a vascularizacao abundante e conduz ao nome da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "Because its fat must be <b>deposited and removed quickly</b>, unilocular tissue has far more {{c1::capillaries}} for its small volume of cytoplasm than most tissues",
+   "verso": "White fat is not poorly vascularized, a common false statement<br>Its capillary volume per volume of cytoplasm is higher than in striated muscle",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "lamina-septos",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Descritivo (estrutura sem porque) e duas ideias em uma frase (lamina basal e septos). Negrito so em own nao guia a recuperacao. Reescrever com o porque da lista (ancoragem individual como epitelio) e levar septos e reticulares ao verso.",
+   "padroes": [
+    "nao-ensina",
+    "tamanho",
+    "negrito"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "bd55f5cd3bfe9264f02f6a425ae3587b1ba75660fed80e569669a268902125b4",
+    "clareza": "Contexto (adiposo unilocular), agente (a lamina basal propria de cada celula), acao (ancorar individualmente, como epitelio) e alvo (nome da lamina), numa unica ideia.",
+    "lacunas": [
+     {
+      "resposta": "basal lamina",
+      "pista": "anchored individually by its own",
+      "alternativa": "basement membrane",
+      "porque_nao": "Basement membrane is the epithelial name of the same structure, so it is the same answer in other words; the aula says basal lamina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "each",
+       "funcao": "Marca each, que contrasta a ancoragem individual de cada adipocito com o conjunto do tecido, o ponto do porque."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "Like an epithelium, <b>each</b> unilocular adipocyte is anchored individually by its own {{c1::basal lamina}}",
+   "verso": "Septa of connective tissue carry vessels and nerves to every cell<br>Reticular fibers (type III collagen) from the septa hold the adipocytes",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "reserva-sem-agua",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Dois fatos na frente (sem agua e 9 x 4 kcal/g); o numero nao e cobrado em lacuna e incha a frase. Mover os numeros para o verso, onde ficam como gancho.",
+   "padroes": [
+    "tamanho"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "628734871bf7e47df6141854d9c3083c7175b7a6790cbeb505c4015d5ea51ebc",
+    "clareza": "Contexto (reserva energetica), agente (triglicerideo hidrofobico), acao (ser guardado sem agua) e alvo (agua), com o ganho de compactacao na mesma frase.",
+    "lacunas": [
+     {
+      "resposta": "water",
+      "pista": "so it is stored with almost no",
+      "alternativa": "fluid",
+      "porque_nao": "Fluid is a vague synonym of water and the front says hydrophobic, so it is the same answer in a looser word and does not name another concept."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hydrophobic",
+       "funcao": "Marca a propriedade fisica causal (hidrofobico), que leva ao nome da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "Triglyceride is <b>hydrophobic</b>, so it is stored with almost no {{c1::water}}, which makes it a compact energy reserve",
+   "verso": "Glycogen binds water, so it is a bulkier store<br>Fat gives about 9 kcal/g against 4 for carbohydrate",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "lpl-capilar",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Frente de 29 palavras (acima do corte de ~28); a consequencia final (so acidos graxos e glicerol entram) vai para o verso.",
+   "padroes": [
+    "tamanho"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "a8a08242b2249ce47f23b7fa26db10bdb26cf16c6b0f3f4e6e1649ba9de0ae14",
+    "clareza": "Contexto (adiposo e capilar), agente (adipocito que fabrica e exporta a enzima), acao (hidrolisar no sangue o triglicerideo carregado) e alvo (a enzima), sem o radical na frente.",
+    "lacunas": [
+     {
+      "resposta": "lipoprotein lipase",
+      "pista": "so triglycerides carried in the blood are hydrolyzed there",
+      "alternativa": "lipase",
+      "porque_nao": "Lipase is the short form of the same enzyme, so it is the same answer in other words; no different enzyme hydrolyzes lipoprotein triglyceride at the capillary."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "capillary",
+       "funcao": "Marca capillary, o local onde a enzima atua; o nome da enzima fica na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "The adipocyte makes <b>lipoprotein lipase</b> but exports it to the capillary {{c1::endothelium}}, so lipoproteins are split in the blood",
+   "verso": "Only fatty acids and glycerol enter the cell, where they are re-esterified into triglyceride<br><img src=\"hi03-deposicao-mobilizacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "origens-tag-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Verso so expande a sigla VLDL, sem nenhum porque. A terceira linha (from: glucose) admite carbohydrate; cobrar o processo lipogenesis deixa a resposta unica.",
+   "padroes": [
+    "verso",
+    "lacuna-ruim"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "c38dade56fc7b7c133da30e4316871386173e023bc9c2c344a86590036c52bef",
+    "clareza": "O titulo diz o eixo (origem do triglicerideo guardado), cada linha traz o criterio (dieta, figado, proprio adipocito) e o verso explica a hidrolise no capilar.",
+    "lacunas": [
+     {
+      "resposta": "chylomicrons",
+      "pista": "Dietary fat carried from the gut:",
+      "alternativa": "lymph",
+      "porque_nao": "Lymph is the route chylomicrons take first but the line asks for the carrier lipoprotein, so lymph does not name the carrier."
+     },
+     {
+      "resposta": "VLDL",
+      "pista": "Fat made in the liver:",
+      "alternativa": "LDL",
+      "porque_nao": "LDL is not made directly in the liver, it derives from VLDL remnants, so it does not satisfy the line."
+     },
+     {
+      "resposta": "lipogenesis",
+      "pista": "Made in the adipocyte itself from glucose:",
+      "alternativa": "de novo synthesis",
+      "porque_nao": "De novo synthesis is the biochemical name of lipogenesis, so it is the same answer in other words and no different process fits."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Stored triglyceride",
+       "funcao": "Marca o titulo do organizador (triglicerideo guardado), que fixa a pergunta de origem das tres linhas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Stored triglyceride</b> comes from:<br><br>Dietary fat carried from the gut: {{c1::chylomicrons}}<br>Fat made in the liver: {{c1::VLDL}}<br>Made in the adipocyte itself from glucose: {{c1::lipogenesis}}</div>",
+   "verso": "Chylomicrons and VLDL carry triglyceride in the blood, and lipoprotein lipase splits both at the capillary<br>VLDL = very-low-density lipoprotein",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "norepinefrina-lipolise",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cadeia agente -> segundo mensageiro -> enzima na propria frente, lacuna unica (norepinephrine) discriminada por from sympathetic endings; verso lista os outros hormonios e o freio da insulina. Sugestao opcional: recorte esquerdo da figura de deposicao no verso (card de processo sem figura) e, no verso, acrescentar que o receptor e beta-adrenergico (monitoria p. 2).",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "da97da769ba23ff42a904c320e6f371df8d8b402e522d4bd21e0b301b0334b97",
+    "clareza": "Contexto (jejum, frio ou exercicio), agente (norepinefrina das terminacoes simpaticas), acao (subir AMPc e ativar a lipase sensivel a hormonio) e alvo (o mediador) estao claros.",
+    "lacunas": [
+     {
+      "resposta": "norepinephrine",
+      "pista": "from sympathetic endings",
+      "alternativa": "epinephrine",
+      "porque_nao": "Epinephrine comes from the adrenal medulla, not from sympathetic nerve endings, so the phrase from sympathetic endings excludes it and points to the neurotransmitter norepinephrine."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hormone-sensitive lipase",
+       "funcao": "Marca a enzima-alvo da cascata (lipase sensivel a hormonio), nome que fecha a cadeia e que aparece em outros cards."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "paniculo-hormonios",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Lacuna hormones sai pelo contexto (sex and adrenal ___) e even in the newborn e ambiguo. Cobrar a origem adrenal (cortex) e dizer uniform thickness.",
+   "padroes": [
+    "resposta-visivel",
+    "escrita"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "33d12f3e3e615e78ebf4dc44c7d0f35acc9dd561c1e4c661bfafc8e65fd0bfa7",
+    "clareza": "Contexto (camada subcutanea), agente (hormonios sexuais e do cortex adrenal), acao (decidir onde a gordura cresce) e alvo (a camada adrenal).",
+    "lacunas": [
+     {
+      "resposta": "cortex",
+      "pista": "hormones of the adrenal",
+      "alternativa": "gland",
+      "porque_nao": "Gland is the organ and cortex the layer that makes these steroids; the verso names glucocorticoids, so gland is a looser form of the same answer."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "panniculus adiposus",
+       "funcao": "Marca o nome da camada (panniculus adiposus), que situa o card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "In the newborn the subcutaneous fat layer, the <b>panniculus adiposus</b>, has uniform thickness, but in adults sex hormones and {{c1::adrenal cortex}} hormones decide where fat grows",
+   "verso": "Visceral fat dominates in men, subcutaneous fat of hips and thighs in women",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "subcutaneo-visceral",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Porque inventado: diz que a gordura entre os orgaos drena para o porta, mas o verso lista o retroperitoneal, que nao drena para o porta, e nenhuma fonte da lista diz isso. As fontes dizem que a visceral esta junto dos orgaos, e age sobre eles, e e mais ativa. Alem disso, o negrito em portal circulation destaca o trecho errado.",
+   "padroes": [
+    "precisao",
+    "negrito"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "d5904d32dfcfc41fd21a9c3fdd5b2f964a553f4ce92a5ca449322f26fe91fdd5",
+    "clareza": "Contexto (depositos de gordura), agente (gordura entre os orgaos que secreta sobre eles), acao (ser mais ativa metabolicamente) e alvo (o deposito de maior risco), sem mecanismo inventado.",
+    "lacunas": [
+     {
+      "resposta": "visceral",
+      "pista": "Fat between the abdominal organs",
+      "alternativa": "intra-abdominal",
+      "porque_nao": "Intra-abdominal fat is the descriptive synonym of visceral, so it is the same answer in other words."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "between the abdominal organs",
+       "funcao": "Destaca a localizacao entre os orgaos abdominais, criterio que separa o visceral do subcutaneo e conduz ao nome."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "Fat <b>between the abdominal organs</b> is more metabolically active and what it secretes acts directly on neighboring organs, so {{c1::visceral}} fat carries more risk of metabolic disease",
+   "verso": "Visceral depots are mesenteric, omental and retroperitoneal<br>Subcutaneous fat is less active and less tied to metabolic disease<br><img src=\"hi03-subcutaneo-visceral.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "mobilizacao-ordem",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Descritivo: a frente so lista a ordem e o porque (papel mecanico) esta no verso; pads admite cushions e fat pads. Trazer o porque para a frente e cobrar cushions.",
+   "padroes": [
+    "nao-ensina"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "6f8e72377282493ee153f53175da04016f37a7298f05cd81522d0cff46e27f69",
+    "clareza": "Contexto (jejum prolongado), agente (gordura de maos e pes), acao (ser poupada por ter papel mecanico) e alvo (a funcao de coxim), com o porque na frente.",
+    "lacunas": [
+     {
+      "resposta": "cushions",
+      "pista": "because it works as mechanical",
+      "alternativa": "shock absorbers",
+      "porque_nao": "Shock absorbers is a synonym of cushions, so it is the same answer in other words."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mechanical",
+       "funcao": "Destaca mechanical, a causa que explica por que a gordura de maos e pes e a ultima a ser mobilizada."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "Hand and foot fat is spared in prolonged starvation because it works as <b>mechanical</b> {{c1::cushions}}, whereas subcutaneous, mesenteric and retroperitoneal fat is used first",
+   "verso": "Those pads are mobilized last, so the cushioning of hands and feet is lost only at the end",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "leptina-proporcional",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Verso com ponto e virgula; hypothalamus tem brain/CNS como alternativa, entao a dica de categoria brain region ajuda.",
+   "padroes": [
+    "verso",
+    "lacuna-ruim"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "b1d6636137c34408b08a4b5eb9eb35aa855484b1d8947356b91a1d6c2a970c65",
+    "clareza": "Contexto (adipocitos), agente (leptina proporcional a massa de gordura), acao (informar o tamanho da reserva) e alvo (a regiao cerebral).",
+    "lacunas": [
+     {
+      "resposta": "hypothalamus",
+      "pista": "so it tells the",
+      "alternativa": "brain",
+      "porque_nao": "Brain is broader than the region asked, and the hint brain region requires a specific structure, so brain alone does not satisfy the hint."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "leptin",
+       "funcao": "Marca o hormonio cuja proporcionalidade e o fio do card; fixa o assunto sem entregar o alvo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "Adipocytes secrete <b>leptin</b> in proportion to their fat mass, so it tells the {{c1::hypothalamus::brain region}} how large the energy store is",
+   "verso": "It lowers food intake and raises energy expenditure<br>It also acts on puberty and immunity",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "funcoes-mecanicas-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Duas respostas: shock absorption (palmas e plantas) e protection (ao redor dos orgaos) sao intercambiaveis; thermal insulation e so reescrita de conducts heat poorly. Organizador de leech. Inverter: a lacuna vira o lugar.",
+   "padroes": [
+    "duas-respostas",
+    "resposta-visivel"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "b8588d21fe4f280f6d8e3f61757f7f3ca580aec578b6d7b600ba198a30e5ffd3",
+    "clareza": "O titulo diz o eixo (funcao pelo lugar) e cada linha traz a funcao como pista, com a lacuna no lugar; as tres respostas agora se distinguem pelo local.",
+    "lacunas": [
+     {
+      "resposta": "under the skin",
+      "pista": "conducts heat poorly:",
+      "alternativa": "subcutaneous",
+      "porque_nao": "Subcutaneous is the layer under the skin, so it is the same answer in other words."
+     },
+     {
+      "resposta": "palms and soles",
+      "pista": "Cushioning against pressure:",
+      "alternativa": "hands and feet",
+      "porque_nao": "Hands and feet contain palms and soles, so it is a looser form of the same answer."
+     },
+     {
+      "resposta": "around the viscera",
+      "pista": "Protection and positioning of organs:",
+      "alternativa": "abdominal cavity",
+      "porque_nao": "Abdominal cavity is the region that holds the viscera, so it is a looser form of the same answer."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Unilocular fat",
+       "funcao": "Marca o titulo do organizador, que nomeia o eixo (funcao pela localizacao) das tres linhas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> functions by where it lies:<br><br>Thermal insulation, since it conducts heat poorly: {{c1::under the skin}}<br>Cushioning against pressure: {{c1::palms and soles}}<br>Protection and positioning of organs: {{c1::around the viscera}}</div>",
+   "verso": "Fat also fills spaces, as in the yellow bone marrow",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "funcoes-sistemicas-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Resposta visivel por sinonimo: largest energy store -> reserve e body contours -> body shaping. Reescrever com efeito visivel e lacuna no termo; mover citocinas/imune para o verso.",
+   "padroes": [
+    "resposta-visivel"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "66779b0ca754bac9af20e072e4717c6088ca5190a0763c70a901d8f5d75acd60",
+    "clareza": "O titulo diz o eixo (alem de armazenar e da mecanica) e cada linha traz o criterio, uma lacuna por linha.",
+    "lacunas": [
+     {
+      "resposta": "fat distribution",
+      "pista": "Defines male and female body shape:",
+      "alternativa": "body shaping",
+      "porque_nao": "Body shaping is the same function in other words, so it is the same answer."
+     },
+     {
+      "resposta": "endocrine",
+      "pista": "Secretes leptin and growth factors:",
+      "alternativa": "hormone-secreting",
+      "porque_nao": "Hormone-secreting is the plain description of endocrine, so it is the same answer."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Unilocular fat",
+       "funcao": "Marca o titulo do organizador, eixo das duas linhas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> beyond mechanics:<br><br>Releases fatty acids to other tissues when fasting: {{c1::energy reserve}}<br>Sexual dimorphism of fat deposits: {{c1::body shaping}}<br>Secretes leptin and growth factors: {{c1::endocrine}} organ</div>",
+   "verso": "Its cytokines also make it an immune organ",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "hipertrofica-hiperplasica",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Contraste com criterio na propria frente (adulto: poucos adipocitos novos; crianca: precursores ainda se dividem), um c1 por lado; evita o numero de 5 anos da monitoria. Ajuste opcional: negrito tambem em childhood, para o par ser visto.",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "8a251534a26995ea520dbed028a8fb1ac4051a93ee5d6c5e4888a6e6f6352706",
+    "clareza": "Contexto (obesidade e idade), agente (precursores de adipocitos), acao (dividir ou nao) e alvo (tipo de obesidade), com o porque de cada lado na frase.",
+    "lacunas": [
+     {
+      "resposta": "hypertrophic",
+      "pista": "Adults rarely form new adipocytes, so adult obesity is",
+      "alternativa": "hyperplastic",
+      "porque_nao": "Hyperplastic would contradict the clause rarely form new adipocytes, since hyperplasia is exactly the formation of new cells."
+     },
+     {
+      "resposta": "hyperplastic",
+      "pista": "whereas in childhood precursors still divide and obesity can be",
+      "alternativa": "hypertrophic",
+      "porque_nao": "Hypertrophic would contradict still divide, since hypertrophy is growth in cell size without division."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Adults",
+       "funcao": "Marca o grupo etario do primeiro lado do contraste; o segundo lado (childhood) fica sem destaque, o que enfraquece a comparacao."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "macrofagos-m1",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Alternativa pro-inflammatory tambem serve (frente diz anti-inflammatory ... give way to ___ whose cytokines cause resistance); sigla M1 sem explicacao; verso com ponto e virgula. Pedir o rotulo M1 com pro-inflammatory visivel e trocar a ordem.",
+   "padroes": [
+    "lacuna-ruim",
+    "contexto-sigla",
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "078e046804bb113f19b7e8ae4e1162c11ceb471598976cfc2a63191b5d9b89eb",
+    "clareza": "Contexto (tecido adiposo obeso), agente (macrofagos pro-inflamatorios infiltrantes), acao (liberar citocinas que causam resistencia a insulina) e alvo (o rotulo do subtipo).",
+    "lacunas": [
+     {
+      "resposta": "M1",
+      "pista": "pro-inflammatory",
+      "alternativa": "classically activated",
+      "porque_nao": "Classically activated macrophages is the long name of M1, so it is the same answer in other words, and the blank asks for the label."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "adipocytes enlarge",
+       "funcao": "Marca o gatilho (adipocitos que aumentam)."
+      },
+      {
+       "trecho": "pro-inflammatory",
+       "funcao": "Marca pro-inflammatory, que separa M1 do M2 antiinflamatorio do tecido magro e deixa o rotulo como unica resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "As <b>adipocytes enlarge</b>, <b>pro-inflammatory</b> {{c1::M1}} macrophages infiltrate the fat and their cytokines cause insulin resistance",
+   "verso": "Lean fat holds anti-inflammatory M2 macrophages<br>Obese fat also secretes more leptin and TNF-α and less adiponectin",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "multilocular",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente explica a morfologia pelo porque (queima a gordura no lugar, por isso muitas mitocondrias); lacuna unica; negrito em burn guia a recuperacao; figura focal do Junqueira. Frente com 25 palavras, no limite.",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "b32321e3940bbf358d6fbb86f98bb90b6fbff05625c8f032d9f15f72d8225f1a",
+    "clareza": "Contexto (adipocitos marrons), agente (a celula que queima o proprio lipidio), acao (usar muitas mitocondrias) e alvo (a organela), com o porque na mesma frase.",
+    "lacunas": [
+     {
+      "resposta": "mitochondria",
+      "pista": "among abundant",
+      "alternativa": "capillaries",
+      "porque_nao": "Capillaries are abundant in brown fat but are not found among the droplets inside the cell, and the phrase because they burn their fat points to the organelle that burns it."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "burn",
+       "funcao": "Marca o verbo que explica a morfologia (queimam a gordura no lugar), conectando as mitocondrias abundantes ao porque."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "id-marrom",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "T6 com figura real e focal, bom. Verso nao diz que multilocular e o marrom (a prova pergunta marrom) nem corrige vacuoles.",
+   "padroes": [
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "a2c6dcddeeb2ece212983f1c989414579e76d2b27413a5d74b8b90c925c1fcfc",
+    "clareza": "Leitura de figura com criterios visiveis (celulas poligonais, nucleo central, citoplasma rosado e espumoso) e alvo claro (nomear o tecido), figura dentro da frente.",
+    "lacunas": [
+     {
+      "resposta": "multilocular",
+      "pista": "central round nucleus and a pink, foamy cytoplasm",
+      "alternativa": "brown adipose tissue",
+      "porque_nao": "Brown adipose tissue is the exam wording for the same tissue, so it also serves; the verso must pair the two names."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Polygonal cells",
+       "funcao": "Marca o formato da celula (poligonal), um dos tres criterios de reconhecimento; os outros dois ficam sublinhado e sem destaque."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Multilocular is the brown adipose tissue<br>Its pink color comes from the many mitochondria",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "cor-parda",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Cobre a lacuna de completude: o amarelo por carotenos so aparece no verso. Virar organizador de cor (carotenos x citocromos) absorve o par arbitrario e conta o item F5p23.",
+   "padroes": [
+    "organizador",
+    "completude"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "cd36e4f86bcf94be91dc96dadcba9021abc07ecb67570d3ddfcc6d361270038c",
+    "clareza": "O titulo diz o eixo (cor) e cada linha traz a origem do pigmento; as duas lacunas sao nomes distintos.",
+    "lacunas": [
+     {
+      "resposta": "carotenes",
+      "pista": "diet pigment dissolved in the lipid:",
+      "alternativa": "carotenoids",
+      "porque_nao": "Carotenoids is the class name and carotenes are the carotenoids the source names, so it is the same answer in other words."
+     },
+     {
+      "resposta": "cytochromes",
+      "pista": "heme proteins of its many mitochondria:",
+      "alternativa": "hemoglobin",
+      "porque_nao": "Hemoglobin is a heme protein but belongs to red cells, not to the mitochondria named in the line, so it does not satisfy it."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Adipose tissue color",
+       "funcao": "Marca o titulo do organizador (cor do adiposo), eixo das duas linhas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Adipose tissue color</b>:<br><br>Unilocular, from diet pigment dissolved in the lipid: {{c1::carotenes}}<br>Multilocular, from heme proteins of its many mitochondria: {{c1::cytochromes}}</div>",
+   "verso": "Multilocular fat also looks brown because its capillary network is dense<br>The lipid itself is not the pigment",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "epitelioide",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "Fato de detalhe (R-detalhe) sem porque; vale como linha de verso do card multilocular, nao como card de revisao propria. Verso diz nenhum tecido marrom novo, o que choca com o bege.",
+   "padroes": [
+    "foco",
+    "tamanho"
+   ],
+   "resolucao": "aceita: card retirado; a histogênese epitelioide virou linha do verso de multilocular",
+   "revisao_feedback": {
+    "sha256": "9efc28f4da6d4e2f9f673a213e13d5d4122d7fbef5fe15abc6c1717a49271cd0",
+    "clareza": "Contexto (histogenese do adiposo multilocular), agente (celulas mesenquimais), acao (ficar epitelioides e agrupar junto a capilares) e alvo (o tipo de glandula a que lembram).",
+    "lacunas": [
+     {
+      "resposta": "endocrine",
+      "pista": "gland in cords",
+      "alternativa": "exocrine",
+      "porque_nao": "Exocrine glands also form cords, but the cells cluster around capillaries and release into the blood, which is the reason the lesson compares them to an endocrine gland."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "epithelioid",
+       "funcao": "Marca a forma que as celulas assumem antes de guardar gordura (epitelioide), nucleo da comparacao com a glandula."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Retirar o card. Linha para o verso do card multilocular: In development, its cells first cluster as epithelioid cords around capillaries, like a cordonal endocrine gland",
+   "conferencia_pos": "aplicado ok: card retirado e a linha foi para o verso de multilocular"
+  },
+  {
+   "key": "id-misto",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "Verso erra: a figura 6.5 do Junqueira mostra tecido multilocular puro so no pescoco e nos flancos; a regiao interescapular e mista. Corrigir e acrescentar o nome brown. Candidato a leech (par c/ id-marrom).",
+   "padroes": [
+    "precisao",
+    "verso"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "27312ff819d98e18535fdefdda83815d975e6cce578cc8178f56f5fb757e33e5",
+    "clareza": "Leitura de figura em mosaico com criterios visiveis (celulas claras grandes ao lado de espumosas com nucleo central) e alvo claro (as espumosas).",
+    "lacunas": [
+     {
+      "resposta": "multilocular",
+      "pista": "smaller foamy cells with central nuclei, which are",
+      "alternativa": "brown",
+      "porque_nao": "Brown adipocytes is the exam wording for the same cells and the verso pairs the two names, so it is the same answer."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "large clear",
+       "funcao": "Marca as celulas claras grandes como referencia do tecido branco para ancorar a comparacao."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Multilocular is the brown fat, with central nuclei and many small droplets, here next to white unilocular cells<br>In the newborn, pure brown fat is limited to a few sites, such as the neck, and elsewhere it is mixed with unilocular tissue",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "recem-nascido",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica por que o recem-nascido depende do marrom (nao treme ainda) e onde fica; lacuna unica (brown vs multilocular distinguidos pelo termo fisiologico X fat). A legenda da figura tem erro de grafia da fonte (muntilocular) e a frase tem 28 palavras: ajuste opcional.",
+   "padroes": [],
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "755e4918beb8882e79dca1525f3eb4e2a9243b18fee3309b4d1e8c29943a47ac",
+    "clareza": "Contexto (recem-nascido), agente (gordura marrom), acao (gerar calor sem tremor) e alvo (o tipo de gordura), com os depositos localizados.",
+    "lacunas": [
+     {
+      "resposta": "brown",
+      "pista": "so they rely on",
+      "alternativa": "multilocular",
+      "porque_nao": "Multilocular fat is the histological name, but the sentence says rely on ___ fat, which pairs with the pigment name brown in the aula; the alternative is a near synonym that a reader may give."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "shivering",
+       "funcao": "Marca o mecanismo termico ausente (tremor), que contrasta com a dependencia do marrom e leva ao nome."
+      }
+     ],
+     "Extra": []
+    }
+   }
+  },
+  {
+   "key": "inervacao-simpatica",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Verso afirma respond to cold within minutes, o que nenhuma fonte diz; trocar por quickly. Contraste valido, resposta unica.",
+   "padroes": [
+    "precisao"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "8f35aae191c95d19df8bcbdd398367549f97502bc2c8b0094ce653831354f003",
+    "clareza": "Contexto (inervacao do adiposo), agente (terminacoes simpaticas), acao (alcancar as celulas ou so os vasos) e alvo (o ponto de contato no unilocular), claros.",
+    "lacunas": [
+     {
+      "resposta": "vessels",
+      "pista": "they end mostly on the",
+      "alternativa": "stroma",
+      "porque_nao": "Stroma is the connective tissue around the cells, but the source specifies the walls of blood vessels, so stroma is not the term asked."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sympathetic",
+       "funcao": "Marca o agente do contraste (terminacoes simpaticas), comum aos dois tipos de adiposo e portanto ponto de partida da comparacao."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Direct innervation lets brown fat respond to cold quickly",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "ucp1-calor",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Sigla UCP-1 e ATP sem nome por extenso; figura traz o rotulo Collins Figure 1 (credito dentro da imagem), cortar. Lacuna heat e facil mas o card explica a cadeia (prótons voltam sem ATP sintase).",
+   "padroes": [
+    "contexto-sigla",
+    "imagem"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado em parte: texto e verso ok, mas a figura ainda mostra um fragmento cortado de Collins Figure 1 na borda superior; cortar mais cerca de 12 px do topo",
+   "revisao_feedback": {
+    "sha256": "4db1d5fe0685205f325c737b4a4a868fc435815c6f130b235e70692e8141dca3",
+    "clareza": "Contexto (gordura marrom), agente (UCP-1), acao (devolver prótons a matriz sem passar pela ATP sintase) e alvo (calor no lugar de ATP), com o mecanismo todo na frase.",
+    "lacunas": [
+     {
+      "resposta": "heat",
+      "pista": "instead of ATP",
+      "alternativa": "light",
+      "porque_nao": "Light is not released by oxidation of fatty acids in this setting and the sentence says energy dissipated by proton flow, so heat is the only valid product."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "UCP-1",
+       "funcao": "Marca a proteina que desvia o gradiente; e o agente que une o mecanismo ao resultado cobrado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "UCP-1 = uncoupling protein 1, also called thermogenin<br>The dense capillaries carry the warmed blood to the whole body<br><img src=\"hi03-ucp1.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "conferencia_pos": "aplicado em parte: texto e verso ok, mas a figura ainda mostra um fragmento cortado de Collins Figure 1 na borda superior; cortar mais cerca de 12 px do topo"
+  },
+  {
+   "key": "hibernacao",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Escrita estranha: and their thermal images show that ... ambiguo. Lateral (morcego), manter so se o prof cobra; reescrever em ordem natural, deixando a termografia na figura.",
+   "padroes": [
+    "escrita",
+    "foco"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "6f8c8bd55744df62abd584ce2398d94c165c26cdf86d967f9756b85e8ab2a11c",
+    "clareza": "Contexto (despertar da hibernacao), agente (estimulo simpatico), acao (liberar calor e aquecer o sangue) e alvo (o tipo de gordura).",
+    "lacunas": [
+     {
+      "resposta": "brown",
+      "pista": "sympathetic stimulation of",
+      "alternativa": "multilocular",
+      "porque_nao": "Multilocular fat is the histological name of the same tissue, so it is the same answer in other words, although brown is the term of the aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hibernation",
+       "funcao": "Marca o contexto biologico (hibernacao) que situa o fato."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "On waking from <b>hibernation</b>, sympathetic stimulation of {{c1::brown}} fat releases heat that warms the blood sent to other organs",
+   "verso": "The interscapular depot glows on the thermography<br><img src=\"hi03-termografia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "marrom-adulto",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Descritivo: so afirma resultados do PET, sem o porque. Trazer a causa (frio -> noradrenalina simpatica -> termogenese) e levar a obesidade e o peso/glicemia (Liao p. 90) ao verso. Sigla PET sem nome.",
+   "padroes": [
+    "nao-ensina",
+    "contexto-sigla"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "67425977fea8b9f20dec42339e6b6fe0df9f6cef5ffc9b807e0243825aa3df3f",
+    "clareza": "Contexto (PET em adultos), agente (frio), acao (ativar a gordura marrom via noradrenalina simpatica) e alvo (o estimulo), com o porque na frase.",
+    "lacunas": [
+     {
+      "resposta": "cold",
+      "pista": "switched on by",
+      "alternativa": "exercise",
+      "porque_nao": "Exercise induces browning of white fat rather than switching on classical brown fat, and the phrase through sympathetic norepinephrine fits cold."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "in adults",
+       "funcao": "Destaca in adults, que opoe o achado a ideia de que a gordura marrom so existe no recem-nascido."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "PET scans show <b>active brown fat in adults</b>, switched on by {{c1::cold}} through sympathetic norepinephrine",
+   "verso": "It was once thought to work only in the first months of life<br>Activity is lower in obesity, and it helps control weight and blood glucose<br>PET = positron emission tomography",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "irisina-bege",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Verso fala em the book, meta-referencia que nao se sustenta meses depois, e traz o conflito sem nomear a fonte. UCP-1 sem nome por extenso. Figura densa (varios paineis e texto).",
+   "padroes": [
+    "verso",
+    "contexto-sigla",
+    "imagem"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "37a88c65f9b9a855bfd689cbd1389f4be4b11003f2b0f3d17451e05fdd880357",
+    "clareza": "Contexto (exercicio e adiposo branco), agente (musculo que libera irisina), acao (induzir UCP-1 e aspecto de marrom) e alvo (a miocina).",
+    "lacunas": [
+     {
+      "resposta": "irisin",
+      "pista": "Exercising muscle releases",
+      "alternativa": "myokine",
+      "porque_nao": "Myokine is the class and irisin the one named in the aula and monitoria, so myokine is too broad to count as the answer."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Exercising muscle",
+       "funcao": "Marca a fonte do estimulo (musculo em exercicio), que conduz ao nome da miocina."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Junqueira states that one fat type does not turn into the other, and the beige finding is more recent<br>UCP-1 = uncoupling protein 1<br><img src=\"hi03-irisina.png\" style=\"width:100%;max-width:850px;height:auto\">",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "myf5",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "Sigla Myf5 sem nome (explicar no verso para nao entregar muscle pelo radical). Armadilha da prova: a afirmativa branco de celulas mesenquimais e marrom nao e falsa porque ambos vem de celulas mesenquimais; dizer no verso.",
+   "padroes": [
+    "contexto-sigla",
+    "precisao"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "a74abf84257187f8409ea64b3b072c8afc39cd5f83c268ff6b0bd8aeb38a86fa",
+    "clareza": "Contexto (linhagem dos adipocitos), agente (celulas-tronco Myf5-positivas), acao (originar o marrom) e alvo (o tecido que compartilha a origem).",
+    "lacunas": [
+     {
+      "resposta": "muscle",
+      "pista": "shared with skeletal",
+      "alternativa": "bone",
+      "porque_nao": "Bone does not share this lineage with brown fat and the front names Myf5 and skeletal, so only muscle is correct."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Brown adipocytes",
+       "funcao": "Marca o tipo de celula-filha (adipocitos marrons), ponto de partida da pergunta de qual tecido se parece com ele."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "",
+   "verso": "Myf5 = myogenic factor 5<br>Both fat types come from mesenchymal stem cells, so the exam statement that brown does not is false<br>PRDM16 and PGC-1α drive the brown program, PPARγ and C/EBP the white one",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "ak1475966765801",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "profundidade": "",
+   "padroes": [
+    "foco",
+    "verso"
+   ],
+   "problema": "AnKing original (preservar). A c2 pede apolipoproteina C-II, que a varredura marcou como fora em dois outros HY por a aula nao citar; incoerencia. Verso so tem figura (lint verso vazio) e a figura se repete em 2 notas. Opcao: suspender a c2 ou aceitar com motivo.",
+   "frente": "",
+   "verso": "",
+   "resolucao": "mantido: o card AnKing conserva as duas lacunas originais (a c2 de apoC-II fica como detalhe rosa); só o negrito saiu de dentro das lacunas",
+   "conferencia_pos": "nao aplicado: AnKing original preservado, ainda com c2 apolipoproteina C-II; decidir suspender a c2 ou aceitar com motivo"
+  },
+  {
+   "key": "kh-marrom",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "profundidade": "",
+   "padroes": [
+    "imagem"
+   ],
+   "problema": "IO do Kenhub: o realce cobre uma faixa de tecido acima do rim fetal em baixo aumento; nenhuma celula multilocular e reconhecivel, entao a figura nao ensina o aspecto. Trocar por corte de gordura marrom em maior aumento, se houver, com a mesma legenda de verso.",
+   "frente": "",
+   "verso": "Multilocular cells generate heat via <b>thermogenin</b> in newborns",
+   "resolucao": "mantido: IO original do Kenhub preservado (figura e máscaras conferidas nos dois lados)",
+   "conferencia_pos": "nao aplicado: IO igual; a figura segue em baixo aumento sem celula reconhecivel"
+  },
+  {
+   "key": "kh-adipocito",
+   "veredito": "corrigir",
+   "gravidade": "leve",
+   "profundidade": "",
+   "padroes": [
+    "imagem"
+   ],
+   "problema": "IO do Kenhub: o realce cobre um aglomerado de adipocitos em baixo aumento, nao um adipocito; o verso fala de nucleo em anel de sinete, que nao se ve. Aceitavel como IO de aula, mas fraco para o verso.",
+   "frente": "",
+   "verso": "Single lipid droplet pushes nucleus to periphery: <b>signet-ring</b> appearance",
+   "resolucao": "mantido: IO original do Kenhub preservado; o comentário é do Kenhub e não foi reescrito",
+   "conferencia_pos": "nao aplicado: IO igual; aceito como IO de aula, fraco no verso"
+  },
+  {
+   "key": "peso-corporal",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "problema": "Fato numerico (T5) com porque no verso, aceitavel; o negrito esta em men, que nao e a resposta, e deveria ir para women.",
+   "padroes": [
+    "negrito"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "bd501c105414177e2e514869c4a13bbe96771c866a75567004c72764979ce17e",
+    "clareza": "Contexto (peso normal), agente (tecido adiposo), acao (representar fracao do peso) e alvo (a faixa em mulheres), com o contraste com os homens visivel.",
+    "lacunas": [
+     {
+      "resposta": "20 to 25",
+      "pista": "adipose tissue is about",
+      "alternativa": "25 to 30",
+      "porque_nao": "A wrong range is a wrong answer, not another valid one: the visible male range 15 to 20% fixes the comparison and the source gives 20 to 25."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "women",
+       "funcao": "Marca women, o grupo cuja faixa e a lacuna, direcionando o olhar para o lado que o aluno deve lembrar."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "In people of normal weight, adipose tissue is about {{c1::20 to 25}}% of body weight in <b>women</b>, against 15 to 20% in men",
+   "verso": "The difference follows the sex-hormone control of where fat is deposited",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "adipocinas-sistemica",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "A primeira lacuna (muscle) admite adipose tissue (tambem capta menos glicose na resistencia); prefixo Beyond the fat itself resolve. Sem figura embora a lamina 42 seja um esquema: usar recorte inferior.",
+   "padroes": [
+    "lacuna-ruim",
+    "imagem"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "a1808d5d892dfa5b4c365bc38a51b0050f8a205a7ce2cb76fcb4fcea032010fb",
+    "clareza": "Contexto (obesidade), agente (adipocinas alteradas), acao (reduzir captacao no musculo e aumentar producao no figado) e alvo (os dois orgaos), com o prefixo que exclui o proprio adiposo.",
+    "lacunas": [
+     {
+      "resposta": "muscle",
+      "pista": "Beyond the fat itself",
+      "alternativa": "adipose tissue",
+      "porque_nao": "The phrase Beyond the fat itself excludes adipose tissue from the first blank, so it no longer fits."
+     },
+     {
+      "resposta": "liver",
+      "pista": "raise glucose output from the",
+      "alternativa": "kidney",
+      "porque_nao": "The kidney also makes glucose but the slide and lesson name the liver with glycogenolysis and gluconeogenesis, so kidney does not match."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "insulin resistance",
+       "funcao": "Marca insulin resistance, a consequencia final da cascata, nao as lacunas; fecha a frase sem entregar muscle nem liver."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "Beyond the fat itself, altered adipokines lower glucose uptake in {{c1::muscle}} and raise glucose output from the {{c1::liver}}, so <b>insulin resistance</b> becomes systemic",
+   "verso": "Adiponectin falls while leptin, TNF-α and IL-6 rise<br>TNF-α = tumor necrosis factor α, IL-6 = interleukin 6<br>Figura: recorte inferior da lâmina 42, sem o texto da lâmina",
+   "conferencia_pos": "aplicado ok"
+  },
+  {
+   "key": "termogenese-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Resposta visivel: o titulo diz thermogenesis (thermo = calor), logo heat sai pelo radical; oxidized e verbo que a frase completa; e heat repete a lacuna de ucp1-calor. Mover as lacunas para nomes (norepinephrine, mitochondria, UCP-1).",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "resolucao": "aceita: frente e verso do parecer aplicados (revisao-aplicada.json) e reanalisados por lacuna e negrito; aplicado ok",
+   "revisao_feedback": {
+    "sha256": "e62cd2f64f0578a2bfd97e408db7e2f4e0623b8c0725433c5b2537fd4f714ba0",
+    "clareza": "O titulo diz o eixo e a ordem; as tres linhas curtas trazem a cadeia com lacuna em nomes (neurotransmissor, organela, proteina).",
+    "lacunas": [
+     {
+      "resposta": "norepinephrine",
+      "pista": "Endings on the cells release:",
+      "alternativa": "epinephrine",
+      "porque_nao": "Epinephrine comes from the adrenal medulla, not from nerve endings on the cells, so the line points to norepinephrine."
+     },
+     {
+      "resposta": "mitochondria",
+      "pista": "Fatty acids burn in:",
+      "alternativa": "peroxisomes",
+      "porque_nao": "Peroxisomes also shorten fatty acids but heat-producing oxidation of this lesson happens in mitochondria, so only mitochondria fits."
+     },
+     {
+      "resposta": "UCP-1",
+      "pista": "Proton leak turns energy into heat:",
+      "alternativa": "thermogenin",
+      "porque_nao": "Thermogenin is the other name of UCP-1 given in the verso, so it is the same answer."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Nonshivering thermogenesis",
+       "funcao": "Marca o titulo do organizador (termogenese sem tremor), que fixa o eixo e a ordem."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "grave",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Nonshivering thermogenesis</b> in brown fat, in order:<br><br>Sympathetic endings on the cells release: {{c1::norepinephrine}}<br>Freed fatty acids are oxidized inside: {{c1::mitochondria}}<br>A proton leak makes the energy leave as heat instead of ATP: {{c1::UCP-1}}</div>",
+   "verso": "The dense capillary network then carries the heat to the body<br>UCP-1 = uncoupling protein 1, also called thermogenin",
+   "conferencia_pos": "aplicado ok"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "funcoes-mecanicas-org",
+   "posicao": 1,
+   "criterio": "composta",
+   "organizador_que_absorve": "o proprio organizador reescrito com a lacuna no lugar (under the skin / palms and soles / around the viscera)",
+   "resolucao": ""
+  },
+  {
+   "key": "id-misto",
+   "posicao": 2,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "classificacao-org (acrescentar a linha de posicao do nucleo: achatado na borda x central) e linha de verso em id-marrom",
+   "resolucao": ""
+  },
+  {
+   "key": "cor-parda",
+   "posicao": 3,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "organizador de cor: unilocular carotenos, multilocular citocromos",
+   "resolucao": ""
+  },
+  {
+   "key": "mobilizacao-ordem",
+   "posicao": 4,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "verso de funcoes-mecanicas-org (coxins sao poupados por serem mecanicos)",
+   "resolucao": ""
+  },
+  {
+   "key": "macrofagos-m1",
+   "posicao": 5,
+   "criterio": "familia",
+   "organizador_que_absorve": "M2 (magro) x M1 (obeso) como duas linhas de um organizador de 2 lacunas, com o card avulso mantido",
+   "resolucao": ""
+  },
+  {
+   "key": "hipertrofica-hiperplasica",
+   "posicao": 6,
+   "criterio": "composta",
+   "organizador_que_absorve": "dois cards c1/c2 ou uma linha por faixa etaria em organizador de 2 lacunas",
+   "resolucao": ""
+  },
+  {
+   "key": "hibernacao",
+   "posicao": 7,
+   "criterio": "familia",
+   "organizador_que_absorve": "classificacao-org (brown x multilocular x pardo: uma tabela de nomes) ou verso de ucp1-calor; brown aparece como lacuna em 3 cards",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 33,
+  "cards_com_figura": 19
+ },
+ "plan_hash_final": "84eb03a961cba493",
+ "segunda_passada": {
+  "execucao": "2026-11-19 17:30 rev2-hi03-ab2e7e",
+  "plan_hash": "ab2e7ed495854a14"
+ },
+ "pos_instalacao": [
+  {
+   "em": "2026-11-19",
+   "o_que": "conferência independente de formatação final: 8 ajustes aplicados por nebli.corrige e reconferidos (35/35); análise de lacuna e negrito refeita nos 7 cards de texto alterado"
+  }
+ ]
+}

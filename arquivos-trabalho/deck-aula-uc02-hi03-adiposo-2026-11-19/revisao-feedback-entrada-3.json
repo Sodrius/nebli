@@ -1,0 +1,32 @@
+{
+ "cards": {
+  "peso-corporal": {
+   "campos": {
+    "Text": "In people of normal weight, adipose tissue is about {{c1::20 to 25}}% of body weight in <b>women</b>, against 15 to 20% in men",
+    "Extra": "The difference follows the sex-hormone control of where fat is deposited"
+   },
+   "sha256": "bd501c105414177e2e514869c4a13bbe96771c866a75567004c72764979ce17e"
+  },
+  "funcoes-sistemicas-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> beyond energy storage and mechanics:<br><br>Sexual dimorphism of fat deposits: {{c1::body shaping}}<br>Secretes leptin and growth factors: {{c1::endocrine}} organ</div>",
+    "Extra": "Its cytokines also make it an immune organ"
+   },
+   "sha256": "ddbc8589ed032e4be203d12645ade7a4ddd2b6bec11d7c548639cbbd5db159a3"
+  },
+  "adipocinas-sistemica": {
+   "campos": {
+    "Text": "Beyond the fat itself, altered adipokines lower glucose uptake in {{c1::muscle}} and raise glucose output from the {{c1::liver}}, so <b>insulin resistance</b> becomes systemic",
+    "Extra": "Adiponectin falls while leptin, TNF-α and IL-6 rise<br>TNF-α = tumor necrosis factor α, IL-6 = interleukin 6"
+   },
+   "sha256": "a1808d5d892dfa5b4c365bc38a51b0050f8a205a7ce2cb76fcb4fcea032010fb"
+  },
+  "termogenese-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Nonshivering thermogenesis</b> in brown fat, in order:<br><br>Sympathetic endings on the cells release: {{c1::norepinephrine}}<br>Freed fatty acids are oxidized inside: {{c1::mitochondria}}<br>A proton leak makes the energy leave as heat instead of ATP: {{c1::UCP-1}}</div>",
+    "Extra": "The dense capillary network then carries the heat to the body<br>UCP-1 = uncoupling protein 1, also called thermogenin"
+   },
+   "sha256": "df603218880b86cda19888eea00f9243bad75a7dcc7b8d09c92ef26b6a8d4e98"
+  }
+ }
+}

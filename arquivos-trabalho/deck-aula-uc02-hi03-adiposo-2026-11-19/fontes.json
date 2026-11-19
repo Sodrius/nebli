@@ -1,0 +1,634 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "05",
+  "slug": "uc02-histologia-adiposo"
+ },
+ "gerado_em": "2026-11-19 14:18",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/05 - Tecido adiposo",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 05 - Tecido Adiposo",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: uc02-histologia-adiposo)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/05 - Tecido adiposo/Tecido adiposo - Etapas 1 a 3 - FO.pdf",
+   "tamanho": 34402896,
+   "local": "fontes/aula/Tecido adiposo - Etapas 1 a 3 - FO.pdf",
+   "texto": "fontes/aula/Tecido adiposo - Etapas 1 a 3 - FO.txt",
+   "paginas": 43,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3): confirma, nunca origina card (MEMORY §3); lido inteiro e conferido contra slide e Junqueira",
+   "caracteres": 84549
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/05 - Tecido adiposo/Tecido adiposo - slides - FO.pdf",
+   "tamanho": 3585617,
+   "local": "fontes/aula/Tecido adiposo - slides - FO.pdf",
+   "texto": "fontes/aula/Tecido adiposo - slides - FO.txt",
+   "paginas": 58,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 13398,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "resumo P1: a busca por adiposo, unilocular, multilocular, termogenina e leptina não achou o tema (adiposo cai na P2)",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "prova P1: sem questão de adiposo na busca",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de anatomia: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "prova de bioquímica: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia 2023: sem questão de adiposo na busca",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de anatomia: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "prova de anatomia: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P3: sem adiposo na busca: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "prova de anatomia: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4: sem adiposo na busca: prova de outra matéria da UC02, sem tecido adiposo",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: sem adiposo na busca",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 05 - Tecido Adiposo/Tecido Adiposo.pdf",
+   "tamanho": 3771459,
+   "local": "fontes/aula/Tecido Adiposo.pdf",
+   "texto": "fontes/aula/Tecido Adiposo.txt",
+   "paginas": 58,
+   "estado": "descartado",
+   "motivo": "cópia das mesmas 58 lâminas da pasta pessoal (F2, mesmo texto e mesmas páginas)",
+   "caracteres": 13398
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 23499
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (circulatório)",
+   "caracteres": 16970
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (conjuntivo)",
+   "caracteres": 21371
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (linfático)",
+   "caracteres": 17507
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (músculo)",
+   "caracteres": 6001
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (nervoso)",
+   "caracteres": 17571
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outra aula (sangue)",
+   "caracteres": 5553
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (circulatório)"
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "questões de outra aula (diferenciação celular)",
+   "caracteres": 10379
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "questões de outra aula (células do sangue)",
+   "caracteres": 3307
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (sangue)",
+   "caracteres": 6618
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (cartilagem e osso)",
+   "caracteres": 2825
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (epitélio)"
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 2310
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (conjuntivo)",
+   "caracteres": 4634
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (epitélio glandular)"
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (cardiovascular)"
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (linfático)"
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "simulado de outra aula (nervoso)",
+   "caracteres": 1172
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": ""
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Kierszenbaum: o Junqueira, primeira bibliografia da aula, cobre o conteúdo; não lido"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Ross: o Junqueira, primeira bibliografia da aula, cobre o conteúdo; não lido"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "adipos",
+   "unilocular",
+   "multilocular",
+   "termogenina",
+   "leptina",
+   "lipase",
+   "UCP",
+   "gordura parda"
+  ],
+  "achados": [
+   {
+    "arquivo": "F5",
+    "pagina": "15",
+    "termos": [
+     "adipos"
+    ],
+    "trecho": "ntes tipos de célula. Diferencia-se dos demais tipos de tecidos (epitelial, cartilaginoso e adiposo), esses constituídos principalmente por células; • De maneira simplificada, a MEC é constituída de proteínas fibrosas e um complexo de macro"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "23",
+    "termos": [
+     "adipos",
+     "unilocular",
+     "multilocular"
+    ],
+    "trecho": "ados e ossos. Os ligamentos também são exemplos, mas conectam ossos. Aula 7 – Tecido Adiposo 1. Considerações iniciais • Tipo especial de tecido conjuntivo, em que o parênquima é composto por adipócitos. Tais unidades funcionais podem ser e"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "24",
+    "termos": [
+     "adipos",
+     "unilocular",
+     "multilocular",
+     "leptina",
+     "lipase"
+    ],
+    "trecho": ". A gotícula de gordura pode ser removida por solventes orgânicos; • Em meio ao tecido adiposo unilocular podem ser encontrados septos de tecido conjuntivo vascularizados e inervados. Desses septos partem fibras de colágeno tipo III, respon"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "25",
+    "termos": [
+     "adipos",
+     "multilocular",
+     "termogenina",
+     "UCP"
+    ],
+    "trecho": "e adquirido pelas células mesenquimais antes do início do acúmulo de gordura. A célula adiposa multilocular assemelha-se à uma glândula endócrina cordonal. "
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "1",
+    "termos": [
+     "adipos"
+    ],
+    "trecho": "morfa. Esta última é constituída principalmente por água, proteoglicanos, e Sobre o tecido adiposo assinale a afirmação correta: Q Você deve selecionar pelo menos 1 opção. O Éum tecido conjuntivo especializado que não é importante na homeos"
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "5",
+    "termos": [
+     "adipos"
+    ],
+    "trecho": "importante para o o termogenese adaptativa. Em B vemos um tecido importante para o o termogenese adaptativa. Em A é mostrado um tecido adiposo 2 a) a) branco e em B tecido adiposo marrom. Em A é mostrado um tecido adiposo marrom e em B um t"
+   }
+  ],
+  "em": "2026-11-19 14:18"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "Capítulo 6, Tecido Adiposo (pdf 140-144)"
+ }
+}

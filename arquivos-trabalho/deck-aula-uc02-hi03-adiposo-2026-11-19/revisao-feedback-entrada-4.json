@@ -1,0 +1,53 @@
+{
+ "cards": {
+  "poliedrico": {
+   "campos": {
+    "Text": "Isolated unilocular adipocytes are spherical, but in the tissue mutual <b>compression</b> makes them {{c1::polyhedral}}",
+    "Extra": "Each cell is 50 to 150 µm across, many times a red blood cell"
+   },
+   "sha256": "443cf88b2abbfcee2b7ebb1e4326280738c1fa39e94ed6bfe99ac13d33a31761"
+  },
+  "lpl-capilar": {
+   "campos": {
+    "Text": "The adipocyte makes {{c1::lipoprotein lipase}} but exports it to the endothelial cells lining the <b>capillary</b>, so lipoproteins are split in the blood",
+    "Extra": "Only fatty acids and glycerol enter the cell, where they are re-esterified into triglyceride"
+   },
+   "sha256": "daedd8e343c4d68c3bf0f3f3fd90b747b29e2d0e85c93041b1eb384ead8a1a48"
+  },
+  "paniculo-hormonios": {
+   "campos": {
+    "Text": "In the newborn the subcutaneous fat layer, the <b>panniculus adiposus</b>, has uniform thickness, but in adults sex hormones and hormones of the adrenal {{c1::cortex}} decide where fat grows",
+    "Extra": "Visceral fat dominates in men, subcutaneous fat of hips and thighs in women<br>The adrenal cortex hormones involved are the glucocorticoids, such as cortisol"
+   },
+   "sha256": "33d12f3e3e615e78ebf4dc44c7d0f35acc9dd561c1e4c661bfafc8e65fd0bfa7"
+  },
+  "funcoes-sistemicas-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> beyond energy storage and mechanics:<br><br>Defines male and female body shape: {{c1::fat distribution}}<br>Secretes leptin and growth factors: {{c1::endocrine}} organ</div>",
+    "Extra": "Its cytokines also make it an immune organ"
+   },
+   "sha256": "66779b0ca754bac9af20e072e4717c6088ca5190a0763c70a901d8f5d75acd60"
+  },
+  "id-misto": {
+   "campos": {
+    "Text": "In this field, <b>large clear</b> cells sit beside <u>smaller foamy cells</u> with central nuclei, which are {{c1::multilocular}} adipocytes<br><img src=\"hi03-id-misto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Multilocular is the brown fat, here beside white unilocular cells<br>In the newborn, brown fat is pure only in a few sites and mixed elsewhere"
+   },
+   "sha256": "27312ff819d98e18535fdefdda83815d975e6cce578cc8178f56f5fb757e33e5"
+  },
+  "termogenese-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Nonshivering thermogenesis</b> in brown fat, in order:<br><br>Endings on the cells release: {{c1::norepinephrine}}<br>Fatty acids burn in: {{c1::mitochondria}}<br>Proton leak turns energy into heat: {{c1::UCP-1}}</div>",
+    "Extra": "The dense capillary network then carries the heat to the body<br>UCP-1 = uncoupling protein 1, also called thermogenin"
+   },
+   "sha256": "e62cd2f64f0578a2bfd97e408db7e2f4e0623b8c0725433c5b2537fd4f714ba0"
+  },
+  "irisina-bege": {
+   "campos": {
+    "Text": "<b>Exercising muscle</b> releases {{c1::irisin}}, which makes white adipocytes express UCP-1 and look like brown ones, forming beige fat",
+    "Extra": "Junqueira states that one fat type does not turn into the other, and the beige finding is more recent<br>UCP-1 = uncoupling protein 1"
+   },
+   "sha256": "37a88c65f9b9a855bfd689cbd1389f4be4b11003f2b0f3d17451e05fdd880357"
+  }
+ }
+}

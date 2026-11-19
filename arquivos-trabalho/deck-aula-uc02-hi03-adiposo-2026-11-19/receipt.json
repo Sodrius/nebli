@@ -1,0 +1,444 @@
+{
+ "run_id": "uc02-hi03-20261119a",
+ "selection_hash": "8d8afd539e037baf",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Histologia::03 Tecido adiposo",
+ "notes": [
+  {
+   "key": "especializado",
+   "nid": 1795120377100,
+   "cards": {
+    "1795120377100": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "lipoblasto",
+   "nid": 1795120377353,
+   "cards": {
+    "1795120377354": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "classificacao-org",
+   "nid": 1795120377600,
+   "cards": {
+    "1795120377600": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "kh-branco",
+   "nid": 1795120377850,
+   "cards": {
+    "1795120377850": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-adipocito",
+   "nid": 1795120378102,
+   "cards": {
+    "1795120378102": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "poliedrico",
+   "nid": 1795120378347,
+   "cards": {
+    "1795120378347": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "sem-membrana",
+   "nid": 1795120378671,
+   "cards": {
+    "1795120378671": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "id-branco",
+   "nid": 1795120378923,
+   "cards": {
+    "1795120378923": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "solventes",
+   "nid": 1795120379176,
+   "cards": {
+    "1795120379177": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "vascularizacao",
+   "nid": 1795120379432,
+   "cards": {
+    "1795120379432": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "lamina-septos",
+   "nid": 1795120379678,
+   "cards": {
+    "1795120379678": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "reserva-sem-agua",
+   "nid": 1795120379926,
+   "cards": {
+    "1795120379926": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1475966763156",
+   "nid": 1795120380179,
+   "cards": {
+    "1795120380180": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "lpl-capilar",
+   "nid": 1795120380429,
+   "cards": {
+    "1795120380429": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "origens-tag-org",
+   "nid": 1795120380743,
+   "cards": {
+    "1795120380743": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ak1475966765801",
+   "nid": 1795120381009,
+   "cards": {
+    "1795120381009": {
+     "ord": 0,
+     "flag": 3
+    },
+    "1795120381010": {
+     "ord": 1,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "norepinefrina-lipolise",
+   "nid": 1795120381350,
+   "cards": {
+    "1795120381350": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "paniculo-hormonios",
+   "nid": 1795120381602,
+   "cards": {
+    "1795120381602": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "peso-corporal",
+   "nid": 1795120381855,
+   "cards": {
+    "1795120381855": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "subcutaneo-visceral",
+   "nid": 1795120382103,
+   "cards": {
+    "1795120382103": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "mobilizacao-ordem",
+   "nid": 1795120382350,
+   "cards": {
+    "1795120382350": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "leptina-proporcional",
+   "nid": 1795120382678,
+   "cards": {
+    "1795120382678": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "funcoes-mecanicas-org",
+   "nid": 1795120382951,
+   "cards": {
+    "1795120382951": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "funcoes-sistemicas-org",
+   "nid": 1795120383200,
+   "cards": {
+    "1795120383201": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "hipertrofica-hiperplasica",
+   "nid": 1795120383450,
+   "cards": {
+    "1795120383450": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "macrofagos-m1",
+   "nid": 1795120383700,
+   "cards": {
+    "1795120383700": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "adipocinas-sistemica",
+   "nid": 1795120383948,
+   "cards": {
+    "1795120383948": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "multilocular",
+   "nid": 1795120384199,
+   "cards": {
+    "1795120384199": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "id-marrom",
+   "nid": 1795120384448,
+   "cards": {
+    "1795120384448": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "cor-parda",
+   "nid": 1795120384772,
+   "cards": {
+    "1795120384773": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "id-misto",
+   "nid": 1795120385025,
+   "cards": {
+    "1795120385025": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "kh-marrom",
+   "nid": 1795120385272,
+   "cards": {
+    "1795120385272": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "recem-nascido",
+   "nid": 1795120385526,
+   "cards": {
+    "1795120385526": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "inervacao-simpatica",
+   "nid": 1795120385773,
+   "cards": {
+    "1795120385773": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "termogenese-org",
+   "nid": 1795120386024,
+   "cards": {
+    "1795120386025": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "ucp1-calor",
+   "nid": 1795120386277,
+   "cards": {
+    "1795120386277": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "hibernacao",
+   "nid": 1795120386526,
+   "cards": {
+    "1795120386526": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "marrom-adulto",
+   "nid": 1795120386848,
+   "cards": {
+    "1795120386848": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "irisina-bege",
+   "nid": 1795120387101,
+   "cards": {
+    "1795120387101": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "myf5",
+   "nid": 1795120387352,
+   "cards": {
+    "1795120387352": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  }
+ ],
+ "puxados_para_reavaliar": [
+  1794828452294
+ ],
+ "cards_tag_aula": 64,
+ "cards_new_lesson": 41,
+ "expected": 41,
+ "green": 19,
+ "blue": 18,
+ "pink": 4,
+ "compartilhados_tag": [
+  1795108620379,
+  1794896366007,
+  1794896363163,
+  1791054011372,
+  1791729320214,
+  1791729320636,
+  1791647349946,
+  1791647350071,
+  1791647350296,
+  1791729321012,
+  1791647350421,
+  1794828452294,
+  1792241678272,
+  1792241680348,
+  1794791971444,
+  1791593465568,
+  1791647352594,
+  1794547303708,
+  1794547306107
+ ],
+ "problems": [],
+ "at": "2026-11-19T20:33:18.268866+00:00",
+ "reposicao_pedida": 41
+}

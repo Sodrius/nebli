@@ -1,0 +1,16 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "ac84a881b58487ec",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus (subagente revisor-autorais)",
+  "estado": "parcial",
+  "motivo": "Cards julgados todos (38) e deck confrontado com as 58 lâminas (texto inteiro; figuras 7,10,16,25,27,33,42,46,48,50,51,56), Junqueira cap. 6 (pdf 140-144), Monitoria Adiposo p.1-5 e P2 composta 108 (questão de adiposo). Não li diretamente Liao p.82-91, RESUMO_UC02_P2 p.23-25, laminário, simulado VI nem as monitoria p.6-9, que conferi só pelo resumo da lista.json. Não vi os versos das imagens Kenhub e não consultei o Anki para a cobertura AnKing.",
+  "achados": 23,
+  "decisoes": {
+    "aceito": 3,
+    "ajustado": 8,
+    "rejeitado": 11,
+    "adiado": 1
+  },
+  "feedback": {}
+}

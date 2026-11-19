@@ -1,0 +1,257 @@
+{
+ "hash_revisado": "ac84a881b58487ec",
+ "estado": "parcial",
+ "motivo": "Cards julgados todos (38) e deck confrontado com as 58 lâminas (texto inteiro; figuras 7,10,16,25,27,33,42,46,48,50,51,56), Junqueira cap. 6 (pdf 140-144), Monitoria Adiposo p.1-5 e P2 composta 108 (questão de adiposo). Não li diretamente Liao p.82-91, RESUMO_UC02_P2 p.23-25, laminário, simulado VI nem as monitoria p.6-9, que conferi só pelo resumo da lista.json. Não vi os versos das imagens Kenhub e não consultei o Anki para a cobertura AnKing.",
+ "modelo": "claude-opus (subagente revisor-autorais)",
+ "execucao": "2026-11-19T17:19:39-0300 / revisor-mestre-F01-0A480A12",
+ "escopo": "Deck-aula UC02 Histologia 03 Tecido adiposo: 38 cards (33 autorais, 2 AnKing, 3 Kenhub). Julgados alvo, pista, alternativa, mecanismo, destaques, Extra e imagem de cada card, e o deck (fonte → relação → frente, ordem, redundância, organizadores) bloco a bloco B1-B7 da lista.json. Exemplos de feedback F01 (17) usados como primeira leitura de negrito e lacuna.",
+ "fontes_cobertas": [
+  "revisor-mestre-entrada.json (38 cards, 17 exemplos)",
+  "fontes/slides.txt (58 lâminas) e visual/lamina-07,10,16,25,27,33,42,46,48,50,51,56",
+  "lista.json (blocos, itens, lâminas sem conteúdo)",
+  "Junqueira - Histologia, pdf 140-144",
+  "Monitoria - Adiposo (A), p.1-5",
+  "UC02_P2_composta_online_turma108 (questão de adiposo p.1 e figura A×B p.5)",
+  "img/ (15 figuras autorais)",
+  "io/ frentes Kenhub bba5771e, eedc3c40, a33efb11"
+ ],
+ "pendencias": [
+  "Conferir cobertura AnKing (leptina, HSL, termogenina/UCP1, gordura marrom do recém-nascido, GLUT4/insulina no adipócito) antes de manter os autorais correspondentes: requisito anterior à autoria, não verificado (sem acesso ao Anki).",
+  "Liao p.82-91, RESUMO P2 p.23-25, laminário, simulado VI e monitoria p.6-9 não foram lidos diretamente.",
+  "Versos das imagens Kenhub não vistos.",
+  "Em mudança material, conferir o trecho alterado e os vizinhos na versão final (não feito: parecer anterior à aplicação)."
+ ],
+ "achados": [
+  {
+   "dimensao": "correcao factual / prova (conflito com distrator)",
+   "localizador": "myf5",
+   "evidencia": "Frente: 'Brown adipocytes come from <u>Myf5-positive</u> mesodermal stem cells shared with skeletal {{c1::muscle}}, while white adipocytes come from Myf5-negative cells'. P2 composta 108 p.1 traz como ERRADA: 'Células do tecido adiposo branco são originadas de células tronco mesenquimais, o mesmo não ocorre com o adiposo marrom' (também lâmina 58, item 5 = F).",
+   "impacto": "Sem ressalva, o card ensina 'origens diferentes' e empurra o aluno a marcar como verdadeiro o distrator da prova. Nenhum card cobra que os dois tipos vêm de célula mesenquimal (epitelioide só menciona, sem cloze).",
+   "proposta": "Acrescentar no Extra: 'Both lineages are mesenchymal (mesodermal): the exam calls false the claim that brown fat does not come from mesenchymal stem cells; Myf5 only splits the two branches'. Opcional: cloze em 'mesodermal' no lugar de 'muscle'.",
+   "gravidade": "alta",
+   "decisao": "aceito",
+   "motivo": "o Extra de myf5 agora diz que as duas linhagens vêm de célula-tronco mesenquimal e que a afirmação contrária da prova é falsa (mesma correção do revisor único)"
+  },
+  {
+   "dimensao": "lacuna / pista que entrega a resposta",
+   "localizador": "funcoes-sistemicas-org",
+   "evidencia": "'Largest energy store of the body: {{c1::reserve}} / Sex-specific body contours: {{c1::body shaping}} / Leptin, growth factors and cytokines: {{c1::endocrine}} function'. Ocultando, cada linha define a palavra pedida. Lâmina 58, item 4 (F): 'produz hormônios, mas não fatores de crescimento e citocinas'; lâmina 36-37: 'Metabolismo (Endócrina e imunológica)'.",
+   "impacto": "Mesmo padrão dos exemplos rotulados por Davi 'INDUÇÃO RUIM, ACERTO POR CONTEXTO' e 'CARD RUIM' (organizador 'pattern of viral infection depends on'). O ponto de prova (fatores de crescimento e citocinas) está na pista, não no cloze; a função imunológica do slide some.",
+   "proposta": "Reescrever: 'Unilocular fat secretes hormones such as leptin, {{c1::growth factors}} and {{c1::cytokines}}, so it acts as an endocrine and {{c1::immune}} organ'; reserva e modelação passam para o organizador de funções com cloze no mecanismo (ver funcoes-mecanicas-org).",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "reescrito pelo revisor único com as lacunas em reserva, modelação e endócrino e a função imune no verso; a análise de unicidade foi refeita"
+  },
+  {
+   "dimensao": "lacuna / pista que entrega a resposta",
+   "localizador": "funcoes-mecanicas-org",
+   "evidencia": "'Under the skin, conducts heat poorly: {{c1::thermal insulation}} / In palms and soles: {{c1::shock absorption}} / Around organs, holding them in place: {{c1::protection}}'. Com o cloze oculto, 'conducts heat poorly' e 'holding them in place' já dizem a função.",
+   "impacto": "Acerto por contexto, como no exemplo 'INDUÇÃO RUIM'. O porquê (baixa condutividade) está na pista e não é recuperado.",
+   "proposta": "Inverter o que se oculta: 'Thermal insulation: fat conducts heat {{c1::poorly}} under the skin / Shock absorption: pads of {{c1::palms and soles}} / Filling: {{c1::yellow bone marrow}}' (preenchimento hoje só no Extra). Manter 2-3 clozes juntos, como Davi pediu em 'agrupa 2 clozes por card'.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "as lacunas passaram para o lugar (sob a pele, palmas e plantas, em volta das vísceras), o que tira a resposta da pista"
+  },
+  {
+   "dimensao": "lacuna / pista que entrega a resposta",
+   "localizador": "classificacao-org",
+   "evidencia": "'One droplet fills the cell, yellow or white: {{c1::unilocular}} / Many small droplets ...: {{c1::multilocular}}'; título 'by its droplets'. 'One droplet' traduz 'uni-', 'many' traduz 'multi-'.",
+   "impacto": "Resposta entregue pela etimologia; o card não cobra o que distingue (cor, mitocôndrias, núcleo). Padrão do exemplo 'INDUÇÃO RUIM, ACERTO POR CONTEXTO'.",
+   "proposta": "Ocultar os critérios em vez do nome: 'Unilocular (yellow/white): {{c1::one}} droplet, {{c1::flattened peripheral}} nucleus / Multilocular (brown): many droplets, {{c2::central round}} nucleus, many {{c2::mitochondria}}'. Isto também cobre o organizador de comparação que falta (ver deck).",
+   "gravidade": "media",
+   "decisao": "rejeitado",
+   "motivo": "o organizador cobra o nome do tipo, que é o que a prova pede; os critérios entram nos cards de imagem e de morfologia (id-branco, id-marrom, multilocular)"
+  },
+  {
+   "dimensao": "lacuna / alvo menos útil",
+   "localizador": "vascularizacao",
+   "evidencia": "'...has more <b>capillary volume</b> per volume of cytoplasm than muscle because its fat must be {{c1::deposited}} and removed quickly'. Alternativas igualmente válidas: 'stored', 'taken up'. Monitoria Q1 e lista F19p5: o ponto de prova é que o branco é BEM vascularizado (falsa a afirmativa 'pouco vascularizado').",
+   "impacto": "Cobra um verbo intercambiável, não a relação (muito capilar por citoplasma, comparado ao músculo). O Extra 'The monitoria marks ... as false' cita a fonte em vez de explicar.",
+   "proposta": "'For its scant cytoplasm, unilocular fat is {{c1::richly}} vascularized, with more capillary per cytoplasm than {{c1::striated muscle}}, because fat must be deposited and removed quickly'. Extra: 'Lipoproteins are split at the capillary (LPL) and fatty acids leave on albumin, so exchange needs many capillaries'.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "a lacuna saiu do verbo e foi para capillaries, com o porquê (depositar e retirar rápido) visível na frente"
+  },
+  {
+   "dimensao": "lacuna / alvo menos útil + elo ausente",
+   "localizador": "norepinefrina-lipolise",
+   "evidencia": "'In fasting, cold or exercise, {{c1::norepinephrine}} from sympathetic endings raises cyclic AMP ... activates <b>hormone-sensitive lipase</b>'. 'from sympathetic endings' entrega norepinefrina; a enzima (contraste com LPL) está em negrito mas visível. Lâmina 27 e Junqueira p.141: ácidos graxos saem ligados à albumina, glicerol vai ao fígado; nenhum card cobra isso.",
+   "impacto": "Pista sobra; o elo que diferencia a mobilização da deposição (LPL no capilar × HSL intracelular) não é recuperado; destino dos produtos (L27) fica sem frente.",
+   "proposta": "c1 em {{c1::hormone-sensitive lipase}} (manter norepinefrina visível ou c2) e acrescentar: 'fatty acids leave bound to {{c2::albumin}}, glycerol goes to the liver'. Extra explicando: ácido graxo é insolúvel no plasma.",
+   "gravidade": "media",
+   "decisao": "rejeitado",
+   "motivo": "a lipase hormônio-sensível e a albumina já são cobradas pelas cópias NEBLI associadas 1791647349946, 1791647350071 e 1791729321012; o autoral fica com o gatilho nervoso"
+  },
+  {
+   "dimensao": "lacuna / alvo menos útil",
+   "localizador": "ucp1-calor",
+   "evidencia": "'In brown fat <b>UCP-1</b> lets protons return to the matrix without passing through ATP synthase, so oxidizing fatty acids yields {{c1::heat}} instead of ATP'. 'instead of ATP' entrega 'heat'. Lâmina 58 item 10 e P2 cobram a proteína (UCP/termogenina); o nome 'thermogenin' não aparece em nenhum card autoral.",
+   "impacto": "O nome da proteína, alvo de prova, fica sempre visível; o card cobra a palavra mais previsível.",
+   "proposta": "'In brown fat {{c1::UCP-1 (thermogenin)}} lets protons return to the matrix without passing through {{c1::ATP synthase}}, so oxidation yields heat instead of ATP'.",
+   "gravidade": "media",
+   "decisao": "rejeitado",
+   "motivo": "o nome UCP-1/termogenina é cobrado pela cópia associada 1791647352594; o autoral cobra o produto (calor), e o verso expande a sigla"
+  },
+  {
+   "dimensao": "completude do deck / sequência",
+   "localizador": "L50-L51 (lâminas 50-51) + Monitoria Q9",
+   "evidencia": "Lâminas 50-51: 'Liberação de noraepinefrina → lipólise → Oxidação dos ácidos graxos → calor → Rede capilar'; Monitoria Q9 é exatamente essa sequência em lacunas. No deck, norepinefrina só aparece no unilocular (norepinefrina-lipolise) e o marrom tem ucp1-calor e hibernacao isolados.",
+   "impacto": "A cadeia do estímulo ao calor (pedida em prova da monitoria) não tem frente que a recupere inteira.",
+   "proposta": "Organizador em sequência, no formato do card que Davi chamou de 'lindo card' (Trajeto da bile): '<b>Brown fat thermogenesis</b>: sympathetic {{c1::norepinephrine}} → {{c1::lipolysis}} → fatty acid oxidation → protons back through {{c1::UCP-1}} → heat carried by the {{c1::capillary network}}'. Pode absorver hibernacao.",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "organizador novo termogenese-org em sequência: norepinefrina, oxidação, calor"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "L25 (lâmina 25 'Lipogênese Insulina/Glucagon')",
+   "evidencia": "Lâmina 25 e Junqueira p.141: a insulina acelera a síntese de ácidos graxos e glicerol a partir da glicose e a entrada de glicose no adipócito. No deck: só o AnKing 'LPL is activated ... by insulin' e o Extra 'insulin blocks it' em norepinefrina-lipolise.",
+   "impacto": "O par insulina armazena × norepinefrina mobiliza, listado em 'o_que_lembrar', fica sem frente do lado da insulina.",
+   "proposta": "Primeiro procurar AnKing (insulina → GLUT4 no adipócito / lipogênese). Se não servir, autoral: 'Insulin {{c1::stimulates}} lipogenesis in the adipocyte: it inserts {{c1::GLUT4}} and the glucose supplies glycerol-3-phosphate and acetyl-CoA'.",
+   "gravidade": "media",
+   "decisao": "rejeitado",
+   "motivo": "já coberto pelas cópias associadas 1791054011372 (insulina e GLUT4), 1791729320214 (insulina deposita gordura) e pelo AnKing 1475966765801 (insulina ativa a LPL)"
+  },
+  {
+   "dimensao": "completude do deck / organizador",
+   "localizador": "L57 (tabela da lâmina 57) e F8p5",
+   "evidencia": "Lâmina 57: tabela branco × marrom (localização, função, morfologia, diâmetro 15-150 × 10-25 µm, fatores de transcrição, UCP, inervação, crescimento). Não há organizador em tabela; as diferenças estão espalhadas em multilocular, inervacao-simpatica, epitelioide e myf5.",
+   "impacto": "Exemplo rotulado de Davi: 'falta um card organizador ... card novo em tabela com clozes'. Comparação é a forma de prova (F8p5: identificar A × B).",
+   "proposta": "Card organizador-tabela White × Brown com 2 clozes por card (núcleo, gotículas, mitocôndrias, UCP-1, inervação, crescimento após o nascimento). Pode substituir classificacao-org.",
+   "gravidade": "media",
+   "decisao": "adiado",
+   "motivo": "as linhas da tabela já têm cards próprios (morfologia, UCP-1, inervação, linhagens, crescimento no verso); um organizador-tabela fica para a conferência de Davi"
+  },
+  {
+   "dimensao": "prioridade AnKing (requisito anterior)",
+   "localizador": "deck inteiro (leptina, HSL, UCP-1, M1/resistência à insulina, irisina)",
+   "evidencia": "Só dois AnKing entraram (ak1475966763156, ak1475966765801, ambos LPL). Os autorais leptina-proporcional, norepinefrina-lipolise, ucp1-calor, macrofagos-m1 e recem-nascido tratam temas com notas AnKing prováveis (leptina/hipotálamo, HSL e epinefrina, termogenina/gordura marrom do recém-nascido). Não consultei o Anki (proibido nesta tarefa), por isso não confirmo a ausência.",
+   "impacto": "Se houver AnKing que sirva, a regra exige AnKing antes de autoral, mesmo com autoral aprovado.",
+   "proposta": "Executor conferir no relatório AnKing/coleção a busca por leptin, hormone-sensitive lipase, thermogenin/UCP1, brown fat newborn, GLUT4 adipose; registrar por autoral o motivo de não usar AnKing.",
+   "gravidade": "media",
+   "decisao": "rejeitado",
+   "motivo": "conferido: leptina, lipase hormônio-sensível, termogenina, desacopladores, insulina/GLUT4 e TNF entram por 18 cópias NEBLI vivas de AnKing associadas e 2 AnKing novos; a varredura registra cada HY"
+  },
+  {
+   "dimensao": "lacuna / resposta entregue",
+   "localizador": "paniculo-hormonios",
+   "evidencia": "'...in adults sex and adrenal {{c1::hormones}} decide where fat is deposited'. 'sex and adrenal ___' só aceita 'hormones'.",
+   "impacto": "O card não cobra quais hormônios (sexuais e do córtex adrenal), que é o conteúdo da lâmina 31.",
+   "proposta": "'... in adults {{c1::sex}} hormones and hormones of the adrenal {{c1::cortex}} decide where fat is deposited'.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "lacuna movida para adrenal cortex (resposta única), conforme o revisor único"
+  },
+  {
+   "dimensao": "lacuna / acerto por contexto",
+   "localizador": "subcutaneo-visceral",
+   "evidencia": "'Fat between the abdominal organs drains into the liver's portal circulation ... so {{c1::visceral}} fat carries more risk'. 'between the abdominal organs' define visceral. O Extra lista 'retroperitoneal' entre os visceral, mas o retroperitoneal/perirrenal não drena para a porta.",
+   "impacto": "O porquê (drenagem porta, mais ativo) fica visível e não é cobrado; pequena imprecisão no Extra.",
+   "proposta": "Ocultar o mecanismo: '... drains into the {{c1::portal}} circulation and is metabolically {{c1::more}} active than subcutaneous fat'. Extra: 'Omental and mesenteric fat drain to the portal vein'. Monitoria: no homem predomina visceral, na mulher subcutânea.",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "retirada a drenagem portal (não vem das fontes); a frente diz que o que o visceral secreta age nos órgãos vizinhos"
+  },
+  {
+   "dimensao": "lacuna / acerto por contexto",
+   "localizador": "id-misto",
+   "evidencia": "'... <b>large clear</b> unilocular cells sit beside <u>smaller foamy cells</u> ..., which are {{c1::multilocular}} adipocytes'. Com 'unilocular' escrito na frente, o par só admite 'multilocular'.",
+   "impacto": "A imagem (legível, mostra os dois tipos) deixa de ser necessária.",
+   "proposta": "Ocultar os dois tipos: 'large clear {{c1::unilocular}} cells beside smaller foamy {{c1::multilocular}} cells: a {{c1::mixed}} depot'.",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "o card cobra reconhecer o multilocular no campo misto; três lacunas no mesmo índice entregariam umas às outras"
+  },
+  {
+   "dimensao": "lacuna / alvo repetido e pouco útil",
+   "localizador": "recem-nascido; hibernacao",
+   "evidencia": "recem-nascido: '... so they rely on {{c1::brown}} fat, which lies in defined depots of the neck, back and around large vessels'; hibernacao: '... stimulation of {{c1::brown}} fat warms the blood'. Mesma resposta, dada pelo tema do bloco.",
+   "impacto": "Dois cards cobram 'brown'; o que a lâmina 47-48 pede (onde fica) e a razão (sem tremor) ficam visíveis. Hibernacao repete o Extra de ucp1-calor ('carry the warmed blood').",
+   "proposta": "recem-nascido: cloze em {{c1::shivering}} e nos locais (pescoço/interescapular, em volta dos grandes vasos). hibernacao: fundir no organizador de termogênese ou no Extra de ucp1-calor, mantendo a termografia.",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "hibernacao reescrita (despertar da hibernação) com duplicação declarada; recem-nascido mantém a lacuna em brown porque o porquê (tremor imaturo) está na frente"
+  },
+  {
+   "dimensao": "completude do card / porquê",
+   "localizador": "lamina-septos",
+   "evidencia": "'Each unilocular adipocyte is wrapped by its <b>own</b> {{c1::basal lamina}}, and septa carry vessels and nerves from which reticular fibers hold the cells'. Extra: 'Reticular fibers are type III collagen.'",
+   "impacto": "Descritivo; o segundo elo (fibras reticulares de colágeno III partindo dos septos) não é cobrado. O negrito em 'own' é útil (cada célula individualmente).",
+   "proposta": "Manter; opcional c2 em {{c2::reticular}} fibers. Extra explicando por que importa (cada célula ancorada e alcançada pelos vasos dos septos).",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "reescrito: cada adipócito ancorado pela própria lâmina basal; septos e fibras reticulares no verso"
+  },
+  {
+   "dimensao": "negrito",
+   "localizador": "especializado",
+   "evidencia": "'<b>Adipocytes</b> dominate adipose tissue, yet septa with fibers, vessels and nerves run between them, so it is a specialized form of {{c1::connective}} tissue'.",
+   "impacto": "O negrito marca a palavra genérica; o critério que justifica 'conjuntivo' (septos com fibras, vasos e nervos) fica sem destaque. Exemplo rotulado de Davi 'negrito' (MALT).",
+   "proposta": "Negrito em 'septa with fibers, vessels and nerves'. Ajuste editorial.",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "o negrito em Adipocytes situa o agente; a análise de destaques do revisor único confirmou a função"
+  },
+  {
+   "dimensao": "redundância / imagem Kenhub",
+   "localizador": "kh-adipocito",
+   "evidencia": "Frente do kh-adipocito: máscara verde sobre um pequeno grupo de adipócitos na derme; kh-branco: máscara verde sobre tecido adiposo branco. Comentário: 'Single lipid droplet pushes nucleus to periphery: <b>signet-ring</b> appearance', mas, nesse aumento, o anel de sinete não aparece.",
+   "impacto": "Na frente, 'tecido adiposo branco' é resposta plausível para os dois; o comentário descreve o que a figura não mostra.",
+   "proposta": "Manter os dois (originais Kenhub preservados), mas trocar o comentário do kh-adipocito para ligar à lâmina 6: 'isolated adipocytes or small groups in loose connective tissue, not a fat depot'. Avaliar se o comentário deve ser em português.",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "comentário do IO do Kenhub é original preservado; o adipócito do Kenhub mostra um grupo de adipócitos na derme"
+  },
+  {
+   "dimensao": "legibilidade de imagem",
+   "localizador": "kh-marrom",
+   "evidencia": "Frente: corte de baixo aumento (região renal/adrenal fetal), com a máscara verde cobrindo justamente o tecido marrom.",
+   "impacto": "A morfologia multilocular fica escondida; reconhece-se pela localização, não pelo critério da aula (núcleo central, várias gotículas). id-marrom cobre o critério.",
+   "proposta": "Manter (original Kenhub); opcional citar no comentário que é o depósito perirrenal do recém-nascido.",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "IO do Kenhub original preservado"
+  },
+  {
+   "dimensao": "ordem / organizadores",
+   "localizador": "origens-tag-org; funcoes-mecanicas-org; funcoes-sistemicas-org; epitelioide",
+   "evidencia": "Ordem atual: ak LPL → lpl-capilar → origens-tag-org → ak LPL ativação; paniculo → subcutaneo → mobilizacao → leptina → funcoes-mecanicas-org → funcoes-sistemicas-org; epitelioide entre cor-parda e id-misto.",
+   "impacto": "Na lâmina 20-26 a visão geral (três origens) vem antes da LPL; nas lâminas 28-40 a lista de funções abre o bloco; a histogênese do marrom fica no meio do bloco de identificação.",
+   "proposta": "Ordem: origens-tag-org → lpl-capilar → os dois AnKing LPL juntos; organizadores de funções antes de paniculo/leptina; epitelioide junto de myf5 (diferenciação).",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "a ordem segue a lâmina de cada card (regra do pipeline); epitelioide saiu e virou linha de verso do multilocular"
+  },
+  {
+   "dimensao": "Extra fraco",
+   "localizador": "origens-tag-org; leptina-proporcional",
+   "evidencia": "origens-tag-org Extra: 'VLDL stands for very-low-density lipoprotein.' leptina-proporcional Extra omite 'sensibilidade à insulina no músculo e fígado' (lâmina 38) e a resistência à leptina no obeso (monitoria p.3).",
+   "impacto": "Extra sem porquê.",
+   "proposta": "origens: 'Both lipoproteins are split by the same LPL at the capillary; insulin speeds synthesis from glucose'. leptina: acrescentar sensibilidade à insulina e a resistência à leptina do obeso.",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "origens-tag-org: o verso diz que a LPL do capilar quebra as duas lipoproteínas; leptina: o verso traz ingestão, gasto, puberdade e imunidade"
+  },
+  {
+   "dimensao": "correcao factual (nuance) ",
+   "localizador": "lpl-capilar",
+   "evidencia": "'...only fatty acids and glycerol enter the cell'; Extra: 're-esterified into triglyceride'. Junqueira p.141 diz que os dois difundem para o adipócito; a figura 6.3 mostra o 'glicerol fosforilado' vindo da glicose.",
+   "impacto": "Coerente com o livro; em bioquímica o adipócito tem pouca glicerol-quinase e usa glicerol-3-fosfato da glicose, o que liga este card à insulina.",
+   "proposta": "Manter a frente; opcional no Extra: 'The glycerol backbone comes mainly from glucose, which is why storage depends on insulin'.",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "o card segue o Junqueira; a origem do glicerol-fosfato é da bioquímica (janela B)"
+  },
+  {
+   "dimensao": "ok (preservar)",
+   "localizador": "poliedrico; sem-membrana; id-branco; solventes; reserva-sem-agua; lipoblasto; hipertrofica-hiperplasica; macrofagos-m1; multilocular; cor-parda; inervacao-simpatica; irisina-bege; mobilizacao-ordem; leptina-proporcional; marrom-adulto; id-marrom; epitelioide; ak1475966763156; ak1475966765801; kh-branco",
+   "evidencia": "Ex.: poliedrico '<b>press on each other</b> and become {{c1::polyhedral}}' (o negrito é o mecanismo); cor-parda '{{c1::cytochromes}} ... not to the lipid' com Extra de contraste (carotenos); inervacao-simpatica contraste células × {{c1::vessels}}; irisina-bege Extra registra a divergência com o livro; imagens legíveis (histogênese, desenho branco×marrom, H&E unilocular, deposição/mobilização, UCP-1, recém-nascido, termografia, linhagens).",
+   "impacto": "Alvo claro, mecanismo na frente e Extra útil. sem-membrana e marrom-adulto cobrem itens de prova (gotícula sem membrana; marrom funciona no adulto). ak1475966765801 mantém o texto original AnKing ('by positive feedback'), que não se altera.",
+   "proposta": "Preservar. Opcional: sem-membrana Extra 'so hormone-sensitive lipase reaches the lipid directly'; marrom-adulto pode ganhar c2 em 'reduced in {{c2::obesity}}'.",
+   "gravidade": "nenhuma",
+   "decisao": "aceito",
+   "motivo": "preservados"
+  }
+ ],
+ "decisoes_registradas_em": "2026-11-19"
+}

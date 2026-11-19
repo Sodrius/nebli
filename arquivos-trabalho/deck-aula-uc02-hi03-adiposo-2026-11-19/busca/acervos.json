@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "origem": "deckNames",
+  "corpora": [
+    {
+      "nome": "AnKing",
+      "deck": "Referências::Anking Step Deck",
+      "consulta": "deck:\"Referências::Anking Step Deck\"",
+      "uso": "mecanismos, relações e Step pertinente",
+      "total": 28650,
+      "ids_sha256": "1719d94b5cc8585b0005f1a549b287044ee0cb2cbff36389de7f94c3e286485f",
+      "status": "disponivel"
+    },
+    {
+      "nome": "Dorian 100",
+      "deck": "Referências::Referências Externas::100 Concepts (Dorian)",
+      "consulta": "deck:\"Referências::Referências Externas::100 Concepts (Dorian)\"",
+      "uso": "relações anatômicas",
+      "total": 244,
+      "ids_sha256": "394f6232ec2a58f5bd216cc56851eea13b1974842ed60bb96f8781e4b59ff938",
+      "status": "disponivel"
+    },
+    {
+      "nome": "AnKing-MCAT",
+      "deck": "Referências::Referências Externas::AnKing-MCAT",
+      "consulta": "deck:\"Referências::Referências Externas::AnKing-MCAT\"",
+      "uso": "acervo externo: classificar adequação antes de selecionar",
+      "total": 3722,
+      "ids_sha256": "f91b82f9d69b731961be2bbf8528ba4f2a96d8ae6004c5edac92a71882fb7f15",
+      "status": "disponivel"
+    },
+    {
+      "nome": "AnatoKing",
+      "deck": "Referências::Referências Externas::AnatoKing",
+      "consulta": "deck:\"Referências::Referências Externas::AnatoKing\"",
+      "uso": "acervo externo: classificar adequação antes de selecionar",
+      "total": 3270,
+      "ids_sha256": "be0771949c82e52751a18c29db3425660b921a15aa904d67398586366953473e",
+      "status": "disponivel"
+    },
+    {
+      "nome": "Ankisthesia",
+      "deck": "Referências::Referências Externas::Ankisthesia",
+      "consulta": "deck:\"Referências::Referências Externas::Ankisthesia\"",
+      "uso": "acervo externo: classificar adequação antes de selecionar",
+      "total": 3737,
+      "ids_sha256": "4705b6e63a6eb67f0f202f30040c432ba182eb0ba579a2b5a474a26cd0464cf3",
+      "status": "disponivel"
+    },
+    {
+      "nome": "Dope Anatomy",
+      "deck": "Referências::Referências Externas::Dope Anatomy",
+      "consulta": "deck:\"Referências::Referências Externas::Dope Anatomy\"",
+      "uso": "relações anatômicas e pranchas",
+      "total": 1128,
+      "ids_sha256": "ff3e5d631add1d78348c9e9553d32bb06a56b9189d9636d53c63c5bf1c39174a",
+      "status": "disponivel"
+    },
+    {
+      "nome": "Histology",
+      "deck": "Referências::Referências Externas::Histology",
+      "consulta": "deck:\"Referências::Referências Externas::Histology\"",
+      "uso": "histologia",
+      "total": 1667,
+      "ids_sha256": "11a2e568648ab9dd64f8def65cecbc8df871becfebbd1860e60cd4392b374d80",
+      "status": "disponivel"
+    },
+    {
+      "nome": "Kenhub",
+      "deck": "Referências::Referências Externas::Kenhub",
+      "consulta": "deck:\"Referências::Referências Externas::Kenhub\"",
+      "uso": "acervo externo: classificar adequação antes de selecionar",
+      "total": 6213,
+      "ids_sha256": "55e907f68c1eae6df657bca0b6d86a9b40a9d6d218e802962ee86c68e155b734",
+      "status": "disponivel"
+    },
+    {
+      "nome": "LLU Histology",
+      "deck": "Referências::Referências Externas::LLU Histology",
+      "consulta": "deck:\"Referências::Referências Externas::LLU Histology\"",
+      "uso": "reconhecimento histológico",
+      "total": 135,
+      "ids_sha256": "fc42c803daae734c8cefcc6f9d10215fefe550cf6d667c52b07c0c8a76783f5f",
+      "status": "disponivel"
+    },
+    {
+      "nome": "Lab Values",
+      "deck": "Referências::Referências Externas::USMLE Lab Values",
+      "consulta": "deck:\"Referências::Referências Externas::USMLE Lab Values\"",
+      "uso": "acervo externo: classificar adequação antes de selecionar",
+      "total": 116,
+      "ids_sha256": "0b7ede3c9fb20e556a34f8da303ce82cc6134e1c5e941749543e1aff993338c9",
+      "status": "disponivel"
+    },
+    {
+      "nome": "BlueLink",
+      "deck": "Referências::Referências Externas::University of Michigan - BlueLink Atlas",
+      "consulta": "deck:\"Referências::Referências Externas::University of Michigan - BlueLink Atlas\"",
+      "uso": "anatomia visual",
+      "total": 2992,
+      "ids_sha256": "b02169281c5ca758edd5ed357abcf51782ed31fba25714a9043508458eb989c0",
+      "status": "disponivel"
+    }
+  ],
+  "excluidos": [
+    {
+      "deck": "Referências::Referências Externas::Reserva histórica UC01",
+      "motivo": "Reserva histórica explícita; não é referência externa"
+    },
+    {
+      "deck": "Referências::Referências Externas::Reserva histórica UC07",
+      "motivo": "Reserva histórica explícita; não é referência externa"
+    },
+    {
+      "deck": "Referências::Referências Externas::Reserva histórica UC07 antes da refação 2026-11-05",
+      "motivo": "Reserva histórica explícita; não é referência externa"
+    }
+  ],
+  "sha256": "b1dfc414e47db1e988df4291daad7867804237cf40468d8bef4eefeb9f39c15a"
+}

@@ -1,0 +1,221 @@
+{
+ "cards": {
+  "lipoblasto": {
+   "campos": {
+    "Text": "A <b>mesenchymal cell</b> that looks like a fibroblast but fills with small lipid droplets, which later fuse into one, is the {{c1::lipoblast}}",
+    "Extra": "The same mesenchymal stem cell can also give rise to a fibroblast<br>When fat is mobilized, a mature adipocyte can return to a stage with only a few small droplets<br><br><img src=\"hi03-histogenese.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "9c924e05cb36423ecf86f823b37183c306f8111ca45475195edef0e7f64af72b"
+  },
+  "classificacao-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Adipose tissue</b> by its droplets:<br><br>One droplet fills the cell, yellow or white: {{c1::unilocular}}<br>Many small droplets and many mitochondria, brown: {{c1::multilocular}}</div>",
+    "Extra": "One droplet stores fat, while many droplets beside mitochondria burn it<br><br><img src=\"hi03-branco-marrom-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "c47c95229384a5f113e0ebe5eea28e3ca848dc1d360a6333016ff03a9f4b1ba5"
+  },
+  "poliedrico": {
+   "campos": {
+    "Text": "Isolated unilocular adipocytes are spherical, but in the tissue <b>mutual</b> {{c1::compression}} makes them polyhedral",
+    "Extra": "Each cell is 50 to 150 µm across, many times a red blood cell"
+   },
+   "sha256": "e907a724b8f60ed0d87f9bd3b799a64552c5b4db953d675c3421ca35ba97c73b"
+  },
+  "sem-membrana": {
+   "campos": {
+    "Text": "The <b>lipid droplet</b> of the adipocyte is not wrapped by a {{c1::membrane}}, so the lipid lies in direct contact with the cytosol",
+    "Extra": "Only a protein coat surrounds the droplet, so lipase reaches the triglyceride directly<br>Electron microscopy shows smaller droplets too, none membrane-bound"
+   },
+   "sha256": "37a40b4e3fdba587833e70d582e797c38cbe36c0da65f75f7f87d7f0d5c5e8cd"
+  },
+  "id-branco": {
+   "campos": {
+    "Text": "Large empty-looking cells packed like <b>soap foam</b>, each with a <u>flattened nucleus</u> pushed to the edge, form {{c1::unilocular}} adipose tissue<br><img src=\"hi03-id-branco.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Unilocular is the white (yellow) adipose tissue<br>The single large droplet pushes the nucleus to the edge, leaving a thin rim of cytoplasm"
+   },
+   "sha256": "e207ede2a30699551a07fdfbc9f05ae4dfcabb846f50830e167de204beddde63"
+  },
+  "vascularizacao": {
+   "campos": {
+    "Text": "Because its fat must be <b>deposited and removed quickly</b>, unilocular tissue has far more {{c1::capillaries}} for its small volume of cytoplasm than most tissues",
+    "Extra": "White fat is not poorly vascularized, a common false statement<br>Its capillary volume per volume of cytoplasm is higher than in striated muscle"
+   },
+   "sha256": "ffab759d1ede1ae48836995eaa38851397aa542981a108ea4082c65607011d3f"
+  },
+  "lamina-septos": {
+   "campos": {
+    "Text": "Like an epithelium, <b>each</b> unilocular adipocyte is anchored individually by its own {{c1::basal lamina}}",
+    "Extra": "Septa of connective tissue carry vessels and nerves to every cell<br>Reticular fibers (type III collagen) from the septa hold the adipocytes"
+   },
+   "sha256": "bd55f5cd3bfe9264f02f6a425ae3587b1ba75660fed80e569669a268902125b4"
+  },
+  "reserva-sem-agua": {
+   "campos": {
+    "Text": "Triglyceride is <b>hydrophobic</b>, so it is stored with almost no {{c1::water}}, which makes it a compact energy reserve",
+    "Extra": "Glycogen binds water, so it is a bulkier store<br>Fat gives about 9 kcal/g against 4 for carbohydrate"
+   },
+   "sha256": "628734871bf7e47df6141854d9c3083c7175b7a6790cbeb505c4015d5ea51ebc"
+  },
+  "lpl-capilar": {
+   "campos": {
+    "Text": "The adipocyte makes <b>lipoprotein lipase</b> but exports it to the capillary {{c1::endothelium}}, so lipoproteins are split in the blood",
+    "Extra": "Only fatty acids and glycerol enter the cell, where they are re-esterified into triglyceride<br><img src=\"hi03-deposicao-mobilizacao.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "5a86d6d5b7e9feb16eaf04a284cb1064445896a5f49bb8527e9ec22d267c5114"
+  },
+  "origens-tag-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Stored triglyceride</b> comes from:<br><br>Dietary fat carried from the gut: {{c1::chylomicrons}}<br>Fat made in the liver: {{c1::VLDL}}<br>Made in the adipocyte itself from glucose: {{c1::lipogenesis}}</div>",
+    "Extra": "Chylomicrons and VLDL carry triglyceride in the blood, and lipoprotein lipase splits both at the capillary<br>VLDL = very-low-density lipoprotein"
+   },
+   "sha256": "c38dade56fc7b7c133da30e4316871386173e023bc9c2c344a86590036c52bef"
+  },
+  "norepinefrina-lipolise": {
+   "campos": {
+    "Text": "In fasting, cold or exercise, {{c1::norepinephrine}} from sympathetic endings raises cyclic AMP in the adipocyte and activates <b>hormone-sensitive lipase</b>",
+    "Extra": "Epinephrine, glucagon and cortisol add to it, while insulin blocks it<br>Stored triglyceride is not a fixed deposit: it is renewed continuously under nervous and hormonal control"
+   },
+   "sha256": "da97da769ba23ff42a904c320e6f371df8d8b402e522d4bd21e0b301b0334b97"
+  },
+  "paniculo-hormonios": {
+   "campos": {
+    "Text": "In the newborn the subcutaneous fat layer, the <b>panniculus adiposus</b>, has uniform thickness, but in adults sex hormones and {{c1::adrenal cortex}} hormones decide where fat grows",
+    "Extra": "Visceral fat dominates in men, subcutaneous fat of hips and thighs in women"
+   },
+   "sha256": "401aa6c81ccd16f30415908a716cbd1b5dfc2e413c282d14ac244e8f15deeeca"
+  },
+  "peso-corporal": {
+   "campos": {
+    "Text": "In people of normal weight, adipose tissue is about {{c1::20 to 25}}% of body weight in women, against 15 to 20% in <b>men</b>",
+    "Extra": "The difference follows the sex-hormone control of where fat is deposited"
+   },
+   "sha256": "c73f7facea903bc63bb141e3e74559bab38ca879ac476ffa354aaf23eaa0a035"
+  },
+  "subcutaneo-visceral": {
+   "campos": {
+    "Text": "Fat <b>between the abdominal organs</b> is more metabolically active and what it secretes acts directly on neighboring organs, so {{c1::visceral}} fat carries more risk of metabolic disease",
+    "Extra": "Visceral depots are mesenteric, omental and retroperitoneal<br>Subcutaneous fat is less active and less tied to metabolic disease<br><img src=\"hi03-subcutaneo-visceral.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "d5904d32dfcfc41fd21a9c3fdd5b2f964a553f4ce92a5ca449322f26fe91fdd5"
+  },
+  "mobilizacao-ordem": {
+   "campos": {
+    "Text": "Hand and foot fat is spared in prolonged starvation because it works as <b>mechanical</b> {{c1::cushions}}, whereas subcutaneous, mesenteric and retroperitoneal fat is used first",
+    "Extra": "Those pads are mobilized last, so the cushioning of hands and feet is lost only at the end"
+   },
+   "sha256": "6f8e72377282493ee153f53175da04016f37a7298f05cd81522d0cff46e27f69"
+  },
+  "leptina-proporcional": {
+   "campos": {
+    "Text": "Adipocytes secrete <b>leptin</b> in proportion to their fat mass, so it tells the {{c1::hypothalamus::brain region}} how large the energy store is",
+    "Extra": "It lowers food intake and raises energy expenditure<br>It also acts on puberty and immunity"
+   },
+   "sha256": "b1d6636137c34408b08a4b5eb9eb35aa855484b1d8947356b91a1d6c2a970c65"
+  },
+  "funcoes-mecanicas-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> functions by where it lies:<br><br>Thermal insulation, since it conducts heat poorly: {{c1::under the skin}}<br>Cushioning against pressure: {{c1::palms and soles}}<br>Protection and positioning of organs: {{c1::around the viscera}}</div>",
+    "Extra": "Fat also fills spaces, as in the yellow bone marrow"
+   },
+   "sha256": "b8588d21fe4f280f6d8e3f61757f7f3ca580aec578b6d7b600ba198a30e5ffd3"
+  },
+  "funcoes-sistemicas-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> beyond mechanics:<br><br>Releases fatty acids to other tissues when fasting: {{c1::energy reserve}}<br>Sexual dimorphism of fat deposits: {{c1::body shaping}}<br>Secretes leptin and growth factors: {{c1::endocrine}} organ</div>",
+    "Extra": "Its cytokines also make it an immune organ"
+   },
+   "sha256": "f85fd095d6732ef4f7211cfea15133200db2333c3f1e11b20670cd400301fed5"
+  },
+  "macrofagos-m1": {
+   "campos": {
+    "Text": "As <b>adipocytes enlarge</b>, <b>pro-inflammatory</b> {{c1::M1}} macrophages infiltrate the fat and their cytokines cause insulin resistance",
+    "Extra": "Lean fat holds anti-inflammatory M2 macrophages<br>Obese fat also secretes more leptin and TNF-α and less adiponectin"
+   },
+   "sha256": "078e046804bb113f19b7e8ae4e1162c11ceb471598976cfc2a63191b5d9b89eb"
+  },
+  "adipocinas-sistemica": {
+   "campos": {
+    "Text": "In obesity, altered adipokines lower glucose uptake in {{c1::muscle}} and raise glucose output from the {{c1::liver}}, so <b>insulin resistance</b> becomes systemic",
+    "Extra": "Adiponectin falls while leptin, TNF-α and IL-6 rise<br>TNF-α = tumor necrosis factor α, IL-6 = interleukin 6"
+   },
+   "sha256": "0fa929128e49e1a47dc3ddc9ef674e03bd779d39830bc26ddc27e10c0d4b589c"
+  },
+  "multilocular": {
+   "campos": {
+    "Text": "Brown adipocytes are smaller and polygonal, with a central round nucleus and many small droplets among abundant {{c1::mitochondria}}, because they <b>burn</b> their fat in place",
+    "Extra": "Their mitochondria have long cristae, and capillaries are dense<br>In development, its cells first cluster as epithelioid cords around capillaries, like a cordonal endocrine gland<br><br><img src=\"hi03-multilocular-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "b32321e3940bbf358d6fbb86f98bb90b6fbff05625c8f032d9f15f72d8225f1a"
+  },
+  "id-marrom": {
+   "campos": {
+    "Text": "<b>Polygonal cells</b> with a <u>central round nucleus</u> and a pink, foamy cytoplasm full of small vacuoles form {{c1::multilocular}} adipose tissue<br><img src=\"hi03-id-marrom.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Multilocular is the brown adipose tissue<br>Its pink color comes from the many mitochondria"
+   },
+   "sha256": "a2c6dcddeeb2ece212983f1c989414579e76d2b27413a5d74b8b90c925c1fcfc"
+  },
+  "cor-parda": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Adipose tissue color</b>:<br><br>Unilocular, from diet pigment dissolved in the lipid: {{c1::carotenes}}<br>Multilocular, from heme proteins of its many mitochondria: {{c1::cytochromes}}</div>",
+    "Extra": "Multilocular fat also looks brown because its capillary network is dense<br>The lipid itself is not the pigment"
+   },
+   "sha256": "cd36e4f86bcf94be91dc96dadcba9021abc07ecb67570d3ddfcc6d361270038c"
+  },
+  "id-misto": {
+   "campos": {
+    "Text": "In this field, <b>large clear</b> unilocular cells sit beside <u>smaller foamy cells</u> with central nuclei, which are {{c1::multilocular}} adipocytes<br><img src=\"hi03-id-misto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Multilocular is the brown fat, with central nuclei and many small droplets, here next to white unilocular cells<br>In the newborn, pure brown fat is limited to a few sites, such as the neck, and elsewhere it is mixed with unilocular tissue"
+   },
+   "sha256": "0f7b5fbfb4f08a9575278791b2548c596022d0905a930c823a4ff10043ec8b05"
+  },
+  "inervacao-simpatica": {
+   "campos": {
+    "Text": "In multilocular fat <b>sympathetic</b> endings reach the cells themselves, whereas in unilocular fat they end mostly on the {{c1::vessels}}",
+    "Extra": "Direct innervation lets brown fat respond to cold quickly"
+   },
+   "sha256": "8f35aae191c95d19df8bcbdd398367549f97502bc2c8b0094ce653831354f003"
+  },
+  "termogenese-org": {
+   "campos": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Nonshivering thermogenesis</b> in brown fat, in order:<br><br>Sympathetic endings on the cells release: {{c1::norepinephrine}}<br>Freed fatty acids are then: {{c1::oxidized}} in the mitochondria<br>Protons return through UCP-1, so the energy leaves as: {{c1::heat}}</div>",
+    "Extra": "The dense capillary network then carries the heat to the body<br>UCP-1 = uncoupling protein 1"
+   },
+   "sha256": "d854a82f1d7c1567b0a2bffa634c795d7c350e4be36d1ebdce944990441fd812"
+  },
+  "ucp1-calor": {
+   "campos": {
+    "Text": "In brown fat <b>UCP-1</b> lets protons return to the matrix without passing through ATP synthase, so oxidizing fatty acids yields {{c1::heat}} instead of ATP",
+    "Extra": "UCP-1 = uncoupling protein 1, also called thermogenin<br>The dense capillaries carry the warmed blood to the whole body<br><img src=\"hi03-ucp1.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "4db1d5fe0685205f325c737b4a4a868fc435815c6f130b235e70692e8141dca3"
+  },
+  "hibernacao": {
+   "campos": {
+    "Text": "On waking from <b>hibernation</b>, sympathetic stimulation of {{c1::brown}} fat releases heat that warms the blood sent to other organs",
+    "Extra": "The interscapular depot glows on the thermography<br><img src=\"hi03-termografia.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "6f8c8bd55744df62abd584ce2398d94c165c26cdf86d967f9756b85e8ab2a11c"
+  },
+  "marrom-adulto": {
+   "campos": {
+    "Text": "PET scans show active brown fat <b>in adults</b>, switched on by {{c1::cold}} through sympathetic norepinephrine",
+    "Extra": "It was once thought to work only in the first months of life<br>Activity is lower in obesity, and it helps control weight and blood glucose<br>PET = positron emission tomography"
+   },
+   "sha256": "67425977fea8b9f20dec42339e6b6fe0df9f6cef5ffc9b807e0243825aa3df3f"
+  },
+  "irisina-bege": {
+   "campos": {
+    "Text": "<b>Exercising muscle</b> releases {{c1::irisin}}, which makes white adipocytes express UCP-1 and look like brown ones, forming beige fat",
+    "Extra": "Junqueira states that one fat type does not turn into the other, and the beige finding is more recent<br>UCP-1 = uncoupling protein 1<br><img src=\"hi03-irisina.png\" style=\"width:100%;max-width:850px;height:auto\">"
+   },
+   "sha256": "2a5bad5a535096b9cdb6f8f14d2ea45920a53502bcd3c45075311688e8bebc50"
+  },
+  "myf5": {
+   "campos": {
+    "Text": "<b>Brown adipocytes</b> come from <u>Myf5-positive</u> mesodermal stem cells shared with skeletal {{c1::muscle}}, while white adipocytes come from Myf5-negative cells",
+    "Extra": "Myf5 = myogenic factor 5<br>Both fat types come from mesenchymal stem cells, so the exam statement that brown does not is false<br>PRDM16 and PGC-1α drive the brown program, PPARγ and C/EBP the white one"
+   },
+   "sha256": "a74abf84257187f8409ea64b3b072c8afc39cd5f83c268ff6b0bd8aeb38a86fa"
+  }
+ }
+}

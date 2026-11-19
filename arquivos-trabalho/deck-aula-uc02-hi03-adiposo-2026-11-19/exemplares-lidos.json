@@ -1,19 +1,39 @@
 {
- "leitura_aprendizados": {},
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "No adiposo o deck fica no ciclo básico: obesidade entra pela histologia (hipertrófica × hiperplásica, infiltrado de macrófagos), sem conduta nem fármaco.",
+   "O relatório final da aula 03 precisa trazer contagens do Anki vivo, estado dos Tabs pausados e o resultado do Revisor Mestre consultivo, que agora roda antes de instalar."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Para unilocular × multilocular, a lacuna de cada card precisa de pista que exclua o outro tipo (gotícula única, núcleo achatado, mitocôndrias), senão a alternativa oposta cabe.",
+   "Os IO do Kenhub de adipócito entram só depois de conferir que figura e máscaras existem e carregam por cima da base, como no anti 1792338878331."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O deck do adiposo segue a aula: definição e histogênese, unilocular (morfologia, depósito e mobilização, funções), obesidade como exemplo e multilocular com a UCP-1.",
+   "As lâminas acumulativas do adiposo (11, 13, 15, 29–36) viram uma linha só cada; o card vem da lâmina que fecha a lista, não de cada repetição."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "Na aula 03 o Revisor Mestre F01 roda antes do apply, com revisor_entrada preparando revisor-mestre-entrada.json, e fecha com nebli.revisor_mestre fechar.",
+   "A lista do adiposo foi criada com revisao_feedback 1, então cada autoral precisa da análise de pista e alternativa por lacuna e da função de cada negrito antes do gate 11."
+  ]
+ },
  "leitura_sha256": {
   "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f",
   "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011",
-  "flashcards/projeto/GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
-  "config/revisor-autorais.md": "a0469ce8863d794f702c6ec5f9730bf039ced86a3c719af022cd2d65bdc1d367",
-  "flashcards/projeto/CALIBRACAO-QUALIDADE-2026-10-25.md": "c5fd640a834230132ca95ff7482963342d5334dd9ee8f0982dba180ee15d39c1"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
  },
  "guias_sha256": {
-  "GUIA-1-REGRAS.md": "2cb6c64c05cc87460d0f123b557beb512478318d6c808482aabd58f3185855b1",
-  "MODELOS-AUTORAL.md": "7eb600472b00827631cb70b7645be5ca82299df129699fedc37a652c6050aaef"
+  "GUIA-1-REGRAS.md": "b6e5e298d7d90bd4bce51726e379f6fda0b2412db846ef99b4193d53df2ce9e2",
+  "MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
- "feedbacks_lidos_ate": "F-20261119-CODEX-02",
- "guias_aprendizados": {}
+ "feedbacks_lidos_ate": "F-20261119-CODEX-03",
+ "guias_aprendizados": {},
+ "releituras": [
+  {
+   "em": "2026-11-19",
+   "o_que": "diff de bcc8577 (MODELOS-AUTORAL: IO com máscara ausente; exemplar 1794499367757), MEMORY local (Revisor Mestre, relatório final, memória de comentários) e APRENDIZADO-COMENTARIOS.md lidos inteiros"
+  }
+ ]
 }

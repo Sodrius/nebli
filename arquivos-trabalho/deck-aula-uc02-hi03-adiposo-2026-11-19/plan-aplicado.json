@@ -1,0 +1,3760 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "Tecido adiposo unilocular e multilocular: origem, morfologia e reconhecimento na lâmina, deposição e mobilização dos lipídios, funções e leptina, obesidade hipertrófica × hiperplásica, termogênese pela UCP-1, marrom no recém-nascido e no adulto, bege e linhagens.",
+  "centrais": [
+   [
+    "definição e classificação",
+    "especializado",
+    "classificacao-org"
+   ],
+   [
+    "unilocular",
+    "sem-membrana",
+    "solventes",
+    "id-branco",
+    "reserva-sem-agua",
+    "origens-tag-org",
+    "norepinefrina-lipolise"
+   ],
+   [
+    "multilocular",
+    "multilocular",
+    "id-marrom",
+    "ucp1-calor",
+    "recem-nascido",
+    "marrom-adulto"
+   ],
+   [
+    "núcleo verde: características e reconhecimento cobrados em prova",
+    "especializado",
+    "classificacao-org",
+    "sem-membrana",
+    "solventes",
+    "id-branco",
+    "reserva-sem-agua",
+    "origens-tag-org",
+    "norepinefrina-lipolise",
+    "mobilizacao-ordem",
+    "leptina-proporcional",
+    "hipertrofica-hiperplasica",
+    "multilocular",
+    "id-marrom",
+    "recem-nascido",
+    "ucp1-calor",
+    "marrom-adulto",
+    "termogenese-org"
+   ]
+  ],
+  "exemplos": [
+   "obesidade como exemplo do unilocular",
+   "morcego hibernante"
+  ],
+  "outras_aulas": [
+   "bioquímica do metabolismo de lipídios (UC02 janela B)",
+   "cadeia respiratória (UC01)",
+   "medula óssea (hematopoese)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-hi03-20261119a",
+ "short": "hi03",
+ "lesson_id": "2026-uc02-histologia-03-tecido-adiposo",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Histologia::03 Tecido adiposo",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 (etapas travadas), 19/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "especializado",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B1",
+   "alvo": "adiposo como conjuntivo especializado",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipose tissue specialized connective tissue\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: definição cobrada nas V/F da aula (L58) e da P2 composta (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6",
+    "F19p1",
+    "F18p83",
+    "L58",
+    "F8p1"
+   ],
+   "lacuna": "busquei \"adipose tissue specialized connective tissue\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 1,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-especializado",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi03-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Adipocytes</b> dominate adipose tissue, yet septa with fibers, vessels and nerves run between them, so it is a specialized form of {{c1::connective}} tissue",
+    "Extra": "Single adipocytes or small groups also lie in ordinary loose connective tissue.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "113e87d6c81115e4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "lipoblasto",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "lipoblasto na histogênese",
+   "evid": "Slide 7",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"lipoblast mesenchymal precursor adipocyte\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: item da lâmina 7, da monitoria e do Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L7",
+    "F19p1",
+    "F38p141",
+    "F18p83"
+   ],
+   "lacuna": "busquei \"lipoblast mesenchymal precursor adipocyte\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 2,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-lipoblasto",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi03-02",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "A <b>mesenchymal cell</b> that looks like a fibroblast but fills with small lipid droplets, which later fuse into one, is the {{c1::lipoblast}}",
+    "Extra": "The same mesenchymal stem cell can also give rise to a fibroblast<br>When fat is mobilized, a mature adipocyte can return to a stage with only a few small droplets<br><br><img src=\"hi03-histogenese.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "399eeae059ac3d1d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "classificacao-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B1",
+   "alvo": "unilocular × multilocular",
+   "evid": "Slide 9",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"unilocular multilocular adipose classification\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: classificação central da aula",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L9",
+    "L10",
+    "F18p84",
+    "F19p1",
+    "F5p23"
+   ],
+   "lacuna": "busquei \"unilocular multilocular adipose classification\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 3,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-classificacao-org",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi03-03",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Adipose tissue</b> by its droplets:<br><br>One droplet fills the cell, yellow or white: {{c1::unilocular}}<br>Many small droplets and many mitochondria, brown: {{c1::multilocular}}</div>",
+    "Extra": "One droplet stores fat, while many droplets beside mitochondria burn it<br><br><img src=\"hi03-branco-marrom-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "73b047d20ef31314",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "kh-branco",
+   "kind": "kenhub",
+   "src": 1792501076074,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "tecido adiposo branco",
+   "evid": "Slide 12",
+   "motivo": "A-aula: IO do Kenhub",
+   "origin": "Kenhub",
+   "itens": [
+    "L12",
+    "F17p3"
+   ],
+   "order": 4,
+   "model": "NEBLI Kenhub Referência v1",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-04",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::piloto",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::types-of-loose-connective-tissue",
+    "NEBLI::run::uc02-hi03-20261119a",
+    "NEBLI::source::nid-1792501076074"
+   ],
+   "fields": {
+    "Nome PT": "Tecido adiposo branco",
+    "Nome EN": "White adipose tissue",
+    "Imagem Frente": "<img src=\"khref-bba5771e79263700-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-bba5771e79263700-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Stores energy as <b>triglycerides</b> in unilocular cells</div>",
+    "Fonte": "Kenhub",
+    "ID (hidden)": "khref:types-of-loose-connective-tissue:white-adipose-tissue:ciano-uc02-hi03",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": ""
+   },
+   "fields_hash": "b8c6c3a4770c9bde",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "81b04eb4a79befaf",
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "kh-adipocito",
+   "kind": "kenhub",
+   "src": 1792501079798,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "adipócito",
+   "evid": "Slide 12",
+   "motivo": "A-aula: IO do Kenhub",
+   "origin": "Kenhub",
+   "itens": [
+    "L12"
+   ],
+   "order": 5,
+   "model": "NEBLI Kenhub Referência v1",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-05",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::piloto",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::types-of-loose-connective-tissue",
+    "NEBLI::run::uc02-hi03-20261119a",
+    "NEBLI::source::nid-1792501079798"
+   ],
+   "fields": {
+    "Nome PT": "Adipócito",
+    "Nome EN": "Adipocyte",
+    "Imagem Frente": "<img src=\"khref-eedc3c402fb83387-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-eedc3c402fb83387-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Single lipid droplet pushes nucleus to periphery: <b>signet-ring</b> appearance</div>",
+    "Fonte": "Kenhub",
+    "ID (hidden)": "khref:types-of-loose-connective-tissue:adipocytes:ciano-uc02-hi03",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": ""
+   },
+   "fields_hash": "b54d30700063cef5",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "c67b22762b53d3f5",
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "poliedrico",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B2",
+   "alvo": "forma poliédrica",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipocyte polyhedral compression\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: item da lâmina 12, do Junqueira e do Liao",
+   "duplicacao_ok": "",
+   "itens": [
+    "L12",
+    "F38p140",
+    "F18p85"
+   ],
+   "lacuna": "busquei \"adipocyte polyhedral compression\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 7,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-poliedrico",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-07",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Isolated unilocular adipocytes are spherical, but in the tissue <b>mutual</b> {{c1::compression}} makes them polyhedral",
+    "Extra": "Each cell is 50 to 150 µm across, many times a red blood cell",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "98be588afce1c44f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sem-membrana",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "gotícula sem membrana",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"lipid droplet not membrane-bound\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: falsa cobrada na P2 composta e nas V/F da aula (gotícula com membrana) (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L12",
+    "F8p1",
+    "L58",
+    "F18p85",
+    "F38p140"
+   ],
+   "lacuna": "busquei \"lipid droplet not membrane-bound\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 8,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-sem-membrana",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-08",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "The <b>lipid droplet</b> of the adipocyte is not wrapped by a {{c1::membrane}}, so the lipid lies in direct contact with the cytosol",
+    "Extra": "Only a protein coat surrounds the droplet, so lipase reaches the triglyceride directly<br>Electron microscopy shows smaller droplets too, none membrane-bound",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e03cd492a8fb4cf0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "id-branco",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "reconhecer o unilocular",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"white adipose tissue histology image\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: leitura cobrada na P2 (figura A × B), no simulado e na monitoria prática (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F32p1",
+    "F32p5",
+    "F19p8",
+    "F19p9",
+    "F17p3",
+    "F8p5",
+    "F32p6"
+   ],
+   "lacuna": "busquei \"white adipose tissue histology image\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 9,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-id-branco",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-09",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Large empty-looking cells packed like <b>soap foam</b>, each with a <u>flattened nucleus</u> pushed to the edge, form {{c1::unilocular}} adipose tissue<br><img src=\"hi03-id-branco.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Unilocular is the white (yellow) adipose tissue<br>The single large droplet pushes the nucleus to the edge, leaving a thin rim of cytoplasm",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "af5c2a7b6701d0fc",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "solventes",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "por que a célula parece vazia",
+   "evid": "Slide 14",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"routine histology lipid removed solvents empty\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 14, Junqueira e critério do simulado de lâminas (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L14",
+    "F38p140",
+    "F32p6"
+   ],
+   "lacuna": "busquei \"routine histology lipid removed solvents empty\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 10,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-solventes",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-10",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In <b>routine sections</b> organic {{c1::solvents}} remove the triglyceride, so each adipocyte shows only a thin ring of cytoplasm around an empty space",
+    "Extra": "Frozen sections stained with Sudan keep and color the fat orange.<br><br><img src=\"hi03-unilocular-he.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d8e1a791f3d06804",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "vascularizacao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "vascularização abundante",
+   "evid": "Slide 14",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipose tissue vascularization capillary\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: Junqueira (p. 140) e a falsa da monitoria (pouco vascularizado)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p140",
+    "F19p5",
+    "F5p24"
+   ],
+   "lacuna": "busquei \"adipose tissue vascularization capillary\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 11,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-vascularizacao",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-11",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Because its fat must be <b>deposited and removed quickly</b>, unilocular tissue has far more {{c1::capillaries}} for its small volume of cytoplasm than most tissues",
+    "Extra": "White fat is not poorly vascularized, a common false statement<br>Its capillary volume per volume of cytoplasm is higher than in striated muscle",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "8e7c5c4e71c51171",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "lamina-septos",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "lâmina basal e septos",
+   "evid": "Slide 16",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipocyte basal lamina septa reticular fibers\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: itens das lâminas 14–16, da monitoria e do Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L16",
+    "F19p1",
+    "F5p24",
+    "F38p140",
+    "F18p83"
+   ],
+   "lacuna": "busquei \"adipocyte basal lamina septa reticular fibers\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 12,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-lamina-septos",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi03-12",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Like an epithelium, <b>each</b> unilocular adipocyte is anchored individually by its own {{c1::basal lamina}}",
+    "Extra": "Septa of connective tissue carry vessels and nerves to every cell<br>Reticular fibers (type III collagen) from the septa hold the adipocytes",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "15015efa6fbc5bf1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "reserva-sem-agua",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "por que a gordura é boa reserva",
+   "evid": "Slide 17",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"triglyceride anhydrous energy storage kcal\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 17, monitoria e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L17",
+    "F19p2",
+    "F38p140",
+    "F18p86"
+   ],
+   "lacuna": "busquei \"triglyceride anhydrous energy storage kcal\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 13,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-reserva-sem-agua",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi03-13",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Triglyceride is <b>hydrophobic</b>, so it is stored with almost no {{c1::water}}, which makes it a compact energy reserve",
+    "Extra": "Glycogen binds water, so it is a bulkier store<br>Fat gives about 9 kcal/g against 4 for carbohydrate",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "554900bd726980e1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ak1475966763156",
+   "kind": "text",
+   "src": 1475966763156,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "lipase lipoproteica",
+   "evid": "Slide 20",
+   "motivo": "A-aula: enzima que hidrolisa o triglicerídeo das lipoproteínas",
+   "itens": [
+    "L20",
+    "L22",
+    "F38p141"
+   ],
+   "order": 14,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::05_Lipids::01_Lipid_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::05_Introduction_to_Lipid_Transport_Proteins_and_Enzymes:_Enzymes_and_Apolipoproteins",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::06_Lipid_Transport:_Triglyceride_and_Cholesterol_Import_to_Liver",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::07_Lipid_Transport:_Lipoprotein_Export_from_Liver",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::43_Lipid_transport",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::44_Key_enzymes_in_lipid_transport",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::20_Triglyceride_Synthesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#NinjaNerd::06_Cardiovascular::03_Pathology::13_Hyperlipidemia",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::04_Lipids::01_Chylomicron_Metabolism",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::04_Lipids::02_VLDL_Metabolism",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::23_Dyslipidemias_(deprecated)::01_Apolipoproteins",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::#UWorld::#UWSA3",
+    "#AK_Step1_v12::#UWorld::COMLEX::27408",
+    "#AK_Step1_v12::#UWorld::Step::20602",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi03-14",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-hi03-20261119a",
+    "NEBLI::source::nid-1475966763156"
+   ],
+   "fields": {
+    "Text": "<div><div><div>Which <i>lipid transport enzyme</i> is responsible for the degradation of <u>triglycerides</u> in the <b>chylomicrons</b> and <b>VLDLs</b>? </div><br><div>{{c1::Lipoprotein lipase (LPL)}}</div></div></div>",
+    "Extra": "<b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and chylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides stored</b><b> in adipocytes:</b> hormone-sensitive lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br><br><img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"709\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9f5d44534660af16",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "82a263dc418d2aff",
+   "credito_removido": [
+    "Photo credit: Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "lpl-capilar",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "LPL no endotélio",
+   "evid": "Slide 20",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"lipoprotein lipase made by adipocyte capillary endothelium\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: Junqueira (p. 141) e monitoria (Q4)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p141",
+    "F19p2",
+    "F19p5",
+    "F5p24"
+   ],
+   "lacuna": "busquei \"lipoprotein lipase made by adipocyte capillary endothelium\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 16,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-lpl-capilar",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi03-16",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "The adipocyte makes <b>lipoprotein lipase</b> but exports it to the capillary {{c1::endothelium}}, so lipoproteins are split in the blood",
+    "Extra": "Only fatty acids and glycerol enter the cell, where they are re-esterified into triglyceride<br><img src=\"hi03-deposicao-mobilizacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9b468bb939e17fb0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "origens-tag-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "três origens do triglicerídeo",
+   "evid": "Slide 24",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"three sources triglyceride adipocyte\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lista das lâminas 20–26, da monitoria (Q4) e do Junqueira",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L18",
+    "L20",
+    "L22",
+    "L24",
+    "F19p2",
+    "F19p5",
+    "F38p141",
+    "F18p86"
+   ],
+   "lacuna": "busquei \"three sources triglyceride adipocyte\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 18,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-origens-tag-org",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi03-18",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Stored triglyceride</b> comes from:<br><br>Dietary fat carried from the gut: {{c1::chylomicrons}}<br>Fat made in the liver: {{c1::VLDL}}<br>Made in the adipocyte itself from glucose: {{c1::lipogenesis}}</div>",
+    "Extra": "Chylomicrons and VLDL carry triglyceride in the blood, and lipoprotein lipase splits both at the capillary<br>VLDL = very-low-density lipoprotein",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c3e643d57787d77b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ak1475966765801",
+   "kind": "text",
+   "src": 1475966765801,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "B3",
+   "alvo": "insulina ativa a LPL",
+   "evid": "Slide 25",
+   "motivo": "V-hy: regulação da LPL pela insulina",
+   "itens": [
+    "L25"
+   ],
+   "order": 19,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::05_Lipids::01_Lipid_Metabolism::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::07_Lipid_Transport:_Lipoprotein_Export_from_Liver",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#Bootcamp::Endocrinology::07_Pancreas::03_Diabetes_Mellitus",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::43_Lipid_transport",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::44_Key_enzymes_in_lipid_transport",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::04_Lipids::02_VLDL_Metabolism",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::#UWorld::#UWSA3",
+    "#AK_Step1_v12::#UWorld::COMLEX::27408",
+    "#AK_Step1_v12::#UWorld::Step::20602",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi03-19",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-hi03-20261119a",
+    "NEBLI::source::nid-1475966765801"
+   ],
+   "fields": {
+    "Text": "<b>Lipoprotein lipase</b> (LPL) is activated, by <u>positive feedback</u>, by {{c1::insulin}} and by {{c2::apolipoprotein C-II}}",
+    "Extra": "<img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"723\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3f8eedc7e2f9b167",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "887d008629a4c15e",
+   "credito_removido": [
+    "Photo credit: Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "2"
+  },
+  {
+   "key": "norepinefrina-lipolise",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "gatilho da lipólise",
+   "evid": "Slide 27",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"norepinephrine sympathetic lipolysis cAMP hormone-sensitive lipase\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 27, Junqueira, Liao e monitoria (Q4)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L27",
+    "F38p141",
+    "F18p87",
+    "F19p6",
+    "F19p2",
+    "L58"
+   ],
+   "lacuna": "busquei \"norepinephrine sympathetic lipolysis cAMP hormone-sensitive lipase\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 23,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-norepinefrina-lipolise",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi03-23",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In fasting, cold or exercise, {{c1::norepinephrine}} from sympathetic endings raises cyclic AMP in the adipocyte and activates <b>hormone-sensitive lipase</b>",
+    "Extra": "Epinephrine, glucagon and cortisol add to it, while insulin blocks it<br>Stored triglyceride is not a fixed deposit: it is renewed continuously under nervous and hormonal control",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "80be865b7c7a86fa",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "paniculo-hormonios",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "distribuição regulada",
+   "evid": "Slide 31",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"panniculus adiposus sex hormones distribution\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 31 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L31",
+    "F38p140",
+    "F19p3",
+    "F5p23"
+   ],
+   "lacuna": "busquei \"panniculus adiposus sex hormones distribution\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 30,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-paniculo-hormonios",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-30",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In the newborn the subcutaneous fat layer, the <b>panniculus adiposus</b>, has uniform thickness, but in adults sex hormones and {{c1::adrenal cortex}} hormones decide where fat grows",
+    "Extra": "Visceral fat dominates in men, subcutaneous fat of hips and thighs in women",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b056e3e77b495098",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "peso-corporal",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B4",
+   "alvo": "proporção do peso corporal",
+   "evid": "Slide 31",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipose tissue percentage body weight women men\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: falta do revisor (Junqueira, pdf 140)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p140"
+   ],
+   "lacuna": "busquei \"adipose tissue percentage body weight women men\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 31,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-peso-corporal",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-31",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In people of normal weight, adipose tissue is about {{c1::20 to 25}}% of body weight in <b>women</b>, against 15 to 20% in men",
+    "Extra": "The difference follows the sex-hormone control of where fat is deposited",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2d0cc047247ea88e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "subcutaneo-visceral",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "subcutâneo × visceral",
+   "evid": "Slide 33",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"visceral versus subcutaneous fat risk\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 33, monitoria e Liao",
+   "duplicacao_ok": "",
+   "itens": [
+    "L33",
+    "F19p3",
+    "F18p87",
+    "F19p5"
+   ],
+   "lacuna": "busquei \"visceral versus subcutaneous fat risk\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 32,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-subcutaneo-visceral",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-32",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Fat <b>between the abdominal organs</b> is more metabolically active and what it secretes acts directly on neighboring organs, so {{c1::visceral}} fat carries more risk of metabolic disease",
+    "Extra": "Visceral depots are mesenteric, omental and retroperitoneal<br>Subcutaneous fat is less active and less tied to metabolic disease<br><img src=\"hi03-subcutaneo-visceral.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f47ca8c082114921",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "mobilizacao-ordem",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "ordem de mobilização",
+   "evid": "Slide 34",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"fat mobilization order hand foot pads\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 34, Junqueira e incorreta da monitoria (Q6 d) (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L34",
+    "F38p140",
+    "F19p6"
+   ],
+   "lacuna": "busquei \"fat mobilization order hand foot pads\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 33,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-mobilizacao-ordem",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-33",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Hand and foot fat is spared in prolonged starvation because it works as <b>mechanical</b> {{c1::cushions}}, whereas subcutaneous, mesenteric and retroperitoneal fat is used first",
+    "Extra": "Those pads are mobilized last, so the cushioning of hands and feet is lost only at the end",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "0f51c11623dc748a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "leptina-proporcional",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "leptina informa a reserva",
+   "evid": "Slide 38",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"leptin proportional fat mass hypothalamus\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 38, Junqueira e incorreta da monitoria (Q5 b) (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L38",
+    "L37",
+    "F38p141",
+    "F19p3",
+    "F19p6",
+    "F5p24"
+   ],
+   "lacuna": "busquei \"leptin proportional fat mass hypothalamus\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 34,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-leptina-proporcional",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-34",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Adipocytes secrete <b>leptin</b> in proportion to their fat mass, so it tells the {{c1::hypothalamus::brain region}} how large the energy store is",
+    "Extra": "It lowers food intake and raises energy expenditure<br>It also acts on puberty and immunity",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "876da4abc79e9094",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "funcoes-mecanicas-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "funções mecânicas",
+   "evid": "Slide 40",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipose functions insulation cushion protection\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lista acumulativa das lâminas 28–40 e da monitoria",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L28",
+    "L40",
+    "F19p3",
+    "F18p86",
+    "F38p140"
+   ],
+   "lacuna": "busquei \"adipose functions insulation cushion protection\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 37,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-funcoes-mecanicas-org",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-37",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> functions by where it lies:<br><br>Thermal insulation, since it conducts heat poorly: {{c1::under the skin}}<br>Cushioning against pressure: {{c1::palms and soles}}<br>Protection and positioning of organs: {{c1::around the viscera}}</div>",
+    "Extra": "Fat also fills spaces, as in the yellow bone marrow",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9c75185a9f9652d2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "funcoes-sistemicas-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "funções sistêmicas",
+   "evid": "Slide 40",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipose tissue endocrine organ functions\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lista das lâminas 32–40, monitoria e V/F da aula",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L40",
+    "L37",
+    "F19p3",
+    "F19p6",
+    "L58"
+   ],
+   "lacuna": "busquei \"adipose tissue endocrine organ functions\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 38,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-funcoes-sistemicas-org",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi03-38",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> beyond energy storage and mechanics:<br><br>Sexual dimorphism of fat deposits: {{c1::body shaping}}<br>Secretes leptin and growth factors: {{c1::endocrine}} organ</div>",
+    "Extra": "Its cytokines also make it an immune organ",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f5c5b79bf628b34c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hipertrofica-hiperplasica",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B5",
+   "alvo": "hipertrófica × hiperplásica",
+   "evid": "Slide 41",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"hypertrophic hyperplastic obesity adipocyte number\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 41, Junqueira e V/F da monitoria (Q7) (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L41",
+    "F38p142",
+    "F19p4",
+    "F19p6"
+   ],
+   "lacuna": "busquei \"hypertrophic hyperplastic obesity adipocyte number\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 40,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-hipertrofica-hiperplasica",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi03-40",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Adults</b> rarely form new adipocytes, so adult obesity is {{c1::hypertrophic}}, whereas in childhood precursors still divide and obesity can be {{c1::hyperplastic}}",
+    "Extra": "Overfeeding newborns multiplies precursors, with effects that last for life.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a18c00e7fc38bbea",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "macrofagos-m1",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "inflamação do tecido obeso",
+   "evid": "Slide 42",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"obese adipose M1 macrophage inflammation\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: esquema da lâmina 42",
+   "duplicacao_ok": "",
+   "itens": [
+    "L42",
+    "F19p4"
+   ],
+   "lacuna": "busquei \"obese adipose M1 macrophage inflammation\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 41,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-macrofagos-m1",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi03-41",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "As <b>adipocytes enlarge</b>, <b>pro-inflammatory</b> {{c1::M1}} macrophages infiltrate the fat and their cytokines cause insulin resistance",
+    "Extra": "Lean fat holds anti-inflammatory M2 macrophages<br>Obese fat also secretes more leptin and TNF-α and less adiponectin",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "39e77b722b951f9d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "adipocinas-sistemica",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "resistência à insulina sistêmica",
+   "evid": "Slide 42",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"adipokines insulin resistance muscle liver\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: falta do revisor (esquema da lâmina 42)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L42"
+   ],
+   "lacuna": "busquei \"adipokines insulin resistance muscle liver\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 43,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-adipocinas-sistemica",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi03-43",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Beyond the fat itself, altered adipokines lower glucose uptake in {{c1::muscle}} and raise glucose output from the {{c1::liver}}, so <b>insulin resistance</b> becomes systemic",
+    "Extra": "Adiponectin falls while leptin, TNF-α and IL-6 rise<br>TNF-α = tumor necrosis factor α, IL-6 = interleukin 6",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "5a4ef8d8f7ced995",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "multilocular",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "morfologia do multilocular",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown adipocyte mitochondria central nucleus\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 45–46, monitoria, Junqueira e simulado",
+   "duplicacao_ok": "",
+   "itens": [
+    "L45",
+    "F19p1",
+    "F38p143",
+    "F18p88",
+    "F5p24",
+    "F5p25",
+    "F38p144"
+   ],
+   "lacuna": "busquei \"brown adipocyte mitochondria central nucleus\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 44,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-multilocular",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-44",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Brown adipocytes are smaller and polygonal, with a central round nucleus and many small droplets among abundant {{c1::mitochondria}}, because they <b>burn</b> their fat in place",
+    "Extra": "Their mitochondria have long cristae, and capillaries are dense<br>In development, its cells first cluster as epithelioid cords around capillaries, like a cordonal endocrine gland<br><br><img src=\"hi03-multilocular-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f254dbb88b3482de",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "id-marrom",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "reconhecer o multilocular",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown adipose tissue histology image\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: leitura cobrada na P2 (figura B), no simulado e na monitoria prática (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F32p1",
+    "F32p3",
+    "F32p4",
+    "F32p6",
+    "F19p8",
+    "F19p9",
+    "F17p4",
+    "F8p5"
+   ],
+   "lacuna": "busquei \"brown adipose tissue histology image\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 45,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-id-marrom",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-45",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Polygonal cells</b> with a <u>central round nucleus</u> and a pink, foamy cytoplasm full of small vacuoles form {{c1::multilocular}} adipose tissue<br><img src=\"hi03-id-marrom.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Multilocular is the brown adipose tissue<br>Its pink color comes from the many mitochondria",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ac7d9ca08cce5018",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "cor-parda",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "por que é pardo",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown fat color cytochromes\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: Junqueira, resumo P2 e falsa da monitoria (Q8 c cita só as mitocôndrias)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p142",
+    "F5p24",
+    "F19p7",
+    "F18p84",
+    "F5p23"
+   ],
+   "lacuna": "busquei \"brown fat color cytochromes\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 46,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-cor-parda",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-46",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Adipose tissue color</b>:<br><br>Unilocular, from diet pigment dissolved in the lipid: {{c1::carotenes}}<br>Multilocular, from heme proteins of its many mitochondria: {{c1::cytochromes}}</div>",
+    "Extra": "Multilocular fat also looks brown because its capillary network is dense<br>The lipid itself is not the pigment",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "44123a48bce30182",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "id-misto",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "mosaico branco e marrom",
+   "evid": "Slide 47",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"mixed white and brown adipose image\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: simulado (questões 4 e 7) e mistura da lâmina 47",
+   "duplicacao_ok": "ganho: discriminar os dois tipos no mesmo campo; o outro card de imagem mostra o marrom puro",
+   "itens": [
+    "F32p2",
+    "F32p4"
+   ],
+   "lacuna": "busquei \"mixed white and brown adipose image\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 47,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-id-misto",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-47",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In this field, <b>large clear</b> unilocular cells sit beside <u>smaller foamy cells</u> with central nuclei, which are {{c1::multilocular}} adipocytes<br><img src=\"hi03-id-misto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Extra": "Multilocular is the brown fat, with central nuclei and many small droplets, here next to white unilocular cells<br>In the newborn, pure brown fat is limited to a few sites, such as the neck, and elsewhere it is mixed with unilocular tissue",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4c2db5b530305c9b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "kh-marrom",
+   "kind": "kenhub",
+   "src": 1792501087773,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "tecido adiposo marrom",
+   "evid": "Slide 47",
+   "motivo": "A-aula: IO do Kenhub",
+   "origin": "Kenhub",
+   "itens": [
+    "L47"
+   ],
+   "order": 48,
+   "model": "NEBLI Kenhub Referência v1",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-48",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::piloto",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::types-of-loose-connective-tissue",
+    "NEBLI::run::uc02-hi03-20261119a",
+    "NEBLI::source::nid-1792501087773"
+   ],
+   "fields": {
+    "Nome PT": "Tecido adiposo marrom",
+    "Nome EN": "Brown adipose tissue",
+    "Imagem Frente": "<img src=\"khref-a33efb11e934ce9c-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-a33efb11e934ce9c-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Multilocular cells generate heat via <b>thermogenin</b> in newborns</div>",
+    "Fonte": "Kenhub",
+    "ID (hidden)": "khref:types-of-loose-connective-tissue:brown-adipose-tissue:ciano-uc02-hi03",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": ""
+   },
+   "fields_hash": "cce82200249b6844",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "de842f1dc12a8b6c",
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "recem-nascido",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "multilocular no recém-nascido",
+   "evid": "Slide 47",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown fat newborn nonshivering thermogenesis\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâminas 47–53, Junqueira e monitoria (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L47",
+    "F38p143",
+    "F38p144",
+    "F19p4",
+    "F18p88"
+   ],
+   "lacuna": "busquei \"brown fat newborn nonshivering thermogenesis\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 49,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-recem-nascido",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-49",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "Newborns cannot yet warm up well by <b>shivering</b>, so they rely on {{c1::brown}} fat, which lies in defined depots of the neck, back and around large vessels",
+    "Extra": "This tissue does not grow after birth, so little is left in adults.<br><br><img src=\"hi03-recem-nascido.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "91501fbd67403a6d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "inervacao-simpatica",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B6",
+   "alvo": "inervação do adiposo",
+   "evid": "Slide 50",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"sympathetic innervation brown versus white fat\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: Junqueira (p. 141) e tabela da lâmina 57",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p141",
+    "L57",
+    "F18p88"
+   ],
+   "lacuna": "busquei \"sympathetic innervation brown versus white fat\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 50,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-inervacao-simpatica",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-50",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In multilocular fat <b>sympathetic</b> endings reach the cells themselves, whereas in unilocular fat they end mostly on the {{c1::vessels}}",
+    "Extra": "Direct innervation lets brown fat respond to cold quickly",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "419ba05bcc7f10cc",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "termogenese-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "sequência da termogênese",
+   "evid": "Slide 50",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown fat thermogenesis sequence\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 50–51 e questão 9 da monitoria (achado do Revisor Mestre)",
+   "duplicacao_ok": "ganho: a sequência inteira em ordem; os avulsos cobram cada passo isolado",
+   "organizador": true,
+   "itens": [
+    "L50",
+    "L51",
+    "F19p7",
+    "F38p143"
+   ],
+   "lacuna": "busquei \"brown fat thermogenesis sequence\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 51,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-termogenese-org",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-51",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Nonshivering thermogenesis</b> in brown fat, in order:<br><br>Sympathetic endings on the cells release: {{c1::norepinephrine}}<br>Freed fatty acids are oxidized inside: {{c1::mitochondria}}<br>A proton leak makes the energy leave as heat instead of ATP: {{c1::UCP-1}}</div>",
+    "Extra": "The dense capillary network then carries the heat to the body<br>UCP-1 = uncoupling protein 1, also called thermogenin",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "1e60497ef8f0d8f9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ucp1-calor",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "termogênese pela UCP-1",
+   "evid": "Slide 51",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"UCP-1 proton leak heat instead of ATP\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 50–51, prova (termogênese) e monitoria (Q9)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L50",
+    "L51",
+    "F38p143",
+    "F5p25",
+    "F19p7",
+    "F18p89",
+    "F8p1",
+    "L58"
+   ],
+   "lacuna": "busquei \"UCP-1 proton leak heat instead of ATP\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 52,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-ucp1-calor",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "In brown fat <b>UCP-1</b> lets protons return to the matrix without passing through ATP synthase, so oxidizing fatty acids yields {{c1::heat}} instead of ATP",
+    "Extra": "UCP-1 = uncoupling protein 1, also called thermogenin<br>The dense capillaries carry the warmed blood to the whole body<br><img src=\"hi03-ucp1.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2c2a52ec582bec4c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hibernacao",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B6",
+   "alvo": "despertar da hibernação",
+   "evid": "Slide 52",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown fat hibernation arousal thermography\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 52 e Junqueira (p. 144)",
+   "duplicacao_ok": "ganho: o despertar da hibernação; o card do recém-nascido pergunta a idade",
+   "itens": [
+    "L52",
+    "F38p144"
+   ],
+   "lacuna": "busquei \"brown fat hibernation arousal thermography\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 56,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-hibernacao",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "On waking from <b>hibernation</b>, sympathetic stimulation of {{c1::brown}} fat releases heat that warms the blood sent to other organs",
+    "Extra": "The interscapular depot glows on the thermography<br><img src=\"hi03-termografia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b13cf3ddff5f97ac",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "marrom-adulto",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "marrom no adulto",
+   "evid": "Slide 54",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown fat adults PET cold obesity\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 54, Liao, falsa das V/F da aula e da monitoria (Q8 b) (reconhecimento cobrado em prova, no simulado e na apostila de lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L54",
+    "F18p90",
+    "F19p7",
+    "L58",
+    "F8p1"
+   ],
+   "lacuna": "busquei \"brown fat adults PET cold obesity\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 57,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-marrom-adulto",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-57",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "PET scans show active brown fat <b>in adults</b>, switched on by {{c1::cold}} through sympathetic norepinephrine",
+    "Extra": "It was once thought to work only in the first months of life<br>Activity is lower in obesity, and it helps control weight and blood glucose<br>PET = positron emission tomography",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "01b9510f51ae451b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "irisina-bege",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "tecido bege",
+   "evid": "Slide 55",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"irisin exercise beige browning\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 55, monitoria e Liao",
+   "duplicacao_ok": "",
+   "itens": [
+    "L55",
+    "F19p4",
+    "F18p91",
+    "F38p144"
+   ],
+   "lacuna": "busquei \"irisin exercise beige browning\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 58,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-irisina-bege",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi03-58",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Exercising muscle</b> releases {{c1::irisin}}, which makes white adipocytes express UCP-1 and look like brown ones, forming beige fat",
+    "Extra": "Junqueira states that one fat type does not turn into the other, and the beige finding is more recent<br>UCP-1 = uncoupling protein 1<br><img src=\"hi03-irisina.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6190ff280f6cda9b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "myf5",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B7",
+   "alvo": "linhagens distintas",
+   "evid": "Slide 56",
+   "autoria": "central",
+   "busca": "Três caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: Bootcamp Adipocytes_and_Lipolysis, FirstAid Key_enzymes_in_lipid_transport, Leptin, Thermogenin e Uncoupling_Agents, Soft_Tissue_Tumors Adipose); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl). Para este card: busquei \"brown adipocyte Myf5 skeletal muscle lineage\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 56 e tabela da lâmina 57",
+   "duplicacao_ok": "",
+   "itens": [
+    "L56",
+    "L57"
+   ],
+   "lacuna": "busquei \"brown adipocyte Myf5 skeletal muscle lineage\" no AnKing, nas Referências Externas (Histology, MCAT, Kenhub) e por significado no NEBLI vivo: nenhum card curto diz a relação deste item",
+   "order": 59,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::author::uc02-hi03-myf5",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B7",
+    "NEBLI::ordem::hi03-59",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi03-20261119a"
+   ],
+   "fields": {
+    "Text": "<b>Brown adipocytes</b> come from <u>Myf5-positive</u> mesodermal stem cells shared with skeletal {{c1::muscle}}, while white adipocytes come from Myf5-negative cells",
+    "Extra": "Myf5 = myogenic factor 5<br>Both fat types come from mesenchymal stem cells, so the exam statement that brown does not is false<br>PRDM16 and PGC-1α drive the brown program, PPARγ and C/EBP the white one",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "70ae00b2f1035185",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1795108620379": {
+   "source_nid": "",
+   "motivo": "A-aula: cópia NEBLI viva (aula 02) da morfologia do adipócito",
+   "cor": "azul",
+   "order": 6,
+   "ordem_tag": "NEBLI::ordem::hi03-06",
+   "bloco": "B2",
+   "alvo": "gotícula única e núcleo na borda",
+   "evid": "Slide 12",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L12",
+    "F19p1"
+   ]
+  },
+  "1794896366007": {
+   "source_nid": "1475966610961",
+   "motivo": "A-aula: cópia NEBLI viva (UC02 Bioquímica) da hidrólise do quilomícron junto ao adipócito",
+   "cor": "azul",
+   "order": 15,
+   "ordem_tag": "NEBLI::ordem::hi03-15",
+   "bloco": "B3",
+   "alvo": "LPL perto do adipócito",
+   "evid": "Slide 20",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L20"
+   ]
+  },
+  "1794896363163": {
+   "source_nid": "1472668212125",
+   "motivo": "A-aula: cópia NEBLI viva da reesterificação no adipócito",
+   "cor": "azul",
+   "order": 17,
+   "ordem_tag": "NEBLI::ordem::hi03-17",
+   "bloco": "B3",
+   "alvo": "reesterificação",
+   "evid": "Slide 20",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L20",
+    "F19p2"
+   ]
+  },
+  "1791054011372": {
+   "source_nid": "1462128186045",
+   "motivo": "A-aula: cópia NEBLI viva da entrada de glicose pela insulina",
+   "cor": "azul",
+   "order": 20,
+   "ordem_tag": "NEBLI::ordem::hi03-20",
+   "bloco": "B3",
+   "alvo": "insulina e GLUT4",
+   "evid": "Slide 25",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L25",
+    "F38p141"
+   ]
+  },
+  "1791729320214": {
+   "source_nid": "1462128243453",
+   "motivo": "V-hy: cópia NEBLI viva do efeito da insulina no adiposo",
+   "cor": "verde",
+   "order": 21,
+   "ordem_tag": "NEBLI::ordem::hi03-21",
+   "bloco": "B3",
+   "alvo": "insulina deposita gordura",
+   "evid": "Slide 25",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L25",
+    "F19p2"
+   ]
+  },
+  "1791729320636": {
+   "source_nid": "1462131831506",
+   "motivo": "A-aula: cópia NEBLI viva do efeito do glucagon",
+   "cor": "azul",
+   "order": 22,
+   "ordem_tag": "NEBLI::ordem::hi03-22",
+   "bloco": "B3",
+   "alvo": "glucagon e lipólise",
+   "evid": "Slide 25",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L25"
+   ]
+  },
+  "1791647349946": {
+   "source_nid": "1475982732554",
+   "motivo": "A-aula: cópia NEBLI viva da hidrólise pela lipase hormônio-sensível",
+   "cor": "azul",
+   "order": 24,
+   "ordem_tag": "NEBLI::ordem::hi03-24",
+   "bloco": "B3",
+   "alvo": "HSL quebra o triglicerídeo",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27"
+   ]
+  },
+  "1791647350071": {
+   "source_nid": "1475982737323",
+   "motivo": "A-aula: cópia NEBLI viva dos indutores da lipase hormônio-sensível",
+   "cor": "azul",
+   "order": 25,
+   "ordem_tag": "NEBLI::ordem::hi03-25",
+   "bloco": "B3",
+   "alvo": "HSL induzida",
+   "evid": "Slide 27",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "F19p2"
+   ]
+  },
+  "1791647350296": {
+   "source_nid": "1475982741557",
+   "motivo": "A-aula: cópia NEBLI viva da inibição pela insulina",
+   "cor": "azul",
+   "order": 26,
+   "ordem_tag": "NEBLI::ordem::hi03-26",
+   "bloco": "B3",
+   "alvo": "insulina inibe a HSL",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "L25"
+   ]
+  },
+  "1791729321012": {
+   "source_nid": "",
+   "motivo": "A-aula: cópia NEBLI viva do transporte pela albumina",
+   "cor": "azul",
+   "order": 27,
+   "ordem_tag": "NEBLI::ordem::hi03-27",
+   "bloco": "B3",
+   "alvo": "ácidos graxos na albumina",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "F38p141",
+    "F18p87"
+   ]
+  },
+  "1791647350421": {
+   "source_nid": "1475982746310",
+   "motivo": "A-aula: cópia NEBLI viva do destino do glicerol",
+   "cor": "azul",
+   "order": 28,
+   "ordem_tag": "NEBLI::ordem::hi03-28",
+   "bloco": "B3",
+   "alvo": "glicerol ao fígado",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "F38p141"
+   ]
+  },
+  "1794828452294": {
+   "source_nid": "1520718315885",
+   "motivo": "A-aula: cópia NEBLI viva (UC07) do receptor β3 que aumenta a lipólise (achado do revisor sobre a varredura)",
+   "cor": "azul",
+   "order": 29,
+   "ordem_tag": "NEBLI::ordem::hi03-29",
+   "bloco": "B3",
+   "alvo": "receptor β3 e lipólise",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27",
+    "F19p2"
+   ]
+  },
+  "1792241678272": {
+   "source_nid": "1482022023195",
+   "motivo": "V-hy: cópia NEBLI viva da leptina",
+   "cor": "verde",
+   "order": 35,
+   "ordem_tag": "NEBLI::ordem::hi03-35",
+   "bloco": "B4",
+   "alvo": "leptina diminui o apetite",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L38"
+   ]
+  },
+  "1792241680348": {
+   "source_nid": "1578537123614",
+   "motivo": "A-aula: cópia NEBLI viva (resistência à leptina)",
+   "cor": "azul",
+   "order": 36,
+   "ordem_tag": "NEBLI::ordem::hi03-36",
+   "bloco": "B4",
+   "alvo": "leptina alta no obeso",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L38",
+    "F19p3"
+   ]
+  },
+  "1794791971444": {
+   "source_nid": "1792603707387",
+   "motivo": "IO do Kenhub (preenchimento); a nota já é de outra aula e entra aqui por associação",
+   "cor": "rosa",
+   "order": 39,
+   "ordem_tag": "NEBLI::ordem::hi03-39",
+   "bloco": "B4",
+   "alvo": "medula óssea amarela",
+   "evid": "Slide 40",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F19p3",
+    "F18p86"
+   ]
+  },
+  "1791593465568": {
+   "source_nid": "",
+   "motivo": "A-aula: cópia NEBLI viva (UC03) do TNF do tecido adiposo inflamado",
+   "cor": "azul",
+   "order": 42,
+   "ordem_tag": "NEBLI::ordem::hi03-42",
+   "bloco": "B5",
+   "alvo": "TNF e resistência à insulina",
+   "evid": "Slide 42",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L42"
+   ]
+  },
+  "1791647352594": {
+   "source_nid": "1474253588459",
+   "motivo": "V-hy: cópia NEBLI viva (UC01) da termogenina",
+   "cor": "verde",
+   "order": 53,
+   "ordem_tag": "NEBLI::ordem::hi03-53",
+   "bloco": "B6",
+   "alvo": "termogenina desacopla",
+   "evid": "Slide 51",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L51"
+   ]
+  },
+  "1794547303708": {
+   "source_nid": "1474253617396",
+   "motivo": "A-aula: cópia NEBLI viva (UC01) do efeito do desacoplador",
+   "cor": "azul",
+   "order": 54,
+   "ordem_tag": "NEBLI::ordem::hi03-54",
+   "bloco": "B6",
+   "alvo": "desacoplador cai o gradiente",
+   "evid": "Slide 51",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L51"
+   ]
+  },
+  "1794547306107": {
+   "source_nid": "1474253628743",
+   "motivo": "A-aula: cópia NEBLI viva (UC01) do consumo de oxigênio",
+   "cor": "azul",
+   "order": 55,
+   "ordem_tag": "NEBLI::ordem::hi03-55",
+   "bloco": "B6",
+   "alvo": "consumo de O2 aumenta",
+   "evid": "Slide 51",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L51"
+   ]
+  }
+ },
+ "excluidos": [
+  {
+   "nid": 1792603707192,
+   "motivo": "IO 'adipócito' do Kenhub idêntico ao 1792501079798 (mesma figura e máscara)"
+  },
+  {
+   "nid": 1792571968920,
+   "motivo": "IO 'tecido adiposo' do Kenhub: campo inteiro de unilocular, repete a leitura do IO do tecido adiposo branco"
+  }
+ ],
+ "fora_do_recorte": [
+  "Bioquímica da β-oxidação e das lipoproteínas: aulas de bioquímica (UC01 e UC02 janela B).",
+  "Lipoma e lipossarcoma: clínica, o Junqueira só cita num quadro de histologia aplicada."
+ ],
+ "media": {
+  "hi03-histogenese.png": "img/hi03-histogenese.png",
+  "hi03-branco-marrom-desenho.png": "img/hi03-branco-marrom-desenho.png",
+  "hi03-unilocular-he.png": "img/hi03-unilocular-he.png",
+  "hi03-deposicao-mobilizacao.png": "img/hi03-deposicao-mobilizacao.png",
+  "hi03-subcutaneo-visceral.png": "img/hi03-subcutaneo-visceral.png",
+  "hi03-multilocular-desenho.png": "img/hi03-multilocular-desenho.png",
+  "hi03-multilocular-he.png": "img/hi03-multilocular-he.png",
+  "hi03-ucp1.png": "img/hi03-ucp1.png",
+  "hi03-termografia.png": "img/hi03-termografia.png",
+  "hi03-irisina.png": "img/hi03-irisina.png",
+  "hi03-linhagens.png": "img/hi03-linhagens.png",
+  "hi03-id-branco.png": "img/hi03-id-branco.png",
+  "hi03-id-marrom.png": "img/hi03-id-marrom.png",
+  "hi03-id-misto.png": "img/hi03-id-misto.png",
+  "hi03-recem-nascido.png": "img/hi03-recem-nascido.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 40,
+  "cards": 41,
+  "verdes": 19,
+  "azuis": 18,
+  "rosas": 4,
+  "origens_notas": {
+   "AnKing": 2,
+   "Autoral": 35,
+   "Kenhub": 3
+  },
+  "origens_cards": {
+   "AnKing": 3,
+   "Autoral": 35,
+   "Kenhub": 3
+  },
+  "compartilhados_associados": 19,
+  "creditos_removidos": 2
+ },
+ "selection_hash": "8d8afd539e037baf",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1794896366007",
+   "src": 1475966610961,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><div>The <b>triglycerides</b> inside the <u>chylomicron</u> are broken down into {{c1::fatty acids}} by <i>lipoprotein lipase</i> in the vicinity of the adipocytes (or peripheral tissue)</div></div></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794896363163",
+   "src": 1472668212125,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Free fatty acids</b> can be converted back to {{c1::triglycerides}} and <u>stored</u> in <b>adipose tissue</b><br></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791054011372",
+   "src": 1462128186045,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Insulin <b>increases glucose transport</b> to <b>{{c1::muscle}}</b> and <b>{{c1::adipose}} tissue</b> by directing the insertion of the {{c2::<b>GLUT-4</b>}} transporter into the cell membranes</div>",
+    "Extra": "<b>Exercise</b> can also <u>increase</u> <b>GLUT-4</b> expression (muscle tissue only); end result is <u>decreased</u> <b>blood glucose </b>concentration<br><br>Brain, liver and β cells take up glucose without insulin",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729320214",
+   "src": 1462128243453,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>In <b>adipose</b> tissue, <b>insulin</b> <i>stimulates</i> {{c1::fat deposition (increased triglyceride synthesis)}} and <i>inhibits</i> {{c1::lipolysis}} </div>",
+    "Extra": "Thus in insulin resistance, patients have <b>high TAG</b> and <b>low</b> <b>HDL </b>levels",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729320636",
+   "src": 1462131831506,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Glucagon {{c1::decreases}} hepatic <b>fatty acid synthesis</b> and {{c1::increases}} adipose <b>lipolysis</b>, so fatty acids replace glucose as fuel",
+    "Extra": "- Only the glycerol from lipolysis is a gluconeogenic substrate",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647349946",
+   "src": 1475982732554,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>In <i>adipose</i> tissue, <b>triglycerides</b> are broken down into <u>glycerol</u> and <u>fatty acids</u> by the enzyme {{c1::<b><i>hormone-sensitive lipase</i></b>}}</div></div>",
+    "Extra": "- It releases fatty acids and glycerol into the blood<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"579\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647350071",
+   "src": 1475982737323,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><b>Hormone sensitive lipase</b> is <u>induced</u> by {{c1::<b>epinephrine</b>}}, {{c2::<b>glucagon</b>}}, and {{c3::<b>cortisol</b>}}</div></div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"508\"><br><br>- Through cAMP and PKA",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647350296",
+   "src": 1475982741557,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>{{c1::<b>Insulin</b>}} <u>inhibits</u> <b>hormone-sensitive lipase</b> in adipose tissue</div></div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"764\"><br><br>- Insulin dephosphorylates the lipase, blocking triacylglycerol breakdown",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647350421",
+   "src": 1475982746310,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><b>Glycerol</b>, from <u>triglyceride breakdown</u>, travels to the liver and is converted to glucose via the process of {{c1::gluconeogenesis}}</div></div>",
+    "Extra": "Glycerol enters as dihydroxyacetone phosphate<br><br><img src=\"095374cac6d4d9c4ca8347d72ac3b0ca.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794828452294",
+   "src": 1520718315885,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Que receptor simpático causa <u>lipólise</u>, <u>termogênese</u> no músculo esquelético e <u>relaxamento da bexiga</u>?<br><br>{{c1::β<sub>3</sub>}}",
+    "Extra": "This is a G<sub>s</sub> linked receptor",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792241678272",
+   "src": 1482022023195,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Leptin</b> is secreted by <u>fat cells</u> and acts to {{c1::<b>decrease</b>}}<b> appetite</b></div>",
+    "Extra": "- Its levels follow fat mass",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792241680348",
+   "src": 1578537123614,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Obese individuals</b> have {{c1::increased}} levels of <u>leptin</u>",
+    "Extra": "Due to <b>increased adipose tissue </b>and <u>leptin resistance</u><br><br>- They are leptin resistant, not leptin deficient",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647352594",
+   "src": 1474253588459,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c1::<b>Thermogenin </b>(UCP-1)}} in <b>brown fat</b> may act as a(n) {{c2::<u>uncoupling</u>}}<u> agent</u> of <b>oxidative</b> <b>phosphorylation</b> </div>",
+    "Extra": "- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src=\"2eed8664c632d4f203fb220ab9fd1521.webp\" width=\"1097\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794547303708",
+   "src": 1474253617396,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Uncoupling agents</b> cause a(n) {{c1::decreased}} <b>proton</b> <b>gradient</b> and a <u>block</u> of <b>ATP synthesis</b> </div>",
+    "Extra": "With uncoupling agents, <b>electron transport</b> <u>continues</u><br><br><div><table border=\"1\" class=\"one\"><tbody><tr><td colspan=\"4\"><b>Oxidative phosphorylation blockers and their effect on the proton gradient</b></td></tr><tr><th>Types of inhibitors</th><th>ATP synthase inhibitors</th><th>Electron transport inhibitors</th><th>Uncoupling agents</th></tr><tr><th>Examples</th><td>Oligomycin</td><td>Rotenone, Antimycin A, CO, CN-, Sodium azide</td><td>2,4-DNP</td></tr><tr><th>Proton gradient</th><td>↑</td><td>↓</td><td>↓</td></tr></tbody></table></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794547306107",
+   "src": 1474253628743,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What is the effect of <u>uncoupling agents</u> (ETC) on <b>O<sub>2</sub> consumption</b>? </div><br><div>{{c1::Increased}}</div>",
+    "Extra": "With no gradient to push against, the chain runs faster, but no ATP is made.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}

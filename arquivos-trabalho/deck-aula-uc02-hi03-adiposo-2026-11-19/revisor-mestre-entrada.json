@@ -1,0 +1,974 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "ac84a881b58487ec",
+  "fontes_disponiveis": [
+    "fontes.json",
+    "lista.json",
+    "fontes"
+  ],
+  "cards": [
+    {
+      "id": "especializado",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Adipocytes</b> dominate adipose tissue, yet septa with fibers, vessels and nerves run between them, so it is a specialized form of {{c1::connective}} tissue",
+        "Extra": "Single adipocytes or small groups also lie in ordinary loose connective tissue.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "lipoblasto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A <b>mesenchymal cell</b> that looks like a fibroblast but fills with small lipid droplets, which later fuse into one, is the {{c1::lipoblast}}",
+        "Extra": "The same mesenchymal stem cell can also give rise to a fibroblast.<br><br><img src=\"hi03-histogenese.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "classificacao-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Adipose tissue</b> by its droplets:<br><br>One droplet fills the cell, yellow or white: {{c1::unilocular}}<br>Many small droplets and many mitochondria, brown: {{c1::multilocular}}</div>",
+        "Extra": "One droplet stores fat; many droplets beside mitochondria burn it.<br><br><img src=\"hi03-branco-marrom-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-branco",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Tecido adiposo branco",
+        "Nome EN": "White adipose tissue",
+        "Imagem Frente": "<img src=\"khref-bba5771e79263700-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-bba5771e79263700-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Stores energy as <b>triglycerides</b> in unilocular cells</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:types-of-loose-connective-tissue:white-adipose-tissue:ciano-uc02-hi03"
+      }
+    },
+    {
+      "id": "kh-adipocito",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Adipócito",
+        "Nome EN": "Adipocyte",
+        "Imagem Frente": "<img src=\"khref-eedc3c402fb83387-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-eedc3c402fb83387-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Single lipid droplet pushes nucleus to periphery: <b>signet-ring</b> appearance</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:types-of-loose-connective-tissue:adipocytes:ciano-uc02-hi03"
+      }
+    },
+    {
+      "id": "poliedrico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Isolated unilocular adipocytes are spherical, but packed in the tissue they <b>press on each other</b> and become {{c1::polyhedral}}",
+        "Extra": "Each cell is 50 to 150 µm across, many times a red blood cell.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "sem-membrana",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The <b>lipid droplet</b> of the adipocyte is not wrapped by a {{c1::membrane}}, so the lipid lies in direct contact with the cytosol",
+        "Extra": "Electron microscopy also shows smaller droplets, none of them membrane-bound.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "id-branco",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Large empty-looking cells packed like <b>soap foam</b>, each with a <u>flattened nucleus</u> pushed to the edge, form {{c1::unilocular}} adipose tissue<br><img src=\"hi03-id-branco.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Only a thin rim of cytoplasm is left once the fat is dissolved.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "solventes",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In <b>routine sections</b> organic {{c1::solvents}} remove the triglyceride, so each adipocyte shows only a thin ring of cytoplasm around an empty space",
+        "Extra": "Frozen sections stained with Sudan keep and color the fat orange.<br><br><img src=\"hi03-unilocular-he.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "vascularizacao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The unilocular tissue has more <b>capillary volume</b> per volume of cytoplasm than muscle because its fat must be {{c1::deposited}} and removed quickly",
+        "Extra": "The monitoria marks 'poorly vascularized' as false for this reason.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "lamina-septos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Each unilocular adipocyte is wrapped by its <b>own</b> {{c1::basal lamina}}, and septa carry vessels and nerves from which reticular fibers hold the cells",
+        "Extra": "Reticular fibers are type III collagen.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "reserva-sem-agua",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Triglyceride is <b>hydrophobic</b>, so it is stored with almost no {{c1::water}} and yields about 9 kcal/g against 4 for glycogen",
+        "Extra": "Glycogen carries water bound to it, which makes it a bulkier store.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1475966763156",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><div><div>Which <i>lipid transport enzyme</i> is responsible for the degradation of <u>triglycerides</u> in the <b>chylomicrons</b> and <b>VLDLs</b>? </div><br><div>{{c1::Lipoprotein lipase (LPL)}}</div></div></div>",
+        "Extra": "<b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and chylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides stored</b><b> in adipocytes:</b> hormone-sensitive lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br><br><img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"709\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "lpl-capilar",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The adipocyte makes <b>lipoprotein lipase</b> but exports it to the capillary {{c1::endothelium}}, so lipoproteins are split in the blood and only fatty acids and glycerol enter the cell",
+        "Extra": "Inside the adipocyte the fatty acids are re-esterified into triglyceride.<br><br><img src=\"hi03-deposicao-mobilizacao.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "origens-tag-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Stored triglyceride</b> comes from:<br><br>Dietary fat carried from the gut: {{c1::chylomicrons}}<br>Fat made in the liver: {{c1::VLDL}}<br>Synthesis in the adipocyte itself, from: {{c1::glucose}}</div>",
+        "Extra": "VLDL stands for very-low-density lipoprotein.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1475966765801",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<b>Lipoprotein lipase</b> (LPL) is activated, by <u>positive feedback</u>, by {{c1::insulin}} and by {{c2::apolipoprotein C-II}}",
+        "Extra": "<img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"723\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "norepinefrina-lipolise",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In fasting, cold or exercise, {{c1::norepinephrine}} from sympathetic endings raises cyclic AMP in the adipocyte and activates <b>hormone-sensitive lipase</b>",
+        "Extra": "Epinephrine, glucagon and cortisol add to it, while insulin blocks it.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "paniculo-hormonios",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The subcutaneous fat layer, the <b>panniculus adiposus</b>, is even in the newborn, but in adults sex and adrenal {{c1::hormones}} decide where fat is deposited",
+        "Extra": "Visceral fat dominates in men, subcutaneous fat of hips and thighs in women.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "subcutaneo-visceral",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Fat between the abdominal organs drains into the liver's <b>portal circulation</b> and is more metabolically active than fat under the skin, so {{c1::visceral}} fat carries more risk of metabolic disease",
+        "Extra": "Visceral depots are mesenteric, omental and retroperitoneal.<br><br><img src=\"hi03-subcutaneo-visceral.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "mobilizacao-ordem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In <b>starvation</b> fat is used first from subcutaneous, mesenteric and retroperitoneal depots, while the {{c1::pads}} of hands and feet resist",
+        "Extra": "Those pads have a mechanical role, so the body keeps them.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "leptina-proporcional",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Adipocytes secrete <b>leptin</b> in proportion to their fat mass, so it tells the {{c1::hypothalamus}} how large the energy store is",
+        "Extra": "It lowers food intake and raises energy expenditure; it also acts on puberty and immunity.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "funcoes-mecanicas-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> functions by where it lies:<br><br>Under the skin, conducts heat poorly: {{c1::thermal insulation}}<br>In palms and soles: {{c1::shock absorption}}<br>Around organs, holding them in place: {{c1::protection}}</div>",
+        "Extra": "Fat also fills spaces, as in the yellow bone marrow.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "funcoes-sistemicas-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Unilocular fat</b> beyond mechanics:<br><br>Largest energy store of the body: {{c1::reserve}}<br>Sex-specific body contours: {{c1::body shaping}}<br>Leptin, growth factors and cytokines: {{c1::endocrine}} function</div>",
+        "Extra": "It is considered an endocrine organ.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "hipertrofica-hiperplasica",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Adults</b> rarely form new adipocytes, so adult obesity is {{c1::hypertrophic}}, whereas in childhood precursors still divide and obesity can be {{c1::hyperplastic}}",
+        "Extra": "Overfeeding newborns multiplies precursors, with effects that last for life.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "macrofagos-m1",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "As <b>adipocytes enlarge</b>, the anti-inflammatory macrophages of lean fat give way to infiltrating {{c1::M1}} macrophages, whose cytokines cause insulin resistance",
+        "Extra": "Lean fat holds M2 macrophages; obese fat also secretes less adiponectin.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "multilocular",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Brown adipocytes are smaller and polygonal, with a central round nucleus and many small droplets among abundant {{c1::mitochondria}}, because they <b>burn</b> their fat in place",
+        "Extra": "Their mitochondria have long cristae, and capillaries are dense.<br><br><img src=\"hi03-multilocular-desenho.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "id-marrom",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Polygonal cells</b> with a <u>central round nucleus</u> and a pink, foamy cytoplasm full of small vacuoles form {{c1::multilocular}} adipose tissue<br><img src=\"hi03-id-marrom.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "The pink color comes from the many mitochondria.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cor-parda",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Brown fat owes its <b>color</b> to the {{c1::cytochromes}} of its many mitochondria and to its dense capillary network, not to the lipid",
+        "Extra": "Unilocular fat is yellow from carotenes dissolved in the lipid.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "epitelioide",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Before storing fat, the mesenchymal cells that form multilocular tissue become <b>epithelioid</b> and cluster around capillaries, like an {{c1::endocrine}} gland in cords",
+        "Extra": "No new brown tissue forms after birth.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "id-misto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In this field, <b>large clear</b> unilocular cells sit beside <u>smaller foamy cells</u> with central nuclei, which are {{c1::multilocular}} adipocytes<br><img src=\"hi03-id-misto.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Extra": "Mixed depots are typical outside the pure interscapular fat of the newborn.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-marrom",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Tecido adiposo marrom",
+        "Nome EN": "Brown adipose tissue",
+        "Imagem Frente": "<img src=\"khref-a33efb11e934ce9c-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-a33efb11e934ce9c-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Multilocular cells generate heat via <b>thermogenin</b> in newborns</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:types-of-loose-connective-tissue:brown-adipose-tissue:ciano-uc02-hi03"
+      }
+    },
+    {
+      "id": "recem-nascido",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Newborns cannot yet warm up well by <b>shivering</b>, so they rely on {{c1::brown}} fat, which lies in defined depots of the neck, back and around large vessels",
+        "Extra": "This tissue does not grow after birth, so little is left in adults.<br><br><img src=\"hi03-recem-nascido.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "inervacao-simpatica",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In multilocular fat <b>sympathetic</b> endings reach the cells themselves, whereas in unilocular fat they end mostly on the {{c1::vessels}}",
+        "Extra": "Direct innervation lets brown fat respond to cold within minutes.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ucp1-calor",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In brown fat <b>UCP-1</b> lets protons return to the matrix without passing through ATP synthase, so oxidizing fatty acids yields {{c1::heat}} instead of ATP",
+        "Extra": "The dense capillaries carry the warmed blood to the whole body.<br><br><img src=\"hi03-ucp1.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "hibernacao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Animals waking from <b>hibernation</b>, and their thermal images, show that sympathetic stimulation of {{c1::brown}} fat warms the blood sent to the rest of the body",
+        "Extra": "The interscapular depot glows on the thermography.<br><br><img src=\"hi03-termografia.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "marrom-adulto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>PET scans</b> show active brown fat in adults that rises with {{c1::cold}} exposure and is reduced in obesity",
+        "Extra": "It was once thought to work only in the first months of life.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "irisina-bege",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Exercising muscle</b> releases {{c1::irisin}}, which makes white adipocytes express UCP-1 and look like brown ones, forming beige fat",
+        "Extra": "The book still says one type of fat does not turn into the other: the beige finding is more recent.<br><br><img src=\"hi03-irisina.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "myf5",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Brown adipocytes</b> come from <u>Myf5-positive</u> mesodermal stem cells shared with skeletal {{c1::muscle}}, while white adipocytes come from Myf5-negative cells",
+        "Extra": "PRDM16 and PGC-1α drive the brown program, PPARγ and C/EBP the white one.<br><br><img src=\"hi03-linhagens.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    }
+  ],
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "exemplos_disponiveis": [
+    {
+      "frente": "<b>Bound Lac repressor</b> lowers <b>lac operon transcription</b> about {{c1::1000}}-fold",
+      "verso": "- Even repressed, a few β-galactosidase molecules remain",
+      "rotulo": "defeito",
+      "feedback": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+      "nid": 1791664582151
+    },
+    {
+      "frente": "Polyomavirus <b>early</b> genes encode the {{c1::<b>T antigens</b>}}, while late genes encode the capsid proteins VP1–VP3",
+      "verso": "- Early proteins prepare replication, late ones build the virion",
+      "rotulo": "defeito",
+      "feedback": "card mal escrito",
+      "nid": 1792695027165
+    },
+    {
+      "frente": "<div>The {{c2::<b>aorta</b>}}, <b>thoracic duct</b>, and <b>azygos vein</b> perforate the <u>diaphragm</u> at the level of {{c1::<b>T12</b>}} </div>",
+      "verso": "<div>- At T-1-2, its the<b> red</b> (aorta), <b>white </b>(thoracic duct), and<b> blue </b>(azygos vein)</div><br><div> </div><div>- \"<b>I</b> (IVC) <b>ate</b> (8) <b>ten</b> (10) <b>eggs</b> (esophagus) <b>at</b> (aorta) <b>twelve</b> (12)\"</div><br><div><img src=\"figura\" width=\"565\"><br></div><img src=\"figura\" width=\"600\">",
+      "rotulo": "defeito",
+      "feedback": "falta um card organizador de atravessar o diafragma card novo em tabela com clozes",
+      "nid": 1790972065310
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Viral genomes</b> vary in:<br>- strands: single or {{c1::<b>double</b>}}<br>- shape: linear or {{c1::<b>circular</b>}}<br>- pieces: one molecule or {{c2::<b>segmented</b>}}<br>- RNA polarity: {{c2::<b>positive</b>}} or negative</div>",
+      "verso": "- Each virus has only DNA or only RNA<br>- Retroviruses are the diploid exception, with two RNA copies",
+      "rotulo": "defeito",
+      "feedback": "INDUÇÃO RUIM, ACERTO POR CONTEXTO",
+      "nid": 1792677737476
+    },
+    {
+      "frente": "<div><div>The <b>ductal cells </b>modify the <i>initial</i> <b>pancreatic secretion</b> via {{c1::secretion::absorption/secretion}} of <b>HCO<sub>3</sub><sup>-</sup></b></div></div>",
+      "verso": "<img src=\"figura\" style=\"width:100%;max-width:1055px;height:auto;margin:18px auto 8px;display:block\"><br><br>- This makes the juice alkaline, which protects the duodenum from the stomach acid",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário o principal hormônio que estimula isso",
+      "nid": 1792659602475
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> has three processes:<br>- {{c1::<b>filtration</b>}} and {{c2::<b>secretion</b>}} add drug to the urine<br>- {{c3::<b>reabsorption</b>}} takes drug back</div>",
+      "verso": "- The creatinine and inulin clearances estimate only the filtration<br>- Urinary pH and probenecid change secretion and reabsorption",
+      "rotulo": "defeito",
+      "feedback": "card ruim",
+      "nid": 1792657548581
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>(-) ssRNA virus cycle</b>:<br>- virion {{c1::<b>RdRp</b>}} transcribes mRNAs<br>- new RdRp makes a full-length {{c2::<b>(+)</b>}} copy<br>- that copy templates new (-) genomes</div>",
+      "verso": "- Non-segmented: cytoplasm · segmented (influenza): nucleus",
+      "rotulo": "defeito",
+      "feedback": "mais clozes juntos",
+      "nid": 1792695035363
+    },
+    {
+      "frente": "In the <b>wound cell time course</b>, the first cell to <b>peak</b>, within the first two days, is the {{c1::neutrophil}}",
+      "verso": "Macrophages peak a few days later and outlast them, then fibroblasts and endothelial cells dominate the proliferative phase.<br>Short-lived neutrophils fall fast once damage signals fade.<br><br><img src=\"figura\" style=\"width:100%;max-width:850px;height:auto\">",
+      "rotulo": "defeito",
+      "feedback": "colocar ordem de forma sucinta no comentário",
+      "nid": 1793984252425
+    },
+    {
+      "frente": "<b>Adenovirus</b> uses the host RNA polymerase to make its mRNAs but encodes its own {{c1::<b>DNA polymerase</b>}} as an early protein",
+      "verso": "- A large DNA virus, partly independent of the cell",
+      "rotulo": "defeito",
+      "feedback": "comentário tem que explicar pq",
+      "nid": 1792695030040
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Why antivirals are few</b>:<br>- few obvious targets<br>- each virus has its own proteins<br>- {{c1::<b>latency</b>}} escapes treatment<br>- works only {{c2::<b>early</b>}}</div>",
+      "verso": "- Similar symptoms from different viruses also delay diagnosis",
+      "rotulo": "defeito",
+      "feedback": "card com boa ideia, mas mal aplicado no nome do que organiza ajusta e agrupa 2 clozes por card",
+      "nid": 1792695057292
+    },
+    {
+      "frente": "<u>Lymphoid nodules</u> and free immune cells in the gut mucosa and submucosa form the {{c1::<b>MALT</b>}}",
+      "verso": "- Example: <b>Peyer patches</b> in the ileum<br><br><img src=\"figura\" style=\"max-width:100%;max-height:52vh\">",
+      "rotulo": "defeito",
+      "feedback": "negrito",
+      "nid": 1791023357519
+    },
+    {
+      "frente": "<b>{{c2::Poxvirus}}</b> has its own {{c1::<u>DNA-dependent RNA polymerase</u>}} which <u>allows it to replicate in the <b>cytoplasm</b></u>",
+      "verso": "<div>- Recall <b>Poxvirus</b> is <b>dsDNA</b></div><br><div>- <u>Most other DNA viruses</u> must <u>enter</u> the <b>nucleus</b> in order to make use of <b>cellular RNA polymerase</b></div><br><br>- That is why vaccinia DNA stripped of proteins is not infectious",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário como teria dna no citoplasma para ser transcrito",
+      "nid": 1792695031916
+    },
+    {
+      "frente": "Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production?<br><br><div>{{c1::F (fusion) protein}}</div>",
+      "verso": "The F protein sits in the cell membrane and fuses it with neighbors, which is how a syncytium forms.",
+      "rotulo": "defeito",
+      "feedback": "comentário pode ter o vírus que dá isso",
+      "nid": 1793199690258
+    },
+    {
+      "frente": "<div>What is the <u>first change</u> that occurs in the <b>kidney</b> in a diabetes mellitus patient?</div><br><div>{{c1::Non-enzymatic glycation of the GBM}}</div>",
+      "verso": "<img src=\"figura\" width=\"1100px\"><br><br>The GBM thickens but becomes more permeable to albumin<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "cloze com muitas palavras (8), difícil de lembrar",
+      "nid": 1791054015697
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>The pattern of a viral infection</b> depends on:<br>- the virus, its virulence and {{c1::<b>tropism</b>::t…}}<br>- the {{c1::<b>route</b>::r…}} of transmission<br>- the host {{c1::<b>immune response</b>::i…}}</div>",
+      "verso": "HBV by needle in adults: mostly acute.<br>HBV from mother to child: mostly chronic.",
+      "rotulo": "defeito",
+      "feedback": "CARD RUIM",
+      "nid": 1792787428653
+    },
+    {
+      "frente": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+      "verso": "Also called the ileocecal valve; its upper (ileocolic) and lower (ileocecal) lips meet at the ileal orifice<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+      "nid": 1791034105561
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Trajeto da bile</b>:<br><br>Ductos hepáticos direito e esquerdo<br>Ducto {{c1::hepático comum}} + ducto {{c1::cístico}}<br>Ducto colédoco<br>{{c1::Ampola}} hepatopancreática<br>Papila duodenal maior</div>",
+      "verso": "- The gallbladder joins the path through the cystic duct, in both directions<br><img src=\"figura\">",
+      "rotulo": "bom",
+      "feedback": "lindo card",
+      "nid": 1792713403703
+    }
+  ]
+}

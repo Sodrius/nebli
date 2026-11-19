@@ -1,0 +1,358 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-hi03-2026-11-19T17:34:58"
+ },
+ "cards": {
+  "especializado": {
+   "nid": 1795120377100,
+   "sha256": "bcfa1aad5da90532479a7c021f095f97390c81f3806ef50c9ceed8a977ab31ff",
+   "cards": [
+    1795120377100
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'connective' única, negrito em Adipocytes e verso curto; frente explica por que o tecido é especializado."
+  },
+  "lipoblasto": {
+   "nid": 1795120377353,
+   "sha256": "9c924e05cb36423ecf86f823b37183c306f8111ca45475195edef0e7f64af72b",
+   "cards": [
+    1795120377354
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente descreve a célula e a ordem das gotas, lacuna 'lipoblast' única, negrito em mesenchymal cell; figura rotulada da linhagem, legível."
+  },
+  "classificacao-org": {
+   "nid": 1795120377600,
+   "sha256": "c47c95229384a5f113e0ebe5eea28e3ca848dc1d360a6333016ff03a9f4b1ba5",
+   "cards": [
+    1795120377600
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Organizador com duas linhas, critério visível e c1 único; figura de células branca e marrom com legendas curtas, aceitável (LV, N, M são siglas só na figura)."
+  },
+  "poliedrico": {
+   "nid": 1795120378347,
+   "sha256": "443cf88b2abbfcee2b7ebb1e4326280738c1fa39e94ed6bfe99ac13d33a31761",
+   "cards": [
+    1795120378347
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'polyhedral' única, com compression visível em negrito como causa; verso curto com o tamanho da célula."
+  },
+  "sem-membrana": {
+   "nid": 1795120378671,
+   "sha256": "37a40b4e3fdba587833e70d582e797c38cbe36c0da65f75f7f87d7f0d5c5e8cd",
+   "cards": [
+    1795120378671
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'membrane' única, negrito em lipid droplet e verso com o porquê da lipase."
+  },
+  "id-branco": {
+   "nid": 1795120378923,
+   "sha256": "e207ede2a30699551a07fdfbc9f05ae4dfcabb846f50830e167de204beddde63",
+   "cards": [
+    1795120378923
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sublinhado em flattened nucleus, negrito em soap foam, lacuna 'unilocular' única, sem oposição na frente; micrografia focal."
+  },
+  "solventes": {
+   "nid": 1795120379176,
+   "sha256": "3f542a46eb1902b4e64eb5aa0ef7bf921d4d5e34e178e6a37323479590217844",
+   "cards": [
+    1795120379177
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'solvents' única com mecanismo de remoção; figura de dois painéis rotulada em inglês, legível."
+  },
+  "vascularizacao": {
+   "nid": 1795120379432,
+   "sha256": "ffab759d1ede1ae48836995eaa38851397aa542981a108ea4082c65607011d3f",
+   "cards": [
+    1795120379432
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'capillaries' única, negrito no porquê, verso corrige afirmação falsa comum."
+  },
+  "lamina-septos": {
+   "nid": 1795120379678,
+   "sha256": "bd55f5cd3bfe9264f02f6a425ae3587b1ba75660fed80e569669a268902125b4",
+   "cards": [
+    1795120379678
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'basal lamina' única, negrito em each, verso curto com septos."
+  },
+  "reserva-sem-agua": {
+   "nid": 1795120379926,
+   "sha256": "628734871bf7e47df6141854d9c3083c7175b7a6790cbeb505c4015d5ea51ebc",
+   "cards": [
+    1795120379926
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'water' única com porquê (hidrofóbico) e verso com comparação ao glicogênio."
+  },
+  "lpl-capilar": {
+   "nid": 1795120380429,
+   "sha256": "a8a08242b2249ce47f23b7fa26db10bdb26cf16c6b0f3f4e6e1649ba9de0ae14",
+   "cards": [
+    1795120380429
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente agora termina em 'triglycerides carried in the blood are hydrolyzed there', sem o radical de 'lipoprotein' repetindo a resposta; lacuna 'lipoprotein lipase' única, negrito em capillary, sem figura."
+  },
+  "origens-tag-org": {
+   "nid": 1795120380743,
+   "sha256": "c38dade56fc7b7c133da30e4316871386173e023bc9c2c344a86590036c52bef",
+   "cards": [
+    1795120380743
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com três linhas, critério antes da lacuna, c1 único; VLDL e demais siglas explicadas no verso."
+  },
+  "norepinefrina-lipolise": {
+   "nid": 1795120381350,
+   "sha256": "da97da769ba23ff42a904c320e6f371df8d8b402e522d4bd21e0b301b0334b97",
+   "cards": [
+    1795120381350
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'norepinephrine' única pelo contexto simpático, negrito em hormone-sensitive lipase, verso curto."
+  },
+  "paniculo-hormonios": {
+   "nid": 1795120381602,
+   "sha256": "33d12f3e3e615e78ebf4dc44c7d0f35acc9dd561c1e4c661bfafc8e65fd0bfa7",
+   "cards": [
+    1795120381602
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cortex' com verso apontando glucocorticoides como cortisol, negrito em panniculus adiposus; a única alternativa plausível (medula) é afastada pelo contexto de hormônios sexuais e cortisol no verso."
+  },
+  "peso-corporal": {
+   "nid": 1795120381855,
+   "sha256": "bd501c105414177e2e514869c4a13bbe96771c866a75567004c72764979ce17e",
+   "cards": [
+    1795120381855
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna '20 to 25' única com contraste no verso, negrito em women."
+  },
+  "subcutaneo-visceral": {
+   "nid": 1795120382103,
+   "sha256": "d5904d32dfcfc41fd21a9c3fdd5b2f964a553f4ce92a5ca449322f26fe91fdd5",
+   "cards": [
+    1795120382103
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'visceral' com mecanismo na frente; figura grande com rótulos em inglês legíveis."
+  },
+  "mobilizacao-ordem": {
+   "nid": 1795120382350,
+   "sha256": "6f8e72377282493ee153f53175da04016f37a7298f05cd81522d0cff46e27f69",
+   "cards": [
+    1795120382350
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cushions' com contraste na frente e verso explicando a ordem; negrito em mechanical."
+  },
+  "leptina-proporcional": {
+   "nid": 1795120382678,
+   "sha256": "b1d6636137c34408b08a4b5eb9eb35aa855484b1d8947356b91a1d6c2a970c65",
+   "cards": [
+    1795120382678
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'hypothalamus' com dica 'brain region', negrito em leptin, verso curto."
+  },
+  "funcoes-mecanicas-org": {
+   "nid": 1795120382951,
+   "sha256": "b8588d21fe4f280f6d8e3f61757f7f3ca580aec578b6d7b600ba198a30e5ffd3",
+   "cards": [
+    1795120382951
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador por localização com c1 único; frente com 31 palavras no limite, mas as linhas são curtas e de fonte."
+  },
+  "funcoes-sistemicas-org": {
+   "nid": 1795120383200,
+   "sha256": "66779b0ca754bac9af20e072e4717c6088ca5190a0763c70a901d8f5d75acd60",
+   "cards": [
+    1795120383201
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Linha 1 agora 'Defines male and female body shape: fat distribution', com termo único induzido pelo critério; organizador de duas linhas, c1 único, negrito só no título."
+  },
+  "hipertrofica-hiperplasica": {
+   "nid": 1795120383450,
+   "sha256": "8a251534a26995ea520dbed028a8fb1ac4051a93ee5d6c5e4888a6e6f6352706",
+   "cards": [
+    1795120383450
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice formando par, negrito em Adults, verso curto."
+  },
+  "macrofagos-m1": {
+   "nid": 1795120383700,
+   "sha256": "078e046804bb113f19b7e8ae4e1162c11ceb471598976cfc2a63191b5d9b89eb",
+   "cards": [
+    1795120383700
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'M1' com contexto pró-inflamatório, negrito nos dois discriminadores, verso curto."
+  },
+  "adipocinas-sistemica": {
+   "nid": 1795120383948,
+   "sha256": "a1808d5d892dfa5b4c365bc38a51b0050f8a205a7ce2cb76fcb4fcea032010fb",
+   "cards": [
+    1795120383948
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas no mesmo índice (muscle e liver), siglas explicadas no verso, negrito em insulin resistance."
+  },
+  "multilocular": {
+   "nid": 1795120384199,
+   "sha256": "b32321e3940bbf358d6fbb86f98bb90b6fbff05625c8f032d9f15f72d8225f1a",
+   "cards": [
+    1795120384199
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'mitochondria' única, negrito em burn, desenho focal e rotulado visualmente claro."
+  },
+  "id-marrom": {
+   "nid": 1795120384448,
+   "sha256": "a2c6dcddeeb2ece212983f1c989414579e76d2b27413a5d74b8b90c925c1fcfc",
+   "cards": [
+    1795120384448
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Sublinhado em central round nucleus, negrito em Polygonal cells, lacuna única; micrografia grande e focal."
+  },
+  "cor-parda": {
+   "nid": 1795120384772,
+   "sha256": "cd36e4f86bcf94be91dc96dadcba9021abc07ecb67570d3ddfcc6d361270038c",
+   "cards": [
+    1795120384773
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com duas linhas, critério visível e c1 único; verso curto."
+  },
+  "id-misto": {
+   "nid": 1795120385025,
+   "sha256": "27312ff819d98e18535fdefdda83815d975e6cce578cc8178f56f5fb757e33e5",
+   "cards": [
+    1795120385025
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Frente sem 'unilocular' (agora só 'large clear cells'), então a oposição uni x multi não entrega a resposta; verso reduzido a duas linhas curtas; micrografia mista grande e focal."
+  },
+  "recem-nascido": {
+   "nid": 1795120385526,
+   "sha256": "755e4918beb8882e79dca1525f3eb4e2a9243b18fee3309b4d1e8c29943a47ac",
+   "cards": [
+    1795120385526
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Figura recortada sem a legenda com erro de grafia; mostra as reservas do pescoço, dorso e abdome, grande e legível. As cores não têm legenda, mas o card cobra só as regiões. Lacuna 'brown' única."
+  },
+  "inervacao-simpatica": {
+   "nid": 1795120385773,
+   "sha256": "8f35aae191c95d19df8bcbdd398367549f97502bc2c8b0094ce653831354f003",
+   "cards": [
+    1795120385773
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'vessels' única pelo contraste, negrito em sympathetic, verso curto."
+  },
+  "termogenese-org": {
+   "nid": 1795120386024,
+   "sha256": "e62cd2f64f0578a2bfd97e408db7e2f4e0623b8c0725433c5b2537fd4f714ba0",
+   "cards": [
+    1795120386025
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Linhas encurtadas (cerca de 26 palavras), c1 único, negrito só no título, UCP-1 explicado no verso."
+  },
+  "ucp1-calor": {
+   "nid": 1795120386277,
+   "sha256": "4db1d5fe0685205f325c737b4a4a868fc435815c6f130b235e70692e8141dca3",
+   "cards": [
+    1795120386277
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'heat' única com mecanismo; esquema focal com rótulos legíveis e sigla explicada no verso."
+  },
+  "hibernacao": {
+   "nid": 1795120386526,
+   "sha256": "6f8c8bd55744df62abd584ce2398d94c165c26cdf86d967f9756b85e8ab2a11c",
+   "cards": [
+    1795120386526
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'brown' única, negrito em hibernation; figura de termografia com rótulo Brown Fat legível."
+  },
+  "marrom-adulto": {
+   "nid": 1795120386848,
+   "sha256": "67425977fea8b9f20dec42339e6b6fe0df9f6cef5ffc9b807e0243825aa3df3f",
+   "cards": [
+    1795120386848
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cold' única, negrito em in adults, verso com siglas explicadas."
+  },
+  "irisina-bege": {
+   "nid": 1795120387101,
+   "sha256": "37a88c65f9b9a855bfd689cbd1389f4be4b11003f2b0f3d17451e05fdd880357",
+   "cards": [
+    1795120387101
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Sem a figura ilegível; frente com lacuna 'irisin' única, negrito em Exercising muscle, sigla UCP-1 explicada no verso; verso mantém a nota de divergência com o livro."
+  },
+  "myf5": {
+   "nid": 1795120387352,
+   "sha256": "a74abf84257187f8409ea64b3b072c8afc39cd5f83c268ff6b0bd8aeb38a86fa",
+   "cards": [
+    1795120387352
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'muscle' única, sublinhado em Myf5-positive, negrito em Brown adipocytes, verso com sigla explicada."
+  }
+ }
+}
