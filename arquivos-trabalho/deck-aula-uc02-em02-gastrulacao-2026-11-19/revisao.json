@@ -206,7 +206,7 @@
    "verso": "The notochord induces the ectoderm to form the neural plate, which starts neurulation<br>Body folding, closure of the endoderm tube and amnion expansion follow",
    "resolucao": "aplicado: frente e verso do revisor",
    "revisao_feedback": {
-    "sha256": "a05f9a6f542aa3d352be9ff52d68993adcb57ad837578da823731572c8cecb23",
+    "sha256": "2596582ee826c545d2ebcfa06c00270e58026b1a463d1a9d49dd14e8bea94123",
     "clareza": "Título com o eixo (ordem de aparição na gastrulação), uma linha vazia e um critério concreto por linha (sulco onde as células entram, bastão da linha média que induz, três lâminas empilhadas).",
     "lacunas": [
      {
@@ -344,7 +344,7 @@
    "verso": "Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo<br><br><img src=\"u2em02-s08b.png\" style=\"width:100%;max-width:700px;height:auto\">",
    "resolucao": "aplicado: frente e verso do revisor com a figura s09a no lugar da s08b (só legenda numerada)",
    "revisao_feedback": {
-    "sha256": "ad234e7a7d79beb1c45aeebb8ec493c1095c204548285856526c31d9d48fc6de",
+    "sha256": "7918006398dc832ac6211270a760998a0e4209551b28506f47960a9f509b8018",
     "clareza": "Contexto (gastrulação), dois agentes contrastados (epiblasto forma os três folhetos, hipoblasto deslocado) e alvo (estrutura extraembrionária que o hipoblasto forma) concretos.",
     "lacunas": [
      {
@@ -588,7 +588,7 @@
    "padroes": [],
    "resolucao": "ok",
    "revisao_feedback": {
-    "sha256": "685d6462f8b23d8f50307df658cd25780fc7f0e890c87b18fd970154607c4b02",
+    "sha256": "c59b384330f6ab8b9ae3895b979edd66f5ac7fd17a3d7e3e2afe721aa12109f8",
     "clareza": "Título (implantação, em ordem) e uma linha por fase com o que acontece; agente (blastocisto, trofoblasto) e alvo (nome da fase) concretos em cada linha.",
     "lacunas": [
      {
@@ -956,7 +956,7 @@
    "problema": "card proposto pelo revisor na completude",
    "resolucao": "ok",
    "revisao_feedback": {
-    "sha256": "2a37c861b14a2f3e3d67a7785bfec733acc8243c5a5d71d6ff9dc6ca16d7df05",
+    "sha256": "b4ceaf266d3012a4fbf5915b8b1a790cc1848cf54b5d7f0675f1664ba0aca7ec",
     "clareza": "Posição de cada cavidade ou membrana por linha; lacuna no nome.",
     "lacunas": [
      {
@@ -1019,6 +1019,96 @@
     },
     "autor": "executor, card novo da falta do revisor"
    }
+  },
+  {
+   "key": "intersticial",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo Revisor Mestre",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "f85e31a23a7c53b7288fff237cf6cf5319b1f2239b053d39af4360c610f54cfd",
+    "clareza": "Mecanismo (invasão até o endométrio fechar) e consequência (embrião enterrado) concretos; lacuna no tipo de implantação.",
+    "lacunas": [
+     {
+      "resposta": "interstitial",
+      "pista": "the human embryo ends up fully buried, which is called",
+      "alternativa": "superficial",
+      "porque_nao": "na implantação superficial o embrião fica na luz do útero, o contrário de enterrado"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "implantation",
+       "funcao": "situa o processo e guia a recuperação para o tipo humano de implantação"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo do Revisor Mestre"
+   }
+  },
+  {
+   "key": "citotrofoblasto",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo Revisor Mestre",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "2f6ac739ed8fb5d4e4f63ef3ea8321a1c401bd533a036b7da2985c42d214214d",
+    "clareza": "Função (dividir e alimentar o sincício) leva ao nome da camada; lacuna no nome.",
+    "lacunas": [
+     {
+      "resposta": "cytotrophoblast",
+      "pista": "The inner trophoblast layer keeps dividing and feeds new cells into the syncytium, so it is called the",
+      "alternativa": "syncytiotrophoblast",
+      "porque_nao": "o sincício é a camada que recebe as células e não se divide, como diz a frente"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "dividing",
+       "funcao": "a capacidade de dividir guia a recuperação para a camada celular, não para o sincício"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo do Revisor Mestre"
+   }
+  },
+  {
+   "key": "epiblasto-folhetos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "gravidade": "",
+   "problema": "card proposto pelo Revisor Mestre",
+   "resolucao": "ok",
+   "revisao_feedback": {
+    "sha256": "b47711755079b2e88d6818bb98f626a2cf04db6f6604c4041e7bd1d644aac496",
+    "clareza": "Causa (só o epiblasto passa pela linha primitiva) explica a origem dos três folhetos; lacuna na camada de origem.",
+    "lacunas": [
+     {
+      "resposta": "epiblast",
+      "pista": "All three germ layers of the embryo derive from the",
+      "alternativa": "trophoblast",
+      "porque_nao": "o trofoblasto forma a parte embrionária da placenta, não os folhetos"
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "primitive streak",
+       "funcao": "a porta de entrada guia a recuperação para a camada cujas células passam por ela"
+      }
+     ],
+     "Extra": []
+    },
+    "autor": "executor, card novo do Revisor Mestre"
+   }
   }
  ],
  "risco_leech": [
@@ -1068,5 +1158,5 @@
   "Leve: 1462995864227 (B&B Embryogenesis Extra, hCG mantém o corpo lúteo, sem nota de HY) diz o mesmo que o autoral hcg, e o plano registrou \"nenhum card cobre esta relação\".",
   "Leve: 1405189607684 (gastrulação ocorre na semana 3) fica fora; a aula não dá a cronologia, aceito."
  ],
- "plan_hash_final": "538d234e6cf11501"
+ "plan_hash_final": "3ba4bdee800650eb"
 }

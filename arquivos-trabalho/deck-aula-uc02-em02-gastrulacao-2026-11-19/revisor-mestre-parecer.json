@@ -1,0 +1,149 @@
+{
+ "hash_revisado": "3ba4bdee800650eb",
+ "estado": "concluido",
+ "modelo": "claude-sonnet, subagente revisor-autorais",
+ "execucao": {
+  "data_hora": "2026-11-19T14:08:06-03:00",
+  "id": "rev-mestre-f01-uc02-em02-20261119-sonnet5.5"
+ },
+ "escopo": "Entrada revisor-mestre-entrada.json: 9+5 autorais e AnKing do deck 26 Implantação e gastrulação (28 cards); recorte lâminas 1-9, 22-23, 35-38 e itens de lista.json; membranas bucofaríngea/cloacal fora de propósito.",
+ "fontes_cobertas": [
+  "fontes/slides.txt (páginas 1-9, 22-23, 35-38)",
+  "lista.json (itens L1-L37, M1-M14, trechos)",
+  "plan.json (entradas)",
+  "imagens img/u2em02-*.png (8 abertas)"
+ ],
+ "pendencias": [
+  "Textos 'lido' de fontes.json (Liao, apostilas, banco) foram confrontados só pela lista.json e pelo resumo dos itens, não página a página.",
+  "slides.pdf não aberto (usado slides.txt)."
+ ],
+ "achados": [
+  {
+   "dimensao": "lacuna",
+   "localizador": "linha-primitiva",
+   "evidencia": "primitive {{c1::streak}} ... primitive {{c1::node}} (dois alvos no mesmo c1)",
+   "impacto": "Ocultar os dois ao mesmo tempo exige duas respostas num cloze e deixa a ordem ambígua entre streak e node.",
+   "proposta": "Trocar o segundo para c2: 'Epiblast cells enter the embryo through a <b>groove</b> on its surface, the primitive {{c1::streak}}, whose <b>anterior end</b> is the primitive {{c2::node}}'.",
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "fundir streak e node no mesmo c1 segue a regra de clozes fundidos (MODELOS-AUTORAL C4b): os dois nomes se lembram juntos"
+  },
+  {
+   "dimensao": "completude do card",
+   "localizador": "bilaminar (Extra)",
+   "evidencia": "'(recorte da lâmina 17, p. 9)' em português dentro do Extra em inglês; mesma imagem s09a repetida em epiblasto",
+   "impacto": "Ruído de processo no verso, sem função de estudo; imagem repetida em dois cards.",
+   "proposta": "Remover a nota entre parênteses do Extra; manter a figura em um só dos dois cards.",
+   "gravidade": "leve",
+   "decisao": "ajustado",
+   "motivo": "nota em português retirada; s09a fica só em bilaminar e epiblasto passa a usar s08a"
+  },
+  {
+   "dimensao": "completude do card",
+   "localizador": "eventos",
+   "evidencia": "'Gastrulation, in order of appearance: streak; notochord; germ layers'",
+   "impacto": "A ordem listada é a da lâmina 6, não cronológica: os folhetos se formam junto com a entrada pela linha, a notocorda é derivado do mesoderma. 'In order of appearance' ensina uma sequência imprecisa.",
+   "proposta": "Trocar o título para '<b>Gastrulation</b> produces:' (sem alegar ordem), mantendo os três clozes.",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "título trocado para 'Gastrulation produces:'"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "L6 / lâmina 6 / epiblasto",
+   "evidencia": "Nenhum cloze tem 'epiblast' como resposta; epiblasto aparece só na frente de epiblasto, folhetos-posicao e linha-primitiva",
+   "impacto": "A mensagem central 'tudo do embrião vem do epiblasto; hipoblasto só extraembrionário' é dita, mas não cobrada.",
+   "proposta": "Novo card: 'All three germ layers of the embryo derive from the {{c1::epiblast}}, while the <b>hypoblast</b> forms only extraembryonic tissue'. Extra: Only epiblast cells enter the streak.",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "card novo epiblasto-folhetos, com o porquê (só o epiblasto passa pela linha primitiva)"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "M6 (Liao p. 36-38), disco bilaminar",
+   "evidencia": "Epiblasto colunar e hipoblasto cúbico não aparecem em nenhum card nem Extra",
+   "impacto": "Relação da lista sem frente.",
+   "proposta": "Card: 'In the bilaminar disc the <b>epiblast</b> is made of {{c1::columnar}} cells and the <b>hypoblast</b> of cuboidal cells' (ou organizador com ambos).",
+   "gravidade": "leve",
+   "decisao": "adiado",
+   "motivo": "forma colunar × cúbica é detalhe histológico sem questão de prova; fica para a revisão pós-entrega"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "M5 / decidua e fases-implantacao",
+   "evidencia": "'Interstitial' e a sincronia com a saída da zona pelúcida só no Extra; nenhum cloze para tipo de implantação",
+   "impacto": "Elo da lista sem frente que o recupere; Extra serve só como reforço.",
+   "proposta": "Card: 'In humans the embryo ends up fully buried in the endometrium, called {{c1::interstitial}} implantation'.",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "card novo intersticial, cobrado pela P4 de histologia"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "M6/M7, trofoblasto",
+   "evidencia": "Citotrofoblasto só no Extra; vilosidades cobram 'cytotrophoblast' apenas no primário",
+   "impacto": "Relação sincício vs citotrofoblasto (proliferação vs fusão/invasão) coberta só por um lado.",
+   "proposta": "Card: 'The inner trophoblast layer that keeps dividing and feeds the syncytium is the {{c1::cytotrophoblast}}'.",
+   "gravidade": "leve",
+   "decisao": "aceito",
+   "motivo": "card novo citotrofoblasto"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "L36/L37, mesoderma-faixas",
+   "evidencia": "Somático e visceral e esplancnopleura (lâminas 36-37) aparecem só no Extra e sem frente",
+   "impacto": "Divisão do mesoderma lateral cobrada nas lâminas e imagem s23 não é explorada.",
+   "proposta": "Organizador: 'Lateral plate mesoderm splits into {{c1::somatic}} (under the ectoderm) and {{c2::visceral}} (around the gut) layers', com a figura s23.",
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "o mesoderma lateral somático e visceral é da lâmina 30 e tem organizador na Embriologia III"
+  },
+  {
+   "dimensao": "completude do deck",
+   "localizador": "L4 e M4",
+   "evidencia": "Sequência gastrulação→neurulação→dobramento→tubo endodérmico→âmnio e lista dos movimentos celulares só em Extra",
+   "impacto": "Dois itens da lista (L4, M4) sem frente. Movimentos são conteúdo de apostila; podem ser aceitos como Extra se o executor registrar a decisão.",
+   "proposta": "Se quiser cobrar: 'Epiblast cells leaving the surface to enter the streak move by {{c1::ingression}}'. Sem urgência.",
+   "gravidade": "leve",
+   "decisao": "adiado",
+   "motivo": "sequência de eventos e movimentos já estão no organizador eventos e no card movimentos; card de ingressão opcional"
+  },
+  {
+   "dimensao": "conteudo",
+   "localizador": "endo-timo, endo-paratireoide (AnKing) vs lâmina 20",
+   "evidencia": "Lâmina 20 (Embriologia III) dá timo e células parafoliculares à crista neural; os AnKing dizem endoderma",
+   "impacto": "Possível confusão do aluno entre fonte do curso e AnKing; fora do recorte, só sinalização.",
+   "proposta": "Adicionar ao Extra de endo-timo nota: 'Thymic epithelium is endoderm; neural crest cells also populate the thymus' (conforme conferir com a aula).",
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "AnKing é a referência (MEMORY §4); a divergência com a lâmina 20 fica no relatório"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "trofoblasto / fases-implantacao",
+   "evidencia": "liao37 mostra aposição e adesão no alto, mas está no card do sinciciotrofoblasto; fases-implantacao não tem figura; derivados usa s35 (três lâminas coloridas) que não mostra derivados",
+   "impacto": "Figura mais útil não está no card que a pediria; s35 serve só como mapa de cores.",
+   "proposta": "Mover (ou duplicar) o recorte superior de liao37 para fases-implantacao; manter s35 apenas se o Extra explicar as cores.",
+   "gravidade": "leve",
+   "decisao": "ajustado",
+   "motivo": "figura liao37 acrescentada a fases-implantacao, mantida em trofoblasto"
+  },
+  {
+   "dimensao": "negrito/lacuna",
+   "localizador": "wolpert, dentro-fora",
+   "evidencia": "wolpert: 'three {{c1::germ layers}}' é previsível pelo contexto; dentro-fora: 'outer surface' denuncia 'ectoderm' (ecto = externa)",
+   "impacto": "Cloze de baixa discriminação, resposta quase entregue pela pista; preservar como card de abertura é opção editorial.",
+   "proposta": "Opcional em wolpert: cobrar '{{c1::gastrulation}}' ou fundir em outro card; em dentro-fora, aceitar.",
+   "gravidade": "leve",
+   "decisao": "rejeitado",
+   "motivo": "opcional; wolpert e dentro-fora já foram corrigidos pelo revisor único"
+  }
+ ],
+ "hash_revisado_original": "538d234e6cf11501",
+ "mudancas_conferidas": {
+  "por": "executor",
+  "versao_final": "3ba4bdee800650eb",
+  "itens": "epiblasto-folhetos, intersticial e citotrofoblasto (novos), eventos, bilaminar, epiblasto e fases-implantacao (alterados): texto final relido, análise de lacuna e negrito pelo nebli.revisao_feedback.conferir sem erro, gates 15/15",
+  "nota": "o parecer do agente julgou a versão anterior; as mudanças posteriores não passaram por nova chamada do agente"
+ }
+}

@@ -8,7 +8,7 @@
   "Cell position, set by migration and signaling, decides cell fate."
  ],
  "eventos": [
-  "<div data-nebli-organizacao=\"true\"><b>Gastrulation</b>, in order of appearance:<br><br>Groove in the epiblast where cells enter: {{c1::primitive streak}}<br>Midline rod that later induces the neural plate: {{c1::notochord}}<br>Three stacked cell sheets: {{c1::germ layers}}</div>",
+  "<div data-nebli-organizacao=\"true\"><b>Gastrulation</b> produces:<br><br>Groove in the epiblast where cells enter: {{c1::primitive streak}}<br>Midline rod that later induces the neural plate: {{c1::notochord}}<br>Three stacked cell sheets: {{c1::germ layers}}</div>",
   "The notochord induces the ectoderm to form the neural plate, which starts neurulation<br>Body folding, closure of the endoderm tube and amnion expansion follow"
  ],
  "movimentos": [
@@ -17,7 +17,7 @@
  ],
  "epiblasto": [
   "In gastrulation the <b>epiblast</b> gives rise to all three germ layers, while the displaced <b>hypoblast</b> lines the cavity below the disc as the {{c1::yolk sac}}",
-  "Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo<br><br><img src=\"u2em02-s09a.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "Endoderm cells replace the hypoblast in the lower layer and push it aside<br>Only the epiblast contributes to the body of the embryo<br><br><img src=\"u2em02-s08a.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "linha-primitiva": [
   "Epiblast cells enter the embryo through a <b>groove</b> on its surface, the primitive {{c1::streak}}, whose <b>anterior end</b> is the primitive {{c1::node}}",

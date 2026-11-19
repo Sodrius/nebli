@@ -109,8 +109,15 @@ def build():
                 if base.get("Header", "").strip() and "Header" not in tf:  # 16/10: AnatoKing põe pergunta e imagem no Header; o modelo NEBLI não tem o campo
                     fields["Text"] = base["Header"] + "<br><br>" + fields["Text"]
                 fields["Extra"], removed = strip_credit(WHITE.sub("", KHAN.sub("", base.get("Extra", ""))))
+                # 16/11 (como na BQ16): figura do acervo com largura responsiva, legível a 390 px (gate de imagem)
+                fields["Extra"] = re.sub(r'<img([^>]*?)\s(?:width|height)="?\d+"?', r'<img\1', fields["Extra"])
+                fields["Extra"] = re.sub(r'(<img[^>]*?)\sstyle="[^"]*"', r'\1', fields["Extra"])
+                fields["Extra"] = re.sub(r'<img(?![^>]*style=)', '<img style="width:100%;max-width:700px;height:auto"', fields["Extra"])
                 for _f in getattr(spec, "STRIP_IMG", {}).get(c["key"], []):  # F-20261022-CLAUDE-01: imagem do Extra que não bate com o card
                     fields["Extra"] = re.sub(r'<img[^>]*src="%s"[^>]*>' % re.escape(_f), "", fields["Extra"])
+                fields["Text"] = re.sub(r"H<sub>2</sub>O<sub>2</sub>|H 2 O 2", "H₂O₂", fields["Text"])  # 16/11: fórmula espaçada do AnKing contava como 4 palavras na lacuna
+                # 16/11: negrito/sublinhado/itálico tirados de dentro da lacuna do acervo (MODELOS-AUTORAL C1; verificador de casos)
+                fields["Text"] = re.sub(r"(\{\{c\d+::)(.*?)(\}\})", lambda m: m.group(1) + re.sub(r"</?(?:b|u|i|strong|em)>", "", m.group(2)) + m.group(3), fields["Text"], flags=re.S)
                 if c.get("uncloze"): fields["Text"] = uncloze(fields["Text"], set(c["uncloze"]))
                 if c.get("manter"):  # nota original do acervo: só os clozes do plano ficam (F-20261003-CLAUDE-13)
                     fields["Text"] = uncloze(fields["Text"], set(clozes(fields["Text"])) - set(c["flags"]))
