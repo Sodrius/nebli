@@ -1,8 +1,54 @@
 [
  {
+  "key": "virchow",
+  "origem": "Autoral",
+  "frente_html": "A new cell arises only by division of a {{c1::preexisting}} <b>cell</b>, as Virchow stated in 1858",
+  "verso_html": "This is why cells form lineages.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
+    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
+    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
   "key": "diferenciacao-def",
   "origem": "Autoral",
-  "frente_html": "Cell differentiation is the specialization of a cell that, by first making its own set of <b>proteins</b>, comes to perform a few functions with great {{c1::efficiency}}",
+  "frente_html": "Cell differentiation is the specialization of a cell that, by first making its own set of {{c1::proteins}}, comes to perform a few functions with great <b>efficiency</b>",
   "verso_html": "Muscle precursors, for example, make actin and myosin before they elongate into fibers.",
   "lint": [],
   "figuras": [],
@@ -13,7 +59,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -28,15 +74,15 @@
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.68
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.68
@@ -46,19 +92,11 @@
  {
   "key": "sinais-org",
   "origem": "Autoral",
-  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Extracellular signals</b> animal cells need:<br><br>To divide, overcoming the cycle brakes: {{c1::mitogens}}<br>To grow in mass: {{c1::growth factors}}<br>To escape apoptosis: {{c1::survival factors}}</div>",
-  "verso_html": "These signals can be membrane proteins, matrix components or secreted proteins.",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Extracellular signals</b> animal cells need:<br><br>To divide, overcoming the cycle brakes: {{c1::mitogens}}<br>To enlarge the cell: {{c1::growth factors}}<br>To escape apoptosis: {{c1::survival factors}}</div>",
+  "verso_html": "Without them a cell neither divides nor grows, and it dies by apoptosis.<br>They can be membrane proteins, matrix components or secreted proteins.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.72
-   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -72,10 +110,18 @@
    {
     "veredito": "aprovado",
     "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -85,15 +131,15 @@
     "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
     "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "homeostase",
   "origem": "Autoral",
-  "frente_html": "A tissue keeps its size because cell <b>death</b> is balanced by cell division and {{c1::differentiation}}",
-  "verso_html": "When the balance tips toward division, the tissue grows.",
+  "frente_html": "A tissue keeps a constant size when cell <b>death</b> is balanced by new cells made by cell {{c1::division}}",
+  "verso_html": "Differentiation then gives the new cells their function.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -105,7 +151,7 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.76
+    "semelhanca": 0.77
    },
    {
     "veredito": "aprovado",
@@ -118,18 +164,18 @@
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.74
+    "semelhanca": 0.75
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.73
+    "semelhanca": 0.75
    }
   ]
  },
@@ -183,8 +229,8 @@
  {
   "key": "potencia-inversa",
   "origem": "Autoral",
-  "frente_html": "Along development, as a cell's <b>specialization</b> rises, its {{c1::potency}}, the ability to give rise to other cell types, falls",
-  "verso_html": "The P1 quiz marks as false that differentiation is proportional to potency.",
+  "frente_html": "Along development, as a cell's specialization rises, its <b>potency</b>, the ability to give rise to other cell types, {{c1::falls}}",
+  "verso_html": "So the zygote is the most potent cell, and a neuron one of the least.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -194,7 +240,7 @@
     "card": "<b>Hyphae</b> grow by elongating at their {{c1::<b>tips</b>}}, and a hyphal fragment can start a new colony",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.72
    },
    {
     "veredito": "aprovado",
@@ -202,7 +248,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.71
    },
    {
     "veredito": "aprovado",
@@ -210,16 +256,14 @@
     "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.7
    },
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "lacuna-ruim"
-    ],
-    "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
-    "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
-    "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Sporothrix</b> appears as a <b>cigar-shaped budding cell in tissue</b>, the {{c1::yeast}} form, and grows as {{c1::mold}} in environmental culture.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.69
    }
   ]
@@ -227,11 +271,9 @@
  {
   "key": "celula-tronco",
   "origem": "Autoral",
-  "frente_html": "A stem cell is not terminally differentiated, divides without limit, and its daughters either stay stem cells, a <b>self-renewal</b>, or {{c1::differentiate}}",
+  "frente_html": "A stem cell is not terminally differentiated and divides without limit, and its daughters either <b>differentiate</b> or stay stem cells, which is {{c1::self-renewal}}",
   "verso_html": "Which daughter does what is random, while the type it becomes follows the needs of the body.",
-  "lint": [
-   "raiz da resposta aparece na frente: \"differentiate\""
-  ],
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -240,7 +282,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.73
+    "semelhanca": 0.74
    },
    {
     "veredito": "aprovado",
@@ -271,13 +313,57 @@
   ]
  },
  {
+  "key": "estocastico",
+  "origem": "Autoral",
+  "frente_html": "Whether a stem-cell daughter self-renews or differentiates is {{c1::random}}, but the cell type it becomes follows the <b>needs of the body</b>",
+  "verso_html": "The first is the stochastic model and the second the inductive model.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
   "key": "tronco-org",
   "origem": "Autoral",
-  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Stem cells</b> by what they can generate:<br><br>The embryo and also its annexes: {{c1::totipotent}}<br>Cells of all three germ layers, but no annexes: {{c1::pluripotent}}<br>A few cell types of a single tissue: {{c1::multipotent}}</div>",
-  "verso_html": "Embryonic stem cells are pluripotent, while adult, or tissue, stem cells are multipotent.",
-  "lint": [
-   "frente com 33 palavras"
-  ],
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Stem cells</b> by what they generate:<br><br>Embryo plus annexes: {{c1::totipotent}}<br>All three germ layers, no annexes: {{c1::pluripotent}}<br>A few types of one tissue: {{c1::multipotent}}</div>",
+  "verso_html": "Embryonic stem cells are pluripotent, while adult or tissue stem cells are multipotent.",
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -294,7 +380,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.72
    },
    {
     "veredito": "reprovado",
@@ -312,25 +398,25 @@
     "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.69
    }
   ]
  },
  {
-  "key": "medula-tronco",
+  "key": "expressao-genica",
   "origem": "Autoral",
-  "frente_html": "Stem cells taken from a patient's own <b>bone marrow</b> can be grown into other tissues and transplanted back without {{c1::rejection}}",
-  "verso_html": "Adult stem cells also avoid the ethical conflicts of embryonic ones.",
+  "frente_html": "Every cell of the body has the same <b>DNA</b> (deoxyribonucleic acid), so cell types differ in their pattern of gene {{c1::expression}}",
+  "verso_html": "Regulatory proteins switch genes on or off, induced or inhibited by signals.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.74
    },
    {
     "veredito": "reprovado",
@@ -340,43 +426,17 @@
     "card": "B-1 cells are marked by surface {{c1::CD5}}",
     "davi": "faltou explicar o que é B1",
     "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
-    "semelhanca": 0.69
+    "semelhanca": 0.72
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.68
-   }
-  ]
- },
- {
-  "key": "expressao-genica",
-  "origem": "Autoral",
-  "frente_html": "All cells of the body share the same DNA, so differentiation comes from a controlled pattern of <b>gene expression</b>, with some genes {{c1::activated}} and others silenced",
-  "verso_html": "Regulatory proteins switch the genes, induced or inhibited by signals.",
-  "lint": [
-   "sigla sem nome por extenso no card: DNA"
-  ],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.73
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "A viral genome in separate nucleic-acid molecules is {{c2::segmented}}; one with two complementary strands is {{c2::double-stranded}}.",
+    "davi": "Comando: comando:escrita",
+    "depois": "Viral genome organization Separate nucleic-acid molecules : {{c2::segmented}} Two complementary strands per molecule : {{c2::double-stranded}}",
+    "semelhanca": 0.72
    },
    {
     "veredito": "aprovado",
@@ -385,35 +445,15 @@
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.72
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.7
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "contexto-sigla"
-    ],
-    "card": "B-1 cells are marked by surface {{c1::CD5}}",
-    "davi": "faltou explicar o que é B1",
-    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
-    "semelhanca": 0.7
    }
   ]
  },
  {
   "key": "memoria-celular",
   "origem": "Autoral",
-  "frente_html": "The ability of a daughter cell to keep its parent's pattern of gene expression, without any change in the <b>DNA sequence</b>, is called cell {{c1::memory}}",
-  "verso_html": "It is the basis of epigenetic inheritance, which works on chromatin, not on the DNA sequence.",
-  "lint": [
-   "sigla sem nome por extenso no card: DNA"
-  ],
+  "frente_html": "The ability of a daughter cell to keep its parent's pattern of gene expression, without any change in the sequence of its <b>DNA</b> (deoxyribonucleic acid), is called cell {{c1::memory}}",
+  "verso_html": "So a liver cell divides into liver cells although every cell has the same genes.<br>It is the basis of epigenetic inheritance, which works on chromatin.",
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -427,7 +467,7 @@
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.71
@@ -435,7 +475,7 @@
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.71
@@ -453,15 +493,11 @@
   ]
  },
  {
-  "key": "mecanismos-org",
+  "key": "mecanismos-cis",
   "origem": "Autoral",
-  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Epigenetic inheritance</b> by mechanism:<br><br>A protein needed for its own transcription: {{c1::positive feedback}}<br>Marks on histones that open or condense chromatin: {{c1::histone modification}}<br>Marks on cytosines copied after replication: {{c1::DNA methylation}}<br>Self-propagating protein shapes, as in prions: protein conformation</div>",
-  "verso_html": "Each one keeps the pattern through division by a different route.",
-  "lint": [
-   "frente com 39 palavras",
-   "sigla sem nome por extenso no card: DNA",
-   "raiz da resposta aparece na frente: \"histone\""
-  ],
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> acting in cis (one copy of a gene):<br><br>Marks on cytosines, copied after each replication: {{c1::methylation}}<br>Chemical tags on the proteins that wrap the chromosome: {{c1::histone modification}}</div>",
+  "verso_html": "These marks sit on the chromosome itself, so they affect only one copy of the gene.",
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -472,17 +508,7 @@
     "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
     "davi": "(MODELOS-AUTORAL §A1)",
     "depois": null,
-    "semelhanca": 0.73
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "An activator has a DNA-binding domain and an {{c1::activation domain}} that recruits Mediator and RNA polymerase II",
-    "davi": "(MODELOS-AUTORAL §A1)",
-    "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.75
    },
    {
     "veredito": "aprovado",
@@ -493,76 +519,14 @@
     "semelhanca": 0.71
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.71
-   }
-  ]
- },
- {
-  "key": "retroalimentacao",
-  "origem": "Autoral",
-  "frente_html": "A transient signal is remembered by all descendant cells when the protein it induces is needed for its own {{c1::transcription}}, a <b>positive feedback</b> loop",
-  "verso_html": "The protein is passed to the daughters at each division, so the loop never stops.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.75
-   },
-   {
     "veredito": "reprovado",
     "padroes": [
-     "escrita"
+     "nao-ensina"
     ],
-    "card": "Attenuation works only because bacterial transcription and {{c1:: translation }} are coupled",
-    "davi": "card estranho",
+    "card": "An activator has a DNA-binding domain and an {{c1::activation domain}} that recruits Mediator and RNA polymerase II",
+    "davi": "(MODELOS-AUTORAL §A1)",
     "depois": null,
-    "semelhanca": 0.74
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Bound Lac repressor lowers lac operon transcription about {{c1::1000}}-fold",
-    "davi": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
-    "depois": null,
-    "semelhanca": 0.71
-   }
-  ]
- },
- {
-  "key": "eucromatina",
-  "origem": "Autoral",
-  "frente_html": "Euchromatin is loose and can be transcribed, so it is most abundant in cells making a lot of {{c1::protein}}, while condensed <b>heterochromatin</b> stays silent",
-  "verso_html": "Their proportion makes a nucleus look pale or dark.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.77
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -572,7 +536,81 @@
     "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
     "davi": "cloze num lugar zuado",
     "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
-    "semelhanca": 0.75
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "mecanismos-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> in trans (both copies of a gene):<br><br>A regulator that keeps activating its own gene: {{c1::positive feedback}}<br>Misfolded molecule converting its copies, as in prions: {{c1::protein conformation}}</div>",
+  "verso_html": "Both are carried by diffusible proteins, which reach both copies of the gene.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Regulatory RNAs</b> act by: Folding into a ligand-sensitive shape: {{c1::riboswitch}} Base-pairing with a target RNA: {{c1::siRNA}} Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
+    "davi": "(MODELOS-AUTORAL §A1)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "tamanho-card"
+    ],
+    "card": "trp attenuation depends on coupled transcription and translation: in bacteria, a ribosome translates the leader while its RNA is still being {{c1::transcribed}}. A eukaryotic {{c2::nucleus}} separates",
+    "davi": "card mt longo faltou negrito comentário ruim sem imagem sem objetivo claro pdoe ser dividido em mais para me ajudar a realmente compreender esse processo e lembrar dele",
+    "depois": "<b>trp attenuation</b> depends on {{c1::coupled transcription/translation}}. <b>In eukaryotes</b>, the {{c2::nucleus}} separates these processes.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "eucromatina",
+  "origem": "Autoral",
+  "frente_html": "Cells making a lot of <b>protein</b> have more {{c1::euchromatin}}, the loose form in which genes can be transcribed, so their nuclei look pale",
+  "verso_html": "Condensed heterochromatin stays silent and looks dark, so the balance of the two sets how pale or dark a nucleus looks.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
    },
    {
     "veredito": "reprovado",
@@ -582,35 +620,7 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.73
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.73
-   }
-  ]
- },
- {
-  "key": "x-mosaico",
-  "origem": "Autoral",
-  "frente_html": "In the early <b>female embryo</b> one X chromosome (X, a sex chromosome) per cell, chosen at random, condenses into heterochromatin, and every daughter keeps that choice, so the woman is a {{c1::mosaic}}",
-  "verso_html": "The condensed X is the sex chromatin, seen as a drumstick in female neutrophils.",
-  "lint": [
-   "frente com 32 palavras"
-  ],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.74
+    "semelhanca": 0.79
    },
    {
     "veredito": "reprovado",
@@ -620,7 +630,35 @@
     "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
     "davi": "CLOZE NUM LUGAR RUIM",
     "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
-    "semelhanca": 0.67
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "x-mosaico",
+  "origem": "Autoral",
+  "frente_html": "Each early <b>female embryo</b> cell condenses one X (X, a sex chromosome), chosen at random, into heterochromatin, and all daughters keep that choice, so the woman is a {{c1::mosaic}}",
+  "verso_html": "The two cell populations differ in which X is active.<br>The condensed X is the sex chromatin, seen as a drumstick in female neutrophils.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.66
    },
    {
     "veredito": "reprovado",
@@ -630,76 +668,42 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.67
+    "semelhanca": 0.66
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.67
+    "semelhanca": 0.65
    }
   ]
  },
  {
-  "key": "metilacao-heranca",
-  "origem": "Autoral",
-  "frente_html": "DNA methylation patterns pass faithfully to the daughters because a {{c1::maintenance}} <b>methyltransferase</b> adds methyl groups only to new CG paired with an already marked CG",
-  "verso_html": "So the parent's marks are copied onto each new strand.",
+  "key": "ak1554573463064",
+  "origem": "AnKing",
+  "frente_html": "{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by stopping DNA binding proteins from interacting.",
+  "verso_html": "<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src=\"796234d1370b8692b59b41ecf12598c5.png\" width=\"540\"></div>",
   "lint": [
-   "sigla sem nome por extenso no card: CG, DNA"
+   "sigla sem nome por extenso no card: DNA",
+   "sem negrito de contexto fora da lacuna"
   ],
-  "figuras": [],
+  "figuras": [
+   {
+    "arquivo": "796234d1370b8692b59b41ecf12598c5.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
   "vizinhos": [
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
-    "davi": "(MODELOS-AUTORAL §A1)",
-    "depois": null,
-    "semelhanca": 0.82
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.74
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Attenuation works only because bacterial transcription and {{c1:: translation }} are coupled",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.73
-   },
    {
     "veredito": "aprovado",
     "padroes": [],
     "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.72
-   }
-  ]
- },
- {
-  "key": "metilacao-silencia",
-  "origem": "Autoral",
-  "frente_html": "Methylated DNA blocks the binding of <b>regulatory proteins</b>, so the methylated gene is not {{c1::expressed}}",
-  "verso_html": "In vertebrates the methyl group goes on cytosine bases.",
-  "lint": [
-   "sigla sem nome por extenso no card: DNA"
-  ],
-  "figuras": [],
-  "vizinhos": [
+    "semelhanca": 0.78
+   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -719,22 +723,14 @@
     "semelhanca": 0.76
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.74
-   },
-   {
     "veredito": "reprovado",
     "padroes": [
      "escrita"
     ],
-    "card": "Bound Lac repressor lowers lac operon transcription about {{c1::1000}}-fold",
-    "davi": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
-    "depois": null,
-    "semelhanca": 0.74
+    "card": "An antiviral may block : - free {{c1:: virions }} - binding or {{c1:: entry }} - genome {{c2:: replication }} - viral protein function - {{c3:: assembly }} or release",
+    "davi": "card mal escrito quando coloco card mal escrito a ideia é boa, mas a aplicação é ruim",
+    "depois": "<b>Antiviral targets in the viral life cycle</b> Entry inhibitors block {{c1::entry}} into the host cell. Polymerase inhibitors block genome {{c1::replication}}. Protease inhibitors block virion {{c1::maturation}}.",
+    "semelhanca": 0.75
    }
   ]
  },
@@ -792,8 +788,8 @@
  {
   "key": "ambiente",
   "origem": "Autoral",
-  "frente_html": "Epigenetic marks change with the environment and may even pass to the next generation, as suggested by descendants of <b>famine</b> {{c1::survivors}}",
-  "verso_html": "That is how environment can leave a heritable mark without changing the DNA.",
+  "frente_html": "Epigenetic marks change with the <b>environment</b> and may reach descendants, as first suggested in people whose ancestors survived long periods of {{c1::famine}}",
+  "verso_html": "That is how the environment can leave a heritable mark without changing the gene sequence.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -805,7 +801,7 @@
     "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
     "davi": "(MODELOS-AUTORAL §A1)",
     "depois": null,
-    "semelhanca": 0.65
+    "semelhanca": 0.67
    },
    {
     "veredito": "aprovado",
@@ -813,7 +809,7 @@
     "card": "<b>Hyphae</b> grow by elongating at their {{c1::<b>tips</b>}}, and a hyphal fragment can start a new colony",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.64
+    "semelhanca": 0.65
    },
    {
     "veredito": "aprovado",
@@ -821,55 +817,7 @@
     "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.63
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "contexto-sigla"
-    ],
-    "card": "B-1 cells are marked by surface {{c1::CD5}}",
-    "davi": "faltou explicar o que é B1",
-    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
-    "semelhanca": 0.63
-   }
-  ]
- },
- {
-  "key": "microrna",
-  "origem": "Autoral",
-  "frente_html": "Besides chromatin marks, small RNAs that silence genes, the {{c1::microRNAs}}, also help keep a cell's <b>identity</b>",
-  "verso_html": "They bind messenger RNAs and block their translation.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Regulatory RNAs</b> act by: Folding into a ligand-sensitive shape: {{c1::riboswitch}} Base-pairing with a target RNA: {{c1::siRNA}} Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.73
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "In the lab, crRNA and tracrRNA are fused into one {{c1:: single-guide }} RNA",
-    "davi": "card ruim",
-    "depois": null,
-    "semelhanca": 0.71
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
-    "davi": "(MODELOS-AUTORAL §A1)",
-    "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.65
    },
    {
     "veredito": "aprovado",
@@ -877,7 +825,56 @@
     "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.65
+   }
+  ]
+ },
+ {
+  "key": "ak1719432902825",
+  "origem": "AnKing",
+  "frente_html": "<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::messenger RNA&nbsp;(mRNA)}} to {{c1::silence}} gene expression",
+  "verso_html": "Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt=\"File:Schematic diagram of epigenetic mechanisms.jpg\" src=\"152666223bf9a71ad7a851e637c66422.webp\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "152666223bf9a71ad7a851e637c66422.webp",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Regulatory RNAs</b> act by: Folding into a ligand-sensitive shape: {{c1::riboswitch}} Base-pairing with a target RNA: {{c1::siRNA}} Recruiting silencing proteins onto its own chromosome: {{c1::Xist}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.8
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>siRNA silencing</b> Long <b>dsRNA cut</b> into siRNAs: {{c2::Dicer}} Target <b>mRNA cut</b> in RISC: {{c2::Argonaute}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Attenuation works only because bacterial transcription and {{c1:: translation }} are coupled",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.77
    }
   ]
  },
@@ -930,7 +927,7 @@
  {
   "key": "assimetrica",
   "origem": "Autoral",
-  "frente_html": "When a stem cell divides at the edge of its niche, the daughter that keeps contact stays undifferentiated and the other differentiates, an {{c1::asymmetric}} <b>division</b>",
+  "frente_html": "When a stem cell divides at the edge of its niche, the daughter that keeps {{c1::contact}} with the niche stays undifferentiated and the other differentiates, an <b>asymmetric division</b>",
   "verso_html": "The asymmetry comes from the environment, not from the cell itself.",
   "lint": [],
   "figuras": [],
@@ -941,17 +938,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.76
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
-    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
-    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.72
+    "semelhanca": 0.78
    },
    {
     "veredito": "reprovado",
@@ -961,7 +948,17 @@
     "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
     "davi": "CLOZE NUM LUGAR RUIM",
     "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
-    "semelhanca": 0.71
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -971,18 +968,16 @@
     "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
     "davi": "cloze mt grande, ruim de lembrar",
     "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.71
+    "semelhanca": 0.73
    }
   ]
  },
  {
   "key": "fita-imortal",
   "origem": "Autoral",
-  "frente_html": "By the immortal strand hypothesis, a stem cell keeps the original <b>template DNA strands</b> at each division, sparing itself from {{c1::replication errors}}",
-  "verso_html": "The newly copied strands go to the daughter that will differentiate.",
-  "lint": [
-   "sigla sem nome por extenso no card: DNA"
-  ],
+  "frente_html": "A stem cell that keeps the original <b>template</b> DNA (deoxyribonucleic acid) and passes newly copied DNA to the daughter that differentiates follows the {{c1::immortal strand}} hypothesis",
+  "verso_html": "Keeping the old strands protects the stem cell from replication errors made in new copies.",
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -991,7 +986,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.75
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -1006,21 +1001,19 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "lacuna-ruim"
-    ],
-    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
-    "davi": "CLOZE NUM LUGAR RUIM",
-    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
      "escrita"
     ],
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
     "semelhanca": 0.71
    }
   ]
@@ -1028,8 +1021,8 @@
  {
   "key": "combinacoes",
   "origem": "Autoral",
-  "frente_html": "A few <b>transcriptional regulators</b>, used in different {{c1::combinations}}, can generate many cell types during development",
-  "verso_html": "Three regulators on or off already give eight different patterns.",
+  "frente_html": "Because each <b>transcriptional regulator</b> can be on or off, three of them already give {{c1::eight}} patterns, so a few can define many cell types",
+  "verso_html": "Combinations of a few regulators, not one regulator per cell type, generate the many cell types of the body.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1039,35 +1032,83 @@
     "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.82
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "A viral genome in separate nucleic-acid molecules is {{c2::segmented}}; one with two complementary strands is {{c2::double-stranded}}.",
+    "davi": "Comando: comando:escrita",
+    "depois": "Viral genome organization Separate nucleic-acid molecules : {{c2::segmented}} Two complementary strands per molecule : {{c2::double-stranded}}",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "nicho-vascular",
+  "origem": "Autoral",
+  "frente_html": "In the bone marrow, the {{c1::vascular}} niche lets blood cells mature and leave, while the endosteal niche keeps stem cells <b>quiescent</b>",
+  "verso_html": "Quiescent means resting, out of division.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.75
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "escrita"
+     "contexto-sigla"
     ],
-    "card": "Polyomavirus early genes encode the {{c1:: T antigens }}, while late genes encode the capsid proteins VP1–VP3",
-    "davi": "card mal escrito",
-    "depois": "In <b>polyomaviruses</b>, early genes encode {{c1::T antigens}} for replication; late genes encode {{c1::capsid proteins VP1–VP3}}.",
-    "semelhanca": 0.74
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.72
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "escrita"
+     "contexto-sigla"
     ],
-    "card": "Bound Lac repressor lowers lac operon transcription about {{c1::1000}}-fold",
-    "davi": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
     "depois": null,
-    "semelhanca": 0.74
+    "semelhanca": 0.72
    }
   ]
  },
@@ -1116,8 +1157,8 @@
  {
   "key": "angiogenese",
   "origem": "Autoral",
-  "frente_html": "<img src=\"bc02-angiogenese.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Sixty hours after a wound (right), the network of capillaries has grown dense compared with the control (left): new vessels formed by {{c1::angiogenesis}}, driven by <b>VEGF</b> (vascular endothelial growth factor)",
-  "verso_html": "It shows that differentiation goes on in the adult, not only in the embryo.",
+  "frente_html": "<img src=\"bc02-angiogenese.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Sixty hours after a wound (right), new capillaries have formed by <b>angiogenesis</b>, showing that cell differentiation {{c1::continues in adults}}",
+  "verso_html": "It is driven by VEGF (vascular endothelial growth factor), which makes endothelial cells divide and sprout new capillaries.<br>An old exam marks as false that differentiation happens only during development.",
   "lint": [],
   "figuras": [
    {
@@ -1132,7 +1173,7 @@
     "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.82
+    "semelhanca": 0.79
    },
    {
     "veredito": "aprovado",
@@ -1150,7 +1191,7 @@
     "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
     "davi": "Comando: comando:escrita",
     "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
-    "semelhanca": 0.74
+    "semelhanca": 0.71
    },
    {
     "veredito": "aprovado",
@@ -1158,33 +1199,25 @@
     "card": "<b>Scar formation</b> results in {{c1::75%}} of <u>tensile strength</u> regained by {{c2::3}} months",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.74
+    "semelhanca": 0.7
    }
   ]
  },
  {
-  "key": "hematopoese-exemplo",
+  "key": "medula-tronco",
   "origem": "Autoral",
-  "frente_html": "The hematopoietic stem cell, which gives every blood cell type through myeloid and lymphoid progenitors, is the classic example of a {{c1::multipotent}} <b>adult</b> stem cell",
-  "verso_html": "Blood cells themselves are highly specialized and short-lived.",
+  "frente_html": "Stem cells taken from the patient's own <b>bone marrow</b> can be grown into other tissues and transplanted back without {{c1::rejection}}",
+  "verso_html": "Adult stem cells also avoid the ethical conflicts of embryonic ones.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.67
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.66
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -1194,22 +1227,76 @@
     "card": "B-1 cells are marked by surface {{c1::CD5}}",
     "davi": "faltou explicar o que é B1",
     "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
-    "semelhanca": 0.66
+    "semelhanca": 0.69
    },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "hematopoese-exemplo",
+  "origem": "Autoral",
+  "frente_html": "The classic example of an adult stem cell is the {{c1::hematopoietic}} stem cell of the <b>bone marrow</b>, which feeds myeloid and lymphoid progenitors",
+  "verso_html": "Blood cells themselves are highly specialized and short-lived.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
    {
     "veredito": "aprovado",
     "padroes": [],
     "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.64
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.66
    }
   ]
  },
  {
   "key": "reversao",
   "origem": "Autoral",
-  "frente_html": "Differentiation can be reversed, but only with great difficulty, because the cell's <b>epigenetic memory</b> holds its {{c1::gene expression}} pattern",
+  "frente_html": "Differentiation can be reversed only with great difficulty, because the cell's <b>epigenetic memory</b> holds its {{c1::gene expression}} pattern",
   "verso_html": "Some animals regenerate whole limbs, including muscle.",
   "lint": [],
   "figuras": [],
@@ -1220,17 +1307,7 @@
     "card": "The {{c1::<b>promoter</b>}} is where {{c2::<b>RNA polymerase II</b>::polymerase}} and general transcription factors bind upstream of a gene",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.74
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
-    "davi": "(MODELOS-AUTORAL §A1)",
-    "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -1240,7 +1317,17 @@
     "card": "Attenuation works only because bacterial transcription and {{c1:: translation }} are coupled",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "{{c1::DNA methyltransferases}} use SAM to methylate cytosine at CpG sites, helping establish or maintain transcriptional silencing",
+    "davi": "(MODELOS-AUTORAL §A1)",
+    "depois": null,
+    "semelhanca": 0.71
    },
    {
     "veredito": "aprovado",
@@ -1248,18 +1335,16 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    }
   ]
  },
  {
   "key": "pax4",
   "origem": "Autoral",
-  "frente_html": "In mice, forcing a single gene, Pax4, in pancreatic islet cells turns them into insulin-producing {{c1::beta}} cells, a hope for <b>type 1 diabetes</b>",
-  "verso_html": "One transcription factor can change a cell's fate.",
-  "lint": [
-   "sigla sem nome por extenso no card: Pax4"
-  ],
+  "frente_html": "In mice, forcing a single gene, {{c1::Pax4}} (paired box 4), in pancreatic islet cells turns them into <b>insulin-producing</b> cells",
+  "verso_html": "Pax4 (paired box 4) is a transcription factor, so one regulator can change a cell's fate, a hope for type 1 diabetes.",
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -1270,7 +1355,7 @@
     "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
     "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -1285,11 +1370,11 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "contexto-sigla"
+     "nao-ensina"
     ],
-    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
-    "davi": "faltou falar que o contexto é granuloma no texto",
-    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
+    "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
+    "depois": null,
     "semelhanca": 0.71
    },
    {
@@ -1351,8 +1436,8 @@
  {
   "key": "cultura",
   "origem": "Autoral",
-  "frente_html": "Stem cells in culture can be steered into chosen cell types by giving the right <b>signals</b>, such as {{c1::Wnt}}",
-  "verso_html": "The same signals that guide the embryo are used in the dish.",
+  "frente_html": "Stem cells in culture are steered into the cell type wanted by adding the right {{c1::signals}}, the same kind that guide the embryo, such as <b>Wnt</b>",
+  "verso_html": "The cell reads them in the dish as it would in the body.<br>Wnt is a secreted signaling protein.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1362,7 +1447,7 @@
     "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.69
    },
    {
     "veredito": "aprovado",
@@ -1370,7 +1455,17 @@
     "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "In the lab, crRNA and tracrRNA are fused into one {{c1:: single-guide }} RNA",
+    "davi": "card ruim",
+    "depois": null,
+    "semelhanca": 0.66
    },
    {
     "veredito": "reprovado",
@@ -1380,17 +1475,7 @@
     "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
     "davi": "faltou falar que o contexto é granuloma no texto",
     "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
-    "semelhanca": 0.69
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "contexto-sigla"
-    ],
-    "card": "B-1 cells are marked by surface {{c1::CD5}}",
-    "davi": "faltou explicar o que é B1",
-    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
-    "semelhanca": 0.69
+    "semelhanca": 0.66
    }
   ]
  },

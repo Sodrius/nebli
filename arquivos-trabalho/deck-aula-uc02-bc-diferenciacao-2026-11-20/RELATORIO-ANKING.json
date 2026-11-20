@@ -1,6 +1,26 @@
 {
-  "selection_hash": "8031c1d4e37fa62d",
+  "selection_hash": "67672f0016cd4279",
   "notas": [
+    {
+      "key": "ak1554573463064",
+      "source_nid": 1554573463064,
+      "fields_hash": "f44e3973cd110634f8b829d06d3b845faba156166b6d4b6b1838fa42a0527ce9",
+      "source_hash": "4893534ef145d365d441f269e5a1a1b5caf4ffcfced50e5d800848f12e15b8db",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by {{c1::stopping DNA binding proteins from interacting}}.",
+          "depois": "{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by stopping DNA binding proteins from interacting.",
+          "motivo": "a segunda lacuna (mais de 3 palavras) virou texto visível, pela regra de forma; o conteúdo é o mesmo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src=\"796234d1370b8692b59b41ecf12598c5.png\" width=\"540\"></div><div><i style=\"font-size: 10pt;\">Photo Credit: <a href=\"https://commons.wikimedia.org/wiki/File:DNA_methylation.svg\">Mariuswalter</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></div><div><br><div><a href=\"https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/dna-and-chromatin-regulation\">Khan Academy Link</a></div></div>",
+          "depois": "<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src=\"796234d1370b8692b59b41ecf12598c5.png\" width=\"540\"></div>",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
     {
       "key": "ak1467682236755",
       "source_nid": 1467682236755,
@@ -17,6 +37,26 @@
           "campo": "Extra",
           "antes": "- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/biology-ap-courses/pages/16-3-eukaryotic-epigenetic-gene-regulation\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br></div>",
           "depois": "- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div>",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1719432902825",
+      "source_nid": 1719432902825,
+      "fields_hash": "24adcaba02760f0359306fc1d342a0ad899285bb92aa7d2352c7b76f2dc5ac5a",
+      "source_hash": "afb0cf72ce9efbf1d3d1a3f7b408d763335926d955c89a9ad4f542f940dd49dc",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::<u>messenger RNA</u>&nbsp;(mRNA)}} to {{c1::silence}} gene expression",
+          "depois": "<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::messenger RNA&nbsp;(mRNA)}} to {{c1::silence}} gene expression",
+          "motivo": "formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt=\"File:Schematic diagram of epigenetic mechanisms.jpg\" src=\"152666223bf9a71ad7a851e637c66422.webp\"><br><span style=\"font-size: 10pt;\"><i>Photo Credit:&nbsp;<a href=\"https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_epigenetic_mechanisms.jpg\">Wahane S, Halawani D, Zhou X and Zou H</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt=\"File:Schematic diagram of epigenetic mechanisms.jpg\" src=\"152666223bf9a71ad7a851e637c66422.webp\">",
           "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
         }
       ]
@@ -94,6 +134,13 @@
           "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
         }
       ]
+    },
+    {
+      "key": "sh-1792786404662",
+      "source_nid": 1469146766774,
+      "fields_hash": "a071fe532bc12a73d0a33b22f463c9581d7b343df5fab4da873619a2a59a7336",
+      "source_hash": "a5490c373e02f50af994be50efe5da091035cd2b55fbe02a75ec88c2f029faf2",
+      "alteracoes": []
     },
     {
       "key": "sh-1791631346617",

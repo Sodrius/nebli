@@ -1,0 +1,86 @@
+{
+ "mecanismos-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> in trans (both copies of a gene):<br><br>A regulator that keeps activating its own gene: {{c1::positive feedback}}<br>Misfolded molecule converting its copies, as in prions: {{c1::protein conformation}}</div>",
+  "Both are carried by diffusible proteins, which reach both copies of the gene."
+ ],
+ "pax4": [
+  "In mice, forcing a single gene, {{c1::Pax4}} (paired box 4), in pancreatic islet cells turns them into <b>insulin-producing</b> cells",
+  "Pax4 (paired box 4) is a transcription factor, so one regulator can change a cell's fate, a hope for type 1 diabetes."
+ ],
+ "celula-tronco": [
+  "A stem cell is not terminally differentiated and divides without limit, and its daughters either <b>differentiate</b> or stay stem cells, which is {{c1::self-renewal}}",
+  "Which daughter does what is random, while the type it becomes follows the needs of the body."
+ ],
+ "ambiente": [
+  "Epigenetic marks change with the <b>environment</b> and may reach descendants, as first suggested in people whose ancestors survived long periods of {{c1::famine}}",
+  "That is how the environment can leave a heritable mark without changing the gene sequence."
+ ],
+ "angiogenese": [
+  "<img src=\"bc02-angiogenese.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Sixty hours after a wound (right), new capillaries have formed by <b>angiogenesis</b>, showing that cell differentiation {{c1::continues in adults}}",
+  "It is driven by VEGF (vascular endothelial growth factor), which makes endothelial cells divide and sprout new capillaries.<br>An old exam marks as false that differentiation happens only during development."
+ ],
+ "expressao-genica": [
+  "Every cell of the body has the same <b>DNA</b> (deoxyribonucleic acid), so cell types differ in their pattern of gene {{c1::expression}}",
+  "Regulatory proteins switch genes on or off, induced or inhibited by signals."
+ ],
+ "x-mosaico": [
+  "Each early <b>female embryo</b> cell condenses one X (X, a sex chromosome), chosen at random, into heterochromatin, and all daughters keep that choice, so the woman is a {{c1::mosaic}}",
+  "The two cell populations differ in which X is active.<br>The condensed X is the sex chromatin, seen as a drumstick in female neutrophils."
+ ],
+ "hematopoese-exemplo": [
+  "The classic example of an adult stem cell is the {{c1::hematopoietic}} stem cell of the <b>bone marrow</b>, which feeds myeloid and lymphoid progenitors",
+  "Blood cells themselves are highly specialized and short-lived."
+ ],
+ "diferenciacao-def": [
+  "Cell differentiation is the specialization of a cell that, by first making its own set of {{c1::proteins}}, comes to perform a few functions with great <b>efficiency</b>",
+  "Muscle precursors, for example, make actin and myosin before they elongate into fibers."
+ ],
+ "homeostase": [
+  "A tissue keeps a constant size when cell <b>death</b> is balanced by new cells made by cell {{c1::division}}",
+  "Differentiation then gives the new cells their function."
+ ],
+ "potencia-inversa": [
+  "Along development, as a cell's specialization rises, its <b>potency</b>, the ability to give rise to other cell types, {{c1::falls}}",
+  "So the zygote is the most potent cell, and a neuron one of the least."
+ ],
+ "reversao": [
+  "Differentiation can be reversed only with great difficulty, because the cell's <b>epigenetic memory</b> holds its {{c1::gene expression}} pattern",
+  "Some animals regenerate whole limbs, including muscle."
+ ],
+ "assimetrica": [
+  "When a stem cell divides at the edge of its niche, the daughter that keeps {{c1::contact}} with the niche stays undifferentiated and the other differentiates, an <b>asymmetric division</b>",
+  "The asymmetry comes from the environment, not from the cell itself."
+ ],
+ "sinais-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Extracellular signals</b> animal cells need:<br><br>To divide, overcoming the cycle brakes: {{c1::mitogens}}<br>To enlarge the cell: {{c1::growth factors}}<br>To escape apoptosis: {{c1::survival factors}}</div>",
+  "Without them a cell neither divides nor grows, and it dies by apoptosis.<br>They can be membrane proteins, matrix components or secreted proteins."
+ ],
+ "medula-tronco": [
+  "Stem cells taken from the patient's own <b>bone marrow</b> can be grown into other tissues and transplanted back without {{c1::rejection}}",
+  "Adult stem cells also avoid the ethical conflicts of embryonic ones."
+ ],
+ "tronco-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Stem cells</b> by what they generate:<br><br>Embryo plus annexes: {{c1::totipotent}}<br>All three germ layers, no annexes: {{c1::pluripotent}}<br>A few types of one tissue: {{c1::multipotent}}</div>",
+  "Embryonic stem cells are pluripotent, while adult or tissue stem cells are multipotent."
+ ],
+ "memoria-celular": [
+  "The ability of a daughter cell to keep its parent's pattern of gene expression, without any change in the sequence of its <b>DNA</b> (deoxyribonucleic acid), is called cell {{c1::memory}}",
+  "So a liver cell divides into liver cells although every cell has the same genes.<br>It is the basis of epigenetic inheritance, which works on chromatin."
+ ],
+ "eucromatina": [
+  "Cells making a lot of <b>protein</b> have more {{c1::euchromatin}}, the loose form in which genes can be transcribed, so their nuclei look pale",
+  "Condensed heterochromatin stays silent and looks dark, so the balance of the two sets how pale or dark a nucleus looks."
+ ],
+ "fita-imortal": [
+  "A stem cell that keeps the original <b>template</b> DNA (deoxyribonucleic acid) and passes newly copied DNA to the daughter that differentiates follows the {{c1::immortal strand}} hypothesis",
+  "Keeping the old strands protects the stem cell from replication errors made in new copies."
+ ],
+ "combinacoes": [
+  "Because each <b>transcriptional regulator</b> can be on or off, three of them already give {{c1::eight}} patterns, so a few can define many cell types",
+  "Combinations of a few regulators, not one regulator per cell type, generate the many cell types of the body."
+ ],
+ "cultura": [
+  "Stem cells in culture are steered into the cell type wanted by adding the right {{c1::signals}}, the same kind that guide the embryo, such as <b>Wnt</b>",
+  "The cell reads them in the dish as it would in the body.<br>Wnt is a secreted signaling protein."
+ ]
+}

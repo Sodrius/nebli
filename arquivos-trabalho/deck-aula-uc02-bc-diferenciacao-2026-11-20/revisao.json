@@ -1,0 +1,1409 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet-5-5 (subagente revisor único, config/revisor-unico.md)",
+  "execucao": "2026-11-20 01:55 revisor-unico-bc02-diferenciacao-20261120"
+ },
+ "plan_hash_revisado": "4260a03a071e52c8",
+ "completude": [
+  {
+   "item": "L3",
+   "veredito": "ok",
+   "o_que_falta": "Segunda passada: coberto pelo card novo (virchow).",
+   "proposta": "A new cell arises only by division of a {{c1::preexisting}} <b>cell</b>, as Virchow stated in 1858. Verso: This is why cells form lineages.",
+   "resolucao": ""
+  },
+  {
+   "item": "L4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L22",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L23",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L24",
+   "veredito": "ok",
+   "o_que_falta": "Segunda passada: coberto pelo card novo (mecanismos-cis).",
+   "proposta": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> acting in cis (one copy of a gene):<br><br>Marks on cytosines, copied after each replication: {{c1::methylation}}<br>Chemical tags on the proteins that wrap the chromosome: {{c1::histone modification}}</div> Verso: These marks sit on the chromosome itself, so they affect only one copy of the gene.",
+   "resolucao": ""
+  },
+  {
+   "item": "L25",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L27",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L28",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L29",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L31",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L32",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L33",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L34",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L36",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L37",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L39",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L41",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L42",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L45",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L46",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L47",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L48",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L49",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L50",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L51",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L52",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L53",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L54",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L55",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L56",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F3p8",
+   "veredito": "ok",
+   "o_que_falta": "Segunda passada: coberto pelo card novo (estocastico).",
+   "proposta": "Whether a stem-cell daughter self-renews or differentiates is {{c1::random}}, but the cell type it becomes follows the <b>needs of the body</b>. Verso: The first is the stochastic model and the second the inductive model.",
+   "resolucao": ""
+  },
+  {
+   "item": "F3p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F3p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p42",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p73",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p74",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p259",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F4 p. 3 (P1 2022)",
+   "veredito": "ok",
+   "o_que_falta": "Segunda passada: coberto pelo card novo (nicho-vascular).",
+   "proposta": "In bone marrow, the {{c1::vascular}} niche matures and releases blood cells, while the endosteal niche keeps stem cells resting. Verso: Quiescent means resting, out of division.",
+   "resolucao": ""
+  },
+  {
+   "item": "VARREDURA-HY (busca/varredura-anking.json)",
+   "veredito": "ok",
+   "o_que_falta": "Conteúdo coberto, registro pendente: o HY 1 1469146766774 (lyonization) entra pela cópia 1792786404662 e o HY 2 1520274742115 (DNA methylation causa lyonization) repete essa cópia, mas nenhum dos dois consta em decisoes; os AnKing 1554573463064 e 1719432902825 também não constam. Registrar 'entra' ou 'fora: coberto por 1792786404662' no JSON.",
+   "proposta": "",
+   "resolucao": ""
+  }
+ ],
+ "cards": [
+  {
+   "key": "virchow",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave T4 (lâmina 3, Virchow) com a lacuna em 'preexisting', única o bastante. O verso é fraco ('This is why cells form lineages'), mas dá o elo com linhagem. Leve opcional: 'parent cell' seria sinônimo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "fee9714a308cc40e7c8c3c63d623759ce20ac431549b1a9d8b81a4736a87bd0a",
+    "clareza": "Contexto (origem das células), agente (a divisão) e alvo (a célula que precede) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "preexisting",
+      "pista": "by division of a",
+      "alternativa": "parent",
+      "porque_nao": "Célula-mãe diz o mesmo, mas a lâmina 3 fala de célula preexistente; aceitar como sinônimo não muda o aprendizado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cell",
+       "funcao": "Marca o objeto da lacuna e fica fora dela, mostrando que a preexistente também é uma célula."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "diferenciacao-def",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "A frente diz como a diferenciação acontece (a célula primeiro fabrica as proteínas próprias, Junqueira pdf 42) e o verso dá o exemplo (actina e miosina no precursor muscular). A lacuna 'proteins' é decorável e única o bastante: o verso mostra que são estruturais, e enzimas não são o que a fonte cita. L3 (Virchow) listado em itens não aparece no texto: ver completude.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8fe7319b5e1076509c8703f9267900c971001b8a076a035df5fb66e28b88e693",
+    "clareza": "Contexto (diferenciação), ação (fabricar proteínas próprias antes de atingir a função) e efeito (eficiência) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "proteins",
+      "pista": "by first making its own set of",
+      "alternativa": "enzymes",
+      "porque_nao": "A fonte (Junqueira pdf 42) diz que as modificações morfológicas são precedidas pela síntese de proteínas estruturais como actina e miosina; enzimas são apenas um subconjunto e o verso dá o exemplo estrutural."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "efficiency",
+       "funcao": "Marca o resultado da especialização, para o aluno ligar a síntese de proteínas próprias ao desempenho de poucas funções; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "sinais-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Frente em ordem: a raiz foi corrigida ('To enlarge the cell'), três lacunas com critério por linha, 26 palavras. O verso só soma um fato vizinho (a natureza dos sinais) e não diz por que a célula precisa deles (Davi: verso que não explica o processo). Verso reescrito com a consequência da falta do sinal, mantendo a natureza dos sinais.",
+   "padroes": [
+    "verso"
+   ],
+   "revisao_feedback": {
+    "sha256": "ed555010b25cb26cba36baf52421676850efe0e253badead1288e25556314ccb",
+    "clareza": "Contexto (sinais extracelulares de célula animal), eixo (o que cada sinal faz) e alvo (o nome do sinal) concretos; nenhuma linha contém a raiz da resposta; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "mitogens",
+      "pista": "To divide, overcoming the cycle brakes:",
+      "alternativa": "growth factors",
+      "porque_nao": "A linha pede o sinal que faz a célula dividir superando os freios do ciclo; fatores de crescimento aumentam a massa, não a divisão."
+     },
+     {
+      "resposta": "growth factors",
+      "pista": "To enlarge the cell:",
+      "alternativa": "mitogens",
+      "porque_nao": "A linha trata do tamanho da célula, que é função do fator de crescimento (mais síntese, menos degradação); mitógeno atua na divisão."
+     },
+     {
+      "resposta": "survival factors",
+      "pista": "To escape apoptosis:",
+      "alternativa": "growth factors",
+      "porque_nao": "Escapar da apoptose é a função do fator de sobrevivência; o fator de crescimento age no tamanho da célula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Extracellular signals",
+       "funcao": "Dá o eixo do organizador (sinais extracelulares) e fica fora das lacunas, para o aluno saber que as três linhas são três funções de sinal."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "homeostase",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "A frente dá o mecanismo (a morte é compensada por células novas feitas por divisão) e o verso fecha com a diferenciação. A lacuna 'division' é fácil, mas única: diferenciação não faz células novas. Leve opcional: a lâmina 6 junta morte, divisão e diferenciação, e o card só cobra duas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "df3ea62b1c587fd86419f22ae122f70d56449eca79692e69b1d09318bf36c0c0",
+    "clareza": "Contexto (tecido), agente (a divisão), ação (repor as células perdidas) e alvo (o processo) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "division",
+      "pista": "new cells made by cell",
+      "alternativa": "differentiation",
+      "porque_nao": "Diferenciação muda o tipo da célula e não acrescenta células; a frente fala de células novas feitas, e o verso trata da diferenciação como o passo seguinte."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "death",
+       "funcao": "Marca o polo que remove células e se contrapõe às células novas; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "gastrula",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente liga o início da diferenciação à formação dos três folhetos, e o verso dá o porquê (cada folheto já tem destino restrito). Lacuna única: blastula não tem folhetos.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "68272168e4615916ea0ed07d19615d4d216c909d884dccf797d1d8db49d97e0e",
+    "clareza": "Contexto (animais), evento (início da diferenciação) e alvo (a fase) concretos; a pista dos três folhetos exclui a blástula; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "gastrula",
+      "pista": "In animals, cell differentiation begins at the",
+      "alternativa": "blastula",
+      "porque_nao": "A frente diz que os três folhetos se formam nesse momento, e eles surgem na gástrula; a blástula é anterior e ainda não tem folhetos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "germ layers",
+       "funcao": "É a pista que fixa a fase, pois a formação dos folhetos define a gástrula; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "potencia-inversa",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "A frente traz a relação inversa e o verso dá o porquê com exemplo (zigoto e neurônio). A lacuna 'falls' é binária, mas é a pegadinha que a P1 2022 cobra (F4 p. 3: 'proporcional' é falso), então vale decorar. Sem defeito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c314a4b3a30ee7fbb7e9cc2c705833dca5c54e6c1e23ec19ac8ac565978921b4",
+    "clareza": "Contexto (desenvolvimento), eixo (especialização contra potência) e alvo (o sentido da potência) concretos; o aposto define potência; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "falls",
+      "pista": "the ability to give rise to other cell types,",
+      "alternativa": "rises",
+      "porque_nao": "Se a potência subisse junto com a especialização seriam proporcionais, que é o item que a prova de 2022 marca como falso; o aposto e o verso mostram que a célula especializada gera menos tipos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "potency",
+       "funcao": "Marca o termo definido pelo aposto e contrasta com a especialização que sobe; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "celula-tronco",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: A raiz foi corrigida (lacuna 'self-renewal'), mas a frase 'stay stem cells, a self-renewal, or differentiate' obriga a reler (apositivo no meio da alternativa). Reordenar para a leitura natural. O verso traz o modelo estocástico e o indutivo do Resumo P1 p. 8: ver completude F3p8.",
+   "padroes": [
+    "escrita"
+   ],
+   "revisao_feedback": {
+    "sha256": "038adb3b94171d35218b67f025a8df8abaecbca10498d010c51052cfd75e601a",
+    "clareza": "Contexto (célula-tronco), agente (as filhas) e alvo (o nome do destino de continuar tronco) concretos; sem sigla e sem a raiz da resposta na frente.",
+    "lacunas": [
+     {
+      "resposta": "self-renewal",
+      "pista": "or stay stem cells, which is",
+      "alternativa": "proliferation",
+      "porque_nao": "Proliferação só diz que há mais células, de qualquer tipo; a frente fala de filhas que continuam célula-tronco, que é a autorrenovação da lâmina 10."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "differentiate",
+       "funcao": "Marca o destino alternativo e contrasta com a lacuna (continuar tronco); fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "estocastico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cobre o Resumo P1 p. 8: a escolha da filha é aleatória e o tipo segue as necessidades do corpo. A lacuna 'random' sai em parte por oposição ('but ... follows the needs'), mas o verso nomeia os dois modelos e o ganho é real. Sem defeito grave.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4b75ed2c063fcca30164526a4923caa0d0d4de45f7cb0a02203d111e00a8c544",
+    "clareza": "Contexto (divisão da célula-tronco), agente (a filha) e alvo (o caráter da escolha) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "random",
+      "pista": "differentiates is",
+      "alternativa": "stochastic",
+      "porque_nao": "Estocástico é o sinônimo técnico que o verso nomeia; qualquer um dos dois termos descreve a mesma ideia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "needs of the body",
+       "funcao": "Marca o critério do tipo celular e contrasta com a escolha aleatória; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "tronco-org",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Segunda passada: duplicação declarada pelo executor (ganho: comparação pelo que cada célula gera). Continua repetindo as lacunas das 3 cópias de Patologia 65, que já trazem a comparação no verso; risco de leech do trio. Aceitável só como decisão consciente; sem outro defeito (24 palavras).",
+   "padroes": [
+    "repeticao",
+    "tamanho"
+   ],
+   "revisao_feedback": {
+    "sha256": "22dc5044abea39e847d4b6c58e51dc31c9ccb46f95fa253a3618b907a0880d87",
+    "clareza": "Contexto (célula-tronco), eixo (o que gera) e alvo (o nível de potência) concretos; sem sigla; linhas curtas, 24 palavras, mas repete três lacunas já vivas.",
+    "lacunas": [
+     {
+      "resposta": "totipotent",
+      "pista": "Embryo plus annexes:",
+      "alternativa": "pluripotent",
+      "porque_nao": "Só a totipotente gera também os anexos embrionários, e a linha diz embrião mais anexos; a pluripotente exclui os anexos."
+     },
+     {
+      "resposta": "pluripotent",
+      "pista": "All three germ layers, no annexes:",
+      "alternativa": "totipotent",
+      "porque_nao": "A linha exclui os anexos, e quem gera embrião e anexos é a totipotente; esta é a pluripotente."
+     },
+     {
+      "resposta": "multipotent",
+      "pista": "A few types of one tissue:",
+      "alternativa": "pluripotent",
+      "porque_nao": "Poucos tipos de um só tecido é a multipotência; a pluripotente gera os três folhetos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Stem cells",
+       "funcao": "Dá o eixo do organizador e fica fora das lacunas, deixando claro que as três linhas comparam níveis de potência."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "<div data-nebli-organizacao=\"true\"><b>Stem cells</b> by what they generate:<br><br>Embryo plus annexes: {{c1::totipotent}}<br>All three germ layers, no annexes: {{c1::pluripotent}}<br>A few types of one tissue: {{c1::multipotent}}</div>",
+   "verso": "Embryonic stem cells are pluripotent, while adult or tissue stem cells are multipotent.",
+   "resolucao": "rejeitado: duplicação mantida com ganho declarado (comparação pelo que cada célula gera; exemplo de célula adulta); risco de leech registrado"
+  },
+  {
+   "key": "expressao-genica",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente corrigida (sigla definida, lacuna 'expression' em vez de 'same DNA'). Resta a repetição declarada contra a cópia 1791627546300 (UC01 Biologia Molecular 24, mesma relação); aceitável por decisão do executor, com risco de repetição.",
+   "padroes": [
+    "contexto-sigla",
+    "lacuna-ruim",
+    "repeticao"
+   ],
+   "revisao_feedback": {
+    "sha256": "8659e19e02a401f20419d88d9fc3a809fa58e9a36fc6a7ce569d0b33f904eb39",
+    "clareza": "Contexto (células de um mesmo corpo), causa (mesmo DNA) e alvo (o que difere entre tipos celulares) concretos; a sigla DNA agora tem nome por extenso.",
+    "lacunas": [
+     {
+      "resposta": "expression",
+      "pista": "so cell types differ in their pattern of gene",
+      "alternativa": "regulation",
+      "porque_nao": "'Pattern of gene ___' com 'same DNA' pede o termo da lâmina 20, expressão; regulação é o processo que controla a expressão e não o padrão que difere entre os tipos."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "DNA",
+       "funcao": "Marca o que é igual em todas as células, para a lacuna cobrar o que muda (a expressão); fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "Every cell of the body has the same <b>DNA</b> (deoxyribonucleic acid), so cell types differ in their pattern of gene {{c1::expression}}",
+   "verso": "Regulatory proteins switch genes on or off, induced or inhibited by signals.",
+   "resolucao": "rejeitado: duplicação mantida com ganho declarado (comparação pelo que cada célula gera; exemplo de célula adulta); risco de leech registrado"
+  },
+  {
+   "key": "memoria-celular",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Sigla DNA sem nome por extenso (lint) e verso que só repete a ideia em outras palavras. Definição de termo-chave pode descrever (T2), então o verso passa a dar o porquê (a célula hepática gera células hepáticas mesmo com os mesmos genes). Frente com a sigla definida. Repetição a conferir: a cópia viva 1791631346967 (Biologia Molecular 52) diz 'Epigenetic states are gene-expression patterns that persist through cell division without changing the DNA sequence'; o card fica porque nomeia o termo (memory), mas só se o cloze da cópia não for a mesma ideia, o que o pacote não mostra.",
+   "padroes": [
+    "contexto-sigla",
+    "verso",
+    "repeticao"
+   ],
+   "revisao_feedback": {
+    "sha256": "c0646608a341cb7e8bdd0e7a5dd714643fd0d0f621d499629a9018a9295ba166",
+    "clareza": "Contexto (célula-filha e célula-mãe), ação (manter o padrão de expressão sem mudar a sequência) e alvo (o nome da propriedade) concretos; sigla definida.",
+    "lacunas": [
+     {
+      "resposta": "memory",
+      "pista": "is called cell",
+      "alternativa": "identity",
+      "porque_nao": "A definição fala em uma capacidade de reter o padrão da célula-mãe, que a lâmina 22 chama de memória; identidade é o resultado da memória e não o termo que descreve a capacidade de reter."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "DNA",
+       "funcao": "Marca o material cuja sequência não muda, que é o que separa memória epigenética de mutação; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "mecanismos-cis",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Card B: organizador em cis com duas lacunas, critério visível por linha e verso que dá o porquê (a marca fica na cópia do cromossomo). 'methylation' e 'histone modification' não se confundem porque a primeira linha cita citosina.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "953a3a493b6874683ff8900004c910856006acc696bd9cf4873727381b13cf86",
+    "clareza": "Contexto (herança epigenética), eixo (mecanismos em cis) e alvo (o nome do mecanismo) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "methylation",
+      "pista": "Marks on cytosines, copied after each replication:",
+      "alternativa": "histone modification",
+      "porque_nao": "A linha fala de marcas na citosina copiadas após a replicação, que é a metilação do DNA; modificação de histona marca as proteínas."
+     },
+     {
+      "resposta": "histone modification",
+      "pista": "Chemical tags on the proteins that wrap the chromosome:",
+      "alternativa": "methylation",
+      "porque_nao": "A linha fala das proteínas que envolvem o cromossomo, as histonas; metilação sozinha seria a marca na citosina da linha anterior."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Epigenetic mechanisms",
+       "funcao": "Dá o eixo do organizador e fica fora das lacunas; cis o separa do mecanismos-org."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "mecanismos-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: título e linha do príon encurtados, lint limpo; ok. Antes: Segunda passada: organizador em trans com duas lacunas, correto, mas o lint marca 31 palavras. Cortar 'acting' do título (30 palavras) ou encurtar a linha do príon para 'Misfolded molecule converting its copies, as in prions:'.",
+   "padroes": [
+    "tamanho"
+   ],
+   "revisao_feedback": {
+    "sha256": "1b6635dd582481e8ab6fa430440e0766ed0d27ba747e35b83999797b78c91566",
+    "clareza": "Contexto (herança epigenética), eixo (mecanismos que agem em trans) e alvo (o nome do mecanismo) concretos; duas lacunas, sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "positive feedback",
+      "pista": "A regulator that keeps activating its own gene:",
+      "alternativa": "protein conformation",
+      "porque_nao": "A linha descreve um regulador que ativa o próprio gene, a retroalimentação positiva; conformação proteica é o príon, que copia o enovelamento."
+     },
+     {
+      "resposta": "protein conformation",
+      "pista": "Misfolded molecule converting its copies, as in prions:",
+      "alternativa": "positive feedback",
+      "porque_nao": "Molécula mal enovelada que converte as cópias é o príon e não ativa gene algum; retroalimentação positiva exige o regulador ativar o próprio gene."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Epigenetic mechanisms",
+       "funcao": "Dá o eixo do organizador e fica fora das lacunas; o critério trans separa este card do mecanismos-cis."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "eucromatina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Lacuna 'protein' tem alternativa plausível (RNA, mRNA) porque 'can be transcribed' leva ao RNA; o card junta duas ideias (eucromatina nas células que produzem proteína e heterocromatina silenciosa). Reescrito para a lacuna ficar em 'euchromatin', com a definição sem a palavra chromatin visível; a heterocromatina vai para o verso, já que a cópia viva 1791627547178 cobre 'heterochromatin inactive'.",
+   "padroes": [
+    "lacuna-ruim",
+    "tamanho"
+   ],
+   "revisao_feedback": {
+    "sha256": "4f5cac3fb5a2932c846c0dd108082520e099bb3282b7335e967c5ec465c947c0",
+    "clareza": "Contexto (célula que produz muita proteína), causa (genes transcritos) e alvo (a forma de cromatina) concretos; sem sigla e sem a raiz chromatin à vista.",
+    "lacunas": [
+     {
+      "resposta": "euchromatin",
+      "pista": "Cells making a lot of protein have more",
+      "alternativa": "heterochromatin",
+      "porque_nao": "A frente define a forma frouxa em que os genes podem ser transcritos, e a heterocromatina é compacta e silenciosa; por isso não serve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "protein",
+       "funcao": "Marca a atividade que liga a célula à cromatina aberta (Junqueira pdf 73); fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "x-mosaico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: correção aplicada e conferida; ok. Antes: Segunda passada: lacuna 'mosaic' e verso corretos. Falha só de escrita: 'one X (X, a sex chromosome) chromosome' repete 'chromosome' depois da glosa. Manter a glosa que o lint exige e tirar a palavra sobrante.",
+   "padroes": [
+    "escrita"
+   ],
+   "revisao_feedback": {
+    "sha256": "fc846df736192ba4b86e1f89204cf29626b718c17e34b5b4369c30629a9d6568",
+    "clareza": "Contexto (embrião feminino), ação (condensar um X ao acaso e herdar) e alvo (o estado da mulher) concretos; a letra X tem glosa.",
+    "lacunas": [
+     {
+      "resposta": "mosaic",
+      "pista": "so the woman is a",
+      "alternativa": "chimera",
+      "porque_nao": "Quimera vem da fusão de dois zigotos; aqui é um só zigoto em que cada linhagem inativa um X ao acaso, o que é mosaico."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "female embryo",
+       "funcao": "Marca o contexto (sexo e fase) da inativação, para não aplicar a regra ao embrião masculino; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "ambiente",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Resposta visível por sinônimo: a lacuna 'next generation' aparece também como 'descendants' na mesma frase, e 'may pass to the ___' é inferível. O dado da lâmina 34 é a fome como situação em que se viu a herança; lacuna passada para 'famine'. A sigla DNA no verso sai ('gene sequence'). Fato-chave (T3) pode descrever, e o verso dá o porquê.",
+   "padroes": [
+    "resposta-visivel",
+    "lacuna-ruim"
+   ],
+   "revisao_feedback": {
+    "sha256": "319f2de3360a0c83f393f9ceb6cbb4716f27d7da855c034d46ae3d0fd0650c65",
+    "clareza": "Contexto (marcas epigenéticas e ambiente), ação (chegar aos descendentes) e alvo (a situação do estudo) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "famine",
+      "pista": "whose ancestors survived long periods of",
+      "alternativa": "war",
+      "porque_nao": "A lâmina 34 cita sobreviventes de períodos de muita fome; 'starvation' seria sinônimo aceitável, mas guerra não é a situação das primeiras evidências."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "environment",
+       "funcao": "Marca o agente que altera as marcas epigenéticas, que é a ideia central do card; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nicho",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente dá a função do nicho (sinais e contatos decidem se as filhas ficam tronco ou diferenciam) e o verso amplia com os fatores intra e extracelulares. Lacuna única. Sem defeito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d5fd9030a1ca26ea986847e6fe8d5df30dc2c64717a41dfaf30ffff0d1d5f693",
+    "clareza": "Contexto (célula-tronco), agente (sinais e contatos locais) e alvo (o nome do microambiente) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "niche",
+      "pista": "decide whether its daughters stay stem cells or differentiate, is the",
+      "alternativa": "extracellular matrix",
+      "porque_nao": "A matriz é um componente do microambiente; a frente fala do conjunto local de sinais e contatos que decide o destino das filhas, que a lâmina chama de nicho."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "signals and contacts",
+       "funcao": "Marca o que o nicho oferece à célula e explica como ele decide o destino; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "assimetrica",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente e verso explicam a causa (a filha que mantém contato com o nicho fica indiferenciada, e a assimetria vem do ambiente). A lacuna 'contact' decora o que a lâmina 39 chama de contato direto. Sugestão leve: as lâminas 39 e 44 trazem o esquema do nicho e o card não tem figura (conceito que se desenha, reclamação nº 1 de Davi); usar o esquema se legível a 390 px ou registrar o motivo.",
+   "padroes": [
+    "imagem"
+   ],
+   "revisao_feedback": {
+    "sha256": "91b8dec71fb68563a4d992a25705b94b5f4a00365866585206fec92e3a24b24c",
+    "clareza": "Contexto (célula-tronco na borda do nicho), ação (uma filha mantém contato e a outra se diferencia) e alvo (o que a filha mantém) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "contact",
+      "pista": "the daughter that keeps",
+      "alternativa": "adhesion",
+      "porque_nao": "A lâmina 39 chama a condição de contato direto com o nicho; adesão é a base molecular, que a aula não nomeia, e a frase 'keeps ___ with the niche' pede o termo da aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "asymmetric division",
+       "funcao": "Dá o nome do tipo de divisão que a frase descreve, para o aluno ligar o mecanismo ao termo; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "resolucao": "aceito: proposta do revisor ou do Revisor Mestre aplicada e aprovada na passada seguinte"
+  },
+  {
+   "key": "fita-imortal",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Resposta com alternativa igualmente correta ('replication errors' contra 'mutations') e sigla DNA sem nome por extenso (lint). O nome da hipótese é o que se decora; reescrito com o mecanismo na frente (guardar a fita molde, entregar a cópia nova à filha que se diferencia) e a lacuna no nome, sem a palavra strand à vista. O porquê (proteção contra erros de cópia) vai ao verso.",
+   "padroes": [
+    "lacuna-ruim",
+    "contexto-sigla"
+   ],
+   "revisao_feedback": {
+    "sha256": "c735f18a923aa16d209a406b2acc01744e724b0e3b430d6fcf2f9cd4d7143107",
+    "clareza": "Contexto (célula-tronco), agente (a célula), ação (guardar o DNA molde e passar a cópia nova) e alvo (o nome da hipótese) concretos; sigla definida.",
+    "lacunas": [
+     {
+      "resposta": "immortal strand",
+      "pista": "follows the",
+      "alternativa": "mutator",
+      "porque_nao": "Não há hipótese com esse nome; a frente descreve guardar a fita molde, que a lâmina 41 chama de fita imortal. Outra hipótese plausível seria 'semiconservative replication', mas esta descreve a duplicação do DNA e não a escolha entre filhas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "template",
+       "funcao": "Marca a fita original que a célula-tronco guarda, contraposta à cópia nova entregue à filha que se diferencia; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "combinacoes",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Lacuna 'combinations' é inferível pela própria frase ('a few ... many'), então não obriga a lembrar nada. O verso trazia a conta que dá o porquê; passada para a frente com a lacuna no número (2 x 2 x 2 = 8), que é única.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "revisao_feedback": {
+    "sha256": "53b165aed07de6eb7d7c28a41c74df9249508097f565a88d5768eb8b153aedd3",
+    "clareza": "Contexto (reguladores transcricionais no desenvolvimento), causa (cada um liga ou desliga) e alvo (o número de padrões) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "eight",
+      "pista": "three of them already give",
+      "alternativa": "six",
+      "porque_nao": "Cada regulador liga ou desliga, então três dão 2 x 2 x 2, que é oito; seis seria a conta de 3 x 2."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "transcriptional regulator",
+       "funcao": "Marca a unidade que liga ou desliga e cuja combinação gera a diversidade; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "nicho-vascular",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cobre a P1 2022 p. 3 e o Resumo P1 p. 12: o nicho vascular maturar e liberar, o endosteal guarda em repouso. 'vascular' é único porque o endosteal está dito na frente. Verso define quiescent.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "01aaac2038dc85a5ee003cc036e222b109b7b6fc9838744920cae6951d9aa3b4",
+    "clareza": "Contexto (medula óssea), agente (dois nichos) e alvo (o nicho que libera as células) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "vascular",
+      "pista": "lets blood cells mature and leave, while the endosteal niche keeps stem cells",
+      "alternativa": "osteoblastic",
+      "porque_nao": "A prova de 2022 marca como falso que o nicho osteoblástico libere células; o nome endosteal já está na frente como o outro nicho."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "quiescent",
+       "funcao": "Marca o estado que o nicho endosteal impõe, definido no verso; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "teciduais-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador correto: três linhas com critério visível (raridade, taxa de divisão, função) e uma lacuna por linha; verso dá o papel dos progenitores. Sugestão leve: a lâmina 45 é um diagrama da hierarquia e o card não traz figura (conceito que se desenha); usar o diagrama se legível a 390 px ou registrar o motivo.",
+   "padroes": [
+    "imagem"
+   ],
+   "revisao_feedback": {
+    "sha256": "846bb329d846fec98c3c87c2c068b9c7920b32e9dcd87326549e834cccfde317",
+    "clareza": "Contexto (renovação de um tecido), eixo (os três degraus da linhagem) e alvo (o tipo celular de cada degrau) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "stem cell",
+      "pista": "Rare, divides seldom, high potency:",
+      "alternativa": "transit amplifying cell",
+      "porque_nao": "Raro, que quase não se divide e tem alta potência é a célula-tronco; as amplificadoras são comprometidas e se dividem rápido."
+     },
+     {
+      "resposta": "transit amplifying",
+      "pista": "Committed, divides fast, multiplies the number:",
+      "alternativa": "stem cell",
+      "porque_nao": "A célula comprometida que se divide rápido e multiplica o número é a amplificadora transitória; a célula-tronco é rara e quase não se divide."
+     },
+     {
+      "resposta": "specialized",
+      "pista": "Works and no longer divides:",
+      "alternativa": "transit amplifying cell",
+      "porque_nao": "Quem trabalha e não se divide mais é a célula especializada; a amplificadora ainda se divide rápido."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Tissue renewal",
+       "funcao": "Dá o eixo do organizador (linhagem de renovação do tecido) e fica fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "resolucao": "aceito: proposta do revisor ou do Revisor Mestre aplicada e aprovada na passada seguinte"
+  },
+  {
+   "key": "angiogenese",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Figura aberta (bc02-angiogenese.png): dois painéis de microscopia eletrônica, controle à esquerda e 60 horas após a ferida à direita, rótulos e barras de escala dentro da figura, sem crédito, legível a 390 px pelo contraste de densidade capilar. A frente lê a figura e a lacuna cobre a mensagem da lâmina 46. Verso: 'The P1' sem nome por extenso e o papel do VEGF (lâmina 47) é só um nome. Verso reescrito com a ação do VEGF e a pegadinha da prova sem a sigla.",
+   "padroes": [
+    "verso",
+    "contexto-sigla"
+   ],
+   "revisao_feedback": {
+    "sha256": "e5e3ca7077b105c82a6fd3a093956b2c32261fa46dd5a065ff98fd90bb1e095a",
+    "clareza": "Contexto (ferida e capilares), leitura da figura (lado direito) e alvo (o que a angiogênese mostra) concretos; VEGF vem definido no verso.",
+    "lacunas": [
+     {
+      "resposta": "continues in adults",
+      "pista": "showing that cell differentiation",
+      "alternativa": "occurs only in the embryo",
+      "porque_nao": "A figura mostra capilares novos em tecido adulto lesado, e a prova de 2022 marca como falso que a diferenciação só ocorra no desenvolvimento; a frase pede o que a angiogênese demonstra, a continuidade no adulto."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "angiogenesis",
+       "funcao": "Nomeia o processo visível no painel da direita e fica fora da lacuna, para a lacuna cobrar a conclusão e não o nome."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "medula-tronco",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: A lacuna 'bone marrow' não é única: 'patient's own ___' aceita tecido adiposo, pele ou sangue, que também são fontes de células-tronco adultas, e o porquê que a fonte dá (Junqueira pdf 259: doador e receptor são a mesma pessoa, sem rejeição) ficou em negrito sem lacuna. Voltar a lacuna para 'rejection' e deixar 'bone marrow' em negrito.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "revisao_feedback": {
+    "sha256": "3488264fbcfa39449aa72f4ff415c7273e6d6fce8281dd91117a3ca7815675b2",
+    "clareza": "Contexto (células-tronco da medula do próprio paciente), ação (cultivar e transplantar) e alvo (o que se evita) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "rejection",
+      "pista": "and transplanted back without",
+      "alternativa": "complications",
+      "porque_nao": "A fonte diz que doador e receptor são a mesma pessoa e por isso não há rejeição; 'complications' é vago e não é a consequência nomeada."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "bone marrow",
+       "funcao": "Marca a origem das células e justifica o transplante autólogo; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "hematopoese-exemplo",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "problema": "Segunda passada: lacuna agora é 'hematopoietic', sem repetir 'multipotent'. Resta a repetição declarada do exemplo da célula-tronco hematopoética contra a cópia 1795123622792 (aula 04); aceitável por decisão do executor.",
+   "padroes": [
+    "repeticao"
+   ],
+   "revisao_feedback": {
+    "sha256": "988a69c7e1afb2f7fa1788c284df852345200b3c38ab59750a5ad3673bd2e649",
+    "clareza": "Contexto (célula-tronco adulta), exemplo (a da medula que alimenta os progenitores mieloide e linfoide) e alvo (o tipo) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "hematopoietic",
+      "pista": "classic example of an adult stem cell is the",
+      "alternativa": "mesenchymal",
+      "porque_nao": "Células mesenquimais também vivem na medula, mas geram osso, cartilagem e gordura; a frente diz que a célula alimenta os progenitores mieloide e linfoide, que são linhagens do sangue."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "bone marrow",
+       "funcao": "Marca o local da célula-tronco e restringe a escolha ao sistema do sangue; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "gravidade": "leve",
+   "frente": "The classic example of an adult stem cell is the {{c1::hematopoietic}} stem cell of the <b>bone marrow</b>, which feeds myeloid and lymphoid progenitors",
+   "verso": "Blood cells themselves are highly specialized and short-lived.",
+   "resolucao": "rejeitado: duplicação mantida com ganho declarado (comparação pelo que cada célula gera; exemplo de célula adulta); risco de leech registrado"
+  },
+  {
+   "key": "reversao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: A lacuna 'epigenetic memory' tem alternativa igualmente correta, 'cell memory' (o card memoria-celular responde 'memory' para a mesma ideia), e repete a resposta daquele card. A relação que este card ensina é o que a memória guarda; passar a lacuna para 'gene expression' e deixar 'epigenetic memory' em negrito, o que só funciona se expressao-genica sair (ela é a outra que usa esse termo).",
+   "padroes": [
+    "lacuna-ruim",
+    "repeticao"
+   ],
+   "revisao_feedback": {
+    "sha256": "ddc59c4ea208603b64bb52985df82ef840038ecd4adc4f02852f72ca915df6d1",
+    "clareza": "Contexto (reversão da diferenciação), causa (memória epigenética) e alvo (o que ela guarda) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "gene expression",
+      "pista": "holds its",
+      "alternativa": "cell identity",
+      "porque_nao": "A memória epigenética guarda o padrão de expressão gênica (lâmina 22); a identidade da célula é o resultado desse padrão e não aquilo que a memória retém."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "epigenetic memory",
+       "funcao": "Marca a causa da dificuldade de reverter e retoma o card de memória celular; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "pax4",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: correção aplicada e conferida; ok. Antes: Segunda passada: lacuna no gene e verso com o nome por extenso, mas o lint ainda marca 'Pax4' sem nome na frente. Pôr a glosa depois da lacuna: '{{c1::Pax4}} (paired box 4)'. Fato-chave T3 com o porquê no verso.",
+   "padroes": [
+    "contexto-sigla"
+   ],
+   "revisao_feedback": {
+    "sha256": "869fb2567e9c1b4d23c8107369c6e890b35268d4a92fe5279f80d6f0a8df2455",
+    "clareza": "Contexto (camundongo e ilhota pancreática), ação (forçar um gene) e alvo (o gene) concretos; o nome por extenso está no verso.",
+    "lacunas": [
+     {
+      "resposta": "Pax4",
+      "pista": "forcing a single gene,",
+      "alternativa": "Pdx1",
+      "porque_nao": "Outros fatores levam à célula beta na literatura, mas a aula só mostra o Pax4 na lâmina 53; o risco é aceito porque o verso nomeia o gene."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "insulin-producing",
+       "funcao": "Marca o fenótipo obtido, que liga o gene ao destino produtor de insulina; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "transdiferenciacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente define o processo pelo mecanismo (conversão direta entre dois tipos especializados, sem voltar a tronco), e o verso dá o interesse (células beta e diabetes tipo 1). Lacuna única, sem raiz à vista.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1e4f07d251b697f7e906cac8b6de4afad7165fbe264d902b33676a6b4ed076b8",
+    "clareza": "Contexto (conversão de um tipo especializado em outro), mecanismo (sem passar por tronco) e alvo (o nome do processo) concretos; sem sigla.",
+    "lacunas": [
+     {
+      "resposta": "transdifferentiation",
+      "pista": "without going back to a stem cell",
+      "alternativa": "dedifferentiation",
+      "porque_nao": "A desdiferenciação volta primeiro a um estado menos especializado; a frente diz que a conversão é direta, sem voltar a célula-tronco, que é a transdiferenciação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "beta cells",
+       "funcao": "Marca o tipo celular obtido no exemplo das ilhotas; fica fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "cultura",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: frente e verso conferem com o texto proposto; ok. Antes: Resposta não única: 'signals, such as ___' aceita Wnt, BMP, FGF ou Notch; a lacuna pede um nome qualquer de uma lista que a lâmina 55 não dá. Reescrito com a lacuna em 'signals' (a ideia da lâmina: sinais certos dirigem o destino) e o exemplo Wnt em negrito, com o nome explicado no verso.",
+   "padroes": [
+    "lacuna-ruim",
+    "contexto-sigla"
+   ],
+   "revisao_feedback": {
+    "sha256": "a1354c34dfa2ccf420c2a8534a8808fb37729e018e759905d530351c39a9b95c",
+    "clareza": "Contexto (célula-tronco em cultura), ação (dirigir o tipo celular) e alvo (o que se adiciona) concretos; Wnt vem explicado no verso.",
+    "lacunas": [
+     {
+      "resposta": "signals",
+      "pista": "adding the right",
+      "alternativa": "growth factors",
+      "porque_nao": "Fatores de crescimento são um subgrupo; a lâmina 55 usa 'sinais' e Wnt é morfógeno, então 'signals' é o termo mais amplo que a aula usa."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Wnt",
+       "funcao": "Ancora o exemplo de sinal que dirige a diferenciação em cultura e, fora da lacuna, evita que o aluno procure o nome do sinal."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "ips-vantagem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Frente dá o mecanismo (reprogramar célula somática adulta com poucos genes) e a vantagem (sem embriões). Os quatro genes no verso repetem as cópias vivas de Biologia Molecular 52, sem prejuízo. Lacuna única.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "58169ee626fbede6f28673cfd1e3b01c3d1c12c1fc286351ede463e646e2afe1",
+    "clareza": "Contexto (iPS), ação (reprogramar célula adulta com poucos genes) e alvo (o que deixa de ser necessário) concretos; iPS tem o nome por extenso.",
+    "lacunas": [
+     {
+      "resposta": "embryos",
+      "pista": "reprogrammed by adding a few genes, so obtaining them needs no",
+      "alternativa": "donors",
+      "porque_nao": "A vantagem da lâmina 56 é não necessitar embriões; as células vêm de célula somática do próprio adulto, e 'donors' é vago e não é o que a aula diz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "adult somatic cells",
+       "funcao": "Marca a origem das iPS e contrasta com o embrião da lacuna; fica fora dela."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "tronco-org",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "Trio totipotente, pluripotente e multipotente: três cópias sh de Patologia 65 (cada uma com duas lacunas e a comparação no verso), tronco-org, hematopoese-exemplo e o verso de medula-tronco. As cópias sh já fazem a comparação; retirar tronco-org e hematopoese-exemplo.",
+   "resolucao": ""
+  },
+  {
+   "key": "mecanismos-org",
+   "posicao": 2,
+   "criterio": "familia",
+   "organizador_que_absorve": "Marcas epigenéticas (metilação do DNA, histonas, retroalimentação) aparecem em mecanismos-org, nos AnKing 1554573463064 e 1467682236755 e nas cópias de metilação CpG, de acetilação e de metiltransferase de manutenção. Os cards A (trans) e B (cis) propostos são o organizador que contrasta as quatro; se aparecer leech, suspender primeiro as cópias de acetilação e de CpG, que repetem a lacuna 'methylation'.",
+   "resolucao": ""
+  },
+  {
+   "key": "transdiferenciacao",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Conversões de destino celular: transdiferenciação (especializada para especializada), iPS (somática para pluripotente), pax4 (gene que converte) e cultura (sinais). Nenhum organizador as separa. Organizador sugerido: 'Cell fate reprogramming by route', com lacunas transdifferentiation, iPS reprogramming e signals.",
+   "resolucao": ""
+  },
+  {
+   "key": "eucromatina",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Eucromatina contra heterocromatina cruza eucromatina, x-mosaico (heterocromatina do X) e as cópias 1791627547178 (heterocromatina inativa), 1795123611995 (cromatina sexual) e 1792786404662 (lyonização). O verso de eucromatina já traz o par pálido e escuro; se aparecer leech, suspender a cópia de heterocromatina e manter o par no verso.",
+   "resolucao": ""
+  },
+  {
+   "key": "celula-tronco",
+   "posicao": 5,
+   "criterio": "familia",
+   "organizador_que_absorve": "Família da célula-tronco (celula-tronco, nicho, assimetrica, teciduais-org, homeostase): vários cards respondem 'o que decide o destino das filhas' com respostas próximas (self-renewal, niche, contact, differentiation). teciduais-org absorve a hierarquia; manter nicho e assimetrica com o porquê no verso.",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 23.0,
+  "cards_com_figura": 7,
+  "autorais": 30,
+  "autorais_corrigir": 3,
+  "autorais_graves": 0,
+  "profundidade_descreve": 5,
+  "faltas_completude": 0,
+  "notas": "Segunda passada sobre plan 4260a03a071e52c8 (30 autorais). Os 17 cards em corrigir da primeira passada foram aplicados e conferem; restam 6 leves (tronco-org, expressao-genica e hematopoese-exemplo por duplicação declarada; mecanismos-org por 31 palavras; x-mosaico por 'chromosome' sobrando; pax4 por glosa na frente). Faltas L3, L24, F3p8 e F4p3 cobertas pelos cards novos. Leves de imagem: assimetrica e teciduais-org. Primeira passada (plano 211531c8bb996cb9): fontes slides.txt, Resumo P1 p. 8 a 11, P1 2022 p. 3, Junqueira pdf 42, 73, 74 e 259; figura bc02-angiogenese.png aberta. Divergências: Resumo põe retroalimentação e príon em trans e metilação e histonas em cis; Junqueira pdf 74 diz raquete e x-mosaico diz drumstick. sha256 em branco. Incidente: um grep imprimiu duas linhas de revisor-mestre-parecer.json, sem uso no julgamento."
+ },
+ "plan_hash_final": "67672f0016cd4279",
+ "segunda_passada": {
+  "execucao": "2026-11-20 02:02 revisor-unico-bc02-segunda-20261120",
+  "plan_hash": "4260a03a071e52c8",
+  "terceira": {
+   "execucao": "2026-11-20 02:06 revisor-unico-bc02-terceira-20261120",
+   "plan_hash": "67672f0016cd4279"
+  }
+ }
+}

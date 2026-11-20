@@ -1,0 +1,14 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "8031c1d4e37fa62d",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus-5-5 (subagente Revisor Mestre F01)",
+  "estado": "concluido",
+  "motivo": "Julguei as 31 notas novas de revisor-mestre-entrada.json (30 autorais e 1 AnKing, 32 cards) com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos e entre cards do deck, inclusive o texto das 7 cópias AnKing associadas em plan.json anking_compartilhados. Calibrei com os 17 exemplos de feedback de Davi, sobretudo 'INDUÇÃO RUIM, ACERTO POR CONTEXTO', 'faltou [...] colocar cloze que pede para lembrar algo' e 'cloze zuado'. Para a cobertura, li antes de abrir lista.json: fontes/slides.txt (56 lâminas, leitura integral); o Resumo UC02 P1 (F3) p. 8–11; a P1 composta 2022 (F4) p. 1–3; e o Junqueira pdf 42, 73, 74 e 259. Depois conferi lista.json (51 itens) e plan.json (entries, compartilhados, anking_compartilhados, fora_do_recorte, totais), abri img/bc02-angiogenese.png e vi a prioridade dos acervos em busca/anking.txt e busca/semantica.jsonl. Não li REVISAO-AUTORAIS.md nem revisao.json. Não acessei o Anki.",
+  "achados": 22,
+  "decisoes": {
+    "aceito": 20,
+    "rejeitado": 2
+  },
+  "feedback": {}
+}

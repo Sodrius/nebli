@@ -6,7 +6,7 @@ _sys.path.insert(0, str(HERE.parents[1]))
 from nebli.spec_lib import ak, au, sh, kh, ORG, finalizar, acervo, _call
 
 PIPELINE_VERSAO = 20
-REESCRITA_MOTIVOS = {"ak1467682236755": {"Text": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"}}
+REESCRITA_MOTIVOS = {"ak1554573463064": {"Text": "a segunda lacuna (mais de 3 palavras) virou texto visível, pela regra de forma; o conteúdo é o mesmo"}, "ak1719432902825": {"Text": "formatação tirada de dentro da lacuna (regra de forma); conteúdo igual"}, "ak1467682236755": {"Text": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"}}
 _MOT_AK = "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
 SECOES_MOTIVO = ""
 SECOES_DA_AULA = []
@@ -90,11 +90,12 @@ CARDS = [
  S(1793984244646, "verde", "B2", "pluripotente", 14, "V-pilar: pluripotente gera tudo menos a placenta (UC03 Patologia 65)", ["L14"]),
  S(1793984245050, "verde", "B2", "multipotente", 15, "V-pilar: multipotente gera tipos de uma linhagem (UC03 Patologia 65)", ["L15"]),
  au("medula-tronco", "Stem cells taken from a patient's own <b>bone marrow</b> can be grown into other tissues and transplanted back without {{c1::rejection}}",
-    "R-detalhe", "B2", "células-tronco da medula", 15, "Junqueira",
+    "R-detalhe", "B4", "células-tronco da medula", 49, "Junqueira",
     extra="Adult stem cells also avoid the ethical conflicts of embryonic ones.",
     itens=["F38p259"], lacuna=LAC('"bone marrow stem cells no rejection autologous"')),
 
  # ───────── B3 · expressão gênica e epigenética ─────────
+ S(1791627546300, "azul", "B3", "expressão gênica gera diferenciação", 20, "A-aula: regular a expressão gênica dirige a diferenciação (UC01)", ["L20"]),
  au("expressao-genica", "All cells of the body share the same DNA, so differentiation comes from a controlled pattern of <b>gene expression</b>, with some genes {{c1::activated}} and others silenced",
     "V-pilar", "B3", "diferenciação por expressão gênica", 20, "lâmina 20 e resumo P1",
     extra="Regulatory proteins switch the genes, induced or inhibited by signals.",
@@ -103,15 +104,27 @@ CARDS = [
     "V-pilar", "B3", "memória celular", 22, "lâminas 21 a 23 e resumo P1",
     extra="It is the basis of epigenetic inheritance, which works on chromatin, not on the DNA sequence.",
     itens=["L21", "L22", "L23", "F3p9", "F3p10"], lacuna=LAC('"cell memory epigenetic inheritance gene expression pattern"')),
+ au("mecanismos-cis", ORG("<b>Epigenetic mechanisms</b> acting in cis (one copy of a gene):<br><br>Marks on cytosines, copied after each replication: {{c1::methylation}}<br>Chemical tags on the proteins that wrap the chromosome: {{c1::histone modification}}"),
+    "V-pilar", "B3", "mecanismos em cis", 24, "lâmina 24 e resumo P1", organizador=True,
+    extra="These marks sit on the chromosome itself, so they affect only one copy of the gene.",
+    itens=["L24", "L33", "F3p10"], lacuna=LAC('"epigenetic cis methylation histone modification"')),
+ au("virchow", "A new cell arises only by division of a {{c1::preexisting}} <b>cell</b>, as Virchow stated in 1858",
+    "A-aula", "B1", "Virchow", 3, "lâmina 3",
+    extra="This is why cells form lineages.",
+    itens=["L3"], lacuna=LAC('"Virchow cell from preexisting cell"')),
+ au("estocastico", "Whether a stem-cell daughter self-renews or differentiates is {{c1::random}}, but the cell type it becomes follows the <b>needs of the body</b>",
+    "A-aula", "B2", "modelo estocástico e indutivo", 9, "resumo P1",
+    extra="The first is the stochastic model and the second the inductive model.",
+    itens=["F3p8"], lacuna=LAC('"stem cell stochastic inductive model"')),
+ au("nicho-vascular", "In the bone marrow, the {{c1::vascular}} niche lets blood cells mature and leave, while the endosteal niche keeps stem cells <b>quiescent</b>",
+    "R-detalhe", "B4", "nichos da medula", 44, "P1 2022 e aula 04",
+    extra="Quiescent means resting, out of division.",
+    itens=["F4p3"], lacuna=LAC('"bone marrow vascular niche endosteal niche"')),
  S(1791631346967, "verde", "B3", "epigenética persiste na divisão", 22, "V-pilar: estados epigenéticos passam pela divisão sem mudar a sequência (UC03 Biologia Molecular 52)", ["L22"]),
  au("mecanismos-org", ORG("<b>Epigenetic inheritance</b> by mechanism:<br><br>A protein needed for its own transcription: {{c1::positive feedback}}<br>Marks on histones that open or condense chromatin: {{c1::histone modification}}<br>Marks on cytosines copied after replication: {{c1::DNA methylation}}<br>Self-propagating protein shapes, as in prions: protein conformation"),
-    "V-pilar", "B3", "quatro mecanismos epigenéticos", 24, "lâmina 24 e resumo P1", organizador=True,
+    "V-pilar", "B3", "mecanismos em trans", 24, "lâmina 24 e resumo P1", organizador=True,
     extra="Each one keeps the pattern through division by a different route.",
-    itens=["L24", "L33", "F3p9", "F3p10"], lacuna=LAC('"four epigenetic mechanisms positive feedback histone methylation"')),
- au("retroalimentacao", "A transient signal is remembered by all descendant cells when the protein it induces is needed for its own {{c1::transcription}}, a <b>positive feedback</b> loop",
-    "A-aula", "B3", "retroalimentação positiva", 25, "lâmina 25 e resumo P1",
-    extra="The protein is passed to the daughters at each division, so the loop never stops.",
-    itens=["L25", "F3p9", "F3p10"], lacuna=LAC('"positive feedback loop transient signal own transcription"')),
+    itens=["L24", "L25", "L33", "F3p9", "F3p10"], lacuna=LAC('"four epigenetic mechanisms positive feedback histone methylation"')),
  au("eucromatina", "Euchromatin is loose and can be transcribed, so it is most abundant in cells making a lot of {{c1::protein}}, while condensed <b>heterochromatin</b> stays silent",
     "A-aula", "B3", "eucromatina × heterocromatina", 27, "lâmina 27, resumo P1 e Junqueira",
     extra="Their proportion makes a nucleus look pale or dark.",
@@ -123,26 +136,18 @@ CARDS = [
     "V-pilar", "B3", "inativação do X", 29, "lâminas 28 e 29 e Junqueira",
     extra="The condensed X is the sex chromatin, seen as a drumstick in female neutrophils.",
     itens=["L28", "L29", "F38p74"], lacuna=LAC('"X inactivation random inherited mosaic"')),
+ S(1792786404662, "azul", "B3", "lyonização por metilação", 29, "A-aula: o X inativo condensa por metilação de citosina (UC03 Biologia Molecular 54)", ["L29", "L28"]),
  S(1795123611995, "azul", "B3", "corpúsculo de Barr", 28, "A-aula: cromatina sexual no neutrófilo (aula 04)", ["L28", "F38p74"]),
- au("metilacao-heranca", "DNA methylation patterns pass faithfully to the daughters because a {{c1::maintenance}} <b>methyltransferase</b> adds methyl groups only to new CG paired with an already marked CG",
-    "V-pilar", "B3", "metilação herdada", 31, "lâmina 31 e resumo P1",
-    extra="So the parent's marks are copied onto each new strand.",
-    itens=["L31", "F3p10"], lacuna=LAC('"maintenance methyltransferase CG methylation inherited"')),
- au("metilacao-silencia", "Methylated DNA blocks the binding of <b>regulatory proteins</b>, so the methylated gene is not {{c1::expressed}}",
-    "A-aula", "B3", "metilação silencia", 32, "lâmina 32 e resumo P1",
-    extra="In vertebrates the methyl group goes on cytosine bases.",
-    itens=["L32", "F3p10"], lacuna=LAC('"DNA methylation blocks regulatory proteins gene silenced"')),
+ S(1791631347092, "verde", "B3", "metiltransferase de manutenção", 31, "V-pilar: a metiltransferase de manutenção copia a metilação na fita nova (UC03 Biologia Molecular 52)", ["L31", "F3p10"]),
+ K(1554573463064, "A-aula", "B3", "metilação fecha a cromatina", 32, "lâmina 32 e resumo P1 (metilação impede a ligação de proteínas)", itens=["L32", "F3p10"], fields_override={"Text": "{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by stopping DNA binding proteins from interacting."}),
  S(1791631346617, "azul", "B3", "metilação nas ilhas CpG", 32, "A-aula: metilação em CpG reprime (UC03 Biologia Molecular 52)", ["L32"]),
  au("ambiente", "Epigenetic marks change with the environment and may even pass to the next generation, as suggested by descendants of <b>famine</b> {{c1::survivors}}",
     "R-detalhe", "B3", "ambiente e epigenética", 34, "lâmina 34",
     extra="That is how environment can leave a heritable mark without changing the DNA.",
     itens=["L34"], lacuna=LAC('"epigenetic marks environment famine descendants"')),
- au("microrna", "Besides chromatin marks, small RNAs that silence genes, the {{c1::microRNAs}}, also help keep a cell's <b>identity</b>",
-    "R-detalhe", "B3", "microRNA", 36, "lâmina 36",
-    extra="They bind messenger RNAs and block their translation.",
-    itens=["L36"], lacuna=LAC('"microRNA silence genes epigenetic"')),
 
  # ───────── B4 · controle extracelular, nicho, células teciduais ─────────
+ K(1719432902825, "R-detalhe", "B3", "microRNA silencia", 36, "lâmina 36 (microRNA)", itens=["L36"], fields_override={"Text": "<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::messenger RNA&nbsp;(mRNA)}} to {{c1::silence}} gene expression"}),
  au("nicho", "The local microenvironment of a stem cell, whose <b>signals and contacts</b> decide whether its daughters stay stem cells or differentiate, is the {{c1::niche}}",
     "V-pilar", "B4", "nicho", 37, "lâminas 37 e 44 e resumo P1",
     extra="Differentiation is controlled by intracellular factors and by intense communication with neighbors and matrix.",
@@ -234,7 +239,7 @@ for c in CARDS:
         c["busca"] = BUSCA + "Para este card: " + c.get("lacuna", "")
 
 VERSO = {}
-DUPLICACAO = {"hematopoese-exemplo": "ganho: o organizador nomeia os três tipos; este dá a hematopoese como exemplo de multipotência"}
+DUPLICACAO = {"tronco-org": "ganho: as três cópias da Patologia 65 cobram cada tipo isolado; este os compara pelo que geram, como a P1 cobra", "hematopoese-exemplo": "ganho: a cópia da aula 04 cobra as linhagens; este dá a célula hematopoética como exemplo de célula-tronco adulta"}
 DUPLICACAO.pop("pseudounipolar_", None)
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v

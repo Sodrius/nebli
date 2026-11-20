@@ -2,6 +2,30 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
+## ak1554573463064 — fonte 1554573463064
+
+**Text** — a segunda lacuna (mais de 3 palavras) virou texto visível, pela regra de forma; o conteúdo é o mesmo
+
+Antes:
+```html
+{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by {{c1::stopping DNA binding proteins from interacting}}.
+```
+Depois:
+```html
+{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by stopping DNA binding proteins from interacting.
+```
+
+**Extra** — formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual
+
+Antes:
+```html
+<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src="796234d1370b8692b59b41ecf12598c5.png" width="540"></div><div><i style="font-size: 10pt;">Photo Credit: <a href="https://commons.wikimedia.org/wiki/File:DNA_methylation.svg">Mariuswalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</i></div><div><br><div><a href="https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/dna-and-chromatin-regulation">Khan Academy Link</a></div></div>
+```
+Depois:
+```html
+<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src="796234d1370b8692b59b41ecf12598c5.png" width="540"></div>
+```
+
 ## ak1467682236755 — fonte 1467682236755
 
 **Text** — formatação tirada de dentro das lacunas (regra de forma); conteúdo igual
@@ -24,6 +48,30 @@ Antes:
 Depois:
 ```html
 - Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src="7b63cdf8766489b68cf7ce938179e94b.webp"><br></div>
+```
+
+## ak1719432902825 — fonte 1719432902825
+
+**Text** — formatação tirada de dentro da lacuna (regra de forma); conteúdo igual
+
+Antes:
+```html
+<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::<u>messenger RNA</u>&nbsp;(mRNA)}} to {{c1::silence}} gene expression
+```
+Depois:
+```html
+<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::messenger RNA&nbsp;(mRNA)}} to {{c1::silence}} gene expression
+```
+
+**Extra** — formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual
+
+Antes:
+```html
+Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt="File:Schematic diagram of epigenetic mechanisms.jpg" src="152666223bf9a71ad7a851e637c66422.webp"><br><span style="font-size: 10pt;"><i>Photo Credit:&nbsp;<a href="https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_epigenetic_mechanisms.jpg">Wahane S, Halawani D, Zhou X and Zou H</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons</i></span>
+```
+Depois:
+```html
+Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt="File:Schematic diagram of epigenetic mechanisms.jpg" src="152666223bf9a71ad7a851e637c66422.webp">
 ```
 
 ## sh-1793984244203 — fonte 1554057640901
@@ -112,6 +160,10 @@ Depois:
 ```html
 <div><img src="26ca0f558b9842f6854a70d709172177.webp" width="584"><br></div><img alt="File:Sha-Boyer-Fig1-CCBy3.0.jpg" src="a60b5487dea31cac5f8f71147d2bb913.webp"><br><br>- Chromatin packing limits access of the transcription machinery
 ```
+
+## sh-1792786404662 — fonte 1469146766774
+
+Sem alteração nos campos de conteúdo.
 
 ## sh-1791631346617 — fonte 1467682230375
 
