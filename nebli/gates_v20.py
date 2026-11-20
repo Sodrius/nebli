@@ -22,6 +22,58 @@ CLINICA = re.compile(r"\b(treat(?:ed|ment|s)?|therap(?:y|ies)|drug of choice|fir
 CLOZE = re.compile(r"\{\{c\d+::(.*?)\}\}", re.S)
 
 
+# 20/11 (consolidação pedida por Davi: “consolide bem essas coisas como etapas funcionais do pipeline”): três regras que só
+# existiam no texto viram trava, para corrida cuja lista foi congelada a partir deste instante (as entregues não reabrem).
+CORTE_20_11 = 1795167815
+MEDIA_MAX = 45  # palavras por autoral, frente + verso, média do deck (F-20261115-CLAUDE-01: “média grande de cards grandes”)
+
+
+def _nova(run):
+    meta = _json(Path(run) / "etapas" / "lista-congelada.meta.json") or {}
+    return meta.get("em", 0) >= CORTE_20_11
+
+
+def _palavras(h):
+    h = re.sub(r"<img[^>]*>", " ", str(h or ""))
+    h = re.sub(r"\{\{c\d+::(.*?)(?:::[^}]*)?\}\}", r"\1", h, flags=re.S)
+    return len(_txt(h).split())
+
+
+def media_autorais(plan):
+    au = [e for e in plan.get("entries", []) if e.get("origin") == "Autoral"]
+    if not au:
+        return 0.0
+    f = lambda e: (e.get("fields") or {})
+    return sum(_palavras(f(e).get("Text", "")) + _palavras(f(e).get("Extra", "")) for e in au) / len(au)
+
+
+def figuras_repetidas(plan):
+    """Mesma figura (arquivo) em dois autorais do deck = imagem repetida (GUIA-4 §3b.5; 1794495621569). Recorte diferente da
+    mesma base é outro arquivo e passa; repetição pedida declara `figura_repetida_ok` com o ganho."""
+    uso = {}
+    for e in plan.get("entries", []):
+        if e.get("origin") != "Autoral" or e.get("figura_repetida_ok"):
+            continue
+        for src in set(re.findall(r'<img[^>]*src="([^"]+)"', json.dumps(e.get("fields", {})).replace('\\"', '"'))):
+            uso.setdefault(src, []).append(e["key"])
+    return {s: ks for s, ks in uso.items() if len(ks) > 1}
+
+
+def conferencia_final(run):
+    """Conferência final registrada (F-20261112-CLAUDE-12): deck vivo lido contra lâminas e lista, nada da aula sem card."""
+    c = _json(Path(run) / "conferencia-final.json")
+    if not isinstance(c, dict):
+        return ["conferencia-final.json ausente (ler o deck vivo com as associadas contra lâminas e lista)"]
+    pend = []
+    if not str(c.get("veredito", "")).strip():
+        pend.append("conferencia-final.json sem 'veredito'")
+    if "itens_sem_card" not in c:
+        pend.append("conferencia-final.json sem 'itens_sem_card'")
+    elif c["itens_sem_card"]:
+        pend.append(f"itens da aula sem card na conferência final: {list(c['itens_sem_card'])[:4]}")
+    return pend
+
+
 def _json(p):
     try:
         return json.loads(Path(p).read_text(encoding="utf-8"))
@@ -235,6 +287,8 @@ def g7_forma(run, plan):
     for e in plan.get("entries", []):
         if e.get("origin") == "Autoral" and verso_com_hifen((e.get("fields") or {}).get("Extra", "")):
             pend.append(f"{e['key']}: verso com hífen no início da linha")
+    if _nova(run) and media_autorais(plan) > MEDIA_MAX:  # primeiro da lista: é do deck inteiro, não de um card
+        pend.insert(0, f"média de {media_autorais(plan):.1f} palavras por autoral (frente + verso) > {MEDIA_MAX}: encurtar os maiores")
     return ("[7] forma: lacuna curta e única, sem inicial, negrito fora da lacuna, sigla com nome, verso curto, cor pela rubrica" + (f": {pend[:5]}" if pend else ""), not pend)
 
 
@@ -247,6 +301,8 @@ def g8_imagem(run, plan):
     for e in plan.get("entries", []):
         if set(e.get("itens") or []) & visuais and "<img" not in json.dumps(e.get("fields", {})):
             pend.append(f"{e['key']}: item visual (T6) sem figura real")
+    if _nova(run):
+        pend += [f"figura repetida {s.rsplit('/', 1)[-1][:40]} em {ks[:3]}" for s, ks in figuras_repetidas(plan).items()]
     return ("[8] imagem real, focal, legível a 390 px, sem fonte embaixo; conceito visual com figura" + (f": {pend[:5]}" if pend else ""), not pend)
 
 
@@ -392,6 +448,8 @@ def verificar(run, plan, fase="pre", com_anki=True):
         if com_anki:
             vivos = live_checks(plan, run)
             falhas = [lab for lab, ok in vivos if ok is not True]
+            if _nova(run):
+                falhas += conferencia_final(run)
             out.append(("[12] instalado = plano (ordem, texto vivo, árvore)" + (f": {falhas[:3]}" if falhas else ""), not falhas))
         else:
             out.append(("[12] instalado = plano: conferir com o Anki aberto (sem --sem-anki)", None))

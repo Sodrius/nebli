@@ -4,6 +4,10 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **20/11 — Com Claude (esta sessão): UC03 P4 restantes — 76 Oncogenes e supressores → 79 Carcinogênese sequencial → 81 Imunologia dos tumores (retomar a corrida parada de 14/11) → 82 Angiogênese e metástases.** Aguardando aprovação de Davi; pipeline consolidado em 20/11 (F-20261120-CLAUDE-01: média ≤ 45 palavras, figura repetida e conferência final viram trava). Sem material no Drive pessoal: 66, 83, 84, 85 e Grand Rounds.
+
+- **20/11 — Com Claude: UC19 · 04 Farmacodinâmica (índice terapêutico, perda do efeito, farmacogenética; slides novos da Prof. Emer no Drive, aula TB 23/11)** — corrida `arquivos-trabalho/deck-aula-uc19-fd04-farmacodinamica-ii-2026-11-20`; depois 05, 06 e 07 Extra na mesma sessão.
+
 - **19/11 — Codex: Tabs pendentes em geração por pedido de Davi.** Rodada pontual na coleção viva e nas notas associadas, em `arquivos-trabalho/tabs-2026-11-19`. Os decks em produção seguem com a geração automática pausada.
 
 - **19/11 — Codex: revisão da UC03 Patologia 75 (+74) instalada e sincronizada.** Nomenclatura no verso (44 notas traduzidas), biologia e epidemiologia revisadas com os veteranos e provas. 34 cards novos; deck com 198 cards. [Resultado](arquivos-trabalho/revisao-uc03-pt75-tumores-2026-11-19/RESULTADO.md).

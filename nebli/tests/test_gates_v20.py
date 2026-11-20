@@ -258,3 +258,54 @@ class EtapasTests(unittest.TestCase):
             (run / "etapas").mkdir()
             (run / "etapas" / "lista-congelada.meta.json").write_text(json.dumps({"sha256": "x", "em": lista.CORTE_V2 - 10}))
             self.assertEqual(lista.problemas(run), [])
+
+
+class Consolidacao20_11Tests(unittest.TestCase):
+    """20/11: média do deck, figura repetida e conferência final viram trava em corrida nova; corrida antiga não reabre."""
+
+    def _corrida(self, tmp, em):
+        run = Path(tmp)
+        (run / "etapas").mkdir(parents=True, exist_ok=True)
+        (run / "etapas" / "lista-congelada.meta.json").write_text(json.dumps({"em": em}))
+        return run
+
+    def test_media_alta_reprova_so_em_corrida_nova(self):
+        longo = "word " * 40 + "{{c1::alvo}}"
+        p = {"entries": [_entry(f"a{i}", ["L1"], longo, origin="Autoral") for i in range(3)]}
+        for e in p["entries"]:
+            e["fields"]["Extra"] = "because " * 20
+        self.assertGreater(g.media_autorais(p), g.MEDIA_MAX)
+        with tempfile.TemporaryDirectory() as t:
+            nova = self._corrida(t, g.CORTE_20_11 + 1)
+            (nova / "plan.json").write_text(json.dumps(p))
+            self.assertIn("média de", g.g7_forma(nova, p)[0])
+        with tempfile.TemporaryDirectory() as t:
+            antiga = self._corrida(t, g.CORTE_20_11 - 1)
+            (antiga / "plan.json").write_text(json.dumps(p))
+            self.assertNotIn("média de", g.g7_forma(antiga, p)[0])
+        curto = {"entries": [_entry("a", ["L1"], "Short front with {{c1::alvo}}", origin="Autoral")]}
+        self.assertLess(g.media_autorais(curto), g.MEDIA_MAX)
+
+    def test_figura_repetida_reprova_e_ganho_declarado_passa(self):
+        img = '<img src="fig-a.png">'
+        p = {"entries": [_entry("a", ["L1"], "X {{c1::um}}", origin="Autoral"), _entry("b", ["L1"], "Y {{c1::dois}}", origin="Autoral")]}
+        for e in p["entries"]:
+            e["fields"]["Extra"] = img
+        self.assertEqual(g.figuras_repetidas(p), {"fig-a.png": ["a", "b"]})
+        p["entries"][1]["figura_repetida_ok"] = "ganho: mesma peça, pergunta de relação"
+        self.assertEqual(g.figuras_repetidas(p), {})
+        q = {"entries": [_entry("a", ["L1"], "X {{c1::um}}", origin="Autoral"), _entry("b", ["L1"], "Y {{c1::dois}}", origin="Autoral")]}
+        q["entries"][0]["fields"]["Extra"] = '<img src="fig-a.png">'
+        q["entries"][1]["fields"]["Extra"] = '<img src="fig-a-recorte2.png">'
+        self.assertEqual(g.figuras_repetidas(q), {})
+
+    def test_conferencia_final_ausente_aberta_ou_com_falta_reprova(self):
+        with tempfile.TemporaryDirectory() as t:
+            run = Path(t)
+            self.assertTrue(g.conferencia_final(run))
+            (run / "conferencia-final.json").write_text(json.dumps({"veredito": "", "itens_sem_card": []}))
+            self.assertTrue(g.conferencia_final(run))
+            (run / "conferencia-final.json").write_text(json.dumps({"veredito": "cabe na aula", "itens_sem_card": ["L7"]}))
+            self.assertTrue(g.conferencia_final(run))
+            (run / "conferencia-final.json").write_text(json.dumps({"veredito": "cabe na aula", "itens_sem_card": []}))
+            self.assertEqual(g.conferencia_final(run), [])
