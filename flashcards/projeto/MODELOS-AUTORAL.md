@@ -29,7 +29,7 @@ Lidos os 967 comentários de 588 cards e os 71 cards elogiados. Contagem de card
 
 **4. Mais conteúdo por card, mas recuperável.** Duas falas que parecem opostas — “pode ter mais de um cloze por card, assim economizamos cards”, “MAIS CLOZES POR VEZ” e “EXCESSO DE CLOZES”, “card mt longo”, “seria melhor dividir” — se resolvem nas edições que ele aprovou: **agrupar o que se recupera junto num índice, 2 a 4 lacunas por índice, cada lacuna de 1 a 3 palavras, dividir em c1/c2 quando passa disso** (efeito citopático 3+3; nervos espinais 5 números numa linha; enteric viruses c1/c2 cruzados). O que ele rejeita é quantidade sem eixo ou lacuna longa, não densidade.
 
-**5. Verso: “profundos, mas pequenos”.** Reclama tanto do vazio (“só repete o card”, “cadê o porquê”, “poderia falar do morcego, não essa baboseira”) quanto do grande (“comentário gigantesco”, “se não nem leio”). Os versos elogiados têm **uma linha causal ou uma consequência e, se preciso, uma linha de vizinho/termo** (“Without B7, APCs cannot activate effector T cells”; “Less ergosterol, leaky membrane, growth stops”; micoses: uma linha por fungo com o gancho em negrito). Tudo o que passa disso vai ao Tab.
+**5. Verso: “profundos, mas pequenos”.** Reclama tanto do vazio (“só repete o card”, “cadê o porquê”, “poderia falar do morcego, não essa baboseira”) quanto do grande (“comentário gigantesco”, “se não nem leio”). Os versos elogiados têm **uma linha causal ou uma consequência e, se preciso, uma linha de vizinho/termo** (“Without B7, APCs cannot activate effector T cells”; “Less ergosterol, leaky membrane, growth stops”; micoses: uma linha por fungo com o gancho em negrito). O Tab desenvolve o que ajuda a entender a fundo aquele card: retoma os pré-requisitos, explica o mecanismo específico e aprofunda as relações diretas, com a extensão que o raciocínio pedir. Vale para cada irmão cloze e cada IO (F-20261120-CODEX-01; [guia do Tab](../../GUIA-EXPLICACOES-TAB.md)).
 
 **6. Negrito: a evolução mostra a regra.** Em outubro a queixa era ausência (“FALTAM NEGRITOS”, “negrito tem que ser gate-hard”); depois, posição (“no lugar errado”, “não deixar só no título”); em novembro, excesso (“EXCESSO DE NEGRITO” nos organizadores com cada critério inteiro em negrito). As edições dele (salivary cells, memory T, micoses, mesogástrio, lobo quadrado) convergem: **negrito no universo ou no fragmento que separa uma linha da outra; sublinhado/itálico no atributo que leva à resposta; nunca a linha inteira; nunca dentro da lacuna.**
 
@@ -257,6 +257,8 @@ Verso: `All three are inhaled and start in the lung. / Histoplasma comes from <b
 **Exemplar 1793784423639 (edição de Davi, 16/11: “NEGRITO ZUADO: melhorei”).** Antes: `<b>Vasodilation and leakage</b>: {{c1::histamine}}` (critério inteiro em negrito em cada linha). Depois, feito por ele: `<b>Mast-cell:</b><br><br>{{c2::<b>Vasodilation</b>}} and leakage: {{c1::<b>histamine</b>}}<br>{{c2::<b>Bronchoconstricting</b>}} lipids: {{c1::<b>leukotrienes</b>}}` → negrito só na palavra que diferencia a linha, e essa palavra virou lacuna c2: o organizador passa a ser cobrado nos dois sentidos (efeito → mediador e mediador → efeito).
 **Exemplar 1794245993191 (edição de Davi: “olha como negrito tá ruim, vou arrumar”).** Antes: `Lesão do <b>cerebelo</b> {{c2::medial}} causa déficit motor {{c1::bilateral}} do <b>tronco</b> e da <b>musculatura proximal</b>`. Depois: `Lesão do <u>cerebelo</u> {{c2::<b>medial</b>}} causa déficit motor {{c1::<b>bilateral</b>}} do tronco e da musculatura proximal` → o negrito saiu das palavras de contexto e foi para as duas que carregam a relação (medial → bilateral).
 
+**20/11, ao bater o olho (F-20261120-CLAUDE-03).** Davi: “o negrito e sublinhado devem direcionar o olhar para aquilo mais importante do card, que deve me chamar atenção ao bater o olho. porém, não pode ter em excesso / já tem vários exemplares que ensinam isso, aprende”. O teste antes de fechar cada card: olhando só os trechos destacados, sem ler o resto, dá para saber do que o card trata e qual pista leva à resposta? Negrito = o que é mais importante (o objeto ou a palavra que discrimina); sublinhado = o atributo/mecanismo que puxa a resposta. Se o olho cai em palavra de contexto, ou se há tanto destaque que nada se sobressai, está errado. Copiar as edições do próprio Davi: 1791023355444 (salivary), 1793784423639 (mastócito), 1794245993191 (cerebelo medial → bilateral), 1792788316281 (repressor), 1793476864632 (micoses).
+
 Regra prática: 1–2 destaques por frase (até 1 por linha no organizador); negrito = a palavra que carrega a relação ou que separa uma linha da outra; sublinhado ou itálico = o atributo que leva à resposta; nunca a frase ou o critério inteiro (gate `excesso_negrito`, que desde 16/11 reprova também a linha de organizador com ≥ 3 palavras e ≥ 80% em negrito: 1792677737476, Davi: “EXCESSO DE NEGRITO, COLOCA GATE CONTRA ISSO”). Negrito dentro da lacuna, só como nas duas edições de Davi acima: na palavra discriminante que é a própria resposta, nunca para enfeitar uma lacuna genérica (Anti 1791014714525). Na tradução de AnKing, o destaque da fonte é preservado (gate `destaque_anking`).
 
 **17/11, dirigir o olhar (1794688986933).** Davi: “o negrito deve direcionar o meu olhar para aquilo que me ajuda a acertar o card mais fácil, que não é o que tem sido feito”; “esse deck todo de peritônio tá com negrito mal feito” (1794688546936). ✗ destacar apenas `colo transverso` e `mesocolo transverso`, deixando indistintas as origens das duas pregas. ✓ situar o colo transverso e discriminar `estômago` × `parede posterior` com sublinhado, cobrando os nomes das pregas. O revisor explica a função de **cada trecho efetivamente em negrito** na frente e no verso; não basta contar tags. `revisao_feedback.conferir` reprova trecho não analisado ou parecer de outra versão. `excesso_negrito` inclui a primeira linha e linhas em `<div>/<li>`, além de `<br>`.
@@ -386,6 +388,7 @@ Operação: reconstruir de onde vem, as etapas e o resultado. Herdar: sequência
 **Modelo 1793889229410** (X). `Na neurulação, as {{c2::pregas neurais}} fundem-se na linha mediana para formar o {{c1::tubo neural}}.`
 **Modelo 1791744812583** (“ficou top esse card”). `In paracoccidioidomycosis, conidia from the environmental {{c1::mold}} form are inhaled, and in tissue the fungus becomes a {{c1::yeast}}`
 **Modelo 1794245990215** (“MELHOREI, APRENDE”). `O cerebelo recebe a propriocepção {{c3::ipsilateral}} da {{c1::medula espinal}} pelo pedúnculo cerebelar {{c2::inferior}}`
+**Modelo 1794420124582** (“melhorei, aprende”, 20/11). `Progression of a <b>stratified epithelium</b> toward cancer:<br><br>- {{c1::<b>hyperplasia</b>}}<br>- {{c1::<b>dysplasia</b>}}<br>- <b>carcinoma in situ</b><br>- <b>invasive cancer</b>: breach of the {{c1::basement membrane}}` → processo cujos passos têm nome: a sequência dos nomes é a pista, lacuna nos passos iniciais e no elo que muda a categoria; a descrição de cada passo vai ao verso.
 Anti do tipo: **Anti 1792786400257** (passo isolado sem o ciclo); **Anti 1792695021189** (etapa sem o processo na frente); **Anti 1793984250726** (ordem invertida, “;”).
 
 ## §T3. Contraste por critério comum
@@ -399,6 +402,7 @@ Operação: separar dois conceitos que se confundem pelo sinal que os distingue.
 **Modelo 1793301692166** (“MELHOREI, APRENDE”). `<b>Multinucleated cells</b> can form by two mechanisms:<br><br>- Viral fusion: {{c1::syncytium}}.<br>- Macrophage in a granuloma: {{c1::giant cell}}.`
 **Modelo 1792695019915** (“agora ficou top”). `Influenza and sialic acid: / {{c1::Hemagglutinin}}: binds it to enter / {{c1::Neuraminidase}}: cleaves it to leave`
 **Modelo 1791625427907** (“MELHOREI O NEGRITO”). `<b>Memory</b> {{c2::T-cell}} trafficking / <b>Lymph-node</b> homing: {{c1::central memory}} / <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}`
+**Modelo 1795088287276** (“melhorei”, 20/11). `For <b>cartilage-forming tumors</b> the <u>benign</u> name is {{c1::chondroma}} and the <u>malignant</u> name is {{c1::chondrosarcoma}}.` → par benigno/maligno do mesmo tecido no mesmo índice, benign/malignant sublinhados, sem frase de regra antes.
 Anti do tipo: **Anti 1791625431258** (CD40 × B7, duas respostas); **Anti 1791023819869** (resposta por oposição); **Anti 1791762418521** (potência × eficácia “quase um card perdido”).
 
 ## §T4. Conjunto organizado (organizador)
@@ -415,6 +419,7 @@ Operação: recuperar os itens de um eixo que a aula/fonte define e o papel de c
 **Modelo 1792659588301** (“melhorei o negrito”). `Mesentery of the stomach: / - <b>ventral</b> mesogastrium gives the {{c1::lesser omentum}} / - <b>dorsal</b> mesogastrium gives the {{c1::greater omentum}}`
 **Modelo 1792787420154** (“deixa como exemplar, muito melhor desse jeito”). padrões de infecção viral, uma linha por padrão com o critério temporal visível.
 **Modelo 1793784423639** (edição de Davi, “NEGRITO ZUADO: melhorei”). `<b>Mast-cell:</b><br><br>{{c2::<b>Vasodilation</b>}} and leakage: {{c1::<b>histamine</b>}}<br>{{c2::<b>Bronchoconstricting</b>}} lipids: {{c1::<b>leukotrienes</b>}}<br>Late {{c2::<b>inflammatory</b>}} proteins: {{c1::<b>cytokines</b>}}` → organizador nos dois sentidos: a palavra que discrimina cada linha é negrito e lacuna c2.
+**Modelo 1794420136378** (edição de Davi, 20/11: “em organizadores, economizar palavras é essencial / melhorei, aprende”). `Three routes of <b>metastatic spread</b>:<br><br>- <b>carcinomas</b>: {{c1::lymphatic}}<br>- <b>sarcomas</b>: {{c1::hematogenous}}<br>- <b>ovarian carcinoma</b>: {{c1::cavities}}` → pista de uma ou duas palavras em negrito, resposta de uma palavra; qualificadores (mostly, classically, seeding of body) saem da frente.
 Anti do tipo: **Anti 1793784421465** (cloze no detalhe secundário); **Anti 1792677734151** (rótulos sem relação); **Anti 1792175889534** (excesso de clozes); **Anti 1791984889849** (deitado); **Anti 1792787428653** (rótulos genéricos, indução fraca); **Anti 1792624477502** (lista incompleta); **Anti 1792756972610** (excesso de negrito).
 
 ## §T5. Fato-chave situado
@@ -557,3 +562,61 @@ Antes de fechar o deck, ler as frentes na ordem e perguntar: algum card contradi
 Davi: “ISSO TÁ CORRETO? conferir com várias fontes” (1792713407379); “NÃO SERIA DUCTO HEPÁTICO COMUM” (1792713402378); “NOME GENÉRICO!!!! VÁRIOS CARDS DO KENHUB O NOME ESTÁ ERRADO” (1792264996814); “quando é assim, pde ser só fissura mediana anterior” (1792697131149); “aqui é só sulco anterolateral... roda esse ajuste para todo o deck de neuroanato” (1792697131903).
 
 Conferir em duas fontes todo nome e toda relação anatômica antes de instalar; o nome é o mínimo inequívoco na figura (sem “da medula espinal” quando a figura já é da medula).
+
+---
+
+# PARTE F — Rodada de comentários de 20/11 (F-20261120-CLAUDE-12): o que Davi apontou de novo
+
+Davi: “pode corrigir tudo bem, inclusive os mesmos defeitos em outros cards que vc perceber / também aprende para não errar mais isso”. 98 pendências (`arquivos-trabalho/comentarios-2026-11-20`). O ✓ abaixo é correção do executor (não aprovação), salvo onde diz edição de Davi.
+
+## F1. Organizador: uma palavra por aspecto (três falas na mesma aula)
+
+Davi: “deixa menor, quero uma só palavra para lembrar de cada aspecto, mantendo no máximo duas” (1794420129031); “de novo, prefiro uma só palavra para lembrar de uma ideia inteira, como demonstrei anteriormente em outros organizadores” (1794420131282); “em organizadores, economizar palavras é essencial” (Modelo 1794420136378); “colocar clozes 2 a 2” (1794420112580); “coloca entre parênteses uma palavra por critério” (1794420140579).
+**Anti 1794420129031.** ✗ `- <b>sustained</b> {{c1::proliferative signaling}} … - <b>evading</b> growth suppressors` (lacunas de duas palavras e linhas sem lacuna) → ✓ `<b>Sustained</b> {{c1::proliferation}} / <b>Evading</b> {{c1::suppressors}} / <b>Resisting</b> {{c1::death}} / <b>Replicative</b> {{c2::immortality}} / <b>Inducing</b> {{c2::angiogenesis}} / <b>Activating</b> {{c2::invasion}}`.
+**Anti 1794420140579.** ✗ `T: {{c1::size and/or local extent of the primary tumor}}` → ✓ `T: primary tumor ({{c1::size}})` / `N: lymph nodes ({{c1::regional}})` / `M: metastasis ({{c1::distant}})`, explicação no verso.
+**Anti 1794420112580 — quatro lacunas num índice.** ✓ c1, c1, c2, c2. Para dividir nota já estudada, só **acrescentar** o índice novo nas linhas de baixo; tirar índice esvazia card com histórico.
+Teste antes de fechar organizador: pista ≤ 2 palavras, resposta ≤ 2 (preferir 1), nenhuma linha sem lacuna, ≤ 3 lacunas por índice, qualificador (mostly, generally, classically) fora. Pergunta de raciocínio também: a lacuna é o termo, nunca a frase (14 autorais da Pt75 tinham respostas de até 15 palavras).
+
+## F2. Negrito: o tema do deck não é destaque; a pista sublinhada, o nome em negrito
+
+Davi: “ESSE DECK INTEIRO FICOU COM POUCO NEGRITO, MENOS QUE O ANKING, NO GERAL UMA PALVRA SÓ POR CLOZE” e “NEGRITO NO DECK INTEIRO” (Choque/CIVD); “negrito” de novo no Mesos depois da correção de 17/11 (1794688823157); “NEGRITO E SULINHADO EM LOCAIS RUINS, MAS BOM CARD” (1794420110910); “NEGRITO” no Modelo dos RNAs (1792787231967).
+**Anti 1794491889492.** ✗ `In progressive <b>shock</b>, hypoxia shifts cells…` (o único destaque é o tema, igual em todo card) → ✓ `In <b>progressive shock</b>, cells switch to <u>anaerobic glycolysis</u>, and the resulting {{c1::lactic acidosis}}…`. Teste: olhando só os destaques de três cards seguidos, se todos dizem “shock”, está errado.
+**Anti 1794688823157.** ✗ `Suspende as alças do <b>delgado</b>: {{c1::mesentério}}` (negrito na pista) → ✓ `Suspende as alças do <u>delgado</u>: {{c1::<b>mesentério</b>}}` (como nas edições de Davi 1794245993191 e 1793784423639: pista sublinhada, nome a lembrar em negrito).
+**Anti 1794420110910.** ✗ `<u>new tissue growth</u> … <u>characteristics</u>` (sublinhado em palavra que não induz) → ✓ `distinguish it from <u>hyperplasia and repair</u>`.
+**Anti 1794506375794.** ✗ `<i>activation</i> brake…: {{c1::CTLA-4}}` com negrito só no título → ✓ `Limits <b>activation</b> by taking B7 from CD28: {{c1::CTLA-4}}`.
+**Anti 1794499369934.** ✗ negrito no exemplo (`<b>G-protein</b>`) → ✓ no critério (`<b>favors one pathway</b>`).
+**Modelo 1792787231967 ajustado a pedido de Davi:** um negrito por linha no fragmento que discrimina (`<b>ligand</b>`, `<b>Perfectly</b> base-pairing`, `<b>own chromosome</b>`), estrutura preservada; “Perfectly” separa siRNA de miRNA.
+Nunca negrito em palavra de estrutura da frase (pares, camada, componentes, “Qual estrutura a seta indica?”).
+
+## F3. Resposta entregue: sigla, raiz, cognato, oposição
+
+**Anti 1794491893642.** ✗ `…activate {{c1::complement}}, and its fragments C3a and C5a…` (a sigla soletra o sistema) → ✓ `whose <u>anaphylatoxins</u> help activate the endothelium`; C3a/C5a no verso.
+**Anti 1794491888736.** ✗ `hypoxia spreads…: {{c1::progressive}}` / `no longer reverses: {{c1::irreversible}}` (pista com a raiz) → ✓ critério da lâmina (`reaches vital organs`, `can no longer prevent death`).
+**Anti 1792696998605.** ✗ `…separada do bulbo… pelo sulco {{c1::bulbopontino}}` (ponte + bulbo visíveis formam o nome) → ✓ lacuna em nome que a frente não monta.
+**Anti 1794420112229.** ✗ `{{c2::papillary}} pattern… {{c1::papilloma}}` (no c1, papillary visível dá papilloma) → ✓ descrever as projeções e cobrar o nome.
+**Anti 1794420135880.** ✗ `implant {{c1::discontinuous}} with the primary, unlike… contiguity` (sai por oposição) → ✓ `grow as an <b>implant</b> <u>separate from the primary</u> form a {{c1::metastasis}}`.
+Card aberto por **qualquer** comando (inclusive só de imagem) passa pelo teste de tapar a lacuna.
+
+## F4. Tamanho: contar cada autoral, não só a média
+
+Davi (1794506377721): “cards autorais tão vindo mt grandes, adereça isso com prioridade pro revisore”. ✗ 58 palavras (`In the <b>neuroendocrine loop</b> of inflammation, IL-1 and IL-6 drive the hypothalamus (CRH) and the pituitary ({{c2::ACTH}})…` + verso de três linhas) → ✓ 34 (`<b>IL-1 and IL-6</b> reach the hypothalamus, pituitary {{c2::ACTH}} rises, and the adrenal releases {{c1::cortisol}}, which brakes inflammation` · `ACTH is adrenocorticotropic hormone<br>The stronger the inflammation, the more cortisol: a closed loop`). Corta-se primeiro o rótulo de abertura e os parênteses; verso com uma linha de porquê; fato lateral sai. Autoral novo ou comentado acima de 45 palavras (frente + verso) é reprovação grave do revisor; os longos já entregues sem comentário ficam (F-20261120-CLAUDE-03).
+
+## F5. Verso: o porquê, e a tradução do termo
+
+“COLOCAR PQ NO COMENTÁRIO” (1794420121780) e 7 comandos de comentário na Pt75/Hi05: ✗ `Locally destructive, but rarely metastasize` → ✓ + `The brain lacks conventional lymphatic drainage and these tumors rarely enter systemic veins, so they spread through the CSF instead`. Comando de comentário só se cumpre quando o verso responde “por quê?”. “explica no comentário o processo, o porquê e como” (1794313585558): de onde vem o sinal → o que a célula faz → para que serve.
+“faltou tradução” (1794420131528): todo termo técnico em inglês que é resposta leva o bloco `<b>Em português</b>` (não só a nomenclatura; 16 cards da Pt75 estavam sem).
+Cópia AnKing: a linha acrescentada pelo NEBLI entra sem hífen e **acima** das figuras (38 cópias do deck 70 estavam com hífen e embaixo).
+
+## F6. Comentário de IO (UC07): fato novo, que aparece na figura
+
+Davi (1792351068777): “temos que passar arrumando todos os kenhub / o comentário deles tá mt ruim tb”. 23 dos 50 IO da UC07 AN06 repetiam o cloze de outro card ou falavam do que não estava na figura. ✗ `Hematoma aqui vem de ruptura de <b>veias em ponte</b>…` (é a resposta de outro card) → ✓ `Abre-se por clivagem na camada de <b>células da borda dural</b>`. ✗ ligamento denticulado comentado numa figura do encéfalo → ✓ `Acompanha os vasos para dentro do córtex, formando o <b>espaço perivascular</b>`. Teste: a linha diz algo que nenhuma frente ou verso do deck diz, e o que ela descreve aparece na figura?
+
+## F7. Imagem: livro da UC antes de declarar “sem figura”; um card, uma figura
+
+Comandos de imagem que sobreviveram a várias rodadas se resolveram com o livro da UC (Abbas 6-6, 5-11, 1-14, 8-11; Junqueira 14-12b; Robbins 7-5, 7-9, 7-10, 7-12 a 7-17): procurar no PDF pela legenda (`FIGURA n-n` + termo) e recortar o painel. Figura “pequena” (1794420121046, 1794420137031) = painéis de 266 px lado a lado ou mapa de corpo inteiro: trocar por micrografia focal empilhada. Uma foto servindo a dois cards (fossas × prega lateral) → cada card com a figura do seu alvo. Tabela de quatro colunas → recompor os painéis em linhas. Esquema desenhado (SVG da crista neural) → micrografia real. Lâmina com letra de ~7 px no celular não serve mesmo recortada: melhor pendência declarada.
+
+## F8. Contexto e especificidade
+
+**Anti 1792588687068.** ✗ `O ramo do <b>sulco lateral</b> entre as partes triangular e opercular…` → ✓ `No <b>giro frontal inferior</b> do cérebro, o ramo do sulco lateral que separa a parte triangular da opercular é o {{c1::ascendente}}`.
+**Anti 1794506376369** (“poderia ser mais específico”). ✗ `{{c1::danger signals}} lower Treg suppression and let it respond` → ✓ o efeito concreto que a fonte nomeia (`let it make {{c1::IL-2}} and proliferate`).
+**Anti 1794506376871.** Título que promete uma relação (“reinforced by its own cytokine”) e linha que cobra outra (IL-6 não é produto do Th17) → conferir cada linha contra a relação do título (Th17: IL-21, lâmina 50; TGF-β + IL-6 no verso).

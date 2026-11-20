@@ -2075,6 +2075,18 @@ Davi: “conserta os comentários do anki todos e adicionar gates para tudo que 
 
 Regra no MODELOS-AUTORAL B3/C1 e GUIA-1; implementação em `nebli.revisao_feedback`, qualidade_comentarios, gates_v20 e rodada_comentarios. Parecer vinculado ao texto final, alternativa plausível por lacuna e função de cada destaque; comandos exigem evidência da dimensão cumprida. Propostas preparadas fora do Anki e comparação do vivo antes da janela final de escrita. Correção do executor não é aprovação de Davi.
 
+## F-20261119-CODEX-01 — profundidade nos avulsos
+
+Davi: “quero que sejam realmente bastante cobertos, não necessariamente criar só um card do asssunto, cobrir o assunto todo com profundidade / se necessário, fazer organizar também / além disso, quero que anking seja prioridade sempre”. Exemplos: toda a tabela de Virologia, processo inteiro de CRISPR, cada impressão do fígado em IO e nomenclatura conforme o slide.
+
+Aplicação: regra em MEMORY §2 e na skill completar-deck-por-temas. Conferência desta rodada em `arquivos-trabalho/avulsos-doc-estudo-2026-11-19/retorno/RESULTADO.md`.
+
+## F-20261119-CODEX-02 — memória progressiva de comentários e comandos
+
+Davi: “também tem que ter uma memória progrssiva, para nas próximas conversas vc saber precisamente o que falei, o que vcj á corrigiu, como era nates e como melhoroou...”.
+
+Aplicação na skill de correção de comentários e no MEMORY §8. A abertura registra o comentário original e os campos antes da correção. A rodada documenta o depois conferido, a melhoria, a evidência por marcação e a validação de Davi. A consulta `python3 -m nebli.historico_comentarios <NID ou termo>` recupera o histórico das rodadas disponíveis, mantendo lacunas onde o registro antigo é incompleto.
+
 ## F-20261119-CLAUDE-01 — Tabs pausados para os cards que estão sendo feitos agora
 
 Davi, literal (19/11):
@@ -2091,6 +2103,18 @@ Davi: “roda a correção de comentários conforem as skills” e “conserta t
 
 Aplicação: confrontar a grafia das referências de mídia com o nome real na coleção, recuperar arquivos idênticos quando faltam e testar a sobreposição nos dois lados. O instalador do Kenhub gera máscaras com nomes em minúsculas e confere o nome devolvido pelo Anki. Caso 1792338878331 em MODELOS-AUTORAL §C5.
 
+## F-20261120-CODEX-01 — cada Tab ensina a fundo o que aquele card cobra
+
+Davi, literal (20/11):
+
+> seguinte: os tabs tem ficado ruins
+> quero que o foco de um tab seja o seguinte: ao lê-lo compreendo profundamente em específico aquele card
+> quero que tenha, portanto, uma revisão do contexto prévio, explicação do mecanismo do card e aprofundamento em temas relacionados diretamente com o card
+> pode aprofundar muito
+> grava isso como padrão sempre que for gerar cards
+
+Aplicação em MEMORY §5 e §8, MODELOS-AUTORAL §C3, pipeline §5.3 e GUIA-EXPLICACOES-TAB. O prompt compartilhado de Claude e Codex em `config/explicacao-tab.md` orienta os três parágrafos para os pré-requisitos, o mecanismo ou a relação exata e os desdobramentos diretamente ligados ao alvo de cada card. A extensão acompanha o raciocínio. Previsões, experimentos, números e conexões entre disciplinas entram pela contribuição ao alvo. A conferência lê o par card+Tab e julga se dá para reconstruir a resposta e explicar o seu porquê. A pausa de geração automática segue vigente.
+
 ## F-20261120-CLAUDE-10 — UC02: sem esperar o Kenhub, figura de outra fonte
 
 Davi, literal (20/11), sobre a pendência do login do Kenhub (38 unidades sem figura de atlas, rótulos em português, marca d'água):
@@ -2098,6 +2122,54 @@ Davi, literal (20/11), sobre a pendência do login do Kenhub (38 unidades sem fi
 > pode deixar kenhub com imagens de outras fontes, então
 
 Aplicação: a pendência do Kenhub sai da fila. Ninguém pede login nem tenta contornar o reCAPTCHA. Estrutura sem figura no Kenhub local ganha figura de outra fonte real e focal (lâmina da aula, livro, atlas aberto, Histology Guide), com a mesma barra de imagem. Os Kenhub já instalados ficam como estão, com a marca preservada.
+
+## F-20261120-CLAUDE-01 — recapitular o que Davi quer e consolidar como etapas funcionais; seguir a UC03
+
+Davi, literal (20/11):
+
+> seguinte, quero continuar os decks da uc03 pelos últimos que tive
+> primeiro faz uma recaptulação para essa conversa e para as próximas para compreender o uqe quero, o padrão o nível de qualidade, onde estamos e os principais feedbacks que mandei atualmente
+> no fundo, quero que vc conolide bem essas coisas como etapas funcionais do pipeline
+> depois, vamos seguir com a uc03
+> daí vc me dá um recap do que fez, do que compreendeu, do que irá fazer para uc03 e eu aprovo
+
+Aplicação: tabela “o que Davi quer → etapa → trava” no topo do pipeline (EXECUCAO-DECK-AULA). Três regras que só existiam no texto viraram trava funcional, com teste, para corrida com lista congelada desde 20/11 (`gates_v20.CORTE_20_11`): média do deck ≤ 45 palavras por autoral (gate 7; F-20261115-CLAUDE-01), figura repetida entre autorais (gate 8; GUIA-4 §3b.5) e conferência final registrada sem item sem card (gate 12; F-20261112-CLAUDE-12). Testes em `nebli/tests/test_gates_v20.py` (19/19). UC03 P4 restante aguarda aprovação de Davi.
+
+## F-20261120-CLAUDE-03 — negrito/sublinhado que chamam atenção ao bater o olho; UC03 aprovada; oncogenes profundo; muito AnKing
+
+Davi, literal (20/11, em resposta ao recap):
+
+> aprende que o negrito e sublinhado devem direcionar o olhar para aquilo mais importante do card, que deve me chamar atenção ao bater o olho. porém, não pode ter em excesso
+> já tem vários exemplares que ensinam isso, aprende
+> o que for de metástase deixa associado na uc02 e puxa pro deck atual, cabe mais
+> pode entrar liberado
+> pode manter a ordem que está sendo dita
+> para oncogenes, pega bibliografia de BM e aprofunda bem em todos os mecanismos, quero que tenha tanto cards para levar para a vida com o que é importante (anking e organizadores do processo, por exemplo), qunato cards para decorar bem mecanismos específicos.
+> ainda não vamos encurtar os longos, só daqui um tempo
+> para todos os decks tenta puxar mt anking
+
+Aplicação (código -03: o -02 ficou com a outra conversa): MODELOS-AUTORAL C1 (teste “ao bater o olho”, com as edições dele como modelo); MEMORY §2 (metástase da UC02 mora no deck 82 e segue associada à UC02) e §4 (muito AnKing em todo deck). UC03: 76 → 79 → 81 → 82, liberadas. 76 com bibliografia de Biologia Molecular lida e duas camadas de card: os de levar para a vida (AnKing, organizadores do processo) e os de mecanismo específico. 75/77/78 não se encurtam agora.
+
+## F-20261120-CODEX-02 — fechar o Tab aprofundando o alvo oculto
+
+Davi, após ler as sete propostas:
+
+> ótimo, adiciona só um parágrafo no final que aprofunda especificamente na palavra/estrutura do cloze (se tiver mais de um pode ser mais de um)
+
+Os três parágrafos anteriores ficam como aprovados. O fechamento acrescenta um detalhe específico da palavra, estrutura ou resposta ocultada. Vários alvos do mesmo card podem receber parágrafos próprios. Prompt, MEMORY, guia e pipeline atualizados. O gerador aceita a partir de quatro parágrafos corridos.
+
+## F-20261120-CODEX-03 — abrir no cloze, com mecanismo ou contexto específico
+
+Davi, após o lote de dez:
+
+> primeiro parágrafo ruim
+> tab mt genérico, é bom quando explica o mecanismo todo e os detalhes mecanísticos
+> às vezes a explicação boa está mais em dar contexto que forçar lógica causal
+> queroq ue sempre o primeiro parágrafo seja o do cloze específico
+> faz mais 5 para eu aprovar, esses tão fracos. foco em ajustar isso do genérico e lógica causal fraca
+> pode usar mais tópicos em vários tabs
+
+A abertura agora nomeia e situa o alvo exato. O desenvolvimento percorre os elos do mecanismo quando há causalidade pertinente e dá contexto específico quando a resposta é anatômica, descritiva ou quantitativa. Tópicos são aceitos no desenvolvimento. O fechamento sobre o alvo continua em prosa. Padrão aplicado ao prompt, à memória, ao guia, ao pipeline e ao validador.
 
 ## F-20261120-CLAUDE-11 — revisão profunda deck a deck (UC02, depois UC01), revisor que aprende
 
@@ -2110,3 +2182,23 @@ Davi, literal (20/11):
 > foco nisso da profundidade
 
 Aplicação: rota [REVISAO-PROFUNDA-DECKS](REVISAO-PROFUNDA-DECKS.md) (passos 0–9, contrato dos pareceres, ordem UC02 → UC01, prompt de sessão); regra no MEMORY §8; ferramenta `nebli/revisao_profunda.py` (`abrir`, `mesclar`, `verificar`, `painel`) com testes (`nebli/tests/test_revisao_profunda.py`); `rpe_instalar` recusa instalar plano refeito sem a mescla de três vias (spec antes × spec depois × vivo), porque o rebuild desfazia correção feita só no vivo (testado na Histologia 09: 7 campos preservados). Aprendizado do revisor: agente `.claude/agents/revisor-mestre.md`, seção “Aprendizado contínuo” em `config/revisor-mestre.md` e arquivo cumulativo [APRENDIZADO-REVISOR](APRENDIZADO-REVISOR.md), semeado com as 15 correções da formatação final de 20/11; a trava exige a seção do deck com ≥ 3 lições e o parecer ligado à versão lida. Números -10 e -11 para não colidir com a outra conversa do mesmo dia.
+
+## F-20261120-CODEX-04 — aprofundamento lateral pontual e tópicos opcionais
+
+Davi, após o lote de cinco:
+
+> gostei bem mais, só não força tópico onde não dá, ligação casual zuada e tira esse parágrafo final, dando espaço para sempre aprofundar em algo pontual lateral (aprofundar é diferente de ser abragente, foca em uma pequena coisa lateral e explica bem
+
+O aprofundamento escolhe um detalhe lateral diretamente ligado ao cloze e o desenvolve. A ligação pode ser espacial, comparativa ou contextual. Causalidade exige sustentação. Os tópicos entram quando ajudam. O aprofundamento pode ser o último bloco. A regra substitui o fechamento obrigatório da F-20261120-CODEX-02. Aplicação no prompt, MEMORY, guia, pipeline e validador.
+
+## F-20261120-CLAUDE-12 — rodada de comentários: corrigir tudo, os mesmos defeitos em outros cards, aprender; revisor aprende junto
+
+Davi, literal (20/11):
+
+> ARRUMA TODOS OS COMENTÁRIOS, COMANDOS E PENDÊNCIS QUE DEIXEI NO ANKI USANDO A SKILL DE CORRIGIR COMENTÁRIOS E JÁ PASSANDO PARA O AGENTE DEVIDO O FEEDBACK PARA ELE MELHORAR
+> APLICA NO FINAL, TÔ USANDO O ANKI
+> pode corrigir tudo bem, inclusive os mesmos defeitos em outros cards que vc perceber
+> também aprende para não errar mais isso
+> pode aplicar no anki, não estarei usando
+
+Aplicação: rodada `arquivos-trabalho/comentarios-2026-11-20` (98 pendências: 63 da rodada de 19/11 + 35 novas), varredura dos mesmos defeitos além dos nids comentados, padrões novos no MODELOS-AUTORAL e lições do revisor no APRENDIZADO-REVISOR (agente revisor-mestre).

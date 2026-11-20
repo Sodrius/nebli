@@ -278,8 +278,9 @@ def g7_forma(run, plan):
     from nebli.gates import inducao_clozes, cores_rubrica
     from nebli.verificador_casos import forma_das_lacunas
     pend = []
-    for key, _t, _x, issues in lint_cards.from_plan(Path(run) / "plan.json"):
-        pend += [f"{key}: {m[:60]}" for nivel, m in issues if nivel == "dura"]
+    if (Path(run) / "plan.json").exists():  # antes do build a etapa 4 ainda nem começou; o gate 4 já cobra o plano
+        for key, _t, _x, issues in lint_cards.from_plan(Path(run) / "plan.json"):
+            pend += [f"{key}: {m[:60]}" for nivel, m in issues if nivel == "dura"]
     for e in plan.get("entries", []):
         pend += [f"{e['key']}: {p[:60]}" for p in (forma_das_lacunas(e, e.get("origin") == "Autoral") or [])]
     pend += [lab for lab, ok in inducao_clozes(plan) + cores_rubrica(plan) if ok is not True]
@@ -287,6 +288,10 @@ def g7_forma(run, plan):
     for e in plan.get("entries", []):
         if e.get("origin") == "Autoral" and verso_com_hifen((e.get("fields") or {}).get("Extra", "")):
             pend.append(f"{e['key']}: verso com hífen no início da linha")
+    from nebli.qualidade_comentarios import linha_nebli_em_anking  # F-20261120-CLAUDE-12
+    for e in plan.get("entries", []):
+        if _nova(run) and e.get("origin") != "Autoral":
+            pend += [f"{e['key']}: {m}" for m in linha_nebli_em_anking(e.get("extra_add", ""))]
     if _nova(run) and media_autorais(plan) > MEDIA_MAX:  # primeiro da lista: é do deck inteiro, não de um card
         pend.insert(0, f"média de {media_autorais(plan):.1f} palavras por autoral (frente + verso) > {MEDIA_MAX}: encurtar os maiores")
     return ("[7] forma: lacuna curta e única, sem inicial, negrito fora da lacuna, sigla com nome, verso curto, cor pela rubrica" + (f": {pend[:5]}" if pend else ""), not pend)
