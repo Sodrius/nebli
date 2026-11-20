@@ -1,0 +1,1234 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Histologia dos vasos: plano das três túnicas e o endotélio; artérias elásticas, musculares e arteríolas, metarteríola e sistemas porta; capilares contínuo, fenestrado e sinusoide com pericitos; veias e vênulas, válvulas e como distinguir artéria de veia na lâmina; vasos linfáticos; e, pela monitoria e pelo Junqueira, as camadas do coração e o sistema de condução.",
+ "onde_se_encaixa": "Aula 9 da P1/P4 de Histologia da UC02; base para fisiologia cardiovascular, anatomia dos vasos (janela C) e patologia vascular.",
+ "o_que_lembrar": "Íntima, média e adventícia; lâmina elástica interna; elástica × muscular × arteríola; vasa vasorum; capilar contínuo × fenestrado × sinusoide; pericito; vênula pós-capilar; veia com adventícia espessa e válvulas; linfático sem túnicas distintas e com mais válvulas; endocárdio, miocárdio, epicárdio, Purkinje.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    1,
+    4
+   ],
+   "papel": "principio",
+   "titulo": "Sistema circulatório, túnicas e endotélio"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    4,
+    10
+   ],
+   "papel": "principio",
+   "titulo": "Artérias: elásticas, musculares, arteríolas, metarteríola e sistema porta"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    11,
+    14
+   ],
+   "papel": "principio",
+   "titulo": "Capilares e pericitos"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    15,
+    19
+   ],
+   "papel": "principio",
+   "titulo": "Veias, vênulas, válvulas e artéria × veia"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    19,
+    22
+   ],
+   "papel": "principio",
+   "titulo": "Vasos linfáticos"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    23,
+    23
+   ],
+   "papel": "principio",
+   "titulo": "Coração (monitoria e Junqueira)"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L1",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Sistema circulatório: vascular sanguíneo (coração, artérias, arteríolas, capilares, vênulas, veias) e linfático (retorno do fluido intersticial)",
+   "porque": "O sanguíneo troca, o linfático devolve o fluido",
+   "fora": ""
+  },
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "A pressão cai das artérias para as veias ao longo da sequência artéria, arteríola, capilar, vênula, veia",
+   "porque": "A estrutura de cada vaso acompanha a pressão que ele suporta",
+   "fora": ""
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Três túnicas: íntima (endotélio, lâmina basal, subendotelial, lâmina elástica interna), média (músculo liso e elastina, lâmina elástica externa) e adventícia (conjuntivo, nervos, vasa vasorum)",
+   "porque": "Cada túnica tem um papel: revestir, contrair, ancorar",
+   "fora": ""
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Endotélio: epitélio pavimentoso simples de células poligonais orientadas no sentido do fluxo, unidas por zônulas de oclusão, com permeabilidade variável",
+   "porque": "A junção define o que passa entre as células",
+   "fora": ""
+  },
+  {
+   "id": "L4b",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Artérias: elásticas de grande calibre (aorta, carótida comum), musculares de médio (radial, tibial, axilar, esplênica), pequenas artérias e arteríolas",
+   "porque": "O calibre muda a composição da média",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Artérias elásticas têm vasa vasorum na adventícia",
+   "porque": "A parede é grossa demais para ser nutrida só pela luz",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Artéria elástica: muitas lâminas elásticas fenestradas concêntricas na túnica média",
+   "porque": "Distendem na sístole e devolvem a pressão na diástole",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Artéria muscular em corte",
+   "porque": "Reconhecer a média muscular e a lâmina elástica interna",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Artéria muscular × elástica em HE e no método de Weigert para elastina",
+   "porque": "O corante de elastina mostra as lâminas",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Arteríola: diâmetro < 0,5 mm, média de até 3–4 camadas de músculo liso, adventícia quase ausente, parede de espessura quase igual à luz",
+   "porque": "Regula o fluxo para os capilares",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Metarteríola; sistema porta: um vaso entre duas redes capilares, arterial no glomérulo e venoso no fígado e hipófise",
+   "porque": "O sangue passa por dois leitos antes de voltar ao coração",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Capilar: uma camada de células endoteliais muito permeáveis, local das trocas; pericitos ao redor",
+   "porque": "Parede fina e fluxo lento favorecem a troca",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Capilar contínuo: endotélio e lâmina basal contínuos; músculo, conjuntivos, nervoso, glândulas exócrinas",
+   "porque": "Troca só por vesículas e junções",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Capilar fenestrado: endotélio com fenestras e lâmina basal contínua; rim, intestino, glândulas endócrinas",
+   "porque": "As fenestras deixam passar mais substâncias, para troca rápida",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Capilar sinusoide: endotélio fenestrado e lâmina basal descontínua; fígado e órgãos hemocitopoéticos",
+   "porque": "Com lâmina basal descontínua passam até células, como na medula",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Veias: vênulas pós-capilares, veias, veia cava; sem lâminas elásticas, média escassa, adventícia espessa rica em colágeno, luz ampla e parede delgada",
+   "porque": "Baixa pressão dispensa músculo e elastina",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Artéria × veia: calibre e espessura das túnicas; artéria tem lâmina elástica interna; vasa vasorum mais numerosos nas veias",
+   "porque": "A pressão alta pede parede muscular",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Imagem: identificar artéria e veia",
+   "porque": "Parede grossa e luz redonda é artéria",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Imagem: identificar arteríola e vênula; válvulas venosas são dobras da íntima em meia-lua",
+   "porque": "As válvulas impedem o refluxo",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Válvulas venosas e a musculatura que comprime as veias",
+   "porque": "O músculo empurra o sangue e a válvula não deixa voltar",
+   "fora": ""
+  },
+  {
+   "id": "L19b",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Sistema linfático drena o fluido tecidual para o sangue; capilares e vasos linfáticos em quase todos os órgãos, exceto SNC, medula óssea, cartilagem, osso e placenta",
+   "porque": "Devolve o excesso de fluido e proteína",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Imagens de vasos linfáticos",
+   "porque": "Reconhecer luz ampla e parede fina sem hemácias",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Vaso linfático: estrutura de veia sem separação clara das túnicas, mais válvulas, sem junções de oclusão; varizes",
+   "porque": "Parede frouxa deixa entrar fluido e células",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Veia de médio calibre × vaso linfático de pequeno calibre e linfáticos de grande calibre",
+   "porque": "Comparar parede e conteúdo",
+   "fora": ""
+  },
+  {
+   "id": "F1p1",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 1",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F1p2",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 2",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F1p3",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 3",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F1p4",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 4",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F1p5",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 5",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F1p6",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 6",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F1p7",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 7",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F1p8",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 8",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F1p9",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 9",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F1p10",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 10",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F1p11",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 11",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F1p12",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, p. 12",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Simulado: identificar artéria elástica, artéria muscular, arteríola, capilar, vasa vasorum, veia, vênula e vaso linfático nas imagens",
+   "porque": "O reconhecimento de cada vaso na lâmina é o que a prática e a P4 cobram",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F1p13",
+   "fonte": "exercicio",
+   "ref": "Simulado cardiovascular, gabarito p. 13–14",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Gabarito do simulado: elástica (aorta, carótida), muscular, arteríola, capilar, vasa vasorum, veia, vênula, linfático e fibra de Purkinje",
+   "porque": "Lista o que cada imagem mostra",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "F21p1",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Circulatório, p. 1",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Monitoria: artérias elásticas × musculares; vasa vasorum existem nas duas grandes",
+   "porque": "Pegadinhas de prova sobre vasos e coração",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F21p2",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Circulatório, p. 2",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Monitoria: arteríolas, veias, pericitos e vênulas pós-capilares (diapedese); esqueleto fibroso como isolante elétrico; endocárdio, miocárdio, epicárdio e pericárdio",
+   "porque": "Pegadinhas de prova sobre vasos e coração",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F21p3",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Circulatório, p. 3",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Monitoria: capilares contínuo, fenestrado (diafragma) e sinusoide; sistemas porta",
+   "porque": "Pegadinhas de prova sobre vasos e coração",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F21p4",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Circulatório, p. 4",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria: veias, válvulas e vasos linfáticos",
+   "porque": "Pegadinhas de prova sobre vasos e coração",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F21p5",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Circulatório, p. 5",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Monitoria: identificação e gabarito",
+   "porque": "Pegadinhas de prova sobre vasos e coração",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F21p6",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Circulatório, p. 6",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Monitoria: gabarito das questões",
+   "porque": "Pegadinhas de prova sobre vasos e coração",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F27p2",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 2",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Resumo: túnica íntima, média (a mais importante para distinguir artérias) e adventícia com vasa vasorum",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F27p3",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 3",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: elásticas com 30–60 lâminas, musculares com lâmina elástica interna ondulada e até 40 camadas de músculo, arteríolas com 1–3 camadas",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F27p4",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 4",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Resumo: capilares contínuo, fenestrado e sinusoide; pericitos contráteis",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F27p5",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 5",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: vênulas pós-capilares (endotélio e pericitos); veias com adventícia mais espessa e válvulas",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F27p6",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 6",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: endocárdio, miocárdio, epicárdio e fibras de Purkinje",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F27p7",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 7",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo comparativo de artérias, veias, vênulas e capilares",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F27p8",
+   "fonte": "resumo",
+   "ref": "Questões de Histologia IX (resumo de circulatório, OCR), p. 8",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Resumo: vasos linfáticos com parede fina e válvulas",
+   "porque": "Confirma os critérios de reconhecimento dos vasos",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F15p1",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 1",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "P4: artéria elástica × muscular em imagem; vasa vasorum também nas artérias grandes; a média é mais espessa nas artérias, não nas veias",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F15p2",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 2",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "P4: sinusoides com lâmina basal descontínua; capilares unidos por zônulas de oclusão, não por junções comunicantes",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F15p3",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 3",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4: válvulas são projeções da íntima; três túnicas são íntima, média e adventícia; linfáticos com estrutura parecida com a das vênulas",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F15p7",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 7",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "P4: vaso sanguíneo × vaso linfático na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F15p8",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 8",
+   "bloco": "B1",
+   "tipo": "T6",
+   "saber": "P4: túnicas íntima, média e adventícia na imagem; endotélio na íntima de todos os vasos",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F15p12",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 12",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "P4: artéria, veia e capilares na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F15p15",
+   "fonte": "prova",
+   "ref": "P4 composta, p. 15",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "P4: sequência linfática capilar, vaso, linfonodo, tronco e ducto",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F15",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F16p1",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 1",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "P4 histologia: capilares contínuos trocam por vesículas pinocíticas e têm zônulas de oclusão e lâmina basal contínua",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F16p3",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 3",
+   "bloco": "B1",
+   "tipo": "T6",
+   "saber": "P4 histologia: túnicas na imagem e endotélio de todos os vasos",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F16p4",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 4",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "P4 histologia: vaso sanguíneo × linfático na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F16p5",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 5",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4 histologia: válvulas, túnicas e linfáticos (mesmas afirmações da composta)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F16p9",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 9",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "P4 histologia: artéria, veia e capilares na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F16p12",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 12",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "P4 histologia: artéria muscular com lâminas elásticas interna e externa coradas em preto",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F16p14",
+   "fonte": "prova",
+   "ref": "P4 histologia, p. 14",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "P4 histologia: artéria elástica × muscular (mesma questão da composta)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F18p10",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 10–11",
+   "bloco": "B1",
+   "tipo": "T6",
+   "saber": "Laminário: túnicas, artéria elástica, de médio calibre, arteríola, veias de grande e médio calibre, vênula, endocárdio, miocárdio, epicárdio, fibras elásticas",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "F19p181",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 181",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: sistema vascular sanguíneo e linfático",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "id": "F19p182",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 182",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: circulação sistêmica e pulmonar",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "id": "F19p183",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 183",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: artérias, arteríolas, veias, vênulas e capilares",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    183
+   ]
+  },
+  {
+   "id": "F19p184",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 184",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: túnicas íntima, média e adventícia da artéria",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    184
+   ]
+  },
+  {
+   "id": "F19p185",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 185",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: elásticas estabilizam o fluxo, musculares controlam a resistência, arteríolas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    185
+   ]
+  },
+  {
+   "id": "F19p186",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 186",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: metarteríolas, esfíncteres pré-capilares, pericitos, três capilares",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "id": "F19p187",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 187",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: veias com adventícia predominante e válvulas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "id": "F19p188",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 188",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: endocárdio, miocárdio e epicárdio",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F19",
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "id": "F39p220",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 220",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: macro e microcirculação; endotélio de origem mesenquimal; só endotélio e membrana basal em capilares e vênulas pós-capilares",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "id": "F39p221",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 221",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: funções do endotélio (angiotensina, inativação de mediadores, lipases, fatores vasoativos, VEGF, antitrombogênico)",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    221
+   ]
+  },
+  {
+   "id": "F39p222",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 222",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: íntima com lâmina elástica interna fenestrada e ondulada; média helicoidal; adventícia de colágeno I; vasa vasorum mais frequentes nas veias",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    222
+   ]
+  },
+  {
+   "id": "F39p223",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 223",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: artérias elásticas estabilizam o fluxo, cor amarelada, íntima rica em elastina",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    223
+   ]
+  },
+  {
+   "id": "F39p224",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 224",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: 40 a 70 lâminas elásticas na média da aorta; distendem na sístole e mantêm a pressão na diástole",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    224
+   ]
+  },
+  {
+   "id": "F39p225",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 225",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: seio carotídeo; artérias musculares com lâmina elástica interna proeminente",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    225
+   ]
+  },
+  {
+   "id": "F39p226",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 226",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: lâmina elástica externa nas musculares maiores; arteríolas < 0,5 mm, 1–2 camadas de músculo; anastomoses arteriovenosas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    226
+   ]
+  },
+  {
+   "id": "F39p228",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 228",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: capilar de 7–9 µm, 1 a 3 células endoteliais com zônulas de oclusão",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    228
+   ]
+  },
+  {
+   "id": "F39p229",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 229",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: pericitos envolvem capilares e vênulas pós-capilares",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    229
+   ]
+  },
+  {
+   "id": "F39p230",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 230",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Junqueira: pericitos reparam e contraem; capilares contínuo, fenestrado com diafragma, glomerular sem diafragma e sinusoide; vênulas inflamatórias permeáveis",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    230
+   ]
+  },
+  {
+   "id": "F39p231",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 231",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: sinusoides no fígado e órgãos hemocitopoéticos; metarteríolas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    231
+   ]
+  },
+  {
+   "id": "F39p232",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 232",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: fluxo lento nos capilares favorece a troca; vênulas pós-capilares com junções mais frouxas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    232
+   ]
+  },
+  {
+   "id": "F39p233",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 233",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: veias, válvulas; endocárdio, camada subendocárdica com Purkinje, miocárdio, epicárdio com mesotélio, esqueleto fibroso, valvas com endotélio dos dois lados",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    233
+   ]
+  },
+  {
+   "id": "F39p234",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 234",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: nodos sinoatrial e atrioventricular, feixe de His, células de Purkinje com glicogênio e poucas miofibrilas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    234
+   ]
+  },
+  {
+   "id": "F39p235",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 11, pdf 235",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: capilares linfáticos de fundo cego com lâmina basal incompleta, filamentos de ancoragem; vasos linfáticos sem separação de túnicas e com mais válvulas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F39",
+   "paginas": [
+    235
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "23": "página só com o número da última lâmina, sem conteúdo"
+ },
+ "paginas_sem_conteudo": {
+  "F1": {
+   "15": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "16": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "17": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "18": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "19": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "20": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "21": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "22": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "23": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "24": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "25": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "26": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso",
+   "27": "página do simulado de tecido nervoso, coberta na aula de tecido nervoso"
+  }
+ },
+ "trechos": {
+  "F21": "1-6",
+  "F15": "1-3,7,8,12,15",
+  "F16": "1,3-5,9,12,14",
+  "F18": "10-11",
+  "F19": "181-188",
+  "F27": "2-8",
+  "F39": "220-226,228-235"
+ }
+}

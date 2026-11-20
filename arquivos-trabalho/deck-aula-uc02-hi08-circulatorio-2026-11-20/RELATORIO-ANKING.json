@@ -1,0 +1,123 @@
+{
+  "selection_hash": "53b674e6f1ce4c61",
+  "notas": [
+    {
+      "key": "ak1470839343366",
+      "source_nid": 1470839343366,
+      "fields_hash": "cda2968bc902ed927ef7613a08895a85fb7511fb022e3af7311645f3aa1ec6bf",
+      "source_hash": "91b5dea81f48ef420611fc2828cda18aca26c819c58e531304d30c07ffb840c0",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1470839393888",
+      "source_nid": 1470839393888,
+      "fields_hash": "66c007a4f2a69cb8f2cee22dd035a171d82b9e69158b10e8bf8e5deb19a287ec",
+      "source_hash": "e78620fb2a544b33cb8ad0a402e095d90bf78c4737e894cefaccefe87f4d735b",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1470839340859",
+      "source_nid": 1470839340859,
+      "fields_hash": "a624ac287bf19011456bf31eeba46d81c3cb68feb078db2d32420c9c826d61b5",
+      "source_hash": "300e413103a54b265af2d9eb31eefaa57ad01751bb87ac824b4554f0641a4d73",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1470849965601",
+      "source_nid": 1470849965601,
+      "fields_hash": "e70faf270461ee2bb2d438a3b774eac16158cb83f2530117123df9c275e299c7",
+      "source_hash": "41be7b922613892dd196a07005b7aba086cb2c8d5230421b08908435ef4249ab",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1470839391407",
+      "source_nid": 1470839391407,
+      "fields_hash": "38b0ec64f4377ae95106f5c4423db2e4edbea11fc8dceda760a98cf471de4b3c",
+      "source_hash": "9041dab7d2ee5d46141f30c7c5fe0ae5b1fc05eedf6afd32693b7c2e754ec5b4",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1470839385654",
+      "source_nid": 1470839385654,
+      "fields_hash": "de5a8735f6d822144416ac9a88970c242baba099b8878484ef2008b154405409",
+      "source_hash": "15931528b70136d7cb24524514d548713b361cfbe53a494a8bd893a2e8f0037d",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"be73f843263cc37765a9d9289adae5ac.webp\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "<img src=\"be73f843263cc37765a9d9289adae5ac.webp\">",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1470839425004",
+      "source_nid": 1470839425004,
+      "fields_hash": "8af4b6ff9fcc79d8f3d75862f014e506f714e23394df217bf71510971602a07e",
+      "source_hash": "8e5367f129892058e5e5cda575715fc3631a00088499fe89b26fc3be7bb98479",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Because capillaries have the <u>largest</u> total cross-sectional area<br><br><div><img alt=\"Graph A shows blood pressure, which starts high in the arteries and gradually drops as blood passes through the capillaries and veins. Blood velocity drops gradually in the arteries, then precipitously in the capillaries. Velocity increases as blood enters the veins. In the arteries, both blood pressure and velocity fluctuate to a higher level during systole and a lower level during diastole.\" src=\"476c6108b6d39692961392256a07f782.webp\" width=\"397\"><br></div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/biology-2e/pages/40-4-blood-flow-and-blood-pressure-regulation\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br>",
+          "depois": "Because capillaries have the <u>largest</u> total cross-sectional area",
+          "motivo": "gráfico grande do Extra retirado (regra de imagem: largura no celular); a frase do porquê fica igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1470850165637",
+      "source_nid": 1470850165637,
+      "fields_hash": "684077a572a2369b9137566bee5808d746753504f5111aec8210b14676320c87",
+      "source_hash": "165a67f371ca617e7c4046f311fbec9687052706517cbf651347e7152c27100a",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1794831491120",
+      "source_nid": 1470839351508,
+      "fields_hash": "1c9985ef62213bb1166102be3a139eee143e29472cbb12b10a83e508a1f1e7fc",
+      "source_hash": "4cddb0579bad5c3ca26531a82b07630a6dda424f64cc355ae1a989aa535a1d00",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b>Arterioles</b>}} are a type of blood vessel with the<b> </b>{{c2::<b><u>highest</u></b>}}<b> resistance</b> in the cardiovascular system</div>",
+          "depois": "<div>{{c1::Arterioles}} are a type of blood vessel with the<b> </b>{{c2::highest}}<b> resistance</b> in the cardiovascular system</div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- Their radius is tremendously dynamic (since r<sup>4</sup> has a big effect on vascular resistance, the changing radius of arterioles is responsible for about<b> ⅔</b> of systemic vascular resistance)<br><br><div>- 5-25 micrometers vs. 4-9 for capillaries</div><br><div><img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\"><br></div><div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i><br></div><br><div><img src=\"62bc329309e80e6766771d30785cab40.jpg\" width=\"758\"><br></div><div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i><br></div>",
+          "depois": "- Their radius is tremendously dynamic (since r<sup>4</sup> has a big effect on vascular resistance, the changing radius of arterioles is responsible for about<b> ⅔</b> of systemic vascular resistance)<br><br><div>- 5-25 micrometers vs. 4-9 for capillaries</div><br><div><img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\"><br></div><img src=\"62bc329309e80e6766771d30785cab40.jpg\" width=\"758\"><br>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794831493073",
+      "source_nid": 1470839388021,
+      "fields_hash": "bb6ef6c570c9f5c6460f9e05e14022936247948cbe4f5fa95b97596d97ba45e5",
+      "source_hash": "b8490f0f3788245eb76af69be7844c64a74efebd26f0c42ca233b547c9586655",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i>",
+          "depois": "<img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791141193164",
+      "source_nid": 1471466870844,
+      "fields_hash": "e3591505d528a5e3661b6585077c2a71905c8d3aab57ccb06aec132501df9e09",
+      "source_hash": "f8087331322ca68b369086866762361efa7cff974b5415a70678f2751a30e9e8",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Lymph also returns any filtered protein to the circulation<br><br><div><img alt=\"This image shows the lymph capillaries in the tissue spaces, and a magnified image shows the interstitial fluid and the lymph vessels. The major parts are labeled.\" src=\"e6418f212ae9e4f73c75b14bffef168c.webp\" width=\"803\"></div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br>",
+          "depois": "Lymph also returns any filtered protein to the circulation<br><br><div><img alt=\"This image shows the lymph capillaries in the tissue spaces, and a magnified image shows the interstitial fluid and the lymph vessels. The major parts are labeled.\" src=\"e6418f212ae9e4f73c75b14bffef168c.webp\" width=\"803\"></div><br><br>- Whatever the veins do not reabsorb, the lymphatics take back<br><img src=\"nebli-pat05-refacao-s04.png\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1453 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "53b674e6f1ce4c61",
+  "fontes_disponiveis": [
+    "fontes.json",
+    "lista.json",
+    "fontes"
+  ],
+  "cards": [
+    {
+      "id": "ak1470839343366",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><b>Arteries</b> are under {{c1::high}} pressure</div>",
+        "Extra": "",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470839393888",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><div><b>Veins</b> are under {{c1::low}} pressure</div></div>",
+        "Extra": "",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-adventicia-arteria",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Túnica adventícia da artéria",
+        "Nome EN": "Tunica externa of artery",
+        "Imagem Frente": "<img src=\"khref-5d1c2fd99f3ae8bf05ee-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-5d1c2fd99f3ae8bf05ee-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Collagenous coat anchoring the vessel and carrying <b>vasa vasorum</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:arterial-tunica-external:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-membrana-basal",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Membrana basal de artéria",
+        "Nome EN": "Basement membrane of artery",
+        "Imagem Frente": "<img src=\"khref-7bab9f6f15242c6c309a-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7bab9f6f15242c6c309a-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Anchors endothelial cells via <b>laminin</b> and type IV collagen</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:basement-membrane-of-the-artery:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-subendotelio",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Subendotélio da artéria",
+        "Nome EN": "Subendothelium of artery",
+        "Imagem Frente": "<img src=\"khref-fc108ac937c96864c139-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-fc108ac937c96864c139-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Loose connective tissue where <b>atherosclerotic plaque</b> begins</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:subendothelium-of-the-artery:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-lei",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lâmina elástica interna de artéria",
+        "Nome EN": "Internal elastic lamina of artery",
+        "Imagem Frente": "<img src=\"khref-61a58657f924af307211-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-61a58657f924af307211-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Fenestrated elastin sheet marking the <b>intima–media boundary</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:internal-elastic-lamina-of-the-artery:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-lee",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lâmina elástica externa de artéria",
+        "Nome EN": "External elastic lamina of artery",
+        "Imagem Frente": "<img src=\"khref-5fb8ae27304fbbbf048f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-5fb8ae27304fbbbf048f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Separates tunica media from <b>adventitia</b> in muscular arteries</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:external-elastic-lamina-of-the-artery:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-nervi-vasorum",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Nervi vasorum de artéria",
+        "Nome EN": "Nervi vasorum of artery",
+        "Imagem Frente": "<img src=\"khref-7a09d40c6b128550361b-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7a09d40c6b128550361b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\"><b>Sympathetic</b> fibers driving smooth-muscle vasoconstriction</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:nervi-vasorum-of-the-artery:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "lei-fenestras",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The internal elastic lamina, the outermost part of the intima, has <b>openings</b>, the {{c1::fenestrae}}, through which nutrients diffuse to cells deeper in the wall",
+        "Extra": "In sections it looks wavy because the artery contracts at death.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "adventicia-colageno",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The adventitia is mostly type I collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the {{c1::organ}} the vessel crosses",
+        "Extra": "It anchors the vessel and carries its nerves and vasa vasorum.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "endotelio-juncoes",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Endothelial cells, polygonal and aligned with the <b>blood flow</b>, are sealed to their neighbors by {{c1::occluding}} junctions, whose tightness varies with the vessel",
+        "Extra": "That is why each vessel type lets a different amount of fluid and protein through.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "endotelio-trombo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "An intact endothelium keeps platelets away from the <b>subendothelial</b> connective tissue, so when it is injured, as in atherosclerosis, a {{c1::thrombus}} forms",
+        "Extra": "Pieces of the thrombus can break off and block distant vessels, an embolism.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "endotelio-eca",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Besides lining vessels, endothelial cells <b>convert</b> angiotensin I into {{c1::angiotensin II}} and release vasoactive factors such as nitric oxide and endothelins",
+        "Extra": "They also inactivate bradykinin and serotonin and split lipoproteins with surface lipases.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470839340859",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Which type of <u>blood vessel</u> has extensive <b>elastic tissue</b> and <b>smooth muscle</b>? </div><br><div>{{c1::Artery}}</div>",
+        "Extra": "",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "vasa-vasorum",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Large vessels carry their own small vessels in the adventitia, the <b>vasa vasorum</b>, because their walls are too {{c1::thick}} to be fed by diffusion from the lumen",
+        "Extra": "The intima and inner media of arteries still get their oxygen from the lumen.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-vasa-arteria",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Vasa vasorum de artéria",
+        "Nome EN": "Vasa vasorum of artery",
+        "Imagem Frente": "<img src=\"khref-b22f33724384c873f1af-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-b22f33724384c873f1af-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Nourish the <b>outer media</b> beyond luminal diffusion range</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:vasa-vasorum-of-the-artery:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "vasa-imagem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-vasa.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The arrow points to small vessels in the <b>adventitia</b> of a large vessel, which supply its wall, the {{c1::vasa vasorum}}",
+        "Extra": "They branch in the adventitia and the outer media.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "elastica-funcao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "During systole the elastic laminae of large arteries <b>stretch</b>, and in diastole they recoil and keep the pressure up, so blood flow becomes more {{c1::uniform}}",
+        "Extra": "That is why pressure varies less and less with distance from the heart.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "elastica-laminas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The <b>tunica media</b> of the aorta is a stack of fenestrated elastic laminae, about 40 at birth and {{c1::70}} in the adult, with smooth muscle between them",
+        "Extra": "The elastin gives large arteries their yellowish color.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "elastica-imagem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with dark, wavy concentric laminae, stained for elastin, so it is an {{c1::elastic}} <b>artery</b>",
+        "Extra": "Examples are the aorta and the common carotid.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "muscular-media",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Muscular arteries have a prominent wavy internal elastic lamina and a media made almost only of <b>smooth muscle</b>, so they {{c1::control}} the flow to each organ",
+        "Extra": "Examples are the radial, tibial, axillary and splenic arteries.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "muscular-lee",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Only the larger muscular arteries have a <b>second elastic lamina</b>, the external one, at the border between the media and the {{c1::adventitia}}",
+        "Extra": "Arterioles have neither the external lamina nor, the smallest ones, the internal one.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "muscular-imagem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This round vessel has a thick ring of <b>smooth muscle</b> and a wavy bright line just under the endothelium, so it is a {{c1::muscular}} artery",
+        "Extra": "The wavy line is the internal elastic lamina.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "weigert",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In hematoxylin and eosin the elastic laminae are pale, so to show them the artery is stained by the method of {{c1::Weigert}}, which dyes <b>elastin</b> dark",
+        "Extra": "In that stain the internal and external laminae of a muscular artery appear black.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "arteriola",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "An arteriole, under 0.5 mm, has a wall about as thick as its {{c1::lumen}} is wide, with only a few layers of smooth muscle and almost no <b>adventitia</b>",
+        "Extra": "Its muscle tone sets how much blood reaches each capillary bed.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470849965601",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Which <u>type</u> of blood vessel causes the <b>greatest decrease in pressure</b> in a vascular system arranged in <u>series</u>? </div><br><div>{{c1::Arterioles}} </div>",
+        "Extra": "Pressure must decrease to accommodate the increased resistance <br><br>\\(Q = \\frac{ΔP}{R}\\)",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "porta",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "When blood crosses two capillary beds in series with a <b>vein</b> between them, as in the liver and the pituitary, the arrangement is a {{c1::venous}} portal system",
+        "Extra": "With an arteriole between the beds, as in the renal glomerulus, it is arterial.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470839391407",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>{{c1::Capillaries}} are thin-walled blood vessels that consist of a <i>single</i> layer of endothelial cells surrounded by a basal lamina</div>",
+        "Extra": "",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470839385654",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Which <u>type</u> of blood vessel has the <b>largest combined</b> total cross-sectional and surface area? </div><br><div>{{c1::Capillaries}}</div>",
+        "Extra": "<img src=\"be73f843263cc37765a9d9289adae5ac.webp\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470839425004",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>What <u>type</u> of blood vessel has the <b>lowest flow velocity</b>? </div><br><div>{{c1::Capillaries}}</div>",
+        "Extra": "Because capillaries have the <u>largest</u> total cross-sectional area",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "capilar-troca",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Blood moves slowest in the capillaries, so their <b>slow flow</b> and a wall of a single endothelial layer make them the site of {{c1::exchange}} with the tissues",
+        "Extra": "Their combined diameter is about 800 times that of the aorta.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "pericito",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-pericito.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The nucleus marked with a question mark lies outside the endothelial cell, inside its <b>basal lamina</b>, and belongs to a {{c1::pericyte}}",
+        "Extra": "Pericytes contain actin and myosin, so they contract, and after injury they form new vessels and connective tissue cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "capilar-imagem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-capilar.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The vessel in the dashed circle, a single <b>endothelial ring</b> around one red blood cell, is a {{c1::capillary}}",
+        "Extra": "Its diameter, 7 to 9 µm, fits about one red cell.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "continuo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by <b>pinocytic vesicles</b> or between cells joined by {{c1::occluding}} junctions",
+        "Extra": "Their basal lamina is continuous too.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "fenestrado",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-fenestrado.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The arrows point to pores in a thin endothelium, each closed by a diaphragm thinner than a membrane, over a <b>continuous</b> basal lamina: a {{c1::fenestrated}} capillary",
+        "Extra": "Found in kidney, intestine and endocrine glands, where exchange is fast.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "glomerular",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The renal <b>glomerulus</b> has fenestrated capillaries without diaphragms, so only a thick, continuous {{c1::basal lamina}} separates blood from the tissue",
+        "Extra": "That is the filtration barrier of the kidney.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "sinusoide",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Sinusoidal capillaries, in liver and <b>blood-forming</b> organs, have wide gaps between endothelial cells and a {{c1::discontinuous}} basal lamina, so even cells can cross",
+        "Extra": "Their wide, tortuous path also slows the blood, and macrophages sit between the endothelial cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "venula-pos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Postcapillary venules have the loosest <b>endothelial junctions</b> of the vascular system, so plasma and leukocytes leave the blood there during {{c1::inflammation}}",
+        "Extra": "Their wall is only endothelium with pericytes.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "veia-parede",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Veins have no elastic laminae, a thin media and a thick <b>collagen-rich adventitia</b>, because the low {{c1::pressure}} inside needs no strong wall",
+        "Extra": "So the lumen is wide for a thin wall, and veins hold most of the blood.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1470850165637",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Which <u>type</u> of blood vessel has the <u>greatest</u> <b>capacitance</b>? </div><br><div>{{c1::Veins}}</div>",
+        "Extra": "",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-veia-media",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Veia média",
+        "Nome EN": "Medium vein",
+        "Imagem Frente": "<img src=\"khref-0107b24b61b563a67730-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-0107b24b61b563a67730-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Thin wall, valves, and large <b>capacitance</b> holding most blood volume</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:medium-vein:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-intima-veia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Túnica íntima da veia",
+        "Nome EN": "Tunica intima of vein",
+        "Imagem Frente": "<img src=\"khref-ea3742a6f9498ba5319b-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-ea3742a6f9498ba5319b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Folds inward to form the <b>venous valves</b> in limb veins</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:venous-tunica-intima:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-media-veia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Túnica média da veia",
+        "Nome EN": "Tunica media of vein",
+        "Imagem Frente": "<img src=\"khref-7fa77cb14205e6054217-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7fa77cb14205e6054217-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Few smooth-muscle layers, giving <b>high compliance</b> as blood reservoir</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:venous-tunica-media:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-adventicia-veia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Túnica adventícia da veia",
+        "Nome EN": "Tunica externa of vein",
+        "Imagem Frente": "<img src=\"khref-f3ff28d2cda209b8ab9d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-f3ff28d2cda209b8ab9d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Thickest venous layer, with <b>longitudinal smooth muscle</b> in large veins</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:venous-tunica-externa:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-vasa-veia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Vasa vasorum da veia",
+        "Nome EN": "Vasa vasorum of vein",
+        "Imagem Frente": "<img src=\"khref-dd7b4dbdaee34bdca4be-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-dd7b4dbdaee34bdca4be-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Penetrate deeper than arterial ones due to <b>low-oxygen</b> lumen blood</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-blood-vessels:vasa-vasorum-of-the-vein:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "vasa-veias",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The vasa vasorum are more <b>numerous in veins</b> than in arteries, because venous blood in the lumen carries little {{c1::oxygen}} for the wall",
+        "Extra": "The rest of the artery × vein comparison: calibre, tunic thickness and the internal elastic lamina of arteries.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "arteria-veia",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall around a wider lumen, so vessel 1 is the {{c1::artery}}",
+        "Extra": "Vessel 2 is the vein, whose adventitia is thicker than its media.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "arteriola-venula",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1, small with a thick ring of muscle around a narrow lumen, is an {{c1::arteriole}}, and vessel 2, with a thin wall around a wider lumen, a <b>venule</b>",
+        "Extra": "The arteriole wall is about as thick as its lumen is wide.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "valvula",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Venous valves are half-moon folds of the tunica {{c1::intima}} that project into the lumen and keep blood from <b>flowing back</b>",
+        "Extra": "They are covered by endothelium on both faces.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "linfatico-capilar",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Lymphatic capillaries begin as blind tubes of endothelium with an incomplete basal lamina and no {{c1::occluding}} junctions, so <b>interstitial fluid</b> enters freely",
+        "Extra": "Overlapping endothelial edges act as small valves that let fluid in but not out.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "linfatico-ancoragem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Thin-walled lymphatic capillaries stay open because anchoring <b>filaments</b> tie them to the surrounding {{c1::connective tissue}}",
+        "Extra": "When tissue fluid builds up, the pull widens them and more fluid enters.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "linfatico-vaso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Lymphatic vessels resemble veins, but with no clear separation between their <b>tunics</b> and many more {{c1::valves}}, which give them a beaded look",
+        "Extra": "P4 says their structure resembles that of venules, and the slide says veins: both are thin-walled.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "varizes",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Varicose veins are dilated veins whose {{c1::valves}} no longer close, so blood <b>pools</b> and flows backward",
+        "Extra": "Standing still for long periods favors them, since the muscle pump is idle.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "tres-vasos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall and small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall and wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall and no blood cells: {{c1::lymphatic}} vessel</div>",
+        "Extra": "Lymphatics have a wide, irregular lumen with lymph instead of red cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-endotelio-endocardio",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Endotélio do endocárdio",
+        "Nome EN": "Endocardiac endothelium",
+        "Imagem Frente": "<img src=\"khref-08024342edf804a3ddc2-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-08024342edf804a3ddc2-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Smooth <b>antithrombotic</b> surface in contact with chamber blood</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:heart-2:endothelial-layer:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-subendotelial-endocardio",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Camada subendotelial do endocárdio",
+        "Nome EN": "Subendotheliac layer of endocardium",
+        "Imagem Frente": "<img src=\"khref-3674ec13f45b178ddbaf-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-3674ec13f45b178ddbaf-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Dense connective tissue with <b>elastic fibers</b> and smooth muscle cells</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:heart-2:subendothelial-layer:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-mioelastica",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Camada mioelástica do endocárdio",
+        "Nome EN": "Myoelastic layer of endocardium",
+        "Imagem Frente": "<img src=\"khref-163b777e43dc21eebd50-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-163b777e43dc21eebd50-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Smooth muscle and elastic fibers giving <b>tensile support</b> under endothelium</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:heart-2:myoelastic-layer-of-endocardium:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-subendocardica",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Camada subendocárdica",
+        "Nome EN": "Subendocardiac layer",
+        "Imagem Frente": "<img src=\"khref-fe921c104e8837d48b27-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-fe921c104e8837d48b27-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Loose connective tissue carrying <b>Purkinje fibers</b> and small vessels</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:heart-2:subendocardial-layer:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-miocardio",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Músculo cardíaco",
+        "Nome EN": "Cardiac muscle",
+        "Imagem Frente": "<img src=\"khref-decc137f73e25e4606e9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-decc137f73e25e4606e9-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Branched striated cells linked by <b>intercalated discs</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:heart-2:myocardium:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "kh-anel-fibroso",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Anel fibroso",
+        "Nome EN": "Anulus fibrosus",
+        "Imagem Frente": "<img src=\"khref-3d497fc0607c86ac6059-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-3d497fc0607c86ac6059-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Fibrous ring anchoring valves and <b>electrically insulating</b> atria from ventricles</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:heart-2:anulus-fibrosus-2:ciano-uc02-hi08"
+      }
+    },
+    {
+      "id": "subendocardica-purkinje",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The deepest layer of the endocardium, the <b>subendocardial</b> layer, carries veins, nerves and the {{c1::Purkinje}} fibers of the conduction system",
+        "Extra": "Above it lie the endothelium and a thin subendothelial layer with some smooth muscle.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "purkinje-imagem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi08-purkinje.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The arrow points to large, pale fibers with few <b>peripheral myofibrils</b> just under the endocardium, the {{c1::Purkinje}} fibers",
+        "Extra": "They are pale because they are rich in glycogen, which washes out in preparation.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "esqueleto-isolante",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Besides anchoring the valves and the muscle, the dense connective tissue of the <b>cardiac skeleton</b> electrically {{c1::insulates}} the atria from the ventricles",
+        "Extra": "So the impulse can only cross through the atrioventricular bundle.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "valva-endotelio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Heart valves are a core of dense connective tissue covered on both faces by {{c1::endothelium}}, with their bases attached to the <b>fibrous rings</b>",
+        "Extra": "The monitoring quiz marks mesothelium as the wrong answer.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "epicardio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The epicardium, the <b>visceral layer</b> of the pericardium, is a simple squamous {{c1::mesothelium}} on loose connective tissue where the heart's fat accumulates",
+        "Extra": "Between it and the parietal layer a little fluid lets the heart move.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "nodo-sinoatrial",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The heartbeat starts in the {{c1::sinoatrial}} node, a mass of small spindle-shaped cardiac muscle cells with few <b>myofibrils</b>",
+        "Extra": "From there the impulse reaches the atrioventricular node, the bundle of His and the Purkinje fibers.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    }
+  ],
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "exemplos_disponiveis": [
+    {
+      "frente": "<b>Bound Lac repressor</b> lowers <b>lac operon transcription</b> about {{c1::1000}}-fold",
+      "verso": "- Even repressed, a few β-galactosidase molecules remain",
+      "rotulo": "defeito",
+      "feedback": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+      "nid": 1791664582151
+    },
+    {
+      "frente": "Polyomavirus <b>early</b> genes encode the {{c1::<b>T antigens</b>}}, while late genes encode the capsid proteins VP1–VP3",
+      "verso": "- Early proteins prepare replication, late ones build the virion",
+      "rotulo": "defeito",
+      "feedback": "card mal escrito",
+      "nid": 1792695027165
+    },
+    {
+      "frente": "<div>The {{c2::<b>aorta</b>}}, <b>thoracic duct</b>, and <b>azygos vein</b> perforate the <u>diaphragm</u> at the level of {{c1::<b>T12</b>}} </div>",
+      "verso": "<div>- At T-1-2, its the<b> red</b> (aorta), <b>white </b>(thoracic duct), and<b> blue </b>(azygos vein)</div><br><div> </div><div>- \"<b>I</b> (IVC) <b>ate</b> (8) <b>ten</b> (10) <b>eggs</b> (esophagus) <b>at</b> (aorta) <b>twelve</b> (12)\"</div><br><div><img src=\"figura\" width=\"565\"><br></div><img src=\"figura\" width=\"600\">",
+      "rotulo": "defeito",
+      "feedback": "falta um card organizador de atravessar o diafragma card novo em tabela com clozes",
+      "nid": 1790972065310
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Viral genomes</b> vary in:<br>- strands: single or {{c1::<b>double</b>}}<br>- shape: linear or {{c1::<b>circular</b>}}<br>- pieces: one molecule or {{c2::<b>segmented</b>}}<br>- RNA polarity: {{c2::<b>positive</b>}} or negative</div>",
+      "verso": "- Each virus has only DNA or only RNA<br>- Retroviruses are the diploid exception, with two RNA copies",
+      "rotulo": "defeito",
+      "feedback": "INDUÇÃO RUIM, ACERTO POR CONTEXTO",
+      "nid": 1792677737476
+    },
+    {
+      "frente": "<div><div>The <b>ductal cells </b>modify the <i>initial</i> <b>pancreatic secretion</b> via {{c1::secretion::absorption/secretion}} of <b>HCO<sub>3</sub><sup>-</sup></b></div></div>",
+      "verso": "<img src=\"figura\" style=\"width:100%;max-width:1055px;height:auto;margin:18px auto 8px;display:block\"><br><br>- This makes the juice alkaline, which protects the duodenum from the stomach acid",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário o principal hormônio que estimula isso",
+      "nid": 1792659602475
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> has three processes:<br>- {{c1::<b>filtration</b>}} and {{c2::<b>secretion</b>}} add drug to the urine<br>- {{c3::<b>reabsorption</b>}} takes drug back</div>",
+      "verso": "- The creatinine and inulin clearances estimate only the filtration<br>- Urinary pH and probenecid change secretion and reabsorption",
+      "rotulo": "defeito",
+      "feedback": "card ruim",
+      "nid": 1792657548581
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>(-) ssRNA virus cycle</b>:<br>- virion {{c1::<b>RdRp</b>}} transcribes mRNAs<br>- new RdRp makes a full-length {{c2::<b>(+)</b>}} copy<br>- that copy templates new (-) genomes</div>",
+      "verso": "- Non-segmented: cytoplasm · segmented (influenza): nucleus",
+      "rotulo": "defeito",
+      "feedback": "mais clozes juntos",
+      "nid": 1792695035363
+    },
+    {
+      "frente": "In the <b>wound cell time course</b>, the first cell to <b>peak</b>, within the first two days, is the {{c1::neutrophil}}",
+      "verso": "Macrophages peak a few days later and outlast them, then fibroblasts and endothelial cells dominate the proliferative phase.<br>Short-lived neutrophils fall fast once damage signals fade.<br><br><img src=\"figura\" style=\"width:100%;max-width:850px;height:auto\">",
+      "rotulo": "defeito",
+      "feedback": "colocar ordem de forma sucinta no comentário",
+      "nid": 1793984252425
+    },
+    {
+      "frente": "<b>Adenovirus</b> uses the host RNA polymerase to make its mRNAs but encodes its own {{c1::<b>DNA polymerase</b>}} as an early protein",
+      "verso": "- A large DNA virus, partly independent of the cell",
+      "rotulo": "defeito",
+      "feedback": "comentário tem que explicar pq",
+      "nid": 1792695030040
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Why antivirals are few</b>:<br>- few obvious targets<br>- each virus has its own proteins<br>- {{c1::<b>latency</b>}} escapes treatment<br>- works only {{c2::<b>early</b>}}</div>",
+      "verso": "- Similar symptoms from different viruses also delay diagnosis",
+      "rotulo": "defeito",
+      "feedback": "card com boa ideia, mas mal aplicado no nome do que organiza ajusta e agrupa 2 clozes por card",
+      "nid": 1792695057292
+    },
+    {
+      "frente": "<u>Lymphoid nodules</u> and free immune cells in the gut mucosa and submucosa form the {{c1::<b>MALT</b>}}",
+      "verso": "- Example: <b>Peyer patches</b> in the ileum<br><br><img src=\"figura\" style=\"max-width:100%;max-height:52vh\">",
+      "rotulo": "defeito",
+      "feedback": "negrito",
+      "nid": 1791023357519
+    },
+    {
+      "frente": "<b>{{c2::Poxvirus}}</b> has its own {{c1::<u>DNA-dependent RNA polymerase</u>}} which <u>allows it to replicate in the <b>cytoplasm</b></u>",
+      "verso": "<div>- Recall <b>Poxvirus</b> is <b>dsDNA</b></div><br><div>- <u>Most other DNA viruses</u> must <u>enter</u> the <b>nucleus</b> in order to make use of <b>cellular RNA polymerase</b></div><br><br>- That is why vaccinia DNA stripped of proteins is not infectious",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário como teria dna no citoplasma para ser transcrito",
+      "nid": 1792695031916
+    },
+    {
+      "frente": "Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production?<br><br><div>{{c1::F (fusion) protein}}</div>",
+      "verso": "The F protein sits in the cell membrane and fuses it with neighbors, which is how a syncytium forms.",
+      "rotulo": "defeito",
+      "feedback": "comentário pode ter o vírus que dá isso",
+      "nid": 1793199690258
+    },
+    {
+      "frente": "<div>What is the <u>first change</u> that occurs in the <b>kidney</b> in a diabetes mellitus patient?</div><br><div>{{c1::Non-enzymatic glycation of the GBM}}</div>",
+      "verso": "<img src=\"figura\" width=\"1100px\"><br><br>The GBM thickens but becomes more permeable to albumin<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "cloze com muitas palavras (8), difícil de lembrar",
+      "nid": 1791054015697
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>The pattern of a viral infection</b> depends on:<br>- the virus, its virulence and {{c1::<b>tropism</b>::t…}}<br>- the {{c1::<b>route</b>::r…}} of transmission<br>- the host {{c1::<b>immune response</b>::i…}}</div>",
+      "verso": "HBV by needle in adults: mostly acute.<br>HBV from mother to child: mostly chronic.",
+      "rotulo": "defeito",
+      "feedback": "CARD RUIM",
+      "nid": 1792787428653
+    },
+    {
+      "frente": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+      "verso": "Also called the ileocecal valve; its upper (ileocolic) and lower (ileocecal) lips meet at the ileal orifice<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+      "nid": 1791034105561
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Trajeto da bile</b>:<br><br>Ductos hepáticos direito e esquerdo<br>Ducto {{c1::hepático comum}} + ducto {{c1::cístico}}<br>Ducto colédoco<br>{{c1::Ampola}} hepatopancreática<br>Papila duodenal maior</div>",
+      "verso": "- The gallbladder joins the path through the cystic duct, in both directions<br><img src=\"figura\">",
+      "rotulo": "bom",
+      "feedback": "lindo card",
+      "nid": 1792713403703
+    }
+  ]
+}
