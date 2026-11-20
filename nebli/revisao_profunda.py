@@ -90,7 +90,16 @@ def manifesto(fontes, lista):
         for p in pags:
             unidades.append({"id": f"{a['id']} p.{p}", "arquivo": a["id"], "categoria": a.get("categoria"),
                              "texto": a.get("texto"), "pagina": p})
-    if fontes.get("slides"):
+    run_dir = Path(fontes["_run"]) if fontes.get("_run") else None
+    def _txt(rel):
+        try:
+            return (run_dir / rel).read_text(errors="ignore") if run_dir and rel else None
+        except OSError:
+            return None
+    slides_txt = _txt("fontes/slides.txt")
+    ja_lido = slides_txt is not None and any(a.get("estado") == "lido" and _txt(a.get("texto")) == slides_txt
+                                             for a in fontes.get("arquivos", []))
+    if fontes.get("slides") and not ja_lido:  # 20/11: slide igual a um arquivo lido da aula não entra duas vezes
         n = len(re.findall(r"^===== página \d+ =====", Path(fontes["_run"], "fontes/slides.txt").read_text(errors="ignore"), re.M)) \
             if fontes.get("_run") and Path(fontes["_run"], "fontes/slides.txt").exists() else 0
         for p in range(1, n + 1):

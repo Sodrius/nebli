@@ -195,13 +195,13 @@
   },
   "fas-reacoes": {
    "nid": 1794896361338,
-   "sha256": "bfd6eab73458d226d8437e866a43ea3fd243a4281c17cc161a0fb4cf70dd25ee",
+   "sha256": "fb2fdf0ec5b73a03f3433fdbad7ed315181d248282bdcfbb6e773049ecfbd0a4",
    "cards": [
     1794896361338
    ],
    "imagem_vista": false,
-   "veredito": "reprovado",
-   "analise": "Organizador em que as três respostas saem por química geral: 'β-ketoacyl → β-hydroxyacyl, using NADPH' = redução, '→ enoyl, no cofactor' = desidratação, '→ acyl, using NADPH' = redução; o aluno lê os intermediários e o cofator e nomeia a reação sem saber a via. Também ACP aparece sem nome por extenso. O que se decora é a ordem. Correção proposta, frente: '<div data-nebli-organizacao=\"true\">Fatty acid synthase, steps <b>after condensation</b>, in order:<br><br>First: {{c1::reduction}}<br>Second: {{c1::dehydration}}<br>Third: {{c1::reduction}}</div>'; verso: 'Both reductions use NADPH, so two NADPH are spent per turn, and the keto group becomes hydroxyl, then a double bond, then a saturated chain.<br>The steps mirror β-oxidation in reverse order.'"
+   "veredito": "aprovado",
+   "analise": "Redação aplicada como proposta e conferida no vivo: organizador de 2 linhas, ambas com lacuna c1 de 1 palavra, critério visível (primeiros intermediários, em ordem), negrito no recorte e não no tema, pista sublinhada (condensation). Nenhuma resposta sai por química geral do texto visível: com as duas tapadas, o hidroxiacil não deriva do cetoacil. Acyl carrier protein por extenso. Verso de 2 linhas com desidratação, segunda redução e espelho da β-oxidação, sem hífen, ponto e vírgula ou metatexto."
   },
   "fas-complexo": {
    "nid": 1794896361836,

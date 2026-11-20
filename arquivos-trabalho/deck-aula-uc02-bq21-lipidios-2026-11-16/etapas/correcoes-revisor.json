@@ -36,8 +36,8 @@
   "Liver and adipose tissue do most of it, and lactating mammary gland, kidney and nervous tissue also make fatty acids.<br>The fatty acids are then stored as triacylglycerol."
  ],
  "fas-reacoes": [
-  "<div data-nebli-organizacao=\"true\">Fatty acid synthase, <b>after condensation</b>, intermediates on the acyl carrier protein:<br><br>After the first NADPH: {{c1::β-hydroxyacyl}}<br>After <u>losing water</u>: {{c1::trans-enoyl}}<br>After the second NADPH: saturated acyl</div>",
-  "The steps mirror β-oxidation in reverse, with NADPH where β-oxidation makes FADH2 and NADH.<br>Each turn adds 2 carbons from malonyl-CoA."
+  "<div data-nebli-organizacao=\"true\">Fatty acid synthase, the <b>first two intermediates</b> on the acyl carrier protein:<br><br>Made by <u>condensation</u>: {{c1::β-ketoacyl}}<br>After the first NADPH: {{c1::β-hydroxyacyl}}</div>",
+  "Losing water then gives trans-enoyl, and the second NADPH gives the saturated acyl, two carbons longer.<br>The steps mirror β-oxidation in reverse, with NADPH where β-oxidation makes FADH2 and NADH."
  ],
  "alongamento": [
   "Fatty acid synthase stops at <b>palmitate</b> (16 carbons), so longer chains are built mostly by elongases in the {{c1::smooth endoplasmic reticulum}}, using malonyl-CoA again",
