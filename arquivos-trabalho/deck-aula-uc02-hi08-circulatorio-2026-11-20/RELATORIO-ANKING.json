@@ -1,5 +1,5 @@
 {
-  "selection_hash": "53b674e6f1ce4c61",
+  "selection_hash": "5b1c70498b37b4a6",
   "notas": [
     {
       "key": "ak1470839343366",
@@ -72,6 +72,20 @@
       "alteracoes": []
     },
     {
+      "key": "ak1521503693800",
+      "source_nid": 1521503693800,
+      "fields_hash": "b10a9013bd638f699d510df235c31eb4acc4c029b7849f49a50e55167e45b394",
+      "source_hash": "dfe9c1afeaaa54b13a3c6fce97da04ac534cb1486a61bfe6f5b03b2d44151eba",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- Due to chronically increased <b>intraluminal pressure </b>and/or loss of tensile strength in the vessel wall (<b>chronic venous insufficiency</b>)<br>- This results in backflow of blood which exacerbates venous hypertension, resulting in furthering the cycle<br><br><img src=\"852fcba5fdfa64876259c761a0d24ae0.jpg\" width=\"407\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Varicose_veins-en.svg\">Jmarchn, modified from Varicose veins.jpg of National Heart Lung and Blood Institute (NIH)</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons<br></span></i><br><img src=\"522325b82367a865653893b58d895a8d.jpg\" width=\"329\"><br><br><img src=\"f02ed575e58a3cb3b41b68ae55767d48.jpg\" width=\"342\"><br><i><span style=\"font-size: 10pt;\">Image(s) licensed by <a href=\"https://dermnetnz.org/\">DermNet</a> and used with permission, <a href=\"https://creativecommons.org/licenses/by-nc-nd/3.0/nz/\">CC-BY-NC-ND 3.0 NZ</a><br></span></i><br><img src=\"488298361e60eeaf17d22c011232524e.webp\" width=\"1021\">",
+          "depois": "Due to chronically increased <b>intraluminal pressure</b> or loss of strength of the vessel wall, so blood flows back and pools<br>Standing still for long periods favors them, since the muscle pump is idle",
+          "motivo": "fotos e créditos do Extra retirados (regra de imagem: largura e crédito); a causa fica, com a bomba muscular da aula"
+        }
+      ]
+    },
+    {
       "key": "sh-1794831491120",
       "source_nid": 1470839351508,
       "fields_hash": "1c9985ef62213bb1166102be3a139eee143e29472cbb12b10a83e508a1f1e7fc",
@@ -101,6 +115,20 @@
           "campo": "Extra",
           "antes": "<img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i>",
           "depois": "<img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791780354380",
+      "source_nid": 1487640326189,
+      "fields_hash": "292033820b40c1af60f2963b5c16dc19ee85ae95f35cbb3f2b0fdb4f8ba0596a",
+      "source_hash": "c7160d2726923666682c2559f97b7cb5681e70c247234b671345ec41acf9a440",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"2345445fb87e2792412cc9ab9675cb4b.webp\" width=\"613\"><br><i><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Margination_of_neutrophils_in_acute_inflammation.jpg\">Calicut Medical College</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons; </em>; the supplementary image with overlays of the relevant areas was adapted from the image mentioned previously, licensed under <em><a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a></em></span></i>",
+          "depois": "<img src=\"2345445fb87e2792412cc9ab9675cb4b.webp\" width=\"613\"><br><br>- Adhesion molecules are induced mainly in these vessels",
           "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
         }
       ]

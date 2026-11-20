@@ -49,6 +49,7 @@
     "sinusoide",
     "venula-pos",
     "veia-parede",
+    "tunica-espessa",
     "kh-veia-media",
     "kh-adventicia-veia",
     "arteria-veia",
@@ -60,7 +61,8 @@
     "kh-subendocardica",
     "kh-miocardio",
     "subendocardica-purkinje",
-    "esqueleto-isolante"
+    "esqueleto-isolante",
+    "epicardio"
    ]
   ],
   "exemplos": [
@@ -625,7 +627,7 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "The internal elastic lamina, the outermost part of the intima, has <b>openings</b>, the {{c1::fenestrae}}, through which nutrients diffuse to cells deeper in the wall",
+    "Text": "The internal elastic lamina, the outermost part of the intima, has openings, the <b>fenestrae</b>, that let {{c1::nutrients diffuse}} to the cells deeper in the wall",
     "Extra": "In sections it looks wavy because the artery contracts at death.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -646,7 +648,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5312c830fa4f8288",
+   "fields_hash": "cc646a3e27d05fcd",
    "cards": [
     {
      "n": 1,
@@ -697,8 +699,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "The adventitia is mostly type I collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the {{c1::organ}} the vessel crosses",
-    "Extra": "It anchors the vessel and carries its nerves and vasa vasorum.",
+    "Text": "The adventitia is mostly {{c1::type I}} collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the organ the vessel crosses",
+    "Extra": "The basal lamina has type IV collagen and the media reticular fibers, type III.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -718,7 +720,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "90c28afb632a6b35",
+   "fields_hash": "6da457de548080ce",
    "cards": [
     {
      "n": 1,
@@ -769,8 +771,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Endothelial cells, polygonal and aligned with the <b>blood flow</b>, are sealed to their neighbors by {{c1::occluding}} junctions, whose tightness varies with the vessel",
-    "Extra": "That is why each vessel type lets a different amount of fluid and protein through.",
+    "Text": "Endothelial cells, polygonal and aligned with the blood flow, are <b>sealed</b> to their neighbors by {{c1::occluding}} junctions, whose permeability varies with the vessel",
+    "Extra": "Occluding junctions are also called tight junctions.<br>That is why each vessel type lets a different amount of fluid and protein through.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -790,7 +792,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "26fd16301b1762e8",
+   "fields_hash": "fa6aadeafbe19fd4",
    "cards": [
     {
      "n": 1,
@@ -911,8 +913,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Besides lining vessels, endothelial cells <b>convert</b> angiotensin I into {{c1::angiotensin II}} and release vasoactive factors such as nitric oxide and endothelins",
-    "Extra": "They also inactivate bradykinin and serotonin and split lipoproteins with surface lipases.",
+    "Text": "Endothelial cells set the vessel's tone by releasing the <b>vasoconstrictor</b> endothelin and the vasodilator gas {{c1::nitric oxide}}",
+    "Extra": "They also convert angiotensin I into angiotensin II and inactivate bradykinin and serotonin.<br>They make vascular endothelial growth factor (VEGF), which drives new vessel growth.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -932,7 +934,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8aeea95604a37c70",
+   "fields_hash": "e8a84f087f464a97",
    "cards": [
     {
      "n": 1,
@@ -1186,7 +1188,7 @@
    ],
    "fields": {
     "Text": "<img src=\"hi08-vasa.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The arrow points to small vessels in the <b>adventitia</b> of a large vessel, which supply its wall, the {{c1::vasa vasorum}}",
-    "Extra": "They branch in the adventitia and the outer media.",
+    "Extra": "The wall is too thick to be fed from the lumen, so these small vessels branch in the adventitia and the outer media.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1206,7 +1208,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5b1ea72d4336ef97",
+   "fields_hash": "d8dc80ee863cb81d",
    "cards": [
     {
      "n": 1,
@@ -1258,7 +1260,7 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "During systole the elastic laminae of large arteries <b>stretch</b>, and in diastole they recoil and keep the pressure up, so blood flow becomes more {{c1::uniform}}",
+    "Text": "The elastic laminae of large arteries <b>stretch</b> in systole and recoil in diastole, keeping the pressure up, so blood flow becomes more {{c1::uniform}}",
     "Extra": "That is why pressure varies less and less with distance from the heart.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1279,7 +1281,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "67164fd22ad8edb3",
+   "fields_hash": "70fd6af8452683e2",
    "cards": [
     {
      "n": 1,
@@ -1331,8 +1333,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "The <b>tunica media</b> of the aorta is a stack of fenestrated elastic laminae, about 40 at birth and {{c1::70}} in the adult, with smooth muscle between them",
-    "Extra": "The elastin gives large arteries their yellowish color.",
+    "Text": "The <b>tunica media</b> of the {{c1::aorta}}, the artery leaving the left ventricle, is a stack of fenestrated elastic laminae, with smooth muscle cells between them",
+    "Extra": "About 40 at birth and 70 in the adult by Junqueira, 30 to 60 by the course summary, and their elastin makes the vessel yellowish.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1352,7 +1354,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "cc83ee4434769d8a",
+   "fields_hash": "b819fd8a160b0c34",
    "cards": [
     {
      "n": 1,
@@ -1406,8 +1408,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with dark, wavy concentric laminae, stained for elastin, so it is an {{c1::elastic}} <b>artery</b>",
-    "Extra": "Examples are the aorta and the common carotid.",
+    "Text": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with <b>dark, wavy concentric laminae</b>, so the artery type is {{c1::elastic}}",
+    "Extra": "The stain is for elastin, and examples are the aorta and the common carotid.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1427,7 +1429,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "a36448a9b92a8b12",
+   "fields_hash": "a9a62c9d479c3634",
    "cards": [
     {
      "n": 1,
@@ -1480,8 +1482,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Muscular arteries have a prominent wavy internal elastic lamina and a media made almost only of <b>smooth muscle</b>, so they {{c1::control}} the flow to each organ",
-    "Extra": "Examples are the radial, tibial, axillary and splenic arteries.",
+    "Text": "Muscular arteries <b>control the flow</b> to each organ by contracting or relaxing a media with up to 40 layers of {{c1::smooth muscle}}",
+    "Extra": "Examples are the radial, tibial, axillary and splenic arteries.<br>Elastic arteries, in contrast, have a media full of elastic laminae.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1501,7 +1503,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "010369b46047f421",
+   "fields_hash": "da76d120a9f5ef7d",
    "cards": [
     {
      "n": 1,
@@ -1550,7 +1552,7 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Only the larger muscular arteries have a <b>second elastic lamina</b>, the external one, at the border between the media and the {{c1::adventitia}}",
+    "Text": "In the <b>larger muscular arteries</b>, the border between the media and the adventitia is marked by the {{c1::external elastic lamina}}",
     "Extra": "Arterioles have neither the external lamina nor, the smallest ones, the internal one.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1571,7 +1573,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7743731bdd16191f",
+   "fields_hash": "bbb4f5aa420f109c",
    "cards": [
     {
      "n": 1,
@@ -1626,8 +1628,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This round vessel has a thick ring of <b>smooth muscle</b> and a wavy bright line just under the endothelium, so it is a {{c1::muscular}} artery",
-    "Extra": "The wavy line is the internal elastic lamina.",
+    "Text": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This artery has a media of <b>smooth muscle</b> and a thick, wavy internal elastic lamina just under the endothelium, so it is a {{c1::muscular}} artery",
+    "Extra": "The lamina looks wavy because the artery contracts at death.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1647,7 +1649,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "1e8e9bef8cc43173",
+   "fields_hash": "9da7aae5fe908bf7",
    "cards": [
     {
      "n": 1,
@@ -1769,8 +1771,8 @@
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "An arteriole, under 0.5 mm, has a wall about as thick as its {{c1::lumen}} is wide, with only a few layers of smooth muscle and almost no <b>adventitia</b>",
-    "Extra": "Its muscle tone sets how much blood reaches each capillary bed.",
+    "Text": "An arteriole has a few layers of smooth muscle that set flow into each capillary bed, so its <b>wall</b> is about as thick as its {{c1::lumen}} is wide",
+    "Extra": "It is under 0.5 mm and has almost no adventitia.<br>Its muscle tone sets resistance, so arterioles cause the biggest drop in pressure.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1790,7 +1792,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "411f944b2be134db",
+   "fields_hash": "859b3aa3f6c2893f",
    "cards": [
     {
      "n": 1,
@@ -1885,44 +1887,43 @@
    "hy": "1"
   },
   {
-   "key": "porta",
+   "key": "pequena-arteria",
    "kind": "autoral",
    "flags": {
     "1": 4
    },
    "bloco": "B2",
-   "alvo": "sistema porta venoso",
-   "evid": "Slide 10",
+   "alvo": "pequenas artérias",
+   "evid": "Slide 9",
    "autoria": "central",
-   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"portal system venous arterial two capillary beds\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"small artery arteriole media lumen\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
    "espelhos": [
     1487463871778,
     1487470255062,
     1487469931164
    ],
-   "motivo": "A-aula: lâmina 10, Junqueira e monitoria",
+   "motivo": "A-aula: lâmina 9 (pequenas artérias)",
    "duplicacao_ok": "",
    "itens": [
-    "L10",
-    "F21p3"
+    "L9"
    ],
-   "lacuna": "busquei \"portal system venous arterial two capillary beds\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 43,
+   "lacuna": "busquei \"small artery arteriole media lumen\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 39,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
-    "NEBLI::author::uc02-hi08-porta",
+    "NEBLI::author::uc02-hi08-pequena-arteria",
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi08-43",
+    "NEBLI::ordem::hi08-39",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "When blood crosses two capillary beds in series with a <b>vein</b> between them, as in the liver and the pituitary, the arrangement is a {{c1::venous}} portal system",
-    "Extra": "With an arteriole between the beds, as in the renal glomerulus, it is arterial.",
+    "Text": "A <b>small artery</b> differs from an arteriole by a better developed {{c1::tunica media}} and a wider lumen",
+    "Extra": "Below about 0.5 mm the vessel becomes an arteriole, with only a few muscle layers.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1942,7 +1943,150 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "9132d20dee3b84ca",
+   "fields_hash": "60e1633ad13c678a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "seio-carotideo",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B2",
+   "alvo": "seio carotídeo",
+   "evid": "Slide 9",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"carotid sinus baroreceptor thin media\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "F39p225"
+   ],
+   "lacuna": "busquei \"carotid sinus baroreceptor thin media\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 40,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-08-circulatorio",
+    "NEBLI::author::uc02-hi08-seio-carotideo",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi08-40",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi08-20261120a"
+   ],
+   "fields": {
+    "Text": "A dilation of the internal carotid with a thinner media and many nerve endings, which senses <b>blood pressure</b>, is the {{c1::carotid sinus}}",
+    "Extra": "Its signals reach the brain, which adjusts vessel tone to keep pressure normal.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e268075c15ebd6b0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "porta",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "sistemas porta",
+   "evid": "Slide 10",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"portal system venous arterial two capillary beds\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 10, Junqueira e monitoria (questões 12 e 19)",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L10",
+    "F21p3"
+   ],
+   "lacuna": "busquei \"portal system venous arterial two capillary beds\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 45,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-08-circulatorio",
+    "NEBLI::author::uc02-hi08-porta",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi08-45",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi08-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Portal systems</b>, two capillary beds in series:<br><br>With a vein between the beds: {{c1::liver}} and pituitary<br>With an arteriole between the beds: {{c1::renal glomerulus}}</div>",
+    "Extra": "So the blood is processed twice before going back to the heart.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "5de3634e695f36e4",
    "cards": [
     {
      "n": 1,
@@ -1971,7 +2115,7 @@
     "L11",
     "F39p228"
    ],
-   "order": 44,
+   "order": 46,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1989,7 +2133,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-44",
+    "NEBLI::ordem::hi08-46",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi08-20261120a",
     "NEBLI::source::nid-1470839391407"
@@ -2046,7 +2190,7 @@
     "F39p232"
    ],
    "duplicacao_ok": "ganho: o card da parede cobra o que é o capilar; este cobra a maior área total",
-   "order": 45,
+   "order": 47,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2066,7 +2210,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-45",
+    "NEBLI::ordem::hi08-47",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi08-20261120a",
     "NEBLI::source::nid-1470839385654"
@@ -2125,7 +2269,7 @@
     "F39p232"
    ],
    "duplicacao_ok": "ganho: este cobra a menor velocidade, consequência da maior área",
-   "order": 46,
+   "order": 48,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2145,7 +2289,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-46",
+    "NEBLI::ordem::hi08-48",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi08-20261120a",
     "NEBLI::source::nid-1470839425004"
@@ -2210,7 +2354,7 @@
     "F39p232"
    ],
    "lacuna": "busquei \"capillary slow flow thin wall exchange\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 48,
+   "order": 50,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2219,13 +2363,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-48",
+    "NEBLI::ordem::hi08-50",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Blood moves slowest in the capillaries, so their <b>slow flow</b> and a wall of a single endothelial layer make them the site of {{c1::exchange}} with the tissues",
-    "Extra": "Their combined diameter is about 800 times that of the aorta.",
+    "Text": "Slow flow and a wall of one <b>endothelial layer</b> favor exchange in capillaries, and the flow is slow because their combined diameter is about {{c1::800}} times the aorta's",
+    "Extra": "Mean velocity falls from about 320 mm/s in the aorta to about 0.3 mm/s in capillaries.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2245,7 +2389,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "53044e3b823f8267",
+   "fields_hash": "f97e67e15280c3e9",
    "cards": [
     {
      "n": 1,
@@ -2284,7 +2428,7 @@
     "F21p2"
    ],
    "lacuna": "busquei \"pericyte basal lamina contractile repair\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 49,
+   "order": 51,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2293,7 +2437,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-49",
+    "NEBLI::ordem::hi08-51",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -2359,7 +2503,7 @@
     "F16p9"
    ],
    "lacuna": "busquei \"capillary image red cell\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 50,
+   "order": 52,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2368,7 +2512,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-50",
+    "NEBLI::ordem::hi08-52",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -2408,6 +2552,148 @@
    "hy": null
   },
   {
+   "key": "tres-tunicas-excecao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "exceções às três túnicas",
+   "evid": "Slide 11",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"capillaries postcapillary venules no three tunics\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: Junqueira e monitoria (questão 17)",
+   "duplicacao_ok": "ganho: o AnKing cobra o capilar por definição; este cobra a exceção ao padrão das três túnicas (Junqueira e monitoria)",
+   "itens": [
+    "F39p220",
+    "F21p4"
+   ],
+   "lacuna": "busquei \"capillaries postcapillary venules no three tunics\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 54,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-08-circulatorio",
+    "NEBLI::author::uc02-hi08-tres-tunicas-excecao",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi08-54",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi08-20261120a"
+   ],
+   "fields": {
+    "Text": "Only {{c1::capillaries}} and the venules that follow them lack the three tunics, since their wall is just endothelium on its <b>basal lamina</b>",
+    "Extra": "All other vessels have intima, media and adventitia in different proportions.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b8f03d4a663f5b36",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "capilar-bhe",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "capilar contínuo do SNC",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"continuous capillary nervous system blood-brain barrier\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: monitoria (questão 11) e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "F21p3",
+    "F39p230"
+   ],
+   "lacuna": "busquei \"continuous capillary nervous system blood-brain barrier\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 55,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-08-circulatorio",
+    "NEBLI::author::uc02-hi08-capilar-bhe",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi08-55",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi08-20261120a"
+   ],
+   "fields": {
+    "Text": "In the nervous system, continuous capillaries sealed by occluding junctions and with very few <b>vesicles</b> form the {{c1::blood-brain}} barrier",
+    "Extra": "That is why many drugs and toxins do not reach the brain.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f353b32cccdd3b7e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "continuo",
    "kind": "autoral",
    "flags": {
@@ -2432,7 +2718,7 @@
     "F15p2"
    ],
    "lacuna": "busquei \"continuous capillary pinocytic vesicles occluding junctions\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 53,
+   "order": 57,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2441,12 +2727,12 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-53",
+    "NEBLI::ordem::hi08-57",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by <b>pinocytic vesicles</b> or between cells joined by {{c1::occluding}} junctions",
+    "Text": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by {{c1::pinocytic vesicles}} or between cells joined by <b>occluding junctions</b>",
     "Extra": "Their basal lamina is continuous too.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2467,7 +2753,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "4f42df4bdccd8888",
+   "fields_hash": "baa1aa4337c24d8d",
    "cards": [
     {
      "n": 1,
@@ -2504,7 +2790,7 @@
     "F21p3"
    ],
    "lacuna": "busquei \"fenestrated capillary diaphragm kidney intestine endocrine\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 54,
+   "order": 58,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2513,7 +2799,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-54",
+    "NEBLI::ordem::hi08-58",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -2574,7 +2860,7 @@
     "F39p230"
    ],
    "lacuna": "busquei \"glomerular capillary no diaphragm basal lamina\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 55,
+   "order": 59,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2584,7 +2870,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-55",
+    "NEBLI::ordem::hi08-59",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -2648,7 +2934,7 @@
     "F15p2"
    ],
    "lacuna": "busquei \"sinusoid discontinuous basal lamina liver bone marrow\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 56,
+   "order": 60,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2657,7 +2943,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi08-56",
+    "NEBLI::ordem::hi08-60",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -2722,7 +3008,7 @@
     "F27p5"
    ],
    "lacuna": "busquei \"postcapillary venule leaky junctions inflammation diapedesis\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 59,
+   "order": 64,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2731,13 +3017,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-59",
+    "NEBLI::ordem::hi08-64",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Postcapillary venules have the loosest <b>endothelial junctions</b> of the vascular system, so plasma and leukocytes leave the blood there during {{c1::inflammation}}",
-    "Extra": "Their wall is only endothelium with pericytes.",
+    "Text": "During inflammation, plasma and leukocytes leave the blood mainly through the loosest <b>endothelial junctions</b>, those of the {{c1::postcapillary venules}}",
+    "Extra": "Histamine from mast cells loosens them.<br>Their wall is only endothelium with pericytes.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2757,7 +3043,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ab9b399ffe0baef7",
+   "fields_hash": "c7ac375417324e24",
    "cards": [
     {
      "n": 1,
@@ -2796,7 +3082,7 @@
     "F27p7"
    ],
    "lacuna": "busquei \"vein thin media thick adventitia low pressure\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 60,
+   "order": 65,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2805,13 +3091,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-60",
+    "NEBLI::ordem::hi08-65",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Veins have no elastic laminae, a thin media and a thick <b>collagen-rich adventitia</b>, because the low {{c1::pressure}} inside needs no strong wall",
-    "Extra": "So the lumen is wide for a thin wall, and veins hold most of the blood.",
+    "Text": "<b>Veins</b>, because of their low pressure, have no {{c1::elastic laminae}} and only a thin media",
+    "Extra": "Their adventitia is the thickest tunic, rich in collagen, and the lumen is wide for a thin wall.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2831,13 +3117,84 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ccc4ab9997778f70",
+   "fields_hash": "b278c369dd099edc",
    "cards": [
     {
      "n": 1,
      "ord": 0,
      "flag": 3,
      "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "veia-grande",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "veia de grande calibre",
+   "evid": "Slide 15",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"large vein adventitia longitudinal smooth muscle\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: monitoria (questões 8 e 15), Junqueira e laminário",
+   "duplicacao_ok": "",
+   "itens": [
+    "F21p4",
+    "F39p233"
+   ],
+   "lacuna": "busquei \"large vein adventitia longitudinal smooth muscle\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 66,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-08-circulatorio",
+    "NEBLI::author::uc02-hi08-veia-grande",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi08-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi08-20261120a"
+   ],
+   "fields": {
+    "Text": "In large veins near the heart, the thick adventitia carries {{c1::longitudinal}} bundles of <b>smooth muscle</b>, while the media stays thin",
+    "Extra": "They help push blood back to the heart against gravity.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "efaa8c0592285c64",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
     }
    ],
    "source_fields_hash": null,
@@ -2859,7 +3216,7 @@
    "itens": [
     "L15"
    ],
-   "order": 61,
+   "order": 67,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2877,7 +3234,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-61",
+    "NEBLI::ordem::hi08-67",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi08-20261120a",
     "NEBLI::source::nid-1470850165637"
@@ -2933,7 +3290,7 @@
     "L15",
     "F18p10"
    ],
-   "order": 63,
+   "order": 69,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -2942,7 +3299,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-63",
+    "NEBLI::ordem::hi08-69",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -2990,7 +3347,7 @@
    "itens": [
     "L15"
    ],
-   "order": 64,
+   "order": 70,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -2999,7 +3356,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-64",
+    "NEBLI::ordem::hi08-70",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3047,7 +3404,7 @@
    "itens": [
     "L15"
    ],
-   "order": 65,
+   "order": 71,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -3056,7 +3413,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-65",
+    "NEBLI::ordem::hi08-71",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3105,7 +3462,7 @@
     "L15",
     "F15p1"
    ],
-   "order": 66,
+   "order": 72,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -3114,7 +3471,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-66",
+    "NEBLI::ordem::hi08-72",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3148,6 +3505,81 @@
    "hy": null
   },
   {
+   "key": "tunica-espessa",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "túnica mais espessa",
+   "evid": "Slide 16",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"thickest tunic artery media vein adventitia\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: resumo, monitoria (questões 2, 8 e 15), Junqueira e P4",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "F27p7",
+    "F21p2",
+    "F21p4",
+    "L16",
+    "F39p233"
+   ],
+   "lacuna": "busquei \"thickest tunic artery media vein adventitia\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 73,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-08-circulatorio",
+    "NEBLI::author::uc02-hi08-tunica-espessa",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi08-73",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi08-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Thickest tunic</b> of the wall:<br><br>Artery: the {{c1::media}}, smooth muscle that withstands high pressure<br>Vein: the {{c1::adventitia}}, collagen, since low pressure needs no strong muscle</div>",
+    "Extra": "That is the first thing to look at to tell artery from vein on a slide.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7434cf149ec2832f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "kh-vasa-veia",
    "kind": "kenhub",
    "src": 1792603707407,
@@ -3162,7 +3594,7 @@
    "itens": [
     "L16"
    ],
-   "order": 67,
+   "order": 74,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -3171,7 +3603,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-67",
+    "NEBLI::ordem::hi08-74",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3227,7 +3659,7 @@
     "F39p222"
    ],
    "lacuna": "busquei \"vasa vasorum more frequent in veins\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 68,
+   "order": 75,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3236,13 +3668,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-68",
+    "NEBLI::ordem::hi08-75",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
     "Text": "The vasa vasorum are more <b>numerous in veins</b> than in arteries, because venous blood in the lumen carries little {{c1::oxygen}} for the wall",
-    "Extra": "The rest of the artery × vein comparison: calibre, tunic thickness and the internal elastic lamina of arteries.",
+    "Extra": "Arterial blood in the lumen still feeds the inner wall of arteries, so their vasa vasorum reach less deep.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3262,7 +3694,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "bad44ed4d52f4a60",
+   "fields_hash": "d466e565e87147de",
    "cards": [
     {
      "n": 1,
@@ -3306,7 +3738,7 @@
     "F16p9"
    ],
    "lacuna": "busquei \"artery vein image thick wall round lumen\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 69,
+   "order": 76,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3315,13 +3747,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-69",
+    "NEBLI::ordem::hi08-76",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall around a wider lumen, so vessel 1 is the {{c1::artery}}",
-    "Extra": "Vessel 2 is the vein, whose adventitia is thicker than its media.",
+    "Text": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall for the size of its lumen, so vessel 1 is the {{c1::artery}}",
+    "Extra": "Vessel 2 is the vein, whose wall is much thinner than the artery's.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3341,7 +3773,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ce71821ef28f66f8",
+   "fields_hash": "15d60fbd873dc9ac",
    "cards": [
     {
      "n": 1,
@@ -3381,8 +3813,9 @@
     "F1p10",
     "F1p11"
    ],
+   "organizador": true,
    "lacuna": "busquei \"arteriole venule image\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 70,
+   "order": 77,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3391,12 +3824,12 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-70",
+    "NEBLI::ordem::hi08-77",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1, small with a thick ring of muscle around a narrow lumen, is an {{c1::arteriole}}, and vessel 2, with a thin wall around a wider lumen, a <b>venule</b>",
+    "Text": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> by number:<br><br>Vessel 1, a thick ring of muscle around a narrow lumen: {{c1::arteriole}}<br>Vessel 2, a thin wall around a wider lumen: {{c1::venule}}</div>",
     "Extra": "The arteriole wall is about as thick as its lumen is wide.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -3417,7 +3850,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6dc7f09185b363f6",
+   "fields_hash": "e17fc13524e9bf98",
    "cards": [
     {
      "n": 1,
@@ -3454,7 +3887,7 @@
     "F21p4"
    ],
    "lacuna": "busquei \"venous valve fold of intima\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 72,
+   "order": 79,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3463,7 +3896,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi08-72",
+    "NEBLI::ordem::hi08-79",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -3527,7 +3960,7 @@
     "F16p5"
    ],
    "lacuna": "busquei \"lymphatic capillary no occluding junctions blind basal lamina incomplete\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 80,
+   "order": 87,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3536,7 +3969,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi08-80",
+    "NEBLI::ordem::hi08-87",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -3597,7 +4030,7 @@
     "F39p235"
    ],
    "lacuna": "busquei \"anchoring filaments lymphatic capillary open\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 81,
+   "order": 88,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3606,13 +4039,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi08-81",
+    "NEBLI::ordem::hi08-88",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Thin-walled lymphatic capillaries stay open because anchoring <b>filaments</b> tie them to the surrounding {{c1::connective tissue}}",
-    "Extra": "When tissue fluid builds up, the pull widens them and more fluid enters.",
+    "Text": "When tissue fluid swells the connective tissue, {{c1::anchoring filaments}} pull the lymphatic capillary wall open and <b>widen the gaps</b> between its endothelial cells",
+    "Extra": "They join the endothelial membrane to collagen fibers, so they also keep the capillary from collapsing.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3632,7 +4065,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5f586373bfc08926",
+   "fields_hash": "eb0698b8651d06cc",
    "cards": [
     {
      "n": 1,
@@ -3662,7 +4095,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 21, Junqueira, resumo e P4",
-   "duplicacao_ok": "ganho: o card de varizes e o de válvula venosa cobram a veia; este diferencia o linfático da veia",
+   "duplicacao_ok": "ganho: o card vivo dos coletores cobra as válvulas; este cobra as túnicas indistintas",
    "itens": [
     "L21",
     "F39p235",
@@ -3671,7 +4104,7 @@
     "F16p5"
    ],
    "lacuna": "busquei \"lymphatic vessel valves no distinct tunics\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 82,
+   "order": 89,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3680,13 +4113,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi08-82",
+    "NEBLI::ordem::hi08-89",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Lymphatic vessels resemble veins, but with no clear separation between their <b>tunics</b> and many more {{c1::valves}}, which give them a beaded look",
-    "Extra": "P4 says their structure resembles that of venules, and the slide says veins: both are thin-walled.",
+    "Text": "<b>Lymphatic vessels</b> resemble veins, but their {{c1::tunics}} are not clearly separated and they have many more valves",
+    "Extra": "Only the larger vessels and the ducts have smooth muscle in the wall.<br>Between valves they look beaded.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3706,7 +4139,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "4b294b7b1c11469d",
+   "fields_hash": "bfeda48d1aa5e039",
    "cards": [
     {
      "n": 1,
@@ -3720,44 +4153,65 @@
    "hy": null
   },
   {
-   "key": "varizes",
-   "kind": "autoral",
+   "key": "ak1521503693800",
+   "kind": "text",
+   "src": 1521503693800,
+   "manter": true,
    "flags": {
     "1": 5
    },
    "bloco": "B5",
    "alvo": "varizes",
    "evid": "Slide 21",
-   "autoria": "central",
-   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (FirstAid Cardiovascular Anatomy *Blood_Vessels e OME Hemodynamics Arteries_and_Veins e Capillaries, por consulta direta às tags); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido no deck UC02 Anatomia 05 (janela C) e na aula 07. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"varicose veins incompetent valves\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "espelhos": [
-    1487463871778,
-    1487470255062,
-    1487469931164
-   ],
-   "motivo": "R-detalhe: lâmina 21",
-   "duplicacao_ok": "ganho: o outro card cobra que a válvula é dobra da íntima; este cobra o que acontece quando ela falha",
+   "motivo": "R-detalhe: lâmina 21 (varizes): válvulas incompetentes",
    "itens": [
     "L21"
    ],
-   "lacuna": "busquei \"varicose veins incompetent valves\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 85,
-   "origin": "Autoral",
+   "order": 92,
+   "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Cardiovascular::Cardio_Pathology",
+    "#AK_Other::AnKing_Image::!Subjects::Cardiology::Foot_Ulcers",
+    "#AK_Other::AnKing_Image::AhmedA::Foot_Ulcers",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::^EXPN::BGnonessentials",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Step1_v12::#AMBOSS::CKaqil",
+    "#AK_Step1_v12::#AMBOSS::oXa0_Q",
+    "#AK_Step1_v12::#AMBOSS::q5aCOO",
+    "#AK_Step1_v12::#Bootcamp::Cardiology::25_Peripheral_Venous_and_Arterial_Disease::01_Peripheral_Venous_Disease",
+    "#AK_Step1_v12::#FirstAid::11_Musculoskeletal_Skin_and_Connective_Tissue::01_Anatomy_and_Physiology::10_Lower_extremity_nerves::*Vasculature::Varicose_Veins",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#UWorld::COMLEX::23587",
+    "#AK_Step1_v12::#UWorld::COMLEX::23990",
+    "#AK_Step1_v12::#UWorld::Step::474",
+    "#AK_Step1_v12::#UWorld::Step::878",
+    "#AK_Step1_v12::^Systems::Cardio::BGadds",
+    "#AK_Step2_v12::#AMBOSS::q5aCOO",
+    "#AK_Step2_v12::#NBME::Form10",
+    "#AK_Step2_v12::#SketchyFM::01_Acute_Presentations::05_Musculoskeletal_Symptoms::02_Approach_To_Leg_Swelling",
+    "#AK_Step2_v12::#SketchySurgery::05_Vascular_Disorders::03_Peripheral::03_Lower_Extremity_Ulcers_Venous_Stasis,_Arterial_Ischemic,_&_Neuropathic",
+    "#PANCE::CARDIO::vascular_disease",
+    "#PANCE::EOR::EM",
+    "#PANCE::EOR::Family_med",
+    "#PANCE::EOR::IM",
+    "#PANCE::EOR::Surgery",
     "NEBLI::2026-uc02-histologia-08-circulatorio",
-    "NEBLI::author::uc02-hi08-varizes",
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::rosa",
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi08-85",
-    "NEBLI::origem::Autoral",
-    "NEBLI::run::uc02-hi08-20261120a"
+    "NEBLI::ordem::hi08-92",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-hi08-20261120a",
+    "NEBLI::source::nid-1521503693800"
    ],
    "fields": {
-    "Text": "Varicose veins are dilated veins whose {{c1::valves}} no longer close, so blood <b>pools</b> and flows backward",
-    "Extra": "Standing still for long periods favors them, since the muscle pump is idle.",
+    "Text": "<b>Varicose veins </b>are a result of <u>incompetent</u> {{c1::venous valves}}",
+    "Extra": "Due to chronically increased <b>intraluminal pressure</b> or loss of strength of the vessel wall, so blood flows back and pools<br>Standing still for long periods favors them, since the muscle pump is idle",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3777,7 +4231,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "b517cbba008cdf00",
+   "fields_hash": "b10a9013bd638f69",
    "cards": [
     {
      "n": 1,
@@ -3786,9 +4240,12 @@
      "cor": "rosa"
     }
    ],
-   "source_fields_hash": null,
-   "credito_removido": [],
-   "hy": null
+   "source_fields_hash": "dfe9c1afeaaa54b1",
+   "credito_removido": [
+    "Photo credit: Jmarchn, modified from Varicose veins.jpg of National Heart Lung and Blood Institute (NIH), CC BY-SA 3.0, via Wikimedia Commons",
+    "Image(s) licensed by DermNet and used with permission, CC-BY-NC-ND 3.0 NZ"
+   ],
+   "hy": "3"
   },
   {
    "key": "tres-vasos",
@@ -3817,7 +4274,7 @@
     "F16p4"
    ],
    "lacuna": "busquei \"arteriole venule lymphatic image\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 86,
+   "order": 93,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3826,13 +4283,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi08-86",
+    "NEBLI::ordem::hi08-93",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall and small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall and wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall and no blood cells: {{c1::lymphatic}} vessel</div>",
-    "Extra": "Lymphatics have a wide, irregular lumen with lymph instead of red cells.",
+    "Text": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall, small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall, wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall: {{c1::lymphatic}} vessel</div>",
+    "Extra": "A lymphatic has the thinnest wall and a wide, irregular lumen that holds lymph.<br>In this field the venule lumen is empty too, so judge the wall.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3852,7 +4309,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fd8da991e176efdc",
+   "fields_hash": "f602580084115257",
    "cards": [
     {
      "n": 1,
@@ -3880,7 +4337,7 @@
    "itens": [
     "F39p233"
    ],
-   "order": 89,
+   "order": 96,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -3889,7 +4346,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-89",
+    "NEBLI::ordem::hi08-96",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3937,7 +4394,7 @@
    "itens": [
     "F39p233"
    ],
-   "order": 90,
+   "order": 97,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -3946,7 +4403,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-90",
+    "NEBLI::ordem::hi08-97",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3960,13 +4417,13 @@
     "Nome PT": "Camada subendotelial do endocárdio",
     "Nome EN": "Subendotheliac layer of endocardium",
     "Imagem Frente": "<img src=\"khref-3674ec13f45b178ddbaf-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-3674ec13f45b178ddbaf-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Dense connective tissue with <b>elastic fibers</b> and smooth muscle cells</div>",
+    "Imagem Verso": "<img src=\"khref-3674ec13f45b178ddbaf-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Thin <b>loose connective tissue</b> with elastic fibers and some smooth muscle</div>",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:heart-2:subendothelial-layer:ciano-uc02-hi08",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "bb68f7a0f21fe51b",
+   "fields_hash": "4bafa20211fe364b",
    "cards": [
     {
      "n": 1,
@@ -3994,7 +4451,7 @@
    "itens": [
     "F39p233"
    ],
-   "order": 91,
+   "order": 98,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -4004,7 +4461,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-91",
+    "NEBLI::ordem::hi08-98",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -4018,13 +4475,13 @@
     "Nome PT": "Camada mioelástica do endocárdio",
     "Nome EN": "Myoelastic layer of endocardium",
     "Imagem Frente": "<img src=\"khref-163b777e43dc21eebd50-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-163b777e43dc21eebd50-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Smooth muscle and elastic fibers giving <b>tensile support</b> under endothelium</div>",
+    "Imagem Verso": "<img src=\"khref-163b777e43dc21eebd50-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Smooth muscle and elastic fibers under the endothelium; the course counts it as part of the <b>subendothelial layer</b>, so the endocardium has three layers</div>",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:heart-2:myoelastic-layer-of-endocardium:ciano-uc02-hi08",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "b5f0228e6c6998bb",
+   "fields_hash": "1272fe6a8ed79701",
    "cards": [
     {
      "n": 1,
@@ -4053,7 +4510,7 @@
     "F21p2",
     "F39p233"
    ],
-   "order": 92,
+   "order": 99,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -4062,7 +4519,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-92",
+    "NEBLI::ordem::hi08-99",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -4111,7 +4568,7 @@
     "F18p10",
     "F21p2"
    ],
-   "order": 93,
+   "order": 100,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -4120,7 +4577,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-93",
+    "NEBLI::ordem::hi08-100",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -4169,7 +4626,7 @@
     "F21p2",
     "F39p233"
    ],
-   "order": 94,
+   "order": 101,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
@@ -4178,7 +4635,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-94",
+    "NEBLI::ordem::hi08-101",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -4235,7 +4692,7 @@
     "F27p6"
    ],
    "lacuna": "busquei \"subendocardial layer Purkinje fibers\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 95,
+   "order": 102,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4244,13 +4701,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-95",
+    "NEBLI::ordem::hi08-102",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
     "Text": "The deepest layer of the endocardium, the <b>subendocardial</b> layer, carries veins, nerves and the {{c1::Purkinje}} fibers of the conduction system",
-    "Extra": "Above it lie the endothelium and a thin subendothelial layer with some smooth muscle.",
+    "Extra": "Its branches then enter the ventricular wall, so the impulse reaches the innermost muscle layers.<br>Above it lie the endothelium and a thin subendothelial layer.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4270,7 +4727,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "82de5e5daf6aae4f",
+   "fields_hash": "e5420dada04e7f45",
    "cards": [
     {
      "n": 1,
@@ -4306,7 +4763,7 @@
     "F39p234"
    ],
    "lacuna": "busquei \"Purkinje fibers image\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 96,
+   "order": 103,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4315,7 +4772,7 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-96",
+    "NEBLI::ordem::hi08-103",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
@@ -4377,7 +4834,7 @@
     "F39p233"
    ],
    "lacuna": "busquei \"cardiac skeleton electrical insulator\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 98,
+   "order": 105,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4386,13 +4843,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-98",
+    "NEBLI::ordem::hi08-105",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "Besides anchoring the valves and the muscle, the dense connective tissue of the <b>cardiac skeleton</b> electrically {{c1::insulates}} the atria from the ventricles",
-    "Extra": "So the impulse can only cross through the atrioventricular bundle.",
+    "Text": "Because the <b>cardiac skeleton</b> electrically insulates the atria from the ventricles, the impulse can only cross through the {{c1::bundle of His}}",
+    "Extra": "So the ventricles contract after the atria, and the skeleton also anchors the valves.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4412,7 +4869,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7c56da8622d01fe0",
+   "fields_hash": "c10b63c18b794bb5",
    "cards": [
     {
      "n": 1,
@@ -4448,7 +4905,7 @@
     "F21p2"
    ],
    "lacuna": "busquei \"heart valve dense connective core endothelium both sides\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 100,
+   "order": 108,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4457,13 +4914,13 @@
     "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-100",
+    "NEBLI::ordem::hi08-108",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
     "Text": "Heart valves are a core of dense connective tissue covered on both faces by {{c1::endothelium}}, with their bases attached to the <b>fibrous rings</b>",
-    "Extra": "The monitoring quiz marks mesothelium as the wrong answer.",
+    "Extra": "Valves are folds of the endocardium, so they are lined by endothelium, and they have no blood vessels.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4483,7 +4940,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6da42880cf3e18cd",
+   "fields_hash": "64a3eb059e72bde2",
    "cards": [
     {
      "n": 1,
@@ -4500,7 +4957,7 @@
    "key": "epicardio",
    "kind": "autoral",
    "flags": {
-    "1": 4
+    "1": 3
    },
    "bloco": "B6",
    "alvo": "epicárdio",
@@ -4512,30 +4969,33 @@
     1487470255062,
     1487469931164
    ],
-   "motivo": "A-aula: Junqueira, monitoria e Liao",
-   "duplicacao_ok": "",
+   "motivo": "V-pilar: Junqueira, monitoria e Liao",
+   "duplicacao_ok": "ganho: o organizador vivo da Anatomia 05 nomeia as camadas; este as reconhece na imagem da monitoria",
    "itens": [
     "F39p233",
     "F21p2",
-    "F19p188"
+    "F21p4",
+    "F19p188",
+    "F18p10"
    ],
+   "organizador": true,
    "lacuna": "busquei \"epicardium mesothelium visceral pericardium\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 101,
+   "order": 109,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
     "NEBLI::2026-uc02-histologia-08-circulatorio",
     "NEBLI::author::uc02-hi08-epicardio",
-    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::azul",
+    "NEBLI::cor::2026-uc02-histologia-08-circulatorio::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-101",
+    "NEBLI::ordem::hi08-109",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "The epicardium, the <b>visceral layer</b> of the pericardium, is a simple squamous {{c1::mesothelium}} on loose connective tissue where the heart's fat accumulates",
-    "Extra": "Between it and the parietal layer a little fluid lets the heart move.",
+    "Text": "<img src=\"hi08-epicardio.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Heart wall</b> by colored box:<br><br>Green, flat cells on the surface: {{c1::mesothelium}}<br>Red, connective tissue and fat under it: {{c1::epicardium}}<br>Yellow, cardiac muscle: {{c1::myocardium}}</div>",
+    "Extra": "The red box spans the connective tissue and fat of the epicardium, under the mesothelium.<br>The epicardium is the visceral layer of the pericardium.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4555,13 +5015,13 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e51f8b43bd83b558",
+   "fields_hash": "c8be6c5e9aa45268",
    "cards": [
     {
      "n": 1,
      "ord": 0,
-     "flag": 4,
-     "cor": "azul"
+     "flag": 3,
+     "cor": "verde"
     }
    ],
    "source_fields_hash": null,
@@ -4590,7 +5050,7 @@
     "F39p234"
    ],
    "lacuna": "busquei \"sinoatrial node pacemaker cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li o deck vivo UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 102,
+   "order": 110,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4600,12 +5060,12 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi08-102",
+    "NEBLI::ordem::hi08-110",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi08-20261120a"
    ],
    "fields": {
-    "Text": "The heartbeat starts in the {{c1::sinoatrial}} node, a mass of small spindle-shaped cardiac muscle cells with few <b>myofibrils</b>",
+    "Text": "Cells of the <b>sinoatrial node</b>, the pacemaker, are smaller than atrial muscle cells, {{c1::spindle-shaped}} and poor in myofibrils",
     "Extra": "From there the impulse reaches the atrioventricular node, the bundle of His and the Purkinje fibers.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -4626,7 +5086,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "0009f4ba4ae5c7c7",
+   "fields_hash": "61ef7891b93abf9e",
    "cards": [
     {
      "n": 1,
@@ -4840,8 +5300,8 @@
    "source_nid": "1792603707418",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 39,
-   "ordem_tag": "NEBLI::ordem::hi08-39",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::hi08-41",
    "bloco": "B2",
    "alvo": "arteríola",
    "evid": "Slide 9",
@@ -4856,8 +5316,8 @@
    "source_nid": "",
    "motivo": "A-aula: metarteríola entre arteríola e capilar (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 40,
-   "ordem_tag": "NEBLI::ordem::hi08-40",
+   "order": 42,
+   "ordem_tag": "NEBLI::ordem::hi08-42",
    "bloco": "B2",
    "alvo": "metarteríola",
    "evid": "Slide 10",
@@ -4873,8 +5333,8 @@
    "source_nid": "",
    "motivo": "A-aula: esfíncteres pré-capilares (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 41,
-   "ordem_tag": "NEBLI::ordem::hi08-41",
+   "order": 43,
+   "ordem_tag": "NEBLI::ordem::hi08-43",
    "bloco": "B2",
    "alvo": "esfíncter pré-capilar",
    "evid": "Slide 10",
@@ -4889,8 +5349,8 @@
    "source_nid": "",
    "motivo": "A-aula: anastomose, glomérulo e sistema porta (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 42,
-   "ordem_tag": "NEBLI::ordem::hi08-42",
+   "order": 44,
+   "ordem_tag": "NEBLI::ordem::hi08-44",
    "bloco": "B2",
    "alvo": "comunicações arteriovenosas",
    "evid": "Slide 10",
@@ -4906,8 +5366,8 @@
    "source_nid": "1470839388021",
    "motivo": "A-aula: local de troca (AnKing via Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 47,
-   "ordem_tag": "NEBLI::ordem::hi08-47",
+   "order": 49,
+   "ordem_tag": "NEBLI::ordem::hi08-49",
    "bloco": "B3",
    "alvo": "capilar troca",
    "evid": "Slide 11",
@@ -4921,8 +5381,8 @@
    "source_nid": "1792603707260",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 51,
-   "ordem_tag": "NEBLI::ordem::hi08-51",
+   "order": 53,
+   "ordem_tag": "NEBLI::ordem::hi08-53",
    "bloco": "B3",
    "alvo": "capilar",
    "evid": "Slide 11",
@@ -4936,8 +5396,8 @@
    "source_nid": "",
    "motivo": "V-pilar: contínuo, fenestrado e sinusoide (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 52,
-   "ordem_tag": "NEBLI::ordem::hi08-52",
+   "order": 56,
+   "ordem_tag": "NEBLI::ordem::hi08-56",
    "bloco": "B3",
    "alvo": "três tipos de capilar",
    "evid": "Slide 12",
@@ -4956,8 +5416,8 @@
    "source_nid": "1792603707386",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 57,
-   "ordem_tag": "NEBLI::ordem::hi08-57",
+   "order": 61,
+   "ordem_tag": "NEBLI::ordem::hi08-61",
    "bloco": "B3",
    "alvo": "capilar sinusoide",
    "evid": "Slide 14",
@@ -4971,8 +5431,8 @@
    "source_nid": "",
    "motivo": "A-aula: vênulas, veias médias e grandes (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 58,
-   "ordem_tag": "NEBLI::ordem::hi08-58",
+   "order": 62,
+   "ordem_tag": "NEBLI::ordem::hi08-62",
    "bloco": "B4",
    "alvo": "tipos de veia",
    "evid": "Slide 15",
@@ -4983,12 +5443,28 @@
     "F19p187"
    ]
   },
+  "1791780354380": {
+   "source_nid": "1487640326189",
+   "motivo": "A-aula: extravasamento de leucócitos nas vênulas pós-capilares (AnKing via UC03); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 63,
+   "ordem_tag": "NEBLI::ordem::hi08-63",
+   "bloco": "B4",
+   "alvo": "local da diapedese",
+   "evid": "Slide 15",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L15",
+    "F21p2"
+   ]
+  },
   "1794831496468": {
    "source_nid": "",
    "motivo": "A-aula: 64% do sangue nas veias (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 62,
-   "ordem_tag": "NEBLI::ordem::hi08-62",
+   "order": 68,
+   "ordem_tag": "NEBLI::ordem::hi08-68",
    "bloco": "B4",
    "alvo": "veias guardam o sangue",
    "evid": "Slide 15",
@@ -5002,8 +5478,8 @@
    "source_nid": "1792603707416",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 71,
-   "ordem_tag": "NEBLI::ordem::hi08-71",
+   "order": 78,
+   "ordem_tag": "NEBLI::ordem::hi08-78",
    "bloco": "B4",
    "alvo": "vênula",
    "evid": "Slide 18",
@@ -5018,8 +5494,8 @@
    "source_nid": "1792603707399",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 73,
-   "ordem_tag": "NEBLI::ordem::hi08-73",
+   "order": 80,
+   "ordem_tag": "NEBLI::ordem::hi08-80",
    "bloco": "B4",
    "alvo": "válvula da veia",
    "evid": "Slide 18",
@@ -5033,8 +5509,8 @@
    "source_nid": "",
    "motivo": "A-aula: músculos comprimem as veias e as válvulas impedem o refluxo (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 74,
-   "ordem_tag": "NEBLI::ordem::hi08-74",
+   "order": 81,
+   "ordem_tag": "NEBLI::ordem::hi08-81",
    "bloco": "B4",
    "alvo": "bomba muscular",
    "evid": "Slide 19",
@@ -5048,8 +5524,8 @@
    "source_nid": "",
    "motivo": "A-aula: drena o líquido intersticial (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 75,
-   "ordem_tag": "NEBLI::ordem::hi08-75",
+   "order": 82,
+   "ordem_tag": "NEBLI::ordem::hi08-82",
    "bloco": "B5",
    "alvo": "funções do sistema linfático",
    "evid": "Slide 19",
@@ -5064,8 +5540,8 @@
    "source_nid": "",
    "motivo": "A-aula: SNC, medula óssea e outros (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 76,
-   "ordem_tag": "NEBLI::ordem::hi08-76",
+   "order": 83,
+   "ordem_tag": "NEBLI::ordem::hi08-83",
    "bloco": "B5",
    "alvo": "onde não há linfáticos",
    "evid": "Slide 19",
@@ -5080,8 +5556,8 @@
    "source_nid": "",
    "motivo": "V-pilar: capilar, vaso, linfonodo, tronco e ducto (Anatomia 05; P4); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 77,
-   "ordem_tag": "NEBLI::ordem::hi08-77",
+   "order": 84,
+   "ordem_tag": "NEBLI::ordem::hi08-84",
    "bloco": "B5",
    "alvo": "sequência linfática",
    "evid": "Slide 20",
@@ -5096,8 +5572,8 @@
    "source_nid": "",
    "motivo": "A-aula: desemboca no ângulo venoso esquerdo (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 78,
-   "ordem_tag": "NEBLI::ordem::hi08-78",
+   "order": 85,
+   "ordem_tag": "NEBLI::ordem::hi08-85",
    "bloco": "B5",
    "alvo": "ducto torácico",
    "evid": "Slide 20",
@@ -5112,8 +5588,8 @@
    "source_nid": "1471466870844",
    "motivo": "A-aula: o excesso filtrado volta pela linfa (UC01); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 79,
-   "ordem_tag": "NEBLI::ordem::hi08-79",
+   "order": 86,
+   "ordem_tag": "NEBLI::ordem::hi08-86",
    "bloco": "B5",
    "alvo": "linfa devolve o filtrado",
    "evid": "Slide 20",
@@ -5127,8 +5603,8 @@
    "source_nid": "",
    "motivo": "A-aula: válvulas numerosas (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 83,
-   "ordem_tag": "NEBLI::ordem::hi08-83",
+   "order": 90,
+   "ordem_tag": "NEBLI::ordem::hi08-90",
    "bloco": "B5",
    "alvo": "válvulas dos coletores",
    "evid": "Slide 21",
@@ -5142,8 +5618,8 @@
    "source_nid": "1792624062515",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 84,
-   "ordem_tag": "NEBLI::ordem::hi08-84",
+   "order": 91,
+   "ordem_tag": "NEBLI::ordem::hi08-91",
    "bloco": "B5",
    "alvo": "vaso linfático",
    "evid": "Slide 21",
@@ -5160,8 +5636,8 @@
    "source_nid": "",
    "motivo": "V-pilar: endocárdio, miocárdio e epicárdio (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 87,
-   "ordem_tag": "NEBLI::ordem::hi08-87",
+   "order": 94,
+   "ordem_tag": "NEBLI::ordem::hi08-94",
    "bloco": "B6",
    "alvo": "camadas do coração",
    "evid": "Slide 23",
@@ -5179,8 +5655,8 @@
    "source_nid": "1792603707420",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 88,
-   "ordem_tag": "NEBLI::ordem::hi08-88",
+   "order": 95,
+   "ordem_tag": "NEBLI::ordem::hi08-95",
    "bloco": "B6",
    "alvo": "endocárdio",
    "evid": "Slide 23",
@@ -5195,8 +5671,8 @@
    "source_nid": "1792603707204",
    "motivo": "A-aula: IO das fibras de Purkinje (aula 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 97,
-   "ordem_tag": "NEBLI::ordem::hi08-97",
+   "order": 104,
+   "ordem_tag": "NEBLI::ordem::hi08-104",
    "bloco": "B6",
    "alvo": "Purkinje no Kenhub",
    "evid": "Slide 23",
@@ -5206,12 +5682,27 @@
     "F39p234"
    ]
   },
+  "1794849549552": {
+   "source_nid": "",
+   "motivo": "A-aula: camada externa resistente do pericárdio (Anatomia 05; monitoria questão 4); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 106,
+   "ordem_tag": "NEBLI::ordem::hi08-106",
+   "bloco": "B6",
+   "alvo": "pericárdio fibroso",
+   "evid": "Slide 23",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F21p2"
+   ]
+  },
   "1794831631896": {
    "source_nid": "",
    "motivo": "A-aula: conjuntivo denso que fixa as valvas (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 99,
-   "ordem_tag": "NEBLI::ordem::hi08-99",
+   "order": 107,
+   "ordem_tag": "NEBLI::ordem::hi08-107",
    "bloco": "B6",
    "alvo": "esqueleto fibroso fixa as valvas",
    "evid": "Slide 23",
@@ -5295,7 +5786,8 @@
   "hi08-arteria-veia.png": "img/hi08-arteria-veia.png",
   "hi08-arteriola-venula.png": "img/hi08-arteriola-venula.png",
   "hi08-fenestrado.png": "img/hi08-fenestrado.png",
-  "hi08-pericito.png": "img/hi08-pericito.png"
+  "hi08-pericito.png": "img/hi08-pericito.png",
+  "hi08-epicardio.png": "img/hi08-epicardio.png"
  },
  "clones": {
   "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
@@ -5304,25 +5796,25 @@
  },
  "busca_externos": "busca/ext.txt",
  "totais": {
-  "notas": 66,
-  "cards": 66,
-  "verdes": 34,
-  "azuis": 23,
-  "rosas": 9,
+  "notas": 72,
+  "cards": 72,
+  "verdes": 36,
+  "azuis": 26,
+  "rosas": 10,
   "origens_notas": {
-   "AnKing": 8,
-   "Autoral": 40,
+   "AnKing": 9,
+   "Autoral": 45,
    "Kenhub": 18
   },
   "origens_cards": {
-   "AnKing": 8,
-   "Autoral": 40,
+   "AnKing": 9,
+   "Autoral": 45,
    "Kenhub": 18
   },
-  "compartilhados_associados": 35,
-  "creditos_removidos": 2
+  "compartilhados_associados": 37,
+  "creditos_removidos": 3
  },
- "selection_hash": "53b674e6f1ce4c61",
+ "selection_hash": "5b1c70498b37b4a6",
  "anking_compartilhados": [
   {
    "key": "sh-1794831491120",
@@ -5358,6 +5850,33 @@
    "fields": {
     "Text": "<div>Which <u>type</u> of blood vessel is the site of <b>exchange</b> of nutrients, water, and gases?</div><br><div>{{c1::Capillaries}}</div>",
     "Extra": "<img src=\"aa1ef3af0e9839e00c9c5d10317bb95e.jpg\" width=\"762\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791780354380",
+   "src": 1487640326189,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Where does <b>leukocyte</b> <b>extravasation</b> predominantly occur? </div><br><div>{{c1::Postcapillary venules}} </div>",
+    "Extra": "<img src=\"2345445fb87e2792412cc9ab9675cb4b.webp\" width=\"613\"><br><br>- Adhesion molecules are induced mainly in these vessels",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",

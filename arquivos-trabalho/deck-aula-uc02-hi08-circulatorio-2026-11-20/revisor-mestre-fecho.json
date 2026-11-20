@@ -1,0 +1,14 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "53b674e6f1ce4c61",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus-5-5 (subagente Revisor Mestre F01)",
+  "estado": "concluido",
+  "motivo": "Julguei as 66 notas novas de revisor-mestre-entrada.json (40 autorais, 8 AnKing e 18 IO Kenhub, cujas imagens não vieram no pacote) com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos e entre cards do deck, e calibrei com os 17 exemplos de feedback de Davi. Para a cobertura, li antes de abrir lista.json: fontes/slides.txt (lâminas 1–45, integral), o simulado cardiovascular com o gabarito p. 13–14, a monitoria Circulatório (A) p. 1–6 inteira (questões e gabarito) e a página montada visual/mon.png, fontes/material/F27.txt p. 1–8, fontes/material/laminario.txt p. 10–11 e o Junqueira cap. 11, pdf 219–236, em leitura direta. Depois conferi lista.json (88 itens), plan.json (entries, compartilhados, anking_compartilhados, excluidos, fora_do_recorte) e o texto de 18 das 35 cópias associadas em arquivos-trabalho/deck-aula-uc02-an05-circulatorio-linfatico-1-2026-11-16/formatacao-final-entrada.json, mais as 3 AnKing associadas pelo plan.json. Abri as 10 figuras de img/ e as lâminas 33–34 e 43–44 (visual/lamina-17.png e lamina-22.png). A prioridade dos acervos foi conferida em busca/anking.txt e busca/varredura-anking.json. Não li REVISAO-AUTORAIS.md nem revisao.json.",
+  "achados": 26,
+  "decisoes": {
+    "aceito": 25,
+    "ajustado": 1
+  },
+  "feedback": {}
+}

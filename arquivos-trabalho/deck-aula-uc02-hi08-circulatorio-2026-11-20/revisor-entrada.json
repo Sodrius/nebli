@@ -100,7 +100,7 @@
  {
   "key": "lei-fenestras",
   "origem": "Autoral",
-  "frente_html": "The internal elastic lamina, the outermost part of the intima, has <b>openings</b>, the {{c1::fenestrae}}, through which nutrients diffuse to cells deeper in the wall",
+  "frente_html": "The internal elastic lamina, the outermost part of the intima, has openings, the <b>fenestrae</b>, that let {{c1::nutrients diffuse}} to the cells deeper in the wall",
   "verso_html": "In sections it looks wavy because the artery contracts at death.",
   "lint": [],
   "figuras": [],
@@ -113,7 +113,7 @@
     "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
     "davi": "cloze mt grande, ruim de lembrar",
     "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
     "veredito": "aprovado",
@@ -132,7 +132,7 @@
     "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
     "davi": "card estranho não ensina algo",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
@@ -142,15 +142,15 @@
     "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
     "davi": "faltou falar que era sobre embrio",
     "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
-    "semelhanca": 0.69
+    "semelhanca": 0.68
    }
   ]
  },
  {
   "key": "adventicia-colageno",
   "origem": "Autoral",
-  "frente_html": "The adventitia is mostly type I collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the {{c1::organ}} the vessel crosses",
-  "verso_html": "It anchors the vessel and carries its nerves and vasa vasorum.",
+  "frente_html": "The adventitia is mostly {{c1::type I}} collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the organ the vessel crosses",
+  "verso_html": "The basal lamina has type IV collagen and the media reticular fibers, type III.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -160,7 +160,7 @@
     "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.68
+    "semelhanca": 0.69
    },
    {
     "veredito": "reprovado",
@@ -170,7 +170,7 @@
     "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
     "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
     "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
-    "semelhanca": 0.67
+    "semelhanca": 0.69
    },
    {
     "veredito": "aprovado",
@@ -181,20 +181,22 @@
     "semelhanca": 0.67
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.66
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.67
    }
   ]
  },
  {
   "key": "endotelio-juncoes",
   "origem": "Autoral",
-  "frente_html": "Endothelial cells, polygonal and aligned with the <b>blood flow</b>, are sealed to their neighbors by {{c1::occluding}} junctions, whose tightness varies with the vessel",
-  "verso_html": "That is why each vessel type lets a different amount of fluid and protein through.",
+  "frente_html": "Endothelial cells, polygonal and aligned with the blood flow, are <b>sealed</b> to their neighbors by {{c1::occluding}} junctions, whose permeability varies with the vessel",
+  "verso_html": "Occluding junctions are also called tight junctions.<br>That is why each vessel type lets a different amount of fluid and protein through.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -216,7 +218,7 @@
     "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
     "davi": "cloze mt grande, ruim de lembrar",
     "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.73
+    "semelhanca": 0.74
    },
    {
     "veredito": "aprovado",
@@ -224,7 +226,7 @@
     "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.73
+    "semelhanca": 0.74
    },
    {
     "veredito": "aprovado",
@@ -232,7 +234,7 @@
     "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.73
    }
   ]
  },
@@ -283,12 +285,9 @@
  {
   "key": "endotelio-eca",
   "origem": "Autoral",
-  "frente_html": "Besides lining vessels, endothelial cells <b>convert</b> angiotensin I into {{c1::angiotensin II}} and release vasoactive factors such as nitric oxide and endothelins",
-  "verso_html": "They also inactivate bradykinin and serotonin and split lipoproteins with surface lipases.",
-  "lint": [
-   "sigla sem nome por extenso no card: II",
-   "raiz da resposta aparece na frente: \"angiotensin\""
-  ],
+  "frente_html": "Endothelial cells set the vessel's tone by releasing the <b>vasoconstrictor</b> endothelin and the vasodilator gas {{c1::nitric oxide}}",
+  "verso_html": "They also convert angiotensin I into angiotensin II and inactivate bradykinin and serotonin.<br>They make vascular endothelial growth factor (VEGF), which drives new vessel growth.",
+  "lint": [],
   "figuras": [],
   "vizinhos": [
    {
@@ -300,30 +299,28 @@
     "semelhanca": 0.74
    },
    {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
     "veredito": "reprovado",
     "padroes": [
      "nao-ensina"
     ],
     "card": "Pepsinogen is secreted in response to {{c1:: vagal stimulation }} and {{c2:: local H + }}",
     "davi": "esse comentário do tab com 1, 2 3 e 4 não gostei dá para achar formas melhores de explicar com storytelling",
-    "depois": null,
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "What is the primary role of fibroblast growth factor (FGF-2)? {{c1::Angiogenesis}}",
-    "davi": "Comando: comando:escrita",
-    "depois": "FGF-2 stimulates endothelial-cell proliferation and migration during {{c1::angiogenesis}}.",
-    "semelhanca": 0.71
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
-    "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.7
    }
@@ -425,7 +422,7 @@
   "key": "vasa-imagem",
   "origem": "Autoral",
   "frente_html": "<img src=\"hi08-vasa.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The arrow points to small vessels in the <b>adventitia</b> of a large vessel, which supply its wall, the {{c1::vasa vasorum}}",
-  "verso_html": "They branch in the adventitia and the outer media.",
+  "verso_html": "The wall is too thick to be fed from the lumen, so these small vessels branch in the adventitia and the outer media.",
   "lint": [],
   "figuras": [
    {
@@ -475,7 +472,7 @@
  {
   "key": "elastica-funcao",
   "origem": "Autoral",
-  "frente_html": "During systole the elastic laminae of large arteries <b>stretch</b>, and in diastole they recoil and keep the pressure up, so blood flow becomes more {{c1::uniform}}",
+  "frente_html": "The elastic laminae of large arteries <b>stretch</b> in systole and recoil in diastole, keeping the pressure up, so blood flow becomes more {{c1::uniform}}",
   "verso_html": "That is why pressure varies less and less with distance from the heart.",
   "lint": [],
   "figuras": [],
@@ -488,7 +485,7 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.74
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -498,7 +495,7 @@
     "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
     "davi": "há a resposta por oposição aqui",
     "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -516,15 +513,15 @@
     "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.69
    }
   ]
  },
  {
   "key": "elastica-laminas",
   "origem": "Autoral",
-  "frente_html": "The <b>tunica media</b> of the aorta is a stack of fenestrated elastic laminae, about 40 at birth and {{c1::70}} in the adult, with smooth muscle between them",
-  "verso_html": "The elastin gives large arteries their yellowish color.",
+  "frente_html": "The <b>tunica media</b> of the {{c1::aorta}} is a stack of fenestrated elastic laminae, with smooth muscle cells between them",
+  "verso_html": "About 40 at birth and 70 in the adult by Junqueira, 30 to 60 by the course summary, and their elastin makes the vessel yellowish.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -536,7 +533,23 @@
     "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
     "davi": "Comando: comando:escrita",
     "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
-    "semelhanca": 0.71
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
    },
    {
     "veredito": "reprovado",
@@ -546,36 +559,16 @@
     "card": "A vértebra T11–T12 corresponde aos segmentos lombares; L1 , aos {{c2::sacrais}}; L2 , ao {{c2::coccígeo}}",
     "davi": "Comando: comando:escrita,imagem",
     "depois": "Regra topográfica aproximada — fim da medula Vértebras T11–T12 : segmentos lombares Vértebra L1 : segmentos {{c2::sacrais}} Vértebra L2 : segmento {{c2::coccígeo}}",
-    "semelhanca": 0.7
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.69
+    "semelhanca": 0.72
    }
   ]
  },
  {
   "key": "elastica-imagem",
   "origem": "Autoral",
-  "frente_html": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with dark, wavy concentric laminae, stained for elastin, so it is an {{c1::elastic}} <b>artery</b>",
-  "verso_html": "Examples are the aorta and the common carotid.",
-  "lint": [
-   "raiz da resposta aparece na frente: \"elastic\""
-  ],
+  "frente_html": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with <b>dark, wavy concentric laminae</b>, so the artery type is {{c1::elastic}}",
+  "verso_html": "The stain is for elastin, and examples are the aorta and the common carotid.",
+  "lint": [],
   "figuras": [
    {
     "arquivo": "hi08-elastica.png",
@@ -584,6 +577,14 @@
   ],
   "vizinhos": [
    {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
     "veredito": "reprovado",
     "padroes": [
      "lacuna-ruim"
@@ -591,42 +592,141 @@
     "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
     "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
     "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}",
-    "semelhanca": 0.64
+    "semelhanca": 0.65
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
     "semelhanca": 0.64
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.63
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.63
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.64
    }
   ]
  },
  {
   "key": "muscular-media",
   "origem": "Autoral",
-  "frente_html": "Muscular arteries have a prominent wavy internal elastic lamina and a media made almost only of <b>smooth muscle</b>, so they {{c1::control}} the flow to each organ",
-  "verso_html": "Examples are the radial, tibial, axillary and splenic arteries.",
+  "frente_html": "Muscular arteries <b>control the flow</b> to each organ by contracting or relaxing a media with up to 40 layers of {{c1::smooth muscle}}",
+  "verso_html": "Examples are the radial, tibial, axillary and splenic arteries.<br>Elastic arteries, in contrast, have a media full of elastic laminae.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "muscular-lee",
+  "origem": "Autoral",
+  "frente_html": "In the <b>larger muscular arteries</b>, the border between the media and the adventitia is marked by the {{c1::external elastic lamina}}",
+  "verso_html": "Arterioles have neither the external lamina nor, the smallest ones, the internal one.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
+    "davi": "Comando: comando:escrita",
+    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "muscular-imagem",
+  "origem": "Autoral",
+  "frente_html": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This artery has a media of <b>smooth muscle</b> and a thick, wavy internal elastic lamina just under the endothelium, so it is a {{c1::muscular}} artery",
+  "verso_html": "The lamina looks wavy because the artery contracts at death.",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi08-muscular.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
    {
     "veredito": "aprovado",
     "padroes": [],
@@ -641,87 +741,8 @@
     "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.74
+    "semelhanca": 0.7
    },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.74
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.73
-   }
-  ]
- },
- {
-  "key": "muscular-lee",
-  "origem": "Autoral",
-  "frente_html": "Only the larger muscular arteries have a <b>second elastic lamina</b>, the external one, at the border between the media and the {{c1::adventitia}}",
-  "verso_html": "Arterioles have neither the external lamina nor, the smallest ones, the internal one.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.68
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
-    "davi": "Comando: comando:escrita",
-    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
-    "semelhanca": 0.67
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.67
-   }
-  ]
- },
- {
-  "key": "muscular-imagem",
-  "origem": "Autoral",
-  "frente_html": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This round vessel has a thick ring of <b>smooth muscle</b> and a wavy bright line just under the endothelium, so it is a {{c1::muscular}} artery",
-  "verso_html": "The wavy line is the internal elastic lamina.",
-  "lint": [],
-  "figuras": [
-   {
-    "arquivo": "hi08-muscular.png",
-    "notas_do_plano_com_esta_figura": 1
-   }
-  ],
-  "vizinhos": [
    {
     "veredito": "reprovado",
     "padroes": [
@@ -730,30 +751,6 @@
     "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
     "davi": "há a resposta por oposição aqui",
     "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
     "semelhanca": 0.7
    }
   ]
@@ -807,8 +804,8 @@
  {
   "key": "arteriola",
   "origem": "Autoral",
-  "frente_html": "An arteriole, under 0.5 mm, has a wall about as thick as its {{c1::lumen}} is wide, with only a few layers of smooth muscle and almost no <b>adventitia</b>",
-  "verso_html": "Its muscle tone sets how much blood reaches each capillary bed.",
+  "frente_html": "An arteriole has a few layers of smooth muscle that set flow into each capillary bed, so its <b>wall</b> is about as thick as its {{c1::lumen}} is wide",
+  "verso_html": "It is under 0.5 mm and has almost no adventitia.<br>Its muscle tone sets resistance, so arterioles cause the biggest drop in pressure.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -820,17 +817,15 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.74
    },
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.71
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
@@ -840,15 +835,15 @@
     "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
     "davi": "há a resposta por oposição aqui",
     "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
-    "semelhanca": 0.7
+    "semelhanca": 0.72
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.72
    }
   ]
  },
@@ -901,13 +896,67 @@
   ]
  },
  {
-  "key": "porta",
+  "key": "pequena-arteria",
   "origem": "Autoral",
-  "frente_html": "When blood crosses two capillary beds in series with a <b>vein</b> between them, as in the liver and the pituitary, the arrangement is a {{c1::venous}} portal system",
-  "verso_html": "With an arteriole between the beds, as in the renal glomerulus, it is arterial.",
+  "frente_html": "A <b>small artery</b> differs from an arteriole by a better developed {{c1::tunica media}} and a wider lumen",
+  "verso_html": "Below about 0.5 mm the vessel becomes an arteriole, with only a few muscle layers.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "seio-carotideo",
+  "origem": "Autoral",
+  "frente_html": "A dilation of the internal carotid with a thinner media and many nerve endings, which senses <b>blood pressure</b>, is the {{c1::carotid sinus}}",
+  "verso_html": "Its signals reach the brain, which adjusts vessel tone to keep pressure normal.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"carotid\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.72
+   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -916,33 +965,71 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.75
+    "semelhanca": 0.7
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.74
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Via eferente visceral: corpo celular Neurônio pré-ganglionar : {{c1::SNC}} Neurônio pós-ganglionar : {{c1::gânglio autônomo}}",
+    "davi": "Comando: comando:escrita",
+    "depois": "Via eferente visceral — corpos celulares Antes do gânglio : neurônio no {{c1::SNC}} Depois da sinapse ganglionar : neurônio no {{c1::gânglio autônomo}}",
+    "semelhanca": 0.68
    },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "resposta-visivel"
+    ],
+    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
+    "davi": "há a resposta por oposição aqui",
+    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "porta",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Portal systems</b>, two capillary beds in series:<br><br>With a vein between the beds: {{c1::liver}} and pituitary<br>With an arteriole between the beds: {{c1::renal glomerulus}}</div>",
+  "verso_html": "So the blood is processed twice before going back to the heart.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
    {
     "veredito": "aprovado",
     "padroes": [],
     "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Trajeto da bile</b>: Ductos hepáticos direito e esquerdo Ducto {{c1::hepático comum}} + ducto {{c1::cístico}} Ducto colédoco {{c1::Ampola}} hepatopancreática Papila duodenal maior",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "lacuna-ruim"
+     "escrita"
     ],
-    "card": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
-    "davi": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
-    "depois": "The projection of the <b>terminal ileum</b> into the cecum, closing the ileal orifice with two lips, is the {{c1::<b>ileal papilla</b>}}",
-    "semelhanca": 0.69
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "O <b>ducto </b>{{c2::colédoco}} resulta da união do ducto {{c1::<u>cístico</u>}} com o ducto {{c1::<u>hepático comum</u>}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
    }
   ]
  },
@@ -1100,8 +1187,8 @@
  {
   "key": "capilar-troca",
   "origem": "Autoral",
-  "frente_html": "Blood moves slowest in the capillaries, so their <b>slow flow</b> and a wall of a single endothelial layer make them the site of {{c1::exchange}} with the tissues",
-  "verso_html": "Their combined diameter is about 800 times that of the aorta.",
+  "frente_html": "Slow flow and a wall of one <b>endothelial layer</b> favor exchange in capillaries, and the flow is slow because their combined diameter is about {{c1::800}} times the aorta's",
+  "verso_html": "Mean velocity falls from about 320 mm/s in the aorta to about 0.3 mm/s in capillaries.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1113,23 +1200,15 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.81
+    "semelhanca": 0.76
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.73
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.72
+    "semelhanca": 0.7
    },
    {
     "veredito": "reprovado",
@@ -1139,7 +1218,15 @@
     "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
     "davi": "cloze mt grande, ruim de lembrar",
     "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.71
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
    }
   ]
  },
@@ -1249,9 +1336,108 @@
   ]
  },
  {
+  "key": "tres-tunicas-excecao",
+  "origem": "Autoral",
+  "frente_html": "Only {{c1::capillaries}} and the venules that follow them lack the three tunics, since their wall is just endothelium on its <b>basal lamina</b>",
+  "verso_html": "All other vessels have intima, media and adventitia in different proportions.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.66
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.66
+   }
+  ]
+ },
+ {
+  "key": "capilar-bhe",
+  "origem": "Autoral",
+  "frente_html": "In the nervous system, continuous capillaries sealed by occluding junctions and with very few <b>vesicles</b> form the {{c1::blood-brain}} barrier",
+  "verso_html": "That is why many drugs and toxins do not reach the brain.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "precisao"
+    ],
+    "card": "Mucus is secreted into the GI tract via {{c1:: Brunner }} glands in the duodenum",
+    "davi": "card dá a impressão de que é só assim o que é errado há outras formas de secretar muco",
+    "depois": "In the duodenum, <u>submucosal</u> {{c1::<b>Brunner</b>}} glands secrete alkaline mucus that neutralizes gastric acid",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
   "key": "continuo",
   "origem": "Autoral",
-  "frente_html": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by <b>pinocytic vesicles</b> or between cells joined by {{c1::occluding}} junctions",
+  "frente_html": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by {{c1::pinocytic vesicles}} or between cells joined by <b>occluding junctions</b>",
   "verso_html": "Their basal lamina is continuous too.",
   "lint": [],
   "figuras": [],
@@ -1272,15 +1458,7 @@
     "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.73
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.73
+    "semelhanca": 0.74
    },
    {
     "veredito": "reprovado",
@@ -1290,6 +1468,16 @@
     "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
     "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
     "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
     "semelhanca": 0.73
    }
   ]
@@ -1446,8 +1634,8 @@
  {
   "key": "venula-pos",
   "origem": "Autoral",
-  "frente_html": "Postcapillary venules have the loosest <b>endothelial junctions</b> of the vascular system, so plasma and leukocytes leave the blood there during {{c1::inflammation}}",
-  "verso_html": "Their wall is only endothelium with pericytes.",
+  "frente_html": "During inflammation, plasma and leukocytes leave the blood mainly through the loosest <b>endothelial junctions</b>, those of the {{c1::postcapillary venules}}",
+  "verso_html": "Histamine from mast cells loosens them.<br>Their wall is only endothelium with pericytes.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1459,7 +1647,7 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.78
+    "semelhanca": 0.76
    },
    {
     "veredito": "aprovado",
@@ -1475,13 +1663,15 @@
     "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.75
+    "semelhanca": 0.74
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
-    "davi": "elogiado por Davi (Modelo)",
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
     "depois": null,
     "semelhanca": 0.74
    }
@@ -1490,8 +1680,8 @@
  {
   "key": "veia-parede",
   "origem": "Autoral",
-  "frente_html": "Veins have no elastic laminae, a thin media and a thick <b>collagen-rich adventitia</b>, because the low {{c1::pressure}} inside needs no strong wall",
-  "verso_html": "So the lumen is wide for a thin wall, and veins hold most of the blood.",
+  "frente_html": "<b>Veins</b>, because of their low pressure, have no {{c1::elastic laminae}} and only a thin media",
+  "verso_html": "Their adventitia is the thickest tunic, rich in collagen, and the lumen is wide for a thin wall.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1503,23 +1693,17 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.64
+    "semelhanca": 0.71
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.64
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "Neither {{c1::<b>caseous necrosis</b>}}<b> nor </b>{{c2::<b>giant cells</b>}} are required to diagnose a granuloma",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.63
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
+    "davi": "card ruim",
+    "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
+    "semelhanca": 0.69
    },
    {
     "veredito": "aprovado",
@@ -1527,7 +1711,65 @@
     "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.63
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "veia-grande",
+  "origem": "Autoral",
+  "frente_html": "In large veins near the heart, the thick adventitia carries {{c1::longitudinal}} bundles of <b>smooth muscle</b>, while the media stays thin",
+  "verso_html": "They help push blood back to the heart against gravity.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
+    "davi": "card ruim",
+    "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.67
    }
   ]
  },
@@ -1580,10 +1822,56 @@
   ]
  },
  {
+  "key": "tunica-espessa",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Thickest tunic</b> of the wall:<br><br>Artery: the {{c1::media}}, smooth muscle that withstands high pressure<br>Vein: the {{c1::adventitia}}, collagen, since low pressure needs no strong muscle</div>",
+  "verso_html": "That is the first thing to look at to tell artery from vein on a slide.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
   "key": "vasa-veias",
   "origem": "Autoral",
   "frente_html": "The vasa vasorum are more <b>numerous in veins</b> than in arteries, because venous blood in the lumen carries little {{c1::oxygen}} for the wall",
-  "verso_html": "The rest of the artery × vein comparison: calibre, tunic thickness and the internal elastic lamina of arteries.",
+  "verso_html": "Arterial blood in the lumen still feeds the inner wall of arteries, so their vasa vasorum reach less deep.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1628,8 +1916,8 @@
  {
   "key": "arteria-veia",
   "origem": "Autoral",
-  "frente_html": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall around a wider lumen, so vessel 1 is the {{c1::artery}}",
-  "verso_html": "Vessel 2 is the vein, whose adventitia is thicker than its media.",
+  "frente_html": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall for the size of its lumen, so vessel 1 is the {{c1::artery}}",
+  "verso_html": "Vessel 2 is the vein, whose wall is much thinner than the artery's.",
   "lint": [],
   "figuras": [
    {
@@ -1644,7 +1932,7 @@
     "card": "The <b>inferior pancreaticoduodenal</b> artery is the first branch of the {{c1::<b>superior mesenteric</b>}} artery",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.73
+    "semelhanca": 0.72
    },
    {
     "veredito": "reprovado",
@@ -1664,7 +1952,7 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    },
    {
     "veredito": "aprovado",
@@ -1672,14 +1960,14 @@
     "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.71
+    "semelhanca": 0.7
    }
   ]
  },
  {
   "key": "arteriola-venula",
   "origem": "Autoral",
-  "frente_html": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1, small with a thick ring of muscle around a narrow lumen, is an {{c1::arteriole}}, and vessel 2, with a thin wall around a wider lumen, a <b>venule</b>",
+  "frente_html": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> by number:<br><br>Vessel 1, a thick ring of muscle around a narrow lumen: {{c1::arteriole}}<br>Vessel 2, a thin wall around a wider lumen: {{c1::venule}}</div>",
   "verso_html": "The arteriole wall is about as thick as its lumen is wide.",
   "lint": [],
   "figuras": [
@@ -1697,7 +1985,7 @@
     "card": "{{c1::Villi}} are small finger-like projections of tissue which {{c2:: increase the surface area of the intestine ::function as what?}}.",
     "davi": "cloze mt grande: poderia ser só inscrease intestinal surface",
     "depois": "{{c1::<b>Villi</b>}} are small finger-like projections that increase the intestinal {{c2::<b>surface area</b>}}",
-    "semelhanca": 0.67
+    "semelhanca": 0.66
    },
    {
     "veredito": "aprovado",
@@ -1705,7 +1993,7 @@
     "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.67
+    "semelhanca": 0.65
    },
    {
     "veredito": "reprovado",
@@ -1715,15 +2003,17 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.65
+    "semelhanca": 0.64
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.65
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
+    "davi": "card ruim",
+    "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
+    "semelhanca": 0.63
    }
   ]
  },
@@ -1823,8 +2113,52 @@
  {
   "key": "linfatico-ancoragem",
   "origem": "Autoral",
-  "frente_html": "Thin-walled lymphatic capillaries stay open because anchoring <b>filaments</b> tie them to the surrounding {{c1::connective tissue}}",
-  "verso_html": "When tissue fluid builds up, the pull widens them and more fluid enters.",
+  "frente_html": "When tissue fluid swells the connective tissue, {{c1::anchoring filaments}} pull the lymphatic capillary wall open and <b>widen the gaps</b> between its endothelial cells",
+  "verso_html": "They join the endothelial membrane to collagen fibers, so they also keep the capillary from collapsing.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "linfatico-vaso",
+  "origem": "Autoral",
+  "frente_html": "<b>Lymphatic vessels</b> resemble veins, but their {{c1::tunics}} are not clearly separated and they have many more valves",
+  "verso_html": "Only the larger vessels and the ducts have smooth muscle in the wall.<br>Between valves they look beaded.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -1839,16 +2173,6 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "lacuna-ruim"
-    ],
-    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
-    "davi": "cloze mt grande, ruim de lembrar",
-    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.74
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
      "escrita"
     ],
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
@@ -1859,41 +2183,12 @@
    {
     "veredito": "reprovado",
     "padroes": [
-     "escrita",
      "nao-ensina"
     ],
-    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
-    "davi": "card estranho não ensina algo",
-    "depois": null,
-    "semelhanca": 0.73
-   }
-  ]
- },
- {
-  "key": "linfatico-vaso",
-  "origem": "Autoral",
-  "frente_html": "Lymphatic vessels resemble veins, but with no clear separation between their <b>tunics</b> and many more {{c1::valves}}, which give them a beaded look",
-  "verso_html": "P4 says their structure resembles that of venules, and the slide says veins: both are thin-walled.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.7
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
-    "davi": "card estranho",
-    "depois": null,
-    "semelhanca": 0.68
+    "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
+    "davi": "card ruim",
+    "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
+    "semelhanca": 0.72
    },
    {
     "veredito": "reprovado",
@@ -1903,8 +2198,18 @@
     "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
     "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
     "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}",
-    "semelhanca": 0.67
-   },
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1521503693800",
+  "origem": "AnKing",
+  "frente_html": "<b>Varicose veins </b>are a result of <u>incompetent</u> {{c1::venous valves}}",
+  "verso_html": "Due to chronically increased <b>intraluminal pressure</b> or loss of strength of the vessel wall, so blood flows back and pools<br>Standing still for long periods favors them, since the muscle pump is idle",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
    {
     "veredito": "reprovado",
     "padroes": [
@@ -1913,18 +2218,8 @@
     "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
     "davi": "card ruim",
     "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
-    "semelhanca": 0.65
-   }
-  ]
- },
- {
-  "key": "varizes",
-  "origem": "Autoral",
-  "frente_html": "Varicose veins are dilated veins whose {{c1::valves}} no longer close, so blood <b>pools</b> and flows backward",
-  "verso_html": "Standing still for long periods favors them, since the muscle pump is idle.",
-  "lint": [],
-  "figuras": [],
-  "vizinhos": [
+    "semelhanca": 0.73
+   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -1933,16 +2228,6 @@
     "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
     "davi": "card estranho",
     "depois": null,
-    "semelhanca": 0.74
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "nao-ensina"
-    ],
-    "card": "Das veias paraumbilicais , o sangue pode alcançar a cava superior pela veia {{c1::epigástrica superior}} ou a cava inferior pela {{c2::epigástrica inferior}}.",
-    "davi": "card ruim",
-    "depois": "Na <b>hipertensão portal</b>, as veias {{c1::paraumbilicais}} comunicam-se com as {{c1::epigástricas superficiais}}, produzindo <b>veias dilatadas ao redor do umbigo</b>, a cabeça de medusa.",
     "semelhanca": 0.7
    },
    {
@@ -1951,26 +2236,26 @@
     "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.69
    },
    {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.69
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
+    "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
+    "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}",
+    "semelhanca": 0.68
    }
   ]
  },
  {
   "key": "tres-vasos",
   "origem": "Autoral",
-  "frente_html": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall and small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall and wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall and no blood cells: {{c1::lymphatic}} vessel</div>",
-  "verso_html": "Lymphatics have a wide, irregular lumen with lymph instead of red cells.",
-  "lint": [
-   "frente com 33 palavras"
-  ],
+  "frente_html": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall, small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall, wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall: {{c1::lymphatic}} vessel</div>",
+  "verso_html": "A lymphatic has the thinnest wall and a wide, irregular lumen that holds lymph.<br>In this field the venule lumen is empty too, so judge the wall.",
+  "lint": [],
   "figuras": [
    {
     "arquivo": "hi08-tres-vasos.png",
@@ -1979,22 +2264,12 @@
   ],
   "vizinhos": [
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "contexto-sigla"
-    ],
-    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
-    "davi": "faltou falar que era sobre embrio",
-    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
-    "semelhanca": 0.71
-   },
-   {
     "veredito": "aprovado",
     "padroes": [],
     "card": "The three branches of the <b>inferior mesenteric artery</b> are the left colic, the {{c1::<b>sigmoid</b>}} and the superior rectal arteries",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.7
+    "semelhanca": 0.71
    },
    {
     "veredito": "aprovado",
@@ -2005,12 +2280,22 @@
     "semelhanca": 0.7
    },
    {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.7
+   },
+   {
     "veredito": "aprovado",
     "padroes": [],
     "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.7
    }
   ]
  },
@@ -2018,7 +2303,7 @@
   "key": "subendocardica-purkinje",
   "origem": "Autoral",
   "frente_html": "The deepest layer of the endocardium, the <b>subendocardial</b> layer, carries veins, nerves and the {{c1::Purkinje}} fibers of the conduction system",
-  "verso_html": "Above it lie the endothelium and a thin subendothelial layer with some smooth muscle.",
+  "verso_html": "Its branches then enter the ventricular wall, so the impulse reaches the innermost muscle layers.<br>Above it lie the endothelium and a thin subendothelial layer.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -2120,8 +2405,8 @@
  {
   "key": "esqueleto-isolante",
   "origem": "Autoral",
-  "frente_html": "Besides anchoring the valves and the muscle, the dense connective tissue of the <b>cardiac skeleton</b> electrically {{c1::insulates}} the atria from the ventricles",
-  "verso_html": "So the impulse can only cross through the atrioventricular bundle.",
+  "frente_html": "Because the <b>cardiac skeleton</b> electrically insulates the atria from the ventricles, the impulse can only cross through the {{c1::bundle of His}}",
+  "verso_html": "So the ventricles contract after the atria, and the skeleton also anchors the valves.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -2133,17 +2418,27 @@
     "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
     "davi": "Comando: comando:escrita",
     "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.76
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
     "padroes": [
      "lacuna-ruim"
     ],
-    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
-    "davi": "cloze mt grande, ruim de lembrar",
-    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
-    "semelhanca": 0.71
+    "card": "The midgut herniates into the umbilical cord because the abdomen is too small for the fast-growing loop and the {{c1:: liver }}",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "During <b>midgut development</b>, the intestine and liver outgrow the abdominal cavity, causing {{c1::physiological herniation}}.",
+    "semelhanca": 0.68
    },
    {
     "veredito": "reprovado",
@@ -2153,17 +2448,7 @@
     "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
     "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
     "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
-    "semelhanca": 0.71
-   },
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "Entre as vértebras C2 e T10 , o segmento medular é {{c1::+ 2}} com relação à vértebra",
-    "davi": "Comando: comando:escrita",
-    "depois": "Na regra aproximada entre C2 e T10 , somam-se {{c1::2}} ao número vertebral para estimar o segmento medular.",
-    "semelhanca": 0.71
+    "semelhanca": 0.67
    }
   ]
  },
@@ -2171,7 +2456,7 @@
   "key": "valva-endotelio",
   "origem": "Autoral",
   "frente_html": "Heart valves are a core of dense connective tissue covered on both faces by {{c1::endothelium}}, with their bases attached to the <b>fibrous rings</b>",
-  "verso_html": "The monitoring quiz marks mesothelium as the wrong answer.",
+  "verso_html": "Valves are folds of the endocardium, so they are lined by endothelium, and they have no blood vessels.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
@@ -2219,21 +2504,16 @@
  {
   "key": "epicardio",
   "origem": "Autoral",
-  "frente_html": "The epicardium, the <b>visceral layer</b> of the pericardium, is a simple squamous {{c1::mesothelium}} on loose connective tissue where the heart's fat accumulates",
-  "verso_html": "Between it and the parietal layer a little fluid lets the heart move.",
+  "frente_html": "<img src=\"hi08-epicardio.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Heart wall</b> by colored box:<br><br>Green, flat cells on the surface: {{c1::mesothelium}}<br>Red, connective tissue and fat under it: {{c1::epicardium}}<br>Yellow, cardiac muscle: {{c1::myocardium}}</div>",
+  "verso_html": "The red box spans the connective tissue and fat of the epicardium, under the mesothelium.<br>The epicardium is the visceral layer of the pericardium.",
   "lint": [],
-  "figuras": [],
-  "vizinhos": [
+  "figuras": [
    {
-    "veredito": "reprovado",
-    "padroes": [
-     "lacuna-ruim"
-    ],
-    "card": "This is a magnified image of {{c1::antral/pyloric stomach}}",
-    "davi": "cloze com mt info, tem que ser específico pra decorar melhor",
-    "depois": "This is a <b>magnified image</b> of {{c1::pylorus}}",
-    "semelhanca": 0.71
-   },
+    "arquivo": "hi08-epicardio.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
    {
     "veredito": "reprovado",
     "padroes": [
@@ -2242,55 +2522,46 @@
     "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
     "davi": "faltou falar que era sobre embrio",
     "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
-    "semelhanca": 0.7
+    "semelhanca": 0.74
    },
    {
     "veredito": "aprovado",
     "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "card": "<b>Gastric stem cells</b> sit in the gland {{c1::isthmus::region}}: - daughters moving <b>up</b> become {{c1::surface mucous}} cells - daughters moving <b>down</b> become {{c1::mucous neck}}, parietal, chief and {{c1::enteroendocrine}} cells",
     "davi": "elogiado por Davi (Modelo)",
     "depois": null,
-    "semelhanca": 0.69
+    "semelhanca": 0.68
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "escrita",
-     "nao-ensina"
+     "lacuna-ruim"
     ],
-    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
-    "davi": "card estranho não ensina algo",
-    "depois": null,
-    "semelhanca": 0.69
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.67
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.66
    }
   ]
  },
  {
   "key": "nodo-sinoatrial",
   "origem": "Autoral",
-  "frente_html": "The heartbeat starts in the {{c1::sinoatrial}} node, a mass of small spindle-shaped cardiac muscle cells with few <b>myofibrils</b>",
+  "frente_html": "Cells of the <b>sinoatrial node</b>, the pacemaker, are smaller than atrial muscle cells, {{c1::spindle-shaped}} and poor in myofibrils",
   "verso_html": "From there the impulse reaches the atrioventricular node, the bundle of His and the Purkinje fibers.",
   "lint": [],
   "figuras": [],
   "vizinhos": [
-   {
-    "veredito": "reprovado",
-    "padroes": [
-     "escrita"
-    ],
-    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
-    "davi": "Comando: comando:escrita",
-    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
-    "semelhanca": 0.72
-   },
-   {
-    "veredito": "aprovado",
-    "padroes": [],
-    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
-    "davi": "elogiado por Davi (Modelo)",
-    "depois": null,
-    "semelhanca": 0.72
-   },
    {
     "veredito": "reprovado",
     "padroes": [
@@ -2299,16 +2570,36 @@
     "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
     "davi": "tipo de card ruim, com ponto e vírgula",
     "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
-    "semelhanca": 0.72
+    "semelhanca": 0.73
    },
    {
     "veredito": "reprovado",
     "padroes": [
-     "resposta-visivel"
+     "escrita"
     ],
-    "card": "During peristalsis, the circular muscle on the oral side of the bolus {{c1::contracts}} while the segment just aboral to it relaxes",
-    "davi": "há a resposta por oposição aqui",
-    "depois": "During <b>peristalsis</b>, circular muscle immediately <u>behind the bolus</u> {{c1::<b>contracts</b>}}.",
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "O quarto ventrículo tem o {{c1::tronco encefálico}} como parede anterior e o {{c1::cerebelo}} como parede posterior",
+    "davi": "Comando: comando:escrita",
+    "depois": "O quarto ventrículo fica entre o {{c1::tronco encefálico}}, anteriormente, e o {{c1::cerebelo}}, posteriormente.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
     "semelhanca": 0.7
    }
   ]

@@ -1,6 +1,6 @@
 {
   "versao": "F01-piloto-2",
-  "hash_revisado": "53b674e6f1ce4c61",
+  "hash_revisado": "13e49bc155b94970",
   "fontes_disponiveis": [
     "fontes.json",
     "lista.json",
@@ -129,7 +129,7 @@
       "id": "lei-fenestras",
       "origem": "Autoral",
       "campos": {
-        "Text": "The internal elastic lamina, the outermost part of the intima, has <b>openings</b>, the {{c1::fenestrae}}, through which nutrients diffuse to cells deeper in the wall",
+        "Text": "The internal elastic lamina, the outermost part of the intima, has openings, the <b>fenestrae</b>, that let {{c1::nutrients diffuse}} to the cells deeper in the wall",
         "Extra": "In sections it looks wavy because the artery contracts at death.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -152,8 +152,8 @@
       "id": "adventicia-colageno",
       "origem": "Autoral",
       "campos": {
-        "Text": "The adventitia is mostly type I collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the {{c1::organ}} the vessel crosses",
-        "Extra": "It anchors the vessel and carries its nerves and vasa vasorum.",
+        "Text": "The adventitia is mostly {{c1::type I}} collagen with elastic fibers, and it blends into the <b>connective tissue</b> of the organ the vessel crosses",
+        "Extra": "The basal lamina has type IV collagen and the media reticular fibers, type III.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -175,8 +175,8 @@
       "id": "endotelio-juncoes",
       "origem": "Autoral",
       "campos": {
-        "Text": "Endothelial cells, polygonal and aligned with the <b>blood flow</b>, are sealed to their neighbors by {{c1::occluding}} junctions, whose tightness varies with the vessel",
-        "Extra": "That is why each vessel type lets a different amount of fluid and protein through.",
+        "Text": "Endothelial cells, polygonal and aligned with the blood flow, are <b>sealed</b> to their neighbors by {{c1::occluding}} junctions, whose permeability varies with the vessel",
+        "Extra": "Occluding junctions are also called tight junctions.<br>That is why each vessel type lets a different amount of fluid and protein through.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -221,8 +221,8 @@
       "id": "endotelio-eca",
       "origem": "Autoral",
       "campos": {
-        "Text": "Besides lining vessels, endothelial cells <b>convert</b> angiotensin I into {{c1::angiotensin II}} and release vasoactive factors such as nitric oxide and endothelins",
-        "Extra": "They also inactivate bradykinin and serotonin and split lipoproteins with surface lipases.",
+        "Text": "Endothelial cells set the vessel's tone by releasing the <b>vasoconstrictor</b> endothelin and the vasodilator gas {{c1::nitric oxide}}",
+        "Extra": "They also convert angiotensin I into angiotensin II and inactivate bradykinin and serotonin.<br>They make vascular endothelial growth factor (VEGF), which drives new vessel growth.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -303,7 +303,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<img src=\"hi08-vasa.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The arrow points to small vessels in the <b>adventitia</b> of a large vessel, which supply its wall, the {{c1::vasa vasorum}}",
-        "Extra": "They branch in the adventitia and the outer media.",
+        "Extra": "The wall is too thick to be fed from the lumen, so these small vessels branch in the adventitia and the outer media.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -325,7 +325,7 @@
       "id": "elastica-funcao",
       "origem": "Autoral",
       "campos": {
-        "Text": "During systole the elastic laminae of large arteries <b>stretch</b>, and in diastole they recoil and keep the pressure up, so blood flow becomes more {{c1::uniform}}",
+        "Text": "The elastic laminae of large arteries <b>stretch</b> in systole and recoil in diastole, keeping the pressure up, so blood flow becomes more {{c1::uniform}}",
         "Extra": "That is why pressure varies less and less with distance from the heart.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -348,8 +348,8 @@
       "id": "elastica-laminas",
       "origem": "Autoral",
       "campos": {
-        "Text": "The <b>tunica media</b> of the aorta is a stack of fenestrated elastic laminae, about 40 at birth and {{c1::70}} in the adult, with smooth muscle between them",
-        "Extra": "The elastin gives large arteries their yellowish color.",
+        "Text": "The <b>tunica media</b> of the {{c1::aorta}} is a stack of fenestrated elastic laminae, with smooth muscle cells between them",
+        "Extra": "About 40 at birth and 70 in the adult by Junqueira, 30 to 60 by the course summary, and their elastin makes the vessel yellowish.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -371,8 +371,8 @@
       "id": "elastica-imagem",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with dark, wavy concentric laminae, stained for elastin, so it is an {{c1::elastic}} <b>artery</b>",
-        "Extra": "Examples are the aorta and the common carotid.",
+        "Text": "<img src=\"hi08-elastica.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This vessel's media is filled with <b>dark, wavy concentric laminae</b>, so the artery type is {{c1::elastic}}",
+        "Extra": "The stain is for elastin, and examples are the aorta and the common carotid.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -394,8 +394,8 @@
       "id": "muscular-media",
       "origem": "Autoral",
       "campos": {
-        "Text": "Muscular arteries have a prominent wavy internal elastic lamina and a media made almost only of <b>smooth muscle</b>, so they {{c1::control}} the flow to each organ",
-        "Extra": "Examples are the radial, tibial, axillary and splenic arteries.",
+        "Text": "Muscular arteries <b>control the flow</b> to each organ by contracting or relaxing a media with up to 40 layers of {{c1::smooth muscle}}",
+        "Extra": "Examples are the radial, tibial, axillary and splenic arteries.<br>Elastic arteries, in contrast, have a media full of elastic laminae.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -417,7 +417,7 @@
       "id": "muscular-lee",
       "origem": "Autoral",
       "campos": {
-        "Text": "Only the larger muscular arteries have a <b>second elastic lamina</b>, the external one, at the border between the media and the {{c1::adventitia}}",
+        "Text": "In the <b>larger muscular arteries</b>, the border between the media and the adventitia is marked by the {{c1::external elastic lamina}}",
         "Extra": "Arterioles have neither the external lamina nor, the smallest ones, the internal one.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -440,8 +440,8 @@
       "id": "muscular-imagem",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This round vessel has a thick ring of <b>smooth muscle</b> and a wavy bright line just under the endothelium, so it is a {{c1::muscular}} artery",
-        "Extra": "The wavy line is the internal elastic lamina.",
+        "Text": "<img src=\"hi08-muscular.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This artery has a media of <b>smooth muscle</b> and a thick, wavy internal elastic lamina just under the endothelium, so it is a {{c1::muscular}} artery",
+        "Extra": "The lamina looks wavy because the artery contracts at death.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -486,8 +486,8 @@
       "id": "arteriola",
       "origem": "Autoral",
       "campos": {
-        "Text": "An arteriole, under 0.5 mm, has a wall about as thick as its {{c1::lumen}} is wide, with only a few layers of smooth muscle and almost no <b>adventitia</b>",
-        "Extra": "Its muscle tone sets how much blood reaches each capillary bed.",
+        "Text": "An arteriole has a few layers of smooth muscle that set flow into each capillary bed, so its <b>wall</b> is about as thick as its {{c1::lumen}} is wide",
+        "Extra": "It is under 0.5 mm and has almost no adventitia.<br>Its muscle tone sets resistance, so arterioles cause the biggest drop in pressure.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -529,11 +529,57 @@
       }
     },
     {
+      "id": "pequena-arteria",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A <b>small artery</b> differs from an arteriole by a better developed {{c1::tunica media}} and a wider lumen",
+        "Extra": "Below about 0.5 mm the vessel becomes an arteriole, with only a few muscle layers.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "seio-carotideo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A dilation of the internal carotid with a thinner media and many nerve endings, which senses <b>blood pressure</b>, is the {{c1::carotid sinus}}",
+        "Extra": "Its signals reach the brain, which adjusts vessel tone to keep pressure normal.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
       "id": "porta",
       "origem": "Autoral",
       "campos": {
-        "Text": "When blood crosses two capillary beds in series with a <b>vein</b> between them, as in the liver and the pituitary, the arrangement is a {{c1::venous}} portal system",
-        "Extra": "With an arteriole between the beds, as in the renal glomerulus, it is arterial.",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Portal systems</b>, two capillary beds in series:<br><br>With a vein between the beds: {{c1::liver}} and pituitary<br>With an arteriole between the beds: {{c1::renal glomerulus}}</div>",
+        "Extra": "So the blood is processed twice before going back to the heart.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -624,8 +670,8 @@
       "id": "capilar-troca",
       "origem": "Autoral",
       "campos": {
-        "Text": "Blood moves slowest in the capillaries, so their <b>slow flow</b> and a wall of a single endothelial layer make them the site of {{c1::exchange}} with the tissues",
-        "Extra": "Their combined diameter is about 800 times that of the aorta.",
+        "Text": "Slow flow and a wall of one <b>endothelial layer</b> favor exchange in capillaries, and the flow is slow because their combined diameter is about {{c1::800}} times the aorta's",
+        "Extra": "Mean velocity falls from about 320 mm/s in the aorta to about 0.3 mm/s in capillaries.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -690,10 +736,56 @@
       }
     },
     {
+      "id": "tres-tunicas-excecao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Only {{c1::capillaries}} and the venules that follow them lack the three tunics, since their wall is just endothelium on its <b>basal lamina</b>",
+        "Extra": "All other vessels have intima, media and adventitia in different proportions.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "capilar-bhe",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In the nervous system, continuous capillaries sealed by occluding junctions and with very few <b>vesicles</b> form the {{c1::blood-brain}} barrier",
+        "Extra": "That is why many drugs and toxins do not reach the brain.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
       "id": "continuo",
       "origem": "Autoral",
       "campos": {
-        "Text": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by <b>pinocytic vesicles</b> or between cells joined by {{c1::occluding}} junctions",
+        "Text": "Continuous capillaries, in muscle, connective and nervous tissue, have no pores, so molecules cross by {{c1::pinocytic vesicles}} or between cells joined by <b>occluding junctions</b>",
         "Extra": "Their basal lamina is continuous too.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -785,8 +877,8 @@
       "id": "venula-pos",
       "origem": "Autoral",
       "campos": {
-        "Text": "Postcapillary venules have the loosest <b>endothelial junctions</b> of the vascular system, so plasma and leukocytes leave the blood there during {{c1::inflammation}}",
-        "Extra": "Their wall is only endothelium with pericytes.",
+        "Text": "During inflammation, plasma and leukocytes leave the blood mainly through the loosest <b>endothelial junctions</b>, those of the {{c1::postcapillary venules}}",
+        "Extra": "Histamine from mast cells loosens them.<br>Their wall is only endothelium with pericytes.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -808,8 +900,31 @@
       "id": "veia-parede",
       "origem": "Autoral",
       "campos": {
-        "Text": "Veins have no elastic laminae, a thin media and a thick <b>collagen-rich adventitia</b>, because the low {{c1::pressure}} inside needs no strong wall",
-        "Extra": "So the lumen is wide for a thin wall, and veins hold most of the blood.",
+        "Text": "<b>Veins</b>, because of their low pressure, have no {{c1::elastic laminae}} and only a thin media",
+        "Extra": "Their adventitia is the thickest tunic, rich in collagen, and the lumen is wide for a thin wall.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "veia-grande",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In large veins near the heart, the thick adventitia carries {{c1::longitudinal}} bundles of <b>smooth muscle</b>, while the media stays thin",
+        "Extra": "They help push blood back to the heart against gravity.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -899,6 +1014,29 @@
       }
     },
     {
+      "id": "tunica-espessa",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Thickest tunic</b> of the wall:<br><br>Artery: the {{c1::media}}, smooth muscle that withstands high pressure<br>Vein: the {{c1::adventitia}}, collagen, since low pressure needs no strong muscle</div>",
+        "Extra": "That is the first thing to look at to tell artery from vein on a slide.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
       "id": "kh-vasa-veia",
       "origem": "Kenhub",
       "campos": {
@@ -915,7 +1053,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "The vasa vasorum are more <b>numerous in veins</b> than in arteries, because venous blood in the lumen carries little {{c1::oxygen}} for the wall",
-        "Extra": "The rest of the artery × vein comparison: calibre, tunic thickness and the internal elastic lamina of arteries.",
+        "Extra": "Arterial blood in the lumen still feeds the inner wall of arteries, so their vasa vasorum reach less deep.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -937,8 +1075,8 @@
       "id": "arteria-veia",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall around a wider lumen, so vessel 1 is the {{c1::artery}}",
-        "Extra": "Vessel 2 is the vein, whose adventitia is thicker than its media.",
+        "Text": "<img src=\"hi08-arteria-veia.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1 has the <b>thicker muscular wall</b> and a round lumen, and vessel 2 a thinner wall for the size of its lumen, so vessel 1 is the {{c1::artery}}",
+        "Extra": "Vessel 2 is the vein, whose wall is much thinner than the artery's.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -960,7 +1098,7 @@
       "id": "arteriola-venula",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Vessel 1, small with a thick ring of muscle around a narrow lumen, is an {{c1::arteriole}}, and vessel 2, with a thin wall around a wider lumen, a <b>venule</b>",
+        "Text": "<img src=\"hi08-arteriola-venula.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> by number:<br><br>Vessel 1, a thick ring of muscle around a narrow lumen: {{c1::arteriole}}<br>Vessel 2, a thin wall around a wider lumen: {{c1::venule}}</div>",
         "Extra": "The arteriole wall is about as thick as its lumen is wide.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -1029,8 +1167,8 @@
       "id": "linfatico-ancoragem",
       "origem": "Autoral",
       "campos": {
-        "Text": "Thin-walled lymphatic capillaries stay open because anchoring <b>filaments</b> tie them to the surrounding {{c1::connective tissue}}",
-        "Extra": "When tissue fluid builds up, the pull widens them and more fluid enters.",
+        "Text": "When tissue fluid swells the connective tissue, {{c1::anchoring filaments}} pull the lymphatic capillary wall open and <b>widen the gaps</b> between its endothelial cells",
+        "Extra": "They join the endothelial membrane to collagen fibers, so they also keep the capillary from collapsing.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1052,8 +1190,8 @@
       "id": "linfatico-vaso",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymphatic vessels resemble veins, but with no clear separation between their <b>tunics</b> and many more {{c1::valves}}, which give them a beaded look",
-        "Extra": "P4 says their structure resembles that of venules, and the slide says veins: both are thin-walled.",
+        "Text": "<b>Lymphatic vessels</b> resemble veins, but their {{c1::tunics}} are not clearly separated and they have many more valves",
+        "Extra": "Only the larger vessels and the ducts have smooth muscle in the wall.<br>Between valves they look beaded.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1072,11 +1210,11 @@
       }
     },
     {
-      "id": "varizes",
-      "origem": "Autoral",
+      "id": "ak1521503693800",
+      "origem": "AnKing",
       "campos": {
-        "Text": "Varicose veins are dilated veins whose {{c1::valves}} no longer close, so blood <b>pools</b> and flows backward",
-        "Extra": "Standing still for long periods favors them, since the muscle pump is idle.",
+        "Text": "<b>Varicose veins </b>are a result of <u>incompetent</u> {{c1::venous valves}}",
+        "Extra": "Due to chronically increased <b>intraluminal pressure</b> or loss of strength of the vessel wall, so blood flows back and pools<br>Standing still for long periods favors them, since the muscle pump is idle",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1098,8 +1236,8 @@
       "id": "tres-vasos",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall and small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall and wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall and no blood cells: {{c1::lymphatic}} vessel</div>",
-        "Extra": "Lymphatics have a wide, irregular lumen with lymph instead of red cells.",
+        "Text": "<img src=\"hi08-tres-vasos.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Small vessels</b> in loose connective tissue:<br><br>Blue arrow, thick wall, small round lumen: {{c1::arteriole}}<br>Red arrow, thin wall, wide lumen: {{c1::venule}}<br>Green arrow, thinnest wall: {{c1::lymphatic}} vessel</div>",
+        "Extra": "A lymphatic has the thinnest wall and a wide, irregular lumen that holds lymph.<br>In this field the venule lumen is empty too, so judge the wall.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1136,7 +1274,7 @@
         "Nome PT": "Camada subendotelial do endocárdio",
         "Nome EN": "Subendotheliac layer of endocardium",
         "Imagem Frente": "<img src=\"khref-3674ec13f45b178ddbaf-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-3674ec13f45b178ddbaf-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Dense connective tissue with <b>elastic fibers</b> and smooth muscle cells</div>",
+        "Imagem Verso": "<img src=\"khref-3674ec13f45b178ddbaf-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Thin <b>loose connective tissue</b> with elastic fibers and some smooth muscle</div>",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:heart-2:subendothelial-layer:ciano-uc02-hi08"
       }
@@ -1148,7 +1286,7 @@
         "Nome PT": "Camada mioelástica do endocárdio",
         "Nome EN": "Myoelastic layer of endocardium",
         "Imagem Frente": "<img src=\"khref-163b777e43dc21eebd50-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-163b777e43dc21eebd50-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Smooth muscle and elastic fibers giving <b>tensile support</b> under endothelium</div>",
+        "Imagem Verso": "<img src=\"khref-163b777e43dc21eebd50-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Smooth muscle and elastic fibers under the endothelium; the course counts it as part of the <b>subendothelial layer</b>, so the endocardium has three layers</div>",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:heart-2:myoelastic-layer-of-endocardium:ciano-uc02-hi08"
       }
@@ -1194,7 +1332,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "The deepest layer of the endocardium, the <b>subendocardial</b> layer, carries veins, nerves and the {{c1::Purkinje}} fibers of the conduction system",
-        "Extra": "Above it lie the endothelium and a thin subendothelial layer with some smooth muscle.",
+        "Extra": "Its branches then enter the ventricular wall, so the impulse reaches the innermost muscle layers.<br>Above it lie the endothelium and a thin subendothelial layer.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1239,8 +1377,8 @@
       "id": "esqueleto-isolante",
       "origem": "Autoral",
       "campos": {
-        "Text": "Besides anchoring the valves and the muscle, the dense connective tissue of the <b>cardiac skeleton</b> electrically {{c1::insulates}} the atria from the ventricles",
-        "Extra": "So the impulse can only cross through the atrioventricular bundle.",
+        "Text": "Because the <b>cardiac skeleton</b> electrically insulates the atria from the ventricles, the impulse can only cross through the {{c1::bundle of His}}",
+        "Extra": "So the ventricles contract after the atria, and the skeleton also anchors the valves.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1263,7 +1401,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "Heart valves are a core of dense connective tissue covered on both faces by {{c1::endothelium}}, with their bases attached to the <b>fibrous rings</b>",
-        "Extra": "The monitoring quiz marks mesothelium as the wrong answer.",
+        "Extra": "Valves are folds of the endocardium, so they are lined by endothelium, and they have no blood vessels.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1285,8 +1423,8 @@
       "id": "epicardio",
       "origem": "Autoral",
       "campos": {
-        "Text": "The epicardium, the <b>visceral layer</b> of the pericardium, is a simple squamous {{c1::mesothelium}} on loose connective tissue where the heart's fat accumulates",
-        "Extra": "Between it and the parietal layer a little fluid lets the heart move.",
+        "Text": "<img src=\"hi08-epicardio.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Heart wall</b> by colored box:<br><br>Green, flat cells on the surface: {{c1::mesothelium}}<br>Red, connective tissue and fat under it: {{c1::epicardium}}<br>Yellow, cardiac muscle: {{c1::myocardium}}</div>",
+        "Extra": "The red box spans the connective tissue and fat of the epicardium, under the mesothelium.<br>The epicardium is the visceral layer of the pericardium.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1308,7 +1446,7 @@
       "id": "nodo-sinoatrial",
       "origem": "Autoral",
       "campos": {
-        "Text": "The heartbeat starts in the {{c1::sinoatrial}} node, a mass of small spindle-shaped cardiac muscle cells with few <b>myofibrils</b>",
+        "Text": "Cells of the <b>sinoatrial node</b>, the pacemaker, are smaller than atrial muscle cells, {{c1::spindle-shaped}} and poor in myofibrils",
         "Extra": "From there the impulse reaches the atrioventricular node, the bundle of His and the Purkinje fibers.",
         "Lecture Notes": "",
         "Missed Questions": "",

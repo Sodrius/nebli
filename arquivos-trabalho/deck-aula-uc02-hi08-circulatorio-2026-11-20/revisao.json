@@ -1,0 +1,2080 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet-5-5 (subagente revisor único, config/revisor-unico.md e config/revisor-autorais.md)",
+  "execucao": "2026-11-20 00:55 revisor-unico-hi08-20261120"
+ },
+ "plan_hash_revisado": "53b674e6f1ce4c61",
+ "completude": [
+  {
+   "item": "L1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L17",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L18",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L22",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F27p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F15p15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F18p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p181",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p182",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p183",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p184",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p185",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p186",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p187",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p188",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p220",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p221",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p222",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p223",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p224",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p225",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p226",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p228",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p229",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p230",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p231",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p232",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p233",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p234",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F39p235",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  }
+ ],
+ "cards": [
+  {
+   "key": "lei-fenestras",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: a lacuna \"nutrients diffuse\" recai na consequência das aberturas (Junqueira p. 222) e o nome fenestrae fica em negrito como contexto; o verso dá a ondulação.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "eca6b135aae0d6fb1e78b11fcc030bf476d137506e14ec9c3dbc29d5dd5394d5",
+    "clareza": "Contexto (lâmina elástica interna), estrutura (fenestrae) e consequência (difusão de nutrientes) concretos; funciona sozinho.",
+    "lacunas": [
+     {
+      "resposta": "nutrients diffuse",
+      "pista": "the intima, has openings, the fenestrae , that let to the cells deeper",
+      "alternativa": "oxygen diffuse",
+      "porque_nao": "Oxygen diffuse é parte do mesmo fato (difusão de solutos para a parede) e seria aceito; o que o livro e a lâmina 6 pedem é a difusão de nutrientes para as células profundas, que a frente completa."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fenestrae",
+       "funcao": "Mostra o nome da abertura já dado, para a lacuna cobrar o que elas permitem, a difusão de nutrientes."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "adventicia-colageno",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: lacuna \"type I\" é o fato de Junqueira p. 221 e o verso traz os tipos IV e III; fato-chave de composição (T5) com contraste no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "75e816e1442387fff3c13f612632758775d860557a464729b414a436d8552974",
+    "clareza": "Contexto (adventícia), composição (colágeno tipo I, fibras elásticas) e alvo (type I) concretos.",
+    "lacunas": [
+     {
+      "resposta": "type I",
+      "pista": "The adventitia is mostly collagen with elastic fibers,",
+      "alternativa": "type III",
+      "porque_nao": "O tipo III é o colágeno reticular da média e o IV o da lâmina basal, como o verso lembra; a adventícia é o revestimento colagenoso externo, de tipo I."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "connective tissue",
+       "funcao": "Marca o tecido em que a adventícia se funde, o contexto que a liga ao órgão."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "endotelio-juncoes",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: negrito agora em \"sealed\", \"permeability\" no lugar da raiz de tight e sinônimo declarado no verso; corrigido.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bfd15b54d60ac0c4a51f9612dc73ac62bea196d052bfe47dd2746e0a30ab1c9d",
+    "clareza": "Contexto (células poligonais alinhadas ao fluxo), ação (selar) e alvo (occluding) concretos.",
+    "lacunas": [
+     {
+      "resposta": "occluding",
+      "pista": "the blood flow, are sealed to their neighbors by junctions, whose permeability varies",
+      "alternativa": "gap",
+      "porque_nao": "Junções comunicantes são canais e não selam o espaço entre as células; a frente diz que as células estão seladas e que a permeabilidade varia com o vaso, papel das junções de oclusão."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sealed",
+       "funcao": "Destaca o gesto de selar, que leva às junções de oclusão e à permeabilidade variável."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "endotelio-trombo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cadeia completa: endotélio íntegro afasta plaquetas do subendotélio, a lesão (aterosclerose) expõe o tecido e forma o trombo (Junqueira p. 221, Histologia aplicada). Verso acrescenta a consequência (embolia). Clínica mínima e do livro.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "51f3190fd80cc107c7bc881f972353d8451056e33f800473960bc9f3c34c0ee0",
+    "clareza": "Agente (endotélio íntegro), ação (afasta plaquetas) e consequência (trombo) concretos; sozinho, o card diz de que parede e de que processo fala.",
+    "lacunas": [
+     {
+      "resposta": "thrombus",
+      "pista": "so when it is injured, as in atherosclerosis, a forms",
+      "alternativa": "embolus",
+      "porque_nao": "O êmbolo é um pedaço do trombo que se solta e viaja, e o verso o apresenta como etapa seguinte; a frente descreve a adesão plaquetária onde o endotélio se lesa, que forma primeiro o trombo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "subendothelial",
+       "funcao": "Marca o tecido que as plaquetas não podem tocar, a condição que liga a lesão do endotélio à formação do trombo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "endotelio-eca",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: aplicada a proposta (nitric oxide com dica gas); sem raiz visível e com o par endotelina e NO. Verso traz a conversão da angiotensina e o VEGF com nome por extenso, fechando F39p221.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0e2cab0eb309077f0e1f89776618107012573adcfec65ee445b54623ba1b56c6",
+    "clareza": "Agente (células endoteliais), ação (regular o tônus) e alvo (óxido nítrico, dica gas) concretos.",
+    "lacunas": [
+     {
+      "resposta": "nitric oxide",
+      "pista": "by releasing the vasoconstrictor endothelin and the vasodilator gas",
+      "alternativa": "prostacyclin",
+      "porque_nao": "A prostaciclina relaxa o músculo liso, mas é lipídio e não gás; Junqueira p. 221 e 223 nomeia o óxido nítrico, e a dica gas exclui a prostaciclina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "vasoconstrictor",
+       "funcao": "Dá o parceiro contrastante da resposta, para a busca recair no vasodilatador endotelial."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "vasa-vasorum",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica por que existem (parede grossa demais para difusão a partir da luz), conforme lâmina 5 e Junqueira p. 222. A lacuna \"thick\" fica na propriedade causal; o nome vasa vasorum já tem card de imagem e dois IO, então a resposta não repete. Verso dá o limite (íntima e média interna recebem O2 da luz).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bd272d7a692ca951bc8942a1ee6f2d69f44e115afdd7c06411807f92256ea5c6",
+    "clareza": "Contexto (vasos grandes), mecanismo (difusão não alcança) e alvo (espessura) concretos; o verso fecha com o que ainda vem da luz.",
+    "lacunas": [
+     {
+      "resposta": "thick",
+      "pista": "the vasa vasorum , because their walls are too to be fed by",
+      "alternativa": "large",
+      "porque_nao": "A frente já diz \"Large vessels\", então large repetiria o sujeito; a propriedade da parede que impede a difusão a partir da luz é a espessura, e wide descreveria o lúmen e não a parede."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "vasa vasorum",
+       "funcao": "Mantém o sujeito (o nome da estrutura) à vista enquanto a lacuna fica na razão causal, a espessura da parede."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "vasa-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: o verso agora dá o porquê (parede grossa demais para a difusão); figura aberta, seta legível, T6 aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "38d581b2b0f9f3929c4fa0867f5a28b81301636d112872d44114d7dbab90474b",
+    "clareza": "A figura e a frente situam os vasos pequenos na adventícia e ligam à função; o verso dá a causa.",
+    "lacunas": [
+     {
+      "resposta": "vasa vasorum",
+      "pista": "of a large vessel, which supply its wall, the",
+      "alternativa": "arterioles",
+      "porque_nao": "Arteríolas irrigam leitos capilares; a frente diz que são vasos da adventícia de um vaso grande que nutrem a sua parede, definição de vasa vasorum."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "adventitia",
+       "funcao": "Situa os vasos na túnica externa, traço que separa os vasa vasorum dos capilares da média."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "elastica-funcao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: voltou a \"uniform\" com sístole e diástole visíveis; sem oposição. Aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c1ce042ad23f14d85ed743cb722c3e8bd277a1d7de764c232ae106caf41422b6",
+    "clareza": "Mecanismo (estira, recua, mantém a pressão) e consequência concretos.",
+    "lacunas": [
+     {
+      "resposta": "uniform",
+      "pista": "keeping the pressure up, so blood flow becomes more",
+      "alternativa": "steady",
+      "porque_nao": "Steady é sinônimo do mesmo fato e seria aceito sem ensinar nada errado; a palavra da fonte é uniform."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stretch",
+       "funcao": "Destaca a ação em sístole que abre o par distender e recuar."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "elastica-laminas",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Terceira passada: a lacuna \"aorta\" admite carotid, tronco pulmonar e outras artérias elásticas, pois a frente só diz \"of the ___\". Dar uma pista de categoria curta que a individualize (a artéria que sai do ventrículo esquerdo). A divergência 40 a 70 contra 30 a 60 segue no verso.",
+   "padroes": [
+    "lacuna-ruim"
+   ],
+   "frente": "The <b>tunica media</b> of the {{c1::aorta}}, the artery leaving the left ventricle, is a stack of fenestrated elastic laminae, with smooth muscle cells between them",
+   "verso": "About 40 at birth and 70 in the adult by Junqueira, 30 to 60 by the course summary, and their elastin makes the vessel yellowish.",
+   "revisao_feedback": {
+    "sha256": "ceafa97dbbfeb7e9f797525d6afe700d85c1a2318358d2f17241f62ffb8e98dd",
+    "clareza": "Contexto (túnica média) e estrutura concretos; o alvo é amplo para uma estrutura comum às grandes artérias elásticas.",
+    "lacunas": [
+     {
+      "resposta": "aorta",
+      "pista": "the artery leaving the left ventricle",
+      "alternativa": "carotid",
+      "porque_nao": "A carótida comum também é artéria elástica e tem a mesma pilha de lâminas; a pista \"artery leaving the left ventricle\" a exclui."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "tunica media",
+       "funcao": "Situa as lâminas na túnica média, a camada que distingue artéria elástica de muscular."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: a frente diz que a aorta é a artéria que sai do ventrículo esquerdo"
+  },
+  {
+   "key": "elastica-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: raiz \"elastin\" removida da frente e o verso nomeia a coloração; T6 aceitável com figura aberta (lâminas escuras e onduladas).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "00ea1f1cc90b8f08b98fbc26246800a4f99a1197c3196d32aff72d9e8014ed90",
+    "clareza": "A frente descreve o traço visual e o nome do tipo depende de reconhecer a média elástica.",
+    "lacunas": [
+     {
+      "resposta": "elastic",
+      "pista": "wavy concentric laminae , so the artery type is",
+      "alternativa": "muscular",
+      "porque_nao": "Uma artéria muscular tem média de músculo liso com uma lâmina interna ondulada, e não lâminas escuras concêntricas que enchem a média."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "dark, wavy concentric laminae",
+       "funcao": "Marca o traço visual que identifica a artéria elástica."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "muscular-media",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: aplicada a proposta (smooth muscle com até 40 camadas); a lacuna agora é a estrutura e o verso contrasta com a elástica.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "722f5d3627f754ad7a19b8a902dd8cb080ae26aa4a7fa9e96c579b19331bbfc3",
+    "clareza": "Função (controlar o fluxo por contração) e alvo (músculo liso) concretos.",
+    "lacunas": [
+     {
+      "resposta": "smooth muscle",
+      "pista": "relaxing a media with up to 40 layers of",
+      "alternativa": "elastic fibers",
+      "porque_nao": "Contrair e relaxar exige tecido contrátil; fibras elásticas recuam passivamente e dominam a média das elásticas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "control the flow",
+       "funcao": "Mostra a função a ligar ao tecido da média, orientando a busca para músculo liso."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "muscular-lee",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: a lacuna agora é \"external elastic lamina\" (Junqueira p. 226, monitoria 6), sem dedução pela localização; T5 aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "2f9a871b6bf97df8bdb044cc7979ca1ac1b9bd0d876501c84a34ed5ef8cd07f7",
+    "clareza": "Contexto (artérias musculares maiores, limite média e adventícia) e alvo concretos; o verso contrasta com as arteríolas.",
+    "lacunas": [
+     {
+      "resposta": "external elastic lamina",
+      "pista": "the media and the adventitia is marked by the",
+      "alternativa": "internal elastic lamina",
+      "porque_nao": "A lâmina interna fica no limite íntima e média, e a frente diz que o limite é com a adventícia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "larger muscular arteries",
+       "funcao": "Marca a classe de vasos em que a lâmina externa existe, as musculares maiores."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "muscular-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: figura aberta (402 px), recortada sem a letra A e sem a linha da borda; lâmina ondulada nítida. Aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "dfbbf35e0d146f17995d12fbb8aa8345e26f59ab08d630e6db0093a1682ff8f7",
+    "clareza": "A frente descreve o traço visual e a figura o mostra; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "muscular",
+      "pista": "lamina just under the endothelium, so it is a artery",
+      "alternativa": "elastic",
+      "porque_nao": "Uma artéria elástica tem lâminas escuras concêntricas na média; aqui há anel de músculo liso e uma lâmina ondulada."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "smooth muscle",
+       "funcao": "Aponta o anel de músculo liso que identifica a artéria muscular."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "weigert",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica por que se usa outra coloração (a elastina fica pálida em HE) e nomeia o método (lâmina 8; Junqueira fig. 11.3). Ressalva de precisão: orceína e Verhoeff também coram elastina, mas só Weigert é o método do curso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c4f9089deb4e285a427954e6165b2c11e9d1d02924c96e7e1a3358a555df1e0a",
+    "clareza": "Contexto (HE não destaca as lâminas), ação (corar o corte) e alvo (Weigert) concretos; o verso mostra o resultado na artéria muscular.",
+    "lacunas": [
+     {
+      "resposta": "Weigert",
+      "pista": "them the artery is stained by the method of , which dyes elastin",
+      "alternativa": "orcein",
+      "porque_nao": "A orceína também cora elastina, mas o curso só nomeia o método de Weigert na lâmina 8 e na figura 11.3 do Junqueira; o autoavaliador deve aceitar apenas o método do curso, e o verso mostra o resultado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "elastin",
+       "funcao": "Nomeia o componente corado, que explica por que esta coloração torna as lâminas visíveis."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "arteriola",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: aplicada a proposta; função na frente, lacuna \"lumen\" (sinônimo diameter aceito) e verso com resistência e adventícia.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "fdf95e0e58f5a02074194fed9b76dddec129c4a405a2209fb3b22523fdfa3065",
+    "clareza": "Contexto (arteríola), função e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "lumen",
+      "pista": "so its wall is about as thick as its is wide",
+      "alternativa": "diameter",
+      "porque_nao": "Diameter diz a mesma medida porque o slide compara a parede com o diâmetro da luz; aceitar o sinônimo não ensina nada errado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "wall",
+       "funcao": "Direciona o olhar para a espessura da parede, que a lacuna compara com a luz."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "porta",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: organizador de duas lacunas com o vaso interposto visível; sem o vazamento vein/venous. Lacunas nos exemplos (fígado, glomérulo), T3 aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d149db6018a46f753aec6bf6c4c4dc454b8c66477f8f4ad9666e77ea3b02ef91",
+    "clareza": "Universo (sistema porta), critério por linha (vaso interposto) e alvo concretos.",
+    "lacunas": [
+     {
+      "resposta": "liver",
+      "pista": "beds in series: With a vein between the beds: and pituitary With an",
+      "alternativa": "pituitary",
+      "porque_nao": "A hipófise também é exemplo de porta venoso, mas já está visível ao lado, então a lacuna só pode ser o fígado."
+     },
+     {
+      "resposta": "renal glomerulus",
+      "pista": "beds: and pituitary With an arteriole between the beds:",
+      "alternativa": "kidney",
+      "porque_nao": "Kidney seria aceito como sinônimo largo; a frente pede o exemplo com arteríola interposta, o glomérulo renal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Portal systems",
+       "funcao": "Fixa o universo do organizador; o critério de cada linha é o vaso interposto."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "capilar-troca",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: aplicada a proposta (800 vezes o diâmetro da aorta); ganho próprio claro.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "51ab2b438e80fda2206457d53c164230e1794a1853fe745f934c56defbda6921",
+    "clareza": "Causa (área total), efeito (fluxo lento, troca) e alvo numérico concretos.",
+    "lacunas": [
+     {
+      "resposta": "800",
+      "pista": "flow is slow because their combined diameter is about times the aorta's",
+      "alternativa": "1000",
+      "porque_nao": "Junqueira dá 800 vezes o diâmetro da aorta; 1000 é arredondamento que a fonte não sustenta, então o número é cobrado como está no livro."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "endothelial layer",
+       "funcao": "Marca a parede de uma só camada que, com o fluxo lento, favorece a troca."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "pericito",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Figura aberta: núcleo marcado com \"?\" fora da célula endotelial, ao lado do capilar, com legendas em português nas setas (554 px, legível a 389 px). Leitura de figura (T6) com o porquê no verso (actina e miosina, reparo). A localização \"dentro da lâmina basal\" é dado do texto e não se vê em HE.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "13d82709b4f5147212bde1e4a8acfa0975be751858a8e8779ca5ddf54beca8c6",
+    "clareza": "A figura localiza o núcleo e a frente diz posição e lâmina basal; o verso dá a função contrátil e reparadora.",
+    "lacunas": [
+     {
+      "resposta": "pericyte",
+      "pista": "inside its basal lamina , and belongs to a",
+      "alternativa": "fibroblast",
+      "porque_nao": "Um fibroblasto fica no conjuntivo, fora da lâmina basal do vaso, enquanto a frente põe este núcleo dentro da lâmina basal, junto da célula endotelial; por isso não serve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "basal lamina",
+       "funcao": "Dá a localização discriminante: o pericito fica dentro da lâmina basal do vaso, o que o separa do fibroblasto."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "capilar-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Figura aberta: círculo tracejado sobre um capilar com uma hemácia em meio a adipócitos; 940 px, exibida a 389 px, alvo pequeno mas circulado e legível. Leitura de figura (T6); o verso dá o diâmetro e a relação com a hemácia.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "95a1acf36badc8c68502f331c86f397ba2e8e9adf80e4359fea3ba81ede65382",
+    "clareza": "A frente descreve o traço visual (um anel endotelial em torno de uma hemácia) e o verso dá a medida; simulado questões 6, 16, 21 e 23.",
+    "lacunas": [
+     {
+      "resposta": "capillary",
+      "pista": "endothelial ring around one red blood cell, is a",
+      "alternativa": "venule",
+      "porque_nao": "Uma vênula pós-capilar é maior e ainda tem pericitos em volta; o vaso circulado é um único anel endotelial que comporta uma hemácia, o que é calibre de capilar."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "endothelial ring",
+       "funcao": "Nomeia o traço visível (anel endotelial único) que identifica o capilar na figura."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "continuo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: lacuna agora em \"pinocytic vesicles\" e occluding junctions em negrito; resolve a repetição de \"occluding\" nos três cards.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ac37655eff0f4f10e9162b5a301e7d1480ead59c107144b2664c92f01ce8998d",
+    "clareza": "Contexto (tecidos), mecanismo (sem poros) e alvo (vesículas) concretos.",
+    "lacunas": [
+     {
+      "resposta": "pinocytic vesicles",
+      "pista": "nervous tissue, have no pores, so molecules cross by or between cells joined",
+      "alternativa": "transcytosis",
+      "porque_nao": "Transcitose é o processo, mas a frente pede o veículo do transporte, as vesículas de pinocitose da fonte."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "occluding junctions",
+       "funcao": "Marca a via intercelular dos capilares contínuos, contrastada com a via por vesículas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "fenestrado",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Figura aberta: ME do capilar fenestrado de rim (Junqueira fig. 11.16), três setas sobre os pontos finos; 651 px, 389 px exibidos, faixa de 132 px de altura. As setas são legíveis; o diafragma em si não se discrimina nessa escala, e a frente o descreve. Leitura de figura (T6) com a localização e o motivo no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8406b2b470b17b4fe670821a6f0aace909fc45bbb48592b267107789a9a56574",
+    "clareza": "A frente descreve poros, diafragma e lâmina basal contínua e o verso dá onde ocorre e por que (troca rápida).",
+    "lacunas": [
+     {
+      "resposta": "fenestrated",
+      "pista": "than a membrane, over a continuous basal lamina: a capillary",
+      "alternativa": "sinusoidal",
+      "porque_nao": "O capilar sinusoide tem lâmina basal descontínua e grandes fendas entre as células, enquanto a frente diz que a lâmina basal é contínua e que os poros são fechados por diafragma."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "continuous",
+       "funcao": "Marca o traço da lâmina basal que separa o fenestrado do sinusoide."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "glomerular",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica por que a membrana basal é a barreira (sem diafragma nas fenestras, só uma lâmina basal espessa separa o sangue do tecido), conforme Junqueira p. 230. Verso nomeia a consequência (barreira de filtração).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a7355afb57f992e5678e002e6e4ce7e6d9f432540c70e76e4aa9232abf2ff90b",
+    "clareza": "Contexto (glomérulo), mecanismo (fenestras sem diafragma) e alvo (lâmina basal) concretos.",
+    "lacunas": [
+     {
+      "resposta": "basal lamina",
+      "pista": "fenestrated capillaries without diaphragms, so only a thick, continuous separates blood from the",
+      "alternativa": "basement membrane",
+      "porque_nao": "Membrana basal é a mesma estrutura em outro nome e é aceita como sinônimo; espessa e contínua remetem à lâmina basal glomerular que é a barreira de filtração."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glomerulus",
+       "funcao": "Mantém a localização do assunto (glomérulo) em vista enquanto a lacuna recai na lâmina basal."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "sinusoide",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica a passagem de células pela descontinuidade da lâmina basal e pelos espaços amplos (lâmina 14, Junqueira p. 230); verso dá o percurso tortuoso e os macrófagos. Local (fígado e órgãos hemocitopoéticos) está na frente.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ff28aa612c5943b631885f0503291e6a71bab1a850803cc988a500963c19b194",
+    "clareza": "Contexto (sinusoide, onde ocorre), estrutura (fendas largas) e alvo (discontinuous) concretos.",
+    "lacunas": [
+     {
+      "resposta": "discontinuous",
+      "pista": "organs, have wide gaps between endothelial cells and a basal lamina, so even",
+      "alternativa": "incomplete",
+      "porque_nao": "Incomplete é o adjetivo da lâmina basal do capilar linfático; para o sinusoide o curso diz descontínua, e fendas largas o bastante para células implicam descontinuidade, então é sinônimo próximo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blood-forming",
+       "funcao": "Marca o local que, junto do fígado, define onde se acham sinusoides (órgãos que formam sangue)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "venula-pos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: aplicada a proposta; lacuna no vaso (vênulas pós-capilares).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "09dfea4c2c6ea5f6274804090856ec0f8f69222317ed87196c325f8c546d95cd",
+    "clareza": "Contexto (inflamação), mecanismo (junções frouxas) e alvo concretos.",
+    "lacunas": [
+     {
+      "resposta": "postcapillary venules",
+      "pista": "through the loosest endothelial junctions , those of the",
+      "alternativa": "capillaries",
+      "porque_nao": "Capilares têm junções de oclusão seladas; as mais frouxas do sistema vascular são das vênulas pós-capilares (Junqueira p. 232)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "endothelial junctions",
+       "funcao": "Marca a estrutura mais frouxa, que explica a saída de plasma e leucócitos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "veia-parede",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: lacuna em \"elastic laminae\" com a causa (pressão baixa); adventícia espessa vai ao verso. Aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4d9f1cc9a374ed069ce37ee531890af93401584212229dd2a3d48532f949b7db",
+    "clareza": "Contexto (veias), causa (pressão baixa) e alvo concretos.",
+    "lacunas": [
+     {
+      "resposta": "elastic laminae",
+      "pista": "Veins , because of their low pressure, have no and only a thin",
+      "alternativa": "smooth muscle",
+      "porque_nao": "A frente diz que a média é fina, e o que falta nas veias, segundo o slide 15, são as lâminas elásticas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Veins",
+       "funcao": "Nomeia o vaso do card, para a lacuna cobrar o que a pressão baixa dispensa."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "vasa-veias",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: o verso agora explica; o motivo do oxigênio conta com o comentário do IO da veia e é a explicação de livro.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0ae040be8f2f37b82cf1aff0733e8560fd749a657b7354f9b266f163bda1ff42",
+    "clareza": "Contexto, causa e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "oxygen",
+      "pista": "arteries, because venous blood in the lumen carries little for the wall",
+      "alternativa": "nutrients",
+      "porque_nao": "O sangue venoso traz menos nutrientes também, mas a explicação e o comentário do IO se referem ao oxigênio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "numerous in veins",
+       "funcao": "Marca a comparação que é o ponto do card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "arteria-veia",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: \"thinner wall for the size of its lumen\" é verificável na figura; T6 aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6e4a76cf4ff0f4082ab2eee7253869000f2a7574ba3e957382b179c2c2ff73ab",
+    "clareza": "A figura e o critério de parede muscular espessa identificam a artéria.",
+    "lacunas": [
+     {
+      "resposta": "artery",
+      "pista": "size of its lumen, so vessel 1 is the",
+      "alternativa": "vein",
+      "porque_nao": "O vaso de parede muscular mais espessa é a artéria; a veia tem parede fina para o seu lúmen."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "thicker muscular wall",
+       "funcao": "Aponta o discriminante visível da artéria."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "arteriola-venula",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: organizador com as duas respostas em c1, sem eliminação. A afirmação \"wider lumen\" é verossímil em relação à parede; ressalva menor. Figura aberta: vaso 1 de anel espesso, vaso 2 de parede fina.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b651d0b5a60f8fbb633225494a9ef128a90ed222a82bfc2bf2298512ee8602b9",
+    "clareza": "Critério visível por linha e alvos concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "arteriole",
+      "pista": "a thick ring of muscle around a narrow lumen: Vessel 2, a thin",
+      "alternativa": "venule",
+      "porque_nao": "O anel espesso de músculo em torno de luz estreita é da arteríola; a venule tem parede fina."
+     },
+     {
+      "resposta": "venule",
+      "pista": "Vessel 2, a thin wall around a wider lumen:",
+      "alternativa": "capillary",
+      "porque_nao": "O capilar é menor e de uma só camada; o vaso 2 tem parede fina e calibre de vênula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Small vessels",
+       "funcao": "Fixa o universo do organizador."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "valvula",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Dá forma (dobras em meia-lua da íntima, Junqueira p. 232, P4) e função (impedem o refluxo). Lacuna única e sem concorrente (a íntima é a camada em contato com a luz).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cac70e6bc01fd59204fbfe536f396315fb0d523f6c35bb167474483d4e82cb72",
+    "clareza": "Contexto (válvulas venosas), forma e função concretas e alvo (intima) único; o verso diz que ambas as faces têm endotélio.",
+    "lacunas": [
+     {
+      "resposta": "intima",
+      "pista": "Venous valves are half-moon folds of the tunica that project into the",
+      "alternativa": "media",
+      "porque_nao": "A média guarda o músculo e a íntima é a camada em contato com a luz; dobras que se projetam para a luz são da íntima, como dizem Junqueira e a prova antiga."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "flowing back",
+       "funcao": "Marca a função da dobra (impedir o refluxo), que explica a forma de meia-lua."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "linfatico-capilar",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Explica a entrada livre do fluido (lâmina basal incompleta e sem junções de oclusão, Junqueira p. 235); verso dá as bordas sobrepostas como válvulas. A resposta \"occluding\" também aparece em dois outros cards, mas aqui entra por negação e por contraste com o capilar sanguíneo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "952db75d1d09f54dfd3a26880747cb5f423c42e73026e59e8dbf5d320d5efa91",
+    "clareza": "Contexto (início do sistema linfático), estrutura e consequência (entrada livre) concretos.",
+    "lacunas": [
+     {
+      "resposta": "occluding",
+      "pista": "of endothelium with an incomplete basal lamina and no junctions, so interstitial fluid",
+      "alternativa": "gap",
+      "porque_nao": "Os capilares linfáticos também diferem nas junções, mas a lâmina 21 e a prova antiga contrastam com as zônulas de oclusão do capilar sanguíneo; gap não corresponde à comparação que a frente faz com a entrada livre."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "interstitial fluid",
+       "funcao": "Marca o que entra livremente (o fluido intersticial), a consequência da ausência de junções de oclusão."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "linfatico-ancoragem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: aplicada a proposta (anchoring filaments).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "2fbf78e2ee7a50f7f72027703da7b8b406fa98303f1e31864e1c7d49c6a73a42",
+    "clareza": "Contexto, ação e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "anchoring filaments",
+      "pista": "When tissue fluid swells the connective tissue, pull the lymphatic capillary",
+      "alternativa": "collagen fibers",
+      "porque_nao": "As fibras colágenas são onde os filamentos se fixam; quem puxa a parede é o filamento de ancoragem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "widen the gaps",
+       "funcao": "Marca a ação dos filamentos, o mecanismo do card."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "linfatico-vaso",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: o verso agora traz o músculo liso só nos vasos maiores e ductos (fecha F39p235). Aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6a2a1d830d44ca58f8397c93a41b4752c030af151c924c97c38bf24dc668c30a",
+    "clareza": "Contexto e estrutura concretos; o verso acrescenta o músculo.",
+    "lacunas": [
+     {
+      "resposta": "tunics",
+      "pista": "Lymphatic vessels resemble veins, but their are not clearly separated",
+      "alternativa": "layers",
+      "porque_nao": "Layers é sinônimo de túnicas e seria aceito sem ensinar nada errado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphatic vessels",
+       "funcao": "Marca o vaso comparado à veia."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "tres-vasos",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: frente mais curta e sem \"no blood cells\"; verso orienta a julgar pela parede. T6 aceitável com figura aberta.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b8a7c52769ad7ec09caf5857b83a7b249b22db309e8808c1b2a1c34d369f3797",
+    "clareza": "Critério visual por linha; a diferença vênula e linfático está na espessura da parede.",
+    "lacunas": [
+     {
+      "resposta": "arteriole",
+      "pista": "connective tissue: Blue arrow, thick wall, small round lumen: Red arrow, thin wall,",
+      "alternativa": "artery",
+      "porque_nao": "Pequena artéria teria média espessa e lúmen mais largo; parede espessa com luz pequena é arteríola."
+     },
+     {
+      "resposta": "venule",
+      "pista": "small round lumen: Red arrow, thin wall, wide lumen: Green arrow, thinnest wall:",
+      "alternativa": "lymphatic",
+      "porque_nao": "A seta vermelha tem parede com núcleos e a verde a mais fina; o contraste exclui o linfático na linha vermelha."
+     },
+     {
+      "resposta": "lymphatic",
+      "pista": "arrow, thin wall, wide lumen: Green arrow, thinnest wall: vessel",
+      "alternativa": "venule",
+      "porque_nao": "A vênula já é a resposta da linha vermelha; a mais fina e de luz larga é a linfática."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Small vessels",
+       "funcao": "Fixa o universo do organizador."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "subendocardica-purkinje",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: verso traz o porquê (ramos entram no ventrículo).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f392c1705ea8e1112e5ec6f14bbda91366b5b2f82e0a04b19d0b829a1e3106fb",
+    "clareza": "Contexto, conteúdo e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "Purkinje",
+      "pista": "endocardium, the subendocardial layer, carries veins, nerves and the fibers of the conduction",
+      "alternativa": "bundle branches",
+      "porque_nao": "Junqueira nomeia as células de Purkinje como os elementos de condução da camada."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "subendocardial",
+       "funcao": "Nomeia a camada descrita, contexto fora da lacuna que guia a busca."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "purkinje-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Figura aberta: faixa de fibras grandes e pálidas à esquerda do miocárdio, seta sobre a borda da faixa (705 px, legível a 389 px). Leitura de figura (T6); o verso dá o porquê da palidez (glicogênio que sai no preparo, Junqueira p. 234). Ressalva menor: a ponta da seta toca a borda e não o centro das fibras.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "373d845d079f998d2cac05ffa94815e55e43a1c16d95197a13dff80a7985f9bc",
+    "clareza": "A frente descreve o traço (fibras grandes, pálidas, poucas miofibrilas periféricas) e o verso explica a palidez.",
+    "lacunas": [
+     {
+      "resposta": "Purkinje",
+      "pista": "with few peripheral myofibrils just under the endocardium, the fibers",
+      "alternativa": "cardiac muscle",
+      "porque_nao": "As fibras musculares cardíacas comuns são mais escuras e têm miofibrilas abundantes; a frente aponta fibras grandes e pálidas com poucas miofibrilas periféricas, que é a assinatura de Purkinje."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "peripheral myofibrils",
+       "funcao": "Mostra o traço visível que identifica a fibra de Purkinje: poucas miofibrilas só na periferia."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "esqueleto-isolante",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: lacuna \"bundle of His\" sem composição com atria e ventricles; o nó AV fica fora porque a frente pergunta o que atravessa o esqueleto.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c616c58de5cde23ec38ff7cc814f059a69615af24eeba582b9cdb62c54844ab9",
+    "clareza": "Causa (isolamento) e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "bundle of His",
+      "pista": "the ventricles, the impulse can only cross through the",
+      "alternativa": "AV node",
+      "porque_nao": "O nó atrioventricular fica no átrio e só o feixe de His atravessa o esqueleto fibroso, que é o que a frente pergunta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cardiac skeleton",
+       "funcao": "Nomeia o sujeito do card, o esqueleto cardíaco."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "valva-endotelio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: o verso dá o porquê (dobra do endocárdio) e a armadilha; T5 aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "16857088e79b58f930df700d45460ec0631c4470a5e2f10015e3e4baf2c5e4fa",
+    "clareza": "Contexto e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "endothelium",
+      "pista": "of dense connective tissue covered on both faces by , with their bases",
+      "alternativa": "mesothelium",
+      "porque_nao": "O mesotélio cobre o epicárdio, e a valva é dobra do endocárdio revestida por endotélio, como o verso declara."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "fibrous rings",
+       "funcao": "Marca onde as bases da valva se prendem."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "epicardio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: verso reescrito sem \"it\" órfão e explicando a caixa vermelha. Aceito; as linhas 2 e 3 seguem quase definicionais, ganho declarado de ler a figura.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "71935a919b642e33633ae3436853537ab81c296cdd1446c7723bb8849c647c46",
+    "clareza": "A figura localiza as camadas por cor e o verso esclarece o epicárdio.",
+    "lacunas": [
+     {
+      "resposta": "mesothelium",
+      "pista": "by colored box: Green, flat cells on the surface: Red, connective tissue and",
+      "alternativa": "endothelium",
+      "porque_nao": "O endotélio reveste a luz dos vasos; a superfície do coração é folheto visceral coberto por mesotélio."
+     },
+     {
+      "resposta": "epicardium",
+      "pista": "the surface: Red, connective tissue and fat under it: Yellow, cardiac muscle:",
+      "alternativa": "subepicardium",
+      "porque_nao": "O subepicárdio é só o conjuntivo; a camada nomeada pela caixa vermelha é o epicárdio."
+     },
+     {
+      "resposta": "myocardium",
+      "pista": "connective tissue and fat under it: Yellow, cardiac muscle:",
+      "alternativa": "muscle",
+      "porque_nao": "Muscle é o tecido; o nome da camada é miocárdio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Heart wall",
+       "funcao": "Fixa o universo do organizador."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nodo-sinoatrial",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: lacuna \"spindle-shaped\" com o nodo visível; fato-chave T5 aceito (Junqueira p. 234).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0ee65e205da2ec211a8b19533dd8963b2dad47250122d7cfd92e94892e5a072a",
+    "clareza": "Contexto (marca-passo), estrutura e alvo (forma) concretos.",
+    "lacunas": [
+     {
+      "resposta": "spindle-shaped",
+      "pista": ", the pacemaker, are smaller than atrial muscle cells, and poor in myofibrils",
+      "alternativa": "fusiform",
+      "porque_nao": "Fusiform é sinônimo de spindle-shaped e seria aceito sem ensinar nada errado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sinoatrial node",
+       "funcao": "Nomeia o nodo descrito, contexto fora da lacuna que guia a busca."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "kh-subendotelial-endocardio",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: o comentário do IO foi corrigido e agora concorda com Junqueira p. 233 e a monitoria (camada subendotelial de conjuntivo frouxo; o endocárdio conta três camadas).",
+   "padroes": [],
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "kh-mioelastica",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: o comentário do IO foi corrigido e agora concorda com Junqueira p. 233 e a monitoria (camada subendotelial de conjuntivo frouxo; o endocárdio conta três camadas).",
+   "padroes": [],
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "pequena-arteria",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Falta L9 fechada: Slide 9 e Junqueira p. 226 (média desenvolvida e luz mais ampla que a arteríola). Fato comparativo (T5) com o limite de 0,5 mm no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f974ded4dbb76ca50b3f331803b90a129996296f72d3dc93f93f52dcd525ecf2",
+    "clareza": "Contexto (pequena artéria × arteríola) e alvo (túnica média) concretos.",
+    "lacunas": [
+     {
+      "resposta": "tunica media",
+      "pista": "artery differs from an arteriole by a better developed and a wider lumen",
+      "alternativa": "tunica adventitia",
+      "porque_nao": "A adventícia quase desaparece nas arteríolas, mas o slide 9 distingue a pequena artéria pela média mais desenvolvida; adventitia não é o contraste do slide."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "small artery",
+       "funcao": "Nomeia o vaso comparado, para a lacuna cobrar a túnica que o distingue da arteríola."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "seio-carotideo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: cloze em \"carotid sinus\" com a função visível; o corpo carotídeo é excluído pela pressão. Aceito (Junqueira p. 225).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ea2b7112229b1b97f71b860d0f223dd160f0fade266e04716e760908fcc67f7d",
+    "clareza": "Estrutura, função e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
+    "lacunas": [
+     {
+      "resposta": "carotid sinus",
+      "pista": "nerve endings, which senses blood pressure , is the",
+      "alternativa": "carotid body",
+      "porque_nao": "O corpo carotídeo é quimiorreceptor de O2, CO2 e pH, não de pressão; a frente diz que a estrutura percebe a pressão, com média fina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blood pressure",
+       "funcao": "Marca a função percebida, que leva ao seio e não ao corpo carotídeo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "tres-tunicas-excecao",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: \"capillaries and the venules that follow them\" tira a raiz; a ordem de vasos exclui as arteríolas. Aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8d8bb66365fc9f18fc9a28d1a6f1a6187ce5dd65d6bc62ebe13a2e57430cc4d6",
+    "clareza": "Contexto (três túnicas) e causa (parede só de endotélio e lâmina basal) concretos.",
+    "lacunas": [
+     {
+      "resposta": "capillaries",
+      "pista": "Only and the venules that",
+      "alternativa": "arterioles",
+      "porque_nao": "As arteríolas ainda têm as três túnicas e não seguem os capilares; só os capilares e as vênulas que os seguem têm parede de endotélio e lâmina basal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "basal lamina",
+       "funcao": "Marca a estrutura que compõe toda a parede desses vasos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "capilar-bhe",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "F21p3 fechada (monitoria 11B, Junqueira p. 230). Lacuna \"blood-brain\" se deduz em parte do contexto (sistema nervoso) mas é o nome cobrado; T5 com consequência no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "72e578e97e5c7a9235ab96a741dcc56c782e85bdac59fdd42f4f97e130cbded9",
+    "clareza": "Contexto (sistema nervoso), estrutura (junções, poucas vesículas) e alvo concretos.",
+    "lacunas": [
+     {
+      "resposta": "blood-brain",
+      "pista": "occluding junctions and with very few vesicles form the barrier",
+      "alternativa": "blood-CSF",
+      "porque_nao": "A barreira sangue-líquor é do plexo coroide; a frente fala de capilares contínuos do sistema nervoso, que formam a barreira hematoencefálica."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "vesicles",
+       "funcao": "Marca o traço (poucas vesículas) que distingue o capilar do SNC do contínuo comum."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "veia-grande",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "F21p4 fechada (Junqueira p. 232, monitoria 8 e 15); lacuna na direção do feixe, com a função no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "fbf6fb5d77abc7baecd8d1165abf254482314559c37a51497bb7449a493e5292",
+    "clareza": "Contexto (veias grandes), estrutura e alvo (longitudinal) concretos.",
+    "lacunas": [
+     {
+      "resposta": "longitudinal",
+      "pista": "large veins near the heart, the thick adventitia carries bundles of smooth muscle",
+      "alternativa": "circular",
+      "porque_nao": "Junqueira diz feixes longitudinais na adventícia das veias grandes; circular é o arranjo da média das artérias."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "smooth muscle",
+       "funcao": "Marca o tecido muscular cuja direção a lacuna cobra."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "tunica-espessa",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Organizador novo e útil (a monitoria e a prova antiga cobram a túnica mais espessa); critério visível por linha com a causa embutida. Aceito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "faab866ed70ecb167e0e7d4aee0dc64401e5156aa69203a250a9056252349382",
+    "clareza": "Universo (túnica mais espessa), critério por linha e alvos concretos.",
+    "lacunas": [
+     {
+      "resposta": "media",
+      "pista": "Thickest tunic of the wall: Artery: the , smooth muscle that",
+      "alternativa": "adventitia",
+      "porque_nao": "Na artéria a túnica espessa é a média, de músculo liso que resiste à pressão alta."
+     },
+     {
+      "resposta": "adventitia",
+      "pista": ", smooth muscle that withstands high pressure Vein: the , collagen, since low",
+      "alternativa": "media",
+      "porque_nao": "Na veia a média é fina; a espessa e rica em colágeno é a adventícia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Thickest tunic",
+       "funcao": "Fixa o universo do organizador."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "continuo",
+   "posicao": 1,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "A resposta \"occluding\" está em endotelio-juncoes, continuo e linfatico-capilar. Manter a frente de cada um com o contraste próprio (junção que sela o endotélio, capilar contínuo, ausência no linfático) e registrar tight como sinônimo no verso; se houver revisão no linfático, trocar a lacuna para \"incomplete\" na lâmina basal.",
+   "resolucao": ""
+  },
+  {
+   "key": "vasa-vasorum",
+   "posicao": 2,
+   "criterio": "familia",
+   "organizador_que_absorve": "Vasa vasorum é entidade de cinco cards (vasa-vasorum, vasa-imagem, vasa-veias e os dois IO vasa de artéria e de veia). As lacunas são distintas (thick, nome na imagem, oxygen), mas o par vasa-vasorum e vasa-veias pode virar um organizador artéria × veia (causa e frequência) se aparecer leech.",
+   "resolucao": ""
+  },
+  {
+   "key": "sinusoide",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "A lâmina basal cruza sinusoide (discontinuous), contínuo, fenestrado (bold continuous), glomerular, pericito e linfático (incomplete). O organizador vivo dos três capilares (1794831492818) já absorve a continuidade; manter a frente de cada card com o critério de comparação visível.",
+   "resolucao": ""
+  },
+  {
+   "key": "subendocardica-purkinje",
+   "posicao": 4,
+   "criterio": "familia",
+   "organizador_que_absorve": "Purkinje é resposta de subendocardica-purkinje, purkinje-imagem e do IO de Purkinje de outra aula; as lacunas são iguais. Se um dos dois autorais cair em leech, o IO e o card de imagem bastam e o de camada passa a linha do verso do organizador das camadas do coração.",
+   "resolucao": ""
+  },
+  {
+   "key": "veia-parede",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Atributos artéria × veia (média, adventícia, lúmen, vasa vasorum, lâmina interna) se repartem entre veia-parede, arteria-veia, vasa-veias, valvula e o AnKing de pressão baixa. O organizador que absorve é uma tabela mínima artéria × veia de três linhas (média, adventícia, lâmina elástica) com no máximo três lacunas.",
+   "resolucao": ""
+  },
+  {
+   "key": "valva-endotelio",
+   "posicao": 6,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Endotélio × mesotélio: valva-endotelio e epicardio têm respostas opostas que se confundem (a armadilha da monitoria). Um organizador \"revestimento: valva e epicárdio\" absorveria os dois se um deles virar leech.",
+   "resolucao": ""
+  },
+  {
+   "key": "arteriola-venula",
+   "posicao": 7,
+   "criterio": "composta",
+   "organizador_que_absorve": "Arteríola × vênula × linfático em imagem aparecem em arteriola-venula, tres-vasos e capilar-imagem, com critérios de parede parecidos. O organizador tres-vasos já cobre o trio; arteriola-venula só vale se mantiver o par de lacunas em c1.",
+   "resolucao": ""
+  },
+  {
+   "key": "elastica-laminas",
+   "posicao": 8,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "O número de lâminas (40 e 70 contra 30 a 60) é cobrança numérica com fontes em conflito. Só vale com o verso declarando a divergência; senão, tirar a lacuna do número e cobrar a estrutura.",
+   "resolucao": ""
+  },
+  {
+   "key": "capilar-troca",
+   "posicao": 9,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "O card repete a função de troca da cópia viva 1794831493073 e o AnKing de menor velocidade. Com a lacuna em 800 vezes o diâmetro da aorta, o ganho próprio fica claro; sem a mudança, suspender.",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 21.4,
+  "cards_com_figura": 11,
+  "autorais_ok": 16,
+  "autorais_corrigir": 24,
+  "autorais_graves": 4,
+  "profundidade_descreve": 21,
+  "faltas_completude": 10,
+  "notas": "Faltas: L9, F21p3, F21p4, F21p2, F27p7, F27p3, F39p220, F39p221, F39p225, F39p235. Divergências de fonte a levar ao relato: lâminas elásticas da aorta (Junqueira 40 a 70, resumo e monitoria 30 a 60); camadas de músculo da arteríola (slide 3 a 4, resumo 1 a 3, Junqueira 1 a 2); camadas do endocárdio (monitoria e Junqueira três, IO Kenhub quatro) e tecido da camada subendotelial (frouxo nas fontes, denso no comentário do IO). Figuras abertas: vasa, elastica, muscular, pericito, capilar, fenestrado, arteria-veia, arteriola-venula, tres-vasos, purkinje; nenhuma estoura a 390 px (imagens-layout), e a única afirmação incorreta numa figura é o \"wider lumen\" de arteria-veia. Os 40 autorais estão em inglês na frente, conforme a tarefa; a barra do UC02-JANELAS diz frente em português e verso em inglês, e os cards vizinhos de Anatomia 05 têm frente em português: confirmar a regra. Todos os campos revisao_feedback estão conferidos contra o texto final proposto (pistas literais, negritos e lacunas em ordem); o sha256 fica vazio para o executor preencher depois de aplicar as correções."
+ },
+ "plan_hash_final": "5b1c70498b37b4a6",
+ "segunda_passada": {
+  "execucao": "2026-11-20 00:58 revisor-unico-hi08-segunda-20261120",
+  "plan_hash": "c1d379f6a71b9726",
+  "resumo": "Rejulgados os autorais mudados e os novos contra o plano atual. Ainda em corrigir: elastica-funcao (grave, \"diastole\" sai por oposição a \"systole\"), venulas-musculares (grave, \"two or three layers\" sem fonte e em choque com a armadilha da monitoria; cobrar smooth muscle), elastica-laminas (leve, lacuna composta), muscular-imagem (leve, resíduo de painel \"A\" e linha preta na borda), seio-carotideo (leve, baroreceptor é definicional), tres-tunicas-excecao (leve, capillaries sai por composição com postcapillary), linfaticos-musculo (leve, thoracic duct admite o ducto direito), epicardio (leve, verso com \"it\" sem referente e linhas quase definicionais). Figuras abertas: muscular (nova, nítida) e epicardio (nova, boa). As 10 faltas anteriores estão cobertas por cards; o pericárdio fibroso depende da cópia viva 1794849549552, que não pude abrir.",
+  "terceira": {
+   "execucao": "2026-11-20 01:10 revisor-unico-hi08-terceira-20261120",
+   "plan_hash": "13e49bc155b94970"
+  }
+ }
+}

@@ -52,6 +52,19 @@ Because capillaries have the <u>largest</u> total cross-sectional area
 
 Sem alteração nos campos de conteúdo.
 
+## ak1521503693800 — fonte 1521503693800
+
+**Extra** — fotos e créditos do Extra retirados (regra de imagem: largura e crédito); a causa fica, com a bomba muscular da aula
+
+Antes:
+```html
+- Due to chronically increased <b>intraluminal pressure </b>and/or loss of tensile strength in the vessel wall (<b>chronic venous insufficiency</b>)<br>- This results in backflow of blood which exacerbates venous hypertension, resulting in furthering the cycle<br><br><img src="852fcba5fdfa64876259c761a0d24ae0.jpg" width="407"><br><i><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Varicose_veins-en.svg">Jmarchn, modified from Varicose veins.jpg of National Heart Lung and Blood Institute (NIH)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons<br></span></i><br><img src="522325b82367a865653893b58d895a8d.jpg" width="329"><br><br><img src="f02ed575e58a3cb3b41b68ae55767d48.jpg" width="342"><br><i><span style="font-size: 10pt;">Image(s) licensed by <a href="https://dermnetnz.org/">DermNet</a> and used with permission, <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/nz/">CC-BY-NC-ND 3.0 NZ</a><br></span></i><br><img src="488298361e60eeaf17d22c011232524e.webp" width="1021">
+```
+Depois:
+```html
+Due to chronically increased <b>intraluminal pressure</b> or loss of strength of the vessel wall, so blood flows back and pools<br>Standing still for long periods favors them, since the muscle pump is idle
+```
+
 ## sh-1794831491120 — fonte 1470839351508
 
 **Text** — cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo
@@ -87,6 +100,19 @@ Antes:
 Depois:
 ```html
 <img src="aa1ef3af0e9839e00c9c5d10317bb95e.jpg" width="762">
+```
+
+## sh-1791780354380 — fonte 1487640326189
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+<img src="2345445fb87e2792412cc9ab9675cb4b.webp" width="613"><br><i><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Margination_of_neutrophils_in_acute_inflammation.jpg">Calicut Medical College</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; </em>; the supplementary image with overlays of the relevant areas was adapted from the image mentioned previously, licensed under <em><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></em></span></i>
+```
+Depois:
+```html
+<img src="2345445fb87e2792412cc9ab9675cb4b.webp" width="613"><br><br>- Adhesion molecules are induced mainly in these vessels
 ```
 
 ## sh-1791141193164 — fonte 1471466870844
