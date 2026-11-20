@@ -925,12 +925,12 @@
    "problema": "Segunda passada: aplicada a proposta (smooth muscle com até 40 camadas); a lacuna agora é a estrutura e o verso contrasta com a elástica.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "722f5d3627f754ad7a19b8a902dd8cb080ae26aa4a7fa9e96c579b19331bbfc3",
+    "sha256": "0e6b64a64df8868a9041b53a5203826c973afab23944170a3ef3f6f6607f4f59",
     "clareza": "Função (controlar o fluxo por contração) e alvo (músculo liso) concretos.",
     "lacunas": [
      {
       "resposta": "smooth muscle",
-      "pista": "relaxing a media with up to 40 layers of",
+      "pista": "Distributing arteries control the flow to each organ by contracting or relaxing a media with up to 40 layers of",
       "alternativa": "elastic fibers",
       "porque_nao": "Contrair e relaxar exige tecido contrátil; fibras elásticas recuam passivamente e dominam a média das elásticas."
      }
@@ -983,12 +983,12 @@
    "problema": "Terceira passada: figura aberta (402 px), recortada sem a letra A e sem a linha da borda; lâmina ondulada nítida. Aceito.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "dfbbf35e0d146f17995d12fbb8aa8345e26f59ab08d630e6db0093a1682ff8f7",
+    "sha256": "480f02fa44abe4aeccdb3284fedaec90a188b1a17a5ff3a82ef1d4d96b5772d4",
     "clareza": "A frente descreve o traço visual e a figura o mostra; o card se lê sozinho, sem depender de vizinhos.",
     "lacunas": [
      {
       "resposta": "muscular",
-      "pista": "lamina just under the endothelium, so it is a artery",
+      "pista": "a thick, wavy internal elastic lamina just under the endothelium, so it is a",
       "alternativa": "elastic",
       "porque_nao": "Uma artéria elástica tem lâminas escuras concêntricas na média; aqui há anel de músculo liso e uma lâmina ondulada."
      }
@@ -996,7 +996,7 @@
     "destaques": {
      "Text": [
       {
-       "trecho": "smooth muscle",
+       "trecho": "contractile cells",
        "funcao": "Aponta o anel de músculo liso que identifica a artéria muscular."
       }
      ],
@@ -1847,12 +1847,12 @@
    "problema": "Terceira passada: cloze em \"carotid sinus\" com a função visível; o corpo carotídeo é excluído pela pressão. Aceito (Junqueira p. 225).",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "ea2b7112229b1b97f71b860d0f223dd160f0fade266e04716e760908fcc67f7d",
+    "sha256": "e0a54fdf95451eb9d12a7f7cf2626666b2da63170a8632b91aa4fcaf465fb016",
     "clareza": "Estrutura, função e alvo concretos; o card se lê sozinho, sem depender de vizinhos.",
     "lacunas": [
      {
-      "resposta": "carotid sinus",
-      "pista": "nerve endings, which senses blood pressure , is the",
+      "resposta": "sinus",
+      "pista": "a thinner media and many nerve endings",
       "alternativa": "carotid body",
       "porque_nao": "O corpo carotídeo é quimiorreceptor de O2, CO2 e pH, não de pressão; a frente diz que a estrutura percebe a pressão, com média fina."
      }
@@ -2067,7 +2067,7 @@
   "faltas_completude": 10,
   "notas": "Faltas: L9, F21p3, F21p4, F21p2, F27p7, F27p3, F39p220, F39p221, F39p225, F39p235. Divergências de fonte a levar ao relato: lâminas elásticas da aorta (Junqueira 40 a 70, resumo e monitoria 30 a 60); camadas de músculo da arteríola (slide 3 a 4, resumo 1 a 3, Junqueira 1 a 2); camadas do endocárdio (monitoria e Junqueira três, IO Kenhub quatro) e tecido da camada subendotelial (frouxo nas fontes, denso no comentário do IO). Figuras abertas: vasa, elastica, muscular, pericito, capilar, fenestrado, arteria-veia, arteriola-venula, tres-vasos, purkinje; nenhuma estoura a 390 px (imagens-layout), e a única afirmação incorreta numa figura é o \"wider lumen\" de arteria-veia. Os 40 autorais estão em inglês na frente, conforme a tarefa; a barra do UC02-JANELAS diz frente em português e verso em inglês, e os cards vizinhos de Anatomia 05 têm frente em português: confirmar a regra. Todos os campos revisao_feedback estão conferidos contra o texto final proposto (pistas literais, negritos e lacunas em ordem); o sha256 fica vazio para o executor preencher depois de aplicar as correções."
  },
- "plan_hash_final": "5b1c70498b37b4a6",
+ "plan_hash_final": "8fd5809382c11d53",
  "segunda_passada": {
   "execucao": "2026-11-20 00:58 revisor-unico-hi08-segunda-20261120",
   "plan_hash": "c1d379f6a71b9726",
