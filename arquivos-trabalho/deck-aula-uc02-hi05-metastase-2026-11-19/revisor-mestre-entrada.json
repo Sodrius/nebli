@@ -1,0 +1,754 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "babfaebfb7657c3a",
+  "fontes_disponiveis": [
+    "fontes.json",
+    "lista.json",
+    "fontes"
+  ],
+  "cards": [
+    {
+      "id": "neoplasia-autonoma",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cells that keep multiplying after the <b>stimulus</b> that started them is gone, because mutations freed them from growth control, form a {{c1::neoplasia}}",
+        "Extra": "Hyperplasia and wound repair stop when the stimulus ends, since growth control and apoptosis still work<br>Genetic and epigenetic changes rewire the brakes and accelerators of the cell cycle",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "leucemia-sistemica",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A carcinoma must cross its basement membrane and enter a vessel to spread, whereas a {{c1::leukemia}} starts in <b>marrow and blood</b> and is systemic from the outset",
+        "Extra": "So for leukemias the idea of a distant implant does not apply in the same way.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "carcinoma-invasao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A carcinoma becomes invasive when its cells lose their <b>orderly arrangement</b> and cross the {{c1::basement membrane}} into the connective tissue, where the vessels run",
+        "Extra": "Above it, the cells are contained and cannot reach blood or lymphatic vessels<br>Below it, they meet the vessels and can metastasize",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "id-tumor-maligno",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Crowded epithelial cells with <b>many mitoses</b> and nuclei of very different sizes and shapes mark this hematoxylin and eosin section as a {{c1::malignant}} tumor",
+        "Extra": "Junqueira's epithelioma, a malignant tumor of epithelial origin<br><br><img src=\"hi05-tumor-epitelial.png\" style=\"width:100%;max-width:850px;height:auto\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1496164365674",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "Histologically, <u>benign tumors</u> are usually {{c1::well}} differentiated, whereas <u>malignant tumors</u> are classically {{c1::poorly}} differentiated",
+        "Extra": "Malignant tumors do not have to be poorly differentiated<br><br><div><img src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "hereditarios",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Most cancers come from mutations that somatic cells <b>acquire during life</b>, so only about {{c1::5 to 10}}% of cancers are hereditary",
+        "Extra": "Hereditary cancers start from a germline mutation present in every cell.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "decadas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In adults, the first mutation and a clinically detectable cancer can lie {{c1::decades}} apart, the time a clone needs to <b>accumulate and select</b> further changes",
+        "Extra": "One change is not enough, so cancer incidence rises with age.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "reparo-dna-clones",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The less efficient a cell's {{c1::DNA repair}}, the faster <b>new mutations</b> arise, giving selection more clonal diversity to act on",
+        "Extra": "This is the intrinsic force shaping tumor clones.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "vigilancia-imune",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The immune system removes aberrant clones, so its <b>decline with age</b> lets tumor clones escape, which treatments that reawaken it, called {{c1::immunotherapy}}, try to reverse",
+        "Extra": "This is the extrinsic force, immune surveillance.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cascata-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Metastatic cascade</b> after the tumor invades the connective tissue:<br><br>Entering a blood or lymphatic vessel: {{c1::intravasation}}<br>Leaving the vessel in a distant organ: {{c1::extravasation}}<br>Growing in the new microenvironment: {{c1::colonization}}</div>",
+        "Extra": "Surviving the mechanical stress of the circulation comes between entering and leaving the vessel<br>Each step is a barrier, so most cells that break away never form a metastasis",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "anoikis",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Epithelial cells cut off from their <b>basal lamina</b> die by {{c1::anoikis}}, so a carcinoma cell must resist this death to survive in connective tissue, blood and a distant organ",
+        "Extra": "Normal epithelial cells placed straight on connective tissue matrix often fail to survive or divide.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "integrina-reconhece",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A cell recognizes <b>which tissue</b> it is in partly through signals from its occupied {{c1::integrins}}, the receptors that bind matrix molecules",
+        "Extra": "The signal runs both ways between matrix and actin cytoskeleton.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "migracao-coletiva",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Tumor cells invade either as <b>cohesive groups</b>, called {{c1::collective}} migration, or one by one, so blocking one mode lets the tumor escape by the other",
+        "Extra": "Redundant routes leave an escape when only one is blocked.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "hpv-integrado",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A cell carrying an <b>integrated</b> HPV genome spreads as a transformed tumor cell, not by infection, because it no longer produces viral {{c1::particles}}",
+        "Extra": "Integration puts the viral genes that deregulate the cell cycle under the cell's control.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "microinvasao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Invasion begins when the basal lamina under a carcinoma becomes {{c1::discontinuous}} and the cells push <b>projections</b> through it into the connective tissue",
+        "Extra": "This first breach is called microinvasion.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "mmp-estroma",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In many carcinomas the matrix metalloproteinases that open the way, such as <b>stromelysin-3</b>, are made mainly by {{c1::fibroblasts}} of the surrounding stroma rather than by the tumor cells",
+        "Extra": "Stromelysin-3 is MMP-11<br>The tumor cell induces the stroma to work for it, and stroma nearer the tumor reacts more",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "estroma-alvo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Stromal cells do not accumulate the tumor's mutations, so drugs aimed at the {{c1::stroma}} face a target more <b>genetically stable</b> than the tumor itself",
+        "Extra": "The tumor microenvironment includes fibroblasts, macrophages, vessels, matrix and immune cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "emt",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "To survive and move through connective tissue, a carcinoma cell loses its junctions and polarity and behaves like a <b>migrating fibroblast</b>, a change called the {{c1::epithelial-mesenchymal}} transition",
+        "Extra": "Its abbreviation is EMT, and the same switch lets neural crest cells leave the neural tube.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "met",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In the distant organ a tumor cell can regain junctions and polarity and rebuild epithelial architecture, the <b>reverse switch</b> called the {{c1::mesenchymal-epithelial}} transition",
+        "Extra": "This plasticity helps the metastasis colonize and grow.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "beta-catenina",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "When <b>adherens junctions</b> are lost, β-catenin is no longer held at the membrane, moves to the {{c1::nucleus}} and switches on genes for migration and invasion",
+        "Extra": "Wnt signaling also stabilizes β-catenin and favors its nuclear activity.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1517957951509",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>The<b> APC</b> tumor suppressor regulates the <b>Wnt signaling pathway</b> by destroying {{c1::β-catenin}} in the <u>absence</u> of a Wnt receptor-ligand interaction</div>",
+        "Extra": "- However, in the <u>presence</u> of Wnt-receptor/ligand interaction, β-catenin is not destroyed and is free to upregulate proteins involved in <u>cell growth</u> and <u>cell cycle progression</u><br><br><div>- The Wnt signaling pathway is an important embryological pathway involved in <u>body axis patterning</u> and <u>cell fate specification</u>, and also plays an important role in<b> adult tissue regeneration</b></div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "macrofagos-tumor",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Tumor cells recruit and activate the <b>monocyte-derived</b> {{c1::macrophages}} of the stroma, which secrete factors that drive tumor-cell migration and entry into vessels",
+        "Extra": "This is how the stroma helps intravasation.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "vasos-tumorais",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Vessels inside a tumor are disorganized and <b>leaky</b>, which raises interstitial {{c1::pressure}} and lets oxygen, drugs and immune cells reach the tumor poorly",
+        "Extra": "The solid stress of the growing mass adds to it.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ctc-morte",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Most tumor cells that reach the blood <b>die</b> within {{c1::24 to 48}} hours, from mechanical stress and immune attack",
+        "Extra": "This is why intact tumor cells in blood are rare.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "clusters-plaquetas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Circulating tumor cells that travel in {{c1::clusters}} coated with <b>platelets</b> metastasize more often, since the platelets shield them and help them stick to endothelium and exit",
+        "Extra": "The platelet coat hides them from leukocytes.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "nicho-premetastatico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Before tumor cells arrive</b>, vesicles and other signals from the primary tumor recruit marrow-derived myeloid cells that remodel the target organ, forming the {{c1::premetastatic}} niche",
+        "Extra": "In experiments with labeled cells the marrow cells arrive first<br>The soil is prepared before the seed lands",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "biopsia-liquida",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Because intact tumor cells are <b>rare</b> in blood, a liquid {{c1::biopsy}} looks for fragments of tumor DNA and RNA in blood, saliva or urine",
+        "Extra": "Nucleic acid fragments from the tumor are far more common than whole cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    }
+  ],
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "exemplos_disponiveis": [
+    {
+      "frente": "<b>Bound Lac repressor</b> lowers <b>lac operon transcription</b> about {{c1::1000}}-fold",
+      "verso": "- Even repressed, a few β-galactosidase molecules remain",
+      "rotulo": "defeito",
+      "feedback": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+      "nid": 1791664582151
+    },
+    {
+      "frente": "Polyomavirus <b>early</b> genes encode the {{c1::<b>T antigens</b>}}, while late genes encode the capsid proteins VP1–VP3",
+      "verso": "- Early proteins prepare replication, late ones build the virion",
+      "rotulo": "defeito",
+      "feedback": "card mal escrito",
+      "nid": 1792695027165
+    },
+    {
+      "frente": "<div>The {{c2::<b>aorta</b>}}, <b>thoracic duct</b>, and <b>azygos vein</b> perforate the <u>diaphragm</u> at the level of {{c1::<b>T12</b>}} </div>",
+      "verso": "<div>- At T-1-2, its the<b> red</b> (aorta), <b>white </b>(thoracic duct), and<b> blue </b>(azygos vein)</div><br><div> </div><div>- \"<b>I</b> (IVC) <b>ate</b> (8) <b>ten</b> (10) <b>eggs</b> (esophagus) <b>at</b> (aorta) <b>twelve</b> (12)\"</div><br><div><img src=\"figura\" width=\"565\"><br></div><img src=\"figura\" width=\"600\">",
+      "rotulo": "defeito",
+      "feedback": "falta um card organizador de atravessar o diafragma card novo em tabela com clozes",
+      "nid": 1790972065310
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Viral genomes</b> vary in:<br>- strands: single or {{c1::<b>double</b>}}<br>- shape: linear or {{c1::<b>circular</b>}}<br>- pieces: one molecule or {{c2::<b>segmented</b>}}<br>- RNA polarity: {{c2::<b>positive</b>}} or negative</div>",
+      "verso": "- Each virus has only DNA or only RNA<br>- Retroviruses are the diploid exception, with two RNA copies",
+      "rotulo": "defeito",
+      "feedback": "INDUÇÃO RUIM, ACERTO POR CONTEXTO",
+      "nid": 1792677737476
+    },
+    {
+      "frente": "<div><div>The <b>ductal cells </b>modify the <i>initial</i> <b>pancreatic secretion</b> via {{c1::secretion::absorption/secretion}} of <b>HCO<sub>3</sub><sup>-</sup></b></div></div>",
+      "verso": "<img src=\"figura\" style=\"width:100%;max-width:1055px;height:auto;margin:18px auto 8px;display:block\"><br><br>- This makes the juice alkaline, which protects the duodenum from the stomach acid",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário o principal hormônio que estimula isso",
+      "nid": 1792659602475
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> has three processes:<br>- {{c1::<b>filtration</b>}} and {{c2::<b>secretion</b>}} add drug to the urine<br>- {{c3::<b>reabsorption</b>}} takes drug back</div>",
+      "verso": "- The creatinine and inulin clearances estimate only the filtration<br>- Urinary pH and probenecid change secretion and reabsorption",
+      "rotulo": "defeito",
+      "feedback": "card ruim",
+      "nid": 1792657548581
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>(-) ssRNA virus cycle</b>:<br>- virion {{c1::<b>RdRp</b>}} transcribes mRNAs<br>- new RdRp makes a full-length {{c2::<b>(+)</b>}} copy<br>- that copy templates new (-) genomes</div>",
+      "verso": "- Non-segmented: cytoplasm · segmented (influenza): nucleus",
+      "rotulo": "defeito",
+      "feedback": "mais clozes juntos",
+      "nid": 1792695035363
+    },
+    {
+      "frente": "In the <b>wound cell time course</b>, the first cell to <b>peak</b>, within the first two days, is the {{c1::neutrophil}}",
+      "verso": "Macrophages peak a few days later and outlast them, then fibroblasts and endothelial cells dominate the proliferative phase.<br>Short-lived neutrophils fall fast once damage signals fade.<br><br><img src=\"figura\" style=\"width:100%;max-width:850px;height:auto\">",
+      "rotulo": "defeito",
+      "feedback": "colocar ordem de forma sucinta no comentário",
+      "nid": 1793984252425
+    },
+    {
+      "frente": "<b>Adenovirus</b> uses the host RNA polymerase to make its mRNAs but encodes its own {{c1::<b>DNA polymerase</b>}} as an early protein",
+      "verso": "- A large DNA virus, partly independent of the cell",
+      "rotulo": "defeito",
+      "feedback": "comentário tem que explicar pq",
+      "nid": 1792695030040
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Why antivirals are few</b>:<br>- few obvious targets<br>- each virus has its own proteins<br>- {{c1::<b>latency</b>}} escapes treatment<br>- works only {{c2::<b>early</b>}}</div>",
+      "verso": "- Similar symptoms from different viruses also delay diagnosis",
+      "rotulo": "defeito",
+      "feedback": "card com boa ideia, mas mal aplicado no nome do que organiza ajusta e agrupa 2 clozes por card",
+      "nid": 1792695057292
+    },
+    {
+      "frente": "<u>Lymphoid nodules</u> and free immune cells in the gut mucosa and submucosa form the {{c1::<b>MALT</b>}}",
+      "verso": "- Example: <b>Peyer patches</b> in the ileum<br><br><img src=\"figura\" style=\"max-width:100%;max-height:52vh\">",
+      "rotulo": "defeito",
+      "feedback": "negrito",
+      "nid": 1791023357519
+    },
+    {
+      "frente": "<b>{{c2::Poxvirus}}</b> has its own {{c1::<u>DNA-dependent RNA polymerase</u>}} which <u>allows it to replicate in the <b>cytoplasm</b></u>",
+      "verso": "<div>- Recall <b>Poxvirus</b> is <b>dsDNA</b></div><br><div>- <u>Most other DNA viruses</u> must <u>enter</u> the <b>nucleus</b> in order to make use of <b>cellular RNA polymerase</b></div><br><br>- That is why vaccinia DNA stripped of proteins is not infectious",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário como teria dna no citoplasma para ser transcrito",
+      "nid": 1792695031916
+    },
+    {
+      "frente": "Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production?<br><br><div>{{c1::F (fusion) protein}}</div>",
+      "verso": "The F protein sits in the cell membrane and fuses it with neighbors, which is how a syncytium forms.",
+      "rotulo": "defeito",
+      "feedback": "comentário pode ter o vírus que dá isso",
+      "nid": 1793199690258
+    },
+    {
+      "frente": "<div>What is the <u>first change</u> that occurs in the <b>kidney</b> in a diabetes mellitus patient?</div><br><div>{{c1::Non-enzymatic glycation of the GBM}}</div>",
+      "verso": "<img src=\"figura\" width=\"1100px\"><br><br>The GBM thickens but becomes more permeable to albumin<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "cloze com muitas palavras (8), difícil de lembrar",
+      "nid": 1791054015697
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>The pattern of a viral infection</b> depends on:<br>- the virus, its virulence and {{c1::<b>tropism</b>::t…}}<br>- the {{c1::<b>route</b>::r…}} of transmission<br>- the host {{c1::<b>immune response</b>::i…}}</div>",
+      "verso": "HBV by needle in adults: mostly acute.<br>HBV from mother to child: mostly chronic.",
+      "rotulo": "defeito",
+      "feedback": "CARD RUIM",
+      "nid": 1792787428653
+    },
+    {
+      "frente": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+      "verso": "Also called the ileocecal valve; its upper (ileocolic) and lower (ileocecal) lips meet at the ileal orifice<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+      "nid": 1791034105561
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Trajeto da bile</b>:<br><br>Ductos hepáticos direito e esquerdo<br>Ducto {{c1::hepático comum}} + ducto {{c1::cístico}}<br>Ducto colédoco<br>{{c1::Ampola}} hepatopancreática<br>Papila duodenal maior</div>",
+      "verso": "- The gallbladder joins the path through the cystic duct, in both directions<br><img src=\"figura\">",
+      "rotulo": "bom",
+      "feedback": "lindo card",
+      "nid": 1792713403703
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "babfaebfb7657c3a",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus (subagente revisor-autorais)",
+  "estado": "concluido",
+  "motivo": "Julguei os 27 cards um a um a partir de revisor-mestre-entrada.json, com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos, e usando os 17 exemplos de feedback de Davi para calibrar. Para a cobertura, li inteiro o resumo da fala (fontes/slides.txt, 6 páginas) e extraí as relações antes de abrir a lista. Depois li a P2 composta turma 108 p.5, a P2 histologia 2023 p.6 (gabarito B), o Junqueira pdf 81, 87, 106 e 130, a lista congelada (48 itens, 3 fora) e o plan.json, inclusive a ordem e os 49 compartilhados. Dos compartilhados, li o texto dos 29 AnKing no plano e de 9 cópias NEBLI achadas em busca/semantica.jsonl. As outras 11 foram julgadas só pelo alvo declarado. Abri img/hi05-tumor-epitelial.png (1418×925). Conferi a prioridade AnKing em busca/anking.txt, semantica.jsonl e varredura-anking.json.",
+  "achados": 23,
+  "decisoes": {
+    "aceito": 14,
+    "ajustado": 7,
+    "rejeitado": 2
+  },
+  "feedback": {}
+}

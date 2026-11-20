@@ -1,0 +1,1257 @@
+[
+ {
+  "key": "neoplasia-autonoma",
+  "origem": "Autoral",
+  "frente_html": "Cells that keep multiplying after the <b>stimulus</b> that started them is gone, because mutations freed them from growth control, form a {{c1::neoplasia}}",
+  "verso_html": "Hyperplasia and wound repair stop when the stimulus ends, since growth control and apoptosis still work<br>Genetic and epigenetic changes rewire the brakes and accelerators of the cell cycle",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "leucemia-sistemica",
+  "origem": "Autoral",
+  "frente_html": "A carcinoma must cross its basement membrane and enter a vessel to spread, whereas a {{c1::leukemia}} starts in <b>marrow and blood</b> and is systemic from the outset",
+  "verso_html": "So for leukemias the idea of a distant implant does not apply in the same way.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Paracoccidioidomycosis</b> starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "carcinoma-invasao",
+  "origem": "Autoral",
+  "frente_html": "A carcinoma becomes invasive when its cells lose their <b>orderly arrangement</b> and cross the {{c1::basement membrane}} into the connective tissue, where the vessels run",
+  "verso_html": "Above it, the cells are contained and cannot reach blood or lymphatic vessels<br>Below it, they meet the vessels and can metastasize",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>GI tract diverticula</b> classically arise where the <b>{{c1::vasa recta}}</b> perforate the {{c2::<b>muscularis externa</b>}} (weak point in colonic wall)",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "id-tumor-maligno",
+  "origem": "Autoral",
+  "frente_html": "Crowded epithelial cells with <b>many mitoses</b> and nuclei of very different sizes and shapes mark this hematoxylin and eosin section as a {{c1::malignant}} tumor",
+  "verso_html": "Junqueira's epithelioma, a malignant tumor of epithelial origin<br><br><img src=\"hi05-tumor-epitelial.png\" style=\"width:100%;max-width:850px;height:auto\">",
+  "lint": [],
+  "figuras": [
+   {
+    "arquivo": "hi05-tumor-epitelial.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.79
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.78
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "ak1496164365674",
+  "origem": "AnKing",
+  "frente_html": "Histologically, <u>benign tumors</u> are usually {{c1::well}} differentiated, whereas <u>malignant tumors</u> are classically {{c1::poorly}} differentiated",
+  "verso_html": "Malignant tumors do not have to be poorly differentiated<br><br><div><img src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div>",
+  "lint": [
+   "sem negrito de contexto fora da lacuna"
+  ],
+  "figuras": [
+   {
+    "arquivo": "f4c78585f4acd83637e6e5a2b7d7cf01.png",
+    "notas_do_plano_com_esta_figura": 1
+   }
+  ],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "The <u>diagnostic finding</u> of <b>chromoblastomycosis</b> is brown, thick-walled {{c1::sclerotic bodies}} in pus, crusts or tissue",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "{{c2::<i>Histoplasma capsulatum</i>::Which fungus}} characteristically presents on <u>histology</u> as {{c1::<b>macrophages</b>}} containing {{c1::<b>oval</b>}} <b>bodies</b>",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Clinical forms of paracoccidioidomycosis : - {{c1:: chronic adult }} form: about 90%, mostly men, lungs and mucosa - {{c2:: acute juvenile }} form: 3–5%, most severe, lymph nodes, liver and spleenc",
+    "davi": "pode melhorar ser mais profundo, ter um cloze num local melhor...",
+    "depois": "Clinical forms of <b>paracoccidioidomycosis</b>: - chronic (adult): a latent focus in the {{c1::<b>lungs</b>}} reactivates and reaches the mucosa - acute (juvenile): spreads to the {{c2::<b>reticuloendothelial</b>}} system, nodes, liver and spleen",
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "hereditarios",
+  "origem": "Autoral",
+  "frente_html": "Most cancers come from mutations that somatic cells <b>acquire during life</b>, so only about {{c1::5 to 10}}% of cancers are hereditary",
+  "verso_html": "Hereditary cancers start from a germline mutation present in every cell.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.67
+   }
+  ]
+ },
+ {
+  "key": "decadas",
+  "origem": "Autoral",
+  "frente_html": "In adults, the first mutation and a clinically detectable cancer can lie {{c1::decades}} apart, the time a clone needs to <b>accumulate and select</b> further changes",
+  "verso_html": "One change is not enough, so cancer incidence rises with age.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "{{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma",
+    "davi": "imagem péssima CARD ESTRANHO",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "reparo-dna-clones",
+  "origem": "Autoral",
+  "frente_html": "The less efficient a cell's {{c1::DNA repair}}, the faster <b>new mutations</b> arise, giving selection more clonal diversity to act on",
+  "verso_html": "This is the intrinsic force shaping tumor clones.",
+  "lint": [
+   "sigla sem nome por extenso no card: DNA"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hyphae</b> grow by elongating at their {{c1::<b>tips</b>}}, and a hyphal fragment can start a new colony",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "vigilancia-imune",
+  "origem": "Autoral",
+  "frente_html": "The immune system removes aberrant clones, so its <b>decline with age</b> lets tumor clones escape, which treatments that reawaken it, called {{c1::immunotherapy}}, try to reverse",
+  "verso_html": "This is the extrinsic force, immune surveillance.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Autoimmune</b> diseases come from {{c1::adaptive}} immunity, and <b>autoinflammatory</b> diseases from {{c1::innate}} immunity",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "{{c1::Elimination half-life}} is the time required for the drug concentration in the body to fall by 50%. {{c1::Context-sensitive half-time}} is the time required for drug concentration in the plasma",
+    "davi": "imagem péssima CARD ESTRANHO",
+    "depois": null,
+    "semelhanca": 0.68
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Tregs</b> constitutively express {{c1::<b>CTLA-4</b>}}, which strips B7 from antigen-presenting cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "cascata-org",
+  "origem": "Autoral",
+  "frente_html": "<div data-nebli-organizacao=\"true\"><b>Metastatic cascade</b> after the tumor invades the connective tissue:<br><br>Entering a blood or lymphatic vessel: {{c1::intravasation}}<br>Leaving the vessel in a distant organ: {{c1::extravasation}}<br>Growing in the new microenvironment: {{c1::colonization}}</div>",
+  "verso_html": "Surviving the mechanical stress of the circulation comes between entering and leaving the vessel<br>Each step is a barrier, so most cells that break away never form a metastasis",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "anoikis",
+  "origem": "Autoral",
+  "frente_html": "Epithelial cells cut off from their <b>basal lamina</b> die by {{c1::anoikis}}, so a carcinoma cell must resist this death to survive in connective tissue, blood and a distant organ",
+  "verso_html": "Normal epithelial cells placed straight on connective tissue matrix often fail to survive or divide.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Cytopathic effect</b> includes altered: - {{c1::shape}} - {{c1::adhesion}} - {{c1::lysis}} - {{c2::membrane fusion}} - {{c2::inclusion bodies}} - {{c2::apoptosis}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "integrina-reconhece",
+  "origem": "Autoral",
+  "frente_html": "A cell recognizes <b>which tissue</b> it is in partly through signals from its occupied {{c1::integrins}}, the receptors that bind matrix molecules",
+  "verso_html": "The signal runs both ways between matrix and actin cytoskeleton.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   }
+  ]
+ },
+ {
+  "key": "migracao-coletiva",
+  "origem": "Autoral",
+  "frente_html": "Tumor cells invade either as <b>cohesive groups</b>, called {{c1::collective}} migration, or one by one, so blocking one mode lets the tumor escape by the other",
+  "verso_html": "Redundant routes leave an escape when only one is blocked.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Yeasts</b> reproduce asexually mainly by {{c1::<b>budding</b>}}, which gives unequal cells, whereas {{c1::<b>binary fission</b>}} gives two equal cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An antiviral may block : - free {{c1:: virions }} - binding or {{c1:: entry }} - genome {{c2:: replication }} - viral protein function - {{c3:: assembly }} or release",
+    "davi": "card mal escrito quando coloco card mal escrito a ideia é boa, mas a aplicação é ruim",
+    "depois": "<b>Antiviral targets in the viral life cycle</b> Entry inhibitors block {{c1::entry}} into the host cell. Polymerase inhibitors block genome {{c1::replication}}. Protease inhibitors block virion {{c1::maturation}}.",
+    "semelhanca": 0.7
+   }
+  ]
+ },
+ {
+  "key": "hpv-integrado",
+  "origem": "Autoral",
+  "frente_html": "A cell carrying an <b>integrated</b> HPV genome spreads as a transformed tumor cell, not by infection, because it no longer produces viral {{c1::particles}}",
+  "verso_html": "Integration puts the viral genes that deregulate the cell cycle under the cell's control.",
+  "lint": [
+   "sigla sem nome por extenso no card: HPV"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Multinucleated cells</b> can form by two mechanisms: - Viral fusion: {{c1::syncytium}}. - Macrophage in a granuloma: {{c1::giant cell}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Viral inclusions form when assembly stops at the {{c1::scarcest}} component and the excess components pile up",
+    "davi": "CLOZE NUM LUGAR RUIM",
+    "depois": "In <b>virion assembly</b>, particle output is capped by the {{c1::least abundant component}} when viral parts are produced unequally.",
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Viral cycle</b>: - {{c1::<b>adsorption</b>}} - {{c1::<b>penetration</b>}} - {{c2::<b>uncoating</b>}} - synthesis of proteins and genome - {{c3::<b>assembly</b>}} and maturation - {{c3::<b>release</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "In HPV , {{c1:: E2 }} binds sites flanking the origin and loads {{c2:: E1 }}, the helicase that recruits host DNA polymerase",
+    "davi": "card mal escrito",
+    "depois": "At the <b>HPV replication origin</b>, viral E2 recruits {{c1::E1}}, the helicase that opens DNA for host polymerases.",
+    "semelhanca": 0.74
+   }
+  ]
+ },
+ {
+  "key": "microinvasao",
+  "origem": "Autoral",
+  "frente_html": "Invasion begins when the basal lamina under a carcinoma becomes {{c1::discontinuous}} and the cells push <b>projections</b> through it into the connective tissue",
+  "verso_html": "This first breach is called microinvasion.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita",
+     "nao-ensina"
+    ],
+    "card": "The gastric surface epithelium dips into the lamina propria to form the {{c1:: gastric pits }}",
+    "davi": "card estranho não ensina algo",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Paracoccidioidomycosis</b> starts in the {{c1::lungs}} after inhalation and spreads to mucosa, lymph nodes and skin, forming {{c2::granulomas}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "mmp-estroma",
+  "origem": "Autoral",
+  "frente_html": "In many carcinomas the matrix metalloproteinases that open the way, such as <b>stromelysin-3</b>, are made mainly by {{c1::fibroblasts}} of the surrounding stroma rather than by the tumor cells",
+  "verso_html": "Stromelysin-3 is MMP-11<br>The tumor cell induces the stroma to work for it, and stroma nearer the tumor reacts more",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Sporothrix</b> appears as a <b>cigar-shaped budding cell in tissue</b>, the {{c1::yeast}} form, and grows as {{c1::mold}} in environmental culture.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Smooth muscle actin filaments lack {{c1::troponin}}; contraction starts through calmodulin and MLCK",
+    "davi": "tipo de card ruim, com ponto e vírgula",
+    "depois": "Unlike skeletal muscle, smooth muscle lacks {{c1::<b>troponin</b>}}.",
+    "semelhanca": 0.7
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "Early viral mRNAs make {{c1:: nonstructural }} proteins that replicate the genome, and late mRNAs make {{c2:: structural }} proteins",
+    "davi": "cloze num lugar zuado",
+    "depois": "<b>Viral early/late gene programs</b> <b>Before genome replication</b>: early {{c1::polymerase}} expression supplies copying enzymes. <b>After genome replication</b>: late {{c1::capsid}} proteins package the progeny genomes.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<i>{{c2::Dermatophytes::Which cutaneous fungi}}</i> contain {{c1::<b>keratinase</b>::enzyme}}, allowing them to subsist off <u>keratin</u>, a protein resistant to most organisms",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "estroma-alvo",
+  "origem": "Autoral",
+  "frente_html": "Stromal cells do not accumulate the tumor's mutations, so drugs aimed at the {{c1::stroma}} face a target more <b>genetically stable</b> than the tumor itself",
+  "verso_html": "The tumor microenvironment includes fibroblasts, macrophages, vessels, matrix and immune cells.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"stroma\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An antiviral may block : - free {{c1:: virions }} - binding or {{c1:: entry }} - genome {{c2:: replication }} - viral protein function - {{c3:: assembly }} or release",
+    "davi": "card mal escrito quando coloco card mal escrito a ideia é boa, mas a aplicação é ruim",
+    "depois": "<b>Antiviral targets in the viral life cycle</b> Entry inhibitors block {{c1::entry}} into the host cell. Polymerase inhibitors block genome {{c1::replication}}. Protease inhibitors block virion {{c1::maturation}}.",
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "emt",
+  "origem": "Autoral",
+  "frente_html": "To survive and move through connective tissue, a carcinoma cell loses its junctions and polarity and behaves like a <b>migrating fibroblast</b>, a change called the {{c1::epithelial-mesenchymal}} transition",
+  "verso_html": "Its abbreviation is EMT, and the same switch lets neural crest cells leave the neural tube.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "met",
+  "origem": "Autoral",
+  "frente_html": "In the distant organ a tumor cell can regain junctions and polarity and rebuild epithelial architecture, the <b>reverse switch</b> called the {{c1::mesenchymal-epithelial}} transition",
+  "verso_html": "This plasticity helps the metastasis colonize and grow.",
+  "lint": [
+   "raiz da resposta aparece na frente: \"epithelial\""
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "Layers of the gut wall : - epithelium and gland cells: {{c1:: endoderm }} - muscle, connective tissue, serosa: {{c1:: splanchnic mesoderm }}",
+    "davi": "faltou falar que era sobre embrio",
+    "depois": "<b>Embryonic origin</b> of the gut wall layers: - epithelium and glands: {{c1::<b>endoderm</b>}} - muscle, connective tissue, serosa: {{c1::<b>splanchnic mesoderm</b>}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "beta-catenina",
+  "origem": "Autoral",
+  "frente_html": "When <b>adherens junctions</b> are lost, β-catenin is no longer held at the membrane, moves to the {{c1::nucleus}} and switches on genes for migration and invasion",
+  "verso_html": "Wnt signaling also stabilizes β-catenin and favors its nuclear activity.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "lacuna-ruim"
+    ],
+    "card": "The apical {{c1::striated (brush) border}} of enterocytes is a dense layer of microvilli",
+    "davi": "cloze mt grande, ruim de lembrar",
+    "depois": "Dense microvilli on the apical surface of enterocytes form the {{c1::<b>brush border</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Memory</b> {{c2::T-cell}} trafficking <b>Lymph-node</b> homing: {{c1::central memory}} <b>Peripheral-tissue</b> surveillance: {{c1::effector memory}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "ak1517957951509",
+  "origem": "AnKing",
+  "frente_html": "<div>The<b> APC</b> tumor suppressor regulates the <b>Wnt signaling pathway</b> by destroying {{c1::β-catenin}} in the <u>absence</u> of a Wnt receptor-ligand interaction</div>",
+  "verso_html": "- However, in the <u>presence</u> of Wnt-receptor/ligand interaction, β-catenin is not destroyed and is free to upregulate proteins involved in <u>cell growth</u> and <u>cell cycle progression</u><br><br><div>- The Wnt signaling pathway is an important embryological pathway involved in <u>body axis patterning</u> and <u>cell fate specification</u>, and also plays an important role in<b> adult tissue regeneration</b></div>",
+  "lint": [
+   "sigla sem nome por extenso no card: APC",
+   "verso com 56 palavras"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>HDAC inhibitors</b> prevent histones from being {{c2::<u>deacetylated</u>}}, maintaining genes such as tumor suppressors being {{c2::<u>transcribed</u>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In <i>eukaryotes</i>, {{c2::<b>RNA polymerase II</b>}} may be <u>inhibited</u> by {{c1::<b>α-amanitin</b>::toxin}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.71
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Adsorption</b> binds a receptor that only some cells express, so the receptor largely determines viral {{c1::<b>tropism</b>}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "macrofagos-tumor",
+  "origem": "Autoral",
+  "frente_html": "Tumor cells recruit and activate the <b>monocyte-derived</b> {{c1::macrophages}} of the stroma, which secrete factors that drive tumor-cell migration and entry into vessels",
+  "verso_html": "This is how the stroma helps intravasation.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.76
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Wound healing <b>phases</b> by time and event: - <b>platelet</b> plug and fibrin: {{c1::hemostasis}} - <b>neutrophils</b> then macrophages: {{c1::inflammatory}} - <b>fibroblasts</b>, collagen and new capillaries: {{c1::proliferative}} - collagen <b>remodeling</b>: {{c1::maturation}}",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "vasos-tumorais",
+  "origem": "Autoral",
+  "frente_html": "Vessels inside a tumor are disorganized and <b>leaky</b>, which raises interstitial {{c1::pressure}} and lets oxygen, drugs and immune cells reach the tumor poorly",
+  "verso_html": "The solid stress of the growing mass adds to it.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.77
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Intestinal lymph carrying chylomicrons</b> enters the left venous angle through the {{c1::thoracic duct}}.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.68
+   }
+  ]
+ },
+ {
+  "key": "ctc-morte",
+  "origem": "Autoral",
+  "frente_html": "Most tumor cells that reach the blood <b>die</b> within {{c1::24 to 48}} hours, from mechanical stress and immune attack",
+  "verso_html": "This is why intact tumor cells in blood are rare.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Post-primary pulmonary TB</b> favors the {{c1::<b>apices</b>}}, where oxygen tension is relatively high",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "In a <b>healing wound</b>, oxygen stays low after the inflammatory phase because {{c1::proliferating cells}} building new tissue consume it",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.69
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.69
+   }
+  ]
+ },
+ {
+  "key": "clusters-plaquetas",
+  "origem": "Autoral",
+  "frente_html": "Circulating tumor cells that travel in {{c1::clusters}} coated with <b>platelets</b> metastasize more often, since the platelets shield them and help them stick to endothelium and exit",
+  "verso_html": "The platelet coat hides them from leukocytes.",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "Platelet aggregation: <b>Pro-aggregation</b> - {{c2::TXA 2 }} - released by platelets <b>Anti-aggregation</b> - {{c1::PGI 2 }} and {{c1::NO}} - released by endothelial cells",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.75
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.72
+   }
+  ]
+ },
+ {
+  "key": "nicho-premetastatico",
+  "origem": "Autoral",
+  "frente_html": "<b>Before tumor cells arrive</b>, vesicles and other signals from the primary tumor recruit marrow-derived myeloid cells that remodel the target organ, forming the {{c1::premetastatic}} niche",
+  "verso_html": "In experiments with labeled cells the marrow cells arrive first<br>The soil is prepared before the seed lands",
+  "lint": [],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "In granulomas, the peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "FALTOU ESPECIFICAR O CONTEXTO DE GRANULOMAS, FIZ ISSO SALVA NA MEMÓRIA",
+    "depois": null,
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "The peripheral T-cell rim supports macrophages mainly through {{c1:: cytokine signaling }}",
+    "davi": "faltou falar que o contexto é granuloma no texto",
+    "depois": "In <b>granulomas</b>, peripheral T cells support macrophages through {{c1::cytokine signaling}}.",
+    "semelhanca": 0.74
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "nao-ensina"
+    ],
+    "card": "Paneth cells have large apical {{c1:: eosinophilic }} secretory granules",
+    "davi": "card com informação não storytelling: não aprendo nada, só decoro algo meio inutil",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.71
+   }
+  ]
+ },
+ {
+  "key": "biopsia-liquida",
+  "origem": "Autoral",
+  "frente_html": "Because intact tumor cells are <b>rare</b> in blood, a liquid {{c1::biopsy}} looks for fragments of tumor DNA and RNA in blood, saliva or urine",
+  "verso_html": "Nucleic acid fragments from the tumor are far more common than whole cells.",
+  "lint": [
+   "sigla sem nome por extenso no card: DNA, RNA"
+  ],
+  "figuras": [],
+  "vizinhos": [
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "An organ cannot clear more than the blood that reaches it, so its clearance is capped by its {{c1:: blood flow }}",
+    "davi": "card estranho",
+    "depois": null,
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "contexto-sigla"
+    ],
+    "card": "B-1 cells are marked by surface {{c1::CD5}}",
+    "davi": "faltou explicar o que é B1",
+    "depois": "<b>B-1 cells</b> are marked by <b>surface</b> {{c1::<b>CD5</b>}}",
+    "semelhanca": 0.73
+   },
+   {
+    "veredito": "aprovado",
+    "padroes": [],
+    "card": "<b>Hepatic sinusoids</b> are {{c1::sinusoidal}} capillaries, allowing plasma macromolecules to reach hepatocytes.",
+    "davi": "elogiado por Davi (Modelo)",
+    "depois": null,
+    "semelhanca": 0.72
+   },
+   {
+    "veredito": "reprovado",
+    "padroes": [
+     "escrita"
+    ],
+    "card": "Foreign-body giant cells tend to have {{c1::irregularly scattered}} nuclei",
+    "davi": "palavras mt abstratas dif´ceis de lembrar para lembrar, simplicidade e rigor valem mais",
+    "depois": "<b>Giant-cell nuclear arrangement</b>: Peripheral horseshoe: {{c1::Langhans type}} Irregularly scattered: {{c1::foreign-body type}}",
+    "semelhanca": 0.71
+   }
+  ]
+ }
+]

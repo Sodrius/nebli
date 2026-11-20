@@ -1,0 +1,590 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Como uma proliferação deixa de ser adaptativa e vira neoplasia; o que define câncer (invasão e metástase); como um carcinoma atravessa a membrana basal e invade o conjuntivo; o câncer como doença genética com heterogeneidade e seleção clonal; a cascata metastática com anoikis, metaloproteinases do estroma, EMT e MET, caderinas e β-catenina, macrófagos, angiogênese, plaquetas e o nicho pré-metastático.",
+ "onde_se_encaixa": "Aula 6 da P1 de Histologia da UC02: aplica epitélio, membrana basal e conjuntivo (aulas 01 e 02) ao câncer; base para patologia geral e oncologia.",
+ "o_que_lembrar": "Hiperplasia depende do estímulo, neoplasia não; maligna invade e dá metástase; carcinoma invade ao atravessar a membrana basal; cascata em seis etapas; anoikis; MMPs muitas vezes do estroma (MMP-11 em fibroblastos); EMT e MET; perda de caderina libera β-catenina; VEGF; plaquetas protegem as células circulantes; via linfática nos carcinomas; nicho pré-metastático.",
+ "clinica_e_tema": true,
+ "motivo_clinica": "A aula inteira é sobre câncer e metástase; os cards cobram o mecanismo celular e tecidual (membrana basal, matriz, adesão), sem estadiamento nem conduta.",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    1,
+    1
+   ],
+   "papel": "principio",
+   "titulo": "Resposta adaptativa, hiperplasia e neoplasia"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    2,
+    2
+   ],
+   "papel": "principio",
+   "titulo": "Benigna × maligna, metástase, carcinoma e membrana basal"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    3,
+    3
+   ],
+   "papel": "principio",
+   "titulo": "Câncer como doença genética: tempo, heterogeneidade e seleção clonal"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    3,
+    4
+   ],
+   "papel": "principio",
+   "titulo": "Cascata metastática, anoikis e vias de disseminação"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    4,
+    5
+   ],
+   "papel": "principio",
+   "titulo": "Invasão: membrana basal, metaloproteinases do estroma, EMT e caderinas"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    5,
+    6
+   ],
+   "papel": "principio",
+   "titulo": "Macrófagos, angiogênese, circulação e nicho pré-metastático"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L1a",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Envelhecer mais aumenta a chance de acumular alterações biológicas; com a transição epidemiológica o câncer ganha peso crescente na mortalidade",
+   "porque": "",
+   "fora": "motivação epidemiológica da abertura da fala, sem fato de histologia a cobrar; a ideia de acúmulo ao longo do tempo entra em L3c"
+  },
+  {
+   "id": "L1b",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Resposta adaptativa: um estímulo (hormonal, inflamatório, lesão) aumenta a proliferação; quando o estímulo cessa, o tecido volta ao basal",
+   "porque": "O controle da proliferação e a morte celular programada continuam funcionando e desfazem o excesso quando o sinal some",
+   "fora": ""
+  },
+  {
+   "id": "L1c",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Cicatrização é reparo, muitas vezes com fibrose (substituição por conjuntivo), e não neoplasia: tem sinal de início e de fim",
+   "porque": "O que separa reparo de neoplasia é a dependência do estímulo: o reparo para quando a lesão fecha",
+   "fora": ""
+  },
+  {
+   "id": "L1d",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Neoplasia = neo (novo) + plasia (formação): aumento autônomo e persistente do número de células de um tecido",
+   "porque": "O nome diz que é tecido novo que se forma por conta própria, não por demanda",
+   "fora": ""
+  },
+  {
+   "id": "L1e",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Critério da neoplasia: mesmo cessando o estímulo, o número de células continua aumentando ou se mantém aumentado",
+   "porque": "Alterações genéticas e epigenéticas mudam os freios e aceleradores do ciclo celular e a susceptibilidade à apoptose, então a proliferação deixa de depender do estímulo",
+   "fora": ""
+  },
+  {
+   "id": "L1f",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Hiperplasia: aumento do número de células dependente de estímulo, em princípio reversível; quando passa a ser sustentado por alteração genética (autonomia), vira neoplasia",
+   "porque": "A autonomia genética é o que transforma um aumento reversível em persistente",
+   "fora": ""
+  },
+  {
+   "id": "L2a",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Neoplasia benigna cresce limitada ao local, sem invasão destrutiva; maligna (câncer) invade o tecido e pode dar metástase",
+   "porque": "Invasão e metástase, não o tamanho, definem câncer na prática",
+   "fora": ""
+  },
+  {
+   "id": "L2b",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Metástase: meta (além, distância) + stasis (parada, estabelecimento): células tumorais que se estabelecem longe do sítio primário",
+   "porque": "O nome descreve o que a célula faz: para e se instala longe da origem",
+   "fora": ""
+  },
+  {
+   "id": "L2c",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Nas leucemias o tecido de origem (sangue e medula) já é sistêmico, por isso o raciocínio de metástase é diferente",
+   "porque": "Célula que já circula não precisa invadir nem intravasar para chegar longe",
+   "fora": ""
+  },
+  {
+   "id": "L2d",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "No cólon: epitélio com muitas células justapostas e pouca matriz; membrana basal separando; conjuntivo com menos células, mais matriz e os vasos sanguíneos e linfáticos",
+   "porque": "Os vasos ficam no conjuntivo, então a célula epitelial só chega a eles depois de atravessar a membrana basal",
+   "fora": ""
+  },
+  {
+   "id": "L2e",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Carcinoma (câncer epitelial) invade quando as células perdem a organização, atravessam a membrana basal e entram no conjuntivo; invasão é marco de malignidade",
+   "porque": "Atravessar a membrana basal coloca a célula junto aos vasos do conjuntivo, de onde pode metastatizar",
+   "fora": ""
+  },
+  {
+   "id": "L2f",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "H&E: hematoxilina cora o que é ácido (núcleo, DNA, RNA) de escuro; eosina cora o que é básico ou proteico (citoplasma, matriz) de rosa; mostra arquitetura e sinais de invasão",
+   "porque": "Corante básico se liga a ácidos nucleicos, corante ácido a proteínas",
+   "fora": ""
+  },
+  {
+   "id": "L3a",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Câncer associa-se a mutações, translocações, inversões e mudanças epigenéticas (organização e expressão do genoma)",
+   "porque": "São alterações herdadas pelas células-filhas, por isso a proliferação anormal se perpetua no clone",
+   "fora": ""
+  },
+  {
+   "id": "L3b",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "A maioria dos cânceres não é hereditária: os hereditários são cerca de 5 a 10%",
+   "porque": "A maior parte das alterações é adquirida nas células somáticas ao longo da vida",
+   "fora": ""
+  },
+  {
+   "id": "L3c",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Da primeira alteração ao câncer clinicamente detectável podem passar décadas em adultos: acúmulo de alterações e seleção de clones",
+   "porque": "Uma alteração só não basta; o clone precisa acumular várias, e cada uma é selecionada ao longo do tempo",
+   "fora": ""
+  },
+  {
+   "id": "L3d",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Heterogeneidade tumoral: regiões do tumor têm mutações diferentes; a metástase pode vir de um subclone e não ter a alteração-alvo do primário",
+   "porque": "Por isso o tratamento dirigido ao alvo do primário pode falhar na metástase e surgem resistência e a necessidade de medicina de precisão",
+   "fora": ""
+  },
+  {
+   "id": "L3e",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Forças que selecionam clones: intrínseca, reparo de DNA ineficiente (mais mutações, mais diversidade); extrínseca, o sistema imune (vigilância), que declina com a idade",
+   "porque": "Reparo pior gera mais variantes; o imune elimina as aberrantes, e a exaustão dele deixa escapar o clone, base da imunoterapia",
+   "fora": ""
+  },
+  {
+   "id": "L3f",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Cascata metastática: crescer no tecido de origem, invadir o conjuntivo e alcançar vasos, intravasar, sobreviver na circulação, extravasar, colonizar o novo microambiente",
+   "porque": "Cada etapa é uma barreira; a célula precisa vencer todas, por isso a maioria das células que se soltam não forma metástase",
+   "fora": ""
+  },
+  {
+   "id": "L4a",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Anoikis: morte por desalojamento, quando a célula perde contato com seu nicho ou matriz; para metastatizar a célula tumoral precisa resistir à anoikis",
+   "porque": "Célula epitelial normal depende do sinal de adesão para sobreviver; sem ele, longe da origem, morre",
+   "fora": ""
+  },
+  {
+   "id": "L4b",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Bloquear metástase ainda é difícil porque há mais de um mecanismo de invasão (migração coletiva e individual); bloqueado um, o tumor escapa pelo outro",
+   "porque": "Vias redundantes deixam rota de fuga quando só uma é bloqueada",
+   "fora": ""
+  },
+  {
+   "id": "L4c",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "HPV: a integração do genoma viral na célula hospedeira, com os genes E6 e E7, desregula o ciclo celular; o que se espalha é a célula transformada, não o vírus",
+   "porque": "Célula com o vírus integrado não produz partícula viral, então dissemina por metástase e não por infecção",
+   "fora": ""
+  },
+  {
+   "id": "L4d",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Carcinomas disseminam predominantemente pela via linfática; por isso os linfonodos são centrais no estadiamento e retirados na cirurgia",
+   "porque": "A célula de carcinoma no sangue é rara; o linfático do conjuntivo é a rota mais comum",
+   "fora": ""
+  },
+  {
+   "id": "L4e",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "No epitélio as células ficam contidas acima da lâmina basal; a invasão começa quando ela deixa de ser contínua e as células emitem projeções, atravessam e entram no conjuntivo (microinvasão)",
+   "porque": "A lâmina basal é a barreira física entre a célula epitelial e os vasos do conjuntivo",
+   "fora": ""
+  },
+  {
+   "id": "L5a",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Metaloproteinases (MMPs) degradam a matriz extracelular: enzimas dependentes de metal, com especificidade para componentes da matriz",
+   "porque": "Degradar a matriz e a lâmina basal abre o caminho físico da invasão",
+   "fora": ""
+  },
+  {
+   "id": "L5b",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Quem produz as MMPs no câncer muitas vezes não é a célula tumoral: a estromelisina-3 (MMP-11) aparece nos fibroblastos do estroma ao redor do tumor",
+   "porque": "A célula tumoral convence o estroma a trabalhar por ela, com gradiente: o estroma mais perto reage mais",
+   "fora": ""
+  },
+  {
+   "id": "L5c",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Câncer é doença do microambiente: o estroma (fibroblastos, macrófagos, endotélio e vasos, matriz, células imunes) participa, e é alvo terapêutico mais estável geneticamente que o tumor",
+   "porque": "O estroma não acumula as mutações do tumor, então um alvo nele muda menos",
+   "fora": ""
+  },
+  {
+   "id": "L5d",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Transição epitélio-mesênquima (EMT): para sobreviver e migrar no conjuntivo, a célula tumoral passa a parecer célula mesenquimal",
+   "porque": "Perder a adesão epitelial e ganhar mobilidade de mesenquimal permite andar pela matriz do conjuntivo",
+   "fora": ""
+  },
+  {
+   "id": "L5e",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Plasticidade: no sítio metastático pode haver reversão por transição mesênquima-epitélio (MET), reorganizando a arquitetura epitelial no órgão-alvo",
+   "porque": "Para colonizar e proliferar, a célula volta ao fenótipo epitelial",
+   "fora": ""
+  },
+  {
+   "id": "L5f",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "Epitélio depende de junções aderentes, mediadas por caderinas em interação homotípica",
+   "porque": "Caderina liga caderina igual na célula vizinha, por isso mantém o epitélio unido",
+   "fora": ""
+  },
+  {
+   "id": "L5g",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Quando as junções aderentes se perdem, a β-catenina deixa de ficar presa na membrana, vai ao núcleo e ativa transcrição ligada a migração e invasão; WNT estabiliza a β-catenina",
+   "porque": "A mesma proteína que ancora a caderina vira sinal nuclear quando a adesão se desfaz",
+   "fora": ""
+  },
+  {
+   "id": "L5h",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Diálogo bidirecional: a célula tumoral recruta e ativa macrófagos, e eles secretam fatores que estimulam migração e intravasão",
+   "porque": "Os macrófagos do estroma ajudam a célula a entrar no vaso",
+   "fora": ""
+  },
+  {
+   "id": "L6a",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Angiogênese tumoral: o tumor induz vasos novos; fatores VEGF (principal), FGF e PDGF",
+   "porque": "Um tumor que cresce precisa de suprimento e de vaso para disseminar",
+   "fora": ""
+  },
+  {
+   "id": "L6b",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Vascularização intratumoral anômala: aumenta pressão intersticial e estresse sólido e piora a entrega de oxigênio, fármacos e células imunes",
+   "porque": "Vasos desorganizados perfundem mal, o que atrapalha o tratamento",
+   "fora": ""
+  },
+  {
+   "id": "L6c",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "A maior parte das células tumorais circulantes morre em 24 a 48 horas",
+   "porque": "Estresse mecânico, ataque imune e anoikis na circulação matam as isoladas",
+   "fora": ""
+  },
+  {
+   "id": "L6d",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Células tumorais em grupos (clusters) revestidos por plaquetas têm mais chance de metástase: as plaquetas protegem contra leucócitos e favorecem adesão e extravasamento",
+   "porque": "O revestimento de plaquetas esconde a célula do imune e a ajuda a aderir ao endotélio",
+   "fora": ""
+  },
+  {
+   "id": "L6e",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Nicho pré-metastático: antes da chegada, o tumor primário envia sinais sistêmicos (vesículas extracelulares) que recrutam células mieloides da medula ao órgão-alvo, e elas remodelam a matriz",
+   "porque": "O solo é preparado antes da semente chegar; com células marcadas, as da medula chegam antes das tumorais",
+   "fora": ""
+  },
+  {
+   "id": "L6f",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Biópsia líquida: procurar vestígios tumorais (DNA, RNA, fragmentos) no sangue, saliva ou urina, porque a célula tumoral íntegra circulante é rara",
+   "porque": "Fragmentos de ácido nucleico tumoral são mais abundantes que células inteiras",
+   "fora": ""
+  },
+  {
+   "id": "L6g",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Fronteiras de pesquisa: imagens e análise de dados para detecção precoce e estratégias para bloquear o nicho pré-metastático",
+   "porque": "",
+   "fora": "perspectiva de pesquisa sem fato fixo; o nicho pré-metastático em si entra em L6e e a biópsia líquida em L6f"
+  },
+  {
+   "id": "L6h",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Tecidos e tumores não são assépticos: podem ter microbiota (bactérias, fungos, vírus) que pode interferir com a progressão tumoral",
+   "porque": "",
+   "fora": "perspectiva de pesquisa citada como camada nova, sem mecanismo estabelecido na aula; o vírus (HPV) entra em L4c"
+  },
+  {
+   "id": "F8p5a",
+   "fonte": "prova",
+   "ref": "P2 composta online turma 108, p. 5, alternativa a",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "INCORRETA da prova: as células do carcinoma não são as únicas a produzir metaloproteinases; o estroma (fibroblastos) também produz e muitas vezes é a principal fonte",
+   "porque": "A célula tumoral induz o estroma a degradar a matriz por ela",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F8p5b",
+   "fonte": "prova",
+   "ref": "P2 composta online turma 108, p. 5, alternativa b",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Correta na prova: células epiteliais normais frequentemente não sobrevivem nem proliferam em contato direto com a matriz extracelular do conjuntivo",
+   "porque": "O sinal de sobrevivência vem da lâmina basal certa; fora dela entra a anoikis",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F8p5c",
+   "fonte": "prova",
+   "ref": "P2 composta online turma 108, p. 5, alternativa c",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Correta na prova: a célula reconhece o tecido em que está em parte pela sinalização deflagrada pela ocupação das integrinas, receptores de moléculas da matriz",
+   "porque": "A integrina ocupada informa à célula em que matriz ela está",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F8p5d",
+   "fonte": "prova",
+   "ref": "P2 composta online turma 108, p. 5, alternativa d",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Correta na prova: para sobreviver à distância do tecido de origem, a célula cancerosa precisa resistir à anoikis",
+   "porque": "Sem resistência à morte por desalojamento, a célula morre no conjuntivo, na circulação ou no órgão-alvo",
+   "fora": "",
+   "arquivo": "F8",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F9p6",
+   "fonte": "prova",
+   "ref": "P2 histologia 2023, p. 6 (mesma questão de invasão local; gabarito: alternativa B, a das MMPs)",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Gabarito da P2 2023: a alternativa incorreta é a de que só as células do carcinoma produzem metaloproteinases",
+   "porque": "Confirma que o estroma é fonte de MMP",
+   "fora": "",
+   "arquivo": "F9",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F38p81",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 81",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Junqueira: neoplasia é massa de tecido por proliferação descontrolada; benignas crescem devagar e ficam localizadas; malignas crescem rápido e se espalham, gerando metástases; câncer = neoplasia maligna; tumor maligno epitelial mostra mais mitoses e núcleos de tamanho e forma variados",
+   "porque": "As mitoses e o pleomorfismo nuclear mostram a proliferação sem controle",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "id": "F38p106",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 106",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Junqueira: carcinoma é tumor maligno epitelial, sarcoma é do conjuntivo, adenocarcinoma é de epitélio glandular (o mais comum em adultos); após os 45 anos a maioria é epitelial; queratinas na imunocitoquímica ajudam a diagnosticar carcinoma indiferenciado",
+   "porque": "A queratina denuncia a origem epitelial mesmo quando a morfologia não mostra",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    106
+   ]
+  },
+  {
+   "id": "F38p87",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 87",
+   "bloco": "B2",
+   "tipo": "T1",
+   "saber": "Junqueira: lâmina basal tem colágeno IV, laminina, entactina e proteoglicano (perlecan) e se prende ao conjuntivo por fibrilas de colágeno VII; promove adesão, filtra, dá polaridade, regula proliferação e serve de caminho para migração",
+   "porque": "É a matriz que o carcinoma precisa degradar para invadir",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    87
+   ]
+  },
+  {
+   "id": "F38p130",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 130",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Junqueira: integrinas são receptores de matriz (colágeno, fibronectina, laminina), de ligação de baixa afinidade dependente de Ca2+ ou Mg2+, que se ligam e soltam e se prendem à actina por talina, vinculina e paxilina",
+   "porque": "Ligar e soltar deixa a célula explorar o ambiente sem perder contato, e o sinal passa nos dois sentidos",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    130
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {},
+ "paginas_sem_conteudo": {},
+ "trechos": {
+  "F8": "5",
+  "F9": "6",
+  "F38": "81,87,106,130"
+ }
+}

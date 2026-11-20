@@ -1,0 +1,1174 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet revisor-autorais (subagente)",
+  "execucao": "2026-11-19 22:07 revisor-unico-hi05-20261119"
+ },
+ "plan_hash_revisado": "babfaebfb7657c3a",
+ "completude": [
+  {
+   "item": "L1a",
+   "veredito": "ok",
+   "o_que_falta": "Fora aceito: motivo plausível, a aula não traz fato fixo a cobrar e os pontos aproveitáveis entram em outros itens",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L1b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L1c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L1d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L1e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L1f",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2b",
+   "veredito": "ok",
+   "o_que_falta": "Coberto pelo autoral novo metastase-nome (segunda passada).",
+   "proposta": "Frente: The Greek roots of metastasis, meta (beyond) and stasis (a stopping), describe tumor cells that <b>stop and settle</b> {{c1::far from}} the primary tumor<br>Verso: Meta means beyond and stasis means stopping<br>The cell stops and implants away from its origin",
+   "resolucao": "aceita: card novo metastase-nome"
+  },
+  {
+   "item": "L2c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L2f",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3f",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5f",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5g",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5h",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6f",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6g",
+   "veredito": "ok",
+   "o_que_falta": "Fora aceito: motivo plausível, a aula não traz fato fixo a cobrar e os pontos aproveitáveis entram em outros itens",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6h",
+   "veredito": "ok",
+   "o_que_falta": "Fora aceito: motivo plausível, a aula não traz fato fixo a cobrar e os pontos aproveitáveis entram em outros itens",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F8p5a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F8p5b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F8p5c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F8p5d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F9p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p81",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p106",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p87",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F38p130",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  }
+ ],
+ "cards": [
+  {
+   "key": "neoplasia-autonoma",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: aprovado. A palavra \"stimulus\" saiu da lacuna e da frente (\"its trigger ends\"). Ressalva leve: uncontrollably e persistently são variantes próximas, mas a frase pede a autonomia em relação ao gatilho; mantém.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b363cf521953650cdff37e0afb1f74c0ec3a3e442c5c06d50771f1afcf31ff31",
+    "clareza": "Contrasta hiperplasia (regride quando o gatilho acaba) com neoplasma (continua crescendo) e dá a causa (mutações liberaram do controle); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "autonomously",
+      "pista": "Hyperplasia regresses when its trigger ends",
+      "alternativa": "persistently",
+      "porque_nao": "Persistently descreve o resultado (continua crescendo), que a frente já diz com \"keeps growing\"; a lacuna cobra a razão, a independência do gatilho, que é autônomo, então persistently repete a frase em vez de completá-la."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "neoplasm",
+       "funcao": "Contexto: nomeia o sujeito do contraste com a hiperplasia, sem ser a resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: lacuna passou a 'autonomously' com 'trigger' na frente, depois de duas rodadas"
+  },
+  {
+   "key": "leucemia-sistemica",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Ressalva de estilo: o negrito cobre a pista principal, mas ela é o motivo e não a resposta.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "3f08f6a60f587b5b27123e272c3e70fcc59b99e21a473e31b7b10c090e88f02d",
+    "clareza": "Contrasta o carcinoma (precisa cruzar a membrana basal e entrar em vaso) com a leucemia (nasce em sangue e medula); o alvo é o nome da doença. Lê-se sozinho e o verso dá a consequência para a ideia de metástase.",
+    "lacunas": [
+     {
+      "resposta": "leukemia",
+      "pista": "starts in marrow and blood",
+      "alternativa": "lymphoma",
+      "porque_nao": "Linfoma nasce em linfonodos e tecido linfoide, não em medula e sangue, e costuma ter massa localizada, então não satisfaz a frase; mieloma nasce na medula, mas não é descrito como doença do sangue desde o início."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "marrow and blood",
+       "funcao": "Contraste: marca o tecido de origem que já é sistêmico, oposto ao percurso do carcinoma. Não é a resposta, é a razão dela."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "carcinoma-invasao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Ressalvas leves: os cards anoikis e microinvasão dizem basal lamina e este diz basement membrane, e a frente junta dois fatos (perda de organização e travessia); aceitável porque a fala os dá juntos.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d73aa03c516d21ba71b7696fec586a82a0782b8df23d11c8d2033d56e714d28b",
+    "clareza": "Diz o que o carcinoma faz (perde a organização e cruza uma barreira) e por que importa (o conjuntivo tem os vasos); o alvo é o nome da barreira. Lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "basement membrane",
+      "pista": "lose their orderly arrangement and cross the",
+      "alternativa": "basal lamina",
+      "porque_nao": "Basal lamina é sinônimo na aula e no Junqueira, então vale; outras estruturas (parede do vaso, matriz do conjuntivo) não separam epitélio e conjuntivo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "orderly arrangement",
+       "funcao": "Ação: a perda de organização é o primeiro sinal da invasão e ajuda a ler a frase antes da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "id-tumor-maligno",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: descrever é aceitável aqui, é identificação de figura (a imagem na frente e os dois achados nas lacunas); aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8e5e2612cc6cda8775857de11fce74d3c0b21cd986654811346dfc452f6c5bec",
+    "clareza": "A figura abre o card e o texto diz o tipo de corte (H&E) e o tumor (epitelial maligno); as lacunas são os dois achados que o aluno procura na imagem. Lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "many mitoses",
+      "pista": "section of a malignant epithelial tumor shows",
+      "alternativa": "few mitoses",
+      "porque_nao": "O benigno tem poucas mitoses e o Extra diz isso; a figura mostra uma metáfase evidente e o contexto já diz maligno, então poucas mitoses não satisfaz."
+     },
+     {
+      "resposta": "size and shape",
+      "pista": "nuclei of very different",
+      "alternativa": "size and structure",
+      "porque_nao": "O Junqueira escreve \"tamanho e estrutura\"; é variante aceitável da mesma ideia, mas \"uniformity\" ou outras características (cor) não satisfazem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "malignant epithelial tumor",
+       "funcao": "Contexto: diz o diagnóstico a explicar; os achados são os alvos que fundamentam esse diagnóstico."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: figura na frente recortada e lacunas nos critérios; descrever é aceitável por ser identificação de figura"
+  },
+  {
+   "key": "hereditarios",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Card numérico, ver risco_leech.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c3ba264301593783783d8da9ae53843ef1afe5f6516aebebce007a38543a1f7a",
+    "clareza": "Dá o porquê (mutações adquiridas em células somáticas) e cobra a fração hereditária; lê-se sozinho. O verso diz o que torna um câncer hereditário.",
+    "lacunas": [
+     {
+      "resposta": "5 to 10",
+      "pista": "% of cancers are hereditary",
+      "alternativa": "1 to 2",
+      "porque_nao": "Faixa menor não é a que a fala cita (cerca de 5 a 10%) e não combina com \"only about\"; a frase aceita só a faixa dada pela aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "acquire during life",
+       "funcao": "Contexto causal: explica por que a fração hereditária é pequena."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "decadas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: aceito. Se o \"2 a 14 décadas\" do resumo é provável erro de transcrição, \"decades\" é a ordem de grandeza segura que a fala sustenta. Ressalva leve: \"years\" é sinônimo frouxo; o contexto \"a clone needs to accumulate and select\" e o Extra sobre a incidência dão a razão.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c168a37789b9f722b3dd31af94ca33dd0f990580c4c6be21748dc4e38df8cb95",
+    "clareza": "Diz o que o intervalo mede (da primeira mutação ao câncer detectável) e por que é longo; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "decades",
+      "pista": "can lie",
+      "alternativa": "years",
+      "porque_nao": "Anos é a unidade genérica e cabe na frase, mas o dado é a ordem de grandeza de décadas; a lacuna cobra essa escala, que anos sozinhos não diferencia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "accumulate and select",
+       "funcao": "Mecanismo: nomeia o processo clonal que ocupa o intervalo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido com o aval do revisor na terceira passada: o '2 a 14 décadas' do resumo é provável erro de transcrição (Revisor Mestre)"
+  },
+  {
+   "key": "reparo-dna-clones",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: aprovado. A raiz \"repair\" saiu da linha intrínseca. Ressalva leve: replication fidelity seria uma alternativa de leitor, mas a aula diz eficiência do reparo de DNA e \"efficiency of\" aponta para ele.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d2d1675d6a99bdca02bed4d7fd49eabc6b504286573abb5b4f5df5dc860641d4",
+    "clareza": "Título nomeia o conjunto (forças que selecionam clones) e cada linha dá o papel e o porquê; os alvos são os dois mecanismos, com mesmo c1. O Extra liga à imunoterapia e expande DNA.",
+    "lacunas": [
+     {
+      "resposta": "DNA repair",
+      "pista": "setting how fast new mutations and diversity arise: efficiency of",
+      "alternativa": "replication fidelity",
+      "porque_nao": "Fidelidade de replicação também afeta a taxa de mutação, mas a fala cita a eficiência do reparo, e \"efficiency of\" na linha pede o reparo; não satisfaz como resposta da aula."
+     },
+     {
+      "resposta": "immune surveillance",
+      "pista": "removing aberrant clones and declining with age:",
+      "alternativa": "immune system",
+      "porque_nao": "O sistema imune é o ator e quase sinônimo; a linha pede o processo de vigilância que remove clones, então immune system é mais amplo e só vale em parte."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "select tumor clones",
+       "funcao": "Contexto: a pergunta do organizador, que une as duas linhas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: virou organizador das duas forças, absorvendo vigilancia-imune"
+  },
+  {
+   "key": "cascata-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: descrever é aceitável aqui, é lista de etapas em ordem, e o Extra dá o porquê (cada etapa é uma barreira); aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "9fec85cc9f517a32930466202b689f63a6d5366259c89f47637bd1c9099828c0",
+    "clareza": "A lista numerada dá a ordem e o título dá o assunto; lê-se sozinho e permite recuperar a sequência.",
+    "lacunas": [
+     {
+      "resposta": "Intravasation",
+      "pista": "Invasion of connective tissue up to the vessels",
+      "alternativa": "invasion",
+      "porque_nao": "A invasão é a etapa 2, já escrita; a linha 3 é a entrada no vaso."
+     },
+     {
+      "resposta": "circulation",
+      "pista": "4 Surviving the",
+      "alternativa": "bloodstream",
+      "porque_nao": "Bloodstream é sinônimo e vale como a mesma resposta; sangue e linfa são a circulação, então a alternativa não é outra resposta."
+     },
+     {
+      "resposta": "Extravasation",
+      "pista": "Colonization of the new microenvironment",
+      "alternativa": "dissemination",
+      "porque_nao": "É o conjunto da viagem e não o ato de sair do vaso; a etapa 5 vem depois da circulação e antes da colonização."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Metastatic cascade",
+       "funcao": "Título do organizador: nomeia o conjunto; as linhas numeradas já dão a ordem."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: seis etapas em ordem com três lacunas; descrever é aceitável por ser lista de etapas"
+  },
+  {
+   "key": "anoikis",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Quarta passada: aprovado. \"Often die by detachment\" dá a categoria sem repetir a raiz; a duplicação com a cópia viva está declarada. Ressalva leve: apoptosis é mais ampla.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "802f228b90126f0b2837f882758787cea2e434eceb7d2fd6ec13f1f0a45b418c",
+    "clareza": "Diz que a célula epitelial normal sobre matriz do conjuntivo, longe da lâmina basal, morre, e que o carcinoma precisa resistir a isso em estroma, sangue e órgão distante. O Extra define anoikis.",
+    "lacunas": [
+     {
+      "resposta": "anoikis",
+      "pista": "often die by detachment",
+      "alternativa": "apoptosis",
+      "porque_nao": "Apoptose é o mecanismo geral, mas a frente já diz que a morte é por desalojamento (\"by detachment\"), e o nome específico dessa morte é anoikis; apoptosis é mais ampla e não nomeia a morte por perda de matriz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "connective tissue matrix",
+       "funcao": "Contexto: onde a célula está, diferente da matriz certa, o que explica a morte."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta só 'anoikis' com 'die by detachment' visível; duplicação com a cópia viva declarada"
+  },
+  {
+   "key": "integrina-reconhece",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: descrever é aceitável aqui, é fato cobrado pela prova (a integrina ocupada informa o tecido), e o Extra acrescenta o porquê (afinidade baixa, anoikis sem o sinal certo); aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "662de4042405a3dbb9706a2570cb28c4467825c4eceaea2d3f30fb74817d2495",
+    "clareza": "Diz que a célula reconhece o tecido em parte pelos sinais de suas integrinas ocupadas, definidas como receptores de moléculas da matriz; lê-se sozinho e o Extra dá afinidade baixa e a anoikis.",
+    "lacunas": [
+     {
+      "resposta": "integrins",
+      "pista": "the receptors that bind matrix molecules",
+      "alternativa": "cadherins",
+      "porque_nao": "Caderinas ligam célula a célula e não moléculas da matriz, então não satisfazem a frase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "which tissue",
+       "funcao": "Contexto: o que a sinalização informa à célula."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável por ser fato da prova; verso com ligantes, baixa afinidade e anoikis"
+  },
+  {
+   "key": "migracao-coletiva",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: aprovado. As duas lacunas usam os termos da aula (coletiva e individual). Ressalva leve: cluster e single são variantes aceitáveis.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f91e482a0c7d611286dd1c1340a3e2c1c588379d9ac2dd52271013d398f32562",
+    "clareza": "Diz os dois modos de invasão e a consequência (bloquear um deixa escapar pelo outro); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "collective",
+      "pista": "Tumor cells invade as groups",
+      "alternativa": "cohesive",
+      "porque_nao": "Coeso descreve o grupo, mas o termo da aula é coletivo; é variante da mesma ideia e não satisfaz literalmente o nome."
+     },
+     {
+      "resposta": "individual",
+      "pista": "groups or as cells",
+      "alternativa": "single",
+      "porque_nao": "Single é sinônimo e vale como a mesma resposta; a aula usa individual."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blocking one mode",
+       "funcao": "Consequência: a rota de fuga quando só um modo é bloqueado."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: 'collective' e 'individual' em c1 agrupado"
+  },
+  {
+   "key": "hpv-integrado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: aprovado. \"Reaches distant sites\" descarta proliferation; dissemination é sinônimo de metástase e aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "15d5ab5ee6d638b67580f5841d9f19afa2b6966d49103ff995da18f5b78a7889",
+    "clareza": "Diz que a célula com genoma viral integrado não faz partículas novas e chega a sítios distantes como célula transformada, não por infecção; o Extra liga a E6 e E7 (p53 e Rb).",
+    "lacunas": [
+     {
+      "resposta": "metastasis",
+      "pista": "reaches distant sites by",
+      "alternativa": "proliferation",
+      "porque_nao": "Proliferação é o que a célula faz no local e não a leva a sítios distantes; a frase pede chegar longe, que é metástase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "no new viral particles",
+       "funcao": "Causa: o fato que descarta a infecção como via."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'metastasis' com 'reaches distant sites by'; verso corrigido para E6 e E7"
+  },
+  {
+   "key": "microinvasao",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: a lacuna é o nome do evento (microinvasion); a frente descreve lâmina descontínua e projeções e a palavra invasion não aparece. Aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5443a1f29f25563fbc98c9bddcfc1432ecca0d6545d2447510f024c6cbf7b09c",
+    "clareza": "Descreve o primeiro rompimento da lâmina basal e pede o nome; lê-se sozinho. O Extra liga à travessia da membrana e ao estado anterior de células contidas.",
+    "lacunas": [
+     {
+      "resposta": "microinvasion",
+      "pista": "this first breach is called",
+      "alternativa": "invasion",
+      "porque_nao": "Invasion é o processo inteiro e a palavra não está na frase; a frase pede o primeiro rompimento, microinvasão, então invasion é mais ampla."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stops being continuous",
+       "funcao": "Contexto/condição: o estado da lâmina que dá início ao evento."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'microinvasion'"
+  },
+  {
+   "key": "mmp-estroma",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Cobre F8p5a e F9p6.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4234f356aa0bc22f8756c1c8ac354c8e5e9c40ed2cbd57e6687ebfd0eb566214",
+    "clareza": "Diz o que as MMPs fazem (abrem o caminho), dá o exemplo (estromelisina-3) e cobra a fonte (fibroblastos do estroma) em oposição à célula tumoral; o verso dá MMP-11 e o gradiente. Cobre a questão da P2 (a alternativa incorreta \"só o carcinoma produz MMPs\").",
+    "lacunas": [
+     {
+      "resposta": "fibroblasts",
+      "pista": "of the surrounding stroma rather than by the tumor cells",
+      "alternativa": "macrophages",
+      "porque_nao": "Macrófagos também podem fazer MMPs, mas a fala e o exemplo da aula localizam a estromelisina-3 nos fibroblastos do estroma, então a alternativa não satisfaz a frase."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stromelysin-3",
+       "funcao": "Contexto: o exemplo concreto que fixa qual MMP e, com isso, qual célula, sem ser a resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "estroma-alvo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: a frente lista fibroblastos, macrófagos e vasos, sem a palavra da lacuna, e cobra a conclusão (alvo geneticamente mais estável). Aprovado. Ressalva leve: o Extra repete a lista de componentes.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cb7c4a377c7807a52a1139e36b937c41f6f910851febceab194ed575e7f5ed8d",
+    "clareza": "Diz que o estroma não compartilha as mutações do tumor e que por isso o alvo é mais estável; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "genetically more stable",
+      "pista": "face a target that is",
+      "alternativa": "less variable",
+      "porque_nao": "Menos variável é paráfrase da mesma ideia e vale; \"more specific\" ou \"less toxic\" não decorrem de a célula não compartilhar mutações, então não satisfazem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "share its mutations",
+       "funcao": "Causa: a razão da estabilidade, que torna a conclusão recuperável."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'genetically more stable'"
+  },
+  {
+   "key": "emt",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: sem a menção à crista neural. Aprovado como antes: diz por que e como a célula muda e cobra o nome da transição; o Extra dá a sigla.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "15b0dfbce58f62f23d5214e2b69efc456b597099d32832ccc9421d1a6b17ecc0",
+    "clareza": "Lê-se sozinho: a célula de carcinoma perde junções e polaridade e age como fibroblasto migrante.",
+    "lacunas": [
+     {
+      "resposta": "epithelial-mesenchymal",
+      "pista": "behaves like a migrating fibroblast",
+      "alternativa": "epithelial-stromal",
+      "porque_nao": "Não é o nome da transição; o tipo celular de destino é mesenquimal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "migrating fibroblast",
+       "funcao": "Ação: a nova identidade da célula, que ajuda a recuperar mesenchymal sem entregar o nome."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "met",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Quarta passada: aprovado. A raiz \"epithelial\" não está mais na lacuna (a resposta é \"junctions\") e o Extra cita as junções aderentes de caderina. Ressalva leve: cell junctions é variante aceitável.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "3470e6992bc18d7915c38c72fff5c1aaf439818457a9712204389f1b0c3d1bc0",
+    "clareza": "Diz que, no órgão distante, a reversão (transição mesênquima-epitélio) ajuda a colonizar porque a célula reganha junções e polaridade; lê-se sozinho e o Extra liga às junções aderentes perdidas na ida.",
+    "lacunas": [
+     {
+      "resposta": "junctions",
+      "pista": "helps tumor cells colonize because they regain their",
+      "alternativa": "adhesion",
+      "porque_nao": "Adhesion é mais ampla e inclui a adesão à matriz; a frase fala do que a célula reganha junto com a polaridade para formar tecido, que são as junções (aderentes, de caderina), então adhesion não nomeia a estrutura."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "reverse switch",
+       "funcao": "Contraste: marca que é a transição oposta à EMT."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: lacuna 'junctions', verso com junções aderentes de caderina"
+  },
+  {
+   "key": "beta-catenina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: a lacuna agora é β-catenin e o destino fica em texto; a frente dá causa (perda de junções aderentes), movimento e consequência. Aprovado. Duplicação com o AnKing APC declarada: aquele cobra a degradação, este a ida ao núcleo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "3bd3808fb8be93a2f22dbb0df16049ec22b77247407c07827c8d3330200a5c99",
+    "clareza": "Lê-se sozinho: perdida a adesão, a proteína sai da membrana e liga genes de migração; o Extra traz o WNT.",
+    "lacunas": [
+     {
+      "resposta": "β-catenin",
+      "pista": "no longer held at the membrane",
+      "alternativa": "plakoglobin",
+      "porque_nao": "A γ-catenina/placoglobina também é de junções, mas a fala e a frase ligam a β-catenina à transcrição de migração via WNT; a alternativa não satisfaz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "adherens junctions",
+       "funcao": "Contexto causal: a estrutura cuja perda libera a proteína."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta β-catenin, duplicação com o AnKing do APC declarada"
+  },
+  {
+   "key": "macrofagos-tumor",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: sem \"monocyte-derived\"; a frente descreve o diálogo e cobra o macrófago. Aprovado. Ressalva leve: o aposto \"immune cells of the stroma\" ajuda a achar a resposta, o que é aceitável como categoria visível.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6176d2cfb32ee11b23fa5bfcc634025205aa953b57cbaf3281edc27d92691311",
+    "clareza": "Lê-se sozinho: o tumor recruta e ativa células do estroma que secretam fatores de migração e entrada em vaso.",
+    "lacunas": [
+     {
+      "resposta": "macrophages",
+      "pista": "immune cells of the stroma that secrete factors driving",
+      "alternativa": "neutrophils",
+      "porque_nao": "Neutrófilos também ajudam metástase na literatura, mas a fala atribui o diálogo e a intravasão aos macrófagos; não satisfaz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "entry into vessels",
+       "funcao": "Consequência: o que os fatores fazem, que localiza o papel do macrófago."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: sem 'monocyte-derived'"
+  },
+  {
+   "key": "vasos-tumorais",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: a lacuna é o termo completo \"interstitial pressure\", definido por \"pressure of the fluid between cells\"; a palavra solid stress fica no Extra. Aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "40e640998fb6a440eb7b6aa771faa09e49df830ee4f5e79fdd1efaa5922dfdb7",
+    "clareza": "Lê-se sozinho: vasos anômalos elevam a pressão do líquido entre as células e pioram a entrega de oxigênio, fármacos e células imunes.",
+    "lacunas": [
+     {
+      "resposta": "interstitial pressure",
+      "pista": "the pressure of the fluid between cells, called",
+      "alternativa": "solid stress",
+      "porque_nao": "Estresse sólido é a força do crescimento da massa (está no Extra); a frase define a pressão do líquido, então não satisfaz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "disorganized vessels",
+       "funcao": "Causa: o achado inicial da cadeia que termina em entrega pior."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'interstitial pressure'"
+  },
+  {
+   "key": "ctc-morte",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Card numérico, ver risco_leech.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "180ceee404d733e2dd3e2b525ba8ab5ed26eb6d68ede01e6c036bbebae2b52c9",
+    "clareza": "Diz o número (24 a 48 horas) e as duas causas da morte (estresse mecânico e ataque imune); o verso liga à raridade das células íntegras no sangue.",
+    "lacunas": [
+     {
+      "resposta": "24 to 48",
+      "pista": "Most tumor cells that reach the blood die within",
+      "alternativa": "12 to 24",
+      "porque_nao": "A fala dá 24 a 48 horas; a faixa menor não é a citada e a frase aceita só a da aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "die",
+       "funcao": "Ação: o desfecho da maior parte das células, contexto da lacuna numérica."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "clusters-plaquetas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: o alvo é platelets, com o contexto \"travel in clusters\" em negrito; a frase dá o porquê (proteção e adesão). Aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4dcc2a1a16872a907618752ba9a7098951e18519a0eae7746537e3b5e9e4b5ad",
+    "clareza": "Lê-se sozinho: células em grupo revestidas por plaquetas metastatizam mais, porque o revestimento protege e favorece a saída.",
+    "lacunas": [
+     {
+      "resposta": "platelets",
+      "pista": "and are coated with",
+      "alternativa": "fibrin",
+      "porque_nao": "Fibrina também envolve células circulantes, mas a fala atribui proteção e adesão às plaquetas; não satisfaz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "travel in clusters",
+       "funcao": "Contexto: a condição em que o revestimento passa a valer."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'platelets'"
+  },
+  {
+   "key": "nicho-premetastatico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: o nome do nicho está visível em negrito e a lacuna é a origem das células recrutadas (bone marrow-derived). Aprovado. Ressalva leve: \"marrow-derived\" pode ser dito \"from the marrow\" pelo aluno.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "84fc7f43997845945c33861eccc2c3153b29b9f200d4fb6c14fe07478be8ac91",
+    "clareza": "Lê-se sozinho: sinais do primário recrutam células mieloides que remodelam o órgão-alvo antes da chegada das tumorais; o Extra traz o experimento e a metáfora.",
+    "lacunas": [
+     {
+      "resposta": "bone marrow-derived",
+      "pista": "recruit myeloid cells that remodel the target organ",
+      "alternativa": "monocyte-derived",
+      "porque_nao": "Monocitos vêm da medula, mas a fala diz células da medula óssea (mieloides); a alternativa é mais estreita e não satisfaz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "premetastatic niche",
+       "funcao": "Contexto: o que o recrutamento forma; o nome fica visível e a lacuna cobra a origem."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'bone marrow-derived'"
+  },
+  {
+   "key": "biopsia-liquida",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: o alvo é o nome completo \"liquid biopsy\", com a razão (células íntegras raras) em negrito. Aprovado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f7e1083b0a4b68bd1fcd9d9b04d14c5a7d9dce00d5dd5d952d4e5263e635271f",
+    "clareza": "Lê-se sozinho: como as células íntegras são raras, a técnica procura fragmentos de ácidos nucleicos em sangue, saliva ou urina; o Extra expande DNA e RNA.",
+    "lacunas": [
+     {
+      "resposta": "liquid biopsy",
+      "pista": "looks for fragments of tumor nucleic acids in blood, saliva or urine",
+      "alternativa": "tissue biopsy",
+      "porque_nao": "Biópsia de tecido retira fragmento sólido do tumor e não procura vestígios em fluidos; não satisfaz."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "rare",
+       "funcao": "Causa: a razão que justifica o método."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: oculta 'liquid biopsy', siglas por extenso no verso"
+  },
+  {
+   "key": "metastase-nome",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: aprovado. Negrito agora em \"stasis, settling\", o recorte que explica o nome. Descrever é aceitável aqui, pois é etimologia (o nome descreve o que a célula faz) e o Extra liga ao implante descontínuo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "7ba2ba1dbcae02b8d26eae10a1939d70b95a44c7ea3dd1f27cb7ca9756f08728",
+    "clareza": "Diz as raízes e o que o nome descreve; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "far away",
+      "pista": "that settle",
+      "alternativa": "nearby",
+      "porque_nao": "Perto contradiz beyond e implante à distância; distant e remote valem como a mesma resposta."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stasis, settling",
+       "funcao": "Contexto: o segundo radical do nome, que o aluno liga ao ato de se instalar."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: negrito em 'stasis, settling'"
+  },
+  {
+   "key": "vegf",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: aprovado. A duplicação com o AnKing 1794420129778 está declarada com o ganho (VEGF como principal, com PDGF); a sigla é o alvo e o Extra a expande.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ea5825c626ca5e3fb97eb631e20f899bf94ead8c4157a762f16befc879882452",
+    "clareza": "Diz o processo induzido (vasos novos, angiogênese) e pede o fator principal, com FGF e PDGF nomeados; o Extra dá a expansão e o porquê dos vasos.",
+    "lacunas": [
+     {
+      "resposta": "VEGF",
+      "pista": "The main factor a tumor releases to induce new vessels",
+      "alternativa": "FGF",
+      "porque_nao": "FGF aparece na frente como fibroblast growth factor auxiliar, então não é o principal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "new vessels",
+       "funcao": "Contexto: o processo induzido, em oposição ao fator que o induz."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: duplicação com o AnKing declarada (VEGF como principal)"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "hereditarios",
+   "posicao": 1,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Número isolado (5 a 10%); aceitável, mas agrupar com ctc-morte e decadas num organizador \"Números da aula\" de até 3 lacunas com o porquê no verso reduz o risco",
+   "resolucao": ""
+  },
+  {
+   "key": "ctc-morte",
+   "posicao": 2,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Mesmo organizador \"Números da aula\" (24 a 48 h, 2 a 14 décadas, 5 a 10%)",
+   "resolucao": ""
+  },
+  {
+   "key": "emt",
+   "posicao": 3,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "EMT e MET são pares opostos com nomes que diferem na ordem de duas palavras; um organizador \"ida e volta\" com c1 nos dois, ou manter separados com o discriminante em negrito",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "autorais_ok": 26,
+  "autorais_corrigir": 0,
+  "autorais_graves": 0,
+  "profundidade_descreve": 6
+ },
+ "segunda_passada": {
+  "execucao": "2026-11-19 22:16 revisor-unico-hi05-segunda-20261119",
+  "plan_hash": "aa2ced3cf7bd80ee",
+  "resumo": "Rejulgados os 19 autorais mudados e os 2 novos; vigilancia-imune removido. Sem graves. Ainda corrigir (leves): neoplasia-autonoma, decadas, reparo-dna-clones, anoikis, migracao-coletiva, hpv-integrado, met, metastase-nome, vegf.",
+  "terceira": {
+   "execucao": "2026-11-19 22:20 revisor-unico-hi05-terceira-20261119",
+   "plan_hash": "2989f40388145c81"
+  },
+  "quarta": {
+   "execucao": "2026-11-19 revisor-unico-hi05-quarta-20261119",
+   "plan_hash": "e21686ac485d81ce"
+  }
+ },
+ "plan_hash_final": "e21686ac485d81ce"
+}

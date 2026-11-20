@@ -1,0 +1,287 @@
+{
+ "hash_revisado": "babfaebfb7657c3a",
+ "estado": "concluido",
+ "motivo": "Julguei os 27 cards um a um a partir de revisor-mestre-entrada.json, com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos, e usando os 17 exemplos de feedback de Davi para calibrar. Para a cobertura, li inteiro o resumo da fala (fontes/slides.txt, 6 páginas) e extraí as relações antes de abrir a lista. Depois li a P2 composta turma 108 p.5, a P2 histologia 2023 p.6 (gabarito B), o Junqueira pdf 81, 87, 106 e 130, a lista congelada (48 itens, 3 fora) e o plan.json, inclusive a ordem e os 49 compartilhados. Dos compartilhados, li o texto dos 29 AnKing no plano e de 9 cópias NEBLI achadas em busca/semantica.jsonl. As outras 11 foram julgadas só pelo alvo declarado. Abri img/hi05-tumor-epitelial.png (1418×925). Conferi a prioridade AnKing em busca/anking.txt, semantica.jsonl e varredura-anking.json.",
+ "modelo": "claude-opus (subagente revisor-autorais)",
+ "execucao": "2026-11-19 22:07 rm-f01-hi05",
+ "escopo": "Deck UC02 Histologia 05, Interação epitélio-conjuntivo e metástase: 25 autorais e 2 AnKing novos (hash babfaebfb7657c3a), mais 49 cópias NEBLI vivas associadas (29 de origem AnKing e 20 autorais de outras aulas). Uma figura (img/hi05-tumor-epitelial.png, Junqueira fig. 3.22). Sem lâminas próprias e sem IO.",
+ "fontes_cobertas": [
+  "fontes/slides.txt (= fontes/aula/Metástase.txt), resumo da fala, p.1-6, leitura integral",
+  "F8 UC02_P2_composta_online_turma108 p.5 (questão de invasão local)",
+  "F9 UC02_P2_histologia_2023 p.6 (mesma questão, gabarito B)",
+  "F38 Junqueira pdf 81, 87, 106, 130 (leitura direta)",
+  "lista.json (48 itens: 45 no recorte, 3 fora)",
+  "plan.json (entries, ordem, compartilhados, anking_compartilhados, fora_do_recorte)",
+  "fontes.json (estado das 40 fontes)",
+  "busca/anking.txt, busca/semantica.jsonl, busca/varredura-anking.json (prioridade AnKing)",
+  "img/hi05-tumor-epitelial.png"
+ ],
+ "pendencias": [
+  "Texto de 11 cópias NEBLI associadas não disponível no plano nem na busca (entre elas 1794420110608, 1794420135880, 1792150761309, 1794896556388/556639/555557, 1794420132029, 1794420125876, 1794420143378, 1795108631531, 1794420133328). A cobertura de L1d, L2b, L2d, L2f, L3a e L3c por elas foi aceita pelo alvo declarado, sem verificação.",
+  "Questões de Histologia V, VIII, IX, X e XI (imagem sem texto) foram descartadas pelo título, sem OCR. Não dá para excluir que alguma questão seja da aula.",
+  "Kierszenbaum e Ross sem texto extraível: cobertura pelo livro verificada só no Junqueira.",
+  "O '2 a 14 décadas' do resumo da fala parece erro de transcrição. O card decadas evita o número, mas convém conferir a fala original se a cifra for usada.",
+  "Conferir os vizinhos afetados se os achados de anoikis, met, cascata-org e id-tumor-maligno forem aceitos (redistribuição de lacunas e da figura)."
+ ],
+ "vereditos_por_card": {
+  "neoplasia-autonoma": "corrigir: o critério da fala está todo visível e a lacuna cobra só o nome 'neoplasia', já coberto pela cópia AnKing verde.",
+  "leucemia-sistemica": "ok: card rosa com pista adequada ('marrow and blood'); o Extra pode ganhar o porquê e a observação clínica (achado de cobertura de baixa gravidade).",
+  "carcinoma-invasao": "ok: oculta a barreira que define a invasão do carcinoma e o Extra explica por que atravessá-la dá acesso aos vasos.",
+  "id-tumor-maligno": "corrigir: a figura está só no verso, a frente fala de uma 'section' que o aluno não vê e a resposta binária 'malignant' sai do texto.",
+  "ak1496164365674": "ok: AnKing HY pertinente ao Junqueira p.106 (carcinoma diferenciado lembra a célula de origem), com a ressalva no Extra.",
+  "hereditarios": "ok: número que a fala destaca, e o Extra explica o que é o câncer hereditário (mutação germinativa).",
+  "decadas": "ok: oculta a escala de tempo sem copiar o '2 a 14 décadas' duvidoso do resumo; o Extra liga à idade.",
+  "reparo-dna-clones": "ok: oculta a força intrínseca com a cadeia causal visível; pode virar parte de um organizador com a força extrínseca.",
+  "vigilancia-imune": "corrigir: a força extrínseca fica visível e a lacuna cobra 'immunotherapy', adivinhável por 'treatments that reawaken it'.",
+  "cascata-org": "corrigir: o organizador tem três das seis etapas da fala, a sobrevivência na circulação está só no Extra e as linhas entrar/sair dão os prefixos intra/extra.",
+  "anoikis": "corrigir: repete o alvo da cópia viva 1794547838231 e deixa o enunciado da P2 (célula epitelial não sobrevive na matriz do conjuntivo) só no Extra.",
+  "integrina-reconhece": "ok: alternativa correta da P2 recuperada com dica de categoria; o Extra pode se ligar ao anoikis.",
+  "migracao-coletiva": "corrigir: 'cohesive groups' entrega 'collective', o modo individual fica visível e o Extra repete a frente.",
+  "hpv-integrado": "corrigir: o Extra diz que a integração põe os genes virais 'under the cell's control', o que induz ao erro (E6/E7 passam a ser expressos sem freio), e a lacuna 'particles' é lexical.",
+  "microinvasao": "corrigir: 'discontinuous' admite sinônimos e o nome 'microinvasion', que a fala dá, está só no Extra.",
+  "mmp-estroma": "ok: recupera a mensagem central da fala e a alternativa INCORRETA da P2, e o Extra traz MMP-11 e o gradiente do estroma.",
+  "estroma-alvo": "corrigir: 'Stromal cells', no início da frase, entrega a lacuna 'stroma'.",
+  "emt": "ok: oculta o nome com o fenótipo e a função visíveis, e o Extra traz a crista neural.",
+  "met": "corrigir: depois do irmão emt, 'reverse switch' dá 'mesenchymal-epithelial' por inversão mecânica; o onde e o para quê ficam sem recuperação.",
+  "beta-catenina": "corrigir: 'switches on genes' implica a lacuna 'nucleus'; ocultar β-catenina ou o gatilho (junções aderentes).",
+  "ak1517957951509": "ok: AnKing que explica por que a β-catenina livre normalmente é destruída e o papel do Wnt, citado na fala.",
+  "macrofagos-tumor": "corrigir: o negrito em 'monocyte-derived' entrega 'macrophages', e o Extra repete a frente sem a angiogênese da fala.",
+  "vasos-tumorais": "corrigir (leve): 'interstitial {{pressure}}' é completamento previsível; ocultar a consequência terapêutica.",
+  "ctc-morte": "ok: dado da fala em card rosa, e o Extra liga à raridade de células íntegras (biopsia-liquida).",
+  "clusters-plaquetas": "ok: oculta 'clusters', alvo próprio; só o Extra repete a frente e a cópia 1795115396794 (achado baixo).",
+  "nicho-premetastatico": "corrigir: o negrito 'Before tumor cells arrive' traduz o prefixo de 'premetastatic'; ocultar as células da medula, que são o elo experimental.",
+  "biopsia-liquida": "corrigir: 'liquid {{biopsy}}' é fragmento lexical; ocultar o que se procura ou o nome inteiro."
+ },
+ "achados": [
+  {
+   "dimensao": "lacuna",
+   "localizador": "estroma-alvo",
+   "evidencia": "Frente: 'Stromal cells do not accumulate the tumor's mutations, so drugs aimed at the {{c1::stroma}} face a target more <b>genetically stable</b> than the tumor itself'. A primeira palavra, 'Stromal', entrega a resposta pelo radical.",
+   "impacto": "A resposta sai da própria frase, então o card não cobra nada. A relação da fala (p.5: 'mirar alvos do estroma (mais estáveis geneticamente que o tumor)') fica visível, mas não é recuperada.",
+   "proposta": "Ocultar a propriedade e não o nome: 'Fibroblasts, macrophages and vessels around a tumor do not share its mutations, so drugs aimed at this stroma face a target that is {{c1::genetically more stable}}'. Outra saída é manter {{c1::stroma}} trocando 'Stromal cells' por 'The non-tumor cells around a carcinoma (fibroblasts, macrophages, vessels)'.",
+   "gravidade": "alta",
+   "decisao": "aceito",
+   "motivo": "frente reescrita como o Mestre propôs: as células do estroma visíveis e a lacuna em 'genetically more stable', sem raiz da resposta"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "macrofagos-tumor",
+   "evidencia": "Frente: 'Tumor cells recruit and activate the <b>monocyte-derived</b> {{c1::macrophages}} of the stroma'. O único negrito do card está no qualificador que entrega a resposta ('monocyte-derived' é praticamente a definição de macrófago). O Extra 'This is how the stroma helps intravasation.' repete a frente.",
+   "impacto": "O card é acertado pela pista, o que a rubrica trata como negrito que revela a resposta. O Extra não acrescenta o porquê. A fala (p.5-6, título '8) Macrófagos + célula tumoral: intravasão e angiogênese') liga os macrófagos também à angiogênese, e isso não aparece.",
+   "proposta": "Tirar 'monocyte-derived' da frente ou levá-lo ao Extra. Negritar a ação ('<b>entry into vessels</b>' ou '<b>intravasation</b>') e manter macrophages como lacuna, com uma categoria neutra se for preciso ('stromal immune cells'). No Extra, explicar o diálogo bidirecional: os fatores dos macrófagos (como EGF e VEGF) estimulam a migração e a formação de vasos, e a célula tumoral, em troca, recruta mais macrófagos (CSF-1).",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "tirei 'monocyte-derived'; negrito na ação 'entry into vessels'; verso explica o diálogo nos dois sentidos"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "biopsia-liquida",
+   "evidencia": "Frente: 'a liquid {{c1::biopsy}} looks for fragments of tumor DNA and RNA in blood, saliva or urine'. A lacuna completa a expressão 'liquid biopsy' com a palavra previsível.",
+   "impacto": "Pelo teste (a) da rubrica, é fragmento lexical sem ganho próprio. O que precisa durar, segundo a p.6 da fala, é o que a técnica procura e por quê: vestígios de DNA e RNA, porque a célula íntegra é rara.",
+   "proposta": "Mostrar o nome e ocultar o alvo: 'A <b>liquid biopsy</b> searches blood, saliva or urine for {{c1::fragments of tumor DNA and RNA}}, because intact tumor cells are rare there'. Também dá para ocultar o nome inteiro, {{c1::liquid biopsy}}. É card rosa e a correção é barata.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "oculto o nome inteiro {{c1::liquid biopsy}} (opção do próprio achado) e as siglas DNA e RNA foram por extenso no verso"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "vigilancia-imune",
+   "evidencia": "Frente: 'The immune system removes aberrant clones, so its <b>decline with age</b> lets tumor clones escape, which treatments that reawaken it, called {{c1::immunotherapy}}, try to reverse'. A lacuna fica no fim da cadeia e 'treatments that reawaken it' define o termo.",
+   "impacto": "A força extrínseca, que é o item L3e e que a fala (p.3) põe como uma das duas forças que selecionam clones, fica inteira à vista. Cobra-se só o nome do tratamento, adivinhável pela paráfrase. O irmão reparo-dna-clones, ao contrário, oculta a força. A dupla fica assimétrica.",
+   "proposta": "Ocultar a força: 'Besides DNA repair, the second force selecting tumor clones is {{c1::immune surveillance}}, whose decline with age lets aberrant clones escape'. Imunoterapia vai para o Extra. A alternativa da proposta seguinte é juntar os dois cards num organizador.",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "vigilancia-imune removido; a força extrínseca virou linha oculta 'immune surveillance' no organizador das forças; imunoterapia no verso"
+  },
+  {
+   "dimensao": "forma",
+   "localizador": "reparo-dna-clones + vigilancia-imune",
+   "evidencia": "A fala p.3 traz 'Forças que \"selecionam\" clones tumorais. O professor destaca duas grandes forças: 1. Intrínseca: defeitos/eficiência do reparo de DNA 2. Extrínseca: sistema imune'. Os Extras dizem 'This is the intrinsic force shaping tumor clones.' e 'This is the extrinsic force, immune surveillance.'",
+   "impacto": "O par intrínseca × extrínseca é um conjunto real da aula, mas está espalhado em dois cards com lacunas assimétricas. O 'intrinsic/extrinsic' só aparece no verso.",
+   "proposta": "Organizador com c1 agrupado: '<b>Forces that select tumor clones</b>:<br>Intrinsic: efficiency of {{c1::DNA repair}} (worse repair, more mutations, more diversity)<br>Extrinsic: {{c1::immune surveillance}}, which declines with age'. O Extra fica com a imunoterapia. Se os dois cards forem mantidos, aplicar ao menos o achado anterior.",
+   "gravidade": "baixa",
+   "decisao": "aceito",
+   "motivo": "reparo-dna-clones virou o organizador das duas forças com c1 agrupado"
+  },
+  {
+   "dimensao": "redundancia",
+   "localizador": "anoikis",
+   "evidencia": "Frente: 'Epithelial cells cut off from their <b>basal lamina</b> die by {{c1::anoikis}}'. A cópia viva associada 1794547838231 (UC01 Fisiologia 24) diz: 'A cell that loses integrin contact with the matrix undergoes a form of apoptosis called anoikis'. O ponto que a prova cobra, 'Células epiteliais normais frequentemente não encontram as condições necessárias para sua sobrevivência e proliferação quando em contato direto com a matriz extracelular presente no tecido conjuntivo' (P2 turma 108 p.5, alternativa correta = F8p5b), está só no Extra.",
+   "impacto": "Dois cards recuperam o mesmo nome a partir da mesma pista, que é perder o contato com a matriz. Os dois enunciados corretos da prova ficam sem recuperação: o F8p5b, que vai só no verso, e o F8p5d ('resistir à anoikis'), que fica visível.",
+   "proposta": "Mudar o alvo do autoral para a consequência cobrada na prova, deixando o nome com a cópia viva: 'Normal epithelial cells placed directly on connective tissue matrix often {{c1::fail to survive or divide}}, so a carcinoma cell must {{c1::resist anoikis}} to live in stroma, blood and a distant organ'. O Extra liga ao integrina-reconhece: a célula sabe que está na matriz errada pelo sinal das integrinas.",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "anoikis agora oculta 'resist anoikis' com a consequência da prova visível (célula epitelial normal morre na matriz do conjuntivo); o nome fica também com a cópia viva"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "id-tumor-maligno",
+   "evidencia": "Frente: 'Crowded epithelial cells with <b>many mitoses</b> and nuclei of very different sizes and shapes mark this hematoxylin and eosin section as a {{c1::malignant}} tumor'. A figura (img/hi05-tumor-epitelial.png, 1418×925 px, Junqueira fig. 3.22) está só no Extra, então 'this ... section' remete a algo que a frente não mostra. A resposta é binária (benign/malignant) e os critérios estão escritos. As cópias 1794420121277 (mitoses) e 1794420120603 (núcleos pleomórficos) já cobram os mesmos critérios, mas com a figura do adenocarcinoma colorretal, não com a do Junqueira.",
+   "impacto": "O card que deveria treinar o reconhecimento histológico da única figura de tumor da bibliografia (F38p81) não pede para ler a imagem. Ele se resolve pelo texto e repete os irmãos verdes.",
+   "proposta": "Pôr a figura na frente e ocultar os critérios a reconhecer: '[figura] This H&E section of a malignant epithelial tumor (Junqueira's epithelioma) shows {{c1::many mitoses}} and {{c1::nuclei of very different size and shape}}'. Recortar a metade direita (cerca de 700 px de largura, com a metáfase no centro-direita e os núcleos grandes), porque a 390 px a figura inteira deixa a mitose com cerca de 20 px. O Extra liga ao H&E: a hematoxilina cora em escuro o DNA condensado das mitoses.",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "figura na frente, recortada na metade direita (metáfase central), lacunas nos critérios 'many mitoses' e 'size and shape'"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "met",
+   "evidencia": "Frente: 'In the distant organ a tumor cell can regain junctions and polarity and rebuild epithelial architecture, the <b>reverse switch</b> called the {{c1::mesenchymal-epithelial}} transition'. O vizinho imediato emt ensina 'epithelial-mesenchymal'. Com 'reverse switch' em negrito, a resposta sai por inversão mecânica.",
+   "impacto": "A lacuna não cobra nada que o irmão não tenha dado. O que a fala (p.5) quer, que a plasticidade acontece no sítio metastático para colonizar, fica visível e sem recuperação.",
+   "proposta": "Mostrar o nome e ocultar onde e para quê: 'The reverse switch, <b>mesenchymal-epithelial transition</b> (MET), happens in the {{c1::distant organ}}, where regaining junctions and polarity helps the cells {{c1::colonize}}'. Outra opção é fundir com emt num organizador de duas linhas que oculte o fenótipo de cada etapa (perde × recupera junções e polaridade), e não as siglas.",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "met reescrito: mostra a transição e oculta onde (distant organ) e para quê (colonize)"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "cascata-org",
+   "evidencia": "Frente: o organizador lista três etapas: 'Entering a blood or lymphatic vessel: {{c1::intravasation}}', 'Leaving the vessel in a distant organ: {{c1::extravasation}}' e 'Growing in the new microenvironment: {{c1::colonization}}'. 'Surviving the mechanical stress of the circulation' fica só no Extra. A fala p.3-4 traz seis etapas numeradas (crescer, invadir e alcançar vasos, intravasar, sobreviver na circulação, extravasar, colonizar). A lista diz 'cascata em seis etapas' (L3f, tipo T4, sequência).",
+   "impacto": "O card verde que organiza o bloco B4 não recupera a sequência inteira: a etapa de sobrevivência na circulação, base de ctc-morte e clusters-plaquetas, está só no verso. As linhas entrar/sair dão intra-/extra- por contraste, a 'indução por contexto' que Davi criticou no organizador de genomas virais.",
+   "proposta": "Pôr as seis etapas na ordem da fala, com as duas primeiras visíveis como âncora e c1 agrupado nas quatro seguintes, numa formulação que não traduza o prefixo: 'Metastatic cascade:<br>1 grow in the original tissue<br>2 invade connective tissue and reach vessels<br>3 {{c1::intravasation}}<br>4 {{c1::survive the circulation}}<br>5 {{c1::extravasation}}<br>6 {{c1::colonization}} of the new microenvironment'. O Extra fica com 'cada etapa é uma barreira'.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "seis etapas na ordem da fala, duas primeiras e a última visíveis; ocultei intravasation, circulation e extravasation porque o organizador tem teto de 3 lacunas"
+  },
+  {
+   "dimensao": "cobertura",
+   "localizador": "L6a (VEGF)",
+   "evidencia": "Fala p.6: 'o tumor pode induzir angiogênese tumoral: fatores citados: VEGF (principal), FGF, PDGF'. Lista, o_que_lembrar: '...; VEGF; ...'. No deck, o AnKing 1794420129778 oculta só 'angiogenic' ('(e.g., FGF / VEGF)' fica visível) e a cópia 1795115396796 traz 'VEGF-driven angiogenesis' visível. Nenhum card do deck oculta VEGF.",
+   "impacto": "Item que a lista marca para lembrar fica visível, sem recuperação. PDGF não aparece em nenhum card.",
+   "proposta": "Antes de autorar, procurar no AnKing (FirstAid::04_Pathology::03_Neoplasia::04_Hallmarks_of_cancer::*Sustained_Angiogenesis e Pharm/Bioquímica) um card com {{c1::VEGF}} oculto e associar. Sem ele, um autoral curto: 'The main factor tumors use to induce new vessels is {{c1::VEGF}}, with FGF and PDGF', com o Extra ligando ao vasos-tumorais (vaso novo desorganizado e permeável).",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "procurei AnKing com VEGF oculto: só há cards de farmacologia e clínica (bevacizumabe, degeneração macular); fiz autoral curto 'vegf'"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "migracao-coletiva",
+   "evidencia": "Frente: 'Tumor cells invade either as <b>cohesive groups</b>, called {{c1::collective}} migration, or one by one, so blocking one mode lets the tumor escape by the other'. Extra: 'Redundant routes leave an escape when only one is blocked.'",
+   "impacto": "'Cohesive groups' entrega 'collective', e o modo individual fica sem lacuna. O Extra só repete a conclusão da frente. A ideia da fala (p.4, 'ponto cego': por que é difícil parar a metástase) fica visível.",
+   "proposta": "Ocultar os dois modos com c1 agrupado, mantendo a consequência visível: 'Tumor cells invade as {{c1::collective}} groups or as {{c1::single}} cells, so blocking one mode lets the tumor escape by the other'. No Extra, dar o porquê ou um exemplo: a migração individual depende da EMT e a coletiva preserva parte das junções. Se faltar fonte para isso, dizer que é por isso que bloquear metástase ainda falha.",
+   "gravidade": "baixa",
+   "decisao": "aceito",
+   "motivo": "migracao-coletiva com 'collective' e 'single' em c1 agrupado; verso diz por que bloquear metástase falha"
+  },
+  {
+   "dimensao": "fidelidade",
+   "localizador": "hpv-integrado",
+   "evidencia": "Extra: 'Integration puts the viral genes that deregulate the cell cycle under the cell's control.' Fala p.4: 'Quando ocorre integração do genoma viral ao genoma da célula hospedeira, mudam os mecanismos de controle celular. Genes virais de destaque: E6 e E7'. Na frente, a lacuna é 'viral {{c1::particles}}'.",
+   "impacto": "'Under the cell's control' induz ao erro. Na integração, o E2 costuma ser rompido e E6/E7 passam a ser expressos sem freio. São eles que desregulam o ciclo. E6/E7 não aparecem no card. Além disso, a lacuna 'particles' só completa 'viral particles' (fragmento lexical).",
+   "proposta": "Extra: 'Integration often disrupts E2, so E6 and E7 are expressed unchecked and inactivate p53 and Rb'. Na frente, ocultar o modo de disseminação: 'A cell with an integrated HPV genome makes no new viral particles, so it spreads by {{c1::metastasis}} of the transformed cell, not by infection'.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "frente oculta 'metastasis' como proposto; verso corrigido para E6 e E7 inativando p53 e Rb (o detalhe do E2 não está nas fontes da aula, ficou fora)"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "microinvasao",
+   "evidencia": "Frente: 'Invasion begins when the basal lamina under a carcinoma becomes {{c1::discontinuous}} and the cells push <b>projections</b> through it into the connective tissue'. Extra: 'This first breach is called microinvasion.'",
+   "impacto": "'Discontinuous' admite alternativas plausíveis ('breached', 'degraded', 'fragmented'), e o nome do fenômeno que a fala dá (p.5, 'microinvasão') fica só no verso. O card também se sobrepõe a carcinoma-invasao, que já oculta 'basement membrane'.",
+   "proposta": "Ocultar o nome e manter o critério visível: 'When the basal lamina under a carcinoma becomes <b>discontinuous</b> and cells push projections through it into the connective tissue, invasion has begun as {{c1::microinvasion}}'. Na ordem do plano, pôr o card logo depois de carcinoma-invasao (hoje ele está na posição 55, depois do HPV).",
+   "gravidade": "baixa",
+   "decisao": "aceito",
+   "motivo": "microinvasao oculta 'microinvasion' com o critério visível; verso liga ao primeiro passo de cruzar a membrana basal"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "neoplasia-autonoma",
+   "evidencia": "Frente: 'Cells that keep multiplying after the <b>stimulus</b> that started them is gone, because mutations freed them from growth control, form a {{c1::neoplasia}}'. A cópia AnKing verde 1794420110910 já oculta 'unregulated' e 'irreversible' para distinguir neoplasia de hiperplasia e reparo.",
+   "impacto": "O critério da fala (p.1, 'mesmo cessando o estímulo, o número de células continua aumentando') está todo na frente, e o card cobra só o nome, que o contexto adivinha. Em inglês o substantivo contável é 'neoplasm' ('form a neoplasia' soa estranho). O contraste com a hiperplasia, que a fala põe como pergunta-guia, fica só no Extra.",
+   "proposta": "Ocultar a relação: 'Hyperplasia regresses when the stimulus ends, but a <b>neoplasm</b> keeps growing {{c1::after the stimulus is gone}}, because mutations freed it from growth control'. Também dá para usar c1 agrupado no contraste: hyperplasia '{{c1::stimulus-dependent}}' × neoplasm '{{c1::autonomous}}'. O Extra fica com o reparo (início e fim, fibrose) e os freios e aceleradores.",
+   "gravidade": "media",
+   "decisao": "ajustado",
+   "motivo": "neoplasia-autonoma oculta a relação: 'keeps growing {{c1::without the stimulus}}' (forma curta, até 3 palavras), com 'neoplasm' em inglês"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "nicho-premetastatico",
+   "evidencia": "Frente: '<b>Before tumor cells arrive</b>, vesicles and other signals from the primary tumor recruit marrow-derived myeloid cells that remodel the target organ, forming the {{c1::premetastatic}} niche'.",
+   "impacto": "O negrito em 'Before ... arrive' traduz o prefixo 'pre-' e entrega a lacuna. O elo experimental da fala (p.6: células da medula marcadas chegam antes) fica visível e não é cobrado.",
+   "proposta": "Mostrar o nome e ocultar quem prepara o solo: 'To form the <b>premetastatic niche</b>, vesicles from the primary tumor recruit {{c1::bone marrow-derived myeloid}} cells that remodel the target organ before tumor cells arrive'.",
+   "gravidade": "media",
+   "decisao": "aceito",
+   "motivo": "nicho-premetastatico mostra o nome e oculta 'bone marrow-derived'"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "beta-catenina",
+   "evidencia": "Frente: 'When <b>adherens junctions</b> are lost, β-catenin is no longer held at the membrane, moves to the {{c1::nucleus}} and switches on genes for migration and invasion'.",
+   "impacto": "'Switches on genes' implica o núcleo, então a lacuna sai do contexto. O elo da fala (p.5: caderina perdida → β-catenina livre → transcrição) fica visível. O AnKing seguinte (ak1517957951509) também oculta β-catenin, mas com outra pista (APC/Wnt), então não há vazamento.",
+   "proposta": "Ocultar a proteína que muda de papel, mantendo 'nucleus' visível: 'When cadherin-based adherens junctions are lost, {{c1::β-catenin}} is no longer held at the membrane and moves to the nucleus to switch on migration and invasion genes'. Outra opção é ocultar o gatilho, {{c1::adherens junctions}} / {{c1::cadherins}}.",
+   "gravidade": "baixa",
+   "decisao": "aceito",
+   "motivo": "beta-catenina oculta β-catenin; duplicação de resposta com o AnKing do APC declarada com ganho"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "vasos-tumorais",
+   "evidencia": "Frente: 'Vessels inside a tumor are disorganized and <b>leaky</b>, which raises interstitial {{c1::pressure}} and lets oxygen, drugs and immune cells reach the tumor poorly'.",
+   "impacto": "A lacuna completa 'interstitial pressure', expressão previsível. A consequência terapêutica que a fala destaca (p.6: 'pior entrega de oxigênio/fármacos/células imunes (implicações terapêuticas)') está visível.",
+   "proposta": "Ocultar a consequência, que é o que faz o card valer: '...raises interstitial pressure, so {{c1::oxygen, drugs and immune cells}} reach the tumor poorly'. Outra opção é ocultar 'leaky'. O Extra, 'The solid stress of the growing mass adds to it.', pode ficar.",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "oculto 'interstitial pressure' (proposta do revisor único, que cabe no limite de 3 palavras) em vez da lista de cinco palavras"
+  },
+  {
+   "dimensao": "redundancia",
+   "localizador": "clusters-plaquetas",
+   "evidencia": "Extra: 'The platelet coat hides them from leukocytes.' A frente já diz 'since the platelets shield them'. A cópia 1795115396794 cobra a mesma proteção: 'Why can a platelet coat help circulating tumor cells survive before extravasation? It can shield them from immune-cell attack.'",
+   "impacto": "O verso não acrescenta nada. A proteção é recuperada pela cópia, e o autoral, com 'clusters' oculto, fica com o ganho próprio.",
+   "proposta": "Manter a lacuna 'clusters'. Trocar o Extra pelo segundo papel das plaquetas da fala (p.6: 'favorecem adesão e extravasamento') ou pela ligação com ctc-morte (a célula isolada morre em 24-48 h).",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "segui o revisor único: lacuna em 'platelets' e verso com a morte das células isoladas em 48 h, sem repetir a proteção"
+  },
+  {
+   "dimensao": "cobertura",
+   "localizador": "F38p87 e F38p130 (Junqueira)",
+   "evidencia": "Junqueira pdf 87: 'Os componentes principais das lâminas basais são colágeno tipo IV, as glicoproteínas laminina e entactina e proteoglicanos (p. ex., perlecan)... fibrilas de ancoragem constituídas por colágeno tipo VII'. Junqueira pdf 130: integrinas 'de baixa afinidade e dependente de Ca2+ ou Mg2+... podem ligar-se e desligar-se'. No deck há só o laminin (1794420133831), o 'type IV collagen' no Extra de 1794420134078 e integrina-fibronectina (1795108631531).",
+   "impacto": "A composição da lâmina basal (o que as MMPs degradam) e a ligação reversível das integrinas (que permite migrar) aparecem só como contexto ou verso. Como os dois itens são do livro e de outra aula (01 e 02), o impacto é pequeno.",
+   "proposta": "Conferir se os decks vivos das aulas 01 e 02 de histologia já ocultam colágeno IV e a ligação baixa-afinidade/reversível das integrinas. Se ocultarem, associar as cópias. Se não, registrar no plano como coberto por outra aula, sem autorar aqui.",
+   "gravidade": "baixa",
+   "decisao": "aceito",
+   "motivo": "associei as cópias vivas da aula 01: lâmina basal (colágeno IV e VII, 1794896555059) e integrina do hemidesmossomo (1794896552986); a integrina de baixa afinidade ficou no verso de integrina-reconhece"
+  },
+  {
+   "dimensao": "cobertura",
+   "localizador": "fontes F26, F31, F34, F35, F36 (Questões de Histologia em imagem)",
+   "evidencia": "fontes.json: 'lista de questões em imagem sem texto extraído; o título e as demais listas da série são de outros tecidos, e a prova da aula (P2) já foi lida' (Questões de Histologia IX, V, VIII, X, XI).",
+   "impacto": "Cinco listas foram descartadas pelo título, sem leitura. Se uma delas for da aula de metástase (a pasta da turma numera 'Aula 07 - Metástase'), uma questão da aula fica fora da lista congelada.",
+   "proposta": "Rodar OCR pelo menos na primeira página das cinco listas e confirmar o tema. Se alguma for de metástase, reabrir a lista para os itens novos. Até lá, deixar a pendência no relato.",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "as cinco listas em imagem tiveram a primeira página aberta nesta sessão (na corrida da aula 06): são epitelial, epitélio glandular, circulatório, cardiovascular e linfático; nenhuma de metástase"
+  },
+  {
+   "dimensao": "cobertura",
+   "localizador": "L2b e L1d (etimologias) e observação clínica das leucemias",
+   "evidencia": "Fala p.1: 'Neoplasia = \"neo\" (novo) + \"plasia\"'. P.2: '\"Meta\" = além/distância; \"stasis\" = parada/estabelecimento' e 'Clinicamente, muitos cânceres são tratados como doença sistêmica mesmo quando ainda não se vê metástase'. As cópias 1794420110608 e 1794420135880 estão associadas a L1d e L2b, mas o texto delas não está no plano. O Extra de leucemia-sistemica diz só 'So for leukemias the idea of a distant implant does not apply in the same way.'",
+   "impacto": "Não dá para verificar se as etimologias são recuperadas. A observação clínica da fala não entrou na lista nem no verso.",
+   "proposta": "Conferir o texto das duas cópias. No Extra de leucemia-sistemica, pôr o porquê ('cells already circulate, so they need no invasion or intravasation') e a observação clínica ('many solid cancers are also treated as systemic before metastases are seen').",
+   "gravidade": "baixa",
+   "decisao": "ajustado",
+   "motivo": "verso de leucemia-sistemica ganhou o porquê e a observação clínica; criei o card metastase-nome para a etimologia; a cópia 1794420110608 cobre neoplasia autônoma"
+  },
+  {
+   "dimensao": "forma",
+   "localizador": "integrina-reconhece",
+   "evidencia": "Frente: 'through signals from its occupied {{c1::integrins}}, the receptors that bind matrix molecules'. Extra: 'The signal runs both ways between matrix and actin cytoskeleton.'",
+   "impacto": "O aposto funciona como dica de categoria aceitável. Mas o card não se liga ao anoikis, e a questão da P2 junta as duas alternativas na mesma lógica: a integrina informa a matriz, e a matriz errada leva ao anoikis.",
+   "proposta": "Manter a frente. No Extra, acrescentar que, sem o sinal da integrina certa (como na matriz do conjuntivo para uma célula epitelial), a célula entra em anoikis, e que as integrinas ligam colágeno, fibronectina e laminina e se soltam (baixa afinidade, Junqueira p.130).",
+   "gravidade": "baixa",
+   "decisao": "aceito",
+   "motivo": "verso de integrina-reconhece com os ligantes, a baixa afinidade e a ligação com o anoikis"
+  },
+  {
+   "dimensao": "ordem",
+   "localizador": "plano: sequência dos blocos B4 e B5",
+   "evidencia": "Ordem do plano: cascata-org (39), anoikis (42), migracao-coletiva (48), hpv-integrado (51), 1794420125127 'carcinoma in situ' (54), microinvasao (55), mmp-estroma (57), emt (59). O carcinoma-invasao está na posição 14.",
+   "impacto": "A invasão da membrana basal (carcinoma-invasao, 14) está longe do seu detalhamento (CIS → microinvasão → MMP do estroma → EMT, 54-59), e o HPV fica no meio. Fica mais difícil ligar 'atravessar a membrana basal' a como isso acontece.",
+   "proposta": "Manter a ordem da fala, que já é a dos blocos, mas pôr o hpv-integrado no fim do B4, depois de 1794420137031 (linfonodos), e abrir o B5 com a remissão explícita a carcinoma-invasao no Extra de microinvasao ('first step of the basement membrane crossing').",
+   "gravidade": "baixa",
+   "decisao": "rejeitado",
+   "motivo": "a ordem do plano segue a página da fala (evid), que já é a ordem dos blocos; mover o HPV mudaria a página de origem do card"
+  }
+ ]
+}
