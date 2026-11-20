@@ -696,17 +696,17 @@
    "key": "hpv-integrado",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Terceira passada: aprovado. \"Reaches distant sites\" descarta proliferation; dissemination é sinônimo de metástase e aceitável.",
+   "problema": "Pós-formatação: aprovado. Só o Extra mudou (retinoblastoma por extenso, com a sigla Rb); a frente e a lacuna \"metastasis\" seguem como na terceira passada.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "15d5ab5ee6d638b67580f5841d9f19afa2b6966d49103ff995da18f5b78a7889",
-    "clareza": "Diz que a célula com genoma viral integrado não faz partículas novas e chega a sítios distantes como célula transformada, não por infecção; o Extra liga a E6 e E7 (p53 e Rb).",
+    "sha256": "adad577ed23704c344c0dfe2502137744899b01623adfae4bf0ddff1b4ac5b91",
+    "clareza": "Diz que a célula com genoma viral integrado não faz partículas novas e chega a sítios distantes como célula transformada, não por infecção; o Extra liga E6 e E7 a p53 e ao Rb por extenso.",
     "lacunas": [
      {
       "resposta": "metastasis",
       "pista": "reaches distant sites by",
       "alternativa": "proliferation",
-      "porque_nao": "Proliferação é o que a célula faz no local e não a leva a sítios distantes; a frase pede chegar longe, que é metástase."
+      "porque_nao": "Proliferação é o que a célula faz no local e não a leva a sítios distantes; a frase pede chegar longe sem infectar, que é metástase."
      }
     ],
     "destaques": {
@@ -928,17 +928,17 @@
    "key": "vasos-tumorais",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Segunda passada: a lacuna é o termo completo \"interstitial pressure\", definido por \"pressure of the fluid between cells\"; a palavra solid stress fica no Extra. Aprovado.",
+   "problema": "Pós-formatação: aprovado. A lacuna \"pressure\" é uma palavra, definida por \"of the interstitial fluid, the fluid between cells\", e o termo composto fica visível como contexto. Ressalva leve: volume seria alternativa de leitor, mas não explica a entrega pior.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "40e640998fb6a440eb7b6aa771faa09e49df830ee4f5e79fdd1efaa5922dfdb7",
-    "clareza": "Lê-se sozinho: vasos anômalos elevam a pressão do líquido entre as células e pioram a entrega de oxigênio, fármacos e células imunes.",
+    "sha256": "8c5582fe59b0687e1dc9008f5b9acc9cd386e1c3b85eb9a74eafe02ef3233349",
+    "clareza": "Diz que vasos anormais e desorganizados elevam a pressão do líquido intersticial e que isso piora a entrega de oxigênio, fármacos e células imunes; lê-se sozinho.",
     "lacunas": [
      {
-      "resposta": "interstitial pressure",
-      "pista": "the pressure of the fluid between cells, called",
-      "alternativa": "solid stress",
-      "porque_nao": "Estresse sólido é a força do crescimento da massa (está no Extra); a frase define a pressão do líquido, então não satisfaz."
+      "resposta": "pressure",
+      "pista": "inside a tumor raise the",
+      "alternativa": "volume",
+      "porque_nao": "O volume do líquido também sobe com vasos anormais, mas a fala associa a vascularização anômala à pressão intersticial, e é ela que dificulta a entrega; volume não explica o \"reach the tumor poorly\" como a pressão."
      }
     ],
     "destaques": {
@@ -1073,24 +1073,24 @@
    "key": "metastase-nome",
    "veredito": "ok",
    "profundidade": "descreve",
-   "problema": "Terceira passada: aprovado. Negrito agora em \"stasis, settling\", o recorte que explica o nome. Descrever é aceitável aqui, pois é etimologia (o nome descreve o que a célula faz) e o Extra liga ao implante descontínuo.",
+   "problema": "Pós-formatação: aprovado. A lacuna \"primary tumor\" cobra de onde as células se afastam, que fecha a etimologia (meta, além) e é o ponto de referência do implante. Ressalva leve: a palavra \"tumor\" aparece em \"tumor cells\", mas o discriminante é \"primary\", que a frente não diz.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "7ba2ba1dbcae02b8d26eae10a1939d70b95a44c7ea3dd1f27cb7ca9756f08728",
-    "clareza": "Diz as raízes e o que o nome descreve; lê-se sozinho.",
+    "sha256": "6b404ab8615bf0803a6b43e9da0701e12a9b8ee7beb72d613390ef9d8f2078be",
+    "clareza": "Diz as raízes gregas e o que o nome descreve: células que se instalam longe de um ponto de partida; o alvo é esse ponto, o tumor primário. Lê-se sozinho e o Extra contrasta com a invasão de órgão vizinho.",
     "lacunas": [
      {
-      "resposta": "far away",
-      "pista": "that settle",
-      "alternativa": "nearby",
-      "porque_nao": "Perto contradiz beyond e implante à distância; distant e remote valem como a mesma resposta."
+      "resposta": "primary tumor",
+      "pista": "names tumor cells that settle far away from the",
+      "alternativa": "primary site",
+      "porque_nao": "Primary site é variante aceitável do mesmo ponto de origem e vale como a mesma resposta; secondary tumor ou target organ seriam o destino e contradizem \"far away from the\", que pede a origem."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "stasis, settling",
-       "funcao": "Contexto: o segundo radical do nome, que o aluno liga ao ato de se instalar."
+       "funcao": "Contexto: o segundo radical do nome, que o aluno liga a se instalar e a se afastar da origem."
       }
      ],
      "Extra": []
@@ -1168,7 +1168,11 @@
   "quarta": {
    "execucao": "2026-11-19 revisor-unico-hi05-quarta-20261119",
    "plan_hash": "e21686ac485d81ce"
+  },
+  "pos_formatacao": {
+   "execucao": "2026-11-19 revisor-unico-hi05-pos-formatacao-20261119",
+   "plan_hash": "afc967ccf82722b0"
   }
  },
- "plan_hash_final": "e21686ac485d81ce"
+ "plan_hash_final": "afc967ccf82722b0"
 }

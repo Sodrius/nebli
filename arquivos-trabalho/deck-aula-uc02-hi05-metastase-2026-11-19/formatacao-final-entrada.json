@@ -1,0 +1,317 @@
+{
+  "cards": {
+    "neoplasia-autonoma": {
+      "nid": 1795138017738,
+      "campos": {
+        "Text": "Hyperplasia regresses when its trigger ends, but a <b>neoplasm</b> keeps growing {{c1::autonomously}}, because mutations freed it from growth control",
+        "Extra": "Wound repair also has a start and an end signal, often ending in fibrosis<br>Genetic and epigenetic changes rewire the brakes and accelerators of the cell cycle and of apoptosis"
+      },
+      "sha256": "b363cf521953650cdff37e0afb1f74c0ec3a3e442c5c06d50771f1afcf31ff31",
+      "cards": [
+        1795138017738
+      ],
+      "tem_imagem": false
+    },
+    "metastase-nome": {
+      "nid": 1795138017993,
+      "campos": {
+        "Text": "From the Greek meta, beyond, and <b>stasis, settling</b>, metastasis names tumor cells that settle far away from the {{c1::primary tumor}}",
+        "Extra": "The implant is discontinuous with the primary, unlike invasion of a neighboring organ."
+      },
+      "sha256": "6b404ab8615bf0803a6b43e9da0701e12a9b8ee7beb72d613390ef9d8f2078be",
+      "cards": [
+        1795138017993
+      ],
+      "tem_imagem": false
+    },
+    "leucemia-sistemica": {
+      "nid": 1795138018244,
+      "campos": {
+        "Text": "A carcinoma must cross its basement membrane and enter a vessel to spread, whereas a {{c1::leukemia}} starts in <b>marrow and blood</b> and is systemic from the outset",
+        "Extra": "Leukemic cells already circulate, so they need no invasion or intravasation<br>Many solid cancers are also treated as systemic before metastases are seen"
+      },
+      "sha256": "3f08f6a60f587b5b27123e272c3e70fcc59b99e21a473e31b7b10c090e88f02d",
+      "cards": [
+        1795138018244
+      ],
+      "tem_imagem": false
+    },
+    "carcinoma-invasao": {
+      "nid": 1795138018493,
+      "campos": {
+        "Text": "A carcinoma becomes invasive when its cells lose their <b>orderly arrangement</b> and cross the {{c1::basement membrane}} into the connective tissue, where the vessels run",
+        "Extra": "Above it, the cells are contained and cannot reach blood or lymphatic vessels<br>Below it, they meet the vessels and can metastasize"
+      },
+      "sha256": "d73aa03c516d21ba71b7696fec586a82a0782b8df23d11c8d2033d56e714d28b",
+      "cards": [
+        1795138018494
+      ],
+      "tem_imagem": false
+    },
+    "id-tumor-maligno": {
+      "nid": 1795138018819,
+      "campos": {
+        "Text": "<img src=\"hi05-tumor-epitelial.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This hematoxylin and eosin section of a <b>malignant epithelial tumor</b> shows {{c1::many mitoses}} and nuclei of very different {{c1::size and shape}}",
+        "Extra": "Junqueira's epithelioma, a malignant tumor of epithelial origin<br>Benign tumors show few mitoses and uniform nuclei"
+      },
+      "sha256": "8e5e2612cc6cda8775857de11fce74d3c0b21cd986654811346dfc452f6c5bec",
+      "cards": [
+        1795138018819
+      ],
+      "tem_imagem": true
+    },
+    "hereditarios": {
+      "nid": 1795138019316,
+      "campos": {
+        "Text": "Most cancers come from mutations that somatic cells <b>acquire during life</b>, so only about {{c1::5 to 10}}% of cancers are hereditary",
+        "Extra": "Hereditary cancers start from a germline mutation present in every cell."
+      },
+      "sha256": "c3ba264301593783783d8da9ae53843ef1afe5f6516aebebce007a38543a1f7a",
+      "cards": [
+        1795138019316
+      ],
+      "tem_imagem": false
+    },
+    "decadas": {
+      "nid": 1795138019564,
+      "campos": {
+        "Text": "In adults, the first mutation and a clinically detectable cancer can lie {{c1::decades}} apart, the time a clone needs to <b>accumulate and select</b> further changes",
+        "Extra": "One change is not enough, so cancer incidence rises with age."
+      },
+      "sha256": "c168a37789b9f722b3dd31af94ca33dd0f990580c4c6be21748dc4e38df8cb95",
+      "cards": [
+        1795138019564
+      ],
+      "tem_imagem": false
+    },
+    "reparo-dna-clones": {
+      "nid": 1795138019818,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Forces that <b>select tumor clones</b>:<br><br>Intrinsic, setting how fast new mutations and diversity arise: efficiency of {{c1::DNA repair}}<br>Extrinsic, removing aberrant clones and declining with age: {{c1::immune surveillance}}</div>",
+        "Extra": "Immunotherapy tries to reawaken immune surveillance<br>DNA is deoxyribonucleic acid"
+      },
+      "sha256": "d2d1675d6a99bdca02bed4d7fd49eabc6b504286573abb5b4f5df5dc860641d4",
+      "cards": [
+        1795138019818
+      ],
+      "tem_imagem": false
+    },
+    "cascata-org": {
+      "nid": 1795138020069,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Metastatic cascade</b>, in order:<br><br>1 Growth in the original tissue<br>2 Invasion of connective tissue up to the vessels<br>3 {{c1::Intravasation}}<br>4 Surviving the {{c1::circulation}}<br>5 {{c1::Extravasation}}<br>6 Colonization of the new microenvironment</div>",
+        "Extra": "Each step is a barrier, so most cells that break away never form a metastasis<br>In the circulation they face high mechanical stress"
+      },
+      "sha256": "9fec85cc9f517a32930466202b689f63a6d5366259c89f47637bd1c9099828c0",
+      "cards": [
+        1795138020069
+      ],
+      "tem_imagem": false
+    },
+    "anoikis": {
+      "nid": 1795138020318,
+      "campos": {
+        "Text": "Normal epithelial cells placed directly on <b>connective tissue matrix</b>, away from their basal lamina, often die by detachment, so to live in stroma, blood and a distant organ a carcinoma cell must resist {{c1::anoikis}}",
+        "Extra": "Anoikis is death by losing contact with the right matrix<br>The cell senses that loss through its integrins"
+      },
+      "sha256": "802f228b90126f0b2837f882758787cea2e434eceb7d2fd6ec13f1f0a45b418c",
+      "cards": [
+        1795138020318
+      ],
+      "tem_imagem": false
+    },
+    "integrina-reconhece": {
+      "nid": 1795138020634,
+      "campos": {
+        "Text": "A cell recognizes <b>which tissue</b> it is in partly through signals from its occupied {{c1::integrins}}, the receptors that bind matrix molecules",
+        "Extra": "Integrins bind collagen, fibronectin and laminin with low affinity, so they can let go and rebind<br>Without the right integrin signal an epithelial cell undergoes anoikis"
+      },
+      "sha256": "662de4042405a3dbb9706a2570cb28c4467825c4eceaea2d3f30fb74817d2495",
+      "cards": [
+        1795138020635
+      ],
+      "tem_imagem": false
+    },
+    "migracao-coletiva": {
+      "nid": 1795138020894,
+      "campos": {
+        "Text": "Tumor cells invade as {{c1::collective}} groups or as {{c1::individual}} cells, so <b>blocking one mode</b> lets the tumor escape by the other",
+        "Extra": "This is one reason blocking metastasis still fails."
+      },
+      "sha256": "f91e482a0c7d611286dd1c1340a3e2c1c588379d9ac2dd52271013d398f32562",
+      "cards": [
+        1795138020894
+      ],
+      "tem_imagem": false
+    },
+    "hpv-integrado": {
+      "nid": 1795138021143,
+      "campos": {
+        "Text": "A cell with an integrated human papillomavirus genome makes <b>no new viral particles</b>, so it reaches distant sites by {{c1::metastasis}} of the transformed cell, not by infection",
+        "Extra": "The viral genes E6 and E7 deregulate the cell cycle by inactivating p53 and the retinoblastoma protein (Rb)."
+      },
+      "sha256": "adad577ed23704c344c0dfe2502137744899b01623adfae4bf0ddff1b4ac5b91",
+      "cards": [
+        1795138021143
+      ],
+      "tem_imagem": false
+    },
+    "microinvasao": {
+      "nid": 1795138021394,
+      "campos": {
+        "Text": "When the basal lamina under a carcinoma <b>stops being continuous</b> and the cells push projections through it into the connective tissue, this first breach is called {{c1::microinvasion}}",
+        "Extra": "It is the first step of crossing the basement membrane<br>Until then the cells were contained above the lamina"
+      },
+      "sha256": "5443a1f29f25563fbc98c9bddcfc1432ecca0d6545d2447510f024c6cbf7b09c",
+      "cards": [
+        1795138021394
+      ],
+      "tem_imagem": false
+    },
+    "mmp-estroma": {
+      "nid": 1795138021644,
+      "campos": {
+        "Text": "In many carcinomas the matrix metalloproteinases that open the way, such as <b>stromelysin-3</b>, are made mainly by {{c1::fibroblasts}} of the surrounding stroma rather than by the tumor cells",
+        "Extra": "Stromelysin-3 is MMP-11<br>The tumor cell induces the stroma to work for it, and stroma nearer the tumor reacts more"
+      },
+      "sha256": "4234f356aa0bc22f8756c1c8ac354c8e5e9c40ed2cbd57e6687ebfd0eb566214",
+      "cards": [
+        1795138021644
+      ],
+      "tem_imagem": false
+    },
+    "estroma-alvo": {
+      "nid": 1795138021892,
+      "campos": {
+        "Text": "Fibroblasts, macrophages and vessels around a tumor do not <b>share its mutations</b>, so drugs aimed at this stroma face a target that is {{c1::genetically more stable}}",
+        "Extra": "The tumor microenvironment includes fibroblasts, macrophages, vessels, matrix and immune cells."
+      },
+      "sha256": "cb7c4a377c7807a52a1139e36b937c41f6f910851febceab194ed575e7f5ed8d",
+      "cards": [
+        1795138021892
+      ],
+      "tem_imagem": false
+    },
+    "emt": {
+      "nid": 1795138022143,
+      "campos": {
+        "Text": "To survive and move through connective tissue, a carcinoma cell loses its junctions and polarity and behaves like a <b>migrating fibroblast</b>, a change called the {{c1::epithelial-mesenchymal}} transition",
+        "Extra": "Its abbreviation is EMT."
+      },
+      "sha256": "15b0dfbce58f62f23d5214e2b69efc456b597099d32832ccc9421d1a6b17ecc0",
+      "cards": [
+        1795138022143
+      ],
+      "tem_imagem": false
+    },
+    "met": {
+      "nid": 1795138022391,
+      "campos": {
+        "Text": "In the distant organ, the <b>reverse switch</b>, the mesenchymal-epithelial transition, helps tumor cells colonize because they regain their {{c1::junctions}} and polarity",
+        "Extra": "This plasticity helps the metastasis colonize and grow<br>The junctions regained are cadherin-based adherens junctions"
+      },
+      "sha256": "3470e6992bc18d7915c38c72fff5c1aaf439818457a9712204389f1b0c3d1bc0",
+      "cards": [
+        1795138022391
+      ],
+      "tem_imagem": false
+    },
+    "beta-catenina": {
+      "nid": 1795138022717,
+      "campos": {
+        "Text": "When cadherin-based <b>adherens junctions</b> are lost, {{c1::β-catenin}} is no longer held at the membrane and moves to the nucleus to switch on genes for migration and invasion",
+        "Extra": "Wnt signaling also stabilizes β-catenin and favors its nuclear activity."
+      },
+      "sha256": "3bd3808fb8be93a2f22dbb0df16049ec22b77247407c07827c8d3330200a5c99",
+      "cards": [
+        1795138022717
+      ],
+      "tem_imagem": false
+    },
+    "macrofagos-tumor": {
+      "nid": 1795138023217,
+      "campos": {
+        "Text": "Tumor cells recruit and activate {{c1::macrophages}}, immune cells of the stroma that secrete factors driving tumor-cell migration and <b>entry into vessels</b>",
+        "Extra": "The dialogue is two-way, and this is how the stroma helps intravasation."
+      },
+      "sha256": "6176d2cfb32ee11b23fa5bfcc634025205aa953b57cbaf3281edc27d92691311",
+      "cards": [
+        1795138023218
+      ],
+      "tem_imagem": false
+    },
+    "vegf": {
+      "nid": 1795138023464,
+      "campos": {
+        "Text": "The main factor a tumor releases to induce <b>new vessels</b>, angiogenesis, is {{c1::VEGF}}, helped by fibroblast and platelet-derived growth factors",
+        "Extra": "VEGF is vascular endothelial growth factor<br>A growing tumor needs new vessels for supply and they also give it a route to spread"
+      },
+      "sha256": "ea5825c626ca5e3fb97eb631e20f899bf94ead8c4157a762f16befc879882452",
+      "cards": [
+        1795138023465
+      ],
+      "tem_imagem": false
+    },
+    "vasos-tumorais": {
+      "nid": 1795138023716,
+      "campos": {
+        "Text": "Abnormal, <b>disorganized vessels</b> inside a tumor raise the {{c1::pressure}} of the interstitial fluid, the fluid between cells, so oxygen, drugs and immune cells reach the tumor poorly",
+        "Extra": "The solid stress of the growing mass adds to it."
+      },
+      "sha256": "8c5582fe59b0687e1dc9008f5b9acc9cd386e1c3b85eb9a74eafe02ef3233349",
+      "cards": [
+        1795138023716
+      ],
+      "tem_imagem": false
+    },
+    "ctc-morte": {
+      "nid": 1795138023964,
+      "campos": {
+        "Text": "Most tumor cells that reach the blood <b>die</b> within {{c1::24 to 48}} hours, from mechanical stress and immune attack",
+        "Extra": "This is why intact tumor cells in blood are rare."
+      },
+      "sha256": "180ceee404d733e2dd3e2b525ba8ab5ed26eb6d68ede01e6c036bbebae2b52c9",
+      "cards": [
+        1795138023964
+      ],
+      "tem_imagem": false
+    },
+    "clusters-plaquetas": {
+      "nid": 1795138024218,
+      "campos": {
+        "Text": "Circulating tumor cells that <b>travel in clusters</b> and are coated with {{c1::platelets}} metastasize more often, since the coat shields them from leukocytes and helps them stick to endothelium and exit",
+        "Extra": "Single circulating cells mostly die within 48 hours."
+      },
+      "sha256": "4dcc2a1a16872a907618752ba9a7098951e18519a0eae7746537e3b5e9e4b5ad",
+      "cards": [
+        1795138024218
+      ],
+      "tem_imagem": false
+    },
+    "nicho-premetastatico": {
+      "nid": 1795138024465,
+      "campos": {
+        "Text": "To form the <b>premetastatic niche</b>, vesicles and other signals from the primary tumor recruit {{c1::bone marrow-derived}} myeloid cells that remodel the target organ before tumor cells arrive",
+        "Extra": "In experiments with labeled cells the marrow cells arrive first<br>The soil is prepared before the seed lands"
+      },
+      "sha256": "84fc7f43997845945c33861eccc2c3153b29b9f200d4fb6c14fe07478be8ac91",
+      "cards": [
+        1795138024465
+      ],
+      "tem_imagem": false
+    },
+    "biopsia-liquida": {
+      "nid": 1795138024791,
+      "campos": {
+        "Text": "Because intact tumor cells are <b>rare</b> in blood, a {{c1::liquid biopsy}} looks for fragments of tumor nucleic acids in blood, saliva or urine",
+        "Extra": "The fragments are DNA (deoxyribonucleic acid) and RNA (ribonucleic acid)<br>They are far more common than whole cells"
+      },
+      "sha256": "f7e1083b0a4b68bd1fcd9d9b04d14c5a7d9dce00d5dd5d952d4e5263e635271f",
+      "cards": [
+        1795138024791
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

@@ -161,7 +161,7 @@
     "NEBLI::run::uc02-hi05-20261119a"
    ],
    "fields": {
-    "Text": "From the Greek meta, beyond, and <b>stasis, settling</b>, metastasis names tumor cells that settle {{c1::far away}} from the primary tumor",
+    "Text": "From the Greek meta, beyond, and <b>stasis, settling</b>, metastasis names tumor cells that settle far away from the {{c1::primary tumor}}",
     "Extra": "The implant is discontinuous with the primary, unlike invasion of a neighboring organ.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -182,7 +182,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "a66798e96ffe774f",
+   "fields_hash": "5b6f74b7a44108d5",
    "cards": [
     {
      "n": 1,
@@ -1019,7 +1019,7 @@
    ],
    "fields": {
     "Text": "A cell with an integrated human papillomavirus genome makes <b>no new viral particles</b>, so it reaches distant sites by {{c1::metastasis}} of the transformed cell, not by infection",
-    "Extra": "The viral genes E6 and E7 deregulate the cell cycle by inactivating p53 and Rb.",
+    "Extra": "The viral genes E6 and E7 deregulate the cell cycle by inactivating p53 and the retinoblastoma protein (Rb).",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1039,7 +1039,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "3da8486464c46377",
+   "fields_hash": "142e218dda79c80f",
    "cards": [
     {
      "n": 1,
@@ -1726,7 +1726,7 @@
     "NEBLI::run::uc02-hi05-20261119a"
    ],
    "fields": {
-    "Text": "Abnormal, <b>disorganized vessels</b> inside a tumor raise the pressure of the fluid between cells, called {{c1::interstitial pressure}}, so oxygen, drugs and immune cells reach the tumor poorly",
+    "Text": "Abnormal, <b>disorganized vessels</b> inside a tumor raise the {{c1::pressure}} of the interstitial fluid, the fluid between cells, so oxygen, drugs and immune cells reach the tumor poorly",
     "Extra": "The solid stress of the growing mass adds to it.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1747,7 +1747,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "197d79af02052361",
+   "fields_hash": "0db9c9cb7ff86ed4",
    "cards": [
     {
      "n": 1,
@@ -2853,7 +2853,7 @@
   "compartilhados_associados": 51,
   "creditos_removidos": 1
  },
- "selection_hash": "e21686ac485d81ce",
+ "selection_hash": "afc967ccf82722b0",
  "anking_compartilhados": [
   {
    "key": "sh-1794420110910",

@@ -1,0 +1,3669 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "Neoplasia × resposta adaptativa; benigna × maligna; invasão do carcinoma pela membrana basal; câncer como doença genética com heterogeneidade e seleção; cascata metastática, anoikis, MMP do estroma, EMT e MET, caderinas e β-catenina, macrófagos, angiogênese, plaquetas e nicho pré-metastático.",
+  "centrais": [
+   [
+    "neoplasia",
+    "neoplasia-autonoma",
+    "carcinoma-invasao"
+   ],
+   [
+    "cascata",
+    "cascata-org",
+    "anoikis",
+    "mmp-estroma",
+    "emt",
+    "nicho-premetastatico"
+   ],
+   [
+    "núcleo verde: características e reconhecimento cobrados em prova",
+    "neoplasia-autonoma",
+    "carcinoma-invasao",
+    "cascata-org",
+    "anoikis",
+    "integrina-reconhece",
+    "mmp-estroma",
+    "emt",
+    "nicho-premetastatico"
+   ]
+  ],
+  "exemplos": [
+   "epitélio do cólon e invasão",
+   "HPV integrado"
+  ],
+  "outras_aulas": [
+   "tecido epitelial e conjuntivo (aulas 01 e 02)",
+   "patologia dos tumores (UC03 75)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-hi05-20261119a",
+ "short": "hi05",
+ "lesson_id": "2026-uc02-histologia-05-metastase",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P1::Histologia::05 Interação epitélio-conjuntivo e metástase",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 (etapas travadas), 19/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "neoplasia-autonoma",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B1",
+   "alvo": "critério da neoplasia",
+   "evid": "Slide 1",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"neoplasia persists after stimulus removed autonomous\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: critério que a fala enfatiza e que separa neoplasia de hiperplasia e reparo",
+   "duplicacao_ok": "",
+   "itens": [
+    "L1b",
+    "L1c",
+    "L1d",
+    "L1e",
+    "L1f",
+    "F38p81"
+   ],
+   "lacuna": "busquei \"neoplasia persists after stimulus removed autonomous\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 1,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-neoplasia-autonoma",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi05-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Hyperplasia regresses when its trigger ends, but a <b>neoplasm</b> keeps growing {{c1::autonomously}}, because mutations freed it from growth control",
+    "Extra": "Wound repair also has a start and an end signal, often ending in fibrosis<br>Genetic and epigenetic changes rewire the brakes and accelerators of the cell cycle and of apoptosis",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a6ef09f2afcfaead",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "metastase-nome",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B2",
+   "alvo": "etimologia de metástase",
+   "evid": "Slide 2",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"metastasis etymology meta stasis\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: etimologia dada na fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L2b"
+   ],
+   "lacuna": "busquei \"metastasis etymology meta stasis\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 9,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-metastase-nome",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi05-09",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "From the Greek meta, beyond, and <b>stasis, settling</b>, metastasis names tumor cells that settle {{c1::far away}} from the primary tumor",
+    "Extra": "The implant is discontinuous with the primary, unlike invasion of a neighboring organ.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a66798e96ffe774f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "leucemia-sistemica",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B2",
+   "alvo": "leucemia e metástase",
+   "evid": "Slide 2",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"leukemia systemic metastasis concept\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: observação da fala: nas leucemias o raciocínio de metástase é diferente",
+   "duplicacao_ok": "",
+   "itens": [
+    "L2c"
+   ],
+   "lacuna": "busquei \"leukemia systemic metastasis concept\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 11,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-leucemia-sistemica",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi05-11",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "A carcinoma must cross its basement membrane and enter a vessel to spread, whereas a {{c1::leukemia}} starts in <b>marrow and blood</b> and is systemic from the outset",
+    "Extra": "Leukemic cells already circulate, so they need no invasion or intravasation<br>Many solid cancers are also treated as systemic before metastases are seen",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3a8a07356bd679ee",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "carcinoma-invasao",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "invasão do carcinoma",
+   "evid": "Slide 2",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"carcinoma crosses basement membrane invades connective tissue vessels\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: exemplo do cólon na fala e questão da P2 sobre invasão local",
+   "duplicacao_ok": "ganho: os cards vivos dizem que o maligno invade a membrana basal; este explica por que atravessá-la importa (os vasos estão no conjuntivo)",
+   "itens": [
+    "L2e",
+    "L2d",
+    "L4e",
+    "F38p87"
+   ],
+   "lacuna": "busquei \"carcinoma crosses basement membrane invades connective tissue vessels\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 15,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-carcinoma-invasao",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi05-15",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "A carcinoma becomes invasive when its cells lose their <b>orderly arrangement</b> and cross the {{c1::basement membrane}} into the connective tissue, where the vessels run",
+    "Extra": "Above it, the cells are contained and cannot reach blood or lymphatic vessels<br>Below it, they meet the vessels and can metastasize",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "50545932d716ee84",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "id-tumor-maligno",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "reconhecer tumor maligno epitelial",
+   "evid": "Slide 2",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"malignant tumor histology mitoses pleomorphism image\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: figura 3.22 do Junqueira (epitelioma), única figura de tumor nas fontes da aula",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p81",
+    "L2a"
+   ],
+   "lacuna": "busquei \"malignant tumor histology mitoses pleomorphism image\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 17,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-id-tumor-maligno",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi05-17",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "<img src=\"hi05-tumor-epitelial.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This hematoxylin and eosin section of a <b>malignant epithelial tumor</b> shows {{c1::many mitoses}} and nuclei of very different {{c1::size and shape}}",
+    "Extra": "Junqueira's epithelioma, a malignant tumor of epithelial origin<br>Benign tumors show few mitoses and uniform nuclei",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "15450df50a28d391",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ak1496164365674",
+   "kind": "text",
+   "src": 1496164365674,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "diferenciação",
+   "evid": "Slide 2",
+   "motivo": "V-hy: benigno diferenciado, maligno pouco diferenciado (Junqueira: carcinomas diferenciados lembram a célula de origem)",
+   "itens": [
+    "F38p106"
+   ],
+   "order": 23,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_3_(Neoplasia)",
+    "#AK_Other::Card_Features::Histology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::11_Neoplasia",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::03_Neoplasia::02_Tumor_nomenclature::*Benign_vs_Malignant",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME_banner",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia::04_Clinical_Characteristics",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia_Alt_Tagging::BlueGalaxies::04_Clinical_Characteristics::Basics",
+    "#AK_Step1_v12::#Physeo::11_Pathology::07_General_Pathology::11_Clinical_Features_Neoplasia",
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::hi05-23",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-hi05-20261119a",
+    "NEBLI::source::nid-1496164365674"
+   ],
+   "fields": {
+    "Text": "Histologically, <u>benign tumors</u> are usually {{c1::well}} differentiated, whereas <u>malignant tumors</u> are classically {{c1::poorly}} differentiated",
+    "Extra": "Malignant tumors do not have to be poorly differentiated<br><br><div><img src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ae8215a0ef734af5",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "cf9f592881df166d",
+   "credito_removido": [
+    "Photo credit: Zhou et al., CC BY 4.0, via Wikimedia Commons"
+   ],
+   "hy": "1"
+  },
+  {
+   "key": "hereditarios",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "câncer hereditário é minoria",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"hereditary cancer percentage 5 10\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: regra prática destacada na fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L3b"
+   ],
+   "lacuna": "busquei \"hereditary cancer percentage 5 10\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 30,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-hereditarios",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi05-30",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Most cancers come from mutations that somatic cells <b>acquire during life</b>, so only about {{c1::5 to 10}}% of cancers are hereditary",
+    "Extra": "Hereditary cancers start from a germline mutation present in every cell.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a47a3af98f5002c1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "decadas",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "tempo de desenvolvimento",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"time from first mutation to clinical cancer decades\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: fala: de 2 a 14 décadas conforme o tecido",
+   "duplicacao_ok": "",
+   "itens": [
+    "L3c"
+   ],
+   "lacuna": "busquei \"time from first mutation to clinical cancer decades\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 31,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-decadas",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi05-31",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "In adults, the first mutation and a clinically detectable cancer can lie {{c1::decades}} apart, the time a clone needs to <b>accumulate and select</b> further changes",
+    "Extra": "One change is not enough, so cancer incidence rises with age.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "abab6ad856a048a8",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "reparo-dna-clones",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "forças que selecionam clones",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"DNA repair efficiency mutation rate clonal diversity immune surveillance\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: as duas forças que a fala destaca",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L3e"
+   ],
+   "lacuna": "busquei \"DNA repair efficiency mutation rate clonal diversity immune surveillance\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 35,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-reparo-dna-clones",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi05-35",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Forces that <b>select tumor clones</b>:<br><br>Intrinsic, setting how fast new mutations and diversity arise: efficiency of {{c1::DNA repair}}<br>Extrinsic, removing aberrant clones and declining with age: {{c1::immune surveillance}}</div>",
+    "Extra": "Immunotherapy tries to reawaken immune surveillance<br>DNA is deoxyribonucleic acid",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2cd45fd10106d070",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "cascata-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "cascata metastática",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"metastatic cascade intravasation extravasation colonization\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: seis etapas listadas na fala",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L3f",
+    "L6c"
+   ],
+   "lacuna": "busquei \"metastatic cascade intravasation extravasation colonization\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 39,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-cascata-org",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi05-39",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Metastatic cascade</b>, in order:<br><br>1 Growth in the original tissue<br>2 Invasion of connective tissue up to the vessels<br>3 {{c1::Intravasation}}<br>4 Surviving the {{c1::circulation}}<br>5 {{c1::Extravasation}}<br>6 Colonization of the new microenvironment</div>",
+    "Extra": "Each step is a barrier, so most cells that break away never form a metastasis<br>In the circulation they face high mechanical stress",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a3b273609194629f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "anoikis",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "anoikis",
+   "evid": "Slide 4",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"anoikis metastasis resistance detachment\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: conceito da fala e alternativas corretas da questão da P2 (cobrado na prova)",
+   "duplicacao_ok": "ganho: o card vivo define anoikis pela perda da integrina; este cobra que a célula do carcinoma precisa resistir a ela, com a consequência da P2 na frente",
+   "itens": [
+    "L4a",
+    "F8p5b",
+    "F8p5d"
+   ],
+   "lacuna": "busquei \"anoikis metastasis resistance detachment\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 42,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-anoikis",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi05-42",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Normal epithelial cells placed directly on <b>connective tissue matrix</b>, away from their basal lamina, often die by detachment, so to live in stroma, blood and a distant organ a carcinoma cell must resist {{c1::anoikis}}",
+    "Extra": "Anoikis is death by losing contact with the right matrix<br>The cell senses that loss through its integrins",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7de65c41e48d568c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "integrina-reconhece",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "integrinas reconhecem o tecido",
+   "evid": "Slide 4",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"integrin signaling cell senses tissue matrix\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: alternativa correta da questão da P2 e Junqueira (cobrado na prova)",
+   "duplicacao_ok": "ganho: os cards vivos dizem o que a integrina liga; este cobra que a integrina ocupada informa à célula em que tecido ela está (P2)",
+   "itens": [
+    "F8p5c",
+    "F38p130"
+   ],
+   "lacuna": "busquei \"integrin signaling cell senses tissue matrix\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 44,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-integrina-reconhece",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi05-44",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "A cell recognizes <b>which tissue</b> it is in partly through signals from its occupied {{c1::integrins}}, the receptors that bind matrix molecules",
+    "Extra": "Integrins bind collagen, fibronectin and laminin with low affinity, so they can let go and rebind<br>Without the right integrin signal an epithelial cell undergoes anoikis",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4dad6bdbc9aa2e12",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "migracao-coletiva",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "dois modos de migração",
+   "evid": "Slide 4",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"collective versus single cell migration invasion\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: ponto cego da fala: por que bloquear metástase é difícil",
+   "duplicacao_ok": "",
+   "itens": [
+    "L4b"
+   ],
+   "lacuna": "busquei \"collective versus single cell migration invasion\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 50,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-migracao-coletiva",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi05-50",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Tumor cells invade as {{c1::collective}} groups or as {{c1::individual}} cells, so <b>blocking one mode</b> lets the tumor escape by the other",
+    "Extra": "This is one reason blocking metastasis still fails.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4d4172bfae8e27a0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hpv-integrado",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "HPV: transmissão ≠ metástase",
+   "evid": "Slide 4",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"integrated HPV genome no viral particles transformed cell\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: fala: HPV e câncer",
+   "duplicacao_ok": "",
+   "itens": [
+    "L4c"
+   ],
+   "lacuna": "busquei \"integrated HPV genome no viral particles transformed cell\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 53,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-hpv-integrado",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi05-53",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "A cell with an integrated human papillomavirus genome makes <b>no new viral particles</b>, so it reaches distant sites by {{c1::metastasis}} of the transformed cell, not by infection",
+    "Extra": "The viral genes E6 and E7 deregulate the cell cycle by inactivating p53 and Rb.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3da8486464c46377",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "microinvasao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "microinvasão",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"microinvasion basal lamina discontinuous\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: primeiro salto histológico descrito na fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L4e"
+   ],
+   "lacuna": "busquei \"microinvasion basal lamina discontinuous\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 57,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-microinvasao",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-57",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "When the basal lamina under a carcinoma <b>stops being continuous</b> and the cells push projections through it into the connective tissue, this first breach is called {{c1::microinvasion}}",
+    "Extra": "It is the first step of crossing the basement membrane<br>Until then the cells were contained above the lamina",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "eef6c241a753c833",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "mmp-estroma",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B5",
+   "alvo": "quem produz as MMP",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"stromelysin-3 MMP-11 stromal fibroblasts\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: pergunta-chave da fala e alternativa INCORRETA da P2 (só o carcinoma produziria MMP) (cobrado na prova)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5b",
+    "F8p5a",
+    "F9p6",
+    "L5a"
+   ],
+   "lacuna": "busquei \"stromelysin-3 MMP-11 stromal fibroblasts\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 59,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-mmp-estroma",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-59",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "In many carcinomas the matrix metalloproteinases that open the way, such as <b>stromelysin-3</b>, are made mainly by {{c1::fibroblasts}} of the surrounding stroma rather than by the tumor cells",
+    "Extra": "Stromelysin-3 is MMP-11<br>The tumor cell induces the stroma to work for it, and stroma nearer the tumor reacts more",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "78cf0d55c5a19833",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "estroma-alvo",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "câncer como doença do microambiente",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"tumor microenvironment stroma therapeutic target genetically stable\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: conceito ampliado da fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5c"
+   ],
+   "lacuna": "busquei \"tumor microenvironment stroma therapeutic target genetically stable\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 60,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-estroma-alvo",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-60",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Fibroblasts, macrophages and vessels around a tumor do not <b>share its mutations</b>, so drugs aimed at this stroma face a target that is {{c1::genetically more stable}}",
+    "Extra": "The tumor microenvironment includes fibroblasts, macrophages, vessels, matrix and immune cells.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d37287dbc050072b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "emt",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B5",
+   "alvo": "EMT",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"epithelial-mesenchymal transition carcinoma invasion\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: adaptação central da fala para sobreviver e migrar no conjuntivo",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5d"
+   ],
+   "lacuna": "busquei \"epithelial-mesenchymal transition carcinoma invasion\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 61,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-emt",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-61",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "To survive and move through connective tissue, a carcinoma cell loses its junctions and polarity and behaves like a <b>migrating fibroblast</b>, a change called the {{c1::epithelial-mesenchymal}} transition",
+    "Extra": "Its abbreviation is EMT.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "53f95192ecca1496",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "met",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "MET",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"mesenchymal-epithelial transition metastatic site\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: plasticidade descrita na fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5e"
+   ],
+   "lacuna": "busquei \"mesenchymal-epithelial transition metastatic site\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 62,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-met",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-62",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "In the distant organ, the <b>reverse switch</b>, the mesenchymal-epithelial transition, helps tumor cells colonize because they regain their {{c1::junctions}} and polarity",
+    "Extra": "This plasticity helps the metastasis colonize and grow<br>The junctions regained are cadherin-based adherens junctions",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "07cec8169bd6bed9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "beta-catenina",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "β-catenina",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"beta-catenin nucleus loss of adherens junction\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: ligação entre perda de adesão e migração na fala",
+   "duplicacao_ok": "ganho: o AnKing cobra a degradação pelo APC na via Wnt; este cobra a ida ao núcleo quando a adesão se perde",
+   "itens": [
+    "L5g"
+   ],
+   "lacuna": "busquei \"beta-catenin nucleus loss of adherens junction\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 66,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-beta-catenina",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "When cadherin-based <b>adherens junctions</b> are lost, {{c1::β-catenin}} is no longer held at the membrane and moves to the nucleus to switch on genes for migration and invasion",
+    "Extra": "Wnt signaling also stabilizes β-catenin and favors its nuclear activity.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b3ed6a3c4c30bb01",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ak1517957951509",
+   "kind": "text",
+   "src": 1517957951509,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "APC degrada β-catenina",
+   "evid": "Slide 5",
+   "motivo": "A-aula: via Wnt e β-catenina",
+   "itens": [
+    "L5g"
+   ],
+   "duplicacao_ok": "ganho: o AnKing cobra a degradação da β-catenina pelo APC na via Wnt; o autoral cobra a ida ao núcleo quando a adesão se perde",
+   "order": 67,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Immunology_+_General_Pathology::Pathoma_Chapter_3_(Neoplasia)",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::08_Principles_of_Oncology_and_Therapeutics::09_Oncogenes_and_Tumor_Suppressor_Genes",
+    "#AK_Step1_v12::#Bootcamp::Pathology::02_Cellular_Injury_&_Neoplasia::09_Oncogenes_and_Tumor_Suppressor_Genes",
+    "#AK_Step1_v12::#FirstAid::04_Pathology::03_Neoplasia::09_Tumor_suppressor_genes::*APC",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME_banner::Clinical::03_Gastroenterology::11_Colon_Cancer",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia::02_Carcinogenesis::3_Tumor_Suppressor_Genes",
+    "#AK_Step1_v12::#Pathoma::03_Neoplasia_Alt_Tagging::BlueGalaxies::02_Carcinogenesis::3_Tumor_Suppressor_Genes",
+    "#AK_Step1_v12::#Physeo::11_Pathology::07_General_Pathology::09_Carcinogenesis",
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi05-67",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-hi05-20261119a",
+    "NEBLI::source::nid-1517957951509"
+   ],
+   "fields": {
+    "Text": "<div>The<b> APC</b> tumor suppressor regulates the <b>Wnt signaling pathway</b> by destroying {{c1::β-catenin}} in the <u>absence</u> of a Wnt receptor-ligand interaction</div>",
+    "Extra": "- However, in the <u>presence</u> of Wnt-receptor/ligand interaction, β-catenin is not destroyed and is free to upregulate proteins involved in <u>cell growth</u> and <u>cell cycle progression</u><br><br><div>- The Wnt signaling pathway is an important embryological pathway involved in <u>body axis patterning</u> and <u>cell fate specification</u>, and also plays an important role in<b> adult tissue regeneration</b></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "53afc8a2a6479f30",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "b1f6a06fc9952ba7",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "macrofagos-tumor",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "macrófagos e intravasão",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"tumor-associated macrophages intravasation\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: diálogo bidirecional descrito na fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5h"
+   ],
+   "lacuna": "busquei \"tumor-associated macrophages intravasation\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 68,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-macrofagos-tumor",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-68",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Tumor cells recruit and activate {{c1::macrophages}}, immune cells of the stroma that secrete factors driving tumor-cell migration and <b>entry into vessels</b>",
+    "Extra": "The dialogue is two-way, and this is how the stroma helps intravasation.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ac93c5a885717dd2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "vegf",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "VEGF",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"VEGF main angiogenic factor tumor\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: fator principal citado na fala",
+   "duplicacao_ok": "ganho: o AnKing associado oculta angiogenic com FGF e VEGF visíveis; este oculta o VEGF como fator principal, que a fala destaca, ao lado do PDGF",
+   "itens": [
+    "L6a"
+   ],
+   "lacuna": "busquei \"VEGF main angiogenic factor tumor\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 70,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-vegf",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-70",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "The main factor a tumor releases to induce <b>new vessels</b>, angiogenesis, is {{c1::VEGF}}, helped by fibroblast and platelet-derived growth factors",
+    "Extra": "VEGF is vascular endothelial growth factor<br>A growing tumor needs new vessels for supply and they also give it a route to spread",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6c1832be7fc7bdf9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "vasos-tumorais",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "vascularização anômala",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"tumor vessels interstitial pressure drug delivery\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: observação da fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6b"
+   ],
+   "lacuna": "busquei \"tumor vessels interstitial pressure drug delivery\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 72,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-vasos-tumorais",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-72",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Abnormal, <b>disorganized vessels</b> inside a tumor raise the pressure of the fluid between cells, called {{c1::interstitial pressure}}, so oxygen, drugs and immune cells reach the tumor poorly",
+    "Extra": "The solid stress of the growing mass adds to it.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "197d79af02052361",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ctc-morte",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B6",
+   "alvo": "células tumorais circulantes morrem",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"circulating tumor cells die 24 48 hours\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: dado da fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6c"
+   ],
+   "lacuna": "busquei \"circulating tumor cells die 24 48 hours\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 73,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-ctc-morte",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-73",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Most tumor cells that reach the blood <b>die</b> within {{c1::24 to 48}} hours, from mechanical stress and immune attack",
+    "Extra": "This is why intact tumor cells in blood are rare.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7b7c0598b7669691",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "clusters-plaquetas",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B6",
+   "alvo": "grupos revestidos por plaquetas",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"circulating tumor cell clusters platelets\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: condição de maior chance de metástase na fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6d"
+   ],
+   "lacuna": "busquei \"circulating tumor cell clusters platelets\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 74,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-clusters-plaquetas",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-74",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Circulating tumor cells that <b>travel in clusters</b> and are coated with {{c1::platelets}} metastasize more often, since the coat shields them from leukocytes and helps them stick to endothelium and exit",
+    "Extra": "Single circulating cells mostly die within 48 hours.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "41745a1836f4d92a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "nicho-premetastatico",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "nicho pré-metastático",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"premetastatic niche bone marrow myeloid cells vesicles\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: conceito central do fim da fala",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6e"
+   ],
+   "lacuna": "busquei \"premetastatic niche bone marrow myeloid cells vesicles\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 76,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-nicho-premetastatico",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-76",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "To form the <b>premetastatic niche</b>, vesicles and other signals from the primary tumor recruit {{c1::bone marrow-derived}} myeloid cells that remodel the target organ before tumor cells arrive",
+    "Extra": "In experiments with labeled cells the marrow cells arrive first<br>The soil is prepared before the seed lands",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "464d2f4a4ce424ac",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "biopsia-liquida",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B6",
+   "alvo": "biópsia líquida",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid 04_Pathology::03_Neoplasia, progressão, nomenclatura, hallmarks, disseminação); palavra-chave em AnKing e Referências Externas (busca/anking.txt); NEBLI vivo lido inteiro no deck UC03 75 Biologia e crescimento dos tumores e nas aulas 01 e 02 de histologia. significado em todos os acervos, inclusive NEBLI-vivo (busca/semantica.jsonl, 14 consultas). Para este card: busquei \"liquid biopsy circulating tumor DNA\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: fronteira de pesquisa citada na fala com mecanismo explicado",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6f"
+   ],
+   "lacuna": "busquei \"liquid biopsy circulating tumor DNA\" por palavra-chave no AnKing e nas Referências Externas (busca/anking.txt), por significado em todos os acervos (busca/semantica.jsonl) e li o deck vivo UC03 75 Biologia e crescimento dos tumores e as aulas 01 e 02 de histologia: nenhum card curto diz a relação deste item",
+   "order": 79,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-05-metastase",
+    "NEBLI::author::uc02-hi05-biopsia-liquida",
+    "NEBLI::cor::2026-uc02-histologia-05-metastase::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi05-79",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi05-20261119a"
+   ],
+   "fields": {
+    "Text": "Because intact tumor cells are <b>rare</b> in blood, a {{c1::liquid biopsy}} looks for fragments of tumor nucleic acids in blood, saliva or urine",
+    "Extra": "The fragments are DNA (deoxyribonucleic acid) and RNA (ribonucleic acid)<br>They are far more common than whole cells",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e01d366975494e70",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1794420110608": {
+   "source_nid": "",
+   "motivo": "A-aula: termos tumor, neoplasia (autônoma) e câncer; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 2,
+   "ordem_tag": "NEBLI::ordem::hi05-02",
+   "bloco": "B1",
+   "alvo": "tumor, neoplasia e câncer",
+   "evid": "Slide 1",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L1d",
+    "F38p81"
+   ]
+  },
+  "1794420110910": {
+   "source_nid": "1496110201793",
+   "motivo": "V-hy: três características da neoplasia (cópia NEBLI viva da nota AnKing 1496110201793)",
+   "cor": "verde",
+   "order": 3,
+   "ordem_tag": "NEBLI::ordem::hi05-03",
+   "bloco": "B1",
+   "alvo": "neoplasia × hiperplasia e reparo",
+   "evid": "Slide 1",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "L1c",
+    "L1e",
+    "L1f"
+   ]
+  },
+  "1792240571243": {
+   "source_nid": "1496110605566",
+   "motivo": "A-aula: hiperplasia × neoplasia (cópia NEBLI viva da nota AnKing 1496110605566)",
+   "cor": "azul",
+   "order": 4,
+   "ordem_tag": "NEBLI::ordem::hi05-04",
+   "bloco": "B1",
+   "alvo": "monoclonal × policlonal",
+   "evid": "Slide 1",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L1f"
+   ]
+  },
+  "1792240568918": {
+   "source_nid": "1487458829921",
+   "motivo": "A-aula: hiperplasia é aumento do número de células; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 5,
+   "ordem_tag": "NEBLI::ordem::hi05-05",
+   "bloco": "B1",
+   "alvo": "hiperplasia",
+   "evid": "Slide 1",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L1f",
+    "L1b"
+   ]
+  },
+  "1794420118303": {
+   "source_nid": "",
+   "motivo": "A-aula: o que separa benigno de maligno (invasão e metástase); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 6,
+   "ordem_tag": "NEBLI::ordem::hi05-06",
+   "bloco": "B2",
+   "alvo": "benigno × maligno",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2a"
+   ]
+  },
+  "1794420119603": {
+   "source_nid": "1518402560522",
+   "motivo": "V-hy: benigno não invade, maligno invade (cópia NEBLI viva da nota AnKing 1518402560522)",
+   "cor": "verde",
+   "order": 7,
+   "ordem_tag": "NEBLI::ordem::hi05-07",
+   "bloco": "B2",
+   "alvo": "invasão da membrana basal",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2a",
+    "L2e"
+   ]
+  },
+  "1794420133328": {
+   "source_nid": "",
+   "motivo": "A-aula: invasão local, marco de malignidade; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 8,
+   "ordem_tag": "NEBLI::ordem::hi05-08",
+   "bloco": "B2",
+   "alvo": "invasão como sinal de malignidade",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2a",
+    "L2e"
+   ]
+  },
+  "1794420135880": {
+   "source_nid": "",
+   "motivo": "A-aula: metástase é implante à distância, separado do primário; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 10,
+   "ordem_tag": "NEBLI::ordem::hi05-10",
+   "bloco": "B2",
+   "alvo": "metástase descontínua",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2b"
+   ]
+  },
+  "1794896556388": {
+   "source_nid": "",
+   "motivo": "V-pilar: epitélio de células justapostas e pouca matriz, oposto ao conjuntivo (aula 01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 12,
+   "ordem_tag": "NEBLI::ordem::hi05-12",
+   "bloco": "B2",
+   "alvo": "epitélio com pouca matriz",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2d"
+   ]
+  },
+  "1794896556639": {
+   "source_nid": "",
+   "motivo": "A-aula: epitélio sem vasos, nutrido pelos capilares do conjuntivo abaixo da membrana basal (aula 01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 13,
+   "ordem_tag": "NEBLI::ordem::hi05-13",
+   "bloco": "B2",
+   "alvo": "vasos no conjuntivo",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2d"
+   ]
+  },
+  "1794896555557": {
+   "source_nid": "1792624062370",
+   "motivo": "A-aula: IO do Kenhub da membrana basal entre epitélio e conjuntivo (aula 01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 14,
+   "ordem_tag": "NEBLI::ordem::hi05-14",
+   "bloco": "B2",
+   "alvo": "membrana basal na imagem",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2d",
+    "F38p87"
+   ]
+  },
+  "1795115396793": {
+   "source_nid": "",
+   "motivo": "A-aula: organizador da invasão local (perda de E-caderina, proteólise, adesão, migração); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 16,
+   "ordem_tag": "NEBLI::ordem::hi05-16",
+   "bloco": "B2",
+   "alvo": "passos da invasão local",
+   "evid": "Slide 2",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L2e",
+    "L5a"
+   ]
+  },
+  "1794420121277": {
+   "source_nid": "1496164875478",
+   "motivo": "V-hy: atividade mitótica (figura do Junqueira) (cópia NEBLI viva da nota AnKing 1496164875478)",
+   "cor": "verde",
+   "order": 18,
+   "ordem_tag": "NEBLI::ordem::hi05-18",
+   "bloco": "B2",
+   "alvo": "mitoses no maligno",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p81"
+   ]
+  },
+  "1794420120603": {
+   "source_nid": "1496164677268",
+   "motivo": "V-hy: pleomorfismo nuclear (figura do Junqueira) (cópia NEBLI viva da nota AnKing 1496164677268)",
+   "cor": "verde",
+   "order": 19,
+   "ordem_tag": "NEBLI::ordem::hi05-19",
+   "bloco": "B2",
+   "alvo": "núcleos pleomórficos",
+   "evid": "Slide 2",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "F38p81"
+   ]
+  },
+  "1794420121046": {
+   "source_nid": "1496164741405",
+   "motivo": "V-hy: núcleos grandes na figura do Junqueira (cópia NEBLI viva da nota AnKing 1496164741405)",
+   "cor": "verde",
+   "order": 20,
+   "ordem_tag": "NEBLI::ordem::hi05-20",
+   "bloco": "B2",
+   "alvo": "relação núcleo-citoplasma",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p81"
+   ]
+  },
+  "1794420118554": {
+   "source_nid": "1496164634302",
+   "motivo": "V-hy: perda da organização citada na fala (cópia NEBLI viva da nota AnKing 1496164634302)",
+   "cor": "verde",
+   "order": 21,
+   "ordem_tag": "NEBLI::ordem::hi05-21",
+   "bloco": "B2",
+   "alvo": "crescimento desorganizado",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2e"
+   ]
+  },
+  "1794420122279": {
+   "source_nid": "1496164062309",
+   "motivo": "A-aula: a organização que o carcinoma perde (cópia NEBLI viva da nota AnKing 1496164062309)",
+   "cor": "azul",
+   "order": 22,
+   "ordem_tag": "NEBLI::ordem::hi05-22",
+   "bloco": "B2",
+   "alvo": "polaridade do epitélio normal",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2e",
+    "L2d"
+   ]
+  },
+  "1792150761309": {
+   "source_nid": "",
+   "motivo": "A-aula: hematoxilina cora o núcleo, eosina o citoplasma; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 24,
+   "ordem_tag": "NEBLI::ordem::hi05-24",
+   "bloco": "B2",
+   "alvo": "hematoxilina e eosina",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L2f"
+   ]
+  },
+  "1794420112829": {
+   "source_nid": "1517720363511",
+   "motivo": "A-aula: nomenclatura do Junqueira (cópia NEBLI viva da nota AnKing 1517720363511)",
+   "cor": "azul",
+   "order": 25,
+   "ordem_tag": "NEBLI::ordem::hi05-25",
+   "bloco": "B2",
+   "alvo": "carcinoma × sarcoma",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p106"
+   ]
+  },
+  "1794420111630": {
+   "source_nid": "1496110867291",
+   "motivo": "A-aula: tumor de epitélio glandular, o mais comum em adultos (Junqueira) (cópia NEBLI viva da nota AnKing 1496110867291)",
+   "cor": "azul",
+   "order": 26,
+   "ordem_tag": "NEBLI::ordem::hi05-26",
+   "bloco": "B2",
+   "alvo": "adenocarcinoma",
+   "evid": "Slide 2",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "F38p106"
+   ]
+  },
+  "1794420121780": {
+   "source_nid": "1496165216576",
+   "motivo": "V-hy: queratina identifica carcinoma indiferenciado (Junqueira) (cópia NEBLI viva da nota AnKing 1496165216576)",
+   "cor": "verde",
+   "order": 27,
+   "ordem_tag": "NEBLI::ordem::hi05-27",
+   "bloco": "B2",
+   "alvo": "queratina na imuno-histoquímica",
+   "evid": "Slide 2",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p106"
+   ]
+  },
+  "1794420132029": {
+   "source_nid": "",
+   "motivo": "A-aula: câncer como doença genética herdada pelas células-filhas; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 28,
+   "ordem_tag": "NEBLI::ordem::hi05-28",
+   "bloco": "B3",
+   "alvo": "dano genético não letal",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3a"
+   ]
+  },
+  "1794420125876": {
+   "source_nid": "",
+   "motivo": "A-aula: mudança epigenética (metilação) além da mutação; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 29,
+   "ordem_tag": "NEBLI::ordem::hi05-29",
+   "bloco": "B3",
+   "alvo": "silenciamento epigenético",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3a"
+   ]
+  },
+  "1794420143378": {
+   "source_nid": "",
+   "motivo": "A-aula: mutações somáticas se acumulam ao longo da vida; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 32,
+   "ordem_tag": "NEBLI::ordem::hi05-32",
+   "bloco": "B3",
+   "alvo": "incidência sobe com a idade",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3c"
+   ]
+  },
+  "1794420128377": {
+   "source_nid": "",
+   "motivo": "V-pilar: expansão clonal e subclones tornam o tumor heterogêneo; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 33,
+   "ordem_tag": "NEBLI::ordem::hi05-33",
+   "bloco": "B3",
+   "alvo": "subclones e heterogeneidade",
+   "evid": "Slide 3",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L3d"
+   ]
+  },
+  "1794420128731": {
+   "source_nid": "",
+   "motivo": "A-aula: metástase sem o alvo do primário, droga-alvo funciona em parte; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 34,
+   "ordem_tag": "NEBLI::ordem::hi05-34",
+   "bloco": "B3",
+   "alvo": "metástase de subclone",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3d"
+   ]
+  },
+  "1795115396787": {
+   "source_nid": "",
+   "motivo": "A-aula: instabilidade do genoma cria variantes para a seleção; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 36,
+   "ordem_tag": "NEBLI::ordem::hi05-36",
+   "bloco": "B3",
+   "alvo": "instabilidade genômica",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3e"
+   ]
+  },
+  "1794420130280": {
+   "source_nid": "1496163225363",
+   "motivo": "V-hy: como o clone escapa da vigilância (cópia NEBLI viva da nota AnKing 1496163225363)",
+   "cor": "verde",
+   "order": 37,
+   "ordem_tag": "NEBLI::ordem::hi05-37",
+   "bloco": "B3",
+   "alvo": "escape imune",
+   "evid": "Slide 3",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L3e"
+   ]
+  },
+  "1792241988721": {
+   "source_nid": "1496163155030",
+   "motivo": "V-hy: como o imune vê o clone aberrante (cópia NEBLI viva da nota AnKing 1496163155030)",
+   "cor": "verde",
+   "order": 38,
+   "ordem_tag": "NEBLI::ordem::hi05-38",
+   "bloco": "B3",
+   "alvo": "proteína anormal no MHC I",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3e"
+   ]
+  },
+  "1794420134577": {
+   "source_nid": "1518220197497",
+   "motivo": "A-aula: linfático ou sanguíneo (cópia NEBLI viva da nota AnKing 1518220197497)",
+   "cor": "azul",
+   "order": 40,
+   "ordem_tag": "NEBLI::ordem::hi05-40",
+   "bloco": "B4",
+   "alvo": "vias da intravasão",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3f"
+   ]
+  },
+  "1795115396795": {
+   "source_nid": "",
+   "motivo": "A-aula: extravasar e colonizar formam o depósito metastático; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::hi05-41",
+   "bloco": "B4",
+   "alvo": "sair do vaso e crescer",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3f"
+   ]
+  },
+  "1794547838231": {
+   "source_nid": "",
+   "motivo": "A-aula: definição de anoikis (sinalização celular); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 43,
+   "ordem_tag": "NEBLI::ordem::hi05-43",
+   "bloco": "B4",
+   "alvo": "anoikis por perda de integrina",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L4a"
+   ]
+  },
+  "1795108631531": {
+   "source_nid": "",
+   "motivo": "A-aula: integrina liga fibronectina fora e actina dentro (aula 02); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 45,
+   "ordem_tag": "NEBLI::ordem::hi05-45",
+   "bloco": "B4",
+   "alvo": "integrina e fibronectina",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p130"
+   ]
+  },
+  "1794896555059": {
+   "source_nid": "",
+   "motivo": "A-aula: colágeno IV na lâmina basal e VII nas fibrilas de ancoragem (aula 01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 46,
+   "ordem_tag": "NEBLI::ordem::hi05-46",
+   "bloco": "B4",
+   "alvo": "colágeno da lâmina basal",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p87"
+   ]
+  },
+  "1794896552986": {
+   "source_nid": "1488502387243",
+   "motivo": "A-aula: integrina liga laminina, fibronectina e colágeno da membrana basal (aula 01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 47,
+   "ordem_tag": "NEBLI::ordem::hi05-47",
+   "bloco": "B4",
+   "alvo": "integrina do hemidesmossomo",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p130"
+   ]
+  },
+  "1794420133831": {
+   "source_nid": "1518219881077",
+   "motivo": "A-aula: célula tumoral se liga à lâmina basal pela laminina (cópia NEBLI viva da nota AnKing 1518219881077)",
+   "cor": "azul",
+   "order": 48,
+   "ordem_tag": "NEBLI::ordem::hi05-48",
+   "bloco": "B4",
+   "alvo": "laminina na invasão",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p87"
+   ]
+  },
+  "1794420134329": {
+   "source_nid": "1518219949937",
+   "motivo": "A-aula: adesão à matriz depois da membrana basal (cópia NEBLI viva da nota AnKing 1518219949937)",
+   "cor": "azul",
+   "order": 49,
+   "ordem_tag": "NEBLI::ordem::hi05-49",
+   "bloco": "B4",
+   "alvo": "fibronectina na invasão",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "F38p130"
+   ]
+  },
+  "1792695029189": {
+   "source_nid": "1463105909117",
+   "motivo": "V-hy: gene viral desregulador do ciclo (cópia NEBLI viva da nota AnKing 1463105909117)",
+   "cor": "verde",
+   "order": 51,
+   "ordem_tag": "NEBLI::ordem::hi05-51",
+   "bloco": "B4",
+   "alvo": "E6 e p53",
+   "evid": "Slide 4",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L4c"
+   ]
+  },
+  "1792695028840": {
+   "source_nid": "1463105915437",
+   "motivo": "V-hy: gene viral desregulador do ciclo (cópia NEBLI viva da nota AnKing 1463105915437)",
+   "cor": "verde",
+   "order": 52,
+   "ordem_tag": "NEBLI::ordem::hi05-52",
+   "bloco": "B4",
+   "alvo": "E7 e Rb",
+   "evid": "Slide 4",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L4c"
+   ]
+  },
+  "1794420136631": {
+   "source_nid": "1496164110071",
+   "motivo": "V-hy: via principal de disseminação dos carcinomas (cópia NEBLI viva da nota AnKing 1496164110071)",
+   "cor": "verde",
+   "order": 54,
+   "ordem_tag": "NEBLI::ordem::hi05-54",
+   "bloco": "B4",
+   "alvo": "linfática nos carcinomas",
+   "evid": "Slide 4",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L4d"
+   ]
+  },
+  "1794420137031": {
+   "source_nid": "1518241346893",
+   "motivo": "A-aula: por isso os linfonodos são centrais no estadiamento (cópia NEBLI viva da nota AnKing 1518241346893)",
+   "cor": "azul",
+   "order": 55,
+   "ordem_tag": "NEBLI::ordem::hi05-55",
+   "bloco": "B4",
+   "alvo": "linfonodos regionais",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L4d"
+   ]
+  },
+  "1794420125127": {
+   "source_nid": "1518219030992",
+   "motivo": "V-hy: células contidas acima da lâmina basal (cópia NEBLI viva da nota AnKing 1518219030992)",
+   "cor": "verde",
+   "order": 56,
+   "ordem_tag": "NEBLI::ordem::hi05-56",
+   "bloco": "B5",
+   "alvo": "carcinoma in situ não atravessa",
+   "evid": "Slide 4",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L4e"
+   ]
+  },
+  "1794420134078": {
+   "source_nid": "1518219442201",
+   "motivo": "A-aula: enzimas que degradam a membrana basal (cópia NEBLI viva da nota AnKing 1518219442201)",
+   "cor": "azul",
+   "order": 58,
+   "ordem_tag": "NEBLI::ordem::hi05-58",
+   "bloco": "B5",
+   "alvo": "metaloproteinases",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5a"
+   ]
+  },
+  "1794896551312": {
+   "source_nid": "1488502349621",
+   "motivo": "A-aula: cinto de actina ligado por caderinas (aula 01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 63,
+   "ordem_tag": "NEBLI::ordem::hi05-63",
+   "bloco": "B5",
+   "alvo": "junção aderente com caderinas",
+   "evid": "Slide 5",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L5f"
+   ]
+  },
+  "1794896551660": {
+   "source_nid": "1488502365775",
+   "motivo": "A-aula: caderina das junções do epitélio (cópia NEBLI viva da nota AnKing 1488502365775)",
+   "cor": "azul",
+   "order": 64,
+   "ordem_tag": "NEBLI::ordem::hi05-64",
+   "bloco": "B5",
+   "alvo": "caderina depende de cálcio",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5f"
+   ]
+  },
+  "1794420133581": {
+   "source_nid": "1518219637289",
+   "motivo": "V-pilar: perda das junções no carcinoma invasivo (cópia NEBLI viva da nota AnKing 1518219637289)",
+   "cor": "verde",
+   "order": 65,
+   "ordem_tag": "NEBLI::ordem::hi05-65",
+   "bloco": "B5",
+   "alvo": "perda da E-caderina",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5f",
+    "L5g",
+    "L2e"
+   ]
+  },
+  "1794420129778": {
+   "source_nid": "1496163125083",
+   "motivo": "A-aula: VEGF e FGF (cópia NEBLI viva da nota AnKing 1496163125083)",
+   "cor": "azul",
+   "order": 69,
+   "ordem_tag": "NEBLI::ordem::hi05-69",
+   "bloco": "B6",
+   "alvo": "fatores angiogênicos",
+   "evid": "Slide 6",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L6a"
+   ]
+  },
+  "1795115396796": {
+   "source_nid": "",
+   "motivo": "A-aula: vasos novos nutrem e dão rota hematogênica; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 71,
+   "ordem_tag": "NEBLI::ordem::hi05-71",
+   "bloco": "B6",
+   "alvo": "angiogênese e disseminação",
+   "evid": "Slide 6",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L6a"
+   ]
+  },
+  "1795115396794": {
+   "source_nid": "",
+   "motivo": "A-aula: revestimento de plaquetas protege do ataque imune; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 75,
+   "ordem_tag": "NEBLI::ordem::hi05-75",
+   "bloco": "B6",
+   "alvo": "plaquetas protegem",
+   "evid": "Slide 6",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L6d"
+   ]
+  },
+  "1794420138528": {
+   "source_nid": "1518220389435",
+   "motivo": "A-aula: a semente é o êmbolo tumoral (cópia NEBLI viva da nota AnKing 1518220389435)",
+   "cor": "azul",
+   "order": 77,
+   "ordem_tag": "NEBLI::ordem::hi05-77",
+   "bloco": "B6",
+   "alvo": "semente e solo",
+   "evid": "Slide 6",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L6e"
+   ]
+  },
+  "1794420138778": {
+   "source_nid": "1518220409981",
+   "motivo": "A-aula: metástase prefere órgão cujo microambiente sustenta a célula; cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 78,
+   "ordem_tag": "NEBLI::ordem::hi05-78",
+   "bloco": "B6",
+   "alvo": "solo favorável",
+   "evid": "Slide 6",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L6e"
+   ]
+  }
+ },
+ "excluidos": [],
+ "fora_do_recorte": [
+  "Estadiamento TNM, rastreamento e conduta: clínica (UC03 75).",
+  "Graduação de displasia e nomenclatura de tumores por órgão: patologia da UC03.",
+  "Microbiota tumoral e fronteiras de pesquisa: perspectivas sem fato fixo na aula."
+ ],
+ "media": {
+  "hi05-tumor-epitelial.png": "img/hi05-tumor-epitelial.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 28,
+  "cards": 28,
+  "verdes": 9,
+  "azuis": 15,
+  "rosas": 4,
+  "origens_notas": {
+   "AnKing": 2,
+   "Autoral": 26
+  },
+  "origens_cards": {
+   "AnKing": 2,
+   "Autoral": 26
+  },
+  "compartilhados_associados": 51,
+  "creditos_removidos": 1
+ },
+ "selection_hash": "e21686ac485d81ce",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1794420110910",
+   "src": 1496110201793,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Neoplasia</b> is <u>new tissue growth</u> which has three <u>characteristics</u> that distinguish it from hyperplasia and repair:<div><br><div>1 - It is {{c1::unregulated}} </div><div>2 - It is {{c2::irreversible}}</div></div><div>3 - Generally speaking, it is {{c3::monoclonal*}}</div>",
+    "Extra": "<u>To contrast with hyperplasia, for example:</u><div>- Mechanical stress induced hyperplasia of the uterus is regulated</div><div>- There is hyperplasia of all the different types of cells that compose the uterus</div><div>- Once the baby has been delivered the uterus returns to normal size (via apoptosis of unneeded cells) </div><br><div>*However, while it is monoclonal in origin, some cancers displays clonal heterogeneity, and thus monoclonality is NOT a requirement</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "NEGRITO E SULINHADO EM LOCAIS RUINS, MAS BOM CARD",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240571243",
+   "src": 1496110605566,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>While <b>neoplasia</b> is {{c1::mono}}clonal, <b>hyperplasia</b> is {{c1::poly}}clonal</div>",
+    "Extra": "<b>Hyperplasia</b> is a <u>controlled proliferation</u> of <b>stem cells</b> AND <b>differentiated cells</b> (resulting in increased number of cells)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240568918",
+   "src": 1487458829921,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Which <u>cellular change</u> is characterized by an <b>increased <i>number</i> of cells</b>?<br><br><div>{{c1::Hyperplasia}}</div>",
+    "Extra": "<div>May be a risk factor for future malignancy (e.g., endometrial hyperplasia) but <u>not</u> considered premalignant</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420119603",
+   "src": 1518402560522,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Histologically, <br><br>In {{c1::benign::benign or malignant}} tumors there is <b><u>no invasion</u></b> of basement membrane / local tissue<br>In {{c1::malignant::benign or malignant}} tumors there is <b><u>invasion</u> </b>of basement membrane / local tissue",
+    "Extra": "- Basement membrane invasion is the defining criterion of malignancy in epithelial tumors",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420121277",
+   "src": 1496164875478,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Histologically, <u>benign tumors</u> display {{c1::minimal}} mitotic activity, whereas <u>malignant tumors</u> display {{c1::high}} mitotic activity with <u>atypical mitosis</u>",
+    "Extra": "- Mitoses alone are not malignant (bone marrow, hyperplasia); atypical, multipolar ones are<br><div><img style=\"width:100%;max-width:850px;height:auto\" src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420120603",
+   "src": 1496164677268,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Histologically, the nuclei of <u>benign tumors</u> are {{c1::uniform::shape}}, whereas the nuclei of <u>malignant tumors</u> are {{c1::pleomorphic::shape}} and {{c2::hyper}}<b>chromatic</b>",
+    "Extra": "Hyperchromasia means the nucleus is very active and cell is rapidly making protein <br><div><div> </div><div><img style=\"width:100%;max-width:850px;height:auto\" src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div><img style=\"width:100%;max-width:850px;height:auto\" src=\"d8792258f87b37cbd4eacfb232d4e7ea.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420121046",
+   "src": 1496164741405,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Histologically, <u>benign tumors</u> have a(n) {{c1::low}} nuclear to cytoplasmic ratio, whereas <u>malignant tumors</u> have a(n) {{c1::high}} nuclear to cytoplasmic ratio",
+    "Extra": "- Anaplastic nuclei can reach 1:1 (normal 1:4 to 1:6)<br><div><img style=\"width:100%;max-width:850px;height:auto\" src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "AUMENTAR IMAGGEM",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420118554",
+   "src": 1496164634302,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Histologically, <u>benign tumors</u> display {{c1::organized::organized or disorganized}} growth, whereas <u>malignant tumors</u> display {{c1::disorganized::organized or disorganized}} growth",
+    "Extra": "Malignant tumors lose their polarity<br><div><div> </div><img style=\"width:100%;max-width:850px;height:auto\" src=\"f4c78585f4acd83637e6e5a2b7d7cf01.png\" alt=\"File:Well-, moderately and poorly differentiated colorectal adenocarcinoma.png\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420122279",
+   "src": 1496164062309,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Normal tissue layers have {{c1::basal}} to {{c1::apical}} <b>polarity</b>",
+    "Extra": "- Anaplastic cells lose this polarity and grow in disorganized sheets",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420112829",
+   "src": 1517720363511,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Carcinoma</b> <u>implies</u> {{c1::epithelial}} origin, whereas <b>sarcoma</b> <u>denotes</u> {{c1::mesenchymal}} origin",
+    "Extra": "<b>Em português</b><br>carcinoma = carcinoma epitelial maligno<br>sarcoma = sarcoma mesenquimal maligno<br><br>Both terms <u>generally</u> imply malignancy",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420111630",
+   "src": 1496110867291,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Tumors of {{c2::glandular}} epithelium are known as {{c1::adenomas}} when <u>benign</u> and {{c1::adenocarcinomas}} when <u>malignant</u></div>",
+    "Extra": "<b>Em português</b><br>glandular epithelium = epitélio glandular<br>adenoma = adenoma<br>adenocarcinoma = adenocarcinoma<br><br>e.g., a <u>mucinous cystadenoma</u> vs. a <u>mucinous cystadenocarcinoma</u>; both are tumors composed of the <b>embryonic epithelial lining of the endocervix</b> (mucus-secreting cells)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "negrito",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420121780",
+   "src": 1496165216576,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>When performing <b>immunohistochemistry</b>, a(n) {{c1::cytokeratin}} stain can be used to identify <u>epithelial tumors</u> (e.g., <u>squamous cell carcinoma</u>)</div>",
+    "Extra": "<div>e.g., SCC of the head and neck, cervical cancer, lung, skin, esophagus</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "COLOCAR PQ NO COMENTÁRIO",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420130280",
+   "src": 1496163225363,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Tumor cells can <u>evade apoptosis / immune surveillance</u> by <i>downregulating expression</i> of {{c1::MHC class I}} or <u>alternative splicing</u><i> </i>of the {{c2::Fas}} <b>receptor</b>",
+    "Extra": "<div>- Thus immunodeficiency (both primary and secondary) increases risk for cancer; alternative splicing of the Fas receptor splices out <b>transmembrane domain</b> converting it to a soluble form not expressed on cell surface</div><br><div>- This is an example of the cancer hallmark: <u>evasion of apoptosis</u></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792241988721",
+   "src": 1496163155030,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Genetic mutations</b> often result in the cellular <u>production</u> of <u>abnormal proteins</u>, which are expressed on {{c1::MHC class I}} molecules",
+    "Extra": "- Normally, these are recognized and destroyed by <b>CD8+ T-cells<br></b><br>- Tumor cells can downregulate MHC class I in an attempt to avoid immune surveillance<br><br><div>- <b>Immunodeficiency</b> (primary and secondary) <u>increases</u> the risk for cancer</div><br><div>- <b>Neoantigens</b> = antigens generated from these unique/abnormal proteins </div><br><br>- Tumor proteins processed by the proteasome activate CD8 cells",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420134577",
+   "src": 1518220197497,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Through which conduits can invasive epithelial cells enter the circulation during <b>intravasation</b>?<br><br>{{c1::Lymphatic vessels}} or {{c1::Blood vessels}}",
+    "Extra": "Entry into circulation is one step in dissemination. A metastasis forms only after successful colonization.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794896552986",
+   "src": 1488502387243,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What <u>protein</u> in <b>hemidesmosomes</b> binds to <b>fibronectin</b>, <b>laminin</b>, or <b>collagen</b> in the basement membrane? </div><br><div>{{c1::Integrin}} </div><br><div><i>*Bonus: Ca<sup>2+</sup> dependent? Y/N</i></div>",
+    "Extra": "*<i>Not</i> Ca<sup>2+</sup> dependent (vs. cadherins in desmosomes and adherens junctions)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420133831",
+   "src": 1518219881077,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "During <b>invasion through the basement membrane</b>, which basement-membrane glycoprotein can tumor cells bind via integrins?<br><br>{{c1::Laminin}}",
+    "Extra": "Matrix proteolysis can expose new binding sites and facilitate attachment and migration.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420134329",
+   "src": 1518219949937,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Once past the basement membrane, <b>invasive carcinomas</b> are able to spread locally via attachment to {{c1::fibronectin}}",
+    "Extra": "Attachment to fibronectin allows traversal of the extracellular matrix by the carcinoma so they can enter the lymphatic or blood supply",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792695029189",
+   "src": 1463105909117,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>High-risk HPV</b> strains produce {{c2::<b>E6</b>}} protein, which increases destruction of {{c1::<b>p53</b>}} </div>",
+    "Extra": "<div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><br><div>- 6 before 7; P before R</div><br><br>- Without p53 the cell neither arrests nor dies when DNA is copied out of program",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792695028840",
+   "src": 1463105915437,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>High-risk HPV</b> strains produce {{c1::<b>E7</b>}} protein, which increases destruction of {{c2::<b>Rb </b>(specifically p105-Rb)}}</div>",
+    "Extra": "- Rb and p53 are tumor suppressors that inhibit the G1-S transition in the cell cycle<br><br><div>- Conveniently, E6 inhibits p53; E7 inhibits Rb</div><div>- 6 before 7; P before R</div><br><br>- Freed E2F starts S phase, so the differentiated cell copies DNA again",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420136631",
+   "src": 1496164110071,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "{{c1::Lymphatic}} spread is characteristic of {{c2::carcinomas}}, while {{c1::hematogenous}} spread is characteristic of {{c2::sarcomas}}",
+    "Extra": "- Hematogenous spread is also characteristic of some carcinomas<br><br><div>- Sarcomas are malignancy of mesenchymal tissue</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420137031",
+   "src": 1518241346893,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "The initial <b>lymphatic spread</b> of a carcinoma is to {{c1::regional}} draining lymph nodes",
+    "Extra": "e.g., breast cancer: into lymphatics → axillary lymph nodes<br><br><img style=\"width:100%;max-width:850px;height:auto\" src=\"03dfb8948df749220db41b89a6139c5d.webp\" width=\"1450px\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "aumentar imagem",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420125127",
+   "src": 1518219030992,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "Do <u>severely dysplastic / carcinoma in situ</u> cells penetrate the intact basement membrane?<br><br><div>{{c1::No}}</div>",
+    "Extra": "- Breaching the basement membrane makes it invasive carcinoma",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420134078",
+   "src": 1518219442201,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Invasive carcinoma</b> <u>invades</u> through the basement membrane using {{c1::matrix metalloproteinases}} to access the extracellular matrix",
+    "Extra": "e.g., <b>collagenases</b> and <b>hydrolases</b>; basement membrane is made of <u>type IV collagen</u>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794896551312",
+   "src": 1488502349621,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Adherens junctions</b> form a \"belt\" that <i>connects</i> {{c1::actin}} cytoskeletons of adjacent cells via {{c2::cadherins}}",
+    "Extra": "<img src=\"5e0e29a89c9c0dcbac22b9244b473ff6.jpg\" width=\"587\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794896551660",
+   "src": 1488502365775,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What <u>ion</u> is required by <b>cadherin</b> proteins in <b>epithelial</b> <b>cell</b> <b>junctions</b>?</div><br><div>{{c1::Ca<sup>2+</sup>}}</div>",
+    "Extra": "<div>\"<b>Ca<sup>2+</sup></b>-dependent <b>ad</b>hesion protein\"</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420133581",
+   "src": 1518219637289,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "In <b>invasive carcinoma</b>, <u>cell-cell</u> contacts are lost by inactivation of {{c1::E-cadherin}}",
+    "Extra": "<div>- Normally, this is how epithelial cells maintain attachment (and prevent cellular overgrowth)</div><br><div>- Once cells detach via cadherin connections, cells will continue to grow outwards and over each other (aided by the resultant inactivation of the <u>Merlin</u> tumor suppressor protein)</div><br><div><img style=\"width:100%;max-width:850px;height:auto\" src=\"4d53cf02f66fd090be5c00880d2a60b1.jpg\"></div><br>CD44 and other adhesion molecules also change, so cells detach, migrate and reach lymphatics (exam 2015).",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420129778",
+   "src": 1496163125083,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Tumor cells</b> commonly produce {{c1::angiogenic}} factors (e.g., FGF / VEGF), which are necessary for tumor <u>survival</u> and <u>growth</u></div>",
+    "Extra": "This <u>hallmark of cancer</u> is known as <b>sustained angiogenesis</b>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420138528",
+   "src": 1518220389435,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "In the \"<b>seed and soil</b>\" theory of metastasis: the seed is the {{c1::tumor embolus}}",
+    "Extra": "- The 'soil' is the first capillary bed or a favorable organ (liver, lung, bone)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794420138778",
+   "src": 1518220409981,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "In the <b>seed-and-soil model</b>, metastatic cells favor organs whose {{c1::microenvironment supports their survival and growth}}.",
+    "Extra": "Blood drainage helps determine which organs tumor cells reach. Once there, survival and colonization depend on interactions with the local tissue.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}
