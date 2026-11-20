@@ -1,0 +1,977 @@
+{
+  "cards": {
+    "conjuntivos-especiais-org": {
+      "nid": 1795142963700,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Specialized connective tissues</b> by their matrix:<br><br>Cells that store fat with little matrix: {{c1::adipose}} tissue<br>Firm, avascular, highly hydrated matrix: {{c1::cartilage}}<br>Mineralized, rigid matrix: {{c1::bone}}</div>",
+        "Extra": "All come from mesenchyme and consist of cells in a matrix they produce<br>Blood-forming tissue is the fourth special type"
+      },
+      "sha256": "5cc716206dd81502779a2164922d77d29dabf1fa888f15510eb613814e9f8964",
+      "cards": [
+        1795142963700
+      ],
+      "tem_imagem": false
+    },
+    "cartilagem-funcoes-org": {
+      "nid": 1795142963949,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage functions</b>:<br><br>Keeps the trachea open and the ear in shape: {{c1::support}} of soft tissues<br>Lets bone ends glide and absorb shock: lining of {{c1::articular}} surfaces<br>Template for bone: formation and {{c1::growth}} of long bones</div>",
+        "Extra": "The firm, hydrated matrix bears pressure and stays smooth"
+      },
+      "sha256": "213e02ac10206386494c715df6a750dfb0dc0794c6423a3283e5730f9312ec5e",
+      "cards": [
+        1795142963949
+      ],
+      "tem_imagem": false
+    },
+    "condrogenese": {
+      "nid": 1795142964199,
+      "campos": {
+        "Text": "In chondrogenesis, <b>mesenchymal</b> cells round up, retract their processes and multiply into basophilic {{c1::chondroblasts}} that start to secrete matrix",
+        "Extra": "Cartilage arises from mesenchyme, not from fibroblasts<br>The secreted matrix then pushes the cells apart"
+      },
+      "sha256": "18ec83d5f352a8ad03bd1954a18b5733d88e26c4e541b9984295be3d18ffe718",
+      "cards": [
+        1795142964199
+      ],
+      "tem_imagem": false
+    },
+    "cartilagem-avascular": {
+      "nid": 1795142964448,
+      "campos": {
+        "Text": "Cartilage is <b>usually avascular</b> and has no lymphatics or nerves, so its cells are fed by {{c1::diffusion}} through the hydrated matrix from capillaries of the perichondrium",
+        "Extra": "Articular cartilage is fed by synovial fluid instead<br>A few blood vessels may cross cartilage to supply other tissues, but lymphatics never do"
+      },
+      "sha256": "a27a6de5af7c4128169576ae5fd8b23843e32c123aceba206e4646e587ec74f2",
+      "cards": [
+        1795142964448
+      ],
+      "tem_imagem": false
+    },
+    "matriz-funcional": {
+      "nid": 1795142964774,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage matrix</b>, about 95% of the volume, is mostly water (60 to 80%) and then:<br><br>15%, resists tension: {{c1::collagen}}<br>9%, holds the water: {{c1::proteoglycans}}<br>5%, binds cells to the matrix: {{c1::glycoproteins}}</div>",
+        "Extra": "Cells are only 3 to 5% of the tissue, so firmness and resilience come from the matrix."
+      },
+      "sha256": "ecad17c1050096bc964f26e71fb51b78fc8897d5d454c638e24ba28a26bc6ad8",
+      "cards": [
+        1795142964774
+      ],
+      "tem_imagem": false
+    },
+    "pericondrio-ausente": {
+      "nid": 1795142965026,
+      "campos": {
+        "Text": "Most cartilage is <b>wrapped in perichondrium</b>, but {{c1::articular}} cartilage and fibrocartilage have none",
+        "Extra": "Articular cartilage is fed by synovial fluid<br>Fibrocartilage merges with dense connective tissue"
+      },
+      "sha256": "759b885fbcc7eed0f929ecf7d427cd1bfc926f522022558b3cbdb45d8de75a09",
+      "cards": [
+        1795142965026
+      ],
+      "tem_imagem": false
+    },
+    "tipos-cartilagem-org": {
+      "nid": 1795142965278,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage types</b> by matrix fiber:<br><br>Fine type II collagen fibrils only: {{c1::hyaline}}<br>Type II plus a network of fibers that recoil after stretching: {{c1::elastic}}<br>Thick bundles of type I collagen: {{c1::fibrocartilage}}</div>",
+        "Extra": "Hyaline is the most common and forms the embryo's first skeleton."
+      },
+      "sha256": "9bed3513fd587e99cb99acab47f95d2c46b145be843b58e562e8821d917dc3bf",
+      "cards": [
+        1795142965278
+      ],
+      "tem_imagem": false
+    },
+    "pericondrio-camadas": {
+      "nid": 1795142965523,
+      "campos": {
+        "Text": "The perichondrium has an outer layer of collagen and fibroblasts and an <b>inner layer</b> whose cells divide into new cartilage cells, the {{c1::chondrogenic}} layer",
+        "Extra": "The outer fibrous layer carries the vessels and type I collagen<br>The inner layer is continuous with the cartilage<br>In the figure the pink fibrous band lies on top and the darker band of flattened cells just above the cartilage is chondrogenic<br><br><img src=\"hi06-pericondrio-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "fba8525af358ae22776c00cc4f68cf6da0470b40408be8637b3eea71184326be",
+      "cards": [
+        1795142965523
+      ],
+      "tem_imagem": true
+    },
+    "pericondrio-vasos": {
+      "nid": 1795142966026,
+      "campos": {
+        "Text": "Cartilage has no <b>capillaries</b> of its own, so the dense connective sheath around it, the {{c1::perichondrium}}, carries the blood and lymphatic vessels that nourish it and remove its wastes",
+        "Extra": "It is rich in type I collagen and is also the source of new chondrocytes."
+      },
+      "sha256": "882bd64320ec725b8945387a3a1a04a55b5b153c1506de0c9f8baa17c6359f43",
+      "cards": [
+        1795142966026
+      ],
+      "tem_imagem": false
+    },
+    "condroblasto-condrocito": {
+      "nid": 1795142966273,
+      "campos": {
+        "Text": "Chondroblasts near the perichondrium and chondrocytes deep in the matrix are the <b>same cell line</b> at different stages of {{c1::maturity}}, and both secrete matrix",
+        "Extra": "The chondroblast is already a differentiated cell, not a stem cell."
+      },
+      "sha256": "67bac1a88f8698e6cb0f064ef84b8df5a7f1e591571c364ff68a342d915c0bce",
+      "cards": [
+        1795142966273
+      ],
+      "tem_imagem": false
+    },
+    "condroblasto-reserva": {
+      "nid": 1795142966850,
+      "campos": {
+        "Text": "Young <b>chondroblasts</b> store {{c1::lipids and glycogen}} to fuel their intense secretion of matrix",
+        "Extra": "They are the matrix-secreting cells at the periphery of the cartilage."
+      },
+      "sha256": "3473b3a7a2e9d142d8499078270f779176e9ff3c7328eed9b26d5224169ec601",
+      "cards": [
+        1795142966850
+      ],
+      "tem_imagem": false
+    },
+    "condrocito-forma": {
+      "nid": 1795142967601,
+      "campos": {
+        "Text": "<b>Near the surface</b> of cartilage the young cells are {{c1::flattened}}, while the more mature chondrocytes deeper inside are {{c1::rounded}}",
+        "Extra": "This gradient shows cells moving inward as they mature"
+      },
+      "sha256": "0181aeb1b742b2689b31c9c3cbb311ff4e480274c5d07f77317337934cd4dcfc",
+      "cards": [
+        1795142967601
+      ],
+      "tem_imagem": false
+    },
+    "condrocito-superficie": {
+      "nid": 1795142967853,
+      "campos": {
+        "Text": "Chondrocytes live far from any vessel, and <b>folds</b> on their surface enlarge the area for {{c1::exchange}} with the matrix",
+        "Extra": "The folds are larger and more frequent in young chondrocytes."
+      },
+      "sha256": "49a381d2c69454edac3c7d997f0a488168a4c629829d203e904f4f54d028230e",
+      "cards": [
+        1795142967853
+      ],
+      "tem_imagem": false
+    },
+    "espessura-limitada": {
+      "nid": 1795142968105,
+      "campos": {
+        "Text": "Nutrients reach chondrocytes <b>only by diffusion</b> through the matrix, so the lack of capillaries limits the maximum {{c1::thickness}} of cartilage",
+        "Extra": "Deep cells are farthest from the perichondrial capillaries."
+      },
+      "sha256": "095c368cc73e17b1f169d2bb9e54b0639cd3018ca1fbf818620e8b8d548d6af8",
+      "cards": [
+        1795142968105
+      ],
+      "tem_imagem": false
+    },
+    "condrocito-anaerobio": {
+      "nid": 1795142968352,
+      "campos": {
+        "Text": "With no capillaries, <b>oxygen tension</b> in cartilage is low, so chondrocytes break down glucose {{c1::anaerobically}}, producing lactate",
+        "Extra": "This is why cartilage can be thick only up to a limit."
+      },
+      "sha256": "88a8d4f762ebc086465a9a18694ed8b26978707b95ea59beff08914a62a8bbc4",
+      "cards": [
+        1795142968352
+      ],
+      "tem_imagem": false
+    },
+    "grupo-isogeno": {
+      "nid": 1795142968671,
+      "campos": {
+        "Text": "Daughter cells of a <b>single chondroblast</b> stay close because the rigid matrix holds them, forming an {{c1::isogenous}} group",
+        "Extra": "Up to eight cells, often sharing one lacuna<br>They form by interstitial growth"
+      },
+      "sha256": "4f48c12a7fb2fd78e55b7206fc85773eb0835a69a1f9d38c1a45bb8ecedf6bd5",
+      "cards": [
+        1795142968671
+      ],
+      "tem_imagem": false
+    },
+    "colageno-tensao": {
+      "nid": 1795142969427,
+      "campos": {
+        "Text": "In cartilage matrix, <b>type II collagen</b> fibrils resist {{c1::tension}}, while the water held by proteoglycans resists {{c1::compression}}",
+        "Extra": "Sulfated glycosaminoglycans bind the collagen electrostatically and trap water, so the matrix is firm<br>Collagen alone is flexible"
+      },
+      "sha256": "396b0f4efbdd4245770e5ff299e7622c7ef061cf4c9f5731116bf6d1a9680fcf",
+      "cards": [
+        1795142969428
+      ],
+      "tem_imagem": false
+    },
+    "proteoglicano-escova": {
+      "nid": 1795142969673,
+      "campos": {
+        "Text": "A proteoglycan is a <b>protein core</b> from which unbranched chains of {{c1::glycosaminoglycans}} radiate like the bristles of a brush",
+        "Extra": "In cartilage the chains are chondroitin sulfate and keratan sulfate."
+      },
+      "sha256": "fb690ca4e8b9fb3842a5795a341dad87bc7c499b3bdfcc36d33040c9173dacae",
+      "cards": [
+        1795142969674
+      ],
+      "tem_imagem": false
+    },
+    "agregado-hialuronico": {
+      "nid": 1795142969925,
+      "campos": {
+        "Text": "Up to 200 proteoglycans bind one long molecule of {{c1::hyaluronic acid}}, forming <b>giant aggregates</b> that keep cartilage matrix rigid",
+        "Extra": "The aggregates attach to the type II collagen fibrils."
+      },
+      "sha256": "e87363476929657e4ad57d35c55d56da5cbd1fea1092e09797dbfc5f35f7a137",
+      "cards": [
+        1795142969925
+      ],
+      "tem_imagem": false
+    },
+    "agua-solvatacao": {
+      "nid": 1795142970175,
+      "campos": {
+        "Text": "<b>Negatively charged</b> glycosaminoglycans hold a large amount of {{c1::water}}, which lets cartilage absorb mechanical shocks like a spring",
+        "Extra": "Water makes up 60 to 80% of the matrix and also lets small molecules diffuse."
+      },
+      "sha256": "b523ea062a05369d69852d4b291c16a7a0917fa053a3e16022ce0d519b74c05d",
+      "cards": [
+        1795142970176
+      ],
+      "tem_imagem": false
+    },
+    "condronectina": {
+      "nid": 1795142970427,
+      "campos": {
+        "Text": "Chondrocytes secrete type II collagen, proteoglycans and {{c1::chondronectin}}, a glycoprotein that <b>binds cells</b>, collagen and glycosaminoglycans together",
+        "Extra": "It also responds to mechanical, electric and chemical signals and directs chondrocyte synthesis."
+      },
+      "sha256": "83e7edc50c355c136434d298676cbcc95230048d9046d2d444a7e00a145b4bae",
+      "cards": [
+        1795142970427
+      ],
+      "tem_imagem": false
+    },
+    "matrizes-org": {
+      "nid": 1795142970749,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Hyaline matrix</b> around an isogenous group, from the cells outward:<br><br>Narrow ring, most basophilic: {{c1::capsular}} matrix<br>Surrounding the whole group: {{c1::territorial}} matrix<br>Between groups, palest: {{c1::interterritorial}} matrix</div>",
+        "Extra": "Proteoglycans are most concentrated near the cells.<br><br><img src=\"hi06-matrizes.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "c548869209b82bc5c675affa9a4732c3afe46f9131fdabf11a1fe420b6b0dd62",
+      "cards": [
+        1795142970749
+      ],
+      "tem_imagem": true
+    },
+    "capsular-basofilia": {
+      "nid": 1795142971501,
+      "campos": {
+        "Text": "The capsular matrix right around chondrocytes is the most {{c1::basophilic}} part of the matrix because its <b>sulfated glycosaminoglycans</b> are acidic and bind hematoxylin",
+        "Extra": "Its collagen is type VI, unlike the type II of the rest of the matrix<br>It looks deep purple with hematoxylin and eosin<br><br><img src=\"hi06-capsular.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "8b354583a805299550b82a9ebea332b8fdf50d23956d53463851071993f1c2e0",
+      "cards": [
+        1795142971501
+      ],
+      "tem_imagem": true
+    },
+    "crescimento-org": {
+      "nid": 1795142971749,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage growth</b>:<br><br>Mitosis of chondrocytes inside the existing mass: {{c1::interstitial}} growth<br>New chondroblasts from the perichondrium added at the surface: {{c1::appositional}} growth</div>",
+        "Extra": "New cells at once make matrix, so the cartilage grows much more than its cell count"
+      },
+      "sha256": "08d800cc671f0ae056e408fe9caf87cd403661ba518d9e2ec60c7b56fcd43d46",
+      "cards": [
+        1795142971750
+      ],
+      "tem_imagem": false
+    },
+    "aposicao-adulto": {
+      "nid": 1795142972003,
+      "campos": {
+        "Text": "As the <b>matrix stiffens</b>, chondrocytes can no longer push it apart, so after early life cartilage grows almost only by {{c1::apposition}} from the perichondrium",
+        "Extra": "Interstitial growth persists mainly in the epiphyseal plate."
+      },
+      "sha256": "56a2aa2d07d8a0a15edef45937e02c132b23221169abc758e8daff8e06f8a5dc",
+      "cards": [
+        1795142972003
+      ],
+      "tem_imagem": false
+    },
+    "hialina-basofila": {
+      "nid": 1795142972573,
+      "campos": {
+        "Text": "Chondrocytes in lacunae inside a uniformly bluish-purple, <b>basophilic</b> matrix, with no pink areas and no visible fibers, identify {{c1::hyaline}} cartilage",
+        "Extra": "Its fine type II collagen fibrils have the same refractive index as the ground substance, so they do not show<br>Elastic cartilage shows pink areas where elastin concentrates"
+      },
+      "sha256": "5cde9feff2c6c0a55f16591fdbff8c14b9b44beae20a7854c5f4e2a15983cf9b",
+      "cards": [
+        1795142972573
+      ],
+      "tem_imagem": false
+    },
+    "elastica": {
+      "nid": 1795142972825,
+      "campos": {
+        "Text": "The cartilage of the ear and epiglottis <b>springs back</b> after bending because its matrix has, besides type II collagen, a network of {{c1::elastic fibers}}",
+        "Extra": "Like hyaline cartilage it has perichondrium and grows mainly by apposition<br>It is more flexible and recovers its shape better than hyaline cartilage"
+      },
+      "sha256": "dac75f43afb1abf7e68743b0da06818bae4bf540f27ad923f0d137b9c19e4c3b",
+      "cards": [
+        1795142972825
+      ],
+      "tem_imagem": false
+    },
+    "orceina": {
+      "nid": 1795142973075,
+      "campos": {
+        "Text": "The <b>elastic fibers</b> of elastic cartilage barely show in routine staining, so they are revealed with a special stain such as {{c1::orcein}}",
+        "Extra": "With hematoxylin and eosin the matrix looks bluish, with pink areas where elastin concentrates."
+      },
+      "sha256": "91e06612ba60d2accb778d50975fd0f5a03da18e866257f4880e0c57f204dcc9",
+      "cards": [
+        1795142973075
+      ],
+      "tem_imagem": false
+    },
+    "fibro-intermediaria": {
+      "nid": 1795142973825,
+      "campos": {
+        "Text": "Fibrocartilage has <b>no perichondrium</b> and always merges with the {{c1::dense connective}} tissue around it, being intermediate between that tissue and hyaline cartilage",
+        "Extra": "Its matrix mixes type I collagen of dense connective tissue with type II of hyaline cartilage."
+      },
+      "sha256": "0969c4db34684e6840cb8c350993cad760a69d4d7b3f88eadfb94323c873cf34",
+      "cards": [
+        1795142973826
+      ],
+      "tem_imagem": false
+    },
+    "fibro-fileiras": {
+      "nid": 1795142974076,
+      "campos": {
+        "Text": "In fibrocartilage, cells with rounded nuclei sitting in {{c1::lacunae}} line up in rows between parallel <b>collagen bundles</b>",
+        "Extra": "Tendon fibrocytes also lie in rows, but their nuclei are elongated and have no lacunae<br>The disc, symphysis and tendon insertions are fibrocartilage"
+      },
+      "sha256": "cf9fae1bd056f95242af3d6b637a4e11b5a46adaec2db40753e6af0f0a999102",
+      "cards": [
+        1795142974076
+      ],
+      "tem_imagem": false
+    },
+    "fibro-acidofila": {
+      "nid": 1795142974647,
+      "campos": {
+        "Text": "Fibrocartilage matrix is packed with type I collagen, a protein that takes up eosin, so it <b>stains pink</b>, or {{c1::acidophilic}}",
+        "Extra": "The scarce glycosaminoglycans would stain purple"
+      },
+      "sha256": "5d1c90d6ebf74159434698136c5c3b88b31b52638d5de44e30d4ec48019260ad",
+      "cards": [
+        1795142974648
+      ],
+      "tem_imagem": false
+    },
+    "fibro-locais": {
+      "nid": 1795142974903,
+      "campos": {
+        "Text": "<b>Intervertebral discs</b>, the pubic symphysis and tendon insertions into bone are made of {{c1::fibrocartilage}}, which resists tension and compression",
+        "Extra": "A tendon itself is dense regular connective tissue."
+      },
+      "sha256": "73d7186f0c584c5b55cd18464855c1266a757f2ac32b12f7a3d760e601e01c2c",
+      "cards": [
+        1795142974903
+      ],
+      "tem_imagem": false
+    },
+    "nucleo-pulposo": {
+      "nid": 1795142975153,
+      "campos": {
+        "Text": "The soft, <b>water-rich</b> center of an intervertebral disc, full of hyaluronic acid, is the {{c1::nucleus pulposus}}, surrounded by the fibrocartilage of the annulus fibrosus",
+        "Extra": "It cushions pressure on the vertebrae."
+      },
+      "sha256": "4959db6b12f60ffaffab9bdaed8a2f3920af0055d1f0f6ccc79a4c255aba0189",
+      "cards": [
+        1795142975153
+      ],
+      "tem_imagem": false
+    },
+    "degeneracao": {
+      "nid": 1795142975401,
+      "campos": {
+        "Text": "With <b>aging</b>, the matrix of hyaline cartilage {{c1::calcifies}}, blocking diffusion to the chondrocytes, which then die",
+        "Extra": "Cartilage has no vessels, so its cells depend on diffusion through the matrix"
+      },
+      "sha256": "dfe5a347721b00b6308a34067085d80508d92572ae4e74e97e4a12ac13ebcabd",
+      "cards": [
+        1795142975401
+      ],
+      "tem_imagem": false
+    },
+    "regeneracao": {
+      "nid": 1795142975648,
+      "campos": {
+        "Text": "Cartilage has no vessels and <b>few cells</b>, so it repairs poorly and large lesions heal with a {{c1::scar}} of dense connective tissue made by the perichondrium",
+        "Extra": "Small lesions in children may be repaired with new cartilage."
+      },
+      "sha256": "2b3cf14ab2e052ff715c89b444382ccdf90a62a0d1aa3a9906b18aa9320717d0",
+      "cards": [
+        1795142975648
+      ],
+      "tem_imagem": false
+    },
+    "osso-mineral": {
+      "nid": 1795142975900,
+      "campos": {
+        "Text": "What sets bone apart from <b>other connective tissues</b> is its {{c1::mineralized}} matrix, which makes it rigid enough to support and protect",
+        "Extra": "Bone is not cartilage that mineralized, nor an epithelium."
+      },
+      "sha256": "af809b7aed982ecd7ca61556efb46c9d77645323f9464ff973d9fe7e52b19ca8",
+      "cards": [
+        1795142975900
+      ],
+      "tem_imagem": false
+    },
+    "osso-ativo": {
+      "nid": 1795142976151,
+      "campos": {
+        "Text": "Because bone is constantly remodeled and exchanges calcium with the <b>blood</b>, it is richly {{c1::vascularized}} and metabolically very active",
+        "Extra": "Rigid does not mean inert<br>Its cells keep remodeling the matrix for life"
+      },
+      "sha256": "e67324eaa4a798d4cd6bfba84af805eed5a729a165ea64420a5488fe9840b837",
+      "cards": [
+        1795142976151
+      ],
+      "tem_imagem": false
+    },
+    "reservatorio-calcio": {
+      "nid": 1795142976400,
+      "campos": {
+        "Text": "Even adult bone keeps young, {{c1::less calcified}} lamellae because of remodeling, and calcium leaves these most easily for the <b>blood</b>",
+        "Extra": "Bone stores calcium and phosphate and releases them to keep blood levels constant"
+      },
+      "sha256": "60d532c40d8b99b8a10a194eed673ed23d830a2fb40621ef9faa303fd3b01c1b",
+      "cards": [
+        1795142976400
+      ],
+      "tem_imagem": false
+    },
+    "alavanca": {
+      "nid": 1795142976723,
+      "campos": {
+        "Text": "Bones act as {{c1::levers}} for skeletal muscles, turning their contraction into <b>useful movement</b>",
+        "Extra": "Bone also protects organs and houses the blood-forming marrow."
+      },
+      "sha256": "0cf9b59681ec5e8acc3e1b901506c9f047eb1ff2cda422e4c3a64c3382bcb7f9",
+      "cards": [
+        1795142976723
+      ],
+      "tem_imagem": false
+    },
+    "matriz-ossea-proporcao": {
+      "nid": 1795142977223,
+      "campos": {
+        "Text": "Bone's mineral part, mostly hydroxyapatite, gives <b>rigidity</b> against {{c1::compression}}, while the organic part, mostly type I collagen, gives flexibility against {{c1::tension}}",
+        "Extra": "The matrix is roughly half mineral and half organic by weight<br>Sources give 50 to 65% mineral"
+      },
+      "sha256": "4f7ee22135af7c881e78f497c596ff96654a91945a9dc430f2c93cfefe06c1dd",
+      "cards": [
+        1795142977224
+      ],
+      "tem_imagem": false
+    },
+    "hidroxiapatita": {
+      "nid": 1795142977475,
+      "campos": {
+        "Text": "The calcium phosphate crystals of bone are {{c1::hydroxyapatite}}, and their <b>hydration shell</b> lets ions exchange with the interstitial fluid",
+        "Extra": "Magnesium, sodium and citrate appear in small amounts."
+      },
+      "sha256": "a0a36f1400b6cb6554bed1f0e6b8000228cd6628132494424b469481f9eca76d",
+      "cards": [
+        1795142977475
+      ],
+      "tem_imagem": false
+    },
+    "osso-quebradico": {
+      "nid": 1795142977725,
+      "campos": {
+        "Text": "Bone stripped of its mineral becomes {{c1::flexible}} like a tendon, and bone stripped of its collagen becomes {{c1::brittle}}, so <b>hydroxyapatite and collagen</b> together give hardness and toughness",
+        "Extra": "Acid removes the mineral but leaves collagen intact"
+      },
+      "sha256": "44c13e8c7d49f672abf21b39f46d2d1d52d06338f551dc5abd638dc15b5bdfe9",
+      "cards": [
+        1795142977726
+      ],
+      "tem_imagem": false
+    },
+    "osteoblasto-camada": {
+      "nid": 1795142977973,
+      "campos": {
+        "Text": "Osteoblasts line bone surfaces side by side in a <b>single layer</b>, like a simple {{c1::epithelium}}",
+        "Extra": "Inactive osteoblasts flatten."
+      },
+      "sha256": "bc3e025ce046dd1146adb54cf4f4851a0d1923d35081facf8205c1b22d9fea34",
+      "cards": [
+        1795142977973
+      ],
+      "tem_imagem": false
+    },
+    "osteoblasto-basofilo": {
+      "nid": 1795142978222,
+      "campos": {
+        "Text": "Active osteoblasts are cuboidal with strongly {{c1::basophilic}} cytoplasm, full of <b>rough endoplasmic reticulum</b> making collagen",
+        "Extra": "Inactive osteoblasts become flat and less basophilic."
+      },
+      "sha256": "f53e70edaaf27ab5f6f802b18b77d9c1c5f760c33922c1ac03cc6f98a6a206d6",
+      "cards": [
+        1795142978223
+      ],
+      "tem_imagem": false
+    },
+    "marcadores-osteoblasto": {
+      "nid": 1795142979125,
+      "campos": {
+        "Text": "Besides alkaline phosphatase, osteoblasts make a bone protein whose blood level also <b>tracks bone formation</b>, {{c1::osteocalcin}}",
+        "Extra": "Osteocalcin also stimulates osteoblasts, locally and at a distance."
+      },
+      "sha256": "85fcd66dff911e86aac5779fb3232c1016cba1c270cc420c19785e6f4d6f547c",
+      "cards": [
+        1795142979125
+      ],
+      "tem_imagem": false
+    },
+    "osteoide": {
+      "nid": 1795142979375,
+      "campos": {
+        "Text": "The freshly made bone matrix lying between osteoblasts and mineralized bone, <b>not yet calcified</b>, is the {{c1::osteoid}}",
+        "Extra": "It mineralizes soon after, trapping some osteoblasts."
+      },
+      "sha256": "a694dbdf2432fc3b6830159844a5609c7934c4bf0902968ae89706d72bfd9dc8",
+      "cards": [
+        1795142979375
+      ],
+      "tem_imagem": false
+    },
+    "junções-osso": {
+      "nid": 1795142979620,
+      "campos": {
+        "Text": "Osteoblasts and osteocytes <b>communicate</b> through {{c1::gap}} junctions at the tips of their processes",
+        "Extra": "Small molecules and ions pass from cell to cell."
+      },
+      "sha256": "e4dddfb2341df2f4e85caf2ab00cf0d7f23db4b73b8f321d9042f1569381f70e",
+      "cards": [
+        1795142979620
+      ],
+      "tem_imagem": false
+    },
+    "osteocito-origem": {
+      "nid": 1795142979873,
+      "campos": {
+        "Text": "An osteoblast <b>trapped</b> in the matrix it secreted slows its synthesis and becomes an {{c1::osteocyte}} inside a lacuna",
+        "Extra": "Each lacuna holds one osteocyte<br>It has little rough endoplasmic reticulum and condensed chromatin"
+      },
+      "sha256": "f01e5e212e1c975e70e25a5976dba9fe4dbaa5369b3ca9ad0b26ccf123d46e5e",
+      "cards": [
+        1795142979873
+      ],
+      "tem_imagem": false
+    },
+    "canaliculos": {
+      "nid": 1795142980125,
+      "campos": {
+        "Text": "<b>Nothing diffuses</b> through mineralized matrix, so osteocytes are fed through {{c1::canaliculi}} that hold their processes and link them to the capillaries",
+        "Extra": "Transport works only over about 100 µm."
+      },
+      "sha256": "29626b20cdd4f0f7220267080b5633b96da5d45957b38f04348b68aab5b02e0f",
+      "cards": [
+        1795142980125
+      ],
+      "tem_imagem": false
+    },
+    "osteocito-manutencao": {
+      "nid": 1795142980376,
+      "campos": {
+        "Text": "Osteocytes <b>maintain</b> the bone matrix, so when they die the matrix around them is resorbed by {{c1::osteoclasts}}",
+        "Extra": "Their synthetic activity is low but essential"
+      },
+      "sha256": "794a4dcd0c2bc58d6e2dfc541e9e8fe6219d5cd5bcf4d4386053986edee6e8d2",
+      "cards": [
+        1795142980376
+      ],
+      "tem_imagem": false
+    },
+    "mecanotransducao": {
+      "nid": 1795142980696,
+      "campos": {
+        "Text": "Cells embedded in the matrix that sense <b>mechanical forces</b> on bone and signal its remodeling are {{c1::osteocytes}}",
+        "Extra": "This sensing is called mechanotransduction<br>They can be quiescent, forming or resorbing, the last helping keep blood calcium"
+      },
+      "sha256": "0ac83474207ebd4cfdc469b64d136e2fffc9990e7d6fc410df634a5689be9734",
+      "cards": [
+        1795142980697
+      ],
+      "tem_imagem": false
+    },
+    "howship": {
+      "nid": 1795142981548,
+      "campos": {
+        "Text": "A resorbing osteoclast sits in a <b>shallow pit</b> it digs in the matrix, the {{c1::Howship}} lacuna",
+        "Extra": "The osteoclast is large, about 100 µm, and polarized toward the bone."
+      },
+      "sha256": "8ca491ce3078e0e98031b407922b7a4da5caa7b21eba596ac71cf89dc2e05469",
+      "cards": [
+        1795142981548
+      ],
+      "tem_imagem": false
+    },
+    "zona-clara": {
+      "nid": 1795142982049,
+      "campos": {
+        "Text": "A ring rich in <b>actin</b> that keeps acid and enzymes inside the resorption compartment of an osteoclast is its {{c1::clear}} zone",
+        "Extra": "It is also called the sealing zone<br>The sealed space is acidified by a proton pump<br><br><img src=\"hi06-zona-clara.png\" style=\"width:100%;max-width:850px;height:auto\">"
+      },
+      "sha256": "1313fb59f3d044eb4c0d0b93d2acfc761f09a16ec2d9c2766cb541d2928266da",
+      "cards": [
+        1795142982050
+      ],
+      "tem_imagem": true
+    },
+    "borda-franzida": {
+      "nid": 1795142982299,
+      "campos": {
+        "Text": "<b>Facing the bone</b> inside the sealed zone, the osteoclast's {{c1::ruffled}} border multiplies its membrane to secrete acid and enzymes",
+        "Extra": "After resorbing, osteoclasts die by apoptosis."
+      },
+      "sha256": "bfba67551c10f76405713202a8a8fc15c14a9dae89e13bd4e4666ce983dc21ae",
+      "cards": [
+        1795142982299
+      ],
+      "tem_imagem": false
+    },
+    "osteoprogenitora": {
+      "nid": 1795142983325,
+      "campos": {
+        "Text": "<b>Osteoblasts</b> come from {{c1::mesenchymal}} osteoprogenitor cells, whereas osteoclasts come from {{c1::hematopoietic}} precursors",
+        "Extra": "So osteoblasts and osteoclasts do not share a progenitor<br>Osteoclasts fuse from monocyte-macrophage precursors"
+      },
+      "sha256": "f557f810e6d2001c5644c56eb12d34ff95db6aea1849e23d864e116114415f1b",
+      "cards": [
+        1795142983325
+      ],
+      "tem_imagem": false
+    },
+    "celulas-revestimento": {
+      "nid": 1795142983574,
+      "campos": {
+        "Text": "When bone <b>deposition stops</b>, osteoblasts left flat on the surface become bone {{c1::lining}} cells",
+        "Extra": "They can be reactivated for remodeling."
+      },
+      "sha256": "c20b8a738c6646d8ea245a117f920df34003e1d9612903484bbc835c10244722",
+      "cards": [
+        1795142983574
+      ],
+      "tem_imagem": false
+    },
+    "periosteo-osteogenico": {
+      "nid": 1795142983822,
+      "campos": {
+        "Text": "The <b>inner</b>, {{c1::osteogenic}} layer of the periosteum holds osteoprogenitor cells that become osteoblasts for growth and fracture repair",
+        "Extra": "The outer layer has collagen fibers, fibroblasts and vessels."
+      },
+      "sha256": "cc2109c9b8e39bca11d73fb81e6b70c287196be9a5e068cf973f9f271b00cc90",
+      "cards": [
+        1795142983822
+      ],
+      "tem_imagem": false
+    },
+    "endosteo": {
+      "nid": 1795142984076,
+      "campos": {
+        "Text": "A thin layer of <b>flat osteogenic cells</b>, the {{c1::endosteum}}, lines the spongy bone cavities, the marrow canal and the Haversian and Volkmann canals",
+        "Extra": "Periosteum and endosteum nourish bone and supply new osteoblasts."
+      },
+      "sha256": "c034cb85375a148dcf05a69af8e110d089725244154cbd2f4e105c794907a1da",
+      "cards": [
+        1795142984076
+      ],
+      "tem_imagem": false
+    },
+    "compacto-esponjoso": {
+      "nid": 1795142984326,
+      "campos": {
+        "Text": "Dense, solid bone is {{c1::compact}} and bone made of a <b>lattice of thin plates</b> with marrow in between is {{c1::spongy}}, though both are built of the same lamellar bone tissue",
+        "Extra": "Its bony plates are called trabeculae, so it is also called trabecular bone<br>Spongy bone has no Haversian systems<br>Long-bone ends are spongy under a thin compact shell"
+      },
+      "sha256": "b4caf3ad7f5555c2f0ed3725328ae8c2deecc5d2df5cfd3d935e7bdbe71a0a9d",
+      "cards": [
+        1795142984326
+      ],
+      "tem_imagem": false
+    },
+    "medula-amarela": {
+      "nid": 1795142984901,
+      "campos": {
+        "Text": "Marrow in bone cavities is red and blood-forming in the newborn, and with age it is <b>infiltrated by fat</b> and turns {{c1::yellow}}",
+        "Extra": "Yellow marrow makes few blood cells."
+      },
+      "sha256": "d99c722d23243866af0659314fbb74b8174dae1002e6fbde3a606220e0528fe6",
+      "cards": [
+        1795142984901
+      ],
+      "tem_imagem": false
+    },
+    "primario-adulto": {
+      "nid": 1795142985150,
+      "campos": {
+        "Text": "<b>In adults</b>, primary bone persists only near skull sutures, in tooth {{c1::sockets}} and at some tendon insertions",
+        "Extra": "It also reappears in a fracture callus."
+      },
+      "sha256": "0cdd36fe6eac03717608f6ad043c57653b025eab92e2f98ab977c04a5345be6f",
+      "cards": [
+        1795142985150
+      ],
+      "tem_imagem": false
+    },
+    "osso-primario": {
+      "nid": 1795142985751,
+      "campos": {
+        "Text": "<img src=\"hi06-osso-primario.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes scattered <b>at random</b> in a matrix whose collagen runs in all directions mark this as {{c1::primary}} bone, the first bone formed, later replaced by secondary bone",
+        "Extra": "Also called woven, immature or non-lamellar bone<br>It forms in the embryo and in fracture repair<br>It has less mineral and more osteocytes"
+      },
+      "sha256": "73e6fdb3a4c42506ebdd93a785051f92fdd548e40babc1036f6bd391ec1dfa6c",
+      "cards": [
+        1795142985751
+      ],
+      "tem_imagem": true
+    },
+    "osso-lamelar": {
+      "nid": 1795142986080,
+      "campos": {
+        "Text": "<img src=\"hi06-osso-lamelar.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes aligned in <b>concentric layers</b> around vascular canals mark this as {{c1::lamellar}}, or secondary, bone",
+        "Extra": "Collagen fibers form lamellae 3 to 7 µm thick, parallel within each lamella and changing direction between them<br>The O marks in the figure are osteons"
+      },
+      "sha256": "77b899c6310354462fea98a0a41644d74d8d9f55ea9d316dc562a6c290d1cdb2",
+      "cards": [
+        1795142986080
+      ],
+      "tem_imagem": true
+    },
+    "sistemas-org": {
+      "nid": 1795142986396,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lamellar systems</b> of the long-bone shaft:<br><br>Concentric around a vascular canal: {{c1::Haversian}} systems<br>Parallel under periosteum and endosteum: {{c1::circumferential}} lamellae<br>Remnants of old osteons between them: {{c1::interstitial}} lamellae</div>",
+        "Extra": "The external circumferential system is the thicker one."
+      },
+      "sha256": "bce90e44c81b378acc6f6a1c8177ce4a51c9da57166fa46e32f45bec75df30d6",
+      "cards": [
+        1795142986397
+      ],
+      "tem_imagem": false
+    },
+    "linha-cimento": {
+      "nid": 1795142987477,
+      "campos": {
+        "Text": "Groups of lamellae are separated by mineralized matrix with <b>very little collagen</b>, the {{c1::cement}} line that outlines each osteon",
+        "Extra": "It marks where a remodeling unit stopped."
+      },
+      "sha256": "6e13ddb9fd2a6abe1268e5aee555ab38a55d1e0455213819d9b12c4e3461bfad",
+      "cards": [
+        1795142987477
+      ],
+      "tem_imagem": false
+    },
+    "centro-primario-intra": {
+      "nid": 1795142988622,
+      "campos": {
+        "Text": "The spot of a connective membrane where bone <b>first forms</b>, from which ossification spreads radially, is the {{c1::primary ossification center}}",
+        "Extra": "Several centers fuse, giving a spongy look at first"
+      },
+      "sha256": "38af7caa95f4631c7f6c67e74b4d3d7ceb2715a265b3997f37ab91cb8d8b93f1",
+      "cards": [
+        1795142988622
+      ],
+      "tem_imagem": false
+    },
+    "fontanelas": {
+      "nid": 1795142988876,
+      "campos": {
+        "Text": "Soft spots of a <b>newborn</b>'s skull, where the connective membranes are not yet replaced by bone, are the {{c1::fontanelles}}",
+        "Extra": "The flat skull bones form by intramembranous ossification."
+      },
+      "sha256": "f064e2f0763f913854e2d2edbcaace199576d73f91e64e617bbaf1844ead60fa",
+      "cards": [
+        1795142988876
+      ],
+      "tem_imagem": false
+    },
+    "endocondral-cartilagem": {
+      "nid": 1795142989126,
+      "campos": {
+        "Text": "In endochondral ossification, chondrocytes enlarge and <b>die by apoptosis</b> as their thinned matrix {{c1::calcifies}}, leaving empty cavities",
+        "Extra": "Calcified matrix stops nutrients from reaching the cells."
+      },
+      "sha256": "787c59f15266775b5dbeb40a09fa11edc5001fd7d340f9bc6e6333a6c08b5665",
+      "cards": [
+        1795142989126
+      ],
+      "tem_imagem": false
+    },
+    "endocondral-osso": {
+      "nid": 1795142990074,
+      "campos": {
+        "Text": "Capillaries and osteogenic cells invade the cavities, and the {{c1::osteoblasts}} they form lay bone on the calcified cartilage septa, so cartilage is <b>replaced</b> by bone, not transformed into it",
+        "Extra": "The cartilage septa are only a support on which bone is laid"
+      },
+      "sha256": "3ef64b729f0787dc65713da59f3c0850dc8635a5b6bb7ec095e71276a2dbe32d",
+      "cards": [
+        1795142990074
+      ],
+      "tem_imagem": false
+    },
+    "espicula-mista": {
+      "nid": 1795142990326,
+      "campos": {
+        "Text": "<img src=\"hi06-espicula-mista.png\" style=\"width:100%;max-width:850px;height:auto\"><br>A bone spicule with a core of basophilic <b>calcified cartilage</b> under a coat of acidophilic bone, as here, is a {{c1::mixed}} spicule",
+        "Extra": "It forms where osteoblasts lay bone on calcified cartilage septa<br>In three dimensions it is really a wall"
+      },
+      "sha256": "307a6693d8399b154428a91933400af95b7b69b073322725be0f0d6e502734b6",
+      "cards": [
+        1795142990326
+      ],
+      "tem_imagem": true
+    },
+    "colar-osseo": {
+      "nid": 1795142990900,
+      "campos": {
+        "Text": "The first bone of a long bone forms by intramembranous ossification of the <b>perichondrium</b> around the shaft, the {{c1::bone collar}}",
+        "Extra": "Vessels from it then carry osteogenic cells into the calcified cartilage"
+      },
+      "sha256": "274d2af97b44632d4012027b6d409227e417d17f6af2d774a97d6ac2da842fd1",
+      "cards": [
+        1795142990900
+      ],
+      "tem_imagem": false
+    },
+    "cartilagem-persistente": {
+      "nid": 1795142991400,
+      "campos": {
+        "Text": "Once the ends of a long bone ossify, cartilage remains as articular cartilage, which <b>never forms bone</b>, and as the epiphyseal plate, which makes the bone grow in {{c1::length}}",
+        "Extra": "Width grows instead by apposition under the periosteum"
+      },
+      "sha256": "725e02e1b93c0fd5ba4709891db103ac6f35d20b01715abfad7aea655598be51",
+      "cards": [
+        1795142991401
+      ],
+      "tem_imagem": false
+    },
+    "placa-20-anos": {
+      "nid": 1795142991650,
+      "campos": {
+        "Text": "Ossification of the epiphyseal plate at around age {{c1::20}} stops <b>growth in length</b>",
+        "Extra": "Sex hormones speed this closure, so early puberty shortens final height."
+      },
+      "sha256": "4433042fc7247866cb3510df7b3c4df2c0b3af45d36948a2d2f362b6ad848bf8",
+      "cards": [
+        1795142991651
+      ],
+      "tem_imagem": false
+    },
+    "picrosirius": {
+      "nid": 1795142992250,
+      "campos": {
+        "Text": "<img src=\"hi06-picrosirius.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In picrosirius with hematoxylin, <b>calcified cartilage</b> with type II collagen stains purple and the new bone laid on it, with type I collagen, stains {{c1::red}}",
+        "Extra": "Marrow cells and fat cells fill the spaces between the trabeculae."
+      },
+      "sha256": "6189f19a554f33dd88afec8653fedc2b33b0b8c814360d1d7b58e259a337bc39",
+      "cards": [
+        1795142992250
+      ],
+      "tem_imagem": true
+    },
+    "zonas-1-org": {
+      "nid": 1795142992574,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epiphyseal plate</b>, from the epiphysis toward the shaft:<br><br>Unchanged hyaline cartilage: {{c1::resting}} zone<br>Flattened chondrocytes dividing in stacked columns: {{c1::proliferation}} zone<br>Swollen chondrocytes storing glycogen, matrix thinned to septa: {{c1::hypertrophic}} zone</div>",
+        "Extra": "The proliferation zone is also called the seriate zone."
+      },
+      "sha256": "6186765102ba561f47be35cbdf3277cf8c6ead39ba0806fd42b099f569554bfa",
+      "cards": [
+        1795142992574
+      ],
+      "tem_imagem": false
+    },
+    "zonas-2-org": {
+      "nid": 1795142992823,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epiphyseal plate</b>, toward the shaft, after the hypertrophic zone:<br><br>Septa mineralize and the last chondrocytes die: {{c1::calcified cartilage}} zone<br>Capillaries and osteoblasts lay bone on the septa: {{c1::ossification}} zone</div>",
+        "Extra": "This sequence is endochondral ossification repeated at each step of growth."
+      },
+      "sha256": "eb1a1bdd6fe230baf49aff348281fa91df63c20341c7604d9e594ed19aade8df",
+      "cards": [
+        1795142992823
+      ],
+      "tem_imagem": false
+    },
+    "largura-diafise": {
+      "nid": 1795142994643,
+      "campos": {
+        "Text": "The shaft of a long bone grows in {{c1::width}} as bone is laid down <b>under the periosteum</b> while osteoclasts resorb the inner surface, enlarging the marrow canal",
+        "Extra": "Periosteal growth is intramembranous"
+      },
+      "sha256": "b5e1552c4ce8c846f87cfc06133d7cfe0b1d8047b1207cfc1c91d6348020c484",
+      "cards": [
+        1795142994643
+      ],
+      "tem_imagem": false
+    },
+    "plasticidade": {
+      "nid": 1795142994902,
+      "campos": {
+        "Text": "Bone reshapes its inner structure to the forces on it, as when <b>orthodontic</b> pressure moves a tooth by bone {{c1::resorption}} on the side it presses and bone {{c1::formation}} on the stretched side",
+        "Extra": "Remodeling continues for life, much faster in children"
+      },
+      "sha256": "08f1d8e279886206aec8a76c0d5782e3e631a05381289931f495f3850260f381",
+      "cards": [
+        1795142994902
+      ],
+      "tem_imagem": false
+    },
+    "remodelacao-celulas": {
+      "nid": 1795142995153,
+      "campos": {
+        "Text": "Bone remodeling needs <b>both cell types</b>, osteoclasts resorbing old bone and {{c1::osteoblasts}} laying down new lamellae",
+        "Extra": "New osteons form inside resorption canals."
+      },
+      "sha256": "cfe45b7200f3821bc9f4cb5e971d58f8d6a7ccdd62fdeaaa94d34aa49408b2f3",
+      "cards": [
+        1795142995153
+      ],
+      "tem_imagem": false
+    },
+    "calo-mole": {
+      "nid": 1795142995752,
+      "campos": {
+        "Text": "After a fracture, macrophages clear the clot, then granulation tissue, dense connective tissue and cartilage fill the gap as a <b>soft</b> {{c1::callus}}",
+        "Extra": "Periosteum and endosteum near the break proliferate intensely."
+      },
+      "sha256": "18c0d585af5846472e1c09eb648d98393469db51da8f717b84cd9de33180ecd1",
+      "cards": [
+        1795142995752
+      ],
+      "tem_imagem": false
+    },
+    "calo-osseo": {
+      "nid": 1795142995999,
+      "campos": {
+        "Text": "Osteoprogenitor cells turn the soft callus into a <b>bony callus</b> of {{c1::primary}} bone, which loading later remodels into lamellar bone",
+        "Extra": "Unlike other connective tissues, bone heals without a scar."
+      },
+      "sha256": "80ad4011c9bac586a789122302b7967e2a7364cf30a4ca81d10a2d23ae6fae5b",
+      "cards": [
+        1795142995999
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}
