@@ -1,0 +1,141 @@
+{
+  "selection_hash": "8031c1d4e37fa62d",
+  "notas": [
+    {
+      "key": "ak1467682236755",
+      "source_nid": 1467682236755,
+      "fields_hash": "82127348ee08dd83aee75e70de31877e9ed58bec094dac4ce036b408df5f3790",
+      "source_hash": "91714247fce4715fae90821063d3a51c2129e0f082689781b3a542ce877c8948",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Histone</b> {{c1::<b>methylation</b>}} <i>usually</i> reversibly {{c2::<u>represses</u>}} DNA transcription</div>",
+          "depois": "<div><b>Histone</b> {{c1::methylation}} <i>usually</i> reversibly {{c2::represses}} DNA transcription</div>",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/biology-ap-courses/pages/16-3-eukaryotic-epigenetic-gene-regulation\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br></div>",
+          "depois": "- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div>",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793984244203",
+      "source_nid": 1554057640901,
+      "fields_hash": "a0d8d9ac3657fc755526853b4ee7231c29bab0a050c635c96f88b27332b17032",
+      "source_hash": "a431715a0105184cc84448862fe7f770cb649dec4ab85440ddd2003e626ea165",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c1::Totipotent}} stem cells&nbsp;have the potential to {{c2::develop into <u>any cell</u> found in the human body}}.",
+          "depois": "<div>{{c1::Totipotent}} stem cells can develop into any cell, including {{c2::placental}} cells</div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>-&nbsp;<b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>-&nbsp;<b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br><br><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://philschatz.com/anatomy-book/contents/m46036.html\">Philschatz</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></i></span><br><a href=\"https://www.khanacademy.org/test-prep/mcat/cells/cellular-development/v/stem-cells\">Khan Academy Link</a>",
+          "depois": "-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>-&nbsp;<b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>-&nbsp;<b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br><br><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793984244646",
+      "source_nid": 1554057652314,
+      "fields_hash": "05b87cef1a07c29a38d977e6a392cdafab9d8d9c754c52cecac5ce2ed7722cf7",
+      "source_hash": "2a7b9978bfbe0c6ed1db4f6ba6ffae0e2af5e901649b6877a74e7db579770e96",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c1::Pluripotent}} stem cells can be {{c2::any cell <i>except</i> those found in <i>placental structures</i>}}.",
+          "depois": "<div>{{c1::Pluripotent}} stem cells can become any cell except those of the {{c2::placenta}}</div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental. and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>-&nbsp;<b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>-&nbsp;<b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br></div><br><div><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\"><br></div><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://philschatz.com/anatomy-book/contents/m46036.html\">Philschatz</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></i></span><br><br><a href=\"https://www.khanacademy.org/test-prep/mcat/cells/cellular-development/v/stem-cells\">Khan Academy Link</a>",
+          "depois": "<div>-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental. and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>-&nbsp;<b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>-&nbsp;<b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br></div><br><div><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\"><br></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793984245050",
+      "source_nid": 1554057667664,
+      "fields_hash": "e5163413c6472c85aed747ab50d0d4967a5b427bfdabcf7caa4fb303ef53ca2b",
+      "source_hash": "e93edca15c6942e2276acd8f599778bcf1cb1aac89c105d85b50fdaf35c129a2",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c1::Multipotent}} stem cells can&nbsp;develop into {{c2::<b>multiple</b> specialized cell types}}.",
+          "depois": "<div>{{c1::Multipotent}} stem cells develop into several specialized cell types of a {{c2::single lineage}}</div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Most adult stem cells are multipotent stem cells.</div><br>-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>- <b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>- <b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br><br><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://philschatz.com/anatomy-book/contents/m46036.html\">Philschatz</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></i></span><br><a href=\"https://www.khanacademy.org/test-prep/mcat/cells/cellular-development/v/stem-cells\">Khan Academy Link</a>",
+          "depois": "<div>Most adult stem cells are multipotent stem cells.</div><br>-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>- <b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>- <b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br><br><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791627547178",
+      "source_nid": 1467682184880,
+      "fields_hash": "ee9eb597ed3f3d8076685b8bb2995285e4e5aeee5c5cecfd311a4f73ab34af85",
+      "source_hash": "56c6a639132c9a5892891c45715592f29f41c85705fac396de8b67861f2ac687",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><img src=\"26ca0f558b9842f6854a70d709172177.webp\" width=\"584\"><br></div><div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/biology-2e/pages/10-1-cell-division\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br></div>\n\n<br><img alt=\"File:Sha-Boyer-Fig1-CCBy3.0.jpg\" src=\"a60b5487dea31cac5f8f71147d2bb913.webp\"><br><i><span style=\"font-size: 10pt;\"><em>Photo credit: </em><a href=\"https://en.wikipedia.org/wiki/File:Sha-Boyer-Fig1-CCBy3.0.jpg#file\">Sha, K. and Boyer, L. A</a><em>, No restrictions, via Wikimedia Commons</em></span></i>",
+          "depois": "<div><img src=\"26ca0f558b9842f6854a70d709172177.webp\" width=\"584\"><br></div><img alt=\"File:Sha-Boyer-Fig1-CCBy3.0.jpg\" src=\"a60b5487dea31cac5f8f71147d2bb913.webp\"><br><br>- Chromatin packing limits access of the transcription machinery",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791631346617",
+      "source_nid": 1467682230375,
+      "fields_hash": "b439b8cc32f58f31e6bdc1f6adf22e4e0945a22112bb6612621b23c324db0e1c",
+      "source_hash": "bffd39e53c0075f9f48415852932841b01cafa11f349f0d6f47b147ca3c780fe",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- Methylation is <i>mostly </i>relevant to key developmental genes <br><br><div>- Mechanistically, methylation is used to disrupt binding of transcription factors, recruit \"readers\", recruit heterochromatin protein</div><br><div>- <b>M</b>ethylation <b>M</b>utes DNA</div><div> </div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/biology-ap-courses/pages/16-3-eukaryotic-epigenetic-gene-regulation\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br>",
+          "depois": "- Methylation is <i>mostly </i>relevant to key developmental genes <br><br><div>- Mechanistically, methylation is used to disrupt binding of transcription factors, recruit \"readers\", recruit heterochromatin protein</div><br><div>- <b>M</b>ethylation <b>M</b>utes DNA</div><div> </div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791627547302",
+      "source_nid": 1467682246440,
+      "fields_hash": "9c51889fc64f2f6259a5d08f63e44229fcf535799a8bfff2fdc96f6bac908318",
+      "source_hash": "dfc4d28bcc70a040777d4d7ae3deec7cc1871dc5a8b5c06b7a5f65a41d37ec4e",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- Via <u>relaxation</u> of the DNA coil<br>- <u><b>A</b></u>cetylation <b><u>A</u></b>ctivates<br><br><div><img src=\"2b3c014f7b6246215989d136b48c31e2.webp\"><br></div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/books/biology-ap-courses/pages/16-3-eukaryotic-epigenetic-gene-regulation\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br>",
+          "depois": "- Via <u>relaxation</u> of the DNA coil<br>- <u><b>A</b></u>cetylation <b><u>A</u></b>ctivates<br><br><div><img src=\"2b3c014f7b6246215989d136b48c31e2.webp\"><br></div>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795123622792",
+      "source_nid": 1480563819782,
+      "fields_hash": "7c82a39dcd8043403dcb5df8d4a791b3cb52abb0cb443d37282ec5a2519d99fa",
+      "source_hash": "079c3783a06127584e6022f4ffd48b96108dc6a5d0cac57a8101062a95300001",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" alt=\"File:Hematopoietic System of the Bone Marrow.jpg - Wikimedia Commons\" width=\"680\"><br><span style=\"font-size: 10pt;\"><i>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Hematopoietic_System_of_the_Bone_Marrow.jpg\">JulieJenksButteCollege</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons</i></span>",
+          "depois": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" width=\"680\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "em": "2026-11-20",
+ "regra": "F-20261116-CLAUDE-03: HY 1-3 das seções do tema entra por padrão; fora só com motivo.",
+ "secoes": [
+  "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::01_Heterochromatin",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::02_Euchromatin",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::03_DNA_methylation",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::04_Histone_methylation",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::05_Histone_acetylation",
+  "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::06_Histone_deacetylation"
+ ],
+ "decisoes": {
+  "1467682104886": "fora: histona H1 fora do nucleossomo é biologia molecular (UC01), não dada na aula",
+  "1467682127205": "fora: função da H1 é biologia molecular (UC01), não dada na aula",
+  "1467682151814": "fora: síntese de DNA e histonas na fase S é ciclo celular (UC01)",
+  "1467682203692": "fora: grau de compactação é biologia molecular (UC01); a aula cobra só que a heterocromatina silencia",
+  "1467682210281": "fora: fibra de 10 nm é biologia molecular (UC01)",
+  "1467682225986": "fora: metilação no reparo de procariotos é biologia molecular, não dada na aula",
+  "1467682233616": "fora: imprinting genômico não é dado na aula",
+  "1467682236755": "entra",
+  "1495600999571": "fora: acetilação já está na cópia viva 1791627547302 associada, e o desenrolar vem no verso dela",
+  "1495600662766": "fora: inibidores de HDAC são farmacologia (UC19); já vivo em 1791631347641",
+  "1467680889892": "fora: coberto pela cópia NEBLI viva 1791631342915 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682112238": "fora: coberto pela cópia NEBLI viva 1791631343342 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682119151": "fora: coberto pela cópia NEBLI viva 1791631343217 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682132293": "fora: coberto pela cópia NEBLI viva 1794532900962 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682160443": "fora: coberto pela cópia NEBLI viva 1791631345492 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682168594": "fora: coberto pela cópia NEBLI viva 1791631345867 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682176839": "fora: coberto pela cópia NEBLI viva 1791631345990 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682184880": "fora: coberto pela cópia NEBLI viva 1791627547178 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682194916": "fora: coberto pela cópia NEBLI viva 1792786406533 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682218464": "fora: coberto pela cópia NEBLI viva 1791631343090 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682230375": "fora: coberto pela cópia NEBLI viva 1791631346617 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1467682246440": "fora: coberto pela cópia NEBLI viva 1791627547302 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1495601106573": "fora: coberto pela cópia NEBLI viva 1791631344492 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula",
+  "1495601288347": "fora: coberto pela cópia NEBLI viva 1791631347467 (UC01 ou UC03 Biologia Molecular), associada a esta aula ou viva em outra aula"
+ }
+}

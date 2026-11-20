@@ -1,0 +1,621 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Diferenciação celular: especialização e sinais extracelulares; relação inversa entre diferenciação e potencialidade; células-tronco totipotentes, pluripotentes e multipotentes; controle por expressão gênica e herança epigenética (retroalimentação, histonas, metilação, inativação do X); nicho e divisão assimétrica; células-tronco teciduais e progenitores; reversão, transdiferenciação e iPS.",
+ "onde_se_encaixa": "Primeira aula de Biologia Celular da UC02; base para histologia (renovação dos tecidos) e para hematopoese.",
+ "o_que_lembrar": "Diferenciação inversa à potencialidade; totipotente × pluripotente × multipotente; epigenética como memória sem mudar o DNA; metilação e heterocromatina silenciam; nicho decide o destino; iPS por quatro genes.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    3,
+    8
+   ],
+   "papel": "principio",
+   "titulo": "Especialização, sinais e diferenciação × potencialidade"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    9,
+    19
+   ],
+   "papel": "principio",
+   "titulo": "Células-tronco e seus tipos"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    20,
+    36
+   ],
+   "papel": "principio",
+   "titulo": "Expressão gênica e herança epigenética"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    37,
+    49
+   ],
+   "papel": "principio",
+   "titulo": "Controle extracelular, nicho e células-tronco teciduais"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    50,
+    56
+   ],
+   "papel": "principio",
+   "titulo": "Reversão, transdiferenciação e iPS"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Toda célula vem de outra célula (Virchow, 1858)",
+   "porque": "Base da ideia de linhagem celular",
+   "fora": ""
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Diferenciação: especialização da célula, que passa a exercer funções específicas com grande eficiência",
+   "porque": "Explica por que tecidos diferentes têm células diferentes",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Células animais precisam de sinais extracelulares: mitógenos (divisão), fatores de crescimento (crescimento), fatores de sobrevivência (inibem a apoptose)",
+   "porque": "Sem sinal a célula não divide, não cresce e morre",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Morte, divisão e diferenciação mantêm a homeostase",
+   "porque": "O equilíbrio entre os três mantém o tecido",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Nos animais a diferenciação começa na gástrula, estudada pela biologia do desenvolvimento",
+   "porque": "Cada folheto já tem destino restrito",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Diferenciação (grau de especialização) e potencialidade (capacidade de originar outros tipos) variam em sentido inverso, do zigoto aos folhetos",
+   "porque": "Quanto mais especializada, menos tipos a célula pode gerar",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Célula-tronco: não está no estágio final de diferenciação, divide-se sem limite, e as filhas podem continuar tronco ou diferenciar",
+   "porque": "Autorrenovação mantém o estoque",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Autorrenovação e diferenciação a partir da célula-tronco",
+   "porque": "Dois destinos possíveis para as filhas",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Três níveis: totipotentes, pluripotentes e multipotentes",
+   "porque": "O nível diz quantos tipos a célula gera",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Totipotentes geram o embrião e os anexos embrionários",
+   "porque": "Só o zigoto e as primeiras células",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Pluripotentes geram células dos três folhetos, todas as especializadas do organismo; as mais conhecidas são as embrionárias",
+   "porque": "Não geram os anexos, por isso são menos potentes que o zigoto",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Multipotentes geram um número limitado de tipos; são as adultas ou teciduais",
+   "porque": "Ficam restritas às células do próprio tecido",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Processos de diferenciação e manutenção da população de células-tronco",
+   "porque": "Equilíbrio entre autorrenovar e diferenciar",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "A diferenciação resulta de expressão gênica controlada: genes ativados e outros inativados",
+   "porque": "Todas as células têm o mesmo DNA, mas usam genes diferentes",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B3",
+   "tipo": "T4",
+   "saber": "Herança epigenética: tema que explica a memória da célula",
+   "porque": "Explica como a célula-filha mantém a identidade",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Epigenética: a célula-filha retém a memória do padrão de expressão gênica da célula parental",
+   "porque": "Memória sem mudar a sequência do DNA",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Herança genética muda a sequência do DNA; herança epigenética muda a cromatina",
+   "porque": "Duas formas de passar informação às filhas",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Quatro mecanismos de herança epigenética: retroalimentação positiva, conformação proteica, modificação de histonas e metilação do DNA",
+   "porque": "Cada um mantém o padrão por um caminho",
+   "fora": ""
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Retroalimentação positiva: uma proteína necessária à própria transcrição faz o efeito de um sinal transitório ser lembrado nas descendentes",
+   "porque": "O sinal some, mas o padrão fica",
+   "fora": ""
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Eucromatina (frouxa, ativa) e heterocromatina (condensada, silenciosa) no controle da expressão gênica",
+   "porque": "A condensação desliga os genes",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Inativação do cromossomo X: cromatina sexual (corpúsculo de Barr) nos neutrófilos femininos",
+   "porque": "Exemplo visível de heterocromatina",
+   "fora": ""
+  },
+  {
+   "id": "L29",
+   "fonte": "lamina",
+   "ref": "29",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "A condensação de um X escolhido ao acaso é herdada pelas descendentes: a mulher é um mosaico",
+   "porque": "Herança direta do padrão de condensação",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Os padrões de metilação do DNA são herdados fielmente",
+   "porque": "A metiltransferase de manutenção copia a marca",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "A metilação do DNA impede a ligação de proteínas reguladoras e inibe a expressão",
+   "porque": "Silencia o gene sem mudar a sequência",
+   "fora": ""
+  },
+  {
+   "id": "L33",
+   "fonte": "lamina",
+   "ref": "33",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Modificações do DNA e das histonas podem inibir ou induzir a expressão",
+   "porque": "O mesmo gene pode ser ligado ou desligado",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Marcas epigenéticas mudam com o ambiente e podem passar aos descendentes (sobreviventes de fome)",
+   "porque": "O ambiente deixa uma marca que pode ser herdada",
+   "fora": ""
+  },
+  {
+   "id": "L36",
+   "fonte": "lamina",
+   "ref": "36",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "microRNA entre os mecanismos epigenéticos",
+   "porque": "O microRNA é outro modo de silenciar genes",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "A diferenciação é controlada por fatores intra e extracelulares, com intensa comunicação célula-célula e célula-ambiente",
+   "porque": "O ambiente e os vizinhos decidem o destino da célula",
+   "fora": ""
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Contato direto e assimetria do ambiente: na divisão, uma filha fica indiferenciada e a outra diferencia",
+   "porque": "A assimetria do ambiente explica a divisão assimétrica",
+   "fora": ""
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Hipótese da fita de DNA imortal: a célula-tronco guarda a fita molde original",
+   "porque": "Protege a célula-tronco de mutações",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Combinações de poucos reguladores transcricionais geram muitos tipos celulares",
+   "porque": "Poucos fatores, muitas combinações",
+   "fora": ""
+  },
+  {
+   "id": "L45",
+   "fonte": "lamina",
+   "ref": "45",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Células-tronco teciduais (raras, dividem-se pouco, alta potência) geram progenitores comprometidos (amplificadores transitórios, dividem-se rápido) que dão as especializadas (não dividem)",
+   "porque": "Hierarquia de renovação dos tecidos",
+   "fora": ""
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "A diferenciação continua no organismo adulto",
+   "porque": "Os tecidos se renovam a vida toda",
+   "fora": ""
+  },
+  {
+   "id": "L47",
+   "fonte": "lamina",
+   "ref": "47",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Angiogênese pelo VEGF (fator de crescimento do endotélio vascular)",
+   "porque": "Exemplo de diferenciação no adulto",
+   "fora": ""
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Imagem de angiogênese, vasos novos brotando",
+   "porque": "Vasos novos a partir dos existentes",
+   "fora": ""
+  },
+  {
+   "id": "L49",
+   "fonte": "lamina",
+   "ref": "49",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Hematopoese: célula-tronco hematopoética multipotente dá os progenitores mieloide e linfoide",
+   "porque": "Exemplo clássico de multipotência",
+   "fora": ""
+  },
+  {
+   "id": "L50",
+   "fonte": "lamina",
+   "ref": "50",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "A diferenciação não é irreversível, mas é muito difícil reverter",
+   "porque": "A memória epigenética resiste à reversão",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Regeneração de membros em outros animais, até de células musculares",
+   "porque": "Mostra que a reversão é possível",
+   "fora": ""
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Células beta pancreáticas produzem insulina",
+   "porque": "Alvo de terapia no diabetes tipo 1",
+   "fora": ""
+  },
+  {
+   "id": "L53",
+   "fonte": "lamina",
+   "ref": "53",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Tratamento do diabetes tipo 1: um único gene (Pax4) converte células das ilhotas em células beta",
+   "porque": "Um único fator de transcrição pode mudar o destino da célula",
+   "fora": ""
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Transdiferenciação nas ilhotas: uma célula diferenciada vira outro tipo diferenciado",
+   "porque": "Reversão sem voltar a ser tronco",
+   "fora": ""
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Tipos celulares diferenciados produzidos de células-tronco em cultura (sinais como Wnt)",
+   "porque": "Sinais certos dirigem o destino",
+   "fora": ""
+  },
+  {
+   "id": "L56",
+   "fonte": "lamina",
+   "ref": "56",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "iPS: célula somática reprogramada pela adição de genes (Oct3/4, Sox2, c-Myc, Klf4) comporta-se como célula-tronco embrionária, sem precisar de embriões",
+   "porque": "Vantagem ética e prática: não precisa de embriões",
+   "fora": ""
+  },
+  {
+   "id": "F3p8",
+   "fonte": "resumo",
+   "ref": "Resumo UC02 P1, p. 8",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo P1: diferenciação começa na gástrula; potencialidade inversa à diferenciação; filhas da célula-tronco por modelo estocástico e indutivo",
+   "porque": "Resumo da prova confirma o que cai",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F3p9",
+   "fonte": "resumo",
+   "ref": "Resumo UC02 P1, p. 9",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Resumo P1: nicho; tipos de célula-tronco; iPS; herança epigenética e seus quatro mecanismos; retroalimentação positiva",
+   "porque": "Resumo da prova confirma o que cai",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F3p10",
+   "fonte": "resumo",
+   "ref": "Resumo UC02 P1, p. 10",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Resumo P1: príons; metilação de citosina mantida pela metiltransferase de manutenção nos CG; heterocromatina e eucromatina; histonas",
+   "porque": "Resumo da prova confirma o que cai",
+   "fora": "",
+   "arquivo": "F3",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F38p42",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 42",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: diferenciação é especialização com síntese de proteínas próprias antes da forma; células-tronco em todos os tecidos repõem as que morrem",
+   "porque": "O livro explica o mecanismo que a lâmina só nomeia",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "id": "F38p73",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 73",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: heterocromatina compacta e inativa, eucromatina frouxa e ativa, mais abundante em células que fazem muita proteína",
+   "porque": "O livro explica o mecanismo que a lâmina só nomeia",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "id": "F38p74",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 74",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: cromatina sexual é o X condensado; aparece como raquete nos neutrófilos e permite ver o sexo genético",
+   "porque": "O livro explica o mecanismo que a lâmina só nomeia",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "id": "F38p259",
+   "fonte": "livro",
+   "ref": "Junqueira, pdf 259",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: a medula óssea tem células-tronco que geram outros tecidos, sem rejeição, sem conflito ético",
+   "porque": "O livro explica o mecanismo que a lâmina só nomeia",
+   "fora": "",
+   "arquivo": "F38",
+   "paginas": [
+    259
+   ]
+  },
+  {
+   "id": "F4p3",
+   "fonte": "prova",
+   "ref": "UC02 P1 composta 2022, p. 3",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "P1: totipotentes têm maior potencialidade que as que originam os três folhetos; diferenciação não ocorre só no desenvolvimento; não é proporcional à potencialidade",
+   "porque": "Prova antiga cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F4",
+   "paginas": [
+    3
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "bibliografia",
+  "16": "imagem ilustrativa sem conteúdo",
+  "17": "charge ilustrativa sem conteúdo",
+  "11": "repete a lâmina 8",
+  "18": "repete a lâmina 8",
+  "35": "repete a lâmina 23",
+  "26": "repete o título da lâmina 24",
+  "30": "repete o título da lâmina 24",
+  "38": "repete o título da lâmina 37",
+  "40": "repete o título da lâmina 37",
+  "43": "repete a lâmina 19",
+  "44": "repete a lâmina 39"
+ },
+ "paginas_sem_conteudo": {},
+ "trechos": {
+  "F3": "8-10",
+  "F4": "3",
+  "F38": "42,73-74,259"
+ }
+}

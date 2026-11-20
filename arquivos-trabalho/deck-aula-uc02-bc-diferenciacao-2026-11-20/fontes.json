@@ -1,0 +1,791 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "02",
+  "slug": "diferenciacao"
+ },
+ "gerado_em": "2026-11-20 01:29",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/02 - Diferenciação Celular",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 01 - Diferenciação Celular",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: diferenciacao)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/02 - Diferenciação Celular/Diferenciação celular e hematopoiese - Etapas 1 a 3 - FS.pdf",
+   "tamanho": 23700454,
+   "local": "fontes/aula/Diferenciação celular e hematopoiese - Etapas 1 a 3 - FS.pdf",
+   "texto": "fontes/aula/Diferenciação celular e hematopoiese - Etapas 1 a 3 - FS.txt",
+   "paginas": 52,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3) de diferenciação e hematopoese: confirma, nunca origina card (MEMORY §3)",
+   "caracteres": 86207
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/02 - Diferenciação Celular/Diferenciação celular e hematopoiese - slides - FS.pdf",
+   "tamanho": 2600730,
+   "local": "fontes/aula/Diferenciação celular e hematopoiese - slides - FS.pdf",
+   "texto": "fontes/aula/Diferenciação celular e hematopoiese - slides - FS.txt",
+   "paginas": 56,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 9819,
+   "slides": true
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 47187
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 2810
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "resumo P2: as menções a diferenciação são de glândulas, macrófagos e mastócitos (aulas de epitélio e conjuntivo)",
+   "caracteres": 53018
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia: a página achada fala de lado ipsilateral, não de diferenciação",
+   "caracteres": 1643
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "P2 bioquímica: sem conteúdo de diferenciação celular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 458
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "P2 composta: a página achada fala da origem do tecido adiposo (aula 03)",
+   "caracteres": 12329
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia: sem conteúdo de diferenciação celular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 4422
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia: sem conteúdo de diferenciação celular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia v2: sem conteúdo de diferenciação celular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P3 composta: as páginas achadas falam de condroblastos e de lado ipsilateral (aulas 06 e de anatomia)",
+   "caracteres": 20690
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "P4 anatomia: sem conteúdo de diferenciação celular na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1173
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4 composta: as páginas achadas falam de gametogênese e embriologia (outra matéria)",
+   "caracteres": 19990
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: as páginas achadas falam de gametogênese e embriologia (outra matéria)",
+   "caracteres": 16215
+  },
+  {
+   "id": "F16",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 01 - Diferenciação Celular/Diferenciação Celular.pdf",
+   "tamanho": 2736071,
+   "local": "fontes/aula/Diferenciação Celular.pdf",
+   "texto": "fontes/aula/Diferenciação Celular.txt",
+   "paginas": 56,
+   "estado": "descartado",
+   "motivo": "cópia na pasta da turma dos mesmos 56 slides da pasta pessoal (F2)",
+   "caracteres": 9819
+  },
+  {
+   "id": "F17",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "laminário: só estruturas de histologia, nenhuma de diferenciação"
+  },
+  {
+   "id": "F18",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "descartado",
+   "motivo": "Liao: o texto é de histologia e não trata de células-tronco nem de epigenética",
+   "caracteres": 112017
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 23499
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 16970
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 21371
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 17507
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 6001
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 17571
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de histologia de outro tecido: nenhuma página de diferenciação celular",
+   "caracteres": 5553
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem de histologia; primeira página aberta: tecidos, nenhuma de diferenciação"
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 10379
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 3307
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 6618
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 2825
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem de histologia; primeira página aberta: tecidos, nenhuma de diferenciação"
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 2310
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 4634
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem de histologia; primeira página aberta: tecidos, nenhuma de diferenciação"
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem de histologia; primeira página aberta: tecidos, nenhuma de diferenciação"
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem de histologia; primeira página aberta: tecidos, nenhuma de diferenciação"
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de histologia: nenhuma página de diferenciação celular no texto extraído",
+   "caracteres": 1172
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": null,
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido"
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Kierszenbaum: livro grande sem texto extraído; fora do tema da aula"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Ross: livro grande sem texto extraído; fora do tema da aula"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "célula-tronco",
+   "células-tronco",
+   "diferenciação",
+   "totipotente",
+   "pluripotente",
+   "multipotente",
+   "epigenética",
+   "metilação",
+   "cromossomo X",
+   "nicho",
+   "iPS",
+   "transdiferenciação",
+   "memória celular"
+  ],
+  "achados": [
+   {
+    "arquivo": "F3",
+    "pagina": "5",
+    "termos": [
+     "diferenciação",
+     "cromossomo X"
+    ],
+    "trecho": "utilização de hemácias imaturas pelo organismo (reticulócitos), algumas ainda com núcleo; • A diferenciação entre os grupos sanguíneos do sistema ABO se dá pela presença de diferentes antígenos. Esses antígenos se diferem pela presença ou n"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "8",
+    "termos": [
+     "células-tronco",
+     "diferenciação",
+     "nicho"
+    ],
+    "trecho": "diferenciação (grau de especialização celular) e potencialidade (capacidade de geração de diversos tipos celulares). 1.2 Estudo das células-tronco • Células tronco são células com potencialidade alta. Suas filhas podem permanecer como célul"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "9",
+    "termos": [
+     "células-tronco",
+     "diferenciação",
+     "totipotente",
+     "pluripotente",
+     "multipotente",
+     "epigenética",
+     "metilação",
+     "nicho",
+     "iPS",
+     "memória celular"
+    ],
+    "trecho": "ando-se através da inibição ou amplificação de determinados genes. Existem 3 tipos de células tronco: • Células tronco totipotentes: responsável pela geração das células e anexos embrionários. • Células tronco pluripotentes ou embrionárias:"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "10",
+    "termos": [
+     "diferenciação",
+     "metilação",
+     "memória celular"
+    ],
+    "trecho": "o gênica da célula. Tais proteínas derivam de uma mutação no gene prinp, que participa da diferenciação de neurônios. Nessa mutação, as proteínas sofrem um enovelamento errôneo, que passa a ser transmitido para as células filhas. 2.3 Metila"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "11",
+    "termos": [
+     "células-tronco",
+     "diferenciação"
+    ],
+    "trecho": " mencionado em outras aulas, na fase pós-natal a produção de células sanguíneas concentra-se na medula óssea vermelha, a partir de células-tronco. O tecido hematopoiético, precursor desse tipo de medula, tem sua concentração nas cavidades ó"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "12",
+    "termos": [
+     "células-tronco",
+     "diferenciação",
+     "nicho"
+    ],
+    "trecho": "proliferação de células-tronco, que posteriormente se diferenciarão em células do tecido hematopoiético; • Assim como todos os órgãos, constituem a medula as regiões do parênqu"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "13",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": " segmentar o desenvolvimento das células em etapas. A maturação mielóide apresenta as etapas de diferenciação dos neutrófilos, desde os mieloblastos, passando pelos mielócitos, bastonetes e, por último, neutrófilo maduro; • A maturação erit"
+   },
+   {
+    "arquivo": "F3",
+    "pagina": "21",
+    "termos": [
+     "metilação"
+    ],
+    "trecho": "ucleases específicas da própria bactéria, em fenômeno chamado restrição. O DNA bacteriano permanecia intacto pela metilação do sítio catalítico de algumas bases (modificação); • Enzimas de nutrição são, portanto, endonucleases de DNA produz"
+   },
+   {
+    "arquivo": "F4",
+    "pagina": "3",
+    "termos": [
+     "células-tronco",
+     "diferenciação"
+    ],
+    "trecho": "deiro (V) ou falso (F), justificando o que deve ser corrigido. estas ultimas são capazes de a)( ) Células tronco tot tem maior potencialidade do que as originar os três folhetos embrionários.. - em BIT JA diferenciação celular € um processo"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "11",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "o enfatizadas as glândulas multicelulares, formadas a partir de células de revestimento invasoras no tecido conjuntivo, o que provoca diferenciação. Podem ser multicelulares exócrinas (conexão com o epitélio de origem através de ductos tubu"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "16",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "s). Tanto as organelas mencionadas como o citoesqueleto se proliferam durante a maturação monócito à macrófago; • Após a diferenciação, os macrófagos podem se proliferar no tecido conjuntivo e sobreviver por meses, secretando substâncias pr"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "17",
+    "termos": [
+     "células-tronco"
+    ],
+    "trecho": "), sendo por isso responsáveis pela sinalização para leucócitos; • Apresentam como precursores células-tronco da medula óssea vermelha. De maneira análoga aos monócitos, esses precursores deslocam-se pela corrente sanguínea até o tecido con"
+   },
+   {
+    "arquivo": "F5",
+    "pagina": "28",
+    "termos": [
+     "cromossomo X"
+    ],
+    "trecho": "genase • Caracterizada pela diminuição da atividade dessa desidrogenase nos eritrócitos, a doença em questão encontra-se ligada ao cromossomo X e, portanto, homens são mais suscetíveis. Contudo, promove resistência à malária em mulheres het"
+   },
+   {
+    "arquivo": "F6",
+    "pagina": "3",
+    "termos": [
+     "iPS"
+    ],
+    "trecho": " Aestrutura 5 é intermédia em relação a 4 anterior e 2 posterior. (O As estruturas 1 e 2 são ipsilaterais. (O Asestruturas 3 € 4 são bilaterais. © As estruturas 1 e 2 são unilaterais. P2 Anatomia "
+   },
+   {
+    "arquivo": "F8",
+    "pagina": "1",
+    "termos": [
+     "células-tronco"
+    ],
+    "trecho": "ão é importante na homeostase energética. (O Células do tecido adiposo branco são orginadas de células tronco mesenquimais, o mesmo não ocorre com o adiposo marrom. (O Existem dois tipos de tecido adiposo: branco e marrom, o ultimo não tem "
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "6",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "drôgenese os condroblastos são originados de fibroblastos que passam a secretar matriz cartilaginosa e induzem diferenciação dessas células. a) WY O crescimento intersticial resulta na formação direta de grupos isogênicos. No crescimento in"
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "8",
+    "termos": [
+     "iPS"
+    ],
+    "trecho": "r pelo menos 1 opção. © Palmar: Dorsal x O Distal: Proximal x, @ Rostral: Plantar © Contralateral: Ipsilateral x O Superficial: profundo x Assinale a alternativa CORRETA quanto a sequência 1-2-3-4-5-6: 0) Você deve selecionar pelo menos 1 o"
+   },
+   {
+    "arquivo": "F12",
+    "pagina": "10",
+    "termos": [
+     "iPS"
+    ],
+    "trecho": "te o movimento contrário. (6) Você deve selecionar pelo menos 1 opção. (OD lisos, contralaterais, antagonistas, agonistas. O esqueléticos, opostos, motor e sinergista. (OD lisos, ipsilaterais, agonista, sinergista. A. O esqueléticos, oposto"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "10",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "rnativa CORRETA: O) Você deve selecionar pelo menos 1 opção. O Ofolículo primordial de forma a cada ciclo ovariano pela diferenciação de ovogônias. x O Grânulos corticais estão presentes no espermatozoide e são essenciais para a modificação"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "12",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "ficiais da morula associada a passagem de sódio. (O Junções comunicantes desempenham um papel muito importante na diferenciação das células que vão dar origem ao corpo do embrião. 0 A eclosão do embrião de sua zona pelúcida é uma fase vital"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "13",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "inal e bulbo-uretrais. Assinale a alternativa CORRETA: (0) Você deve selecionar pelo menos 1 opção. 1) Embora a diferenciação dos espermatozoides ocorra no testículo, é no epidídimo que o núcleo destes gametas se condensa e se forma o capuz"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "4",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "atogônias. © As células de Sertolitêm um papel essencial para a espermatogênese e espermiogénese. (O Embora a diferenciação dos espermatozoides ocorra no testículo, é no epidídimo que o núcleo destes gametas se condensa e forma o capuz acro"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "5",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "elo menos 1 opção. (O Junções comunicantes desempenham um papel muito importante na diferenciação das células que vão dar origem ao corpo do embrião. (O Aentrada de fluido para a formação do blastocisto se deve a uma ação das células superf"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "8",
+    "termos": [
+     "diferenciação"
+    ],
+    "trecho": "ogênese feminina se iniciando ainda na vida intrauterina. © Ofolículo primordial se forma a cada ciclo ovariano pela diferenciação de ovogônias. © Amulher durante sua vida fértil poderá ovular até 7 milhões de ovócitos. artéria central do b"
+   }
+  ],
+  "em": "2026-11-20 01:30"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "cap. 2 (diferenciação celular e células-tronco, pdf 42), cap. 3 (cromatina e cromatina sexual, pdf 73-74) e cap. 13 (células-tronco da medula, pdf 259)"
+ }
+}
