@@ -1,5 +1,5 @@
 {
-  "selection_hash": "ec2ea3a612836253",
+  "selection_hash": "5f9fdfeaef5a57f2",
   "notas": [
     {
       "key": "albumina",
@@ -16,6 +16,47 @@
       "alteracoes": []
     },
     {
+      "key": "rp-ureia-reabsorve",
+      "source_nid": 1474922532024,
+      "fields_hash": "6843af4f1974e6c6605e1ff4675dc8f22f138e43e0a1bd315a9deb03dc5f878d",
+      "source_hash": "52dfc6fdbf23aff356cc036501bb73cd689667d98b3215bcb8ac178caa1a9d45",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In the {{c1::<b>proximal convoluted tubule</b>}} of the nephron, 50% of the filtered <b>urea</b> is {{c2::<i>reabsorbed</i>}} by {{c3::<u>simple</u>}}<u> diffusion</u></div>",
+          "depois": "<div>In the {{c1::proximal convoluted tubule}} of the nephron, 50% of the filtered <b>urea</b> is {{c2::reabsorbed}} by {{c3::simple}}<u> diffusion</u></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"498db24dd62c57b76893c1bef0e5b446.jpg\" alt=\"File:2618 Nephron Secretion Reabsorption.jpg\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:2618_Nephron_Secretion_Reabsorption.jpg\">OpenStax College</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons</em></span>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"498db24dd62c57b76893c1bef0e5b446.jpg\" alt=\"File:2618 Nephron Secretion Reabsorption.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-fosfato-reabsorve",
+      "source_nid": 1475082523919,
+      "fields_hash": "e152599d20e2c2dad1d0dd3f05a4c9b4d9bae1be5db0e8991799cad773174826",
+      "source_hash": "0b842a5c1ec9891eb8186c706a23249912618b644c172783146e24b4d3e73091",
+      "alteracoes": []
+    },
+    {
+      "key": "rp-limiar-glicose",
+      "source_nid": 1474922417364,
+      "fields_hash": "07c4e144efc34cfb5d0788f86c72bdbf0b00f914f26db74af4b72dbc5e67a59e",
+      "source_hash": "133a21c33e5d3c13e17b2dcfe185269d7ebd6aae2f877839ab529ec32ef69510",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"85f0fb21285cd79e605a7caf90349475.png\" width=\"500\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"85f0fb21285cd79e605a7caf90349475.png\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
       "key": "creatinina-nao-reabs",
       "source_nid": 1475353380175,
       "fields_hash": "ffaf3021d285adb2aa46dd56234c2527d13e3cc2858b4bd3ca4f62baca83d53f",
@@ -25,16 +66,37 @@
     {
       "key": "tfg-100",
       "source_nid": 1474763655156,
-      "fields_hash": "b5dbdada74f8e039d22e064fe889cc5f3fc368bbee7aa39d95f62f27d6b8f70e",
+      "fields_hash": "01ced06ace8ef2d41f4bad1a751a0a558cd58160d4d649ec85c722d716321ff6",
       "source_hash": "5842f32ca6d1f786566c65d75b074a8965849cebdef03ae159c8905b50493f35",
       "alteracoes": [
         {
           "campo": "Extra",
           "antes": "Per AMBOSS, normal GFR is &gt; 90 mL/min<br>",
-          "depois": "Per AMBOSS, normal GFR is &gt; 90 mL/min",
+          "depois": "Per AMBOSS, normal GFR is &gt; 90 mL/min<br><br>Creatinine clearance runs about 120 mL/min, and the normal range is 90 to 140 in men and 80 to 125 in women.",
           "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
         }
       ]
+    },
+    {
+      "key": "rp-ff-equacao",
+      "source_nid": 1474763686814,
+      "fields_hash": "7d49d3515c44d30938bcfa5bbc07ebf1f524365c0e18fd198cbfbe20b55b4e87",
+      "source_hash": "8fb060ecf77f70f6c0332c7c4bb2c53296401b40060429ef22fb7e3ceb6dba03",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "FF is usually equal to 20% in healthy individuals<br>",
+          "depois": "FF is usually equal to 20% in healthy individuals",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-ff-valor",
+      "source_nid": 1474763689235,
+      "fields_hash": "c0c7a7e1d7c64eb76638e350e94d89490973d50c22bc41fa121055d1a6ef0e86",
+      "source_hash": "33ee3cd7b1b4d6f420bc97219f4da7db8eae0c3bd7891793c7afe974cfcdbf4d",
+      "alteracoes": []
     },
     {
       "key": "gfr-creatinina",
@@ -57,6 +119,94 @@
       ]
     },
     {
+      "key": "rp-hiperfiltracao",
+      "source_nid": 1574109637994,
+      "fields_hash": "7ebdf0f7f921ff7cb032298df407234de0560af5e01feefbc0a00d613db9a416",
+      "source_hash": "4b9a44f27715c578b0e7864a5395ca84630b890a5cc340d3879a909f2f7d7032",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Initial injury to the kidney(s) results in<b> </b>{{c1::<b>adaptive hyperfiltration</b>}} of the <b>remaining healthy glomeruli</b>, which eventually leads to <u>interstitial fibrosis</u> and <u>glomerular scarring</u> (CKD)",
+          "depois": "Initial injury to the kidney(s) results in<b> </b>{{c1::adaptive hyperfiltration}} of the <b>remaining healthy glomeruli</b>, which eventually leads to <u>interstitial fibrosis</u> and <u>glomerular scarring</u> (CKD)",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        }
+      ]
+    },
+    {
+      "key": "rp-amoniogenese",
+      "source_nid": 1475196684550,
+      "fields_hash": "8fccaac3f80324b051c5ce291d34f64b8e8df62a319ce6f43de448d99c8c23ff",
+      "source_hash": "aef16d6714df20a558eec40b49616c632513af48677af6fdc4cb2c5174e13444",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In <i>chronic</i> {{c2::<b>acidosis</b>}}, there is an adaptive {{c1::<u>increase</u>}} in <b>NH<sub>3</sub> synthesis</b> in the cells of the <i>proximal tubule</i> </div>",
+          "depois": "<div>In <i>chronic</i> {{c2::acidosis}}, there is an adaptive {{c1::increase}} in <b>NH<sub>3</sub> synthesis</b> in the cells of the <i>proximal tubule</i> </div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>e.g., diabetes: consistently increased ketoacid production</div><br><div><img src=\"3fd686dd98de98e4a46791c81fe6a414.png\" width=\"544\"><br></div><br><table class=\"one\" style=\"border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto;\" border=\"1\"><tbody><tr><td style=\"text-align: center; border-bottom: hidden; border-left: hidden; border-top: hidden; width: 18.802%;\"><strong>Acid Production</strong></td><td style=\"width: 19.6725%;\"><strong>Condition</strong></td><td style=\"width: 18.802%;\"><strong>Total H<sup>+</sup> production (mEq/day)</strong></td><td style=\"width: 18.1057%;\"><strong>Excretion of H<sup>+</sup> as NH<sub>4</sub><sup>+</sup>(mEq/day)</strong></td><td style=\"width: 24.5471%;\"><strong>Excretion of H<sup>+</sup> as titratable acid(mEq/day)</strong></td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Normal</td><td style=\"width: 18.802%;\">50</td><td style=\"width: 18.1057%;\">30</td><td style=\"width: 24.5471%;\">20</td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Chronic renal failure</td><td style=\"width: 18.802%;\">50</td><td style=\"width: 18.1057%;\">5</td><td style=\"width: 24.5471%;\">10</td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Diabetic ketoacidosis</td><td style=\"width: 18.802%;\">500</td><td style=\"width: 18.1057%;\">400</td><td style=\"width: 24.5471%;\">100</td></tr></tbody></table><br>",
+          "depois": "<div>e.g., diabetes: consistently increased ketoacid production</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"3fd686dd98de98e4a46791c81fe6a414.png\"><br></div><br><table class=\"one\" style=\"border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto;\" border=\"1\"><tbody><tr><td style=\"text-align: center; border-bottom: hidden; border-left: hidden; border-top: hidden; width: 18.802%;\"><strong>Acid Production</strong></td><td style=\"width: 19.6725%;\"><strong>Condition</strong></td><td style=\"width: 18.802%;\"><strong>Total H<sup>+</sup> production (mEq/day)</strong></td><td style=\"width: 18.1057%;\"><strong>Excretion of H<sup>+</sup> as NH<sub>4</sub><sup>+</sup>(mEq/day)</strong></td><td style=\"width: 24.5471%;\"><strong>Excretion of H<sup>+</sup> as titratable acid(mEq/day)</strong></td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Normal</td><td style=\"width: 18.802%;\">50</td><td style=\"width: 18.1057%;\">30</td><td style=\"width: 24.5471%;\">20</td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Chronic renal failure</td><td style=\"width: 18.802%;\">50</td><td style=\"width: 18.1057%;\">5</td><td style=\"width: 24.5471%;\">10</td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Diabetic ketoacidosis</td><td style=\"width: 18.802%;\">500</td><td style=\"width: 18.1057%;\">400</td><td style=\"width: 24.5471%;\">100</td></tr></tbody></table>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794914372072",
+      "source_nid": 1476241357917,
+      "fields_hash": "4cea69c8ce6b4430de6f704db791439737a9f916aa4a25764146f63a497f7634",
+      "source_hash": "5378300b53f6508f618ca71ade071c0045c1ea1105daecabae967bbd01d9e65a",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>NH<sub>3</sub></b> is excreted in the <u>urine</u> primarily in the form of {{c1::<b>urea</b>}} (from the liver) and {{c2::<b>NH<sub>4</sub><sup>+</sup></b>}} (from glutamine breakdown)</div>",
+          "depois": "<div><b>NH<sub>3</sub></b> is excreted in the <u>urine</u> primarily in the form of {{c1::urea}} (from the liver) and {{c2::NH<sub>4</sub><sup>+</sup>}} (from glutamine breakdown)</div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"2fa39418270463e08f7a166ed3085358.png\" width=\"577\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"2fa39418270463e08f7a166ed3085358.png\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794500227885",
+      "source_nid": 1482115395969,
+      "fields_hash": "3be5cc730433d715dba691d68c98fa97ad09edfb609a3244c3ee47da05fc0375",
+      "source_hash": "8ce340137c2f5e74c369c35c363175c5d98c1aab4cd20d9ba0adfa758597f9c6",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>One function of <b>bile</b> is <u>excretion</u> of {{c1::<b>cholesterol</b>}} and bilirubin</div>",
+          "depois": "<div>One function of <b>bile</b> is <u>excretion</u> of {{c1::cholesterol}} and bilirubin</div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Body's primary means of eliminating cholesterol",
+          "depois": "Body's primary means of eliminating cholesterol<br><br>- Bile is the main route to remove cholesterol from the body",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794534364534",
+      "source_nid": 1468101797682,
+      "fields_hash": "fe90060ffcca76ae7a657aebdcab75dce96db83c3e2700cefee98ce1ed44cad6",
+      "source_hash": "807d49710fc826701184d89297212c2add22c74a0a923d5c68d6ffb3d8fe7e6f",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Liver hepatocytes and steroid hormone-producing cells of the adrenal cortex and gonads are rich in SER<br><br><img src=\"1f160393e881f8b10d0e843aa5e06960.webp\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/details/books/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "Liver hepatocytes and steroid hormone-producing cells of the adrenal cortex and gonads are rich in SER<br><br><img src=\"1f160393e881f8b10d0e843aa5e06960.webp\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
       "key": "sh-1794508481662",
       "source_nid": 1474763194481,
       "fields_hash": "8866d7a0c237a9a50119e6a882f14db2bdd18ed5d4d91538281622dfe00bee79",
@@ -75,6 +225,33 @@
           "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
         }
       ]
+    },
+    {
+      "key": "sh-1794508474859",
+      "source_nid": 1490061652098,
+      "fields_hash": "6415cafebc335f8a1d6f2784d967c546aae219f997b636d91f61477f49b180d7",
+      "source_hash": "b75f176e7c2cbc6e32022154209090971b3066f2559e95691e8ce00fe3e60701",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "What <u>pharmacokinetic term</u> describes the theoretical <b>volume occupied by <i>total</i> amount of drug in the body</b> relative to its <b>plasma concentration</b>? <br><br><div>{{c1::Volume of distribution (V<sub>d</sub>)}}</div>",
+          "depois": "What <u>pharmacokinetic term</u> describes the theoretical volume occupied by the <b>total amount of drug</b> relative to its plasma concentration?<br><br>{{c1::Volume of distribution}}",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "<img src=\"u19fc02-l38.png\" style=\"width:100%;max-width:850px;height:auto\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508480659",
+      "source_nid": 1490066195477,
+      "fields_hash": "bde4cbb05a6c6a3530ac7ff85d39de233002ded3e07b28d9eb91fbbd785b7741",
+      "source_hash": "6ce3127afbeb131c93914f99cc77f9825d62c4af500ba32440405530868cd89e",
+      "alteracoes": []
     },
     {
       "key": "sh-1794508480409",
@@ -103,6 +280,13 @@
           "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
         }
       ]
+    },
+    {
+      "key": "sh-1794508483034",
+      "source_nid": 1474763216543,
+      "fields_hash": "81cc10400a64d69c22e82128b1a93617a231eb17cb457427322c18e513c7b0dc",
+      "source_hash": "b15af6015b6f08aaf12b3ce0838729b110425f95cdfc28253e9e5a6a5e5bda6f",
+      "alteracoes": []
     },
     {
       "key": "sh-1794508483284",
@@ -168,6 +352,26 @@
           "campo": "Extra",
           "antes": "Can overestimate GFR by as much as <u>10-20</u>%<br>",
           "depois": "Can overestimate GFR by as much as <u>10-20</u>%",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794532254613",
+      "source_nid": 1475203892902,
+      "fields_hash": "4a145713f31322d3689d1cb8e1ca6f8f334e76a949bde5a697d49a2e35a17bf7",
+      "source_hash": "19b3805ecd7986f1f4a9634ab9c19064454135a7b655ba860101341dd1210092",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><u>Decreased</u> arterial pH (metabolic acidosis) causes <i>compensatory</i> {{c1::<b>hyper</b>}}<b>ventilation</b> with consequent {{c1::<u>decreased</u>}} <b>P<sub>CO2</sub></b></div></div>",
+          "depois": "<div><u>Low</u> arterial pH (metabolic acidosis) causes <i>compensatory</i> {{c1::hyper}}<b>ventilation</b> with consequent {{c1::decreased}} <b>P<sub>CO2</sub></b></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"0e7e633ce068dc739fda90e4ffddcd3f.webp\" width=\"950px\">",
+          "depois": "<img src=\"0e7e633ce068dc739fda90e4ffddcd3f.webp\" width=\"950px\"><br><br>Less CO2 pulls CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3- to the left, so less H+ forms and pH rises toward normal.",
           "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
         }
       ]

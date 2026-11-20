@@ -37,17 +37,17 @@
  "cards": [
   {
    "key": "orgao-retido",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Título dá a lógica (soluto retido aponta o órgão depurador que falhou) e as três lacunas são únicas; bom filho do Modelo 1792787231967. Ajustes: CO2 sem nome por extenso (lint) e o verso repete creatinina, que já está na frente, em vez de dizer algo novo.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "contexto-sigla",
     "verso"
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Retained solute</b> points to the clearing organ that failed:<br><br>Urea and creatinine: {{c1::kidneys}}<br>Ammonia and heme breakdown products: {{c1::liver}}<br>Carbon dioxide: {{c1::lungs}}</div>",
    "verso": "Glucose is cleared by muscle, liver and fat cells, which need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "inclinacao",
@@ -80,16 +80,16 @@
   },
   {
    "key": "volume-distribuicao",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Frente boa (27 palavras, causa visível, lacuna de 3 palavras no nome). Só o verso falha: 'clearance must match the size of what is being cleaned' flutua sem o exemplo da aula (casa x galpão, vila x metrópole, L25) e não liga ao que a frente disse. Reescrever o verso com a relação e o exemplo.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "verso"
    ],
    "frente": "A solute's <b>plasma concentration</b> falls faster the higher its clearance and <u>slower</u> the larger its {{c1::volume of distribution}}, because the same removal is spread over more fluid",
    "verso": "The same cleaning effort takes longer in a warehouse than in a house<br>So a larger structure needs a proportionally larger clearance<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "clearances-tipicos",
@@ -127,11 +127,11 @@
    "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "",
-   "problema": "Faz certo: dá o porquê (a urina coletada entrega a massa removida), lacuna única de uma palavra, 24 palavras, verso diz por que os outros órgãos não se medem. 'urine' é fácil mas é a causa nomeada; não reprovar.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": ""
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "exemplo-livro",
@@ -168,17 +168,17 @@
   },
   {
    "key": "renais-tipicos",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Bom organizador (o comportamento tubular está no critério de cada linha, lacuna no soluto, classificação da lâmina 39). Lint: 32 palavras (>28). PAH tem nome por extenso no verso, aceito. Encurtar sem perder o critério e pôr um sublinhado por linha no atributo que discrimina.",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "tamanho",
     "negrito"
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> reveals tubular handling:<br><br>Filtered and <u>secreted</u>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <u>reabsorbed</u>, so zero: {{c1::glucose}}<br><u>Too big to filter</u>, so zero: {{c1::albumin}}</div>",
    "verso": "PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "nao-regulado",
@@ -225,10 +225,10 @@
   },
   {
    "key": "adaptacoes",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Organizador com 38 palavras (>28): três linhas longas com a adaptação já dita antes da lacuna ('stronger respiratory muscles', 'made by the remaining kidney'). Título 'how the body adapts' não nomeia o eixo nem o porquê (restaurar o clearance perdido, L49) e fica descritivo. CO2 e NH3 sem nome por extenso. 'tachypnea' compete com 'hyperventilating' do adaptacao-cruzada (mesmo órgão, duas respostas próximas). K+ só no verso (ver falta L53/L55).",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "tamanho",
     "contexto-sigla",
@@ -237,21 +237,21 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Slow loss of clearance</b>: the remaining tissue compensates<br><br>Lungs, retained carbon dioxide: {{c1::tachypnea}}<br>Kidney, retained H⁺: more {{c1::bicarbonate}} generated<br>Liver, retained ammonia: {{c1::hypertrophy}}</div>",
    "verso": "The remaining tissue raises its own intrinsic capacity to clear, which limits the rise of the retained solute<br>Retained ammonia causes hepatic encephalopathy<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "diabetes-clearance",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "A lacuna 'insulin' sai pelo contexto: 'Diabetes ... glucose entry depends on ___'. O que a lâmina 51 ensina (diabetes lido como clearance metabólico de glicose que falha; tipo 1 sem adaptação possível, tipo 2 resistência) não é cobrado. Cobrar a distinção entre os tipos, que é o que se decora, com o enquadramento de clearance na frente. A adaptação (mais insulina até exaustão) vai em card próprio (falta L51).",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "resposta-visivel",
     "lacuna-ruim"
    ],
    "frente": "<b>Diabetes</b> is a failure of glucose clearance by cells: type 1 lacks insulin and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
    "verso": "Glucose enters muscle and fat only with insulin, so it stays in the plasma<br>It is the same pattern as retained urea or ammonia: a depurator fails and its solute accumulates<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "adaptacao-cruzada",
@@ -291,10 +291,10 @@
   },
   {
    "key": "perda-abrupta",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "'abrupt' sai por oposição a 'chronic' na mesma frase e aceita sinônimos (acute, sudden), com 'acute kidney injury' escrito logo depois (termo repetido): duas respostas e adjetivo inferível. Frente com 28 palavras. O que se decora na aula é a capacidade intrínseca do tecido remanescente, que leva tempo para subir (L49 a L53, L56).",
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
    "padroes": [
     "resposta-visivel",
     "duas-respostas",
@@ -302,7 +302,7 @@
    ],
    "frente": "<b>Adaptation</b> raises the {{c1::intrinsic capacity}} of the remaining tissue, which takes time, so it cannot develop when clearance is lost <u>abruptly</u>, as in acute kidney injury",
    "verso": "Fulminant hepatitis and acute respiratory failure are the liver and lung examples<br>With a slow loss, as in chronic disease, the remaining tissue has time to adapt<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "secrecao",
@@ -354,8 +354,8 @@
    "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "",
-   "problema": "texto proposto pelo revisor na completude; entra sem mudança",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (passadas 1 e 2 do revisor-mestre); decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   }
  ],
  "risco_leech": [
@@ -392,5 +392,5 @@
   "media_palavras": 34,
   "cards_com_figura": 3
  },
- "plan_hash_final": "ec2ea3a612836253"
+ "plan_hash_final": "5f9fdfeaef5a57f2"
 }

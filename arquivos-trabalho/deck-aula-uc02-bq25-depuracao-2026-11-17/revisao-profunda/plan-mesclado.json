@@ -1,0 +1,2994 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "conceito de clearance, P = produção/clearance, clearance renal e defeitos de depuração",
+  "centrais": [
+   [
+    "núcleo da aula: clearance e defeitos",
+    "orgao-retido",
+    "definicao",
+    "estacionario",
+    "gfr-creatinina",
+    "rim-direto",
+    "renais-tipicos",
+    "albumina",
+    "nao-regulado",
+    "glicose-reabsorvida",
+    "rp-ureia-reabsorve",
+    "rp-fosfato-reabsorve",
+    "rp-ff-equacao",
+    "rp-ff-valor",
+    "rp-amoniogenese"
+   ]
+  ],
+  "exemplos": [
+   "DPOC",
+   "cirrose",
+   "diabetes",
+   "doença renal crônica"
+  ],
+  "outras_aulas": [
+   "farmacocinética (UC19)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-bq03-20261117a",
+ "short": "u2bq03",
+ "lesson_id": "2026-uc02-bioquimica-03-funcoes-depuracao",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P3::Bioquímica::19 Funções de depuração",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 17/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "orgao-retido",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "órgão que depura cada substância",
+   "evid": "Slide 13",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 3, 11, 13 e 14",
+   "duplicacao_ok": "",
+   "itens": [
+    "L13",
+    "L14",
+    "L3",
+    "L11",
+    "L2"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 1,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-orgao-retido",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Retained solute points to the clearing organ that failed:<br><br><b>Urea</b> and creatinine: {{c1::kidneys}}<br><b>Ammonia</b> and heme breakdown products: {{c1::liver}}<br><b>Carbon dioxide</b>: {{c1::lungs}}</div>",
+    "Extra": "Glucose is cleared by muscle, fat and liver cells, but only muscle and fat need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br><img src=\"u2bq25-s15.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "fa46975522f4f8c7",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "inclinacao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "clearance como inclinação",
+   "evid": "Slide 22",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 21 e 22",
+   "duplicacao_ok": "",
+   "itens": [
+    "L22",
+    "L21"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 5,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-inclinacao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-05",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "On a plot of <b>mass removed</b> against plasma concentration, clearance is the {{c1::slope}} of the line, so a <u>more efficient organ</u> removes more at the same concentration",
+    "Extra": "The slope does not change with concentration, which is why it measures the organ itself<br><br><img src=\"u2bq03-s22.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b00586c6e0e96c51",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "definicao",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "clearance = MR/P, volume por tempo",
+   "evid": "Slide 23",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 15, 16, 17, 20, 23 e 24; Berne & Levy cap. 32",
+   "duplicacao_ok": "",
+   "itens": [
+    "L15",
+    "L16",
+    "L17",
+    "L20",
+    "L23",
+    "L24",
+    "M1",
+    "L30"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 6,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-definicao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-06",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "Because the <b>mass</b> an organ removes rises with plasma concentration, organs are compared by the mass removed <u>per unit of concentration</u>, called {{c1::clearance}}",
+    "Extra": "mg/min divided by mg/mL leaves mL/min, the plasma volume cleaned each minute, an idealized volume rather than real plasma<br>Like the Pinheiros river: what counts is how much water ends up clean, not how much dirt was removed<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "04a5bf3736b294c4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "volume-distribuicao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "queda depende de CLR e volume",
+   "evid": "Slide 29",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 25 e 29",
+   "duplicacao_ok": "",
+   "itens": [
+    "L29",
+    "L25"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 8,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-volume-distribuicao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-08",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "A solute's <b>plasma concentration</b> falls faster the higher its clearance and slower the <u>larger the structure</u> it has to clean, its {{c1::volume of distribution}}",
+    "Extra": "<b>Em português</b><br>volume of distribution = volume de distribuição<br><br>The same cleaning takes longer in a warehouse than in a house, so a larger structure needs a proportionally larger clearance",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "fa0efd87a4904dba",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "clearances-tipicos",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "valores de clearance por órgão",
+   "evid": "Slide 31",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 31",
+   "duplicacao_ok": "",
+   "itens": [
+    "L31"
+   ],
+   "organizador": false,
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 14,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-clearances-tipicos",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-14",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "Of the roughly 3,000 mL of plasma that flow each minute, the <b>liver</b> completely clears <b>ammonia</b> from about {{c1::700}} mL",
+    "Extra": "About 23% of plasma flow (lungs clear carbon dioxide at about 500, kidneys creatinine at 120)<br>Clearance belongs to an organ and a solute together: glucose is 350 mL/min for cells but 0 for the kidneys<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "bf5c5b0f3c24d4ce",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "estacionario",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "P = produção/clearance",
+   "evid": "Slide 33",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 32, 33, 44 e 45",
+   "duplicacao_ok": "",
+   "itens": [
+    "L32",
+    "L33",
+    "L44",
+    "L45"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 17,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-estacionario",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-17",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "In a <b>steady state</b> the mass removed equals the mass produced, so when an organ's clearance <u>halves</u>, plasma concentration {{c1::doubles}}",
+    "Extra": "The curve is a hyperbola, so late losses of clearance raise the concentration steeply<br><br><img src=\"u2bq03-s33.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b26885a597f8b8a0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rim-direto",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "rim: clearance medido direto",
+   "evid": "Slide 37",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 34, 36, 37 e 38",
+   "duplicacao_ok": "",
+   "itens": [
+    "L37",
+    "L34",
+    "L36",
+    "L38"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 19,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-rim-direto",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-19",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "Only <b>kidney</b> clearance is measured directly, from collected urine. Liver and cell clearances come from the <u>falling plasma concentration</u>: {{c1::pharmacokinetics::discipline}}",
+    "Extra": "<b>Em português</b><br>pharmacokinetics = farmacocinética<br><br>Bile and cell uptake are not collected, so clearance is the IV dose divided by the area under the plasma concentration curve",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f43e8106de4df404",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "exemplo-livro",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "exemplo de cálculo",
+   "evid": "Slide 38",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: Berne & Levy cap. 32",
+   "duplicacao_ok": "",
+   "itens": [
+    "M3"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 21,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-exemplo-livro",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-21",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "If urine holds 50 mg/mL of a substance at 2 mL/min and plasma holds 1 mg/mL, its <b>renal clearance</b> is {{c1::100}} mL/min",
+    "Extra": "100 mg are excreted per minute, the amount held in 100 mL of plasma.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9da246f08cea035a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "renais-tipicos",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "clearance renal por soluto",
+   "evid": "Slide 39",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 39; Berne & Levy cap. 32",
+   "duplicacao_ok": "",
+   "itens": [
+    "L39",
+    "M2"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 23,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-renais-tipicos",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-23",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Renal clearance reveals tubular handling:<br><br>Filtered and <b>secreted</b>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <b>reabsorbed</b>, so zero: {{c1::glucose}}<br><b>Too big</b> to filter, so zero: {{c1::albumin}}</div>",
+    "Extra": "<b>Em português</b><br>PAH = para-aminohipurato<br><br>PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "65656a004fa9f862",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "albumina",
+   "kind": "text",
+   "src": 1474763212830,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "clearance da albumina é zero",
+   "evid": "Slide 39",
+   "motivo": "V-hy: lâmina 39",
+   "itens": [
+    "L39"
+   ],
+   "order": 24,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::08_Nephrotic_Syndromes::01_Glomerular_Disease_Overview",
+    "#AK_Step1_v12::#Costanzo::Renal::03_Renal_Clearance-Renal_Blood_Flow",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::03_Renal_clearance::*Basics",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::09_Calculation_of_reabsorption_and_secretion_rate::*Renal_Clearance",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::02_Glomerular_Filtration",
+    "#AK_Step1_v12::#OME::PreClinical::Renal",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-24",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474763212830"
+   ],
+   "fields": {
+    "Text": "<div>The <b>renal clearance</b> of <u>albumin</u> is normally {{c1::zero}} because albumin is <i>not</i> filtered across glomerular capillaries</div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e460119b3e58851e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "289e1e7e25d61063",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "secrecao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "clearance acima da TFG = secreção",
+   "evid": "Slide 39",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 39 (AnKing 1474763228918 reescrito em frase pelo revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L39"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 25,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-secrecao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-25",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "If the kidney clears a substance faster than it filters plasma (<b>glomerular filtration rate</b>), the tubules must be adding it: net {{c1::secretion}}",
+    "Extra": "Clearance above the filtration rate means the urine received more than was filtered<br>PAH is the classic case, because it is also secreted<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "44ca95ff710113b7",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "glicose-reabsorvida",
+   "kind": "text",
+   "src": 1474922413517,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "glicose normal totalmente reabsorvida",
+   "evid": "Slide 39",
+   "motivo": "V-hy: lâminas 31 e 39 (falta do revisor)",
+   "itens": [
+    "L39",
+    "L31"
+   ],
+   "order": 27,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::07_Proximal_Tubule",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::04_Glucose_Clearance",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::03_Nephron_Transporters::01_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#Costanzo::Renal::05_Reabsorption_and_Secretion",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::03_Renal_clearance::*Clearance_of_Various_Solutes",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::03_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::07_Filtration,_Reabsorption,_and_Secretion:_Overview",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::02_Diabetes",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::02_Diabetes",
+    "#AK_Step1_v12::#Physeo::03_Physiology::04_Nephrology::03_The_Nephron_-_Part_1",
+    "#AK_Step1_v12::#UWorld::COMLEX::25119",
+    "#AK_Step1_v12::#UWorld::Step::2010",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-27",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474922413517"
+   ],
+   "fields": {
+    "Text": "<div><b>Glucose</b> at a normal plasma level (60 - 120 mg/dL) is <i>completely</i> {{c1::reabsorbed}} in the <b>PCT</b></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c7cb29eaaedea5b7",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "38b06b13c9da3ac7",
+   "credito_removido": [],
+   "hy": "1"
+  },
+  {
+   "key": "rp-ureia-reabsorve",
+   "kind": "text",
+   "src": 1474922532024,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "50% da ureia filtrada reabsorvida",
+   "evid": "Slide 39",
+   "motivo": "V-hy: lâmina 39 (revisão profunda 20/11)",
+   "itens": [
+    "L39"
+   ],
+   "order": 28,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Costanzo::Renal::05_Reabsorption_and_Secretion",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::11_Nephron_transport_physiology::*Solute_Clearance::Urea_Clearance",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::03_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::06_The_Collecting_Duct",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::07_Filtration,_Reabsorption,_and_Secretion:_Overview",
+    "#AK_Step1_v12::#OME::Clinical::Internal_Medicine::Nephrology",
+    "#AK_Step1_v12::#Physeo::03_Physiology::04_Nephrology::04_The_Nephron_-_Part_2",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-28",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474922532024"
+   ],
+   "fields": {
+    "Text": "<div>In the {{c1::proximal convoluted tubule}} of the nephron, 50% of the filtered <b>urea</b> is {{c2::reabsorbed}} by {{c3::simple}}<u> diffusion</u></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"498db24dd62c57b76893c1bef0e5b446.jpg\" alt=\"File:2618 Nephron Secretion Reabsorption.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6843af4f1974e6c6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "52dfc6fdbf23aff3",
+   "credito_removido": [
+    "Photo credit: OpenStax College, CC BY 3.0, via Wikimedia Commons"
+   ],
+   "hy": "2"
+  },
+  {
+   "key": "rp-fosfato-reabsorve",
+   "kind": "text",
+   "src": 1475082523919,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "85% do fosfato reabsorvido no proximal",
+   "evid": "Slide 39",
+   "motivo": "V-hy: lâmina 39 (revisão profunda 20/11)",
+   "itens": [
+    "L39"
+   ],
+   "order": 29,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::03_Nephron_Transporters::01_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#Costanzo::Renal::09_P_K_Mg_Balance",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::11_Nephron_transport_physiology::*Solute_Clearance::Phosphate_Clearance",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::03_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::07_Filtration,_Reabsorption,_and_Secretion:_Overview",
+    "#AK_Step1_v12::#OME::PreClinical::Renal",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-29",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1475082523919"
+   ],
+   "fields": {
+    "Text": "85% of the <u>filtered</u> <b>phosphate</b> is reabsorbed in the {{c1::proximal tubule}}",
+    "Extra": "<div>70% is reabsorbed in the PCT</div><div>15% in the proximal straight tubule</div><div>15% is excreted</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e152599d20e2c2da",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "0b842a5c1ec9891e",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "rp-limiar-glicose",
+   "kind": "text",
+   "src": 1474922417364,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "limiar renal da glicose",
+   "evid": "Slide 39",
+   "motivo": "R-detalhe: lâminas 31 e 39 (revisão profunda 20/11)",
+   "itens": [
+    "L39",
+    "L31"
+   ],
+   "order": 30,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::AnKing_Image::Andy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::07_Proximal_Tubule",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::04_Glucose_Clearance",
+    "#AK_Step1_v12::#Costanzo::Renal::05_Reabsorption_and_Secretion",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::03_Renal_clearance::*Clearance_of_Various_Solutes",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::07_Filtration,_Reabsorption,_and_Secretion:_Overview",
+    "#AK_Step1_v12::#OME::PreClinical::Renal",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-30",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474922417364"
+   ],
+   "fields": {
+    "Text": "<div>The <i>plasma concentration</i> at which <u>glucose</u> is <b>first excreted</b> in the urine is called {{c1::threshold}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"85f0fb21285cd79e605a7caf90349475.png\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "07c4e144efc34cfb",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "133a21c33e5d3c13",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "creatinina-nao-reabs",
+   "kind": "text",
+   "src": 1475353380175,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "creatinina não é reabsorvida",
+   "evid": "Slide 40",
+   "motivo": "A-aula: lâmina 40",
+   "itens": [
+    "L40"
+   ],
+   "order": 34,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Pathology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::05_Clearance::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::11_ATP_Export_and_Phosphocreatine",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::12_Kidney_Injury::02_Prerenal_AKI",
+    "#AK_Step1_v12::#FirstAid::14_Renal::04_Pathology::11_Acute_kidney_injury::*Prerenal",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::03_Pathology::10_Acute_Kidney_Injury_(AKI)_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::Clinical::Internal_Medicine::Nephrology::Acute_Kidney_Injury",
+    "#AK_Step1_v12::#Pathoma::12_Renal::02_Acute_Renal_Failure",
+    "#AK_Step1_v12::#Physeo::11_Pathology::08_Renal_Pathology::01_Acute_Kidney_Injury",
+    "#AK_Step1_v12::#SketchyPath::04_Renal::01_Acute_Kidney_Injury::01_Renal_Function_Tests_&_Acute_Kidney_Injury_(AKI)",
+    "#AK_Step1_v12::#UWorld::COMLEX::25119",
+    "#AK_Step1_v12::#UWorld::Step::2010",
+    "#AK_Step1_v12::^Systems::Renal::Pathology",
+    "#AK_Step2_v12::#B&B::15_Renal_and_Genitourinary::01_Renal_Failure::01_Acute_Renal_Failure",
+    "#AK_Step2_v12::#SketchyIM::04_Nephrology_&_Urology::05_Retired_Lessons::01_AKI_SOAP_[OLD_VERSION]",
+    "#PANCE::RENAL::Nephrotic_Nephritic",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-34",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1475353380175"
+   ],
+   "fields": {
+    "Text": "<div>Is <b>creatinine</b> normally <i>reabsorbed</i> by the kidney?</div><br><div>{{c1::No}}</div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ffaf3021d285adb2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "a397d0a9692c1a5c",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "tfg-100",
+   "kind": "text",
+   "src": 1474763655156,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "TFG normal ~100 mL/min",
+   "evid": "Slide 40",
+   "motivo": "R-detalhe: lâminas 39 e 40",
+   "itens": [
+    "L40"
+   ],
+   "extra_add": "Creatinine clearance runs about 120 mL/min, and the normal range is 90 to 140 in men and 80 to 125 in women.",
+   "order": 35,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::04_Glomerular_Filtration",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::06_Secretion_and_Absorption",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::03_Clearance_Renal_Plasma_and_Blood_Flow",
+    "#AK_Step1_v12::#Costanzo::Renal::04_Glomerular_Filtration",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::04_Glomerular_filtration_rate",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::07_Filtration,_Reabsorption,_and_Secretion:_Overview",
+    "#AK_Step1_v12::#OME::Clinical::Internal_Medicine::Nephrology::Acute_Kidney_Injury",
+    "#AK_Step1_v12::#SketchyPath::04_Renal::01_Acute_Kidney_Injury::01_Renal_Function_Tests_&_Acute_Kidney_Injury_(AKI)",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-35",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474763655156"
+   ],
+   "fields": {
+    "Text": "<div>What is the approximate <u>normal</u> <b>GFR</b> (mL/min)? </div><br><div>{{c1::100 mL/min}}</div>",
+    "Extra": "Per AMBOSS, normal GFR is &gt; 90 mL/min<br><br>Creatinine clearance runs about 120 mL/min, and the normal range is 90 to 140 in men and 80 to 125 in women.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "01ced06ace8ef2d4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "5842f32ca6d1f786",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "rp-ff-equacao",
+   "kind": "text",
+   "src": 1474763686814,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "fração de filtração = TFG/FPR",
+   "evid": "Slide 40",
+   "motivo": "V-hy: Berne p. 587 (revisão profunda 20/11)",
+   "itens": [
+    "L40"
+   ],
+   "order": 36,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Card_Features::^Formula",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS",
+    "#AK_Step1_v12::#AMBOSS::9daNHj",
+    "#AK_Step1_v12::#AMBOSS::A0aRiQ",
+    "#AK_Step1_v12::#AMBOSS::Eda87j",
+    "#AK_Step1_v12::#AMBOSS::Ueabyj",
+    "#AK_Step1_v12::#AMBOSS::aeaQxj",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::04_Glomerular_Filtration",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::02_Filtration_Physiology_Overview",
+    "#AK_Step1_v12::#Costanzo::Renal::04_Glomerular_Filtration",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::07_Filtration::*Filtration_Fraction",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Renal::Renal_1:_Kidney::Glomerular_Filtration",
+    "#AK_Step1_v12::#Physeo::03_Physiology::04_Nephrology::02_Equations",
+    "#AK_Step1_v12::#UWorld::COMLEX::24128",
+    "#AK_Step1_v12::#UWorld::COMLEX::24666",
+    "#AK_Step1_v12::#UWorld::COMLEX::24729",
+    "#AK_Step1_v12::#UWorld::COMLEX::25091",
+    "#AK_Step1_v12::#UWorld::Step::1017",
+    "#AK_Step1_v12::#UWorld::Step::1555",
+    "#AK_Step1_v12::#UWorld::Step::1618",
+    "#AK_Step1_v12::#UWorld::Step::1982",
+    "#AK_Step1_v12::#UWorld::Step::6740",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-36",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474763686814"
+   ],
+   "fields": {
+    "Text": "<div>The <b>filtration fraction</b> (FF) may be calculated using what <u>equation</u>?</div><br><div><b>FF</b> = {{c1::GFR / RPF}}</div>",
+    "Extra": "FF is usually equal to 20% in healthy individuals",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7d49d3515c44d309",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "8fb060ecf77f70f6",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "rp-ff-valor",
+   "kind": "text",
+   "src": 1474763689235,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "fração de filtração ≈ 0,20",
+   "evid": "Slide 40",
+   "motivo": "V-hy: Berne p. 587 (revisão profunda 20/11)",
+   "itens": [
+    "L40"
+   ],
+   "order": 37,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::04_Glomerular_Filtration::Extra",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::02_Filtration_Physiology_Overview",
+    "#AK_Step1_v12::#Costanzo::Renal::04_Glomerular_Filtration",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::07_Filtration::*Filtration_Fraction",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Renal::Renal_1:_Kidney::Glomerular_Filtration",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-37",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1474763689235"
+   ],
+   "fields": {
+    "Text": "<div>The value for the <b>filtration fraction </b>is normally about {{c1::0.20 (20%)}}</div>",
+    "Extra": "i.e., 20% of the renal plasma flow is filtered",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c0c7a7e1d7c64eb7",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "33ee3cd7b1b4d6f4",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "gfr-creatinina",
+   "kind": "text",
+   "src": 1525565689288,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "TFG pela metade dobra a creatinina",
+   "evid": "Slide 45",
+   "motivo": "V-hy: lâminas 33 e 45",
+   "itens": [
+    "L45",
+    "L33"
+   ],
+   "duplicacao_ok": "ganho: AnKing do caso renal (TFG pela metade dobra a creatinina); estacionario dá o princípio geral para qualquer órgão",
+   "order": 40,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::AnKing_Image::!Subjects::Nephrology_&_Urology::GFR_Curve",
+    "#AK_Other::AnKing_Image::AhmedA::GFR_Curve",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGadd",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Step1_v12::#AMBOSS::Ljawak",
+    "#AK_Step1_v12::#AMBOSS::w0ahRQ",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::05_Clearance",
+    "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::06_Secretion_and_Absorption::Extra",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::03_Clearance_Renal_Plasma_and_Blood_Flow",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::04_Glomerular_filtration_rate",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::06_Drugs_for_Heart_Failure",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#UWorld::COMLEX::25463",
+    "#AK_Step1_v12::#UWorld::Step::8881",
+    "#AK_Step1_v12::^Systems::Renal::BGadds",
+    "#AK_Step2_v12::#B&B::15_Renal_and_Genitourinary::01_Renal_Failure::01_Acute_Renal_Failure::Extra",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-40",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1525565689288"
+   ],
+   "fields": {
+    "Text": "Generally, when GFR is <b><i>halved</i></b>, serum creatinine {{c1::doubles}}",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"50123ede978badffdb59494b30d5f2f1.png\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "3bfdafd435df8811",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "6351382e2572f0a4",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "nao-regulado",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "regulado × não regulado",
+   "evid": "Slide 46",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 46, 47 e 48",
+   "duplicacao_ok": "",
+   "itens": [
+    "L46",
+    "L48"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 42,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-nao-regulado",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-42",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, the response depends on whether a sensor exists:<br><br>Urea, creatinine, uric acid, no sensor: {{c1::simply rise}}<br>Na+, K+, H+, sensed: {{c1::adaptation}}</div>",
+    "Extra": "Nothing senses urea or creatinine, so only the clearance sets their level<br>Calcium and glucose are also regulated, so a fall in their clearance triggers adaptation instead of a plain rise<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "cb0c331ada91eaa6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-hiperfiltracao",
+   "kind": "text",
+   "src": 1574109637994,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "perda de néfrons: hiperfiltração adaptativa",
+   "evid": "Slide 49",
+   "motivo": "R-detalhe: Berne p. 587; lâmina 49 (revisão profunda 20/11)",
+   "itens": [
+    "L49"
+   ],
+   "order": 43,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Pathology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::SketchyPathAdds",
+    "#AK_Other::^EXPN::JBadd",
+    "#AK_Step1_v12::#Bootcamp::Nephrology::12_Kidney_Injury::10_Chronic_Kidney_Disease",
+    "#AK_Step1_v12::#FirstAid::14_Renal::04_Pathology::15_Consequences_of_renal_failure::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::03_Pathology::11_Chronic_Kidney_Disease",
+    "#AK_Step1_v12::#OME::PreClinical::Renal",
+    "#AK_Step1_v12::#Pathoma::12_Renal::07_Chronic_Renal_Failure",
+    "#AK_Step1_v12::#Physeo::11_Pathology::08_Renal_Pathology::02_Chronic_Renal_Failure",
+    "#AK_Step1_v12::#SketchyPath::04_Renal::03_Congenital_&_Chronic_Kidney_Disease::02_Chronic_Kidney_Disease_(CKD)",
+    "#AK_Step1_v12::#UWorld::#UWSA1",
+    "#AK_Step1_v12::#UWorld::Step::6555",
+    "#AK_Step1_v12::^Systems::Renal::JBadds",
+    "#AK_Step1_v12::^Systems::Renal::Pathology",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-43",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1574109637994"
+   ],
+   "fields": {
+    "Text": "Initial injury to the kidney(s) results in<b> </b>{{c1::adaptive hyperfiltration}} of the <b>remaining healthy glomeruli</b>, which eventually leads to <u>interstitial fibrosis</u> and <u>glomerular scarring</u> (CKD)",
+    "Extra": "<div>- Adaptive hyperfiltration → scarring &amp; fibrosis</div><br><div>- <b>Heminephrectomy </b>leads to compensatory hypertrophy, with GFR rising from ~50% post-op to ~80% within weeks due to adaptive hyperfiltration</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7ebdf0f7f921ff7c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "4b9a44f27715c578",
+   "credito_removido": [],
+   "hy": "4"
+  },
+  {
+   "key": "adaptacoes",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "adaptações por órgão",
+   "evid": "Slide 50",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 49, 50, 52 e 53",
+   "duplicacao_ok": "",
+   "itens": [
+    "L49",
+    "L50",
+    "L52",
+    "L53"
+   ],
+   "organizador": false,
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 44,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-adaptacoes",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-44",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "In chronic lung disease, retained <b>CO2</b> drives faster breathing, and the accessory breathing muscles adapt to the extra <u>workload</u> by {{c1::hypertrophy}}",
+    "Extra": "<b>Em português</b><br>hypertrophy = hipertrofia<br><br>Skeletal muscle fibers cannot divide, so extra work makes each fiber larger<br>The cirrhotic liver also compensates through its remaining parenchyma",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a31ae8364e3a0052",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "diabetes-clearance",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "diabetes como clearance metabólico",
+   "evid": "Slide 51",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 51",
+   "duplicacao_ok": "",
+   "itens": [
+    "L51"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 45,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-diabetes-clearance",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-45",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "Diabetes is a failure of glucose clearance by cells: type 1 <b>lacks insulin</b> and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
+    "Extra": "Glucose enters muscle and fat only with insulin, so it stays in the plasma<br>It is the same pattern as retained urea or ammonia: a depurator fails and its solute accumulates<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "249fb9d54dd822e4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "diabetes-t2",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "adaptação no diabetes tipo 2",
+   "evid": "Slide 51",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 51 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L51"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 46,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-diabetes-t2",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-46",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "In <b>type 2 diabetes</b>, the cells' poor glucose clearance is partly compensated by the pancreas secreting {{c1::more insulin}}, until it is exhausted",
+    "Extra": "Insulin resistance keeps glucose in the plasma, so the beta cells work harder<br>Type 1 has no such adaptation because there is no insulin to raise<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "bcb11acf00bc69d8",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-amoniogenese",
+   "kind": "text",
+   "src": 1475196684550,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "acidose crônica: mais NH3 no túbulo proximal",
+   "evid": "Slide 52",
+   "motivo": "V-hy: lâmina 52 (revisão profunda 20/11)",
+   "itens": [
+    "L52"
+   ],
+   "order": 48,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Renal::Renal_Physiology_+_Embryo,_Anatomy",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::21_Renal::02_Acid-Base::01_Acid_Excretion",
+    "#AK_Step1_v12::#Costanzo::Renal::Ch.7_Acid_Base",
+    "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::21_Acid-base_physiology::*Acid_Excretion::Ammonia_Metabolism",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::03_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::07_Filtration,_Reabsorption,_and_Secretion:_Overview",
+    "#AK_Step1_v12::#OME::PreClinical::Renal",
+    "#AK_Step1_v12::#UWorld::COMLEX::25781",
+    "#AK_Step1_v12::#UWorld::Step::11939",
+    "#AK_Step1_v12::^Systems::Renal::Physiology",
+    "#AK_Step1_v12::^Systems::Renal::Physiology::acidbase",
+    "#AK_Step2_v12::#B&B::15_Renal_and_Genitourinary::03_Acid_Base::05_Renal_Tubular_Acidosis::Extra",
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-48",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq03-20261117a",
+    "NEBLI::source::nid-1475196684550"
+   ],
+   "fields": {
+    "Text": "<div>In <i>chronic</i> {{c2::acidosis}}, there is an adaptive {{c1::increase}} in <b>NH<sub>3</sub> synthesis</b> in the cells of the <i>proximal tubule</i> </div>",
+    "Extra": "<div>e.g., diabetes: consistently increased ketoacid production</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"3fd686dd98de98e4a46791c81fe6a414.png\"><br></div><br><table class=\"one\" style=\"border-collapse: collapse; width: 70%; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto;\" border=\"1\"><tbody><tr><td style=\"text-align: center; border-bottom: hidden; border-left: hidden; border-top: hidden; width: 18.802%;\"><strong>Acid Production</strong></td><td style=\"width: 19.6725%;\"><strong>Condition</strong></td><td style=\"width: 18.802%;\"><strong>Total H<sup>+</sup> production (mEq/day)</strong></td><td style=\"width: 18.1057%;\"><strong>Excretion of H<sup>+</sup> as NH<sub>4</sub><sup>+</sup>(mEq/day)</strong></td><td style=\"width: 24.5471%;\"><strong>Excretion of H<sup>+</sup> as titratable acid(mEq/day)</strong></td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Normal</td><td style=\"width: 18.802%;\">50</td><td style=\"width: 18.1057%;\">30</td><td style=\"width: 24.5471%;\">20</td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Chronic renal failure</td><td style=\"width: 18.802%;\">50</td><td style=\"width: 18.1057%;\">5</td><td style=\"width: 24.5471%;\">10</td></tr><tr><td style=\"border-bottom: hidden; border-left: hidden; width: 18.802%;\"> </td><td style=\"width: 19.6725%;\">Diabetic ketoacidosis</td><td style=\"width: 18.802%;\">500</td><td style=\"width: 18.1057%;\">400</td><td style=\"width: 24.5471%;\">100</td></tr></tbody></table>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "8fccaac3f80324b0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "aef16d6714df20a5",
+   "credito_removido": [],
+   "hy": "1"
+  },
+  {
+   "key": "adaptacao-cruzada",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "adaptação cruzada",
+   "evid": "Slide 54",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 54 e 55",
+   "duplicacao_ok": "",
+   "itens": [
+    "L54",
+    "L55"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 49,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-adaptacao-cruzada",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-49",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "When the <b>failing kidney</b> retains H+, the lungs partly offset the acidosis by hyperventilating, so another organ takes over part of the job: {{c1::cross adaptation}}",
+    "Extra": "Retained H+ causes acidosis, bone demineralization and cardiac changes<br>Cross adaptation means another organ, excretory or not, takes over part of the job<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "84609072b667fa6c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "k-intestino",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "K+ na doença renal crônica",
+   "evid": "Slide 55",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 53 e 55 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L53",
+    "L55"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 51,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-k-intestino",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-51",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "When a failing kidney retains <b>K+</b>, the remaining nephrons excrete more of it and the {{c1::intestine}} takes over a larger share",
+    "Extra": "K+ retention causes cardiac arrhythmias<br>The intestine goes from about 10% to 20% of K+ excretion, and the kidney from 90% to 80%<br><br><img src=\"u2bq25-s55.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c9c01d71006e24b9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "perda-abrupta",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq02",
+   "alvo": "adaptação só se a perda é lenta",
+   "evid": "Slide 56",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 56",
+   "duplicacao_ok": "",
+   "itens": [
+    "L56"
+   ],
+   "lacuna": "busquei em AnKing (seções de clearance renal e farmacocinética), AnKing-MCAT e Referências Externas (clearance, depuração, GFR, creatinine, PAH, steady state) e no NEBLI vivo (UC19 Farmacocinética I); nenhum card cobra esta relação do item",
+   "order": 52,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-03-funcoes-depuracao",
+    "NEBLI::author::uc02-u2bq03-perda-abrupta",
+    "NEBLI::cor::2026-uc02-bioquimica-03-funcoes-depuracao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq03-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq03-20261117a"
+   ],
+   "fields": {
+    "Text": "Adaptation raises the {{c1::intrinsic capacity}} of the <u>remaining tissue</u> to clear solutes, which takes time, so it fails when clearance is lost <b>abruptly</b>, as in acute kidney injury",
+    "Extra": "<b>Em português</b><br>intrinsic capacity = capacidade intrínseca<br><br>Fulminant hepatitis and acute respiratory failure are the liver and lung examples",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "0151e06955181e01",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1794914372072": {
+   "source_nid": "1476241357917",
+   "motivo": "lâmina 14; Berne p. 584 (NEBLI UC02 BQ25; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 2,
+   "ordem_tag": "NEBLI::ordem::u2bq03-02",
+   "bloco": "A-u2bq02",
+   "alvo": "NH3 sai como ureia (fígado) e NH4+ (rim)",
+   "evid": "Slide 14",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L14"
+   ]
+  },
+  "1794500227885": {
+   "source_nid": "1482115395969",
+   "motivo": "lâmina 14 (NEBLI; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 3,
+   "ordem_tag": "NEBLI::ordem::u2bq03-03",
+   "bloco": "A-u2bq02",
+   "alvo": "bile excreta bilirrubina e colesterol",
+   "evid": "Slide 14",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L14"
+   ]
+  },
+  "1794534364534": {
+   "source_nid": "1468101797682",
+   "motivo": "lâmina 14 (NEBLI; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 4,
+   "ordem_tag": "NEBLI::ordem::u2bq03-04",
+   "bloco": "A-u2bq02",
+   "alvo": "retículo liso destoxifica drogas",
+   "evid": "Slide 14",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L14"
+   ]
+  },
+  "1794508481662": {
+   "source_nid": "1474763194481",
+   "motivo": "lâmina 24 (NEBLI UC19 Farmacocinética I)",
+   "cor": "verde",
+   "order": 7,
+   "ordem_tag": "NEBLI::ordem::u2bq03-07",
+   "bloco": "A-u2bq02",
+   "alvo": "clearance renal: volume de plasma limpo por tempo",
+   "evid": "Slide 24",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L24",
+    "M1"
+   ]
+  },
+  "1794508474859": {
+   "source_nid": "1490061652098",
+   "motivo": "lâminas 25-29 (NEBLI UC19; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 9,
+   "ordem_tag": "NEBLI::ordem::u2bq03-09",
+   "bloco": "A-u2bq02",
+   "alvo": "volume de distribuição",
+   "evid": "Slide 29",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L29",
+    "L25"
+   ]
+  },
+  "1794508471809": {
+   "source_nid": "",
+   "motivo": "lâmina 29 (NEBLI UC19; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 10,
+   "ordem_tag": "NEBLI::ordem::u2bq03-10",
+   "bloco": "A-u2bq02",
+   "alvo": "eliminação de primeira ordem",
+   "evid": "Slide 29",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L29"
+   ]
+  },
+  "1794508480659": {
+   "source_nid": "1490066195477",
+   "motivo": "lâminas 29 e 43 (NEBLI UC19; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 11,
+   "ordem_tag": "NEBLI::ordem::u2bq03-11",
+   "bloco": "A-u2bq02",
+   "alvo": "t½ = 0,7·Vd/CL",
+   "evid": "Slide 29",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L29",
+    "L43"
+   ]
+  },
+  "1794508480409": {
+   "source_nid": "1490066192922",
+   "motivo": "lâminas 23 e 30 (NEBLI UC19)",
+   "cor": "azul",
+   "order": 12,
+   "ordem_tag": "NEBLI::ordem::u2bq03-12",
+   "bloco": "A-u2bq02",
+   "alvo": "clearance de fármaco = eliminação / concentração",
+   "evid": "Slide 30",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L23",
+    "L30"
+   ]
+  },
+  "1794508481408": {
+   "source_nid": "",
+   "motivo": "lâmina 30 (NEBLI UC19; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 13,
+   "ordem_tag": "NEBLI::ordem::u2bq03-13",
+   "bloco": "A-u2bq02",
+   "alvo": "clearance sistêmico = soma das vias",
+   "evid": "Slide 30",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L30"
+   ]
+  },
+  "1794508477882": {
+   "source_nid": "",
+   "motivo": "lâmina 31; Berne p. 585 (NEBLI UC19; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 15,
+   "ordem_tag": "NEBLI::ordem::u2bq03-15",
+   "bloco": "A-u2bq02",
+   "alvo": "clearance de órgão = fluxo × extração",
+   "evid": "Slide 31",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L31"
+   ]
+  },
+  "1794508479833": {
+   "source_nid": "",
+   "motivo": "lâmina 32 (NEBLI UC19)",
+   "cor": "azul",
+   "order": 16,
+   "ordem_tag": "NEBLI::ordem::u2bq03-16",
+   "bloco": "A-u2bq02",
+   "alvo": "Css = infusão / clearance",
+   "evid": "Slide 32",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L32"
+   ]
+  },
+  "1794508486382": {
+   "source_nid": "",
+   "motivo": "lâminas 34-35 (NEBLI UC19; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 18,
+   "ordem_tag": "NEBLI::ordem::u2bq03-18",
+   "bloco": "A-u2bq02",
+   "alvo": "clearance = dose IV / AUC",
+   "evid": "Slide 34",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L34"
+   ]
+  },
+  "1794508482071": {
+   "source_nid": "1474763204239",
+   "motivo": "lâmina 38 (NEBLI UC19)",
+   "cor": "verde",
+   "order": 20,
+   "ordem_tag": "NEBLI::ordem::u2bq03-20",
+   "bloco": "A-u2bq02",
+   "alvo": "Cx = Ux V / Px",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L38",
+    "M1"
+   ]
+  },
+  "1794508483034": {
+   "source_nid": "1474763216543",
+   "motivo": "lâmina 38 (NEBLI; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 22,
+   "ordem_tag": "NEBLI::ordem::u2bq03-22",
+   "bloco": "A-u2bq02",
+   "alvo": "Cx = TFG: sem secreção nem reabsorção",
+   "evid": "Slide 38",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L38"
+   ]
+  },
+  "1794508483284": {
+   "source_nid": "1474763220134",
+   "motivo": "lâmina 39 (NEBLI UC19)",
+   "cor": "azul",
+   "order": 26,
+   "ordem_tag": "NEBLI::ordem::u2bq03-26",
+   "bloco": "A-u2bq02",
+   "alvo": "Cx < TFG = reabsorção",
+   "evid": "Slide 39",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L39"
+   ]
+  },
+  "1794508482683": {
+   "source_nid": "1474763614010",
+   "motivo": "Berne & Levy (NEBLI UC19)",
+   "cor": "verde",
+   "order": 31,
+   "ordem_tag": "NEBLI::ordem::u2bq03-31",
+   "bloco": "A-u2bq02",
+   "alvo": "inulina mede TFG",
+   "evid": "Slide 40",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "M2",
+    "L40"
+   ]
+  },
+  "1794508483883": {
+   "source_nid": "1474763658246",
+   "motivo": "lâmina 40 (NEBLI UC19)",
+   "cor": "verde",
+   "order": 32,
+   "ordem_tag": "NEBLI::ordem::u2bq03-32",
+   "bloco": "A-u2bq02",
+   "alvo": "creatinina estima a TFG",
+   "evid": "Slide 40",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L40"
+   ]
+  },
+  "1794508484202": {
+   "source_nid": "1474763662554",
+   "motivo": "lâmina 40 (NEBLI UC19)",
+   "cor": "azul",
+   "order": 33,
+   "ordem_tag": "NEBLI::ordem::u2bq03-33",
+   "bloco": "A-u2bq02",
+   "alvo": "creatinina superestima a TFG",
+   "evid": "Slide 40",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L40"
+   ]
+  },
+  "1794508484709": {
+   "source_nid": "",
+   "motivo": "lâmina 43 (NEBLI UC19)",
+   "cor": "azul",
+   "order": 38,
+   "ordem_tag": "NEBLI::ordem::u2bq03-38",
+   "bloco": "A-u2bq02",
+   "alvo": "insuficiência renal: meia-vida sobe, dose cai",
+   "evid": "Slide 43",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L43"
+   ]
+  },
+  "1794508495485": {
+   "source_nid": "",
+   "motivo": "lâminas 43 e 50 (NEBLI UC19)",
+   "cor": "azul",
+   "order": 39,
+   "ordem_tag": "NEBLI::ordem::u2bq03-39",
+   "bloco": "A-u2bq02",
+   "alvo": "cirrose reduz o clearance hepático",
+   "evid": "Slide 43",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L43",
+    "L50"
+   ]
+  },
+  "1792241003793": {
+   "source_nid": "",
+   "motivo": "Berne p. 586 (NEBLI; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::u2bq03-41",
+   "bloco": "A-u2bq02",
+   "alvo": "creatinina depende da massa muscular",
+   "evid": "Slide 45",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L45"
+   ]
+  },
+  "1791729325663": {
+   "source_nid": "",
+   "motivo": "lâmina 51 (NEBLI UC03; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 47,
+   "ordem_tag": "NEBLI::ordem::u2bq03-47",
+   "bloco": "A-u2bq02",
+   "alvo": "hiperinsulinemia compensatória no DM2",
+   "evid": "Slide 51",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L51"
+   ]
+  },
+  "1794532254613": {
+   "source_nid": "1475203892902",
+   "motivo": "lâmina 54 (NEBLI UC01; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 50,
+   "ordem_tag": "NEBLI::ordem::u2bq03-50",
+   "bloco": "A-u2bq02",
+   "alvo": "acidose metabólica: hiperventilação compensatória",
+   "evid": "Slide 54",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L54"
+   ]
+  }
+ },
+ "excluidos": [],
+ "fora_do_recorte": [],
+ "media": {
+  "u2bq03-s22.png": "img/u2bq03-s22.png",
+  "u2bq03-s33.png": "img/u2bq03-s33.png",
+  "u2bq25-s15.png": "img/u2bq25-s15.png",
+  "u2bq25-s55.png": "img/u2bq25-s55.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 29,
+  "cards": 32,
+  "verdes": 17,
+  "azuis": 10,
+  "rosas": 5,
+  "origens_notas": {
+   "AnKing": 12,
+   "Autoral": 17
+  },
+  "origens_cards": {
+   "AnKing": 15,
+   "Autoral": 17
+  },
+  "compartilhados_associados": 23,
+  "creditos_removidos": 1
+ },
+ "selection_hash": "5f9fdfeaef5a57f2",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1794914372072",
+   "src": 1476241357917,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>NH<sub>3</sub></b> is excreted in the <u>urine</u> primarily in the form of {{c1::urea}} (from the liver) and {{c2::NH<sub>4</sub><sup>+</sup>}} (from glutamine breakdown)</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"2fa39418270463e08f7a166ed3085358.png\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794500227885",
+   "src": 1482115395969,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>One function of <b>bile</b> is <u>excretion</u> of {{c1::cholesterol}} and bilirubin</div>",
+    "Extra": "Body's primary means of eliminating cholesterol<br><br>- Bile is the main route to remove cholesterol from the body",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794534364534",
+   "src": 1468101797682,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What part of the cell is the site of <b>steroid synthesis</b> and <b>detoxification </b>of drugs and poisons?</div><br><div>{{c1::Smooth endoplasmic reticulum}}</div>",
+    "Extra": "Liver hepatocytes and steroid hormone-producing cells of the adrenal cortex and gonads are rich in SER<br><br><img src=\"1f160393e881f8b10d0e843aa5e06960.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508481662",
+   "src": 1474763194481,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "{{c1::Renal clearance}} is the <u>volume of </u>{{c2::plasma}} completely cleared of a substance by the <b>kidneys</b> <i>per unit time</i>",
+    "Extra": "<img src=\"u19fc02-l111.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508474859",
+   "src": 1490061652098,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "What <u>pharmacokinetic term</u> describes the theoretical volume occupied by the <b>total amount of drug</b> relative to its plasma concentration?<br><br>{{c1::Volume of distribution}}",
+    "Extra": "<img src=\"u19fc02-l38.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508480659",
+   "src": 1490066195477,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What <u>formula</u> is used to calculate <b>half-life</b> in <b>first-order elimination</b> kinetics? </div><br><div>{{c1::\\(t_{1/2} = \\frac{0.7(V_{d})}{CL}\\)}}</div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508480409",
+   "src": 1490066192922,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Drug clearance</b> = rate of elimination / {{c1::plasma concentration}} = V<sub>d</sub> × {{c1::K<sub>e</sub>}} (elimination constant)",
+    "Extra": "V<sub>d</sub> = Volume of Distribution",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508482071",
+   "src": 1474763204239,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What <u>equation</u> is used to calculate <b>renal clearance</b>? </div><br><div><b>C<sub>x</sub></b> = {{c1::\\(\\frac{U_{x}V}{P_{x} }\\)}} </div>",
+    "Extra": "<div><i>C<sub>x</sub> = clearance of X (mL/min)</i></div><div><i>U<sub>x</sub> = urine concentration of X (mg/mL)</i></div><div><i>V = urine flow rate (mL/min)</i><br></div><div><i>P<sub>x</sub> = plasma concentration of X (mg/mL)</i></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508483034",
+   "src": 1474763216543,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>If <b>C<sub>x</sub></b> <b>{{c2::=}} GFR</b>, there is <u>no net</u> secretion or reabsorption of X </div>",
+    "Extra": "e.g., inulin",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508483284",
+   "src": 1474763220134,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "If the kidney clears a filtered substance {{c2::more slowly}} than it filters plasma (<b>GFR</b>), the tubules are taking part of it back: net tubular {{c1::reabsorption}}",
+    "Extra": "Clearance below GFR also happens when the substance is not filtered at all, as with drug bound to albumin<br>Clearance above GFR means net tubular secretion, as with penicillin<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "parar de escrever como fórmula matemática, me ajuda a compreender<br>CORRIGIDO, 16, 11, 26.",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508482683",
+   "src": 1474763614010,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>{{c2::Inulin}} <b>clearance</b> can be used to calculate {{c1::GFR}} because it is <i>freely filtered</i> and is not <u>reabsorbed</u> or <u>secreted</u></div></div>",
+    "Extra": "For these reasons, <b>inulin</b> is called a <b>glomerular marker</b>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508483883",
+   "src": 1474763658246,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>In addition to <u>inulin</u>, <b>{{c1::creatinine}} clearance</b> may also be used to <i>estimate</i> <b>GFR</b></div>",
+    "Extra": "- Steady-state creatinine level is a result of balance between creatinine synthesis in the muscle / excretion via glomerular filtration / proximal tubule secretion; thus, serum creatinine levels depend primarily on GFR<br><br>- Nonlinear relationship; a person's serum creatinine can be essentially normal even after 50% loss of kidney function; serum creatinine levels begin to rise significantly as GFR declines to &lt; 60 mL/min <br><br>- Slightly overestimates GFR due to extra secretion of creatinine in renal tubules<br><br><img src=\"50123ede978badffdb59494b30d5f2f1.png\" style=\"width:100%;max-width:850px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794508484202",
+   "src": 1474763662554,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Creatinine clearance</b> slightly {{c1::over}}<u>estimates</u> <b>GFR</b> because creatinine is moderately {{c1::secreted}} by renal tubules</div>",
+    "Extra": "Can overestimate GFR by as much as <u>10-20</u>%",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794532254613",
+   "src": 1475203892902,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><u>Low</u> arterial pH (metabolic acidosis) causes <i>compensatory</i> {{c1::hyper}}<b>ventilation</b> with consequent {{c1::decreased}} <b>P<sub>CO2</sub></b></div>",
+    "Extra": "<img src=\"0e7e633ce068dc739fda90e4ffddcd3f.webp\" width=\"950px\"><br><br>Less CO2 pulls CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3- to the left, so less H+ forms and pH rises toward normal.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}

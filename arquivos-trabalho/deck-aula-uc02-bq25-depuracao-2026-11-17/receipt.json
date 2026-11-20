@@ -1,0 +1,300 @@
+{
+ "run_id": "uc02-bq03-20261117a",
+ "selection_hash": "5f9fdfeaef5a57f2",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P3::Bioquímica::19 Funções de depuração",
+ "notes": [
+  {
+   "key": "orgao-retido",
+   "nid": 1794897592581,
+   "cards": {
+    "1794897592581": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "inclinacao",
+   "nid": 1794897592835,
+   "cards": {
+    "1794897592835": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "definicao",
+   "nid": 1794897593084,
+   "cards": {
+    "1794897593085": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "volume-distribuicao",
+   "nid": 1794897593333,
+   "cards": {
+    "1794897593333": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "clearances-tipicos",
+   "nid": 1794897593655,
+   "cards": {
+    "1794897593655": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "estacionario",
+   "nid": 1794897593905,
+   "cards": {
+    "1794897593906": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "rim-direto",
+   "nid": 1794897594158,
+   "cards": {
+    "1794897594158": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "exemplo-livro",
+   "nid": 1794897594409,
+   "cards": {
+    "1794897594409": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "renais-tipicos",
+   "nid": 1794897594659,
+   "cards": {
+    "1794897594659": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "albumina",
+   "nid": 1794897594907,
+   "cards": {
+    "1794897594907": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "secrecao",
+   "nid": 1794897595156,
+   "cards": {
+    "1794897595156": {
+     "ord": 0,
+     "flag": 4
+    },
+    "1794897595157": {
+     "ord": 1,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "glicose-reabsorvida",
+   "nid": 1794897595577,
+   "cards": {
+    "1794897595577": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "creatinina-nao-reabs",
+   "nid": 1794897595831,
+   "cards": {
+    "1794897595831": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "tfg-100",
+   "nid": 1794897596083,
+   "cards": {
+    "1794897596083": {
+     "ord": 0,
+     "flag": 5
+    }
+   }
+  },
+  {
+   "key": "gfr-creatinina",
+   "nid": 1794897596331,
+   "cards": {
+    "1794897596331": {
+     "ord": 0,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "nao-regulado",
+   "nid": 1794897596582,
+   "cards": {
+    "1794897596583": {
+     "ord": 0,
+     "flag": 3
+    },
+    "1794897596584": {
+     "ord": 1,
+     "flag": 3
+    }
+   }
+  },
+  {
+   "key": "adaptacoes",
+   "nid": 1794897596931,
+   "cards": {
+    "1794897596931": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "diabetes-clearance",
+   "nid": 1794897597183,
+   "cards": {
+    "1794897597183": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "diabetes-t2",
+   "nid": 1794897597501,
+   "cards": {
+    "1794897597501": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "adaptacao-cruzada",
+   "nid": 1794897597756,
+   "cards": {
+    "1794897597756": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "k-intestino",
+   "nid": 1794897598007,
+   "cards": {
+    "1794897598007": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "perda-abrupta",
+   "nid": 1794897598258,
+   "cards": {
+    "1794897598259": {
+     "ord": 0,
+     "flag": 4
+    }
+   }
+  },
+  {
+   "key": "rp-ureia-reabsorve",
+   "nid": 1795205075825
+  },
+  {
+   "key": "rp-fosfato-reabsorve",
+   "nid": 1795205076352
+  },
+  {
+   "key": "rp-limiar-glicose",
+   "nid": 1795205076652
+  },
+  {
+   "key": "rp-ff-equacao",
+   "nid": 1795205076952
+  },
+  {
+   "key": "rp-ff-valor",
+   "nid": 1795205077252
+  },
+  {
+   "key": "rp-hiperfiltracao",
+   "nid": 1795205077629
+  },
+  {
+   "key": "rp-amoniogenese",
+   "nid": 1795205077929
+  }
+ ],
+ "puxados_para_reavaliar": [],
+ "cards_tag_aula": 38,
+ "cards_new_lesson": 32,
+ "expected": 32,
+ "green": 10,
+ "blue": 11,
+ "pink": 3,
+ "compartilhados_tag": [
+  1791729325663,
+  1792241003793,
+  1794500227885,
+  1794508471809,
+  1794508474859,
+  1794508477882,
+  1794508479833,
+  1794508480409,
+  1794508480659,
+  1794508481408,
+  1794508481662,
+  1794508482071,
+  1794508482683,
+  1794508483034,
+  1794508483284,
+  1794508483883,
+  1794508484202,
+  1794508484709,
+  1794508486382,
+  1794508495485,
+  1794532254613,
+  1794534364534,
+  1794914372072
+ ],
+ "problems": [],
+ "at": "2026-11-17T06:40:03.724642+00:00",
+ "reposicao_pedida": 24,
+ "flags_pendentes": [],
+ "rpe_at": "2026-11-20T20:22:25.700517+00:00"
+}

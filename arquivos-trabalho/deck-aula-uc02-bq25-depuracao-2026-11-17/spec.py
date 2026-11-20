@@ -18,6 +18,7 @@ DECK = "NEBLI::UC02::P3::Bioquímica::19 Funções de depuração"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 17/11/2026"
 _FIG = ("s22", "s33")
 MEDIA = {f"u2bq03-{k}.png": f"img/u2bq03-{k}.png" for k in _FIG}
+MEDIA.update({"u2bq25-s15.png": "img/u2bq25-s15.png", "u2bq25-s55.png": "img/u2bq25-s55.png"})  # revisão profunda 20/11
 IMG = lambda k: f'<br><br><img src="u2bq03-{k}.png" style="width:100%;max-width:700px;height:auto">'
 BUSCA = ("Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (B&B Clearance, Bootcamp Clearance, First Aid Renal clearance e Pharmacokinetics Clearance; busca/secoes); palavra no NEBLI vivo (clearance, creatinine, cópias por tag); significado nos acervos. ")
 EXCLUIDOS = []
@@ -72,7 +73,8 @@ CARDS = [
  sh(1794508483883, 'verde', A_, 'creatinina estima a TFG', 40, "lâmina 40 (NEBLI UC19)", itens=['L40']),
  sh(1794508484202, 'azul', A_, 'creatinina superestima a TFG', 40, "lâmina 40 (NEBLI UC19)", itens=['L40']),
  ak('creatinina-nao-reabs', 1475353380175, 'A-aula', A_, 'creatinina não é reabsorvida', 40, "lâmina 40", itens=['L40']),
- ak('tfg-100', 1474763655156, 'R-detalhe', A_, 'TFG normal ~100 mL/min', 40, "lâminas 39 e 40", itens=['L40']),
+ ak('tfg-100', 1474763655156, 'R-detalhe', A_, 'TFG normal ~100 mL/min', 40, "lâminas 39 e 40", itens=['L40'],
+    extra_add='Creatinine clearance runs about 120 mL/min, and the normal range is 90 to 140 in men and 80 to 125 in women.'),
  sh(1794508484709, 'azul', A_, 'insuficiência renal: meia-vida sobe, dose cai', 43, "lâmina 43 (NEBLI UC19)", itens=['L43']),
  sh(1794508495485, 'azul', A_, 'cirrose reduz o clearance hepático', 43, "lâminas 43 e 50 (NEBLI UC19)", itens=['L43', 'L50']),
  au('nao-regulado', 'When clearance falls, <b>urea</b>, creatinine and uric acid simply rise because they are {{c1::unregulated}} solutes, whereas Na+, K+, H+ and glucose trigger adaptations',
@@ -96,6 +98,27 @@ CARDS = [
  au('k-intestino', "When a failing kidney retains <b>K+</b>, the remaining nephrons excrete more of it and the {{c1::intestine}} takes over a larger share",
     'A-aula', A_, 'K+ na doença renal crônica', 55, "lâminas 53 e 55 (falta do revisor)", extra="K+ retention causes cardiac arrhythmias<br>The intestine goes from about 10% to 20% of K+ excretion, and the kidney from 90% to 80%<br><br>", itens=['L53', 'L55'], lacuna=LAC_),
  ak('glicose-reabsorvida', 1474922413517, 'V-hy', A_, 'glicose normal totalmente reabsorvida', 39, "lâminas 31 e 39 (falta do revisor)", itens=['L39', 'L31']),
+ # 20/11 — revisão profunda (F-20261120-CLAUDE-11): faltas e rasos da auditoria das fontes, AnKing e cópias vivas primeiro
+ sh(1794914372072, 'azul', A_, 'NH3 sai como ureia (fígado) e NH4+ (rim)', 14, "lâmina 14; Berne p. 584 (NEBLI UC02 BQ25; revisão profunda 20/11)", itens=['L14']),
+ sh(1794500227885, 'azul', A_, 'bile excreta bilirrubina e colesterol', 14, "lâmina 14 (NEBLI; revisão profunda 20/11)", itens=['L14']),
+ sh(1794534364534, 'azul', A_, 'retículo liso destoxifica drogas', 14, "lâmina 14 (NEBLI; revisão profunda 20/11)", itens=['L14']),
+ sh(1794508474859, 'azul', A_, 'volume de distribuição', 29, "lâminas 25-29 (NEBLI UC19; revisão profunda 20/11)", itens=['L29', 'L25']),
+ sh(1794508471809, 'azul', A_, 'eliminação de primeira ordem', 29, "lâmina 29 (NEBLI UC19; revisão profunda 20/11)", itens=['L29']),
+ sh(1794508480659, 'azul', A_, 't½ = 0,7·Vd/CL', 29, "lâminas 29 e 43 (NEBLI UC19; revisão profunda 20/11)", itens=['L29', 'L43']),
+ sh(1794508481408, 'azul', A_, 'clearance sistêmico = soma das vias', 30, "lâmina 30 (NEBLI UC19; revisão profunda 20/11)", itens=['L30']),
+ sh(1794508477882, 'azul', A_, 'clearance de órgão = fluxo × extração', 31, "lâmina 31; Berne p. 585 (NEBLI UC19; revisão profunda 20/11)", itens=['L31']),
+ sh(1794508486382, 'azul', A_, 'clearance = dose IV / AUC', 34, "lâminas 34-35 (NEBLI UC19; revisão profunda 20/11)", itens=['L34']),
+ sh(1794508483034, 'azul', A_, 'Cx = TFG: sem secreção nem reabsorção', 38, "lâmina 38 (NEBLI; revisão profunda 20/11)", itens=['L38']),
+ ak('rp-ureia-reabsorve', 1474922532024, 'A-aula', A_, '50% da ureia filtrada reabsorvida', 39, "lâmina 39 (revisão profunda 20/11)", itens=['L39']),
+ ak('rp-fosfato-reabsorve', 1475082523919, 'R-detalhe', A_, '85% do fosfato reabsorvido no proximal', 39, "lâmina 39 (revisão profunda 20/11)", itens=['L39']),
+ ak('rp-limiar-glicose', 1474922417364, 'R-detalhe', A_, 'limiar renal da glicose', 39, "lâminas 31 e 39 (revisão profunda 20/11)", itens=['L39', 'L31']),
+ ak('rp-ff-equacao', 1474763686814, 'A-aula', A_, 'fração de filtração = TFG/FPR', 40, "Berne p. 587 (revisão profunda 20/11)", itens=['L40']),
+ ak('rp-ff-valor', 1474763689235, 'R-detalhe', A_, 'fração de filtração ≈ 0,20', 40, "Berne p. 587 (revisão profunda 20/11)", itens=['L40']),
+ sh(1792241003793, 'azul', A_, 'creatinina depende da massa muscular', 45, "Berne p. 586 (NEBLI; revisão profunda 20/11)", itens=['L45']),
+ ak('rp-hiperfiltracao', 1574109637994, 'R-detalhe', A_, 'perda de néfrons: hiperfiltração adaptativa', 49, "Berne p. 587; lâmina 49 (revisão profunda 20/11)", itens=['L49']),
+ sh(1791729325663, 'azul', A_, 'hiperinsulinemia compensatória no DM2', 51, "lâmina 51 (NEBLI UC03; revisão profunda 20/11)", itens=['L51']),
+ ak('rp-amoniogenese', 1475196684550, 'A-aula', A_, 'acidose crônica: mais NH3 no túbulo proximal', 52, "lâmina 52 (revisão profunda 20/11)", itens=['L52']),
+ sh(1794532254613, 'azul', A_, 'acidose metabólica: hiperventilação compensatória', 54, "lâmina 54 (NEBLI UC01; revisão profunda 20/11)", itens=['L54']),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -104,6 +127,7 @@ for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").rea
     if _k == "clearances-tipicos":
         _c["organizador"] = False  # o revisor transformou o organizador numa frase com um número só
 
+next(c for c in CARDS if c['key'] == 'adaptacoes')['organizador'] = False  # revisão profunda 20/11: virou card simples do fígado
 finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
@@ -120,7 +144,9 @@ VERSO = {}
 DUPLICACAO = {"gfr-creatinina": "ganho: AnKing do caso renal (TFG pela metade dobra a creatinina); estacionario dá o princípio geral para qualquer órgão"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
-IMAGENS_VISTAS = {"u2bq03-s22.png": "lâmina 22: retas massa removida × concentração plasmática de dois órgãos, a inclinação é o clearance (crédito do autor cortado)", "u2bq03-s33.png": "lâmina 33: hipérbole P × clearance, P = MP/CLR"}
+IMAGENS_VISTAS = {
+    "u2bq25-s15.png": "lâmina 15 (Zatz): pulmões com CO2, fígado com NH3 e rins com a ureia; recorte só dos órgãos, sem título nem assinatura (revisão profunda 20/11)",
+    "u2bq25-s55.png": "lâmina 55 (Zatz): rim normal 90% × intestino 10% e rim doente 80% × intestino 20% da excreção de K+; recorte das figuras, sem título (revisão profunda 20/11)","u2bq03-s22.png": "lâmina 22: retas massa removida × concentração plasmática de dois órgãos, a inclinação é o clearance (crédito do autor cortado)", "u2bq03-s33.png": "lâmina 33: hipérbole P × clearance, P = MP/CLR"}
 REVISAO = {}
 _V = [c["key"] for c in CARDS if c["kind"] != "compartilhado" and str(c.get("motivo", "")).split(":")[0] in ("V-pilar", "V-prova", "V-hy")]
 ESCOPO = {"objetivo": "conceito de clearance, P = produção/clearance, clearance renal e defeitos de depuração", "centrais": [["núcleo da aula: clearance e defeitos"] + _V], "exemplos": ["DPOC", "cirrose", "diabetes", "doença renal crônica"], "outras_aulas": ["farmacocinética (UC19)"]}

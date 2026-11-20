@@ -1,0 +1,124 @@
+{
+ "campos": {
+  "orgao-retido:Extra": {
+   "sha256": "4c16adf467ee894ef759d374927c94cdbf73588971c06d8a8d0ed1d4bbbfd737",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 154.4375,
+     "naturalWidth": 2234,
+     "naturalHeight": 886,
+     "available": 389,
+     "overflow": false,
+     "key": "orgao-retido:Extra:0"
+    }
+   ]
+  },
+  "inclinacao:Extra": {
+   "sha256": "9780b0bbe2bc36824f887d373df0120a8b46d19e7aeb80d14a0400d5f86c3355",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 251.8125,
+     "naturalWidth": 1200,
+     "naturalHeight": 776,
+     "available": 389,
+     "overflow": false,
+     "key": "inclinacao:Extra:0"
+    }
+   ]
+  },
+  "estacionario:Extra": {
+   "sha256": "9569d8d6ded6c3f4fdc0f3cdf67024115fa965a7aff6e3132f23cda9dddaa90a",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 299.53125,
+     "naturalWidth": 1170,
+     "naturalHeight": 900,
+     "available": 389,
+     "overflow": false,
+     "key": "estacionario:Extra:0"
+    }
+   ]
+  },
+  "rp-ureia-reabsorve:Extra": {
+   "sha256": "310e2e267fa371c0aa5721bbd6a76d2adfc5e6637a9ff0e8c81ac0627ab1573d",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 506.390625,
+     "naturalWidth": 314,
+     "naturalHeight": 599,
+     "available": 389,
+     "overflow": false,
+     "key": "rp-ureia-reabsorve:Extra:0"
+    }
+   ]
+  },
+  "rp-limiar-glicose:Extra": {
+   "sha256": "3bd1e367e27767375990e1294af061ddcfdd34c7c29e73e09015ccda93ae1e03",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 328.46875,
+     "naturalWidth": 1080,
+     "naturalHeight": 911,
+     "available": 389,
+     "overflow": false,
+     "key": "rp-limiar-glicose:Extra:0"
+    }
+   ]
+  },
+  "gfr-creatinina:Extra": {
+   "sha256": "3e19f70910e4e34ac4932c0537c12bd130edbfd1fcd5a54c046397bec8f43656",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1080,
+     "naturalHeight": 1080,
+     "available": 389,
+     "overflow": false,
+     "key": "gfr-creatinina:Extra:0"
+    }
+   ]
+  },
+  "rp-amoniogenese:Extra": {
+   "sha256": "b793dcb7d85cb5a665c6d4bd6ac58d4f9faa7980efaaff1ffb9ccd588b6da2dd",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 389.40625,
+     "naturalWidth": 1080,
+     "naturalHeight": 1080,
+     "available": 389,
+     "overflow": false,
+     "key": "rp-amoniogenese:Extra:0"
+    }
+   ]
+  },
+  "k-intestino:Extra": {
+   "sha256": "072557b48897a99481799ba745431aa03389e54f30f5aa41f3e8574c956165ab",
+   "viewport": 390,
+   "medidas": [
+    {
+     "width": 389.40625,
+     "height": 147.0625,
+     "naturalWidth": 2158,
+     "naturalHeight": 815,
+     "available": 389,
+     "overflow": false,
+     "key": "k-intestino:Extra:0"
+    }
+   ]
+  }
+ }
+}

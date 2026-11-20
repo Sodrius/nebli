@@ -1,7 +1,7 @@
 {
  "orgao-retido": [
-  "<div data-nebli-organizacao=\"true\"><b>Retained solute</b> points to the clearing organ that failed:<br><br>Urea and creatinine: {{c1::kidneys}}<br>Ammonia and heme breakdown products: {{c1::liver}}<br>Carbon dioxide: {{c1::lungs}}</div>",
-  "Glucose is cleared by muscle, liver and fat cells, which need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br>"
+  "<div data-nebli-organizacao=\"true\">Retained solute points to the clearing organ that failed:<br><br><b>Urea</b> and creatinine: {{c1::kidneys}}<br><b>Ammonia</b> and heme breakdown products: {{c1::liver}}<br><b>Carbon dioxide</b>: {{c1::lungs}}</div>",
+  "Glucose is cleared by muscle, fat and liver cells, but only muscle and fat need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br><img src=\"u2bq25-s15.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "inclinacao": [
   "On a plot of <b>mass removed</b> against plasma concentration, clearance is the {{c1::slope}} of the line, so a <u>more efficient organ</u> removes more at the same concentration",
@@ -12,8 +12,8 @@
   "mg/min divided by mg/mL leaves mL/min, the plasma volume cleaned each minute, an idealized volume rather than real plasma<br>Like the Pinheiros river: what counts is how much water ends up clean, not how much dirt was removed<br><br>"
  ],
  "volume-distribuicao": [
-  "A solute's <b>plasma concentration</b> falls faster the higher its clearance and <u>slower</u> the larger its {{c1::volume of distribution}}, because the same removal is spread over more fluid",
-  "The same cleaning effort takes longer in a warehouse than in a house<br>So a larger structure needs a proportionally larger clearance<br><br>"
+  "A solute's <b>plasma concentration</b> falls faster the higher its clearance and slower the <u>larger the structure</u> it has to clean, its {{c1::volume of distribution}}",
+  "<b>Em português</b><br>volume of distribution = volume de distribuição<br><br>The same cleaning takes longer in a warehouse than in a house, so a larger structure needs a proportionally larger clearance"
  ],
  "clearances-tipicos": [
   "Of the roughly 3,000 mL of plasma that flow each minute, the <b>liver</b> completely clears <b>ammonia</b> from about {{c1::700}} mL",
@@ -24,27 +24,43 @@
   "The curve is a hyperbola, so late losses of clearance raise the concentration steeply<br><br><img src=\"u2bq03-s33.png\" style=\"width:100%;max-width:700px;height:auto\"><br><br>"
  ],
  "renais-tipicos": [
-  "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> reveals tubular handling:<br><br>Filtered and <u>secreted</u>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <u>reabsorbed</u>, so zero: {{c1::glucose}}<br><u>Too big to filter</u>, so zero: {{c1::albumin}}</div>",
-  "PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>"
+  "<div data-nebli-organizacao=\"true\">Renal clearance reveals tubular handling:<br><br>Filtered and <b>secreted</b>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <b>reabsorbed</b>, so zero: {{c1::glucose}}<br><b>Too big</b> to filter, so zero: {{c1::albumin}}</div>",
+  "<b>Em português</b><br>PAH = para-aminohipurato<br><br>PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>"
  ],
  "nao-regulado": [
-  "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, a solute either rises or is defended:<br><br>Nothing senses it, so it <u>simply rises</u>: {{c1::urea}}, {{c1::creatinine}}, {{c1::uric acid}}<br>A sensor triggers <u>adaptation</u>: {{c2::Na+}}, {{c2::K+}}, {{c2::H+}}</div>",
+  "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, the response depends on whether a sensor exists:<br><br>Urea, creatinine, uric acid, no sensor: {{c1::simply rise}}<br>Na+, K+, H+, sensed: {{c1::adaptation}}</div>",
   "Nothing senses urea or creatinine, so only the clearance sets their level<br>Calcium and glucose are also regulated, so a fall in their clearance triggers adaptation instead of a plain rise<br><br>"
  ],
  "adaptacoes": [
-  "<div data-nebli-organizacao=\"true\"><b>Slow loss of clearance</b>: the remaining tissue compensates<br><br>Lungs, retained carbon dioxide: {{c1::tachypnea}}<br>Kidney, retained H+: more {{c1::bicarbonate}} generated<br>Liver, retained ammonia: {{c1::hypertrophy}}</div>",
-  "The remaining tissue raises its own intrinsic capacity to clear, which limits the rise of the retained solute<br>Retained ammonia causes hepatic encephalopathy<br><br>"
+  "In chronic lung disease, retained <b>CO2</b> drives faster breathing, and the accessory breathing muscles adapt to the extra <u>workload</u> by {{c1::hypertrophy}}",
+  "<b>Em português</b><br>hypertrophy = hipertrofia<br><br>Skeletal muscle fibers cannot divide, so extra work makes each fiber larger<br>The cirrhotic liver also compensates through its remaining parenchyma"
  ],
  "diabetes-clearance": [
-  "<b>Diabetes</b> is a failure of glucose clearance by cells: type 1 lacks insulin and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
+  "Diabetes is a failure of glucose clearance by cells: type 1 <b>lacks insulin</b> and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
   "Glucose enters muscle and fat only with insulin, so it stays in the plasma<br>It is the same pattern as retained urea or ammonia: a depurator fails and its solute accumulates<br><br>"
  ],
  "adaptacao-cruzada": [
-  "When the <b>failing kidney</b> retains H+, the acidosis is partly offset by hyperventilation, which lowers pCO2: an <u>adaptation by another organ</u>, the {{c1::lungs}}",
+  "When the <b>failing kidney</b> retains H+, the lungs partly offset the acidosis by hyperventilating, so another organ takes over part of the job: {{c1::cross adaptation}}",
   "Retained H+ causes acidosis, bone demineralization and cardiac changes<br>Cross adaptation means another organ, excretory or not, takes over part of the job<br><br>"
  ],
  "perda-abrupta": [
-  "<b>Adaptation</b> raises the {{c1::intrinsic capacity}} of the remaining tissue, which takes time, so it cannot develop when clearance is lost <u>abruptly</u>, as in acute kidney injury",
-  "Fulminant hepatitis and acute respiratory failure are the liver and lung examples<br>With a slow loss, as in chronic disease, the remaining tissue has time to adapt<br><br>"
+  "Adaptation raises the {{c1::intrinsic capacity}} of the <u>remaining tissue</u> to clear solutes, which takes time, so it fails when clearance is lost <b>abruptly</b>, as in acute kidney injury",
+  "<b>Em português</b><br>intrinsic capacity = capacidade intrínseca<br><br>Fulminant hepatitis and acute respiratory failure are the liver and lung examples"
+ ],
+ "exemplo-livro": [
+  "If urine holds 50 mg/mL of a substance at 2 mL/min and plasma holds 1 mg/mL, its <b>renal clearance</b> is {{c1::100}} mL/min",
+  "100 mg are excreted per minute, the amount held in 100 mL of plasma."
+ ],
+ "secrecao": [
+  "If the kidney clears a substance faster than it filters plasma (<b>glomerular filtration rate</b>), the tubules must be adding it: net {{c1::secretion}}",
+  "Clearance above the filtration rate means the urine received more than was filtered<br>PAH is the classic case, because it is also secreted<br><br>"
+ ],
+ "rim-direto": [
+  "Only <b>kidney</b> clearance is measured directly, from collected urine. Liver and cell clearances come from the <u>falling plasma concentration</u>: {{c1::pharmacokinetics::discipline}}",
+  "<b>Em português</b><br>pharmacokinetics = farmacocinética<br><br>Bile and cell uptake are not collected, so clearance is the IV dose divided by the area under the plasma concentration curve"
+ ],
+ "k-intestino": [
+  "When a failing kidney retains <b>K+</b>, the remaining nephrons excrete more of it and the {{c1::intestine}} takes over a larger share",
+  "K+ retention causes cardiac arrhythmias<br>The intestine goes from about 10% to 20% of K+ excretion, and the kidney from 90% to 80%<br><br><img src=\"u2bq25-s55.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ]
 }

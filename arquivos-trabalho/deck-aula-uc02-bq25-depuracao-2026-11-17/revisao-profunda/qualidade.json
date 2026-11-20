@@ -1,0 +1,628 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p2-bq25-2026-11-20T17:40:00"
+ },
+ "aprendizado_lido_sha": "583578d5e65d60ba63075542c17f9113551ca0616cf1c98ec2fd72de7500eb8b",
+ "cards": {
+  "orgao-retido": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas as três lacunas, a pista é o soluto e cada órgão exige saber o par; nada no texto o entrega (kidneys, liver, lungs não aparecem fora da lacuna). Alternativa plausível: ‘kidney’ ou ‘lung’ no singular, a mesma resposta. CO2 → pulmões é trivial por fisiologia geral, ajuste opcional"
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "o único destaque é o título ‘Retained solute’ (a palavra de estrutura do organizador); os solutos que discriminam as linhas (urea, ammonia, CO2) ficam sem destaque. Tapando as lacunas, o olho não chega à pista (G3, F2)"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Primeira linha acrescenta a glicose (células que dependem de insulina), que não está na frente; a segunda repete o título com outras palavras (ajuste leve). Sem sigla sozinha, sem ponto e vírgula, sem metatexto"
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "sem figura num card de mapa órgão × soluto; a lâmina 15 (fontes/slides.pdf) mostra pulmões com CO2, fígado com NH3 e rim com a estrutura da ureia, sem texto de apoio. Pede recorte só dos três órgãos (abaixo do título, acima da assinatura do professor), renderizado a ≥ 1.100 px como s22; a lâmina 14 é só texto e não serve"
+    }
+   },
+   "proposta": "frente: <<Retained solute points to the clearing organ that failed:<br><br><b>Urea</b> and creatinine: {{c1::kidneys}}<br><b>Ammonia</b> and heme breakdown products: {{c1::liver}}<br><b>Carbon dioxide</b>: {{c1::lungs}}>> (mesmas 22 palavras, o título sem negrito); verso inalterado; figura: recorte dos três órgãos da lâmina 15 no verso, acima do texto",
+   "profundidade": "descreve"
+  },
+  "inclinacao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "‘slope’ é dedutível pelo gráfico a quem sabe só matemática (y/x numa reta), mas é justamente a ligação gráfico → definição que o card ensina; trocar a lacuna para ‘clearance’ duplicaria definicao e deixaria respostas concorrentes (efficiency, capacity). Aceito sem proposta melhor"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘mass removed’ (o eixo) e sublinhado em ‘more efficient organ’ (a pista que leva à inclinação); a lacuna sem destaque; os dois destaques dizem o que o card trata"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "sem o bloco ‘Em português’: slope = inclinação / coeficiente angular, que é como a aula e a prova escrevem (F5 de 20/11). O porquê (a inclinação não muda com a concentração) está certo"
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s22: duas retas pela origem com os arcos de inclinação e eixos MR e P, 1200 px, sem título nem assinatura do slide; focal e legível a 390 px; usada em 1 card",
+     "vista": true
+    }
+   },
+   "proposta": "acrescentar ao verso <<<b>Em português</b>: slope = inclinação (coeficiente angular)>>; o bloco não conta nas 45 palavras (frente 27 + verso 15 = 42)",
+   "profundidade": "explica"
+  },
+  "definicao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "tapado ‘clearance’, sobra ‘mass removed per unit of concentration, called ___’: quem nunca viu a aula chuta ‘rate’ ou ‘efficiency’, sem raiz nem sigla; resposta única pelo termo que a lâmina 16 dá como sinônimo de depuração"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘mass’ e sublinhado em ‘per unit of concentration’ (o que separa clearance de massa removida); a lacuna sem destaque"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "sem ‘Em português’: depuração é o nome da aula inteira (lâmina 16: ‘depuração = clearance’) e não aparece em nenhum card; o porquê (unidade mL/min, volume idealizado, rio Pinheiros) está bom. 62 palavras: longo antigo, fica"
+    }
+   },
+   "proposta": "acrescentar ao verso <<<b>Em português</b>: clearance = depuração>> (não conta nas palavras)",
+   "profundidade": "explica"
+  },
+  "volume-distribuicao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "reescrita aceita: sem ‘fluid’ nem ‘volume’ na frente, tapado ‘volume of distribution’ sobra ‘slower the larger the structure it has to clean, its ___’. Quem não viu chuta ‘size’; o nome do parâmetro não sai de nada visível. Alternativa ‘volume’ vale como parte da resposta"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘plasma concentration’ (o que cai) e sublinhado em ‘clearance’ (o outro fator); a lacuna sem destaque, 2 destaques"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso traz o bloco ‘Em português’ e a analogia armazém × casa que dá o porquê da proporção (lâminas 25 a 28); sem sigla, sem ponto e vírgula; 45 palavras"
+    }
+   },
+   "proposta": "",
+   "profundidade": "explica"
+  },
+  "clearances-tipicos": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "tapado ‘700’: o número não sai de 3.000 mL nem de ‘completely clears’ (23% só aparece no verso); sem alternativa que a frente exclua. Risco de leech: número solto sem âncora"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘liver’ e ‘ammonia’, o par órgão × soluto que identifica o clearance; a lacuna é o número, sem destaque"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso dá 23% do fluxo (a conta 700/3000), os valores de CO2 e creatinina e o princípio ‘clearance pertence a um órgão e a um soluto juntos’ (glicose 350 nas células, 0 nos rins); sem sigla, sem ponto e vírgula. 56 palavras, antigo"
+    }
+   },
+   "proposta": "",
+   "profundidade": "descreve"
+  },
+  "estacionario": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "‘doubles’ sai por proporção inversa de ‘mass removed equals mass produced’ e ‘halves’, que é a relação que o card ensina (hipérbole), não uma pista lexical; ‘rises’ seria resposta mais fraca, não igualmente correta. Mantido; gfr-creatinina é a versão renal"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘steady state’ e sublinhado em ‘halves’, a pista que leva a ‘doubles’; o tema do deck é clearance, não steady state"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso diz por que a subida é íngreme (hipérbole, perdas tardias); sem sigla, sem metatexto; figura vem depois do texto"
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s33: hipérbole P × CLR com a equação P = MP/CLR, 1170 px, sem a legenda ‘y = k/x’ nem título do slide; mostra a relação do verso; 1 card",
+     "vista": true
+    }
+   },
+   "proposta": "",
+   "profundidade": "explica"
+  },
+  "rim-direto": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "tapado ‘urine’: ‘kidney’ + ‘collected’ + ‘concentration × flow’ entregam urina a quem nunca viu a aula (a vazão é urinária). Defeito de derivação por texto (padrão 5). Além disso o outro lado da lâmina 34-35 (fígado e células por farmacocinética) só existe no verso como ‘plasma concentration is easy’"
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "único destaque é ‘kidney’ (o discriminante é correto), mas nenhuma pista sublinhada; ao reescrever, destacar a pista e o termo"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "verso termina sem os dois <br> do padrão e só explica por que os outros órgãos não se medem, sem dizer como se medem; sem sigla nem ponto e vírgula"
+    }
+   },
+   "proposta": "frente: <<Only the <b>kidney</b> removes solutes into a fluid that can be collected, so its clearance is measured directly. Liver and cell clearances come from the <u>falling plasma concentration</u>: {{c1::pharmacokinetics::discipline}}>> (30 palavras). verso: <<Collected urine gives the mass removed as concentration × flow<br><b>Em português</b>: farmacocinética<br><br>>> (10, total 40). Teste: ‘urine’ sai da lacuna; tapado ‘pharmacokinetics’, a dica ‘discipline’ e a queda de concentração só deixam ‘pharmacology’ como concorrente, que o verso e o card sh-1794508486382 distinguem",
+   "profundidade": "descreve"
+  },
+  "exemplo-livro": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "corrigido hoje, não reaberto; nota: 100 ainda sai da conta 50 × 2 ÷ 1 (padrão de número que vai ao verso), mas exige conhecer a fórmula; decisão do executor mantida"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "não reaberto (corrigido hoje)"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "não reaberto; 100 mg por minuto e 100 mL de plasma explicam a unidade"
+    }
+   },
+   "proposta": "",
+   "profundidade": "descreve"
+  },
+  "renais-tipicos": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "tapadas: ‘near the renal plasma flow’ leva a PAH (penicilina também é secretada, mas o fluxo plasmático decide); ‘fully reabsorbed, so zero’ leva a glicose, com aminoácidos como concorrente que a aula não usa; ‘too big to filter’ leva a albumin (‘proteins’ seria a mesma ideia). Aceito: são os três exemplos da lâmina 39"
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "o negrito está no título ‘Renal clearance’ (tema do deck) e os três sublinhados cobrem a pista de cada linha; o negrito vai para a palavra que separa a linha, como em 1793784423639 (F2)"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "sem ‘Em português’ (para-aminohipurato; albumina); PAH tem o nome por extenso no verso e a creatinina ≅ 120 mL/min explica a filtração. 56 palavras, antigo"
+    }
+   },
+   "proposta": "frente: <<Renal clearance reveals tubular handling:<br><br>Filtered and <b>secreted</b>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <b>reabsorbed</b>, so zero: {{c1::glucose}}<br><b>Too big</b> to filter, so zero: {{c1::albumin}}>> (mesmas palavras, sem sublinhado); verso: acrescentar <<<b>Em português</b>: PAH = para-aminohipurato; albumina>>",
+   "profundidade": "descreve"
+  },
+  "albumina": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474763212830, sem alteração nossa (a frente ‘not filtered’ já aponta zero; defeito do original, não da edição)"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "sem verso, como o original"
+    }
+   },
+   "proposta": ""
+  },
+  "secrecao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "corrigido hoje, não reaberto"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "não reaberto"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "não reaberto"
+    }
+   },
+   "proposta": "",
+   "profundidade": "descreve"
+  },
+  "glicose-reabsorvida": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474922413517 sem alteração nossa"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "sem verso, como o original"
+    }
+   },
+   "proposta": ""
+  },
+  "rp-ureia-reabsorve": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474922532024; ‘reabsorbed’ sai de ‘filtered urea’ e do tubo, defeito do original, não da edição. Três índices c1, c2 e c3 numa frase: estrutura do original"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original (urea em negrito, diffusion sublinhado) preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "sem texto no verso; só a figura"
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "nefron esquemático (OpenStax) 314 px de largura, setas com Na+, K+, ureia, H+, NH4+ legíveis; mostra onde a ureia é reabsorvida e secretada; original AnKing sem alteração nossa; ressalva: pequena, mas só é exibida em max-width 700 px",
+     "vista": true
+    }
+   },
+   "proposta": ""
+  },
+  "rp-fosfato-reabsorve": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1475082523919; ‘proximal tubule’ é a lacuna e não se deduz do texto"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "três linhas 70% PCT, 15% reto, 15% excretado: o porquê dos 85%, sem sigla sozinha (PCT é o nome do original, aceito)"
+    }
+   },
+   "proposta": ""
+  },
+  "rp-limiar-glicose": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474922417364; ‘first excreted … called ___’ sugere ‘threshold’, defeito do original"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "só a figura"
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "curva de titulação da glicose (Andrew Revell): filtrada, reabsorvida, excretada, Tm, limiar e splay; legível, 1080 px, mostra exatamente o limiar da lacuna; original",
+     "vista": true
+    }
+   },
+   "proposta": ""
+  },
+  "creatinina-nao-reabs": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1475353380175 sem alteração nossa"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "sem verso, como o original"
+    }
+   },
+   "proposta": ""
+  },
+  "tfg-100": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474763655156; lacuna ‘100 mL/min’ é número sem pista, não se deduz"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "a linha que a nossa edição acrescentou diz ‘normal range of 90 to 140’, mas 90–140 é o valor dos homens no Berne p.587 (mulheres: 80–125); a frase atual vale para metade dos casos. Erro factual de precisão"
+    }
+   },
+   "proposta": "trocar a linha por <<Creatinine clearance runs about 120 mL/min; the normal range is 90 to 140 in men and 80 to 125 in women.>> (21 palavras, verso total 29)"
+  },
+  "rp-ff-equacao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474763686814; ‘GFR / RPF’ com siglas sem nome por extenso, mas é a resposta do original; o Extra ‘usually equal to 20%’ entrega a lacuna de rp-ff-valor (irmão, estrutura do original)"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "uma linha, sem ponto e vírgula"
+    }
+   },
+   "proposta": ""
+  },
+  "rp-ff-valor": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1474763689235; número sem conta visível"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "uma linha"
+    }
+   },
+   "proposta": ""
+  },
+  "gfr-creatinina": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1525565689288; ‘halved → doubles’ por oposição é o próprio conceito, igual a estacionario; edição nossa só tirou negrito de dentro da lacuna, o que melhora"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito/itálico em ‘halved’; ‘doubles’ sem negrito dentro da lacuna (nossa edição, conforme MODELOS C1)"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "só a figura"
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "curva PCr × TFG (AnKing) com eixos e pontos legíveis, 1080 px; traz o crédito ‘© The AnKing, LLC … Ahmed Afifi’ dentro do PNG, que é do original e não foi acrescentado por nós",
+     "vista": true
+    }
+   },
+   "proposta": ""
+  },
+  "nao-regulado": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "corrigido hoje, não reaberto"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "não reaberto: negrito só no título ‘When clearance falls’ foi decisão do conferente de hoje"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "não reaberto"
+    }
+   },
+   "proposta": "",
+   "profundidade": "descreve"
+  },
+  "rp-hiperfiltracao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1574109637994; ‘adaptive hyperfiltration’ de duas palavras com ‘Initial injury … remaining’ já à vista, defeito do original"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso original com hífens e ‘GFR’ no texto; hífen de lista é do original"
+    }
+   },
+   "proposta": ""
+  },
+  "adaptacoes": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "tapadas as três: ‘H+ retained … more ___ generated’ sai por química geral (ácido retido, base gerada: bicarbonate; padrão que escapou na Lipídios) e ‘retained CO2: ___’ sai por fisiologia geral (tachypnea); só ‘hypertrophy’ não se deduz, embora ‘hyperplasia’ seja concorrente real do fígado"
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "o único destaque é o título ‘Slow loss of clearance’ (tema); as linhas não têm destaque e o olho não chega a nenhum órgão nem pista; G3"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "verso explica o porquê (capacidade intrínseca do tecido que sobra) e traz a encefalopatia, bom; falta ‘Em português’ (taquipneia, bicarbonato, hipertrofia) e a lacuna reduzida precisa de verso que não a entregue"
+    }
+   },
+   "proposta": "frente: <<Slow loss of clearance: the <u>remaining tissue</u> compensates<br><br><b>Lungs</b>, retained CO2: tachypnea<br><b>Kidney</b>, retained H+: more bicarbonate generated<br><b>Liver</b>, retained ammonia: {{c1::hypertrophy}}>> (22). verso: <<The remaining tissue raises its own intrinsic capacity to clear, which limits the rise of the retained solute<br>Retained ammonia causes hepatic encephalopathy<br><b>Em português</b>: hipertrofia (aumento das células do parênquima)>> (23, total 45). Teste: só sobra o fígado, que a pista ‘remaining tissue compensates’ não nomeia; concorrente ‘hyperplasia’ fica registrado, e o verso de perda-abrupta já diz capacidade intrínseca sem dizer hipertrofia",
+   "profundidade": "descreve"
+  },
+  "diabetes-clearance": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "‘type 2 has insulin ___’ sai de conhecimento prévio de diabetes e do contraste com ‘type 1 lacks insulin’, não de palavra do texto; o valor do card é o enquadramento ‘diabetes como falha de clearance’, que a lacuna não cobra. Aceito, sem lacuna melhor que dê resposta única (‘uptake’ seria sinônimo de clearance)"
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "o único destaque é ‘Diabetes’ (o tema); a pista que separa os tipos (‘lacks insulin’) e o enquadramento ficam sem destaque"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso diz por que a glicose fica no plasma (entra no músculo e na gordura só com insulina) e liga ao padrão de ureia e amônia; ‘depurator’ é palavra rara em inglês (ajuste opcional: ‘clearing organ’); sem sigla, sem ponto e vírgula. 53 palavras, antigo"
+    }
+   },
+   "proposta": "frente: <<Diabetes is a failure of glucose clearance by cells: type 1 <b>lacks insulin</b> and cannot adapt, whereas type 2 has insulin {{c1::resistance}}>> (mesmas 22 palavras, destaque na pista, sem negrito no tema)",
+   "profundidade": "descreve"
+  },
+  "diabetes-t2": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "‘pancreas secreting ___’ sai de conhecimento básico (insulina) e não de palavra do texto; o card ensina compensação até a exaustão e as duas cópias associadas sh-1791729325663 e sh-1791729325288 cobrem a parte que não se deduz. Aceito"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘type 2 diabetes’, que é o discriminante frente ao tipo 1 do card irmão; a lacuna sem destaque"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso diz o porquê (resistência mantém a glicose, as células β trabalham mais) e que o tipo 1 não tem adaptação; ‘beta cells’ com nome por extenso; sem ponto e vírgula"
+    }
+   },
+   "proposta": "",
+   "profundidade": "descreve"
+  },
+  "adaptacao-cruzada": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "corrigido hoje, não reaberto"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "não reaberto"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "não reaberto; falta ‘Em português: adaptação cruzada’, ajuste opcional"
+    }
+   },
+   "proposta": "",
+   "profundidade": "descreve"
+  },
+  "rp-amoniogenese": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "original AnKing 1475196684550; ‘adaptive … increase’ sai de ‘adaptive’, defeito do original"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "destaque do original preservado"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso original com exemplo e tabela de H+ (normal, DRC, cetoacidose), útil para o porquê"
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "esquema da excreção de ácido titulável na célula intercalada α (AnKing); não mostra a amoniogênese no túbulo proximal da lacuna, mas a tabela do verso traz a coluna NH4+; figura do original, não alterada por nós; traz o crédito do AnKing dentro do PNG",
+     "vista": true
+    }
+   },
+   "proposta": ""
+  },
+  "k-intestino": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "tapado ‘intestine’: ‘remaining nephrons excrete more … takes over a larger share’ admite colon ou gut (mesma resposta), sem raiz na frente; não se deduz sem saber que o K+ sai também pelas fezes"
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "negrito em ‘K+’ (o soluto), sem destaque na pista ‘larger share’; ajuste opcional: sublinhar"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "verso dá os números 10 → 20% e 90 → 80% e a consequência (arritmia); sem sigla, sem ponto e vírgula; 45 palavras"
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "evidencia": "sem figura; a lâmina 55 (fontes/slides.pdf) mostra rim e cólon com 90% → 80% e 10% → 20% em setas verdes e é exatamente a relação do verso, em letras grandes e legíveis; os números ficam no verso sem figura que os mostre. Pede o recorte da lâmina inteira, abaixo do título e acima da assinatura, renderizado a ≥ 1.100 px",
+     "vista": true
+    }
+   },
+   "proposta": "acrescentar ao verso a figura da lâmina 55 recortada (sem o título e o rótulo ‘Roberto Zatz’), acima dos dois <br> finais",
+   "profundidade": "descreve"
+  },
+  "perda-abrupta": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "tapado ‘intrinsic capacity’: ‘Adaptation raises the ___ of the remaining tissue’ admite ‘function’ ou ‘capacity’ (quase a mesma ideia); o verso de adaptacoes entrega ‘raises its own intrinsic capacity’ se o irmão for visto antes (ajuste de deck)"
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "negrito em ‘Adaptation’, palavra de tema do bloco; a pista ‘abruptly’ está sublinhada e o discriminante ‘remaining tissue’ não; G3"
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "verso com os exemplos hepatite fulminante e insuficiência respiratória aguda e o contraste com a perda lenta, certo e sem ponto e vírgula; falta ‘Em português: capacidade intrínseca’"
+    }
+   },
+   "proposta": "frente: <<Adaptation raises the {{c1::intrinsic capacity}} of the <b>remaining tissue</b>, which takes time, so it cannot develop when clearance is lost <u>abruptly</u>, as in acute kidney injury>> (27); verso inalterado + <<<b>Em português</b>: capacidade intrínseca>>",
+   "profundidade": "descreve"
+  }
+ },
+ "deck": {
+  "fio": "as frentes lidas em ordem contam a aula: soluto retido aponta o órgão (orgao-retido) → por que comparar por massa por concentração (definicao) → inclinação → volume de distribuição → ordens de grandeza → estado estacionário → rim mede direto → exemplos renais → comparar com a TFG (secrecao, albumina, glicose, creatinina, TFG, fração de filtração) → o que sobe e o que se adapta (nao-regulado, adaptacoes, diabetes, cruzada, K+, perda abrupta). O fio produção → depuração → concentração estacionária → queda da depuração está inteiro; o elo que falta é como se mede fora do rim (rim-direto, ver proposta) e a queda exponencial, cobertos pelas associadas de farmacocinética",
+  "duplicados": "estacionario × gfr-creatinina (mesma relação recíproca, a segunda com figura renal; manter, AnKing com ganho); albumina e glicose-reabsorvida × linhas de renais-tipicos (organizador e avulso podem coexistir, Davi 15/11); rp-ff-equacao diz 20% no Extra e rp-ff-valor cobra 0,20 (estrutura do original); o verso de adaptacoes entrega ‘intrinsic capacity’, lacuna de perda-abrupta",
+  "organizadores": "orgao-retido, renais-tipicos, adaptacoes e nao-regulado são organizadores de 1 a 3 lacunas por índice, dentro da regra; problemas: títulos como único destaque (orgao-retido, adaptacoes, nao-regulado) e duas das três lacunas de adaptacoes saindo de química e fisiologia geral; nenhum tem classificação inventada, todos vêm das lâminas 14, 39, 48–54",
+  "peso_principio_exemplo": "o bloco de defeitos (lâminas 41–56) tem 8 autorais e 3 novos AnKing; o de conceito e medida (20–40) tem 9 autorais mais associadas; o exemplo (diabetes, DRC, DPOC, cirrose) é aplicação do princípio ‘P regulada → adaptação’ e vem escrito como princípio, sem fármaco nem conduta; peso adequado",
+  "imagens": "só 3 autorais têm figura (s22, s33, curva PCr × TFG do AnKing); orgao-retido (lâmina 15) e k-intestino (lâmina 55) pedem figura e não têm; as figuras novas dos AnKing são do original (nefron de 314 px, titulação da glicose, ácido titulável que não mostra a amoniogênese); a lâmina 29 (curvas de queda) está em branco e não serve; nenhuma figura repetida no deck"
+ },
+ "achados": [
+  {
+   "dimensao": "profundidade",
+   "localizador": "rim-direto",
+   "evidencia": "tapado ‘urine’: ‘kidney … collected … concentration × flow’ dão a resposta a quem nunca viu a aula",
+   "impacto": "card raso e derivável; o outro lado da lâmina 34-35 fica sem frente",
+   "gravidade": "grave",
+   "proposta": "frente e verso prontos em cards.rim-direto.proposta (40 palavras)",
+   "decisao": "aceito",
+   "motivo_decisao": "rim-direto reescrito como proposto: urine sai da lacuna, que passa a cobrar a farmacocinética (dica 'discipline'), com o bloco Em português no início do verso"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "adaptacoes",
+   "evidencia": "bicarbonate sai de ‘retained H+ … generated’ (química geral) e tachypnea de ‘retained carbon dioxide’; só hypertrophy não se deduz",
+   "impacto": "a lacuna entrega duas de três; padrão que escapou na Lipídios",
+   "gravidade": "grave",
+   "proposta": "frente e verso prontos em cards.adaptacoes.proposta (45 palavras, uma lacuna)",
+   "decisao": "ajustado",
+   "motivo_decisao": "a proposta deixava duas linhas de organizador sem lacuna (defeito que o conferente reprovou na Lipídios, Parte F1); adaptacoes virou card simples do fígado com a lacuna em hypertrophy, e pulmão e rim foram para o verso; a linha clínica (encefalopatia) ficou fora"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "orgao-retido, adaptacoes, diabetes-clearance, perda-abrupta, renais-tipicos",
+   "evidencia": "o destaque é o tema (‘Retained solute’, ‘Slow loss of clearance’, ‘Diabetes’, ‘Adaptation’, ‘Renal clearance’); olhando só os destaques de cinco cards, o olho não chega a nenhuma pista (F2, G3)",
+   "impacto": "negrito que não direciona o olhar",
+   "gravidade": "leve",
+   "proposta": "negrito no discriminante de cada linha, como nas propostas de cada card",
+   "decisao": "aceito",
+   "motivo_decisao": "negrito saiu do tema e foi para o discriminante em orgao-retido, renais-tipicos, diabetes-clearance e perda-abrupta"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "tfg-100 (verso novo)",
+   "evidencia": "‘normal range of 90 to 140’ é o valor dos homens no Berne p.587; mulheres 80–125",
+   "impacto": "a linha que nossa edição acrescentou é imprecisa",
+   "gravidade": "leve",
+   "proposta": "trocar por <<…the normal range is 90 to 140 in men and 80 to 125 in women.>>",
+   "decisao": "aceito",
+   "motivo_decisao": "linha de tfg-100 corrigida com a faixa por sexo do Berne (homens 90–140, mulheres 80–125)"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "k-intestino, orgao-retido",
+   "evidencia": "figuras das lâminas 55 e 15 existem em fontes/slides.pdf, legíveis e sem texto de apoio; os dois cards são comparação visual de números e de órgãos",
+   "impacto": "conceito visual sem figura",
+   "gravidade": "leve",
+   "proposta": "recortar a lâmina 55 inteira para k-intestino e os três órgãos da lâmina 15 para orgao-retido, ≥ 1.100 px, sem título nem assinatura",
+   "decisao": "aceito",
+   "motivo_decisao": "recortes das lâminas 15 (orgao-retido) e 55 (k-intestino), em alta resolução, sem título nem assinatura, conferidos à vista"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "Em português (definicao, inclinacao, renais-tipicos, adaptacoes, perda-abrupta, adaptacao-cruzada)",
+   "evidencia": "nenhum desses autorais tem o bloco ‘Em português’ para clearance, slope, PAH, capacidade intrínseca; volume-distribuicao já tem",
+   "impacto": "a aula e a prova são em português",
+   "gravidade": "leve",
+   "proposta": "uma linha <b>Em português</b> em cada um, como nas propostas (não conta nas 45 palavras)",
+   "decisao": "ajustado",
+   "motivo_decisao": "Em português entrou nos cards reescritos nesta revisão (rim-direto, adaptacoes, renais-tipicos, perda-abrupta, volume-distribuicao); nos antigos sem comentário (definicao, inclinacao) fica para a rodada de comentários"
+  }
+ ]
+}

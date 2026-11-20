@@ -3,14 +3,14 @@
     "orgao-retido": {
       "nid": 1794897592581,
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Retained solute</b> points to the clearing organ that failed:<br><br>Urea and creatinine: {{c1::kidneys}}<br>Ammonia and heme breakdown products: {{c1::liver}}<br>Carbon dioxide: {{c1::lungs}}</div>",
-        "Extra": "Glucose is cleared by muscle, liver and fat cells, which need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br>"
+        "Text": "<div data-nebli-organizacao=\"true\">Retained solute points to the clearing organ that failed:<br><br><b>Urea</b> and creatinine: {{c1::kidneys}}<br><b>Ammonia</b> and heme breakdown products: {{c1::liver}}<br><b>Carbon dioxide</b>: {{c1::lungs}}</div>",
+        "Extra": "Glucose is cleared by muscle, fat and liver cells, but only muscle and fat need insulin to take it up<br>Whatever organ fails, the solute it normally clears piles up in the plasma<br><br><img src=\"u2bq25-s15.png\" style=\"width:100%;max-width:700px;height:auto\">"
       },
-      "sha256": "8d390485b1c9ccf38f5107710cce8768bde66d9c2737163d18ca4da484e06e47",
+      "sha256": "6da0f30df5135ad715863b3c3d2b11bde5737c2625f498d78bf973f5fc4c9cdf",
       "cards": [
         1794897592581
       ],
-      "tem_imagem": false
+      "tem_imagem": true
     },
     "inclinacao": {
       "nid": 1794897592835,
@@ -39,10 +39,10 @@
     "volume-distribuicao": {
       "nid": 1794897593333,
       "campos": {
-        "Text": "A solute's <b>plasma concentration</b> falls faster the higher its clearance and <u>slower</u> the larger its {{c1::volume of distribution}}, because the same removal is spread over more fluid",
-        "Extra": "The same cleaning effort takes longer in a warehouse than in a house<br>So a larger structure needs a proportionally larger clearance<br><br>"
+        "Text": "A solute's <b>plasma concentration</b> falls faster the higher its clearance and slower the <u>larger the structure</u> it has to clean, its {{c1::volume of distribution}}",
+        "Extra": "<b>Em português</b><br>volume of distribution = volume de distribuição<br><br>The same cleaning takes longer in a warehouse than in a house, so a larger structure needs a proportionally larger clearance"
       },
-      "sha256": "c2c99df37cd90d2fab1497d46e1a007e7ddf5597f25dea4dbe27c8e1a9586ea7",
+      "sha256": "f7fbfc478d44754035ed8df2fd6b4c479f4a590c3a8489f89a80a7fa34d78c1e",
       "cards": [
         1794897593333
       ],
@@ -75,10 +75,10 @@
     "rim-direto": {
       "nid": 1794897594158,
       "campos": {
-        "Text": "The <b>kidney</b> is the only excretory organ whose clearance can be measured directly, because collected {{c1::urine}} gives the mass removed as concentration × flow",
-        "Extra": "In other organs the removed mass is hard to measure, while plasma concentration is easy."
+        "Text": "Only <b>kidney</b> clearance is measured directly, from collected urine. Liver and cell clearances come from the <u>falling plasma concentration</u>: {{c1::pharmacokinetics::discipline}}",
+        "Extra": "<b>Em português</b><br>pharmacokinetics = farmacocinética<br><br>Bile and cell uptake are not collected, so clearance is the IV dose divided by the area under the plasma concentration curve"
       },
-      "sha256": "2aa7b9bd973c2ea9b1352a98d260859bb9045ec5760df01873a57cd6a3eeffb6",
+      "sha256": "ed7c15b050939c0474c803027731c7676ee17889641975b8ae9827f6074c8312",
       "cards": [
         1794897594158
       ],
@@ -99,10 +99,10 @@
     "renais-tipicos": {
       "nid": 1794897594659,
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> reveals tubular handling:<br><br>Filtered and <u>secreted</u>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <u>reabsorbed</u>, so zero: {{c1::glucose}}<br><u>Too big to filter</u>, so zero: {{c1::albumin}}</div>",
-        "Extra": "PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>"
+        "Text": "<div data-nebli-organizacao=\"true\">Renal clearance reveals tubular handling:<br><br>Filtered and <b>secreted</b>, so near the renal plasma flow: {{c1::PAH}}<br>Filtered, then fully <b>reabsorbed</b>, so zero: {{c1::glucose}}<br><b>Too big</b> to filter, so zero: {{c1::albumin}}</div>",
+        "Extra": "<b>Em português</b><br>PAH = para-aminohipurato<br><br>PAH is para-aminohippurate, cleared at about 600 mL/min<br>Creatinine, at about 120 mL/min, is filtered and barely reabsorbed, so it estimates the filtration rate<br><br>"
       },
-      "sha256": "71510dbc47cca6e5fc3370289d70366c555781ccf1879525c2c41ec3bd3a0575",
+      "sha256": "91f0cce21ee0054f84d7a85313ac2f7e1abdd59a55a0ab6f79a49c9a409516a4",
       "cards": [
         1794897594659
       ],
@@ -135,10 +135,10 @@
     "adaptacoes": {
       "nid": 1794897596931,
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Slow loss of clearance</b>: the remaining tissue compensates<br><br>Lungs, retained carbon dioxide: {{c1::tachypnea}}<br>Kidney, retained H+: more {{c1::bicarbonate}} generated<br>Liver, retained ammonia: {{c1::hypertrophy}}</div>",
-        "Extra": "The remaining tissue raises its own intrinsic capacity to clear, which limits the rise of the retained solute<br>Retained ammonia causes hepatic encephalopathy<br><br>"
+        "Text": "In chronic lung disease, retained <b>CO2</b> drives faster breathing, and the accessory breathing muscles adapt to the extra <u>workload</u> by {{c1::hypertrophy}}",
+        "Extra": "<b>Em português</b><br>hypertrophy = hipertrofia<br><br>Skeletal muscle fibers cannot divide, so extra work makes each fiber larger<br>The cirrhotic liver also compensates through its remaining parenchyma"
       },
-      "sha256": "2b56ec925ac5b9ea50b452ea20308e9f0842fb78b673057eb6dda75c46aaef13",
+      "sha256": "92258767284c86f00c4ce76a61cfaa20a79c3696fdfb718894a789254642f504",
       "cards": [
         1794897596931
       ],
@@ -147,10 +147,10 @@
     "diabetes-clearance": {
       "nid": 1794897597183,
       "campos": {
-        "Text": "<b>Diabetes</b> is a failure of glucose clearance by cells: type 1 lacks insulin and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
+        "Text": "Diabetes is a failure of glucose clearance by cells: type 1 <b>lacks insulin</b> and cannot adapt, whereas type 2 has insulin {{c1::resistance}}",
         "Extra": "Glucose enters muscle and fat only with insulin, so it stays in the plasma<br>It is the same pattern as retained urea or ammonia: a depurator fails and its solute accumulates<br><br>"
       },
-      "sha256": "7bbcddd640ecec07f1b8c9dad1a698fd884049a4d84e4a902760085ca0043808",
+      "sha256": "6c660b200e96bc53b05a8732cb5b69f6ee3eec2db11c4edf43da9670c2474540",
       "cards": [
         1794897597183
       ],
@@ -184,21 +184,21 @@
       "nid": 1794897598007,
       "campos": {
         "Text": "When a failing kidney retains <b>K+</b>, the remaining nephrons excrete more of it and the {{c1::intestine}} takes over a larger share",
-        "Extra": "K+ retention causes cardiac arrhythmias<br>The intestine goes from about 10% to 20% of K+ excretion, and the kidney from 90% to 80%<br><br>"
+        "Extra": "K+ retention causes cardiac arrhythmias<br>The intestine goes from about 10% to 20% of K+ excretion, and the kidney from 90% to 80%<br><br><img src=\"u2bq25-s55.png\" style=\"width:100%;max-width:700px;height:auto\">"
       },
-      "sha256": "be3d13f427bf7c9502770b68ba6bb75c8da3afb1a60e32d5e3a04e1fc1de0ea3",
+      "sha256": "1afaf67441bab4ebb67f8fd7bcb6d04c2a252e0003c0629b7954f3e0d58b3cce",
       "cards": [
         1794897598007
       ],
-      "tem_imagem": false
+      "tem_imagem": true
     },
     "perda-abrupta": {
       "nid": 1794897598258,
       "campos": {
-        "Text": "<b>Adaptation</b> raises the {{c1::intrinsic capacity}} of the remaining tissue, which takes time, so it cannot develop when clearance is lost <u>abruptly</u>, as in acute kidney injury",
-        "Extra": "Fulminant hepatitis and acute respiratory failure are the liver and lung examples<br>With a slow loss, as in chronic disease, the remaining tissue has time to adapt<br><br>"
+        "Text": "Adaptation raises the {{c1::intrinsic capacity}} of the <u>remaining tissue</u> to clear solutes, which takes time, so it fails when clearance is lost <b>abruptly</b>, as in acute kidney injury",
+        "Extra": "<b>Em português</b><br>intrinsic capacity = capacidade intrínseca<br><br>Fulminant hepatitis and acute respiratory failure are the liver and lung examples"
       },
-      "sha256": "9df9dbffaf44a1b80d61b44674c0f58322a9f9e0b1e6eafa5b5a1dfa1588a046",
+      "sha256": "516c21539c15f5fb44dec4e993d63834cda32484d676bd9e91967674553f7cc1",
       "cards": [
         1794897598259
       ],

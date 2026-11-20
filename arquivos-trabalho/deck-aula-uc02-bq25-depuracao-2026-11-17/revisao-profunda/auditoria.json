@@ -1,0 +1,1656 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p1-bq25-2026-11-20T16:58:00"
+ },
+ "aprendizado_lido_sha": "583578d5e65d60ba63075542c17f9113551ca0616cf1c98ec2fd72de7500eb8b",
+ "unidades": [
+  {
+   "id": "F15 p.1",
+   "estado": "sem_conteudo",
+   "motivo": "título da aula (Funções de Depuração, Roberto Zatz), sem conteúdo a lembrar"
+  },
+  {
+   "id": "F15 p.2",
+   "estado": "sem_conteudo",
+   "motivo": "lâmina de abertura do bloco (a importância de depurar substâncias tóxicas); a tese aparece desenvolvida na p.13"
+  },
+  {
+   "id": "F15 p.3",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Em quatro casos clínicos típicos (ureia 460 mg/dL, NH3 300 μmol/L, glicose 410 mg/dL, pCO2 68 mmHg) o soluto que sobe aponta o órgão que deixou de depurá-lo: rins, fígado, células dependentes de insulina, pulmões",
+     "porque": "a falha do órgão depurador deixa acumular o soluto que ele normalmente remove do plasma",
+     "estado": "recuperavel",
+     "cards": [
+      "orgao-retido",
+      "diabetes-clearance"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "motivo": "os valores dos casos (460, 300, 410, 68) são clínica e não entram; o que se lembra é o par soluto retido → órgão"
+  },
+  {
+   "id": "F15 p.4",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.5",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.6",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.7",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.8",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.9",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.10",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.12",
+   "estado": "sem_conteudo",
+   "motivo": "construção por animação da lâmina 3 (mesmos quatro casos, revelados em ordem), sem relação nova"
+  },
+  {
+   "id": "F15 p.11",
+   "estado": "sem_conteudo",
+   "motivo": "pergunta de transição (“o que esses casos têm em comum?”); a resposta é a p.13"
+  },
+  {
+   "id": "F15 p.13",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Em cada caso houve falência de um órgão ou sistema e retenção de uma substância não eliminada: rins (ureia), fígado (NH3), células que precisam de insulina (glicose), pulmões (CO2)",
+     "porque": "a falha de depuração é o denominador comum; o soluto retido identifica quem falhou",
+     "estado": "recuperavel",
+     "cards": [
+      "orgao-retido",
+      "diabetes-clearance"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.14",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Vários órgãos depuram para manter a homeostase: pulmões (CO2); fígado (NH3, derivados do heme, drogas como aspirina e antibióticos); células musculares, hepatócitos e adipócitos (glicose); rins (ureia, creatinina, sódio, potássio, fósforo, drogas)",
+     "porque": "cada órgão tem seus solutos; sem o porquê de o fígado ser o órgão do NH3, do heme e das drogas (urea cycle, conjugação da bilirrubina, SER) a lista vira mapa decorado",
+     "estado": "parcial",
+     "cards": [
+      "orgao-retido",
+      "k-intestino",
+      "sh-1794508484709",
+      "sh-1794508495485"
+     ],
+     "proposta": "AnKing, copias vivas de outras aulas: sh-1794914372072 (NH3 sai do fígado como ureia e do rim como NH4+), sh-1794500227885 (a bile excreta colesterol e bilirrubina, o derivado do heme), sh-1794534364534 (o retículo endoplasmático liso do hepatócito destoxifica drogas); Na, K e fósforo ficam fora (tubulares, UC08), K já está em k-intestino",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas sh-1794914372072, sh-1794500227885 e sh-1794534364534 (por que o fígado depura NH3, derivados do heme e drogas); Na, K e fósforo tubulares ficam na UC08"
+    }
+   ],
+   "motivo": "a lista da lâmina está na frente de orgao-retido só para ureia/creatinina, NH3/heme e CO2; glicose e drogas ficam no Extra e em associadas"
+  },
+  {
+   "id": "F15 p.15",
+   "estado": "sem_conteudo",
+   "motivo": "pergunta de abertura do método (como determinar a capacidade de depuração de cada órgão?), com a figura de pulmões, fígado e rim; a resposta vem nas p.20 a 24"
+  },
+  {
+   "id": "F15 p.16",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Depuração = clearance (conceito intuitivo)",
+     "porque": "o termo da aula em português e o inglês dos livros são sinônimos; o deck inteiro está em inglês",
+     "estado": "recuperavel",
+     "cards": [
+      "definicao"
+     ],
+     "proposta": "linha “Em português: depuração” na definicao (achado de bloco ‘Em português’)",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.17",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Analogia do rio Pinheiros: o clearance dos detritos é o quanto de água sai limpa, não a massa de sujeira removida",
+     "porque": "âncora intuitiva para a definição (volume depurado por tempo, não massa)",
+     "estado": "so_verso",
+     "cards": [
+      "definicao"
+     ],
+     "proposta": "manter no Extra de definicao; não pede card próprio (analogia de apoio, a relação está na p.20 e 23)",
+     "decisao": "rejeitado",
+     "motivo_decisao": "a analogia do rio Pinheiros é apoio didático e já está no verso de definicao; a relação que ela ilustra tem card nas lâminas 20 e 23"
+    }
+   ],
+   "motivo": "foto do rio; a analogia está em uma linha do Extra de definicao"
+  },
+  {
+   "id": "F15 p.18",
+   "estado": "sem_conteudo",
+   "motivo": "repetição da p.17 com a região limpa pintada sobre a foto (animação)"
+  },
+  {
+   "id": "F15 p.19",
+   "estado": "sem_conteudo",
+   "motivo": "repetição da pergunta da p.15 (como determinar a capacidade de depuração?)"
+  },
+  {
+   "id": "F15 p.20",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A capacidade de depuração não pode ser a massa removida (MR), porque MR varia com a concentração plasmática (P)",
+     "porque": "se MR cresce com P, um órgão parece mais forte só porque o plasma está mais concentrado; é preciso uma medida que não dependa de P",
+     "estado": "recuperavel",
+     "cards": [
+      "definicao",
+      "inclinacao"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.21",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Com a mesma concentração é possível haver mais excreção: o órgão mais eficiente tem MR maior no mesmo P",
+     "porque": "a eficiência do órgão é a inclinação da reta MR × P, independente de P",
+     "estado": "recuperavel",
+     "cards": [
+      "inclinacao"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.22",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Capacidade de depuração = coeficiente angular da reta MR × P = MR/P = taxa de depuração plasmática = clearance",
+     "porque": "a reta passa pela origem; duas retas com inclinações diferentes são dois órgãos (ou dois solutos) com clearances diferentes",
+     "estado": "recuperavel",
+     "cards": [
+      "inclinacao"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.23",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "CLR = MR/P, com MR em mg/min e P em mg/mL",
+     "porque": "clearance é o quociente entre a taxa de remoção e a concentração plasmática",
+     "estado": "recuperavel",
+     "cards": [
+      "definicao",
+      "sh-1794508481662"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.24",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O clearance tem dimensão de fluxo: mg/min ÷ mg/mL = mL/min",
+     "porque": "unidade de volume por tempo: o volume de plasma depurado por minuto, idealizado",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794508481662",
+      "definicao",
+      "exemplo-livro"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.25",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O clearance tem de ser proporcional às dimensões da estrutura a ser depurada (vila × cidade, um varredor × vários na lâmina 26 a 28)",
+     "porque": "depurar uma estrutura maior com o mesmo clearance leva mais tempo; por isso a queda de P depende de CLR/V (p.29)",
+     "estado": "parcial",
+     "cards": [
+      "volume-distribuicao"
+     ],
+     "proposta": "reescrever a frente de volume-distribuicao para dizer a proporção em vez de ‘because the same removal is spread over more fluid’ (que entrega volume): frente <<A solute's <b>plasma concentration</b> falls faster the higher its <u>clearance</u> and slower the larger the structure it has to clean, its {{c1::volume of distribution}}>> (24 palavras); verso <<The same cleaning takes longer in a warehouse than in a house, so a larger structure needs a proportionally larger clearance<br><b>Em português</b>: volume de distribuição>> (21 palavras, total 45). Teste: sem ‘fluid’ nem ‘volume’ na frente; alternativa ‘size’ não é o nome do parâmetro",
+     "decisao": "aceito",
+     "motivo_decisao": "frente de volume-distribuicao reescrita com a proporção (estrutura maior pede clearance maior), sem 'more fluid' que entregava volume; bloco Em português"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.26",
+   "estado": "sem_conteudo",
+   "motivo": "ilustração da p.25 (vila vista de cima, caixa cinza sobre a imagem), sem texto"
+  },
+  {
+   "id": "F15 p.27",
+   "estado": "sem_conteudo",
+   "motivo": "ilustração da p.25 (a vila vira cidade), sem texto"
+  },
+  {
+   "id": "F15 p.28",
+   "estado": "sem_conteudo",
+   "motivo": "ilustração da p.25 (uma pessoa varrendo a casa, quatro varrendo o salão), sem texto"
+  },
+  {
+   "id": "F15 p.29",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A taxa de remoção de um soluto do plasma é função crescente do clearance e é influenciada pelo volume de distribuição: P = P0·10^(−CLR/V·t), log P = log P0 − (CLR/V)·t",
+     "porque": "a concentração cai de forma exponencial; a constante da queda é CLR/V, então clearance maior acelera e volume maior freia",
+     "estado": "parcial",
+     "cards": [
+      "volume-distribuicao",
+      "sh-1794508480409"
+     ],
+     "proposta": "AnKing, cópias vivas da UC19 Farmacocinética I: sh-1794508471809 (primeira ordem: fração constante por tempo, C = C0·e^-kt), sh-1794508480659 (t½ = 0,7·Vd/CL), sh-1794508474859 (definição de volume de distribuição); com sh-1794508480409 (CL = Vd × Ke, já associada) a cadeia k = CL/V fecha sem card autoral. Os dois gráficos da lâmina estão em branco (ícones de atualização), não há figura a usar",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas da UC19: primeira ordem, t½ = 0,7·Vd/CL e volume de distribuição; com a já associada CL = Vd × k a cadeia fecha"
+    }
+   ],
+   "motivo": "a lâmina é equação; os painéis de curva não renderizam"
+  },
+  {
+   "id": "F15 p.30",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O clearance pode ser definido para qualquer estrutura que remova substâncias do plasma, endógenas ou exógenas (fígado, células, rins)",
+     "porque": "a definição não depende do órgão nem da origem do soluto; só do par (estrutura, soluto)",
+     "estado": "parcial",
+     "cards": [
+      "orgao-retido",
+      "diabetes-clearance",
+      "sh-1794508484709"
+     ],
+     "proposta": "AnKing, cópias vivas: sh-1794508481408 (clearance sistêmico = soma dos clearances de cada via) e sh-1794508477882 (clearance de órgão = fluxo × extração)",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas sh-1794508481408 (clearance sistêmico = soma das vias) e sh-1794508477882"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.31",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ordem de grandeza dos clearances como fração do fluxo plasmático total de 3.000 mL/min: amônia (fígado) 700 = 23%, CO2 (pulmões) 500 = 16%, creatinina (rins) 120 = 4%, ureia 40 = 1,3%, sódio 0,0007, glicose (células) 350 = 12% e glicose (rins) 0",
+     "porque": "o clearance de um órgão não passa do fluxo de plasma que chega a ele; quanto menor a fração, mais o órgão deixa passar",
+     "estado": "parcial",
+     "cards": [
+      "clearances-tipicos",
+      "renais-tipicos"
+     ],
+     "proposta": "AnKing viva: sh-1794508477882 (clearance de órgão = fluxo de sangue × extração; E entre 0 e 1) explica por que 700 de 3.000 mL é 23%; os demais números ficam no Extra de clearances-tipicos",
+     "decisao": "ajustado",
+     "motivo_decisao": "associada sh-1794508477882 (fluxo × extração) explica a fração do fluxo; o autoral opcional da glicose 350 × 0 fica de fora porque glicose-reabsorvida e rp-limiar-glicose já cobram o rim e o número 350 é exemplo da lâmina, não princípio"
+    },
+    {
+     "relacao": "O clearance é uma propriedade intrínseca do órgão em relação a um determinado soluto (glicose: 350 mL/min nas células, 0 nos rins)",
+     "porque": "o mesmo soluto tem clearances diferentes conforme o órgão, e o mesmo órgão diferentes conforme o soluto",
+     "estado": "so_verso",
+     "cards": [
+      "clearances-tipicos"
+     ],
+     "proposta": "autoral opcional (T5, 35 palavras): frente <<<b>Glucose</b> clearance depends on the organ: <u>cells</u> clear it from plasma at about {{c1::350}} mL/min, but the <u>kidney</u> at 0>> verso <<Cells need insulin to take glucose up<br>The kidney reabsorbs all the glucose it filters>>. Teste: 350 não sai de nada visível; o 0 fica na frente para não denunciar nem se opor ao 350",
+     "decisao": "ajustado",
+     "motivo_decisao": "associada sh-1794508477882 (fluxo × extração) explica a fração do fluxo; o autoral opcional da glicose 350 × 0 fica de fora porque glicose-reabsorvida e rp-limiar-glicose já cobram o rim e o número 350 é exemplo da lâmina, não princípio"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.32",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O clearance é medido em situação estacionária, MR = MP; como CLR = MR/P = MP/P, resulta P = MP/CLR",
+     "porque": "no estado estacionário o que o órgão tira é o que o corpo produz; a concentração é o que sobra desse equilíbrio",
+     "estado": "recuperavel",
+     "cards": [
+      "estacionario",
+      "sh-1794508479833"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.33",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Há relação recíproca entre CLR e P (y = k/x): a hipérbole",
+     "porque": "P é inversamente proporcional a CLR para uma produção constante",
+     "estado": "recuperavel",
+     "cards": [
+      "estacionario"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.34",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Para medir clearances: fígado e células por farmacocinética (curva de P no tempo) e rins direto",
+     "porque": "só o rim entrega o que remove num frasco; nos demais a massa removida não é coletável e o clearance se calcula da queda de P",
+     "estado": "parcial",
+     "cards": [
+      "rim-direto"
+     ],
+     "proposta": "AnKing viva: sh-1794508486382 (clearance = dose IV ÷ AUC; clearance renal = urina total ÷ AUC), mais sh-1794508479833 (Css = R0/CL, já associada). Complemento autoral só se o executor preferir reescrever rim-direto (achado de lacuna)",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1794508486382 (clearance = dose IV / AUC); rim-direto fica como está"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.35",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Figura ‘como medir clearances?’: fígado (bile saindo), células, rins, com o rótulo Farmacocinética sobre a curva",
+     "porque": "a mesma relação da p.34: fora o rim, a medida vem da curva de concentração plasmática",
+     "estado": "parcial",
+     "cards": [
+      "rim-direto"
+     ],
+     "proposta": "ver p.34",
+     "decisao": "aceito",
+     "motivo_decisao": "mesma associada da lâmina 34"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.36",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Rins e fígado são os grandes órgãos excretores do organismo",
+     "porque": "os dois removem solutos do plasma para fora do corpo (urina, bile)",
+     "estado": "recuperavel",
+     "cards": [
+      "orgao-retido",
+      "rim-direto"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.37",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Os rins são o único órgão excretor cujo clearance pode ser medido diretamente",
+     "porque": "a urina é coletável, então MR = concentração urinária × fluxo",
+     "estado": "recuperavel",
+     "cards": [
+      "rim-direto"
+     ],
+     "proposta": "a lacuna ‘urine’ sai de ‘collected … concentration × flow’ (achado de lacuna)",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.38",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "CLR renal = (U × V)/P, porque MR = U × V",
+     "porque": "a massa removida pelo rim é a que aparece na urina por minuto",
+     "estado": "recuperavel",
+     "cards": [
+      "rim-direto",
+      "exemplo-livro",
+      "sh-1794508482071"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.39",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "PAH ≅ 600 mL/min = fluxo plasmático renal; creatinina ≅ 120 mL/min ≅ ritmo de filtração glomerular",
+     "porque": "PAH é filtrado e secretado e é quase todo removido numa passagem; a creatinina só é filtrada, então seu clearance é a filtração",
+     "estado": "recuperavel",
+     "cards": [
+      "renais-tipicos",
+      "sh-1794508483883",
+      "tfg-100"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Glicose 0 e albumina 0,00002 mL/min",
+     "porque": "a glicose é filtrada e toda reabsorvida; a albumina quase não é filtrada",
+     "estado": "recuperavel",
+     "cards": [
+      "renais-tipicos",
+      "albumina",
+      "glicose-reabsorvida"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ureia ≅ 40, fósforo ≅ 20, potássio ≅ 10, cálcio ≅ 1,5 e sódio ≅ 0,0007 mL/min: todos bem abaixo da filtração (120), logo reabsorvidos",
+     "porque": "clearance muito menor que a filtração é o rastro da reabsorção tubular; quanto menor, mais do filtrado é recuperado",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AnKing opcional (originais, sem cópia viva): 1474922532024 (50% da ureia filtrada é reabsorvida no túbulo proximal) e 1475082523919 (85% do fosfato filtrado é reabsorvido no túbulo proximal) explicam 40 e 20; ou autoral numérico opcional (T4, 24+20 palavras): frente <<<b>Renal clearance</b> in mL/min:<br><br><u>Muscle waste</u>, equal to the filtration rate: {{c1::120}}<br><u>Urea</u>, partly reabsorbed: {{c1::40}}<br><u>Sodium</u>, almost all reabsorbed: {{c1::0.0007}}>> verso <<Phosphate (20), potassium (10) and calcium (1.5) fall far below 120 because the tubules reabsorb most of what is filtered>>. Teste: nenhum número está na frente; ressalva de leech: números cruzados, e tfg-100 diz 100 para a TFG (aula diz 120)",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ureia-reabsorve e rp-fosfato-reabsorve explicam por que ureia e fósforo ficam abaixo da filtração; o organizador numérico opcional fica de fora por risco de leech e conflito 100 × 120"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.40",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O único clearance renal medido na prática clínica é o da creatinina, para avaliar a taxa de filtração glomerular; no jargão clínico, ‘clearance’ é sinônimo de TFG",
+     "porque": "a creatinina é produzida em ritmo constante, filtrada e não reabsorvida",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794508483883",
+      "sh-1794508484202",
+      "gfr-creatinina",
+      "creatinina-nao-reabs"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.41",
+   "estado": "sem_conteudo",
+   "motivo": "título do bloco (Defeitos de depuração)"
+  },
+  {
+   "id": "F15 p.42",
+   "estado": "sem_conteudo",
+   "motivo": "pergunta de abertura do bloco (o que acontece quando a remoção de uma substância se torna defeituosa?)"
+  },
+  {
+   "id": "F15 p.43",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Com clearance renal e/ou hepático reduzido, os fármacos permanecem mais tempo no organismo e as doses têm de ser ajustadas para menos",
+     "porque": "o clearance menor alonga a meia-vida (t½ = 0,7·V/CL) e a concentração estacionária sobe",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794508484709",
+      "sh-1794508495485"
+     ],
+     "proposta": "reforço opcional: sh-1794508480659 (t½ = 0,7·Vd/CL) mostra o porquê",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.44",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Substâncias eliminadas pelo órgão defeituoso podem ter a concentração aumentada: P = MP/CLR",
+     "porque": "produção constante dividida por um clearance menor dá P maior",
+     "estado": "recuperavel",
+     "cards": [
+      "estacionario",
+      "nao-regulado"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.45",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A concentração plasmática sobe conforme cai o CLR (P = produção/CLR, hipérbole)",
+     "porque": "a queda de clearance tardia dá subida íngreme de P",
+     "estado": "recuperavel",
+     "cards": [
+      "estacionario",
+      "gfr-creatinina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.46",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Se a concentração plasmática não é regulada, ela simplesmente sobe (ureia, creatinina, ácido úrico)",
+     "porque": "sem sensor, nada se opõe à subida de P",
+     "estado": "recuperavel",
+     "cards": [
+      "nao-regulado"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.47",
+   "estado": "sem_conteudo",
+   "motivo": "pergunta de transição (e se a concentração plasmática for regulada?)"
+  },
+  {
+   "id": "F15 p.48",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Alguns solutos regulados: sódio, potássio, cálcio, glicose e H+",
+     "porque": "há sensor para eles, então a queda do clearance dispara adaptação",
+     "estado": "recuperavel",
+     "cards": [
+      "nao-regulado"
+     ],
+     "proposta": "cálcio e glicose só no Extra de nao-regulado",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.49",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Se a concentração é regulada e o clearance cai, há tentativa de adaptação para minimizar a queda do clearance: na DPOC, CO2 retido, com taquipneia e hipertrofia muscular",
+     "porque": "a adaptação aumenta a capacidade intrínseca do que sobra e limita a subida do soluto retido",
+     "estado": "recuperavel",
+     "cards": [
+      "adaptacoes"
+     ],
+     "proposta": "a hipertrofia da musculatura respiratória não está no deck; lateral, não pede card",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.50",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Cirrose: NH3 retido; adaptação = hipertrofia do parênquima remanescente (aumento da capacidade intrínseca do fígado de depurar)",
+     "porque": "o tecido que sobra depura mais por célula",
+     "estado": "recuperavel",
+     "cards": [
+      "adaptacoes",
+      "perda-abrupta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A manifestação da retenção de NH3 é a encefalopatia hepática",
+     "porque": "o soluto retido é o que causa o sintoma; só o Extra de adaptacoes diz isso",
+     "estado": "so_verso",
+     "cards": [
+      "adaptacoes"
+     ],
+     "proposta": "AnKing opcional (original, sem cópia viva): 1486522695665 (cirrose causa sintomas neuropsiquiátricos por NH3 sérica aumentada)",
+     "decisao": "rejeitado",
+     "motivo_decisao": "encefalopatia por cirrose é clínica (MEMORY §2, bioquímica sem clínica)"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.51",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Diabetes: deficiência do clearance metabólico de glicose pelas células; tipo 1 sem adaptação possível (falta de insulina), tipo 2 com resistência e aumento da secreção de insulina até a exaustão do pâncreas",
+     "porque": "a adaptação (mais insulina) mantém a glicemia perto do normal até falhar",
+     "estado": "recuperavel",
+     "cards": [
+      "diabetes-clearance",
+      "diabetes-t2"
+     ],
+     "proposta": "reforço opcional, cópias vivas da Bioquímica 33: sh-1791729325663 (hiperinsulinemia compensatória mantém a glicemia normal por anos) e sh-1791729325288 (a estimulação crônica leva à falência da célula β)",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.52",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "DRC: H+ retido (acidose, desmineralização óssea, alterações cardíacas); adaptação: aumento da capacidade intrínseca do parênquima restante de gerar HCO3-",
+     "porque": "os néfrons que sobram geram mais bicarbonato novo para tamponar o H+ retido",
+     "estado": "recuperavel",
+     "cards": [
+      "adaptacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Como o parênquima gera mais HCO3-: aumento da amoniogênese no túbulo proximal na acidose crônica",
+     "porque": "é a forma de o rim produzir bicarbonato novo e excretar H+ como NH4+",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AnKing (original, sem cópia viva): 1475196684550 (na acidose crônica há aumento adaptativo da síntese de NH3 no túbulo proximal); opcional sh-1791729322489 (o rim libera amônia que ajuda o equilíbrio ácido-base)",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-amoniogenese (acidose crônica aumenta a amoniogênese no túbulo proximal); manifestações clínicas da acidose ficam fora"
+    },
+    {
+     "relacao": "Manifestações da acidose, desmineralização óssea e alterações cardíacas",
+     "porque": "consequência do soluto retido",
+     "estado": "so_verso",
+     "cards": [
+      "adaptacao-cruzada"
+     ],
+     "proposta": "clínica; Extra basta (MEMORY §2)",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-amoniogenese (acidose crônica aumenta a amoniogênese no túbulo proximal); manifestações clínicas da acidose ficam fora"
+    }
+   ]
+  },
+  {
+   "id": "F15 p.53",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "DRC: K+ retido (arritmias); adaptação: aumento da capacidade intrínseca de excretar K+ pelos néfrons restantes",
+     "porque": "os néfrons que sobram secretam mais K+",
+     "estado": "recuperavel",
+     "cards": [
+      "k-intestino"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.54",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A deficiência de um órgão excretor pode ser compensada por outro, excretor ou não: adaptação cruzada; na DRC, o aumento da ventilação baixa a pCO2 e atenua a acidose",
+     "porque": "menos CO2 puxa CO2 + H2O ⇌ H+ + HCO3- para a esquerda e sobe o pH",
+     "estado": "recuperavel",
+     "cards": [
+      "adaptacao-cruzada"
+     ],
+     "proposta": "reforço opcional: sh-1794532254613 (acidose metabólica gera hiperventilação compensatória e queda da PCO2, com o porquê da reação)",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.55",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Adaptação cruzada do K+: o clearance intestinal sobe de 10% para 20% da excreção e o renal cai de 90% para 80%",
+     "porque": "o intestino assume parte da tarefa do rim",
+     "estado": "recuperavel",
+     "cards": [
+      "k-intestino"
+     ],
+     "proposta": "os números só estão no Extra de k-intestino; a figura da lâmina (rim e cólon com 90→80% e 10→20%) não está no card",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.56",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "As adaptações só são possíveis se a perda do clearance for lenta; se abrupta, não há tempo (injúria renal aguda, hepatite fulminante, insuficiência respiratória aguda)",
+     "porque": "adaptar é aumentar a capacidade intrínseca do tecido restante, o que leva tempo",
+     "estado": "recuperavel",
+     "cards": [
+      "perda-abrupta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F15 p.57",
+   "estado": "sem_conteudo",
+   "motivo": "lâmina final com o nome do professor, sem conteúdo"
+  },
+  {
+   "id": "F40 p.584",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O que sai na urina resulta de três processos: filtração glomerular, reabsorção e (em alguns casos) secreção",
+     "porque": "o clearance renal é a base teórica para medir TFG e FSR e para dizer se uma substância é reabsorvida ou secretada",
+     "estado": "recuperavel",
+     "cards": [
+      "secrecao",
+      "sh-1794508483284",
+      "sh-1794508482683"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Princípio de Fick (balanço de massa): o que entra pela artéria renal sai pela veia renal ou pela urina, e a depuração conta só a excreção urinária",
+     "porque": "é o que autoriza MR = U × V",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "lateral; nenhum card (o uso está em p.38). Se o executor quiser, uma linha no Extra de rim-direto: <<What enters by the renal artery leaves in the vein or the urine, and clearance counts only the urine>>",
+     "decisao": "rejeitado",
+     "motivo_decisao": "princípio de Fick é lateral à aula; o uso dele (clearance renal medido pela urina) já tem card"
+    }
+   ],
+   "motivo": "a página também traz a figura 32-10 (proteínas do podócito, nefrina) e o início da inervação renal, fora do recorte (fisiologia renal, UC08)"
+  },
+  {
+   "id": "F40 p.585",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "D = (U × V)/Pa, medida em volume/tempo; exemplo: 100 mg/mL × 1 mL/min ÷ 1 mg/mL = 100 mL/min",
+     "porque": "mesma relação da p.38",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794508482071",
+      "sh-1794508481662",
+      "exemplo-livro"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "O volume depurado é idealizado: a maior parte das substâncias só é removida parcialmente a cada passagem pelo rim",
+     "porque": "a extração E < 1 numa passagem; ‘depurado’ é o volume que ficaria totalmente livre",
+     "estado": "parcial",
+     "cards": [
+      "definicao"
+     ],
+     "proposta": "AnKing viva: sh-1794508477882 (E é a fração removida numa passagem; clearance = fluxo × E). O Extra de definicao diz ‘idealized volume’ sem o porquê",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1794508477882 (extração numa passagem dá o volume idealizado)"
+    },
+    {
+     "relacao": "A depuração mede TFG e FSR e diz se a substância é reabsorvida ou secretada",
+     "porque": "comparar o clearance com a TFG",
+     "estado": "recuperavel",
+     "cards": [
+      "secrecao",
+      "sh-1794508483284",
+      "renais-tipicos"
+     ],
+     "proposta": "completar o trio com sh-1794508483034 (Cx = TFG: sem secreção nem reabsorção líquidas), já decidido ‘fora: repete cópia viva’ mas não associado",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "motivo": "a figura 32-11 (diafragma da fenda) está fora do recorte"
+  },
+  {
+   "id": "F40 p.586",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A creatinina mede a TFG porque é livremente filtrada e não é reabsorvida, secretada nem metabolizada: quantidade filtrada = excretada, TFG = UCr·V/PCr",
+     "porque": "o marcador ideal é só filtrado",
+     "estado": "recuperavel",
+     "cards": [
+      "creatinina-nao-reabs",
+      "sh-1794508483883",
+      "sh-1794508482683"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Critérios do marcador de TFG: livre filtração, sem reabsorção nem secreção, sem metabolização nem produção renal, sem alterar a TFG",
+     "porque": "inulina cumpre todos; creatinina cumpre quase",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794508482683"
+     ],
+     "proposta": "os dois primeiros critérios estão no card da inulina; os dois últimos são laterais e não pedem card",
+     "decisao": "ajustado",
+     "motivo_decisao": "creatinina proporcional à massa muscular por sh-1792241003793; critérios laterais do marcador e a inulina como polifrutose ficam fora (o card da inulina já cobra o essencial)"
+    },
+    {
+     "relacao": "Na clínica a creatinina é produzida em ritmo constante e proporcional à massa muscular; a secreção tubular (~10%) é compensada pelo método que superestima em ~10%, então o clearance de creatinina mede razoavelmente a TFG",
+     "porque": "o termo de produção (MP) da equação P = MP/CLR também varia, e a creatinina sérica baixa de idosos mostra isso",
+     "estado": "parcial",
+     "cards": [
+      "sh-1794508484202"
+     ],
+     "proposta": "AnKing viva: sh-1792241003793 (creatinina sérica baixa no idoso porque a massa muscular cai, apesar de TFG menor; Extra: ‘vem do músculo e só o rim excreta’)",
+     "decisao": "ajustado",
+     "motivo_decisao": "creatinina proporcional à massa muscular por sh-1792241003793; critérios laterais do marcador e a inulina como polifrutose ficam fora (o card da inulina já cobra o essencial)"
+    },
+    {
+     "relacao": "A inulina, polifrutose de PM ~5.000, é o padrão experimental, mas precisa ser infundida e não se usa na clínica",
+     "porque": "é exógena",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "lateral, nenhum card (a cópia sh-1794508482683 já diz ‘glomerular marker’)",
+     "decisao": "ajustado",
+     "motivo_decisao": "creatinina proporcional à massa muscular por sh-1792241003793; critérios laterais do marcador e a inulina como polifrutose ficam fora (o card da inulina já cobra o essencial)"
+    }
+   ],
+   "motivo": "figura 32-13 (processamento renal da creatinina, 15% a 20% filtrada) sem card próprio; coberta em texto por p.587"
+  },
+  {
+   "id": "F40 p.587",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fração de filtração = TFG/FSR, normalmente 0,15 a 0,20: só 15% a 20% do plasma que entra no glomérulo é filtrado",
+     "porque": "o plasma restante segue para as arteríolas eferentes; com PAH ≅ 600 e creatinina ≅ 120 da p.39 a conta dá 0,2",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AnKing opcional (originais, sem cópia viva): 1474763686814 (FF = TFG/FPR) e 1474763689235 (FF normal ≈ 0,20)",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ff-equacao e rp-ff-valor (fração de filtração), rp-hiperfiltracao (perda de néfrons) e linha da faixa da TFG no verso de tfg-100; barreira de filtração fica na UC08"
+    },
+    {
+     "relacao": "TFG normal 90–140 mL/min nos homens e 80–125 nas mulheres, até 180 L de plasma por dia; a aula dá creatinina ≅ 120",
+     "porque": "o deck diz 100 (tfg-100, AnKing) e a aula 120",
+     "estado": "parcial",
+     "cards": [
+      "tfg-100"
+     ],
+     "proposta": "acrescentar ao Extra de tfg-100: <<Zatz gives creatinine clearance about 120; Berne gives 90 to 140>> (o Extra atual cita só AMBOSS > 90)",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ff-equacao e rp-ff-valor (fração de filtração), rp-hiperfiltracao (perda de néfrons) e linha da faixa da TFG no verso de tfg-100; barreira de filtração fica na UC08"
+    },
+    {
+     "relacao": "A creatinina plasmática é inversamente proporcional à TFG; perder 50% dos néfrons reduz a TFG só ~25% porque os néfrons restantes compensam",
+     "porque": "é a adaptação do rim (aumentar a capacidade intrínseca do que sobra) vista numa medida",
+     "estado": "parcial",
+     "cards": [
+      "gfr-creatinina",
+      "adaptacoes"
+     ],
+     "proposta": "AnKing opcional (original, sem cópia viva): 1574109637994 (a lesão renal inicial causa hiperfiltração adaptativa dos glomérulos restantes)",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ff-equacao e rp-ff-valor (fração de filtração), rp-hiperfiltracao (perda de néfrons) e linha da faixa da TFG no verso de tfg-100; barreira de filtração fica na UC08"
+    },
+    {
+     "relacao": "Composição do ultrafiltrado e barreira de filtração por tamanho e carga (albumina, raio 35,5 Å, pouco filtrada)",
+     "porque": "explica clearance ≈ 0 da albumina",
+     "estado": "parcial",
+     "cards": [
+      "albumina"
+     ],
+     "proposta": "o resto é fisiologia renal da UC08 (barreira de filtração); manter só a albumina",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ff-equacao e rp-ff-valor (fração de filtração), rp-hiperfiltracao (perda de néfrons) e linha da faixa da TFG no verso de tfg-100; barreira de filtração fica na UC08"
+    }
+   ],
+   "motivo": "figura 32-14 (hipérbole PCr × TFG) já tem equivalente no deck (imagem AnKing de gfr-creatinina)"
+  }
+ ],
+ "provas": [],
+ "descartes": [
+  {
+   "arquivo": "F1",
+   "confere": true,
+   "motivo": "lido: apostila p.8 traz só o enunciado ‘Exercícios Metabolismo de Aminoácidos’ (ciclo da ureia, AST/ALT) e p.10 menciona o fígado como tecido da glicose; nenhuma relação de depuração. Confere."
+  },
+  {
+   "arquivo": "F2",
+   "confere": true,
+   "motivo": "busca dos 12 termos no texto de 24 págs.: só ‘fígado’ (p.3 albumina, p.11 e 12 hematopoese), nada de clearance, depuração, creatinina ou ureia. Confere."
+  },
+  {
+   "arquivo": "F3",
+   "confere": true,
+   "motivo": "texto de 3 págs.: nenhum dos termos. Confere."
+  },
+  {
+   "arquivo": "F4",
+   "confere": true,
+   "motivo": "lido: p.3 (ureia difunde pela membrana, transporte) e p.5 (osmolaridade; filtração glomerular só como força de Starling): sem clearance. Confere."
+  },
+  {
+   "arquivo": "F5",
+   "confere": true,
+   "motivo": "texto de 4 págs.: nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F6",
+   "confere": true,
+   "motivo": "texto de 5 págs. (458 caracteres): nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F7",
+   "confere": true,
+   "motivo": "fígado só em lipídios (p.6 e 7); nenhum termo de depuração. Confere."
+  },
+  {
+   "arquivo": "F8",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F9",
+   "confere": true,
+   "motivo": "nenhum termo (423 caracteres). Confere."
+  },
+  {
+   "arquivo": "F10",
+   "confere": true,
+   "motivo": "nenhum termo (423 caracteres). Confere."
+  },
+  {
+   "arquivo": "F11",
+   "confere": true,
+   "motivo": "lido: p.11 (bicicleta de Krebs e hiperamonemia por deficiência de carbamoil-fosfato sintetase I: amônia alta e ureia baixa) e p.13 (os dois N da ureia): é o ciclo da ureia da aula de aminoácidos; não pede clearance. Confere, com ressalva: é a via pela qual o fígado depura a NH3 e está no deck 25 (sh-1794914372072 aponta para ela)."
+  },
+  {
+   "arquivo": "F12",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F13",
+   "confere": true,
+   "motivo": "fígado só em capilares sinusoides (p.2). Confere."
+  },
+  {
+   "arquivo": "F14",
+   "confere": true,
+   "motivo": "fígado só em capilares sinusoides (p.1). Confere."
+  },
+  {
+   "arquivo": "F16",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF (13 págs. com texto): nenhum dos termos. Confere."
+  },
+  {
+   "arquivo": "F17",
+   "confere": true,
+   "motivo": "fígado em hematopoese (p.37, 40) e lipídios (p.86); ‘excreção’ na função do sangue (p.4, transporte de resíduos). Sem clearance. Confere."
+  },
+  {
+   "arquivo": "F18",
+   "confere": true,
+   "motivo": "fígado só em VLDL e lipoproteínas (p.2, 3, 5). Confere."
+  },
+  {
+   "arquivo": "F19",
+   "confere": true,
+   "motivo": "fígado só em capilares sinusoides (p.2, 4, 6). Confere."
+  },
+  {
+   "arquivo": "F20",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F21",
+   "confere": true,
+   "motivo": "‘filtração’ em hemocaterese do baço (p.2, 6). Confere."
+  },
+  {
+   "arquivo": "F22",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F23",
+   "confere": true,
+   "motivo": "‘filtração’ em plexo corioide e barreira (p.2, 7). Confere."
+  },
+  {
+   "arquivo": "F24",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F25",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF: 8 págs., 7 com texto, nenhum termo. Confere (a página sem texto é imagem; sem OCR)."
+  },
+  {
+   "arquivo": "F26",
+   "confere": true,
+   "motivo": "fígado em hematopoese fetal (p.3). Confere."
+  },
+  {
+   "arquivo": "F27",
+   "confere": true,
+   "motivo": "bilirrubina em degradação da hemácia (p.1: heme vira bilirrubina) — é a origem do derivado do heme da p.14 da aula, mas não o clearance. Confere."
+  },
+  {
+   "arquivo": "F28",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F29",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F30",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF: 21 págs., só 8 com camada de texto, nenhum termo nelas. Limitação: 13 págs. são imagem e não foram lidas (sem OCR); material de histologia, risco baixo."
+  },
+  {
+   "arquivo": "F31",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F32",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F33",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF: 19 págs., 16 com texto, nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F34",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF: 27 págs., só 6 com camada de texto, nenhum termo nelas. Limitação: 21 págs. são imagem e não foram lidas (sem OCR); material de histologia, risco baixo."
+  },
+  {
+   "arquivo": "F35",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF: 16 págs., 13 com texto, nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F36",
+   "confere": true,
+   "motivo": "nenhum termo. Confere."
+  },
+  {
+   "arquivo": "F37",
+   "confere": true,
+   "motivo": "cache de 558 págs.: sem ‘clearance’; ocorrências relevantes de mecanismo, todas fora do que a aula ensina: p.345 a 347 (retículo liso do hepatócito faz oxidação, metilação e conjugação antes da excreção; glucuronil-transferase conjuga a bilirrubina), p.349 (a ureia vai do fígado ao rim), p.397 (túbulo proximal secreta creatinina; ‘depuração de creatinina’ útil na clínica) e p.391 a 393 (barreira de filtração, corte de ~70 kDa). Confere como descarte do recorte; as p.347 e 349 sustentam o porquê pedido na p.14 (ver achado)."
+  },
+  {
+   "arquivo": "F38",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF (678 págs.): ocorrências só na histologia do rim (p.418 a 436: barreira de filtração, ureia, TFG; p.436: o sistema urinário excreta ureia, ácido úrico, creatinina e urobilina) e na bilirrubina da hematopoese. Sem clearance. Confere."
+  },
+  {
+   "arquivo": "F39",
+   "confere": true,
+   "motivo": "PDF aberto por PyMuPDF (1.452 págs.): ‘depuração’ aparece em outro sentido (depuração mucociliar das vias respiratórias, p.137, 215, 1049; receptores de depuração do macrófago, p.455; neuroglia p.567, 613), não em soluto do plasma; creatinina e ureia só como produtos da urina (p.1078) e na filtração (p.1087 a 1100). Confere."
+  }
+ ],
+ "anking": {
+  "secoes": [
+   "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::05_Clearance",
+   "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::05_Clearance::Extra",
+   "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::04_Glomerular_Filtration",
+   "#AK_Step1_v12::#B&B::21_Renal::01_Embryology_Anatomy_and_Physiology::04_Glomerular_Filtration::Extra",
+   "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::03_Clearance_Renal_Plasma_and_Blood_Flow",
+   "#AK_Step1_v12::#Bootcamp::Nephrology::02_Fluid_&_Filtration_Physiology::04_Glucose_Clearance",
+   "#AK_Step1_v12::#Costanzo::Renal::03_Renal_Clearance-Renal_Blood_Flow",
+   "#AK_Step1_v12::#FirstAid::05_Pharm::01_Pharmacokinetics_and_Pharmacodynamics::02_Pharmacokinetics::03_Clearance_(CL)",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::03_Renal_clearance::*Basics",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::03_Renal_clearance::*Clearance_of_Various_Solutes",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::04_Glomerular_filtration_rate",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::09_Calculation_of_reabsorption_and_secretion_rate::*Renal_Clearance",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::11_Nephron_transport_physiology::*Solute_Clearance::Urea_Clearance",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::11_Nephron_transport_physiology::*Solute_Clearance::Phosphate_Clearance",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::11_Nephron_transport_physiology::*Solute_Clearance::Potassium_Clearance",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::11_Nephron_transport_physiology::*Solute_Clearance::Calcium_Clearance",
+   "#AK_Step1_v12::#SketchyPharm::09_Pharmacology_Foundations::05_Elimination::01_Clearance_&_Area_Under_the_Curve",
+   "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::02_Glomerular_Filtration",
+   "#AK_Step1_v12::#OME::PreClinical::Renal::Renal_1:_Kidney::Glomerular_Filtration",
+   "busca por texto no AnkiConnect (clearance, GFR, creatinine, filtration fraction, extraction ratio, half-life, bilirubin, ammonia, hypercapnia, hyperfiltration, insulin resistance) e cópias NEBLI vivas por tag NEBLI::source::nid"
+  ],
+  "candidatos": [
+   {
+    "nid": 1474763212830,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: albumina"
+   },
+   {
+    "nid": 1474922413517,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: glicose-reabsorvida"
+   },
+   {
+    "nid": 1475353380175,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: creatinina-nao-reabs"
+   },
+   {
+    "nid": 1474763655156,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: tfg-100"
+   },
+   {
+    "nid": 1525565689288,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: gfr-creatinina"
+   },
+   {
+    "nid": 1474763194481,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508481662"
+   },
+   {
+    "nid": 1474763204239,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508482071"
+   },
+   {
+    "nid": 1474763614010,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508482683"
+   },
+   {
+    "nid": 1474763658246,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508483883"
+   },
+   {
+    "nid": 1474763662554,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508484202"
+   },
+   {
+    "nid": 1474763220134,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508483284"
+   },
+   {
+    "nid": 1490066192922,
+    "secao": "B&B 05 Clearance / Bootcamp 03 / Costanzo 03",
+    "decisao": "ja_no_deck: associada sh-1794508480409"
+   },
+   {
+    "nid": 1474763216543,
+    "secao": "Bootcamp 03 / Costanzo 03 / FirstAid Basics",
+    "decisao": "entra: item p.585 (comparar o clearance com a TFG): associar a cópia viva sh-1794508483034 (Cx = TFG); a corrida decidiu ‘fora: repete cópia viva’ mas não a associou, e o trio =, <, > fica sem o primeiro"
+   },
+   {
+    "nid": 1794508471809,
+    "secao": "UC19 Farmacocinética I (cópia viva; sem nid AnKing na tag lida)",
+    "decisao": "entra: item p.29 (queda exponencial de P): associar sh-1794508471809 (primeira ordem, C = C0·e^-kt)"
+   },
+   {
+    "nid": 1490066195477,
+    "secao": "FirstAid Pharm / UC19 Farmacocinética I",
+    "decisao": "entra: item p.29 e p.43 (CLR/V e meia-vida): associar a cópia viva sh-1794508480659 (t½ = 0,7·Vd/CL)"
+   },
+   {
+    "nid": 1794508486382,
+    "secao": "UC19 Farmacocinética I (cópia viva)",
+    "decisao": "entra: item p.34-35 (como medir clearance fora do rim): associar sh-1794508486382 (clearance = dose IV ÷ AUC)"
+   },
+   {
+    "nid": 1794508477882,
+    "secao": "UC19 Farmacocinética I (cópia viva)",
+    "decisao": "entra: item p.30-31 e Berne p.585 (clearance de órgão = fluxo × extração; remoção parcial por passagem): associar sh-1794508477882"
+   },
+   {
+    "nid": 1475196684550,
+    "secao": "busca por texto (acidosis crônica, NH3)",
+    "decisao": "entra: item p.52 (como o parênquima gera mais HCO3-): puxar o original 1475196684550 (sem cópia viva)"
+   },
+   {
+    "nid": 1794914372072,
+    "secao": "Bioquímica 25 Aminoácidos (cópia viva)",
+    "decisao": "entra: item p.14 e p.50 (o fígado depura NH3 como ureia, o rim como NH4+): associar sh-1794914372072"
+   },
+   {
+    "nid": 1791729325663,
+    "secao": "Bioquímica 33 Integração metabólica II (cópia viva)",
+    "decisao": "entra: item p.51 (adaptação do DM2: hiperinsulinemia compensatória até falhar): associar sh-1791729325663"
+   },
+   {
+    "nid": 1490061652098,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item p.29: definição de volume de distribuição, usado sem definição na aula e no card volume-distribuicao; associar a cópia viva sh-1794508474859 (B)"
+   },
+   {
+    "nid": 1792241003793,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item Berne p.586 (creatinina produzida ∝ massa muscular, termo MP da equação): associar sh-1792241003793 (B)"
+   },
+   {
+    "nid": 1794500227885,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item p.14 (derivados do heme depurados pelo fígado: a bile excreta bilirrubina): associar sh-1794500227885 (B)"
+   },
+   {
+    "nid": 1794534364534,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item p.14 (drogas depuradas pelo fígado: retículo liso destoxifica): associar sh-1794534364534 (B)"
+   },
+   {
+    "nid": 1794532254613,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item p.54 (adaptação cruzada: hiperventilação baixa a pCO2 na acidose): associar sh-1794532254613 (B)"
+   },
+   {
+    "nid": 1791729325288,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item p.51 (exaustão da célula β): associar sh-1791729325288 (B)"
+   },
+   {
+    "nid": 1794508481408,
+    "secao": "cópia viva NEBLI de outra aula",
+    "decisao": "entra: item p.30 (clearance sistêmico = soma dos órgãos): associar sh-1794508481408 (B)"
+   },
+   {
+    "nid": 1486522695665,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item p.50 (NH3 retida causa encefalopatia): puxar original (sem cópia viva) (B)"
+   },
+   {
+    "nid": 1474763686814,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item Berne p.587 (fração de filtração = TFG/FPR; slide 39: 120/600): puxar original (sem cópia viva) (B)"
+   },
+   {
+    "nid": 1474763689235,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item Berne p.587 (fração de filtração ≈ 0,20): puxar original (sem cópia viva) (B)"
+   },
+   {
+    "nid": 1574109637994,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item Berne p.587 (perda de néfrons compensada por hiperfiltração): puxar original (sem cópia viva) (B)"
+   },
+   {
+    "nid": 1474922417364,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item p.3 e 39 (glicose renal 0 só abaixo do limiar; glicemia 410 do caso 3 passa dele): puxar original (sem cópia viva) (B)"
+   },
+   {
+    "nid": 1474922532024,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item p.39 (ureia 40 mL/min: 50% reabsorvida no túbulo proximal): puxar original só se o organizador numérico do slide 39 for aceito (B)"
+   },
+   {
+    "nid": 1475082523919,
+    "secao": "FirstAid Solute Clearance / Bootcamp Glucose Clearance / Costanzo",
+    "decisao": "entra: item p.39 (fósforo 20 mL/min: 85% reabsorvido no túbulo proximal): idem (B)"
+   },
+   {
+    "nid": 1474763375647,
+    "secao": "Costanzo 03",
+    "decisao": "fora: concordo com a corrida: lacuna de 5 palavras (effective renal plasma flow (eRPF)); PAH entra pelo organizador renais-tipicos"
+   },
+   {
+    "nid": 1474763386216,
+    "secao": "Costanzo 03",
+    "decisao": "fora: detalhe além da aula (PAH subestima o fluxo em ~10%)"
+   },
+   {
+    "nid": 1474763400180,
+    "secao": "Costanzo 03",
+    "decisao": "fora: repete 1474763375647 em forma de equação"
+   },
+   {
+    "nid": 1474763631111,
+    "secao": "FirstAid GFR",
+    "decisao": "fora: repete a cópia viva da inulina em forma de equação"
+   },
+   {
+    "nid": 1474763407997,
+    "secao": "Costanzo 03",
+    "decisao": "fora: não dado na aula (fluxo sanguíneo renal pelo hematócrito)"
+   },
+   {
+    "nid": 1474746797999,
+    "secao": "Bootcamp 03",
+    "decisao": "fora: outra aula: composição do sangue"
+   },
+   {
+    "nid": 1474746802754,
+    "secao": "Bootcamp 03",
+    "decisao": "fora: outra aula: hematócrito"
+   },
+   {
+    "nid": 1474763416138,
+    "secao": "Bootcamp 03",
+    "decisao": "fora: outra aula: fração plasmática do sangue"
+   },
+   {
+    "nid": 1474763232341,
+    "secao": "Costanzo 03",
+    "decisao": "fora: não dado na aula (25% do débito cardíaco aos rins); a aula dá o fluxo plasmático total"
+   },
+   {
+    "nid": 1474763228918,
+    "secao": "Bootcamp 03",
+    "decisao": "fora: concordo: entra reescrito como secrecao (pedido de Davi contra fórmula)"
+   },
+   {
+    "nid": 1474922347730,
+    "secao": "B&B 05",
+    "decisao": "fora: excreção = V × U já está em rim-direto (MR = U × V)"
+   },
+   {
+    "nid": 1474922330649,
+    "secao": "B&B 04 Extra",
+    "decisao": "fora: carga filtrada: não dado na aula"
+   },
+   {
+    "nid": 1575660680597,
+    "secao": "FirstAid GFR",
+    "decisao": "fora: repete a cópia viva 1792241003542 (Patologia 13); idade e TFG não é da aula"
+   },
+   {
+    "nid": 1520906706487,
+    "secao": "B&B 05 Extra",
+    "decisao": "fora: não dado na aula (função renal e idade)"
+   },
+   {
+    "nid": 1474922374083,
+    "secao": "Bootcamp Glucose Clearance",
+    "decisao": "fora: transportador tubular SGLT é fisiologia renal da UC08, não da aula"
+   },
+   {
+    "nid": 1474922401297,
+    "secao": "Bootcamp Glucose Clearance",
+    "decisao": "fora: GLUT-1/2 tubular, UC08"
+   },
+   {
+    "nid": 1474922444341,
+    "secao": "Bootcamp Glucose Clearance",
+    "decisao": "fora: Tm de glicose (375 mg/min), UC08; o limiar (1474922417364) basta"
+   },
+   {
+    "nid": 1474922480681,
+    "secao": "Bootcamp Glucose Clearance",
+    "decisao": "fora: splay, UC08"
+   },
+   {
+    "nid": 1474922506786,
+    "secao": "Bootcamp Glucose Clearance",
+    "decisao": "fora: clínica (glicosúria e diabetes)"
+   },
+   {
+    "nid": 1463944228821,
+    "secao": "Bootcamp Glucose Clearance",
+    "decisao": "fora: TFG na gravidez, clínica"
+   },
+   {
+    "nid": 1475453432034,
+    "secao": "busca por texto (renal failure)",
+    "decisao": "fora: mnemônico MAD HUNGER de consequências da insuficiência renal, clínica; a aula só cita acidose, osso e coração"
+   },
+   {
+    "nid": 1475453429411,
+    "secao": "busca por texto (renal failure)",
+    "decisao": "fora: clínica"
+   },
+   {
+    "nid": 1475453434812,
+    "secao": "busca por texto (renal failure)",
+    "decisao": "fora: clínica (hiperpotassemia); o mecanismo está em k-intestino"
+   },
+   {
+    "nid": 1496583922095,
+    "secao": "busca por texto (hypercapnia)",
+    "decisao": "fora: compensação renal da acidose respiratória crônica, lateral; a aula dá só os exemplos da DRC"
+   },
+   {
+    "nid": 1496606449298,
+    "secao": "busca por texto (asterixis)",
+    "decisao": "fora: clínica (asterixis)"
+   },
+   {
+    "nid": 1476669552837,
+    "secao": "busca por texto (bilirubin)",
+    "decisao": "fora: UGT e conjugação são Hematologia e Patologia; a aula só cita ‘derivados do heme’; sh-1794500227885 basta"
+   },
+   {
+    "nid": 1476312318202,
+    "secao": "busca por texto (ammonia)",
+    "decisao": "fora: ciclo da ureia é o deck 25; sh-1794914372072 basta"
+   },
+   {
+    "nid": 1610987510497,
+    "secao": "Ankisthesia",
+    "decisao": "fora: anestesia, cartão de fármaco (propofol)"
+   },
+   {
+    "nid": 1712359681436,
+    "secao": "Ankisthesia",
+    "decisao": "fora: repete a cópia viva sh-1794508477882 (E = 1)"
+   },
+   {
+    "nid": 1475704265318,
+    "secao": "FirstAid / Costanzo",
+    "decisao": "fora: [TF/P] da ureia no túbulo, UC08"
+   },
+   {
+    "nid": 1475082800578,
+    "secao": "FirstAid Solute Clearance",
+    "decisao": "fora: 60% do cálcio é filtrado, UC08"
+   },
+   {
+    "nid": 1475028636420,
+    "secao": "FirstAid Solute Clearance",
+    "decisao": "fora: reabsorção tubular de K+ (67% no proximal), UC08; k-intestino cobre o K da aula"
+   },
+   {
+    "nid": 1474686197574,
+    "secao": "Costanzo 03",
+    "decisao": "fora: angiotensina II e TFG, regulação, UC08"
+   },
+   {
+    "nid": 1565123552062,
+    "secao": "Ankisthesia",
+    "decisao": "fora: meia-vida de eliminação × context-sensitive; card com ‘imagem péssima’ para Davi (1793472242503)"
+   }
+  ]
+ },
+ "achados": [
+  {
+   "dimensao": "deck",
+   "localizador": "definicao, clearances-tipicos, renais-tipicos, nao-regulado, perda-abrupta, diabetes-clearance (+ 6 acima de 45)",
+   "evidencia": "frente + verso sem tags nem ‘Em português’: definicao 62, clearances-tipicos 56, renais-tipicos 56, nao-regulado 56, perda-abrupta 54, diabetes-clearance 53; orgao-retido 51; volume-distribuicao 49, diabetes-t2 49, adaptacao-cruzada 48, secrecao 47, adaptacoes 47. 12 dos 17 autorais passam de 45; média 48,5; 6 passam de 51",
+   "impacto": "Davi (1794506377721) cobra o tamanho de cada autoral; um card de 62 passa escondido numa média de 48",
+   "gravidade": "leve",
+   "proposta": "regra F-20261120-CLAUDE-03: longos já entregues sem comentário ficam. Se o executor for mexer em definicao (a pior, 62), cortar: frente <<Because the <b>mass</b> removed rises with plasma concentration, organs are compared by the mass removed <u>per unit of concentration</u>: {{c1::clearance}}>> (21) e verso <<mg/min ÷ mg/mL = mL/min, an idealized plasma volume cleaned per minute<br>Like the Pinheiros river: what counts is the water left clean<br><b>Em português</b>: depuração>> (23, total 44)",
+   "decisao": "rejeitado",
+   "motivo_decisao": "card longo já entregue sem comentário de Davi fica (F-20261120-CLAUDE-03: 'ainda não vamos encurtar os longos')"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "definicao, inclinacao, volume-distribuicao, secrecao, adaptacoes, adaptacao-cruzada, perda-abrupta, renais-tipicos, nao-regulado",
+   "evidencia": "nenhum autoral tem o bloco ‘Em português’ (o Extra de definicao termina em ‘…real plasma’); a aula é em português (depuração, inclinação/coeficiente angular, volume de distribuição, secreção, taquipneia, adaptação cruzada) e o deck é todo em inglês",
+   "impacto": "regra F5 de 20/11 (‘faltou tradução’, 1794420131528): todo termo técnico em inglês que é resposta leva o bloco; Davi estuda para prova em português",
+   "gravidade": "leve",
+   "proposta": "acrescentar <b>Em português</b> com a resposta: depuração (clearance); coeficiente angular / inclinação (slope); volume de distribuição; secreção (secretion); taquipneia, bicarbonato, hipertrofia (adaptacoes); adaptação cruzada; capacidade intrínseca (perda-abrupta); PAH (para-aminohipurato), glicose, albumina (renais-tipicos). O bloco não conta nas 45 palavras",
+   "decisao": "ajustado",
+   "motivo_decisao": "bloco Em português só nos autorais novos e reescritos (volume-distribuicao ganhou); nos antigos sem comentário fica para a rodada de comentários, como na Parte F"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "rim-direto (F15 p.37, p.34-35)",
+   "evidencia": "‘…because collected {{c1::urine}} gives the mass removed as concentration × flow’: tapando ‘urine’, rim + ‘collected’ + ‘concentration × flow’ dão urina a quem nunca viu a aula; e o outro lado da lâmina 34-35 (fígado e células por farmacocinética) só existe como ‘plasma concentration is easy’ no Extra",
+   "impacto": "card raso: cobra o óbvio e deixa de fora o que a lâmina acrescenta (como se mede o clearance fora do rim)",
+   "gravidade": "leve",
+   "proposta": "frente <<Only the <b>kidney</b> removes solutes into a fluid that can be collected, so its clearance is measured directly. Liver and cell clearances come from the <u>falling plasma concentration</u>: {{c1::pharmacokinetics::discipline}}>> (30), verso <<Collected urine gives the mass removed as concentration × flow<br><b>Em português</b>: farmacocinética>> (10, total 40). Teste: ‘urine’ não é lacuna; a dica ‘discipline’ limita a resposta, mas ‘pharmacology’ ainda é concorrente; se o executor achar fraco, só associar sh-1794508486382 e deixar rim-direto como está",
+   "decisao": "rejeitado",
+   "motivo_decisao": "rim-direto fica: a associada sh-1794508486382 cobre a medida por farmacocinética, e a lacuna proposta ('pharmacokinetics') concorre com 'pharmacology'"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "volume-distribuicao",
+   "evidencia": "‘…slower the larger its {{c1::volume of distribution}}, because the same removal is spread over more fluid’: ‘more fluid’ entrega ‘volume’ por sinônimo; a relação da p.25 (clearance proporcional ao tamanho) só está no Extra",
+   "impacto": "lacuna soletrada pelo próprio porquê; o princípio das lâminas 25 a 28 fica fora da frente",
+   "gravidade": "leve",
+   "proposta": "ver relação de F15 p.25 (frente e verso prontos, 45 palavras)",
+   "decisao": "aceito",
+   "motivo_decisao": "volume-distribuicao reescrito como proposto"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "adaptacoes (linhas 1 e 2), diabetes-clearance, diabetes-t2",
+   "evidencia": "‘Lungs, retained carbon dioxide: {{c1::tachypnea}}’ e ‘Kidney, retained H+: more {{c1::bicarbonate}} generated’ saem de fisiologia geral (CO2 alto → respirar mais; ácido → base); ‘type 2 has insulin {{c1::resistance}}’ e ‘pancreas secreting {{c1::more insulin}}’ saem do conhecimento básico de diabetes",
+   "impacto": "o teste do aluno que nunca viu a aula acerta; o que a aula acrescenta (adaptação aumenta a capacidade intrínseca do tecido que sobra, e só funciona se a perda é lenta) está na frente, não na lacuna",
+   "gravidade": "leve",
+   "proposta": "manter (o valor do card é o enquadramento ‘diabetes como falha de clearance’ e ‘adaptação’), e reforçar por associação: sh-1791729325663 (hiperinsulinemia compensatória mantém a glicemia normal por anos) e sh-1475196684550 (pull; amoniogênese) dão a lacuna que não se deriva. Não reescrever os quatro cards que o conferente corrigiu hoje",
+   "decisao": "aceito",
+   "motivo_decisao": "mantidos, com as associadas sh-1791729325663 e rp-amoniogenese dando o elo que não se deriva"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "tfg-100 × aula (F15 p.31 e 39, F40 p.587)",
+   "evidencia": "tfg-100 (AnKing): ‘normal GFR ≈ 100 mL/min’; a aula escreve ‘Creatinina ≅ 120 mL/min ≅ RFG’ e o Berne 90–140 (homens) e 80–125 (mulheres)",
+   "impacto": "o aluno guarda 100 e a prova (professor Zatz) usa 120; com o organizador numérico opcional haveria dois números para a mesma coisa",
+   "gravidade": "leve",
+   "proposta": "Extra de tfg-100: acrescentar <<Zatz gives creatinine clearance about 120, Berne gives 90 to 140>>",
+   "decisao": "aceito",
+   "motivo_decisao": "linha no verso de tfg-100, sem citar autor (sem metatexto): 'about 120 mL/min, within a normal range of 90 to 140'"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "estacionario × gfr-creatinina",
+   "evidencia": "estacionario: ‘when an organ's clearance halves, plasma concentration {{doubles}}’; gfr-creatinina (AnKing): ‘when GFR is halved, serum creatinine {{doubles}}’ — a mesma relação recíproca nos dois",
+   "impacto": "duas revisões para um fato; o segundo é a aplicação ao rim com figura",
+   "gravidade": "leve",
+   "proposta": "manter os dois (AnKing com ganho: a aplicação clínica da hipérbole, com a figura da PCr × TFG); acrescentar ao Extra de gfr-creatinina ‘same reciprocal law as the steady-state card’ só se Davi achar redundante",
+   "decisao": "rejeitado",
+   "motivo_decisao": "os dois ficam (AnKing com ganho); nada a acrescentar"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "fio da aula",
+   "evidencia": "frentes lidas na ordem: orgao-retido → definicao → inclinacao → volume-distribuicao → clearances-tipicos → estacionario → rim-direto → exemplo-livro → renais-tipicos → (albumina, secrecao, glicose-reabsorvida, creatinina-nao-reabs, tfg-100, gfr-creatinina) → nao-regulado → adaptacoes → diabetes → adaptacao-cruzada → k-intestino → perda-abrupta",
+   "impacto": "o fio produção → depuração → concentração estacionária → o que acontece quando a depuração cai está inteiro; o que falta é o meio técnico (como se mede fora do rim, queda exponencial) e o porquê de cada órgão (fígado), todos resolvidos por associação de cópias vivas de outras aulas",
+   "gravidade": "leve",
+   "proposta": "nenhuma reordenação; associar as 8 cópias/originais de nível A (AnKing ‘entra’)",
+   "decisao": "aceito",
+   "motivo_decisao": "associadas de nível A feitas"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "k-intestino, orgao-retido (figuras)",
+   "evidencia": "a lâmina 55 mostra rim e cólon com 90 → 80% e 10 → 20% (figura) e o card k-intestino não tem imagem; a lâmina 14 mostra pulmão, fígado e rim com CO2, NH3, ureia e orgao-retido também não",
+   "impacto": "conceito de comparação visual sem figura (rubrica 1, imagem)",
+   "gravidade": "leve",
+   "proposta": "recortar a lâmina 55 inteira para k-intestino; orgao-retido pode receber o recorte da lâmina 15 (três órgãos e três solutos). Julgamento de imagem fica para a passada 2",
+   "decisao": "adiado",
+   "motivo_decisao": "recorte das lâminas 55 e 15 para k-intestino e orgao-retido fica para a passada 2 julgar a figura"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "relações de F15 p.14 e F40 p.584-585",
+   "evidencia": "não existe card que diga por que o fígado é o órgão do NH3, do heme e das drogas (ciclo da ureia, conjugação da bilirrubina e excreção biliar, destoxificação no retículo liso): a lista da lâmina 14 é mapa de órgão × soluto sem o porquê",
+   "impacto": "Davi pede profundidade (20/11): ‘descreve’ onde deveria ‘explicar’ no bloco de abertura da aula",
+   "gravidade": "leve",
+   "proposta": "associar sh-1794914372072, sh-1794500227885 e sh-1794534364534 (três cópias vivas, sem card novo)",
+   "decisao": "aceito",
+   "motivo_decisao": "associadas da lâmina 14"
+  }
+ ]
+}

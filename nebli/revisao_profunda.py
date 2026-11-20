@@ -214,13 +214,20 @@ def externas(run, call=None):
     comentários, Davi). Sem isso a mescla sobrescreveria a edição alheia (20/11, rodada de comentários em paralelo)."""
     rp = run / PASTA
     foto = ler(rp / "vivo.json")["notas"]
-    ultimo = {e["key"]: e["fields"] for e in ler(rp / "plan-mesclado.json")["entries"]} if (rp / "plan-mesclado.json").exists() else {}
+    versoes = {}  # tudo o que esta revisão já mesclou (uma instalação pode ter falhado no meio)
+    planos = [ler(rp / "plan-mesclado.json")] if (rp / "plan-mesclado.json").exists() else []
+    if (rp / "mesclados.jsonl").exists():
+        planos += [json.loads(l) for l in (rp / "mesclados.jsonl").read_text().splitlines() if l.strip()]
+    for pl in planos:
+        for e in pl.get("entries", []):
+            for f, v in e.get("fields", {}).items():
+                versoes.setdefault((e["key"], f), set()).add(v)
     atual = vivo(run, call or _anki())["notas"]
     out = []
     for k, n in atual.items():
         for f, v in (n.get("fields") or {}).items():
-            a, b = (foto.get(k) or {}).get("fields", {}).get(f), (ultimo.get(k) or {}).get(f)
-            if a is not None and v != a and v != b:
+            a = (foto.get(k) or {}).get("fields", {}).get(f)
+            if a is not None and v != a and v not in versoes.get((k, f), set()):
                 out.append(f"{k}.{f}")
     return out
 
@@ -241,6 +248,8 @@ def mesclar(run, call=None, conferir_vivo=True):
         raise SystemExit("conflito vivo × revisão (copie o texto vivo para o spec e edite a partir dele): " + ", ".join(reg["conflitos"][:10]))
     gravar(run / "plan.json", plano)
     gravar(rp / "plan-mesclado.json", plano)
+    with (rp / "mesclados.jsonl").open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"entries": [{"key": e["key"], "fields": e["fields"]} for e in plano["entries"]]}, ensure_ascii=False) + "\n")
     gravar(rp / "mesclagem.json", dict(reg, plan_hash=plano["selection_hash"]))
     if (run / "RELATORIO-ANKING.json").exists():
         relatorio_anking(run, plano, reg)
