@@ -2,9 +2,70 @@
 
 Comparação com a fonte capturada no build. IDs de origem preservados.
 
+## rp-kcal-gordura — fonte 1476502544746
+
+Sem alteração nos campos de conteúdo.
+
+## rp-kcal-cho — fonte 1476500626106
+
+Sem alteração nos campos de conteúdo.
+
 ## lipases — fonte 1475896675086
 
 Sem alteração nos campos de conteúdo.
+
+## rp-cpt1 — fonte 1475982767539
+
+**Text** — lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais
+
+Antes:
+```html
+<div><div><div>In the <u>intermembrane space</u>, <b>fatty acyl-CoA</b> is converted to {{c1::<b>fatty acyl-carnitine</b>}} via the enzyme {{c2::<i style="font-weight: bold;">carnitine palmitoyltransferase 1 </i>(CPT1)}}</div></div></div>
+```
+Depois:
+```html
+<div><div><div>In the <u>intermembrane space</u>, <b>fatty acyl-CoA</b> is converted to {{c1::fatty acyl-carnitine}} via the enzyme {{c2::carnitine palmitoyltransferase 1}}</div></div></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<i>- </i><i style="font-weight: bold;">Carnitine acyltransferase-1</i> (CAT1)<br><br><div>- <u>Note</u>: there are conflicting sources saying this happens in the cytosol vs. intermembrane space</div><br><img src="ad2729aecb1958f43aa4f15be8b16774.jpg" width="526" style="width: 526px;"><br><span style="font-size: 10pt;"><em>Photo credit: Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</em></span>
+```
+Depois:
+```html
+<i>- </i><i style="font-weight: bold;">Carnitine acyltransferase-1</i> (CAT1)<br><br><div>- <u>Note</u>: there are conflicting sources saying this happens in the cytosol vs. intermembrane space</div><br><img style="width:100%;max-width:700px;height:auto" src="ad2729aecb1958f43aa4f15be8b16774.jpg">
+```
+
+## rp-cpt2 — fonte 1475982793287
+
+**Text** — lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais
+
+Antes:
+```html
+<b>Fatty acyl-carnitine</b> is converted into {{c1::<b>fatty acyl-CoA</b>}} via the enzyme {{c2::<b><i>carnitine palmitoyl transferase 2</i></b> (CPT2)}}
+```
+Depois:
+```html
+<b>Fatty acyl-carnitine</b> is converted into {{c1::fatty acyl-CoA}} via the enzyme {{c2::carnitine palmitoyltransferase 2}}
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<b>Carnitine acyltransferase-2</b> (CAT2)<br><br>
+
+<img src="ad2729aecb1958f43aa4f15be8b16774.jpg" width="541" style="width: 541px;"><br>
+<span style="font-size: 10pt;"><em>Photo credit: Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</em></span>
+```
+Depois:
+```html
+<b>Carnitine acyltransferase-2</b> (CAT2)<br><br>
+
+
+```
 
 ## acil-desidrogenase — fonte 1475982797947
 
@@ -27,7 +88,31 @@ There are <u>multiple forms</u> of fatty acyl-CoA dehydrogenase depending on the
 ```
 Depois:
 ```html
-There are <u>multiple forms</u> of fatty acyl-CoA dehydrogenase depending on the <u>length</u> of the<b> fatty acyl-CoA</b> (e.g., long CAD, medium CAD...)<div><br>
+There are <u>multiple forms</u> of fatty acyl-CoA dehydrogenase depending on the <u>length</u> of the<b> fatty acyl-CoA</b> (e.g., long CAD, medium CAD...)<div><br></div>
+```
+
+## rp-volta-rende — fonte 1475982808199
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>Each <i>cycle</i> of <b>β-oxidation</b> produces {{c1::<u>one</u>}} molecule(s) of <b>FADH<sub>2</sub> </b>and {{c1::<u>one</u>}} molecule(s) of <b>NADH</b></div>
+```
+Depois:
+```html
+<div>Each <i>cycle</i> of <b>β-oxidation</b> produces {{c1::one}} molecule(s) of <b>FADH<sub>2</sub> </b>and {{c1::one}} molecule(s) of <b>NADH</b></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="d2382c33bbb5730ac16ea9a8e403bcba.jpg" width="608"><br><span style="font-size: 10pt;"><em>Photo credit: Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</em></span>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="d2382c33bbb5730ac16ea9a8e403bcba.jpg">
 ```
 
 ## vomit — fonte 1476328373333
@@ -67,7 +152,7 @@ Depois:
 <div><div><div><div><b>Vitamin B<sub>7</sub></b> (biotin) is a cofactor for the enzyme {{c1::propionyl-CoA carboxylase}} (<b>VOMIT </b>pathway)</div></div></div></div>
 ```
 
-**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+**Extra** — figura retirada (mostrava síntese de ácidos graxos, não o propionil-CoA) e linha da epimerase D → L acrescentada logo abaixo da linha original (Marzzoco 16.2.2)
 
 Antes:
 ```html
@@ -75,7 +160,31 @@ Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br><br><div><img src="a02a5a551edc
 ```
 Depois:
 ```html
-Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br><br><div><br></div><div><img style="width:100%;max-width:700px;height:auto" src="56f0724af907c9dca7f8c630e64ad450.jpg"></div>
+Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br>An epimerase turns D- into L-methylmalonyl-CoA before the B12 mutase makes succinyl-CoA.
+```
+
+## rp-propionil-carboxilase — fonte 1476328378328
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><b>Propionyl-CoA</b> is converted to {{c1::<b>methylmalonyl-CoA</b>}} via the enzyme {{c2::<i><b>propionyl-CoA carboxylase</b></i>}}</div>
+```
+Depois:
+```html
+<div><b>Propionyl-CoA</b> is converted to {{c1::methylmalonyl-CoA}} via the enzyme {{c2::propionyl-CoA carboxylase}}</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<div>Deficiency of propionyl-CoA carboxylase causes propionic acidemia</div><br><div><img src="7281ff98d9e8f70bf04a7c53158023da.jpg"></div><div><em style="font-size: 10pt; text-align: center;">Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" target="_blank" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" target="_blank" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></div>
+```
+Depois:
+```html
+<div>Deficiency of propionyl-CoA carboxylase causes propionic acidemia</div><br><div><img style="width:100%;max-width:700px;height:auto" src="7281ff98d9e8f70bf04a7c53158023da.jpg"></div>
 ```
 
 ## cetogenese-oaa — fonte 1476154190117
@@ -136,7 +245,106 @@ Antes:
 ```
 Depois:
 ```html
-<i>
+<i></i>
+```
+
+## rp-hmg-sintase — fonte 1476154107246
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><b>Acetoacetyl-CoA</b> is converted to {{c1::<b>HMG-CoA</b>}} via the enzyme {{c2::<i><b>HMG-CoA synthase</b></i>}}<b> </b>(ketogenesis) </div>
+```
+Depois:
+```html
+<div><b>Acetoacetyl-CoA</b> is converted to {{c1::HMG-CoA}} via the enzyme {{c2::HMG-CoA synthase}}<b> </b>(ketogenesis) </div>
+```
+
+**Extra** — linha da tiolase acrescentada acima da figura (Marzzoco p. 219) e figura da via repetida retirada; a outra figura do original fica
+
+Antes:
+```html
+<img src="fdbf1055d9229d7bc69c5dd70de8cc86.jpg" width="487"><br><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Ketogenesis.svg">Sav vas</a>, CC0, via Wikimedia Commons</span></em><br><img src="69198febe9e563f42730eb3271b41ded.jpg" width="290"><br><em><span style="font-size: 10pt;">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href="https://doi.org/10.3389/fragi.2021.681513">10.3389/fragi.2021.681513</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></em>
+```
+Depois:
+```html
+Thiolase first joins two acetyl-CoA into acetoacetyl-CoA, the reverse of the last β-oxidation step.<br><br><img style="width:100%;max-width:700px;height:auto" src="fdbf1055d9229d7bc69c5dd70de8cc86.jpg">
+```
+
+## rp-hmg-liase — fonte 1476154113019
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><b>HMG-CoA</b> may be converted to {{c1::<b>acetoacetate</b>}} via the enzyme <i>HMG-CoA lyase</i> (ketogenesis)</div>
+```
+Depois:
+```html
+<div><b>HMG-CoA</b> may be converted to {{c1::acetoacetate}} via the enzyme <i>HMG-CoA lyase</i> (ketogenesis)</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<div>This occurs in the <b>mitochondria</b></div><br><img src="fdbf1055d9229d7bc69c5dd70de8cc86.jpg" width="257" style="width: 432px;"><br><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Ketogenesis.svg">Sav vas</a>, CC0, via Wikimedia Commons</span></em><br><img src="69198febe9e563f42730eb3271b41ded.jpg" width="202" style="width: 432px;"><br><em><span style="font-size: 10pt;">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href="https://doi.org/10.3389/fragi.2021.681513">10.3389/fragi.2021.681513</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></em>
+```
+Depois:
+```html
+<div>This occurs in the <b>mitochondria</b></div><br>
+```
+
+## rp-bhb-dh — fonte 1476154128899
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>In <i>extrahepatic</i> tissues, <b>β-hydroxybutyrate</b> may be converted back to {{c1::<b>acetoacetate</b>}} via the enzyme <i>β-hydroxybutyrate dehydrogenase</i></div>
+```
+Depois:
+```html
+<div>In <i>extrahepatic</i> tissues, <b>β-hydroxybutyrate</b> may be converted back to {{c1::acetoacetate}} via the enzyme <i>β-hydroxybutyrate dehydrogenase</i></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+- This enzyme is <u>not</u> present in the <b>liver</b> (hence why liver cannot utilize KBs)<br>- One <b>NAD<sup>+</sup></b> is <u>used</u> in the process<br><br><img src="69198febe9e563f42730eb3271b41ded.jpg" width="328"><br><i><span style="font-size: 10pt;">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href="https://doi.org/10.3389/fragi.2021.681513">10.3389/fragi.2021.681513</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></i>
+```
+Depois:
+```html
+- This enzyme is <u>not</u> present in the <b>liver</b> (hence why liver cannot utilize KBs)<br>- One <b>NAD<sup>+</sup></b> is <u>used</u> in the process<br><br>
+```
+
+## rp-cetona-2acetil — fonte 1476154175158
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<div>This occurs in the <b>mitochondria</b></div><br><img src="fdbf1055d9229d7bc69c5dd70de8cc86.jpg" width="213"><br><em><span style="font-size: 10pt;">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Ketogenesis.svg">Sav vas</a>, CC0, via Wikimedia Commons</span></em><br><img src="69198febe9e563f42730eb3271b41ded.jpg" width="341"><br><em><span style="font-size: 10pt;">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href="https://doi.org/10.3389/fragi.2021.681513">10.3389/fragi.2021.681513</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></em>
+```
+Depois:
+```html
+<div>This occurs in the <b>mitochondria</b></div><br>
+```
+
+## rp-cetogenese-mito — fonte 1476146871125
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="69198febe9e563f42730eb3271b41ded.jpg" width="341"><br><span style="font-size: 10pt;"><em>Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href="https://doi.org/10.3389/fragi.2021.681513">10.3389/fragi.2021.681513</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+</em></span>
+```
+Depois:
+```html
+
 ```
 
 ## acc-biotina — fonte 1475896564265
@@ -206,6 +414,19 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="0cb92914806c370f4bb8fa54d6da726a.jpg" alt="www.frontiersin.org" height="493"><br><img style="width:100%;max-width:700px;height:auto" src="c779cbf73cecca53cf3f2f05f4130be8.jpg" alt="www.frontiersin.org" height="244">
 ```
 
+## rp-colesterol-inicio — fonte 1475977178654
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="40f34b59b0af31eefc0e9f710643631e.jpg" width="399"> <br><span style="font-size: 10pt;"><em>Photo credit: Tracey TJ, Steyn FJ, Wolvetang EJ and Ngo ST (2018) Neuronal Lipid Metabolism: Multiple Pathways Driving Functional Outcomes in Health and Disease. Front. Mol. Neurosci. 11:10. doi: <a href="https://doi.org/10.3389/fnmol.2018.00010">10.3389/fnmol.2018.00010</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></em></span>
+```
+Depois:
+```html
+
+```
+
 ## lpl — fonte 1475966610961
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
@@ -230,6 +451,155 @@ Depois:
 <img style="width:100%;max-width:700px;height:auto" src="8e6a46b1beb08d60af857d404a50dd53.jpg">
 ```
 
+## rp-hmgr-limitante — fonte 1475982656325
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="40f34b59b0af31eefc0e9f710643631e.jpg" width="363"> <br><span style="font-size: 10pt;"><em>Photo credit: <a href="https://doi.org/10.3389/fnmol.2018.00010">Tracey et al.</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Frontiers in Molecular Neuroscience </em></span>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="40f34b59b0af31eefc0e9f710643631e.jpg">
+```
+
+## rp-hmgr-ativa — fonte 1475982661050
+
+**Text** — lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais
+
+Antes:
+```html
+<div><b><i>HMG-CoA reductase</i></b> is regulated via <u>positive feedback</u> by {{c1::<b>insulin</b>}} and {{c2::<b>thyroxine (T<sub>4</sub>)</b>}}</div>
+```
+Depois:
+```html
+<div><b><i>HMG-CoA reductase</i></b> is regulated via <u>positive feedback</u> by {{c1::insulin}} and {{c2::thyroxine}}</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+Glucagon &amp; Cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; Thyroxine<br><br><img src="40f34b59b0af31eefc0e9f710643631e.jpg" width="375"> <br><span style="font-size: 10pt;"><em>Photo credit: <a href="https://doi.org/10.3389/fnmol.2018.00010">Tracey et al.</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Frontiers in Molecular Neuroscience</em></span>
+```
+Depois:
+```html
+Glucagon &amp; Cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; Thyroxine<br><br>
+```
+
+## rp-hmgr-inibe — fonte 1475982665563
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><b>HMG-CoA reductase</b> is regulated via <u>negative feedback</u> by {{c1::<b>glucagon</b>}} and {{c2::<b>cholesterol</b>}}</div>
+```
+Depois:
+```html
+<div><b>HMG-CoA reductase</b> is regulated via <u>negative feedback</u> by {{c1::glucagon}} and {{c2::cholesterol}}</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+Glucagon &amp; cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; thyroxine<br><br><img src="40f34b59b0af31eefc0e9f710643631e.jpg" width="373"> <br><span style="font-size: 10pt;"><em>Photo credit: Tracey TJ, Steyn FJ, Wolvetang EJ and Ngo ST (2018) Neuronal Lipid Metabolism: Multiple Pathways Driving Functional Outcomes in Health and Disease. Front. Mol. Neurosci. 11:10. doi: <a href="https://doi.org/10.3389/fnmol.2018.00010">10.3389/fnmol.2018.00010</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></em></span>
+```
+Depois:
+```html
+Glucagon &amp; cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; thyroxine<br><br>
+```
+
+## rp-colesterol-hmgr — fonte 1475966839844
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c2::<u>decreased</u>}} activity of the enzyme {{c1::<i><b>HMG-CoA reductase</b></i>}}</div></div></div>
+```
+Depois:
+```html
+<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c2::decreased}} activity of the enzyme {{c1::HMG-CoA reductase}}</div></div></div>
+```
+
+## rp-colesterol-ldlr — fonte 1475966849447
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c1::<u>decreased</u>}} <b>LDL-receptor gene expression</b></div></div></div>
+```
+Depois:
+```html
+<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c1::decreased}} <b>LDL-receptor gene expression</b></div></div></div>
+```
+
+**Extra** — erro factual corrigido na cópia: com colesterol alto a HMG-CoA redutase cai e não há síntese ('→ no synthesis'; o original dizia '→ synthesis', contradizendo o irmão 1475966839844); resto do Extra preservado
+
+Antes:
+```html
+<u>When cholesterol </u><u>↑ </u><u>in cells:</u><br>↓ HMG CoA Reductase → synthesis<br>↑  ACAT → storage<br>↓ LDL receptor → no uptake<br><br><u>When cholesterol ↓ in cells:</u><br>↑ HMG CoA Reductase → synthesis<br>↓ ACAT→  no storage<br>↑ LDL receptor → chol uptake
+```
+Depois:
+```html
+<u>When cholesterol </u><u>↑ </u><u>in cells:</u><br>↓ HMG CoA Reductase → no synthesis<br>↑  ACAT → storage<br>↓ LDL receptor → no uptake<br><br><u>When cholesterol ↓ in cells:</u><br>↑ HMG CoA Reductase → synthesis<br>↓ ACAT→  no storage<br>↑ LDL receptor → chol uptake
+```
+
+## rp-lisossomo — fonte 1475966816928
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><div><div>The <b>LDL-containing</b> <u>clathrin-coated pits</u> fuse with {{c1::<b>lysosomes</b>}}, which break down <b>cholesteryl esters</b> into <b>cholesterol</b> </div></div></div>
+```
+Depois:
+```html
+<div><div><div>The <b>LDL-containing</b> <u>clathrin-coated pits</u> fuse with {{c1::lysosomes}}, which break down <b>cholesteryl esters</b> into <b>cholesterol</b> </div></div></div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<div><span>Via the enzyme lysosomal esterase</span></div><br><img src="1b6642f6dbd7c6d86d2de5af2d087d8e.jpg" width="418"><br><span style="font-size: 10pt;"><em>Photo credit:  Katzmann JL, Gouni-Berthold I and Laufs U (2020) PCSK9 Inhibition: Insights From Clinical Trials and Future Prospects. Front. Physiol. 11:595819. doi: <a href="https://doi.org/10.3389/fphys.2020.595819">10.3389/fphys.2020.595819</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+</em></span>
+```
+Depois:
+```html
+<div><span>Via the enzyme lysosomal esterase</span></div><br><img style="width:100%;max-width:700px;height:auto" src="1b6642f6dbd7c6d86d2de5af2d087d8e.jpg">
+```
+
+## rp-acat — fonte 1475966832878
+
+**Text** — lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais
+
+Antes:
+```html
+<div><div><div>Inside the <u>hepatocyte</u>, <b>cholesterol</b> may be converted to {{c2::<b>cholesteryl esters</b>}} via the enzyme {{c3::<i><b>acyl cholesterol acyltransferase</b></i><b>  (ACAT)</b>}} for storage</div></div></div>
+```
+Depois:
+```html
+<div><div><div>Inside the <u>hepatocyte</u>, <b>cholesterol</b> may be converted to {{c2::cholesteryl esters}} via the enzyme {{c3::acyl-cholesterol acyltransferase}} for storage</div></div></div>
+```
+
+## sh-1791647352594 — fonte 1474253588459
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src="2eed8664c632d4f203fb220ab9fd1521.webp" width="1097"><br><i><span style="font-size: 10pt;">Image licensed by <a href="https://physeo.com/">Physeo</a> and used with permission. Purchase full access <a href="https://physeo.com/#sign-up">here</a>.</span></i>
+```
+Depois:
+```html
+- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src="2eed8664c632d4f203fb220ab9fd1521.webp" width="1097">
+```
+
 ## sh-1791647349946 — fonte 1475982732554
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -241,6 +611,19 @@ Antes:
 Depois:
 ```html
 - It releases fatty acids and glycerol into the blood<br><br><img src="ad2729aecb1958f43aa4f15be8b16774.jpg" width="579">
+```
+
+## sh-1792240364195 — fonte 1461857273344
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+e.g., <b>glucagon</b><br><br><img src="b40c086a57d7a3a3fec6855882a4707d.JPG"><br><span style="font-size: 10pt;"><em>Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Beta_adrenergic_receptor_kinase.JPG">Kitra101 (talk) (Uploads)</a>, Public domain, via Wikimedia Commons</em></span>
+```
+Depois:
+```html
+e.g., <b>glucagon</b><br><br><img src="b40c086a57d7a3a3fec6855882a4707d.JPG">
 ```
 
 ## sh-1791647350071 — fonte 1475982737323
@@ -332,6 +715,43 @@ Depois:
 <div><b>Ketogenesis</b> occurs when the <b>TCA cycle</b> <u>cannot</u> (e.g., excess acetyl-CoA or limited intermediates, such as oxaloacetate)</div><br><img src="ad2729aecb1958f43aa4f15be8b16774.jpg" width="532">
 ```
 
+## sh-1794625897464 — fonte 1556917634620
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><img src="e8e18027cf027ac8609bf294e6ac636b.webp"><br></div><div><em><u>Note</u>:&nbsp;TCA produces GTP, not ATP. This is really small since they are similar molecules but still...</em></div><div><span style="color: rgb(26, 26, 27);"><em>&nbsp;</em></span></div><div><div><em>→ Skeletal and Cardiac TCA: ATP.</em></div><div><em>→ Liver, Protein Synthesis, and Places where anabolic pathways predominate: GTP.</em></div></div>
+```
+Depois:
+```html
+<div><img style="width:100%;max-width:700px;height:auto" src="e8e18027cf027ac8609bf294e6ac636b.webp"><br></div><div><em><u>Note</u>:&nbsp;TCA produces GTP, not ATP. This is really small since they are similar molecules but still...</em></div><div><span style="color: rgb(26, 26, 27);"><em>&nbsp;</em></span></div><div><div><em>→ Skeletal and Cardiac TCA: ATP.</em></div><div><em>→ Liver, Protein Synthesis, and Places where anabolic pathways predominate: GTP.</em></div></div><br><br>Named citric acid cycle after citrate, its first product.<br>Overall: acetyl-CoA + 3 NAD+ + FAD + GDP + Pi + 2 H2O → 2 CO2 + CoA + 3 NADH + FADH2 + GTP.
+```
+
+## sh-1794624628453 — fonte 1556853043258
+
+**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+Give the <b>net</b> chemical reaction formula for <u>glycolysis</u>:<br><div>{{c1::Glucose + 2NAD<sup>+</sup>&nbsp;+ 2ADP + 2P<sub>i</sub>}} → {{c1::2Pyruvate + 2ATP + 2NADH + 2H<sub>2</sub>O}}.<br></div>
+```
+Depois:
+```html
+Net reaction of <b>glycolysis</b>: glucose + 2 NAD+ + 2 ADP + 2 Pi → 2 {{c1::pyruvate}} + 2 {{c1::ATP}} + 2 {{c1::NADH}} + 2 H2O
+```
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><img src="cdcb8d376f2538b9ded9f2c4abfdc3e4.jpg"><br><span style="font-size: 10pt;"><em>Photo credit: Lkate2014, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span></div>
+```
+Depois:
+```html
+<div><img src="cdcb8d376f2538b9ded9f2c4abfdc3e4.jpg" style="width:100%;max-width:700px;height:auto"><br><br>Net gain per glucose: 2 ATP and 2 NADH, and the NADH must be reoxidized for the pathway to continue.
+```
+
 ## sh-1794625900297 — fonte 1474224605745
 
 **Text** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -402,6 +822,19 @@ Odd chain fatty acid metabolism<div><br><div><img src="7281ff98d9e8f70bf04a7c531
 Depois:
 ```html
 Odd chain fatty acid metabolism<div><br><div><img style="width:100%;max-width:700px;height:auto" src="7281ff98d9e8f70bf04a7c53158023da.jpg"></div><br><br>This is how odd-chain fatty acids and valine, isoleucine, methionine and threonine feed carbon into the cycle as succinyl-CoA.
+```
+
+## sh-1791729318263 — fonte 1474253931216
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img src="9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg" width="900"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span>
+```
+Depois:
+```html
+<img src="9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg" width="900"><br><br>- Acetyl-CoA accumulates when fatty acids are oxidized in fasting
 ```
 
 ## sh-1791647349321 — fonte 1476154069517
@@ -598,6 +1031,19 @@ Depois:
 <b>Vitamin</b> {{c2::B5 (pantothenic acid)}} is an essential component of {{c1::coenzyme A}} and <b>fatty acid synthase</b>
 ```
 
+## sh-1794533397761 — fonte 1475896598992
+
+**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><div>What <u>two</u> <b>fatty acids</b> are <i>essential</i> in humans?</div><br><div>{{c1::Linoleic acid (omega-6) and linolenic acid (omega-3)}}</div></div>
+```
+Depois:
+```html
+<div><div>The two <b>fatty acids</b> <i>essential</i> in humans are {{c1::linoleic}} acid (omega-6) and {{c1::linolenic}} acid (omega-3)</div></div>
+```
+
 ## sh-1791647348796 — fonte 1475896509771
 
 **Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -672,6 +1118,19 @@ Depois:
 - The pathway also makes ribose 5-phosphate for nucleotides
 ```
 
+## sh-1791647347871 — fonte 1474164763461
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800" style="width: 800px;"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span></div>
+```
+Depois:
+```html
+And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800" style="width: 800px;"></div>
+```
+
 ## sh-1791729320214 — fonte 1462128243453
 
 Sem alteração nos campos de conteúdo.
@@ -721,5 +1180,29 @@ e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesi
 ```
 Depois:
 ```html
-e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br>
+e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br></div>
+```
+
+## sh-1794524872589 — fonte 1475966811586
+
+**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><div><div>Following binding of <b>LDL </b>to its <b>LDL receptor</b>, the ligand-receptor complex is <u>endocytosed</u> in {{c1::<b>clathrin</b>}}<b>-coated pits</b></div></div></div>
+```
+Depois:
+```html
+<div><div><div>Following binding of <b>LDL </b>to its <b>LDL receptor</b>, the ligand-receptor complex is <u>endocytosed</u> in {{c1::clathrin}}<b>-coated pits</b></div></div></div>
+```
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img src="48f7f3b6f85e6d57e958b5d9418e84d2.jpg" alt="File:Itrafig2.jpg"><br><em><span style="font-size: 10pt;"> Photo credit: <a href="https://commons.wikimedia.org/wiki/File:Itrafig2.jpg">Grant, B. D. and Sato, M</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons</span></em>
+```
+Depois:
+```html
+<img src="48f7f3b6f85e6d57e958b5d9418e84d2.jpg" alt="File:Itrafig2.jpg"><br><br>The vesicle loses its coat and fuses with an endosome; receptors recycle and LDL goes to the lysosome, which frees cholesterol.<br><br><img src="bc03-s140.png" style="width:100%;max-width:700px;height:auto">
 ```

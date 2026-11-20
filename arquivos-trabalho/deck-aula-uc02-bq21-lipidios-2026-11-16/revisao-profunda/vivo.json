@@ -1,0 +1,2904 @@
+{
+ "lesson": "2026-uc02-bioquimica-02-metabolismo-lipidios",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::15 Metabolismo de lipídios",
+ "notas": {
+  "lipases": {
+   "nid": 1794896352885,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::02_Lipid_Digestion_and_Absorption",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::05_Introduction_to_Lipid_Transport_Proteins_and_Enzymes:_Enzymes_and_Apolipoproteins",
+    "#AK_Step1_v12::#DirtyMedicine::05_Pharmacology::16_Lipid_Lowering_Agents_(Cholesterol_Drugs)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::20_Triglyceride_Synthesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-03",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475896675086"
+   ],
+   "fields": {
+    "Text": "<div><div>What <u><i>type</i></u> of enzyme cleaves <b>triglyceride ester</b> bonds?</div><br><div>{{c1::Lipases}}    </div></div>",
+    "Extra": "<div>e.g., lipoprotein lipase, hormone sensitive lipase</div><br><div><b>- T</b><b>riglycerides i</b><b>n chylomicrons and VLDLs:</b> Lipoprotein lipase (LPL)<br><b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and cylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides stored</b><b> in adipocytes:</b> hormone-sensitive lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896352885
+    }
+   ]
+  },
+  "lipolise-pka": {
+   "nid": 1794896353136,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-lipolise-pka",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-05",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "In fasting, glucagon and epinephrine raise cAMP, and protein kinase A phosphorylates {{c1::perilipin}}, which uncovers the fat droplet, and hormone-sensitive lipase, which hydrolyzes the stored <b>triacylglycerol</b>",
+    "Extra": "Perilipin coats the droplet and keeps lipases away until it is phosphorylated.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896353136
+    }
+   ]
+  },
+  "lipases-ordem": {
+   "nid": 1794896353389,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-lipases-ordem",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-06",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Adipocyte lipolysis</b>, one lipase per fatty acid:<br><br>Adipose triglyceride lipase removes the first, leaving {{c1::diacylglycerol}}<br>Hormone-sensitive lipase removes the second, leaving {{c1::monoacylglycerol}}<br>The last lipase frees the third, leaving {{c1::glycerol}}</div>",
+    "Extra": "Only hormone-sensitive lipase is switched on by protein kinase A (PKA) phosphorylation.<br>Free fatty acids leave on albumin and glycerol goes to the liver.<br><br><img src=\"u2bq02-s5.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896353389
+    }
+   ]
+  },
+  "glicerol-unico": {
+   "nid": 1794896353637,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-glicerol-unico",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-10",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Animals cannot turn <b>fatty acids</b> into glucose, because the dehydrogenase that makes acetyl-CoA is irreversible and acetyl-CoA cannot go back to {{c1::pyruvate}}",
+    "Extra": "Each Krebs turn takes in 2 carbons and releases 2 CO2, so acetyl-CoA gives no net oxaloacetate.<br>Only the glycerol of a triacylglycerol, and propionyl-CoA from odd-chain fatty acids, can feed gluconeogenesis.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896353637
+    }
+   ]
+  },
+  "matriz": {
+   "nid": 1794896353956,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::12::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-11-Lipid-&-Amino-Acid-Metabolism",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::Metabolism::Fatty-Acids",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1D-Bioenergetics_and_Fuel_Metabolism",
+    "#AK_MCAT_v2::#UWorld::401520",
+    "#AK_MCAT_v2::#UWorld::403237",
+    "#AK_MCAT_v2::#UWorld::403292",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-13-Noncarbohydrate_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Fatty_Acids",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-13",
+    "NEBLI::origem::AnKing-MCAT",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1556814207414"
+   ],
+   "fields": {
+    "Text": "{{c2::Beta oxidation::Fatty Acid Synthesis or Oxidation (ß)}}&nbsp;occurs in the {{c1::mitochondrial matrix::part of cell}}.",
+    "Extra": "<div>Step1<br><img style=\"width:100%;max-width:700px;height:auto\" src=\"f214ea4377c494b037a785ad75fed26c.jpg\"><br>Step2<br><img style=\"width:100%;max-width:700px;height:auto\" src=\"bf26504c2520f8cc58252dfb675cc9ef.jpg\"><br>Step3<br><img style=\"width:100%;max-width:700px;height:auto\" src=\"aa9b60e47ef832d91b18eae45f8150d5.jpg\"><br>Step4<br><img style=\"width:100%;max-width:700px;height:auto\" src=\"aebfc8ceda3dc913e35ba2eaff447bb8.jpg\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896353957
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896353956
+    }
+   ]
+  },
+  "sintese-espelho": {
+   "nid": 1794896354311,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-sintese-espelho",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-14",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Fatty acid synthesis</b> mirrors β-oxidation, but it <u>reduces</u> with {{c1::NADPH}} where degradation oxidized with FAD and NAD+, and it runs in the cytosol",
+    "Extra": "Separate compartments and carriers (CoA in degradation, acyl carrier protein (ACP) in synthesis) keep the two from running as a futile cycle.<br>NADPH is the reduced form of NADP+, the cytosolic reducing coenzyme.<br><br><img src=\"u2bq02-s39.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896354311
+    }
+   ]
+  },
+  "ativacao-ppi": {
+   "nid": 1794896354560,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-ativacao-ppi",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-16",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Activating a fatty acid</b> to acyl-CoA spends ATP down to AMP, and hydrolysis of the released {{c1::pyrophosphate}} makes the step irreversible, so it costs the equivalent of 2 ATP",
+    "Extra": "Acyl-CoA synthetase works in the cytosol, on the outer mitochondrial membrane.<br>Only the activated acyl-CoA can enter the carnitine system.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896354561
+    }
+   ]
+  },
+  "carnitina-mcat": {
+   "nid": 1794896354810,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::12::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-11-Lipid-&-Amino-Acid-Metabolism",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::Metabolism::Acetyl-CoA",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1D-Bioenergetics_and_Fuel_Metabolism",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-12-Aerobic_Respiration",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-13-Noncarbohydrate_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Acetyl-CoA",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Fatty_Acids",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-17",
+    "NEBLI::origem::AnKing-MCAT",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1556814277903"
+   ],
+   "fields": {
+    "Text": "<i>Acyl-CoA</i> must use the {{c1::carnitine shuttle}} to pass through the {{c2::inner mitochondrial membrane}}.",
+    "Extra": "<div>Acyl-CoA can pass through <u>porins in the outer membrane</u>, but it needs the assistance of <i>carnitine</i> in order to move through the inner&nbsp;membrane.</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"2747265c3859ef8ea264f3e80270337f.jpg\"></div><img style=\"width:100%;max-width:700px;height:auto\" src=\"37925d10d4e5928e98eda520910a8057.jpg\"><br>Acetyl CoA&nbsp;<br><img style=\"width:100%;max-width:700px;height:auto\" src=\"2eca31c4ea5acf04f85d18ca63afa4ea.jpg\"></div><div></div><br><div><u>Another Note:</u>&nbsp;<b>CoA</b> is short for <b>Co</b>enzyme <b>A</b>.&nbsp;It consists of a ß-mercapto-ethylamine group, attached to a pantothenic group, attached to a 3',5' - Adenine DiPhosphate, in that order. The ß-mercapto-ethylamine group is connected to the Acetyl unit, by an acetyl <u><b>thio</b></u><b>ester</b>&nbsp;bond.</div><div><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"e813d92197a00b11b4ff9e43bedba793.jpg\"></div><div>Structure of coenzyme A: 1: 3′-phosphoadenosine. 2: diphosphate, organophosphate anhydride. 3: pantoic acid. 4: β-alanine. 5: cysteamine.</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896354812
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896354811
+    }
+   ]
+  },
+  "carnitina-cadeia-longa": {
+   "nid": 1794896355163,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-carnitina-cadeia-longa",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-19",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Long-chain acyl groups cross the <b>inner mitochondrial membrane</b> only after being moved onto {{c1::carnitine}}, so without it they cannot be oxidized",
+    "Extra": "Short and medium chains enter the matrix without carnitine.<br>Carnitine acyltransferase I forms acylcarnitine outside, a translocase carries it in, and carnitine acyltransferase II gives the acyl back to CoA.<br><br><img src=\"u2bq02-s13.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896355163
+    }
+   ]
+  },
+  "beta-ox-etapas": {
+   "nid": 1794896355414,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-beta-ox-etapas",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-20",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Fatty acyl-CoA breakdown</b> in the matrix, one turn:<br><br>Acyl-CoA → trans-enoyl-CoA, using FAD: {{c1::dehydrogenation}}<br>→ β-hydroxyacyl-CoA: {{c1::hydration}}<br>→ β-ketoacyl-CoA, using NAD+: {{c1::oxidation}}<br>→ acetyl-CoA + shorter acyl-CoA, using CoA: thiolysis</div>",
+    "Extra": "Each turn shortens the chain by 2 carbons and yields 1 FADH2, 1 NADH and 1 acetyl-CoA.<br>It consumes CoA, FAD, NAD+ and water.<br><br><img src=\"u2bq02-s15.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896355414
+    }
+   ]
+  },
+  "tiolise": {
+   "nid": 1794896355663,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::12::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-11-Lipid-&-Amino-Acid-Metabolism",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::Metabolism::Fatty-Acids",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1D-Bioenergetics_and_Fuel_Metabolism",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-13-Noncarbohydrate_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Fatty_Acids",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-21",
+    "NEBLI::origem::AnKing-MCAT",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1556815901551"
+   ],
+   "fields": {
+    "Text": "<img src=\"29067abebb53247ea33350a815538355.jpg\"><br><div>The fourth step of <u>beta oxidation</u>&nbsp;is a/an {{c1::thiolysis}}.</div>",
+    "Extra": "<div>The <i>acyl-CoA</i> undergoes <b>thiolytic cleavage</b> of the thioester<br></div><br><div>An acetyl-CoA molecule is broken off of the <b><i>acyl-CoA</i></b></div><br><div><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"e6df90d3c7f8e8d65130f3c46c52d016.jpg\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896355663
+    }
+   ]
+  },
+  "acil-desidrogenase": {
+   "nid": 1794896355984,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::12_Fatty_Acid_Degradation:_Carnitine_Shuttle",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::13_Fatty_Acid_Degradation:_β-Oxidation",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Breakdown",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::16",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::05_Regulation_of_Glycolysis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::22_Fatty_Acid_Oxidation:_Part_1",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::19_Fatty_Acid_Breakdown_(Carnitine_Shuttle)",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::18_Systemic_Primary_Carnitine_Deficiency",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::19_MCAD_Deficiency",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::01_Triglyceride_Catabolism_Beta_Oxidation_Even-Chain_Fatty_Acids",
+    "#AK_Step1_v12::#UWorld::#UWSA1",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-22",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475982797947"
+   ],
+   "fields": {
+    "Text": "<div><div><div><b>Fatty acyl-CoA</b> is broken down into molecules of {{c1::acetyl-CoA}} via the enzyme {{c2::fatty acyl-CoA dehydrogenase}} (β-oxidation) </div></div></div>",
+    "Extra": "There are <u>multiple forms</u> of fatty acyl-CoA dehydrogenase depending on the <u>length</u> of the<b> fatty acyl-CoA</b> (e.g., long CAD, medium CAD...)<div><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896355985
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896355984
+    }
+   ]
+  },
+  "sete-voltas": {
+   "nid": 1794896356336,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::12::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-11-Lipid-&-Amino-Acid-Metabolism",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::Lipid-Metabolism",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1D-Bioenergetics_and_Fuel_Metabolism",
+    "#AK_MCAT_v2::#UWorld::401520",
+    "#AK_MCAT_v2::#UWorld::402553",
+    "#AK_MCAT_v2::#UWorld::403289",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-13-Noncarbohydrate_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Lipid_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Fatty_Acids",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-24",
+    "NEBLI::origem::AnKing-MCAT",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1556831858434"
+   ],
+   "fields": {
+    "Text": "A<i> C<sub>16</sub>&nbsp;fatty acid</i> will undergo a maximum of {{c1::7::#}}&nbsp;rounds of <u>beta oxidation</u>.",
+    "Extra": "<div>Energy products of beta oxidation (C16 Fatty acid is an example):</div><div>NADH= 7<br>FADH2= 7<br>(C2) Acetyl-CoA= 8<br>x Rounds of beta oxidation= 7</div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896356336
+    }
+   ]
+  },
+  "oito-acetil": {
+   "nid": 1794896356588,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::12::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-11-Lipid-&-Amino-Acid-Metabolism",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::Lipid-Metabolism",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1D-Bioenergetics_and_Fuel_Metabolism",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-13-Noncarbohydrate_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Lipid_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Fatty_Acids",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-25",
+    "NEBLI::origem::AnKing-MCAT",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1556831512019"
+   ],
+   "fields": {
+    "Text": "If a <i>C</i><sub>{{c2::16}}</sub><i>&nbsp;fatty acid </i>is completely processed by <u>beta oxidation</u>, {{c1::8::#}}&nbsp;acetyl-CoA molecules will be produced.",
+    "Extra": "<div><div><u>Energy products of beta oxidation (C16 Fatty acid is an example):</u></div><div>NADH= 7<br>FADH2= 7<br>(C2) Acetyl-CoA= 8<br>x Rounds of beta oxidation= 7</div></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896356589
+    },
+    {
+     "ord": 1,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896356590
+    }
+   ]
+  },
+  "palmitato-atp": {
+   "nid": 1794896356937,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-palmitato-atp",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-26",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Palmitate</b> oxidation nets {{c1::129}} ATP in the classic count (NADH = 3, FADH2 = 2 ATP), after the 2 ATP spent on activation",
+    "Extra": "β-oxidation gives 7 NADH and 7 FADH2, and the 8 acetyl-CoA give 24 NADH, 8 FADH2 and 8 GTP in the Krebs cycle: 131 ATP before activation.<br>With the current count (2.5 and 1.5 ATP) the net is 106 ATP.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896356938
+    }
+   ]
+  },
+  "estearato-dnp": {
+   "nid": 1794896357188,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-estearato-dnp",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-28",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "With the uncoupler <b>2,4-dinitrophenol</b>, the respiratory chain keeps running but makes no ATP, so oxidizing stearate yields only the {{c1::GTP}} of the Krebs cycle, minus the ATP spent on activation",
+    "Extra": "Stearate gives 9 acetyl-CoA, so 9 GTP minus 2 for activation leaves a net of 7 ATP.<br>Without O2 or with oligomycin alone the chain stops, NADH piles up and the net is −2 ATP.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896357188
+    }
+   ]
+  },
+  "vomit": {
+   "nid": 1794896357438,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Card_Features::^One_By_One",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::01_B_Vitamins",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::02_B12_and_Folate",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::02_Gluconeogenesis:_Starting_Substrates",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::06_One_Carbon_Metabolism::06_Homocysteine_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::11_Cystinuria_and_Organic_Acidemias:_Organic_Acidemias",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Amino_Acid_Breakdown",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::34_Organic_acidemias::01_Propionic_acidemia::*Propionic_Acid_Metabolism",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::24",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::20_Proprionic_Acid_Pathway",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::16_Propionic_Acidemia",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::02_Beta_Oxidation_Odd-Chain_Fatty_Acids_(VOMIT_Pathway)",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-31",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1476328373333"
+   ],
+   "fields": {
+    "Text": "<div><b>Propionyl-CoA</b> may be generated via the {{c1::VOMIT::acronym}} pathway</div>",
+    "Extra": "<div><u>V</u>aline</div><div><u>O</u>dd-carbon fatty acids</div><div><u>M</u>ethionine</div><div><u>I</u>soleucine</div><div><u>T</u>hreonine</div><div> </div><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"a02a5a551edc905ded7f263c98b6c691.jpg\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896357438
+    }
+   ]
+  },
+  "biotina-propionil": {
+   "nid": 1794896357688,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Vitamins",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::Fdag7j",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::03_Gluconeogenesis::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::06_One_Carbon_Metabolism::06_Homocysteine_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::13_Fatty_Acid_Degradation:_β-Oxidation",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::11_Cystinuria_and_Organic_Acidemias:_Organic_Acidemias",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::15_Other_B_Vitamins",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::05_Nutrition::11_Vitamin_B7",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::05_Nutrition::11_Vitamin_B7::01_Function",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::23_Fatty_Acid_Oxidation:_Part_2",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::06_Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::28_Nutrition",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::34_Biotin_(B7)_-_Nutrition",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::01_Vitamins::09_Vitamin_B7_(Biotin)",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::20_Proprionic_Acid_Pathway",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::16_Propionic_Acidemia",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::02_Beta_Oxidation_Odd-Chain_Fatty_Acids_(VOMIT_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::04_Vitamins/Minerals::01_Water_Soluble::06_Vitamin_B7",
+    "#AK_Step1_v12::#UWorld::COMLEX::24174",
+    "#AK_Step1_v12::#UWorld::Step::1063",
+    "#AK_Step1_v12::^Systems::Biochem::vitamins",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-34",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1476583656234"
+   ],
+   "fields": {
+    "Text": "<div><div><div><div><b>Vitamin B<sub>7</sub></b> (biotin) is a cofactor for the enzyme {{c1::propionyl-CoA carboxylase}} (<b>VOMIT </b>pathway)</div></div></div></div>",
+    "Extra": "Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br><br><div><br></div><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"56f0724af907c9dca7f8c630e64ad450.jpg\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896357688
+    }
+   ]
+  },
+  "oaa-equilibrio": {
+   "nid": 1794896358002,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-oaa-equilibrio",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-35",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Acetyl-CoA from <b>β-oxidation</b> can enter the Krebs cycle only if {{c1::oxaloacetate}} is there to condense with it, which needs carbohydrate breakdown in balance with fat breakdown",
+    "Extra": "In fasting and diabetes oxaloacetate is drained into gluconeogenesis, so acetyl-CoA is diverted to ketone bodies.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896358002
+    }
+   ]
+  },
+  "cetogenese-oaa": {
+   "nid": 1794896358267,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::08_TCA_Cycle::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::11_Ketone_Bodies",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::03_Type_I_Diabetes",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::16_Ketones:_Ketone_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::17_Ketones:_Ketoacidosis_Review_and_Ketogenolysis",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::18_Fed_vs._Fasting_State",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::40_Ketone_bodies",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::29",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::16_Gluconeogenesis",
+    "#AK_Step1_v12::#OME::PreClinical::Endocrine::Endocrine_5:_Pancreas::The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::14_Ketones",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::15_Ethanol",
+    "#AK_Step1_v12::#Physeo::11_Pathology::02_Endocrine_Pathology::06_Endocrine_Pancreas",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::03_Ketone_Bodies",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-37",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1476154190117"
+   ],
+   "fields": {
+    "Text": "<div><div><b>Ketogenesis</b> occurs in both <u>prolonged starvation</u> and <u>ketoacidosis</u> due to <i>depletion</i> of {{c1::oxaloacetate}}, thus <b>preventing</b> <b>gluconeogenesis</b> </div></div>",
+    "Extra": "<b>Oxaloacetate</b> <u>cannot be combined with</u> <b>acetyl-CoA</b> to <u>form</u> <b>citrate</b>, thus acetyl-CoA accumulates",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896358267
+    }
+   ]
+  },
+  "cetogenese-inicio": {
+   "nid": 1794896358514,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::11_Ketone_Bodies",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::12_Ethanol_Metabolism",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::13_Exercise_and_Starvation::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::03_Type_I_Diabetes",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::01_Introduction_to_Energy_Production",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::12_Fatty_Acid_Degradation:_Carnitine_Shuttle",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::16_Ketones:_Ketone_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::40_Ketone_bodies",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::16_Gluconeogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::14_Ketones",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::19_Fatty_Acid_Breakdown_(Carnitine_Shuttle)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::03_Ketone_Bodies",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-42",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1476154095169"
+   ],
+   "fields": {
+    "Text": "<div><b>Ketogenesis</b> begins with {{c1::acetyl-CoA::substrate}}, which is provided by <u>β-oxidation</u> of fatty acids</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"69198febe9e563f42730eb3271b41ded.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896358514
+    }
+   ]
+  },
+  "figado-nao-usa": {
+   "nid": 1794896358763,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-figado-nao-usa",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-48",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>The liver</b> makes ketone bodies but exports them instead of burning them, because it lacks the {{c1::succinyl-CoA}} transferase that reactivates acetoacetate to acetoacetyl-CoA",
+    "Extra": "Heart, muscle, kidney and, in long fasting, brain have the transferase (β-ketoacyl-CoA transferase) and turn acetoacetate back into 2 acetyl-CoA.<br><br><img src=\"u2bq02-s35b.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896358763
+    }
+   ]
+  },
+  "acetoacetil-krebs": {
+   "nid": 1794896359011,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::11_Ketone_Bodies::Extra",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::40_Ketone_bodies",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::08_The_Krebs_Cycle",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::17_Regulation_of_Gluconeogenesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::22_Fatty_Acid_Oxidation:_Part_1",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::32_Cholesterol_Metabolism",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::18_Pancreas:_Insulin_Function",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::03_Pathology::13_Acid_Base_Disorders_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::14_Ketones",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::03_Ketone_Bodies",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-49",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1476154152770"
+   ],
+   "fields": {
+    "Text": "<div>The <b>acetyl-CoA</b> from <b>acetoacetyl-CoA</b> (ketone body metabolism) is used to generate energy via the {{c1::Krebs cycle}}</div>",
+    "Extra": "<i></i>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896359011
+    }
+   ]
+  },
+  "cetoacidose": {
+   "nid": 1794896359262,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-cetoacidose",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-50",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Acetoacetic and β-hydroxybutyric acids are moderately strong acids, so when they accumulate they consume blood {{c1::bicarbonate}} and acidify the urine: <b>ketoacidosis</b>",
+    "Extra": "The kidney makes ammonia to neutralize them, and the alkaline reserve falls.<br>Untreated diabetes can raise blood ketones from under 3 to about 90 mg/100 mL.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896359262
+    }
+   ]
+  },
+  "quando-onde": {
+   "nid": 1794896359512,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-quando-onde",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-51",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Fatty acid synthase</b> and its NADPH supply sit in the {{c1::cytosol}}, so surplus acetyl-CoA from excess carbohydrate is made into fatty acids there",
+    "Extra": "Liver and adipose cells do most of it; lactating mammary gland, kidney and nervous tissue also synthesize fatty acids.<br>The fatty acids are then stored as triacylglycerol.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896359512
+    }
+   ]
+  },
+  "cetogenicos": {
+   "nid": 1794896359765,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-cetogenicos",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Purely ketogenic amino acids</b>, whose carbons reach only acetyl-CoA or acetoacetyl-CoA and so can feed fatty acids and ketone bodies but never glucose: {{c1::leucine}} and {{c1::lysine}}",
+    "Extra": "Isoleucine, phenylalanine, tryptophan and tyrosine are both ketogenic and glucogenic.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896359765
+    }
+   ]
+  },
+  "citrato-sai": {
+   "nid": 1794896360083,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-citrato-sai",
+    "NEBLI::compartilhado::u2bq01",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq01-73",
+    "NEBLI::ordem::u2bq02-53",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>High mitochondrial ATP</b> inhibits isocitrate dehydrogenase, so citrate accumulates and leaves through the tricarboxylate translocase, carrying {{c1::acetyl-CoA}} units to the cytosol",
+    "Extra": "Acetyl-CoA itself cannot cross the inner membrane.<br>In the cytosol, ATP-citrate lyase splits citrate back into acetyl-CoA and oxaloacetate.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896360083
+    }
+   ]
+  },
+  "enzima-malica": {
+   "nid": 1794896360336,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-enzima-malica",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Back from the <b>citrate shuttle</b>, cytosolic oxaloacetate is reduced to malate and then oxidatively decarboxylated to pyruvate by {{c1::malic enzyme}}, which supplies NADPH for fatty acid synthesis",
+    "Extra": "The pyruvate re-enters the mitochondrion and pyruvate carboxylase makes oxaloacetate again.<br>Malic enzyme and glucose-6-phosphate dehydrogenase both reduce NADP+.<br><br><img src=\"u2bq02-s44.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896360336
+    }
+   ]
+  },
+  "acc-biotina": {
+   "nid": 1794896360591,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::Fdag7j",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::03_Gluconeogenesis::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::01_B_Vitamins",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::01_Gluconeogenesis:_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::13_Fatty_Acid_Degradation:_β-Oxidation",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::15_Other_B_Vitamins",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::08_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::29_Gluconeogenesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::18_Fatty_Acid_Synthesis:_Part_1",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::06_Gluconeogenesis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::15_Ethanol",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::28_Nutrition",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::34_Biotin_(B7)_-_Nutrition",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::01_Vitamins::09_Vitamin_B7_(Biotin)",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::18_Fatty_Acid_Synthesis_(Citrate_Shuttle)",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::25_Gluconeogenesis",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::05_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#UWorld::COMLEX::24174",
+    "#AK_Step1_v12::#UWorld::Step::1063",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-59",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475896564265"
+   ],
+   "fields": {
+    "Text": "<div><div><b>Acetyl-CoA carboxylase</b> requires {{c1::ATP}}, {{c1::biotin}}, and {{c1::CO<sub>2</sub>}} </div></div>",
+    "Extra": "<div>\"ABC carboxylase\"</div><br><div>Also required for <b>Propionyl-CoA carboxylase</b> and <b>Pyruvate carboxylase</b></div><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896360591
+    }
+   ]
+  },
+  "acp": {
+   "nid": 1794896360835,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-acp",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-60",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Coenzyme A</b> and the {{c1::acyl carrier protein}} of fatty acid synthase hold acyl groups the same way, as thioesters on a phosphopantetheine arm made from vitamin B5",
+    "Extra": "In degradation the acyl rides on CoA, in synthesis on the acyl carrier protein.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896360835
+    }
+   ]
+  },
+  "malonil-co2": {
+   "nid": 1794896361086,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-malonil-co2",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-62",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "The CO2 added to make <b>malonyl-CoA</b> leaves again at the {{c1::condensation}} step, and that decarboxylation drives the joining of 2 carbons to the growing chain",
+    "Extra": "Acetyl-CoA is the primer, the first 2-carbon unit; every later unit comes from malonyl-CoA.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896361086
+    }
+   ]
+  },
+  "fas-reacoes": {
+   "nid": 1794896361338,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-fas-reacoes",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-63",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Fatty acid synthase</b>, steps after condensation:<br><br>β-ketoacyl-ACP → β-hydroxyacyl-ACP: {{c1::reduction}}<br>→ enoyl-ACP, losing water: {{c1::dehydration}}<br>→ saturated acyl-ACP, 2 carbons longer: {{c1::reduction}}</div>",
+    "Extra": "Both reductions use NADPH, so two NADPH are spent per turn.<br>The steps mirror β-oxidation in reverse order.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896361338
+    }
+   ]
+  },
+  "fas-nadph": {
+   "nid": 1794896361589,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::12_Ethanol_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::15_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::08_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::18_Fatty_Acid_Synthesis:_Part_1",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::13_Fat_Metabolism",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::15_Ethanol",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::18_Fatty_Acid_Synthesis_(Citrate_Shuttle)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::05_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::04_Vitamins/Minerals::01_Water_Soluble::03_Vitamin_B3",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-64",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475896586329"
+   ],
+   "fields": {
+    "Text": "<div><div>Which <i>enzyme</i> of the <b>fatty acid synthesis</b> pathway utilizes <u>NADPH</u>?</div><br><div>{{c1::Fatty acid synthase}}</div></div>",
+    "Extra": "May also be referred to as <b>palmitate synthase</b><div><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896361589
+    }
+   ]
+  },
+  "fas-complexo": {
+   "nid": 1794896361836,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-fas-complexo",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-65",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "In mammals one multienzyme <b>fatty acid synthase</b> passes the growing chain from site to site on its acyl carrier protein, adding 2 carbons per turn until the {{c1::thioesterase}} releases palmitate",
+    "Extra": "The synthase cannot go past 16 carbons, so palmitate is its product.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896361837
+    }
+   ]
+  },
+  "palmitato-custo": {
+   "nid": 1794896362160,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-palmitato-custo",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Making <b>one palmitate</b> takes 8 acetyl-CoA, {{c1::7}} ATP to form the malonyl-CoA and {{c1::14}} NADPH for the reductions",
+    "Extra": "Seven turns, each with one malonyl-CoA (1 ATP) and two reductions (2 NADPH).",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896362160
+    }
+   ]
+  },
+  "alongamento": {
+   "nid": 1794896362410,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-alongamento",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-67",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Fatty acid synthase</b> stops at palmitate (16 carbons), so longer chains are built by elongases in the {{c1::smooth endoplasmic reticulum}}, using malonyl-CoA again",
+    "Extra": "Elongases repeat condensation, reduction, dehydration and reduction, with CoA as carrier instead of ACP.<br>Some elongation also occurs in mitochondria.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896362410
+    }
+   ]
+  },
+  "g3p-adiposo": {
+   "nid": 1794896362662,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-g3p-adiposo",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-68",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Adipocytes</b> lack glycerol kinase, so the only source of their glycerol-3-phosphate is {{c1::dihydroxyacetone phosphate}} from glycolysis",
+    "Extra": "The liver can also phosphorylate free glycerol.<br>So glycerol released by lipolysis goes to the liver instead of being reused in the adipocyte.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896362662
+    }
+   ]
+  },
+  "tag-sintese": {
+   "nid": 1794896362913,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-tag-sintese",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-69",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Triacylglycerol synthesis</b>: two acyl-CoA esterify glycerol-3-phosphate into {{c1::phosphatidic acid}}, which loses its phosphate to diacylglycerol and takes a third acyl",
+    "Extra": "Phosphatidic acid is also the branch point for membrane glycerophospholipids.<br><br><img src=\"u2bq02-s60.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896362913
+    }
+   ]
+  },
+  "ffa-tag": {
+   "nid": 1794896363163,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Pharmacology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::06_Lipid_Transport:_Triglyceride_and_Cholesterol_Import_to_Liver",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#FirstAid::07_Cardiovascular::05_Pharm::09_Lipid-lowering_Agents::*Lipid_Physiology",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::18_Fatty_Acid_Synthesis:_Part_1",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::20_Triglyceride_Synthesis",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::01_Physiology::15_Adrenal_Medulla:_(Catecholamines)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#Physeo::09_Pharm::10_Cardiac::09_Statins",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::^Systems::Cardio::Pharmacology",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::compartilhado::hi03",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::hi03-17",
+    "NEBLI::ordem::u2bq02-70",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1472668212125"
+   ],
+   "fields": {
+    "Text": "<div><b>Free fatty acids</b> can be converted back to {{c1::triglycerides}} and <u>stored</u> in <b>adipose tissue</b><br></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896363163
+    }
+   ]
+  },
+  "palmitoil-freio": {
+   "nid": 1794896363413,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-palmitoil-freio",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-75",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "When <b>lipolysis</b> floods the cell with fatty acids, the accumulating {{c1::palmitoyl-CoA}} inhibits acetyl-CoA carboxylase and the citrate transporter, so the cell stops making fat",
+    "Extra": "Insulin blocks lipolysis, so less palmitoyl-CoA forms and the brake is released.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896363413
+    }
+   ]
+  },
+  "insulina-ativa": {
+   "nid": 1794896363660,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-insulina-ativa",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-76",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Insulin</b> pushes glucose carbon toward fatty acids by activating:<br><br>Glycolysis, its committed step: {{c1::phosphofructokinase-1}}<br>Acetyl-CoA formation in the matrix, releasing CO2: {{c1::pyruvate dehydrogenase}}<br>Acetyl-CoA release in the cytosol, spending ATP: {{c1::citrate lyase}}</div>",
+    "Extra": "More acetyl-CoA reaches the cytosol and the pentose phosphate pathway and malic enzyme supply NADPH.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896363660
+    }
+   ]
+  },
+  "insulina-cetoacidos": {
+   "nid": 1794896363982,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Endocrine::Endocrine_Physiology",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::hXacBQ",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::11_Ketone_Bodies::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::13_Exercise_and_Starvation::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::03_Type_I_Diabetes::Extra",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::04_Type_II_Diabetes::Extra",
+    "#AK_Step1_v12::#Bootcamp::Endocrinology::07_Pancreas::02_Insulin_Physiology",
+    "#AK_Step1_v12::#Costanzo::Endocrine::09_Endocrine_Pancreas",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::10_Insulin",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::03_Physiology::10_Insulin::02_Function",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::01_The_Endocrine_Pancreas",
+    "#AK_Step1_v12::^Systems::Endocrine::Physiology",
+    "#AK_Step2_v12::#B&B::04_Endocrinology::03_Diabetes::03_Diabetic_Ketoacidosis",
+    "#AK_Step2_v12::#UWorld::#UWSA1",
+    "#AK_Step2_v12::#UWorld::Step::6927",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-80",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1462128264089"
+   ],
+   "fields": {
+    "Text": "<b>Insulin</b> inhibits {{c1::ketoacid}} <b>formation</b> in the <b>liver</b> because decreased fatty acid degradation provides <u>less acetyl-CoA</u> substrate for {{c1::ketoacid}} formation",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896363982
+    }
+   ]
+  },
+  "anaerobio": {
+   "nid": 1794896364239,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-anaerobio",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-81",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>β-oxidation</b> stops without O2, because the FAD and NAD+ it needs at every turn are regenerated only by the {{c1::respiratory chain}}",
+    "Extra": "So fatty acids cannot fuel anaerobic work, unlike glucose in glycolysis.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896364239
+    }
+   ]
+  },
+  "cerebro-hemacia": {
+   "nid": 1794896364486,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-cerebro-hemacia",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-82",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Red cells</b> cannot oxidize fatty acids because they lack {{c1::mitochondria}}, and the brain because long-chain fatty acids barely cross the {{c1::blood-brain barrier}}",
+    "Extra": "So the brain uses glucose and, in prolonged fasting, ketone bodies.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896364486
+    }
+   ]
+  },
+  "deficit": {
+   "nid": 1794896364736,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-deficit",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-83",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "On a <b>calorie deficit</b>, low insulin and high glucagon and epinephrine trigger {{c1::lipolysis}}, so the triacylglycerol stored in white adipose tissue is burned by β-oxidation",
+    "Extra": "Aerobic exercise raises fatty acid use further, through catecholamines.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896364736
+    }
+   ]
+  },
+  "nadph-fontes": {
+   "nid": 1794896364984,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::12_Ethanol_Metabolism::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::15_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::08_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::39_Fatty_acid_metabolism::*Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::15_Ethanol",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::03_Lipids_&_Proteins::05_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#UWorld::COMLEX::24177",
+    "#AK_Step1_v12::#UWorld::Step::1066",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-84",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475896526687"
+   ],
+   "fields": {
+    "Text": "<div><div><b>Fatty acid synthesis</b> requires {{c1::NADPH}}, which is provided by the {{c2::HMP shunt}} and {{c3::malic}}<b> enzyme</b></div></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"0cb92914806c370f4bb8fa54d6da726a.jpg\" alt=\"www.frontiersin.org\" height=\"493\"><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"c779cbf73cecca53cf3f2f05f4130be8.jpg\" alt=\"www.frontiersin.org\" height=\"244\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896364985
+    },
+    {
+     "ord": 1,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896364986
+    },
+    {
+     "ord": 2,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896364984
+    }
+   ]
+  },
+  "ciclo-futil": {
+   "nid": 1794896365438,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-ciclo-futil",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-87",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Fatty acids are not made and burned <b>at once</b> because the {{c1::malonyl-CoA}} formed during synthesis blocks carnitine acyltransferase I, keeping new fatty acids out of the mitochondrion",
+    "Extra": "Opposite hormones and separate compartments (cytosol and matrix) add to the separation.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 3,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896365438
+    }
+   ]
+  },
+  "colesterol-ldl": {
+   "nid": 1794896365689,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::author::uc02-u2bq02-colesterol-ldl",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::u2bq02-88",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq02-20261117a"
+   ],
+   "fields": {
+    "Text": "Cholesterol taken up through <b>LDL</b> (low-density lipoprotein) receptors represses {{c1::HMG-CoA reductase}}, so when the receptors are defective the liver keeps making cholesterol and plasma LDL stays high",
+    "Extra": "The enzyme makes mevalonate, the committed step to cholesterol.<br>Familial hypercholesterolemia is the classic receptor defect.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 5,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896365689
+    }
+   ]
+  },
+  "lpl": {
+   "nid": 1794896366007,
+   "modelo": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::10_Fatty_Acids",
+    "#AK_Step1_v12::#B&B::04_Biochem::05_Lipids::01_Lipid_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::02_Lipid_Digestion_and_Absorption",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::06_Lipid_Transport:_Triglyceride_and_Cholesterol_Import_to_Liver",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::11_Adipocytes_and_Lipolysis",
+    "#AK_Step1_v12::#DirtyMedicine::05_Pharmacology::16_Lipid_Lowering_Agents_(Cholesterol_Drugs)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::43_Lipid_transport",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::21_Mobilization_of_Triglycerides",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::33_Lipoprotein_Metabolism_(Chylomicrons,_VLDL,_IDL,_LDL,_&_HDL)",
+    "#AK_Step1_v12::#NinjaNerd::04_Pharmacology::01_Basics::07_Drugs_for_Hyperlipidemia",
+    "#AK_Step1_v12::#NinjaNerd::06_Cardiovascular::03_Pathology::13_Hyperlipidemia",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::16_Lipid_Transport",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::04_Lipids::01_Chylomicron_Metabolism",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::23_Dyslipidemias_(deprecated)::01_Apolipoproteins",
+    "#AK_Step1_v12::#SketchyPharm::03_Blood_&_Inflammation::02_Dyslipidemia_Drugs::01_Statins",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::fat",
+    "NEBLI::2026-uc02-bioquimica-02-metabolismo-lipidios",
+    "NEBLI::2026-uc02-histologia-03-tecido-adiposo",
+    "NEBLI::compartilhado::hi03",
+    "NEBLI::cor::2026-uc02-bioquimica-02-metabolismo-lipidios::rosa",
+    "NEBLI::cor::2026-uc02-histologia-03-tecido-adiposo::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq02",
+    "NEBLI::ordem::hi03-15",
+    "NEBLI::ordem::u2bq02-90",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq02-20261117a",
+    "NEBLI::source::nid-1475966610961"
+   ],
+   "fields": {
+    "Text": "<div><div><div>The <b>triglycerides</b> inside the <u>chylomicron</u> are broken down into {{c1::fatty acids}} by <i>lipoprotein lipase</i> in the vicinity of the adipocytes (or peripheral tissue)</div></div></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "cards": [
+    {
+     "ord": 0,
+     "flags": 4,
+     "queue": -1,
+     "reps": 0,
+     "cid": 1794896366007
+    }
+   ]
+  }
+ },
+ "associadas": [
+  {
+   "nid": 1791054011671,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In <b>T1DM</b>, increased {{c2::<b>lipolysis</b>}} leads to an increase in <b>free fatty acids</b>, which the <b>liver</b> consumes to secrete {{c1::<b>ketone bodies</b>}}",
+    "Extra": "Lack of insulin → no inhibition of HSL → lipolysis<br><br>Ketone bodies are acetoacetate and β-hydroxybutyrate"
+   }
+  },
+  {
+   "nid": 1791647348796,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b>Acetyl-CoA carboxylase</b> is regulated via <u>positive feedback</u> by {{c1::<b>insulin</b>}} and {{c2::<b>citrate</b>}}</div></div>",
+    "Extra": "Acetyl-CoA carboxylase <u>activates</u> <b>fat synthesis</b> and makes <b>malonyl-CoA</b> which <u>inhibits</u> <b>fat oxidation</b> in the liver<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\" style=\"width: 635px;\">"
+   }
+  },
+  {
+   "nid": 1791647348971,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b>Acetyl-CoA carboxylase</b> is inhibited by {{c1::<b>glucagon</b>}} and {{c2::<b>palmitoyl-CoA</b>}}</div></div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\"><br><br>- Glucagon (via PKA) turns fatty acid synthesis off during fasting"
+   }
+  },
+  {
+   "nid": 1791647349146,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><div>The <b>acetyl-CoA</b> generated through <u>β-oxidation</u> is used for {{c1::<b>ketogenesis</b>}} (liver) or the {{c2::<b>TCA cycle</b>}}</div></div></div>",
+    "Extra": "<div><b>Ketogenesis</b> occurs when the <b>TCA cycle</b> <u>cannot</u> (e.g., excess acetyl-CoA or limited intermediates, such as oxaloacetate)</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"532\">"
+   }
+  },
+  {
+   "nid": 1791647349321,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In which <u>organ</u> does <b>ketogenesis</b> occur?</div><br><div>{{c1::Liver}}</div>",
+    "Extra": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- The liver makes ketone bodies but does not use them"
+   }
+  },
+  {
+   "nid": 1791647349946,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>In <i>adipose</i> tissue, <b>triglycerides</b> are broken down into <u>glycerol</u> and <u>fatty acids</u> by the enzyme {{c1::<b><i>hormone-sensitive lipase</i></b>}}</div></div>",
+    "Extra": "- It releases fatty acids and glycerol into the blood<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"579\">"
+   }
+  },
+  {
+   "nid": 1791647350071,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b>Hormone sensitive lipase</b> is <u>induced</u> by {{c1::<b>epinephrine</b>}}, {{c2::<b>glucagon</b>}}, and {{c3::<b>cortisol</b>}}</div></div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"508\"><br><br>- Through cAMP and PKA"
+   }
+  },
+  {
+   "nid": 1791647350296,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>{{c1::<b>Insulin</b>}} <u>inhibits</u> <b>hormone-sensitive lipase</b> in adipose tissue</div></div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"764\"><br><br>- Insulin dephosphorylates the lipase, blocking triacylglycerol breakdown"
+   }
+  },
+  {
+   "nid": 1791647350421,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b>Glycerol</b>, from <u>triglyceride breakdown</u>, travels to the liver and is converted to glucose via the process of {{c1::gluconeogenesis}}</div></div>",
+    "Extra": "Glycerol enters as dihydroxyacetone phosphate<br><br><img src=\"095374cac6d4d9c4ca8347d72ac3b0ca.jpg\">"
+   }
+  },
+  {
+   "nid": 1791647352896,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>After <u>three days</u> of <b>starvation</b>, the main source of energy for the <b>brain</b> becomes {{c1::<b>ketone bodies</b>}} from {{c2::adipose}} stores</div>",
+    "Extra": "- Ketone bodies cross the blood-brain barrier"
+   }
+  },
+  {
+   "nid": 1791647354794,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "During <b>1 - 3 days of starvation</b>, the <u>muscle</u> and <u>liver</u> <i>shift</i> fuel use from <b>glucose</b> to {{c1::<b>free fatty acids</b>}}",
+    "Extra": "- Free fatty acids come from adipose lipolysis"
+   }
+  },
+  {
+   "nid": 1791729318437,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>The <i>first step</i> of <b>fatty acid synthesis</b> is transport of {{c1::citrate}} from the <u>mitochondria</u> to the <u>cytosol</u> through its shuttle</div></div>",
+    "Extra": "- In the <b>well-fed state</b>, <u>abundance</u> of <b>ATP</b> in hepatocytes <u>inhibits</u> <b>isocitrate dehydrogenase</b>, leading to <u>high levels</u> of <b>citrate</b> in the mitochondria<br><br>- This is then <u>transferred</u> into cytosol via <b>citrate shuttle</b>, and <u>cleaved</u> by <b>ATP</b> <b>citrate lyase</b> to make acetyl-CoA<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"567\">"
+   }
+  },
+  {
+   "nid": 1791729318607,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In the <i>cytosol</i>, <b>{{c3::citrate}}</b> is metabolized into <b>{{c1::acetyl-CoA}}</b> and <b>{{c1::oxaloacetate}}</b> via <b>{{c2::<i>ATP citrate lyase</i>::enzyme}}</b> as part of fatty acid synthesis</div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"567\"><br><br>- This enzyme links the mitochondrial citrate to cytosolic fatty acid synthesis"
+   }
+  },
+  {
+   "nid": 1791729318861,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b>Acetyl-CoA</b> is converted to {{c1::<b>malonyl-CoA</b>}} via the enzyme {{c2::<i><b>acetyl-CoA carboxylase</b></i>}} (fatty acid synthesis)</div></div>",
+    "Extra": "<div>- In the <i>well-fed state</i>, <u>abundance</u> of <b>ATP</b> in <i>hepatocytes</i> <u>inhibits</u> <b>isocitrate dehydrogenase</b>, leading to <u>high levels</u> of <b>citrate</b> in the <i>mitochondria</i>; this is then <u>transferred</u> into <i>cytosol</i> via <b>citrate shuttle</b>, and <u>cleaved</u> by <b>ATP citrate lyase</b> to make <b>acetyl-CoA</b></div><br><div>- <b>High citrate levels / insulin</b> upregulate acetyl-CoA carboxylase</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"546\" style=\"width: 546px;\">"
+   }
+  },
+  {
+   "nid": 1791729319038,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Malonyl-CoA</b> inhibits {{c1::carnitine acyltransferase I}}, so newly made <b>fatty acids</b> are not oxidized",
+    "Extra": "- This keeps synthesis and oxidation of fatty acids from running at the same time"
+   }
+  },
+  {
+   "nid": 1791729319338,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In the fed liver, the <b>pentose phosphate pathway</b> supplies the {{c1::NADPH}} consumed by <b>fatty acid synthesis</b>",
+    "Extra": "- The pathway also makes ribose 5-phosphate for nucleotides"
+   }
+  },
+  {
+   "nid": 1791729320214,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In <b>adipose</b> tissue, <b>insulin</b> <i>stimulates</i> {{c1::fat deposition (increased triglyceride synthesis)}} and <i>inhibits</i> {{c1::lipolysis}} </div>",
+    "Extra": "Thus in insulin resistance, patients have <b>high TAG</b> and <b>low</b> <b>HDL </b>levels"
+   }
+  },
+  {
+   "nid": 1791729320636,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Glucagon {{c1::decreases}} hepatic <b>fatty acid synthesis</b> and {{c1::increases}} adipose <b>lipolysis</b>, so fatty acids replace glucose as fuel",
+    "Extra": "- Only the glycerol from lipolysis is a gluconeogenic substrate"
+   }
+  },
+  {
+   "nid": 1791729321139,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div><b>Fatty acids</b>, from <u>triglyceride breakdown</u>, are broken down into <b>acetyl-CoA</b> via the process of {{c1::<b>β-oxidation</b>}}</div></div>",
+    "Extra": "Acetyl-CoA is then used for the <b>Kreb's cycle</b> or to produce <b>ketone bodies<br></b><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"532\">"
+   }
+  },
+  {
+   "nid": 1791729321388,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Glycerol</b> from lipolysis enters hepatic <b>gluconeogenesis</b> after phosphorylation by {{c1::<b>glycerol kinase</b>}}",
+    "Extra": "Glycerol 3-phosphate is then oxidized to dihydroxyacetone phosphate"
+   }
+  },
+  {
+   "nid": 1791729323138,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Ketone bodies are used for energy by the {{c2::brain}} in starvation and by {{c1::heart and skeletal muscle}}",
+    "Extra": "- The brain preferentially uses glucose but takes ketones for most of its energy in prolonged starvation"
+   }
+  },
+  {
+   "nid": 1791729323438,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>What are the <u>three</u> <b>ketone bodies</b>?</div><br><div>{{c1::<b>Acetoacetate</b>}}</div><div>{{c2::<b>β-hydroxybutyrate</b>}}</div><div>{{c3::<b>Acetone</b>}}</div>",
+    "Extra": "They are <u>only</u> made in the liver, but <u>can't</u> be used in the liver<div><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\">"
+   }
+  },
+  {
+   "nid": 1791729323689,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>What is the <u>rate-limiting enzyme</u> of <b>ketogenesis</b>?  </div><br><div>{{c1::HMG-CoA synthase}}</div>",
+    "Extra": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- It acts in liver mitochondria"
+   }
+  },
+  {
+   "nid": 1791729323812,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In the <u>liver</u>, <b>acetoacetate</b> may be converted to {{c1::<b>β-hydroxybutyrate</b>}}, which then travels to <i>extrahepatic</i> tissues (ketone body metabolism) </div>",
+    "Extra": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- The liver exports ketone bodies but cannot use them"
+   }
+  },
+  {
+   "nid": 1791729323937,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b>Acetoacetate</b> may <i>spontaneously</i> be converted to {{c1::<b>acetone</b>}}, which is expired in the lungs</div>",
+    "Extra": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- Acetone is the volatile ketone body responsible for the fruity breath"
+   }
+  },
+  {
+   "nid": 1791729324061,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>In <i>extrahepatic </i>tissues, <b>acetoacetate</b> is activated to {{c1::<b>acetoacetyl-CoA</b>}}<b> </b>via the enzyme {{c2::<i><b>thiophorase</b></i>}} (ketone body metabolism)</div>",
+    "Extra": "- This enzyme is absent in the liver, so the liver cannot use ketone bodies<br>- It transfers CoA from succinyl-CoA to acetoacetate<br>- Thiophorase is also called succinyl-CoA:3-ketoacid CoA transferase"
+   }
+  },
+  {
+   "nid": 1791729324238,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In prolonged fasting <b>oxaloacetate</b> is drained into gluconeogenesis, so acetyl-CoA from <b>β-oxidation</b> is directed to {{c1::<b>ketone body</b>}} synthesis",
+    "Extra": "The liver exports the ketone bodies but cannot use them"
+   }
+  },
+  {
+   "nid": 1791731885378,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Insulin</b> activates {{c1::<b>acetyl-CoA carboxylase</b>}} by dephosphorylation, committing acetyl-CoA to <b>fatty acid synthesis</b>",
+    "Extra": "Citrate also activates this enzyme"
+   }
+  },
+  {
+   "nid": 1791731888457,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "In fasting, inactive <b>acetyl-CoA carboxylase</b> lowers {{c1::<b>malonyl-CoA</b>}}, so carnitine acyltransferase I lets <b>fatty acids</b> into the mitochondria",
+    "Extra": "Glucagon inactivates the enzyme through PKA"
+   }
+  },
+  {
+   "nid": 1792241689622,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>What is the <u>rate-limiting enzyme</u> of <b>fatty acid synthesis</b>? </div><br><div>{{c1::Acetyl-CoA carboxylase}}</div></div>",
+    "Extra": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- AMPK phosphorylates and inhibits it"
+   }
+  },
+  {
+   "nid": 1794533399335,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Fat</b> stores more energy than glycogen because its carbons are more {{c1::reduced}} and it is stored without {{c1::water}}",
+    "Extra": "1 g of triacylglycerol yields more than twice the energy of 1 g of carbohydrate.<br>Glycogen carries about 2 g of water per gram.<br>Fat under the skin also insulates."
+   }
+  },
+  {
+   "nid": 1794547300809,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose fully oxidized</b> (classic count, NADH = 3, FADH2 = 2 ATP):<br><br>- liver, malate-aspartate shuttle: {{c1::38}} ATP<br>- muscle, glycerol 3-phosphate shuttle: {{c1::36}} ATP</div>",
+    "Extra": "10 NADH × 3 + 2 FADH2 × 2 + 4 from substrate-level phosphorylation = 38.<br>Glucose + 6 O2 → 6 CO2 + 6 H2O."
+   }
+  },
+  {
+   "nid": 1794547304407,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Palmitate</b> oxidation (131 ATP in the classic count, NADH = 3) yields {{c1::−2}} ATP without O2 or with oligomycin, and {{c2::6}} ATP with 2,4-dinitrophenol (DNP)",
+    "Extra": "Without the chain only the activation cost remains, and with DNP only the 8 Krebs GTP minus that cost.<br>Adding oligomycin to DNP changes nothing, since H+ already return through DNP.<br>Ketone bodies likewise cannot be oxidized without O2."
+   }
+  },
+  {
+   "nid": 1794590089816,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "Because its many OH groups bond water, <b>glycogen</b> is stored with 3-4 g of water per gram, so the same energy weighs about {{c1::10}} times more than stored as fat",
+    "Extra": "1 g of fat stores as 1 g.<br>The same energy as glycogen takes about 2.25 g of glycogen plus 7 to 9 g of water."
+   }
+  },
+  {
+   "nid": 1794621310660,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Vitamin</b> {{c2::B5 (pantothenic acid)}} is an essential component of {{c1::coenzyme A}} and <b>fatty acid synthase</b>",
+    "Extra": ""
+   }
+  },
+  {
+   "nid": 1794625900297,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>Conversion of <b>pyruvate</b> into <b>acetyl-CoA</b> releases a molecule of {{c1::CO<sub>2</sub>}}<b> </b>and {{c1::NADH}} </div>",
+    "Extra": "This is the first CO2 lost from glucose; the other four leave in the Krebs cycle, two per acetyl-CoA."
+   }
+  },
+  {
+   "nid": 1794625915102,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div>{{c1::Propionyl}}<b>-CoA</b> is the only <u>fatty acid carbon</u> that may be used to make <b>glucose</b> (via gluconeogenesis) </div>",
+    "Extra": "Propionyl-CoA (from odd-carbon fatty acids) is ultimately <u>converted</u> to <b>succinyl-CoA</b>, which enters the <b>Kreb cycle</b><br><br><img src=\"a02a5a551edc905ded7f263c98b6c691.jpg\" style=\"width: 708px;\"><br><br>Propionyl-CoA becomes succinyl-CoA, a cycle intermediate, so it adds carbon."
+   }
+  },
+  {
+   "nid": 1794625915602,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><b>Methylmalonyl-CoA</b> may be converted to {{c1::succinyl-CoA}} via the enzyme {{c2::methylmalonyl-CoA mutase}}<i> </i>(with {{c3::vitamin B<sub>12</sub>}} as a cofactor)</div>",
+    "Extra": "Odd chain fatty acid metabolism<div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"7281ff98d9e8f70bf04a7c53158023da.jpg\"></div><br><br>This is how odd-chain fatty acids and valine, isoleucine, methionine and threonine feed carbon into the cycle as succinyl-CoA."
+   }
+  },
+  {
+   "nid": 1794626739223,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<b>Glycerol</b> enters gluconeogenesis as {{c1::dihydroxyacetone phosphate}}: glycerol kinase makes glycerol 3-phosphate, which glycerol 3-phosphate dehydrogenase oxidizes",
+    "Extra": "So glycerol skips pyruvate carboxylase and phosphoenolpyruvate carboxykinase and needs only the last two bypasses."
+   }
+  },
+  {
+   "nid": 1794689356184,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Net conversion between fuels</b> in mammals:<br><br>- glucose → fatty acids: yes, through {{c1::acetyl-CoA}}<br>- fatty acids → glucose: no, only the {{c1::glycerol}} of fat gives glucose<br>- glucose → protein: only the {{c1::nonessential}} amino acids<br>- amino acids → glucose and fatty acids: yes, from their {{c1::carbon skeletons}}</div>",
+    "Extra": "Fatty acids give only acetyl-CoA, which cannot become pyruvate and brings no net oxaloacetate.<br>Essential amino acids and nitrogen must come from the diet."
+   }
+  },
+  {
+   "nid": 1794895116464,
+   "modelo": "NEBLI AnKing independente - v3",
+   "fields": {
+    "Text": "<div><div>One function of the {{c3::HMP}}<b> shunt</b> is to provide a source of {{c1::NADPH}}, which is required for {{c2::reductive}}<u> reactions</u> </div></div>",
+    "Extra": "e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br></div>"
+   }
+  }
+ ]
+}

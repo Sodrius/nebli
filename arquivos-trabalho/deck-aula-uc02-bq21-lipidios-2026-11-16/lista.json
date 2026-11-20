@@ -1303,6 +1303,38 @@
    "tipo": "T4",
    "fora": "",
    "porque": "acetil-CoA não volta a piruvato"
+  },
+  {
+   "id": "RP1",
+   "fonte": "resumo",
+   "ref": "p. 24",
+   "arquivo": "F6",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "O tecido adiposo multilocular (marrom) produz calor, sobretudo no recém-nascido, quando a noradrenalina mobiliza ácidos graxos queimados na mitocôndria",
+   "porque": "A oxidação dos ácidos graxos não vira ATP porque a UCP-1 dissipa o gradiente de prótons",
+   "fora": ""
+  },
+  {
+   "id": "RP2",
+   "fonte": "resumo",
+   "ref": "p. 25",
+   "arquivo": "F6",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "A UCP-1 (termogenina) da membrana interna devolve prótons à matriz sem passar pela ATP sintase: a energia vira calor",
+   "porque": "Sem passar pela ATP sintase o gradiente não sintetiza ATP e a energia se dissipa como calor",
+   "fora": ""
+  },
+  {
+   "id": "RP3",
+   "fonte": "livro",
+   "ref": "Marzzoco 16.6; Lehninger p. 877 (revisão profunda)",
+   "bloco": "B5",
+   "tipo": "T1",
+   "saber": "As dessaturases humanas não põem dupla ligação além do carbono 9, por isso linoleato e α-linolenato vêm da dieta",
+   "porque": "Sem dessaturase além do Δ9, o corpo não fabrica ω-6 e ω-3 e depende das plantas",
+   "fora": ""
   }
  ],
  "laminas_sem_conteudo": {

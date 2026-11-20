@@ -41,6 +41,23 @@ class Mescla(unittest.TestCase):
         self.assertEqual(rp.rehash(q)["selection_hash"], p["selection_hash"])
 
 
+class Externas(unittest.TestCase):
+    def test_edicao_alheia_e_detectada(self):
+        import tempfile, json
+        from pathlib import Path
+        d = Path(tempfile.mkdtemp()); (d / rp.PASTA).mkdir()
+        foto = {"notas": {"a": {"fields": {"Text": "v0"}}, "b": {"fields": {"Text": "b0"}}}}
+        (d / rp.PASTA / "vivo.json").write_text(json.dumps(foto))
+        (d / rp.PASTA / "plan-mesclado.json").write_text(json.dumps({"entries": [{"key": "a", "fields": {"Text": "minha"}}, {"key": "b", "fields": {"Text": "b0"}}]}))
+        atual = {"notas": {"a": {"fields": {"Text": "minha"}}, "b": {"fields": {"Text": "comentario de Davi"}}}}
+        orig = rp.vivo
+        rp.vivo = lambda run, call: atual
+        try:
+            self.assertEqual(rp.externas(d, call=object()), ["b.Text"])
+        finally:
+            rp.vivo = orig
+
+
 class Manifesto(unittest.TestCase):
     def test_trecho_descarte_e_prova(self):
         fontes = {"arquivos": [

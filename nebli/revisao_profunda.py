@@ -200,9 +200,30 @@ def mesclar3(antes, depois, vivo_notas):
     return rehash(depois), reg
 
 
-def mesclar(run):
+def externas(run, call=None):
+    """Campo vivo que difere da foto do abrir e do último plano mesclado (instalado): edição de outra sessão (rodada de
+    comentários, Davi). Sem isso a mescla sobrescreveria a edição alheia (20/11, rodada de comentários em paralelo)."""
+    rp = run / PASTA
+    foto = ler(rp / "vivo.json")["notas"]
+    ultimo = {e["key"]: e["fields"] for e in ler(rp / "plan-mesclado.json")["entries"]} if (rp / "plan-mesclado.json").exists() else {}
+    atual = vivo(run, call or _anki())["notas"]
+    out = []
+    for k, n in atual.items():
+        for f, v in (n.get("fields") or {}).items():
+            a, b = (foto.get(k) or {}).get("fields", {}).get(f), (ultimo.get(k) or {}).get(f)
+            if a is not None and v != a and v != b:
+                out.append(f"{k}.{f}")
+    return out
+
+
+def mesclar(run, call=None, conferir_vivo=True):
     run = Path(run)
     rp = run / PASTA
+    if conferir_vivo:
+        ext = externas(run, call)
+        if ext:
+            raise SystemExit("o vivo mudou fora desta revisão (outra sessão ou Davi): " + ", ".join(ext[:10])
+                             + " — leve o texto vivo dessas chaves ao spec/correcoes-revisor e à foto revisao-profunda/vivo.json antes de mesclar")
     antes = ler(rp / "plan-spec-antes.json")
     depois = ler(run / "plan.json")
     plano, reg = mesclar3(antes, depois, ler(rp / "vivo.json")["notas"])
@@ -210,6 +231,7 @@ def mesclar(run):
         gravar(rp / "mesclagem.json", dict(reg, plan_hash=None))
         raise SystemExit("conflito vivo × revisão (copie o texto vivo para o spec e edite a partir dele): " + ", ".join(reg["conflitos"][:10]))
     gravar(run / "plan.json", plano)
+    gravar(rp / "plan-mesclado.json", plano)
     gravar(rp / "mesclagem.json", dict(reg, plan_hash=plano["selection_hash"]))
     if (run / "RELATORIO-ANKING.json").exists():
         relatorio_anking(run, plano, reg)
@@ -232,7 +254,7 @@ def relatorio_anking(run, plano, reg, call=None):
         motivos.setdefault(k, {}).setdefault(f, "correção feita no Anki vivo antes da revisão profunda, preservada pela mescla de três vias")
     for x in reg.get("editados", []):
         k, f = x.split(".", 1)
-        motivos.setdefault(k, {})[f] = "revisão profunda 20/11 (revisao-profunda/auditoria.json e qualidade.json): linha acrescentada ao Extra, original preservado"
+        motivos.setdefault(k, {}).setdefault(f, "revisão profunda 20/11 (revisao-profunda/auditoria.json e qualidade.json): linha acrescentada ao Extra, original preservado")
     srcs = sorted({int(e["src"]) for e in plano["entries"] + plano.get("anking_compartilhados", []) if e.get("origin") == "AnKing" and str(e.get("src", "")).isdigit()})
     call = call or _anki()
     fontes = {n["noteId"]: n for n in call("notesInfo", notes=srcs) if n}

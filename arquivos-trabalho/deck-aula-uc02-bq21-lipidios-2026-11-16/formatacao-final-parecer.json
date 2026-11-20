@@ -1,33 +1,29 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "claude-sonnet-gate12-u2bq02-20261117-0320",
+  "execucao": "conferente-formatacao-final-uc02-bq21-2026-11-20T14:57:15Z-revisao-profunda-recorrecao",
   "reconferencia": "claude-sonnet-gate12-colesterol-20261119-1301"
  },
  "cards": {
   "lipolise-pka": {
    "nid": 1794896353136,
-   "sha256": "f0bf2433bb27eb56ec0339da3a5746096d492f9711b9da28a00f816d60f3d48c",
+   "sha256": "5f3ac03f16e8c524a5ec173953b79ad831b0bdfaeb33034221bf575d8a0fcfa9",
    "cards": [
     1794896353136
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção aplicada como proposta: ATGL agora por extenso (adipose triglyceride lipase) no verso; frente intacta com lacuna única (perilipin), pista sublinhada e negrito no agente. Verso de 2 linhas sem hífen, ponto e vírgula ou metatexto."
   },
   "lipases-ordem": {
    "nid": 1794896353389,
-   "sha256": "15bd4960b9df23e4972bab8551fe9aab5ed03d301d4379c4f0f3548c4d712080",
+   "sha256": "7bf175c86f0a4bdd5f1f4d6a8bcc482b2b5af069c6976f479de07490b3610ad6",
    "cards": [
     1794896353389
    ],
-   "imagem_vista": true,
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Defeito de formatação: Sigla PKA no verso sem nome; frente não a define. Demais itens (lacuna curta e única, negrito, verso de 1 a 3 linhas, sem hífen, travessão ou ponto e vírgula) conformes. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
-   "correcao": {
-    "frente": "<div data-nebli-organizacao=\"true\"><b>Adipocyte lipolysis</b>, one lipase per fatty acid:<br><br>Adipose triglyceride lipase removes the first, leaving {{c1::diacylglycerol}}<br>Hormone-sensitive lipase removes the second, leaving {{c1::monoacylglycerol}}<br>The last lipase frees the third, leaving {{c1::glycerol}}</div>",
-    "verso": "Only hormone-sensitive lipase is switched on by protein kinase A (PKA) phosphorylation.<br>Free fatty acids leave on albumin and glycerol goes to the liver.<br><br><img src=\"u2bq02-s5.png\" style=\"width:100%;max-width:700px;height:auto\">"
-   }
+   "analise": "Recorreção conferida: organizador de 2 linhas, ambas com lacuna c1 de 1 a 2 palavras e 'lipase' visível; critério visível (acil removido); negrito em First/Second, não no tema; protein kinase A por extenso; a MGL foi para o verso, que não repete a frente. A pista 'switched on by protein kinase A' não contém a raiz de hormone-sensitive."
   },
   "glicerol-unico": {
    "nid": 1794896353637,
@@ -55,13 +51,13 @@
   },
   "ativacao-ppi": {
    "nid": 1794896354560,
-   "sha256": "6b7fe9905efbc643a95b00ffc34fa8f480af9aecc325a4d0af5463a1150417b7",
+   "sha256": "235fe7f8a14bd8c689657581719aab18e114ad2e011f86086017434ae51bfc9c",
    "cards": [
     1794896354561
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção conferida: a frente não diz mais ATP → AMP, então pyrophosphate não sai por conta; a pista sublinhada (hydrolyzed at once) induz o porquê da irreversibilidade. O custo de 2 ATP e o local da sintetase estão no verso, em 2 linhas sem pontuação proibida."
   },
   "carnitina-cadeia-longa": {
    "nid": 1794896355163,
@@ -75,13 +71,13 @@
   },
   "beta-ox-etapas": {
    "nid": 1794896355414,
-   "sha256": "ce99694797b70ed83212b716ec26c353c734c4173024f8821ea7a1ddde659b55",
+   "sha256": "74f59db94ec71fa5309be485494fe8c6bb5181ca8300ddaa34a23ed73d24653a",
    "cards": [
     1794896355414
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula. Figura focal, legível, sem legenda nem texto cortado, abaixo do texto."
+   "analise": "Recorreção conferida: a linha da CoA, derivável por tiólise, saiu; organizador com 2 lacunas c1 (FAD, NAD+), critério em negrito (by coenzyme), tema sem destaque. A tiólise pela segunda CoA está no verso, e a figura u2bq02-s15 (aberta antes, mesmo arquivo) segue legível e pertinente."
   },
   "palmitato-atp": {
    "nid": 1794896356937,
@@ -105,13 +101,13 @@
   },
   "oaa-equilibrio": {
    "nid": 1794896358002,
-   "sha256": "275e6021128940d46ff30e45fdd915489481fb7d94b73a33360898012dbf1e59",
+   "sha256": "9fd4ed480908675e42168c2fc1d62c2cdf861c17ea8fbfdff4dfaa0aac9a1fbf",
    "cards": [
     1794896358002
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Lacuna única (oxaloacetate) que não sai do texto: a frente não fala de condensação com nome de enzima nem de Krebs inicial, e o ganho é o porquê (gordura queima na chama do carboidrato), com o negrito no fragmento que discrimina (carbohydrate breakdown). Verso de uma linha com o porquê do desvio para corpos cetônicos no jejum e diabetes, sem hífen, ponto e vírgula ou metatexto. Fato conforme Lehninger."
   },
   "figado-nao-usa": {
    "nid": 1794896358763,
@@ -139,13 +135,13 @@
   },
   "quando-onde": {
    "nid": 1794896359512,
-   "sha256": "d178795870e47eed5c6d857cf74ef89fd5293dd6d7aff5abc6458f9be56f2c70",
+   "sha256": "9a816b4eb2520b3f2c064ff823df64b0225218ce07831aec9e93e336c5fca651",
    "cards": [
     1794896359512
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção conferida: o ponto e vírgula do verso virou vírgula com 'and'; verso de 2 linhas, sem hífen nem metatexto. Frente intacta: lacuna única (cytosol), negrito em NADPH supply, que dá o porquê do compartimento."
   },
   "cetogenicos": {
    "nid": 1794896359765,
@@ -169,13 +165,13 @@
   },
   "enzima-malica": {
    "nid": 1794896360336,
-   "sha256": "77229d5cb6fbf545b40cfa5c2a6d060ef9b85e3fdd7ce13cad3061db81547077",
+   "sha256": "f59ea49ee13e2ca203ae8b0fde7ed5ab13222a6e10c8bf1735f489b2986aa8cf",
    "cards": [
     1794896360336
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula. Figura focal, legível, sem legenda nem texto cortado, abaixo do texto."
+   "analise": "Figura u2bq02-s44 aberta: lançadeira do citrato com mitocôndria/citossol, etapa 5 malato → piruvato gerando NADPH, legível, no verso, sem nome da enzima (não entrega). Frente sem 'malate', então malic enzyme não sai por raiz; pista sublinhada (oxidative decarboxylation) e negrito no contexto (citrate shuttle). Verso de 2 linhas acrescenta o retorno pela piruvato carboxilase e a comparação com a G6PD, sem sigla solta nem pontuação proibida."
   },
   "acp": {
    "nid": 1794896360835,
@@ -189,33 +185,33 @@
   },
   "malonil-co2": {
    "nid": 1794896361086,
-   "sha256": "0e6d4a25740207400f704a24cf7ecd3aaf83574ac4624034b341df2c937161c6",
+   "sha256": "951cc9620c7bb43c3be83afab8cb702611db24a1b7ba7d440a44049b85f8a714",
    "cards": [
     1794896361086
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção conferida: negrito passou de 'joining' para 'two carbons added', o fragmento que se pergunta; pista sublinhada (CO2 leaves at condensation) mantida, lacuna única fora do negrito. Duplicação com ciclo-futil declarada com ganho. Verso de 1 linha."
   },
   "fas-reacoes": {
    "nid": 1794896361338,
-   "sha256": "574bb08fea297fe62b7b6c67e9ce84392a000c0c326d5aeb9205254d95fabb29",
+   "sha256": "bfd6eab73458d226d8437e866a43ea3fd243a4281c17cc161a0fb4cf70dd25ee",
    "cards": [
     1794896361338
    ],
    "imagem_vista": false,
-   "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "veredito": "reprovado",
+   "analise": "Organizador em que as três respostas saem por química geral: 'β-ketoacyl → β-hydroxyacyl, using NADPH' = redução, '→ enoyl, no cofactor' = desidratação, '→ acyl, using NADPH' = redução; o aluno lê os intermediários e o cofator e nomeia a reação sem saber a via. Também ACP aparece sem nome por extenso. O que se decora é a ordem. Correção proposta, frente: '<div data-nebli-organizacao=\"true\">Fatty acid synthase, steps <b>after condensation</b>, in order:<br><br>First: {{c1::reduction}}<br>Second: {{c1::dehydration}}<br>Third: {{c1::reduction}}</div>'; verso: 'Both reductions use NADPH, so two NADPH are spent per turn, and the keto group becomes hydroxyl, then a double bond, then a saturated chain.<br>The steps mirror β-oxidation in reverse order.'"
   },
   "fas-complexo": {
    "nid": 1794896361836,
-   "sha256": "97902289ea94f3205a5652c2189435d2085de846847b5eca50ddd02802d5d7de",
+   "sha256": "4a1af25a1b73e9690ba04c889938a021bb4868f0caa4cbb13330b7cd6f6ae1d2",
    "cards": [
     1794896361837
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Lacuna única (thioesterase) que não sai por raiz, pois a frente não diz tioéster; pista sublinhada (releases palmitate) e negrito no fragmento que discrimina o tipo de mamífero (multienzyme). Acyl carrier protein por extenso. Verso de 1 linha com o porquê do produto ser palmitato, sem pontuação proibida nem repetição da frente. Fato correto (Lehninger, FAS I)."
   },
   "palmitato-custo": {
    "nid": 1794896362160,
@@ -229,13 +225,13 @@
   },
   "alongamento": {
    "nid": 1794896362410,
-   "sha256": "cc15de037ada3548d6448f9b23eb10b6497aec74a0fc94fce8654364b8b8e197",
+   "sha256": "5a0940f1c29fe98cb2a63ef36f879c15eccada4d3c570729705f1dc247dc5fe1",
    "cards": [
     1794896362410
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Lacuna de 3 palavras com resposta única (smooth endoplasmic reticulum, ER aceito como sinônimo), não derivável do texto; negrito em palmitate como ponto de parada, sem tema destacado. Verso de 2 linhas acrescenta as quatro reações com CoA no lugar da ACP e o alongamento mitocondrial, sem hífen, ponto e vírgula nem metatexto. Fato conforme Lehninger."
   },
   "g3p-adiposo": {
    "nid": 1794896362662,
@@ -249,77 +245,73 @@
   },
   "tag-sintese": {
    "nid": 1794896362913,
-   "sha256": "e19876f5334883f42a0c65fe22dc1d20ce0896bdcec86798998a2154bc53f554",
+   "sha256": "c86458775bb07c6c78eca760466ce55102682d412670da3f708f4ac96a02adb0",
    "cards": [
     1794896362913
    ],
    "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Defeito de formatação: Verso traz legenda de bastidor em texto ([figura: painel da lâmina 60...]) acima da imagem; deve sair. Demais itens (lacuna curta e única, negrito, verso de 1 a 3 linhas, sem hífen, travessão ou ponto e vírgula) conformes. | 17/11: correção do próprio conferente gravada literalmente no campo vivo e conferida.",
-   "correcao": {
-    "frente": "<b>Triacylglycerol synthesis</b>: two acyl-CoA esterify glycerol-3-phosphate into {{c1::phosphatidic acid}}, which loses its phosphate to diacylglycerol and takes a third acyl",
-    "verso": "Phosphatidic acid is also the branch point for membrane glycerophospholipids.<br><br><img src=\"u2bq02-s60.png\" style=\"width:100%;max-width:700px;height:auto\">"
-   }
+   "analise": "Figura u2bq02-s60 aberta: glicerol-3-fosfato acilado duas vezes pela acil transferase até ácido fosfatídico, legível, focal, no verso. A frente não monta 'phosphatidic acid' a partir de glycerol-3-phosphate (base x derivado, alarme falso registrado); pista sublinhada (loses its phosphate) e negrito no substrato. Verso de 1 linha útil (ponto de ramificação para glicerofosfolipídios)."
   },
   "palmitoil-freio": {
    "nid": 1794896363413,
-   "sha256": "0431311b658f83d770dab494f992c772b34df8aad6b089f9937dab63fc571bec",
+   "sha256": "37c0363b314dea71b6036342bbfc5a4c7d1ee3a06abbe94bc7f81f77ef231cb2",
    "cards": [
     1794896363413
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção conferida: PKA e AMPK agora por extenso (protein kinase A, AMP-activated protein kinase); frente intacta com lacuna única (palmitoyl-CoA) e o porquê do freio. Verso de 2 linhas sem pontuação proibida."
   },
   "insulina-ativa": {
    "nid": 1794896363660,
-   "sha256": "ed4e81b345887555024e25880e5bb0c0acb9b94e92391da6b0b8d3d26cbb4f22",
+   "sha256": "0a1c0be1dff34c00847989f59ade2b5f27ed9615ab793d37974b95063b1296c9",
    "cards": [
     1794896363660
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Organizador de 3 lacunas c1 com critério visível (insulina ativa), respostas de 1 a 2 palavras e pistas escritas para não conter a raiz da resposta (a linha da PDH não diz pyruvate, a da citrato liase não diz citrate), o que respeita o padrão consolidado; negrito no agente (Insulin), não no tema. Verso de 2 linhas com o efeito e a indução de ACC/FAS por extenso. Fatos corretos (PFK-1 via F2,6BP, PDH fosfatase, ATP-citrato liase)."
   },
   "anaerobio": {
    "nid": 1794896364239,
-   "sha256": "724745b6e69ef08ee61ad9c7c4e893a95afd339e7fd4ade0f08f9d72ebe3adcc",
+   "sha256": "b41ce1001245a6d78e351f4251d2ba54a1eb270a3c4ca6e6742466e414300bf8",
    "cards": [
     1794896364239
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção conferida: O2 saiu da frente, então respiratory chain não é mais deduzida do texto; exige saber onde se regeneram FAD e NAD+ na matriz. Negrito em every turn, não no tema. A consequência (para sem O2, sem trabalho anaeróbio) está no verso, em 2 linhas."
   },
   "cerebro-hemacia": {
    "nid": 1794896364486,
-   "sha256": "a2fdff9ce47b73d122ac808a2120c0e958a801f2bcc05c1bbbb61a0f5b373a69",
+   "sha256": "73ced975295ac199db76f2a4203c5cd48e9bf892e3c04620730b3ef74a639fae",
    "cards": [
     1794896364486
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Lacuna única (mitochondria) para a hemácia, com o porquê do cérebro (barreira hematoencefálica) visível na mesma frase; negrito no discriminante (Red cells). Lacuna tida como trivial já foi alarme falso registrado (rbc-sem-mito), não reprovo. Verso de 1 linha com a consequência (glicose e corpos cetônicos no jejum prolongado), sem pontuação proibida."
   },
   "deficit": {
    "nid": 1794896364736,
-   "sha256": "5276e946eddeee2eb2c68ccce2dd6fc62d1520dba4d827527602db3434a09cad",
+   "sha256": "81b181cce95eac079dd445a123e71b0a64b935dac787f688bbb75a89b269d691",
    "cards": [
     1794896364736
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Recorreção conferida: a oração que definia a lacuna saiu; a frente liga o estado hormonal do déficit ao tecido adiposo branco e cobra lipolysis, que exige saber o efeito desses hormônios. Verso de 2 linhas acrescenta destino dos ácidos graxos e o exercício."
   },
   "ciclo-futil": {
    "nid": 1794896365438,
-   "sha256": "9f631e2af2284507547ce51030a2f9a423d547163f1a797e9cded1a6952801e1",
+   "sha256": "50c4899a65356532c5060557e7a49a97f71fb0d1e8f1e0bd498ab5b639dfe66f",
    "cards": [
     1794896365438
    ],
    "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Lacuna curta e única, sem resposta visível na frente; negrito só no fragmento discriminante; siglas com nome ou padrão; verso de 1 a 3 linhas sem hífen, travessão ou ponto e vírgula."
+   "analise": "Lacuna única (malonyl-CoA) não derivável, com duplicação de resposta declarada com ganho (inibidor da carnitina aciltransferase I aqui, doador de carbonos em malonil-co2); negrito no alvo (carnitine acyltransferase I), sem tema destacado. Verso de 1 linha acrescenta hormônios opostos e compartimentos, sem hífen, ponto e vírgula nem metatexto. Fato correto."
   },
   "colesterol-ldl": {
    "nid": 1794896365689,
@@ -330,6 +322,66 @@
    "imagem_vista": false,
    "veredito": "aprovado",
    "analise": "Reconferido o campo vivo: lacuna c1 única e curta (HMG-CoA reductase) sem resposta visível; negrito só em LDL, fragmento que discrimina; sigla LDL acompanhada do nome na frente; verso de 2 linhas sem hífen inicial, travessão nem ponto e vírgula."
+  },
+  "rp-voltas": {
+   "nid": 1795186258175,
+   "sha256": "103bd11fcb1d5e6ba681be17fd7fc2fd3fb8d83d2d23baab19788edbe5920971",
+   "cards": [
+    1795186258175
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: 31 palavras (≤45), bloco Em português presente; sem 'ends in two acetyl-CoA' a frente não dá mais a conta para butyryl-CoA. Negrito em even-chain (contraste com rp-impar), pista sublinhada last round; os 7 rounds ficam no verso, sem duplicar o AnKing sete-voltas."
+  },
+  "rp-impar": {
+   "nid": 1795186258476,
+   "sha256": "c5ced1d279bc782cf52c12f3e3bd1ffbef5ce1595f3c4275e74b060d052be99b",
+   "cards": [
+    1795186258476
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: 42 palavras (≤45), bloco Em português (vitamina B12, cobalamina); a lacuna vitamin B12 não sai por conta nem por raiz e segue a lista (propionil → succinil, B12). Negrito em odd-chain, sublinhado em unlike acetyl-CoA; propionyl-CoA no verso."
+  },
+  "rp-insaturado": {
+   "nid": 1795186259783,
+   "sha256": "8fcdbef872b039a67ec0f4867b68c8bd9d9da5f1eb6f563c4114ba9dd86f2800",
+   "cards": [
+    1795186259784
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "42 palavras com bloco Em português (enoyl-CoA hydratase = enoil-CoA hidratase). Lacuna com dica de categoria (enzyme), resposta única, que não sai do texto: 'trans-Δ2' não contém a raiz enoyl e exige saber o substrato da hidratase. Sublinhado na pista (cis), negrito no discriminante (oleate). Verso acrescenta a redutase dependente de NADPH para ligações em posição par. Fato conferido com Lehninger (cis-Δ3 não é substrato da enoil-CoA hidratase, isomerase faz trans-Δ2)."
+  },
+  "rp-cetonicos-coa": {
+   "nid": 1795186260106,
+   "sha256": "e613826bca48470a07df98cd855ccea6dcb561267f0acafc6757e3670138e3c0",
+   "cards": [
+    1795186260106
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: 38 palavras, bloco Em português presente; negrito saiu do tema (β-oxidation) e foi para 'frees the CoA', o porquê do card, com a pista sublinhada (oxaloacetate runs out). Lacuna única (ketone bodies), não derivável por raiz."
+  },
+  "rp-fas-cisteina": {
+   "nid": 1795186262251,
+   "sha256": "904dd243db7879f9d163e74e88a3b29529465a94ac5823368efa60a1b56990b6",
+   "cards": [
+    1795186262251
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: 39 palavras (≤45), ACP agora com nome por extenso (acyl carrier protein) na frente, o que vale para o malonyl-ACP do verso; lacuna com dica (amino acid), não derivável; bloco Em português presente."
+  },
+  "rp-dessaturacao": {
+   "nid": 1795186262549,
+   "sha256": "323e133c1b4a09167569458826e0c11f2ef0651b872834c090c71f344bf6ad32",
+   "cards": [
+    1795186262550
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "38 palavras; resposta numérica (9), então o bloco Em português não se aplica. O número não sai dos dados da frente: ω-6 e ω-3 não dão a posição Δ9 sem o comprimento e a regra, e Δ12/Δ15 ficam no verso. Pista sublinhada (from the carboxyl end) define a numeração, negrito no discriminante (linoleate). Verso de 2 linhas útil (dessaturases vegetais, araquidonato). Fato conforme Lehninger (mamíferos não inserem ligação além de C-9)."
   }
  }
 }

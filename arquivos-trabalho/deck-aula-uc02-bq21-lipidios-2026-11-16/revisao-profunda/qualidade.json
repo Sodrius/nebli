@@ -1,0 +1,1563 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p2-bq21-2026-11-20T11:42:40"
+ },
+ "aprendizado_lido_sha": "afb2b6f8c9e9ed0fc5e27637a92a0a7addea6306e29553ebb951718fe49eb646",
+ "cards": {
+  "rp-kcal-gordura": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    }
+   }
+  },
+  "rp-kcal-cho": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    }
+   }
+  },
+  "lipases": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    }
+   }
+  },
+  "lipolise-pka": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando perilipin sobra 'PKA phosphorylates ___, which uncovers the fat droplet': o nome do revestimento não sai do texto; alternativa HSL já está citada depois, então única."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é 'triacylglycerol' (o objeto); batendo o olho o card parece sobre TAG e a pista que leva à resposta (uncovers the fat droplet, PKA) fica sem destaque. Proposta: <b>protein kinase A</b> e <u>uncovers the fat droplet</u>."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "Verso 'Perilipin coats the droplet and keeps lipases away until it is phosphorylated' só repete 'uncovers the fat droplet' da frente; falta o que acrescenta (insulina desfosforila e reencobre, ou a perilipina também libera o coativador da ATGL)."
+    }
+   },
+   "proposta": "Frente: In fasting, glucagon and epinephrine raise cAMP, and <b>protein kinase A</b> phosphorylates {{c1::perilipin}}, which <u>uncovers the fat droplet</u>, and hormone-sensitive lipase | Verso: Insulin dephosphorylates both, so the droplet is covered again<br>Phosphorylated perilipin also releases the coactivator of ATGL"
+  },
+  "lipases-ordem": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando cada c1 sobra 'removes the first [fatty acid], leaving ___': de TAG menos 1, 2 e 3 acilas saem diacil-, monoacil-glicerol e glicerol por contagem, sem saber a via (teste da derivação, caso 5). As três lacunas são o mesmo raciocínio."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Só o título 'Adipocyte lipolysis' em negrito (regra F2: negrito só no título); nenhuma pista sublinhada; o olho não vai às lipases nem ao critério."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "'Only hormone-sensitive lipase is switched on by protein kinase A' é impreciso: a PKA também fosforila a perilipina, que libera o coativador da ATGL (Marzzoco 20.7, lâmina 5), contradizendo lipolise-pka."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "s5 aberta: esquema da lâmina 5 com ATGL, HSL, MAG lipase, perilipina e PKA, legível e focal, abaixo do texto; rótulos em inglês."
+    }
+   },
+   "proposta": "Frente: <b>Lipolysis</b>, in order:<br><br>triacylglycerol → diacylglycerol: {{c1::adipose triglyceride lipase}}<br>diacylglycerol → monoacylglycerol: {{c1::hormone-sensitive lipase}}<br>monoacylglycerol → glycerol: {{c1::MAG lipase}} | Verso: PKA phosphorylates perilipin (freeing the ATGL coactivator) and HSL<br>Fatty acids leave on albumin; glycerol goes to the liver"
+  },
+  "glicerol-unico": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando pyruvate: 'acetyl-CoA cannot go back to ___' pede o substrato da PDH; 'glucose' ou 'oxaloacetate' caberiam, mas 'go back' e a PDH irreversível apontam para piruvato; exige saber a via."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'fatty acids', o que se quer converter; o olho vai ao par FA × glicose; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso dá o porquê (2 CO2 por volta, sem oxaloacetato líquido) e a exceção (glicerol, propionil-CoA); duas linhas, sem hífen."
+    }
+   }
+  },
+  "matriz": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "As 4 figuras do original (lipólise, transporte, carnitina, β-oxidação) abertas: legíveis e focais."
+    }
+   }
+  },
+  "sintese-espelho": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando NADPH: 'reduces with ___ where degradation oxidized with FAD and NAD+'; NADH seria a alternativa errada plausível, e só quem sabe NADPH acerta."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'Fatty acid synthesis', que é o tema do card e quase do deck; sublinhado em 'reduces' sem o nome. O olho não cai em NADPH × FAD/NAD+. Proposta: <u>reduces</u> e <u>oxidized</u> sublinhados, sem negrito no tema."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso explica por que as duas vias não rodam juntas (compartimentos e carregadores); imagem abaixo do texto."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "s39 aberta: figura Stryer degradação × síntese, legível e focal, sem moldura."
+    }
+   }
+  },
+  "ativacao-ppi": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando pyrophosphate: 'spends ATP down to AMP, and hydrolysis of the released ___' sai por química geral (ATP→AMP libera pirofosfato), como mass action na Pentoses. Proposta: lacuna em '2 ATP' não (conta) ou em 'irreversible'; melhor perguntar a enzima: 'the {{c1::pyrophosphatase}} step that follows makes it irreversible'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito só em 'Activating a fatty acid' (o tema do card); o que carrega a relação (irreversible, 2 ATP) não é destacado."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso novo (acil-adenilato, local, só o acil-CoA entra na lançadeira) acrescenta o mecanismo; três linhas sem hífen, sem metatexto."
+    }
+   },
+   "proposta": "Frente: Activating a fatty acid spends ATP down to AMP, and the {{c1::pyrophosphatase}} that cleaves the released PPi makes it <u>irreversible</u>, costing <b>2 ATP</b> | Verso: igual ao atual (a resposta cabe: enzima em 'Em português' se virar autoral novo)"
+  },
+  "carnitina-mcat": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando carnitine shuttle e inner mitochondrial membrane (c1, c2): a frase nomeia o sistema e o local sem pista circular; AnKing original."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição: itálico em Acyl-CoA."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição; o Extra traz figuras e a nota da estrutura da CoA fora do assunto, mantidas."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Primeira figura (lançadeira CPTI/translocase/CPTII) legível e focal; as outras duas são estruturas químicas do original, sem relação com o card, mantidas."
+    }
+   }
+  },
+  "carnitina-cadeia-longa": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando carnitine: 'moved onto ___' tem CoA como alternativa plausível, mas só a carnitina cruza a membrana interna; exige saber."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'inner mitochondrial membrane' (onde está o bloqueio); a resposta fica na lacuna; um destaque só."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso dá curta/média sem carnitina e a ordem CAT I, translocase, CAT II; frase direta, imagem abaixo do texto."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "s13 aberta: figura 17-6 do Lehninger, legível, com membranas e enzimas rotuladas."
+    }
+   }
+  },
+  "rp-cpt1": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está: o Extra mantém hífens do original e a nota sobre fontes conflitantes."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura aberta: Figure 2.5.13 inteira com letra miúda; repetida em rp-cpt2 e rp-volta-rende; não mostra o espaço intermembranas."
+    }
+   }
+  },
+  "rp-cpt2": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura aberta: é a Figure 2.5.13 inteira (letra miúda no celular) e se repete em rp-cpt1, rp-cpt2 e rp-volta-rende; não mostra o espaço intermembranas."
+    }
+   }
+  },
+  "beta-ox-etapas": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "(1) Os nomes não são únicos: 'dehydrogenation' (FAD) e 'oxidation' (NAD+) descrevem as duas oxidações e Stryer chama a 1ª de oxidation, então a troca dos dois também serve; (2) 'hydration' sai do produto β-hydroxyacyl (alceno + água), teste da derivação. Três c1 no mesmo índice. Proposta: lacuna na coenzima, com o nome da etapa visível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Só o título 'Fatty acyl-CoA breakdown' em negrito (tema, regra F2) e nenhuma pista sublinhada; FAD, NAD+ e CoA, que discriminam as etapas, ficam sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso de 3 linhas: rendimento por volta, enzimas e balanço 7 CoA/7 FAD/7 NAD+/7 H2O; acrescenta, sem hífen, imagem abaixo."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "s15 aberta: esquema legível e focal, mas com rótulos em português (acil-CoA, tiolase, β-hidroxiacil) num card em inglês, sem tradução."
+    }
+   },
+   "proposta": "Frente: <b>β-oxidation</b>, one turn, by coenzyme:<br><br>dehydrogenation uses {{c1::FAD}}<br>second oxidation uses {{c1::NAD⁺}}<br>thiolysis uses {{c1::CoA}} | Verso: hydration sits between them and adds water; each turn gives 1 FADH₂, 1 NADH, 1 acetyl-CoA"
+  },
+  "tiolise": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição: imagem na frente mostra os 3 primeiros passos e '?'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição: sublinhado em beta oxidation."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Imagem da frente (3 setas e '?') e a do verso (com Thiolysis), simples e legíveis; ambas com marca © The Anking LLC do original."
+    }
+   }
+  },
+  "acil-desidrogenase": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição: c2 'fatty acyl-CoA dehydrogenase' tem a raiz 'fatty acyl-CoA' visível mas a enzima exige saber; frase original é imprecisa (a 1ª enzima não quebra tudo)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição"
+    }
+   }
+  },
+  "sete-voltas": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição: 7 é número da via, não está nos dados."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição"
+    }
+   }
+  },
+  "oito-acetil": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição: c2 'C16' sai da conta 8×2 (original); c1 8."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição"
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição"
+    }
+   }
+  },
+  "rp-volta-rende": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura aberta: é a Figure 2.5.13 inteira (letra miúda no celular) e se repete em rp-cpt1, rp-cpt2 e rp-volta-rende; não mostra o espaço intermembranas."
+    }
+   }
+  },
+  "rp-voltas": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'the last round splits butyryl-CoA into two' é impreciso: a última volta parte de butiril-CoA, mas quem a tiolase quebra é o acetoacetil-CoA, então 'acetoacetyl-CoA' também responde (alternativa plausível, resposta não única). Proposta: 'the last round starts from {{c1::butyryl-CoA}} and ends in two acetyl-CoA'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em '7 rounds' (o que contradiz os 8 acetil-CoA) e sublinhado em 'last round' (o porquê); olhando só os destaques, dá o ponto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Bloco Em português presente; verso dá a regra n/2 − 1 e o estearato; 42 palavras no total (≤ 45)."
+    }
+   },
+   "proposta": "Frente: A C16 fatty acid gives 8 acetyl-CoA in only <b>7 rounds</b> of β-oxidation, because the <u>last round</u> starts from {{c1::butyryl-CoA}} and ends in two acetyl-CoA | Verso: atual"
+  },
+  "palmitato-atp": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando 129: não sai do texto (precisa somar as parcelas); número de via, não conta dada."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em Palmitate; sem sublinhado; aceitável porque o objeto muda de card para card (estearato × palmitato)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso traz as parcelas (7+7 e 24+8+8, 131) e o 106 da contagem atual; duas linhas."
+    }
+   }
+  },
+  "estearato-dnp": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando GTP: 'makes no ATP, so ... yields only the ___ of the Krebs cycle' exige saber o GTP substrato-nível; 'ATP' contradiz a frase."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 2,4-dinitrophenol, o discriminante do card; um destaque só."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso fecha a conta (9 GTP − 2 = 7) e traz o caso sem O2/oligomicina (−2); acrescenta e responde à M18."
+    }
+   }
+  },
+  "vomit": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura aberta: recorte do original com texto cortado nas bordas ('phrine', 'ylase'); defeito de origem, não da edição."
+    }
+   }
+  },
+  "biotina-propionil": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "A linha acrescentada pela edição ('An epimerase turns D- into L-methylmalonyl-CoA before the B12 mutase...') ficou depois da imagem; texto abaixo da figura contraria C3. Mover para antes da imagem."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura aberta: mostra a síntese de ácidos graxos (ACC, citrato) e não a via do propionil-CoA; não ajuda o card (defeito de origem)."
+    }
+   }
+  },
+  "rp-impar": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando propionyl-CoA: 'odd-chain ... last round releases acetyl-CoA plus ___' sem pista de 3 carbonos; só quem sabe o nome acerta; sem raiz visível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'odd-chain', o que discrimina; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Em português presente; verso dá succinil-CoA (biotina, B12) e o porquê gliconeogênico; 33 palavras."
+    }
+   }
+  },
+  "rp-propionil-carboxilase": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-insaturado": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando enoyl-CoA hydratase: 'blocks ___, so an isomerase must first make it trans-Δ2' admite 'β-oxidation' como resposta mais ampla e a pista 'trans-Δ2' já aponta a enzima da etapa; sem categoria. Proposta: dica '::enzyme' e 'after three rounds'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Sublinhado em 'cis' e negrito em 'oleate'; o olho vai ao par cis × oleate; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Em português presente; verso: ligações em posição par pedem redutase com NADPH; 39 palavras."
+    }
+   },
+   "proposta": "Frente: The <u>cis</u> bond left by <b>oleate</b> after three rounds blocks {{c1::enoyl-CoA hydratase::enzyme}}, so an isomerase must first make it trans-Δ2"
+  },
+  "oaa-equilibrio": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando oxaloacetate: 'is there to condense with it' admite 'citrate synthase' ou 'carbohydrate', mas a pista 'condense with acetyl-CoA' leva a oxaloacetato só a quem sabe o Krebs."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em β-oxidation (tema); o olho não vai à relação com carboidrato, que é o ponto da lâmina 30. Proposta: <b>carbohydrate breakdown</b> em negrito, β-oxidation sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso dá a consequência (jejum/diabetes: oxaloacetato drenado, corpos cetônicos); uma linha de porquê."
+    }
+   }
+  },
+  "cetogenese-oaa": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição. Repete oaa-equilibrio (mesmo oxaloacetato esgotado) e sh-1791729324238; ver deck."
+    }
+   }
+  },
+  "rp-cetonicos-coa": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando ketone bodies: 'liver releases the CoA trapped in acetyl-CoA by making ___' com 'oxaloacetate runs out'; citrato e malonil-CoA não servem sem oxaloacetato; resposta única para quem sabe."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Sublinhado em 'releases the CoA' (a relação) e negrito em β-oxidation; olhando só os destaques, dá o ponto; β-oxidation é o objeto, não o tema do deck."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Em português presente; verso diz quem queima os corpos cetônicos; 37 palavras."
+    }
+   }
+  },
+  "cetogenese-inicio": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura fígado × coração (β-OHB, acetoacetato, HMG-CoA, tiolase, SCOT) legível e focal; repetida em 6 cards (ver deck)."
+    }
+   }
+  },
+  "figado-nao-usa": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando succinyl-CoA: 'lacks the ___ transferase that reactivates acetoacetate' tem 'β-ketoacyl-CoA' e 'acetoacetyl' como alternativas; a doadora de CoA só quem sabe."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'The liver', que se opõe a coração/músculo no verso; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso diz quem tem a transferase e para onde vai (2 acetil-CoA); imagem s35b abaixo do texto."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "s35b aberta: painel da lâmina 35 com as etapas de uso, legível, mas com rótulos em português (Aproveitamento, Acetoacetato, tiolase) num card em inglês."
+    }
+   }
+  },
+  "acetoacetil-krebs": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    }
+   }
+  },
+  "rp-hmg-sintase": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "A linha acrescentada ('Thiolase first joins two acetyl-CoA into acetoacetyl-CoA...') ficou depois das duas figuras; texto abaixo da imagem contraria C3. Mover para antes."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Duas figuras (rota completa com tiolase, sintase e liase; fígado × coração) legíveis e focais."
+    }
+   }
+  },
+  "rp-hmg-liase": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-bhb-dh": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-cetona-2acetil": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-cetogenese-mito": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "cetoacidose": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando bicarbonate: 'acids ... accumulate they consume blood ___' sai por química geral (ácido gasta tampão), mesmo padrão de mass action da Pentoses. Proposta: lacuna em 'ammonia' ('the kidney makes {{c1::ammonia}} to neutralize them')."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em ketoacidosis, o nome do quadro; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso dá a compensação renal e os valores (3 → 90 mg/100 mL); duas linhas."
+    }
+   }
+  },
+  "quando-onde": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando cytosol: 'sit in the ___' tem mitochondria como alternativa errada; a frase 'surplus acetyl-CoA ... there' não revela."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'Fatty acid synthase', tema repetido em fas-complexo, alongamento, fas-reacoes e rp-fas-cisteina (três destaques seguidos dizem 'fatty acid synthase', regra F2)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso lista os tecidos e o destino a TAG; duas linhas."
+    }
+   }
+  },
+  "cetogenicos": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando leucine e lysine (mesmo c1): as duas são as únicas cetogênicas puras; resposta fechada, sem pista circular."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Purely ketogenic amino acids', o critério; um bloco."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso traz os mistos (Ile, Phe, Trp, Tyr), o vizinho que confunde."
+    }
+   }
+  },
+  "citrato-sai": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando acetyl-CoA: 'carrying ___ units to the cytosol' pode ser 'acetyl' ou 'two-carbon'; ainda assim a resposta pedida é única na prática."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'High mitochondrial ATP', o gatilho; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: acetil-CoA não cruza a membrana e a ATP-citrato liase o refaz; duas linhas."
+    }
+   }
+  },
+  "enzima-malica": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando malic enzyme: 'oxaloacetate is reduced to malate and then oxidatively decarboxylated to pyruvate by ___' tem a raiz 'malate' visível (malic), caso da raiz como oligo → few. Proposta sem 'malate' na frase."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é 'citrate shuttle' (contexto), sem destaque na pista; o olho não vai à descarboxilação nem ao NADPH."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: piruvato volta, piruvato carboxilase, e malic enzyme × G6PD; imagem s44 abaixo."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "s44 aberta: esquema da lança do citrato legível e focal, mas rótulos em português (Citrato, Malato, Ácido graxo) num card em inglês."
+    }
+   },
+   "proposta": "Frente: In the <b>citrate shuttle</b>, cytosolic oxaloacetate returns to the mitochondrion as pyruvate, and the <u>oxidative decarboxylation</u> on the way makes NADPH through {{c1::malic enzyme}} | Verso: igual ao atual"
+  },
+  "acc-biotina": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    }
+   }
+  },
+  "acp": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando acyl carrier protein: 'hold acyl groups the same way' entrega o nome por sinônimo (hold acyl = acyl carrier). Proposta: lacuna em vitamin B5."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Coenzyme A' (o vizinho de comparação); um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso diz CoA na degradação e ACP na síntese; acrescenta o par, uma linha."
+    }
+   },
+   "proposta": "Frente: <b>Coenzyme A</b> and the acyl carrier protein of fatty acid synthase hold acyl groups the same way, as thioesters on a phosphopantetheine arm made from {{c1::vitamin B5}} | Verso: atual"
+  },
+  "rp-fas-cisteina": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando cysteine: 'parks the acetyl primer on a ___ of its synthase site' admite serine e lysine; 'synthase site' é vago (o domínio é a β-cetoacil-ACP sintase). Proposta: citar o domínio e dar a pista '::amino acid'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'fatty acid synthase', tema repetido nos cards da FAS (F2); sublinhado em malonyl é bom."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Em português presente; verso diz que o acetil condensa com malonil-ACP e libera CO2; 36 palavras; descreve mais que explica."
+    }
+   },
+   "proposta": "Frente: Before condensing, fatty acid synthase parks the <u>acetyl</u> primer on a {{c1::cysteine::amino acid}} of its <b>ketoacyl synthase</b> domain and loads <u>malonyl</u> onto the ACP arm"
+  },
+  "rp-dessaturacao": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'beyond carbon 9' não diz de que extremo (carboxila ou ω); 'ω-9' é a leitura de quem não sabe. A resposta só é única com 'from the carboxyl end', que foi cortado. Proposta: recolocar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'linoleate' (o que se perde); α-linolenate sem destaque, assimetria pequena; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Número como resposta, sem bloco Em português; verso: plantas fazem Δ12 e Δ15 e linoleato dá araquidonato; 33 palavras."
+    }
+   },
+   "proposta": "Frente: Mammals cannot insert double bonds beyond carbon {{c1::9}} <u>from the carboxyl end</u>, so <b>linoleate</b> (ω-6) and α-linolenate (ω-3) must come from the diet"
+  },
+  "malonil-co2": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando condensation: 'that decarboxylation drives the joining of 2 carbons' entrega a resposta por sinônimo (joining = condensation). Proposta: lacuna em malonyl-CoA como doador."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'malonyl-CoA', que é o contexto visível; o discriminante 'leaves again' e 'drives the joining' sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: acetil-CoA é o primer e as demais unidades vêm do malonil-CoA; acrescenta."
+    }
+   },
+   "proposta": "Frente: The two carbons added to the growing chain come from {{c1::malonyl-CoA}}, whose extra <u>CO₂ leaves at condensation</u> and drives the joining | Verso: Acetyl-CoA is only the first, primer unit"
+  },
+  "fas-reacoes": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'→ enoyl-ACP, losing water: dehydration' entrega a resposta por sinônimo; 'keto → hydroxy' e 'enoyl → saturated' dão 'reduction' por química. Todas as respostas saem da estrutura, sem saber a via; é o achado 12 da passada 1."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Só o título 'Fatty acid synthase' em negrito (tema, F2), sem pista; o olho não vai ao NADPH."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: duas reduções gastam 2 NADPH por volta e espelham a β-oxidação; acrescenta."
+    }
+   },
+   "proposta": "Frente: <b>Fatty acid synthase</b>, steps after condensation:<br><br>β-ketoacyl-ACP → β-hydroxyacyl-ACP, using NADPH: {{c1::reduction}}<br>→ enoyl-ACP, no cofactor: {{c1::dehydration}}<br>→ acyl-ACP, using NADPH: {{c1::reduction}} | Verso: atual"
+  },
+  "fas-nadph": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    }
+   }
+  },
+  "fas-complexo": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando thioesterase: 'until the ___ releases palmitate' exige saber o domínio; 'release factor' é o erro plausível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'fatty acid synthase' (tema repetido nos cards da FAS)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: a sintase não passa de 16 C, daí o palmitato; uma linha."
+    }
+   }
+  },
+  "palmitato-custo": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando 7 e 14: não saem do texto (8 acetil-CoA não dá 7 malonil sem saber que o 1º é primer); contagem pedida no gabarito."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'one palmitate'; objeto do card; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso fecha a conta (sete voltas, 1 ATP e 2 NADPH); acrescenta."
+    }
+   }
+  },
+  "alongamento": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando smooth endoplasmic reticulum: 'mitochondria' também é resposta verdadeira (o verso diz que parte ocorre lá), então a lacuna não é única; falta 'mainly'/'most'. Proposta: 'mostly in the {{c1::smooth endoplasmic reticulum}}'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'Fatty acid synthase' (tema repetido)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: repete as 4 reações e CoA no lugar de ACP; acrescenta."
+    }
+   }
+  },
+  "g3p-adiposo": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando dihydroxyacetone phosphate (3 palavras): 'source ... from glycolysis' tem glyceraldehyde 3-phosphate como erro plausível, mas só a DHAP vira G3P pela desidrogenase; exige saber."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Adipocytes', o que se opõe ao fígado; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: o fígado fosforila o glicerol e o glicerol da lipólise vai para lá; duas linhas."
+    }
+   }
+  },
+  "tag-sintese": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando phosphatidic acid: duas acilas no G3P com o fosfato perdido depois; exige o nome do intermediário, sem raiz visível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Só 'Triacylglycerol synthesis' em negrito (tema/título, F2) e nenhuma pista; o olho não vai a 'phosphate' nem 'third acyl'."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: ácido fosfatídico é o ponto de ramificação dos fosfolipídios; imagem abaixo do texto."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "s60 aberta: esquema da síntese do ácido fosfatídico, legível e focal."
+    }
+   }
+  },
+  "ffa-tag": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    }
+   }
+  },
+  "palmitoil-freio": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando palmitoyl-CoA: 'accumulating ___ inhibits acetyl-CoA carboxylase' tem malonyl-CoA como erro plausível; o produto final só quem sabe."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'lipolysis', o gatilho; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso novo (insulina solta o freio; PKA e AMPK também inibem a ACC no jejum e exercício) acrescenta; duas linhas sem hífen."
+    }
+   }
+  },
+  "insulina-ativa": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando cada enzima: 'committed step', 'releasing CO2' e 'spending ATP' levam a PFK-1, PDH e citrato liase só a quem sabe; sem raiz visível. Pistas de 6 a 8 palavras, acima do ≤ 2 da Parte F1, mas card antigo (não encurtar)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Só 'Insulin' em negrito (título, F2) e sem sublinhado nas pistas; o olho não vai às três etapas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso novo (insulina induz ACC e FAS) acrescenta; duas linhas."
+    }
+   }
+  },
+  "insulina-cetoacidos": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    }
+   }
+  },
+  "anaerobio": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando respiratory chain: 'regenerated only by the ___' tem 'Krebs cycle' como erro plausível; a ligação com O2 vem do início, sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em β-oxidation (tema); o discriminante 'without O2' e 'regenerated' sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso novo (ATP alto também freia a cadeia) acrescenta o porquê estendido; duas linhas."
+    }
+   }
+  },
+  "cerebro-hemacia": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "A 2ª lacuna 'barely cross the ___' sai do texto (brain + cross = blood-brain barrier), teste do caso 5; a 1ª (mitochondria) é saber. Proposta: manter só mitochondria em c1 e deixar a barreira visível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Red cells'; um destaque; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso diz que o cérebro usa glicose e cetonas no jejum; uma linha."
+    }
+   }
+  },
+  "deficit": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapando lipolysis: 'trigger ___, so the triacylglycerol stored ... is burned' sai do contexto (TAG armazenado queimado = lipólise). Proposta: lacuna em 'epinephrine' no sentido inverso, ou na enzima."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'calorie deficit', o gatilho; um destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso novo (exercício eleva a demanda de ATP e catecolaminas dirigem a lipólise) acrescenta o porquê do exercício."
+    }
+   }
+  },
+  "nadph-fontes": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Duas figuras do original: a 1ª é um mapa complexo (glioxilato, PEPCK) e a 2ª a via das pentoses com ED/EMP; legíveis, só a 2ª serve; defeito de origem."
+    }
+   }
+  },
+  "ciclo-futil": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando malonyl-CoA: 'the ___ formed during synthesis blocks CAT I' tem palmitoyl-CoA como erro plausível; exige saber."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'at once', palavra de ligação sem relação; o que discrimina (malonyl-CoA/CAT I) não é destacado."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: hormônios opostos e compartimentos separados; uma linha."
+    }
+   }
+  },
+  "colesterol-ldl": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapando HMG-CoA reductase: 'LDL receptors represses ___' exige saber a enzima; sem raiz visível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'LDL'; um destaque; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso: a enzima faz mevalonato e a hipercolesterolemia familiar é o defeito do receptor; duas linhas."
+    }
+   }
+  },
+  "rp-colesterol-inicio": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "lpl": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing original, não piorado pela edição."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura 2.5.16 (transporte de lipídios) legível mas com letra miúda no celular; original."
+    }
+   }
+  },
+  "rp-hmgr-limitante": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-hmgr-ativa": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-hmgr-inibe": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura aberta, legível e focal."
+    }
+   }
+  },
+  "rp-colesterol-hmgr": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    }
+   }
+  },
+  "rp-colesterol-ldlr": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "Erro factual no Extra: '↓ HMG CoA Reductase → synthesis' (deveria ser 'no synthesis', como no card irmão rp-colesterol-hmgr); o resumo se contradiz. Corrigir."
+    }
+   }
+  },
+  "rp-lisossomo": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura aberta: painel do receptor de LDL e endossomo/lisossomo, mas com o painel B de fármacos anti-PCSK9 (clínica) e letras miúdas; serve pela metade."
+    }
+   }
+  },
+  "rp-acat": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "AnKing novo, entra como está."
+    }
+   }
+  }
+ },
+ "deck": {
+  "fio": "A ordem das ordens (order do plano) conta a aula: mobilização do TAG → ativação e lançadeira → β-oxidação → conta de ATP → cadeia ímpar e insaturados → corpos cetônicos → síntese (citrato, ACC, FAS) → TAG → regulação (palmitoil-CoA, insulina/glucagon) → colesterol. Cada bloco tem ao menos um card de mecanismo com porquê (ativacao-ppi, citrato-sai, ciclo-futil, rp-cetonicos-coa). O elo fraco continua sendo a lançadeira, porque carnitina-mcat, carnitina-cadeia-longa, rp-cpt1 e rp-cpt2 não formam sequência que o aluno possa reconstituir sem abrir o verso.",
+  "duplicados": "Mesma relação em 3 ou mais cards: oxaloacetato esgotado desvia o acetil-CoA (oaa-equilibrio, cetogenese-oaa, sh-1791729324238); C16 dá 7 voltas e 8 acetil-CoA (sete-voltas, oito-acetil, rp-voltas, rp-volta-rende); carnitina como carregador (carnitina-mcat, carnitina-cadeia-longa); local da cetogênese (rp-cetogenese-mito, Extra de rp-hmg-liase e de rp-cetona-2acetil); regulação da HMG-CoA redutase em quatro notas (rp-hmgr-ativa, rp-hmgr-inibe, rp-colesterol-hmgr, rp-colesterol-ldlr) com o mesmo resumo no Extra; tiolise repete o 4º passo de beta-ox-etapas. Sem Padrão de repetição grave porque cada resposta difere, mas cetogenese-oaa e carnitina-mcat são candidatos a virar linha de verso.",
+  "organizadores": "Quatro organizadores (lipases-ordem, beta-ox-etapas, fas-reacoes, insulina-ativa), todos com 3 lacunas em c1 e uma palavra por lacuna (F1 ok), porém em três deles as respostas saem do texto (contagem de acilas, nome da reação, sinônimo) e em quatro o único negrito é o título; insulina-ativa tem pistas de 6 a 8 palavras. As propostas por card reescrevem a lacuna para a coenzima, a enzima ou o cofator, mantendo a estrutura.",
+  "peso_principio_exemplo": "Aula de via, sem exemplo clínico dominante. Clínica fica ≤ 5% (colesterol-ldl cita hipercolesterolemia familiar no verso; rp-propionil-carboxilase e rp-cpt1 trazem acidemia e deficiência só no Extra do AnKing). O desbalanço é de peso: colesterol e regulação da HMG-CoA redutase têm 12 notas (rp-colesterol-*, rp-hmgr-*, rp-acat, rp-lisossomo, colesterol-ldl) para 2 lâminas da aula (92-93), enquanto a lançadeira, o núcleo que as fontes desenham passo a passo, tem 4 notas e nenhuma sequência. Sugestão: não apagar, mas fundir rp-hmgr-ativa e rp-hmgr-inibe e manter o resumo do Extra em um só.",
+  "imagens": "29 figuras distintas abertas. Repetições: Figure 2.5.13 em rp-cpt1, rp-cpt2 e rp-volta-rende (letra miúda, não mostra o espaço intermembranas); fígado × coração em seis cards; via do colesterol em quatro. Rótulos em português em s15, s35b e s44. Recortes de origem cortados em vomit e rp-propionil-carboxilase; biotina-propionil traz figura de síntese de ácidos graxos, não do propionil-CoA; rp-lisossomo traz painel de fármaco. Autorais com figura (s5, s39, s13, s60) estão legíveis e focais, abaixo do texto."
+ },
+ "achados": [
+  {
+   "dimensao": "lacuna",
+   "localizador": "enzima-malica",
+   "evidencia": "'oxaloacetate is reduced to malate and then oxidatively decarboxylated to pyruvate by {{c1::malic enzyme}}'",
+   "impacto": "raiz malate → malic: a resposta sai de outra palavra da frente",
+   "gravidade": "grave",
+   "proposta": "Frente: In the <b>citrate shuttle</b>, cytosolic oxaloacetate returns to the mitochondrion as pyruvate, and the <u>oxidative decarboxylation</u> on the way makes NADPH through {{c1::malic enzyme}} | Verso: igual ao atual",
+   "decisao": "aceito",
+   "motivo_decisao": "frente sem 'malate'; a descarboxilação oxidativa sublinhada é a pista"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "malonil-co2",
+   "evidencia": "'leaves again at the {{c1::condensation}} step, and that decarboxylation drives the joining of 2 carbons'",
+   "impacto": "joining entrega condensation por sinônimo",
+   "gravidade": "grave",
+   "proposta": "Frente: The two carbons added to the growing chain come from {{c1::malonyl-CoA}}, whose extra <u>CO₂ leaves at condensation</u> and drives the joining | Verso: Acetyl-CoA is only the first, primer unit",
+   "decisao": "aceito",
+   "motivo_decisao": "lacuna em malonyl-CoA como doador; ganho declarado frente a ciclo-futil (gate 9)"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "fas-reacoes",
+   "evidencia": "'→ enoyl-ACP, losing water: {{c1::dehydration}}'; 'keto → hydroxy: reduction'",
+   "impacto": "as três respostas saem da estrutura, sem conhecer a via (achado 12 da passada 1)",
+   "gravidade": "grave",
+   "proposta": "Frente: <b>Fatty acid synthase</b>, steps after condensation:<br><br>β-ketoacyl-ACP → β-hydroxyacyl-ACP, using NADPH: {{c1::reduction}}<br>→ enoyl-ACP, no cofactor: {{c1::dehydration}}<br>→ acyl-ACP, using NADPH: {{c1::reduction}} | Verso: atual",
+   "decisao": "aceito",
+   "motivo_decisao": "pista por cofator (NADPH / sem cofator); o tema saiu do negrito, que foi para 'after condensation'"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "beta-ox-etapas",
+   "evidencia": "'using FAD: {{c1::dehydrogenation}} / → β-hydroxyacyl-CoA: {{c1::hydration}} / using NAD+: {{c1::oxidation}}'",
+   "impacto": "dehydrogenation e oxidation são intercambiáveis (Stryer chama a 1ª de oxidation) e hydration sai do produto: resposta não única e derivável",
+   "gravidade": "grave",
+   "proposta": "Frente: <b>β-oxidation</b>, one turn, by coenzyme:<br><br>dehydrogenation uses {{c1::FAD}}<br>second oxidation uses {{c1::NAD⁺}}<br>thiolysis uses {{c1::CoA}} | Verso: hydration sits between them and adds water; each turn gives 1 FADH₂, 1 NADH, 1 acetyl-CoA",
+   "decisao": "ajustado",
+   "motivo_decisao": "lacunas nas coenzimas (FAD, NAD+, CoA); os nomes das 4 etapas e das enzimas ficam no verso, e a etapa 4 segue cobrada pelo AnKing tiolise"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "lipases-ordem",
+   "evidencia": "'removes the first, leaving {{c1::diacylglycerol}} ... the third, leaving {{c1::glycerol}}'",
+   "impacto": "di-, mono- e glicerol saem por contagem de acilas; mais 'Only HSL is switched on by PKA' no verso, impreciso (a PKA também fosforila a perilipina)",
+   "gravidade": "grave",
+   "proposta": "Frente: <b>Lipolysis</b>, in order:<br><br>triacylglycerol → diacylglycerol: {{c1::adipose triglyceride lipase}}<br>diacylglycerol → monoacylglycerol: {{c1::hormone-sensitive lipase}}<br>monoacylglycerol → glycerol: {{c1::MAG lipase}} | Verso: PKA phosphorylates perilipin (freeing the ATGL coactivator) and HSL<br>Fatty acids leave on albumin; glycerol goes to the liver",
+   "decisao": "ajustado",
+   "motivo_decisao": "a proposta repetia a derivação pela raiz (triglyceride ≈ triacylglycerol, monoacylglycerol → monoacylglycerol lipase); a pista virou o mecanismo de cada lipase (perilipina libera o coativador; PKA liga a HSL) e a última linha fica sem lacuna; verso corrigido (PKA fosforila perilipina e HSL)"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rp-voltas",
+   "evidencia": "'the last round splits {{c1::butyryl-CoA}} into two'",
+   "impacto": "quem a tiolase parte é o acetoacetil-CoA; resposta alternativa válida e imprecisão química num card novo",
+   "gravidade": "grave",
+   "proposta": "Frente: A C16 fatty acid gives 8 acetyl-CoA in only <b>7 rounds</b> of β-oxidation, because the <u>last round</u> starts from {{c1::butyryl-CoA}} and ends in two acetyl-CoA | Verso: atual",
+   "decisao": "aceito",
+   "motivo_decisao": "'starts from butyryl-CoA and ends in two acetyl-CoA'"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "rp-colesterol-ldlr (AnKing novo)",
+   "evidencia": "Extra: '↓ HMG CoA Reductase → synthesis'",
+   "impacto": "erro factual: o resumo se contradiz com 'no synthesis' do irmão rp-colesterol-hmgr",
+   "gravidade": "grave",
+   "proposta": "Corrigir para '↓ HMG CoA Reductase → no synthesis'.",
+   "decisao": "aceito",
+   "motivo_decisao": "erro factual corrigido na cópia (→ no synthesis), registrado no RELATORIO-ANKING"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "ativacao-ppi, cetoacidose, acp, deficit, cerebro-hemacia, alongamento, rp-insaturado, rp-fas-cisteina, rp-dessaturacao",
+   "evidencia": "pirofosfato (ATP→AMP), bicarbonato (ácido gasta tampão), 'hold acyl groups' = acyl carrier, lipolysis pelo contexto, 'barely cross the ___' = barreira, mitocôndria também verdadeira no alongamento, enoyl-CoA hydratase sem categoria, cysteine sem domínio, 'carbon 9' sem extremo",
+   "impacto": "derivação por química geral/sinônimo ou resposta não única, em cards antigos e novos",
+   "gravidade": "leve",
+   "proposta": "Propostas por card no campo proposta de cada chave; aplicar primeiro as dos autorais novos.",
+   "decisao": "ajustado",
+   "motivo_decisao": "aceitos: rp-insaturado e rp-fas-cisteina com dica de categoria, rp-dessaturacao com 'from the carboxyl end', cerebro-hemacia só com a lacuna em mitochondria, alongamento com 'mostly'. Rejeitados: ativacao-ppi (a proposta 'pyrophosphatase' sairia de 'cleaves the released PPi' pela raiz), acp (vitamin B5 sairia de 'phosphopantetheine'), deficit (lacuna no processo nomeado pelo mecanismo visível é o padrão A1b). Adiado: cetoacidose (conferir no gabarito Ex. 13 qual tampão a aula cobra antes de trocar a lacuna)"
+  },
+  {
+   "dimensao": "negrito_sublinhado",
+   "localizador": "lipases-ordem, beta-ox-etapas, fas-reacoes, tag-sintese, insulina-ativa (só título); quando-onde, fas-complexo, alongamento, rp-fas-cisteina, sintese-espelho (tema FAS); lipolise-pka (objeto), oaa-equilibrio, anaerobio (β-oxidation), ciclo-futil ('at once'), ativacao-ppi, enzima-malica",
+   "evidencia": "olhando só os destaques de quatro cards seguidos da FAS, todos dizem 'fatty acid synthase' (regra F2); em cinco organizadores o único negrito é o título",
+   "impacto": "o olho não chega à pista nem à relação; padrão que já escapou na Pentoses (tecidos-produto, nao-ox-reacoes)",
+   "gravidade": "leve",
+   "proposta": "Trocar o destaque do tema pela pista: sublinhado no critério (reduces, uncovers the fat droplet, carbohydrate breakdown, without O2) e negrito na palavra discriminante, conforme as propostas por card.",
+   "decisao": "ajustado",
+   "motivo_decisao": "negrito tirado do tema em quando-onde, fas-complexo, alongamento, rp-fas-cisteina, oaa-equilibrio, anaerobio, tag-sintese, ciclo-futil e lipolise-pka, e posto na palavra que discrimina com a pista sublinhada; insulina-ativa mantido: 'Insulin' é o agente do organizador, não o tema do deck"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "biotina-propionil, rp-hmg-sintase",
+   "evidencia": "linhas novas depois das figuras ('An epimerase turns D- into L...' e 'Thiolase first joins two acetyl-CoA...')",
+   "impacto": "texto abaixo da imagem contraria C3",
+   "gravidade": "leve",
+   "proposta": "Mover a linha para antes da primeira <img> no Extra.",
+   "decisao": "aceito",
+   "motivo_decisao": "linha acima da figura em rp-hmg-sintase; em biotina-propionil a figura errada saiu e a linha ficou logo abaixo da original"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "lipolise-pka",
+   "evidencia": "'Perilipin coats the droplet and keeps lipases away until it is phosphorylated'",
+   "impacto": "repete 'uncovers the fat droplet' da frente",
+   "gravidade": "leve",
+   "proposta": "Frente: In fasting, glucagon and epinephrine raise cAMP, and <b>protein kinase A</b> phosphorylates {{c1::perilipin}}, which <u>uncovers the fat droplet</u>, and hormone-sensitive lipase | Verso: Insulin dephosphorylates both, so the droplet is covered again<br>Phosphorylated perilipin also releases the coactivator of ATGL",
+   "decisao": "aceito",
+   "motivo_decisao": "frente e verso de lipolise-pka como proposto"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "beta-ox-etapas, figado-nao-usa, enzima-malica",
+   "evidencia": "figuras s15, s35b e s44 com rótulos em português",
+   "impacto": "card em inglês com figura sem tradução (C6)",
+   "gravidade": "leve",
+   "proposta": "Trocar por versões em inglês (Lehninger Fig. 17-8 e 17-19, Stryer) ou acrescentar a tradução no verso.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "as figuras s15, s35b e s44 são das lâminas da aula, legíveis e focais; rótulo em português não atrapalha (Davi estuda as lâminas em português) e trocar por Lehninger perderia a correspondência com a aula"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "rp-cpt1, rp-cpt2, rp-volta-rende; cetogenese-inicio, rp-hmg-sintase, rp-hmg-liase, rp-bhb-dh, rp-cetona-2acetil, rp-cetogenese-mito; rp-colesterol-inicio, rp-hmgr-limitante, rp-hmgr-ativa, rp-hmgr-inibe",
+   "evidencia": "a mesma Figure 2.5.13 (letra miúda) em 3 cards; a figura fígado × coração em 6; a via do colesterol em 4",
+   "impacto": "figura repetida em 4 ou mais cards deixa de agregar (rubrica 1)",
+   "gravidade": "leve",
+   "proposta": "Manter a figura de cada família em 2 cards e trocar as demais por recorte focal (só a etapa do card) ou por figura do Lehninger 17-19, 21-44.",
+   "decisao": "ajustado",
+   "motivo_decisao": "figuras repetidas tiradas dos AnKing novos (rp-cpt2, rp-hmg-liase, rp-bhb-dh, rp-cetona-2acetil, rp-cetogenese-mito, rp-colesterol-inicio, rp-hmgr-ativa, rp-hmgr-inibe), cada figura fica num card; a figura fígado × coração segue só nos cards antigos"
+  }
+ ]
+}

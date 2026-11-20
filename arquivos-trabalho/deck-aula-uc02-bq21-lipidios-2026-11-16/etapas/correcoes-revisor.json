@@ -1,7 +1,7 @@
 {
  "lipases-ordem": [
-  "<div data-nebli-organizacao=\"true\"><b>Adipocyte lipolysis</b>, one lipase per fatty acid:<br><br>Adipose triglyceride lipase removes the first, leaving {{c1::diacylglycerol}}<br>Hormone-sensitive lipase removes the second, leaving {{c1::monoacylglycerol}}<br>The last lipase frees the third, leaving {{c1::glycerol}}</div>",
-  "Only hormone-sensitive lipase is switched on by protein kinase A (PKA) phosphorylation.<br>Free fatty acids leave on albumin and glycerol goes to the liver.<br><br><img src=\"u2bq02-s5.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\">Lipases of the adipocyte, by the acyl they remove:<br><br><b>First</b>, once perilipin <u>frees its coactivator</u>: {{c1::adipose triglyceride}} lipase<br><b>Second</b>, <u>switched on by protein kinase A</u>: {{c1::hormone-sensitive}} lipase</div>",
+  "The last acyl is removed by monoacylglycerol lipase, leaving glycerol.<br>Fatty acids leave on albumin, and glycerol goes to the liver."
  ],
  "glicerol-unico": [
   "Animals cannot turn <b>fatty acids</b> into glucose, because the dehydrogenase that makes acetyl-CoA is irreversible and acetyl-CoA cannot go back to {{c1::pyruvate}}",
@@ -16,8 +16,8 @@
   "Short and medium chains enter the matrix without carnitine.<br>Carnitine acyltransferase I forms acylcarnitine outside, a translocase carries it in, and carnitine acyltransferase II gives the acyl back to CoA.<br><br><img src=\"u2bq02-s13.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "beta-ox-etapas": [
-  "<div data-nebli-organizacao=\"true\"><b>Fatty acyl-CoA breakdown</b> in the matrix, one turn:<br><br>Acyl-CoA → trans-enoyl-CoA, using FAD: {{c1::dehydrogenation}}<br>→ β-hydroxyacyl-CoA: {{c1::hydration}}<br>→ β-ketoacyl-CoA, using NAD+: {{c1::oxidation}}<br>→ acetyl-CoA + shorter acyl-CoA, using CoA: thiolysis</div>",
-  "Each turn shortens the chain by 2 carbons and yields 1 FADH2, 1 NADH and 1 acetyl-CoA.<br>It consumes CoA, FAD, NAD+ and water.<br><br><img src=\"u2bq02-s15.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\">β-oxidation, one turn, <b>by coenzyme</b>:<br><br>Dehydrogenation (first oxidation): {{c1::FAD}}<br>Second oxidation: {{c1::NAD+}}</div>",
+  "Steps: dehydrogenation, hydration, second oxidation and thiolysis by a second CoA, by acyl-CoA dehydrogenase, enoyl-CoA hydratase, β-hydroxyacyl-CoA dehydrogenase and thiolase.<br>Palmitoyl-CoA to 8 acetyl-CoA consumes 7 CoA, 7 FAD, 7 NAD+ and 7 H2O.<br><br><img src=\"u2bq02-s15.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "palmitato-atp": [
   "<b>Palmitate</b> oxidation nets {{c1::129}} ATP in the classic count (NADH = 3, FADH2 = 2 ATP), after the 2 ATP spent on activation",
@@ -32,15 +32,15 @@
   "Heart, muscle, kidney and, in long fasting, brain have the transferase (β-ketoacyl-CoA transferase) and turn acetoacetate back into 2 acetyl-CoA.<br><br><img src=\"u2bq02-s35b.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "quando-onde": [
-  "<b>Fatty acid synthase</b> and its NADPH supply sit in the {{c1::cytosol}}, so surplus acetyl-CoA from excess carbohydrate is made into fatty acids there",
-  "Liver and adipose cells do most of it; lactating mammary gland, kidney and nervous tissue also synthesize fatty acids.<br>The fatty acids are then stored as triacylglycerol."
+  "Fatty acid synthase and its <b>NADPH supply</b> sit in the {{c1::cytosol}}, so surplus acetyl-CoA from excess carbohydrate is made into fatty acids there",
+  "Liver and adipose tissue do most of it, and lactating mammary gland, kidney and nervous tissue also make fatty acids.<br>The fatty acids are then stored as triacylglycerol."
  ],
  "fas-reacoes": [
-  "<div data-nebli-organizacao=\"true\"><b>Fatty acid synthase</b>, steps after condensation:<br><br>β-ketoacyl-ACP → β-hydroxyacyl-ACP: {{c1::reduction}}<br>→ enoyl-ACP, losing water: {{c1::dehydration}}<br>→ saturated acyl-ACP, 2 carbons longer: {{c1::reduction}}</div>",
-  "Both reductions use NADPH, so two NADPH are spent per turn.<br>The steps mirror β-oxidation in reverse order."
+  "<div data-nebli-organizacao=\"true\">Fatty acid synthase, <b>after condensation</b>, intermediates on the acyl carrier protein:<br><br>After the first NADPH: {{c1::β-hydroxyacyl}}<br>After <u>losing water</u>: {{c1::trans-enoyl}}<br>After the second NADPH: saturated acyl</div>",
+  "The steps mirror β-oxidation in reverse, with NADPH where β-oxidation makes FADH2 and NADH.<br>Each turn adds 2 carbons from malonyl-CoA."
  ],
  "alongamento": [
-  "<b>Fatty acid synthase</b> stops at palmitate (16 carbons), so longer chains are built by elongases in the {{c1::smooth endoplasmic reticulum}}, using malonyl-CoA again",
+  "Fatty acid synthase stops at <b>palmitate</b> (16 carbons), so longer chains are built mostly by elongases in the {{c1::smooth endoplasmic reticulum}}, using malonyl-CoA again",
   "Elongases repeat condensation, reduction, dehydration and reduction, with CoA as carrier instead of ACP.<br>Some elongation also occurs in mitochondria."
  ],
  "g3p-adiposo": [
@@ -48,19 +48,59 @@
   "The liver can also phosphorylate free glycerol.<br>So glycerol released by lipolysis goes to the liver instead of being reused in the adipocyte."
  ],
  "tag-sintese": [
-  "<b>Triacylglycerol synthesis</b>: two acyl-CoA esterify glycerol-3-phosphate into {{c1::phosphatidic acid}}, which loses its phosphate to diacylglycerol and takes a third acyl",
+  "Triacylglycerol synthesis: two acyl-CoA esterify <b>glycerol-3-phosphate</b> into {{c1::phosphatidic acid}}, which <u>loses its phosphate</u> to diacylglycerol and takes a third acyl",
   "Phosphatidic acid is also the branch point for membrane glycerophospholipids.<br><br><img src=\"u2bq02-s60.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "insulina-ativa": [
   "<div data-nebli-organizacao=\"true\"><b>Insulin</b> pushes glucose carbon toward fatty acids by activating:<br><br>Glycolysis, its committed step: {{c1::phosphofructokinase-1}}<br>Acetyl-CoA formation in the matrix, releasing CO2: {{c1::pyruvate dehydrogenase}}<br>Acetyl-CoA release in the cytosol, spending ATP: {{c1::citrate lyase}}</div>",
-  "More acetyl-CoA reaches the cytosol and the pentose phosphate pathway and malic enzyme supply NADPH."
+  "More acetyl-CoA reaches the cytosol and the pentose phosphate pathway and malic enzyme supply NADPH.<br>Insulin also induces acetyl-CoA carboxylase and fatty acid synthase."
  ],
  "cerebro-hemacia": [
-  "<b>Red cells</b> cannot oxidize fatty acids because they lack {{c1::mitochondria}}, and the brain because long-chain fatty acids barely cross the {{c1::blood-brain barrier}}",
+  "<b>Red cells</b> cannot oxidize fatty acids because they lack {{c1::mitochondria}}, and the brain because long-chain fatty acids barely cross the blood-brain barrier",
   "So the brain uses glucose and, in prolonged fasting, ketone bodies."
  ],
  "colesterol-ldl": [
   "Cholesterol taken up through <b>LDL</b> (low-density lipoprotein) receptors represses {{c1::HMG-CoA reductase}}, so when the receptors are defective the liver keeps making cholesterol and plasma LDL stays high",
   "The enzyme makes mevalonate, the committed step to cholesterol.<br>Familial hypercholesterolemia is the classic receptor defect."
+ ],
+ "ativacao-ppi": [
+  "<b>Activating a fatty acid</b> to acyl-CoA becomes irreversible because the {{c1::pyrophosphate}} split from ATP is <u>hydrolyzed at once</u>",
+  "ATP is spent down to AMP, so the activation costs the equivalent of 2 ATP.<br>Acyl-CoA synthetase works on the outer mitochondrial membrane, and only acyl-CoA enters the carnitine system."
+ ],
+ "anaerobio": [
+  "At <b>every turn</b>, β-oxidation needs fresh FAD and NAD+, which in the matrix only the {{c1::respiratory chain}} regenerates",
+  "So β-oxidation stops without O2, and fatty acids cannot fuel anaerobic work, unlike glucose in glycolysis.<br>High ATP slows the chain too, so β-oxidation slows."
+ ],
+ "deficit": [
+  "On a <b>calorie deficit</b>, low insulin and high glucagon and epinephrine make white adipose tissue start {{c1::lipolysis}}",
+  "The released fatty acids are burned by β-oxidation in muscle and liver.<br>Exercise raises ATP demand, and catecholamines drive lipolysis further."
+ ],
+ "palmitoil-freio": [
+  "When <b>lipolysis</b> floods the cell with fatty acids, the accumulating {{c1::palmitoyl-CoA}} inhibits acetyl-CoA carboxylase and the citrate transporter, so the cell stops making fat",
+  "Insulin blocks lipolysis, so less palmitoyl-CoA forms and the brake is released.<br>In fasting and exercise, protein kinase A and AMP-activated protein kinase also phosphorylate and inhibit acetyl-CoA carboxylase."
+ ],
+ "enzima-malica": [
+  "In the <b>citrate shuttle</b>, cytosolic oxaloacetate returns to the mitochondrion as pyruvate, and the <u>oxidative decarboxylation</u> on the way makes NADPH through {{c1::malic enzyme}}",
+  "The pyruvate re-enters the mitochondrion and pyruvate carboxylase makes oxaloacetate again.<br>Malic enzyme and glucose-6-phosphate dehydrogenase both reduce NADP+.<br><br><img src=\"u2bq02-s44.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "malonil-co2": [
+  "The <b>two carbons added</b> to the growing chain come from {{c1::malonyl-CoA}}, whose extra <u>CO2 leaves at condensation</u> and drives the joining",
+  "Acetyl-CoA is only the first, primer unit."
+ ],
+ "fas-complexo": [
+  "In mammals one <b>multienzyme</b> fatty acid synthase passes the growing chain from site to site on its acyl carrier protein, adding 2 carbons per turn until the {{c1::thioesterase}} <u>releases palmitate</u>",
+  "The synthase cannot go past 16 carbons, so palmitate is its product."
+ ],
+ "oaa-equilibrio": [
+  "Acetyl-CoA from β-oxidation can enter the Krebs cycle only if {{c1::oxaloacetate}} is there to condense with it, which needs <b>carbohydrate breakdown</b> in balance with fat breakdown",
+  "In fasting and diabetes oxaloacetate is drained into gluconeogenesis, so acetyl-CoA is diverted to ketone bodies."
+ ],
+ "ciclo-futil": [
+  "Fatty acids are not made and burned at once because the {{c1::malonyl-CoA}} formed during synthesis blocks <b>carnitine acyltransferase I</b>, keeping new fatty acids out of the mitochondrion",
+  "Opposite hormones and separate compartments (cytosol and matrix) add to the separation."
+ ],
+ "lipolise-pka": [
+  "In fasting, glucagon and epinephrine raise cAMP, and <b>protein kinase A</b> phosphorylates {{c1::perilipin}}, which <u>uncovers the fat droplet</u>, and hormone-sensitive lipase",
+  "Insulin dephosphorylates both, so the droplet is covered again.<br>Phosphorylated perilipin also releases the coactivator of adipose triglyceride lipase (ATGL)."
  ]
 }

@@ -1,0 +1,289 @@
+{"op": "media", "file": "u2bq02-s5.png", "at": "2026-11-17T06:19:09.378301+00:00"}
+{"op": "media", "file": "u2bq02-s13.png", "at": "2026-11-17T06:19:09.969005+00:00"}
+{"op": "media", "file": "u2bq02-s15.png", "at": "2026-11-17T06:19:10.478563+00:00"}
+{"op": "media", "file": "u2bq02-s35b.png", "at": "2026-11-17T06:19:11.003519+00:00"}
+{"op": "media", "file": "u2bq02-s39.png", "at": "2026-11-17T06:19:11.553663+00:00"}
+{"op": "media", "file": "u2bq02-s44.png", "at": "2026-11-17T06:19:12.030909+00:00"}
+{"op": "media", "file": "u2bq02-s60.png", "at": "2026-11-17T06:19:12.403689+00:00"}
+{"op": "createDeck", "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::15 Metabolismo de lipídios", "at": "2026-11-17T06:19:12.453530+00:00"}
+{"op": "preset", "decks": ["NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::15 Metabolismo de lipídios"], "at": "2026-11-17T06:19:12.851921+00:00"}
+{"op": "addNote", "key": "lipases", "nid": 1794896352885, "at": "2026-11-17T06:19:12.901946+00:00"}
+{"op": "addNote", "key": "lipolise-pka", "nid": 1794896353136, "at": "2026-11-17T06:19:13.152385+00:00"}
+{"op": "addNote", "key": "lipases-ordem", "nid": 1794896353389, "at": "2026-11-17T06:19:13.402433+00:00"}
+{"op": "addNote", "key": "glicerol-unico", "nid": 1794896353637, "at": "2026-11-17T06:19:13.651683+00:00"}
+{"op": "addNote", "key": "matriz", "nid": 1794896353956, "at": "2026-11-17T06:19:13.979153+00:00"}
+{"op": "addNote", "key": "sintese-espelho", "nid": 1794896354311, "at": "2026-11-17T06:19:14.326137+00:00"}
+{"op": "addNote", "key": "ativacao-ppi", "nid": 1794896354560, "at": "2026-11-17T06:19:14.577930+00:00"}
+{"op": "addNote", "key": "carnitina-mcat", "nid": 1794896354810, "at": "2026-11-17T06:19:14.826926+00:00"}
+{"op": "addNote", "key": "carnitina-cadeia-longa", "nid": 1794896355163, "at": "2026-11-17T06:19:15.177211+00:00"}
+{"op": "addNote", "key": "beta-ox-etapas", "nid": 1794896355414, "at": "2026-11-17T06:19:15.427237+00:00"}
+{"op": "addNote", "key": "tiolise", "nid": 1794896355663, "at": "2026-11-17T06:19:15.676646+00:00"}
+{"op": "addNote", "key": "acil-desidrogenase", "nid": 1794896355984, "at": "2026-11-17T06:19:16.003200+00:00"}
+{"op": "addNote", "key": "sete-voltas", "nid": 1794896356336, "at": "2026-11-17T06:19:16.352538+00:00"}
+{"op": "addNote", "key": "oito-acetil", "nid": 1794896356588, "at": "2026-11-17T06:19:16.601480+00:00"}
+{"op": "addNote", "key": "palmitato-atp", "nid": 1794896356937, "at": "2026-11-17T06:19:16.951736+00:00"}
+{"op": "addNote", "key": "estearato-dnp", "nid": 1794896357188, "at": "2026-11-17T06:19:17.201426+00:00"}
+{"op": "addNote", "key": "vomit", "nid": 1794896357438, "at": "2026-11-17T06:19:17.452283+00:00"}
+{"op": "addNote", "key": "biotina-propionil", "nid": 1794896357688, "at": "2026-11-17T06:19:17.701745+00:00"}
+{"op": "addNote", "key": "oaa-equilibrio", "nid": 1794896358002, "at": "2026-11-17T06:19:18.022030+00:00"}
+{"op": "addNote", "key": "cetogenese-oaa", "nid": 1794896358267, "at": "2026-11-17T06:19:18.276774+00:00"}
+{"op": "addNote", "key": "cetogenese-inicio", "nid": 1794896358514, "at": "2026-11-17T06:19:18.527949+00:00"}
+{"op": "addNote", "key": "figado-nao-usa", "nid": 1794896358763, "at": "2026-11-17T06:19:18.777372+00:00"}
+{"op": "addNote", "key": "acetoacetil-krebs", "nid": 1794896359011, "at": "2026-11-17T06:19:19.027010+00:00"}
+{"op": "addNote", "key": "cetoacidose", "nid": 1794896359262, "at": "2026-11-17T06:19:19.277538+00:00"}
+{"op": "addNote", "key": "quando-onde", "nid": 1794896359512, "at": "2026-11-17T06:19:19.527467+00:00"}
+{"op": "addNote", "key": "cetogenicos", "nid": 1794896359765, "at": "2026-11-17T06:19:19.779415+00:00"}
+{"op": "addNote", "key": "citrato-sai", "nid": 1794896360083, "at": "2026-11-17T06:19:20.104090+00:00"}
+{"op": "addNote", "key": "enzima-malica", "nid": 1794896360336, "at": "2026-11-17T06:19:20.352846+00:00"}
+{"op": "addNote", "key": "acc-biotina", "nid": 1794896360591, "at": "2026-11-17T06:19:20.601919+00:00"}
+{"op": "addNote", "key": "acp", "nid": 1794896360835, "at": "2026-11-17T06:19:20.851989+00:00"}
+{"op": "addNote", "key": "malonil-co2", "nid": 1794896361086, "at": "2026-11-17T06:19:21.102185+00:00"}
+{"op": "addNote", "key": "fas-reacoes", "nid": 1794896361338, "at": "2026-11-17T06:19:21.352445+00:00"}
+{"op": "addNote", "key": "fas-nadph", "nid": 1794896361589, "at": "2026-11-17T06:19:21.602702+00:00"}
+{"op": "addNote", "key": "fas-complexo", "nid": 1794896361836, "at": "2026-11-17T06:19:21.852185+00:00"}
+{"op": "addNote", "key": "palmitato-custo", "nid": 1794896362160, "at": "2026-11-17T06:19:22.176902+00:00"}
+{"op": "addNote", "key": "alongamento", "nid": 1794896362410, "at": "2026-11-17T06:19:22.427682+00:00"}
+{"op": "addNote", "key": "g3p-adiposo", "nid": 1794896362662, "at": "2026-11-17T06:19:22.677169+00:00"}
+{"op": "addNote", "key": "tag-sintese", "nid": 1794896362913, "at": "2026-11-17T06:19:22.926808+00:00"}
+{"op": "addNote", "key": "ffa-tag", "nid": 1794896363163, "at": "2026-11-17T06:19:23.178366+00:00"}
+{"op": "addNote", "key": "palmitoil-freio", "nid": 1794896363413, "at": "2026-11-17T06:19:23.427483+00:00"}
+{"op": "addNote", "key": "insulina-ativa", "nid": 1794896363660, "at": "2026-11-17T06:19:23.677515+00:00"}
+{"op": "addNote", "key": "insulina-cetoacidos", "nid": 1794896363982, "at": "2026-11-17T06:19:23.999104+00:00"}
+{"op": "addNote", "key": "anaerobio", "nid": 1794896364239, "at": "2026-11-17T06:19:24.252136+00:00"}
+{"op": "addNote", "key": "cerebro-hemacia", "nid": 1794896364486, "at": "2026-11-17T06:19:24.502260+00:00"}
+{"op": "addNote", "key": "deficit", "nid": 1794896364736, "at": "2026-11-17T06:19:24.752024+00:00"}
+{"op": "addNote", "key": "nadph-fontes", "nid": 1794896364984, "at": "2026-11-17T06:19:25.002860+00:00"}
+{"op": "addNote", "key": "ciclo-futil", "nid": 1794896365438, "at": "2026-11-17T06:19:25.451736+00:00"}
+{"op": "addNote", "key": "colesterol-ldl", "nid": 1794896365689, "at": "2026-11-17T06:19:25.701728+00:00"}
+{"op": "addNote", "key": "lpl", "nid": 1794896366007, "at": "2026-11-17T06:19:26.029223+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794533399335, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-01", "at": "2026-11-17T06:19:26.379711+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794590089816, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-02", "at": "2026-11-17T06:19:26.529188+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647349946, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-04", "at": "2026-11-17T06:19:26.680236+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647350071, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-07", "at": "2026-11-17T06:19:26.856285+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647354794, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-08", "at": "2026-11-17T06:19:27.005212+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647350421, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-09", "at": "2026-11-17T06:19:27.152972+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729321388, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-11", "at": "2026-11-17T06:19:27.304336+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794626739223, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-12", "at": "2026-11-17T06:19:27.454541+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729321139, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-15", "at": "2026-11-17T06:19:27.605678+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729319038, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-18", "at": "2026-11-17T06:19:27.755116+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647349146, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-23", "at": "2026-11-17T06:19:27.980846+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794547304407, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-27", "at": "2026-11-17T06:19:28.129875+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794625900297, "cor": "rosa", "ordem": "NEBLI::ordem::u2bq02-29", "at": "2026-11-17T06:19:28.279058+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794547300809, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-30", "at": "2026-11-17T06:19:28.429490+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794625915102, "cor": "rosa", "ordem": "NEBLI::ordem::u2bq02-32", "at": "2026-11-17T06:19:28.578521+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794625915602, "cor": "rosa", "ordem": "NEBLI::ordem::u2bq02-33", "at": "2026-11-17T06:19:28.730293+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729324238, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-36", "at": "2026-11-17T06:19:28.879599+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647349321, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-38", "at": "2026-11-17T06:19:29.030443+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729323138, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-39", "at": "2026-11-17T06:19:29.179367+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791054011671, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-40", "at": "2026-11-17T06:19:29.329546+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647352896, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-41", "at": "2026-11-17T06:19:29.479795+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729323438, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-43", "at": "2026-11-17T06:19:29.630305+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729323937, "cor": "rosa", "ordem": "NEBLI::ordem::u2bq02-44", "at": "2026-11-17T06:19:29.780056+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729323812, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-45", "at": "2026-11-17T06:19:30.000723+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729323689, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-46", "at": "2026-11-17T06:19:30.154984+00:00"}
+{"op": "flag-compartilhado", "card": 1791729324061, "de": 5, "para": 3, "at": "2026-11-17T06:19:30.352568+00:00"}
+{"op": "flag-compartilhado", "card": 1791729324062, "de": 5, "para": 3, "at": "2026-11-17T06:19:30.404279+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729324061, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-47", "at": "2026-11-17T06:19:30.404380+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729318437, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-54", "at": "2026-11-17T06:19:30.554851+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729318607, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-55", "at": "2026-11-17T06:19:30.705776+00:00"}
+{"op": "flag-compartilhado", "card": 1791729318862, "de": 4, "para": 3, "at": "2026-11-17T06:19:30.903604+00:00"}
+{"op": "flag-compartilhado", "card": 1791729318861, "de": 4, "para": 3, "at": "2026-11-17T06:19:30.952612+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729318861, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-57", "at": "2026-11-17T06:19:30.952746+00:00"}
+{"op": "flag-compartilhado", "card": 1792241689622, "de": 4, "para": 3, "at": "2026-11-17T06:19:31.153648+00:00"}
+{"op": "addTags-compartilhado", "nid": 1792241689622, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-58", "at": "2026-11-17T06:19:31.153719+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794621310660, "cor": "rosa", "ordem": "NEBLI::ordem::u2bq02-61", "at": "2026-11-17T06:19:31.303959+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647348796, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-71", "at": "2026-11-17T06:19:31.453676+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791731885378, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-72", "at": "2026-11-17T06:19:31.603433+00:00"}
+{"op": "flag-compartilhado", "card": 1791647348971, "de": 5, "para": 4, "at": "2026-11-17T06:19:31.804130+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647348971, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-73", "at": "2026-11-17T06:19:31.804219+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729320636, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-74", "at": "2026-11-17T06:19:32.028325+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729319338, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-77", "at": "2026-11-17T06:19:32.180050+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791729320214, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-78", "at": "2026-11-17T06:19:32.327708+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791647350296, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-79", "at": "2026-11-17T06:19:32.479614+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794895116464, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-85", "at": "2026-11-17T06:19:32.630235+00:00"}
+{"op": "addTags-compartilhado", "nid": 1791731888457, "cor": "azul", "ordem": "NEBLI::ordem::u2bq02-86", "at": "2026-11-17T06:19:32.780892+00:00"}
+{"op": "addTags-compartilhado", "nid": 1794689356184, "cor": "verde", "ordem": "NEBLI::ordem::u2bq02-89", "at": "2026-11-17T06:19:32.931252+00:00"}
+{"op": "sync-solicitado-pelo-escrita", "at": "2026-11-17T06:19:46.649472+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-kcal-gordura", "nid": 1795186256353, "at": "2026-11-20T14:50:56.368880+00:00"}
+{"op": "rpe-addNote", "key": "rp-kcal-gordura", "nid": 1795186256353, "suspenso": true, "at": "2026-11-20T14:50:56.619749+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-kcal-cho", "nid": 1795186256650, "at": "2026-11-20T14:50:56.670331+00:00"}
+{"op": "rpe-addNote", "key": "rp-kcal-cho", "nid": 1795186256650, "suspenso": true, "at": "2026-11-20T14:50:56.922752+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-cpt1", "nid": 1795186256950, "at": "2026-11-20T14:50:56.980003+00:00"}
+{"op": "rpe-addNote", "key": "rp-cpt1", "nid": 1795186256950, "suspenso": true, "at": "2026-11-20T14:50:57.319923+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-cpt2", "nid": 1795186257351, "at": "2026-11-20T14:50:57.486099+00:00"}
+{"op": "rpe-addNote", "key": "rp-cpt2", "nid": 1795186257351, "suspenso": true, "at": "2026-11-20T14:50:57.844473+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-volta-rende", "nid": 1795186257877, "at": "2026-11-20T14:50:57.892948+00:00"}
+{"op": "rpe-addNote", "key": "rp-volta-rende", "nid": 1795186257877, "suspenso": true, "at": "2026-11-20T14:50:58.144632+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-voltas", "nid": 1795186258175, "at": "2026-11-20T14:50:58.192816+00:00"}
+{"op": "rpe-addNote", "key": "rp-voltas", "nid": 1795186258175, "suspenso": true, "at": "2026-11-20T14:50:58.444365+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-impar", "nid": 1795186258476, "at": "2026-11-20T14:50:58.492270+00:00"}
+{"op": "rpe-addNote", "key": "rp-impar", "nid": 1795186258476, "suspenso": true, "at": "2026-11-20T14:50:58.744981+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-propionil-carboxilase", "nid": 1795186258777, "at": "2026-11-20T14:50:58.792832+00:00"}
+{"op": "rpe-addNote", "key": "rp-propionil-carboxilase", "nid": 1795186258777, "suspenso": true, "at": "2026-11-20T14:50:59.745587+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-insaturado", "nid": 1795186259783, "at": "2026-11-20T14:50:59.803062+00:00"}
+{"op": "rpe-addNote", "key": "rp-insaturado", "nid": 1795186259783, "suspenso": true, "at": "2026-11-20T14:51:00.067465+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-cetonicos-coa", "nid": 1795186260106, "at": "2026-11-20T14:51:00.126477+00:00"}
+{"op": "rpe-addNote", "key": "rp-cetonicos-coa", "nid": 1795186260106, "suspenso": true, "at": "2026-11-20T14:51:00.372516+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-hmg-sintase", "nid": 1795186260406, "at": "2026-11-20T14:51:00.440523+00:00"}
+{"op": "rpe-addNote", "key": "rp-hmg-sintase", "nid": 1795186260406, "suspenso": true, "at": "2026-11-20T14:51:00.893432+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-hmg-liase", "nid": 1795186260931, "at": "2026-11-20T14:51:00.956431+00:00"}
+{"op": "rpe-addNote", "key": "rp-hmg-liase", "nid": 1795186260931, "suspenso": true, "at": "2026-11-20T14:51:01.195011+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-bhb-dh", "nid": 1795186261230, "at": "2026-11-20T14:51:01.258360+00:00"}
+{"op": "rpe-addNote", "key": "rp-bhb-dh", "nid": 1795186261230, "suspenso": true, "at": "2026-11-20T14:51:01.619939+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-cetona-2acetil", "nid": 1795186261652, "at": "2026-11-20T14:51:01.669046+00:00"}
+{"op": "rpe-addNote", "key": "rp-cetona-2acetil", "nid": 1795186261652, "suspenso": true, "at": "2026-11-20T14:51:01.924425+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-cetogenese-mito", "nid": 1795186261950, "at": "2026-11-20T14:51:01.974986+00:00"}
+{"op": "rpe-addNote", "key": "rp-cetogenese-mito", "nid": 1795186261950, "suspenso": true, "at": "2026-11-20T14:51:02.219265+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-fas-cisteina", "nid": 1795186262251, "at": "2026-11-20T14:51:02.268058+00:00"}
+{"op": "rpe-addNote", "key": "rp-fas-cisteina", "nid": 1795186262251, "suspenso": true, "at": "2026-11-20T14:51:02.522021+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-dessaturacao", "nid": 1795186262549, "at": "2026-11-20T14:51:02.568802+00:00"}
+{"op": "rpe-addNote", "key": "rp-dessaturacao", "nid": 1795186262549, "suspenso": true, "at": "2026-11-20T14:51:02.842898+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-colesterol-inicio", "nid": 1795186262918, "at": "2026-11-20T14:51:02.945748+00:00"}
+{"op": "rpe-addNote", "key": "rp-colesterol-inicio", "nid": 1795186262918, "suspenso": true, "at": "2026-11-20T14:51:03.196170+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-hmgr-limitante", "nid": 1795186263229, "at": "2026-11-20T14:51:03.255313+00:00"}
+{"op": "rpe-addNote", "key": "rp-hmgr-limitante", "nid": 1795186263229, "suspenso": true, "at": "2026-11-20T14:51:03.634019+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-hmgr-ativa", "nid": 1795186263652, "at": "2026-11-20T14:51:03.672931+00:00"}
+{"op": "rpe-addNote", "key": "rp-hmgr-ativa", "nid": 1795186263652, "suspenso": true, "at": "2026-11-20T14:51:04.156559+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-hmgr-inibe", "nid": 1795186264193, "at": "2026-11-20T14:51:04.218335+00:00"}
+{"op": "rpe-addNote", "key": "rp-hmgr-inibe", "nid": 1795186264193, "suspenso": true, "at": "2026-11-20T14:51:04.572636+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-colesterol-hmgr", "nid": 1795186264604, "at": "2026-11-20T14:51:04.623761+00:00"}
+{"op": "rpe-addNote", "key": "rp-colesterol-hmgr", "nid": 1795186264604, "suspenso": true, "at": "2026-11-20T14:51:05.020693+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-colesterol-ldlr", "nid": 1795186265054, "at": "2026-11-20T14:51:05.072798+00:00"}
+{"op": "rpe-addNote", "key": "rp-colesterol-ldlr", "nid": 1795186265054, "suspenso": true, "at": "2026-11-20T14:51:05.319420+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-lisossomo", "nid": 1795186265356, "at": "2026-11-20T14:51:05.510912+00:00"}
+{"op": "rpe-addNote", "key": "rp-lisossomo", "nid": 1795186265356, "suspenso": true, "at": "2026-11-20T14:51:05.766807+00:00"}
+{"op": "rpe-addNote-criada", "key": "rp-acat", "nid": 1795186265803, "at": "2026-11-20T14:51:05.829139+00:00"}
+{"op": "rpe-addNote", "key": "rp-acat", "nid": 1795186265803, "suspenso": true, "at": "2026-11-20T14:51:06.185842+00:00"}
+{"op": "rpe-tags", "key": "lipases", "nid": 1794896352885, "tira": ["NEBLI::ordem::u2bq02-03"], "poe": ["NEBLI::ordem::u2bq02-08"], "at": "2026-11-20T14:51:06.345027+00:00"}
+{"op": "rpe-updateFields", "key": "lipolise-pka", "nid": 1794896353136, "campos": ["Extra", "Text"], "at": "2026-11-20T14:51:06.547927+00:00"}
+{"op": "rpe-tags", "key": "lipolise-pka", "nid": 1794896353136, "tira": ["NEBLI::ordem::u2bq02-05"], "poe": ["NEBLI::ordem::u2bq02-10"], "at": "2026-11-20T14:51:06.642537+00:00"}
+{"op": "rpe-updateFields", "key": "lipases-ordem", "nid": 1794896353389, "campos": ["Extra", "Text"], "at": "2026-11-20T14:51:06.868811+00:00"}
+{"op": "rpe-tags", "key": "lipases-ordem", "nid": 1794896353389, "tira": ["NEBLI::ordem::u2bq02-06"], "poe": ["NEBLI::ordem::u2bq02-11"], "at": "2026-11-20T14:51:06.972659+00:00"}
+{"op": "rpe-tags", "key": "glicerol-unico", "nid": 1794896353637, "tira": ["NEBLI::ordem::u2bq02-10"], "poe": ["NEBLI::ordem::u2bq02-16"], "at": "2026-11-20T14:51:07.168662+00:00"}
+{"op": "rpe-tags", "key": "matriz", "nid": 1794896353956, "tira": ["NEBLI::ordem::u2bq02-13"], "poe": ["NEBLI::ordem::u2bq02-19"], "at": "2026-11-20T14:51:07.485052+00:00"}
+{"op": "rpe-tags", "key": "sintese-espelho", "nid": 1794896354311, "tira": ["NEBLI::ordem::u2bq02-14"], "poe": ["NEBLI::ordem::u2bq02-20"], "at": "2026-11-20T14:51:07.674291+00:00"}
+{"op": "rpe-updateFields", "key": "ativacao-ppi", "nid": 1794896354560, "campos": ["Extra"], "at": "2026-11-20T14:51:07.872857+00:00"}
+{"op": "rpe-tags", "key": "ativacao-ppi", "nid": 1794896354560, "tira": ["NEBLI::ordem::u2bq02-16"], "poe": ["NEBLI::ordem::u2bq02-22"], "at": "2026-11-20T14:51:07.995411+00:00"}
+{"op": "rpe-tags", "key": "carnitina-mcat", "nid": 1794896354810, "tira": ["NEBLI::ordem::u2bq02-17"], "poe": ["NEBLI::ordem::u2bq02-23"], "at": "2026-11-20T14:51:08.193591+00:00"}
+{"op": "rpe-tags", "key": "carnitina-cadeia-longa", "nid": 1794896355163, "tira": ["NEBLI::ordem::u2bq02-19"], "poe": ["NEBLI::ordem::u2bq02-25"], "at": "2026-11-20T14:51:08.399916+00:00"}
+{"op": "rpe-updateFields", "key": "beta-ox-etapas", "nid": 1794896355414, "campos": ["Extra", "Text"], "at": "2026-11-20T14:51:08.595842+00:00"}
+{"op": "rpe-tags", "key": "beta-ox-etapas", "nid": 1794896355414, "tira": ["NEBLI::ordem::u2bq02-20"], "poe": ["NEBLI::ordem::u2bq02-28"], "at": "2026-11-20T14:51:08.702867+00:00"}
+{"op": "rpe-tags", "key": "tiolise", "nid": 1794896355663, "tira": ["NEBLI::ordem::u2bq02-21"], "poe": ["NEBLI::ordem::u2bq02-29"], "at": "2026-11-20T14:51:08.898144+00:00"}
+{"op": "rpe-tags", "key": "acil-desidrogenase", "nid": 1794896355984, "tira": ["NEBLI::ordem::u2bq02-22"], "poe": ["NEBLI::ordem::u2bq02-30"], "at": "2026-11-20T14:51:09.099824+00:00"}
+{"op": "rpe-tags", "key": "sete-voltas", "nid": 1794896356336, "tira": ["NEBLI::ordem::u2bq02-24"], "poe": ["NEBLI::ordem::u2bq02-32"], "at": "2026-11-20T14:51:09.334724+00:00"}
+{"op": "rpe-tags", "key": "oito-acetil", "nid": 1794896356588, "tira": ["NEBLI::ordem::u2bq02-25"], "poe": ["NEBLI::ordem::u2bq02-33"], "at": "2026-11-20T14:51:09.627876+00:00"}
+{"op": "rpe-tags", "key": "palmitato-atp", "nid": 1794896356937, "tira": ["NEBLI::ordem::u2bq02-26"], "poe": ["NEBLI::ordem::u2bq02-38"], "at": "2026-11-20T14:51:09.847537+00:00"}
+{"op": "rpe-tags", "key": "estearato-dnp", "nid": 1794896357188, "tira": ["NEBLI::ordem::u2bq02-28"], "poe": ["NEBLI::ordem::u2bq02-40"], "at": "2026-11-20T14:51:10.774191+00:00"}
+{"op": "rpe-tags", "key": "vomit", "nid": 1794896357438, "tira": ["NEBLI::ordem::u2bq02-31"], "poe": ["NEBLI::ordem::u2bq02-45"], "at": "2026-11-20T14:51:10.992354+00:00"}
+{"op": "rpe-updateFields", "key": "biotina-propionil", "nid": 1794896357688, "campos": ["Extra"], "at": "2026-11-20T14:51:11.193409+00:00"}
+{"op": "rpe-tags", "key": "biotina-propionil", "nid": 1794896357688, "tira": ["NEBLI::ordem::u2bq02-34"], "poe": ["NEBLI::ordem::u2bq02-48"], "at": "2026-11-20T14:51:11.321583+00:00"}
+{"op": "rpe-updateFields", "key": "oaa-equilibrio", "nid": 1794896358002, "campos": ["Text"], "at": "2026-11-20T14:51:11.646142+00:00"}
+{"op": "rpe-tags", "key": "oaa-equilibrio", "nid": 1794896358002, "tira": ["NEBLI::ordem::u2bq02-35"], "poe": ["NEBLI::ordem::u2bq02-52"], "at": "2026-11-20T14:51:11.743095+00:00"}
+{"op": "rpe-tags", "key": "cetogenese-oaa", "nid": 1794896358267, "tira": ["NEBLI::ordem::u2bq02-37"], "poe": ["NEBLI::ordem::u2bq02-54"], "at": "2026-11-20T14:51:11.943370+00:00"}
+{"op": "rpe-tags", "key": "cetogenese-inicio", "nid": 1794896358514, "tira": ["NEBLI::ordem::u2bq02-42"], "poe": ["NEBLI::ordem::u2bq02-61"], "at": "2026-11-20T14:51:12.146437+00:00"}
+{"op": "rpe-tags", "key": "figado-nao-usa", "nid": 1794896358763, "tira": ["NEBLI::ordem::u2bq02-48"], "poe": ["NEBLI::ordem::u2bq02-67"], "at": "2026-11-20T14:51:12.343464+00:00"}
+{"op": "rpe-tags", "key": "acetoacetil-krebs", "nid": 1794896359011, "tira": ["NEBLI::ordem::u2bq02-49"], "poe": ["NEBLI::ordem::u2bq02-68"], "at": "2026-11-20T14:51:12.548385+00:00"}
+{"op": "rpe-tags", "key": "cetoacidose", "nid": 1794896359262, "tira": ["NEBLI::ordem::u2bq02-50"], "poe": ["NEBLI::ordem::u2bq02-74"], "at": "2026-11-20T14:51:12.750113+00:00"}
+{"op": "rpe-updateFields", "key": "quando-onde", "nid": 1794896359512, "campos": ["Text"], "at": "2026-11-20T14:51:12.947148+00:00"}
+{"op": "rpe-tags", "key": "quando-onde", "nid": 1794896359512, "tira": ["NEBLI::ordem::u2bq02-51"], "poe": ["NEBLI::ordem::u2bq02-75"], "at": "2026-11-20T14:51:13.045627+00:00"}
+{"op": "rpe-tags", "key": "cetogenicos", "nid": 1794896359765, "tira": ["NEBLI::ordem::u2bq02-52"], "poe": ["NEBLI::ordem::u2bq02-76"], "at": "2026-11-20T14:51:13.255434+00:00"}
+{"op": "rpe-tags", "key": "citrato-sai", "nid": 1794896360083, "tira": ["NEBLI::ordem::u2bq02-53"], "poe": ["NEBLI::ordem::u2bq02-77"], "at": "2026-11-20T14:51:13.573441+00:00"}
+{"op": "rpe-updateFields", "key": "enzima-malica", "nid": 1794896360336, "campos": ["Text"], "at": "2026-11-20T14:51:13.776856+00:00"}
+{"op": "rpe-tags", "key": "enzima-malica", "nid": 1794896360336, "tira": ["NEBLI::ordem::u2bq02-56"], "poe": ["NEBLI::ordem::u2bq02-80"], "at": "2026-11-20T14:51:13.870839+00:00"}
+{"op": "rpe-tags", "key": "acc-biotina", "nid": 1794896360591, "tira": ["NEBLI::ordem::u2bq02-59"], "poe": ["NEBLI::ordem::u2bq02-83"], "at": "2026-11-20T14:51:14.068289+00:00"}
+{"op": "rpe-tags", "key": "acp", "nid": 1794896360835, "tira": ["NEBLI::ordem::u2bq02-60"], "poe": ["NEBLI::ordem::u2bq02-84"], "at": "2026-11-20T14:51:14.271748+00:00"}
+{"op": "rpe-updateFields", "key": "malonil-co2", "nid": 1794896361086, "campos": ["Extra", "Text"], "at": "2026-11-20T14:51:14.468766+00:00"}
+{"op": "rpe-tags", "key": "malonil-co2", "nid": 1794896361086, "tira": ["NEBLI::ordem::u2bq02-62"], "poe": ["NEBLI::ordem::u2bq02-89"], "at": "2026-11-20T14:51:14.568626+00:00"}
+{"op": "rpe-updateFields", "key": "fas-reacoes", "nid": 1794896361338, "campos": ["Text"], "at": "2026-11-20T14:51:14.793227+00:00"}
+{"op": "rpe-tags", "key": "fas-reacoes", "nid": 1794896361338, "tira": ["NEBLI::ordem::u2bq02-63"], "poe": ["NEBLI::ordem::u2bq02-90"], "at": "2026-11-20T14:51:14.901019+00:00"}
+{"op": "rpe-tags", "key": "fas-nadph", "nid": 1794896361589, "tira": ["NEBLI::ordem::u2bq02-64"], "poe": ["NEBLI::ordem::u2bq02-91"], "at": "2026-11-20T14:51:15.097762+00:00"}
+{"op": "rpe-updateFields", "key": "fas-complexo", "nid": 1794896361836, "campos": ["Text"], "at": "2026-11-20T14:51:15.293491+00:00"}
+{"op": "rpe-tags", "key": "fas-complexo", "nid": 1794896361836, "tira": ["NEBLI::ordem::u2bq02-65"], "poe": ["NEBLI::ordem::u2bq02-92"], "at": "2026-11-20T14:51:15.523165+00:00"}
+{"op": "rpe-tags", "key": "palmitato-custo", "nid": 1794896362160, "tira": ["NEBLI::ordem::u2bq02-66"], "poe": ["NEBLI::ordem::u2bq02-93"], "at": "2026-11-20T14:51:15.717884+00:00"}
+{"op": "rpe-updateFields", "key": "alongamento", "nid": 1794896362410, "campos": ["Text"], "at": "2026-11-20T14:51:15.921149+00:00"}
+{"op": "rpe-tags", "key": "alongamento", "nid": 1794896362410, "tira": ["NEBLI::ordem::u2bq02-67"], "poe": ["NEBLI::ordem::u2bq02-94"], "at": "2026-11-20T14:51:16.019011+00:00"}
+{"op": "rpe-tags", "key": "g3p-adiposo", "nid": 1794896362662, "tira": ["NEBLI::ordem::u2bq02-68"], "poe": ["NEBLI::ordem::u2bq02-95"], "at": "2026-11-20T14:51:16.227322+00:00"}
+{"op": "rpe-updateFields", "key": "tag-sintese", "nid": 1794896362913, "campos": ["Text"], "at": "2026-11-20T14:51:16.419282+00:00"}
+{"op": "rpe-tags", "key": "tag-sintese", "nid": 1794896362913, "tira": ["NEBLI::ordem::u2bq02-69"], "poe": ["NEBLI::ordem::u2bq02-96"], "at": "2026-11-20T14:51:16.518432+00:00"}
+{"op": "rpe-tags", "key": "ffa-tag", "nid": 1794896363163, "tira": ["NEBLI::ordem::u2bq02-70"], "poe": ["NEBLI::ordem::u2bq02-97"], "at": "2026-11-20T14:51:16.722354+00:00"}
+{"op": "rpe-updateFields", "key": "palmitoil-freio", "nid": 1794896363413, "campos": ["Extra"], "at": "2026-11-20T14:51:16.985000+00:00"}
+{"op": "rpe-tags", "key": "palmitoil-freio", "nid": 1794896363413, "tira": ["NEBLI::ordem::u2bq02-75"], "poe": ["NEBLI::ordem::u2bq02-102"], "at": "2026-11-20T14:51:17.068011+00:00"}
+{"op": "rpe-updateFields", "key": "insulina-ativa", "nid": 1794896363660, "campos": ["Extra"], "at": "2026-11-20T14:51:17.272302+00:00"}
+{"op": "rpe-tags", "key": "insulina-ativa", "nid": 1794896363660, "tira": ["NEBLI::ordem::u2bq02-76"], "poe": ["NEBLI::ordem::u2bq02-103"], "at": "2026-11-20T14:51:17.497924+00:00"}
+{"op": "rpe-tags", "key": "insulina-cetoacidos", "nid": 1794896363982, "tira": ["NEBLI::ordem::u2bq02-80"], "poe": ["NEBLI::ordem::u2bq02-108"], "at": "2026-11-20T14:51:17.697710+00:00"}
+{"op": "rpe-updateFields", "key": "anaerobio", "nid": 1794896364239, "campos": ["Extra", "Text"], "at": "2026-11-20T14:51:17.895000+00:00"}
+{"op": "rpe-tags", "key": "anaerobio", "nid": 1794896364239, "tira": ["NEBLI::ordem::u2bq02-81"], "poe": ["NEBLI::ordem::u2bq02-109"], "at": "2026-11-20T14:51:17.996544+00:00"}
+{"op": "rpe-updateFields", "key": "cerebro-hemacia", "nid": 1794896364486, "campos": ["Text"], "at": "2026-11-20T14:51:18.196903+00:00"}
+{"op": "rpe-tags", "key": "cerebro-hemacia", "nid": 1794896364486, "tira": ["NEBLI::ordem::u2bq02-82"], "poe": ["NEBLI::ordem::u2bq02-110"], "at": "2026-11-20T14:51:18.298305+00:00"}
+{"op": "rpe-updateFields", "key": "deficit", "nid": 1794896364736, "campos": ["Extra"], "at": "2026-11-20T14:51:18.498789+00:00"}
+{"op": "rpe-tags", "key": "deficit", "nid": 1794896364736, "tira": ["NEBLI::ordem::u2bq02-83"], "poe": ["NEBLI::ordem::u2bq02-111"], "at": "2026-11-20T14:51:18.594419+00:00"}
+{"op": "rpe-tags", "key": "nadph-fontes", "nid": 1794896364984, "tira": ["NEBLI::ordem::u2bq02-84"], "poe": ["NEBLI::ordem::u2bq02-112"], "at": "2026-11-20T14:51:18.794072+00:00"}
+{"op": "rpe-updateFields", "key": "ciclo-futil", "nid": 1794896365438, "campos": ["Text"], "at": "2026-11-20T14:51:19.018360+00:00"}
+{"op": "rpe-tags", "key": "ciclo-futil", "nid": 1794896365438, "tira": ["NEBLI::ordem::u2bq02-87"], "poe": ["NEBLI::ordem::u2bq02-115"], "at": "2026-11-20T14:51:19.119296+00:00"}
+{"op": "rpe-tags", "key": "colesterol-ldl", "nid": 1794896365689, "tira": ["NEBLI::ordem::u2bq02-88"], "poe": ["NEBLI::ordem::u2bq02-116"], "at": "2026-11-20T14:51:19.318307+00:00"}
+{"op": "rpe-tags", "key": "lpl", "nid": 1794896366007, "tira": ["NEBLI::ordem::u2bq02-90"], "poe": ["NEBLI::ordem::u2bq02-119"], "at": "2026-11-20T14:51:19.645269+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1791647352594, "at": "2026-11-20T14:51:19.793777+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1795120386024, "at": "2026-11-20T14:51:19.845177+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1795120386277, "at": "2026-11-20T14:51:19.929676+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1792240364195, "at": "2026-11-20T14:51:19.968226+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1794625897464, "at": "2026-11-20T14:51:20.019246+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1794547299209, "at": "2026-11-20T14:51:20.068922+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1794624628453, "at": "2026-11-20T14:51:20.121755+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1794578002041, "at": "2026-11-20T14:51:20.185324+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1791729318263, "at": "2026-11-20T14:51:20.228712+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1794533397761, "at": "2026-11-20T14:51:20.268944+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1791647347871, "at": "2026-11-20T14:51:20.320185+00:00"}
+{"op": "rpe-compartilhado-novo", "nid": 1794524872589, "at": "2026-11-20T14:51:20.368667+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647349946, "tira": ["NEBLI::ordem::u2bq02-04"], "poe": "NEBLI::ordem::u2bq02-09", "at": "2026-11-20T14:51:20.642651+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647350071, "tira": ["NEBLI::ordem::u2bq02-07"], "poe": "NEBLI::ordem::u2bq02-13", "at": "2026-11-20T14:51:20.794462+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647354794, "tira": ["NEBLI::ordem::u2bq02-08"], "poe": "NEBLI::ordem::u2bq02-14", "at": "2026-11-20T14:51:20.975745+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647350421, "tira": ["NEBLI::ordem::u2bq02-09"], "poe": "NEBLI::ordem::u2bq02-15", "at": "2026-11-20T14:51:21.126762+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729321388, "tira": ["NEBLI::ordem::u2bq02-11"], "poe": "NEBLI::ordem::u2bq02-17", "at": "2026-11-20T14:51:21.274491+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794626739223, "tira": ["NEBLI::ordem::u2bq02-12"], "poe": "NEBLI::ordem::u2bq02-18", "at": "2026-11-20T14:51:21.543394+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729321139, "tira": ["NEBLI::ordem::u2bq02-15"], "poe": "NEBLI::ordem::u2bq02-21", "at": "2026-11-20T14:51:21.693888+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729319038, "tira": ["NEBLI::ordem::u2bq02-18"], "poe": "NEBLI::ordem::u2bq02-24", "at": "2026-11-20T14:51:21.845434+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647349146, "tira": ["NEBLI::ordem::u2bq02-23"], "poe": "NEBLI::ordem::u2bq02-31", "at": "2026-11-20T14:51:22.022206+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794547304407, "tira": ["NEBLI::ordem::u2bq02-27"], "poe": "NEBLI::ordem::u2bq02-39", "at": "2026-11-20T14:51:22.167768+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794625900297, "tira": ["NEBLI::ordem::u2bq02-29"], "poe": "NEBLI::ordem::u2bq02-42", "at": "2026-11-20T14:51:22.330870+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794547300809, "tira": ["NEBLI::ordem::u2bq02-30"], "poe": "NEBLI::ordem::u2bq02-44", "at": "2026-11-20T14:51:22.472739+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794625915102, "tira": ["NEBLI::ordem::u2bq02-32"], "poe": "NEBLI::ordem::u2bq02-46", "at": "2026-11-20T14:51:22.645017+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794625915602, "tira": ["NEBLI::ordem::u2bq02-33"], "poe": "NEBLI::ordem::u2bq02-47", "at": "2026-11-20T14:51:22.796406+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729324238, "tira": ["NEBLI::ordem::u2bq02-36"], "poe": "NEBLI::ordem::u2bq02-53", "at": "2026-11-20T14:51:22.948901+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647349321, "tira": ["NEBLI::ordem::u2bq02-38"], "poe": "NEBLI::ordem::u2bq02-57", "at": "2026-11-20T14:51:23.094863+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729323138, "tira": ["NEBLI::ordem::u2bq02-39"], "poe": "NEBLI::ordem::u2bq02-58", "at": "2026-11-20T14:51:23.247347+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791054011671, "tira": ["NEBLI::ordem::u2bq02-40"], "poe": "NEBLI::ordem::u2bq02-59", "at": "2026-11-20T14:51:23.513472+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647352896, "tira": ["NEBLI::ordem::u2bq02-41"], "poe": "NEBLI::ordem::u2bq02-60", "at": "2026-11-20T14:51:23.678141+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729323438, "tira": ["NEBLI::ordem::u2bq02-43"], "poe": "NEBLI::ordem::u2bq02-62", "at": "2026-11-20T14:51:23.826141+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729323937, "tira": ["NEBLI::ordem::u2bq02-44"], "poe": "NEBLI::ordem::u2bq02-63", "at": "2026-11-20T14:51:23.977787+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729323812, "tira": ["NEBLI::ordem::u2bq02-45"], "poe": "NEBLI::ordem::u2bq02-64", "at": "2026-11-20T14:51:24.131690+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729323689, "tira": ["NEBLI::ordem::u2bq02-46"], "poe": "NEBLI::ordem::u2bq02-65", "at": "2026-11-20T14:51:24.268708+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729324061, "tira": ["NEBLI::ordem::u2bq02-47"], "poe": "NEBLI::ordem::u2bq02-66", "at": "2026-11-20T14:51:24.418278+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729318437, "tira": ["NEBLI::ordem::u2bq02-54"], "poe": "NEBLI::ordem::u2bq02-78", "at": "2026-11-20T14:51:24.574398+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729318607, "tira": ["NEBLI::ordem::u2bq02-55"], "poe": "NEBLI::ordem::u2bq02-79", "at": "2026-11-20T14:51:24.718119+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729318861, "tira": ["NEBLI::ordem::u2bq02-57"], "poe": "NEBLI::ordem::u2bq02-81", "at": "2026-11-20T14:51:24.872575+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1792241689622, "tira": ["NEBLI::ordem::u2bq02-58"], "poe": "NEBLI::ordem::u2bq02-82", "at": "2026-11-20T14:51:25.018660+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794621310660, "tira": ["NEBLI::ordem::u2bq02-61"], "poe": "NEBLI::ordem::u2bq02-85", "at": "2026-11-20T14:51:25.170578+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647348796, "tira": ["NEBLI::ordem::u2bq02-71"], "poe": "NEBLI::ordem::u2bq02-98", "at": "2026-11-20T14:51:25.320267+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791731885378, "tira": ["NEBLI::ordem::u2bq02-72"], "poe": "NEBLI::ordem::u2bq02-99", "at": "2026-11-20T14:51:25.599512+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647348971, "tira": ["NEBLI::ordem::u2bq02-73"], "poe": "NEBLI::ordem::u2bq02-100", "at": "2026-11-20T14:51:25.746050+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729320636, "tira": ["NEBLI::ordem::u2bq02-74"], "poe": "NEBLI::ordem::u2bq02-101", "at": "2026-11-20T14:51:25.897540+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729319338, "tira": ["NEBLI::ordem::u2bq02-77"], "poe": "NEBLI::ordem::u2bq02-104", "at": "2026-11-20T14:51:26.043269+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791729320214, "tira": ["NEBLI::ordem::u2bq02-78"], "poe": "NEBLI::ordem::u2bq02-106", "at": "2026-11-20T14:51:26.193871+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791647350296, "tira": ["NEBLI::ordem::u2bq02-79"], "poe": "NEBLI::ordem::u2bq02-107", "at": "2026-11-20T14:51:26.367821+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794895116464, "tira": ["NEBLI::ordem::u2bq02-85"], "poe": "NEBLI::ordem::u2bq02-113", "at": "2026-11-20T14:51:26.518600+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1791731888457, "tira": ["NEBLI::ordem::u2bq02-86"], "poe": "NEBLI::ordem::u2bq02-114", "at": "2026-11-20T14:51:26.670293+00:00"}
+{"op": "rpe-ordem-compartilhado", "nid": 1794689356184, "tira": ["NEBLI::ordem::u2bq02-89"], "poe": "NEBLI::ordem::u2bq02-118", "at": "2026-11-20T14:51:26.821567+00:00"}
+{"op": "rpe-updateFields", "key": "lipolise-pka", "nid": 1794896353136, "campos": ["Extra"], "at": "2026-11-20T15:00:16.567054+00:00"}
+{"op": "rpe-updateFields", "key": "lipases-ordem", "nid": 1794896353389, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:16.766891+00:00"}
+{"op": "rpe-updateFields", "key": "ativacao-ppi", "nid": 1794896354560, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:17.266640+00:00"}
+{"op": "rpe-updateFields", "key": "beta-ox-etapas", "nid": 1794896355414, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:17.941332+00:00"}
+{"op": "rpe-updateFields", "key": "rp-voltas", "nid": 1795186258175, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:18.641541+00:00"}
+{"op": "rpe-updateFields", "key": "rp-impar", "nid": 1795186258476, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:19.242571+00:00"}
+{"op": "rpe-updateFields", "key": "rp-cetonicos-coa", "nid": 1795186260106, "campos": ["Text"], "at": "2026-11-20T15:00:19.917232+00:00"}
+{"op": "rpe-updateFields", "key": "quando-onde", "nid": 1794896359512, "campos": ["Extra"], "at": "2026-11-20T15:00:21.016901+00:00"}
+{"op": "rpe-updateFields", "key": "rp-fas-cisteina", "nid": 1795186262251, "campos": ["Text"], "at": "2026-11-20T15:00:21.942528+00:00"}
+{"op": "rpe-updateFields", "key": "malonil-co2", "nid": 1794896361086, "campos": ["Text"], "at": "2026-11-20T15:00:22.642337+00:00"}
+{"op": "rpe-updateFields", "key": "palmitoil-freio", "nid": 1794896363413, "campos": ["Extra"], "at": "2026-11-20T15:00:24.866768+00:00"}
+{"op": "rpe-updateFields", "key": "anaerobio", "nid": 1794896364239, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:25.716541+00:00"}
+{"op": "rpe-updateFields", "key": "deficit", "nid": 1794896364736, "campos": ["Extra", "Text"], "at": "2026-11-20T15:00:26.167109+00:00"}
+{"op": "rpe-updateFields", "key": "fas-reacoes", "nid": 1794896361338, "campos": ["Extra", "Text"], "at": "2026-11-20T15:05:30.842857+00:00"}

@@ -1,0 +1,1138 @@
+{
+  "selection_hash": "bf4eda50470b6c36",
+  "notas": [
+    {
+      "key": "rp-kcal-gordura",
+      "source_nid": 1476502544746,
+      "fields_hash": "d29370fcdb8273b12568cb5f376d4fda1bc53a2039ad05e9eeb0bc506dfdd647",
+      "source_hash": "753bf0609b1fb85c9de72d7cf940e90191a0614993a1e8043cc18f49366b58c3",
+      "alteracoes": []
+    },
+    {
+      "key": "rp-kcal-cho",
+      "source_nid": 1476500626106,
+      "fields_hash": "5ff9ca5282a4d5b615d377cfc80dd3fa9899302c91e17aa9bc98cc7178b84590",
+      "source_hash": "fa98a182e8e6f2f7992e74928ed20b36f16ac5ac8aa2313babf5c1323a199ddd",
+      "alteracoes": []
+    },
+    {
+      "key": "lipases",
+      "source_nid": 1475896675086,
+      "fields_hash": "8e55cfd97d252f43f18d3ff6101384d6a34397cd2f91f9bf9782124cb38a08c5",
+      "source_hash": "f767bc8a6c85839ece24e752f46950340246f7909a0571c75cf5677371b1cfe4",
+      "alteracoes": []
+    },
+    {
+      "key": "rp-cpt1",
+      "source_nid": 1475982767539,
+      "fields_hash": "28bb52b964ab8c9c28d0abfabf5d740dc16730d3fb9f68acc4c33f77d2ee8e61",
+      "source_hash": "8d202da9db7e34fec8d5ed718681012978e90d7797500721b34437786fc502a3",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>In the <u>intermembrane space</u>, <b>fatty acyl-CoA</b> is converted to {{c1::<b>fatty acyl-carnitine</b>}} via the enzyme {{c2::<i style=\"font-weight: bold;\">carnitine palmitoyltransferase 1 </i>(CPT1)}}</div></div></div>",
+          "depois": "<div><div><div>In the <u>intermembrane space</u>, <b>fatty acyl-CoA</b> is converted to {{c1::fatty acyl-carnitine}} via the enzyme {{c2::carnitine palmitoyltransferase 1}}</div></div></div>",
+          "motivo": "lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<i>- </i><i style=\"font-weight: bold;\">Carnitine acyltransferase-1</i> (CAT1)<br><br><div>- <u>Note</u>: there are conflicting sources saying this happens in the cytosol vs. intermembrane space</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"526\" style=\"width: 526px;\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<i>- </i><i style=\"font-weight: bold;\">Carnitine acyltransferase-1</i> (CAT1)<br><br><div>- <u>Note</u>: there are conflicting sources saying this happens in the cytosol vs. intermembrane space</div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-cpt2",
+      "source_nid": 1475982793287,
+      "fields_hash": "9cee2afea8165dca22228e9bda4e1b2c4019fe21c6d0ed6024f3fd2520e1ec34",
+      "source_hash": "cdf74c8cb525e594d85546fddf48fd3f26b2f73f33fb34195499c271f1140b68",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Fatty acyl-carnitine</b> is converted into {{c1::<b>fatty acyl-CoA</b>}} via the enzyme {{c2::<b><i>carnitine palmitoyl transferase 2</i></b> (CPT2)}}",
+          "depois": "<b>Fatty acyl-carnitine</b> is converted into {{c1::fatty acyl-CoA}} via the enzyme {{c2::carnitine palmitoyltransferase 2}}",
+          "motivo": "lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<b>Carnitine acyltransferase-2</b> (CAT2)<br><br>\n\n<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"541\" style=\"width: 541px;\"><br>\n<span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<b>Carnitine acyltransferase-2</b> (CAT2)<br><br>\n\n",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "acil-desidrogenase",
+      "source_nid": 1475982797947,
+      "fields_hash": "65ccda4e49197950e7dfa8442924f31815f93e8244d436efb7664d0cfa1327d5",
+      "source_hash": "e580252af288c1e4df129c0335cb8d0de0bc46ab72a02e1e54c14190a96756f4",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><b>Fatty acyl-CoA</b> is broken down into molecules of {{c1::<b>acetyl-CoA</b>}} via the enzyme {{c2::<b>fatty acyl-CoA dehydrogenase</b>}} (β-oxidation) </div></div></div>",
+          "depois": "<div><div><div><b>Fatty acyl-CoA</b> is broken down into molecules of {{c1::acetyl-CoA}} via the enzyme {{c2::fatty acyl-CoA dehydrogenase}} (β-oxidation) </div></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "There are <u>multiple forms</u> of fatty acyl-CoA dehydrogenase depending on the <u>length</u> of the<b> fatty acyl-CoA</b> (e.g., long CAD, medium CAD...)<div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"539\" style=\"width: 562.5px;\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i></div>",
+          "depois": "There are <u>multiple forms</u> of fatty acyl-CoA dehydrogenase depending on the <u>length</u> of the<b> fatty acyl-CoA</b> (e.g., long CAD, medium CAD...)<div><br></div>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-volta-rende",
+      "source_nid": 1475982808199,
+      "fields_hash": "f88eabfba6e2982e569e2daa32936d122f19567c4ea32cb3dcb26c65ffbefff5",
+      "source_hash": "6d95b0c6133556b1159372ca5ba9e993e9bb72674bf454cd0480dc7d7e262945",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Each <i>cycle</i> of <b>β-oxidation</b> produces {{c1::<u>one</u>}} molecule(s) of <b>FADH<sub>2</sub> </b>and {{c1::<u>one</u>}} molecule(s) of <b>NADH</b></div>",
+          "depois": "<div>Each <i>cycle</i> of <b>β-oxidation</b> produces {{c1::one}} molecule(s) of <b>FADH<sub>2</sub> </b>and {{c1::one}} molecule(s) of <b>NADH</b></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"d2382c33bbb5730ac16ea9a8e403bcba.jpg\" width=\"608\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"d2382c33bbb5730ac16ea9a8e403bcba.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "vomit",
+      "source_nid": 1476328373333,
+      "fields_hash": "88168ec5a03c3b5ff89cb9a30935b622a7893dd42d15fb6bcdd7719093871627",
+      "source_hash": "851af92bb20fa40c13b686a768f9bc00064f5086f8b235d7249a69d0a9b16f97",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Propionyl-CoA</b> may be generated via the {{c1::<b>VOMIT</b>::<b>acronym</b>}} pathway</div>",
+          "depois": "<div><b>Propionyl-CoA</b> may be generated via the {{c1::VOMIT::acronym}} pathway</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div><u>V</u>aline</div><div><u>O</u>dd-carbon fatty acids</div><div><u>M</u>ethionine</div><div><u>I</u>soleucine</div><div><u>T</u>hreonine</div><div> </div><div><img src=\"a02a5a551edc905ded7f263c98b6c691.jpg\"></div><div><span style=\"font-size: 10pt;\"><em>Image licensed by <a class=\"notion-link-token notion-enable-hover\" data-token-index=\"1\" href=\"https://physeo.com/\" rel=\"noopener noreferrer\" target=\"_blank\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" data-token-index=\"3\" href=\"https://physeo.com/#sign-up\" rel=\"noopener noreferrer\" target=\"_blank\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</em></span></div>",
+          "depois": "<div><u>V</u>aline</div><div><u>O</u>dd-carbon fatty acids</div><div><u>M</u>ethionine</div><div><u>I</u>soleucine</div><div><u>T</u>hreonine</div><div> </div><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"a02a5a551edc905ded7f263c98b6c691.jpg\"></div>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "biotina-propionil",
+      "source_nid": 1476583656234,
+      "fields_hash": "78c79bb1c97ff48e328c1bff0612df5fce271565a2d8a1cb12327d421efe9c04",
+      "source_hash": "1890964845417fb6161b583276d4b5f7d16d2e29d78435e453d400e35f7c3213",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><div><b>Vitamin B<sub>7</sub></b> (biotin) is a cofactor for the enzyme {{c1::<i>propionyl-CoA carboxylase</i>}} (<b>VOMIT </b>pathway)</div></div></div></div>",
+          "depois": "<div><div><div><div><b>Vitamin B<sub>7</sub></b> (biotin) is a cofactor for the enzyme {{c1::propionyl-CoA carboxylase}} (<b>VOMIT </b>pathway)</div></div></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br><br><div><img src=\"a02a5a551edc905ded7f263c98b6c691.jpg\" style=\"width: 708px;\"><br></div><div><img src=\"56f0724af907c9dca7f8c630e64ad450.jpg\" style=\"width: 567px;\"></div><div style=\"text-align: center;\"><i><span style=\"font-size: 10pt;\">Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</span></i></div>",
+          "depois": "Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br>An epimerase turns D- into L-methylmalonyl-CoA before the B12 mutase makes succinyl-CoA.",
+          "motivo": "figura retirada (mostrava síntese de ácidos graxos, não o propionil-CoA) e linha da epimerase D → L acrescentada logo abaixo da linha original (Marzzoco 16.2.2)"
+        }
+      ]
+    },
+    {
+      "key": "rp-propionil-carboxilase",
+      "source_nid": 1476328378328,
+      "fields_hash": "f90e991df6f796a9c538e0f09d7830eb70ef677dbd319b040025800f5dfa2772",
+      "source_hash": "bde9076c6a971a74e7ad33b624e77c6fef16b07e08540f5297f538df5da84f03",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Propionyl-CoA</b> is converted to {{c1::<b>methylmalonyl-CoA</b>}} via the enzyme {{c2::<i><b>propionyl-CoA carboxylase</b></i>}}</div>",
+          "depois": "<div><b>Propionyl-CoA</b> is converted to {{c1::methylmalonyl-CoA}} via the enzyme {{c2::propionyl-CoA carboxylase}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Deficiency of propionyl-CoA carboxylase causes propionic acidemia</div><br><div><img src=\"7281ff98d9e8f70bf04a7c53158023da.jpg\"></div><div><em style=\"font-size: 10pt; text-align: center;\">Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</em></div>",
+          "depois": "<div>Deficiency of propionyl-CoA carboxylase causes propionic acidemia</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"7281ff98d9e8f70bf04a7c53158023da.jpg\"></div>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "cetogenese-oaa",
+      "source_nid": 1476154190117,
+      "fields_hash": "f826f2078e4ad0ed03fe5d07e5c745e8e3b57d77fd55fccb5ac3a8996fb7cb1f",
+      "source_hash": "1c8c67026abec00de6b452a8a4ad0375e8c497c08abaf10613267925ebaff5f8",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Ketogenesis</b> occurs in both <u>prolonged starvation</u> and <u>ketoacidosis</u> due to <i>depletion</i> of {{c1::<b>oxaloacetate</b>}}, thus <b>preventing</b> <b>gluconeogenesis</b> </div></div>",
+          "depois": "<div><div><b>Ketogenesis</b> occurs in both <u>prolonged starvation</u> and <u>ketoacidosis</u> due to <i>depletion</i> of {{c1::oxaloacetate}}, thus <b>preventing</b> <b>gluconeogenesis</b> </div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        }
+      ]
+    },
+    {
+      "key": "cetogenese-inicio",
+      "source_nid": 1476154095169,
+      "fields_hash": "22d79cb6df4ce909c792c1290c4c232413825ea839a846aaa89f7efedcf49faa",
+      "source_hash": "3df57342ae820fb09b2a44f519a1db6869d179745419f3863e5c676f00d0ba01",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Ketogenesis</b> begins with {{c1::<b>acetyl-CoA</b>::substrate}}, which is provided by <u>β-oxidation</u> of fatty acids</div>",
+          "depois": "<div><b>Ketogenesis</b> begins with {{c1::acetyl-CoA::substrate}}, which is provided by <u>β-oxidation</u> of fatty acids</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"310\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"69198febe9e563f42730eb3271b41ded.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "acetoacetil-krebs",
+      "source_nid": 1476154152770,
+      "fields_hash": "4da45098b7369d5b0adc8331230da5aa96d77a43c9040bd260225c181da812c3",
+      "source_hash": "310276296042dc00dd08b77fd41de4df841ae8e6101c6d4e905926aebb0c1cc6",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>The <b>acetyl-CoA</b> from <b>acetoacetyl-CoA</b> (ketone body metabolism) is used to generate energy via the {{c1::<b>Krebs cycle</b>}}</div>",
+          "depois": "<div>The <b>acetyl-CoA</b> from <b>acetoacetyl-CoA</b> (ketone body metabolism) is used to generate energy via the {{c1::Krebs cycle}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<i><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"369\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em></i>",
+          "depois": "<i></i>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-hmg-sintase",
+      "source_nid": 1476154107246,
+      "fields_hash": "03580cbd70394c67d2e6616cf365d95f6e2567835ff1de024cc67bd8dcf09096",
+      "source_hash": "2ee75a244a80df682b6152c6eb219448e0fb958470250d275f6ca8dbb92d4b73",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Acetoacetyl-CoA</b> is converted to {{c1::<b>HMG-CoA</b>}} via the enzyme {{c2::<i><b>HMG-CoA synthase</b></i>}}<b> </b>(ketogenesis) </div>",
+          "depois": "<div><b>Acetoacetyl-CoA</b> is converted to {{c1::HMG-CoA}} via the enzyme {{c2::HMG-CoA synthase}}<b> </b>(ketogenesis) </div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"fdbf1055d9229d7bc69c5dd70de8cc86.jpg\" width=\"487\"><br><em><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Ketogenesis.svg\">Sav vas</a>, CC0, via Wikimedia Commons</span></em><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"290\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "Thiolase first joins two acetyl-CoA into acetoacetyl-CoA, the reverse of the last β-oxidation step.<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"fdbf1055d9229d7bc69c5dd70de8cc86.jpg\">",
+          "motivo": "linha da tiolase acrescentada acima da figura (Marzzoco p. 219) e figura da via repetida retirada; a outra figura do original fica"
+        }
+      ]
+    },
+    {
+      "key": "rp-hmg-liase",
+      "source_nid": 1476154113019,
+      "fields_hash": "677b0151861999e612a164026ec8a8b5f61fa42911f37d7e8702bf026897c5ed",
+      "source_hash": "033f356df2b36ac266b400ede5a57bd3798ddabccd20e5392e33ef00a49bf6a1",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>HMG-CoA</b> may be converted to {{c1::<b>acetoacetate</b>}} via the enzyme <i>HMG-CoA lyase</i> (ketogenesis)</div>",
+          "depois": "<div><b>HMG-CoA</b> may be converted to {{c1::acetoacetate}} via the enzyme <i>HMG-CoA lyase</i> (ketogenesis)</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>This occurs in the <b>mitochondria</b></div><br><img src=\"fdbf1055d9229d7bc69c5dd70de8cc86.jpg\" width=\"257\" style=\"width: 432px;\"><br><em><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Ketogenesis.svg\">Sav vas</a>, CC0, via Wikimedia Commons</span></em><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"202\" style=\"width: 432px;\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "<div>This occurs in the <b>mitochondria</b></div><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-bhb-dh",
+      "source_nid": 1476154128899,
+      "fields_hash": "d9d1ba3e08bc2c1cd5ea1252091b863386d4b08ec17b2dcab2ebbe2d8d2462bb",
+      "source_hash": "4e4a93c91c12219fc52ee6904e021809b43a0226be665d86f92bdfc2d7a6ee0e",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In <i>extrahepatic</i> tissues, <b>β-hydroxybutyrate</b> may be converted back to {{c1::<b>acetoacetate</b>}} via the enzyme <i>β-hydroxybutyrate dehydrogenase</i></div>",
+          "depois": "<div>In <i>extrahepatic</i> tissues, <b>β-hydroxybutyrate</b> may be converted back to {{c1::acetoacetate}} via the enzyme <i>β-hydroxybutyrate dehydrogenase</i></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- This enzyme is <u>not</u> present in the <b>liver</b> (hence why liver cannot utilize KBs)<br>- One <b>NAD<sup>+</sup></b> is <u>used</u> in the process<br><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"328\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "- This enzyme is <u>not</u> present in the <b>liver</b> (hence why liver cannot utilize KBs)<br>- One <b>NAD<sup>+</sup></b> is <u>used</u> in the process<br><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-cetona-2acetil",
+      "source_nid": 1476154175158,
+      "fields_hash": "9b1aed959f97b36525323cc13dc89d0c15e56f8756d41dd99826ff755e3024c3",
+      "source_hash": "b31cef89236c990caedfb871d57d48dbe33dbb8fd528f4d70563b434edd97352",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>This occurs in the <b>mitochondria</b></div><br><img src=\"fdbf1055d9229d7bc69c5dd70de8cc86.jpg\" width=\"213\"><br><em><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Ketogenesis.svg\">Sav vas</a>, CC0, via Wikimedia Commons</span></em><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"341\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "<div>This occurs in the <b>mitochondria</b></div><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-cetogenese-mito",
+      "source_nid": 1476146871125,
+      "fields_hash": "3752e111a80c207faf4882f92c94589feeb290dd1e0ea957df93ce831e7b06d0",
+      "source_hash": "28a463215274709c8fdaa60f19c8658172e562d4924ab8258e5b9a7f0ad99e6c",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"341\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>\n</em></span>",
+          "depois": "",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "acc-biotina",
+      "source_nid": 1475896564265,
+      "fields_hash": "e1e6467dc8a76d9e40947fc5f461e55dcf0b9ab141557f102f4a26143af6b7f6",
+      "source_hash": "31ed9ac3553e7139877898f73ba6ca8a17fe227aa2561b835224e8dc01f6631e",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>\"ABC carboxylase\"</div><br><div>Also required for <b>Propionyl-CoA carboxylase</b> and <b>Pyruvate carboxylase</b></div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "<div>\"ABC carboxylase\"</div><br><div>Also required for <b>Propionyl-CoA carboxylase</b> and <b>Pyruvate carboxylase</b></div><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "fas-nadph",
+      "source_nid": 1475896586329,
+      "fields_hash": "22f0729f70a9011aa7bc3fbcb04eb9bd9310955269dd93c6e234bdff3393c6df",
+      "source_hash": "70c0b1a20477c9eab4480fe6e41d3577b34189b30249868c3a0455b6ad1b12b4",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "May also be referred to as <b>palmitate synthase</b><div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"541\" style=\"width: 541px;\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i></div>",
+          "depois": "May also be referred to as <b>palmitate synthase</b><div><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "ffa-tag",
+      "source_nid": 1472668212125,
+      "fields_hash": "b780da4dc8833a5737ac87bbddcb71c444d434c4c9c25e85f34965af7fd58c20",
+      "source_hash": "90a49e56488e69b417d835fe9648e4309baf454e31eb826301dd20e8e4deda2c",
+      "alteracoes": []
+    },
+    {
+      "key": "insulina-cetoacidos",
+      "source_nid": 1462128264089,
+      "fields_hash": "2d90619a72096f44c6b17863b5206dcc65e00b740f6e06899c69d51c4177974c",
+      "source_hash": "7b776ad42c974250c4a574be08d9d4f5215f188f8d207fa0b9db13aed1af7f24",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Insulin</b> inhibits {{c1::<b>ketoacid</b>}} <b>formation</b> in the <b>liver</b> because decreased fatty acid degradation provides <u>less acetyl-CoA</u> substrate for {{c1::<b>ketoacid</b>}} formation",
+          "depois": "<b>Insulin</b> inhibits {{c1::ketoacid}} <b>formation</b> in the <b>liver</b> because decreased fatty acid degradation provides <u>less acetyl-CoA</u> substrate for {{c1::ketoacid}} formation",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        }
+      ]
+    },
+    {
+      "key": "nadph-fontes",
+      "source_nid": 1475896526687,
+      "fields_hash": "7da6867dd4399d4ce109481cc0f3462c18ba882c96647806440b567640518d32",
+      "source_hash": "2611932a4de5f697269e380a4d837c24e72e39766131bfde0f77170b7bde1551",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Fatty acid synthesis</b> requires {{c1::<u>NADPH</u>}}, which is provided by the {{c2::<b>HMP shunt</b>}} and {{c3::<b>malic</b>}}<b> enzyme</b></div></div>",
+          "depois": "<div><div><b>Fatty acid synthesis</b> requires {{c1::NADPH}}, which is provided by the {{c2::HMP shunt}} and {{c3::malic}}<b> enzyme</b></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"0cb92914806c370f4bb8fa54d6da726a.jpg\" alt=\"www.frontiersin.org\" width=\"408\" height=\"493\"><br><img src=\"c779cbf73cecca53cf3f2f05f4130be8.jpg\" alt=\"www.frontiersin.org\" width=\"634\" height=\"244\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Spaans SK, Weusthuis RA, van der Oost J and Kengen SWM (2015) NADPH-generating systems in bacteria and archaea. Front. Microbiol. 6:742. doi: <a href=\"https://doi.org/10.4061/2011/396209\">10.3389/fmicb.2015.00742</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a></em></span>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"0cb92914806c370f4bb8fa54d6da726a.jpg\" alt=\"www.frontiersin.org\" height=\"493\"><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"c779cbf73cecca53cf3f2f05f4130be8.jpg\" alt=\"www.frontiersin.org\" height=\"244\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-colesterol-inicio",
+      "source_nid": 1475977178654,
+      "fields_hash": "01e4cb1cf04ebab9f71e44aed6e4b8657ca7d1465c24dd3e06dca48d77b4be2d",
+      "source_hash": "5c721948f2823a6613c2c53a16cab7fac8320e4ff5e4df77dddb4fea7c57ae13",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"40f34b59b0af31eefc0e9f710643631e.jpg\" width=\"399\"> <br><span style=\"font-size: 10pt;\"><em>Photo credit: Tracey TJ, Steyn FJ, Wolvetang EJ and Ngo ST (2018) Neuronal Lipid Metabolism: Multiple Pathways Driving Functional Outcomes in Health and Disease. Front. Mol. Neurosci. 11:10. doi: <a href=\"https://doi.org/10.3389/fnmol.2018.00010\">10.3389/fnmol.2018.00010</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></em></span>",
+          "depois": "",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "lpl",
+      "source_nid": 1475966610961,
+      "fields_hash": "10d4113ae8adcec1e01c09837e587d28d180ae955de8ec93215f72c4c27b8875",
+      "source_hash": "d0c28cc793cbb7081eeef45136665683173990553dcef69ac31abae483609a74",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>The <b>triglycerides</b> inside the <u>chylomicron</u> are broken down into {{c1::<b>fatty acids</b>}} by <i>lipoprotein lipase</i> in the vicinity of the adipocytes (or peripheral tissue)</div></div></div>",
+          "depois": "<div><div><div>The <b>triglycerides</b> inside the <u>chylomicron</u> are broken down into {{c1::fatty acids}} by <i>lipoprotein lipase</i> in the vicinity of the adipocytes (or peripheral tissue)</div></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\" width=\"552\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"8e6a46b1beb08d60af857d404a50dd53.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-hmgr-limitante",
+      "source_nid": 1475982656325,
+      "fields_hash": "747110482900d5701661a042da36da3f54548550ec541d3155097d1ec65cfa90",
+      "source_hash": "68fd77a76c04df49023bf796b6d16099d8c502304c247d59d86e8e5e07d23430",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"40f34b59b0af31eefc0e9f710643631e.jpg\" width=\"363\"> <br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://doi.org/10.3389/fnmol.2018.00010\">Tracey et al.</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, via Frontiers in Molecular Neuroscience </em></span>",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"40f34b59b0af31eefc0e9f710643631e.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-hmgr-ativa",
+      "source_nid": 1475982661050,
+      "fields_hash": "f05f5ad3b366e020274c05b84a8cf522e1d502ae69c06ce5c309c94fdb59d846",
+      "source_hash": "c592e540c6360eeec4f21c7adef8afd83146287dc0dbf824b61dc882b5b06b86",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b><i>HMG-CoA reductase</i></b> is regulated via <u>positive feedback</u> by {{c1::<b>insulin</b>}} and {{c2::<b>thyroxine (T<sub>4</sub>)</b>}}</div>",
+          "depois": "<div><b><i>HMG-CoA reductase</i></b> is regulated via <u>positive feedback</u> by {{c1::insulin}} and {{c2::thyroxine}}</div>",
+          "motivo": "lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Glucagon &amp; Cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; Thyroxine<br><br><img src=\"40f34b59b0af31eefc0e9f710643631e.jpg\" width=\"375\"> <br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://doi.org/10.3389/fnmol.2018.00010\">Tracey et al.</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, via Frontiers in Molecular Neuroscience</em></span>",
+          "depois": "Glucagon &amp; Cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; Thyroxine<br><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-hmgr-inibe",
+      "source_nid": 1475982665563,
+      "fields_hash": "8aa93308d4e3411577ba10bdaa0235bc28bc6614d07e6acc87c583ede0f62ced",
+      "source_hash": "cc3a06558a3aa32484ee20a2cdc663f0b650f7ca7aa996fce6f33dd6bc081629",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>HMG-CoA reductase</b> is regulated via <u>negative feedback</u> by {{c1::<b>glucagon</b>}} and {{c2::<b>cholesterol</b>}}</div>",
+          "depois": "<div><b>HMG-CoA reductase</b> is regulated via <u>negative feedback</u> by {{c1::glucagon}} and {{c2::cholesterol}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Glucagon &amp; cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; thyroxine<br><br><img src=\"40f34b59b0af31eefc0e9f710643631e.jpg\" width=\"373\"> <br><span style=\"font-size: 10pt;\"><em>Photo credit: Tracey TJ, Steyn FJ, Wolvetang EJ and Ngo ST (2018) Neuronal Lipid Metabolism: Multiple Pathways Driving Functional Outcomes in Health and Disease. Front. Mol. Neurosci. 11:10. doi: <a href=\"https://doi.org/10.3389/fnmol.2018.00010\">10.3389/fnmol.2018.00010</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></em></span>",
+          "depois": "Glucagon &amp; cholesterol → (-) <b><u>HMG-CoA reductase</u></b> (+) ← Insulin &amp; thyroxine<br><br>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-colesterol-hmgr",
+      "source_nid": 1475966839844,
+      "fields_hash": "2cbd03dc18e415acb0ae2ff16dd585aeddd391160c02bf6e108dc566a9619916",
+      "source_hash": "7e26eb77c40b9c047dbc6fdf9fcd77ecbe0a4b1e873cf670dd0a3aa31683d369",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c2::<u>decreased</u>}} activity of the enzyme {{c1::<i><b>HMG-CoA reductase</b></i>}}</div></div></div>",
+          "depois": "<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c2::decreased}} activity of the enzyme {{c1::HMG-CoA reductase}}</div></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        }
+      ]
+    },
+    {
+      "key": "rp-colesterol-ldlr",
+      "source_nid": 1475966849447,
+      "fields_hash": "d198549a7c26073887e13bed3fe18558093e00dfdc23913d89511cf7276084b7",
+      "source_hash": "cb6e941623e83b764ec13d581d2d99d6e7311a21f92f5ef954a3476a1877d624",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c1::<u>decreased</u>}} <b>LDL-receptor gene expression</b></div></div></div>",
+          "depois": "<div><div><div><u>Increased</u> levels of <b>cholesterol</b> inside the hepatocyte leads to {{c1::decreased}} <b>LDL-receptor gene expression</b></div></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<u>When cholesterol </u><u>↑ </u><u>in cells:</u><br>↓ HMG CoA Reductase → synthesis<br>↑  ACAT → storage<br>↓ LDL receptor → no uptake<br><br><u>When cholesterol ↓ in cells:</u><br>↑ HMG CoA Reductase → synthesis<br>↓ ACAT→  no storage<br>↑ LDL receptor → chol uptake",
+          "depois": "<u>When cholesterol </u><u>↑ </u><u>in cells:</u><br>↓ HMG CoA Reductase → no synthesis<br>↑  ACAT → storage<br>↓ LDL receptor → no uptake<br><br><u>When cholesterol ↓ in cells:</u><br>↑ HMG CoA Reductase → synthesis<br>↓ ACAT→  no storage<br>↑ LDL receptor → chol uptake",
+          "motivo": "erro factual corrigido na cópia: com colesterol alto a HMG-CoA redutase cai e não há síntese ('→ no synthesis'; o original dizia '→ synthesis', contradizendo o irmão 1475966839844); resto do Extra preservado"
+        }
+      ]
+    },
+    {
+      "key": "rp-lisossomo",
+      "source_nid": 1475966816928,
+      "fields_hash": "850a33724a2e1c1f7c468c9697f077f83eae70bc14aae156a34b3d96ee764f9a",
+      "source_hash": "9e6cea1b7d1cd054eeb5098864e0f4748c847ca01073419ffb2bcbce44446bf8",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>The <b>LDL-containing</b> <u>clathrin-coated pits</u> fuse with {{c1::<b>lysosomes</b>}}, which break down <b>cholesteryl esters</b> into <b>cholesterol</b> </div></div></div>",
+          "depois": "<div><div><div>The <b>LDL-containing</b> <u>clathrin-coated pits</u> fuse with {{c1::lysosomes}}, which break down <b>cholesteryl esters</b> into <b>cholesterol</b> </div></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div><span>Via the enzyme lysosomal esterase</span></div><br><img src=\"1b6642f6dbd7c6d86d2de5af2d087d8e.jpg\" width=\"418\"><br><span style=\"font-size: 10pt;\"><em>Photo credit:  Katzmann JL, Gouni-Berthold I and Laufs U (2020) PCSK9 Inhibition: Insights From Clinical Trials and Future Prospects. Front. Physiol. 11:595819. doi: <a href=\"https://doi.org/10.3389/fphys.2020.595819\">10.3389/fphys.2020.595819</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>\n</em></span>",
+          "depois": "<div><span>Via the enzyme lysosomal esterase</span></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"1b6642f6dbd7c6d86d2de5af2d087d8e.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-acat",
+      "source_nid": 1475966832878,
+      "fields_hash": "3faff9d7eb1e2648ab4c09769a59d1455ee48a37e7393f876453fa9b1136a810",
+      "source_hash": "dac9cb8ee2f1c8be34c3323a5a06dd404d859b96c40c02f95db89ab029dbee42",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>Inside the <u>hepatocyte</u>, <b>cholesterol</b> may be converted to {{c2::<b>cholesteryl esters</b>}} via the enzyme {{c3::<i><b>acyl cholesterol acyltransferase</b></i><b>  (ACAT)</b>}} for storage</div></div></div>",
+          "depois": "<div><div><div>Inside the <u>hepatocyte</u>, <b>cholesterol</b> may be converted to {{c2::cholesteryl esters}} via the enzyme {{c3::acyl-cholesterol acyltransferase}} for storage</div></div></div>",
+          "motivo": "lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647352594",
+      "source_nid": 1474253588459,
+      "fields_hash": "c8b444db2b422bff11cd2d9024c0108a1c5fd4ef7b4d80803ae69e71907791dd",
+      "source_hash": "4efe1d6073c4934972b6bd271ab47661bd18e1bfc2996f870fd344e5236b2691",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src=\"2eed8664c632d4f203fb220ab9fd1521.webp\" width=\"1097\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i>",
+          "depois": "- Thus, brown fat produces a lot of <b>heat</b>; brown fat also has many more intracytoplasmic fat vacuoles and considerably more <b>mitochondria</b> than white adipose cells <br><br><div>- Brown fat comprises 5% of body mass in neonates (heat production by body fat is necessary for neonatal survival)</div><br><img src=\"2eed8664c632d4f203fb220ab9fd1521.webp\" width=\"1097\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647349946",
+      "source_nid": 1475982732554,
+      "fields_hash": "eb8804e759aa68c328eb23e0c94f95b15d5ce7a885a451fa2d886b51e9f5b0c4",
+      "source_hash": "2c9a18035715edf5645016dbc483d4333f1a35247cb460f434012f5a312a02dc",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<b>- T</b><b>riglycerides i</b><b>n chylomicrons and VLDLs:</b> Lipoprotein lipase (LPL)<br><b>- </b><b>T</b><b>riglycerides i</b><b>n IDLs and cylomicron remnants:</b> hepatic triglyceride lipase<br><b>- </b><b>T</b><b>riglycerides i</b><b>n</b><b> small intestine:</b> pancreatic lipase<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"579\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "- It releases fatty acids and glycerol into the blood<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"579\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240364195",
+      "source_nid": 1461857273344,
+      "fields_hash": "48f62a1f9a8218b8db5e16de2a339e949e2fb22e36d1fc624c1619dad04b4df4",
+      "source_hash": "248acd5e839748963c5d422d42c8fc0879efa8f344a7498e28cfaac13269eb3f",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "e.g., <b>glucagon</b><br><br><img src=\"b40c086a57d7a3a3fec6855882a4707d.JPG\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Beta_adrenergic_receptor_kinase.JPG\">Kitra101 (talk) (Uploads)</a>, Public domain, via Wikimedia Commons</em></span>",
+          "depois": "e.g., <b>glucagon</b><br><br><img src=\"b40c086a57d7a3a3fec6855882a4707d.JPG\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647350071",
+      "source_nid": 1475982737323,
+      "fields_hash": "bae4f87c8ffa3299d84178ab98a4ff4e41f7ef3af4c6a492217dc584edec8fe5",
+      "source_hash": "97933b4550b27d00282ffeeaf383f7903da0bcf2d1f4a070f870b220bef6fcb3",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"508\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"508\"><br><br>- Through cAMP and PKA",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647354794",
+      "source_nid": 1476502637223,
+      "fields_hash": "f1544ffcf871ea7a275baf6a23b0e590e2ec08d1f81362cee1d7713076e363b0",
+      "source_hash": "248e72831a7279e4f9b539c72643107e889dc918baef6a92df965fcad9df9b32",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Free fatty acids come from adipose lipolysis",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647350421",
+      "source_nid": 1475982746310,
+      "fields_hash": "7e1a1934aea433644fea980a2aff184c1675076dde7beed1573b0f29ba2f6bc4",
+      "source_hash": "b2c59ba3499517018d384b62d996c37e42db0dbb5d246d425c6e1b624ba71c71",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Via the enzyme <b>glycerol kinase</b><br><br><img src=\"095374cac6d4d9c4ca8347d72ac3b0ca.jpg\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Gluconeogenesis.png\">Boumphreyfr</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span>",
+          "depois": "Glycerol enters as dihydroxyacetone phosphate<br><br><img src=\"095374cac6d4d9c4ca8347d72ac3b0ca.jpg\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729321139",
+      "source_nid": 1475982750794,
+      "fields_hash": "fb2d5b7952ebda8470562d5fd05c4c18b27b29b6277f1c762fe716713e983270",
+      "source_hash": "28af9002a83203d09ebd82f6ff562f8742d12515073650e10a72e66e17140d66",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Acetyl-CoA is then used for the <b>Kreb's cycle</b> or to produce <b>ketone bodies<br></b><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"532\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "Acetyl-CoA is then used for the <b>Kreb's cycle</b> or to produce <b>ketone bodies<br></b><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"532\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729319038",
+      "source_nid": 1475982778100,
+      "fields_hash": "dd9a9f007c1a34f6fb5375f459f1a691124bdd7c598c452624204d84b26558ab",
+      "source_hash": "f0b63a5965277e674b4be8d3eda352bfcb79c931eba58ff8d322eedf99d204a0",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><b><i>Carnitine acyltransferase-1</i></b> (CAT1) is regulated via <u>negative feedback</u> by {{c1::<b>malonyl-CoA</b>}}</div></div></div>",
+          "depois": "<b>Malonyl-CoA</b> inhibits {{c1::carnitine acyltransferase I}}, so newly made <b>fatty acids</b> are not oxidized",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Malonyl-CoA is produced during <b>fatty acid synthesis</b> from acetyl-CoA</div><br><div><div><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"636\"><br><i><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span></i></div></div>",
+          "depois": "- This keeps synthesis and oxidation of fatty acids from running at the same time",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647349146",
+      "source_nid": 1475982812947,
+      "fields_hash": "3a07b3fad8aee349aa10ceb69625ae5dc10bef72dbd2565c4ebe395a77bae58a",
+      "source_hash": "84db0545d086f25ba6b9679e449ccb16505a52db4f51c3c35ac66924034c2e66",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><b>Ketogenesis</b> occurs when the <b>TCA cycle</b> <u>cannot</u> (e.g., excess acetyl-CoA or limited intermediates, such as oxaloacetate)</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"532\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<div><b>Ketogenesis</b> occurs when the <b>TCA cycle</b> <u>cannot</u> (e.g., excess acetyl-CoA or limited intermediates, such as oxaloacetate)</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"532\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794625897464",
+      "source_nid": 1556917634620,
+      "fields_hash": "0c870a0ecd54ea862e8f3d3d0aa8634957f0f2b3d04aab941ab2105be9ec432f",
+      "source_hash": "2d06f3f2f56668631883bcaefc65f15976aba856f17995ec6c364555b4860b95",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><img src=\"e8e18027cf027ac8609bf294e6ac636b.webp\"><br></div><div><em><u>Note</u>:&nbsp;TCA produces GTP, not ATP. This is really small since they are similar molecules but still...</em></div><div><span style=\"color: rgb(26, 26, 27);\"><em>&nbsp;</em></span></div><div><div><em>→ Skeletal and Cardiac TCA: ATP.</em></div><div><em>→ Liver, Protein Synthesis, and Places where anabolic pathways predominate: GTP.</em></div></div>",
+          "depois": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"e8e18027cf027ac8609bf294e6ac636b.webp\"><br></div><div><em><u>Note</u>:&nbsp;TCA produces GTP, not ATP. This is really small since they are similar molecules but still...</em></div><div><span style=\"color: rgb(26, 26, 27);\"><em>&nbsp;</em></span></div><div><div><em>→ Skeletal and Cardiac TCA: ATP.</em></div><div><em>→ Liver, Protein Synthesis, and Places where anabolic pathways predominate: GTP.</em></div></div><br><br>Named citric acid cycle after citrate, its first product.<br>Overall: acetyl-CoA + 3 NAD+ + FAD + GDP + Pi + 2 H2O → 2 CO2 + CoA + 3 NADH + FADH2 + GTP.",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794624628453",
+      "source_nid": 1556853043258,
+      "fields_hash": "a63e6b12c35d471f24d3ddca083612ca7acb9d619533d8c4356a7810e70877a2",
+      "source_hash": "b78e6057d6dd871361d08b98dbd9e23fba72e6607162665c254abd9933acd4c0",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Give the <b>net</b> chemical reaction formula for <u>glycolysis</u>:<br><div>{{c1::Glucose + 2NAD<sup>+</sup>&nbsp;+ 2ADP + 2P<sub>i</sub>}} → {{c1::2Pyruvate + 2ATP + 2NADH + 2H<sub>2</sub>O}}.<br></div>",
+          "depois": "Net reaction of <b>glycolysis</b>: glucose + 2 NAD+ + 2 ADP + 2 Pi → 2 {{c1::pyruvate}} + 2 {{c1::ATP}} + 2 {{c1::NADH}} + 2 H2O",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div><img src=\"cdcb8d376f2538b9ded9f2c4abfdc3e4.jpg\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Lkate2014, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</em></span></div>",
+          "depois": "<div><img src=\"cdcb8d376f2538b9ded9f2c4abfdc3e4.jpg\" style=\"width:100%;max-width:700px;height:auto\"><br><br>Net gain per glucose: 2 ATP and 2 NADH, and the NADH must be reoxidized for the pathway to continue.",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794625900297",
+      "source_nid": 1474224605745,
+      "fields_hash": "8364214c37e2b2324a9a68e556adfe8ed00289942b8a065fb53bb4d655dbea1d",
+      "source_hash": "89580f3781c2b51ce17a27568debc5e74c0936f2e122b9ae36c1a64661ad2175",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Conversion of <b>pyruvate</b> into <b>acetyl-CoA</b> releases a molecule of {{c1::<b>CO<sub>2</sub></b>}}<b> </b>and {{c1::<b>NADH</b>}} </div>",
+          "depois": "<div>Conversion of <b>pyruvate</b> into <b>acetyl-CoA</b> releases a molecule of {{c1::CO<sub>2</sub>}}<b> </b>and {{c1::NADH}} </div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "This is the first CO2 lost from glucose; the other four leave in the Krebs cycle, two per acetyl-CoA.",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794625915102",
+      "source_nid": 1476502597826,
+      "fields_hash": "6a3a35db572d05ed2ae8c5f131ae2296ae74f57192349553daa0834951b0cc02",
+      "source_hash": "212219e989665d483cdcad573fdccea9e26cf94dca57c19a4200343b5e849702",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b>Propionyl</b>}}<b>-CoA</b> is the only <u>fatty acid carbon</u> that may be used to make <b>glucose</b> (via gluconeogenesis) </div>",
+          "depois": "<div>{{c1::Propionyl}}<b>-CoA</b> is the only <u>fatty acid carbon</u> that may be used to make <b>glucose</b> (via gluconeogenesis) </div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Propionyl-CoA (from odd-carbon fatty acids) is ultimately <u>converted</u> to <b>succinyl-CoA</b>, which enters the <b>Kreb cycle</b><br><br><img src=\"a02a5a551edc905ded7f263c98b6c691.jpg\" style=\"width: 708px;\"><br><i style=\"text-align: center;\"><span style=\"font-size: 10pt;\">Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</span></i>",
+          "depois": "Propionyl-CoA (from odd-carbon fatty acids) is ultimately <u>converted</u> to <b>succinyl-CoA</b>, which enters the <b>Kreb cycle</b><br><br><img src=\"a02a5a551edc905ded7f263c98b6c691.jpg\" style=\"width: 708px;\"><br><br>Propionyl-CoA becomes succinyl-CoA, a cycle intermediate, so it adds carbon.",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794625915602",
+      "source_nid": 1476328391687,
+      "fields_hash": "ec14a58c21c817a9f2c1a05ff5754a4b9d2f96e6a2f7ffb8f205f74cfdecb0f0",
+      "source_hash": "d16d31f080f63648fe6dcae4427f94e4e1bed52cdaab51b9e0b6aa965360caae",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Methylmalonyl-CoA</b> may be converted to {{c1::<b>succinyl-CoA</b>}} via the enzyme {{c2::<i><b>methylmalonyl-CoA mutase</b></i>}}<i> </i>(with {{c3::vitamin B<sub>12</sub>}} as a cofactor)</div>",
+          "depois": "<div><b>Methylmalonyl-CoA</b> may be converted to {{c1::succinyl-CoA}} via the enzyme {{c2::methylmalonyl-CoA mutase}}<i> </i>(with {{c3::vitamin B<sub>12</sub>}} as a cofactor)</div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Odd chain fatty acid metabolism<div><br><div><img src=\"7281ff98d9e8f70bf04a7c53158023da.jpg\"></div><div><em style=\"font-size: 10pt; text-align: center;\">Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" target=\"_blank\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</em></div></div>",
+          "depois": "Odd chain fatty acid metabolism<div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"7281ff98d9e8f70bf04a7c53158023da.jpg\"></div><br><br>This is how odd-chain fatty acids and valine, isoleucine, methionine and threonine feed carbon into the cycle as succinyl-CoA.",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729318263",
+      "source_nid": 1474253931216,
+      "fields_hash": "19bac6718ee4d8e647d4622e67c9d01ecff255db19418b39d0727e4fd5d4edc7",
+      "source_hash": "e71a51c210dbd2f2a3c16c0bfb9fcc5909eccb5e7f49e2d8f587dcf0a2fc3a35",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg\" width=\"900\"><br><span style=\"font-size: 10pt;\"><em>Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</em></span>",
+          "depois": "<img src=\"9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg\" width=\"900\"><br><br>- Acetyl-CoA accumulates when fatty acids are oxidized in fasting",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647349321",
+      "source_nid": 1476154069517,
+      "fields_hash": "78edc4ce580822625b1462da19366d27bb02e881507e3f9dc94324711ed49470",
+      "source_hash": "b1df88e2337348a806cf6966789b3adb1599f99c7ed1b9ac30ae2be534de76a2",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"382\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- The liver makes ketone bodies but does not use them",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729323138",
+      "source_nid": 1476154185261,
+      "fields_hash": "7fbbe237319079616e96b332cacb1b6428fe593b0d85e563081b1a62adbffa5c",
+      "source_hash": "21593550bfc88859dda6b40165005a2859adcf4529b4be41581fab0517d1abdb",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Ketone bodies</b> are primarily used for energy in the {{c2::<b>brain</b>}} (starvation state), {{c1::<b>muscle</b>}}, and <b>kidney</b></div></div>",
+          "depois": "Ketone bodies are used for energy by the {{c2::brain}} in starvation and by {{c1::heart and skeletal muscle}}",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- The brain <u>preferentially</u> uses glucose, but will utilize ketones for most of its energy needs during <b>prolonged starvation<br></b><br>- Ketone bodies are <u>only</u> made in the liver, but <u>can't</u> be used in the liver",
+          "depois": "- The brain preferentially uses glucose but takes ketones for most of its energy in prolonged starvation",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791054011671",
+      "source_nid": 1462327286091,
+      "fields_hash": "a4818841d10e532bfaff934fac4cc6ac666c2539f30d0ab5174778fa3d2d2d7e",
+      "source_hash": "f0e2b807a60db2f05e6f59b2dfe56136ce678770f3f2b7cd1366f0390887fe9e",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Lack of insulin → no inhibition of HSL → lipolysis",
+          "depois": "Lack of insulin → no inhibition of HSL → lipolysis<br><br>Ketone bodies are acetoacetate and β-hydroxybutyrate",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647352896",
+      "source_nid": 1476502674112,
+      "fields_hash": "75b947df2a695648f7ab3f87b7eb06fb2f894077158be6dbd395abc0706fd9b7",
+      "source_hash": "7402756cff5d1c6db96f9baa196904e93cfd6a7fa91b4f38c12fca8f94367243",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Ketone bodies cross the blood-brain barrier",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729323438",
+      "source_nid": 1476154090457,
+      "fields_hash": "a1111edeeb8f2812944c97943aec7460f45f5074b7d1d7e24770409da2453962",
+      "source_hash": "69215c8df4869220baaef4ceb86c37614bcf4a590a17716290e915ffac89e455",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "They are <u>only</u> made in the liver, but <u>can't</u> be used in the liver<div><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"383\" style=\"width: 432px;\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>\n</span></em></div>",
+          "depois": "They are <u>only</u> made in the liver, but <u>can't</u> be used in the liver<div><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729323937",
+      "source_nid": 1476154118823,
+      "fields_hash": "7fe3a8bba3e34728d150a75373125fb3c1be5ea6c50f50b5d9dce1811e82eeed",
+      "source_hash": "faf7c44335105a536893f7623e566871d75bb2466237b68c763bd033e695e03e",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"383\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></em></span>",
+          "depois": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- Acetone is the volatile ketone body responsible for the fruity breath",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729323812",
+      "source_nid": 1476154123577,
+      "fields_hash": "0cb449cb530f708056299cef959ff2e7ec85732e1d7a17a0494e733314e87f47",
+      "source_hash": "8500af4dd258e9220cba60f2afc30a413fd35fb35bbe87dc8ee974aba2d0c34b",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"349\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- The liver exports ketone bodies but cannot use them",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729323689",
+      "source_nid": 1476154085131,
+      "fields_hash": "c60224354c3f8bcf2fa5fe637b4d4e73d3aae42c926b7c060148c9084f2830e4",
+      "source_hash": "a38a67ead32dac38e0e0d1cf740f69e4664fb16c95d209d1b24fa3a3fe7860f3",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"330\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://www.frontiersin.org/articles/10.3389/fragi.2021.681513/full\">Chu et al.</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, via Frontiers in Aging</em></span>",
+          "depois": "<img src=\"69198febe9e563f42730eb3271b41ded.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- It acts in liver mitochondria",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729324061",
+      "source_nid": 1476154138229,
+      "fields_hash": "663b13a135e68fc8b136b921aa6465befe74b9e13b2ae1fa5e7a1b7e6d1c086e",
+      "source_hash": "031ec5d326b291569aec4846540d3659cb4ce84d8a944be922734e1e275b77d5",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- <b>This enzyme is not present in the liver</b> (hence why liver cannot utilize KBs); one NAD<sup>+</sup> is used in the process<br>- Thiophorase AKA succinyl-CoA:3-ketoacid CoA transferase<br><br><img src=\"69198febe9e563f42730eb3271b41ded.jpg\" width=\"358\"><br><em><span style=\"font-size: 10pt;\">Photo credit: Chu Y, Zhang C and Xie M (2021) Beta-Hydroxybutyrate, Friend or Foe for Stressed Hearts. Front. Aging 2:681513. doi: <a href=\"https://doi.org/10.3389/fragi.2021.681513\">10.3389/fragi.2021.681513</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></em>",
+          "depois": "- This enzyme is absent in the liver, so the liver cannot use ketone bodies<br>- It transfers CoA from succinyl-CoA to acetoacetate<br>- Thiophorase is also called succinyl-CoA:3-ketoacid CoA transferase",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729318437",
+      "source_nid": 1475896543773,
+      "fields_hash": "9367060cf328bab47f41e8a4053d633d44a5693f5818008d363e5156fef47048",
+      "source_hash": "2ea0fac6c6b310f12cb1b27b11db1d227f357c4df7c6fd74a50a84d2d14ad342",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- In the <b>well-fed state</b>, <u>abundance</u> of <b>ATP</b> in hepatocytes <u>inhibits</u> <b>isocitrate dehydrogenase</b>, leading to <u>high levels</u> of <b>citrate</b> in the mitochondria<br><br>- This is then <u>transferred</u> into cytosol via <b>citrate shuttle</b>, and <u>cleaved</u> by <b>ATP</b> <b>citrate lyase</b> to make acetyl-CoA<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"567\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "- In the <b>well-fed state</b>, <u>abundance</u> of <b>ATP</b> in hepatocytes <u>inhibits</u> <b>isocitrate dehydrogenase</b>, leading to <u>high levels</u> of <b>citrate</b> in the mitochondria<br><br>- This is then <u>transferred</u> into cytosol via <b>citrate shuttle</b>, and <u>cleaved</u> by <b>ATP</b> <b>citrate lyase</b> to make acetyl-CoA<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"567\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729318607",
+      "source_nid": 1475896551561,
+      "fields_hash": "d2af2f4c86d5899e8bd2c2e2d15305422ad23c9c6df9f77b6290d6143d85a4a8",
+      "source_hash": "f5a524ed277b3b3a3f626e5a92874941e95b464f77d5ff2be5b10ed805976885",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"567\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"567\"><br><br>- This enzyme links the mitochondrial citrate to cytosolic fatty acid synthesis",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729318861",
+      "source_nid": 1475896559049,
+      "fields_hash": "5ff6ae365c64264f79a7ba2cbc212ac6b7661594e7e66edf46bdb9467b9def34",
+      "source_hash": "0c8a50c0943dca2fa7a347fcc462c359adca1b5d072357c768042920ff144bfd",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>- In the <i>well-fed state</i>, <u>abundance</u> of <b>ATP</b> in <i>hepatocytes</i> <u>inhibits</u> <b>isocitrate dehydrogenase</b>, leading to <u>high levels</u> of <b>citrate</b> in the <i>mitochondria</i>; this is then <u>transferred</u> into <i>cytosol</i> via <b>citrate shuttle</b>, and <u>cleaved</u> by <b>ATP citrate lyase</b> to make <b>acetyl-CoA</b></div><br><div>- <b>High citrate levels / insulin</b> upregulate acetyl-CoA carboxylase</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"546\" style=\"width: 546px;\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<div>- In the <i>well-fed state</i>, <u>abundance</u> of <b>ATP</b> in <i>hepatocytes</i> <u>inhibits</u> <b>isocitrate dehydrogenase</b>, leading to <u>high levels</u> of <b>citrate</b> in the <i>mitochondria</i>; this is then <u>transferred</u> into <i>cytosol</i> via <b>citrate shuttle</b>, and <u>cleaved</u> by <b>ATP citrate lyase</b> to make <b>acetyl-CoA</b></div><br><div>- <b>High citrate levels / insulin</b> upregulate acetyl-CoA carboxylase</div><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"546\" style=\"width: 546px;\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792241689622",
+      "source_nid": 1475894369854,
+      "fields_hash": "558c170fd01c72928bab0b55a5430ecf0533ac07a38291f13f5ac7c22a09bad0",
+      "source_hash": "acf822946acd213bc8d5b3dcc76793fa77995b669b6244b019117faadc582d3a",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"482\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto\"><br><br>- AMPK phosphorylates and inhibits it",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794621310660",
+      "source_nid": 1476583580011,
+      "fields_hash": "dcc498a009dd249b0679715ceb7fca5fabe65edb5b19b64030c1aa9e4e8a7d86",
+      "source_hash": "24af4647098c4773cbfd2a21212aefd75ddc989bbcdddfa9a990061e0f173545",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div><div><b>Vitamin </b>{{c2::<b>B<sub>5</sub></b> (pantothenic acid)}} is an essential component of {{c1::<b>coenzyme A</b>}} and <b>fatty acid synthase</b></div></div></div></div>",
+          "depois": "<b>Vitamin</b> {{c2::B5 (pantothenic acid)}} is an essential component of {{c1::coenzyme A}} and <b>fatty acid synthase</b>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794533397761",
+      "source_nid": 1475896598992,
+      "fields_hash": "bdb43e49c379783d5f7473facae1093eb7e8cc4c6b8b280779a4869daee56592",
+      "source_hash": "044af0cc7200c7cb121371e04fdac1be62650e8b6ccabb33771c0d6aaf8fc276",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>What <u>two</u> <b>fatty acids</b> are <i>essential</i> in humans?</div><br><div>{{c1::Linoleic acid (omega-6) and linolenic acid (omega-3)}}</div></div>",
+          "depois": "<div><div>The two <b>fatty acids</b> <i>essential</i> in humans are {{c1::linoleic}} acid (omega-6) and {{c1::linolenic}} acid (omega-3)</div></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647348796",
+      "source_nid": 1475896509771,
+      "fields_hash": "7593ed330356c9c2bccd748d707d3d618c56e6d7100fd9d6ca02aed7d6a9c78a",
+      "source_hash": "b2fb348c9eb4661fe179791ca7592a9710892a7b87e9433f3df121b56031cc72",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Acetyl-CoA carboxylase <u>activates</u> <b>fat synthesis</b> and makes <b>malonyl-CoA</b> which <u>inhibits</u> <b>fat oxidation</b> in the liver<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\" style=\"width: 635px;\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "Acetyl-CoA carboxylase <u>activates</u> <b>fat synthesis</b> and makes <b>malonyl-CoA</b> which <u>inhibits</u> <b>fat oxidation</b> in the liver<br><br><img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\" style=\"width: 635px;\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647348971",
+      "source_nid": 1475896504605,
+      "fields_hash": "9c4b9e072c9eee54c309652d5be41354b7e9e53093d634c914de23340cb11ba0",
+      "source_hash": "59f614cb4870687db36c638df7bd065446be663e9290624e803bd6e25f1e9119",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"635\"><br><br>- Glucagon (via PKA) turns fatty acid synthesis off during fasting",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729320636",
+      "source_nid": 1462131831506,
+      "fields_hash": "5099f2951a3cf71f70f5ebbe9e39e7bc036bf3c25c6ab916e5096ec9a5558055",
+      "source_hash": "86f6cbe360151f19094ef68a303ad59c2bde34f370b496f00aaa3d7bde1061b2",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Glucagon</b> causes {{c1::decreased}} <b>fatty</b> <b>acid</b> <b>synthesis</b> and {{c1::increased}} <b>lipolysis</b>, which shunts substrates towards gluconeogenesis</div>",
+          "depois": "Glucagon {{c1::decreases}} hepatic <b>fatty acid synthesis</b> and {{c1::increases}} adipose <b>lipolysis</b>, so fatty acids replace glucose as fuel",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Only the glycerol from lipolysis is a gluconeogenic substrate",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729319338",
+      "source_nid": 1475890910326,
+      "fields_hash": "1068c250ed14bf6f58a9e9b25cfe2f00100d3c05196a1b3d767c3a1bb1cd3f3b",
+      "source_hash": "65e98558d99f6f621a89f9e81d4909ed75653728b7bad2e31700bb1f1d9f7cb1",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>In the {{c1::liver::organ}}, the <b>HMP shunt</b> provides a source of <b>NADPH</b> for <u>biosynthesis</u> of <b>fatty</b> <b>acids</b>, <b>cholesterol</b>, and <b>steroids</b></div></div>",
+          "depois": "In the fed liver, the <b>pentose phosphate pathway</b> supplies the {{c1::NADPH}} consumed by <b>fatty acid synthesis</b>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- The pathway also makes ribose 5-phosphate for nucleotides",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647347871",
+      "source_nid": 1474164763461,
+      "fields_hash": "33c70cf3878099c2d8570a5d8026c486189453e89625340cb42491e091d2d7eb",
+      "source_hash": "4fd862801034edb0df5ac1a11e0a6c5e622aa1a95421a524e8663b74b54a1dd8",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src=\"b8b5066021c0523b1b5b412377292ef5.jpg\" width=\"800\" style=\"width: 800px;\"><br><span style=\"font-size: 10pt;\"><em>Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</em></span></div>",
+          "depois": "And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src=\"b8b5066021c0523b1b5b412377292ef5.jpg\" width=\"800\" style=\"width: 800px;\"></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729320214",
+      "source_nid": 1462128243453,
+      "fields_hash": "f0ccdce4dfb59555245d6af1c22f3c984c6b86fc567959806467c2c597cb0823",
+      "source_hash": "3eb61a37a7236776ecafc2107fe818f101e8cbd18e8181dfd7d963b620b3ac49",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1791647350296",
+      "source_nid": 1475982741557,
+      "fields_hash": "46892dc71e8fef1570c2c49e791e9859a0f8ea3484ec0ff9e22c6a04b9408815",
+      "source_hash": "2dcb89f73999f942da12179e8b6b51dd564f42562f6e5ac436359bc51f42cc85",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><b>Hormone sensitive lipase</b> is regulated via <u>negative feedback</u> by {{c1::<b>insulin</b>}}</div></div>",
+          "depois": "<div><div>{{c1::<b>Insulin</b>}} <u>inhibits</u> <b>hormone-sensitive lipase</b> in adipose tissue</div></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"764\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</em></span>",
+          "depois": "<img src=\"ad2729aecb1958f43aa4f15be8b16774.jpg\" width=\"764\"><br><br>- Insulin dephosphorylates the lipase, blocking triacylglycerol breakdown",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794895116464",
+      "source_nid": 1475890819443,
+      "fields_hash": "683c439097b1ee65fbe31968fbef825659eed6c9a0c9fcc4cc1442cca29ed9fc",
+      "source_hash": "0bfae186f4d0b87d60a194a8a09ae351b6a149563b4d63cf7d58d57ae3a82847",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>One function of the {{c3::<b>HMP</b>}}<b> shunt</b> is to provide a source of {{c1::<b>NADPH</b>}}, which is required for {{c2::<u>reductive</u>}}<u> reactions</u> </div></div>",
+          "depois": "<div><div>One function of the {{c3::HMP}}<b> shunt</b> is to provide a source of {{c1::NADPH}}, which is required for {{c2::reductive}}<u> reactions</u> </div></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br><img src=\"c369b653b6eee15e6e793c0ab4b31d57.webp\" width=\"813\" style=\"width: 813px;\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.</span></i></div>",
+          "depois": "e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794524872589",
+      "source_nid": 1475966811586,
+      "fields_hash": "17bf099b2671d89c931348387b5cde072bf684a534f1c32d4a2ecc87d94b1500",
+      "source_hash": "9aa872b0fdd2c27e1a1b63851f466bcec53024f7ab1c42c98a5433f426bb59bf",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>Following binding of <b>LDL </b>to its <b>LDL receptor</b>, the ligand-receptor complex is <u>endocytosed</u> in {{c1::<b>clathrin</b>}}<b>-coated pits</b></div></div></div>",
+          "depois": "<div><div><div>Following binding of <b>LDL </b>to its <b>LDL receptor</b>, the ligand-receptor complex is <u>endocytosed</u> in {{c1::clathrin}}<b>-coated pits</b></div></div></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"48f7f3b6f85e6d57e958b5d9418e84d2.jpg\" alt=\"File:Itrafig2.jpg\"><br><em><span style=\"font-size: 10pt;\"> Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Itrafig2.jpg\">Grant, B. D. and Sato, M</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>, via Wikimedia Commons</span></em>",
+          "depois": "<img src=\"48f7f3b6f85e6d57e958b5d9418e84d2.jpg\" alt=\"File:Itrafig2.jpg\"><br><br>The vesicle loses its coat and fuses with an endosome; receptors recycle and LDL goes to the lysosome, which frees cholesterol.<br><br><img src=\"bc03-s140.png\" style=\"width:100%;max-width:700px;height:auto\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    }
+  ]
+}

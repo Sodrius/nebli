@@ -46,15 +46,15 @@
    "key": "lipolise-pka",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Cadeia hormônio, AMPc, PKA, alvo nomeado; lacuna única em perilipina; verso diz o que ela faz; figura s5 mostra a cascata inteira com perilipina e lipases rotuladas.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "lipases-ordem",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "As três lacunas saem pela raiz da própria linha (triacylglycerol/triglyceride lipase; monoacylglycerol/monoacylglycerol lipase) e a terceira por eliminação; o card só lista nomes, sem dizer o que cada lipase deixa nem qual é regulada pela PKA; sem figura apesar da lâmina 5 rotular as enzimas.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "resposta-visivel",
     "nao-ensina",
@@ -62,7 +62,7 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Adipocyte lipolysis</b>, one lipase per fatty acid:<br><br>Adipose triglyceride lipase removes the first, leaving {{c1::diacylglycerol}}<br>Hormone-sensitive lipase removes the second, leaving {{c1::monoacylglycerol}}<br>The last lipase frees the third, leaving {{c1::glycerol}}</div>",
    "verso": "Only hormone-sensitive lipase is switched on by PKA phosphorylation.<br>Free fatty acids leave on albumin and glycerol goes to the liver.<br><br><img src=\"u2bq02-s5.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); a figura s5 saiu do lipolise-pka e ficou só aqui"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "glicerol-unico",
@@ -97,8 +97,8 @@
    "key": "ativacao-ppi",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Causa (ATP até AMP, PPi hidrolisado) e consequência (irreversível, 2 ATP) na frente; lacuna em pirofosfato responde ao exercício 2 da aula; verso situa a enzima. 29 palavras, no limite.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "carnitina-cadeia-longa",
@@ -115,17 +115,17 @@
   },
   {
    "key": "beta-ox-etapas",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Frente com 45 palavras (corte ~28) e linhas que repetem o radical da resposta (water, hydration; removes H, dehydrogenation). Dar substrato → produto como critério troca a pista lexical por conhecimento e encurta.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "tamanho",
     "resposta-visivel"
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>β-oxidation</b>, one turn:<br><br>Acyl-CoA → trans-enoyl-CoA, using FAD: {{c1::dehydrogenation}}<br>→ β-hydroxyacyl-CoA: {{c1::hydration}}<br>→ β-ketoacyl-CoA, using NAD+: {{c1::oxidation}}<br>→ acetyl-CoA + shorter acyl-CoA, using CoA: thiolysis</div>",
    "verso": "Each turn shortens the chain by 2 carbons and yields 1 FADH2, 1 NADH and 1 acetyl-CoA.<br>It consumes CoA, FAD, NAD+ and water.<br><br><img src=\"u2bq02-s15.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); título sem a palavra da resposta (oxidation)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "palmitato-atp",
@@ -159,8 +159,8 @@
    "key": "oaa-equilibrio",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Condição necessária explicada (acetil-CoA só condensa com oxaloacetato), lacuna única; verso liga ao desvio para corpos cetônicos no jejum.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "figado-nao-usa",
@@ -184,17 +184,17 @@
   },
   {
    "key": "quando-onde",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Lacuna em local (citosol) sem o porquê; a causa na frente é do excesso calórico, não do lugar. Davi: localização sem porquê. Dois objetivos (quando e onde).",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "nao-ensina",
     "tamanho"
    ],
    "frente": "Fatty acid synthase and its NADPH supply sit in the {{c1::cytosol}}, so surplus acetyl-CoA from excess carbohydrate is made into fatty acids there",
    "verso": "Liver and adipose cells do most of it; lactating mammary gland, kidney and nervous tissue also synthesize fatty acids.<br>The fatty acids are then stored as triacylglycerol.",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); negrito no contexto"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "cetogenicos",
@@ -214,8 +214,8 @@
    "key": "enzima-malica",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Lançadeira com a volta que gera NADPH, lacuna única; figura s44 mostra a etapa 5 focal e legível.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "acp",
@@ -228,29 +228,29 @@
    "key": "malonil-co2",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Explica que a descarboxilação do malonil dá a energia da condensação; lacuna única; verso separa o primer do malonil.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "fas-reacoes",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Cada lacuna sai pela própria frase: 'reduced' → reduction (duas vezes a mesma resposta), 'water removed' → dehydration; NADPH também entrega a redução. Organizador só renomeia a ação.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "resposta-visivel",
     "lacuna-ruim"
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Fatty acid synthase</b>, steps after condensation:<br><br>β-ketoacyl-ACP → β-hydroxyacyl-ACP: {{c1::reduction}}<br>→ enoyl-ACP, losing water: {{c1::dehydration}}<br>→ saturated acyl-ACP, 2 carbons longer: {{c1::reduction}}</div>",
    "verso": "Both reductions use NADPH, so two NADPH are spent per turn.<br>The steps mirror β-oxidation in reverse order.<br><br><img src=\"u2bq02-s39.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura s39 retirada para não repetir a do sintese-espelho"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "fas-complexo",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Mostra a cadeia presa à ACP até a tioesterase liberar palmitato; verso explica o limite de 16C. 30 palavras: aparar 'from site to site' se quiser. Leve: frente 30 palavras; sugestão 'In mammals one multienzyme fatty acid synthase holds the growing chain on its acyl carrier protein, adding 2 carbons per turn until the {{c1::thioesterase}} releases palmitate'.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "palmitato-custo",
@@ -261,16 +261,16 @@
   },
   {
    "key": "alongamento",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "Localização (retículo liso) sem o porquê na frente nem no verso; o verso só repete as quatro reações. O porquê é a sintase parar em 16C.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "nao-ensina"
    ],
    "frente": "Fatty acid synthase stops at palmitate (16 carbons), so longer chains are built by elongases in the {{c1::smooth endoplasmic reticulum}}, using malonyl-CoA again",
    "verso": "Elongases repeat condensation, reduction, dehydration and reduction, with CoA as carrier instead of ACP.<br>Some elongation also occurs in mitochondria.",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); negrito no contexto"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "g3p-adiposo",
@@ -287,71 +287,71 @@
   },
   {
    "key": "tag-sintese",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Cadeia de intermediários (via com etapas espaciais) sem figura; as lâminas 60 e 61 mostram acilação e o ácido fosfatídico. img/cand/s59.png é só título, não serve.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "imagem"
    ],
    "frente": "<b>Triacylglycerol synthesis</b>: two acyl-CoA esterify glycerol-3-phosphate into {{c1::phosphatidic acid}}, which loses its phosphate to diacylglycerol and takes a third acyl",
    "verso": "Phosphatidic acid is also the branch point for membrane glycerophospholipids.<br><br>[figura: painel da lâmina 60 (glicerol-3-P → ácido fosfatídico), recortado sem o título do slide]",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json); figura da lâmina 60 (s60)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "palmitoil-freio",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Excesso de ácido graxo acumula palmitoil-CoA, que freia ACC e transportador de citrato; verso liga à insulina.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "insulina-ativa",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Frente com 31 palavras; linhas 2 e 3 repetem o substrato na enzima (pyruvate → pyruvate dehydrogenase, citrate → citrate lyase). Descreve que a insulina ativa, não por quê.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "tamanho",
     "resposta-visivel"
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Insulin</b> pushes glucose carbon toward fatty acids by activating:<br><br>Glycolysis, its committed step: {{c1::phosphofructokinase-1}}<br>Acetyl-CoA formation in the matrix, releasing CO2: {{c1::pyruvate dehydrogenase}}<br>Acetyl-CoA release in the cytosol, spending ATP: {{c1::citrate lyase}}</div>",
    "verso": "More acetyl-CoA reaches the cytosol and the pentose phosphate pathway and malic enzyme supply NADPH.",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "anaerobio",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Causa (FAD e NAD+ só regenerados pela cadeia) e consequência; lacuna em 2 palavras.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "cerebro-hemacia",
-   "veredito": "corrigir",
-   "profundidade": "explica",
+   "veredito": "ok",
+   "profundidade": "descreve",
    "gravidade": "leve",
-   "problema": "Só metade do porquê é lacuna: a hemácia (sem mitocôndria) é contexto e 'brain' repete a raiz de blood-brain barrier. Pôr as duas causas no mesmo índice.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
    "padroes": [
     "lacuna-ruim"
    ],
    "frente": "<b>Red cells</b> cannot oxidize fatty acids because they lack {{c1::mitochondria}}, and the brain because long-chain fatty acids barely cross the {{c1::blood-brain barrier}}",
    "verso": "So the brain uses glucose and, in prolonged fasting, ketone bodies.",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "deficit",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Condição hormonal leva à lipólise e à β-oxidação do TAG branco; caso da aula sem clínica; verso curto.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "ciclo-futil",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Malonil-CoA bloqueia a CAT I e impede síntese e degradação simultâneas; lacuna única; verso cita hormônios e compartimentos.",
-   "resolucao": ""
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "colesterol-ldl",
@@ -359,6 +359,48 @@
    "profundidade": "explica",
    "problema": "Retroalimentação do colesterol captado sobre a HMG-CoA redutase e o que falha sem receptor; leve: expandir LDL e HMG-CoA por extenso.",
    "resolucao": ""
+  },
+  {
+   "key": "rp-cetonicos-coa",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-dessaturacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-fas-cisteina",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-impar",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-insaturado",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-voltas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   }
  ],
  "risco_leech": [
@@ -430,5 +472,5 @@
   "media_palavras": 36.9,
   "cards_com_figura": 14
  },
- "plan_hash_final": "7afabe2915fd9c9a"
+ "plan_hash_final": "bf4eda50470b6c36"
 }

@@ -95,7 +95,8 @@ CARDS = [
  ak('vomit', 1476328373333, 'R-detalhe', A_, 'propionil-CoA pela via VOMIT', 28, "lâmina 28", itens=['L28']),
  sh(1794625915102, 'rosa', A_, 'propionil-CoA pode virar glicose', 28, "lâmina 28 (NEBLI UC01 BQ16)", itens=['L28']),
  sh(1794625915602, 'rosa', A_, 'metilmalonil-CoA mutase com B12', 28, "lâmina 28; Lehninger resumo 17.2 (NEBLI UC01 BQ17)", itens=['L28', 'M26']),
- ak('biotina-propionil', 1476583656234, 'R-detalhe', A_, 'biotina na propionil-CoA carboxilase', 28, "Lehninger resumo 17.2", itens=['M26']),
+ ak('biotina-propionil', 1476583656234, 'R-detalhe', A_, 'biotina na propionil-CoA carboxilase', 28, "Lehninger resumo 17.2", itens=['M26'],
+    fields_override={'Extra': 'Propionyl-CoA (3C) → methylmalonyl-CoA (4C)<br>An epimerase turns D- into L-methylmalonyl-CoA before the B12 mutase makes succinyl-CoA.'}),
  # B4 — corpos cetônicos
  au('oaa-equilibrio', 'Acetyl-CoA from <b>β-oxidation</b> can enter the Krebs cycle only if {{c1::oxaloacetate}} is there to condense with it, which needs carbohydrate breakdown in balance with fat breakdown',
     'V-pilar', A_, 'acetil-CoA precisa de oxaloacetato', 30, "lâminas 30 e 31; monitoria A p. 3; q-0264",
@@ -203,6 +204,68 @@ CARDS = [
     extra='The enzyme makes mevalonate, the committed step to cholesterol.<br>Familial hypercholesterolemia is the classic receptor defect.', itens=['L92', 'L93', 'M13'], lacuna=LAC_),
  sh(1794689356184, 'verde', A_, 'conversões líquidas entre combustíveis', 93, "q-0156 (NEBLI UC01 BQ27)", itens=['Q0156', 'M17']),
  ak('lpl', 1475966610961, 'R-detalhe', A_, 'lipase lipoproteica libera ácido graxo do quilomícron', 93, "Lehninger resumo 17.1", itens=['M25']),
+ # 20/11 — revisão profunda (F-20261120-CLAUDE-11): faltas e rasos da auditoria das fontes (revisao-profunda/auditoria.json), AnKing primeiro
+ ak('rp-kcal-gordura', 1476502544746, 'A-aula', A_, '9 kcal por g de gordura', 3, "lâmina 3 (revisão profunda 20/11)", itens=['L3']),
+ ak('rp-kcal-cho', 1476500626106, 'R-detalhe', A_, '4 kcal por g de proteína ou carboidrato', 3, "lâmina 3 (revisão profunda 20/11)", itens=['L3']),
+ sh(1792240364195, 'azul', A_, 'AMPc ativa a PKA', 5, "lâmina 5 (NEBLI UC03; revisão profunda 20/11)", itens=['L5']),
+ sh(1791647352594, 'azul', A_, 'termogenina desacopla', 3, "resumo P2 p. 24-25; prova M19 (NEBLI UC03; revisão profunda 20/11)", itens=['RP2']),
+ sh(1795120386024, 'azul', A_, 'termogênese sem tremor no adiposo marrom', 3, "resumo P2 p. 24; prova M19 (NEBLI UC02 Hi03; revisão profunda 20/11)", itens=['RP1']),
+ sh(1795120386277, 'azul', A_, 'UCP-1: calor em vez de ATP', 3, "resumo P2 p. 25; prova M19 (NEBLI UC02 Hi03; revisão profunda 20/11)", itens=['RP2']),
+ ak('rp-cpt1', 1475982767539, 'A-aula', A_, 'CPT1 forma acilcarnitina', 13, "lâminas 13 e 71; Liao p. 14 (revisão profunda 20/11)", itens=['L13', 'L71', 'M22'],
+    fields_override={'Text': '<div><div><div>In the <u>intermembrane space</u>, <b>fatty acyl-CoA</b> is converted to {{c1::fatty acyl-carnitine}} via the enzyme {{c2::carnitine palmitoyltransferase 1}}</div></div></div>'}),
+ ak('rp-cpt2', 1475982793287, 'A-aula', A_, 'CPT2 devolve o acil à CoA', 13, "lâminas 13 e 71; Liao p. 14 (revisão profunda 20/11)", itens=['L13', 'L71', 'M22'],
+    fields_override={'Text': '<b>Fatty acyl-carnitine</b> is converted into {{c1::fatty acyl-CoA}} via the enzyme {{c2::carnitine palmitoyltransferase 2}}'}),
+ ak('rp-volta-rende', 1475982808199, 'V-pilar', A_, 'cada volta: 1 FADH2 e 1 NADH', 18, "lâmina 18 (revisão profunda 20/11)", itens=['L18']),
+ au('rp-voltas', 'In an <b>even-chain</b> fatty acid, the <u>last round</u> of β-oxidation starts from {{c1::butyryl-CoA}}',
+    'A-aula', A_, 'n/2 − 1 voltas', 18, "lâmina 18; Monitoria B p. 3; prova M18 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>butyryl-CoA = butiril-CoA<br><br>Its thiolysis gives two acetyl-CoA, so C16 yields 8 acetyl-CoA in 7 rounds',
+    itens=['L18', 'M18'], lacuna=LAC_),
+ sh(1791647347871, 'azul', A_, 'ATP e citrato inibem a PFK-1', 64, "Marzzoco 20.7 (NEBLI UC01 BQ28; revisão profunda 20/11)", itens=['L64']),
+ sh(1794625897464, 'azul', A_, 'Krebs: 3 NADH, 1 FADH2, 1 GTP', 19, "lâminas 19 e 26 (NEBLI UC01; revisão profunda 20/11)", itens=['L19', 'L26']),
+ sh(1794547299209, 'azul', A_, '3 ATP por NADH, 2 por FADH2', 20, "lâmina 20 (NEBLI UC01; revisão profunda 20/11)", itens=['L20']),
+ sh(1794624628453, 'azul', A_, 'glicólise: 2 piruvato, 2 ATP, 2 NADH', 24, "lâmina 24 (NEBLI UC01; revisão profunda 20/11)", itens=['L24'] if False else ['L26']),
+ sh(1794578002041, 'azul', A_, 'coenzimas por glicose', 26, "lâminas 24 e 26 (NEBLI UC01; revisão profunda 20/11)", itens=['L26']),
+ au('rp-impar', 'The propionyl-CoA from an <b>odd-chain</b> fatty acid reaches succinyl-CoA using biotin and then {{c1::vitamin B12}}, so <u>unlike acetyl-CoA</u> it can feed gluconeogenesis',
+    'A-aula', A_, 'ímpar: propionil-CoA', 28, "lâmina 28; Marzzoco 16.2.2 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>vitamin B12 = vitamina B12 (cobalamina)<br><br>The last round of an odd chain releases acetyl-CoA plus propionyl-CoA (C3)',
+    itens=['L28'], lacuna=LAC_),
+ ak('rp-propionil-carboxilase', 1476328378328, 'A-aula', A_, 'propionil-CoA → metilmalonil-CoA', 28, "lâmina 28 (revisão profunda 20/11)", itens=['L28']),
+ au('rp-insaturado', 'The <u>cis</u> bond left by <b>oleate</b> after three rounds blocks {{c1::enoyl-CoA hydratase::enzyme}}, so an isomerase must first make it trans-Δ2',
+    'A-aula', A_, 'insaturado: isomerase', 28, "lâmina 28; Marzzoco 16.2.1; Lehninger p. 716 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>enoyl-CoA hydratase = enoil-CoA hidratase<br><br>Double bonds at even positions, as in linoleate, also need a reductase that spends NADPH',
+    itens=['L28'], lacuna=LAC_),
+ au('rp-cetonicos-coa', 'When <u>oxaloacetate runs out</u>, the liver <b>frees the CoA</b> trapped in acetyl-CoA by making {{c1::ketone bodies}}, so β-oxidation can keep turning',
+    'V-pilar', A_, 'para que serve a cetogênese', 31, "lâmina 31; Marzzoco 20.7; Lehninger 17.3 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>ketone bodies = corpos cetônicos<br><br>Heart, muscle and brain then burn them for energy',
+    itens=['L31'], lacuna=LAC_),
+ sh(1791729318263, 'azul', A_, 'acetil-CoA ativa a piruvato carboxilase', 31, "lâmina 31; q-0286 (NEBLI UC03; revisão profunda 20/11)", itens=['L31']),
+ ak('rp-hmg-sintase', 1476154107246, 'A-aula', A_, 'HMG-CoA sintase', 35, "lâminas 35 e 90; Marzzoco p. 219 (revisão profunda 20/11)", itens=['L35', 'L90'],
+    fields_override={'Extra': 'Thiolase first joins two acetyl-CoA into acetoacetyl-CoA, the reverse of the last β-oxidation step.<br><br><img style="width:100%;max-width:700px;height:auto" src="fdbf1055d9229d7bc69c5dd70de8cc86.jpg">'}),
+ ak('rp-hmg-liase', 1476154113019, 'A-aula', A_, 'HMG-CoA liase → acetoacetato', 35, "lâminas 35 e 90 (revisão profunda 20/11)", itens=['L35', 'L90']),
+ ak('rp-bhb-dh', 1476154128899, 'A-aula', A_, 'β-hidroxibutirato → acetoacetato nos tecidos', 35, "lâminas 35 e 90 (revisão profunda 20/11)", itens=['L35', 'L90']),
+ ak('rp-cetona-2acetil', 1476154175158, 'R-detalhe', A_, 'um corpo cetônico dá 2 acetil-CoA', 35, "lâmina 35 (revisão profunda 20/11)", itens=['L35']),
+ ak('rp-cetogenese-mito', 1476146871125, 'R-detalhe', A_, 'cetogênese na mitocôndria', 35, "lâmina 35; Marzzoco p. 219 (revisão profunda 20/11)", itens=['L35']),
+ au('rp-fas-cisteina', 'Before condensing, fatty acid synthase parks the <u>acetyl</u> primer on a {{c1::cysteine::amino acid}} of its <b>ketoacyl synthase</b> domain and loads malonyl onto the acyl carrier protein (ACP)',
+    'R-detalhe', A_, 'carga inicial da ácido graxo sintase', 49, "lâmina 49; Marzzoco 16.5 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>cysteine = cisteína<br><br>The acetyl then condenses with malonyl-ACP, releasing CO2',
+    itens=['L49'], lacuna=LAC_),
+ au('rp-dessaturacao', 'Mammals cannot insert double bonds beyond carbon {{c1::9}} <u>from the carboxyl end</u>, so <b>linoleate</b> (ω-6) and α-linolenate (ω-3) must come from the diet',
+    'R-detalhe', A_, 'ácidos graxos essenciais', 49, "Marzzoco 16.6; Lehninger p. 877 (revisão profunda 20/11)",
+    extra='Plant desaturases add the Δ12 and Δ15 bonds<br>From linoleate the body makes arachidonate',
+    itens=['RP3'], lacuna=LAC_),
+ sh(1794533397761, 'azul', A_, 'linoleico e linolênico essenciais', 49, "Marzzoco 16.6 (NEBLI UC01 BQ05; revisão profunda 20/11)", itens=['RP3']),
+ ak('rp-colesterol-inicio', 1475977178654, 'R-detalhe', A_, 'colesterol começa de acetil-CoA', 92, "lâmina 92 (revisão profunda 20/11)", itens=['L92']),
+ ak('rp-hmgr-limitante', 1475982656325, 'V-pilar', A_, 'HMG-CoA redutase limitante', 93, "lâmina 93 (revisão profunda 20/11)", itens=['L93']),
+ ak('rp-hmgr-ativa', 1475982661050, 'A-aula', A_, 'insulina ativa a HMG-CoA redutase', 93, "lâmina 93; Marzzoco 20.8 (revisão profunda 20/11)", itens=['L93'],
+    fields_override={'Text': '<div><b><i>HMG-CoA reductase</i></b> is regulated via <u>positive feedback</u> by {{c1::insulin}} and {{c2::thyroxine}}</div>'}),
+ ak('rp-hmgr-inibe', 1475982665563, 'A-aula', A_, 'glucagon e colesterol inibem a HMG-CoA redutase', 93, "lâmina 93; Marzzoco 20.8 (revisão profunda 20/11)", itens=['L93', 'L92']),
+ ak('rp-colesterol-hmgr', 1475966839844, 'A-aula', A_, 'colesterol alto reduz a atividade da redutase', 93, "lâminas 92-93; gabarito Ex. 15 (revisão profunda 20/11)", itens=['L92', 'L93']),
+ ak('rp-colesterol-ldlr', 1475966849447, 'A-aula', A_, 'colesterol alto reduz o receptor de LDL', 93, "lâminas 92-93; gabarito Ex. 15 (revisão profunda 20/11)", itens=['L92', 'L93'],
+    fields_override={'Extra': '<u>When cholesterol </u><u>↑ </u><u>in cells:</u><br>↓ HMG CoA Reductase → no synthesis<br>↑  ACAT → storage<br>↓ LDL receptor → no uptake<br><br><u>When cholesterol ↓ in cells:</u><br>↑ HMG CoA Reductase → synthesis<br>↓ ACAT→  no storage<br>↑ LDL receptor → chol uptake'}),
+ sh(1794524872589, 'azul', A_, 'LDL entra por fossas de clatrina', 93, "lâminas 92-93 (NEBLI; revisão profunda 20/11)", itens=['L92']),
+ ak('rp-lisossomo', 1475966816928, 'R-detalhe', A_, 'lisossomo libera colesterol do LDL', 93, "lâminas 92-93 (revisão profunda 20/11)", itens=['L92']),
+ ak('rp-acat', 1475966832878, 'R-detalhe', A_, 'ACAT esterifica colesterol', 93, "lâmina 93 (revisão profunda 20/11)", itens=['L93'],
+    fields_override={'Text': '<div><div><div>Inside the <u>hepatocyte</u>, <b>cholesterol</b> may be converted to {{c2::cholesteryl esters}} via the enzyme {{c3::acyl-cholesterol acyltransferase}} for storage</div></div></div>'}),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -213,6 +276,10 @@ finalizar(CARDS, HERE, BUSCA)
 
 # sem figura repetida: cada figura do acervo num card só (preenchido após o build, se houver repetição)
 STRIP_IMG = {"acil-desidrogenase": ["ad2729aecb1958f43aa4f15be8b16774.jpg"], "acc-biotina": ["ad2729aecb1958f43aa4f15be8b16774.jpg"], "fas-nadph": ["ad2729aecb1958f43aa4f15be8b16774.jpg"], "translocase": ["ad2729aecb1958f43aa4f15be8b16774.jpg"], "biotina-propionil": ["a02a5a551edc905ded7f263c98b6c691.jpg"], "acetoacetil-krebs": ["69198febe9e563f42730eb3271b41ded.jpg"]}
+STRIP_IMG.update({'rp-cpt2': ['ad2729aecb1958f43aa4f15be8b16774.jpg'], 'biotina-propionil': ['56f0724af907c9dca7f8c630e64ad450.jpg'],
+  **{k: ['69198febe9e563f42730eb3271b41ded.jpg', 'fdbf1055d9229d7bc69c5dd70de8cc86.jpg'] for k in ('rp-bhb-dh', 'rp-cetogenese-mito', 'rp-cetona-2acetil', 'rp-hmg-liase')},
+  'rp-hmg-sintase': ['69198febe9e563f42730eb3271b41ded.jpg'],
+  **{k: ['40f34b59b0af31eefc0e9f710643631e.jpg'] for k in ('rp-colesterol-inicio', 'rp-hmgr-ativa', 'rp-hmgr-inibe')}})  # revisão profunda 20/11: figura repetida
 for c in CARDS:
     if c["kind"] == "autoral" and not c.get("busca"):
         c["busca"] = BUSCA + LAC_ + "."
@@ -221,10 +288,21 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+# revisão profunda 20/11 (revisao-profunda/qualidade.json)
+REESCRITA_MOTIVOS["rp-colesterol-ldlr"] = {"Text": REESCRITA_MOTIVOS["rp-colesterol-ldlr"]["Text"], "Extra": "erro factual corrigido na cópia: com colesterol alto a HMG-CoA redutase cai e não há síntese ('→ no synthesis'; o original dizia '→ synthesis', contradizendo o irmão 1475966839844); resto do Extra preservado"}
+REESCRITA_MOTIVOS["biotina-propionil"] = {"Text": REESCRITA_MOTIVOS["biotina-propionil"]["Text"], "Extra": "figura retirada (mostrava síntese de ácidos graxos, não o propionil-CoA) e linha da epimerase D → L acrescentada logo abaixo da linha original (Marzzoco 16.2.2)"}
+for _k in ('rp-cpt1', 'rp-cpt2', 'rp-hmgr-ativa', 'rp-acat'):
+    REESCRITA_MOTIVOS[_k] = {'Text': 'lacuna reduzida a no máximo 3 palavras tirando a sigla entre parênteses de dentro dela (MODELOS-AUTORAL B4; revisão profunda 20/11); palavras iguais', 'Extra': REESCRITA_MOTIVOS[_k]['Extra']}
+REESCRITA_MOTIVOS["rp-hmg-sintase"] = {"Text": REESCRITA_MOTIVOS["rp-hmg-sintase"]["Text"], "Extra": "linha da tiolase acrescentada acima da figura (Marzzoco p. 219) e figura da via repetida retirada; a outra figura do original fica"}
 VERSO = {}
 DUPLICACAO = {
     "estearato-dnp": "ganho: 7 ATP do estearato com desacoplador; em sete-voltas o 7 é o número de voltas do palmitato",
     "cetogenese-oaa": "ganho: AnKing HY da cetogênese por falta de oxaloacetato; oaa-equilibrio explica a condição de entrada no Krebs",
+    "malonil-co2": "ganho: aqui malonil-CoA é o doador das unidades de 2 carbonos (revisão profunda 20/11); em ciclo-futil é o inibidor da carnitina aciltransferase I",
+    "rp-bhb-dh": "ganho: aqui o acetoacetato nasce do β-hidroxibutirato nos tecidos que usam; em rp-hmg-liase nasce do HMG-CoA no fígado (revisão profunda 20/11)",
+    "cerebro-hemacia": "ganho: aqui a falta de mitocôndria explica por que a hemácia não oxida ácido graxo; em rp-cetogenese-mito é o lugar da cetogênese",
+    "rp-colesterol-inicio": "ganho: acetil-CoA como ponto de partida do colesterol; em cetogenese-inicio é o ponto de partida dos corpos cetônicos",
+    "rp-hmgr-limitante": "ganho: AnKing da enzima limitante; colesterol-ldl cobra a repressão dela pelo colesterol captado",
     "citrato-sai": "ganho: acetil-CoA exportado pelo citrato; em cetogenese-inicio é o substrato da cetogênese",
 }
 for _k, _v in DUPLICACAO.items():
