@@ -355,6 +355,7 @@ DUPLICACAO_REV = {
  "c-janela-escolha": "ganho: aplica a janela à escolha do fármaco (prova 2021, lâmina 10); o associado da aula 01 só a define",
  "c-refrat": "ganho: separa refratariedade de resistência pela origem (paciente × micróbio/tumor); o organizador c-progressao a põe na sequência do receptor",
  "c-pgx-genomics": "ganho: contrasta um gene × muitos; c-pgx-def cobra o genótipo como fator",
+ "c-oatp": "ganho: o associado da aula 02 cobra o OATP1B1 pela interação com rifampicina; este pelo polimorfismo *5 do artigo",
 }
 for _c in CARDS:
     if _c["key"] in DUPLICACAO_REV:
