@@ -2,7 +2,7 @@
     '<u>Point</u> change: {{c1::mutation}}<br>'
     '<u>Lost</u> segment: {{c1::deletion}}<br>'
     '<u>No sequence change</u>: {{c1::epigenetic}} silencing'),
-    'V-prova', B3, 'os três modos de inativar um supressor', 33,
+    'V-pilar', B3, 'os três modos de inativar um supressor', 33,
     'exercício Q4 pede os três mecanismos; Alberts p. 1143-1144 detalha as vias do segundo hit',
     extra='Both alleles must go: the second hit is often <b>chromosome loss</b> or mitotic recombination, which leaves only the mutant DNA',
     itens=['EX4', 'AB1138'],
@@ -10,7 +10,7 @@
  au('classificar-gene', ORG('<b>Reading a tumour profile</b>:<br><br>'
     '<u>Hyperactive</u>, tumour grows: {{c1::oncogene}}<br>'
     '<u>Inactive</u>, tumour grows: {{c1::suppressor}}'),
-    'V-prova', B3, 'como classificar o gene pelo dado da prova', 34,
+    'V-pilar', B3, 'como classificar o gene pelo dado da prova', 34,
     'provas P4 2017 1.7, 2024 1.3 e 1.6 e P3 2016 2.4 cobram exatamente essa leitura',
     extra='Expression alone is not enough: a protein can be <b>overexpressed yet nonfunctional</b>, which is loss of function<br>Inhibiting it helps: oncogene',
     itens=['P55q17', 'P58q13', 'P58q16', 'P48q24'],
@@ -52,8 +52,6 @@
     extra='The gene is still <b>recessive</b> inside the cell, so the pedigree looks dominant<br>Hence bilateral and early tumours in the inherited form',
     itens=['EX6A', 'CR2', 'F14p57b', 'F24p557'],
     lacuna=L('o AnKing traz retinoblastoma uni e bilateral; falta a frente que explica por que o heredograma parece dominante')),
- ak('ak-rb-germinativa', 1496162437825, 'A-aula', B3, 'mutação germinativa do Rb dá retinoblastoma bilateral', 30,
-    'AnKing HY do tema: a consequência clínica do primeiro hit herdado', itens=['EX6A', 'F3p30']),
  au('retinoblastoma-idade', 'Retinoblastoma appears up to about <b>age 6</b> because the tumour can only start while the {{c1::retinoblasts}} are <u>still dividing</u>',
     'R-detalhe', B3, 'por que o retinoblastoma tem idade limitada', 30, 'lâminas I p. 30: incidência e faixa etária',
     extra='After the retina stops proliferating there is <b>no target cell</b> left<br>About 1 in 20,000 children is affected',
@@ -106,7 +104,7 @@
     extra='This is <b>Peto\'s paradox</b><br>More p53 means a stronger DNA damage response',
     itens=['F3p32'],
     lacuna=L('nenhum card do acervo traz o paradoxo de Peto nem as cópias extras de p53')),
- au('epigenetica-silencia', 'A suppressor can be silenced <u>without any mutation</u>, by {{c1::methylation}} of its promoter or packaging into {{c1::heterochromatin}}, inherited by the daughter cells',
+ au('epigenetica-silencia', 'A <b>suppressor</b> can be silenced <u>without any mutation</u>, by {{c1::methylation}} of its promoter or packaging into {{c1::heterochromatin}}, inherited by the daughter cells',
     'A-aula', B3, 'como o supressor é inativado sem mutação', 35, 'lâmina 35 e Alberts p. 1144',
     extra='Cancer is genetic <b>and</b> epigenetic: this silencing is the second hit in many tumours<br>No sequence change, so sequencing shows nothing' + IMG('pt76-epigenetica.jpeg'),
     itens=['L35', 'L13'],

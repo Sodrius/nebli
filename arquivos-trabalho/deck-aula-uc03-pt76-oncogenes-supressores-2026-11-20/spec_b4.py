@@ -18,7 +18,7 @@
     extra='Five-year survival rose from about <b>30% to 90%</b><br>The target is a protein the healthy cell never makes',
     itens=['L39', 'EX6B'],
     lacuna=L('o acervo traz imatinibe como tratamento; falta a frente com a razão molecular da especificidade')),
- au('dependencia-oncogene', 'A tumour becomes {{c1::addicted}} to the oncogene it started with, so blocking that <u>one protein</u> kills it instead of merely slowing it down',
+ au('dependencia-oncogene', 'A <b>tumour</b> becomes {{c1::addicted}} to the oncogene it started with, so blocking that <u>one protein</u> kills it instead of merely slowing it down',
     'A-aula', B4, 'por que bloquear o oncogene mata a célula', 39, 'Alberts p. 1170: dependência de oncogene',
     extra='Later adaptations are built <b>on top of</b> that first signal<br>Remove it and the cell cannot run on what remains',
     itens=['AB1170'],
@@ -55,7 +55,7 @@
     extra='PARP is <b>poly-ADP-ribose polymerase</b><br>Normal cells still repair by recombination; the BRCA-null tumour cannot, and dies',
     itens=['AB1169', 'P54q23'],
     lacuna=L('o AnKing traz BRCA e recombinação homóloga; nenhum card traz a letalidade sintética que o livro da aula explica')),
- au('janela-terapeutica', 'Tumour cells: #1 = A, #2 = B. Normal cells: #3 = B, #4 = A. The better candidate is compound {{c1::A}}',
+ au('janela-terapeutica', '<b>Tumour</b> cells: curve #1 (compound A) and #2 (compound B). <u>Normal</u> cells: #3 (B) and #4 (A). The better candidate is compound {{c1::A}}',
     'A-aula', B4, 'como ler o gráfico do exercício Q7', 39, 'exercício Q7 da aula, com as quatro curvas',
     extra='Curves <b>#1 and #4</b> are the farthest apart<br>A kills the tumour at a concentration that still spares normal cells' + IMG('pt76-curvas-q7.png'),
     itens=['EX7'],
@@ -128,5 +128,5 @@ for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {}
 REVISAO = {}
-ESCOPO = {"objetivo": "entender no nível molecular como a célula normal vira maligna", "centrais": [["núcleo da aula: oncogene, supressor e os mecanismos do ciclo", "benigno-maligno-consequencia", "braf-melanoma", "classes-oncogenes", "doenca-genetica-epigenetica", "dominante-um-alelo", "epigenetica-silencia", "familiar-primeiro-hit", "ganho-perda-moeda", "genes-proliferacao-morte", "her2-amplificado", "imatinibe-bolso-atp", "p53-duas-saidas", "p53-mais-mutado", "philadelphia-fusao", "ras-g12v", "ras-gtp-gdp", "rb-dispensa-cdk", "receptor-sem-ligante", "resistencia-imatinibe", "smad4-tgfb", "sociedade-celulas", "src-origem-celular", "supressor-funcao", "terapia-pelo-perfil", "tradicional-x-dirigida", "tres-modos-ativacao", "two-hits", "uma-mutacao-nao-basta", "weinberg-ras"]], "exemplos": ["L36", "L37", "L38", "L39", "L40", "L41", "L42"], "outras_aulas": ["metástase (82)", "carcinogênese sequencial (79)", "telômeros e reparo (85)", "imunologia dos tumores (81)"]}
+ESCOPO = {"objetivo": "entender no nível molecular como a célula normal vira maligna", "centrais": [["núcleo da aula: oncogene, supressor e os mecanismos do ciclo", "benigno-maligno-consequencia", "braf-melanoma", "classes-oncogenes", "classes-oncogenes-a", "classes-oncogenes-b", "classificar-gene", "doenca-genetica-epigenetica", "dominante-um-alelo", "epigenetica-silencia", "familiar-primeiro-hit", "ganho-perda-moeda", "genes-proliferacao-morte", "her2-amplificado", "imatinibe-bolso-atp", "inativar-supressor", "p53-duas-saidas", "p53-mais-mutado", "philadelphia-fusao", "ras-g12v", "ras-gtp-gdp", "rb-dispensa-cdk", "receptor-sem-ligante", "resistencia-imatinibe", "smad4-tgfb", "sociedade-celulas", "src-origem-celular", "supressor-funcao", "terapia-pelo-perfil", "tradicional-x-dirigida", "tres-modos-ativacao", "two-hits", "uma-mutacao-nao-basta", "weinberg-ras"]], "exemplos": ["L36", "L37", "L38", "L39", "L40", "L41", "L42"], "outras_aulas": ["metástase (82)", "carcinogênese sequencial (79)", "telômeros e reparo (85)", "imunologia dos tumores (81)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

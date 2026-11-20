@@ -92,30 +92,6 @@ Depois:
 <div>These are upregulated by <u>survival signals</u> (e.g.,<b> growth factors</b>)</div><div> </div><div><img src="960480b81ac40d202919e31f20468c23.webp" width="785"></div>
 ```
 
-## ak-rb-germinativa — fonte 1496162437825
-
-**Text** — negrito, itálico ou sublinhado retirados de dentro das lacunas (gate de forma, MODELOS-AUTORAL C1); fora da lacuna o destaque do AnKing fica como está
-
-Antes:
-```html
-<div>Patients with a <u>germline</u> <b>Rb mutation</b> will typically develop a(n) {{c2::<u>bilateral</u>::laterality}} {{c1::<b>retinoblastoma</b>}} and have an increased risk of {{c3::<b>osteosarcoma</b>}}</div>
-```
-Depois:
-```html
-<div>Patients with a <u>germline</u> <b>Rb mutation</b> will typically develop a(n) {{c2::bilateral::laterality}} {{c1::retinoblastoma}} and have an increased risk of {{c3::osteosarcoma}}</div>
-```
-
-**Extra** — linha de crédito da imagem retirada de baixo da figura, que distrai na revisão (MODELOS-AUTORAL C5); texto e figura do AnKing preservados
-
-Antes:
-```html
-These patients typically manifest <b>multiple retinoblastomas</b> vs. a sporadic mutation; since they only have to mutate one Rb allele for dysfunction <br><div><br><div><img src="161293366a84419ecd6a79a4fdccad73.webp" width="800"><br></div><div><i><span style="font-size: 10pt;"><i><span style="font-size: 10pt;"><i><span style="font-size: 10pt;">Photo credit: </span></i></span></i><i><em><a href="https://commons.wikimedia.org/wiki/File:Retinoblastoma.jpg">See page for author</a>, Public domain, via Wikimedia Commons; </em></i><i><span style="font-size: 10pt;"><i><span style="font-size: 10pt;"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873666/">Bajyeroju et al.</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>, via NCBI; the supplementary image with overlays of the relevant areas was adapted from the image mentioned previously (© AnkiHub, LLC)</span></i></span></i></span></i><br></div><div><i><span style="font-size: 10pt;"><i><span style="font-size: 10pt;"><i><span style="font-size: 10pt;"><br></span></i></span></i></span></i></div><img src="19e002e89da7a72f8413dace01e4635d.webp" width="628"></div>
-```
-Depois:
-```html
-These patients typically manifest <b>multiple retinoblastomas</b> vs. a sporadic mutation; since they only have to mutate one Rb allele for dysfunction <br><div><br><div><img src="161293366a84419ecd6a79a4fdccad73.webp" width="800"><br></div><img src="19e002e89da7a72f8413dace01e4635d.webp" width="628"></div>
-```
-
 ## ak-li-fraumeni — fonte 1517602052000
 
 **Text** — negrito, itálico ou sublinhado retirados de dentro das lacunas (gate de forma, MODELOS-AUTORAL C1); fora da lacuna o destaque do AnKing fica como está

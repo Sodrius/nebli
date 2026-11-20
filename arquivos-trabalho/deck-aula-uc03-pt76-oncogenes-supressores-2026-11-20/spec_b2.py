@@ -59,7 +59,7 @@
  au('classes-oncogenes-a', ORG('<b>Oncogene products</b> by class:<br><br>'
     '<b>PDGFB</b>: {{c1::growth factor}}<br>'
     '<b>HER2</b>: {{c1::receptor}}<br>'
-    '<b>Ras</b>: {{c1::G protein}}'),
+    '<b>Ras</b>: {{c1::GTPase}}'),
     'V-pilar', B2, 'as classes de proteínas codificadas por oncogenes (I)', 30,
     'lâmina 30: as classes da lista, cobradas pelo gene que a aula nomeia',
     extra='PDGFB is platelet-derived growth factor B and HER2 is human epidermal growth factor receptor 2<br>All sit on one road: <b>receive the signal</b> and execute proliferation',
@@ -86,7 +86,7 @@
     'AnKing HY do tema: classe de proteína antiapoptótica da lâmina 30', itens=['L30']),
  ak('ak-braf-ganho', 1508612489372, 'A-aula', B2, 'mutação de ganho de função no BRAF', 42,
     'AnKing HY do tema, que serve ao caso do melanoma da lâmina 42', itens=['L42', 'P56q311']),
- au('receptor-sem-ligante', 'A normal receptor signals only while its <u>ligand</u> is bound, but the oncogenic receptor keeps signalling with <u>no ligand</u> at all: it became {{c1::ligand-independent}}',
+ au('receptor-sem-ligante', 'A normal <b>receptor</b> signals only while its <u>ligand</u> is bound, but the oncogenic version keeps signalling with none: it became {{c1::ligand-independent}}',
     'V-pilar', B2, 'o que muda do proto-oncogene para o oncogene', 30, 'apostila de Patologia p. 65, com o exemplo do receptor',
     extra='The protein is not new, the <b>dependence</b> is gone<br>EGFR with a truncated external domain is the classic case',
     itens=['F28p65', 'P55q18'],

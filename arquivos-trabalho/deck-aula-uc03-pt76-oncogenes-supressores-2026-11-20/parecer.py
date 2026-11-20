@@ -77,7 +77,7 @@ ALT = {
  "transcription factor": ("kinase", "quinase fosforila no citoplasma; o MYC age no núcleo ligando DNA"),
  "receptor": ("growth factor", "o fator é secretado; o HER2 é a proteína transmembrana que o recebe"),
  "growth factor": ("receptor", "o receptor é transmembrana; o PDGFB é o fator solúvel da alça autócrina"),
- "G protein": ("kinase", "a cascata abaixo tem quinases; o próprio Ras é uma GTPase ligada à membrana"),
+ "GTPase": ("kinase", "a cascata abaixo do Ras tem quinases; o próprio Ras hidrolisa GTP, é uma GTPase de membrana"),
  "anti-apoptotic": ("pro-apoptotic", "o BAX é pró-apoptótico; o BCL-2 estabiliza a mitocôndria e impede a morte"),
  "kinase": ("transcription factor", "fator de transcrição age no núcleo; o ABL fosforila substratos no citoplasma"),
 }
@@ -118,10 +118,10 @@ for e in AU:
     cards.append({"key": e["key"], "veredito": "corrigir", "gravidade": "grave",
                   "profundidade": "descreve" if e["key"] in ("supressor-funcao", "classes-oncogenes", "terapia-pelo-perfil", "inativar-supressor", "classificar-gene", "tres-controles") else "explica",
                   "resolucao": "texto do revisor aplicado no spec e reconstruído no plano (lacuna, destaque e tamanho corrigidos)",
-                  "sha256": hash_campos(campos), "lacunas": lacunas, "destaques": dest,
+                  "revisao_feedback": {"sha256": hash_campos(campos), "lacunas": lacunas, "destaques": dest,
                   "clareza": ("contexto, ação e alvo conferidos no card inteiro: a frente situa o processo da aula, a ação aparece antes da lacuna "
-                               "e o alvo é o nome que o mecanismo produz; o verso acrescenta o porquê sem repetir a frente")})
-falta_alt = [c["key"] for c in cards for l in c["lacunas"] if not l["alternativa"]]
+                               "e o alvo é o nome que o mecanismo produz; o verso acrescenta o porquê sem repetir a frente")}})
+falta_alt = [c["key"] for c in cards for l in c["revisao_feedback"]["lacunas"] if not l["alternativa"]]
 print("sem alternativa:", sorted(set(falta_alt)))
 json.dump({"cards": cards}, open("parecer-cards.json", "w"), ensure_ascii=False, indent=1)
 print(len(cards), "cards")

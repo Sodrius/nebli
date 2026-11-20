@@ -170,7 +170,7 @@ CARDS = [
  au('classes-oncogenes-a', ORG('<b>Oncogene products</b> by class:<br><br>'
     '<b>PDGFB</b>: {{c1::growth factor}}<br>'
     '<b>HER2</b>: {{c1::receptor}}<br>'
-    '<b>Ras</b>: {{c1::G protein}}'),
+    '<b>Ras</b>: {{c1::GTPase}}'),
     'V-pilar', B2, 'as classes de proteínas codificadas por oncogenes (I)', 30,
     'lâmina 30: as classes da lista, cobradas pelo gene que a aula nomeia',
     extra='PDGFB is platelet-derived growth factor B and HER2 is human epidermal growth factor receptor 2<br>All sit on one road: <b>receive the signal</b> and execute proliferation',
@@ -197,7 +197,7 @@ CARDS = [
     'AnKing HY do tema: classe de proteína antiapoptótica da lâmina 30', itens=['L30']),
  ak('ak-braf-ganho', 1508612489372, 'A-aula', B2, 'mutação de ganho de função no BRAF', 42,
     'AnKing HY do tema, que serve ao caso do melanoma da lâmina 42', itens=['L42', 'P56q311']),
- au('receptor-sem-ligante', 'A normal receptor signals only while its <u>ligand</u> is bound, but the oncogenic receptor keeps signalling with <u>no ligand</u> at all: it became {{c1::ligand-independent}}',
+ au('receptor-sem-ligante', 'A normal <b>receptor</b> signals only while its <u>ligand</u> is bound, but the oncogenic version keeps signalling with none: it became {{c1::ligand-independent}}',
     'V-pilar', B2, 'o que muda do proto-oncogene para o oncogene', 30, 'apostila de Patologia p. 65, com o exemplo do receptor',
     extra='The protein is not new, the <b>dependence</b> is gone<br>EGFR with a truncated external domain is the classic case',
     itens=['F28p65', 'P55q18'],
@@ -206,7 +206,7 @@ CARDS = [
     '<u>Point</u> change: {{c1::mutation}}<br>'
     '<u>Lost</u> segment: {{c1::deletion}}<br>'
     '<u>No sequence change</u>: {{c1::epigenetic}} silencing'),
-    'V-prova', B3, 'os três modos de inativar um supressor', 33,
+    'V-pilar', B3, 'os três modos de inativar um supressor', 33,
     'exercício Q4 pede os três mecanismos; Alberts p. 1143-1144 detalha as vias do segundo hit',
     extra='Both alleles must go: the second hit is often <b>chromosome loss</b> or mitotic recombination, which leaves only the mutant DNA',
     itens=['EX4', 'AB1138'],
@@ -214,7 +214,7 @@ CARDS = [
  au('classificar-gene', ORG('<b>Reading a tumour profile</b>:<br><br>'
     '<u>Hyperactive</u>, tumour grows: {{c1::oncogene}}<br>'
     '<u>Inactive</u>, tumour grows: {{c1::suppressor}}'),
-    'V-prova', B3, 'como classificar o gene pelo dado da prova', 34,
+    'V-pilar', B3, 'como classificar o gene pelo dado da prova', 34,
     'provas P4 2017 1.7, 2024 1.3 e 1.6 e P3 2016 2.4 cobram exatamente essa leitura',
     extra='Expression alone is not enough: a protein can be <b>overexpressed yet nonfunctional</b>, which is loss of function<br>Inhibiting it helps: oncogene',
     itens=['P55q17', 'P58q13', 'P58q16', 'P48q24'],
@@ -256,8 +256,6 @@ CARDS = [
     extra='The gene is still <b>recessive</b> inside the cell, so the pedigree looks dominant<br>Hence bilateral and early tumours in the inherited form',
     itens=['EX6A', 'CR2', 'F14p57b', 'F24p557'],
     lacuna=L('o AnKing traz retinoblastoma uni e bilateral; falta a frente que explica por que o heredograma parece dominante')),
- ak('ak-rb-germinativa', 1496162437825, 'A-aula', B3, 'mutação germinativa do Rb dá retinoblastoma bilateral', 30,
-    'AnKing HY do tema: a consequência clínica do primeiro hit herdado', itens=['EX6A', 'F3p30']),
  au('retinoblastoma-idade', 'Retinoblastoma appears up to about <b>age 6</b> because the tumour can only start while the {{c1::retinoblasts}} are <u>still dividing</u>',
     'R-detalhe', B3, 'por que o retinoblastoma tem idade limitada', 30, 'lâminas I p. 30: incidência e faixa etária',
     extra='After the retina stops proliferating there is <b>no target cell</b> left<br>About 1 in 20,000 children is affected',
@@ -310,7 +308,7 @@ CARDS = [
     extra='This is <b>Peto\'s paradox</b><br>More p53 means a stronger DNA damage response',
     itens=['F3p32'],
     lacuna=L('nenhum card do acervo traz o paradoxo de Peto nem as cópias extras de p53')),
- au('epigenetica-silencia', 'A suppressor can be silenced <u>without any mutation</u>, by {{c1::methylation}} of its promoter or packaging into {{c1::heterochromatin}}, inherited by the daughter cells',
+ au('epigenetica-silencia', 'A <b>suppressor</b> can be silenced <u>without any mutation</u>, by {{c1::methylation}} of its promoter or packaging into {{c1::heterochromatin}}, inherited by the daughter cells',
     'A-aula', B3, 'como o supressor é inativado sem mutação', 35, 'lâmina 35 e Alberts p. 1144',
     extra='Cancer is genetic <b>and</b> epigenetic: this silencing is the second hit in many tumours<br>No sequence change, so sequencing shows nothing' + IMG('pt76-epigenetica.jpeg'),
     itens=['L35', 'L13'],
@@ -356,7 +354,7 @@ CARDS = [
     extra='Five-year survival rose from about <b>30% to 90%</b><br>The target is a protein the healthy cell never makes',
     itens=['L39', 'EX6B'],
     lacuna=L('o acervo traz imatinibe como tratamento; falta a frente com a razão molecular da especificidade')),
- au('dependencia-oncogene', 'A tumour becomes {{c1::addicted}} to the oncogene it started with, so blocking that <u>one protein</u> kills it instead of merely slowing it down',
+ au('dependencia-oncogene', 'A <b>tumour</b> becomes {{c1::addicted}} to the oncogene it started with, so blocking that <u>one protein</u> kills it instead of merely slowing it down',
     'A-aula', B4, 'por que bloquear o oncogene mata a célula', 39, 'Alberts p. 1170: dependência de oncogene',
     extra='Later adaptations are built <b>on top of</b> that first signal<br>Remove it and the cell cannot run on what remains',
     itens=['AB1170'],
@@ -393,7 +391,7 @@ CARDS = [
     extra='PARP is <b>poly-ADP-ribose polymerase</b><br>Normal cells still repair by recombination; the BRCA-null tumour cannot, and dies',
     itens=['AB1169', 'P54q23'],
     lacuna=L('o AnKing traz BRCA e recombinação homóloga; nenhum card traz a letalidade sintética que o livro da aula explica')),
- au('janela-terapeutica', 'Tumour cells: #1 = A, #2 = B. Normal cells: #3 = B, #4 = A. The better candidate is compound {{c1::A}}',
+ au('janela-terapeutica', '<b>Tumour</b> cells: curve #1 (compound A) and #2 (compound B). <u>Normal</u> cells: #3 (B) and #4 (A). The better candidate is compound {{c1::A}}',
     'A-aula', B4, 'como ler o gráfico do exercício Q7', 39, 'exercício Q7 da aula, com as quatro curvas',
     extra='Curves <b>#1 and #4</b> are the farthest apart<br>A kills the tumour at a concentration that still spares normal cells' + IMG('pt76-curvas-q7.png'),
     itens=['EX7'],
@@ -466,5 +464,5 @@ for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {}
 REVISAO = {}
-ESCOPO = {"objetivo": "entender no nível molecular como a célula normal vira maligna", "centrais": [["núcleo da aula: oncogene, supressor e os mecanismos do ciclo", "benigno-maligno-consequencia", "braf-melanoma", "classes-oncogenes", "doenca-genetica-epigenetica", "dominante-um-alelo", "epigenetica-silencia", "familiar-primeiro-hit", "ganho-perda-moeda", "genes-proliferacao-morte", "her2-amplificado", "imatinibe-bolso-atp", "p53-duas-saidas", "p53-mais-mutado", "philadelphia-fusao", "ras-g12v", "ras-gtp-gdp", "rb-dispensa-cdk", "receptor-sem-ligante", "resistencia-imatinibe", "smad4-tgfb", "sociedade-celulas", "src-origem-celular", "supressor-funcao", "terapia-pelo-perfil", "tradicional-x-dirigida", "tres-modos-ativacao", "two-hits", "uma-mutacao-nao-basta", "weinberg-ras"]], "exemplos": ["L36", "L37", "L38", "L39", "L40", "L41", "L42"], "outras_aulas": ["metástase (82)", "carcinogênese sequencial (79)", "telômeros e reparo (85)", "imunologia dos tumores (81)"]}
+ESCOPO = {"objetivo": "entender no nível molecular como a célula normal vira maligna", "centrais": [["núcleo da aula: oncogene, supressor e os mecanismos do ciclo", "benigno-maligno-consequencia", "braf-melanoma", "classes-oncogenes", "classes-oncogenes-a", "classes-oncogenes-b", "classificar-gene", "doenca-genetica-epigenetica", "dominante-um-alelo", "epigenetica-silencia", "familiar-primeiro-hit", "ganho-perda-moeda", "genes-proliferacao-morte", "her2-amplificado", "imatinibe-bolso-atp", "inativar-supressor", "p53-duas-saidas", "p53-mais-mutado", "philadelphia-fusao", "ras-g12v", "ras-gtp-gdp", "rb-dispensa-cdk", "receptor-sem-ligante", "resistencia-imatinibe", "smad4-tgfb", "sociedade-celulas", "src-origem-celular", "supressor-funcao", "terapia-pelo-perfil", "tradicional-x-dirigida", "tres-modos-ativacao", "two-hits", "uma-mutacao-nao-basta", "weinberg-ras"]], "exemplos": ["L36", "L37", "L38", "L39", "L40", "L41", "L42"], "outras_aulas": ["metástase (82)", "carcinogênese sequencial (79)", "telômeros e reparo (85)", "imunologia dos tumores (81)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))
