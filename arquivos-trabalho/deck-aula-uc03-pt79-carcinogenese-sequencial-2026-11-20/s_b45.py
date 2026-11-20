@@ -11,18 +11,18 @@
     lacuna=L('o acervo não traz a contiguidade adenoma-carcinoma como argumento do modelo')),
  au('evidencia-familiar', 'In <b>familial</b> polyposis and Lynch, the inherited first hit starts the <u>same sequence early</u>: typical {{c1::adenomas}} precede the carcinoma',
     'A-aula', B4, 'a evidência das formas familiares', 12, 'lâmina 12',
-    extra='Signs that an adenoma is turning malignant: <b>villous change</b>, high-grade dysplasia and progressive genetic alterations',
+    extra='The inherited hit is already in <b>every cell</b>, so adenomas start early and in number<br>Malignant turn: <b>villous change</b>, high-grade dysplasia, new alterations',
     itens=['L12'],
     lacuna=L('o AnKing descreve PAF e Lynch como síndromes; falta o papel delas como evidência da sequência')),
- au('perfil-sequencial-prova', 'A tumor with <b>KRAS</b> (early) and <b>TP53 plus SMAD4</b> (late) is sequential because malignancy comes from <u>ordered</u> mutation {{c1::accumulation}}',
+ au('perfil-sequencial-prova', 'A tumor with <b>KRAS</b> (early) and <b>TP53 plus SMAD4</b> (late) is sequential because malignancy comes from the {{c1::ordered accumulation}} of mutations',
     'V-prova', B4, 'a resposta que a P4 2025 pontua', 17, 'prova P4 2025 2.2, com critério de correção',
-    extra='The ordered profile lets one predict how the tumor will progress and choose <b>targeted therapy</b><br>Each stage has its own alteration',
+    extra='The ordered profile lets one <b>predict</b> how the tumor will progress<br>Each stage has its own alteration',
     itens=['P60q22', 'P58q211'],
     lacuna=L('o acervo tem os genes do pâncreas; falta a resposta estruturada que o gabarito cobra')),
 
- au('distribuicao-70', ORG('<b>Adenomas and carcinomas</b> lie in the same places, <u>70%</u> of the time:<br><br>'
-    'Sporadic: {{c1::left}} colon<br>'
-    'Lynch (HNPCC): {{c1::right}} colon'),
+ au('distribuicao-70', ORG('Adenomas and carcinomas lie in the same places, <u>70%</u> of the time:<br><br>'
+    '<b>Sporadic</b>: {{c1::left}} colon<br>'
+    '<b>Lynch</b> (hereditary nonpolyposis colorectal cancer): {{c1::right}} colon'),
     'A-aula', B4, 'a distribuição anatômica como evidência', 13,
     'lâmina 13 e transcrição p. 25-26: os dois 70% com lados opostos',
     extra='Same place points to <b>one lesion becoming the other</b><br>A right-sided cancer should make one look for a familial syndrome',
@@ -34,10 +34,10 @@
     extra='Metachronous adenomas appear after surgery in similar proportion: the <b>whole mucosa</b> is at risk<br>No single finding proves the sequence; the convergence does',
     itens=['L13', 'F3p26'],
     lacuna=L('nenhum card do acervo traz adenomas sincrônicos nem metacrônicos')),
- au('classes-carcinogeno', ORG('<b>Carcinogen</b> classes:<br><br>'
-    'Alkylating agents: {{c1::chemical}}<br>'
-    'UV and ionizing rays: {{c1::radiation}}<br>'
-    'HPV and EBV: {{c1::microbiological}}'),
+ au('classes-carcinogeno', ORG('Carcinogen classes:<br><br>'
+    '<b>Alkylating</b> agents: {{c1::chemical}}<br>'
+    '<b>UV</b> and ionizing rays: {{c1::radiation}}<br>'
+    '<b>Papillomavirus</b> and Epstein-Barr: {{c1::microbiological}}'),
     'A-aula', B1, 'as classes de carcinógeno que a lâmina lista', 2,
     'lâmina 2 e transcrição p. 3-4: os três tipos com exemplo',
     extra='Different agents, <b>same targets</b>: cell-cycle and repair genes',

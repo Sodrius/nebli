@@ -82,6 +82,9 @@ ALT = {
  "kinase": ("transcription factor", "fator de transcrição age no núcleo; o ABL fosforila substratos no citoplasma"),
 }
 ALT.update({
+ "surface area": ("volume", "volume maior não aumenta o contato com o lúmen; o que expõe mais epitélio é a área de superfície das frondes"),
+ "ordered accumulation": ("random accumulation", "acúmulo ao acaso não daria o mesmo perfil entre pacientes; o modelo se define pela ordem do acúmulo"),
+ "unicryptal": ("tubular", "o tubular já tem várias glândulas; o estágio em que uma só cripta está tomada é o unicriptal"),
  "selection": ("clonal expansion", "expansão clonal é o resultado; o que ordena a sequência é a seleção do clone com vantagem"),
  "colon": ("pancreatic", "no pâncreas os percentuais são cerca de metade, e é por isso que o cólon virou o modelo"),
  "oncogenes": ("cyclins", "ciclinas são alvo da regulação; a classe que acelera a divisão por ganho de função é a dos oncogenes"),

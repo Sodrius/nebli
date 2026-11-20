@@ -31,8 +31,9 @@ CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 20/11/2026"
 MEDIA = {n: f"img/{n}" for n in (
  "pt79-sequencia-colon.png", "pt79-percentuais.png", "pt79-genes-funcao.png", "pt79-morfologia.jpeg",
  "pt79-displasia.jpeg", "pt79-unicriptal.jpeg", "pt79-pancreas.jpeg", "pt79-adenomas.jpeg",
- "pt79-diferenciacao.jpeg", "pt79-invasao.jpeg", "pt79-adenomas-sessil.jpeg",
- "pt79-alto-aumento.jpeg", "pt79-morfologia.png", "pt79-pancreas.png")}
+ "pt79-diferenciacao.jpeg", "pt79-invasao.jpeg", "pt79-adenomas-sessil.png",
+ "pt79-alto-aumento.png", "pt79-morfologia.png", "pt79-pancreas.png",
+ "pt79-carcinoma-parede.png")}
 BUSCA = ("Três caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes, 26 seções; decisão card a card em busca/varredura-anking.json); "
          "palavra-chave em AnKing e Referências Externas; cruzamento com as notas NEBLI vivas (busca/entra-vs-vivo.json). ")
 EXCLUIDOS = []
@@ -60,7 +61,7 @@ CARDS = [
     '<u>Brake</u> division: {{c1::suppressors}}<br>'
     '<u>Fix</u> replication errors: {{c1::repair}} genes'),
     'V-pilar', B1, 'os três grupos de fatores da aula', 2, 'lâmina 2 e transcrição p. 4: a lista que abre a aula',
-    extra='The agent creates <b>no new gene</b><br>Chemicals, radiation and viruses (HPV, EBV) all work through these three groups',
+    extra='The agent creates <b>no new gene</b><br>Chemicals, radiation and viruses (papillomavirus, Epstein-Barr) all act through these three groups',
     itens=['L2', 'F3p4'],
     lacuna=L('o AnKing trata cada grupo separado; a lâmina os apresenta como os três alvos do mesmo processo')),
  au('iniciacao-promocao', 'In chemical carcinogenesis, <b>initiation</b> is a <u>permanent</u> DNA lesion by a mutagenic agent; {{c1::promotion}} is proliferation by an agent that need not be mutagenic',
@@ -71,7 +72,7 @@ CARDS = [
  # ──────────────── B2 · a progressão morfológica do cólon (lâminas 3 a 9) ────────────────
  au('adenoma-forma', 'A <b>pedunculated</b> adenoma hangs on a <u>stalk</u> and comes out whole at colonoscopy; the one with a <u>broad base</u> is {{c1::sessile}} and harder to resect',
     'A-aula', B2, 'pediculado × séssil', 3, 'lâmina 3 e transcrição p. 6: a comparação que o professor faz',
-    extra='An adenoma is a benign tumor of <b>glandular epithelium</b><br>A stalk makes complete removal easier' + IMG('pt79-adenomas-sessil.jpeg'),
+    extra='An adenoma is a benign tumor of <b>glandular epithelium</b><br>A stalk makes complete removal easier' + IMG('pt79-adenomas-sessil.png'),
     itens=['L3'],
     lacuna=L('o AnKing descreve pólipo séssil e pediculado sem a consequência prática que a aula tira')),
  ak('ak-polipo-forma', 1482886768778, 'A-aula', B2, 'pólipos são planos, sésseis ou pediculados', 3,
@@ -90,14 +91,14 @@ CARDS = [
     extra='Nuclei stack at different heights because proliferating cells <b>outgrow</b> the single layer<br>It is the microscopic face of the colonoscopy polyp' + IMG('pt79-displasia.jpeg'),
     itens=['L5', 'F3p10'],
     lacuna=L('o AnKing define displasia em geral; falta o critério morfológico que a lâmina do cólon mostra')),
- au('adenoma-unicriptal', 'In the <b>earliest adenoma</b> the clone has not <u>expanded</u> or gained the next mutations, so removing that fragment takes out the whole {{c1::lesion}}',
+ au('adenoma-unicriptal', 'In the <b>earliest adenoma</b> the clone has not <u>expanded</u> or gained the next mutations, so one fragment removes it whole: the adenoma is {{c1::unicryptal}}',
     'A-aula', B2, 'o estágio mais inicial', 6, 'lâmina 6 e transcrição p. 12',
-    extra='<b>Unicryptal adenoma</b>: the neoplastic lesion occupies a single crypt<br>It is the earliest point of the whole sequence' + IMG('pt79-unicriptal.jpeg'),
+    extra='The neoplastic lesion occupies <b>a single crypt</b> only<br>It is the earliest point of the whole sequence' + IMG('pt79-unicriptal.jpeg'),
     itens=['L6', 'F3p12'],
     lacuna=L('nenhum card do acervo trata o adenoma unicriptal nem o que ele significa na sequência')),
  au('displasia-alto-grau', 'As the <b>adenoma</b> grows, <u>bizarre nuclei</u> pile up and goblet cells fade: {{c1::high-grade}} dysplasia, just before invasion',
     'A-aula', B2, 'o passo imediatamente anterior à invasão', 7, 'lâmina 7 e transcrição p. 14',
-    extra='Continued proliferation raises the chance of a <b>new mutation</b>, and the phenotype follows' + IMG('pt79-alto-aumento.jpeg'),
+    extra='Continued proliferation raises the chance of a <b>new mutation</b>, and the phenotype follows' + IMG('pt79-alto-aumento.png', 560),
     itens=['L7', 'F3p14'],
     lacuna=L('o acervo traz displasia de alto grau em outros órgãos, não no degrau do adenoma do cólon')),
  au('sequencia-morfologica', ORG('Adenoma to cancer, same clone:<br><br>'
@@ -112,10 +113,10 @@ CARDS = [
     lacuna=L('o AnKing tem os tipos de adenoma soltos; falta a ordem que a aula cobra como sequência')),
  au('invasao-parede', 'A colon lesion is carcinoma only after it crosses the <b>muscularis mucosae</b> into the {{c1::submucosa}}',
     'V-prova', B2, 'o critério de invasão', 22, 'transcrição p. 22: a leitura histológica do professor',
-    extra='Before that it is still an adenoma, however ugly it looks<br>Invasion is the <b>last step</b> of the sequence' + IMG('pt79-invasao.jpeg'),
+    extra='Before that it is still an adenoma, however ugly it looks<br>In the figure the mass breaks the thin line under the villi (the <b>muscularis mucosae</b>) and fills the pale band below' + IMG('pt79-carcinoma-parede.png'),
     itens=['F3p22'],
     lacuna=L('o acervo traz invasão da membrana basal em geral; falta o critério na parede do cólon que a aula lê na lâmina')),
- au('viloso-maligniza', 'The <b>villous</b> adenoma malignizes more often than the tubular one because its <u>fronds</u> give a far larger {{c1::surface}} of epithelium at risk',
+ au('viloso-maligniza', 'The <b>villous</b> adenoma malignizes more often than the tubular one because its <u>fronds</u> give a far larger {{c1::surface area}} of epithelium at risk',
     'A-aula', B2, 'por que o viloso é pior', 9, 'apostila guia de Patologia p. 67',
     extra='More exposed cells mean more chances of the <b>next mutation</b> landing' + IMG('pt79-adenomas.jpeg'),
     itens=['F28p68'],
@@ -126,12 +127,12 @@ CARDS = [
     'AnKing do tema que nomeia a sequência que a aula ensina', itens=['L9']),
  # ──────────────── B3 · a sequência molecular (lâminas 8, 15 e 16) ────────────────
  au('sequencia-genes', ORG('Colon sequence, step by gene:<br><br>'
-    'Mucosa <b>at risk</b>: {{c1::APC}}<br>'
-    'Adenoma <b>forms</b>: {{c1::β-catenin}}<br>'
+    '<b>Normal</b> mucosa loses: {{c1::APC}}<br>'
+    'Mucosa <b>at risk</b>: {{c1::β-catenin}}<br>'
     'Adenoma <b>grows</b>: {{c2::KRAS}}<br>'
     'Carcinoma <b>appears</b>: {{c2::p53}}'),
     'V-pilar', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
-    extra='APC in 80% of adenomas, β-catenin in half of the rest: <b>same WNT pathway</b><br>p53 loss lets later mutations pile up' + IMG('pt79-sequencia-colon.png'),
+    extra='APC in 80% of adenomas, β-catenin in half of the rest: <b>same WNT pathway</b><br>Telomerase marks the carcinoma at the end' + IMG('pt79-sequencia-colon.png'),
     itens=['L8', 'F3p16', 'CR1', 'CR0'],
     lacuna=L('o AnKing tem cada passo em card separado; nenhum organizador liga o passo ao gene como a lâmina faz')),
  ak('ak-sequencia-apc', 1482886811614, 'A-aula', B3, 'a sequência começa com mutação de APC', 8,
@@ -160,7 +161,7 @@ CARDS = [
     lacuna=L('o AnKing diz que p53 marca a progressão; falta o raciocínio dos percentuais que a aula usa')),
  au('metastase-telomerase', 'In <b>metastatic</b> colon tumors <u>telomerase</u> keeps the telomeres long, so the clone escapes {{c1::senescence}}',
     'A-aula', B3, 'o que os passos finais acrescentam', 16, 'transcrição p. 34 (parte final)',
-    extra='Telomerase blocks the <b>normal division limit</b><br>Loss of SMAD (18q, TGF-β pathway) is also seen in metastases',
+    extra='Telomerase blocks the <b>normal division limit</b><br>Loss of SMAD, on 18q, cuts the transforming growth factor beta (TGF-β) brake',
     itens=['F3p34b'],
     lacuna=L('o acervo trata telomerase e SMAD isolados; falta o papel deles como passos finais da sequência')),
  au('genes-por-funcao', ORG('<b>Colon genes</b> by function lost:<br><br>'
@@ -172,7 +173,7 @@ CARDS = [
     extra='<b>p53</b> sits in three rows: it halts the cycle so repair genes can act<br>MLH1 and MSH2 are mismatch repair genes' + IMG('pt79-genes-funcao.png'),
     itens=['L15', 'F3p30', 'F24p570'],
     lacuna=L('o AnKing agrupa por classe formal (oncogene/supressor); a aula agrupa pela função que a mutação perde')),
- au('microssatelites', '<b>Microsatellite instability</b> from lost mismatch repair does <b>not</b> drive {{c1::proliferation}} itself: it only raises the chance that a growth gene is hit',
+ au('microssatelites', '<b>Microsatellite instability</b> from lost mismatch repair does <b>not</b> drive {{c1::proliferation}} itself: it only raises the chance that a <u>driver gene</u> is hit',
     'V-prova', B3, 'o que é instabilidade de microssatélites', 15, 'transcrição p. 32 e Robbins p. 754',
     extra='Slips happen mostly in <b>repeating non-coding</b> stretches (microsatellites), where polymerase errors go uncorrected',
     itens=['F3p32', 'RB754'],
@@ -231,18 +232,18 @@ CARDS = [
     lacuna=L('o acervo não traz a contiguidade adenoma-carcinoma como argumento do modelo')),
  au('evidencia-familiar', 'In <b>familial</b> polyposis and Lynch, the inherited first hit starts the <u>same sequence early</u>: typical {{c1::adenomas}} precede the carcinoma',
     'A-aula', B4, 'a evidência das formas familiares', 12, 'lâmina 12',
-    extra='Signs that an adenoma is turning malignant: <b>villous change</b>, high-grade dysplasia and progressive genetic alterations',
+    extra='The inherited hit is already in <b>every cell</b>, so adenomas start early and in number<br>Malignant turn: <b>villous change</b>, high-grade dysplasia, new alterations',
     itens=['L12'],
     lacuna=L('o AnKing descreve PAF e Lynch como síndromes; falta o papel delas como evidência da sequência')),
- au('perfil-sequencial-prova', 'A tumor with <b>KRAS</b> (early) and <b>TP53 plus SMAD4</b> (late) is sequential because malignancy comes from <u>ordered</u> mutation {{c1::accumulation}}',
+ au('perfil-sequencial-prova', 'A tumor with <b>KRAS</b> (early) and <b>TP53 plus SMAD4</b> (late) is sequential because malignancy comes from the {{c1::ordered accumulation}} of mutations',
     'V-prova', B4, 'a resposta que a P4 2025 pontua', 17, 'prova P4 2025 2.2, com critério de correção',
-    extra='The ordered profile lets one predict how the tumor will progress and choose <b>targeted therapy</b><br>Each stage has its own alteration',
+    extra='The ordered profile lets one <b>predict</b> how the tumor will progress<br>Each stage has its own alteration',
     itens=['P60q22', 'P58q211'],
     lacuna=L('o acervo tem os genes do pâncreas; falta a resposta estruturada que o gabarito cobra')),
 
- au('distribuicao-70', ORG('<b>Adenomas and carcinomas</b> lie in the same places, <u>70%</u> of the time:<br><br>'
-    'Sporadic: {{c1::left}} colon<br>'
-    'Lynch (HNPCC): {{c1::right}} colon'),
+ au('distribuicao-70', ORG('Adenomas and carcinomas lie in the same places, <u>70%</u> of the time:<br><br>'
+    '<b>Sporadic</b>: {{c1::left}} colon<br>'
+    '<b>Lynch</b> (hereditary nonpolyposis colorectal cancer): {{c1::right}} colon'),
     'A-aula', B4, 'a distribuição anatômica como evidência', 13,
     'lâmina 13 e transcrição p. 25-26: os dois 70% com lados opostos',
     extra='Same place points to <b>one lesion becoming the other</b><br>A right-sided cancer should make one look for a familial syndrome',
@@ -254,10 +255,10 @@ CARDS = [
     extra='Metachronous adenomas appear after surgery in similar proportion: the <b>whole mucosa</b> is at risk<br>No single finding proves the sequence; the convergence does',
     itens=['L13', 'F3p26'],
     lacuna=L('nenhum card do acervo traz adenomas sincrônicos nem metacrônicos')),
- au('classes-carcinogeno', ORG('<b>Carcinogen</b> classes:<br><br>'
-    'Alkylating agents: {{c1::chemical}}<br>'
-    'UV and ionizing rays: {{c1::radiation}}<br>'
-    'HPV and EBV: {{c1::microbiological}}'),
+ au('classes-carcinogeno', ORG('Carcinogen classes:<br><br>'
+    '<b>Alkylating</b> agents: {{c1::chemical}}<br>'
+    '<b>UV</b> and ionizing rays: {{c1::radiation}}<br>'
+    '<b>Papillomavirus</b> and Epstein-Barr: {{c1::microbiological}}'),
     'A-aula', B1, 'as classes de carcinógeno que a lâmina lista', 2,
     'lâmina 2 e transcrição p. 3-4: os três tipos com exemplo',
     extra='Different agents, <b>same targets</b>: cell-cycle and repair genes',

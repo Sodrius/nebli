@@ -14,7 +14,7 @@
     '<u>Brake</u> division: {{c1::suppressors}}<br>'
     '<u>Fix</u> replication errors: {{c1::repair}} genes'),
     'V-pilar', B1, 'os três grupos de fatores da aula', 2, 'lâmina 2 e transcrição p. 4: a lista que abre a aula',
-    extra='The agent creates <b>no new gene</b><br>Chemicals, radiation and viruses (HPV, EBV) all work through these three groups',
+    extra='The agent creates <b>no new gene</b><br>Chemicals, radiation and viruses (papillomavirus, Epstein-Barr) all act through these three groups',
     itens=['L2', 'F3p4'],
     lacuna=L('o AnKing trata cada grupo separado; a lâmina os apresenta como os três alvos do mesmo processo')),
  au('iniciacao-promocao', 'In chemical carcinogenesis, <b>initiation</b> is a <u>permanent</u> DNA lesion by a mutagenic agent; {{c1::promotion}} is proliferation by an agent that need not be mutagenic',

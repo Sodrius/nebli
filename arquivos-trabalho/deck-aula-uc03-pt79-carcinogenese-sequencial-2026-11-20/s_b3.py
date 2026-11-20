@@ -1,11 +1,11 @@
  # ──────────────── B3 · a sequência molecular (lâminas 8, 15 e 16) ────────────────
  au('sequencia-genes', ORG('Colon sequence, step by gene:<br><br>'
-    'Mucosa <b>at risk</b>: {{c1::APC}}<br>'
-    'Adenoma <b>forms</b>: {{c1::β-catenin}}<br>'
+    '<b>Normal</b> mucosa loses: {{c1::APC}}<br>'
+    'Mucosa <b>at risk</b>: {{c1::β-catenin}}<br>'
     'Adenoma <b>grows</b>: {{c2::KRAS}}<br>'
     'Carcinoma <b>appears</b>: {{c2::p53}}'),
     'V-pilar', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
-    extra='APC in 80% of adenomas, β-catenin in half of the rest: <b>same WNT pathway</b><br>p53 loss lets later mutations pile up' + IMG('pt79-sequencia-colon.png'),
+    extra='APC in 80% of adenomas, β-catenin in half of the rest: <b>same WNT pathway</b><br>Telomerase marks the carcinoma at the end' + IMG('pt79-sequencia-colon.png'),
     itens=['L8', 'F3p16', 'CR1', 'CR0'],
     lacuna=L('o AnKing tem cada passo em card separado; nenhum organizador liga o passo ao gene como a lâmina faz')),
  ak('ak-sequencia-apc', 1482886811614, 'A-aula', B3, 'a sequência começa com mutação de APC', 8,
@@ -34,7 +34,7 @@
     lacuna=L('o AnKing diz que p53 marca a progressão; falta o raciocínio dos percentuais que a aula usa')),
  au('metastase-telomerase', 'In <b>metastatic</b> colon tumors <u>telomerase</u> keeps the telomeres long, so the clone escapes {{c1::senescence}}',
     'A-aula', B3, 'o que os passos finais acrescentam', 16, 'transcrição p. 34 (parte final)',
-    extra='Telomerase blocks the <b>normal division limit</b><br>Loss of SMAD (18q, TGF-β pathway) is also seen in metastases',
+    extra='Telomerase blocks the <b>normal division limit</b><br>Loss of SMAD, on 18q, cuts the transforming growth factor beta (TGF-β) brake',
     itens=['F3p34b'],
     lacuna=L('o acervo trata telomerase e SMAD isolados; falta o papel deles como passos finais da sequência')),
  au('genes-por-funcao', ORG('<b>Colon genes</b> by function lost:<br><br>'
@@ -46,7 +46,7 @@
     extra='<b>p53</b> sits in three rows: it halts the cycle so repair genes can act<br>MLH1 and MSH2 are mismatch repair genes' + IMG('pt79-genes-funcao.png'),
     itens=['L15', 'F3p30', 'F24p570'],
     lacuna=L('o AnKing agrupa por classe formal (oncogene/supressor); a aula agrupa pela função que a mutação perde')),
- au('microssatelites', '<b>Microsatellite instability</b> from lost mismatch repair does <b>not</b> drive {{c1::proliferation}} itself: it only raises the chance that a growth gene is hit',
+ au('microssatelites', '<b>Microsatellite instability</b> from lost mismatch repair does <b>not</b> drive {{c1::proliferation}} itself: it only raises the chance that a <u>driver gene</u> is hit',
     'V-prova', B3, 'o que é instabilidade de microssatélites', 15, 'transcrição p. 32 e Robbins p. 754',
     extra='Slips happen mostly in <b>repeating non-coding</b> stretches (microsatellites), where polymerase errors go uncorrected',
     itens=['F3p32', 'RB754'],
