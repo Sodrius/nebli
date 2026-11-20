@@ -1232,32 +1232,33 @@
    "key": "pax4",
    "veredito": "ok",
    "profundidade": "descreve",
-   "problema": "Terceira passada: correção aplicada e conferida; ok. Antes: Segunda passada: lacuna no gene e verso com o nome por extenso, mas o lint ainda marca 'Pax4' sem nome na frente. Pôr a glosa depois da lacuna: '{{c1::Pax4}} (paired box 4)'. Fato-chave T3 com o porquê no verso.",
+   "problema": "nenhum; a expansão (paired box 4) saiu da frente",
    "padroes": [
     "contexto-sigla"
    ],
    "revisao_feedback": {
-    "sha256": "869fb2567e9c1b4d23c8107369c6e890b35268d4a92fe5279f80d6f0a8df2455",
-    "clareza": "Contexto (camundongo e ilhota pancreática), ação (forçar um gene) e alvo (o gene) concretos; o nome por extenso está no verso.",
+    "clareza": "Experimento citado de forma direta (um único gene converte células da ilhota em produtoras de insulina); verso explica que é fator de transcrição.",
     "lacunas": [
      {
       "resposta": "Pax4",
       "pista": "forcing a single gene,",
       "alternativa": "Pdx1",
-      "porque_nao": "Outros fatores levam à célula beta na literatura, mas a aula só mostra o Pax4 na lâmina 53; o risco é aceito porque o verso nomeia o gene."
+      "porque_nao": "A reprogramação com Pdx1 exigiu combinação com Ngn3 e MafA; o gene único que converte células alfa em beta-like no camundongo é o Pax4."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "insulin-producing",
-       "funcao": "Marca o fenótipo obtido, que liga o gene ao destino produtor de insulina; fica fora da lacuna."
+       "funcao": "dá o destino final da conversão, que ancora o raciocínio"
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "b70bd26e4a66b52d3701da00a81528cf8b33277ff2c07197b36060e61e88fbca"
    },
-   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+   "resolucao": "expansão do nome do gene mantida só no verso",
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "transdiferenciacao",
@@ -1397,7 +1398,7 @@
   "faltas_completude": 0,
   "notas": "Segunda passada sobre plan 4260a03a071e52c8 (30 autorais). Os 17 cards em corrigir da primeira passada foram aplicados e conferem; restam 6 leves (tronco-org, expressao-genica e hematopoese-exemplo por duplicação declarada; mecanismos-org por 31 palavras; x-mosaico por 'chromosome' sobrando; pax4 por glosa na frente). Faltas L3, L24, F3p8 e F4p3 cobertas pelos cards novos. Leves de imagem: assimetrica e teciduais-org. Primeira passada (plano 211531c8bb996cb9): fontes slides.txt, Resumo P1 p. 8 a 11, P1 2022 p. 3, Junqueira pdf 42, 73, 74 e 259; figura bc02-angiogenese.png aberta. Divergências: Resumo põe retroalimentação e príon em trans e metilação e histonas em cis; Junqueira pdf 74 diz raquete e x-mosaico diz drumstick. sha256 em branco. Incidente: um grep imprimiu duas linhas de revisor-mestre-parecer.json, sem uso no julgamento."
  },
- "plan_hash_final": "67672f0016cd4279",
+ "plan_hash_final": "344419f1da48fd54",
  "segunda_passada": {
   "execucao": "2026-11-20 02:02 revisor-unico-bc02-segunda-20261120",
   "plan_hash": "4260a03a071e52c8",

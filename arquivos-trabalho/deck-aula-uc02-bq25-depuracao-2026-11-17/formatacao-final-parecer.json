@@ -1,0 +1,178 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-bq25-2026-11-20T06:43:55-03:00-recorrecao"
+ },
+ "cards": {
+  "orgao-retido": {
+   "nid": 1794897592581,
+   "sha256": "8d390485b1c9ccf38f5107710cce8768bde66d9c2737163d18ca4da484e06e47",
+   "cards": [
+    1794897592581
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com 3 lacunas, todas c1 (kidneys, liver, lungs), critério visível por linha (soluto retido). Nenhuma resposta aparece no resto da frente. Negrito 'Retained solute' (2 palavras) fora da lacuna. Verso de 2 linhas, sem hífen, ponto e vírgula ou travessão; HTML do div fechado."
+  },
+  "inclinacao": {
+   "nid": 1794897592835,
+   "sha256": "1df88b3a0a2b09d68aa07d3b44c52591441d87e6ae4fade04b4e585e2b94f66f",
+   "cards": [
+    1794897592835
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna única 'slope', não aparece na frente; negrito 'mass removed' (2 palavras) e sublinhado fora da lacuna. Verso de 1 linha + figura u2bq03-s22.png aberta: gráfico MR × P com duas retas de inclinações diferentes, pontos vermelhos e arcos marcando o ângulo, sem crédito, legível e focal, combina com a ideia de clearance como inclinação. O ';' encontrado é só do atributo style da img."
+  },
+  "definicao": {
+   "nid": 1794897593084,
+   "sha256": "b3809ea5ca8f52ad75e926cd2f38edc8994664b5dfef0c906a38822f62a09bc4",
+   "cards": [
+    1794897593085
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'clearance' (1 palavra), sem 'clear' ou raiz na frente; negrito 'mass' e sublinhado 'per unit of concentration' fora da lacuna. Verso de 2 linhas (unidade mL/min e analogia do rio Pinheiros), sem hífen, ponto e vírgula ou travessão."
+  },
+  "volume-distribuicao": {
+   "nid": 1794897593333,
+   "sha256": "c2c99df37cd90d2fab1497d46e1a007e7ddf5597f25dea4dbe27c8e1a9586ea7",
+   "cards": [
+    1794897593333
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'volume of distribution' (3 palavras), resposta única, sem a raiz na frente ('spread over more fluid' não entrega o termo). Negrito 'plasma concentration' e sublinhado 'slower' no contexto. Verso de 2 linhas (galpão × casa), formato limpo."
+  },
+  "clearances-tipicos": {
+   "nid": 1794897593655,
+   "sha256": "3f2f449017286d0636876bd577d1fad3cc55d2eaf1035856436d5c6a8bbc5fbe",
+   "cards": [
+    1794897593655
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica '700' não aparece na frente (só 3,000). Negritos 'liver' e 'ammonia' de 1 palavra cada. Verso de 2 linhas coerente (23% de 3000 ≈ 700, CO2 500, creatinina 120, glicose 350 × 0), sem ponto e vírgula ou travessão."
+  },
+  "estacionario": {
+   "nid": 1794897593905,
+   "sha256": "6ab2384fb23c0d127d66c0ab630bab7e4caf86463333d4c45f4ec19c8c53b647",
+   "cards": [
+    1794897593906
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'doubles' com 'halves' sublinhado no contexto: é a própria relação inversa sendo testada, não entrega por oposição de palavra (quem não sabe a proporcionalidade não chega ao 'dobra'). Negrito 'steady state'. Verso de 1 linha + figura u2bq03-s33.png aberta: hipérbole P × CLR com 'P = MP/CLR' no topo, sem crédito, legível, focal, combina com o card. ';' só no style da img."
+  },
+  "rim-direto": {
+   "nid": 1794897594158,
+   "sha256": "2aa7b9bd973c2ea9b1352a98d260859bb9045ec5760df01873a57cd6a3eeffb6",
+   "cards": [
+    1794897594158
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'urine' não aparece no resto da frente; negrito 'kidney'. Verso de 1 linha ('In other organs the removed mass is hard to measure...'), sem hífen, ponto e vírgula ou travessão; o '×' da frente é texto, HTML sem tag aberta."
+  },
+  "exemplo-livro": {
+   "nid": 1794897594409,
+   "sha256": "92ce385c707da9293c693cee3a33bfeaaec73352e90257034c4b339638daa3e0",
+   "cards": [
+    1794897594409
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente corrigida: dados 50 mg/mL, 2 mL/min, 1 mg/mL; o resultado 100 não aparece mais na frente e exige o cálculo U×V/P = 50×2/1 = 100 mL/min, conferido. Lacuna de 1 número com resposta única, negrito 'renal clearance' (2 palavras). Verso de 1 linha correto (100 mg excretados por minuto = conteúdo de 100 mL de plasma)."
+  },
+  "renais-tipicos": {
+   "nid": 1794897594659,
+   "sha256": "71510dbc47cca6e5fc3370289d70366c555781ccf1879525c2c41ec3bd3a0575",
+   "cards": [
+    1794897594659
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com 3 lacunas c1 (PAH, glucose, albumin) e critério visível por linha (secretado / reabsorvido / grande demais), sublinhados no contexto e negrito 'Renal clearance'. Respostas clássicas e únicas no contexto. Verso de 2 linhas (PAH ~600 mL/min, creatinina ~120 estima a filtração); div fechado."
+  },
+  "secrecao": {
+   "nid": 1794897595156,
+   "sha256": "0830fb0bc94f6e921b368577c35c5fec97a7186b02ad267384883074ed315236",
+   "cards": [
+    1794897595156
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente corrigida: uma lacuna só (c1 'secretion'), regra C4b atendida, card c2 não consta mais em cards. Negrito 'glomerular filtration rate' (3 palavras) fora da lacuna; explica o porquê (clearance acima da filtração implica adição tubular). Verso de 2 linhas sem hífen, ponto e vírgula ou travessão (o <br><br> final é o padrão do deck inteiro). Fato correto (PAH)."
+  },
+  "nao-regulado": {
+   "nid": 1794897596582,
+   "sha256": "44c426cabf5297a0ae0552d2dca6fc2855bf3047d660cf4ede0f4f09986688e1",
+   "cards": [
+    1794897596583
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador corrigido: 2 lacunas c1 (antes 6), solutos visíveis e o critério visível por linha ('no sensor' x 'sensed'); respostas 'simply rise' e 'adaptation' (1 a 2 palavras), escondidas juntas, sem entrega por oposição. Negrito 'When clearance falls' (3 palavras). Verso de 2 linhas coerente com a lâmina 48 (cálcio e glicose também regulados). Fato correto."
+  },
+  "adaptacoes": {
+   "nid": 1794897596931,
+   "sha256": "2b56ec925ac5b9ea50b452ea20308e9f0842fb78b673057eb6dda75c46aaef13",
+   "cards": [
+    1794897596931
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador com 3 lacunas c1 (tachypnea, bicarbonate, hypertrophy) e critério visível por linha (órgão + soluto retido). Negrito 'Slow loss of clearance' com 4 palavras, no limite. Verso de 2 linhas (capacidade intrínseca, encefalopatia hepática). Observação menor: 'tachypnea' aceita sinônimo 'hyperventilation', mas é o mesmo conceito."
+  },
+  "diabetes-clearance": {
+   "nid": 1794897597183,
+   "sha256": "7bbcddd640ecec07f1b8c9dad1a698fd884049a4d84e4a902760085ca0043808",
+   "cards": [
+    1794897597183
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'resistance' (1 palavra), sem a raiz na frente; 'insulin' visível fora da lacuna é contexto necessário. Negrito 'Diabetes'. Verso de 2 linhas ligando a falha de depuração da glicose ao padrão de ureia e amônia retidas, sem ponto e vírgula ou travessão."
+  },
+  "diabetes-t2": {
+   "nid": 1794897597501,
+   "sha256": "4c760eaa57a656ae9e51400cbcd8abb695d0e2cb41e58772b8289458141e4b83",
+   "cards": [
+    1794897597501
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'more insulin' (2 palavras); 'insulin' não aparece em outro ponto da frente. Negrito 'type 2 diabetes' (3 palavras). Verso de 2 linhas (células beta trabalham mais; tipo 1 não tem essa adaptação), formato limpo."
+  },
+  "adaptacao-cruzada": {
+   "nid": 1794897597756,
+   "sha256": "034021432d15652e6cd90a3c6ae852881515fa5ceb6697ac6e87c7d1df9af633",
+   "cards": [
+    1794897597756
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente corrigida: a lacuna passou para o conceito 'cross adaptation' (2 palavras, termo da lâmina 54); 'lungs' agora é contexto e não resposta, e o sublinhado que repetia a raiz saiu. Negrito 'failing kidney' (2 palavras). Verso de 2 linhas, a segunda amplia a definição ('excretory or not', cobre o caso do intestino no K+). Fato correto. Risco menor: 'respiratory compensation' é alternativa plausível, mas o enquadramento genérico 'another organ' aponta o termo da aula."
+  },
+  "k-intestino": {
+   "nid": 1794897598007,
+   "sha256": "be3d13f427bf7c9502770b68ba6bb75c8da3afb1a60e32d5e3a04e1fc1de0ea3",
+   "cards": [
+    1794897598007
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'intestine' (1 palavra), não aparece no resto da frente; negrito 'K+'. Verso de 2 linhas (arritmias; intestino de 10% para 20% e rim de 90% para 80% da excreção de K+), sem hífen, ponto e vírgula ou travessão."
+  },
+  "perda-abrupta": {
+   "nid": 1794897598258,
+   "sha256": "9df9dbffaf44a1b80d61b44674c0f58322a9f9e0b1e6eafa5b5a1dfa1588a046",
+   "cards": [
+    1794897598259
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'intrinsic capacity' (2 palavras), sem a raiz na frente; negrito 'Adaptation' e sublinhado 'abruptly' no contexto. Verso de 2 linhas (hepatite fulminante, insuficiência respiratória aguda; perda lenta permite adaptar). Observação: 'clearance' pode ser dado como sinônimo, mas o termo é o da aula e o verso do card adaptacoes o reforça."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "exemplo-livro": {
+  "Text": "If urine holds 50 mg/mL of a substance at 2 mL/min and plasma holds 1 mg/mL, its <b>renal clearance</b> is {{c1::100}} mL/min",
+  "_motivo": "formatação final 20/11",
+  "_em": "2026-11-20T09:40:57.382574+00:00",
+  "_nid": 1794897594409
+ },
+ "secrecao": {
+  "Text": "If the kidney clears a substance faster than it filters plasma (<b>glomerular filtration rate</b>), the tubules must be adding it: net {{c1::secretion}}",
+  "_motivo": "formatação final 20/11",
+  "_em": "2026-11-20T09:40:57.382574+00:00",
+  "_nid": 1794897595156
+ },
+ "nao-regulado": {
+  "Text": "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, the response depends on whether a sensor exists:<br><br>Urea, creatinine, uric acid, no sensor: {{c1::simply rise}}<br>Na+, K+, H+, sensed: {{c1::adaptation}}</div>",
+  "_motivo": "formatação final 20/11",
+  "_em": "2026-11-20T09:40:57.382574+00:00",
+  "_nid": 1794897596582
+ },
+ "adaptacao-cruzada": {
+  "Text": "When the <b>failing kidney</b> retains H+, the lungs partly offset the acidosis by hyperventilating, so another organ takes over part of the job: {{c1::cross adaptation}}",
+  "_motivo": "formatação final 20/11",
+  "_em": "2026-11-20T09:40:57.382574+00:00",
+  "_nid": 1794897597756
+ }
+}

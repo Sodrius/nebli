@@ -124,9 +124,9 @@
       "nid": 1795148311337,
       "campos": {
         "Text": "The axon leaves the cell body at the hillock, which lacks Nissl bodies, and its <b>initial segment</b>, rich in ion channels, is where the {{c1::action potential}} starts",
-        "Extra": "The course calls it the trigger zone, where the inputs are summed into one decision to fire."
+        "Extra": "Also called the trigger zone, where the inputs are summed into one decision to fire."
       },
-      "sha256": "45184bad4bd0a95f804094fc5e8bd717bd5d3e6c86f3ce84f5f737453a1074b2",
+      "sha256": "ab4ef826310c0ccb52f6db4d310f1577e8f06985cbea52a3030a21a43dcfe6cf",
       "cards": [
         1795148311337
       ],
@@ -136,9 +136,9 @@
       "nid": 1795148311586,
       "campos": {
         "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches mostly at its end, the {{c1::telodendron}}",
-        "Extra": "It branches mostly at its end, with a few side collaterals.<br>Motor axons to the foot reach about 1 m."
+        "Extra": "A few side collaterals leave along its length.<br>Motor axons to the foot reach about 1 m."
       },
-      "sha256": "a5e49ad405827c7bd176b3ce7b8c18f6cf154a8f27ff4f2efb295f842c6ed684",
+      "sha256": "5c64cba54e3a92e674cf045693b8d9e57be5512c285654fdaf151ad83a15b127",
       "cards": [
         1795148311587
       ],
@@ -255,10 +255,10 @@
     "gliose": {
       "nid": 1795148316657,
       "campos": {
-        "Text": "Neurons in the brain {{c1::rarely divide}}, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called gliosis",
+        "Text": "Neurons in the brain rarely divide, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called {{c1::gliosis}}",
         "Extra": "Peripheral glia, Schwann and satellite cells, also proliferate well."
       },
-      "sha256": "d435c1c70aacc4a68206aa22078456342e1265e25b92fe23ff6dd01400d5c478",
+      "sha256": "84a71289dd2b3bf8821eda95dcfe84c7e56079fb89e6c7a0fa6cf433a6349abe",
       "cards": [
         1795148316657
       ],
@@ -267,10 +267,10 @@
     "oligo-poucos": {
       "nid": 1795148316910,
       "campos": {
-        "Text": "In silver-stained slides, oligodendrocytes are told from fibrous astrocytes by their {{c1::few}} <b>processes</b>",
+        "Text": "In silver-stained slides, glial cells told from fibrous astrocytes by their few, short <b>processes</b> are the {{c1::oligodendrocytes}}",
         "Extra": "Oligo- means few."
       },
-      "sha256": "89a1efbc117bbab021126fe658f6129fd1a6af9b31d32260ae142ca5670aed5c",
+      "sha256": "3542a7c10e5155fa0d47b385b989073498256c7be6173842e8a38d3d3a6b465e",
       "cards": [
         1795148316911
       ],
@@ -351,10 +351,10 @@
     "saltatoria": {
       "nid": 1795148321412,
       "campos": {
-        "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, so the impulse jumps between them, while in unmyelinated axons conduction is slow and {{c1::continuous}}",
-        "Extra": "Only the nodes depolarize in myelinated fibers, which makes them fast."
+        "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, and only there does the membrane depolarize, so conduction in myelinated axons is {{c1::saltatory}}",
+        "Extra": "In unmyelinated axons conduction is slow and continuous."
       },
-      "sha256": "ceedf770b0bd8294b83eeff0580dcf5773cb7415240bcabcacf949610bd172bd",
+      "sha256": "a8258eb6a204ff5e4de6c7e0ce87c3b42c0d394a9f1f032b157bef292a7a2994",
       "cards": [
         1795148321413
       ],

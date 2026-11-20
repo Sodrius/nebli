@@ -1309,59 +1309,61 @@
    "key": "cone-implantacao",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Segunda passada: ok. O verso novo usa 'trigger zone' (nome da aula) e a soma das entradas.",
+   "problema": "nenhum; metatexto do verso removido",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "45184bad4bd0a95f804094fc5e8bd717bd5d3e6c86f3ce84f5f737453a1074b2",
-    "clareza": "Contexto (cone e segmento inicial), causa (canais iônicos) e alvo (o potencial de ação) formam a cadeia local, e o verso acrescenta a soma das entradas.",
+    "clareza": "Frase única que liga anatomia (cone sem Nissl, segmento inicial rico em canais) à função de disparo; verso de 1 linha acrescenta zona de gatilho e somação.",
     "lacunas": [
      {
       "resposta": "action potential",
-      "pista": "is where the",
-      "alternativa": "nerve impulse",
-      "porque_nao": "Impulso nervoso é o mesmo fenômeno com outro nome (slide 6 liga zona de disparo e impulso nervoso), então a resposta continua única em conteúdo; sodium influx ou depolarization seriam etapas do evento, e a pista pede o evento que nasce no segmento."
+      "pista": "rich in ion channels, is where the",
+      "alternativa": "excitatory postsynaptic potential",
+      "porque_nao": "Potenciais pós-sinápticos nascem em dendritos e soma; no segmento inicial eles são somados e o que começa ali é o potencial de ação."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "initial segment",
-       "funcao": "Delimita o segmento do axônio que a frase descreve (rico em canais) como contexto, para a lacuna cobrar o evento que nasce nele."
+       "funcao": "localiza a região exata do axônio onde o disparo começa"
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "ab4ef826310c0ccb52f6db4d310f1577e8f06985cbea52a3030a21a43dcfe6cf"
    },
-   "resolucao": ""
+   "resolucao": "verso trocado por 'Also called the trigger zone...' sem referência à aula",
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "axonio",
    "veredito": "ok",
    "profundidade": "descreve",
-   "problema": "Terceira passada: ok. Frente e verso concordam em mostly.",
+   "problema": "nenhum; verso não repete mais a frente",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "a5e49ad405827c7bd176b3ce7b8c18f6cf154a8f27ff4f2efb295f842c6ed684",
-    "clareza": "Contexto (axônio contra dendritos), atributos (calibre constante, ramificação terminal) e alvo (a parte ramificada) estão concretos.",
+    "clareza": "Contraste explícito com dendritos (diâmetro constante, ramificação terminal) leva direto ao nome da arborização final; verso de 2 linhas acrescenta fatos novos.",
     "lacunas": [
      {
       "resposta": "telodendron",
-      "pista": "and branches mostly at its end, the",
-      "alternativa": "terminal arborization",
-      "porque_nao": "Terminal arborization é o mesmo conceito (a aula e o IO do Kenhub usam arborização terminal para o telodendro); axon terminal seria cada botão, e a frase pede o conjunto ramificado final."
+      "pista": "branches mostly at its end, the",
+      "alternativa": "axon hillock",
+      "porque_nao": "O cone de implantação fica na origem do axônio, junto ao corpo celular, e não na ramificação da extremidade."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "constant diameter",
-       "funcao": "Contrasta o axônio com os dendritos (que afinam ao ramificar), contexto do atributo; fora da lacuna."
+       "funcao": "marca o traço que diferencia axônio de dendrito, que afina"
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "5c64cba54e3a92e674cf045693b8d9e57be5512c285654fdaf151ad83a15b127"
    },
-   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+   "resolucao": "verso trocado por colaterais ao longo do trajeto e axônio de ~1 m",
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "axoplasma",
@@ -1489,42 +1491,43 @@
    "key": "sinapse-tipos",
    "veredito": "ok",
    "profundidade": "descreve",
-   "problema": "Segunda passada: ok. Virou organizador de três tipos por alvo (Junqueira p. 175 e 176, Liao p. 148), c1 nos três; o título 'Synapses' é o único negrito. A dedução pelo prefixo é a que a aula pede.",
+   "problema": "Revisão da correção pós-formatação (20/11, revisor independente): as três pistas descrevem o alvo por função sem a raiz da resposta ('receiving branches', 'cell body', 'output fiber'); cada linha tem resposta única, 3 lacunas c1, único negrito o título 'Synapses'; verso numa linha com sinapses elétricas como contraste.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "76b05d62082df0e29c13ea8b7c278eb01cf5f879971eb40456762dc837a0d6c0",
-    "clareza": "O título dá o critério (alvo), cada linha traz o par de estruturas e as três respostas são tipos distintos; o verso traz as sinapses elétricas como contraste.",
+    "sha256": "343b6bbbfb0347a0481af495e7ad36613f56ed144b9361d42dcbc248bd961dc6",
+    "clareza": "O título dá o critério (alvo do terminal do axônio). Cada linha descreve a estrutura-alvo pela função (ramos receptores, corpo celular, fibra de saída) sem usar o nome dela, e as três respostas são tipos distintos. O verso acrescenta as sinapses elétricas como contraste.",
     "lacunas": [
      {
       "resposta": "axodendritic",
-      "pista": "Axon to dendrite:",
+      "pista": "Terminal on the receiving branches of another neuron:",
       "alternativa": "axospinous",
-      "porque_nao": "Axoespinosa (Liao p. 148) é axônio sobre espícula; a linha diz dendrito e o livro nomeia axodendrítica."
+      "porque_nao": "Axoespinosa é o terminal sobre a espícula dendrítica, um subtipo. A linha fala dos ramos receptores como um todo, e Junqueira nomeia essa sinapse axodendrítica."
      },
      {
       "resposta": "axosomatic",
-      "pista": "Axon to cell body:",
-      "alternativa": "axocellular",
-      "porque_nao": "Axocellular não é termo de histologia; Junqueira e Liao escrevem axossomática."
+      "pista": "Terminal on the cell body of another neuron:",
+      "alternativa": "axodendritic",
+      "porque_nao": "Axodendrítica é o terminal sobre os ramos receptores (linha de cima). Aqui o alvo é o corpo celular (soma), daí axossomática."
      },
      {
       "resposta": "axoaxonic",
-      "pista": "Axon to axon:",
-      "alternativa": "axodendritic",
-      "porque_nao": "Axodendrítica é a linha de cima, axônio sobre dendrito; esta linha diz axônio sobre axônio."
+      "pista": "Terminal on the output fiber of another neuron:",
+      "alternativa": "axosomatic",
+      "porque_nao": "Axossomática é o terminal sobre o corpo celular. A fibra de saída do outro neurônio é o axônio, daí axoaxônica."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "Synapses",
-       "funcao": "Nomeia o eixo (alvo do axônio) para as três linhas serem lidas como conjunto; é título."
+       "funcao": "Título do organizador: nomeia o conjunto para as três linhas serem lidas como tipos classificados pelo alvo."
       }
      ],
      "Extra": []
     }
    },
-   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+   "resolucao": "aceito sem mudança: as pistas não entregam mais a raiz e cada lacuna tem resposta única; descrever é aceitável para este organizador de tipos (lista de prova, Junqueira p. 175 e 176)",
+   "correcao_pos_revisao": "conferente de formatação final: linhas trocadas de 'Axon to dendrite/cell body/axon' para descrição do alvo por função (corrige-formatacao.json)"
   },
   {
    "key": "glia-snc-org",
@@ -1675,59 +1678,61 @@
    "key": "gliose",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Terceira passada: ok. Rarely divide e scar-forming resolvem o absoluto e o negrito.",
+   "problema": "nenhum; lacuna deslocada de 'rarely divide' para o termo",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "d435c1c70aacc4a68206aa22078456342e1265e25b92fe23ff6dd01400d5c478",
-    "clareza": "Contexto (perda de neurônios no encéfalo), causa (neurônios raramente se dividem) e consequência (astrócitos proliferam, gliose) estão na frente; o verso contrasta com a glia periférica.",
+    "clareza": "Cadeia causal clara: neurônio quase não se divide, então astrócitos proliferam e ocupam o espaço, formando cicatriz; o card pede o nome do processo.",
     "lacunas": [
      {
-      "resposta": "rarely divide",
-      "pista": "so the spaces of dead neurons are filled by proliferating astrocytes, a scar-forming process called gliosis",
-      "alternativa": "do not regenerate",
-      "porque_nao": "Regenerar é outra propriedade; Junqueira p. 193 liga a perda permanente à divisão (neurônios geralmente não se dividem), e a pista 'proliferating astrocytes' contrasta proliferação da glia com a divisão do neurônio."
+      "resposta": "gliosis",
+      "pista": "filled by proliferating astrocytes, a scar-forming process called",
+      "alternativa": "Wallerian degeneration",
+      "porque_nao": "A degeneração walleriana é a degeneração do coto distal do axônio cortado, não o preenchimento por astrócitos que formam cicatriz."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "scar-forming",
-       "funcao": "Descreve a natureza do processo (cicatriz) depois de o nome já estar na frase; contexto fora da lacuna."
+       "funcao": "dá a consequência do processo sem conter a raiz da resposta"
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "84a71289dd2b3bf8821eda95dcfe84c7e56079fb89e6c7a0fa6cf433a6349abe"
    },
-   "resolucao": ""
+   "resolucao": "lacuna em 'gliosis', com o porquê (neurônio não divide) visível",
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "oligo-poucos",
    "veredito": "ok",
    "profundidade": "descreve",
-   "problema": "Julgado ok como critério de identificação (T3): na impregnação, poucos prolongamentos separam o oligodendrócito do astrócito fibroso (monitoria questão 8, p. 8). O verso 'Oligo- means few' dá o mnemônico, e a lacuna cobra a quantidade, não o nome.",
+   "problema": "nenhum; lacuna invertida para o nome da célula",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "89a1efbc117bbab021126fe658f6129fd1a6af9b31d32260ae142ca5670aed5c",
-    "clareza": "Contexto (impregnação por prata, oligodendrócito contra astrócito fibroso), critério e alvo (few) estão concretos.",
+    "clareza": "Leitura de lâmina com critério visível (poucos prolongamentos curtos contra astrócito fibroso); o verso dá a etimologia como mnemônico.",
     "lacunas": [
      {
-      "resposta": "few",
-      "pista": "oligodendrocytes are told from fibrous astrocytes by their",
-      "alternativa": "short",
-      "porque_nao": "Os prolongamentos longos são dos astrócitos fibrosos; o critério da questão 8 e da lâmina é a quantidade (poucos), não o comprimento."
+      "resposta": "oligodendrocytes",
+      "pista": "by their few, short processes are the",
+      "alternativa": "microglia",
+      "porque_nao": "A micróglia é menor, de núcleo alongado e prolongamentos tortuosos ramificados; poucos prolongamentos curtos é a descrição clássica do oligodendrócito."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "processes",
-       "funcao": "Nomeia o atributo comparado (prolongamentos) como contexto, para a lacuna cobrar a quantidade."
+       "funcao": "aponta a estrutura que serve de critério morfológico na lâmina"
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "3542a7c10e5155fa0d47b385b989073498256c7be6173842e8a38d3d3a6b465e"
    },
-   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+   "resolucao": "lacuna em 'oligodendrocytes', com o critério de prolongamentos visível",
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "bhe",
@@ -1925,30 +1930,31 @@
    "key": "saltatoria",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Segunda passada: ok. A lacuna é 'continuous' (contraste do slide 14, sem repetir a cópia viva do saltatório). Ressalva leve: 'jumps between them' deixa o contraste evidente, mas é a explicação que o card quer.",
+   "problema": "nenhum; a lacuna não sai mais por oposição",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "ceedf770b0bd8294b83eeff0580dcf5773cb7415240bcabcacf949610bd172bd",
-    "clareza": "Contexto (mielina interrompida nos nódulos), mecanismo (o impulso salta) e alvo (a condução contínua do amielínico) estão concretos.",
+    "clareza": "Mecanismo em uma frase: mielina interrompida nos nós, despolarização só ali, logo condução saltatória; verso contrasta com o amielínico.",
     "lacunas": [
      {
-      "resposta": "continuous",
-      "pista": "so the impulse jumps between them, while in unmyelinated axons conduction is slow and",
-      "alternativa": "saltatory",
-      "porque_nao": "Saltatory é o que a frase descreve com 'jumps' nos axônios mielinizados; o axônio amielínico, lento, é o contínuo (slide 14)."
+      "resposta": "saltatory",
+      "pista": "only there does the membrane depolarize, so conduction in myelinated axons is",
+      "alternativa": "continuous",
+      "porque_nao": "A condução contínua é a do axônio amielínico; no mielínico a despolarização só ocorre nos nós, então ela salta."
      }
     ],
     "destaques": {
      "Text": [
       {
        "trecho": "nodes of Ranvier",
-       "funcao": "Marca onde a mielina se interrompe, causa do salto do impulso; contexto fora da lacuna."
+       "funcao": "nomeia o único ponto onde a membrana despolariza"
       }
      ],
      "Extra": []
-    }
+    },
+    "sha256": "a8258eb6a204ff5e4de6c7e0ce87c3b42c0d394a9f1f032b157bef292a7a2994"
    },
-   "resolucao": ""
+   "resolucao": "lacuna em 'saltatory', com o mecanismo (despolarização só nos nós) na frente",
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "amielinica",
@@ -2644,7 +2650,7 @@
   "faltas_completude": 0,
   "notas": "Segunda passada: nenhuma falta aberta (L14 aceita por motivo escrito). Graves da primeira passada: glia-volume, medula-invertida, meninges, astrocito-gfap, gliose, bhe, todos resolvidos. Antes: Graves: glia-volume (card sem lacuna), medula-invertida (resposta dita duas vezes), meninges (resposta por eliminação), astrocito-gfap, gliose, bhe (repetem cópias vivas e entregam pela raiz ou pelo nome). Divergências de fonte a levar ao relato: (1) o resumo e a monitoria chamam de unipolares as células da retina e da mucosa olfatória, enquanto slides, livro e laminário dão bipolares; (2) o resumo põe as células de Purkinje 'nos núcleos cerebelares', e elas ficam na camada intermediária do córtex; (3) o gabarito do simulado de células (F44 p. 26) escreve 'camada glomerular' onde a aula diz granular; (4) o slide diz que todo axônio adulto é envolvido por dobra de célula envoltória, e Junqueira p. 187 diz que os amielínicos do SNC ficam livres; (5) a aula diz que o axônio só se ramifica na ponta, e Junqueira p. 175 dá colaterais em ângulo reto; (6) o slide 10 dá os astrócitos em 20 a 30% do volume cerebral e o slide 9 dá a glia toda em metade; (7) a monitoria chama cada envoltório de 'fascícula'. Figuras abertas: hi09-astrocitos (nítida, 753 px, os dois astrócitos numerados), hi09-cerebelo (515x701, caixas vermelha, verde e amarela sobre as três camadas, setas no dendrito de Purkinje), hi09-plexo (1273 px, rótulos CS e ponta de seta no epitélio); as figuras AnKing dos cards 22, 31, 51 a 54 e 56 não estão na pasta img e não foram abertas, e fa0aa5b3 repete em quatro cromatólise e em lesão-perto-do-corpo, a_9e08e3b8 em dois cards AnKing (originais preservados). Os IOs do Kenhub não estão em arquivo e não foram abertos. Conferência morfológica: toda estrutura citada tem IO, figura ou card de texto, exceto mesaxônio, incisuras (L14) e neurofilamentos, apontados como faltas; a placa motora está no deck hi07. As revisao_feedback dos cards em corrigir julgam o texto proposto (frente e verso do campo 'frente' e 'verso'), não o atual; sha256 em branco, a preencher após as correções."
  },
- "plan_hash_final": "ad72c4841632129e",
+ "plan_hash_final": "4a7c841ba4629239",
  "segunda_passada": {
   "execucao": "2026-11-20 01:12 revisor-unico-hi09-segunda-20261120",
   "plan_hash": "7f3dd10033469b90",

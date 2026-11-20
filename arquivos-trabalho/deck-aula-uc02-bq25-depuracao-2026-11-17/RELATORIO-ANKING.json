@@ -1,0 +1,176 @@
+{
+  "selection_hash": "ec2ea3a612836253",
+  "notas": [
+    {
+      "key": "albumina",
+      "source_nid": 1474763212830,
+      "fields_hash": "e460119b3e58851ecc94384260b4319ce3e13b2a70b48e86ee98fd10a8db27b2",
+      "source_hash": "289e1e7e25d6106379076531f0a768b9c661eb30849c3f5c69fc7740315f0c8d",
+      "alteracoes": []
+    },
+    {
+      "key": "glicose-reabsorvida",
+      "source_nid": 1474922413517,
+      "fields_hash": "c7cb29eaaedea5b7d2666943a6979309b9bd1e12c153107c859105e8ed23c461",
+      "source_hash": "38b06b13c9da3ac7cd5be2c0bc74982ffd90b2edcbb1066367724bae9e670364",
+      "alteracoes": []
+    },
+    {
+      "key": "creatinina-nao-reabs",
+      "source_nid": 1475353380175,
+      "fields_hash": "ffaf3021d285adb2aa46dd56234c2527d13e3cc2858b4bd3ca4f62baca83d53f",
+      "source_hash": "a397d0a9692c1a5c2c235870c8765b33837bf701b7fa3d43a9f6e1743e460aa2",
+      "alteracoes": []
+    },
+    {
+      "key": "tfg-100",
+      "source_nid": 1474763655156,
+      "fields_hash": "b5dbdada74f8e039d22e064fe889cc5f3fc368bbee7aa39d95f62f27d6b8f70e",
+      "source_hash": "5842f32ca6d1f786566c65d75b074a8965849cebdef03ae159c8905b50493f35",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Per AMBOSS, normal GFR is &gt; 90 mL/min<br>",
+          "depois": "Per AMBOSS, normal GFR is &gt; 90 mL/min",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "gfr-creatinina",
+      "source_nid": 1525565689288,
+      "fields_hash": "3bfdafd435df8811f4e24e62f900f500841db1f5320f82b8f8a77c1a3cb1d570",
+      "source_hash": "6351382e2572f0a49e14a72e3f6466b70fd2f59a6acb51d94db80442499bf6cb",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Generally, when GFR is <b><i>halved</i></b>, serum creatinine {{c1::<b>doubles</b>}}",
+          "depois": "Generally, when GFR is <b><i>halved</i></b>, serum creatinine {{c1::doubles}}",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"50123ede978badffdb59494b30d5f2f1.png\" width=\"493\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"50123ede978badffdb59494b30d5f2f1.png\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508481662",
+      "source_nid": 1474763194481,
+      "fields_hash": "8866d7a0c237a9a50119e6a882f14db2bdd18ed5d4d91538281622dfe00bee79",
+      "source_hash": "9298f2c16a05cfb1aacbc4d12974e2e146863594c734b0e6811a8a931c3615ad",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c1::<b>Renal clearance</b>}} is the <u>volume of </u>{{c2::<u>plasma</u>}} completely cleared of a substance by the <b>kidneys</b> <i>per unit time</i>",
+          "depois": "{{c1::Renal clearance}} is the <u>volume of </u>{{c2::plasma}} completely cleared of a substance by the <b>kidneys</b> <i>per unit time</i>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "<img src=\"u19fc02-l111.png\" style=\"width:100%;max-width:850px;height:auto\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508480409",
+      "source_nid": 1490066192922,
+      "fields_hash": "282e1bc36ecdac455c61a6d6fb1a644a268ca318e7e82de73a7349ddfe2cc3e9",
+      "source_hash": "21592ea4de98cd70cbdfdaa6a6966e3ab9b3cdf43612332a7eddb27021828442",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>What two <u>formulas</u> are used to calculate <b>drug clearance</b>?</div><div><br><div>{{c1::CL = rate of elimination of drug / plasma drug concentration}}</div><div>=</div><div>{{c1::V<sub>d</sub> × K<sub>e </sub>(elimination constant)}}</div></div>",
+          "depois": "<b>Drug clearance</b> = rate of elimination / {{c1::plasma concentration}} = V<sub>d</sub> × {{c1::K<sub>e</sub>}} (elimination constant)",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508482071",
+      "source_nid": 1474763204239,
+      "fields_hash": "f4cf0eabfaffd38ec4b475ebdb0d49170957e3c2226a0a53bffc23668ec6b054",
+      "source_hash": "89f3162665702a5bf3a7614d40e6793278523ffb0df054579f5187c887438f72",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><i>C<sub>x</sub> = clearance of X (mL/min)</i></div><div><i>U<sub>x</sub> = urine concentration of X (mg/mL)</i></div><div><i style=\"color: rgb(255 255 255/var(--tw-text-opacity));\">V = urine flow rate (mL/min)</i><br></div><div><i>P<sub>x</sub> = plasma concentration of X (mg/mL)</i></div>",
+          "depois": "<div><i>C<sub>x</sub> = clearance of X (mL/min)</i></div><div><i>U<sub>x</sub> = urine concentration of X (mg/mL)</i></div><div><i>V = urine flow rate (mL/min)</i><br></div><div><i>P<sub>x</sub> = plasma concentration of X (mg/mL)</i></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508483284",
+      "source_nid": 1474763220134,
+      "fields_hash": "9a90a3b22e8d6ceba492dbcf4d0ed147bf0b02f968c614f12fd4db4571574802",
+      "source_hash": "762046dc96b6a4d3ade83a55d4d44186508495e77515207979ed779dc315a889",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>If <b>C<sub>x</sub> </b>{{c2::<b>&lt;</b>}}<b> GFR</b>, there is net tubular {{c1::<u>reabsorption</u>}} of X </div>",
+          "depois": "If the kidney clears a filtered substance {{c2::more slowly}} than it filters plasma (<b>GFR</b>), the tubules are taking part of it back: net tubular {{c1::reabsorption}}",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Or the substance is not filtered (e.g., albumin)",
+          "depois": "Clearance below GFR also happens when the substance is not filtered at all, as with drug bound to albumin<br>Clearance above GFR means net tubular secretion, as with penicillin<br><br>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508482683",
+      "source_nid": 1474763614010,
+      "fields_hash": "1e44ff2c0a9a743044fd9bb972f35a86f6d7b3bf104d05c01f5ecfec8ef479a5",
+      "source_hash": "e4110c1a430110fce6cf4c61b9cee624833b50e7c44db7641aa0534b347fe5ce",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>{{c2::<b>Inulin</b>}} <b>clearance</b> can be used to calculate {{c1::<b>GFR</b>}} because it is <i>freely filtered</i> and is not <u>reabsorbed</u> or <u>secreted</u></div></div>",
+          "depois": "<div><div>{{c2::Inulin}} <b>clearance</b> can be used to calculate {{c1::GFR}} because it is <i>freely filtered</i> and is not <u>reabsorbed</u> or <u>secreted</u></div></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508483883",
+      "source_nid": 1474763658246,
+      "fields_hash": "96398797021fbdb4d5f5532520aa74e924b27a487eac6a9300265c62ee0da14b",
+      "source_hash": "c80440b016190ac5fdb743376b914d99ec42f77726d26cc62cf1bc9d0307bf60",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- Steady-state creatinine level is a result of balance between creatinine synthesis in the muscle / excretion via glomerular filtration / proximal tubule secretion; thus, serum creatinine levels depend primarily on GFR<br><br>- Nonlinear relationship; a person's serum creatinine can be essentially normal even after 50% loss of kidney function; serum creatinine levels begin to rise significantly as GFR declines to &lt; 60 mL/min <br><br>- Slightly overestimates GFR due to extra secretion of creatinine in renal tubules<br><br><img src=\"50123ede978badffdb59494b30d5f2f1.png\" width=\"493\">",
+          "depois": "- Steady-state creatinine level is a result of balance between creatinine synthesis in the muscle / excretion via glomerular filtration / proximal tubule secretion; thus, serum creatinine levels depend primarily on GFR<br><br>- Nonlinear relationship; a person's serum creatinine can be essentially normal even after 50% loss of kidney function; serum creatinine levels begin to rise significantly as GFR declines to &lt; 60 mL/min <br><br>- Slightly overestimates GFR due to extra secretion of creatinine in renal tubules<br><br><img src=\"50123ede978badffdb59494b30d5f2f1.png\" style=\"width:100%;max-width:850px;height:auto\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508484202",
+      "source_nid": 1474763662554,
+      "fields_hash": "38dcf756b05e0d46cc65f73d81ff03ab2a38d2edea88099b410002e46c63d8ca",
+      "source_hash": "f03c618e5f8462043eab84c6f56fbdc8e4a937b723cf010cd37fab590b723a42",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Creatinine clearance</b> slightly {{c1::<u>over</u>}}<u>estimates</u> <b>GFR</b> because creatinine is moderately {{c1::<u>secreted</u>}} by renal tubules</div>",
+          "depois": "<div><b>Creatinine clearance</b> slightly {{c1::over}}<u>estimates</u> <b>GFR</b> because creatinine is moderately {{c1::secreted}} by renal tubules</div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Can overestimate GFR by as much as <u>10-20</u>%<br>",
+          "depois": "Can overestimate GFR by as much as <u>10-20</u>%",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    }
+  ]
+}

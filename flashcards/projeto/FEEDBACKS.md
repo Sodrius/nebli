@@ -2090,3 +2090,12 @@ Aplicação: nenhuma conversa gera Tab (`nebli.explicacoes gerar`) para card nov
 Davi: “roda a correção de comentários conforem as skills” e “conserta todos os Ios que não estão aparecendo também”.
 
 Aplicação: confrontar a grafia das referências de mídia com o nome real na coleção, recuperar arquivos idênticos quando faltam e testar a sobreposição nos dois lados. O instalador do Kenhub gera máscaras com nomes em minúsculas e confere o nome devolvido pelo Anki. Caso 1792338878331 em MODELOS-AUTORAL §C5.
+
+## F-20261120-CLAUDE-02 — UC02: sem esperar o Kenhub, figura de outra fonte
+
+Davi, literal (20/11), sobre a pendência do login do Kenhub (38 unidades sem figura de atlas, rótulos em português, marca d'água):
+
+> pode deixar kenhub com imagens de outras fontes, então
+
+Aplicação: a pendência do Kenhub sai da fila. Ninguém pede login nem tenta contornar o reCAPTCHA. Estrutura sem figura no Kenhub local ganha figura de outra fonte real e focal (lâmina da aula, livro, atlas aberto, Histology Guide), com a mesma barra de imagem. Os Kenhub já instalados ficam como estão, com a marca preservada.
+

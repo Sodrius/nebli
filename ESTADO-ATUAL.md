@@ -4,6 +4,8 @@ Regras: [MEMORY](MEMORY.md). Como fazer deck: [pipeline v20](flashcards/projeto/
 
 ## Retomar aqui
 
+- **20/11 — UC02 FECHADA (Claude): 27 decks instalados e suspensos, sem pendência de gate.** Histologia 09, Biologia Celular 02 e Bioquímica 19 Depuração com formatação final por conferente independente (10 cards reprovados corrigidos no vivo e revistos: 5 Hi09, 1 BC02, 4 BQ19; `corrige-formatacao*.json` em cada corrida), revisão ligada ao plano final e 17/17 checagens com o Anki. Anatomia 01–06: gate 12 com o Anki verde. Cards vazios removidos (2 do Tecido conjuntivo, 2 da Depuração, nunca estudados). Kenhub: pendência do login encerrada (F-20261120-CLAUDE-02: figura de outra fonte). Tabs seguem pausados. **Próximo (Davi, 20/11):** ajuste na UC02 (Davi vai dizer como quer), ajuste na UC01, depois continuar a UC21; UC03, UC07 e UC19 rodam em outra conversa. Decisão aberta de Davi: 12 organizadores da Anatomia 01 em c1/c1/c2 (tudo c1 = 12 cards a menos).
+
 - **20/11 — Com Claude (esta sessão): UC03 P4 restantes — 76 Oncogenes e supressores → 79 Carcinogênese sequencial → 81 Imunologia dos tumores (retomar a corrida parada de 14/11) → 82 Angiogênese e metástases.** Aguardando aprovação de Davi; pipeline consolidado em 20/11 (F-20261120-CLAUDE-01: média ≤ 45 palavras, figura repetida e conferência final viram trava). Sem material no Drive pessoal: 66, 83, 84, 85 e Grand Rounds.
 
 - **20/11 — Com Claude: UC19 · 04 Farmacodinâmica (índice terapêutico, perda do efeito, farmacogenética; slides novos da Prof. Emer no Drive, aula TB 23/11)** — corrida `arquivos-trabalho/deck-aula-uc19-fd04-farmacodinamica-ii-2026-11-20`; depois 05, 06 e 07 Extra na mesma sessão.

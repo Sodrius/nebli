@@ -136,13 +136,35 @@
   {
    "key": "exemplo-livro",
    "veredito": "ok",
-   "profundidade": "descreve",
+   "profundidade": "explica",
    "gravidade": "",
-   "problema": "T5 (fato situado) aceito como descritivo: exemplo numérico do Berne & Levy p. 585 (M3), resposta única 100, o verso dá o porquê (100 mg/min no volume de 100 mL de plasma). Não é fórmula solta, é aplicação com números da fonte.",
+   "problema": "nenhum; o número 100 não aparece mais na frente",
    "padroes": [],
    "frente": "",
    "verso": "",
-   "resolucao": "mantido: fato-chave T5 (exemplo numérico do livro); A1b admite descritivo em T5 quando o verso dá o porquê, como aqui"
+   "resolucao": "dados trocados para 50, 2 e 1, com resultado 100 calculado",
+   "revisao_feedback": {
+    "clareza": "Exercício de U×V/P com números simples; obriga o cálculo e o verso traduz o resultado em volume de plasma depurado.",
+    "lacunas": [
+     {
+      "resposta": "100",
+      "pista": "If urine holds 50 mg/mL of a substance at 2 mL/min and plasma holds 1 mg/mL,",
+      "alternativa": "25",
+      "porque_nao": "25 sai de dividir U por V; a fórmula multiplica U por V e divide por P: 50 × 2 / 1 = 100 mL/min."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "renal clearance",
+       "funcao": "nomeia a grandeza a ser calculada pela fórmula"
+      }
+     ],
+     "Extra": []
+    },
+    "sha256": "92ce385c707da9293c693cee3a33bfeaaec73352e90257034c4b339638daa3e0"
+   },
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "renais-tipicos",
@@ -160,10 +182,10 @@
   },
   {
    "key": "nao-regulado",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "A lacuna 'unregulated' cai no rótulo e as duas listas (urea, creatinine, uric acid / Na, K, H, glucose) ficam visíveis na frente: o que se decora (quais solutos são regulados e quais não) não é cobrado, e 'unregulated' sai por oposição ao 'trigger adaptations' do fim da frase. O item L48 (lista dos solutos regulados) fica irrecuperável. Organizador com os solutos nas lacunas, índices cruzados c1/c2, 3 por índice.",
+   "problema": "nenhum; organizador reduzido de 6 para 2 lacunas c1",
    "padroes": [
     "lacuna-ruim",
     "resposta-visivel",
@@ -171,7 +193,35 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>When clearance falls</b>, a solute either rises or is defended:<br><br>Nothing senses it, so it <u>simply rises</u>: {{c1::urea}}, {{c1::creatinine}}, {{c1::uric acid}}<br>A sensor triggers <u>adaptation</u>: {{c2::Na⁺}}, {{c2::K⁺}}, {{c2::H⁺}}</div>",
    "verso": "Nothing senses urea or creatinine, so only the clearance sets their level<br>Calcium and glucose are also regulated, so a fall in their clearance triggers adaptation instead of a plain rise<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "solutos visíveis, comportamento oculto, critério sensor visível por linha",
+   "revisao_feedback": {
+    "clareza": "Organizador com critério explícito (há sensor ou não) e duas respostas escondidas juntas; verso explica por que ureia só sobe e estende a cálcio e glicose.",
+    "lacunas": [
+     {
+      "resposta": "simply rise",
+      "pista": "Urea, creatinine, uric acid, no sensor:",
+      "alternativa": "adaptation",
+      "porque_nao": "Sem sensor não há resposta que corrija a concentração, então ureia, creatinina e ácido úrico só sobem quando o clearance cai."
+     },
+     {
+      "resposta": "adaptation",
+      "pista": "Na+, K+, H+, sensed:",
+      "alternativa": "simply rise",
+      "porque_nao": "Soluto com sensor dispara resposta, como aumento da excreção por néfron restante; o nível é defendido em vez de subir livremente."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "When clearance falls",
+       "funcao": "fixa a condição comum às duas linhas do organizador"
+      }
+     ],
+     "Extra": []
+    },
+    "sha256": "44c426cabf5297a0ae0552d2dca6fc2855bf3047d660cf4ede0f4f09986688e1"
+   },
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "adaptacoes",
@@ -205,17 +255,39 @@
   },
   {
    "key": "adaptacao-cruzada",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Causa e compensação corretas (L54), mas a lacuna é o verbo que a oração final pede ('to lower pCO2' leva a 'hyperventilating'). O que se decora é o outro órgão que compensa (pulmões) e a ideia de cruzada (outro órgão, excretor ou não). Verso atual traz o K+ do intestino, que merece card próprio (falta L53/L55).",
+   "problema": "nenhum; a lacuna saiu de 'lungs' para o conceito",
    "padroes": [
     "lacuna-ruim",
     "resposta-visivel"
    ],
    "frente": "When the <b>failing kidney</b> retains H⁺, the acidosis is partly offset by hyperventilation, which lowers pCO₂: an <u>adaptation by another organ</u>, the {{c1::lungs}}",
    "verso": "Retained H⁺ causes acidosis, bone demineralization and cardiac changes<br>Cross adaptation means another organ, excretory or not, takes over part of the job<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito"
+   "resolucao": "lacuna em 'cross adaptation', sem o sublinhado que repetia a raiz",
+   "revisao_feedback": {
+    "clareza": "Caso concreto (rim falho retém H+, pulmão hiperventila) seguido da definição genérica pede o nome do conceito da aula; verso estende a órgãos não excretores.",
+    "lacunas": [
+     {
+      "resposta": "cross adaptation",
+      "pista": "so another organ takes over part of the job:",
+      "alternativa": "respiratory compensation",
+      "porque_nao": "Compensação respiratória descreve só o caso do pulmão; a frente pede o conceito geral de outro órgão assumir a função, a adaptação cruzada da aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "failing kidney",
+       "funcao": "identifica o órgão cuja depuração falhou e desencadeia a adaptação"
+      }
+     ],
+     "Extra": []
+    },
+    "sha256": "034021432d15652e6cd90a3c6ae852881515fa5ceb6697ac6e87c7d1df9af633"
+   },
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "perda-abrupta",
@@ -234,10 +306,10 @@
   },
   {
    "key": "secrecao",
-   "veredito": "corrigir",
-   "profundidade": "descreve",
+   "veredito": "ok",
+   "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "AnKing 1474763228918 (HY 2). É a irmã '>' da fórmula que Davi mandou reescrever em 16/11 (Anti 1794508483284: 'parar de escrever como fórmula matemática'); a irmã '<' já está viva reescrita como sh-1794508483284. Aqui sobram o símbolo '>', a sigla GFR sem nome e o verso vazio. Se o texto do AnKing tiver de ficar, ao menos GFR por extenso na frente e o verso abaixo. Albumina, creatinina-nao-reabs, tfg-100 e gfr-creatinina ficam como estão (AnKing sem defeito novo).",
+   "problema": "nenhum; c2 removido, C4b atendida",
    "padroes": [
     "escrita",
     "contexto-sigla",
@@ -245,7 +317,29 @@
    ],
    "frente": "If the kidney clears a substance {{c2::faster}} than it filters plasma (<b>glomerular filtration rate</b>), the tubules must be adding it: net {{c1::secretion}}",
    "verso": "Clearance above the filtration rate means the urine received more than was filtered<br>PAH is the classic case, because it is also secreted<br><br>",
-   "resolucao": "aplicado: frente e verso do revisor (etapas/correcoes-revisor.json), com K+/H+ escritos sem sobrescrito; AnKing reescrito virou autoral secrecao, original fora com motivo na varredura"
+   "resolucao": "uma lacuna só em 'secretion'; card c2 fora da lista",
+   "revisao_feedback": {
+    "clareza": "Raciocínio comparativo clearance contra filtração leva à conclusão de adição tubular; verso dá o exemplo do PAH.",
+    "lacunas": [
+     {
+      "resposta": "secretion",
+      "pista": "the tubules must be adding it: net",
+      "alternativa": "reabsorption",
+      "porque_nao": "Reabsorção tira soluto do filtrado e deixa o clearance abaixo da filtração; acima dela os túbulos acrescentaram soluto."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "glomerular filtration rate",
+       "funcao": "dá o valor de referência contra o qual o clearance é comparado"
+      }
+     ],
+     "Extra": []
+    },
+    "sha256": "0830fb0bc94f6e921b368577c35c5fec97a7186b02ad267384883074ed315236"
+   },
+   "correcao_pos_revisao": "formatação final 20/11 (conferente independente); revisto por revisor independente na mesma data"
   },
   {
    "key": "diabetes-t2",
@@ -298,5 +392,5 @@
   "media_palavras": 34,
   "cards_com_figura": 3
  },
- "plan_hash_final": "e6f29b01405b26e3"
+ "plan_hash_final": "ec2ea3a612836253"
 }

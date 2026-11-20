@@ -1421,7 +1421,7 @@
    ],
    "fields": {
     "Text": "The axon leaves the cell body at the hillock, which lacks Nissl bodies, and its <b>initial segment</b>, rich in ion channels, is where the {{c1::action potential}} starts",
-    "Extra": "The course calls it the trigger zone, where the inputs are summed into one decision to fire.",
+    "Extra": "Also called the trigger zone, where the inputs are summed into one decision to fire.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1441,7 +1441,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c09e57c2ad64576e",
+   "fields_hash": "3c807cb0993bd77c",
    "cards": [
     {
      "n": 1,
@@ -1493,7 +1493,7 @@
    ],
    "fields": {
     "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches mostly at its end, the {{c1::telodendron}}",
-    "Extra": "It branches mostly at its end, with a few side collaterals.<br>Motor axons to the foot reach about 1 m.",
+    "Extra": "A few side collaterals leave along its length.<br>Motor axons to the foot reach about 1 m.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1513,7 +1513,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "869fd72638cdbf51",
+   "fields_hash": "2f073609494d39c7",
    "cards": [
     {
      "n": 1,
@@ -2156,7 +2156,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Axon to dendrite: {{c1::axodendritic}}<br>Axon to cell body: {{c1::axosomatic}}<br>Axon to axon: {{c1::axoaxonic}}</div>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Synapses</b> by their target:<br><br>Terminal on the receiving branches of another neuron: {{c1::axodendritic}}<br>Terminal on the cell body of another neuron: {{c1::axosomatic}}<br>Terminal on the output fiber of another neuron: {{c1::axoaxonic}}</div>",
     "Extra": "Electrical synapses, by gap junctions, are rare in mammals.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2177,7 +2177,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "75b241f841487391",
+   "fields_hash": "1bd75ec96b4665b1",
    "cards": [
     {
      "n": 1,
@@ -2800,7 +2800,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Neurons in the brain {{c1::rarely divide}}, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called gliosis",
+    "Text": "Neurons in the brain rarely divide, so the spaces of dead neurons are filled by proliferating astrocytes, a <b>scar-forming</b> process called {{c1::gliosis}}",
     "Extra": "Peripheral glia, Schwann and satellite cells, also proliferate well.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2821,7 +2821,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "d0643d4bee57fe3e",
+   "fields_hash": "819a0063d6d639c0",
    "cards": [
     {
      "n": 1,
@@ -2851,7 +2851,7 @@
     1487469931164
    ],
    "motivo": "A-aula: monitoria (questão 8) e resumo",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "cobra o reconhecimento na lâmina pela prata (poucos prolongamentos curtos), não a função",
    "itens": [
     "F27p2",
     "F27p6",
@@ -2872,7 +2872,7 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "In silver-stained slides, oligodendrocytes are told from fibrous astrocytes by their {{c1::few}} <b>processes</b>",
+    "Text": "In silver-stained slides, glial cells told from fibrous astrocytes by their few, short <b>processes</b> are the {{c1::oligodendrocytes}}",
     "Extra": "Oligo- means few.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2893,7 +2893,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6b7062963d212453",
+   "fields_hash": "2a93c3e28a283aef",
    "cards": [
     {
      "n": 1,
@@ -4042,8 +4042,8 @@
     "NEBLI::run::uc02-hi09-20261120a"
    ],
    "fields": {
-    "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, so the impulse jumps between them, while in unmyelinated axons conduction is slow and {{c1::continuous}}",
-    "Extra": "Only the nodes depolarize in myelinated fibers, which makes them fast.",
+    "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, and only there does the membrane depolarize, so conduction in myelinated axons is {{c1::saltatory}}",
+    "Extra": "In unmyelinated axons conduction is slow and continuous.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4063,7 +4063,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "44949ab4d3c9d919",
+   "fields_hash": "5a7f8847c887d07b",
    "cards": [
     {
      "n": 1,
@@ -7251,7 +7251,8 @@
    "credito_removido": [
     "Photo credit: OpenStax, CC BY 4.0"
    ],
-   "hy": "2"
+   "hy": "2",
+   "duplicacao_ok": "AnKing original cobra a falta de regeneração do axônio mielinizado no SNC; oligo-poucos cobra o reconhecimento na lâmina"
   },
   {
    "key": "kh-nervo-transversal",
@@ -8154,7 +8155,7 @@
   "compartilhados_associados": 22,
   "creditos_removidos": 4
  },
- "selection_hash": "ad72c4841632129e",
+ "selection_hash": "4a7c841ba4629239",
  "anking_compartilhados": [
   {
    "key": "sh-1794532774613",

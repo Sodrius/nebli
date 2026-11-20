@@ -1,0 +1,498 @@
+{
+ "revisor": {
+  "papel": "independente",
+  "execucao": "conferente-formatacao-final-uc02-hi09-2026-11-20T06:43:55-03:00-recorrecao"
+ },
+ "cards": {
+  "snc-snp": {
+   "nid": 1795148306359,
+   "sha256": "b0ebf78ba28ba2b2e7a6972d839b20591bb070682220591d32cccd654d410d0f",
+   "cards": [
+    1795148306359
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'ganglia' (1 palavra) fecha a lista do periférico sem a palavra aparecer na frente; negrito só em 'peripheral', fora da lacuna; verso de 1 linha sobre funções do sistema, sem hífen, ';' ou travessão."
+  },
+  "glia-origem": {
+   "nid": 1795148306684,
+   "sha256": "a19dfbbe6cec1d22ed5d0106f423384be82fb6404dc5a84cb1517786e1eaa207",
+   "cards": [
+    1795148306684
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'mesoderm' com o porquê visível ('as they are macrophages'); negrito 'neural tube' no contexto; verso de 1 linha (neuroblastos, glioblastos, precursor da micróglia pelo sangue); HTML limpo."
+  },
+  "tipos-org": {
+   "nid": 1795148306935,
+   "sha256": "d2831e78be71d2e6e4e8106be3b27b65d40dc001dcfa103eb16e623c97d32a53",
+   "cards": [
+    1795148306935
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 com 3 lacunas (multipolar, bipolar, pseudounipolar), cada linha com critério de prolongamentos e local; nenhuma resposta repetida na frente; título em negrito curto; verso de 1 linha sobre gânglios coclear e vestibular."
+  },
+  "pseudounipolar": {
+   "nid": 1795148307935,
+   "sha256": "18b5a8b5ab0482db59b0814a271b2dbe9017bfa675ae431b020a144123868c3c",
+   "cards": [
+    1795148307935
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cell body' (2 palavras) sem aparecer no resto da frente, que explica o como (ramo periférico passa ao central); negrito 'ganglion'; verso de 2 linhas (origem bipolar, ambos os ramos são axônios), sem pontuação proibida."
+  },
+  "funcao-org": {
+   "nid": 1795148308187,
+   "sha256": "404b0bf2239d1747a84b802a25f6184ad1bf98bd6a7d66dc462dbb40fed59555",
+   "cards": [
+    1795148308187
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas c1 (sensory, interneurons, motor) com critério funcional por linha; 'neurons' na frente é termo-base, o prefixo 'inter' não vaza; verso de 2 linhas coerente (pseudounipolar/multipolar, corpo do interneurônio no SNC)."
+  },
+  "nissl": {
+   "nid": 1795148308759,
+   "sha256": "6d6e9dc881ff5ba5ef51d87b2c5123f21d9eae7d00fca703cc5f68199a1e6f22",
+   "cards": [
+    1795148308759
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'rough endoplasmic reticulum' no limite de 3 palavras, resposta única; negrito 'Nissl bodies' no contexto; verso de 1 linha com o porquê (síntese proteica, abundantes em motores)."
+  },
+  "nucleo-neuronio": {
+   "nid": 1795148309011,
+   "sha256": "f4e5ae0f50ab5e630f6d052858ae31a58a6198ff1325c7012e75f981220b0406",
+   "cards": [
+    1795148309011
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'nucleolus' com porquê no verso (célula que sintetiza proteína); 'nucleus' na frente é o termo-base inevitável e não entrega a resposta; negrito 'chromatin is loose' (3 palavras); verso de 1 linha limpo."
+  },
+  "pericario-trofico": {
+   "nid": 1795148309261,
+   "sha256": "8d1a758fe2054211202ffde5079b7413cc2cb9abc114dc5137231d78fad3b543",
+   "cards": [
+    1795148309261
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'trophic' deduzida do mecanismo na frente (pericário supre proteínas que dendritos e axônio não fazem); negrito 'perikaryon'; verso de 2 linhas (integração, neurofibrilas na prata, lipofuscina), sem ';'."
+  },
+  "dendritos": {
+   "nid": 1795148309512,
+   "sha256": "8f8465529fdea6e71a6ee14d8adc19e1ca18a994a05e7679251636cfc8eba5fa",
+   "cards": [
+    1795148309512
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'Golgi' (1 palavra) em contraste explícito com o corpo celular; negrito 'receiving surface' (2 palavras); verso de 1 linha sobre terminais axônicos recebidos; HTML sem erro."
+  },
+  "espinhas": {
+   "nid": 1795148311085,
+   "sha256": "55fa5f13cc29ed643bf0af501b5b6dad8a2bf6714bf610d9f70760b72fff747a",
+   "cards": [
+    1795148311085
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Definição pelo mecanismo (protrusões de actina, plasticidade) com lacuna 'dendritic spines' e sem 'dendrite' no resto da frente; negrito 'neuronal plasticity'; verso de 1 linha (só na prata)."
+  },
+  "cone-implantacao": {
+   "nid": 1795148311337,
+   "sha256": "ab4ef826310c0ccb52f6db4d310f1577e8f06985cbea52a3030a21a43dcfe6cf",
+   "cards": [
+    1795148311337
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente: lacuna 'action potential' (2 palavras, resposta única, não aparece no resto), negrito 'initial segment' (2 palavras, fora da lacuna), explica o como (segmento inicial rico em canais iônicos é onde o potencial começa). Verso corrigido de 1 linha sem metatexto ('Also called the trigger zone...'), sem hífen, ponto e vírgula ou travessão. Fato correto (cone sem Nissl, zona de gatilho)."
+  },
+  "axonio": {
+   "nid": 1795148311586,
+   "sha256": "5c64cba54e3a92e674cf045693b8d9e57be5512c285654fdaf151ad83a15b127",
+   "cards": [
+    1795148311587
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente: lacuna 'telodendron' (1 palavra, resposta única, raiz não aparece), negrito 'constant diameter' (2 palavras), contraste visível com dendritos. Verso corrigido de 2 linhas sem repetir a frente (colaterais ao longo do trajeto; axônio motor do pé ~1 m), sem hífen, ponto e vírgula ou travessão. Fato correto."
+  },
+  "axoplasma": {
+   "nid": 1795148311837,
+   "sha256": "08916c6bf3c6e01370da84419e3432a9816864eed9e0313eeb5496ec15736649",
+   "cards": [
+    1795148311837
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'polyribosomes' com o porquê completo (sem RER nem polirribossomos, depende do corpo); negrito 'cell body' fora da lacuna; verso de 1 linha (degeneração do coto distal), sem pontuação proibida."
+  },
+  "transporte-org": {
+   "nid": 1795148313411,
+   "sha256": "100158a342f2d8142e6f502d0226e0ca19ca464b7e6d6590a29d73fb8c1e1173",
+   "cards": [
+    1795148313411
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 2 lacunas c1 (anterograde, retrograde), critério visível por linha (sentido e motor kinesin/dynein), ambas ocultas juntas, então não sai por oposição; verso de 1 linha (vírus da raiva retrógrado)."
+  },
+  "anestesico": {
+   "nid": 1795148313661,
+   "sha256": "7bb42ba2b1f2989db3130a41d3e9afc90352631ea1a6c31ec592105003d659af",
+   "cards": [
+    1795148313661
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'sodium' com o mecanismo do anestésico local na frente; negrito 'pain signal'; verso de 1 linha (bomba Na/K, −65 mV com sinal de menos, não travessão); HTML limpo."
+  },
+  "sinapse-calcio": {
+   "nid": 1795148313911,
+   "sha256": "88abfcb8b249fcb9d8811b62f6c6ec59aaa9d98d3b024ce67426aeb4dca1f107",
+   "cards": [
+    1795148313911
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'calcium' sem a palavra no resto da frente ('that ion's entry'); negrito 'voltage-gated' fica fora da lacuna, adjacente; verso de 1 linha (despolariza ou hiperpolariza), sem ';'."
+  },
+  "sinapse-tipos": {
+   "nid": 1795148314161,
+   "sha256": "343b6bbbfb0347a0481af495e7ad36613f56ed144b9361d42dcbc248bd961dc6",
+   "cards": [
+    1795148314161
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador de 3 lacunas c1 (axodendritic, axosomatic, axoaxonic) com alvo descrito sem usar dendrite/soma/axon ('receiving branches', 'cell body', 'output fiber'), então raiz não vaza; verso de 1 linha sobre sinapse elétrica."
+  },
+  "glia-snc-org": {
+   "nid": 1795148314986,
+   "sha256": "24a3dcb33ff43a028d0fc3aac074c3cbc99fa8c73c6dadace9f6ce95092f6ef7",
+   "cards": [
+    1795148314986
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 com 3 lacunas (astrocytes, oligodendrocytes, microglia), critério de função por linha; título 'Central glia' em negrito; verso de 1 linha sobre ependimárias; tags div/b fechadas."
+  },
+  "glia-snp-org": {
+   "nid": 1795148315235,
+   "sha256": "cdab6408957e5a9037d1de7cec67003b4d4a19edbfa3f02338b9d970b056b1de",
+   "cards": [
+    1795148315235
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 com 2 lacunas (Schwann cells, satellite cells), cada linha com critério (mielinizar 1 segmento de 1 axônio; envolver corpos em gânglios); verso de 1 linha, sem pontuação proibida."
+  },
+  "glia-volume": {
+   "nid": 1795148315487,
+   "sha256": "83d316c153d135e19c920a694b1e134b1a4eff637c432ea14d2b9fc1b348158f",
+   "cards": [
+    1795148315487
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica 'ten' com contraste visível (muitas células, metade do volume); negrito 'tissue volume'; verso de 1 linha (HE só mostra núcleos, prata para formas); HTML ok."
+  },
+  "astrocito-tipos": {
+   "nid": 1795148315985,
+   "sha256": "d4fdc33ab633dd4e2826473efb7934cd90d22bb0fef59c87a31c881e34a643e3",
+   "cards": [
+    1795148315985
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Imagem hi09-astrocitos.png aberta: micrografia real impregnada pela prata, dois painéis numerados 1 (astrócito de prolongamentos longos, pouco ramificados) e 2 (prolongamentos curtos, muito ramificados), focal, legível, sem crédito; setas sem rótulo apontam as próprias células. Organizador c1 'fibrous'/'protoplasmic' casa com os painéis; verso de 1 linha (substância branca/cinzenta)."
+  },
+  "gliose": {
+   "nid": 1795148316657,
+   "sha256": "84a71289dd2b3bf8821eda95dcfe84c7e56079fb89e6c7a0fa6cf433a6349abe",
+   "cards": [
+    1795148316657
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente corrigida: lacuna agora no termo 'gliosis' (1 palavra, resposta única); a raiz 'glia' não aparece na frente (fala em astrocytes), negrito 'scar-forming' fora da lacuna. Explica o porquê (neurônios quase não se dividem, astrócitos proliferam e ocupam o espaço). Verso de 1 linha limpo. Fato correto (Junqueira)."
+  },
+  "oligo-poucos": {
+   "nid": 1795148316910,
+   "sha256": "3542a7c10e5155fa0d47b385b989073498256c7be6173842e8a38d3d3a6b465e",
+   "cards": [
+    1795148316911
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente corrigida: lacuna 'oligodendrocytes' (1 palavra, resposta única); o critério de distinção (poucos prolongamentos curtos, em contraste com astrócito fibroso) está visível e é o próprio critério morfológico, não pista acidental; 'few' é tradução de oligo- mas a raiz literal não aparece. Negrito 'processes' (1 palavra). Verso 'Oligo- means few.' de 1 linha como mnemônico. Fato correto."
+  },
+  "bhe": {
+   "nid": 1795148317412,
+   "sha256": "aab6f130de631ea75ab756e506e027b8e094062d2b71cddbb1f5a3a79ba545a3",
+   "cards": [
+    1795148317412
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 de 3 lacunas (occluding junctions, basal lamina, vascular feet), cada uma com critério (selar endotélio, sob ele contínua, de astrócito); negrito 'Blood-brain barrier'; verso de 1 linha sobre o que a barreira barra."
+  },
+  "microglia-nucleo": {
+   "nid": 1795148317658,
+   "sha256": "72521653b2d32ccb7991b5a76a6994c9ce5cef7b167f4f709f5ea24c47c51431",
+   "cards": [
+    1795148317659
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'elongated' (1 palavra) como traço que distingue a micróglia em HE; negrito 'other glia' fora da lacuna; verso de 1 linha (ativada retrai prolongamentos, apresenta antígeno), sem ';'."
+  },
+  "ependimarias": {
+   "nid": 1795148317912,
+   "sha256": "8337767a0354a36f52c87cda4f4b5420e593880c56ba23a51b52325ffc6b22c2",
+   "cards": [
+    1795148317912
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'cilia' com função (mover o líquor) na frente; negrito 'ependymal cells' (2 palavras); verso de 1 linha (canal central é a luz do tubo neural); HTML limpo."
+  },
+  "mielina-celulas": {
+   "nid": 1795148319236,
+   "sha256": "8e18d669f480217bda90df7eba5e027c46d5c833f57a50ecc83306626346e1d8",
+   "cards": [
+    1795148319236
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 de 2 lacunas (astrocytes; basal lamina) com critério Central/Peripheral visível em cada linha; título 'Node of Ranvier' em negrito; verso de 1 linha definindo o nodo; tags fechadas."
+  },
+  "mielina-isolante": {
+   "nid": 1795148319488,
+   "sha256": "bbd4a08a884441146c29ff9a19cf67caf1092adc441161240bfec504a9b71888",
+   "cards": [
+    1795148319488
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'lipids' com dupla consequência na frente (isola e se dissolve na lâmina); negrito 'dissolved'; verso de 2 linhas (MBP, P0, PLP; espessura) sem hífen, ';' ou travessão."
+  },
+  "mesaxonio": {
+   "nid": 1795148320085,
+   "sha256": "4dba22f37ba52786f9cb02e9f8960d0adc11e3a0461a6f910e1c9be731871f2e",
+   "cards": [
+    1795148320085
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'mesaxon' definida pelas membranas pareadas axônio-superfície da Schwann; 'axon' na frente é termo-base inevitável e não entrega o prefixo 'mes'; negrito 'Schwann cell'; verso de 1 linha."
+  },
+  "saltatoria": {
+   "nid": 1795148321412,
+   "sha256": "a8258eb6a204ff5e4de6c7e0ce87c3b42c0d394a9f1f032b157bef292a7a2994",
+   "cards": [
+    1795148321413
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Frente corrigida: lacuna 'saltatory' (1 palavra, resposta única); nada na frente fala em salto, então a resposta não sai por oposição nem raiz. Negrito 'nodes of Ranvier' (3 palavras). Explica o como (despolarização só nos nós). Verso de 1 linha com o contraste amielínico lento e contínuo. Fato correto."
+  },
+  "amielinica": {
+   "nid": 1795148321660,
+   "sha256": "1dba6531ca1addf93d2dceba4014e54ec506b3b794ab3de8c3a4d2008c082d38",
+   "cards": [
+    1795148321661
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'nodes of Ranvier' (3 palavras) definida por 'no interruptions' sem vazar; negrito 'Schwann cell'; frente explica o como (dobras sem espiral); verso de 1 linha sobre voltas de mielina, sem pontuação proibida."
+  },
+  "schmidt": {
+   "nid": 1795148321912,
+   "sha256": "cd6dcb7b66abbd969af73ee633fd78b8eb618dbb666ffd098ee627084d6c722f",
+   "cards": [
+    1795148321912
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'Schmidt-Lanterman' (nome composto, 1 termo) com o porquê (citoplasma da Schwann preso no enrolamento); negrito 'Schwann cytoplasm'; verso de 1 linha (visível ao microscópio de luz)."
+  },
+  "satelites": {
+   "nid": 1795148322985,
+   "sha256": "c18ca8ce523e1b0f9cd0789d905afaa322e9de2dc0ab02662a98df1d21d75b5f",
+   "cards": [
+    1795148322985
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'satellite' pela leitura de lâmina (anel de núcleos escuros); mesma resposta de glia-snp-org, mas com ganho morfológico distinto (aparência), aceitável; negrito 'ring of dark nuclei' (4 palavras); verso de 1 linha (anel incompleto em autonômicos)."
+  },
+  "substancias-org": {
+   "nid": 1795148323488,
+   "sha256": "a4714c484335e025cdde5c87e36044faf9744a939b03da00ef43d896a150378a",
+   "cards": [
+    1795148323488
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 de 2 lacunas (gray matter, white matter) com critério de aparência em HE por linha; título em negrito; verso de 2 linhas (mielina, núcleos/tratos vs gânglios/nervos), sem ';'."
+  },
+  "cortex-cerebral": {
+   "nid": 1795148323736,
+   "sha256": "296a8f975e9bf134ad409bfc1c76fcb87eb14d2845d9193ae6352fd639ee752c",
+   "cards": [
+    1795148323736
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica 'six' com contraste (cerebelo três); negrito 'cerebral cortex'; verso de 2 linhas, a primeira lista as 6 camadas por extenso com vírgulas, sem ';' ou travessão."
+  },
+  "impregnacao": {
+   "nid": 1795148324555,
+   "sha256": "684b1e881e4f90e4b02ffe8e7a3b0f00704bfdd1f025ecd12d9ffe63f5649149",
+   "cards": [
+    1795148324555
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'silver' com o porquê (HE só mostra núcleos); negrito 'impregnation' fora da lacuna, adjacente; verso de 1 linha (Golgi e Cajal 1906, Luxol fast blue); HTML limpo."
+  },
+  "cerebelo-org": {
+   "nid": 1795148325315,
+   "sha256": "836431da52dda7ec5920ec2bc9707d9c036309bf89bb4a0aafcb53781b63d5f9",
+   "cards": [
+    1795148325315
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Imagem hi09-cerebelo.png aberta: HE real do córtex cerebelar com régua vertical e caixas vermelha (topo, células pequenas densas = granular), verde (fileira de 2 Purkinje grandes) e amarela (molecular, poucas células e dendritos), sem crédito; setas sem rótulo apontam dendritos de Purkinje. Organizador c1 de 3 lacunas casa cor a camada; verso de 1 linha (ordem das camadas)."
+  },
+  "purkinje": {
+   "nid": 1795148325561,
+   "sha256": "f43895a6e21ff3f86811a8569fc5773294b2c7a95ea7decd6ed37bebc95e2af2",
+   "cards": [
+    1795148325561
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna numérica '200,000' com consequência (integra os sinais do cerebelo); negrito 'fan of dendrites' (3 palavras); verso de 1 linha sobre a camada granular; sem pontuação proibida."
+  },
+  "medula-invertida": {
+   "nid": 1795148326631,
+   "sha256": "166c58e430beec999a51c28074d3e69cc7fd84bbb5fc9acc3a2757616dc10e24",
+   "cards": [
+    1795148326631
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 de 2 lacunas (gray, white) com critério de posição por linha e o porquê no título ('the reverse of the brain'); mesmas respostas de substancias-org, mas ganho de arranjo na medula; verso de 1 linha (canal central)."
+  },
+  "cornos": {
+   "nid": 1795148326885,
+   "sha256": "080f71f6f0941fe669c0c6d3f756c625f8024b8f7c08535c9c06ad617837a3ff",
+   "cards": [
+    1795148326885
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'motor' (1 palavra) com consequência (axônios formam as raízes ventrais); negrito 'ventral roots'; verso de 1 linha sobre cornos posteriores e gânglios da raiz dorsal."
+  },
+  "meninges": {
+   "nid": 1795148327136,
+   "sha256": "950c0968612fa7317393353b9c66f1ea559d6598ed4f5d8096186215a1870f4b",
+   "cards": [
+    1795148327137
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 de 3 lacunas (dura mater, arachnoid, pia mater) com critério de tecido/posição por linha, sem 'mater' na frente; título em negrito; verso de 1 linha sobre líquor no espaço subaracnoide."
+  },
+  "liquor": {
+   "nid": 1795148329213,
+   "sha256": "fe893ed03ce0f7db2d31d5cb03aaa485091b250494e5a1b0201193935c9bc07d",
+   "cards": [
+    1795148329213
+   ],
+   "imagem_vista": true,
+   "veredito": "aprovado",
+   "analise": "Imagem hi09-plexo.png aberta: HE real de plexo coroide, vilosidades com capilares dilatados rotulados CS e epitélio cúbico simples, focal e legível, sem crédito; a ponta de seta sem rótulo aponta o epitélio. Frente cita CS e casa com a figura; lacuna 'choroid plexus' (2 palavras); negrito 'cerebrospinal fluid'; verso de 1 linha (vilosidades aracnoides)."
+  },
+  "fibra-nervosa": {
+   "nid": 1795148329714,
+   "sha256": "cc5ac363abacc90d503faa6f2f3605b4ab76951c0dbea25eb7c2df04be7b0969",
+   "cards": [
+    1795148329714
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'sheaths' (1 palavra) com o contexto de quem as forma (oligodendrócitos/Schwann em negrito curto); verso de 1 linha explicando dobra única vs espiral; HTML limpo."
+  },
+  "envoltorios-org": {
+   "nid": 1795148330212,
+   "sha256": "2024dab211e29459ac9efe33c3a892c549c085c3d4d39bc25380404c89d710d6",
+   "cards": [
+    1795148330212
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Organizador c1 de 3 lacunas (epineurium, perineurium, endoneurium) com critério 'o que envolve' + tecido em cada linha; prefixos não vazam; verso de 1 linha (colágeno I e III)."
+  },
+  "perineuro-barreira": {
+   "nid": 1795148330461,
+   "sha256": "1ed7cca82d4186cd9363c31b25daf1c1628151395ca92c8201246ad1179d86d6",
+   "cards": [
+    1795148330461
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'barrier' deduzida do mecanismo (junções oclusivas em negrito); verso de 1 linha (protege axônios); sem ';' nem travessão."
+  },
+  "nervo-misto": {
+   "nid": 1795148330786,
+   "sha256": "413b99dd466952604addc412648ef7b0697c919de4b57c24a80b76a7170a151a",
+   "cards": [
+    1795148330786
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas na mesma frase com o mesmo índice c1+c1 (afferent, efferent), conforme C4b; negrito 'mixed'; verso de 1 linha sobre a cor esbranquiçada."
+  },
+  "nervo-longitudinal": {
+   "nid": 1795148331785,
+   "sha256": "56c4dc1ab63c6a9f0088a4d57e57a43c882337c5af2b931258f5759a196f1d49",
+   "cards": [
+    1795148331785
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Duas lacunas c1+c1 na mesma frase ('smooth muscle', 'dense regular connective', 3 palavras com 'tissue' fora); negrito 'lace-like' com o porquê (mielina dissolvida); verso de 1 linha (nodos como estreitamentos)."
+  },
+  "ganglios": {
+   "nid": 1795148332035,
+   "sha256": "8a10ed5e9ae54ce34d407e4f9ba49eec8fb54c0af6bbab92ccc9e0411eb460e1",
+   "cards": [
+    1795148332035
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'multipolar' em contraste com os pseudounipolares sensitivos na mesma frase; negrito 'autonomic ganglia'; verso de 1 linha (gânglios intramurais sem cápsula)."
+  },
+  "terminacoes": {
+   "nid": 1795148335437,
+   "sha256": "f7bc05b06be2009920838edf7a608ce288a47300a899e669435cf9f0d0975b93",
+   "cards": [
+    1795148335437
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Lacuna 'motor end plates' (3 palavras) definida por 'effector endings on muscle fibers' em negrito; verso de 1 linha ligando aferente/eferente; HTML limpo."
+  }
+ }
+}
