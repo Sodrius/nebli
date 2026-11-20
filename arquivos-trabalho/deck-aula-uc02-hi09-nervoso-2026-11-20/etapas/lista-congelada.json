@@ -1,0 +1,1981 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Tecido nervoso: neurônio (pericário com Nissl, dendritos e espinhas, axônio com cone de implantação e transporte), tipos de neurônio, sinapse química, células da glia (astrócitos e barreira hematoencefálica, oligodendrócitos, micróglia, ependimárias, Schwann e satélites), mielina e condução saltatória, substâncias branca e cinzenta, córtex cerebral e cerebelar, medula, meninges e líquor, nervo com seus envoltórios e gânglios.",
+ "onde_se_encaixa": "Aula de histologia da P1/P4 da UC02; base para neuroanatomia e neurofisiologia (UC07).",
+ "o_que_lembrar": "Nissl = RER; cone de implantação dispara; multipolar, bipolar, pseudounipolar; astrócito fibroso × protoplasmático; BHE; oligodendrócito × Schwann; micróglia mesodérmica; branca × cinzenta e medula invertida; cerebelo molecular, Purkinje, granulosa; epineuro, perineuro, endoneuro; gânglio com satélites.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    1,
+    2
+   ],
+   "papel": "principio",
+   "titulo": "Funções, divisão e histogênese do sistema nervoso"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    3,
+    7
+   ],
+   "papel": "principio",
+   "titulo": "Neurônio: partes, tipos, pericário, dendritos, axônio e transporte"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    8,
+    9
+   ],
+   "papel": "principio",
+   "titulo": "Potencial de membrana e sinapse"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    9,
+    12
+   ],
+   "papel": "principio",
+   "titulo": "Células da glia"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    13,
+    15
+   ],
+   "papel": "principio",
+   "titulo": "Mielinização e condução; células satélites"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    15,
+    19
+   ],
+   "papel": "principio",
+   "titulo": "SNC: substâncias, córtex cerebral, cerebelo, medula, meninges e líquor"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    19,
+    22
+   ],
+   "papel": "principio",
+   "titulo": "SNP: fibras, nervos, gânglios e terminações"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L1",
+   "fonte": "lamina",
+   "ref": "1",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Sistema nervoso detecta, analisa, transmite e coordena; o que se deve saber: neurônios, sinapse, glia, medula, córtex, cerebelo, nervo e gânglio",
+   "porque": "Funções explicam a forma das células",
+   "fora": ""
+  },
+  {
+   "id": "L2",
+   "fonte": "lamina",
+   "ref": "2",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Neurônios e glia vêm do neuroectoderma (tubo e crista neural); a micróglia vem do mesoderma; SNC = encéfalo e medula, SNP = nervos e gânglios",
+   "porque": "A origem explica por que a micróglia é um macrófago",
+   "fora": ""
+  },
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B2",
+   "tipo": "T4",
+   "saber": "Neurônio: corpo celular (pericário), dendritos e axônio; tipos multipolar, bipolar e pseudounipolar",
+   "porque": "Cada parte tem uma função na via do impulso",
+   "fora": ""
+  },
+  {
+   "id": "L4",
+   "fonte": "lamina",
+   "ref": "4",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Tipos pela função: aferentes (sensitivos, pseudounipolares nos gânglios), interneurônios (maioria, no SNC) e eferentes (motores, multipolares); bipolares em retina, olfatória e gânglios coclear e vestibular",
+   "porque": "A forma de cada neurônio acompanha a função que ele cumpre na via",
+   "fora": ""
+  },
+  {
+   "id": "L5",
+   "fonte": "lamina",
+   "ref": "5",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Pericário: centro trófico, núcleo claro de cromatina distendida e nucléolo evidente, corpúsculos de Nissl (RER e ribossomos), Golgi, neurofilamentos, lipofuscina; dendritos aumentam a superfície, não têm Golgi e afinam ao ramificar",
+   "porque": "Síntese proteica intensa explica a basofilia",
+   "fora": ""
+  },
+  {
+   "id": "L6",
+   "fonte": "lamina",
+   "ref": "6",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Espinhas dendríticas: primeiro local de processamento e plasticidade; axônio único de diâmetro constante, cone de implantação e segmento inicial (zona de disparo), axoplasma pobre em organelas, telodendro",
+   "porque": "O cone sem Nissl dispara o impulso",
+   "fora": ""
+  },
+  {
+   "id": "L7",
+   "fonte": "lamina",
+   "ref": "7",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Transporte axônico anterógrado (cinesina) e retrógrado (dineína) sobre microtúbulos; o vírus da raiva sobe pelo retrógrado",
+   "porque": "O pericário fabrica as proteínas e o axônio depende do transporte",
+   "fora": ""
+  },
+  {
+   "id": "L8",
+   "fonte": "lamina",
+   "ref": "8",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Potencial de repouso mantido pela bomba de sódio e potássio; despolarização pela entrada de sódio gera o impulso",
+   "porque": "A base elétrica explica por que o impulso nasce no segmento inicial",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Sinapse química: despolarização abre canais de cálcio no terminal, o cálcio dispara a exocitose das vesículas e o neurotransmissor despolariza a membrana pós-sináptica",
+   "porque": "Transforma sinal elétrico em químico",
+   "fora": ""
+  },
+  {
+   "id": "L9b",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Glia: cerca de 10 por neurônio no SNC, metade do volume; sustentação, guia do crescimento, transporte entre capilar e neurônio, cicatrização",
+   "porque": "O neurônio depende da glia para sustentação, nutrição e reparo",
+   "fora": ""
+  },
+  {
+   "id": "L10",
+   "fonte": "lamina",
+   "ref": "10",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Astrócitos: estrelados, filamentos de GFAP, ligam neurônios a capilares e pia-máter; fibrosos (substância branca, prolongamentos longos e pouco ramificados) e protoplasmáticos (cinzenta, curtos e muito ramificados)",
+   "porque": "O formato dos prolongamentos separa os dois tipos na lâmina",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Barreira hematoencefálica: endotélio contínuo com junções de oclusão, lâmina basal e pés vasculares dos astrócitos; protege o cérebro de drogas e toxinas",
+   "porque": "Explica por que muitos fármacos não entram no SNC",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Micróglia: sistema mononuclear fagocitário do SNC, origem mesodérmica, inflamação e reparo; células ependimárias: cúbicas a cilíndricas, ciliadas, revestem ventrículos e canal central",
+   "porque": "Defesa e revestimento das cavidades",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Oligodendrócitos (SNC) e células de Schwann (SNP) formam a mielina, isolante elétrico; um oligodendrócito mieliniza segmentos de vários axônios, uma Schwann um segmento de um axônio; mesaxônio",
+   "porque": "Diferença SNC × SNP cobrada em prova",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Mielina descontínua: nódulos de Ranvier; condução saltatória (rápida, só nos nódulos) × contínua (sem mielina, lenta); incisuras de Schmidt-Lanterman",
+   "porque": "A mielina acelera o impulso porque ele salta de nódulo em nódulo",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Células satélites: achatadas, circundam os corpos dos neurônios nos gânglios do SNP",
+   "porque": "As satélites são a glia que envolve o neurônio do gânglio",
+   "fora": ""
+  },
+  {
+   "id": "L15b",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Substância branca (axônios mielinizados, astrócito fibroso, sem pericários) e cinzenta (pericários, astrócito protoplasmático); córtex cerebral com 6 camadas, cerebelar com 3",
+   "porque": "A mielina gordurosa dá a cor branca e separa as duas substâncias",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Córtex cerebral: camadas molecular a fusiforme, neurônios piramidais; Golgi e Cajal pela impregnação por prata; cerebelo: equilíbrio e coordenação",
+   "porque": "Corantes especiais mostram a forma dos neurônios",
+   "fora": ""
+  },
+  {
+   "id": "L17",
+   "fonte": "lamina",
+   "ref": "17",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Córtex cerebelar: camada molecular, de Purkinje e granulosa; medula espinal em corte com substâncias branca e cinzenta",
+   "porque": "Reconhecer as camadas na lâmina",
+   "fora": ""
+  },
+  {
+   "id": "L18",
+   "fonte": "lamina",
+   "ref": "18",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Medula espinal: canal central com epêndima, cinzenta interna em H com pericários e Nissl, branca externa; proteção por ossos, meninges (dura, aracnoide, pia) e líquor",
+   "porque": "Disposição inversa à do encéfalo",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Líquor: filtrado do plasma no plexo coroide, circula nos ventrículos e espaço subaracnóideo, volta ao sangue no seio sagital; nutre, protege e remove metabólitos",
+   "porque": "O líquor é o colchão líquido que protege e nutre o SNC",
+   "fora": ""
+  },
+  {
+   "id": "L19b",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "SNP: fibras nervosas, gânglios e terminações; fibra = axônio e suas bainhas; axônios finos numa dobra única (amielínicos), calibrosos com dobra em espiral (mielínicos)",
+   "porque": "O calibre do axônio decide se a fibra é mielínica ou não",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Nervo: fibras envolvidas por conjuntivo, sensitivo, motor ou misto; epineuro (denso, envolve o nervo), perineuro (células achatadas justapostas, envolve o fascículo), endoneuro (Schwann e fibras reticulares, envolve a fibra)",
+   "porque": "Cada envoltório tem um alcance",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Nervo periférico em corte: fascículos, epi, peri e endoneuro, nó de Ranvier, núcleos de Schwann; gânglios sensitivos (pseudounipolares, cranianos e espinais) e autônomos (multipolares, intramurais)",
+   "porque": "Reconhecer nervo e gânglio pela organização e pelas células",
+   "fora": ""
+  },
+  {
+   "id": "L22",
+   "fonte": "lamina",
+   "ref": "22",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Terminações nervosas sensitivas (receptores) e motoras (placas motoras)",
+   "porque": "Fim da via aferente e eferente",
+   "fora": ""
+  },
+  {
+   "id": "F1p3",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 3",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Prática: SN detecta, analisa e coordena; SNC encéfalo e medula, SNP nervos e gânglios",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F1p4",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 4",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Prática: cinzenta com pericários (processamento) e branca com axônios mielinizados (condução); núcleos e tratos no SNC, gânglios e nervos no SNP",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F1p5",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 5",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: substância cinzenta ao HE, núcleos grandes e claros com nucléolo, aspecto pontilhado",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F1p6",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 6",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: substância branca, só núcleos pequenos de glia em fundo fibroso e esburacado pela mielina dissolvida",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F1p7",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 7",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: células grandes com nucléolo indicam cinzenta, só pontinhos escuros indicam branca",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F1p8",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 8",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Prática: resumo; colorações HE, Luxol fast blue (mielina) e impregnação por prata (Golgi)",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F1p10",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 10",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Prática: neurônio com corpo celular, dendritos e axônio",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F1p11",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 11",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Prática: multipolares (Purkinje), bipolares (mucosa olfatória), pseudounipolares (gânglios sensitivos)",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F1p12",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 12",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Prática: citoplasma rico em RER (Nissl), núcleo grande de cromatina frouxa e nucléolo visível",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F1p13",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 13",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Prática: neurônios com corpúsculos de Nissl em HE e cresil violeta",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "id": "F1p14",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 14",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Prática: glia do SNC (astrócitos, oligodendrócitos, micróglia, ependimárias) e do SNP (Schwann, satélites)",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "id": "F1p15",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 15",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Prática: astrócitos estrelados com pés vasculares na impregnação",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F1p16",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 16",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Prática: barreira hematoencefálica, junções de oclusão e pés dos astrócitos",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F1p17",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 17",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Prática: oligodendrócito mieliniza vários axônios; micróglia mesodérmica; ependimárias e plexo coroide (LCR)",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F1p18",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 18",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Prática: células da glia em HE (astrócito, oligodendrócito)",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "id": "F1p20",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 20",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Prática: mielina (proteína básica, P0 no SNP, PLP no SNC); mielínica × amielínica; nódulo de Ranvier",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "id": "F1p21",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 21",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Prática: nervo longitudinal com mielina, axônio, núcleo de Schwann e nódulo de Ranvier",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "id": "F1p22",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 22",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Prática: nervo em corte com epineuro (colágeno I), perineuro (junções de oclusão) e endoneuro (colágeno III)",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "id": "F1p23",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 23",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Prática: epineuro, perineuro e endoneuro em corte com fascículos",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "id": "F1p24",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 24",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Prática: gânglio com pseudounipolares ou multipolares e células satélites",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "id": "F1p25",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 25",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Prática: gânglio com pericários grandes, Nissl e anel de satélites",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "id": "F1p27",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 27",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: medula com branca na periferia e cinzenta em H no centro",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "id": "F1p28",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 28",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: substância branca × cinzenta na medula",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "id": "F1p29",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 29",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: canal central revestido por epêndima, com líquor",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "id": "F1p30",
+   "fonte": "apostila",
+   "ref": "Estudo de lâminas do tecido nervoso, p. 30",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Prática: resumo da medula, canal central e neurônios motores dos cornos anteriores",
+   "porque": "A aula prática cobra o reconhecimento de cada estrutura",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "id": "F2p1",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 1",
+   "bloco": "B1",
+   "tipo": "T3",
+   "saber": "Resumo: SNC e SNP; neurônio com pericário, dendritos e axônio; nervo e gânglio",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F2p2",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 2",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: neurônio tem RER e nucléolo evidentes; tipos estruturais e funcionais; sinapse",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F2p3",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 3",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: espículas dendríticas e plasticidade; Purkinje; Nissl; cone de implantação; branca e cinzenta; mielina e Ranvier",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F2p4",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 4",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: terminal com canais de cálcio; astrócitos fibrosos e protoplasmáticos; oligodendrócitos; micróglia; ependimárias; nervo e envoltórios; Schwann e satélites",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F2p5",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 5",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: lâmina de neurônio multipolar, núcleo esférico com nucléolo, glia e capilares",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F2p6",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 6",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: cinzenta × branca no córtex; cerebelo com camadas granular, de Purkinje e molecular",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F2p7",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 7",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: camadas do córtex cerebelar e células de Purkinje",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F2p8",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 8",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: astrócitos fibrosos, protoplasmáticos e oligodendrócitos na impregnação",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F2p9",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 9",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: micróglia e medula com cinzenta central em borboleta",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F2p10",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 10",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Resumo: nervo em corte, perineuro, endoneuro, mielina dissolvida, axônio e Schwann",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F2p11",
+   "fonte": "resumo",
+   "ref": "Resumo da Aula 8 - Sistema Nervoso, p. 11",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Resumo: nervo longitudinal rendilhado, nódulos de Ranvier, nervo amielínico e gânglio com satélites",
+   "porque": "Confirma a função e o reconhecimento na lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F5p1",
+   "fonte": "exercicio",
+   "ref": "UC2 - Simulado tecido nervoso, p. 1",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: substância cinzenta e branca da medula; cornos dorsal (sensitivo) e ventral (motor)",
+   "porque": "O reconhecimento é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F5p2",
+   "fonte": "exercicio",
+   "ref": "UC2 - Simulado tecido nervoso, p. 2",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: neurônios, corpúsculos de Nissl, canal central com células ependimárias",
+   "porque": "O reconhecimento é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F5p3",
+   "fonte": "exercicio",
+   "ref": "UC2 - Simulado tecido nervoso, p. 3",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Simulado: pericário, espinhas dendríticas; epineuro, perineuro e endoneuro",
+   "porque": "O reconhecimento é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F5p4",
+   "fonte": "exercicio",
+   "ref": "UC2 - Simulado tecido nervoso, p. 4",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Simulado: gabarito das 10 questões",
+   "porque": "O reconhecimento é o que a prova cobra",
+   "fora": "",
+   "arquivo": "F5",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F44p15",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 15",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F44p16",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 16",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "id": "F44p17",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 17",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "id": "F44p18",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 18",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "id": "F44p19",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 19",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "id": "F44p20",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 20",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "id": "F44p21",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 21",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "id": "F44p22",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 22",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "id": "F44p23",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 23",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "id": "F44p24",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 24",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "id": "F44p25",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 25",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "id": "F44p26",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 26",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "id": "F44p27",
+   "fonte": "exercicio",
+   "ref": "Simulado de células do tecido nervoso, p. 27",
+   "bloco": "B2",
+   "tipo": "T6",
+   "saber": "Simulado: célula de Purkinje, medula (cinzenta e branca), camadas do cerebelo, axônio, gânglio, epineuro e perineuro, células satélites, núcleo de glia",
+   "porque": "Reconhecimento em imagem cobrado na prática",
+   "fora": "",
+   "arquivo": "F44",
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "id": "F27p1",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 1",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Monitoria: Nissl é RER; camada de Purkinje; epineuro; pseudounipolar com ramos periférico e central",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F27p2",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 2",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria: cone de implantação rico em canais; micróglia mesodérmica; sinapse pelo cálcio; oligodendrócito tem poucos prolongamentos; medula invertida; BHE",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F27p3",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 3",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Monitoria: camadas do cerebelo; oligodendrócito × Schwann; completar envoltórios e transporte",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F27p4",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 4",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Monitoria: questões práticas de ependimárias, perineuro, epineuro, Ranvier e astrócitos",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F27p5",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 5",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Monitoria: camadas do cerebelo e substâncias na imagem; gabarito 1 a 5",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F27p6",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 6",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Monitoria: gabarito 6 a 14 (micróglia, cálcio, oligodendrócito, medula, BHE, cerebelo, mielina)",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F27p7",
+   "fonte": "monitoria",
+   "ref": "Monitoria - Nervoso, p. 7",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Monitoria: gabarito 15 a 22 (via sensitiva, funções da glia, imagens)",
+   "porque": "Pegadinhas de prova sobre o tecido nervoso",
+   "fora": "",
+   "arquivo": "F27",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F16p2",
+   "fonte": "prova",
+   "ref": "F16 p. 2",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "P4 anatomia: substância cinzenta = corpos de neurônios e glia",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F17p6",
+   "fonte": "prova",
+   "ref": "F17 p. 6",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4: BHE = endotélio com junções oclusivas, lâmina basal e pés de astrócitos; Schwann só no SNP; oligodendrócito mieliniza vários segmentos; mielina proporcional ao calibre",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F17p8",
+   "fonte": "prova",
+   "ref": "F17 p. 8",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "P4: identificar neurônio e célula da glia na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F17p11",
+   "fonte": "prova",
+   "ref": "F17 p. 11",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "P4: substância cinzenta e branca na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F17p15",
+   "fonte": "prova",
+   "ref": "F17 p. 15",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "P4: substância cinzenta e divisões do sistema nervoso",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F17",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "id": "F18p1",
+   "fonte": "prova",
+   "ref": "F18 p. 1",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4 histologia: associar componentes ao SNC (ependimárias, oligodendrócitos, micróglia) e ao SNP (pseudounipolares, perineuro, Schwann, satélites)",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F18p3",
+   "fonte": "prova",
+   "ref": "F18 p. 3",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "P4 histologia: substância cinzenta e branca na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F18p6",
+   "fonte": "prova",
+   "ref": "F18 p. 6",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "P4 histologia: células satélites na imagem; Schwann não mieliniza o SNC",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F18p8",
+   "fonte": "prova",
+   "ref": "F18 p. 8",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "P4 histologia: composição da barreira hematoencefálica",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F18p11",
+   "fonte": "prova",
+   "ref": "F18 p. 11",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "P4 histologia: astrócito fibroso e oligodendrócito na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F18",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F20p7",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 7",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Laminário: tipos de neurônios e componentes do sistema nervoso",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F20p8",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 8",
+   "bloco": "B4",
+   "tipo": "T6",
+   "saber": "Laminário: glia (oligodendrócito, astrócitos fibroso e protoplasmático, micróglia), núcleo de neurônio na cinzenta, substância branca",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F20p9",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 9",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Laminário: camadas do córtex cerebelar, medula, substâncias branca e cinzenta medulares, Purkinje, canal central e ependimárias, plexo coroide",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F20p10",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 10",
+   "bloco": "B7",
+   "tipo": "T6",
+   "saber": "Laminário: componentes de um nervo e de um nervo mielínico",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F20",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F21p143",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 143",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: funções, SNC e SNP, neurulação",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "id": "F21p144",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 144",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: neurônios e neuroglia",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    144
+   ]
+  },
+  {
+   "id": "F21p145",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 145",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: pericário com Nissl, dendritos e espículas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    145
+   ]
+  },
+  {
+   "id": "F21p146",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 146",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: neurofilamentos, lipofuscina, cromatina frouxa",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "id": "F21p147",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 147",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: transporte anterógrado (cinesina) e retrógrado (dineína)",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "id": "F21p148",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 148",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Liao: sinapses excitatórias e inibitórias",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    148
+   ]
+  },
+  {
+   "id": "F21p149",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 149",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: multipolares, bipolares, pseudounipolares",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    149
+   ]
+  },
+  {
+   "id": "F21p150",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 150",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: substância branca e cinzenta",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    150
+   ]
+  },
+  {
+   "id": "F21p151",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 151",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: glia numerosa e proliferativa, gliose",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    151
+   ]
+  },
+  {
+   "id": "F21p152",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 152",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: astrócitos protoplasmáticos e fibrosos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "id": "F21p153",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 153",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: barreira hematoencefálica e glia limitante",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    153
+   ]
+  },
+  {
+   "id": "F21p154",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 154",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: oligodendrócitos e mielina",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    154
+   ]
+  },
+  {
+   "id": "F21p155",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 155",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: micróglia mesodérmica fagocítica",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "id": "F21p156",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 156",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: epêndima cúbico ciliado",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "id": "F21p157",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 157",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: plexo coroide produz o líquor",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "id": "F21p158",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 158",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: meninges dura-máter, aracnoide e pia-máter revestem o SNC",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "id": "F21p159",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 159",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: células satélites isolam o corpo do neurônio no gânglio",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "id": "F21p160",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 160",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: Schwann e incisuras de Schmidt-Lanterman",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "id": "F21p161",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 161",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: fibras mielinizadas e não mielinizadas",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "id": "F21p162",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 162",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: epineuro (colágeno I), perineuro (junções oclusivas), endoneuro (colágeno III)",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    162
+   ]
+  },
+  {
+   "id": "F21p163",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 163",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: cromatólise após lesão; SNP regenera, SNC dificilmente",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    163
+   ]
+  },
+  {
+   "id": "F21p164",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 164",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Liao: degeneração walleriana e regeneração",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "id": "F41p170",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 170",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: SNC e SNP; branca e cinzenta; neurônios excitáveis; funções",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "id": "F41p171",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 171",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: pericário, dendritos e axônio; tipos; pseudounipolar nasce bipolar; onde ficam bipolares e pseudounipolares",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "id": "F41p173",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 173",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: núcleo claro com nucléolo central; corpúsculos de Nissl = RER e polirribossomos, mais abundantes nos motores",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    173
+   ]
+  },
+  {
+   "id": "F41p174",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 174",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: Golgi só no pericário; neurofilamentos; lipofuscina; dendritos sem Golgi; gêmulas e plasticidade; cone de implantação e segmento inicial",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "id": "F41p175",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 175",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Junqueira: axoplasma pobre; telodendro; fluxo anterógrado e retrógrado, cinesina e dineína; raiva; potencial de repouso e de ação; anestésicos locais bloqueiam canais de sódio",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    175
+   ]
+  },
+  {
+   "id": "F41p176",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 176",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: sinapse com terminal pré, fenda e pós; axodendrítica, axossomática, axoaxônica",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "id": "F41p177",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 177",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: sinapses elétricas por junções comunicantes; sequência da sinapse química; excitatórias e inibitórias",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    177
+   ]
+  },
+  {
+   "id": "F41p178",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 178",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: glia vista por impregnação; 10 por neurônio; oligodendrócitos e Schwann; astrócitos com GFAP, fibrosos e protoplasmáticos, pés vasculares; gliose",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "id": "F41p179",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 179",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: ependimárias colunares ciliadas; micróglia de núcleo escuro alongado, vinda da medula óssea",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    179
+   ]
+  },
+  {
+   "id": "F41p180",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 180",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: esclerose múltipla; branca e cinzenta; córtex cerebral com 6 camadas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    180
+   ]
+  },
+  {
+   "id": "F41p181",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 181",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: cerebelo com molecular, Purkinje e granulosa; medula em H, canal central, cornos anteriores motores e posteriores sensitivos; meninges",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "id": "F41p182",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 182",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: dura-máter, aracnoide e espaço subaracnóideo, vilosidades aracnóideas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "id": "F41p184",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 184",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: pia-máter e pés dos astrócitos; espaços perivasculares",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    184
+   ]
+  },
+  {
+   "id": "F41p185",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 185",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: BHE por junções oclusivas do endotélio não fenestrado, induzidas pelos astrócitos; plexo coroide e líquor; hidrocefalia",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    185
+   ]
+  },
+  {
+   "id": "F41p186",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 186",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: fibra nervosa; amielínicas numa dobra, mielínicas em espiral; mesaxônio",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "id": "F41p187",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 187",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: mielina, nódulos de Ranvier, internódulo, Schmidt-Lanterman; amielínicas; epineuro, perineuro com junções oclusivas, endoneuro reticular; nervos mistos",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "id": "F41p188",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 188",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: gânglios sensoriais com pseudounipolares e satélites",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "id": "F41p189",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 189",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: gânglios autônomos multipolares, intramurais, satélites incompletas",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    189
+   ]
+  },
+  {
+   "id": "F41p193",
+   "fonte": "livro",
+   "ref": "Junqueira cap. 9, pdf 193",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Junqueira: neurônio não se divide; glia prolifera; cromatólise; degeneração e regeneração do nervo; plasticidade",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F41",
+   "paginas": [
+    193
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {},
+ "paginas_sem_conteudo": {
+  "F1": {
+   "1": "página de título ou de encerramento da aula prática, sem conteúdo",
+   "2": "página de título ou de encerramento da aula prática, sem conteúdo",
+   "9": "página de título ou de encerramento da aula prática, sem conteúdo",
+   "19": "página de título ou de encerramento da aula prática, sem conteúdo",
+   "26": "página de título ou de encerramento da aula prática, sem conteúdo",
+   "31": "página de título ou de encerramento da aula prática, sem conteúdo"
+  },
+  "F41": {
+   "172": "só figuras de tipos de neurônios, já no item da pdf 171",
+   "183": "só figuras da medula e da substância cinzenta, já no item da pdf 181",
+   "190": "sistema nervoso autônomo: vias e mediadores são neurofisiologia (UC07), não dados na aula",
+   "191": "sistema nervoso autônomo simpático e parassimpático: UC07, não dado na aula",
+   "192": "parassimpático e figuras de nervo; os envoltórios já estão no item da pdf 187"
+  },
+  "F44": {
+   "1": "página do simulado cardiovascular, coberta na aula 08",
+   "2": "página do simulado cardiovascular, coberta na aula 08",
+   "3": "página do simulado cardiovascular, coberta na aula 08",
+   "4": "página do simulado cardiovascular, coberta na aula 08",
+   "5": "página do simulado cardiovascular, coberta na aula 08",
+   "6": "página do simulado cardiovascular, coberta na aula 08",
+   "7": "página do simulado cardiovascular, coberta na aula 08",
+   "8": "página do simulado cardiovascular, coberta na aula 08",
+   "9": "página do simulado cardiovascular, coberta na aula 08",
+   "10": "página do simulado cardiovascular, coberta na aula 08",
+   "11": "página do simulado cardiovascular, coberta na aula 08",
+   "12": "página do simulado cardiovascular, coberta na aula 08",
+   "13": "página do simulado cardiovascular, coberta na aula 08",
+   "14": "página do simulado cardiovascular, coberta na aula 08"
+  }
+ },
+ "trechos": {
+  "F1": "3-8,10-18,20-25,27-30",
+  "F16": "2",
+  "F17": "6,8,11,15",
+  "F18": "1,3,6,8,11",
+  "F20": "7-10",
+  "F21": "143-164",
+  "F27": "1-7",
+  "F41": "170-193",
+  "F44": "15-27"
+ }
+}

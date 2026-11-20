@@ -1,0 +1,518 @@
+{
+  "selection_hash": "9be08fd7fef97557",
+  "notas": [
+    {
+      "key": "ak1479430467205",
+      "source_nid": 1479430467205,
+      "fields_hash": "cf89d6da38cbcfccbab7359812461c277f741c5ab44e566e71ffaf318d4ec10a",
+      "source_hash": "a7372d87723d488c691cad760efeaf36b8066476598fd4641c6cc77b54bbbe39",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Astrocytes</b>}} are <u>glial cells</u> that provide {{c1::<b>physical</b>}}<b> support</b> and <b>repair</b> for the nervous system</div>",
+          "depois": "<div>{{c2::Astrocytes}} are <u>glial cells</u> that provide {{c1::physical}}<b> support</b> and <b>repair</b> for the nervous system</div>",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "<img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\">",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1479430557351",
+      "source_nid": 1479430557351,
+      "fields_hash": "394982d097a3d23e0702e1e938904bde47e38d9bbecb05520fc84508e79fe9b3",
+      "source_hash": "98db7ac797c10b94b3a93ddf5b08b4dc02260b8c89a7c768302f42b083df7f4f",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1479430438522",
+      "source_nid": 1479430438522,
+      "fields_hash": "5fba56da3b19e58e38625815445c7d6318ce2d9395898bc713ea1fec0bd90966",
+      "source_hash": "5d3a93ed4eaf2965ecb2f1edb17ce18fbadf0dc75526ad0cc4d3b8b9a53d334d",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Oligodendrocytes</b>}} are the <i>predominant</i> type of <u>glial cell</u> in {{c1::<b>white</b>}}<b> matter</b></div>",
+          "depois": "<div>{{c2::Oligodendrocytes}} are the <i>predominant</i> type of <u>glial cell</u> in {{c1::white}}<b> matter</b></div>",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"35d4cace53161539f255038365355c0f.jpg\" width=\"691\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i>",
+          "depois": "<img src=\"35d4cace53161539f255038365355c0f.jpg\" width=\"691\">",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1484101511581",
+      "source_nid": 1484101511581,
+      "fields_hash": "88e12521939bf9430cd0cfce9a4010bfdc797ffc15f41acf834a2de212bbf643",
+      "source_hash": "717ef9dd504a1a03b49abd6de323b32ef5ad52d3a928e6f0466f872d314106e3",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1484101508761",
+      "source_nid": 1484101508761,
+      "fields_hash": "469abf996771c2ce67aa3d4fae5f52e3c90eefc390058a5bd386ee163c25761b",
+      "source_hash": "ccb0928db249156bc490fdd1d0c2303ed98981ace87e33ed2b61e81e85639452",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\"><br><br><img src=\"26eae108cf05ab3a7549f52a992868d7.jpg\" width=\"615\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Central_chromatolysis_-_intermed_mag_-_cropped.jpg\">Nephron</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons, modified by adding circle</span></i>",
+          "depois": "<img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\"><br><br><img src=\"26eae108cf05ab3a7549f52a992868d7.jpg\" width=\"615\">",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1484101503807",
+      "source_nid": 1484101503807,
+      "fields_hash": "060fb6bf23f02b32c6d1181876cee55c619e7343ef77db848521eca4c1fe824b",
+      "source_hash": "abe4251d88b2a35adbb9190137bb445761852317fca655a331474250003b5506",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Changes associated with <b>chromatolysis</b> reflect <u>increased</u> {{c1::<b>protein</b>}} <b>synthesis</b> in an effort to repair the damaged axon</div>",
+          "depois": "<div>Changes associated with <b>chromatolysis</b> reflect <u>increased</u> {{c1::protein}} <b>synthesis</b> in an effort to repair the damaged axon</div>",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1479430649767",
+      "source_nid": 1479430649767,
+      "fields_hash": "4c1452f642d820482d911dd4b02c1b6c127df2baab0d09c708633555e9a45a38",
+      "source_hash": "a23499e0e49a7702af893b6eb6ca60aced65e8c223c95a71453773d2ef5a36fd",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1479430664554",
+      "source_nid": 1479430664554,
+      "fields_hash": "d7504c1775e860b2b3c7f411e107f45f9e4a15f96b5800158d33b10b205ac6e3",
+      "source_hash": "aca1216d93624b79f30617c0414f225d904709e6c8fb51f0f3093688c6c4a0d8",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Axons</b> that are <u>myelinated</u> by {{c1::<b>Schwann cells</b>}} have the potential to <b>regenerate</b> following injury </div>",
+          "depois": "<div><b>Axons</b> that are <u>myelinated</u> by {{c1::Schwann cells}} have the potential to <b>regenerate</b> following injury </div>",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1479430673149",
+      "source_nid": 1479430673149,
+      "fields_hash": "87146ccdbe717d833cd1c92f5f1de3a7e3826433c35f98bae883adddfe55ac75",
+      "source_hash": "b7e096762b837282b684dd951cde36a499d36276610532b204a215a6373ea0bd",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Axons that are <u>myelinated</u> by {{c1::<b>oligodendrocytes</b>}} <i><u>do not</u></i> have the potential to <b>regenerate</b> following injury</div>",
+          "depois": "<div>Axons that are <u>myelinated</u> by {{c1::oligodendrocytes}} <i><u>do not</u></i> have the potential to <b>regenerate</b> following injury</div>",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Oligodendrocytes do NOT have a robust system of removing axonal (myelin debris):<div>- BBB results in slow recruitment of phagocytic macrophages / microglia</div><div>- Myelin-producing oligodendrocytes become inactive or undergo apoptosis and do not assist with phagocytosis</div><div>- These inactive oligodendrocytes produce myelin-associated inhibitory factors and myelin debris is not removed</div><br><div>Astrocytes also proliferate to form a glial scar, blocking axonal growth and releasing myelin inhibitory factors</div><div><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"524\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br></div>",
+          "depois": "Oligodendrocytes do NOT have a robust system of removing axonal (myelin debris):<div>- BBB results in slow recruitment of phagocytic macrophages / microglia</div><div>- Myelin-producing oligodendrocytes become inactive or undergo apoptosis and do not assist with phagocytosis</div><div>- These inactive oligodendrocytes produce myelin-associated inhibitory factors and myelin debris is not removed</div><br><div>Astrocytes also proliferate to form a glial scar, blocking axonal growth and releasing myelin inhibitory factors</div><div><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"524\">",
+          "motivo": "formatação tirada de dentro da lacuna ou crédito de figura retirado (regras de forma e de imagem); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794532774613",
+      "source_nid": 1468250073774,
+      "fields_hash": "7e6cefefcefd8f7e43afb8d853bbbf6300f09f95c079592ced3555c194bb2321",
+      "source_hash": "db15817614087494805f7aa3319c5dda162d441c95982d97cd5f290ccc843aa8",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "- i.e. from axon terminal to cell body, (+) to (-)<br><br>- <u><b>K</b></u>inesin \"<b><u>k</u></b>icks out\" (anterograde) and <b><u>d</u></b>ynein \"<b><u>d</u></b>rags in\" (retrograde)<br>- used by <i>Clostridium tetani</i> toxin, poliovirus, rabies virus, HSV<br><br><img src=\"f9d26205da217af68078740330540492.png\" alt=\"File:Microtúbulos motores.png\"><div><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Microt%C3%BAbulos_motores.png\">Duncan J.E., Goldstein L.S.B.</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>, via Wikimedia Commons</span></i></div>",
+          "depois": "- i.e. from axon terminal to cell body, (+) to (-)<br><br>- <u><b>K</b></u>inesin \"<b><u>k</u></b>icks out\" (anterograde) and <b><u>d</u></b>ynein \"<b><u>d</u></b>rags in\" (retrograde)<br>- used by <i>Clostridium tetani</i> toxin, poliovirus, rabies virus, HSV",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229432",
+      "source_nid": 1479430479241,
+      "fields_hash": "f0c3fae89de6483c3009ab529ed3d7554f2f797e83e9c779b9230e6bae862a1d",
+      "source_hash": "943bead492485142c24be4c7ed4c9ce0ac66981b9613c2f7a132797cc19f2a31",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>What <u>protein</u> is used as an <b>astrocyte marker</b>? </div><br><div>{{c1::Glial fibrillary acidic protein (GFAP)}}</div>",
+          "depois": "O <b>filamento intermediário usado como marcador de astrócitos</b> é {{c1::GFAP}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "Glial fibrillary acidic protein (GFAP) is an intermediate filament protein used to identify astrocytic differentiation. It is a cell marker, rather than the molecule responsible for myelin insulation.<br><br><img src=\"nebli-u7an01-glia.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229421",
+      "source_nid": 1479430452218,
+      "fields_hash": "fab1925494a11be03b7ac48ccd7ef912f38867dfc793300a0e3bb9ee1170bdcd",
+      "source_hash": "3a033dda989d937b136caae77b3597dc802df9e88494a4c49a7e7dfc91c06d25",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b>Astrocytes</b>}} are <u>glial cells</u> that help mediate <b>{{c2::K<sup>+</sup>}} ion metabolism</b> </div>",
+          "depois": "A <b>homeostase extracelular</b> depende da captação de {{c2::potássio}} por {{c1::astrócitos}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Uptake systems remove K<sup>+</sup> ions from the extracellular space",
+          "depois": "Extracellular potassium rises during neuronal activity. Buffering limits disturbances in membrane excitability and supports continued signaling.<br><br><img src=\"nebli-u7an01-glia.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229422",
+      "source_nid": 1479430475147,
+      "fields_hash": "c76e78f0894fb832f668ad596308230f5eff7cd54ca0c0403255ce74e0f48048",
+      "source_hash": "c5ceb1354914c66109a29092afd23d7e6ca37410ff1bb832e60d4c2a381d3886",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c1::<b>Astrocytes</b>}} are <u>glial cells</u> that are capable of <i>removing</i> <b>excess neurotransmitters</b></div>",
+          "depois": "A glia que remove o <b>excesso de neurotransmissores</b> ao redor das sinapses é o {{c1::astrócito}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- Reuptake and metabolize glutamate and <u>GABA</u><div>          <div>- Astrocytes use NH<sub>3</sub> and glutamate to make glutamine (which is then shuttled to neurons who convert it back to glutamate for neurotransmission)</div>          <div>     <br>     </div>          <div>- In <u>hyperammonemia</u>, astrocytes get fed too much NH<sub>3</sub>, and thus they make too much glutamine which causes the astrocytes to swell and become dysfunctional (<b>depleting glutamate stores</b>)</div>          <div>     <br>     </div>          <div>- Thus GABA is not metabolized and there is an <b>excess of GABA</b> in the CNS (energy supply to other brain cells is decreased)</div>          <div>     <br>     </div>          <div>- This results in impaired excitatory neurotransmitter release</div></div><br><div><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i><br></div>",
+          "depois": "Uptake helps terminate signaling and controls extracellular glutamate. This prevents sustained receptor activation and excitotoxic stress.<br><br><img src=\"nebli-u7an01-glia.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229420",
+      "source_nid": 1479430487028,
+      "fields_hash": "0a381bd244e32d38142c6dc5a28a4671d243e944e5f36563288233caed52e30b",
+      "source_hash": "732487fd3a8fc6fd33a67833171d374433238ba5722151c96dc90058013ee32e",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Astrocytes</b>}} are <u>glial cells</u> that are responsible for {{c1::<b>reactive gliosis</b>}} in response to <b>neural injury</b> </div>",
+          "depois": "Após <b>lesão nervosa</b>, {{c2::astrócitos}} participam da formação de {{c1::cicatriz glial}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "They may fill up the extracellular space left by degenerating neurons by forming an astroglial scar<br><br><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "Reactive astrocytes change their processes and help contain damaged tissue. This response does not replace lost neurons with functionally equivalent neurons.<br><br><img src=\"nebli-u7an01-glia.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794508486127",
+      "source_nid": 1479430599490,
+      "fields_hash": "e69c7d0a3beb404390aea87c4b7d5f73c76a99cfe91beca76e19e4182072fbc0",
+      "source_hash": "5d65a936f6e364dfebf12a028aee624f87348254fc803112dcae95c9799796fd",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>One component of the <b>blood-brain barrier</b> is {{c1::<u>tight junctions</u>}} between <b>non-fenestrated</b> capillary endothelial cells </div>",
+          "depois": "<div>One component of the <b>blood-brain barrier</b> is {{c1::tight junctions}} between <b>non-fenestrated</b> capillary endothelial cells </div>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229430",
+      "source_nid": 1479430617535,
+      "fields_hash": "6e153020e94d61f52bea439e06b0039aaf569ba2907da96b79e16d3f09b19197",
+      "source_hash": "88a785a17655f5f80f678ccf11339adbf1f1cd475c8fcda5408104b61e50b17f",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>One component of the <b>blood-brain barrier</b> is {{c1::<u>foot processes</u>}} from <b>astrocytes</b></div>",
+          "depois": "Os astrócitos relacionam-se com os <b>capilares da barreira hematoencefálica</b> por {{c1::prolongamentos podais}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "Astrocytic endfeet surround CNS microvessels and support barrier function. Endothelial tight junctions provide the principal physical seal; astrocytes regulate its maintenance rather than forming that seal themselves.<br><br><img src=\"nebli-u7an01-glia.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791983681660",
+      "source_nid": 1479430563185,
+      "fields_hash": "60327864d6e21d8dbcc892b945b9fdb0feffce6f6341f79491cbb30691df38bf",
+      "source_hash": "9321c0fdb8cd3bcbe309715f0528bddd0af7b88d79efa6ee0b0872df4b9aea48",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Phagocytic scavenger cells of CNS<br><b> </b><br><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "Phagocytic scavenger cells of CNS<br><b> </b><br><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792241266331",
+      "source_nid": 1479430568786,
+      "fields_hash": "add1e22945b86b417c9fe711a40436f4062c430b59813058ed0990928ff0729f",
+      "source_hash": "dc37b36190f3e377f75ca755dec38b6092f6b2bd2df12f02c8c8a7c10c02ec2a",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Activated microglia appear in schizophrenia on PET imaging",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793966747219",
+      "source_nid": 1479430544195,
+      "fields_hash": "da775c1449fe8f631b4cb474b00d3afefa77d0b008deca2391503cd8198b2220",
+      "source_hash": "275e0a22e53f7f203b421d109d1c75eb166a00e6ba0116f9be093c81fe60d117",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>{{c1::Ependymal}} cells</b> line the <u>ventricles</u> in the adult brain</div>",
+          "depois": "Os <b>ventrículos encefálicos</b> são revestidos por células {{c1::ependimárias}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "These are ciliated cells that line the central canal and ventricles of the CNS<br><br><img src=\"a9c1dcd20abfd5b031eeba21f18153f3.png\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Blausen_0896_Ventricles_Brain.png\">BruceBlaus</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons</span></i>",
+          "depois": "Ependymal cells line the ventricular system and central canal. This epithelial arrangement differs from astrocytes within the neural parenchyma.<br><br><br><br><img src=\"nebli-1011-ependima-foco.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229423",
+      "source_nid": 1479430425469,
+      "fields_hash": "b8aa13506448b882ddc02e460ae895c2ca6f7450d3e2bf29eb6c4a0d6897939a",
+      "source_hash": "359d5b79819e44f21880991b5337671d5f6f9a3be95685d8850d662d7f53cf38",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c2::<b>Oligodendrocytes</b>}} are responsible for <u>myelinating</u> axons of neurons in the {{c1::<b>central</b>}}<b> nervous system</b></div>",
+          "depois": "{{c2::Oligodendrócitos}} formam a <b>bainha de mielina</b> no sistema nervoso {{c1::central}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"35d4cace53161539f255038365355c0f.jpg\" width=\"691\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i>",
+          "depois": "Oligodendrocyte processes wrap CNS axons. Myelin insulates internodes and supports rapid saltatory conduction.<br><br><img src=\"nebli-u7an01-glia.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229424",
+      "source_nid": 1479430428553,
+      "fields_hash": "20b527c65e3944bcd4f4790dbd84961a4ccadf7b4aea2f0462da5b9e41c20e02",
+      "source_hash": "2cd2c019f6faccf49bc91417e9b3b2d8f7ec1cff00e4d6028bc30d83073def8a",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Each <b>oligodendrocyte</b> can <u>myelinate</u> {{c1::many}} axon(s) </div>",
+          "depois": "Um <b>oligodendrócito</b> pode mielinizar segmentos de {{c1::vários axônios}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "One oligodendrocyte can myelinate ~ 30 axons<br><br><img src=\"35d4cace53161539f255038365355c0f.jpg\" width=\"691\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://openstax.org/k12/anatomy-and-physiology\">OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> </span></i>",
+          "depois": "Separate processes from one oligodendrocyte can form internodes on different CNS axons. A myelinating Schwann cell instead forms one internode on one axon.<br><br><img src=\"35d4cace53161539f255038365355c0f.jpg\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795109662128",
+      "source_nid": 1479430541515,
+      "fields_hash": "bd7f1a1d18410f0953a8a732d377cf9b259a65db000c7982b3a3625796d16640",
+      "source_hash": "214062906a77bee60cefbac4d1ef0a52d8c27b792f6794bfdcd30621cd9357b9",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<table border=\"0\" style=\"width: 75%;\"><colgroup><col span=\"2\" style=\"width: 289.484px;\" width=\"190\"><col style=\"width: 280px;\" width=\"64\"></colgroup><tbody><tr><td colspan=\"3\"><b>Peripheral Nervous System</b></td></tr><tr><th>Pia mater</th><td rowspan=\"5\">Ectoderm</td><td rowspan=\"5\">Neural crest</td></tr><tr><th>Arachnoid mater</th></tr><tr><th>Schwann cells</th></tr><tr><th>Chromaffin cells</th></tr><tr><th>PNS neurons</th></tr><tr><td colspan=\"3\"><b>Central Nervous System</b></td></tr><tr><th>Astrocytes</th><td rowspan=\"5\">Ectoderm</td><td rowspan=\"5\">Neural tube (neuroectoderm)</td></tr><tr><th>Oligodendrocytes</th></tr><tr><th>Ependymal cells</th></tr><tr><th>Spinal cord</th></tr><tr><th>CNS neurons</th></tr><tr><td colspan=\"3\"><b>Exceptions</b></td></tr><tr><th>Posterior pituitary</th><td>Ectoderm</td><td>Neuroectoderm</td></tr><tr><th>Anterior pituitary</th><td>Ectoderm</td><td>Oral ectoderm, specifically from Rathke's pouch</td></tr><tr><th>Microglia</th><td>Mesoderm</td><td> </td></tr><tr><th>Dura mater</th><td>Mesoderm</td><td> </td></tr></tbody></table><br><img src=\"5e7935425475ab6f408aff5c5feec86d.webp\" width=\"890\"><br>",
+          "depois": "<table border=\"0\" style=\"width: 75%;\"><colgroup><col span=\"2\" style=\"width: 289.484px;\" width=\"190\"><col style=\"width: 280px;\" width=\"64\"></colgroup><tbody><tr><td colspan=\"3\"><b>Peripheral Nervous System</b></td></tr><tr><th>Pia mater</th><td rowspan=\"5\">Ectoderm</td><td rowspan=\"5\">Neural crest</td></tr><tr><th>Arachnoid mater</th></tr><tr><th>Schwann cells</th></tr><tr><th>Chromaffin cells</th></tr><tr><th>PNS neurons</th></tr><tr><td colspan=\"3\"><b>Central Nervous System</b></td></tr><tr><th>Astrocytes</th><td rowspan=\"5\">Ectoderm</td><td rowspan=\"5\">Neural tube (neuroectoderm)</td></tr><tr><th>Oligodendrocytes</th></tr><tr><th>Ependymal cells</th></tr><tr><th>Spinal cord</th></tr><tr><th>CNS neurons</th></tr><tr><td colspan=\"3\"><b>Exceptions</b></td></tr><tr><th>Posterior pituitary</th><td>Ectoderm</td><td>Neuroectoderm</td></tr><tr><th>Anterior pituitary</th><td>Ectoderm</td><td>Oral ectoderm, specifically from Rathke's pouch</td></tr><tr><th>Microglia</th><td>Mesoderm</td><td> </td></tr><tr><th>Dura mater</th><td>Mesoderm</td><td> </td></tr></tbody></table><br>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229436",
+      "source_nid": 1479430507738,
+      "fields_hash": "d4a5d4ce979cba9f358e84dabb345c9b63cc8847d8b9a3a5e3d42f3b30853971",
+      "source_hash": "a5ba7dcad0de006f56c465438e201ff061725589ab6602541ac27b036fc7430e",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In <u>myelinated cells</u>, <b>nodes of </b>{{c2::<b>Ranvier</b>}} increase conduction velocity via {{c1::<b>saltatory</b>}} <b>conduction</b></div>",
+          "depois": "Em <b>axônios mielinizados</b>, os nós de {{c2::Ranvier}} permitem condução {{c1::saltatória}}.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>- These nodes are sites of <u>high</u> capacitance and <u>low</u> resistance</div><br><div>- Myelin <u>decreases</u> membrane capacitance (reduces amount of charge stored by membrane) and <u>increases</u> membrane resistance (reduces charge leakage through the membrane) in axon segments between nodes of Ranvier<br></div>",
+          "depois": "Myelin limits current loss between nodes. Action potentials regenerate at the nodes rather than continuously along every internodal segment.<br><br><img src=\"nebli-u7an01-mielina.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793889229437",
+      "source_nid": 1479430512463,
+      "fields_hash": "fa0e73541b65db105b2b8b1f18e5cda044c99200ddcf7c48fe5171e17dd2f3b5",
+      "source_hash": "5acc4f515229421f7f85a58645e931caa7e16b402f550dbe394c2c94a4a6a94b",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>At the <b>nodes of Ranvier</b>, there is a <u>high</u> concentration of {{c1::<b>Na<sup>+</sup></b>}}<b> channels</b></div>",
+          "depois": "Os <b>nós de Ranvier</b> concentram canais de {{c1::sódio}} dependentes de voltagem.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Thus, this is a site of <u>inward</u> current</div>",
+          "depois": "High channel density permits rapid regeneration of the action potential. Insulated internodes carry local current to the next node.<br><br><img src=\"nebli-u7an01-mielina.png\" style=\"width:100%;max-width:1050px;height:auto!important;max-height:none!important\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792344676226",
+      "source_nid": 1481130938717,
+      "fields_hash": "66762e71c956b122c43516f7f6904ce6e50f2a45ca944ce2b0b8d5a7f6c93999",
+      "source_hash": "f98211e53f7ad43f4289a0e6ecb444468944b8db22af6a166de0b523d2eab404",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>The <u>outer layer</u> of the <b>cerebellar cortex</b> is the <b>{{c1::molecular}} layer</b></div></div>",
+          "depois": "A <u>camada externa</u> do <b>córtex cerebelar</b> é a <b>camada {{c1::molecular}}</b>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"9aced0d1052fdbc0be7c61c29481b699.jpg\" width=\"628\"><br><span style=\"font-size: 10pt;\">Photo credit: Binda, Pernaci and Saxena, <a href=\"http://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution License (CC BY)</a>, [<a href=\"https://doi.org/10.3389/fnins.2020.00293\">Link</a>]</span>",
+          "depois": "<img src=\"9aced0d1052fdbc0be7c61c29481b699.jpg\" width=\"628\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792344675723",
+      "source_nid": 1481130970290,
+      "fields_hash": "ad150d058bf3e45060f79cfdac767a2ccab2ffec01665133299a9f8331d50c24",
+      "source_hash": "04d2d875c6b43c6f860fe288fa3212a7e6ec57757b50f464c3126d25015db65f",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div><div>The <u>middle layer</u> of the <b>cerebellar cortex</b> is the <b>{{c1::Purkinje}} layer</b></div></div></div>",
+          "depois": "A <u>camada média</u> do <b>córtex cerebelar</b> é a <b>camada {{c1::de Purkinje}}</b>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"9aced0d1052fdbc0be7c61c29481b699.jpg\" width=\"634\"><br><span style=\"font-size: 10pt;\">Photo credit: Binda, Pernaci and Saxena, <a href=\"http://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution License (CC BY)</a>, [<a href=\"https://doi.org/10.3389/fnins.2020.00293\">Link</a>]</span>",
+          "depois": "<img src=\"9aced0d1052fdbc0be7c61c29481b699.jpg\" width=\"634\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792344676724",
+      "source_nid": 1481130995980,
+      "fields_hash": "875293b9199297d9b4c3b637660986a57c8fdf0338d8bd62a7e61021dd7977a7",
+      "source_hash": "474b1959ecc4c31dc6fcf7a88c5415f62c7327a86b07a930e7a7d7d538378f5c",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>The <u>inner layer</u> of the <b>cerebellar cortex</b> is the <b>{{c1::granule cell}} layer</b></div></div>",
+          "depois": "A <u>camada interna</u> do <b>córtex cerebelar</b> é a <b>camada {{c1::granulosa}}</b>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"9aced0d1052fdbc0be7c61c29481b699.jpg\" width=\"651\"><br><span style=\"font-size: 10pt;\">Photo credit: Binda, Pernaci and Saxena, <a href=\"http://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution License (CC BY)</a>, [<a href=\"https://doi.org/10.3389/fnins.2020.00293\">Link</a>]</span>",
+          "depois": "<img src=\"9aced0d1052fdbc0be7c61c29481b699.jpg\" width=\"651\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792265021492",
+      "source_nid": 1484101486736,
+      "fields_hash": "5d1334458a1b0a7aa415d50c47062efb8d513b69a861d6e216b0dc8bafe7a080",
+      "source_hash": "8489401fa8cf9a4661731f6c5151c982923d5531b953b5a25c190656dff215b1",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>The {{c1::<b>perineurium</b>}} of a peripheral nerve surrounds a <u>fascicle</u> of nerve fibers</div>",
+          "depois": "O {{c1::perineuro}} de um <b>nervo periférico envolve um fascículo</b> de fibras nervosas",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ea68e4e2f35ad42f5ea33a49f89d722d.webp\" width=\"704\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://www.mdpi.com/1718-7729/30/10/647\">Bahmad et al.</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, via MDPI Current Oncology</span></i>",
+          "depois": "- Fascículo: feixe de fibras nervosas com a mesma origem e o mesmo destino.<br><br><img src=\"ea68e4e2f35ad42f5ea33a49f89d722d.webp\" width=\"704\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792265021741",
+      "source_nid": 1484101491031,
+      "fields_hash": "8f77d382c650facc9e107f95496f8f174f3ec40eae6c41040a739226da4977cf",
+      "source_hash": "4d7c73540bc00760d2dec24c68ab5cb2cdeb9abc50ff201c99b60cb7c7dd28fa",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>The {{c1::<b>endoneurium</b>}} of a peripheral nerve surrounds <u>single nerve fiber</u> layers</div>",
+          "depois": "O {{c1::endoneuro}} de um <b>nervo periférico</b> envolve cada fibra nervosa individualmente",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ea68e4e2f35ad42f5ea33a49f89d722d.webp\" width=\"704\"><br><i><span style=\"font-size: 10pt;\">Photo credit: <a href=\"https://www.mdpi.com/1718-7729/30/10/647\">Bahmad et al.</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, via MDPI Current Oncology</span></i>",
+          "depois": "<img src=\"ea68e4e2f35ad42f5ea33a49f89d722d.webp\" width=\"704\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1793966747238",
+      "source_nid": 1479430645161,
+      "fields_hash": "75905b68e5edcb5ff8d2b8f110dab1e90d9de3f186c4df75e88cf378deab4c68",
+      "source_hash": "88c05184f8f999bcc3e54efafcead91858ef1bc0508fb7a1be703d5bb4160c68",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>{{c2::Distal}}</b> to a site of CNS <i>or</i> PNS <u>axon injury</u>, there is {{c1::<b>Wallerian</b>}} <b>degeneration</b></div>",
+          "depois": "Após <b>lesão axonal</b>, a degeneração {{c1::walleriana}} ocorre {{c2::distalmente}} ao local lesado.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "- <b>Anterograde</b> degeneration of the axon usually begins within a few days after lesion onset<br><div>- This is the disintegration of the axon and myelin sheath with macrophages removing debris</div><br><div><img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\"><br></div>",
+          "depois": "The axonal segment disconnected from its soma degenerates. Following the degenerating fibers through serial sections can reveal a pathway and its crossing.<br><br><img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" style=\"display:block;width:100%;max-width:1050px;height:auto!important;max-height:none!important;margin:18px auto 8px\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

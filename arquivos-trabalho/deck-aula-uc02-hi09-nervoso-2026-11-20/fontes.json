@@ -1,0 +1,754 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "09",
+  "slug": "nervoso"
+ },
+ "gerado_em": "2026-11-20 00:28",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/09 - Tecido nervoso",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 09 - Tecido Nervoso",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: nervoso)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/09 - Tecido nervoso/Estudo de lâminas do tecido nervoso.pdf",
+   "tamanho": 161499525,
+   "local": "fontes/aula/Estudo de lâminas do tecido nervoso.pdf",
+   "texto": "fontes/aula/Estudo de lâminas do tecido nervoso.txt",
+   "paginas": 31,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 10844
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/09 - Tecido nervoso/Resumo da Aula 8 - Sistema Nervoso.pdf",
+   "tamanho": 12589136,
+   "local": "fontes/aula/Resumo da Aula 8 - Sistema Nervoso.pdf",
+   "texto": "fontes/aula/Resumo da Aula 8 - Sistema Nervoso.txt",
+   "paginas": 11,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 19660
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/09 - Tecido nervoso/Tecido nervoso - Etapas 1 a 3.pdf",
+   "tamanho": 23753578,
+   "local": "fontes/aula/Tecido nervoso - Etapas 1 a 3.pdf",
+   "texto": "fontes/aula/Tecido nervoso - Etapas 1 a 3.txt",
+   "paginas": 35,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3) de tecido nervoso: confirma, nunca origina card (MEMORY §3)",
+   "caracteres": 62440
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/09 - Tecido nervoso/Tecido nervoso - slides - VF.pdf",
+   "tamanho": 10016197,
+   "local": "fontes/aula/Tecido nervoso - slides - VF.pdf",
+   "texto": "fontes/slides.txt",
+   "paginas": 22,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 12984,
+   "slides": true
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/09 - Tecido nervoso/UC2 - Simulado tecido nervoso.pdf",
+   "tamanho": 21791671,
+   "local": "fontes/aula/UC2 - Simulado tecido nervoso.pdf",
+   "texto": "fontes/aula/UC2 - Simulado tecido nervoso.txt",
+   "paginas": 4,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 1172
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "resumo P1: a menção a neurônios (p. 10) é de príons e memória celular, aula de diferenciação celular",
+   "caracteres": 47187
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 composta 2022: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 2810
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "resumo P2: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 53018
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1643
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "P2 bioquímica: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 458
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "P2 composta: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 12329
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 4422
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia v2: sem conteúdo de tecido nervoso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 423
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P3 composta: a página 3 achada pela busca é de músculo (placa motora), já coberta na aula 07",
+   "caracteres": 20690
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 1173
+  },
+  {
+   "id": "F17",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 19990
+  },
+  {
+   "id": "F18",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 16215
+  },
+  {
+   "id": "F19",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 09 - Tecido Nervoso/Tecido Nervoso.pdf",
+   "tamanho": 10017020,
+   "local": "fontes/aula/Tecido Nervoso.pdf",
+   "texto": "fontes/aula/Tecido Nervoso.txt",
+   "paginas": 22,
+   "estado": "descartado",
+   "motivo": "cópia na pasta da turma dos mesmos 22 slides da pasta pessoal (F4), também sem texto",
+   "caracteres": 12984
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 23499
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 16970
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 21371
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 17507
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 6001
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 17571
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 5553
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou linfático, nenhuma de nervoso"
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 10379
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 3307
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 6618
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 2825
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou linfático, nenhuma de nervoso"
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 2310
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 4634
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou linfático, nenhuma de nervoso"
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou linfático, nenhuma de nervoso"
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "lista de questões em imagem; primeira página aberta: epitelial, glandular, circulatório ou linfático, nenhuma de nervoso"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "lista de questões de outro tecido: nenhuma página de tecido nervoso no texto extraído",
+   "caracteres": 1172
+  },
+  {
+   "id": "F41",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": null,
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F42",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Kierszenbaum: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre o tecido nervoso (cap. 9)"
+  },
+  {
+   "id": "F43",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Ross: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre o tecido nervoso (cap. 9)"
+  },
+  {
+   "id": "F44",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/08 - Tecido dos vasos/Simulado_Cardiovascular_240513_182659.pdf",
+   "tamanho": 38702864,
+   "local": "fontes/material/Simulado_Cardiovascular_e_nervoso.pdf",
+   "texto": "fontes/material/Simulado_Cardiovascular_e_nervoso.txt",
+   "paginas": 27,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 2231
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "neurônio",
+   "células da glia",
+   "astrócito",
+   "oligodendrócito",
+   "célula de Schwann",
+   "Nissl",
+   "perineuro",
+   "epineuro",
+   "bainha de mielina",
+   "cerebelo",
+   "substância cinzenta",
+   "sinapse",
+   "micróglia",
+   "ependimária"
+  ],
+  "achados": [
+   {
+    "arquivo": "F6",
+    "pagina": "10",
+    "termos": [
+     "neurônio"
+    ],
+    "trecho": "a. Tais proteínas derivam de uma mutação no gene prinp, que participa da diferenciação de neurônios. Nessa mutação, as proteínas sofrem um enovelamento errôneo, que passa a ser transmitido para as células filhas. 2.3 Metilação do DNA • Em c"
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "3",
+    "termos": [
+     "neurônio"
+    ],
+    "trecho": "nicia com a despolarização do oc hil coli NCk sarcolema induzida por | liberados pelos em VA O neurônios motores e consequente difusão passiva do Cálcio pela membrana do retículo sarcoplasmático, após a abertura dos canais dependentes de vo"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "2",
+    "termos": [
+     "neurônio",
+     "células da glia",
+     "substância cinzenta"
+    ],
+    "trecho": "o. O constituída por axônios amielinicos. (O constituída somente por células da glia. (O constituída por corpos celulares dos neurônios e seus axénios. © constituída principalmente por corpos celulares de neurônios e células da glia. (O con"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "6",
+    "termos": [
+     "astrócito",
+     "oligodendrócito",
+     "bainha de mielina"
+    ],
+    "trecho": "ica é composta por: (D Você deve selecionar pelo menos 1 opção. O Endotélio e pés-terminais de astrócitos. (O Endotélio fenestrado, lâmina basal dupla e fibras reticulares. X O Endotélio, Cél. de Schwann, oligodendrécitos. X © Lamina basal,"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "8",
+    "termos": [
+     "neurônio",
+     "astrócito",
+     "oligodendrócito",
+     "ependimária"
+    ],
+    "trecho": "verde) e B (azul), respectivamente: © Célula ependimária e astrócito (O Célula da glia e neurônio @ Neurônio e célula da glia O Astrécito fibroso e oligodendrócito Avaliando a imagem abaixo, assinale VERDADEIRO ou FALSO: Cc VERDADEIRO FALSO"
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "11",
+    "termos": [
+     "perineuro",
+     "epineuro",
+     "substância cinzenta"
+    ],
+    "trecho": " branca © Substância branca e substância cinzenta. O Epineuro e endoneuro. O fascículo e perineuro. Qual estrutura está apontada pelas setas? "
+   },
+   {
+    "arquivo": "F17",
+    "pagina": "15",
+    "termos": [
+     "neurônio",
+     "células da glia",
+     "substância cinzenta"
+    ],
+    "trecho": "o autônomo (SNA). A substância cinzenta é: FALSO (Q Você deve selecionar pelo menos 1 opção. @ constituída principalmente por corpos celulares de neurônios e células da glia. O constituída por axônios amielinicos. > (O constituída por corpo"
+   },
+   {
+    "arquivo": "F18",
+    "pagina": "1",
+    "termos": [
+     "neurônio",
+     "oligodendrócito",
+     "perineuro",
+     "micróglia",
+     "ependimária"
+    ],
+    "trecho": "ma nervoso, associe: © Você deve selecionar 1 a 7 opções. Sistema Nervoso PERIFÉRICO Células ependimárias Neurônios pseudopolares Perineuro Células de Schwann Células satélites Oligodendrócitos OO0B88880 Microglia Sistema Nervoso Central ®B"
+   },
+   {
+    "arquivo": "F18",
+    "pagina": "3",
+    "termos": [
+     "perineuro",
+     "epineuro",
+     "substância cinzenta"
+    ],
+    "trecho": "zenta e substância branca CO Substância branca e substância cinzenta. O fascículo e perineuro. Assinale a alternativa CORRETA: © Você deve selecionar pelo menos 1 opção. (O Em humanos a implantação embrionária é do tipo superficial porque o"
+   },
+   {
+    "arquivo": "F18",
+    "pagina": "6",
+    "termos": [
+     "astrócito",
+     "oligodendrócito",
+     "bainha de mielina"
+    ],
+    "trecho": "a é proporcional ao calibre do axônio. (O No Sistema Nervoso Central os pés terminais de astrócitos revestem os capilares sanguíneos. (O No Sistema nervoso periférico as células de Schvann formam bainha de mielina. @ As células de Schwann s"
+   },
+   {
+    "arquivo": "F18",
+    "pagina": "8",
+    "termos": [
+     "astrócito",
+     "oligodendrócito"
+    ],
+    "trecho": " menos 1 opção. O Endotélio, Cél. de Schwann, oligodendrócitos. (O Endotélio e pés-terminais de astrócitos e oligodedrócitos. © Endotélio com junções oclusivas, lâmina basal e pés-terminais de astrécitos. (O Lamina basal, tec. Conjuntivo de"
+   },
+   {
+    "arquivo": "F18",
+    "pagina": "11",
+    "termos": [
+     "neurônio",
+     "astrócito",
+     "oligodendrócito",
+     "ependimária"
+    ],
+    "trecho": "O Célula da glia e neurônio © Astrócito fibroso e oligodendrócito O Célula ependimária e astrécito (O Neurônio e célula da glia Assinale a alternativa CORRETA (O O embrião implant"
+   }
+  ],
+  "em": "2026-11-20 00:30"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "cap. 9 (Tecido Nervoso, pdf 169-193)"
+ }
+}

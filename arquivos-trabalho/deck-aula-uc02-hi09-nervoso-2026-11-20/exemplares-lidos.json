@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Tecido nervoso é morfologia de células e órgãos: neurônio, glia, substâncias, córtex, cerebelo, medula, nervo e gânglio precisam de IO ou figura, e a P4 cobra várias identificações em imagem.",
+   "Potencial de ação e canais iônicos dos slides são fisiologia (UC07/UC08): entram só o que a histologia explica (segmento inicial, condução saltatória), sem detalhar a fisiologia."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Glia em organizador: cada linha traz a função ou o lugar que separa (SNC × SNP, mielina × barreira), não o nome da célula na frente.",
+   "Nervo: epineuro, perineuro e endoneuro pedem o critério do que cada um envolve, e o perineuro ganha o porquê da barreira (junções oclusivas)."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O deck segue os slides teóricos (neurônio, sinapse, glia, mielina, SNC, meninges, SNP) e depois a aula prática de lâminas e os simulados.",
+   "Os slides teóricos são folheto de quatro lâminas por página, só em imagem: o texto vem do OCR e cada página vira item pelo conteúdo das quatro."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A coleta escolheu o estudo de lâminas como slides; os slides teóricos (VF) entram como lâminas, com o OCR em fontes/slides.txt.",
+   "O simulado de nervoso está no arquivo do simulado cardiovascular (pasta 08); entra como fonte extra F44, páginas 15–27."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "b6e5e298d7d90bd4bce51726e379f6fda0b2412db846ef99b4193d53df2ce9e2",
+  "MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-03",
+ "guias_aprendizados": {}
+}

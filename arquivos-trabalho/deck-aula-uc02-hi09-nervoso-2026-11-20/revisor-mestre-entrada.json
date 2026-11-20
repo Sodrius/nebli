@@ -1,0 +1,2115 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "9be08fd7fef97557",
+  "fontes_disponiveis": [
+    "fontes.json",
+    "lista.json",
+    "fontes"
+  ],
+  "cards": [
+    {
+      "id": "snc-snp",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The brain and spinal cord form the central nervous system, while nerves, nerve endings and {{c1::ganglia}} form the <b>peripheral</b> nervous system",
+        "Extra": "Ganglia are clusters of neuron cell bodies outside the brain and spinal cord.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "glia-origem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Neurons and almost all glia come from the <b>neural tube</b> and neural crest, but microglia come from {{c1::mesoderm}}, as they are macrophages",
+        "Extra": "Their precursors reach the brain through the blood from the bone marrow.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "tipos-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Neuron types</b> by their processes:<br><br>Many dendrites and one axon, most neurons: {{c1::multipolar}}<br>One dendrite and one axon, retina and olfactory mucosa: {{c1::bipolar}}<br>One process that splits in two, sensory ganglia: {{c1::pseudounipolar}}</div>",
+        "Extra": "Bipolar neurons also sit in the cochlear and vestibular ganglia.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-multipolar",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Neurônio multipolar",
+        "Nome EN": "Multipolar neuron",
+        "Imagem Frente": "<img src=\"khref-97b571e1fbfec7e151ad-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-97b571e1fbfec7e151ad-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">One axon, many dendrites, typical of <b>motor neurons</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:multipolar-neuron:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-bipolar",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Neurônios bipolares",
+        "Nome EN": "Bipolar neuron",
+        "Imagem Frente": "<img src=\"khref-4355e124f73eb593c5cd-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-4355e124f73eb593c5cd-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">One dendrite and one axon, found in <b>retina</b> and olfactory epithelium</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:bipolar-neurons:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-pseudounipolar",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Neurônio pseudounipolar",
+        "Nome EN": "Pseudounipolar neuron",
+        "Imagem Frente": "<img src=\"khref-b38a8940224d24bb5996-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-b38a8940224d24bb5996-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Single process splitting T-shaped, typical of <b>dorsal root ganglia</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:pseudounipolar-neuron:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "pseudounipolar",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A sensory pseudounipolar neuron has its cell body in a {{c1::ganglion}}, and the signal caught by its <b>peripheral branch</b> passes straight into the central branch",
+        "Extra": "Both branches are axons, and the signal does not need to cross the cell body.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "funcao-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Neurons by function</b>:<br><br>Carry stimuli toward the brain and cord: {{c1::sensory}} neurons<br>Link other neurons, the most numerous: {{c1::interneurons}}<br>Command muscles and glands: {{c1::motor}} neurons</div>",
+        "Extra": "Sensory ones are pseudounipolar and motor ones multipolar, in the ventral cord.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-processo-pseudo",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Processo neuronal de neurônio pseudounipolar",
+        "Nome EN": "Neuronal process of pseudounipolar neuron",
+        "Imagem Frente": "<img src=\"khref-8fa3c00722f25f3a2091-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-8fa3c00722f25f3a2091-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Single stalk that bifurcates into <b>central and peripheral</b> branches</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:neuronal-process-of-pseudounipolar-neuron:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "nissl",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The basophilic patches in a neuron's cell body, the <b>Nissl bodies</b>, are stacks of {{c1::rough endoplasmic reticulum}} with free ribosomes",
+        "Extra": "They serve the intense protein synthesis of the neuron and are largest in motor neurons.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "nucleo-neuronio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The neuron nucleus is large and pale because its <b>chromatin is loose</b>, and it shows one big, central {{c1::nucleolus}}",
+        "Extra": "Loose chromatin and a big nucleolus mean a cell busy making proteins.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "pericario-trofico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The cell body, or <b>perikaryon</b>, is the neuron's {{c1::trophic}} center, making the proteins that dendrites and axon depend on",
+        "Extra": "It also receives and integrates stimuli, and stores lipofuscin as the neuron ages.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "dendritos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Dendrites enlarge the neuron's <b>receiving surface</b>, thin out as they branch and, unlike the cell body, have no {{c1::Golgi}} apparatus",
+        "Extra": "A single Purkinje cell receives up to 200,000 axon terminals on its dendrites.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-corpo-celular",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corpo celular de neurônio",
+        "Nome EN": "Cell body of neuron",
+        "Imagem Frente": "<img src=\"khref-194992644f66610e3b4d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-194992644f66610e3b4d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Trophic center whose loss leads to <b>axon degeneration</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:cell-body:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-nissl",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corpúsculos de Nissl",
+        "Nome EN": "Chromatophilic substance (Nissl bodies)",
+        "Imagem Frente": "<img src=\"khref-e2ed1f3484002c71109f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e2ed1f3484002c71109f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\"><b>Rough ER</b> stacks, absent from axon hillock</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:nissl-bodies:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-nucleo-neuronio",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Núcleo de neurônio",
+        "Nome EN": "Nucleus of neuron",
+        "Imagem Frente": "<img src=\"khref-7d13bcd2195ef013a462-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7d13bcd2195ef013a462-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Large, pale <b>euchromatic</b> nucleus with prominent nucleolus</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:nucleus-of-the-neuron:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-lipofuscina",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Grânulos de lipofuscina",
+        "Nome EN": "Lipofuscin granules",
+        "Imagem Frente": "<img src=\"khref-152a030f51233953a1a2-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-152a030f51233953a1a2-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Wear-and-tear pigment from <b>lysosomal</b> residues, accumulating with age</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-ganglia-nervous-system:lipofuscin-granules:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-dendritos",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Dendritos",
+        "Nome EN": "Dendrites",
+        "Imagem Frente": "<img src=\"khref-6112610da06987fb3eb8-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-6112610da06987fb3eb8-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Receive <b>synaptic input</b> and conduct it toward the soma</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:dendrites:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "espinhas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Dendritic spines, small actin-based projections, are the first site where incoming signals are processed and change with learning, the basis of <b>neuronal</b> {{c1::plasticity}}",
+        "Extra": "They are seen only with silver stains.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cone-implantacao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The axon leaves the cell body at the hillock, which lacks Nissl bodies, and its <b>initial segment</b>, rich in ion channels, is where the {{c1::action potential}} starts",
+        "Extra": "There the excitatory and inhibitory inputs are summed into a single decision to fire.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "axonio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Unlike dendrites, the single axon keeps a <b>constant diameter</b> and branches only at its end, the {{c1::telodendron}}",
+        "Extra": "Motor axons to the foot reach about 1 m.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "axoplasma",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The axoplasm has no rough reticulum or polyribosomes, so the axon depends on proteins made in the <b>cell body</b> and carried by {{c1::axonal transport}}",
+        "Extra": "That is why the part of a cut axon separated from the cell body degenerates.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-espinha",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Espinha dendrítica",
+        "Nome EN": "Dendritic spine",
+        "Imagem Frente": "<img src=\"khref-2242b27e2c5212475f5d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-2242b27e2c5212475f5d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Main site of <b>excitatory</b> synapses, plastic in learning</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:dendritic-spine:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-cone",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Proeminência axônica",
+        "Nome EN": "Axon hillock",
+        "Imagem Frente": "<img src=\"khref-e4ab20c3ef5275be0e64-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e4ab20c3ef5275be0e64-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Nissl-free cone connecting the soma to the <b>initial segment</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:axon-hillock:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-segmento-inicial",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Segmento inicial do axônio",
+        "Nome EN": "Initial segment of axon",
+        "Imagem Frente": "<img src=\"khref-846904d7fab48a737a30-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-846904d7fab48a737a30-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Densest Na+ channels make it the <b>action potential</b> trigger zone</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:initial-segment-of-axon:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-axonio",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Axônio",
+        "Nome EN": "Axon",
+        "Imagem Frente": "<img src=\"khref-9915e6388bd0b90f43db-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9915e6388bd0b90f43db-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Conducts <b>impulses</b> away from the cell body to targets</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:axon:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-telodendro",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Arborização terminal do axônio",
+        "Nome EN": "Terminal arborization of axon",
+        "Imagem Frente": "<img src=\"khref-2880a0e2fc0cfabea591-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-2880a0e2fc0cfabea591-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Branches spread one axon's output to <b>many targets</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:terminal-arborization-of-axon:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "transporte-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Axonal transport</b> along microtubules:<br><br>From cell body to terminal, by kinesin: {{c1::anterograde}}<br>From terminal back to the cell body, by dynein: {{c1::retrograde}}</div>",
+        "Extra": "Rabies virus climbs to the neuron cell body in the brain by retrograde transport.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "anestesico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Local anesthetics bind the axon's {{c1::sodium}} channels, so no action potential can carry the <b>pain signal</b>",
+        "Extra": "At rest, the sodium-potassium pump keeps the inside negative, about −65 mV, and sodium entry makes the impulse.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "sinapse-calcio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "At a chemical synapse, depolarization of the terminal opens <b>voltage-gated</b> {{c1::calcium}} channels, and that ion's entry triggers exocytosis of the synaptic vesicles",
+        "Extra": "The neurotransmitter then binds receptors and depolarizes, or hyperpolarizes, the postsynaptic membrane.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "sinapse-tipos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A <b>synapse</b> is named by its target: axon to dendrite is axodendritic, axon to axon is axoaxonic, and axon to cell body is {{c1::axosomatic}}",
+        "Extra": "Electrical synapses, by gap junctions, are rare in mammals.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-botao",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Botão sináptico",
+        "Nome EN": "Terminal bouton of axon",
+        "Imagem Frente": "<img src=\"khref-644a0912cf468fb70ec4-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-644a0912cf468fb70ec4-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Stores vesicles and <b>releases neurotransmitter</b> into the cleft</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:neuromuscular-junction:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-fenda",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fenda sináptica",
+        "Nome EN": "Synaptic cleft",
+        "Imagem Frente": "<img src=\"khref-580101cebf60d5f623b1-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-580101cebf60d5f623b1-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">About 20 nm gap that transmitter <b>diffuses across</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:synaptic-cleft:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "glia-snc-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Central glia</b> by their job:<br><br>Link neurons to capillaries and help form the blood-brain barrier: {{c1::astrocytes}}<br>Myelinate segments of several axons: {{c1::oligodendrocytes}}<br>Phagocytose debris as the brain's macrophages: {{c1::microglia}}</div>",
+        "Extra": "Ependymal cells line the ventricles and the central canal.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "glia-snp-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Peripheral glia</b> by their job:<br><br>Myelinate one segment of a single axon: {{c1::Schwann cells}}<br>Surround neuron cell bodies in ganglia: {{c1::satellite cells}}</div>",
+        "Extra": "Glia outnumber neurons about ten to one and, unlike neurons, can still divide.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "glia-volume",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In the central nervous system there are about ten glial cells per neuron, yet, being small, they fill only about half of the <b>tissue volume</b>",
+        "Extra": "In hematoxylin and eosin only their nuclei show, so their shapes need silver stains.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-gliais",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Células gliais",
+        "Nome EN": "Glial cells",
+        "Imagem Frente": "<img src=\"khref-5546d2759f7109b0f969-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-5546d2759f7109b0f969-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Support, insulate and nourish neurons, keeping <b>mitotic capacity</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:glial-cells:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "astrocito-tipos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi09-astrocitos.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Astrocyte 1 has fewer, longer, little-branched processes, typical of <b>white matter</b>, so it is the {{c1::fibrous}} astrocyte",
+        "Extra": "Astrocyte 2, with many short, branched processes, is protoplasmic, typical of gray matter.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "astrocito-gfap",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Star-shaped astrocytes are reinforced by intermediate filaments of glial fibrillary acidic protein, and their <b>vascular feet</b> wrap the {{c1::capillaries}}",
+        "Extra": "They are thought to pass molecules and ions from blood to neurons.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1479430467205",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>{{c2::Astrocytes}} are <u>glial cells</u> that provide {{c1::physical}}<b> support</b> and <b>repair</b> for the nervous system</div>",
+        "Extra": "<img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"667\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "gliose",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Neurons rarely divide, so spaces left by dead neurons in the brain are filled by proliferating astrocytes, a <b>glial scar</b> called {{c1::gliosis}}",
+        "Extra": "Peripheral glia, Schwann and satellite cells, also proliferate well.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "oligo-poucos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In silver-stained slides, oligodendrocytes are told from fibrous astrocytes by their {{c1::few}} <b>processes</b>",
+        "Extra": "Oligo- means few.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-astrocito",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Astrócito",
+        "Nome EN": "Astrocyte",
+        "Imagem Frente": "<img src=\"khref-988425fb58b5cdcd1006-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-988425fb58b5cdcd1006-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Forms <b>blood–brain barrier</b> end-feet and buffers extracellular potassium</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:cerebellum-histology:astrocytes:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "bhe",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The <b>blood-brain barrier</b> is brain capillary endothelium sealed by {{c1::occluding}} junctions, with a continuous basal lamina and the vascular feet of astrocytes",
+        "Extra": "It keeps many drugs, metabolites and toxins out of the brain.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "microglia-nucleo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In hematoxylin and eosin, microglia are spotted by their small, dark, {{c1::elongated}} nuclei, unlike the round nuclei of the <b>other glia</b>",
+        "Extra": "When activated they retract their processes and act as antigen-presenting macrophages.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ependimarias",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Ciliated cuboidal to columnar cells lining the <b>ventricles</b> and the central canal of the spinal cord, which move the cerebrospinal fluid, are the {{c1::ependymal}} cells",
+        "Extra": "The central canal is the lumen of the embryonic neural tube.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1479430557351",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Some <u>ependymal cells</u> differentiate into <b>choroid epithelial cells</b>, which produce {{c1::cerebrospinal fluid (CSF)}}</div>",
+        "Extra": "These cells are continuous with the choroid plexus",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-microglia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Microglia",
+        "Nome EN": "Microglial cell",
+        "Imagem Frente": "<img src=\"khref-19a9ecd9a3fa17533f5f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-19a9ecd9a3fa17533f5f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Mononuclear phagocyte of the <b>CNS</b>, mesodermal origin</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:microglial-cells:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-ependimarias",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Células ependimárias",
+        "Nome EN": "Ependymal cells",
+        "Imagem Frente": "<img src=\"khref-33ddd0d539b13fd7e558-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-33ddd0d539b13fd7e558-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ciliated epithelium lining <b>central canal</b> and ventricles</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:cuboidal-ependymal-cells:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-oligodendrocito",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Oligodendrócito",
+        "Nome EN": "Oligodendrocyte",
+        "Imagem Frente": "<img src=\"khref-e91f6853b64391f6b972-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e91f6853b64391f6b972-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Forms <b>CNS myelin</b> around several axons at once</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:oligodendrocyte:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "mielina-celulas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "One oligodendrocyte myelinates segments of several axons in the central nervous system, while in <b>nerves</b> each myelin segment of one axon comes from a single {{c1::Schwann cell}}",
+        "Extra": "P4 marks wrong that Schwann cells myelinate part of the spinal cord.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "mielina-isolante",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Myelin is many wrapped layers of a membrane rich in {{c1::lipids}}, so it insulates the axon and is <b>dissolved</b> in routine slides, leaving empty spaces",
+        "Extra": "Its thickness grows with axon diameter but is constant along one axon.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1479430438522",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>{{c2::Oligodendrocytes}} are the <i>predominant</i> type of <u>glial cell</u> in {{c1::white}}<b> matter</b></div>",
+        "Extra": "<img src=\"35d4cace53161539f255038365355c0f.jpg\" width=\"691\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-schwann",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Célula de Schwann",
+        "Nome EN": "Schwann cell",
+        "Imagem Frente": "<img src=\"khref-b3d31f9523de46cbd5ad-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-b3d31f9523de46cbd5ad-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Forms <b>myelin</b> around one internode of a peripheral axon</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:schwann-cell:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-nucleo-schwann",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Núcleo da célula de Schwann ou fibroblasto endoneural",
+        "Nome EN": "Nucleus of Schwann cell or endoneurial fibroblast-like cell",
+        "Imagem Frente": "<img src=\"khref-63140e1ceb1873c808f8-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-63140e1ceb1873c808f8-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Elongated nuclei within <b>endoneurium</b>, hard to tell apart on H&E</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:schwann-cell-nucleus:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-bainha",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Bainha de mielina",
+        "Nome EN": "Myelin sheath",
+        "Imagem Frente": "<img src=\"khref-ab6cdd058bb92a62b807-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-ab6cdd058bb92a62b807-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Insulates axons, enabling fast <b>saltatory conduction</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:myelin:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-espaco-mielina",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Espaço de mielina",
+        "Nome EN": "Myelin space",
+        "Imagem Frente": "<img src=\"khref-612264c9e8dcee889419-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-612264c9e8dcee889419-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Clear ring left by <b>myelin lipids</b> dissolved during processing</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:myelin-space:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "saltatoria",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Myelin is interrupted at the <b>nodes of Ranvier</b>, where alone the membrane depolarizes, so the impulse jumps between them in fast {{c1::saltatory}} conduction",
+        "Extra": "Without myelin conduction is continuous along the whole axon, and slower.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "amielinica",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In unmyelinated fibers several thin axons sit in folds of one <b>Schwann cell</b> with no spiral wrapping, so they have no {{c1::nodes of Ranvier}}",
+        "Extra": "The thicker the axon, the more turns of wrapping it gets.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "schmidt",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cone-shaped clefts in peripheral myelin, where <b>Schwann cytoplasm</b> stayed trapped during wrapping, are the {{c1::Schmidt-Lanterman}} incisures",
+        "Extra": "Seen with the light microscope along the myelin sheath.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-ranvier",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Nódulo de Ranvier",
+        "Nome EN": "Myelin sheath gap",
+        "Imagem Frente": "<img src=\"khref-837fedd7414b58afafc9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-837fedd7414b58afafc9-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Unmyelinated gap enabling <b>saltatory conduction</b> between internodes</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:node-of-ranvier:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-mielinico",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Axônio periférico mielínico",
+        "Nome EN": "Peripheral myelinated axon/nerve fiber",
+        "Imagem Frente": "<img src=\"khref-681d4b6e639882e80849-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-681d4b6e639882e80849-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Schwann cell myelin enables fast <b>saltatory conduction</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-eukaryotic-cell:peripheral-myelinated-axon-nerve-fiber:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-amielinico",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Axônio periférico amielínico",
+        "Nome EN": "Peripheral nonmyelinated axon",
+        "Imagem Frente": "<img src=\"khref-534543f2d421ac60d2a3-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-534543f2d421ac60d2a3-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Several axons share one <b>Schwann cell</b>, conducting slowly as C fibers</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:unmyelinated-fibers:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "satelites",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Small flattened glial cells forming a <b>ring of dark nuclei</b> around each neuron cell body in a ganglion are the {{c1::satellite}} cells",
+        "Extra": "In autonomic ganglia the ring is often incomplete.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-satelite",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Célula satélite",
+        "Nome EN": "Satellite cell",
+        "Imagem Frente": "<img src=\"khref-6026f49bd36e789ab59b-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-6026f49bd36e789ab59b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Glia surrounding ganglion somata, regulating their <b>microenvironment</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-ganglia-nervous-system:satellite-cells:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "substancias-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Central nervous tissue</b> in hematoxylin and eosin:<br><br>Large cells with pale nuclei and big nucleoli, a dotted look: {{c1::gray matter}}<br>Only small glial nuclei in a fibrous, holey background: {{c1::white matter}}</div>",
+        "Extra": "White matter is pale because of myelin, and has no neuron cell bodies.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cortex-cerebral",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The <b>cerebral cortex</b> is gray matter arranged in {{c1::six}} layers, and the cerebellar cortex in three",
+        "Extra": "Its neurons integrate sensory input and start voluntary movement.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-cinzenta",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Substância cinzenta",
+        "Nome EN": "Gray matter",
+        "Imagem Frente": "<img src=\"khref-9c564ea17fc7c15be8b4-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9c564ea17fc7c15be8b4-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Contains neuronal <b>cell bodies</b> and synapses</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cerebralcortex-layers:gray-matter:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-branca",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Substância branca",
+        "Nome EN": "White matter",
+        "Imagem Frente": "<img src=\"khref-57fe62cd91bdc8799732-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-57fe62cd91bdc8799732-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Made of <b>myelinated axons</b> forming tracts</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cerebralcortex-layers:substantia-alba:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "impregnacao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Hematoxylin and eosin shows only nuclei in nervous tissue, so the shapes of neurons and glia are revealed by {{c1::silver}} <b>impregnation</b>, the Golgi method",
+        "Extra": "Golgi and Cajal shared the Nobel prize in 1906 for this work, and Luxol fast blue is used for myelin.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-cortex",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Córtex cerebral",
+        "Nome EN": "Cerebral cortex",
+        "Imagem Frente": "<img src=\"khref-dfffc091f02eb64bebdb-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-dfffc091f02eb64bebdb-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Six-layered gray matter for <b>higher functions</b> and voluntary control</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cerebralcortex-layers:cerebral-cortex:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-piramidais",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Células piramidais",
+        "Nome EN": "Pyramidal cells",
+        "Imagem Frente": "<img src=\"khref-dfd0aaa22fd2ceaa717e-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-dfd0aaa22fd2ceaa717e-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Main cortical <b>projection</b> neurons, sending axons to distant targets</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-cerebralcortex-layers:pyramidal-cells:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "cerebelo-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi09-cerebelo.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Cerebellar cortex</b> layers by colored box:<br><br>Red, densely packed tiny neurons: {{c1::granular}} layer<br>Green, one row of large neurons: {{c1::Purkinje}} cell layer<br>Yellow, few cells among large dendrites: {{c1::molecular}} layer</div>",
+        "Extra": "The molecular layer is the outermost, the granular the innermost, over the white matter.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "purkinje",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Purkinje cells, large neurons with a <b>fan of dendrites</b> in the molecular layer, each receiving up to 200,000 synapses, {{c1::integrate}} the signals of the cerebellum",
+        "Extra": "The granular layer neurons, the smallest in the body, relay incoming signals to them.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-molecular",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Camada molecular",
+        "Nome EN": "Molecular layer",
+        "Imagem Frente": "<img src=\"khref-7d42d2593668b399df29-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7d42d2593668b399df29-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Where <b>parallel fibers</b> synapse on Purkinje dendritic trees</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:cerebellum-histology:molecular-layer:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-purkinje",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Células de Purkinje",
+        "Nome EN": "Purkinje cells",
+        "Imagem Frente": "<img src=\"khref-26f158567213cd663500-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-26f158567213cd663500-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Sole cortical output, <b>GABAergic</b> inhibition of deep cerebellar nuclei</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:cerebellum-histology:purkinje-cells:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-granulosa",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Camada granulosa",
+        "Nome EN": "Granular cell layer",
+        "Imagem Frente": "<img src=\"khref-c71384a1cba3cf3b61a9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-c71384a1cba3cf3b61a9-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Receives <b>mossy fibers</b> onto densely packed small neurons</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:cerebellum-histology:granular-cell-layer:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "medula-invertida",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In the spinal cord the gray matter lies {{c1::inside}}, in the shape of a letter H (H, the outline of the cut), and the white matter outside, the reverse of the <b>brain and cerebellum</b>",
+        "Extra": "The crossbar of the H holds the central canal.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cornos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The anterior horns of the cord's gray matter hold large multipolar {{c1::motor}} neurons, whose axons form the <b>ventral roots</b>",
+        "Extra": "The posterior horns receive fibers from sensory neurons in the dorsal root ganglia.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "meninges",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "From outside in, the meninges are the dura mater, the arachnoid and the {{c1::pia mater}}, the one that clings to the <b>nervous tissue</b>",
+        "Extra": "Cerebrospinal fluid fills the subarachnoid space, a fluid cushion against trauma.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-canal",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Canal central",
+        "Nome EN": "Central canal of spinal cord",
+        "Imagem Frente": "<img src=\"nebli-1011-ref-71e791dcdead-front.jpg\">",
+        "Imagem Verso": "<img src=\"nebli-1011-ref-71e791dcdead-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Continuous with the <b>fourth ventricle</b>, holds CSF</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:canalis-centralis-medullae-spinalis:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-corno-anterior",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corno anterior",
+        "Nome EN": "Anterior horn of spinal cord",
+        "Imagem Frente": "<img src=\"nebli-1011-ref-23e6440cc12e-front.jpg\">",
+        "Imagem Verso": "<img src=\"nebli-1011-ref-23e6440cc12e-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Holds <b>lower motor neurons</b> to skeletal muscle</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:anterior-horn-of-spinal-cord:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-corno-posterior",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corno posterior",
+        "Nome EN": "Posterior horn of spinal cord",
+        "Imagem Frente": "<img src=\"nebli-1011-ref-d37e93946092-front.jpg\">",
+        "Imagem Verso": "<img src=\"nebli-1011-ref-d37e93946092-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Receives <b>sensory</b> afferents, relaying pain and temperature</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:cornu-posterius-medullae-spinalis:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-neuronio-motor",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corpo do neurônio motor",
+        "Nome EN": "Cell body of motor neuron",
+        "Imagem Frente": "<img src=\"khref-36303ffd380a59f59b8f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-36303ffd380a59f59b8f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Large multipolar soma with <b>Nissl bodies</b>, innervates skeletal muscle</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:motor-neuron-cell-bodies:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-pia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Pia-máter da medula espinal",
+        "Nome EN": "Pia mater of spinal cord",
+        "Imagem Frente": "<img src=\"khref-7ef25c5c57f068a10239-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-7ef25c5c57f068a10239-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Forms <b>denticulate ligaments</b> and the filum terminale</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:pia-mater-of-spinal-cord:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-aracnoide",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Aracnoide da medula espinal",
+        "Nome EN": "Arachnoid mater of spinal cord",
+        "Imagem Frente": "<img src=\"khref-9d707a79c7489cc5c02b-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9d707a79c7489cc5c02b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Encloses the <b>CSF-filled space</b> tapped in lumbar puncture</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:arachnoidea-mater-spinalis:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-dura",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Dura-máter da medula espinal",
+        "Nome EN": "Dura mater of spinal cord",
+        "Imagem Frente": "<img src=\"khref-e886487fdc9543cf0bdf-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e886487fdc9543cf0bdf-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Sac ends at <b>S2</b>, separated from vertebrae by epidural space</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:spinal-cord-histology:dura-mater-of-spinal-cord:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "liquor",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi09-plexo.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Folds of pia mater with dilated capillaries (CS, blood capillaries) covered by a simple cuboidal epithelium form the {{c1::choroid plexus}}, which secretes the <b>cerebrospinal fluid</b>",
+        "Extra": "The fluid returns to the blood through arachnoid villi into the venous sinuses.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-subaracnoideo",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Espaço subaracnóideo",
+        "Nome EN": "Subarachnoid space",
+        "Imagem Frente": "<img src=\"khref-4d1fa16d1ff768568d57-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-4d1fa16d1ff768568d57-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Contains <b>CSF</b> and cerebral arteries between arachnoid and pia</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:cerebellum-histology:spatium-subarachnoideum:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "fibra-nervosa",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A nerve fiber is an axon with its <b>sheaths</b>, and in the central nervous system the enveloping cell is the {{c1::oligodendrocyte}}",
+        "Extra": "In peripheral nerves it is the Schwann cell.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-fibras",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fibras nervosas",
+        "Nome EN": "Nerve fibers",
+        "Imagem Frente": "<img src=\"khref-ac9a448ff7c4162ae489-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-ac9a448ff7c4162ae489-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Axons plus their <b>glial sheaths</b>, myelinated or unmyelinated</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-neurons:nerve-fibers:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "envoltorios-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Nerve sheaths</b> by what each one wraps:<br><br>The whole nerve, dense connective tissue: {{c1::epineurium}}<br>Each fascicle, flattened cells: {{c1::perineurium}}<br>Each fiber, reticular fibers: {{c1::endoneurium}}</div>",
+        "Extra": "Epineurium is mostly type I collagen and endoneurium type III, made by Schwann cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "perineuro-barreira",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Perineurial cells are joined by <b>occluding junctions</b>, so the sheath around each fascicle acts as a {{c1::barrier}} to many macromolecules",
+        "Extra": "It protects the axons against harmful agents.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "nervo-misto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Most nerves carry both afferent and efferent fibers, myelinated and unmyelinated, and are therefore called {{c1::mixed}} <b>nerves</b>",
+        "Extra": "Nerves are whitish because of their myelin and collagen.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-epineuro",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Epineuro",
+        "Nome EN": "Epineurium",
+        "Imagem Frente": "<img src=\"khref-1789c3cbe5f3d293d6d1-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-1789c3cbe5f3d293d6d1-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Dense outer sheath binding all fascicles into one <b>nerve trunk</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:epineurium:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-perineuro",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Perineuro",
+        "Nome EN": "Perineurium",
+        "Imagem Frente": "<img src=\"khref-6bd0a142ca8b209299cc-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-6bd0a142ca8b209299cc-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Epithelioid layer forming the <b>blood–nerve barrier</b> around each fascicle</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:perineurium:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-endoneuro",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Endoneuro",
+        "Nome EN": "Endoneurium",
+        "Imagem Frente": "<img src=\"khref-be9447d06dfd6dfa012a-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-be9447d06dfd6dfa012a-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Delicate connective tissue surrounding each <b>individual fiber</b> within a fascicle</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:endoneurium:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "nervo-longitudinal",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In a longitudinal section a myelinated nerve looks <b>lace-like</b>, because the myelin dissolved, and can be mistaken for smooth muscle or {{c1::dense}} regular connective tissue",
+        "Extra": "Nodes of Ranvier show as narrowings between two Schwann cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ganglios",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Sensory ganglia hold large pseudounipolar neurons inside a full ring of satellite cells, while <b>autonomic ganglia</b> have {{c1::multipolar}} neurons",
+        "Extra": "Some autonomic ganglia lie inside organ walls, such as the gut, without a capsule.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1484101511581",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><b>Chromatolysis</b> is characterized by <u>dispersion</u> of {{c1::Nissl substance}} throughout the <b>cytoplasm</b></div>",
+        "Extra": "<img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1484101508761",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><b>Chromatolysis</b> is characterized by <u>displacement</u> of the {{c1::nucleus}} to the <b>periphery</b></div>",
+        "Extra": "<img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\"><br><br><img src=\"26eae108cf05ab3a7549f52a992868d7.jpg\" width=\"615\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1484101503807",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Changes associated with <b>chromatolysis</b> reflect <u>increased</u> {{c1::protein}} <b>synthesis</b> in an effort to repair the damaged axon</div>",
+        "Extra": "<img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1479430649767",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>The <u>closer</u> a <b>destructive</b> <b>axon</b> <b>lesion</b> is to the neuronal {{c1::cell body}}, the more likely the neuron is to die</div>",
+        "Extra": "<img src=\"fa0aa5b33b610c6ac027520a3dd9f12d.webp\" width=\"783\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1479430664554",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><b>Axons</b> that are <u>myelinated</u> by {{c1::Schwann cells}} have the potential to <b>regenerate</b> following injury </div>",
+        "Extra": "<div>Schwann cells don't degenerate; they act as a scaffold for regeneration and remyelination of the axon</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1479430673149",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div>Axons that are <u>myelinated</u> by {{c1::oligodendrocytes}} <i><u>do not</u></i> have the potential to <b>regenerate</b> following injury</div>",
+        "Extra": "Oligodendrocytes do NOT have a robust system of removing axonal (myelin debris):<div>- BBB results in slow recruitment of phagocytic macrophages / microglia</div><div>- Myelin-producing oligodendrocytes become inactive or undergo apoptosis and do not assist with phagocytosis</div><div>- These inactive oligodendrocytes produce myelin-associated inhibitory factors and myelin debris is not removed</div><br><div>Astrocytes also proliferate to form a glial scar, blocking axonal growth and releasing myelin inhibitory factors</div><div><img src=\"a9e08e3b84aa7675f9686226517d7959.jpg\" width=\"524\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-nervo-transversal",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corte transversal de nervo periférico",
+        "Nome EN": "Cross section of peripheral nerve",
+        "Imagem Frente": "<img src=\"khref-d8dfde3bf500734e8fd2-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-d8dfde3bf500734e8fd2-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Reveals <b>fascicles</b> wrapped by perineurium inside the epineurium</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:cross-section-of-peripheral-nerve:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-nervo-longitudinal",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corte longitudinal de nervo periférico",
+        "Nome EN": "Longitudinal section of peripheral nerve",
+        "Imagem Frente": "<img src=\"khref-441484fb0c5b6800790d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-441484fb0c5b6800790d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Shows wavy fibers and <b>nodes of Ranvier</b> along axons</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:longitudinal-section-of-peripheral-nerve:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-fasciculo",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fascículo nervoso",
+        "Nome EN": "Nerve fascicle",
+        "Imagem Frente": "<img src=\"khref-9427238fe36f8dc9986e-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9427238fe36f8dc9986e-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Bundle of fibers wrapped by <b>perineurium</b>, unit of nerve topography</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-peripheral-nerves:nerve-fascicle:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-celula-ganglionar",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Célula ganglionar",
+        "Nome EN": "Retinal ganglion cell",
+        "Imagem Frente": "<img src=\"khref-9ccc6297eefd5c39edb5-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9ccc6297eefd5c39edb5-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ganglion neuron relaying impulses, encased by <b>satellite cells</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-ganglia-nervous-system:ganglion-cell:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-corpo-ganglionar",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Corpo da célula ganglionar",
+        "Nome EN": "Ganglionic cell body",
+        "Imagem Frente": "<img src=\"khref-2a74c360710acf389516-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-2a74c360710acf389516-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Large round soma rich in <b>Nissl substance</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-ganglia-nervous-system:ganglionic-cell-body:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "kh-ganglio-parassimpatico",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Gânglio parassimpático",
+        "Nome EN": "Parasympathetic ganglion",
+        "Imagem Frente": "<img src=\"khref-98661a9c0c74acd98c83-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-98661a9c0c74acd98c83-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Lies near or within the <b>target organ</b>, giving short postganglionic fibers</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-ganglia-nervous-system:parasympathetic-ganglion:ciano-uc02-hi09"
+      }
+    },
+    {
+      "id": "terminacoes",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Nerve endings are either sensory, acting as {{c1::receptors}}, or <b>motor</b>, such as the endings on muscle fibers",
+        "Extra": "Sensory endings start the afferent path and motor endings close the efferent one.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    }
+  ],
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "exemplos_disponiveis": [
+    {
+      "frente": "<b>Bound Lac repressor</b> lowers <b>lac operon transcription</b> about {{c1::1000}}-fold",
+      "verso": "- Even repressed, a few β-galactosidase molecules remain",
+      "rotulo": "defeito",
+      "feedback": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+      "nid": 1791664582151
+    },
+    {
+      "frente": "Polyomavirus <b>early</b> genes encode the {{c1::<b>T antigens</b>}}, while late genes encode the capsid proteins VP1–VP3",
+      "verso": "- Early proteins prepare replication, late ones build the virion",
+      "rotulo": "defeito",
+      "feedback": "card mal escrito",
+      "nid": 1792695027165
+    },
+    {
+      "frente": "<div>The {{c2::<b>aorta</b>}}, <b>thoracic duct</b>, and <b>azygos vein</b> perforate the <u>diaphragm</u> at the level of {{c1::<b>T12</b>}} </div>",
+      "verso": "<div>- At T-1-2, its the<b> red</b> (aorta), <b>white </b>(thoracic duct), and<b> blue </b>(azygos vein)</div><br><div> </div><div>- \"<b>I</b> (IVC) <b>ate</b> (8) <b>ten</b> (10) <b>eggs</b> (esophagus) <b>at</b> (aorta) <b>twelve</b> (12)\"</div><br><div><img src=\"figura\" width=\"565\"><br></div><img src=\"figura\" width=\"600\">",
+      "rotulo": "defeito",
+      "feedback": "falta um card organizador de atravessar o diafragma card novo em tabela com clozes",
+      "nid": 1790972065310
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Viral genomes</b> vary in:<br>- strands: single or {{c1::<b>double</b>}}<br>- shape: linear or {{c1::<b>circular</b>}}<br>- pieces: one molecule or {{c2::<b>segmented</b>}}<br>- RNA polarity: {{c2::<b>positive</b>}} or negative</div>",
+      "verso": "- Each virus has only DNA or only RNA<br>- Retroviruses are the diploid exception, with two RNA copies",
+      "rotulo": "defeito",
+      "feedback": "INDUÇÃO RUIM, ACERTO POR CONTEXTO",
+      "nid": 1792677737476
+    },
+    {
+      "frente": "<div><div>The <b>ductal cells </b>modify the <i>initial</i> <b>pancreatic secretion</b> via {{c1::secretion::absorption/secretion}} of <b>HCO<sub>3</sub><sup>-</sup></b></div></div>",
+      "verso": "<img src=\"figura\" style=\"width:100%;max-width:1055px;height:auto;margin:18px auto 8px;display:block\"><br><br>- This makes the juice alkaline, which protects the duodenum from the stomach acid",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário o principal hormônio que estimula isso",
+      "nid": 1792659602475
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> has three processes:<br>- {{c1::<b>filtration</b>}} and {{c2::<b>secretion</b>}} add drug to the urine<br>- {{c3::<b>reabsorption</b>}} takes drug back</div>",
+      "verso": "- The creatinine and inulin clearances estimate only the filtration<br>- Urinary pH and probenecid change secretion and reabsorption",
+      "rotulo": "defeito",
+      "feedback": "card ruim",
+      "nid": 1792657548581
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>(-) ssRNA virus cycle</b>:<br>- virion {{c1::<b>RdRp</b>}} transcribes mRNAs<br>- new RdRp makes a full-length {{c2::<b>(+)</b>}} copy<br>- that copy templates new (-) genomes</div>",
+      "verso": "- Non-segmented: cytoplasm · segmented (influenza): nucleus",
+      "rotulo": "defeito",
+      "feedback": "mais clozes juntos",
+      "nid": 1792695035363
+    },
+    {
+      "frente": "In the <b>wound cell time course</b>, the first cell to <b>peak</b>, within the first two days, is the {{c1::neutrophil}}",
+      "verso": "Macrophages peak a few days later and outlast them, then fibroblasts and endothelial cells dominate the proliferative phase.<br>Short-lived neutrophils fall fast once damage signals fade.<br><br><img src=\"figura\" style=\"width:100%;max-width:850px;height:auto\">",
+      "rotulo": "defeito",
+      "feedback": "colocar ordem de forma sucinta no comentário",
+      "nid": 1793984252425
+    },
+    {
+      "frente": "<b>Adenovirus</b> uses the host RNA polymerase to make its mRNAs but encodes its own {{c1::<b>DNA polymerase</b>}} as an early protein",
+      "verso": "- A large DNA virus, partly independent of the cell",
+      "rotulo": "defeito",
+      "feedback": "comentário tem que explicar pq",
+      "nid": 1792695030040
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Why antivirals are few</b>:<br>- few obvious targets<br>- each virus has its own proteins<br>- {{c1::<b>latency</b>}} escapes treatment<br>- works only {{c2::<b>early</b>}}</div>",
+      "verso": "- Similar symptoms from different viruses also delay diagnosis",
+      "rotulo": "defeito",
+      "feedback": "card com boa ideia, mas mal aplicado no nome do que organiza ajusta e agrupa 2 clozes por card",
+      "nid": 1792695057292
+    },
+    {
+      "frente": "<u>Lymphoid nodules</u> and free immune cells in the gut mucosa and submucosa form the {{c1::<b>MALT</b>}}",
+      "verso": "- Example: <b>Peyer patches</b> in the ileum<br><br><img src=\"figura\" style=\"max-width:100%;max-height:52vh\">",
+      "rotulo": "defeito",
+      "feedback": "negrito",
+      "nid": 1791023357519
+    },
+    {
+      "frente": "<b>{{c2::Poxvirus}}</b> has its own {{c1::<u>DNA-dependent RNA polymerase</u>}} which <u>allows it to replicate in the <b>cytoplasm</b></u>",
+      "verso": "<div>- Recall <b>Poxvirus</b> is <b>dsDNA</b></div><br><div>- <u>Most other DNA viruses</u> must <u>enter</u> the <b>nucleus</b> in order to make use of <b>cellular RNA polymerase</b></div><br><br>- That is why vaccinia DNA stripped of proteins is not infectious",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário como teria dna no citoplasma para ser transcrito",
+      "nid": 1792695031916
+    },
+    {
+      "frente": "Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production?<br><br><div>{{c1::F (fusion) protein}}</div>",
+      "verso": "The F protein sits in the cell membrane and fuses it with neighbors, which is how a syncytium forms.",
+      "rotulo": "defeito",
+      "feedback": "comentário pode ter o vírus que dá isso",
+      "nid": 1793199690258
+    },
+    {
+      "frente": "<div>What is the <u>first change</u> that occurs in the <b>kidney</b> in a diabetes mellitus patient?</div><br><div>{{c1::Non-enzymatic glycation of the GBM}}</div>",
+      "verso": "<img src=\"figura\" width=\"1100px\"><br><br>The GBM thickens but becomes more permeable to albumin<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "cloze com muitas palavras (8), difícil de lembrar",
+      "nid": 1791054015697
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>The pattern of a viral infection</b> depends on:<br>- the virus, its virulence and {{c1::<b>tropism</b>::t…}}<br>- the {{c1::<b>route</b>::r…}} of transmission<br>- the host {{c1::<b>immune response</b>::i…}}</div>",
+      "verso": "HBV by needle in adults: mostly acute.<br>HBV from mother to child: mostly chronic.",
+      "rotulo": "defeito",
+      "feedback": "CARD RUIM",
+      "nid": 1792787428653
+    },
+    {
+      "frente": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+      "verso": "Also called the ileocecal valve; its upper (ileocolic) and lower (ileocecal) lips meet at the ileal orifice<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+      "nid": 1791034105561
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Trajeto da bile</b>:<br><br>Ductos hepáticos direito e esquerdo<br>Ducto {{c1::hepático comum}} + ducto {{c1::cístico}}<br>Ducto colédoco<br>{{c1::Ampola}} hepatopancreática<br>Papila duodenal maior</div>",
+      "verso": "- The gallbladder joins the path through the cystic duct, in both directions<br><img src=\"figura\">",
+      "rotulo": "bom",
+      "feedback": "lindo card",
+      "nid": 1792713403703
+    }
+  ]
+}
