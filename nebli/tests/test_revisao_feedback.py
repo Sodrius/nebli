@@ -50,6 +50,14 @@ class RevisaoFeedback(unittest.TestCase):
         b = {'Extra': '<img src="b.png">'}
         self.assertEqual(comandos_cumpridos(a, b, ['imagem'], {'imagem': {'motivo': 'A figura nova mostra a estrutura pedida em vista posterior.', 'inspecao': 'Vista posterior aberta e rótulo conferido.'}}), [])
 
+    def test_tabela_pedida_cumpre_comando_de_imagem(self):
+        a = {'Extra': 'Both terms imply malignancy'}
+        b = {'Extra': 'Both terms imply malignancy<table><tr><td>gland</td><td>adenoma</td></tr></table>'}
+        ev = {'imagem': {'motivo': 'Davi pediu tabela de nomes; a tabela da fonte entrou no verso.',
+                         'inspecao': 'Render a 390 px: letra 18 px, sem corte lateral.', 'layout_alterado': True}}
+        self.assertEqual(comandos_cumpridos(a, b, ['imagem'], ev), [])
+        self.assertTrue(comandos_cumpridos(b, b, ['imagem'], ev))  # mesma tabela de antes não conta
+
 
 if __name__ == '__main__':
     unittest.main()

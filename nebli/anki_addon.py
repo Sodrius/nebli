@@ -475,21 +475,6 @@ def action_request(mw, log):
         cards = [dict(id=q.card.id, did=q.card.deck_id, tipo=q.card.ctype) for q in queued.cards]
         (REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/fila-nativa.json').write_text(json.dumps(cards))
         return
-    if data.get('acao') == 'auditar_projecao':
-        from nebli.projecao_stats import collect, project
-        import time
-        cards, logs, pace = collect(col, data.get('busca', 'deck:current'))
-        result = project(cards, logs, today=col.sched.today, now=time.time(), new_per_day=round(pace))
-        result.update(cards=len(cards), logs=len(logs), pace=pace)
-        (REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/projecao-viva.json').write_text(json.dumps(result))
-        from aqt import dialogs
-        from aqt.qt import QTimer
-        dialog = dialogs.open('NewDeckStats', mw)
-        def capture():
-            dialog.grab().save(str(REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/stats-vivo.png'))
-            dialog.form.web.evalWithCallback("JSON.stringify({painel:!!document.getElementById('nebli-projecao'),grafico:!!document.querySelector('#np-graph svg'),texto:document.getElementById('np-summary')?.textContent})", lambda value: (REPO/'arquivos-trabalho/farmaco-pipeline-2026-11-11/stats-dom.json').write_text(value))
-        QTimer.singleShot(8000, capture)
-        return
     did = next((d.id for d in col.decks.all_names_and_ids() if rotulos.canonical(d.name) == data.get("deck")), None)
     result = {"pedido": data, "encontrado": did is not None}
     if data["acao"] == "renomear_decks":
@@ -560,16 +545,18 @@ _RELABEL = {}
 
 
 def tick(mw, store, log):
-    from nebli import projecao_stats
-    _atual = max(Path(projecao_stats.__file__).stat().st_mtime_ns, (Path(projecao_stats.__file__).parent / 'projecao.py').stat().st_mtime_ns)
-    if getattr(projecao_stats, '_source_mtime', None) != _atual:
-        import importlib
+    # 20/11 (Davi: "só apaga o addon de stats como um todo"): painel de projeção removido; desliga o que ainda estiver
+    # registrado na sessão aberta do Anki. Código guardado em arquivo/2026-11-20-projecao-removida/.
+    import sys as _sys
+    _proj = _sys.modules.get('nebli.projecao_stats')
+    if _proj is not None and getattr(_proj, '_registered', False):
         from aqt import gui_hooks
-        if getattr(projecao_stats, '_registered', False):
-            gui_hooks.stats_dialog_will_show.remove(projecao_stats.attach)
-            gui_hooks.webview_did_receive_js_message.remove(projecao_stats.bridge)
-        importlib.reload(projecao_stats)
-    projecao_stats.register()
+        for _hook, _fn in ((gui_hooks.stats_dialog_will_show, 'attach'), (gui_hooks.webview_did_receive_js_message, 'bridge')):
+            try:
+                _hook.remove(getattr(_proj, _fn))
+            except (ValueError, AttributeError):
+                pass
+        _proj._registered = False
     browser_setup_open(mw)
     answer_count_request(mw)
     restore_study_suspensions(mw, log)

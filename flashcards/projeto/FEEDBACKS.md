@@ -2202,3 +2202,33 @@ Davi, literal (20/11):
 > pode aplicar no anki, não estarei usando
 
 Aplicação: rodada `arquivos-trabalho/comentarios-2026-11-20` (98 pendências: 63 da rodada de 19/11 + 35 novas), varredura dos mesmos defeitos além dos nids comentados, padrões novos no MODELOS-AUTORAL e lições do revisor no APRENDIZADO-REVISOR (agente revisor-mestre).
+
+## F-20261120-CLAUDE-13 — remover o painel de projeção; skill de comentários com varredura lateral e feedback ao revisor
+
+Davi (20/11): “não é para ter limite, porque vou colocar mais cards com o tempo / ficou ruim, só apaga o addon de stats como um todo do anki / depois, corrige todos os comentários com a skill de corrigir comentários e adiciona para ela sempre dar feedback ao revisor consultivo do pipeline de criação de deck e que ela sempre verifique cards próximos que podem ter o mesmo erro (verificação de uma ampla gama de cards. um card pode passar até 3 vezes por uma verificação dessa, depois pode dá-lo como pronto. pode rodar para todos os cards não prontos a cada vez que rodar a skill e quiser ver os erros laterais. caso sejam muitos, prioriza os mais próximos e deixa organizado para as próximas sessões conseguirem ir passando por todos de uma vez / continua”.
+
+Regra reescrita no lugar: skill `correcao-de-comentarios` (seções Varredura lateral e Fechar), `nebli/varredura_lateral.py` (registro `flashcards/projeto/VARREDURA-LATERAL.json`), travas em `nebli.rodada_comentarios.verificar` (rodadas com `"varredura_lateral": 1`). Painel de projeção: `arquivo/2026-11-20-projecao-removida/`.
+
+## F-20261120-CODEX-07 — Tabs nas férias e complemento NEBLI para outras pessoas
+
+Davi pediu exemplos dos Tabs no chat, a regeneração de todos conforme o novo modelo nas férias e um plano para desenvolver e publicar um complemento NEBLI com os módulos próprios, os comandos e acesso aos Tabs para outras pessoas.
+
+Regeneração geral registrada no MEMORY §8. Proposta para computador, pacotes por UC e acesso em celulares no ADD-ON-NEBLI. Publicação fica para depois do piloto.
+
+## F-20261120-CODEX-08 — Tabs mais longos e precisos, calibrar antes de regenerar
+
+Davi pediu primeiro parágrafo exatamente sobre o cloze, fatos afirmados diretamente, relações causais apenas quando sustentadas, tópicos conforme a necessidade e profundidade com cerca de quatro parágrafos por Tab em média. Pediu reescritas no chat para aprovar e usar como exemplares, seguidas da regeneração de todos os Tabs existentes.
+
+Aplicação no prompt, MEMORY §5 e §8, guia e instruções anexadas pelo gerador. Quatro parágrafos são uma referência editorial, com extensão variável e tópicos opcionais. Registrar como exemplar apenas o texto que Davi aprovar.
+
+## F-20261120-CODEX-09 — aprofundamento lateral no fim, destaques e referências
+
+Davi pediu a abertura diretamente sobre a palavra do cloze, desenvolvimento do mecanismo inteiro e de associações próximas, e um último parágrafo que aprofunde muito um único tema lateral. A explicação deve dizer o que ocorre, com causalidade sustentada. Usar negritos breves distribuídos pelos parágrafos, referências em fonte reduzida no fim e imagens explicativas com a curadoria dos cards.
+
+Padrão atualizado no prompt, no MEMORY §5 e no guia. A skill `gerar-tabs` orienta calibração, preparação de lotes e publicação conferida. As reescritas do chat são candidatas a exemplares.
+
+## F-20261120-CODEX-10 — quatro exemplares aprovados, mais negrito e regeneração progressiva
+
+Davi aprovou condroblasto, circulação esplênica aberta, regeneração dos três tipos de músculo e eficácia/Emax. Pediu “mais negrito também nos parágrafos” e que, quando houver tokens, a regeneração dos Tabs avance “aos poucos, para eu poder ir dando feedback progressivo”.
+
+Os quatro textos entram no prompt com destaques adicionais nos termos, elos e achados importantes. O padrão e a skill passam a orientar a escrita e a retomada em lotes, com pausa para feedback entre as rodadas. O início da campanha fica para quando Davi liberar.

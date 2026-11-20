@@ -26,6 +26,10 @@ Pipeline v19 (F-20261112-CLAUDE-03, F-20261112-CODEX-01: "nos comentários, se a
   reescrito   true/false em todo item corrigido; quando true: "modelo": {"tipo": "T<n>", "nid": Modelo elogiado da §T<n>}
               e "tab": "atual" (conferido no vivo) ou "pendente: motivo"
 Pendência também = Tab marcado como ruim (tecla do add-on) cujo card ainda existe e cuja explicação não mudou.
+
+20/11 (Davi): rodadas abertas com "varredura_lateral": 1 exigem `criterio_lateral` por item, a varredura persistente
+(`nebli.varredura_lateral fila|registrar`, até 3 verificações por nota) e a seção da rodada no APRENDIZADO-REVISOR.md
+(feedback ao revisor consultivo, ≥ 3 lições). Defeito lateral não corrigido vai em "varredura_pendentes": {nid: motivo}.
 """
 import json
 import re
@@ -106,13 +110,17 @@ def abrir(pasta, A):
     itens = pendencias(A)
     for nid, it in itens.items():
         n = A("notesInfo", notes=[nid])[0]
+        it["antes_campos"] = {nome: campo["value"] for nome, campo in n["fields"].items()}
+        it["feedback_original"] = it["antes_campos"].get("NEBLI_Comentario", "")
         it["card"] = _clean(n["fields"].get("Text", n["fields"].get("Front", {"value": ""}))["value"])[:300]
         it["aula"] = next((t[7:] for t in n["tags"] if t.startswith("NEBLI::2026-")), "")
         it.update({"familia": "", "similares": {"busca": "", "nids": [], "corrigidos": []}, "causa": "",
                    "prevencao": {"gate": "", "nao_mecanizavel": "", "indicacao": "", "exemplo": ""}, "corrigido": False,
-                   "reescrito": None, "modelo": {"tipo": "", "nid": ""}, "tab": ""})
+                   "reescrito": None, "modelo": {"tipo": "", "nid": ""}, "tab": "",
+                   "criterio_lateral": {"texto": "", "dimensao": ""}})
     r = {"aberta_em": datetime.now(timezone.utc).isoformat(), "revisao_feedback": 1, "modelos_sha256": _sha(MODELOS),
-         "itens": [itens[k] for k in sorted(itens)], "sync": False}
+         "itens": [itens[k] for k in sorted(itens)], "sync": False,
+         "varredura_lateral": 1, "varredura_pendentes": {}}
     (pasta / "RODADA.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(itens)
 
@@ -214,6 +222,18 @@ def verificar(pasta, A):
             if problemas:
                 erros.append(f"{it['nid']}: {problemas[0]}")
         out.append(('[duro] escrita/negrito/unicidade e cumprimento de QWER conferidos na versão final' + (f': {erros[:6]}' if erros else ''), not erros))
+    if r.get("varredura_lateral") == 1 and itens:
+        # Davi, 20/11: cards próximos com o mesmo erro, até 3 verificações por nota, fila guardada entre sessões.
+        from nebli.varredura_lateral import problemas as _varredura
+        pv = _varredura(pasta, r)
+        out.append(("[duro] varredura lateral: critério por item, mesma aula dos comentados verificada, defeitos corrigidos "
+                    "ou pendentes com motivo (nebli.varredura_lateral)" + (f": {pv[:3]}" if pv else ""), not pv))
+        # Davi, 20/11: "sempre dar feedback ao revisor consultivo do pipeline de criação de deck".
+        from nebli.revisao_profunda import problemas_aprendizado
+        apr = RAIZ / "flashcards" / "projeto" / "APRENDIZADO-REVISOR.md"
+        pa = problemas_aprendizado(apr.read_text(encoding="utf-8") if apr.exists() else "", pasta.name)
+        out.append(("[duro] feedback ao revisor consultivo: seção desta rodada no APRENDIZADO-REVISOR.md com ≥ 3 lições "
+                    "(dimensão; chave)" + (f": {pa[0]}" if pa else ""), not pa))
     out.append(("[duro] passo 7: sincronizado depois da escrita (\"sync\": true)", r.get("sync") is True or not itens))
     return out
 

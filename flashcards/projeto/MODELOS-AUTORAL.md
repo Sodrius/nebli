@@ -620,3 +620,36 @@ Comandos de imagem que sobreviveram a várias rodadas se resolveram com o livro 
 **Anti 1792588687068.** ✗ `O ramo do <b>sulco lateral</b> entre as partes triangular e opercular…` → ✓ `No <b>giro frontal inferior</b> do cérebro, o ramo do sulco lateral que separa a parte triangular da opercular é o {{c1::ascendente}}`.
 **Anti 1794506376369** (“poderia ser mais específico”). ✗ `{{c1::danger signals}} lower Treg suppression and let it respond` → ✓ o efeito concreto que a fonte nomeia (`let it make {{c1::IL-2}} and proliferate`).
 **Anti 1794506376871.** Título que promete uma relação (“reinforced by its own cytokine”) e linha que cobra outra (IL-6 não é produto do Th17) → conferir cada linha contra a relação do título (Th17: IL-21, lâmina 50; TGF-β + IL-6 no verso).
+
+---
+
+# PARTE G — Rodada de comentários 20/11b (F-20261120-CLAUDE-13): o que voltou depois da correção da manhã
+
+52 pendências marcadas depois da rodada da manhã; 11 delas em cards que a manhã tinha dado como corrigidos (`arquivos-trabalho/comentarios-2026-11-20b`). O ✓ é correção do executor, não aprovação de Davi. A lição geral: **comando repetido sem fala = a dimensão continua errada**; corrigir outra dimensão do card (só a imagem, só o negrito) não fecha o pedido.
+
+## G1. Comando de escrita se cumpre mudando a estrutura, não as palavras
+**Anti 1794323273167** (escrita estranha duas vezes). ✗ `<b>Intestinal dendritic cells</b> can extend processes between epithelial cells to sample luminal antigen while preserving the seal with {{c1::tight junctions}}` (lacuna presa a oração pendurada) → ✓ `Without an M cell, a gut <b>dendritic cell</b> samples the lumen by slipping a process <u>between enterocytes</u>, keeping the gap sealed with its own {{c1::tight junctions}}`. Ordem: contexto → o agente faz X → nome.
+**Anti 1794420135379.** ✗ `Main DNA check of each cell cycle <b>checkpoint</b>:` (título sem verbo) → ✓ `What each cell cycle checkpoint looks for in the DNA:`. “Uma palavra por aspecto” vale para a lacuna, não para o título: ler o título em voz alta.
+
+## G2. Uma palavra por aspecto: a palavra é o que a fonte mede
+**Anti 1794420140579** (“ARRUMA O N, tá estranho”). ✗ `N: lymph nodes ({{c1::regional}})` (não é o que a letra mede; e “regional” visível entrega `distant` por oposição) → ✓ `N: lymph nodes ({{c1::involvement}})`, verso com a escala TX/T0/T1–T4, NX/N0/N1–N3, M0/M1 (“COLOCA O CERTO NO COMENTÁRIO”).
+
+## G3. Negrito: tampe a lacuna e conte os destaques que sobram
+**Anti 1794491889244** (deck 70: “NO GERAL UMA PALAVRA SÓ POR CLOZE”). ✗ único negrito dentro da lacuna (`{{c1::<b>sympathetic</b>}}`) → ✓ `During <b>compensated shock</b>, <u>coronary and cerebral</u> vessels <b>keep their flow</b> because they respond little to {{c1::<b>sympathetic</b>}} vasoconstriction`. Os AnKing do mesmo tema marcam 2–3 termos por frente (condição e efeito). Zero destaque fora da lacuna é defeito.
+**Anti 1791627547475.** ✗ `<b>links transcriptional activators</b> … <b>RNA polymerase II machinery</b>` (expressões inteiras) → ✓ `Which complex <u>links</u> DNA-bound <b>activators</b> to RNA polymerase II? {{c1::Mediator}}`.
+
+## G4. “Descritivo” de novo: o elo que separa a resposta do vizinho vai para a frente
+**Anti 1794491894709.** ✗ `In sepsis, many lymphocytes die by {{c1::<b>apoptosis</b>}}, leaving the patient immunosuppressed` (Anti 1791629587772 de volta) → ✓ `…die by {{c1::<b>apoptosis</b>}}, and macrophages that <u>engulf them without inflammation</u> release <b>IL-10</b>, deepening immunosuppression` · verso: `Necrotic cells would spill their contents and inflame instead`.
+
+## G5. Pista lexical escondida: via, sigla e célula
+**Anti 1791625435532.** ✗ `Treg-derived {{c1::TGF-β}} activates <u>SMAD2/3 signaling</u>` (a via exclusiva entrega a citocina) → ✓ `<b>Tregs</b> release {{c1::TGF-β}}, which acts <u>directly on T cells</u> and halts their proliferation`.
+**Anti 1794506376110** (“tem que colocar se cd28 é em qual celula”). ✓ receptor e ligante sempre com a célula de cada lado: `the T cell's own {{c1::CD28}} for B7 on the dendritic cell`.
+
+## G6. Imagem: a metade da relação que a lacuna cobra, legível, coerente com o verso
+**Anti 1792659602979.** ✗ figura de onde a secretina é feita (células S) num card cuja lacuna é o HCO₃⁻ do pâncreas → ✓ figura da secretina agindo no ducto. **Anti 1793986733089.** ✗ figura que contradiz o verso (plaquetas sobre endotélio íntegro × “Platelets ignore intact endothelium”) → ✓ Robbins 4-5B (adesão via vWF ao colágeno exposto). **Anti 1794420143627.** ✗ recorte de 500 px ampliado 3×, sem cabeçalho, com metatexto “Top/Bottom” → ✓ Robbins 7-21 em alta resolução com os cabeçalhos. **Anti 1790974689756.** ✗ colo verde sem peritônio num card de “secundariamente retroperitoneal” → ✓ Moore 5.24D com o mesocolo fundido. **Anti 1794688823157.** ✗ foto com 1 dos 3 mesos do organizador → ✓ atlas com os três rotulados. Tabela pedida (“colocar tabela de nomes”, 1794420112829) cumpre comando de imagem quando conferida a 390 px.
+
+## G7. Verso: o porquê da resposta da lacuna, não do tema
+**Anti 1794688544613.** ✗ verso que só recebe a composição que saiu da frente → ✓ `Fluid rises with breathing to the diaphragmatic lymphatics, so these cells meet whatever leaks from the gut`. **Anti 1794491889743.** ✗ danos gerais do choque num card cuja resposta é anúria → ✓ `Long ischemia kills <b>tubular cells</b>, which slough and plug the tubules, so urine stops`.
+
+## G8. Organizador pedido em comentário: dividir quando um nome entrega o outro
+Pedido de 1792572870740 (“troca esse IO por um organizador das meninges e espaços meningiais com tudo”): duas notas novas, membranas (dura, aracnoide, pia) e espaços (extradural, subdural; subaracnóideo, subpial), porque “subaracnóideo” entrega “aracnoide”. O IO antigo fica suspenso com etiqueta `NEBLI::retirado::comentario-20261120b`, não apagado.

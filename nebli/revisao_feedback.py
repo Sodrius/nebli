@@ -64,7 +64,11 @@ def comandos_cumpridos(antes, depois, comandos, evidencias):
                 erros.append('comentario: verso não mudou')
         if cmd == 'imagem':
             imgs = lambda d: re.findall(r'<img[^>]+src=[\"\x27]([^\"\x27]+)', ' '.join(d.values()), re.I)
-            if not imgs(depois) or not e.get('inspecao'):
+            # 20/11b: tabela pedida por Davi (“colocar tabela de nomes”; C5 “BELO USO DA TABELA”) é recurso visual: vale
+            # quando entrou ou mudou uma <table> e a inspeção do render a 390 px foi registrada.
+            tabs = lambda d: re.findall(r'<table\b.*?</table>', ' '.join(d.values()), re.I | re.S)
+            tabela = bool(tabs(depois)) and tabs(depois) != tabs(antes)
+            if (not imgs(depois) and not tabela) or not e.get('inspecao'):
                 erros.append('imagem: sem figura ou sem inspeção visual registrada')
             if imgs(antes) == imgs(depois) and not e.get('layout_alterado') and not e.get('ja_atendido_conferido'):
                 erros.append('imagem: figura e layout não mudaram')
