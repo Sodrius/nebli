@@ -31,7 +31,7 @@ CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 20/11/2026"
 MEDIA = {n: f"img/{n}" for n in (
  "pt79-sequencia-colon.png", "pt79-percentuais.png", "pt79-genes-funcao.png", "pt79-morfologia.jpeg",
  "pt79-displasia.jpeg", "pt79-unicriptal.jpeg", "pt79-pancreas.jpeg", "pt79-adenomas.jpeg",
- "pt79-diferenciacao.jpeg", "pt79-displasia-alto-grau.jpeg")}
+ "pt79-diferenciacao.jpeg", "pt79-displasia-alto-grau.jpeg", "pt79-invasao.jpeg")}
 BUSCA = ("Três caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes, 26 seções; decisão card a card em busca/varredura-anking.json); "
          "palavra-chave em AnKing e Referências Externas; cruzamento com as notas NEBLI vivas (busca/entra-vs-vivo.json). ")
 EXCLUIDOS = []
@@ -49,7 +49,7 @@ CARDS = [
     extra='A mutation that gives no advantage in the current cell is lost<br>That is why the order is <b>reproducible</b> enough to be studied',
     itens=['F3p2'],
     lacuna=L('o acervo tem a sequência do cólon como fato; nenhum card explica por que a ordem existe')),
- au('toda-sequencial', 'Every carcinogenesis is sequential to some degree, but the <u>genes and the percentages</u> change from one tumour to another, which is why {{c1::colon}} cancer is the model',
+ au('toda-sequencial', 'Every <b>carcinogenesis</b> is sequential to some degree, but the <u>genes and the percentages</u> change from one tumour to another, which is why {{c1::colon}} cancer is the model',
     'A-aula', B1, 'por que o cólon é o exemplo', 2, 'transcrição p. 2: o professor explica a escolha do exemplo',
     extra='In the colon the percentages per stage are high enough to see the order<br>In the pancreas the same logic holds with <b>weaker numbers</b>',
     itens=['F3p2b'],
@@ -84,7 +84,7 @@ CARDS = [
     extra='Losing the architecture follows the <b>accumulation</b> of mutations, so the grade marks how far the sequence went' + IMG('pt79-diferenciacao.jpeg', 630),
     itens=['L4', 'F3p8'],
     lacuna=L('o acervo tem grau de diferenciação como conceito geral; a aula pede os quatro degraus com o critério de cada um')),
- au('displasia-criterio', 'Dysplasia in the colonic epithelium shows up as a higher <u>nucleus-to-cytoplasm ratio</u> and {{c1::pseudostratification}}, losing the single regular layer with goblet cells',
+ au('displasia-criterio', '<b>Dysplasia</b> in the colonic epithelium shows up as a higher <u>nucleus-to-cytoplasm ratio</u> and {{c1::pseudostratification}}, losing the single regular layer with goblet cells',
     'A-aula', B2, 'como se reconhece a displasia', 5, 'lâmina 5 e transcrição p. 10',
     extra='The same lesion is the polyp seen at colonoscopy<br>It is the <b>first visible</b> step of the sequence' + IMG('pt79-displasia.jpeg'),
     itens=['L5', 'F3p10'],
@@ -94,23 +94,23 @@ CARDS = [
     extra='The clone has not expanded nor picked up the <u>next mutations</u><br>It is the earliest point of the whole sequence' + IMG('pt79-unicriptal.jpeg', 560),
     itens=['L6', 'F3p12'],
     lacuna=L('nenhum card do acervo trata o adenoma unicriptal nem o que ele significa na sequência')),
- au('displasia-alto-grau', 'As the adenoma grows it loses <u>goblet cells</u> and piles up bizarre nuclei, reaching {{c1::high-grade}} dysplasia just before invasion',
+ au('displasia-alto-grau', 'As the <b>adenoma</b> grows it loses <u>goblet cells</u> and piles up bizarre nuclei, reaching {{c1::high-grade}} dysplasia just before invasion',
     'A-aula', B2, 'o passo imediatamente anterior à invasão', 7, 'lâmina 7 e transcrição p. 14',
     extra='Continued proliferation raises the chance of a <b>new mutation</b>, and the phenotype follows' + IMG('pt79-displasia-alto-grau.jpeg', 600),
     itens=['L7', 'F3p14'],
     lacuna=L('o acervo traz displasia de alto grau em outros órgãos, não no degrau do adenoma do cólon')),
  au('sequencia-morfologica', ORG('<b>Colon adenoma</b> to cancer, by shape:<br><br>'
-    'One crypt: {{c1::unicryptal}}<br>'
-    'Tubular glands: {{c1::tubular}}<br>'
+    'A single crypt: {{c1::unicryptal}}<br>'
+    'Simple glands, no fronds: {{c1::tubular}}<br>'
     'Finger-like fronds: {{c1::villous}}<br>'
     'Through the wall: {{c1::invasive}} carcinoma'),
-    'V-prova', B2, 'a sequência morfológica da aula', 9, 'lâmina 9 e transcrição p. 18: a ordem que sempre se repete',
+    'V-pilar', B2, 'a sequência morfológica da aula', 9, 'lâmina 9 e transcrição p. 18: a ordem que sempre se repete',
     extra='The constancy of this order is the <b>first argument</b> for the sequential model' + IMG('pt79-morfologia.jpeg', 560),
     itens=['L9', 'F3p18'],
     lacuna=L('o AnKing tem os tipos de adenoma soltos; falta a ordem que a aula cobra como sequência')),
  au('invasao-parede', 'What separates adenoma from carcinoma is crossing the <b>muscularis mucosae</b>: in the villous adenoma the submucosa and muscularis stay {{c1::intact}}',
     'V-prova', B2, 'o critério de invasão', 22, 'transcrição p. 22: a leitura histológica do professor',
-    extra='Before that the lesion is still an <u>adenoma</u>, however ugly it looks<br>Invasion is the last step of the sequence',
+    extra='Before that the lesion is still an <u>adenoma</u>, however ugly it looks<br>Invasion is the <b>last step</b> of the sequence' + IMG('pt79-invasao.jpeg', 580),
     itens=['F3p22'],
     lacuna=L('o acervo traz invasão da membrana basal em geral; falta o critério na parede do cólon que a aula lê na lâmina')),
  au('viloso-maligniza', 'The <b>villous</b> adenoma malignises more often than the tubular one because its fronds give a far larger {{c1::surface}} of epithelium at risk',
@@ -128,7 +128,7 @@ CARDS = [
     'Adenoma <u>forms</u>: {{c1::β-catenin}}<br>'
     'Adenoma <u>grows</u>: {{c2::KRAS}}<br>'
     'Carcinoma <u>appears</u>: {{c2::p53}}'),
-    'V-prova', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
+    'V-pilar', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
     extra='APC and β-catenin work as a <b>pair</b> in the same suppression<br>Losing p53 is what lets the later mutations pile up' + IMG('pt79-sequencia-colon.png'),
     itens=['L8', 'F3p16'],
     lacuna=L('o AnKing tem cada passo em card separado; nenhum organizador liga o passo ao gene como a lâmina faz')),
@@ -148,7 +148,7 @@ CARDS = [
     'KRAS in <u>large</u> adenomas: {{c1::50}}%<br>'
     'p53 in adenocarcinomas: {{c2::80}}%<br>'
     'p53 in adenomas: {{c2::rare}}'),
-    'V-prova', B3, 'os números que sustentam a ordem', 16, 'lâmina 16 e transcrição p. 34',
+    'V-pilar', B3, 'os números que sustentam a ordem', 16, 'lâmina 16 e transcrição p. 34',
     extra='Each gene shows up in the stage where it acts, not before: that is the <b>evidence</b> of order' + IMG('pt79-percentuais.png'),
     itens=['L16'],
     lacuna=L('nenhum card do acervo traz os percentuais por estágio, que são o argumento quantitativo da aula')),
@@ -163,8 +163,8 @@ CARDS = [
     itens=['F3p34b'],
     lacuna=L('o acervo trata telomerase e SMAD isolados; falta o papel deles como passos finais da sequência')),
  au('genes-por-funcao', ORG('<b>Colon genes</b> by the function lost:<br><br>'
-    '<u>Proliferation</u>: {{c1::KRAS}}, c-myc, p53, Rb<br>'
-    '<u>Differentiation</u>: {{c1::APC}}, KRAS, erbB<br>'
+    '<u>Proliferation</u>: {{c1::KRAS}}, c-myc and Rb<br>'
+    '<u>Differentiation</u>: {{c1::APC}} and erbB<br>'
     '<u>Repair</u>: p53, {{c2::MLH1}} and {{c2::MSH2}}'),
     'A-aula', B3, 'os genes agrupados por função perdida', 15, 'lâmina 15 e transcrição p. 30',
     extra='The same gene appears in more than one row, which is why <b>p53</b> weighs so much in the sequence' + IMG('pt79-genes-funcao.png'),
@@ -221,17 +221,17 @@ CARDS = [
     'Takes adenoma to carcinoma: {{c1::p53}}<br>'
     'Repair gene in non-polyposis tumours: {{c2::MLH1}}<br>'
     'Enzyme that keeps mitotic activity: {{c2::telomerase}}'),
-    'V-prova', B3, 'as respostas-chave das cruzadas', 8, 'cruzadas com gabarito da aula (p. 1-2)',
+    'V-pilar', B3, 'as respostas-chave das cruzadas', 8, 'cruzadas com gabarito da aula (p. 1-2)',
     extra='These four answers cover the <b>beginning, the turning point, the repair route and the end</b> of the sequence',
     itens=['CR1', 'CR2', 'CR3', 'CR0'],
     lacuna=L('o exercício da aula cobra estes quatro nomes juntos; o acervo os tem espalhados em cards de doenças')),
  # ──────────────── B4 · as evidências de que a sequência existe (lâminas 10, 12 e 13) ────────────────
- au('evidencia-idade', 'Adenomas are found on average <b>5 to 7 years earlier</b> than carcinomas, which is what you expect if the adenoma is the {{c1::previous}} step',
+ au('evidencia-idade', 'Adenomas are found on average <b>5 to 7 years</b> earlier than carcinomas, which is what you expect if the adenoma is the <u>previous</u> {{c1::step}}',
     'A-aula', B4, 'a evidência da idade', 10, 'lâmina 10 e transcrição p. 20',
     extra='Alone it could be chance in different people<br>It only convinces <u>together with</u> the other evidence',
     itens=['L10'],
     lacuna=L('nenhum card do acervo traz as evidências epidemiológicas que sustentam o modelo')),
- au('evidencia-contiguidade', 'Around a resected carcinoma one usually finds benign <u>adenomatous tissue</u>, and a small carcinoma with no adenoma beside it is {{c1::rare}}',
+ au('evidencia-contiguidade', 'Around a resected <b>carcinoma</b> one usually finds benign <u>adenomatous tissue</u>, and a small carcinoma with no adenoma beside it is {{c1::rare}}',
     'V-prova', B4, 'a evidência da contiguidade', 10, 'lâmina 10 e transcrição p. 20',
     extra='In the advanced carcinoma the adenoma disappears because the malignant clone <b>outgrew</b> it',
     itens=['L10', 'F3p20'],
@@ -241,7 +241,7 @@ CARDS = [
     extra='Inheriting the first hit <u>anticipates</u> the same sequence, which makes it visible earlier',
     itens=['L12'],
     lacuna=L('o AnKing descreve PAF e Lynch como síndromes; falta o papel delas como evidência da sequência')),
- au('evidencia-distribuicao', 'Adenomas and carcinomas share the same anatomical <u>distribution</u>, and 30-40% of carcinomas come with {{c1::synchronous}} adenomas',
+ au('evidencia-distribuicao', '<b>Adenomas</b> and carcinomas share the same anatomical <u>distribution</u>, and 30-40% of carcinomas come with {{c1::synchronous}} adenomas',
     'R-detalhe', B4, 'a evidência da distribuição', 13, 'lâmina 13',
     extra='Same place and same time point to <b>one lesion becoming the other</b>',
     itens=['L13'],
@@ -256,7 +256,7 @@ CARDS = [
     extra='The expected answer pairs each <u>morphological stage</u> with the alteration that defines it',
     itens=['P58q211'],
     lacuna=L('nenhum card ensina o que a prova espera como justificativa do modelo')),
- au('perfil-sequencial-prova', 'A profile such as KRAS, p16, TP53 and SMAD4 is sequential because malignancy comes from the <u>progressive and ordered</u> build-up, which lets one predict {{c1::progression}} and target therapy',
+ au('perfil-sequencial-prova', 'A <b>molecular profile</b> like KRAS, p16, TP53 and SMAD4 is sequential because malignancy comes from the <u>progressive and ordered</u> build-up, which lets one predict {{c1::progression}} and target therapy',
     'V-prova', B4, 'a resposta que a P4 2025 pontua', 17, 'prova P4 2025 2.2, com critério de correção',
     extra='KRAS marks the <b>early</b> lesion and TP53 with SMAD4 the <b>advanced</b> one<br>Order plus accumulation is what the examiner wants written',
     itens=['P60q22'],
@@ -278,6 +278,10 @@ CARDS = [
     lacuna=L('o AnKing tem KRAS e p16 no pâncreas; nenhum card os põe como sequência comparável à do cólon')),
 ]
 
+_TEXTO = {'ak-polipo-forma': ('{{c2::pedunculated (on a stalk)}}', '{{c2::pedunculated}} (on a stalk)'),
+          'ak-fap-apc': ('{{c3::Familial adenomatous polyposis (FAP)}}', 'Familial adenomatous polyposis ({{c3::FAP}})'),
+          'ak-fap-polipos': ('{{c2::Familial adenomatous polyposis (FAP)}}', 'Familial adenomatous polyposis ({{c2::FAP}})')}
+
 # Reescritas de campo de cópia AnKing (relatório AnKing, F-20261111-CODEX-03)
 _ALTURA = ('ak-polipo-forma', 'ak-fap-polipos')
 for _c in CARDS:
@@ -292,6 +296,11 @@ for _c in CARDS:
 for _c in CARDS:
     if _c["kind"] == "text" and "text" not in _c:
         _c["text"] = _sem_destaque_na_lacuna(_c["src"])
+        if _c["key"] in _TEXTO:
+            _de, _para = _TEXTO[_c["key"]]
+            _c["text"] = _c["text"].replace(_de, _para)
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = ("a lacuna original tinha quatro palavras (pedunculated (on a stalk)); "
+                                                                   "nas três notas a lacuna de quatro palavras foi encurtada, deixando o nome por extenso visível e a sigla na lacuna (MODELOS-AUTORAL B4)")
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = ("negrito, itálico ou sublinhado retirados de dentro das lacunas (gate de forma, "
                                                                "MODELOS-AUTORAL C1); fora da lacuna o destaque do AnKing fica como está")
         REESCRITA_MOTIVOS[_c["key"]].setdefault("Extra", "linha de crédito da imagem retirada de baixo da figura, que distrai na revisão (MODELOS-AUTORAL C5); texto e figura do AnKing preservados")
@@ -311,5 +320,5 @@ for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {}
 REVISAO = {}
-ESCOPO = {"objetivo": "entender que a malignidade surge pelo acúmulo ordenado de mutações", "centrais": [], "exemplos": ["L14", "L17"], "outras_aulas": ["metástase (82)", "telômeros e reparo (85)", "epidemiologia (74)"]}
+ESCOPO = {"objetivo": "entender que a malignidade surge pelo acúmulo ordenado de mutações", "centrais": [["núcleo da aula: o acúmulo ordenado de mutações e a sequência do cólon", "conceito-sequencial", "cruzadas-sintese", "evidencia-contiguidade", "evidencias-conjunto", "fatores-envolvidos", "invasao-parede", "janela-10-anos", "microssatelites", "multistep-prova", "p53-ponto-virada", "percentuais-sequencia", "perfil-sequencial-prova", "reparo-acelera", "sequencia-genes", "sequencia-morfologica"]], "exemplos": ["L14", "L17"], "outras_aulas": ["metástase (82)", "telômeros e reparo (85)", "epidemiologia (74)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

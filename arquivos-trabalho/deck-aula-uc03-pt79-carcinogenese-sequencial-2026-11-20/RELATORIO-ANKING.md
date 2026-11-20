@@ -12,7 +12,7 @@ Antes:
 ```
 Depois:
 ```html
-<b>Colonic polyps</b> are grossly characterized as <b>flat</b>, {{c1::sessile}}, or {{c2::pedunculated (on a stalk)}}
+<b>Colonic polyps</b> are grossly characterized as <b>flat</b>, {{c1::sessile}}, or {{c2::pedunculated}} (on a stalk)
 ```
 
 **Extra** — as figuras do AnKing vinham com altura ou largura fixa (250 a 451 px) e ficavam pequenas no celular; troquei por largura responsiva (100%, máximo 760 px), sem mexer no texto nem nas imagens
@@ -129,7 +129,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>{{c3::Familial adenomatous polyposis (FAP)}} is due to an <u>inherited</u> mutation in the {{c1::APC}} gene on chromosome {{c2::5q::arm}} </div>
+<div>Familial adenomatous polyposis ({{c3::FAP}}) is due to an <u>inherited</u> mutation in the {{c1::APC}} gene on chromosome {{c2::5q::arm}} </div>
 ```
 
 ## ak-fap-polipos — fonte 1482886888524
@@ -142,7 +142,7 @@ Antes:
 ```
 Depois:
 ```html
-<div>{{c2::Familial adenomatous polyposis (FAP)}}<b> </b>is a(n) {{c1::autosomal dominant::inheritance}} disorder characterized by <i>100s</i> to <i>1000s</i> of<b> adenomatous colonic polyps</b></div>
+<div>Familial adenomatous polyposis ({{c2::FAP}})<b> </b>is a(n) {{c1::autosomal dominant::inheritance}} disorder characterized by <i>100s</i> to <i>1000s</i> of<b> adenomatous colonic polyps</b></div>
 ```
 
 **Extra** — as figuras do AnKing vinham com altura ou largura fixa (250 a 451 px) e ficavam pequenas no celular; troquei por largura responsiva (100%, máximo 760 px), sem mexer no texto nem nas imagens

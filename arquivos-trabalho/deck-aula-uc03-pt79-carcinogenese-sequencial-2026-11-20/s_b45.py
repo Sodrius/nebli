@@ -1,10 +1,10 @@
  # ──────────────── B4 · as evidências de que a sequência existe (lâminas 10, 12 e 13) ────────────────
- au('evidencia-idade', 'Adenomas are found on average <b>5 to 7 years earlier</b> than carcinomas, which is what you expect if the adenoma is the {{c1::previous}} step',
+ au('evidencia-idade', 'Adenomas are found on average <b>5 to 7 years</b> earlier than carcinomas, which is what you expect if the adenoma is the <u>previous</u> {{c1::step}}',
     'A-aula', B4, 'a evidência da idade', 10, 'lâmina 10 e transcrição p. 20',
     extra='Alone it could be chance in different people<br>It only convinces <u>together with</u> the other evidence',
     itens=['L10'],
     lacuna=L('nenhum card do acervo traz as evidências epidemiológicas que sustentam o modelo')),
- au('evidencia-contiguidade', 'Around a resected carcinoma one usually finds benign <u>adenomatous tissue</u>, and a small carcinoma with no adenoma beside it is {{c1::rare}}',
+ au('evidencia-contiguidade', 'Around a resected <b>carcinoma</b> one usually finds benign <u>adenomatous tissue</u>, and a small carcinoma with no adenoma beside it is {{c1::rare}}',
     'V-prova', B4, 'a evidência da contiguidade', 10, 'lâmina 10 e transcrição p. 20',
     extra='In the advanced carcinoma the adenoma disappears because the malignant clone <b>outgrew</b> it',
     itens=['L10', 'F3p20'],
@@ -14,7 +14,7 @@
     extra='Inheriting the first hit <u>anticipates</u> the same sequence, which makes it visible earlier',
     itens=['L12'],
     lacuna=L('o AnKing descreve PAF e Lynch como síndromes; falta o papel delas como evidência da sequência')),
- au('evidencia-distribuicao', 'Adenomas and carcinomas share the same anatomical <u>distribution</u>, and 30-40% of carcinomas come with {{c1::synchronous}} adenomas',
+ au('evidencia-distribuicao', '<b>Adenomas</b> and carcinomas share the same anatomical <u>distribution</u>, and 30-40% of carcinomas come with {{c1::synchronous}} adenomas',
     'R-detalhe', B4, 'a evidência da distribuição', 13, 'lâmina 13',
     extra='Same place and same time point to <b>one lesion becoming the other</b>',
     itens=['L13'],
@@ -29,7 +29,7 @@
     extra='The expected answer pairs each <u>morphological stage</u> with the alteration that defines it',
     itens=['P58q211'],
     lacuna=L('nenhum card ensina o que a prova espera como justificativa do modelo')),
- au('perfil-sequencial-prova', 'A profile such as KRAS, p16, TP53 and SMAD4 is sequential because malignancy comes from the <u>progressive and ordered</u> build-up, which lets one predict {{c1::progression}} and target therapy',
+ au('perfil-sequencial-prova', 'A <b>molecular profile</b> like KRAS, p16, TP53 and SMAD4 is sequential because malignancy comes from the <u>progressive and ordered</u> build-up, which lets one predict {{c1::progression}} and target therapy',
     'V-prova', B4, 'a resposta que a P4 2025 pontua', 17, 'prova P4 2025 2.2, com critério de correção',
     extra='KRAS marks the <b>early</b> lesion and TP53 with SMAD4 the <b>advanced</b> one<br>Order plus accumulation is what the examiner wants written',
     itens=['P60q22'],
@@ -51,6 +51,10 @@
     lacuna=L('o AnKing tem KRAS e p16 no pâncreas; nenhum card os põe como sequência comparável à do cólon')),
 ]
 
+_TEXTO = {'ak-polipo-forma': ('{{c2::pedunculated (on a stalk)}}', '{{c2::pedunculated}} (on a stalk)'),
+          'ak-fap-apc': ('{{c3::Familial adenomatous polyposis (FAP)}}', 'Familial adenomatous polyposis ({{c3::FAP}})'),
+          'ak-fap-polipos': ('{{c2::Familial adenomatous polyposis (FAP)}}', 'Familial adenomatous polyposis ({{c2::FAP}})')}
+
 # Reescritas de campo de cópia AnKing (relatório AnKing, F-20261111-CODEX-03)
 _ALTURA = ('ak-polipo-forma', 'ak-fap-polipos')
 for _c in CARDS:
@@ -65,6 +69,11 @@ for _c in CARDS:
 for _c in CARDS:
     if _c["kind"] == "text" and "text" not in _c:
         _c["text"] = _sem_destaque_na_lacuna(_c["src"])
+        if _c["key"] in _TEXTO:
+            _de, _para = _TEXTO[_c["key"]]
+            _c["text"] = _c["text"].replace(_de, _para)
+            REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = ("a lacuna original tinha quatro palavras (pedunculated (on a stalk)); "
+                                                                   "nas três notas a lacuna de quatro palavras foi encurtada, deixando o nome por extenso visível e a sigla na lacuna (MODELOS-AUTORAL B4)")
         REESCRITA_MOTIVOS.setdefault(_c["key"], {})["Text"] = ("negrito, itálico ou sublinhado retirados de dentro das lacunas (gate de forma, "
                                                                "MODELOS-AUTORAL C1); fora da lacuna o destaque do AnKing fica como está")
         REESCRITA_MOTIVOS[_c["key"]].setdefault("Extra", "linha de crédito da imagem retirada de baixo da figura, que distrai na revisão (MODELOS-AUTORAL C5); texto e figura do AnKing preservados")
@@ -84,5 +93,5 @@ for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {}
 REVISAO = {}
-ESCOPO = {"objetivo": "entender que a malignidade surge pelo acúmulo ordenado de mutações", "centrais": [], "exemplos": ["L14", "L17"], "outras_aulas": ["metástase (82)", "telômeros e reparo (85)", "epidemiologia (74)"]}
+ESCOPO = {"objetivo": "entender que a malignidade surge pelo acúmulo ordenado de mutações", "centrais": [["núcleo da aula: o acúmulo ordenado de mutações e a sequência do cólon", "conceito-sequencial", "cruzadas-sintese", "evidencia-contiguidade", "evidencias-conjunto", "fatores-envolvidos", "invasao-parede", "janela-10-anos", "microssatelites", "multistep-prova", "p53-ponto-virada", "percentuais-sequencia", "perfil-sequencial-prova", "reparo-acelera", "sequencia-genes", "sequencia-morfologica"]], "exemplos": ["L14", "L17"], "outras_aulas": ["metástase (82)", "telômeros e reparo (85)", "epidemiologia (74)"]}
 CARDS.sort(key=lambda c: int(_re.search(r"\d+", c["evid"]).group()))

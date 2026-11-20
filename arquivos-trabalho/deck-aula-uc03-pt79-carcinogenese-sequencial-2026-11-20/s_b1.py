@@ -4,7 +4,7 @@
     extra='A mutation that gives no advantage in the current cell is lost<br>That is why the order is <b>reproducible</b> enough to be studied',
     itens=['F3p2'],
     lacuna=L('o acervo tem a sequência do cólon como fato; nenhum card explica por que a ordem existe')),
- au('toda-sequencial', 'Every carcinogenesis is sequential to some degree, but the <u>genes and the percentages</u> change from one tumour to another, which is why {{c1::colon}} cancer is the model',
+ au('toda-sequencial', 'Every <b>carcinogenesis</b> is sequential to some degree, but the <u>genes and the percentages</u> change from one tumour to another, which is why {{c1::colon}} cancer is the model',
     'A-aula', B1, 'por que o cólon é o exemplo', 2, 'transcrição p. 2: o professor explica a escolha do exemplo',
     extra='In the colon the percentages per stage are high enough to see the order<br>In the pancreas the same logic holds with <b>weaker numbers</b>',
     itens=['F3p2b'],

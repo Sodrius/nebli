@@ -4,7 +4,7 @@
     'Adenoma <u>forms</u>: {{c1::β-catenin}}<br>'
     'Adenoma <u>grows</u>: {{c2::KRAS}}<br>'
     'Carcinoma <u>appears</u>: {{c2::p53}}'),
-    'V-prova', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
+    'V-pilar', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
     extra='APC and β-catenin work as a <b>pair</b> in the same suppression<br>Losing p53 is what lets the later mutations pile up' + IMG('pt79-sequencia-colon.png'),
     itens=['L8', 'F3p16'],
     lacuna=L('o AnKing tem cada passo em card separado; nenhum organizador liga o passo ao gene como a lâmina faz')),
@@ -24,7 +24,7 @@
     'KRAS in <u>large</u> adenomas: {{c1::50}}%<br>'
     'p53 in adenocarcinomas: {{c2::80}}%<br>'
     'p53 in adenomas: {{c2::rare}}'),
-    'V-prova', B3, 'os números que sustentam a ordem', 16, 'lâmina 16 e transcrição p. 34',
+    'V-pilar', B3, 'os números que sustentam a ordem', 16, 'lâmina 16 e transcrição p. 34',
     extra='Each gene shows up in the stage where it acts, not before: that is the <b>evidence</b> of order' + IMG('pt79-percentuais.png'),
     itens=['L16'],
     lacuna=L('nenhum card do acervo traz os percentuais por estágio, que são o argumento quantitativo da aula')),
@@ -39,8 +39,8 @@
     itens=['F3p34b'],
     lacuna=L('o acervo trata telomerase e SMAD isolados; falta o papel deles como passos finais da sequência')),
  au('genes-por-funcao', ORG('<b>Colon genes</b> by the function lost:<br><br>'
-    '<u>Proliferation</u>: {{c1::KRAS}}, c-myc, p53, Rb<br>'
-    '<u>Differentiation</u>: {{c1::APC}}, KRAS, erbB<br>'
+    '<u>Proliferation</u>: {{c1::KRAS}}, c-myc and Rb<br>'
+    '<u>Differentiation</u>: {{c1::APC}} and erbB<br>'
     '<u>Repair</u>: p53, {{c2::MLH1}} and {{c2::MSH2}}'),
     'A-aula', B3, 'os genes agrupados por função perdida', 15, 'lâmina 15 e transcrição p. 30',
     extra='The same gene appears in more than one row, which is why <b>p53</b> weighs so much in the sequence' + IMG('pt79-genes-funcao.png'),
@@ -97,7 +97,7 @@
     'Takes adenoma to carcinoma: {{c1::p53}}<br>'
     'Repair gene in non-polyposis tumours: {{c2::MLH1}}<br>'
     'Enzyme that keeps mitotic activity: {{c2::telomerase}}'),
-    'V-prova', B3, 'as respostas-chave das cruzadas', 8, 'cruzadas com gabarito da aula (p. 1-2)',
+    'V-pilar', B3, 'as respostas-chave das cruzadas', 8, 'cruzadas com gabarito da aula (p. 1-2)',
     extra='These four answers cover the <b>beginning, the turning point, the repair route and the end</b> of the sequence',
     itens=['CR1', 'CR2', 'CR3', 'CR0'],
     lacuna=L('o exercício da aula cobra estes quatro nomes juntos; o acervo os tem espalhados em cards de doenças')),

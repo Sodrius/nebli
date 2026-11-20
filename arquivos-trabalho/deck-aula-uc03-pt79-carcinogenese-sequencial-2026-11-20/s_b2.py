@@ -15,7 +15,7 @@
     extra='Losing the architecture follows the <b>accumulation</b> of mutations, so the grade marks how far the sequence went' + IMG('pt79-diferenciacao.jpeg', 630),
     itens=['L4', 'F3p8'],
     lacuna=L('o acervo tem grau de diferenciação como conceito geral; a aula pede os quatro degraus com o critério de cada um')),
- au('displasia-criterio', 'Dysplasia in the colonic epithelium shows up as a higher <u>nucleus-to-cytoplasm ratio</u> and {{c1::pseudostratification}}, losing the single regular layer with goblet cells',
+ au('displasia-criterio', '<b>Dysplasia</b> in the colonic epithelium shows up as a higher <u>nucleus-to-cytoplasm ratio</u> and {{c1::pseudostratification}}, losing the single regular layer with goblet cells',
     'A-aula', B2, 'como se reconhece a displasia', 5, 'lâmina 5 e transcrição p. 10',
     extra='The same lesion is the polyp seen at colonoscopy<br>It is the <b>first visible</b> step of the sequence' + IMG('pt79-displasia.jpeg'),
     itens=['L5', 'F3p10'],
@@ -25,23 +25,23 @@
     extra='The clone has not expanded nor picked up the <u>next mutations</u><br>It is the earliest point of the whole sequence' + IMG('pt79-unicriptal.jpeg', 560),
     itens=['L6', 'F3p12'],
     lacuna=L('nenhum card do acervo trata o adenoma unicriptal nem o que ele significa na sequência')),
- au('displasia-alto-grau', 'As the adenoma grows it loses <u>goblet cells</u> and piles up bizarre nuclei, reaching {{c1::high-grade}} dysplasia just before invasion',
+ au('displasia-alto-grau', 'As the <b>adenoma</b> grows it loses <u>goblet cells</u> and piles up bizarre nuclei, reaching {{c1::high-grade}} dysplasia just before invasion',
     'A-aula', B2, 'o passo imediatamente anterior à invasão', 7, 'lâmina 7 e transcrição p. 14',
     extra='Continued proliferation raises the chance of a <b>new mutation</b>, and the phenotype follows' + IMG('pt79-displasia-alto-grau.jpeg', 600),
     itens=['L7', 'F3p14'],
     lacuna=L('o acervo traz displasia de alto grau em outros órgãos, não no degrau do adenoma do cólon')),
  au('sequencia-morfologica', ORG('<b>Colon adenoma</b> to cancer, by shape:<br><br>'
-    'One crypt: {{c1::unicryptal}}<br>'
-    'Tubular glands: {{c1::tubular}}<br>'
+    'A single crypt: {{c1::unicryptal}}<br>'
+    'Simple glands, no fronds: {{c1::tubular}}<br>'
     'Finger-like fronds: {{c1::villous}}<br>'
     'Through the wall: {{c1::invasive}} carcinoma'),
-    'V-prova', B2, 'a sequência morfológica da aula', 9, 'lâmina 9 e transcrição p. 18: a ordem que sempre se repete',
+    'V-pilar', B2, 'a sequência morfológica da aula', 9, 'lâmina 9 e transcrição p. 18: a ordem que sempre se repete',
     extra='The constancy of this order is the <b>first argument</b> for the sequential model' + IMG('pt79-morfologia.jpeg', 560),
     itens=['L9', 'F3p18'],
     lacuna=L('o AnKing tem os tipos de adenoma soltos; falta a ordem que a aula cobra como sequência')),
  au('invasao-parede', 'What separates adenoma from carcinoma is crossing the <b>muscularis mucosae</b>: in the villous adenoma the submucosa and muscularis stay {{c1::intact}}',
     'V-prova', B2, 'o critério de invasão', 22, 'transcrição p. 22: a leitura histológica do professor',
-    extra='Before that the lesion is still an <u>adenoma</u>, however ugly it looks<br>Invasion is the last step of the sequence',
+    extra='Before that the lesion is still an <u>adenoma</u>, however ugly it looks<br>Invasion is the <b>last step</b> of the sequence' + IMG('pt79-invasao.jpeg', 580),
     itens=['F3p22'],
     lacuna=L('o acervo traz invasão da membrana basal em geral; falta o critério na parede do cólon que a aula lê na lâmina')),
  au('viloso-maligniza', 'The <b>villous</b> adenoma malignises more often than the tubular one because its fronds give a far larger {{c1::surface}} of epithelium at risk',
