@@ -1,12 +1,12 @@
  # ──────────────── B3 · a sequência molecular (lâminas 8, 15 e 16) ────────────────
- au('sequencia-genes', ORG('<b>Colon sequence</b>, step by gene:<br><br>'
-    'Mucosa <u>at risk</u>: {{c1::APC}}<br>'
-    'Adenoma <u>forms</u>: {{c1::β-catenin}}<br>'
-    'Adenoma <u>grows</u>: {{c2::KRAS}}<br>'
-    'Carcinoma <u>appears</u>: {{c2::p53}}'),
+ au('sequencia-genes', ORG('Colon sequence, step by gene:<br><br>'
+    'Mucosa <b>at risk</b>: {{c1::APC}}<br>'
+    'Adenoma <b>forms</b>: {{c1::β-catenin}}<br>'
+    'Adenoma <b>grows</b>: {{c2::KRAS}}<br>'
+    'Carcinoma <b>appears</b>: {{c2::p53}}'),
     'V-pilar', B3, 'a sequência de genes do cólon', 8, 'lâmina 8 e transcrição p. 16: o eixo da aula',
-    extra='APC and β-catenin work as a <b>pair</b> in the same suppression<br>Losing p53 is what lets the later mutations pile up' + IMG('pt79-sequencia-colon.png'),
-    itens=['L8', 'F3p16'],
+    extra='APC in 80% of adenomas, β-catenin in half of the rest: <b>same WNT pathway</b><br>p53 loss lets later mutations pile up' + IMG('pt79-sequencia-colon.png'),
+    itens=['L8', 'F3p16', 'CR1', 'CR0'],
     lacuna=L('o AnKing tem cada passo em card separado; nenhum organizador liga o passo ao gene como a lâmina faz')),
  ak('ak-sequencia-apc', 1482886811614, 'A-aula', B3, 'a sequência começa com mutação de APC', 8,
     'AnKing HY do tema, primeiro passo da lâmina 8', itens=['L8', 'CR2']),
@@ -19,36 +19,36 @@
     'AnKing HY do tema, segundo passo da sequência', itens=['L8']),
  ak('ak-p53-smad', 1482886835161, 'A-aula', B3, 'a progressão a carcinoma vem de p53 e perda de SMAD', 8,
     'AnKing HY do tema, passo do carcinoma na lâmina 8 e na 16', itens=['L8', 'L16']),
- au('percentuais-sequencia', ORG('<b>Colon sequence</b>, how often:<br><br>'
-    'APC in adenomas: {{c1::80}}%<br>'
-    'KRAS in <u>large</u> adenomas: {{c1::50}}%<br>'
-    'p53 in adenocarcinomas: {{c2::80}}%<br>'
-    'p53 in adenomas: {{c2::rare}}'),
+ au('percentuais-sequencia', ORG('Colon sequence, how often:<br><br>'
+    '<b>APC</b>: {{c1::80}}% of adenomas<br>'
+    '<b>KRAS</b>: 10% of small, {{c1::50}}% of large adenomas<br>'
+    '<b>p53</b>: rare in adenomas, {{c2::80}}% of carcinomas'),
     'V-pilar', B3, 'os números que sustentam a ordem', 16, 'lâmina 16 e transcrição p. 34',
-    extra='Each gene shows up in the stage where it acts, not before: that is the <b>evidence</b> of order' + IMG('pt79-percentuais.png'),
+    extra='Each gene appears in the stage where it <b>acts</b>, not before: evidence of order' + IMG('pt79-percentuais.png'),
     itens=['L16'],
     lacuna=L('nenhum card do acervo traz os percentuais por estágio, que são o argumento quantitativo da aula')),
- au('p53-ponto-virada', '<b>p53</b> is rare in the adenoma and present in 80% of colon cancers, which marks it as the {{c1::turning point}} of the sequence',
+ au('p53-ponto-virada', 'The step that frees the clone to accumulate advantageous mutations, <u>rare in adenomas</u> but present in 80% of <b>colon cancers</b>, is loss of {{c1::p53}}',
     'V-prova', B3, 'por que p53 é o ponto de virada', 16, 'transcrição p. 34: o professor chama de ponto de virada',
-    extra='As the central suppressor, losing it lets <u>advantageous mutations</u> accumulate under selection',
+    extra='p53 is the <b>central suppressor</b>: losing it opens the way to metalloproteinases and angiogenesis<br>It acts indirectly, by allowing further mutations',
     itens=['F3p34'],
     lacuna=L('o AnKing diz que p53 marca a progressão; falta o raciocínio dos percentuais que a aula usa')),
- au('metastase-telomerase', 'Metastatic colon tumours add <b>telomerase</b> activity and loss of SMAD: less repair and no {{c1::senescence}}',
+ au('metastase-telomerase', 'In <b>metastatic</b> colon tumors <u>telomerase</u> keeps the telomeres long, so the clone escapes {{c1::senescence}}',
     'A-aula', B3, 'o que os passos finais acrescentam', 16, 'transcrição p. 34 (parte final)',
-    extra='Telomerase keeps the telomeres, so the clone escapes the normal limit<br>Losing repair leaves the genome <u>unstable</u>',
+    extra='Telomerase blocks the <b>normal division limit</b><br>Loss of SMAD (18q, TGF-β pathway) is also seen in metastases',
     itens=['F3p34b'],
     lacuna=L('o acervo trata telomerase e SMAD isolados; falta o papel deles como passos finais da sequência')),
- au('genes-por-funcao', ORG('<b>Colon genes</b> by the function lost:<br><br>'
-    '<u>Proliferation</u>: {{c1::KRAS}}, c-myc and Rb<br>'
-    '<u>Differentiation</u>: {{c1::APC}} and erbB<br>'
-    '<u>Repair</u>: p53, {{c2::MLH1}} and {{c2::MSH2}}'),
+ au('genes-por-funcao', ORG('<b>Colon genes</b> by function lost:<br><br>'
+    '<u>Proliferation</u>: K-ras, c-myc, p53, {{c1::Rb}}<br>'
+    '<u>Differentiation</u>: {{c1::APC}}, K-ras, erbB<br>'
+    '<u>Involution</u>: p53, {{c2::bcl-2}}<br>'
+    '<u>Repair</u>: p53, {{c2::MLH1}}, {{c2::MSH2}}'),
     'A-aula', B3, 'os genes agrupados por função perdida', 15, 'lâmina 15 e transcrição p. 30',
-    extra='The same gene appears in more than one row, which is why <b>p53</b> weighs so much in the sequence' + IMG('pt79-genes-funcao.png'),
+    extra='<b>p53</b> sits in three rows: it halts the cycle so repair genes can act<br>MLH1 and MSH2 are mismatch repair genes' + IMG('pt79-genes-funcao.png'),
     itens=['L15', 'F3p30', 'F24p570'],
     lacuna=L('o AnKing agrupa por classe formal (oncogene/supressor); a aula agrupa pela função que a mutação perde')),
- au('microssatelites', 'Losing a <b>mismatch repair</b> gene leaves errors in repetitive sequences, instability in those repeats, which by itself does not push proliferation but {{c1::multiplies}} the chance of a driver mutation',
+ au('microssatelites', '<b>Microsatellite instability</b> from lost mismatch repair does <b>not</b> drive {{c1::proliferation}} itself: it only raises the chance that a growth gene is hit',
     'V-prova', B3, 'o que é instabilidade de microssatélites', 15, 'transcrição p. 32 e Robbins p. 754',
-    extra='Microsatellites are <u>repeating non-coding</u> stretches, where polymerase slips most<br>Instability multiplies the chance of a driver mutation',
+    extra='Slips happen mostly in <b>repeating non-coding</b> stretches (microsatellites), where polymerase errors go uncorrected',
     itens=['F3p32', 'RB754'],
     lacuna=L('o AnKing define microssatélite e a via, sem dizer por que a instabilidade acelera a sequência')),
  ak('ak-microssatelite-def', 1482959684979, 'A-aula', B3, 'microssatélites são sequências repetidas não codificantes', 15,
@@ -63,13 +63,13 @@
     'AnKing do tema que nomeia os genes de reparo da lâmina 15', itens=['L15', 'P59q17']),
  sh(1795087768370, 'azul', B3, 'o reparo que corrige erros de replicação é o mismatch repair', 15,
     'cópia NEBLI viva da UC02 Biologia Molecular 01: define a via de reparo que a aula cita', itens=['L15']),
- au('reparo-acelera', 'Losing a <b>repair</b> gene is carcinogenic without touching the cycle: the <u>mutation rate</u> rises and errors in oncogenes and suppressors are {{c1::inherited}} by the daughter cells',
+ au('reparo-acelera', 'Losing a <b>repair</b> gene is carcinogenic <u>without touching the cell cycle</u>: it raises the {{c1::mutation rate}}, so errors in oncogenes and suppressors are copied to daughter cells',
     'V-prova', B3, 'por que falha de reparo é carcinogênica', 15, 'provas P3 2015 2.2 e P4 2019 2.8',
     extra='Repair neither proliferates nor brakes: it only keeps the <b>error rate</b> low<br>Losing it speeds up every other step',
     itens=['P48q22', 'P58q28'],
     lacuna=L('o AnKing associa reparo a síndromes; falta o princípio que as duas provas cobram')),
  ak('ak-lynch-mmr', 1482959695838, 'A-aula', B3, 'Lynch vem de defeito herdado de reparo, com instabilidade de microssatélites', 12,
-    'AnKing HY do tema: a forma familiar que a lâmina 12 cita como evidência', itens=['L12', 'P59q17']),
+    'AnKing HY do tema: a forma familiar que a lâmina 12 cita como evidência', itens=['L12', 'P59q17', 'CR3']),
  ak('ak-lynch-heranca', 1482959701217, 'A-aula', B3, 'a herança da Lynch é autossômica dominante', 12,
     'AnKing HY do tema, que completa a forma familiar sem polipose', itens=['L12']),
  ak('ak-fap-apc', 1482886892911, 'A-aula', B3, 'a PAF vem de mutação herdada de APC no 5q', 12,
@@ -87,17 +87,8 @@
  ak('ak-apc-fap', 1517957880406, 'A-aula', B3, 'APC é o supressor do colorretal associado à PAF', 12,
     'AnKing HY do tema, ligação entre o gene do primeiro passo e a forma familiar', itens=['L12'],
     duplicacao_ok='ganho: a mesma resposta vista como passo esporádico e como mutação herdada da PAF, que é a evidência da lâmina 12'),
- au('acumulo-x-ordem', 'The Robbins stresses that what counts is the <b>number</b> of altered genes: tumours with the same genes in a different {{c1::order}} do occur',
+ au('acumulo-x-ordem', 'In colon cancer the <b>accumulation</b> of altered genes counts more than their exact {{c1::order}}',
     'A-aula', B3, 'a ressalva do livro sobre a ordem', 16, 'Robbins p. 330, que a aula também faz na p. 2',
-    extra='The typical order is <u>statistical</u>, not obligatory<br>The model still predicts progression well enough to guide practice',
+    extra='The typical order is <b>statistical</b>: the clone needs the full set of hits<br>So the same genes can fall in a different order',
     itens=['RB330', 'RB329'],
     lacuna=L('o acervo apresenta a sequência como fixa; a ressalva do livro não está em nenhum card')),
- au('cruzadas-sintese', ORG('<b>Colon sequence</b>, one-word answers:<br><br>'
-    'First gene mutated: {{c1::APC}}<br>'
-    'Takes adenoma to carcinoma: {{c1::p53}}<br>'
-    'Repair gene in non-polyposis tumours: {{c2::MLH1}}<br>'
-    'Enzyme that keeps mitotic activity: {{c2::telomerase}}'),
-    'V-pilar', B3, 'as respostas-chave das cruzadas', 8, 'cruzadas com gabarito da aula (p. 1-2)',
-    extra='These four answers cover the <b>beginning, the turning point, the repair route and the end</b> of the sequence',
-    itens=['CR1', 'CR2', 'CR3', 'CR0'],
-    lacuna=L('o exercício da aula cobra estes quatro nomes juntos; o acervo os tem espalhados em cards de doenças')),

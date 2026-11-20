@@ -31,7 +31,8 @@ CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 20/11/2026"
 MEDIA = {n: f"img/{n}" for n in (
  "pt79-sequencia-colon.png", "pt79-percentuais.png", "pt79-genes-funcao.png", "pt79-morfologia.jpeg",
  "pt79-displasia.jpeg", "pt79-unicriptal.jpeg", "pt79-pancreas.jpeg", "pt79-adenomas.jpeg",
- "pt79-diferenciacao.jpeg", "pt79-displasia-alto-grau.jpeg", "pt79-invasao.jpeg")}
+ "pt79-diferenciacao.jpeg", "pt79-invasao.jpeg", "pt79-adenomas-sessil.jpeg",
+ "pt79-alto-aumento.jpeg", "pt79-morfologia.png", "pt79-pancreas.png")}
 BUSCA = ("Três caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes, 26 seções; decisão card a card em busca/varredura-anking.json); "
          "palavra-chave em AnKing e Referências Externas; cruzamento com as notas NEBLI vivas (busca/entra-vs-vivo.json). ")
 EXCLUIDOS = []

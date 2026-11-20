@@ -1,52 +1,53 @@
  # ──────────────── B2 · a progressão morfológica do cólon (lâminas 3 a 9) ────────────────
- au('adenoma-forma', 'A <b>pedunculated</b> adenoma hangs on a stalk and comes out whole at colonoscopy, while the {{c1::sessile}} one has a broad base and is harder to resect',
+ au('adenoma-forma', 'A <b>pedunculated</b> adenoma hangs on a <u>stalk</u> and comes out whole at colonoscopy; the one with a <u>broad base</u> is {{c1::sessile}} and harder to resect',
     'A-aula', B2, 'pediculado × séssil', 3, 'lâmina 3 e transcrição p. 6: a comparação que o professor faz',
-    extra='An adenoma is a <u>benign</u> tumour of glandular epithelium<br>The shape decides how easily the lesion is removed' + IMG('pt79-adenomas.jpeg', 620),
+    extra='An adenoma is a benign tumor of <b>glandular epithelium</b><br>A stalk makes complete removal easier' + IMG('pt79-adenomas-sessil.jpeg'),
     itens=['L3'],
     lacuna=L('o AnKing descreve pólipo séssil e pediculado sem a consequência prática que a aula tira')),
  ak('ak-polipo-forma', 1482886768778, 'A-aula', B2, 'pólipos são planos, sésseis ou pediculados', 3,
     'AnKing do tema que nomeia as formas macroscópicas da lâmina 3', itens=['L3']),
- au('graus-diferenciacao', ORG('<b>Colon adenocarcinoma</b> by differentiation:<br><br>'
-    '<u>Clear glands</u>: {{c1::well}} differentiated<br>'
-    '<u>Branched, basophilic</u> glands: {{c1::moderately}} differentiated<br>'
-    '<u>No gland, cell still epithelial</u>: {{c1::poorly}} differentiated<br>'
-    '<u>No recognisable lineage</u>: {{c1::undifferentiated}}'),
+ au('graus-diferenciacao', ORG('Colon adenocarcinoma by differentiation:<br><br>'
+    '<b>Clear</b> glands: {{c1::well}}<br>'
+    '<b>Branched</b> glands: {{c1::moderately}}<br>'
+    'Gland <b>unclear</b>: {{c2::poorly}}<br>'
+    '<b>No</b> lineage: {{c2::undifferentiated}}'),
     'A-aula', B2, 'os quatro graus de diferenciação', 4, 'lâmina 4 e transcrição p. 8',
-    extra='Losing the architecture follows the <b>accumulation</b> of mutations, so the grade marks how far the sequence went' + IMG('pt79-diferenciacao.jpeg', 630),
+    extra='Losing the architecture follows the <b>accumulation</b> of mutations, so the grade shows how far the sequence went<br>Panels read left to right, top to bottom' + IMG('pt79-diferenciacao.jpeg'),
     itens=['L4', 'F3p8'],
     lacuna=L('o acervo tem grau de diferenciação como conceito geral; a aula pede os quatro degraus com o critério de cada um')),
- au('displasia-criterio', '<b>Dysplasia</b> in the colonic epithelium shows up as a higher <u>nucleus-to-cytoplasm ratio</u> and {{c1::pseudostratification}}, losing the single regular layer with goblet cells',
+ au('displasia-criterio', '<b>Dysplasia</b> of the colonic epithelium: the nucleus fills more of the cell and the <u>single regular layer</u> with goblet cells becomes {{c1::pseudostratified}}',
     'A-aula', B2, 'como se reconhece a displasia', 5, 'lâmina 5 e transcrição p. 10',
-    extra='The same lesion is the polyp seen at colonoscopy<br>It is the <b>first visible</b> step of the sequence' + IMG('pt79-displasia.jpeg'),
+    extra='Nuclei stack at different heights because proliferating cells <b>outgrow</b> the single layer<br>It is the microscopic face of the colonoscopy polyp' + IMG('pt79-displasia.jpeg'),
     itens=['L5', 'F3p10'],
     lacuna=L('o AnKing define displasia em geral; falta o critério morfológico que a lâmina do cólon mostra')),
- au('adenoma-unicriptal', 'In the <b>unicryptal adenoma</b> the neoplastic lesion sits in a single {{c1::crypt}}, so taking out that fragment removes the whole clone',
+ au('adenoma-unicriptal', 'In the <b>earliest adenoma</b> the clone has not <u>expanded</u> or gained the next mutations, so removing that fragment takes out the whole {{c1::lesion}}',
     'A-aula', B2, 'o estágio mais inicial', 6, 'lâmina 6 e transcrição p. 12',
-    extra='The clone has not expanded nor picked up the <u>next mutations</u><br>It is the earliest point of the whole sequence' + IMG('pt79-unicriptal.jpeg', 560),
+    extra='<b>Unicryptal adenoma</b>: the neoplastic lesion occupies a single crypt<br>It is the earliest point of the whole sequence' + IMG('pt79-unicriptal.jpeg'),
     itens=['L6', 'F3p12'],
     lacuna=L('nenhum card do acervo trata o adenoma unicriptal nem o que ele significa na sequência')),
- au('displasia-alto-grau', 'As the <b>adenoma</b> grows it loses <u>goblet cells</u> and piles up bizarre nuclei, reaching {{c1::high-grade}} dysplasia just before invasion',
+ au('displasia-alto-grau', 'As the <b>adenoma</b> grows, <u>bizarre nuclei</u> pile up and goblet cells fade: {{c1::high-grade}} dysplasia, just before invasion',
     'A-aula', B2, 'o passo imediatamente anterior à invasão', 7, 'lâmina 7 e transcrição p. 14',
-    extra='Continued proliferation raises the chance of a <b>new mutation</b>, and the phenotype follows' + IMG('pt79-displasia-alto-grau.jpeg', 600),
+    extra='Continued proliferation raises the chance of a <b>new mutation</b>, and the phenotype follows' + IMG('pt79-alto-aumento.jpeg'),
     itens=['L7', 'F3p14'],
     lacuna=L('o acervo traz displasia de alto grau em outros órgãos, não no degrau do adenoma do cólon')),
- au('sequencia-morfologica', ORG('<b>Colon adenoma</b> to cancer, by shape:<br><br>'
-    'A single crypt: {{c1::unicryptal}}<br>'
-    'Simple glands, no fronds: {{c1::tubular}}<br>'
-    'Finger-like fronds: {{c1::villous}}<br>'
-    'Through the wall: {{c1::invasive}} carcinoma'),
+ au('sequencia-morfologica', ORG('Adenoma to cancer, same clone:<br><br>'
+    '<u>One</u> gland: {{c1::unicryptal}}<br>'
+    '<u>Glands</u> only: {{c1::tubular}}<br>'
+    'Glands + <u>fronds</u>: {{c2::tubulovillous}}<br>'
+    '<u>Fronds</u> only: {{c2::villous}}<br>'
+    'Beyond the mucosa: <b>invasive</b> carcinoma'),
     'V-pilar', B2, 'a sequência morfológica da aula', 9, 'lâmina 9 e transcrição p. 18: a ordem que sempre se repete',
-    extra='The constancy of this order is the <b>first argument</b> for the sequential model' + IMG('pt79-morfologia.jpeg', 560),
+    extra='The constancy of this order is the <b>first argument</b> for the sequential model' + IMG('pt79-morfologia.png'),
     itens=['L9', 'F3p18'],
     lacuna=L('o AnKing tem os tipos de adenoma soltos; falta a ordem que a aula cobra como sequência')),
- au('invasao-parede', 'What separates adenoma from carcinoma is crossing the <b>muscularis mucosae</b>: in the villous adenoma the submucosa and muscularis stay {{c1::intact}}',
+ au('invasao-parede', 'A colon lesion is carcinoma only after it crosses the <b>muscularis mucosae</b> into the {{c1::submucosa}}',
     'V-prova', B2, 'o critério de invasão', 22, 'transcrição p. 22: a leitura histológica do professor',
-    extra='Before that the lesion is still an <u>adenoma</u>, however ugly it looks<br>Invasion is the <b>last step</b> of the sequence' + IMG('pt79-invasao.jpeg', 580),
+    extra='Before that it is still an adenoma, however ugly it looks<br>Invasion is the <b>last step</b> of the sequence' + IMG('pt79-invasao.jpeg'),
     itens=['F3p22'],
     lacuna=L('o acervo traz invasão da membrana basal em geral; falta o critério na parede do cólon que a aula lê na lâmina')),
- au('viloso-maligniza', 'The <b>villous</b> adenoma malignises more often than the tubular one because its fronds give a far larger {{c1::surface}} of epithelium at risk',
+ au('viloso-maligniza', 'The <b>villous</b> adenoma malignizes more often than the tubular one because its <u>fronds</u> give a far larger {{c1::surface}} of epithelium at risk',
     'A-aula', B2, 'por que o viloso é pior', 9, 'apostila guia de Patologia p. 67',
-    extra='More exposed cells mean more chances of the <u>next mutation</u> landing',
+    extra='More exposed cells mean more chances of the <b>next mutation</b> landing' + IMG('pt79-adenomas.jpeg'),
     itens=['F28p68'],
     lacuna=L('o AnKing diz que o viloso tem maior potencial maligno sem explicar o porquê que a apostila dá')),
  ak('ak-adenoma-potencial', 1482886802591, 'A-aula', B2, 'o adenoma é benigno com alto potencial maligno', 3,
