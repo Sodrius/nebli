@@ -1,0 +1,2332 @@
+{
+ "versao": 2,
+ "revisao_feedback": 1,
+ "o_que_a_aula_ensina": "Cartilagem como conjuntivo avascular: pericôndrio, condroblastos e condrócitos, matriz de colágeno II e proteoglicanos hidratados, crescimento intersticial e aposicional, hialina, elástica e fibrocartilagem, degeneração e regeneração. Osso: matriz mineral e orgânica, osteoblastos, osteócitos e osteoclastos, periósteo e endósteo, compacto × esponjoso, primário × lamelar e sistemas de Havers, ossificação intramembranosa e endocondral com o disco epifisário, remodelação e reparo de fratura.",
+ "onde_se_encaixa": "Aulas 4 e 5 da P1 de Histologia da UC02; base para anatomia do esqueleto e articulações (janela C), fisiologia do cálcio e patologia óssea.",
+ "o_que_lembrar": "Avascular, nutrida por difusão; pericôndrio de duas camadas, ausente na articular e na fibrocartilagem; condrócito em lacuna e grupo isógeno; colágeno II + proteoglicanos com água; elástica na orelha e epiglote, fibrocartilagem no disco; osteoblasto, osteócito, osteoclasto; hidroxiapatita + colágeno I; Havers e Volkmann; primário × lamelar; intramembranosa sem molde, endocondral com molde hialino; zonas do disco epifisário; calo ósseo.",
+ "clinica_e_tema": false,
+ "motivo_clinica": "",
+ "blocos": [
+  {
+   "id": "B1",
+   "laminas": [
+    3,
+    16
+   ],
+   "papel": "principio",
+   "titulo": "Cartilagem: funções e características gerais"
+  },
+  {
+   "id": "B2",
+   "laminas": [
+    17,
+    20
+   ],
+   "papel": "principio",
+   "titulo": "Pericôndrio"
+  },
+  {
+   "id": "B3",
+   "laminas": [
+    21,
+    30
+   ],
+   "papel": "principio",
+   "titulo": "Condroblastos e condrócitos"
+  },
+  {
+   "id": "B4",
+   "laminas": [
+    31,
+    42
+   ],
+   "papel": "principio",
+   "titulo": "Matriz cartilaginosa"
+  },
+  {
+   "id": "B5",
+   "laminas": [
+    43,
+    46
+   ],
+   "papel": "principio",
+   "titulo": "Crescimento da cartilagem"
+  },
+  {
+   "id": "B6",
+   "laminas": [
+    47,
+    60
+   ],
+   "papel": "principio",
+   "titulo": "Hialina, elástica e fibrocartilagem"
+  },
+  {
+   "id": "B7",
+   "laminas": [
+    61,
+    63
+   ],
+   "papel": "principio",
+   "titulo": "Degeneração, regeneração e questões de cartilagem"
+  },
+  {
+   "id": "B8",
+   "laminas": [
+    65,
+    74
+   ],
+   "papel": "principio",
+   "titulo": "Osso: definição, funções e matriz"
+  },
+  {
+   "id": "B9",
+   "laminas": [
+    75,
+    105
+   ],
+   "papel": "principio",
+   "titulo": "Células do osso"
+  },
+  {
+   "id": "B10",
+   "laminas": [
+    106,
+    111
+   ],
+   "papel": "principio",
+   "titulo": "Ossos, periósteo e endósteo"
+  },
+  {
+   "id": "B11",
+   "laminas": [
+    112,
+    128
+   ],
+   "papel": "principio",
+   "titulo": "Tipos de tecido ósseo: compacto × esponjoso, primário × lamelar, Havers"
+  },
+  {
+   "id": "B12",
+   "laminas": [
+    130,
+    136
+   ],
+   "papel": "principio",
+   "titulo": "Ossificação intramembranosa"
+  },
+  {
+   "id": "B13",
+   "laminas": [
+    137,
+    152
+   ],
+   "papel": "principio",
+   "titulo": "Ossificação endocondral e crescimento"
+  },
+  {
+   "id": "B14",
+   "laminas": [
+    153,
+    159
+   ],
+   "papel": "principio",
+   "titulo": "Remodelação, reparo de fratura, resumo e questões"
+  }
+ ],
+ "itens": [
+  {
+   "id": "L3",
+   "fonte": "lamina",
+   "ref": "3",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Formas especializadas de conjuntivo: adiposo, cartilaginoso, ósseo e hematopoético",
+   "porque": "São conjuntivos porque têm células espalhadas em matriz que elas produzem",
+   "fora": ""
+  },
+  {
+   "id": "L9",
+   "fonte": "lamina",
+   "ref": "9",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Funções da cartilagem: suporte de tecidos moles e forma, revestimento das superfícies articulares (deslizamento e absorção de choque), formação e crescimento dos ossos longos",
+   "porque": "A matriz firme e hidratada aguenta pressão e é lisa",
+   "fora": ""
+  },
+  {
+   "id": "L11",
+   "fonte": "lamina",
+   "ref": "11",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "A cartilagem tem origem mesenquimal (mesodérmica)",
+   "porque": "Como todo conjuntivo, nasce do mesênquima",
+   "fora": ""
+  },
+  {
+   "id": "L12",
+   "fonte": "lamina",
+   "ref": "12",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Cartilagem: conjuntivo especializado de células e abundante matriz extracelular, geralmente avascular",
+   "porque": "A matriz é o elemento funcional, as células são poucas",
+   "fora": ""
+  },
+  {
+   "id": "L13",
+   "fonte": "lamina",
+   "ref": "13",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Sem vasos, a cartilagem é nutrida por difusão a partir dos capilares do pericôndrio ou do líquido sinovial nas articulares; não tem vasos linfáticos nem nervos; às vezes vasos só a atravessam",
+   "porque": "Nutrientes chegam por difusão pela água da matriz, o que limita a espessura",
+   "fora": ""
+  },
+  {
+   "id": "L14",
+   "fonte": "lamina",
+   "ref": "14",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Consistência rígida pela matriz, 95% do volume e elemento funcional do tecido",
+   "porque": "A rigidez vem das ligações entre GAG, colágeno e água",
+   "fora": ""
+  },
+  {
+   "id": "L15",
+   "fonte": "lamina",
+   "ref": "15",
+   "bloco": "B1",
+   "tipo": "T1",
+   "saber": "Em geral envolta por pericôndrio, exceto a fibrocartilagem e as cartilagens articulares",
+   "porque": "As articulares são nutridas pelo líquido sinovial",
+   "fora": ""
+  },
+  {
+   "id": "L16",
+   "fonte": "lamina",
+   "ref": "16",
+   "bloco": "B1",
+   "tipo": "T4",
+   "saber": "Tipos de cartilagem: hialina, elástica e fibrosa (fibrocartilagem)",
+   "porque": "O tipo de fibra na matriz define cada uma",
+   "fora": ""
+  },
+  {
+   "id": "L19",
+   "fonte": "lamina",
+   "ref": "19",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Pericôndrio tem duas camadas: fibrosa externa e condrogênica interna",
+   "porque": "A camada interna tem células que viram condroblastos",
+   "fora": ""
+  },
+  {
+   "id": "L20",
+   "fonte": "lamina",
+   "ref": "20",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Pericôndrio: conjuntivo denso com vasos sanguíneos e linfáticos (nutre, oxigena e remove metabólitos), colágeno I e fibras elásticas por fora, condroblastos por dentro; envolve as hialinas exceto as articulares",
+   "porque": "Os vasos que faltam na cartilagem ficam no pericôndrio",
+   "fora": ""
+  },
+  {
+   "id": "L21",
+   "fonte": "lamina",
+   "ref": "21",
+   "bloco": "B3",
+   "tipo": "T3",
+   "saber": "Condroblastos e condrócitos diferem pelo grau de maturidade; ambos secretam matriz",
+   "porque": "O condroblasto ainda está ativo na periferia, o condrócito ficou preso na matriz",
+   "fora": ""
+  },
+  {
+   "id": "L23",
+   "fonte": "lamina",
+   "ref": "23",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "O condrócito ocupa uma cavidade da matriz, a lacuna",
+   "porque": "A matriz secretada em volta deixa a célula numa cavidade",
+   "fora": ""
+  },
+  {
+   "id": "L24",
+   "fonte": "lamina",
+   "ref": "24",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Condrócitos são mais arredondados e ficam nas camadas mais profundas; na periferia as células são alongadas",
+   "porque": "Ao amadurecer a célula se afasta da superfície e se arredonda",
+   "fora": ""
+  },
+  {
+   "id": "L25",
+   "fonte": "lamina",
+   "ref": "25",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Condrócitos têm reentrâncias e saliências na superfície",
+   "porque": "Aumentam a área de troca com a matriz, importante para quem vive longe dos vasos",
+   "fora": ""
+  },
+  {
+   "id": "L26",
+   "fonte": "lamina",
+   "ref": "26",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Condrócitos têm metabolismo anaeróbio; nutrição por difusão limita o tamanho da cartilagem",
+   "porque": "Sem capilares, a tensão de oxigênio é baixa e a glicose vira lactato",
+   "fora": ""
+  },
+  {
+   "id": "L27",
+   "fonte": "lamina",
+   "ref": "27",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Grupos isógenos: condrócitos originados de um único condroblasto",
+   "porque": "As filhas da mitose ficam presas juntas pela matriz",
+   "fora": ""
+  },
+  {
+   "id": "L28",
+   "fonte": "lamina",
+   "ref": "28",
+   "bloco": "B3",
+   "tipo": "T1",
+   "saber": "Condrócitos secretam colágeno (principalmente tipo II), proteoglicanos e glicoproteínas como a condronectina",
+   "porque": "São as células que mantêm a matriz",
+   "fora": ""
+  },
+  {
+   "id": "L31",
+   "fonte": "lamina",
+   "ref": "31",
+   "bloco": "B4",
+   "tipo": "T4",
+   "saber": "Matriz hialina: colágeno tipo II, proteoglicanos, glicoproteínas multiadesivas (condronectina), ácido hialurônico, GAGs (condroitina, queratana); consistência firme por ligações eletrostáticas",
+   "porque": "A função depende da estrutura da matriz",
+   "fora": ""
+  },
+  {
+   "id": "L32",
+   "fonte": "lamina",
+   "ref": "32",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Fibras de colágeno tipo II resistem à tensão",
+   "porque": "Fibrilas de colágeno II aguentam a tração enquanto os proteoglicanos aguentam a compressão",
+   "fora": ""
+  },
+  {
+   "id": "L34",
+   "fonte": "lamina",
+   "ref": "34",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Proteoglicano = eixo proteico com cadeias de GAG não ramificadas",
+   "porque": "Os GAG são os pelos de uma escova presa ao cerne",
+   "fora": ""
+  },
+  {
+   "id": "L35",
+   "fonte": "lamina",
+   "ref": "35",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Proteoglicanos se ligam ao ácido hialurônico formando agregados de proteoglicanos, ligados às fibras de colágeno II",
+   "porque": "O agregado enorme dá rigidez e prende água",
+   "fora": ""
+  },
+  {
+   "id": "L37",
+   "fonte": "lamina",
+   "ref": "37",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "GAGs ácidos prendem muita água de solvatação: absorção de choque, consistência firme, difusão de metabólitos",
+   "porque": "Cargas negativas atraem água, que funciona como mola",
+   "fora": ""
+  },
+  {
+   "id": "L38",
+   "fonte": "lamina",
+   "ref": "38",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "Composição: água intercelular 60–80%, colágeno 15%, proteoglicanos 9%, glicoproteínas 5%, células 3–5%",
+   "porque": "Quase tudo é água presa à matriz, e por isso ela amortece e deixa nutrientes difundirem",
+   "fora": ""
+  },
+  {
+   "id": "L39",
+   "fonte": "lamina",
+   "ref": "39",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Condronectina liga condrócitos, colágeno II e GAGs, responde a sinais mecânicos, elétricos e químicos e direciona a síntese dos condrócitos",
+   "porque": "Liga a célula ao arcabouço e informa a célula",
+   "fora": ""
+  },
+  {
+   "id": "L40",
+   "fonte": "lamina",
+   "ref": "40",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Matriz não uniforme: capsular, territorial e interterritorial ao redor dos grupos isógenos; células se separam produzindo matriz, com metaloproteinases",
+   "porque": "Perto da célula há mais proteoglicano, mais longe mais colágeno",
+   "fora": ""
+  },
+  {
+   "id": "L41",
+   "fonte": "lamina",
+   "ref": "41",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Matriz capsular: faixa estreita em volta dos condrócitos, rica em proteoglicanos e colágeno VI, muito basófila",
+   "porque": "Os GAG sulfatados ácidos dão a basofilia",
+   "fora": ""
+  },
+  {
+   "id": "L42",
+   "fonte": "lamina",
+   "ref": "42",
+   "bloco": "B4",
+   "tipo": "T1",
+   "saber": "A lacuna pode ter um ou mais condrócitos (grupo isógeno)",
+   "porque": "Depois da mitose as filhas ficam na mesma lacuna",
+   "fora": ""
+  },
+  {
+   "id": "L43",
+   "fonte": "lamina",
+   "ref": "43",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "Crescimento intersticial: mitose dos condrócitos dentro da massa; aposicional: células do pericôndrio acrescentam cartilagem na superfície",
+   "porque": "Um cresce de dentro, o outro por fora",
+   "fora": ""
+  },
+  {
+   "id": "L46",
+   "fonte": "lamina",
+   "ref": "46",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "As novas células produzem matriz, então a cartilagem cresce mais que o número de células; o intersticial ocorre no início, o aposicional predomina depois",
+   "porque": "A matriz rígida impede a divisão interna",
+   "fora": ""
+  },
+  {
+   "id": "L48",
+   "fonte": "lamina",
+   "ref": "48",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Hialina forma moldes no feto substituídos por osso (ossificação endocondral); o crescimento em comprimento depende do crescimento intersticial dela",
+   "porque": "O esqueleto começa como cartilagem hialina",
+   "fora": ""
+  },
+  {
+   "id": "L51",
+   "fonte": "lamina",
+   "ref": "51",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Elástica: avascular, com pericôndrio, com fibras elásticas; mais flexível; na orelha, epiglote e laringe",
+   "porque": "A elastina deixa dobrar e voltar",
+   "fora": ""
+  },
+  {
+   "id": "L52",
+   "fonte": "lamina",
+   "ref": "52",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Fibrocartilagem resiste à deformação sob estresse",
+   "porque": "Muito colágeno I aguenta tração e compressão",
+   "fora": ""
+  },
+  {
+   "id": "L54",
+   "fonte": "lamina",
+   "ref": "54",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Tendão (conjuntivo denso modelado, fibrócitos alongados) × fibrocartilagem do disco (condrócitos arredondados em lacunas)",
+   "porque": "Núcleo redondo em lacuna é condrócito, núcleo alongado é fibrócito",
+   "fora": ""
+  },
+  {
+   "id": "L55",
+   "fonte": "lamina",
+   "ref": "55",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Fibrocartilagem: intermediária entre conjuntivo denso e hialina, sem pericôndrio, sempre associada a conjuntivo denso",
+   "porque": "Ela se mistura ao conjuntivo denso vizinho",
+   "fora": ""
+  },
+  {
+   "id": "L56",
+   "fonte": "lamina",
+   "ref": "56",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Na fibrocartilagem os condrócitos formam fileiras",
+   "porque": "Ficam entre feixes paralelos de colágeno",
+   "fora": ""
+  },
+  {
+   "id": "L57",
+   "fonte": "lamina",
+   "ref": "57",
+   "bloco": "B6",
+   "tipo": "T1",
+   "saber": "Matriz da fibrocartilagem: colágeno tipo I (de conjuntivo denso) e tipo II, proporção variável",
+   "porque": "Por ser intermediária, herda o colágeno I do conjuntivo denso e o II da hialina",
+   "fora": ""
+  },
+  {
+   "id": "L58",
+   "fonte": "lamina",
+   "ref": "58",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Matriz da fibrocartilagem acidófila pelo colágeno; substância fundamental escassa, só perto das lacunas",
+   "porque": "Muito colágeno, proteína básica que pega eosina, e pouco GAG ácido que daria basofilia",
+   "fora": ""
+  },
+  {
+   "id": "L59",
+   "fonte": "lamina",
+   "ref": "59",
+   "bloco": "B6",
+   "tipo": "T4",
+   "saber": "Fibrocartilagem nos discos intervertebrais, inserção de tendões e ligamentos e sínfise púbica",
+   "porque": "Lugares de tração e compressão",
+   "fora": ""
+  },
+  {
+   "id": "L61",
+   "fonte": "lamina",
+   "ref": "61",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Degeneração da hialina: calcificação da matriz com morte das células, no envelhecimento",
+   "porque": "Cristais na matriz bloqueiam a difusão e as células morrem",
+   "fora": ""
+  },
+  {
+   "id": "L62",
+   "fonte": "lamina",
+   "ref": "62",
+   "bloco": "B7",
+   "tipo": "T2",
+   "saber": "Cartilagem regenera mal e de forma incompleta no adulto; em lesões extensas o pericôndrio forma cicatriz de conjuntivo denso",
+   "porque": "Sem vasos e com poucas células, o reparo depende do pericôndrio",
+   "fora": ""
+  },
+  {
+   "id": "L63",
+   "fonte": "lamina",
+   "ref": "63",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Falsas da lâmina: cartilagem tem pouca matriz; sempre tem pericôndrio; grupos isógenos vêm de fibroblastos; colágeno segura a água; tendão é fibrocartilagem; elástica só intersticial; fibrocartilagem forma ossos",
+   "porque": "Cada falsa inverte um conceito do bloco",
+   "fora": ""
+  },
+  {
+   "id": "L67",
+   "fonte": "lamina",
+   "ref": "67",
+   "bloco": "B8",
+   "tipo": "T2",
+   "saber": "Osso: conjuntivo especializado cuja matriz mineralizada o torna rígido; muito vascularizado e metabolicamente ativo",
+   "porque": "A mineralização é o que distingue o osso",
+   "fora": ""
+  },
+  {
+   "id": "L68",
+   "fonte": "lamina",
+   "ref": "68",
+   "bloco": "B8",
+   "tipo": "T4",
+   "saber": "Funções do osso: sustentação e proteção; reservatório de cálcio e fosfato que regula a calcemia",
+   "porque": "O mineral pode ser liberado ao sangue",
+   "fora": ""
+  },
+  {
+   "id": "L69",
+   "fonte": "lamina",
+   "ref": "69",
+   "bloco": "B8",
+   "tipo": "T6",
+   "saber": "Esquema: osteoblastos sobre a matriz neoformada (osteoide), osteócitos na matriz, osteoclasto reabsorvendo",
+   "porque": "Cada célula ocupa um lugar diferente na superfície ou dentro do osso",
+   "fora": ""
+  },
+  {
+   "id": "L70",
+   "fonte": "lamina",
+   "ref": "70",
+   "bloco": "B8",
+   "tipo": "T3",
+   "saber": "Matriz óssea: inorgânica 50–60% e orgânica 40–50%",
+   "porque": "A parte mineral dá dureza, a orgânica flexibilidade",
+   "fora": ""
+  },
+  {
+   "id": "L72",
+   "fonte": "lamina",
+   "ref": "72",
+   "bloco": "B8",
+   "tipo": "T2",
+   "saber": "Parte inorgânica: hidroxiapatita de cálcio e fosfato com capa de hidratação que facilita troca de íons com o líquido intersticial",
+   "porque": "A água em volta do cristal permite trocar cálcio rapidamente",
+   "fora": ""
+  },
+  {
+   "id": "L73",
+   "fonte": "lamina",
+   "ref": "73",
+   "bloco": "B8",
+   "tipo": "T4",
+   "saber": "Parte orgânica: colágeno tipo I (90%) e proteínas não colagenosas (proteoglicanos, glicoproteínas da mineralização, proteínas dependentes de vitamina K, fatores de crescimento como BMP)",
+   "porque": "As glicoproteínas ajudam a mineralizar",
+   "fora": ""
+  },
+  {
+   "id": "L74",
+   "fonte": "lamina",
+   "ref": "74",
+   "bloco": "B8",
+   "tipo": "T2",
+   "saber": "Hidroxiapatita + colágeno dão dureza e resistência: sem mineral o osso fica flexível, sem colágeno fica quebradiço",
+   "porque": "Cada componente responde por uma propriedade",
+   "fora": ""
+  },
+  {
+   "id": "L75",
+   "fonte": "lamina",
+   "ref": "75",
+   "bloco": "B9",
+   "tipo": "T4",
+   "saber": "Células do osso: osteoblastos, osteócitos, osteoclastos, células de revestimento ósseo e osteoprogenitoras",
+   "porque": "Cada uma tem papel e origem próprios",
+   "fora": ""
+  },
+  {
+   "id": "L76",
+   "fonte": "lamina",
+   "ref": "76",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Osteoblasto deriva de célula osteoprogenitora (das células-tronco mesenquimais) e secreta a matriz",
+   "porque": "Linhagem mesenquimal, como o fibroblasto",
+   "fora": ""
+  },
+  {
+   "id": "L77",
+   "fonte": "lamina",
+   "ref": "77",
+   "bloco": "B9",
+   "tipo": "T6",
+   "saber": "Osteoblastos ficam na superfície óssea lado a lado, numa camada",
+   "porque": "Lembram um epitélio simples sobre a matriz",
+   "fora": ""
+  },
+  {
+   "id": "L79",
+   "fonte": "lamina",
+   "ref": "79",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteoblasto tem citoplasma muito basófilo por RER e ribossomos abundantes",
+   "porque": "Sintetiza muita proteína (colágeno I)",
+   "fora": ""
+  },
+  {
+   "id": "L81",
+   "fonte": "lamina",
+   "ref": "81",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteoblastos sintetizam a parte orgânica; fosfatase alcalina e osteocalcina no sangue marcam atividade osteoblástica",
+   "porque": "Fosfatase alcalina e osteocalcina são feitas pelo osteoblasto, então sobem quando ele trabalha",
+   "fora": ""
+  },
+  {
+   "id": "L83",
+   "fonte": "lamina",
+   "ref": "83",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteoblastos iniciam a mineralização e se comunicam por junções comunicantes",
+   "porque": "Concentram fosfato de cálcio na matriz",
+   "fora": ""
+  },
+  {
+   "id": "L85",
+   "fonte": "lamina",
+   "ref": "85",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteoblasto aprisionado na matriz reduz atividade e vira osteócito",
+   "porque": "A matriz que ele secretou o envolve",
+   "fora": ""
+  },
+  {
+   "id": "L86",
+   "fonte": "lamina",
+   "ref": "86",
+   "bloco": "B9",
+   "tipo": "T6",
+   "saber": "Osteócito ocupa lacuna na matriz óssea",
+   "porque": "Cada lacuna tem um osteócito",
+   "fora": ""
+  },
+  {
+   "id": "L87",
+   "fonte": "lamina",
+   "ref": "87",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Prolongamentos dos osteócitos correm em canalículos e se ligam por junções comunicantes; transporte limitado a cerca de 100 µm",
+   "porque": "A matriz calcificada não deixa difundir, então a nutrição vai pelos canalículos",
+   "fora": ""
+  },
+  {
+   "id": "L89",
+   "fonte": "lamina",
+   "ref": "89",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Osteócito tem pouca atividade sintética",
+   "porque": "Pouco RER e cromatina condensada",
+   "fora": ""
+  },
+  {
+   "id": "L90",
+   "fonte": "lamina",
+   "ref": "90",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteócitos mantêm a matriz óssea; sua morte é seguida de reabsorção",
+   "porque": "Sem a célula a matriz é removida",
+   "fora": ""
+  },
+  {
+   "id": "L91",
+   "fonte": "lamina",
+   "ref": "91",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteócito faz mecanotransdução: responde às forças aplicadas ao osso e sinaliza; estados quiescente, formador e de reabsorção",
+   "porque": "Sente a carga e orienta a remodelação",
+   "fora": ""
+  },
+  {
+   "id": "L93",
+   "fonte": "lamina",
+   "ref": "93",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Osteoclastos: multinucleados, ramificados, gigantes, móveis; reabsorvem osso",
+   "porque": "Grande área de contato para dissolver matriz",
+   "fora": ""
+  },
+  {
+   "id": "L94",
+   "fonte": "lamina",
+   "ref": "94",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteoclastos vêm da fusão de progenitores hematopoéticos da linhagem monócito-macrófago (até 30 núcleos); citocinas e inflamação estimulam a reabsorção",
+   "porque": "Por isso são parentes dos macrófagos",
+   "fora": ""
+  },
+  {
+   "id": "L95",
+   "fonte": "lamina",
+   "ref": "95",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "RANKL de células estromais e osteoblastos liga o RANK dos precursores e ativa os osteoclastos",
+   "porque": "O osteoblasto controla o osteoclasto",
+   "fora": ""
+  },
+  {
+   "id": "L96",
+   "fonte": "lamina",
+   "ref": "96",
+   "bloco": "B9",
+   "tipo": "T1",
+   "saber": "Osteoclasto é grande e polarizado, numa concavidade rasa da matriz, a lacuna de Howship",
+   "porque": "Ele escava a lacuna onde trabalha",
+   "fora": ""
+  },
+  {
+   "id": "L97",
+   "fonte": "lamina",
+   "ref": "97",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Zona clara (de vedação): anel com actina que delimita o compartimento de reabsorção",
+   "porque": "Sela o espaço para o ácido não escapar",
+   "fora": ""
+  },
+  {
+   "id": "L98",
+   "fonte": "lamina",
+   "ref": "98",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Borda franzida: região em contato com o osso, aumenta a superfície de secreção",
+   "porque": "Mais membrana para bombear ácido e enzimas",
+   "fora": ""
+  },
+  {
+   "id": "L101",
+   "fonte": "lamina",
+   "ref": "101",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osteoclasto secreta ácido e colagenases; após a reabsorção entra em apoptose",
+   "porque": "O ácido dissolve o mineral e a colagenase digere o colágeno",
+   "fora": ""
+  },
+  {
+   "id": "L102",
+   "fonte": "lamina",
+   "ref": "102",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Osso tratado com ácido clorídrico perde o mineral e o colágeno fica intacto; é preciso colagenase para a parte orgânica",
+   "porque": "Ácido e enzima atacam partes diferentes",
+   "fora": ""
+  },
+  {
+   "id": "L105",
+   "fonte": "lamina",
+   "ref": "105",
+   "bloco": "B9",
+   "tipo": "T3",
+   "saber": "Osteoprogenitoras (mesenquimais) originam osteoblastos; células de revestimento são osteoblastos que ficaram na superfície quando a deposição parou",
+   "porque": "Reserva para crescimento e reparo",
+   "fora": ""
+  },
+  {
+   "id": "L106",
+   "fonte": "lamina",
+   "ref": "106",
+   "bloco": "B10",
+   "tipo": "T4",
+   "saber": "Ossos são órgãos (tecido ósseo + outros conjuntivos, vasos e nervos); longos, curtos, planos e irregulares",
+   "porque": "Tecido ósseo é o componente, osso é o órgão",
+   "fora": ""
+  },
+  {
+   "id": "L107",
+   "fonte": "lamina",
+   "ref": "107",
+   "bloco": "B10",
+   "tipo": "T6",
+   "saber": "Esquema da diáfise: periósteo (camadas fibrosa e celular), lamelas circunferenciais, endósteo, fibras perfurantes",
+   "porque": "Mostra onde fica cada membrana",
+   "fora": ""
+  },
+  {
+   "id": "L108",
+   "fonte": "lamina",
+   "ref": "108",
+   "bloco": "B10",
+   "tipo": "T3",
+   "saber": "Periósteo reveste por fora e endósteo por dentro; ambos têm células progenitoras",
+   "porque": "As membranas fornecem osteoblastos",
+   "fora": ""
+  },
+  {
+   "id": "L109",
+   "fonte": "lamina",
+   "ref": "109",
+   "bloco": "B10",
+   "tipo": "T2",
+   "saber": "Periósteo: camada superficial de colágeno e fibroblastos com vasos que entram pelos canais de Volkmann; camada interna com osteoprogenitoras; fibras de Sharpey prendem o periósteo ao osso",
+   "porque": "Fixação firme para tendões e ligamentos",
+   "fora": ""
+  },
+  {
+   "id": "L110",
+   "fonte": "lamina",
+   "ref": "110",
+   "bloco": "B10",
+   "tipo": "T2",
+   "saber": "Endósteo: camada fina de células osteogênicas que reveste esponjoso, canal medular, Havers e Volkmann; periósteo e endósteo nutrem e fornecem osteoblastos",
+   "porque": "Base do crescimento e do reparo",
+   "fora": ""
+  },
+  {
+   "id": "L112",
+   "fonte": "lamina",
+   "ref": "112",
+   "bloco": "B11",
+   "tipo": "T3",
+   "saber": "Macroscopicamente: osso compacto (denso) e esponjoso (trabecular)",
+   "porque": "Mesma histologia, arranjo diferente",
+   "fora": ""
+  },
+  {
+   "id": "L114",
+   "fonte": "lamina",
+   "ref": "114",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "No osso longo: medula óssea nas cavidades; vermelha (hematógena) no recém-nascido, amarela por infiltração de gordura",
+   "porque": "A medula ocupa o esponjoso e o canal medular",
+   "fora": ""
+  },
+  {
+   "id": "L116",
+   "fonte": "lamina",
+   "ref": "116",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Osso primário (não lamelar) aparece primeiro no embrião e no reparo, é temporário e substituído; no adulto só em alvéolos dentários, suturas e inserções de tendão",
+   "porque": "É o osso feito às pressas, depositado antes de haver organização mecânica, e por isso é trocado",
+   "fora": ""
+  },
+  {
+   "id": "L117",
+   "fonte": "lamina",
+   "ref": "117",
+   "bloco": "B11",
+   "tipo": "T3",
+   "saber": "Primário: fibras colágenas aleatórias, menos mineral, mais osteócitos por matriz",
+   "porque": "Fibras desorganizadas dão menos resistência",
+   "fora": ""
+  },
+  {
+   "id": "L118",
+   "fonte": "lamina",
+   "ref": "118",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Imagem comparando osso primário (osteócitos irregulares) e lamelar (osteócitos em lamelas)",
+   "porque": "A distribuição dos osteócitos denuncia o arranjo das fibras",
+   "fora": ""
+  },
+  {
+   "id": "L120",
+   "fonte": "lamina",
+   "ref": "120",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Osso lamelar: fibras colágenas em lamelas de 3 a 7 µm",
+   "porque": "As fibras se alternam entre lamelas, dando resistência",
+   "fora": ""
+  },
+  {
+   "id": "L122",
+   "fonte": "lamina",
+   "ref": "122",
+   "bloco": "B11",
+   "tipo": "T4",
+   "saber": "Lamelas paralelas (circunferenciais externo e interno, intersticiais) ou concêntricas (sistemas de Havers, ósteons)",
+   "porque": "Paralelas acompanham as superfícies do osso, concêntricas envolvem os vasos do canal de Havers",
+   "fora": ""
+  },
+  {
+   "id": "L123",
+   "fonte": "lamina",
+   "ref": "123",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Sistema de Havers (ósteon): lamelas concêntricas em volta do canal de Havers com vasos e nervos",
+   "porque": "Unidade do osso compacto",
+   "fora": ""
+  },
+  {
+   "id": "L124",
+   "fonte": "lamina",
+   "ref": "124",
+   "bloco": "B11",
+   "tipo": "T1",
+   "saber": "Substância cimentante: matriz mineralizada com pouco colágeno entre grupos de lamelas",
+   "porque": "Por ter pouco colágeno, a linha de cimento marca o limite de cada ósteon depositado",
+   "fora": ""
+  },
+  {
+   "id": "L125",
+   "fonte": "lamina",
+   "ref": "125",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Ósteon em corte transversal com canal central, lamelas e lacunas",
+   "porque": "Reconhecer o ósteon na lâmina",
+   "fora": ""
+  },
+  {
+   "id": "L128",
+   "fonte": "lamina",
+   "ref": "128",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Tecido ósseo é dinâmico, constantemente remodelado",
+   "porque": "Ósteons velhos são reabsorvidos e viram lamelas intersticiais",
+   "fora": ""
+  },
+  {
+   "id": "L130",
+   "fonte": "lamina",
+   "ref": "130",
+   "bloco": "B12",
+   "tipo": "T3",
+   "saber": "Histogênese: ossificação intramembranosa e endocondral",
+   "porque": "Uma dentro de membrana conjuntiva, outra sobre molde de cartilagem",
+   "fora": ""
+  },
+  {
+   "id": "L131",
+   "fonte": "lamina",
+   "ref": "131",
+   "bloco": "B12",
+   "tipo": "T4",
+   "saber": "A intramembranosa forma o teto do crânio; a endocondral substitui a cartilagem do crânio embrionário e forma ossos dos membros, vértebras e costelas",
+   "porque": "Ossos chatos do crânio vêm de membrana, ossos que precisam crescer em comprimento vêm de molde",
+   "fora": ""
+  },
+  {
+   "id": "L132",
+   "fonte": "lamina",
+   "ref": "132",
+   "bloco": "B12",
+   "tipo": "T1",
+   "saber": "Intramembranosa forma frontal, parietal, partes do occipital, temporal e maxilares; contribui para ossos curtos e espessura dos longos",
+   "porque": "Esses ossos se formam dentro de membrana conjuntiva, sem passar por cartilagem",
+   "fora": ""
+  },
+  {
+   "id": "L133",
+   "fonte": "lamina",
+   "ref": "133",
+   "bloco": "B12",
+   "tipo": "T2",
+   "saber": "Na intramembranosa, agregados de células mesenquimais em conjuntivo bem vascularizado se diferenciam direto em osteoblastos produtores de osteoide, sem cartilagem antes",
+   "porque": "As células do mesênquima já viram osteoblastos, então não há molde de cartilagem",
+   "fora": ""
+  },
+  {
+   "id": "L134",
+   "fonte": "lamina",
+   "ref": "134",
+   "bloco": "B12",
+   "tipo": "T1",
+   "saber": "Centro de ossificação primária: local da membrana onde a ossificação começa",
+   "porque": "Dali a ossificação cresce radialmente",
+   "fora": ""
+  },
+  {
+   "id": "L136",
+   "fonte": "lamina",
+   "ref": "136",
+   "bloco": "B12",
+   "tipo": "T6",
+   "saber": "Figura da ossificação intramembranosa (osteoblastos em traves de osso primário dentro do mesênquima)",
+   "porque": "Reconhecer traves sem cartilagem",
+   "fora": ""
+  },
+  {
+   "id": "L137",
+   "fonte": "lamina",
+   "ref": "137",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Endocondral: molde de cartilagem hialina modificado e invadido por osteoblastos e capilares; forma ossos curtos e longos",
+   "porque": "A cartilagem só serve de apoio",
+   "fora": ""
+  },
+  {
+   "id": "L138",
+   "fonte": "lamina",
+   "ref": "138",
+   "bloco": "B13",
+   "tipo": "T6",
+   "saber": "Figura da sequência endocondral (molde, colar ósseo, centros primário e secundário)",
+   "porque": "Ver a ordem dos eventos",
+   "fora": ""
+  },
+  {
+   "id": "L139",
+   "fonte": "lamina",
+   "ref": "139",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Processo 1: condrócitos hipertrofiam, matriz reduz a tabiques, mineraliza e os condrócitos morrem por apoptose",
+   "porque": "Matriz calcificada não deixa nutriente chegar",
+   "fora": ""
+  },
+  {
+   "id": "L140",
+   "fonte": "lamina",
+   "ref": "140",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Processo 2: capilares e células osteogênicas invadem as cavidades; osteoblastos depositam osso sobre os tabiques de cartilagem calcificada (espícula mista)",
+   "porque": "Osso não vem da transformação da cartilagem",
+   "fora": ""
+  },
+  {
+   "id": "L143",
+   "fonte": "lamina",
+   "ref": "143",
+   "bloco": "B13",
+   "tipo": "T1",
+   "saber": "Centro primário de ossificação na diáfise",
+   "porque": "É o primeiro centro, no meio da diáfise, de onde a ossificação se alastra para as pontas",
+   "fora": ""
+  },
+  {
+   "id": "L146",
+   "fonte": "lamina",
+   "ref": "146",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Cartilagem articular persiste por toda a vida e não forma osso; disco epifisário responde pelo crescimento longitudinal e some por volta dos 20 anos, parando o crescimento",
+   "porque": "Enquanto há disco há crescimento em comprimento",
+   "fora": ""
+  },
+  {
+   "id": "L148",
+   "fonte": "lamina",
+   "ref": "148",
+   "bloco": "B13",
+   "tipo": "T6",
+   "saber": "Picrosirius-hematoxilina: colágeno II da cartilagem em roxo, colágeno I do osso novo em vermelho",
+   "porque": "A cor diferencia cartilagem calcificada e osso",
+   "fora": ""
+  },
+  {
+   "id": "L149",
+   "fonte": "lamina",
+   "ref": "149",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Crescimento em comprimento pelo disco epifisário, com as zonas de repouso, proliferação (seriada), hipertrófica, calcificada e ossificação",
+   "porque": "Cada zona é uma etapa da endocondral",
+   "fora": ""
+  },
+  {
+   "id": "L151",
+   "fonte": "lamina",
+   "ref": "151",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Crescimento em largura da diáfise por aposição no periósteo com reabsorção interna que alarga o canal medular",
+   "porque": "Ossificação intramembranosa periosteal",
+   "fora": ""
+  },
+  {
+   "id": "L153",
+   "fonte": "lamina",
+   "ref": "153",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Tecido ósseo é plástico e remodela a estrutura interna conforme as forças",
+   "porque": "Formação e reabsorção acopladas",
+   "fora": ""
+  },
+  {
+   "id": "L154",
+   "fonte": "lamina",
+   "ref": "154",
+   "bloco": "B14",
+   "tipo": "T4",
+   "saber": "Reparo de fratura: hemorragia, neutrófilos e macrófagos limpam, fibroblastos e capilares formam tecido de granulação, conjuntivo e cartilagem formam o calo mole",
+   "porque": "Primeiro forma-se um molde mole de granulação, conjuntivo e cartilagem, que depois ossifica",
+   "fora": ""
+  },
+  {
+   "id": "L155",
+   "fonte": "lamina",
+   "ref": "155",
+   "bloco": "B14",
+   "tipo": "T4",
+   "saber": "Osteoprogenitoras do periósteo e endósteo viram osteoblastos, o calo vira calo ósseo (osso primário), a cartilagem é substituída como na endocondral e depois o calo é remodelado em lamelar",
+   "porque": "Como o calo ósseo é remodelado em lamelar, o osso consolida sem cicatriz",
+   "fora": ""
+  },
+  {
+   "id": "L158",
+   "fonte": "lamina",
+   "ref": "158",
+   "bloco": "B14",
+   "tipo": "T3",
+   "saber": "Falsas da lâmina: osso não é epitélio; não é cartilagem mineralizada; é metabolicamente ativo; matriz madura mantém parte orgânica",
+   "porque": "Cada falsa inverte um conceito",
+   "fora": ""
+  },
+  {
+   "id": "L159",
+   "fonte": "lamina",
+   "ref": "159",
+   "bloco": "B14",
+   "tipo": "T3",
+   "saber": "Falsas da lâmina: osteócito não é o produtor principal; osteoblastos não vêm de osteócitos; remodelação usa osteoblastos e osteoclastos; intramembranosa não usa cartilagem; células mesenquimais viram osteoblastos na intramembranosa; disco epifisário dá crescimento longitudinal",
+   "porque": "Cada falsa inverte um conceito",
+   "fora": ""
+  },
+  {
+   "id": "F2p1",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 1",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: Q1–Q3: cartilagem hialina e pericôndrio (condrócitos em matriz basófila)",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F2p2",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 2",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: Q4–Q5: hialina × elástica",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F2p3",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 3",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: Q6–Q7: elástica corada para fibras e fibrocartilagem",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F2p4",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 4",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: Q8: fibrocartilagem com condrócitos em fileiras",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F2p5",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 5",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Simulado: Q9–Q10: fibrocartilagem sem pericôndrio e cartilagem com pericôndrio",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F2p6",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 6",
+   "bloco": "B3",
+   "tipo": "T6",
+   "saber": "Simulado: Q11–Q12: grupos isógenos",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F2p7",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 7",
+   "bloco": "B5",
+   "tipo": "T6",
+   "saber": "Simulado: Q13–Q15: grupos isógenos e condrócitos em coluna",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F2p8",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 8",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Simulado: Q16–Q18: osso desgastado com lacunas, canalículos, lamelas e canal de Havers",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F2p9",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 9",
+   "bloco": "B9",
+   "tipo": "T6",
+   "saber": "Simulado: Q19–Q20: canalículos e osteócito em lacuna",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F2p10",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 10",
+   "bloco": "B13",
+   "tipo": "T6",
+   "saber": "Simulado: Q21: placa epifisária",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F2p11",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 11",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Simulado: Q22: osso primário (não lamelar)",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "id": "F2p12",
+   "fonte": "exercicio",
+   "ref": "Simulado de cartilaginoso e ósseo, p. 12",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Simulado: Q23–Q24: osso lamelar e primário",
+   "porque": "Reconhecer o tecido pela forma e arranjo das células e pela cor da matriz",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "id": "F2p13",
+   "fonte": "exercicio",
+   "ref": "Simulado, gabarito p. 13–15",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Gabarito do simulado: hialina com matriz basófila, elástica com matriz rosada nas fibras, fibrocartilagem com condrócitos enfileirados sem pericôndrio, pericôndrio com camadas, grupo isógeno, ósteon, canalículo, lamela, osteócito, placa epifisária, primário × lamelar",
+   "porque": "Os critérios de identificação de cada lâmina",
+   "fora": "",
+   "arquivo": "F2",
+   "paginas": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "F1p1",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 1",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: cartilagem hialina em traqueia e septo; articular nutrida só pelo líquido sinovial; funções",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F1p2",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 2",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: elástica (orelha, epiglote, tuba) e fibrocartilagem (disco, menisco, sínfise), sem pericôndrio",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    2
+   ]
+  },
+  {
+   "id": "F1p3",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 3",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: componentes da matriz e papel de cada um, ácido hialurônico como eixo",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    3
+   ]
+  },
+  {
+   "id": "F1p4",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 4",
+   "bloco": "B4",
+   "tipo": "T3",
+   "saber": "Resumo: matriz capsular, territorial e interterritorial; pericôndrio de duas camadas; crescimento intersticial × aposicional",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F1p5",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 5",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Resumo: questões teóricas de funções e características",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F1p6",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 6",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "Resumo: questões sobre pericôndrio e células",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F1p7",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 7",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Resumo: questões de hialina, elástica e fibrocartilagem",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F1p8",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 8",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Resumo: exercício de identificação das cartilagens",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "id": "F1p9",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 9",
+   "bloco": "B7",
+   "tipo": "T3",
+   "saber": "Resumo: gabarito das teóricas (condroblasto não é célula-tronco; camada condrogênica é interna)",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "id": "F1p10",
+   "fonte": "resumo",
+   "ref": "Aula 5 - Tecido Cartilaginoso (monitoria 2025), p. 10",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Resumo: gabarito das práticas e esquema de grupo isógeno, matrizes e pericôndrio",
+   "porque": "Confirma o conteúdo das lâminas e as pegadinhas de prova",
+   "fora": "",
+   "arquivo": "F1",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "id": "F6p1",
+   "fonte": "resumo",
+   "ref": "Mapa mental de tecido ósseo",
+   "bloco": "B8",
+   "tipo": "T4",
+   "saber": "Mapa mental: funções (incluindo alavanca e hematopoese), parte orgânica (flexibilidade e tração; osteocalcina, osteonectina) e inorgânica (rigidez e compressão), periósteo e as duas ossificações",
+   "porque": "Parte orgânica resiste à tração, mineral à compressão",
+   "fora": "",
+   "arquivo": "F6",
+   "paginas": [
+    1
+   ]
+  },
+  {
+   "id": "F16p4a",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 4",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "P3: identificar canal de Havers e lacuna de osteócito na imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F16p4b",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 4",
+   "bloco": "B9",
+   "tipo": "T3",
+   "saber": "P3: V/F de células: osteoblastos sintetizam a orgânica; osteócitos vêm de osteoblastos e têm metabolismo menor; osteoclasto não sintetiza matriz; osteoclasto não vem de osteoprogenitora",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F16p4c",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 4",
+   "bloco": "B10",
+   "tipo": "T3",
+   "saber": "P3: periósteo é osteogênico e vascularizado; endósteo também reveste os canais de Havers; envolvem ossos compactos e esponjosos",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F16p5d",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 5",
+   "bloco": "B11",
+   "tipo": "T3",
+   "saber": "P3: primário com fibras irregulares e secundário lamelar; primário no adulto nos alvéolos e no calo ósseo",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F16p5e",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 5",
+   "bloco": "B13",
+   "tipo": "T6",
+   "saber": "P3: imagem de ossificação endocondral com tabiques de cartilagem calcificada; zonas do disco epifisário: repouso, seriada, hipertrófica e calcificada",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "id": "F16p6f",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 6",
+   "bloco": "B2",
+   "tipo": "T3",
+   "saber": "P3: pericôndrio tem camada condrogênica interna que origina condroblastos; é vascularizado; não recobre todas as cartilagens",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F16p6g",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 6",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "P3: V/F de hialina: colágeno não é o que hidrata; não tem vasos nem nervos; água tem função estrutural e de difusão; forma o esqueleto temporário; articular sem pericôndrio",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F16p6h",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 6",
+   "bloco": "B5",
+   "tipo": "T3",
+   "saber": "P3: crescimento intersticial forma grupos isógenos; aposicional vem do pericôndrio; lesão extensa vira cicatriz conjuntiva",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F16p7i",
+   "fonte": "prova",
+   "ref": "P3 composta online turma 108, p. 7",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "P3: imagem de fibrocartilagem com condrócito × tendão com fibroblasto (núcleo alongado); pericôndrio, hialina e condrócito em outra imagem",
+   "porque": "Prova antiga da UC02 cobra exatamente este ponto",
+   "fora": "",
+   "arquivo": "F16",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F21p4",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 4",
+   "bloco": "B6",
+   "tipo": "T6",
+   "saber": "Laminário: hialina, camadas do pericôndrio, condrócito e condroblasto, elástica, fibrosa",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    4
+   ]
+  },
+  {
+   "id": "F21p6",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 6",
+   "bloco": "B11",
+   "tipo": "T6",
+   "saber": "Laminário: características gerais, estruturas do osso secundário, osso primário, zonas da ossificação",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "id": "F21p7",
+   "fonte": "apostila",
+   "ref": "Laminário UC2, p. 7",
+   "bloco": "B12",
+   "tipo": "T6",
+   "saber": "Laminário: ossificação intramembranosa e endocondral, osteócito, osteoblasto, osteoclasto",
+   "porque": "Estruturas que o laminário pede para reconhecer",
+   "fora": "",
+   "arquivo": "F21",
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "id": "F22p93",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 93",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Liao: cartilagens amortecem, deslizam, sustentam e fazem crescer o osso; colágeno resiste à tensão e água dos proteoglicanos amortece",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    93
+   ]
+  },
+  {
+   "id": "F22p94",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 94",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: três tipos e o que cada um confere",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    94
+   ]
+  },
+  {
+   "id": "F22p95",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 95",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: crescimento intersticial gera grupos isógenos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    95
+   ]
+  },
+  {
+   "id": "F22p96",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 96",
+   "bloco": "B5",
+   "tipo": "T2",
+   "saber": "Liao: crescimento aposicional pelo pericôndrio",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    96
+   ]
+  },
+  {
+   "id": "F22p97",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 97",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: hialina com matriz vítrea, condrócitos em lacunas e grupos isógenos",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "id": "F22p98",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 98",
+   "bloco": "B2",
+   "tipo": "T2",
+   "saber": "Liao: pericôndrio nutre; ausente nas articulares e no disco epifisário",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    98
+   ]
+  },
+  {
+   "id": "F22p99",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 99",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: elástica com fibras elásticas e pericôndrio",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    99
+   ]
+  },
+  {
+   "id": "F22p100",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 100",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Liao: fibrocartilagem, núcleos redondos × fibrócitos fusiformes",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    100
+   ]
+  },
+  {
+   "id": "F22p101",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 101",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Liao: matriz capsular, territorial e interterritorial",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    101
+   ]
+  },
+  {
+   "id": "F22p103",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 103",
+   "bloco": "B8",
+   "tipo": "T2",
+   "saber": "Liao: osso com hidroxiapatita, vascularizado e inervado",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "id": "F22p108",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 108",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Liao: osteoblastos cuboides em camada sobre o osteoide",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    108
+   ]
+  },
+  {
+   "id": "F22p109",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 109",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Liao: osteócitos em lacunas com prolongamentos e junções comunicantes",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    109
+   ]
+  },
+  {
+   "id": "F22p110",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 110",
+   "bloco": "B10",
+   "tipo": "T2",
+   "saber": "Liao: periósteo com fibras de Sharpey, endósteo",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    110
+   ]
+  },
+  {
+   "id": "F22p111",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 111",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Liao: osso imaturo × maduro",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    111
+   ]
+  },
+  {
+   "id": "F22p112",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 112",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Liao: sistemas circunferenciais, intermediário e de Havers; canais de Volkmann",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    112
+   ]
+  },
+  {
+   "id": "F22p113",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 113",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Liao: esponjoso sem ósteons, trabéculas com medula",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "id": "F22p114",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 114",
+   "bloco": "B12",
+   "tipo": "T2",
+   "saber": "Liao: intramembranosa a partir de mesênquima que vira osteoblasto e forma osso trabecular",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    114
+   ]
+  },
+  {
+   "id": "F22p115",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 115",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Liao: endocondral com centros primário e secundários",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "id": "F22p116",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 116",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Liao: zonas de repouso, proliferação e hipertrófica",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    116
+   ]
+  },
+  {
+   "id": "F22p117",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 117",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Liao: zona calcificada e de ossificação",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    117
+   ]
+  },
+  {
+   "id": "F22p118",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 118",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Liao: remodelamento por osteoclastos e osteoblastos endosteais",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "id": "F22p119",
+   "fonte": "apostila",
+   "ref": "Liao - Histologia, p. 119",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Liao: reparo com calo mole, calo ósseo e remodelação",
+   "porque": "Mesmo conteúdo da lâmina, explicado pela função",
+   "fora": "",
+   "arquivo": "F22",
+   "paginas": [
+    119
+   ]
+  },
+  {
+   "id": "F42p146",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 146",
+   "bloco": "B1",
+   "tipo": "T2",
+   "saber": "Junqueira: consistência firme por ligações eletrostáticas entre GAG sulfatados e colágeno e água de solvatação; sem vasos, linfáticos e nervos; três tipos pelo tipo de fibra",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "id": "F42p147",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 147",
+   "bloco": "B4",
+   "tipo": "T2",
+   "saber": "Junqueira: proteoglicano em escova, agregados com ácido hialurônico; matriz capsular basófila pelos GAG sulfatados; pericôndrio de colágeno I com camada profunda que vira condroblasto",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "id": "F42p148",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 148",
+   "bloco": "B3",
+   "tipo": "T2",
+   "saber": "Junqueira: grupos isógenos de até 8 células; condrócitos anaeróbios, nutrição por difusão e bombeamento por compressão; histogênese do centro para a periferia",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    148
+   ]
+  },
+  {
+   "id": "F42p149",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 149",
+   "bloco": "B6",
+   "tipo": "T3",
+   "saber": "Junqueira: calcificação degenerativa; regeneração pelo pericôndrio ou cicatriz; intersticial no início e aposicional depois; elástica na orelha, tuba, epiglote; fibrocartilagem acidófila sem pericôndrio",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    149
+   ]
+  },
+  {
+   "id": "F42p150",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 150",
+   "bloco": "B6",
+   "tipo": "T2",
+   "saber": "Junqueira: disco intervertebral com anel fibroso de fibrocartilagem e núcleo pulposo rico em ácido hialurônico; hérnia de disco",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    150
+   ]
+  },
+  {
+   "id": "F42p152",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 152",
+   "bloco": "B8",
+   "tipo": "T2",
+   "saber": "Junqueira: funções do osso; sem difusão na matriz calcificada, osteócitos nutridos por canalículos; descalcificação para estudo",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "id": "F42p153",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 153",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Junqueira: osteócitos e osteoblastos (osteonectina e osteocalcina, osteoide); osteoclastos móveis multinucleados na lacuna de Howship",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    153
+   ]
+  },
+  {
+   "id": "F42p154",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 154",
+   "bloco": "B9",
+   "tipo": "T2",
+   "saber": "Junqueira: zona clara de actina, prolongamentos vilosos, ácido e colagenase; calcitonina e paratormônio; hidroxiapatita e capa de hidratação",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    154
+   ]
+  },
+  {
+   "id": "F42p155",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 155",
+   "bloco": "B8",
+   "tipo": "T2",
+   "saber": "Junqueira: sem cálcio o osso fica flexível como tendão, sem colágeno fica quebradiço; periósteo com fibras de Sharpey",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "id": "F42p156",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 156",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Junqueira: endósteo; compacto × esponjoso; díploe; medula vermelha e amarela; primário com fibras sem orientação, menos mineral, mais osteócitos",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "id": "F42p157",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 157",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Junqueira: lamelas de 3–7 µm, sistemas de Havers com 4 a 20 lamelas, canais de Volkmann sem lamelas concêntricas, cimento",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "id": "F42p158",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 158",
+   "bloco": "B11",
+   "tipo": "T2",
+   "saber": "Junqueira: sistemas circunferenciais e intersticiais (restos de ósteons); remodelação",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "id": "F42p159",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 159",
+   "bloco": "B12",
+   "tipo": "T2",
+   "saber": "Junqueira: intramembranosa com blastema, fontanelas; endocondral com hipertrofia, apoptose, colar ósseo pericondral e broto vascular; cartilagem calcificada basófila e osso acidófilo",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "id": "F42p160",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 160",
+   "bloco": "B13",
+   "tipo": "T6",
+   "saber": "Junqueira figura 8.13: formação do osso longo a partir do molde de cartilagem",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "id": "F42p161",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 161",
+   "bloco": "B13",
+   "tipo": "T2",
+   "saber": "Junqueira: centros secundários nas epífises; cartilagem articular e disco epifisário; parada do crescimento aos ~20 anos",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "id": "F42p162",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 162",
+   "bloco": "B13",
+   "tipo": "T4",
+   "saber": "Junqueira: cinco zonas do disco epifisário; espículas ósseas; crescimento em espessura do osso longo",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    162
+   ]
+  },
+  {
+   "id": "F42p163",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 163",
+   "bloco": "B14",
+   "tipo": "T6",
+   "saber": "Junqueira figuras 8.18–8.20: osteoide entre osteoblastos e matriz mineralizada; esquema do reparo da fratura",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    163
+   ]
+  },
+  {
+   "id": "F42p164",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 164",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Junqueira: consolidação com calo ósseo de osso primário remodelado, sem cicatriz; cálcio e paratormônio; raquitismo",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "id": "F42p165",
+   "fonte": "livro",
+   "ref": "Junqueira caps. 7–8, pdf 165",
+   "bloco": "B14",
+   "tipo": "T2",
+   "saber": "Junqueira: osteomalacia, hormônio do crescimento e disco epifisário, osteoporose como desequilíbrio da remodelação",
+   "porque": "Detalhe do livro que explica a forma ou a função vista na lâmina",
+   "fora": "",
+   "arquivo": "F42",
+   "paginas": [
+    165
+   ]
+  }
+ ],
+ "laminas_sem_conteudo": {
+  "1": "capa",
+  "2": "bibliografia (referência declarada: Junqueira caps. 7 e 8)",
+  "4": "esquema de histogênese em tripoblásticos sem texto próprio; a origem mesenquimal entra em L11",
+  "5": "título (tecido cartilaginoso)",
+  "6": "sumário",
+  "7": "repete L9 (funções, acumulativa)",
+  "8": "repete L9 (funções, acumulativa)",
+  "10": "repete L12 (características, acumulativa)",
+  "17": "título (cartilagem hialina)",
+  "18": "repete L20 (pericôndrio, versão completa)",
+  "22": "condroblasto com lipídios e glicogênio; a secreção de matriz entra em L21",
+  "29": "figura com texto ilegível (OCR quebrado), sem conteúdo novo",
+  "30": "repete L28",
+  "33": "repete L32 e L34",
+  "36": "figura do agregado, entra em L35",
+  "44": "figura do crescimento intersticial, entra em L43",
+  "45": "figura do crescimento aposicional, entra em L43",
+  "47": "título (hialina)",
+  "49": "título que abre L50–L59",
+  "50": "repete L51 (elástica)",
+  "53": "repete L55 e L57 (fibrocartilagem intermediária)",
+  "60": "tabela-resumo dos tipos, repete L51, L57 e L59",
+  "64": "intervalo",
+  "65": "título (tecido ósseo)",
+  "66": "sumário",
+  "71": "repete L70",
+  "78": "figura de osteoblastos, entra em L77",
+  "82": "figura do esquema de células (osteoide), repete L69",
+  "88": "figura de osteócito, entra em L86",
+  "80": "repete L79",
+  "84": "figura das junções, entra em L83",
+  "92": "figura com texto ilegível (OCR quebrado), repete L69",
+  "99": "figura de osteoclasto, entra em L96",
+  "100": "repete L98 (região basolateral sem texto novo)",
+  "103": "repete L75",
+  "104": "repete L69",
+  "111": "repete L107",
+  "113": "repete L112",
+  "115": "título que abre L116–L122",
+  "119": "figura em inglês, repete L118",
+  "121": "repete L122",
+  "126": "figura dos tipos, repete L118",
+  "127": "repete L122",
+  "129": "intervalo",
+  "135": "repete L134",
+  "141": "figura, repete L140",
+  "142": "figura, repete L140",
+  "144": "figura da endocondral, repete L143",
+  "145": "figura, repete L146",
+  "147": "figura, repete L146",
+  "150": "figura, repete L149",
+  "152": "figura com texto ilegível (OCR quebrado)",
+  "156": "figura do reparo, repete L154–L155",
+  "157": "resumo dos pontos importantes, repete os blocos"
+ },
+ "paginas_sem_conteudo": {},
+ "trechos": {
+  "F16": "4-7",
+  "F21": "4,6,7",
+  "F22": "93-101,103,108-119",
+  "F42": "146-150,152-165"
+ }
+}

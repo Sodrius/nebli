@@ -1,0 +1,736 @@
+{
+ "aula": {
+  "uc": "UC02",
+  "componente": "Biologia Celular, tecidual e imunologia",
+  "aula": "06",
+  "slug": "uc02-histologia-cartilagem-osso"
+ },
+ "gerado_em": "2026-11-19 22:04",
+ "buscas": [
+  {
+   "onde": "drive pessoal: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas",
+   "existe": true
+  },
+  {
+   "onde": "drive pessoal: arquivos da matéria/UC e Outros",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02",
+   "existe": true,
+   "arquivos": 0
+  },
+  {
+   "onde": "drive pessoal: provas da UC",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: pasta da aula",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 06 - Tecido Cartilaginoso e Ósseo",
+   "existe": true
+  },
+  {
+   "onde": "drive da turma: material e bibliografia da matéria",
+   "caminho": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia",
+   "existe": true
+  },
+  {
+   "onde": "banco de questões (aula: uc02-histologia-cartilagem-osso)",
+   "caminho": "banco/questoes",
+   "existe": false,
+   "arquivos": 0
+  }
+ ],
+ "slides": "fontes/slides.pdf",
+ "arquivos": [
+  {
+   "id": "F1",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas/Aula 5 - Tecido Cartilaginoso.pdf",
+   "tamanho": 9434312,
+   "local": "fontes/aula/Aula 5 - Tecido Cartilaginoso.pdf",
+   "texto": "fontes/aula/Aula 5 - Tecido Cartilaginoso.txt",
+   "paginas": 10,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 25181,
+   "slides": true
+  },
+  {
+   "id": "F2",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas/Simulado de Cartilaginoso e -sseo_240513_184004.pdf",
+   "tamanho": 28855420,
+   "local": "fontes/aula/Simulado de Cartilaginoso e -sseo_240513_184004.pdf",
+   "texto": "fontes/aula/Simulado de Cartilaginoso e -sseo_240513_184004.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 2825
+  },
+  {
+   "id": "F3",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas/Tecido cartilaginoso - Etapas 1 a 3 - Fernanda Ortiz.pdf",
+   "tamanho": 24401622,
+   "local": "fontes/aula/Tecido cartilaginoso - Etapas 1 a 3 - Fernanda Ortiz.pdf",
+   "texto": "fontes/aula/Tecido cartilaginoso - Etapas 1 a 3 - Fernanda Ortiz.txt",
+   "paginas": 36,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3) de cartilagem: confirma, nunca origina card (MEMORY §3); não usado como origem",
+   "caracteres": 75527
+  },
+  {
+   "id": "F4",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas/Tecido cartilaginoso e ósseo - slides.pdf",
+   "tamanho": 12793272,
+   "local": "fontes/aula/Tecido cartilaginoso e ósseo - slides.pdf",
+   "texto": "fontes/aula/Tecido cartilaginoso e ósseo - slides.txt",
+   "paginas": 159,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 40360,
+   "slides": true
+  },
+  {
+   "id": "F5",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas/Tecido ósseo - Etapas 1 a 3 - Fernanda Ortiz.pdf",
+   "tamanho": 31805853,
+   "local": "fontes/aula/Tecido ósseo - Etapas 1 a 3 - Fernanda Ortiz.pdf",
+   "texto": "fontes/aula/Tecido ósseo - Etapas 1 a 3 - Fernanda Ortiz.txt",
+   "paginas": 38,
+   "estado": "descartado",
+   "motivo": "material NEBLI antigo (Etapas 1 a 3) de osso: confirma, nunca origina card (MEMORY §3); não usado como origem",
+   "caracteres": 72124
+  },
+  {
+   "id": "F6",
+   "origem": "pessoal",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Material de estudo/A - Primeiro ano (2026)/UC02/Biologia Celular, tecidual e imunologia/06 - Tecido cartilaginoso e ósseo - 2 aulas/mapa mental - tecido ósseo.png",
+   "tamanho": 2075787,
+   "local": "fontes/aula/mapa mental - tecido ósseo.png",
+   "texto": "fontes/aula/mapa mental - tecido ósseo.txt",
+   "paginas": 1,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 5041
+  },
+  {
+   "id": "F7",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/RESUMO_UC02_P1.pdf",
+   "tamanho": 7642245,
+   "local": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.pdf",
+   "texto": ".cache/fontes/UC02/6251a224fdaf-RESUMO_UC02_P1.txt",
+   "paginas": 24,
+   "estado": "descartado",
+   "motivo": "resumo P1: a única página achada (12) é de medula óssea e hematopoese, coberta na aula 04",
+   "caracteres": 47187
+  },
+  {
+   "id": "F8",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P1/UC02_P1_composta_2022_turma110.pdf",
+   "tamanho": 2405908,
+   "local": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.pdf",
+   "texto": ".cache/fontes/UC02/ec42a233ea89-UC02_P1_composta_2022_turma110.txt",
+   "paginas": 3,
+   "estado": "descartado",
+   "motivo": "P1 composta 2022: a única menção (nicho osteoblástico) é de hematopoese, coberta na aula 04",
+   "caracteres": 2810
+  },
+  {
+   "id": "F9",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/RESUMO_UC02_P2.pdf",
+   "tamanho": 16761343,
+   "local": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.pdf",
+   "texto": ".cache/fontes/UC02/1c29d05d23ff-RESUMO_UC02_P2.txt",
+   "paginas": 29,
+   "estado": "descartado",
+   "motivo": "resumo P2: as páginas achadas citam cartilagem e osso só de passagem, dentro de conjuntivo e adiposo (aulas 02 e 03)",
+   "caracteres": 53018
+  },
+  {
+   "id": "F10",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_anatomia_2023.pdf",
+   "tamanho": 370970,
+   "local": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.pdf",
+   "texto": ".cache/fontes/UC02/cdd0a5799d3a-UC02_P2_anatomia_2023.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P2 anatomia 2023: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1643
+  },
+  {
+   "id": "F11",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_bioquimica_2023.pdf",
+   "tamanho": 373964,
+   "local": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.pdf",
+   "texto": ".cache/fontes/UC02/ee5a65522532-UC02_P2_bioquimica_2023.txt",
+   "paginas": 5,
+   "estado": "descartado",
+   "motivo": "P2 bioquímica 2023: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 458
+  },
+  {
+   "id": "F12",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_composta_online_turma108.pdf",
+   "tamanho": 4515147,
+   "local": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "P2 composta: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 12329
+  },
+  {
+   "id": "F13",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P2/UC02_P2_histologia_2023.pdf",
+   "tamanho": 1021720,
+   "local": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.pdf",
+   "texto": ".cache/fontes/UC02/0d02b51a06cf-UC02_P2_histologia_2023.txt",
+   "paginas": 10,
+   "estado": "descartado",
+   "motivo": "P2 histologia 2023: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 4422
+  },
+  {
+   "id": "F14",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito.pdf",
+   "tamanho": 523799,
+   "local": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.pdf",
+   "texto": ".cache/fontes/UC02/b6bc1732be94-UC02_P3_anatomia_gabarito.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito: a menção a ossificação é de anatomia do esqueleto apendicular, matéria da janela C",
+   "caracteres": 423
+  },
+  {
+   "id": "F15",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_anatomia_gabarito_v2.pdf",
+   "tamanho": 496074,
+   "local": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.pdf",
+   "texto": ".cache/fontes/UC02/9fc9d03e89cd-UC02_P3_anatomia_gabarito_v2.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "P3 anatomia gabarito v2: a menção a ossificação é de anatomia do esqueleto apendicular, matéria da janela C",
+   "caracteres": 423
+  },
+  {
+   "id": "F16",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P3/UC02_P3_composta_online_turma108.pdf",
+   "tamanho": 9750978,
+   "local": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/237eb68fbe32-UC02_P3_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 20690
+  },
+  {
+   "id": "F17",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_anatomia_v2.pdf",
+   "tamanho": 437847,
+   "local": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.pdf",
+   "texto": ".cache/fontes/UC02/fba87193fc4e-UC02_P4_anatomia_v2.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "P4 anatomia: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 1173
+  },
+  {
+   "id": "F18",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_composta_online_turma108.pdf",
+   "tamanho": 11241041,
+   "local": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.pdf",
+   "texto": ".cache/fontes/UC02/195936477ac8-UC02_P4_composta_online_turma108.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "P4 composta: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 19990
+  },
+  {
+   "id": "F19",
+   "origem": "pessoal",
+   "categoria": "prova",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-dpbdes@gmail.com/Mon Drive/MEGA DRIVE/Medicina/Não compartilhar/Provas/UC02/P4/UC02_P4_histologia_v2.pdf",
+   "tamanho": 1958253,
+   "local": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.pdf",
+   "texto": ".cache/fontes/UC02/97c76093c42e-UC02_P4_histologia_v2.txt",
+   "paginas": 14,
+   "estado": "descartado",
+   "motivo": "P4 histologia: sem conteúdo de cartilagem ou osso na busca; outra matéria ou outra aula da UC02",
+   "caracteres": 16215
+  },
+  {
+   "id": "F20",
+   "origem": "turma",
+   "categoria": "aula",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Aula 06 - Tecido Cartilaginoso e Ósseo/Tecido Cartilaginoso e Ósseo.pdf",
+   "tamanho": 13312296,
+   "local": "fontes/aula/Tecido Cartilaginoso e Ósseo.pdf",
+   "texto": "fontes/aula/Tecido Cartilaginoso e Ósseo.txt",
+   "paginas": 159,
+   "estado": "descartado",
+   "motivo": "cópia na pasta da turma das mesmas 159 lâminas da pasta pessoal (F4), mesmo texto extraído",
+   "caracteres": 40360
+  },
+  {
+   "id": "F21",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Laminário.pdf",
+   "tamanho": 111958264,
+   "local": null,
+   "texto": "fontes/material/laminario.txt",
+   "paginas": 13,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F22",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Liao - Histologia.pdf",
+   "tamanho": 16242240,
+   "local": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.pdf",
+   "texto": ".cache/fontes/UC02/be87e75032dd-Liao - Histologia.txt",
+   "paginas": 188,
+   "estado": "lido",
+   "motivo": "",
+   "caracteres": 112017
+  },
+  {
+   "id": "F23",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Adiposo (A).pdf",
+   "tamanho": 6059629,
+   "local": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).pdf",
+   "texto": ".cache/fontes/UC02/82a320da98c5-Monitoria - Adiposo (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 23499
+  },
+  {
+   "id": "F24",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Circulatório (A).pdf",
+   "tamanho": 2313451,
+   "local": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).pdf",
+   "texto": ".cache/fontes/UC02/d42f827573ed-Monitoria - Circulatório (A).txt",
+   "paginas": 6,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 16970
+  },
+  {
+   "id": "F25",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Conjuntivo (A).pdf",
+   "tamanho": 19015813,
+   "local": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).pdf",
+   "texto": ".cache/fontes/UC02/34c2116b2694-Monitoria - Conjuntivo (A).txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria de conjuntivo: a página 3 cita cartilagem e osso só na lista de tipos de conjuntivo, coberta pela lâmina 3",
+   "caracteres": 21371
+  },
+  {
+   "id": "F26",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Linfático (A).pdf",
+   "tamanho": 4905133,
+   "local": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).pdf",
+   "texto": ".cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 17507
+  },
+  {
+   "id": "F27",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Músculo (A).pdf",
+   "tamanho": 2148698,
+   "local": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).pdf",
+   "texto": ".cache/fontes/UC02/27138a77e27a-Monitoria - Músculo (A).txt",
+   "paginas": 19,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 6001
+  },
+  {
+   "id": "F28",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Nervoso (A).pdf",
+   "tamanho": 3628346,
+   "local": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).pdf",
+   "texto": ".cache/fontes/UC02/310f05da3aeb-Monitoria - Nervoso (A).txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 17571
+  },
+  {
+   "id": "F29",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Monitoria - Sangue (A).pdf",
+   "tamanho": 1526565,
+   "local": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).pdf",
+   "texto": ".cache/fontes/UC02/c1549db92642-Monitoria - Sangue (A).txt",
+   "paginas": 9,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 5553
+  },
+  {
+   "id": "F30",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia  IX.pdf",
+   "tamanho": 30050966,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Questões IX em imagem: resumo de sistema circulatório (vista a primeira página), outra aula"
+  },
+  {
+   "id": "F31",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia I.pdf",
+   "tamanho": 92024,
+   "local": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.pdf",
+   "texto": ".cache/fontes/UC02/5192b52d0fb8-Questões de Histologia I.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 10379
+  },
+  {
+   "id": "F32",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia II.pdf",
+   "tamanho": 77907,
+   "local": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.pdf",
+   "texto": ".cache/fontes/UC02/68a9560d24ac-Questões de Histologia II.txt",
+   "paginas": 2,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 3307
+  },
+  {
+   "id": "F33",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia III.pdf",
+   "tamanho": 459867,
+   "local": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.pdf",
+   "texto": ".cache/fontes/UC02/046a0e6e5e6e-Questões de Histologia III.txt",
+   "paginas": 13,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 6618
+  },
+  {
+   "id": "F34",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia IV.pdf",
+   "tamanho": 28856168,
+   "local": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.pdf",
+   "texto": ".cache/fontes/UC02/1d0312502cdf-Questões de Histologia IV.txt",
+   "paginas": 15,
+   "estado": "descartado",
+   "motivo": "Questões IV é o mesmo simulado de cartilagem e osso da pasta pessoal (F2), com o mesmo gabarito",
+   "caracteres": 2825
+  },
+  {
+   "id": "F35",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia V.pdf",
+   "tamanho": 34737492,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Questões V em imagem: simulado de tecido epitelial (vista a primeira página), aula 01"
+  },
+  {
+   "id": "F36",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VI.pdf",
+   "tamanho": 7203149,
+   "local": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.pdf",
+   "texto": ".cache/fontes/UC02/a3161a6ac121-Questões de Histologia VI.txt",
+   "paginas": 7,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 2310
+  },
+  {
+   "id": "F37",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VII.pdf",
+   "tamanho": 20084603,
+   "local": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.pdf",
+   "texto": ".cache/fontes/UC02/320d322e0f40-Questões de Histologia VII.txt",
+   "paginas": 18,
+   "estado": "descartado",
+   "motivo": "Questões VII é o simulado de conjuntivo; a página 15 fala de conjuntivo denso e frouxo, aula 02",
+   "caracteres": 4634
+  },
+  {
+   "id": "F38",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia VIII.pdf",
+   "tamanho": 44435728,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Questões VIII em imagem: simulado de epitélio glandular (vista a primeira página), aula 01"
+  },
+  {
+   "id": "F39",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia X.pdf",
+   "tamanho": 38704107,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Questões X em imagem: simulado de tecido cardiovascular (vista a primeira página), outra aula"
+  },
+  {
+   "id": "F40",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XI.pdf",
+   "tamanho": 37447799,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Questões XI em imagem: simulado de tecido linfático (vista a primeira página), outra aula"
+  },
+  {
+   "id": "F41",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Material para Estudos/Questões de Histologia XII.pdf",
+   "tamanho": 21792121,
+   "local": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.pdf",
+   "texto": ".cache/fontes/UC02/f3f176db9519-Questões de Histologia XII.txt",
+   "paginas": 4,
+   "estado": "descartado",
+   "motivo": "monitoria ou lista de questões de outro tecido: nenhuma página com cartilagem ou osso no texto extraído",
+   "caracteres": 1172
+  },
+  {
+   "id": "F42",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Junqueira - Histologia.pdf",
+   "tamanho": 114198556,
+   "local": null,
+   "texto": ".cache/fontes/UC02/b0bf369cee62-Junqueira - Histologia.txt",
+   "paginas": 558,
+   "estado": "lido",
+   "motivo": "arquivo grande (livro): extrair só a seção da aula com --livro e ler a seção"
+  },
+  {
+   "id": "F43",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Kierzenbaum - Histologia.pdf",
+   "tamanho": 97619723,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Kierszenbaum: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre cartilagem (cap. 7) e osso (cap. 8)"
+  },
+  {
+   "id": "F44",
+   "origem": "turma",
+   "categoria": "material",
+   "original": "/Users/davisousa/Library/CloudStorage/GoogleDrive-davi.sousa@fm.usp.br/Drive partagés/TURMA 114/1º ano/UC02 - Fundamentos Morfofuncionais da Medicina/Histologia/Bibliografia Básica/Ross - Histologia.pdf",
+   "tamanho": 557729048,
+   "local": null,
+   "texto": null,
+   "paginas": 0,
+   "estado": "descartado",
+   "motivo": "Ross: livro grande sem texto extraído; o Junqueira, primeira bibliografia, cobre cartilagem (cap. 7) e osso (cap. 8)"
+  }
+ ],
+ "busca_uc": {
+  "termos": [
+   "cartilagem",
+   "condrócito",
+   "pericôndrio",
+   "osteoblasto",
+   "osteoclasto",
+   "osteócito",
+   "ossificação",
+   "sistema de Havers",
+   "periósteo"
+  ],
+  "achados": [
+   {
+    "arquivo": "F7",
+    "pagina": "12",
+    "termos": [
+     "osteoblasto",
+     "osteoclasto"
+    ],
+    "trecho": "incipais funções a maturação e liberação de células tronco. O nicho endosteal/osteoblástico consiste de osteoblastos, osteoclastos e os precursores desses, rodeados por colágeno. Apresenta como uma de suas principais funções o armazenamento"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "16",
+    "termos": [
+     "osteoclasto"
+    ],
+    "trecho": "aradoras de tecidos e protegendo-os de forma ativa. Podem ser chamados por nomenclaturas específicas em cada tecido, como os osteoclastos do tecido ósseo e as células de Langerhans da pele; • Ps: A fagocitose pode apresentar caráter específ"
+   },
+   {
+    "arquivo": "F9",
+    "pagina": "18",
+    "termos": [
+     "cartilagem"
+    ],
+    "trecho": "dade, o colágeno representa um grupo de proteínas com rigidez e elasticidade variada. Tais proteínas podem ser encontradas na pele, cartilagem, osso, músculo liso e lâmina basal; • De maneira simples, são classificados predominantemente pel"
+   },
+   {
+    "arquivo": "F14",
+    "pagina": "2",
+    "termos": [
+     "ossificação",
+     "periósteo"
+    ],
+    "trecho": " 5- erro ossificação intramembranosa, não há essa ossificação no esqueleto apendicular 7 – V – mais correto tendões ao periósteo "
+   },
+   {
+    "arquivo": "F15",
+    "pagina": "2",
+    "termos": [
+     "ossificação",
+     "periósteo"
+    ],
+    "trecho": " 5- erro ossificação intramembranosa, não há essa ossificação no esqueleto apendicular 7 – V – mais correto tendões ao periósteo "
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "4",
+    "termos": [
+     "pericôndrio",
+     "osteoblasto",
+     "osteoclasto",
+     "osteócito",
+     "periósteo"
+    ],
+    "trecho": "seo, assinale a alternativa CORRETA: () Você deve selecionar pelo menos 1 opção. (O formadas por um pericôndrio condrogênico interno e externo vascularizado, com fibroblastos e células osteoprogenitoras.y O Envolvem somente ossos compactos."
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "5",
+    "termos": [
+     "cartilagem",
+     "osteoblasto",
+     "osteoclasto",
+     "osteócito",
+     "ossificação"
+    ],
+    "trecho": "mostra uma região onde ocorre ossificação endocondral, observada pela presença de trabiques de MEC de cartilagem mineralizada (seta D), sobre o qual o tecido ósseo está sendo formado. Na figura a seta C aponta um osteócito. Na cartilagem ep"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "6",
+    "termos": [
+     "cartilagem",
+     "pericôndrio"
+    ],
+    "trecho": "da fibrosa, nela se encontram fibroblastos que podem se diferenciar em condroblastos. Sobre a cartilagem hialina assinale VERDADEIRO ou FALSO: 0) Você deve selecionar 1 a 6 opções. FALSO VERDADEIRO Sua MEC é rica em fibras colágenas, Ene a "
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "7",
+    "termos": [
+     "cartilagem",
+     "condrócito",
+     "pericôndrio"
+    ],
+    "trecho": "ALSO: VERDADEIRO FALSO Acélula apontada é um condrócito. E oO Nesse corte de fibrocartilagem são mostrados grupos isógenos de wy Oo condrócitos. Este é um tecido conjuntivo denso modelado e as células apontadas são 0 ao fibroblastos. Aseta "
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "9",
+    "termos": [
+     "cartilagem",
+     "ossificação",
+     "periósteo"
+    ],
+    "trecho": "s longos? (D) Você deve selecionar pelo menos 1 opção. @ Diafase. © Nenhuma das alternativas. O Periósteo, epífise e metáfise Vá O Cartilagem articular. O Periósteo e endósteo. Gonfoses, suturas e sindesmoses E Q Você deve selecionar pelo m"
+   },
+   {
+    "arquivo": "F16",
+    "pagina": "10",
+    "termos": [
+     "cartilagem",
+     "periósteo"
+    ],
+    "trecho": "amentos e tendões dos músculos. O Bolsas sinoviais e bainhas tendineas. © Lábio articular. O Cartilagem articular. Considerando-se o eixo longitudinal e o plano transverso, qual o tipo de movimento exercido na articulação? Q Você deve selec"
+   }
+  ],
+  "em": "2026-11-19 22:05"
+ },
+ "referencia": {
+  "livro": "Junqueira e Carneiro, Histologia Básica",
+  "secao": "cap. 7 (Tecido Cartilaginoso, pdf 146-151) e cap. 8 (Tecido Ósseo, pdf 152-166); atlas pdf 499-502"
+ }
+}

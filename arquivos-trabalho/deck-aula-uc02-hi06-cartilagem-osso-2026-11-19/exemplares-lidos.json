@@ -1,0 +1,33 @@
+{
+ "leitura_aprendizados": {
+  "MEMORY.md": [
+   "Cartilagem e osso são duas aulas da P1 num deck só; classificações (tipos de cartilagem, células do osso, tipos de osso, ossificações) entram inteiras, e cada estrutura das lâminas precisa de IO ou motivo.",
+   "As questões de fixação das lâminas 63, 158 e 159 são V/F da própria professora: cada alternativa falsa vira card do conceito certo."
+  ],
+  "flashcards/projeto/MODELOS-AUTORAL.md": [
+   "Na comparação hialina × elástica × fibrocartilagem, cada linha do organizador traz o critério que exclui as outras duas (fibra, pericôndrio, local).",
+   "Nas células do osso, a lacuna de identificação tem de excluir o vizinho: osteoblasto em camada na superfície, osteócito na lacuna, osteoclasto multinucleado na lacuna de Howship."
+  ],
+  "flashcards/projeto/GUIA-4-AULA.md": [
+   "O deck segue a ordem das lâminas: cartilagem (1–63) e depois osso (65–159), com a ossificação endocondral em sequência e o reparo de fratura no fim.",
+   "Lâminas que repetem o tópico com um marcador a mais viram um item só (as listas de condrócitos e osteoblastos se acumulam lâmina a lâmina)."
+  ],
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
+   "A coleta escolheu como slides o resumo de aluno de 10 páginas; troquei para os slides de 159 lâminas da professora e marquei a cópia da turma como repetida.",
+   "As apostilas Etapas 1 a 3 desta aula ficam descartadas pela regra do MEMORY §3, e o resumo de aluno e o simulado entram como fontes de confirmação e prova."
+  ]
+ },
+ "leitura_sha256": {
+  "MEMORY.md": "39b8ecb341f6d241bfbaa23b4855fe594e9f72b819b8f752e3e56359b5b65c3e",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f",
+  "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "13afb3d0cca045fd298d0ab632f56f2b00a8c800a84b9733b7da4aa201275011"
+ },
+ "guias_sha256": {
+  "GUIA-1-REGRAS.md": "b6e5e298d7d90bd4bce51726e379f6fda0b2412db846ef99b4193d53df2ce9e2",
+  "MODELOS-AUTORAL.md": "d5733430419a2dc97af0924a22368835586de499cd81cbeb6f30e897a1331a4f"
+ },
+ "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
+ "feedbacks_lidos_ate": "F-20261119-CODEX-03",
+ "guias_aprendizados": {}
+}
