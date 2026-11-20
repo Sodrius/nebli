@@ -1,0 +1,449 @@
+{
+  "cards": {
+    "primeira-linha": {
+      "nid": 1795150768428,
+      "campos": {
+        "Text": "Skin and mucosae, which stop invaders physically before any immune response, are the {{c1::first line}} of <b>defense</b>",
+        "Extra": "Behind them act innate and then acquired immunity, which tell self from non-self."
+      },
+      "sha256": "a4f04b9c2064bf127b2350fbea18f3a6db292b6a9b80c71c1854357bd41903fd",
+      "cards": [
+        1795150768428
+      ],
+      "tem_imagem": false
+    },
+    "imunidade-adquirida": {
+      "nid": 1795150768755,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
+        "Extra": "Memory is why a second infection is milder<br>Innate defense uses macrophages, neutrophils and natural killer cells"
+      },
+      "sha256": "227418c7831c66bdf8d78f7854694f8b390215be8acf2705cf7b505efae680d6",
+      "cards": [
+        1795150768755
+      ],
+      "tem_imagem": false
+    },
+    "humoral-celular": {
+      "nid": 1795150769006,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Acquired immunity</b> by its effector:<br><br>Antibodies in the blood, against extracellular pathogens: {{c1::humoral}}<br>T lymphocytes, against infected and tumor cells: {{c1::cellular}}</div>",
+        "Extra": "Both usually act together against the same invader."
+      },
+      "sha256": "9c4e7cb21d9ed50b2d0c610eab2e9128ef3a1d4883ab114b13307ea2c054779a",
+      "cards": [
+        1795150769006
+      ],
+      "tem_imagem": false
+    },
+    "plasmocito": {
+      "nid": 1795150769257,
+      "campos": {
+        "Text": "Activated by an antigen, B lymphocytes proliferate and differentiate into {{c1::plasma cells}}, which secrete the <b>antibodies</b>",
+        "Extra": "Some activated B cells stay as memory cells and answer faster the next time."
+      },
+      "sha256": "137afabd04f181b4a19e6f33e5a2ad1a9c3c5436b67f4f98f8a269d98315420e",
+      "cards": [
+        1795150769258
+      ],
+      "tem_imagem": false
+    },
+    "mhc-org": {
+      "nid": 1795150769505,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Antigen presentation</b> to T cells:<br><br>On almost every cell, shows internal antigens to cytotoxic CD8 cells: {{c1::MHC I}}<br>On antigen-presenting cells, shows external antigens to helper CD4 cells: {{c1::MHC II}}</div>",
+        "Extra": "MHC is the major histocompatibility complex.<br>Dendritic cells, macrophages and B cells are the antigen-presenting cells.<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells."
+      },
+      "sha256": "55dd01f2a61b92b885ae577afe8938c0423cf311a4b95697cd0383c519ab64f4",
+      "cards": [
+        1795150769506
+      ],
+      "tem_imagem": false
+    },
+    "plasmocito-basofilo": {
+      "nid": 1795150769755,
+      "campos": {
+        "Text": "Plasma cells make large amounts of <b>antibody</b>, so their cytoplasm, full of rough ER (endoplasmic reticulum) and Golgi, stains strongly {{c1::basophilic}}",
+        "Extra": "They are transient connective tissue cells from B lymphocytes, gathered where bacteria enter and in chronic inflammation."
+      },
+      "sha256": "859fceafb8d6e39e51e1ddbdebe734c5164598c7032e1fbedcfa223dee46f269",
+      "cards": [
+        1795150769755
+      ],
+      "tem_imagem": false
+    },
+    "linfocito-imagem": {
+      "nid": 1795150770008,
+      "campos": {
+        "Text": "In a smear or section, a lymphocyte is recognized by a large, dark, {{c1::round}} <b>nucleus</b> that fills almost the whole cell",
+        "Extra": "That is why lymphoid organs look like a sea of dark dots<br>B and T lymphocytes cannot be told apart by their shape"
+      },
+      "sha256": "937b290ccd9a016925a455b418fa59e450e588eea4c81de2cca436103e21b957",
+      "cards": [
+        1795150770008
+      ],
+      "tem_imagem": false
+    },
+    "igm-igd": {
+      "nid": 1795150770253,
+      "campos": {
+        "Text": "The antibodies that B cells carry on their surface as <b>antigen receptors</b> are mainly IgM and {{c1::IgD}}",
+        "Extra": "IgM is immunoglobulin M and IgD is immunoglobulin D.<br>In blood about 65 to 75% of lymphocytes are T cells and 5 to 10% are B cells."
+      },
+      "sha256": "f7e919274f2e0defaaac464b2a225c8eb095a187c120cd158340a0967dac9ba0",
+      "cards": [
+        1795150770253
+      ],
+      "tem_imagem": false
+    },
+    "nk": {
+      "nid": 1795150770575,
+      "campos": {
+        "Text": "Lymphocytes with neither B (B, bone-marrow derived) nor T (T, thymus-derived) markers that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+        "Extra": "NK (natural killer) cells are 10 to 15% of blood lymphocytes<br>They belong to innate immunity, so they act at once and leave no memory"
+      },
+      "sha256": "ef962376e80f0beaefc7628598fd72c7f57f8e51b9d36f6666d6e5b3d35045e1",
+      "cards": [
+        1795150770575
+      ],
+      "tem_imagem": false
+    },
+    "b-receptores": {
+      "nid": 1795150770831,
+      "campos": {
+        "Text": "B lymphocytes recognize antigens through surface {{c1::immunoglobulins}}, while <b>T lymphocytes</b> use a different receptor, the T cell receptor",
+        "Extra": "B and T cells look alike on a slide and are told apart only by these surface proteins."
+      },
+      "sha256": "b8f447c5171dad9cdd4d89dbf137d271953def06fc23174f0b7f5a6efcbe5940",
+      "cards": [
+        1795150770831
+      ],
+      "tem_imagem": false
+    },
+    "linfocitos-t-org": {
+      "nid": 1795150771081,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, other T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}</div>",
+        "Extra": "All carry the T cell receptor (TCR), and memory T cells answer faster to the same antigen."
+      },
+      "sha256": "2bce67dc05d04814b0ba31820978a5b2d146c0bef9fb767d57754dbd01ec0cd0",
+      "cards": [
+        1795150771081
+      ],
+      "tem_imagem": false
+    },
+    "tecido-linfoide": {
+      "nid": 1795150771334,
+      "campos": {
+        "Text": "Lymphoid tissue is a meshwork of fixed cells (reticular cells and fixed macrophages) whose reticular fibers are {{c1::type III}} collagen, holding <b>free cells</b>: lymphocytes, macrophages and plasma cells",
+        "Extra": "Fixed macrophages are also called histiocytes"
+      },
+      "sha256": "df617b9847787609a74a7a309a0c123e6b7985c5c89521bf6b46ea26aefac506",
+      "cards": [
+        1795150771334
+      ],
+      "tem_imagem": false
+    },
+    "arranjos-org": {
+      "nid": 1795150771580,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, often with a pale center: {{c1::nodular}}</div>",
+        "Extra": "Loose tissue is also called diffuse when cells are scattered under mucosae."
+      },
+      "sha256": "8db2dff8ebfa6d8e7473ba7d6550597d48a4c2caf6bbaae632849c41aabe4ac9",
+      "cards": [
+        1795150771580
+      ],
+      "tem_imagem": false
+    },
+    "centro-germinativo": {
+      "nid": 1795150771831,
+      "campos": {
+        "Text": "A lymphoid nodule becomes active when antigen stimulates its B lymphocytes: they divide in the pale inner region, the {{c1::germinal center}}, ringed by a dark <b>mantle</b> of resting B cells",
+        "Extra": "Fewer, loosely packed cells make it look paler than the mantle<br>Many mitoses of B cells are seen in it"
+      },
+      "sha256": "ff38a9332266eba3adee8719cfe52f64ef74d733dad6edd697fea95ca55af544",
+      "cards": [
+        1795150771831
+      ],
+      "tem_imagem": false
+    },
+    "nodulo-temporario": {
+      "nid": 1795150772081,
+      "campos": {
+        "Text": "Unlike a lymph node, a lymphoid nodule has no {{c1::capsule}}: it is temporary and forms only where <b>antigens</b> stimulate the tissue",
+        "Extra": "Where antigens never stop arriving, as in the ileum and tonsils, nodules become permanent"
+      },
+      "sha256": "b657a3640921777f3d8e5a3d19de4d1b34a01fc3b60e16713fc5c2130433a1ec",
+      "cards": [
+        1795150772081
+      ],
+      "tem_imagem": false
+    },
+    "malt": {
+      "nid": 1795150772906,
+      "campos": {
+        "Text": "Because mucosae are where <b>antigens</b> enter the body, diffuse lymphocytes and lymphoid nodules gather under the digestive, respiratory and urinary mucosa as the {{c1::MALT}}",
+        "Extra": "MALT is mucosa-associated lymphoid tissue<br>The tonsils and the Peyer patches of the ileum are its organized parts"
+      },
+      "sha256": "555cd33ebc2928fa7b5cdfca6d945a2fd40cc236b43bb85101e0d3a202846edc",
+      "cards": [
+        1795150772906
+      ],
+      "tem_imagem": false
+    },
+    "orgaos-org": {
+      "nid": 1795150773659,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid organs</b> by role:<br><br>Produce and educate lymphocytes, thymus and bone marrow: {{c1::primary}}<br>Host the immune response, lymph nodes, spleen and MALT: {{c1::secondary}}</div>",
+        "Extra": "MALT is mucosa-associated lymphoid tissue<br>Lymphocytes travel by blood and lymph from the primary to the secondary organs"
+      },
+      "sha256": "438ea768f759348fec36d4bfd2ff910edcfd805ae4c3c254f2fcea8e4aac680a",
+      "cards": [
+        1795150773659
+      ],
+      "tem_imagem": false
+    },
+    "timo-lobulos": {
+      "nid": 1795150774156,
+      "campos": {
+        "Text": "Thymic septa do not reach the {{c1::medulla}}, so the lobules are <b>incomplete</b> and continuous with each other",
+        "Extra": "The thymus has no lymphoid nodules, unlike the other lymphoid organs."
+      },
+      "sha256": "17daa5b3be0bd002936849cbf181b1e6bf9af5da43f77fb7fb596c8c7a66db98",
+      "cards": [
+        1795150774157
+      ],
+      "tem_imagem": false
+    },
+    "timo-estroma": {
+      "nid": 1795150774981,
+      "campos": {
+        "Text": "Unlike other lymphoid organs, the <b>thymus</b> has no {{c1::reticular fibers}}: its meshwork is made of epithelial cell processes joined by desmosomes",
+        "Extra": "These epithelial reticular cells also secrete thymic hormones and help T cells mature."
+      },
+      "sha256": "e75d005b1dac4b0ea445efb50c6905f5c50da1984924123f277912cb3d7b698a",
+      "cards": [
+        1795150774981
+      ],
+      "tem_imagem": false
+    },
+    "timo-celulas": {
+      "nid": 1795150775729,
+      "campos": {
+        "Text": "<img src=\"hi10-timo-celulas.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Thymic medulla</b> by number:<br><br>1, concentric eosinophilic layers of degenerated cells: {{c1::Hassall}} corpuscle<br>2, small, round, dark nucleus: {{c1::thymocyte}}<br>3, large, pale, oval nucleus: {{c1::epithelial reticular}} cell</div>",
+        "Extra": "The Hassall corpuscle may keratinize, helps form regulatory T cells and exists only in the thymic medulla, which identifies the organ."
+      },
+      "sha256": "6969935318cf6c87c357a3dceb7ec19a5250e178fbf9de851f697f3dcd7176d5",
+      "cards": [
+        1795150775729
+      ],
+      "tem_imagem": true
+    },
+    "timo-selecao": {
+      "nid": 1795150775980,
+      "campos": {
+        "Text": "More than 95% of the T lymphocytes formed in the thymus die by apoptosis and are eaten by {{c1::macrophages}}, mostly in the <b>cortex</b>",
+        "Extra": "They die because they fail to react or react to self antigens.<br>The survivors settle in the thymus-dependent areas of other organs."
+      },
+      "sha256": "5abb21b2e3cb4132b2edec01ecd6f3afa014b3bbb1b12034b17ea5a8e40f456c",
+      "cards": [
+        1795150775980
+      ],
+      "tem_imagem": false
+    },
+    "barreira-hematotimica": {
+      "nid": 1795150776232,
+      "campos": {
+        "Text": "Capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the <b>blood-thymus barrier</b>, found only in the thymic {{c1::cortex}}",
+        "Extra": "It keeps blood antigens away from the T cells still maturing there."
+      },
+      "sha256": "fc3d38574b338864bb41ce0bc126d3f6616174ff7243d68d612a276bda7862eb",
+      "cards": [
+        1795150776232
+      ],
+      "tem_imagem": false
+    },
+    "timo-linfaticos": {
+      "nid": 1795150776550,
+      "campos": {
+        "Text": "The thymus has only {{c1::efferent}} lymphatic vessels, so, unlike a <b>lymph node</b>, it does not filter lymph",
+        "Extra": "That too keeps antigens away from maturing T cells."
+      },
+      "sha256": "1916de1ec2f09d69a3d0d703c036bbf6c36f55c7794a5f2e2a8eec8e8aa48a54",
+      "cards": [
+        1795150776551
+      ],
+      "tem_imagem": false
+    },
+    "timo-involucao": {
+      "nid": 1795150777056,
+      "campos": {
+        "Text": "<img src=\"hi10-timo-idoso.png\" style=\"width:100%;max-width:850px;height:auto\"><br>After puberty the thymus <b>involutes</b>, its cortex thinning first, and is largely replaced by {{c1::adipose}} tissue, though it never disappears",
+        "Extra": "Epithelial reticular cells and Hassall corpuscles resist involution longer than lymphocytes."
+      },
+      "sha256": "021265abda9bb6ac8c86d60e8e47d45bd87727c0d4543ea8834e5325cb248552",
+      "cards": [
+        1795150777057
+      ],
+      "tem_imagem": true
+    },
+    "linfonodo-funcao": {
+      "nid": 1795150777305,
+      "campos": {
+        "Text": "Lymph nodes lie along the lymphatic vessels, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>, which makes the nodes the {{c1::filter}} of the lymph",
+        "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation"
+      },
+      "sha256": "bf319c24b49cbd59585b19edf4c1ba4e7e2163d45a17081bc44ed81cc09e0ff3",
+      "cards": [
+        1795150777305
+      ],
+      "tem_imagem": false
+    },
+    "linfonodo-hilo": {
+      "nid": 1795150777557,
+      "campos": {
+        "Text": "Afferent lymphatics pierce the <b>capsule</b> on the convex side of the node, while the efferent lymphatic and the blood vessels use the {{c1::hilum}} on the concave side",
+        "Extra": "So lymph flows through the node in a single direction"
+      },
+      "sha256": "e5efeba3b7cfb8aaaca7106ec137dbe3569fa182c4145d92c8fb136797d3e7d5",
+      "cards": [
+        1795150777557
+      ],
+      "tem_imagem": false
+    },
+    "trabeculas": {
+      "nid": 1795150777807,
+      "campos": {
+        "Text": "<img src=\"hi10-trabeculas.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this lymph node diagram, the arrow marks one of the inward partitions that the dense connective tissue capsule sends, the {{c1::trabeculae}}, which divide the parenchyma into <b>incomplete</b> compartments",
+        "Extra": "In the thymus the equivalent extensions are called septa and divide the organ into lobules."
+      },
+      "sha256": "e938145378f9d6eb976b9a4b21066e30a9be55b8a70c74b9823d033f38e95dd3",
+      "cards": [
+        1795150777807
+      ],
+      "tem_imagem": true
+    },
+    "linfa-trajeto": {
+      "nid": 1795150779132,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
+        "Extra": "These sinuses communicate, so lymph passes from one to the next.<br>The peritrabecular sinuses are also called cortical sinuses."
+      },
+      "sha256": "51820b92b80f1b9c871679c002010031d3017be89c3c7d01f170647637192da0",
+      "cards": [
+        1795150779132
+      ],
+      "tem_imagem": false
+    },
+    "recirculacao": {
+      "nid": 1795150780378,
+      "campos": {
+        "Text": "Blood lymphocytes enter the paracortex through venules with a tall {{c1::cuboidal}} endothelium and go back to the blood by lymph, a <b>recirculation</b>",
+        "Extra": "No such venules exist in the spleen."
+      },
+      "sha256": "5a66faa8fcac32d4fe3f64bade6c8ebce64d1ee57b9e8f647aa7d2413843bd96",
+      "cards": [
+        1795150780378
+      ],
+      "tem_imagem": false
+    },
+    "paracortex-t": {
+      "nid": 1795150780703,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph node</b> by lymphocyte zone:<br><br>B (B, bone-marrow derived) lymphocytes and their nodules: {{c1::outer cortex}}<br>T (T, thymus-derived) lymphocytes and the high endothelial venules: {{c1::paracortex}}</div>",
+        "Extra": "So the paracortex is the thymus-dependent zone."
+      },
+      "sha256": "96bf61667ab4df7d412a39f78e56e97463454b2480e181d91c478c420f231513",
+      "cards": [
+        1795150780703
+      ],
+      "tem_imagem": false
+    },
+    "seios-filtram": {
+      "nid": 1795150781455,
+      "campos": {
+        "Text": "The sponge-like sinuses <b>slow the lymph</b>, so their macrophages can remove about {{c1::99%}} of foreign particles before it leaves",
+        "Extra": "The sinuses are lined incompletely by endothelium and crossed by reticular cells."
+      },
+      "sha256": "b2e997271af9d6bf1986e0b7d6bc96cd7287e55ffcd0d57c4831df4ef463d1a4",
+      "cards": [
+        1795150781455
+      ],
+      "tem_imagem": false
+    },
+    "baco-funcao": {
+      "nid": 1795150782780,
+      "campos": {
+        "Text": "The spleen filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+        "Extra": "Antigens reach it only through the blood"
+      },
+      "sha256": "39152eb31a7baed5085bef3dcf0c8336018c02b723d7714b95464b8406bfa1db",
+      "cards": [
+        1795150782780
+      ],
+      "tem_imagem": false
+    },
+    "circulacao-aberta": {
+      "nid": 1795150784281,
+      "campos": {
+        "Text": "In the human spleen, blood from the penicillar arterioles is thought to pour into the cords before entering the sinusoids, an {{c1::open}} <b>circulation</b>",
+        "Extra": "If the capillaries opened straight into the sinusoids, the circulation would be closed."
+      },
+      "sha256": "033130b0ea8ced10b85ece1612380a5ed3fd222bd9c129191f8b881f24e957d5",
+      "cards": [
+        1795150784281
+      ],
+      "tem_imagem": false
+    },
+    "hemocaterese": {
+      "nid": 1795150787256,
+      "campos": {
+        "Text": "Old red blood cells lose flexibility, cannot squeeze through the <b>slits</b> of the sinusoid wall and are eaten by macrophages of the {{c1::cords}} of the red pulp",
+        "Extra": "Destroying aged red cells is hemocatheresis, and the cords are also called cords of Billroth."
+      },
+      "sha256": "80094850a2c42b89f53cd9b02f141c4eb14e43befd2a0793412f97a5f2f869b9",
+      "cards": [
+        1795150787256
+      ],
+      "tem_imagem": false
+    },
+    "sinusoide-parede": {
+      "nid": 1795150787508,
+      "campos": {
+        "Text": "The wall of the splenic sinusoids is {{c1::discontinuous}}, with slits between its endothelial cells and an incomplete <b>basal lamina</b>, so only deformable red cells squeeze through",
+        "Extra": "A continuous endothelium with a reinforced basal lamina is the wrong description of splenic sinusoids."
+      },
+      "sha256": "e16495daca306629015745b29d1c89d6a76af2320398d8c22931a2ae48008605",
+      "cards": [
+        1795150787508
+      ],
+      "tem_imagem": false
+    },
+    "baco-imagem": {
+      "nid": 1795150788831,
+      "campos": {
+        "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small vessel at the arrow, off to one side: {{c1::central artery}}</div>",
+        "Extra": "The artery is called central even when it is off-center, and it is exclusive to the spleen."
+      },
+      "sha256": "368b61724829b03f33dbd2709f156199bf666284cbc464c5ac05b7be3d1cbf8c",
+      "cards": [
+        1795150788831
+      ],
+      "tem_imagem": true
+    },
+    "diagnostico-org": {
+      "nid": 1795150789080,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid organ</b> by its exclusive finding:<br><br>Hassall corpuscles in the medulla: {{c1::thymus}}<br>A sinus just under the capsule: {{c1::lymph node}}<br>Lymphoid nodules with a central artery: {{c1::spleen}}</div>",
+        "Extra": "Each slide asks first which organ it is, so look for these three findings."
+      },
+      "sha256": "c63a95c259e5e0aff0bba0ab054a252005fd57e30a7d4cd327045c3a54faf7ea",
+      "cards": [
+        1795150789080
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

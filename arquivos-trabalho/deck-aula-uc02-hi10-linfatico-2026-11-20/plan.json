@@ -5250,7 +5250,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel at the arrow: {{c1::central artery}}</div>",
+    "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small vessel at the arrow, off to one side: {{c1::central artery}}</div>",
     "Extra": "The artery is called central even when it is off-center, and it is exclusive to the spleen.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -5271,7 +5271,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7ba1c3d8ddecef30",
+   "fields_hash": "6cdd73a4def9fc11",
    "cards": [
     {
      "n": 1,
@@ -5975,7 +5975,7 @@
   "compartilhados_associados": 31,
   "creditos_removidos": 0
  },
- "selection_hash": "cae6bc1d865d8809",
+ "selection_hash": "ee2a41f32c320a26",
  "anking_compartilhados": [
   {
    "key": "sh-1792240071619",

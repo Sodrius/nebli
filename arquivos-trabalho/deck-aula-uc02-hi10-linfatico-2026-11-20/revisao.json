@@ -2001,7 +2001,7 @@
    "problema": "Segunda passada: a seta amarela marca a artéria central (figura aberta, seta na artéria excêntrica abaixo do nódulo), legível em 390 px; a frente diz \"at the arrow\". Descritivo aceito (T6).",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "1a32cfbcd0a7433bec181516a1f50155c038a9f8a98aa674ce5be3ea533af97b",
+    "sha256": "368b61724829b03f33dbd2709f156199bf666284cbc464c5ac05b7be3d1cbf8c",
     "clareza": "Figura (nódulo linfoide), achado (vaso pequeno e excêntrico) e órgão estão concretos; com a seta na artéria funciona sozinho daqui a meses.",
     "lacunas": [
      {
@@ -2012,7 +2012,7 @@
      },
      {
       "resposta": "central artery",
-      "pista": "Clue, the small eccentric vessel at the arrow",
+      "pista": "Clue, the small vessel at the arrow, off to one side",
       "alternativa": "high endothelial venule",
       "porque_nao": "High endothelial venules lie in the paracortex of lymph nodes, while the small eccentric artery inside the nodule is the central artery of the spleen."
      }
@@ -2167,7 +2167,7 @@
   "faltas_completude": 0,
   "notas": "Segunda passada sobre o plano ff89058feea8ef9a: 37 autorais, 34 ok e 3 leves em corrigir (mhc-org, trabeculas, sinusoide-parede); 1 falta aberta (F19p11, figura das trabéculas). Autorais: 31 (ok 16, corrigir 15, graves 4: linfocito-imagem, centro-germinativo, malt, seios-filtram). Revisado o plano 5fc39aac7bf009db (a entrada mudou durante a leitura; a primeira passada em 0cbaa2729c1389a4 foi descartada). Faltas de completude: 14 itens da lista, que se resolvem em 6 cards novos (linhas de defesa, MHC I x II com naive opcional, IgM e IgD com as porcentagens de B e T, plasmócito basófilo, parede do sinusoide, trabéculas do linfonodo e do timo). Resolvidas pelo plano atual, conferidas: macrófagos no timo (timo-selecao), bainha de macrófagos da penicilada (kh-bainha-penicilada), fato de HEV ausentes do baço (verso de recirculacao, aceito como extra). Profundidade: 13 autorais descrevem (corrigir ou aceitos como T5/T6 com porquê no verso). Autoral 31 de 72 notas e 73 cards (43%, 30% com as 30 associadas): acima de 15%, aceitável em histologia com IO do Kenhub como base, mas a justificativa de busca é o mesmo texto para os 31 e os três espelhos são sempre os mesmos nids; o REVISAO-AUTORAIS repete só dois ou três pares modelo/anti por tipo, sem escolher o modelo pela relação do card. IOs sem comentário embaixo no plano atual (C3b, F-20261116): kh-tonsila-cripta, kh-ln-medula, kh-hev, kh-nodulo-esplenico, kh-trabecula-baco e kh-manto-baco, regenerados às 01:44 sem a linha kh-com que tinham antes; rodar nebli.io_comentario aplicar. kh-tonsila-cripta tem Nome PT 'Cripta tonsilar'. kh-capsula-baco traz verso de hemorragia por ruptura (clínica) e kh-timo-cortex 'positive selection' (não dada na aula). Varredura AnKing: 42 HY decididos fora e 1 entra; 4 das decisões 'fora: coberto pela cópia viva' apontam cópias que NÃO estão entre as 30 associadas (1486945131833 órgãos secundários reagem ao antígeno, 1540066474869 B naive migram aos órgãos secundários, 1486945189088 paracórtex cresce na resposta celular, 1486945186009 paracórtex no DiGeorge): associar as cópias vivas ou dar motivo mais forte. Divergências de fonte a levar ao relato: (1) a monitoria p. 4 diz que o timo não tem folículos 'constituídos de linfócitos T', e os folículos são de B; (2) a monitoria equipara tecido difuso e frouxo, e o slide 16 define frouxo pela rede de células fixas dos seios (o verso de arranjos-org segue a monitoria); (3) a monitoria p. 3 diz que o timo começa a se desenvolver depois do nascimento, e Junqueira p. 283 dá o máximo no recém-nascido e a involução na puberdade; (4) o AnKing ak1489115704079 dá só a 3ª bolsa e Junqueira p. 281 dá a 3ª e a 4ª; (5) Junqueira chama de supressor o T que o slide chama de regulador; (6) Liao p. 177 põe músculo liso na cápsula do baço e Junqueira p. 291 diz que no humano é escasso; (7) o resumo diz que o Hassall não tem função conhecida e o slide 29 diz que auxilia os Treg (o verso de timo-celulas afirma a função do slide). Figuras abertas: hi10-timo-celulas (três setas corretas, faixa branca à direita desperdiça espaço), hi10-timo-idoso (boa) e hi10-baco (boa, sem seta na artéria). Cards com figura no plano: 45 de 73 (3 autorais, 1 AnKing, 41 IO). Nenhuma figura repetida entre autorais."
  },
- "plan_hash_final": "cae6bc1d865d8809",
+ "plan_hash_final": "ee2a41f32c320a26",
  "segunda_passada": {
   "execucao": "2026-11-20 01:56 revisor-unico-hi10-20261120-p2",
   "plan_hash": "ff89058feea8ef9a",
