@@ -3821,3 +3821,105 @@ Fonte integral antes/depois: `arquivos-trabalho/comentarios-2026-11-17/propostas
 - 1794747092227. Pendência da rodada de 19/11. A figura selecionada mostra recessos e drenagem, sem mostrar as fossas da parede anterior.
 - 1794850943019. Pendência da rodada de 19/11. O pedido de figura permanece. A imagem da abertura foi localizada, mas a substituição ainda precisa de evidência visual do alvo a 390 px.
 - 1793986733089. Pendência da rodada de 19/11. A nota ainda precisa de figura real que mostre exatamente o mecanismo ou a relação cobrada.
+
+
+## Rodada de 20/11 — erros apontados por Davi (F-20261120-CLAUDE-12)
+
+Detalhe e antes/depois em `arquivos-trabalho/comentarios-2026-11-20/RODADA.json`.
+
+- 1793875231200 [comando:imagem] “colocar cloze nos três e deixar como lista, tipo em tópicos, padrão melhorar para isso CORRIGIDO, 16, 11, 26.” — A figura do organizador era uma micrografia H&E sem rótulo: o card cobra três componentes e nenhum deles era apontado, então a imagem não ajudava a recuperar a lista.
+- 1793984247875 [comando:imagem] “MANTÉM CONTEÚDO, MELHORA CARD CORRIGIDO, 16, 11, 26.” — O recorte usado deixava o alvo (seta do KGF do fibroblasto para a epiderme) espremido no fim de uma figura muito alta, com rótulos cortados na borda.
+- 1793984253099 [comando:imagem] “” — A figura do dia 3 inteira tinha coágulo, vasos, gordura e oito fatores; o TGF-β cobrado não se destacava no celular.
+- 1793986733089 [comando:imagem] “” — Card de relação espacial (plaquetas do centro do fluxo para a parede) entrou sem figura, apesar de a aula ter a lâmina que mostra exatamente isso.
+- 1793986744264 [comando:imagem] “” — A figura da lâmina 6 entrava inteira e larga; no celular o rótulo t-PA (fibrinolysis), que é o alvo, ficava ilegível.
+- 1794491885613 [comando:imagem] “” — Card de relação hemodinâmica sem figura e com uma única palavra destacada; o sublinhado do mecanismo (coração que não bombeia) faltava, e o verso trazia conduta (diurético).
+- 1794491887415 [comando:comentario,escrita,imagem] “” — A lacuna era deduzível do próprio texto (enchimento → diástole), o verso só repetia a frente e o card de relação hemodinâmica não tinha figura.
+- 1794491888167 [comentario] “NEGRITO NO DECK INTERIO” — O deck 70 foi escrito com um só negrito por autoral, quase sempre no tema; o mecanismo que leva à resposta ficava sem destaque, ao contrário do padrão AnKing.
+- 1794491888419 [comentario] “analisa o deck de choque e civd como um todo e puxa do anking se tiver faltado card do tema negrito NEGRITO” — Negrito só no tema e verso com metatexto (lesson 64); a fala pediu também análise do deck inteiro, feita na varredura AnKing e no negrito dos 38 autorais.
+- 1794491888736 [comando:escrita,imagem] “” — O organizador usava como pista a própria raiz do nome (spreads → progressive, no longer reverses → irreversible), então a resposta saía do texto sem saber o estágio.
+- 1794491889244 [comentario,comando:comentario,imagem] “negrito” — O verso descrevia o redirecionamento sem dizer por que coração e cérebro escapam; o negrito do deck ficava só em shock.
+- 1794491889492 [comentario,comando:escrita,imagem] “ESSE DECK INTEIRO FICOU COM POUCO NEGRITO, MENOS QUE O ANKING, NO GERAL UMA PALVRA SÓ POR CLOZE” — Frente longa com um só negrito no tema; o mecanismo que leva à resposta não tinha destaque e o estágio não ficava evidente.
+- 1794491892317 [comando:comentario,escrita,imagem] “” — A lacuna de duas palavras ficava num termo genérico e o verso trazia tratamento; a figura do ciclo (lâmina 8) era ilegível e misturava condutas.
+- 1794491893642 [comando:imagem] “” — Além da falta de figura, a frente citava C3a e C5a, que entregam “complement” pela letra; o defeito escapou porque só o comando de imagem foi lido.
+- 1794491894709 [comentario] “negrito no deck como um todo” — Duas frases e um só negrito no tema; a fala pediu negrito no deck como um todo.
+- 1794491895218 [comentario] “NEGRITO” — Negrito só no LPS; a ordem temporal, que é o que discrimina as duas lacunas, não tinha destaque.
+- 1794491895468 [comando:escrita] “” — O organizador listava vários efeitos por linha e escondia a dose, que é o critério; a lacuna “vasodilation” ficava no meio de uma lista longa.
+- 1794491899268 [comentario] “NEGRITO” — O único negrito ficava no fim (DIC); a fonte visível e a consequência que fazem o card ensinar não chamavam o olho.
+- 1794491899516 [comentario,comando:escrita] “BOA IDEIA, MAS MAL ESCRITO” — Título vago e uma lacuna de duas palavras; a tentativa anterior entregava a lesão endotelial pela tradução do critério.
+- 1792240574547 [comando:comentario] “” — O verso AnKing só dizia a condição (remover o irritante) e não o mecanismo que torna a metaplasia reversível, então o card se decora sem entender
+- 1794420110608 [comentario] “negrito e sublinhado” — Organizador sem negrito nos rótulos das linhas: o olho não achava o que separa tumor, neoplasia e câncer, e o título não dizia o universo
+- 1794420110910 [comentario] “NEGRITO E SULINHADO EM LOCAIS RUINS, MAS BOM CARD” — Sublinhado em new tissue growth e characteristics, palavras que não ajudam a lembrar nenhuma das três respostas; o contraste com a hiperplasia ficava apagado
+- 1794420111630 [comentario] “negrito” — Na tradução da nomenclatura só o card de gordura recebeu negrito no tecido; os outros seis ficaram sem destaque e o olho não acha a pista
+- 1794420112229 [comando:escrita] “” — Duas frases e o nome papillary visível no c1 entregavam papilloma e papillary carcinoma pela raiz; o c2 era entregue pelos nomes
+- 1794420112580 [comentario] “colocar clozes 2 a 2” — Quatro lacunas no mesmo índice num organizador: carga alta por card, acima do limite de três que Davi fixou em 16/11
+- 1794420116530 [comando:escrita] “” — Duas frases, a segunda sem lacuna e com leukemic visível, e negrito em tissue mass e bone marrow and blood como se fossem o objeto
+- 1794420118303 [comando:imagem] “” — Organizador de critérios benigno × maligno sem nenhuma figura, num assunto visual (cápsula, infiltração), e com quatro lacunas no mesmo índice
+- 1794420119603 [comando:imagem] “” — Card histológico sobre invasão sem nenhuma figura histológica que mostre limite íntegro × invasão
+- 1794420121046 [comentario] “AUMENTAR IMAGGEM” — Figura AnKing de 800 × 253 px com três painéis lado a lado: cada painel fica com ~130 px no celular, sem dar para ver a relação núcleo/citoplasma
+- 1794420121780 [comentario] “COLOCAR PQ NO COMENTÁRIO” — O verso só listava exemplos de carcinoma; faltava por que a citoqueratina identifica a origem epitelial
+- 1794420123078 [comando:imagem] “” — Definição morfológica de displasia sem figura: maturação desordenada e atipia são achados visuais
+- 1794420123578 [comando:imagem] “” — Card de displasia sem figura dos traços citados no verso (pleomorfismo, núcleo, orientação)
+- 1794420128377 [comando:comentario] “” — O verso listava o que os variantes fazem, mas não o mecanismo que produz subclones: mutação nova e seleção
+- 1794420129031 [comentario,comando:escrita] “deixa menor, quero uma só palavra para lembrar de cada aspecto, mantendo no máximo duas” — Lacunas de duas ou três palavras (proliferative signaling, cell death) e duas linhas sem lacuna; Davi lembra melhor por uma palavra por aspecto
+- 1794420131282 [comentario,comando:escrita] “de novo, prefiro uma só palavra para le,mbrar de uma ideia inteira, como demonstrei anteriomente em outros organizadore” — Cues longos (speed of each division, proportion dividing) e lacuna que repetia a palavra do cue; Davi pediu de novo uma palavra que lembre a ideia inteira
+- 1794420131528 [comentario] “faltou tradução” — A tradução Em português foi feita só nos cards de nomenclatura (19/11); os termos de crescimento, displasia, grau e estadiamento ficaram sem
+- 1794420131778 [comando:comentario] “” — Verso com três frases e um desvio clínico (neoadjuvante × adjuvante) que não explicava o mecanismo da resistência
+- 1794420132280 [comando:comentario] “” — Verso com metatexto (Lesson 76 details) e sem dizer o que cada classe faz; quatro lacunas no mesmo índice
+- 1794420132528 [comando:comentario] “” — O verso afirmava que basta um alelo sem dizer por quê; o porquê é o efeito dominante da proteína hiperativa
+- 1794420135379 [comentario,comando:imagem] “melhorar escrita conforme o que te passei anteriormente” — Cues longos (before DNA synthesis, then repair or apoptosis) e figura JPEG com ruído; Davi pede o padrão de uma palavra por aspecto
+- 1794420135880 [comando:escrita] “” — Lacuna num adjetivo (discontinuous) que saía por oposição a contiguity, escrito na mesma frase
+- 1794420136131 [comando:comentario] “” — O verso só trazia a ressalva das exceções, sem explicar por que agressividade, crescimento e tamanho predizem metástase
+- 1794420136378 [comentario,comando:comentario] “em organizadores, economizar palavras é essencial melhorei, aprende” — Verso com ponto e vírgula que listava destinos sem dizer por que o sangue leva ao fígado e ao pulmão
+- 1794420137031 [comentario] “aumentar imagem” — Figura AnKing de corpo inteiro com todos os grupos de linfonodos, 3413 × 1755 px: no celular os rótulos ficam ilegíveis e o alvo (linfonodo regional) se perde
+- 1794420138778 [comando:escrita] “” — A frente dizia só que as células preferem órgãos com microambiente favorável, sem a oposição entre o que leva a célula (drenagem) e o que a deixa crescer
+- 1794420139328 [comando:comentario] “” — Verso repetia a frente (raramente metastatizam) sem dizer por quê
+- 1794420139578 [comando:comentario] “” — O verso redizia a definição do grau sem dizer o que um grau alto significa nem sua relação com o estadiamento
+- 1794420140579 [comentario] “coloca entre parênteses uma palavra por critério” — Lacunas com frases inteiras (size and/or local extent of the primary tumor), impossíveis de recuperar iguais
+- 1794420141876 [comando:comentario] “” — Verso de uma frase genérica (terreno fértil) que não diz como a adaptação vira displasia
+- 1794420142732 [comando:comentario,imagem] “” — Verso de uma linha sobre conduta (biópsia) sem dizer o que são as lesões nem por que precedem o carcinoma; card visual sem figura
+- 1794420143627 [comando:comentario,imagem] “” — O verso definia incidência, mortalidade e letalidade, mas não explicava por que o pulmão mata mais; a lâmina da aula com os números não estava no card
+- 1794506374633 [comando:escrita] “” — Organizador nasceu da lista da lâmina 3 copiada com verbos ("keeps responses from harming", "prevents"), sem critério curto por linha; o negrito ficou só no título.
+- 1794506375191 [comando:comentario,escrita] “” — O organizador copiou a sequência da lâmina 7 com rótulos de tempo ("early:", "after about") e lacuna de duas palavras; o verso usou metáfora em vez do porquê.
+- 1794506375541 [comando:escrita] “” — Frase longa com dois-pontos e voz figurada ("feeds back") em vez da cadeia de ligação.
+- 1794506375794 [comentario] “negrito” — O destaque estava em itálico nas palavras que discriminam e o negrito só no título; o verso tinha três linhas e ponto e vírgula.
+- 1794506376369 [comentario,comando:escrita] “poderia ser mais específico” — A lacuna caía na expressão genérica "danger signals" e a consequência ficava vaga ("let it respond"); o verso tinha metatexto ("The professor presents...").
+- 1794506376619 [comentario,comando:escrita] “negrito boa ideia, mas escrita confusa” — Escrita confusa: verbos coloquiais ("soak up"), "its" ambíguo e lista com "such as"; negrito só no sujeito.
+- 1794506376871 [comentario] “sublinhado” — O título prometia "its own cytokine" mas a linha Th17 cobrava IL-6, que não é produto do Th17; faltava o sublinhado que mostra a relação de retroalimentação.
+- 1794506377721 [comentario,comando:comentario] “cards autorais tão vindo mt grandes adereça isso com prioridade pro revisore” — Card autoral grande: frente com parênteses (CRH, ACTH), "neuroendocrine loop" como rótulo e verso com três linhas, uma lateral (estrogênios).
+- 1794313585558 [comentario,comando:comentario] “R E PÔR CLOZE, AO INVÉS DE PUXAR UMA FRASE E POR ISSO PÔR CLOZE CORRIGIDO, 15, 11, 26. explica no comentário o processo, o porquê e como também arruma o negrito” — Negrito ficou na palavra vazia "cells" (resto da lacuna c3) e o verso dizia só a consequência, sem o como (condicionamento pelo epitélio) nem o porquê (Treg que volta ao intestino).
+- 1794313586606 [comando:multiplos] “negrito ruim bom conteúdo CORRIGIDO, 15, 11, 26.” — O comando R (vários) ficou ativo porque só o negrito tinha mudado; o verso repetia a frente ("protected without being inflamed") e faltava figura num conceito visual.
+- 1794323273817 [comando:multiplos] “CARD ME EXPLICA POUCO, QUERO QUE EXPLIQUE DE FORMA SIMPLES, MAS MAIS PROFUNDA, NÃO DESCREVENDO CORRIGIDO, 17, 11, 26.” — A frente juntava duas frases técnicas e descrevia o fenômeno em vez de contar o processo, o que Davi pediu em 17/11 ("explique de forma simples, mas mais profunda").
+- 1794313587889 [comando:imagem] “não ficou nada claro aqui CORRIGIDO, 15, 11, 26. MT GRANDE CORRIGIDO, 17, 11, 26.” — A figura era um recorte numerado sem rótulo e dependia de legenda no verso ("Figure: 1 cornea…"), que distrai e não mostra a câmara.
+- 1794323273167 [comando:imagem] “ESCRITA ESTRANH CORRIGIDO, 17, 11, 26.” — A figura anterior mostrava dendríticas sob o epitélio e apoptose, sem o prolongamento transepitelial que o card cobra; o verso tinha uma ressalva vaga.
+- 1791625426108 [comando:imagem] “” — A cópia AnKing tinha perdido o Sketchy e recebido uma micrografia de bacilos que não mostra a relação cobrada (Th2 humoral × Th1 celular).
+- 1791625429033 [comando:imagem] “ARA IL2 E UM PARA IL12 QUE FICAM SE CONFUNDIDO, ALTERA OS DOIS PARA FAZEREM MAIS SENTIDO OS CARDS AUTORAIS PODEM IR MAIS PROFUNDOS TAMBÉM CORRIGIDO, 26, 10, 26.” — Card de mecanismo autócrino sem figura; o pedido de imagem seguia aberto desde a rodada de 19/11.
+- 1792695026035 [comando:escrita] “imagem pequena comentários tem sido mt grandes: eles tem que ser profundos, mas pequenos, porque se não nem leio CORRIGIDO, 27, 10, 26.” — O card juntava os dois mecanismos numa frase com "while" e negrito dentro das lacunas, sem critério visível separado.
+- 1792787231967 [comentario] “ds que eu der gostei CORRIGIDO, 05, 11, 26. COMEÇA A POR ESSE ESPAÇO NOS ORGANIZADORES VISTO, 08, 11, 26. EXEMPLO DE BOM ORGANIZDADOR VISTO, 10, 11, 26. NEGRITO” — O Modelo tinha negrito só no título (C1: "não deixar só no título"); a linha do siRNA admitia miRNA.
+- 1794313583505 [comando:imagem] “cards autorais tem sido superficiais e grandes CORRIGIDO, 17, 11, 26.” — A figura mostrava só epitélio sobre tecido linfoide, sem a cripta que o card cobra.
+- 1794499369934 [comentario] “NEGRITO” — Negrito estava no exemplo (G-protein) e não no critério que leva à resposta.
+- 1790972068062 [comando:imagem] “imagem não explica CORRIGIDO, 08, 10, 26.” — A figura escolhida em outubro mostrava o tronco celíaco e um destaque genérico, sem o leito gástrico atrás do estômago que explica por que a úlcera posterior erode a artéria esplênica.
+- 1790974689756 [comando:imagem] “ aula disso por isso vou suspender e talvez possa voltar depois CORRIGIDO, 14, 10, 26. tirar esse - dos comentários sempre imagem ruim tb CORRIGIDO, 16, 11, 26.” — A figura de 16/11 era um atlas do retroperitônio com dezenas de rótulos e sem o colo no lugar, então não mostrava a fusão do colo à parede posterior.
+- 1792328896320 [bandeira-vermelha] “ficou mt zuado CORRIGIDO, 24, 10, 26.” — O recorte de 17/11 cortava os rótulos do Netter pela metade e deixava linhas de chamada soltas, com a etiqueta Ramo lateral longe da estrutura: o card ficou visualmente confuso.
+- 1792330252735 [comentario,comando:imagem] “esse deck todo tá com negrito zuado” — Os cards do Kenhub em texto foram importados com o negrito em palavras de estrutura da frase (pares, camada, controle, responsável, componentes) e não no que discrimina; a figura do cerebelo era genérica.
+- 1792351068777 [comentario] “não aparece o cloze, tá zuado aqui esse card temos que passar arrumando todos os kenhub o comentário deles tá mt ruim tb” — Em 19/11 as máscaras faltavam (restauradas pelo Codex). O alvo deste seio fica num detalhe ampliado pequeno e o comentário de vários IO repetia fatos que já são cloze de outros cards do deck.
+- 1792572870733 [comentario] “ios não estão aparecendo satisfatoriamente” — Em 19/11 as máscaras faltavam (restauradas pelo Codex). O alvo deste seio fica num detalhe ampliado pequeno e o comentário de vários IO repetia fatos que já são cloze de outros cards do deck.
+- 1792351070557 [comentario] “b indicando cada nome de cada estrutura que aparece no card e no comentário, para eu me guiar faz isso para todos do deck CORRIGIDO, 16, 11, 26. aumentar imagem” — A figura do atlas era inserida com max-width 850 e largura fixa de 1039 px, e metade dela era espaço e rótulos fora do seio reto: o alvo ficava pequeno.
+- 1792588686967 [comando:comentario,escrita,multiplos] “PODE MELHORAR ESSE CARD CORRIGIDO, 23, 10, 26. CORRIGIDO, 10, 11, 26. deixa escrito, não como organizador CORRIGIDO, 17, 11, 26.” — A frente cobrava SNC e gânglio autônomo com pré-ganglionar e pós-ganglionar visíveis: a segunda lacuna saía da raiz da palavra e a primeira era trivial.
+- 1792588687068 [comando:escrita] “tem que deixar claro que é o cérebro card não fica claro pra eu só fazer do nada CORRIGIDO, 24, 10, 26.” — A frente partia do sulco lateral sem dizer em que região os ramos ficam, e lida do nada não situava a figura no cérebro.
+- 1792659592302 [comando:imagem] “IMAGEM CORRIGIDO, 26, 10, 26. outra imagem CORRIGIDO, 27, 10, 26.” — Em 27/10 a figura pedida foi um esquema desenhado pelo executor, que a regra proíbe e que não mostrava o plexo real.
+- 1792659602979 [comentario,comando:imagem] “falta colocar aonde principalmente no comentário” — O verso dizia o que a secretina faz, mas não deixava claro onde ela é produzida e onde age principalmente, que era o que Davi queria lembrar.
+- 1792696995880 [comando:imagem] “” — A figura mostrava a estrutura vizinha (fascículo cuneiforme) e não o sulco cobrado.
+- 1792696998605 [comando:escrita] “ro onde fica esse limite tem ponto e vírgula escrita estranha poderia ser um card melhor para me ajudar a compreender topografia da ponte CORRIGIDO, 16, 11, 26.” — Os nomes dos sulcos são formados pelas palavras ponte, bulbo e mesencéfalo que a frente já mostrava, então a lacuna saía por cognato e o card não ensinava a topografia da ponte.
+- 1794322623244 [comentario,comando:escrita] “negrito” — O negrito estava em Hindgut fistulas e rectum (contexto) e as três respostas vinham numa frase única, sem a causa e sem separar sexo.
+- 1794491811593 [comando:imagem] “” — A figura isolada da parede do III ventrículo não deixava ver onde ficam tálamo e hipotálamo, que é o que dá sentido ao sulco.
+- 1794495625017 [comentario] “aumentar imagem arrumar negrito emlhorar comentário bom card” — O destaque estava só no título e o verso dizia onde o vaso fica sem dizer por que o sangue cai naquele espaço; a tabela de quatro colunas ficava minúscula no celular.
+- 1794495630217 [comentario] “COLOCAR IMAGEM DESSAS VEIAS TB” — A figura do AnKing mostra o hematoma em crescente, mas não as veias que rompem; o card cobra as veias-ponte e não havia imagem delas.
+- 1794688538288 [comando:imagem] “” — A figura era a mesma do organizador de ligamentos do estômago e, vista de frente, não mostrava o omento descendo e voltando ao colo transverso.
+- 1794688986933 [comando:imagem] “o mal aplicado o negrito deve direcionar o meu olhar para aquilo que me ajuda a acertar o card mais fácil, que não é o que tem sido feito CORRIGIDO, 17, 11, 26.” — A mesma figura de 20 rótulos servia a dois cards e o colo transverso ficava num canto, pequeno.
+- 1794850943019 [comando:imagem] “” — Vista de frente com o estômago rebatido não mostra paredes anterior, posterior e superior; o corte sagital é o que mostra.
+- 1794688547763 [comando:imagem] “” — A mesma foto servia ao organizador das fossas e a este card, e os vasos ficavam pequenos no meio de rótulos de outras estruturas.
+- 1794747092227 [comando:imagem] “” — A figura selecionada mostrava recessos e vasos, não as fossas, e repetia a do card da prega lateral.
+- 1794688543090 [comando:comentario,imagem] “” — O verso falava de leucócitos (assunto de outro card) e a figura de drenagem era a mesma do card do recesso hepatorrenal, sem mostrar a superfície que absorve.
+- 1794688544613 [comando:comentario,escrita] “” — A frente abria com um parêntese de composição e dizia células de defesa sem o porquê; o verso falava de ascite, assunto lateral.
+- 1794688823157 [comentario] “negrito CORRIGIDO, 17, 11, 26. negrito” — Em 17/11 o negrito foi para as pistas (delgado, dois andares, fossa ilíaca esquerda) e Davi reprovou de novo: nas edições dele o negrito vai no nome que importa e a pista fica sublinhada.
+- 1794688539561 [comando:escrita] “” — O IO foi montado sobre o esquema do slide com o rótulo fora da figura e a seta longa; a regra pede Kenhub, que não tem esta estrutura, e o esquema não mostra o ligamento real.

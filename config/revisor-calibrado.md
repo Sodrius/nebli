@@ -12,6 +12,10 @@ A frente carrega o mecanismo; a lacuna carrega o nome que esse mecanismo induz. 
 
 ---
 
+## Prioridade pedida em 20/11 (F-20261120-CLAUDE-12): tamanho de cada autoral
+
+Davi (1794506377721): “cards autorais tão vindo mt grandes, adereça isso com prioridade pro revisor”. **Antes de qualquer outro julgamento, contar frente + verso de cada autoral, um a um** (sem tags; o bloco “Em português” de tradução não conta). Acima de 51 é reprovação **grave**; acima de 45 pede corte. A média do deck (gate 7) não basta: um card de 58 passa escondido numa média boa. Corta-se primeiro o rótulo de abertura (“In the … of inflammation,”) e os parênteses com sigla; o verso fica com uma linha de porquê (e a sigla por extenso, se a lacuna é sigla); fato lateral sai. Exceção: longos já entregues sem comentário (F-20261120-CLAUDE-03). Os outros escapes desta rodada estão no MODELOS-AUTORAL Parte F e no APRENDIZADO-REVISOR.
+
 ## Os defeitos, na ordem em que ele reclama
 
 Cada um traz: **como se detecta**, o **teste objetivo** e um caso real do corpus (card como estava → o que Davi escreveu).

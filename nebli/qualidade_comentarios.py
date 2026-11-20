@@ -87,6 +87,18 @@ def verso_com_hifen(extra):
     return [l for l in (html.unescape(re.sub('<[^>]+>', '', x)).strip() for x in linhas) if re.match(r'[-–—•]\s', l)]
 
 
+def linha_nebli_em_anking(extra_add):
+    """F-20261120-CLAUDE-12 (deck 70, 38 cópias AnKing): a linha que o NEBLI acrescenta ao Extra de uma cópia
+    não começa com hífen e fica acima das figuras. Olha só o `extra_add` (o Extra original do AnKing pode ter hífen)."""
+    if not extra_add:
+        return []
+    ruins = [f"linha com hífen: {l[:40]}" for l in verso_com_hifen(extra_add)]
+    partes = re.split(r'<img\b[^>]*>', extra_add, flags=re.I)
+    if len(partes) > 1 and any(re.sub(r'<[^>]+>|&nbsp;|\s', '', p) for p in partes[1:]):
+        ruins.append("texto do NEBLI embaixo da figura")
+    return ruins
+
+
 def figura_render_legivel(m):
     """Gate de ocupação real: não certifica rótulos ou identidade da figura."""
     if not m or not m.get('loaded'):

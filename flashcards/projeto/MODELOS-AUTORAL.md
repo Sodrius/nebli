@@ -585,7 +585,7 @@ Davi: “ESSE DECK INTEIRO FICOU COM POUCO NEGRITO, MENOS QUE O ANKING, NO GERAL
 **Anti 1794420110910.** ✗ `<u>new tissue growth</u> … <u>characteristics</u>` (sublinhado em palavra que não induz) → ✓ `distinguish it from <u>hyperplasia and repair</u>`.
 **Anti 1794506375794.** ✗ `<i>activation</i> brake…: {{c1::CTLA-4}}` com negrito só no título → ✓ `Limits <b>activation</b> by taking B7 from CD28: {{c1::CTLA-4}}`.
 **Anti 1794499369934.** ✗ negrito no exemplo (`<b>G-protein</b>`) → ✓ no critério (`<b>favors one pathway</b>`).
-**Modelo 1792787231967 ajustado a pedido de Davi:** um negrito por linha no fragmento que discrimina (`<b>ligand</b>`, `<b>Perfectly</b> base-pairing`, `<b>own chromosome</b>`), estrutura preservada; “Perfectly” separa siRNA de miRNA.
+**Modelo 1792787231967, fala “NEGRITO” (20/11):** um negrito por linha no fragmento que discrimina (`<b>ligand</b>`, `<b>Perfectly</b> base-pairing`, `<b>own chromosome</b>`), estrutura preservada. “Perfectly” é acréscimo do executor (não pedido de Davi) para separar siRNA de miRNA; a aprovação dele vale para a versão de 10/11.
 Nunca negrito em palavra de estrutura da frase (pares, camada, componentes, “Qual estrutura a seta indica?”).
 
 ## F3. Resposta entregue: sigla, raiz, cognato, oposição

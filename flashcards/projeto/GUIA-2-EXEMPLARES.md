@@ -510,3 +510,9 @@ Estado aprovado: O cerebelo recebe a propriocepção {{c3::ipsilateral}} da {{c1
 - 1794747092227. O X de 18/11 confirma pelo hash a versão conferida no fechamento de 17/11. Uma marcação nova continua exigindo avaliação própria.
 - 1794688532287. O X de 18/11 confirma pelo hash a versão conferida no fechamento de 17/11. Uma marcação nova continua exigindo avaliação própria.
 - 1792756972610. O X de 18/11 confirma pelo hash a versão conferida no fechamento de 17/11. Uma marcação nova continua exigindo avaliação própria.
+
+
+## Rodada de 20/11 — elogios (F-20261120-CLAUDE-12)
+
+- 1794420124582 [comentario] “melhorei, aprende” — Elogio de Davi a uma edição dele: o organizador tinha critérios descritivos em cada linha, que ele cortou deixando só a sequência de nomes
+- 1795088287276 [comentario] “melhorei” — Elogio de Davi à própria edição: tirou a frase da regra e escondeu os dois nomes no mesmo índice com benign/malignant sublinhados
