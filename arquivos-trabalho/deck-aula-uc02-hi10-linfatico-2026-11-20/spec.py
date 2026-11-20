@@ -18,7 +18,7 @@ SHORT = "hi10"
 LESSON = "2026-uc02-histologia-10-linfatico"
 DECK = "NEBLI::UC02::P1::Histologia::10 Sistema linfático"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 (etapas travadas), 20/11/2026"
-IMGS = ("hi10-timo-celulas.png", "hi10-baco.png", "hi10-timo-idoso.png")
+IMGS = ("hi10-timo-celulas.png", "hi10-baco.png", "hi10-timo-idoso.png", "hi10-trabeculas.png")
 MEDIA = {n: f"img/{n}" for n in IMGS}
 IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: f'<img src="{n}" style="width:100%;max-width:850px;height:auto"><br>'
@@ -79,6 +79,22 @@ CARDS = [
     "V-pilar", "B1", "plasmócito", 8, "lâminas 8 e 11, provas e Junqueira",
     extra="Some activated B cells stay as memory cells and answer faster the next time.",
     itens=["L8", "L11", "F10p5", "F10p6", "F11p1", "F7p17", "F40p274", "F40p277", "F40p276"], lacuna=LAC('"B lymphocytes plasma cells antibodies"')),
+ au("primeira-linha", "Skin and mucosae, which stop invaders physically before any immune response, are the {{c1::first line}} of <b>defense</b>",
+    "A-aula", "B1", "barreiras de superfície", 6, "lâminas 5 e 6, resumo, Liao e Junqueira",
+    extra="Behind them act innate and then acquired immunity, which tell self from non-self.",
+    itens=["L5", "L6", "L2", "F20p166", "F40p272"], lacuna=LAC('"surface barriers first line of defense"')),
+ au("mhc-org", ORG("<b>Antigen presentation</b> to T cells:<br><br>On almost every cell, shows internal antigens to cytotoxic CD8 cells: {{c1::MHC I}}<br>On antigen-presenting cells, shows external antigens to helper CD4 cells: {{c1::MHC II}}"),
+    "R-detalhe", "B1", "MHC I × II", 8, "resumo, monitoria (questões 7 e 14C) e Junqueira", organizador=True,
+    extra="MHC is the major histocompatibility complex.<br>Dendritic cells, macrophages and B cells are the antigen-presenting cells.<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells.",
+    itens=["L2", "F1p2", "F24p2", "F24p7", "F40p278"], lacuna=LAC('"MHC I MHC II CD8 CD4 antigen presentation"')),
+ au("igm-igd", "The antibodies that B cells carry on their surface as <b>antigen receptors</b> are mainly IgM and {{c1::IgD}}",
+    "R-detalhe", "B1", "IgM e IgD de superfície", 11, "lâmina 11 e Junqueira",
+    extra="IgM is immunoglobulin M and IgD is immunoglobulin D.<br>In blood about 65 to 75% of lymphocytes are T cells and 5 to 10% are B cells.",
+    itens=["L11", "F40p275", "F40p277"], lacuna=LAC('"B cell surface IgM IgD receptors"')),
+ au("plasmocito-basofilo", "Plasma cells make large amounts of <b>antibody</b>, so their cytoplasm, full of rough ER (endoplasmic reticulum) and Golgi, stains strongly {{c1::basophilic}}",
+    "A-aula", "B1", "plasmócito basófilo", 8, "resumo P2 e provas P2",
+    extra="They are transient connective tissue cells from B lymphocytes, gathered where bacteria enter and in chronic inflammation.",
+    itens=["F7p17", "F10p6", "F11p1"], lacuna=LAC('"plasma cell basophilic rough ER antibody"')),
  S(1792240071619, "azul", "B1", "B amadurece na medula", 9, "A-aula: medula óssea é onde o B amadurece (UC03 Imunologia 07)", ["L9", "F40p273"]),
  S(1791625422783, "verde", "B1", "T amadurece no timo", 9, "V-pilar: timo é onde o T amadurece (Anatomia 05)", ["L9", "F40p273", "F40p276"]),
  au("linfocitos-t-org", ORG("<b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, killer T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}"),
@@ -166,6 +182,7 @@ CARDS = [
     itens=["F1p3", "F40p283"], lacuna=LAC('"thymus only efferent lymphatics"')),
  S(1792240077395, "azul", "B4", "seios com reticulares e macrófagos", 38, "A-aula: seios medulares com células reticulares e macrófagos (UC03 Imunologia 07)", ["L38"]),
  S(1792240073219, "azul", "B5", "macrófagos da zona marginal", 44, "A-aula: macrófagos da zona marginal captam antígenos do sangue (UC03 Imunologia 07)", ["L44", "F40p294"]),
+ S(1792240071869, "azul", "B3", "órgãos secundários", 22, "A-aula: nos secundários as células reagem ao antígeno (UC03 Imunologia 07)", ["L22"]),
  S(1792240071369, "azul", "B3", "medula óssea produz as células", 22, "A-aula: medula óssea produz as células imunes (UC03 Imunologia 07)", ["L22", "L9"]),
  S(1795108231953, "rosa", "B3", "linfócitos do timo são mesodérmicos", 27, "R-detalhe: linfócitos do timo vêm do mesoderma (Junqueira: origem dupla)", ["F40p281"]),
  K(1489115704079, "R-detalhe", "B3", "timo da 3ª bolsa faríngea", 27, "Junqueira: esboço epitelial da terceira e quarta bolsa faríngea", itens=["F40p281"]),
@@ -186,6 +203,10 @@ CARDS = [
     "A-aula", "B4", "hilo do linfonodo", 35, "lâminas 35 e 39, resumo e Junqueira",
     extra="So lymph flows through the node in a single direction.",
     itens=["L35", "L39", "F1p5", "F40p286", "F40p287"], lacuna=LAC('"afferent convex efferent hilum lymph node"')),
+ au("trabeculas", FIG("hi10-trabeculas.png") + "In this lymph node diagram, the arrow marks one of the inward partitions that the dense connective tissue capsule sends, the {{c1::trabeculae}}, which divide the parenchyma into <b>incomplete</b> compartments",
+    "A-aula", "B4", "trabéculas", 35, "lâmina 35, laminário, resumo e Junqueira",
+    extra="In the thymus the equivalent extensions are called septa and divide the organ into lobules.",
+    itens=["L35", "F19p11", "F1p5", "F40p287"], lacuna=LAC('"lymph node capsule trabeculae"')),
  au("linfa-trajeto", ORG("<b>Lymph path</b> through a lymph node:<br><br>Under the capsule, where the afferents empty: {{c1::subcapsular}} sinus<br>Along the trabeculae into the cortex: {{c1::peritrabecular}} sinuses<br>Between the cords of the inner region, toward the hilum: {{c1::medullary}} sinuses"),
     "V-pilar", "B4", "trajeto da linfa", 36, "lâminas 36 e 38, resumo, monitoria (questões 12 e 14H), P4 e Liao", organizador=True,
     extra="These sinuses communicate, so lymph passes from one to the next.",
@@ -239,6 +260,10 @@ CARDS = [
     "V-pilar", "B5", "hemocaterese", 45, "lâmina 45, resumo, monitoria (questões 9, 10 e 14K) e Junqueira",
     extra="This destruction of aged red cells is hemocatheresis, and the cords are also called cords of Billroth.",
     itens=["L45", "F1p7", "F24p2", "F24p6", "F24p7", "F5p4", "F40p294", "F40p295"], lacuna=LAC('"hemocatheresis splenic cords macrophages old red cells"')),
+ au("sinusoide-parede", "The wall of the splenic sinusoids is {{c1::discontinuous}}, with slits between its endothelial cells and an incomplete <b>basal lamina</b>, so only deformable red cells squeeze through",
+    "V-pilar", "B5", "parede do sinusoide esplênico", 45, "P4 e Junqueira",
+    extra="A continuous endothelium with a reinforced basal lamina is the wrong description of splenic sinusoids.",
+    itens=["F17p1", "F16p2", "F40p294"], lacuna=LAC('"splenic sinusoid discontinuous wall incomplete basal lamina"')),
  au("circulacao-aberta", "In the human spleen, blood from the penicillar arterioles is thought to pour into the cords before entering the sinusoids, an {{c1::open}} <b>circulation</b>",
     "R-detalhe", "B5", "circulação aberta", 44, "lâminas 44 e 45, Liao e Junqueira",
     extra="If the capillaries opened straight into the sinusoids, the circulation would be closed.",
@@ -310,6 +335,7 @@ for c in CARDS:
 
 VERSO = {}
 DUPLICACAO = {
+ "trabeculas": "ganho: o IO do Kenhub mostra a trabécula do baço; este cobra a trabécula do linfonodo, que o laminário pede",
  "paracortex-t": "ganho: a cópia viva define a posição do paracórtex; este cobra qual linfócito ocupa cada zona",
  "baco-funcao": "ganho: a cópia associada cobra que os antígenos entram pelos aferentes do linfonodo; este cobra que o baço não os tem",
  "barreira-hematotimica": "ganho: a cópia viva cobra o córtex como lugar dos T imaturos; este cobra que a barreira só existe ali",
@@ -323,7 +349,8 @@ for _k, _v in DUPLICACAO.items():
 IMAGENS_VISTAS = {
  "hi10-timo-celulas.png": "simulado questão 1: medula do timo com linhas numeradas no corpúsculo de Hassall (1), timócito (2) e célula reticular epitelial (3)",
  "hi10-timo-idoso.png": "lâmina 31: timo de idoso com cordões de parênquima entre adipócitos, recortado sem o título e com o rótulo Adipócitos apagado",
- "hi10-baco.png": "simulado questão 4: nódulo linfático do baço com a artéria central excêntrica, sem rótulo",
+ "hi10-trabeculas.png": "lâmina 35: esquema do linfonodo com cápsula, trabéculas radiais (seta amarela numa delas), vasos aferentes e eferentes, recortado sem o texto da lâmina",
+ "hi10-baco.png": "simulado questão 4: nódulo linfático do baço com a artéria central excêntrica marcada por uma seta amarela",
 }
 REVISAO = {}
 ESCOPO = {"objetivo": "Histologia do sistema linfático: linfócitos B, T e NK; tecido linfoide frouxo, denso e nodular, nódulos e MALT; timo, linfonodo e baço, sua estrutura, função e diagnóstico na lâmina.", "centrais": [["defesa", "humoral-celular", "plasmocito", "linfocitos-t-org"], ["tecido linfoide", "arranjos-org", "centro-germinativo"], ["timo", "timo-estroma", "barreira-hematotimica"], ["linfonodo", "linfa-trajeto", "paracortex-t"], ["baço", "hemocaterese", "diagnostico-org"]], "exemplos": ["involução do timo", "hemácias velhas no baço"], "outras_aulas": ["imunologia (UC03)", "anatomia dos linfonodos e do baço (janela C)", "vasos linfáticos (aula 08)"]}

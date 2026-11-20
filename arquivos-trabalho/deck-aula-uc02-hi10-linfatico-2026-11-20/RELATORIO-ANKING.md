@@ -82,6 +82,19 @@ Depois:
 Crypts enlarge antigen-contact area<br>The pharyngeal tonsil is mainly covered by respiratory epithelium, so squamous epithelium is not a rule for every tonsil<br><br><img src="im67-tonsila.png" style="width:100%;max-width:850px;height:auto"><br><br>
 ```
 
+## sh-1792240071869 — fonte 1486945131833
+
+**Extra** — cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo
+
+Antes:
+```html
+e.g., spleen, lymph nodes, tonsils, Peyer patches<br><br><img src="a05cb5f548622083368e4ff1c9597f04.webp" width="572">
+```
+Depois:
+```html
+e.g., spleen, lymph nodes, tonsils, Peyer patches<br><br><img src="a05cb5f548622083368e4ff1c9597f04.webp" width="572"><br><br>- Lymph nodes, spleen and mucosal tissue (Peyer patches, appendix, tonsils of Waldeyer's ring)
+```
+
 ## sh-1792240071369 — fonte 1486945122632
 
 Sem alteração nos campos de conteúdo.

@@ -1,7 +1,7 @@
 {
  "malt": [
-  "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the <b>MALT</b> (mucosa-associated lymphoid tissue), placed where {{c1::antigens enter}}",
-  "The tonsils and the Peyer patches of the ileum are its organized parts."
+  "Because mucosae are where <b>antigens</b> enter the body, diffuse lymphocytes and lymphoid nodules gather under the digestive, respiratory and urinary mucosa as the {{c1::MALT}}",
+  "MALT is mucosa-associated lymphoid tissue<br>The tonsils and the Peyer patches of the ileum are its organized parts"
  ],
  "paracortex-t": [
   "<div data-nebli-organizacao=\"true\"><b>Lymph node</b> by lymphocyte zone:<br><br>B (B, bone-marrow derived) lymphocytes and their nodules: {{c1::outer cortex}}<br>T (T, thymus-derived) lymphocytes and the high endothelial venules: {{c1::paracortex}}</div>",
@@ -9,18 +9,18 @@
  ],
  "linfa-trajeto": [
   "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
-  "These sinuses communicate, so lymph passes from one to the next."
+  "These sinuses communicate, so lymph passes from one to the next.<br>The peritrabecular sinuses are also called cortical sinuses."
  ],
  "baco-funcao": [
-  "The spleen, the largest lymphoid organ, filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
-  "Antigens reach it only through the blood."
+  "The spleen filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+  "Antigens reach it only through the blood"
  ],
  "barreira-hematotimica": [
   "Capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the <b>blood-thymus barrier</b>, found only in the thymic {{c1::cortex}}",
   "It keeps blood antigens away from the T cells still maturing there."
  ],
  "baco-imagem": [
-  "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel: {{c1::central artery}}</div>",
+  "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel at the arrow: {{c1::central artery}}</div>",
   "The artery is called central even when it is off-center, and it is exclusive to the spleen."
  ],
  "timo-selecao": [
@@ -28,24 +28,24 @@
   "They die because they fail to react or react to self antigens.<br>The survivors settle in the thymus-dependent areas of other organs."
  ],
  "seios-filtram": [
-  "The sponge-like sinuses {{c1::slow}} the <b>lymph</b>, so their macrophages can remove about 99% of foreign particles before it leaves",
-  ""
+  "The sponge-like sinuses <b>slow the lymph</b>, so their macrophages can remove about {{c1::99%}} of foreign particles before it leaves",
+  "The sinuses are lined incompletely by endothelium and crossed by reticular cells."
  ],
  "imunidade-adquirida": [
   "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
-  "Innate defense uses macrophages, neutrophils and natural killer cells."
+  "Memory is why a second infection is milder<br>Innate defense uses macrophages, neutrophils and natural killer cells"
  ],
  "b-receptores": [
   "B lymphocytes recognize antigens through surface {{c1::immunoglobulins}}, while <b>T lymphocytes</b> use a different receptor, the T cell receptor",
   "B and T cells look alike on a slide and are told apart only by these surface proteins."
  ],
  "nk": [
-  "Lymphocytes without the markers of the other two lineages, 10 to 15% of blood lymphocytes, that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
-  "They belong to innate immunity."
+  "Lymphocytes with neither B (B, bone-marrow derived) nor T (T, thymus-derived) markers that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+  "NK (natural killer) cells are 10 to 15% of blood lymphocytes<br>They belong to innate immunity, so they act at once and leave no memory"
  ],
  "linfocito-imagem": [
-  "In a smear or section, a lymphocyte is recognized by a large, round, dark {{c1::nucleus}} filling almost the whole <b>cell</b>",
-  "That is why lymphoid organs look like a sea of dark dots."
+  "In a smear or section, a lymphocyte is recognized by a large, dark, {{c1::round}} <b>nucleus</b> that fills almost the whole cell",
+  "That is why lymphoid organs look like a sea of dark dots<br>B and T lymphocytes cannot be told apart by their shape"
  ],
  "timo-lobulos": [
   "Thymic septa do not reach the {{c1::medulla}}, so the lobules are <b>incomplete</b> and continuous with each other",
@@ -56,16 +56,16 @@
   "These epithelial reticular cells also secrete thymic hormones and help T cells mature."
  ],
  "linfonodo-funcao": [
-  "Lymph nodes lie along the {{c1::lymphatic vessels}}, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>",
-  "They also produce B lymphocytes and take part in lymphocyte recirculation."
+  "Lymph nodes lie along the lymphatic vessels, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>, which makes the nodes the {{c1::filter}} of the lymph",
+  "They also produce B lymphocytes and take part in lymphocyte recirculation"
  ],
  "recirculacao": [
   "Blood lymphocytes enter the paracortex through venules with a tall {{c1::cuboidal}} endothelium and go back to the blood by lymph, a <b>recirculation</b>",
   "No such venules exist in the spleen."
  ],
  "centro-germinativo": [
-  "In an active lymphoid nodule, the germinal center, where B cells proliferate, looks {{c1::pale}}, ringed by a dark <b>mantle</b> of resting B cells",
-  "Many mitoses of B cells are seen there."
+  "A lymphoid nodule becomes active when antigen stimulates its B lymphocytes: they divide in the pale inner region, the {{c1::germinal center}}, ringed by a dark <b>mantle</b> of resting B cells",
+  "Fewer, loosely packed cells make it look paler than the mantle<br>Many mitoses of B cells are seen in it"
  ],
  "timo-celulas": [
   "",
@@ -82,5 +82,25 @@
  "arranjos-org": [
   "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, often with a pale center: {{c1::nodular}}</div>",
   ""
+ ],
+ "tecido-linfoide": [
+  "Lymphoid tissue is a meshwork of fixed cells (reticular cells and fixed macrophages) whose reticular fibers are {{c1::type III}} collagen, holding <b>free cells</b>: lymphocytes, macrophages and plasma cells",
+  "Fixed macrophages are also called histiocytes"
+ ],
+ "nodulo-temporario": [
+  "Unlike a lymph node, a lymphoid nodule has no {{c1::capsule}}: it is temporary and forms only where <b>antigens</b> stimulate the tissue",
+  "Where antigens never stop arriving, as in the ileum and tonsils, nodules become permanent"
+ ],
+ "orgaos-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Lymphoid organs</b> by role:<br><br>Produce and educate lymphocytes, thymus and bone marrow: {{c1::primary}}<br>Host the immune response, lymph nodes, spleen and MALT: {{c1::secondary}}</div>",
+  "MALT is mucosa-associated lymphoid tissue<br>Lymphocytes travel by blood and lymph from the primary to the secondary organs"
+ ],
+ "linfonodo-hilo": [
+  "Afferent lymphatics pierce the <b>capsule</b> on the convex side of the node, while the efferent lymphatic and the blood vessels use the {{c1::hilum}} on the concave side",
+  "So lymph flows through the node in a single direction"
+ ],
+ "hemocaterese": [
+  "Old red blood cells lose flexibility, cannot squeeze through the <b>slits</b> of the sinusoid wall and are eaten by macrophages of the {{c1::cords}} of the red pulp",
+  "Destroying aged red cells is hemocatheresis, and the cords are also called cords of Billroth."
  ]
 }

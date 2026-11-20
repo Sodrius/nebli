@@ -1,6 +1,6 @@
 {
   "versao": "F01-piloto-2",
-  "hash_revisado": "5fc39aac7bf009db",
+  "hash_revisado": "5565d491bf76ec97",
   "fontes_disponiveis": [
     "fontes.json",
     "lista.json",
@@ -8,11 +8,34 @@
   ],
   "cards": [
     {
+      "id": "primeira-linha",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Skin and mucosae, which stop invaders physically before any immune response, are the {{c1::first line}} of <b>defense</b>",
+        "Extra": "Behind them act innate and then acquired immunity, which tell self from non-self.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
       "id": "imunidade-adquirida",
       "origem": "Autoral",
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
-        "Extra": "Innate defense uses macrophages, neutrophils and natural killer cells.",
+        "Extra": "Memory is why a second infection is milder<br>Innate defense uses macrophages, neutrophils and natural killer cells",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -77,11 +100,80 @@
       }
     },
     {
+      "id": "mhc-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Antigen presentation</b> to T cells:<br><br>On almost every cell, shows internal antigens to cytotoxic CD8 cells: {{c1::MHC I}}<br>On antigen-presenting cells, shows external antigens to helper CD4 cells: {{c1::MHC II}}</div>",
+        "Extra": "MHC is the major histocompatibility complex.<br>Dendritic cells, macrophages and B cells are the antigen-presenting cells.<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "plasmocito-basofilo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Plasma cells make large amounts of <b>antibody</b>, so their cytoplasm, full of rough ER (endoplasmic reticulum) and Golgi, stains strongly {{c1::basophilic}}",
+        "Extra": "They are transient connective tissue cells from B lymphocytes, gathered where bacteria enter and in chronic inflammation.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
       "id": "linfocito-imagem",
       "origem": "Autoral",
       "campos": {
-        "Text": "In a smear or section, a lymphocyte is recognized by a large, round, dark {{c1::nucleus}} filling almost the whole <b>cell</b>",
-        "Extra": "That is why lymphoid organs look like a sea of dark dots.",
+        "Text": "In a smear or section, a lymphocyte is recognized by a large, dark, {{c1::round}} <b>nucleus</b> that fills almost the whole cell",
+        "Extra": "That is why lymphoid organs look like a sea of dark dots<br>B and T lymphocytes cannot be told apart by their shape",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "igm-igd",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The antibodies that B cells carry on their surface as <b>antigen receptors</b> are mainly IgM and {{c1::IgD}}",
+        "Extra": "IgM is immunoglobulin M and IgD is immunoglobulin D.<br>In blood about 65 to 75% of lymphocytes are T cells and 5 to 10% are B cells.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -103,8 +195,8 @@
       "id": "nk",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymphocytes without the markers of the other two lineages, 10 to 15% of blood lymphocytes, that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
-        "Extra": "They belong to innate immunity.",
+        "Text": "Lymphocytes with neither B (B, bone-marrow derived) nor T (T, thymus-derived) markers that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+        "Extra": "NK (natural killer) cells are 10 to 15% of blood lymphocytes<br>They belong to innate immunity, so they act at once and leave no memory",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -172,8 +264,8 @@
       "id": "tecido-linfoide",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymphoid tissue is a meshwork of fixed cells, with their {{c1::reticular}} fibers, and fixed macrophages, holding <b>free cells</b>: lymphocytes, macrophages and plasma cells",
-        "Extra": "The fibers are type III collagen.",
+        "Text": "Lymphoid tissue is a meshwork of fixed cells (reticular cells and fixed macrophages) whose reticular fibers are {{c1::type III}} collagen, holding <b>free cells</b>: lymphocytes, macrophages and plasma cells",
+        "Extra": "Fixed macrophages are also called histiocytes",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -218,8 +310,8 @@
       "id": "centro-germinativo",
       "origem": "Autoral",
       "campos": {
-        "Text": "In an active lymphoid nodule, the germinal center, where B cells proliferate, looks {{c1::pale}}, ringed by a dark <b>mantle</b> of resting B cells",
-        "Extra": "Many mitoses of B cells are seen there.",
+        "Text": "A lymphoid nodule becomes active when antigen stimulates its B lymphocytes: they divide in the pale inner region, the {{c1::germinal center}}, ringed by a dark <b>mantle</b> of resting B cells",
+        "Extra": "Fewer, loosely packed cells make it look paler than the mantle<br>Many mitoses of B cells are seen in it",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -241,8 +333,8 @@
       "id": "nodulo-temporario",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymphoid nodules have no {{c1::capsule}}: they are temporary and form where <b>antigens</b> stimulate the tissue",
-        "Extra": "Where antigens never stop arriving, as in the ileum and tonsils, they become permanent.",
+        "Text": "Unlike a lymph node, a lymphoid nodule has no {{c1::capsule}}: it is temporary and forms only where <b>antigens</b> stimulate the tissue",
+        "Extra": "Where antigens never stop arriving, as in the ileum and tonsils, nodules become permanent",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -288,8 +380,8 @@
       "id": "malt",
       "origem": "Autoral",
       "campos": {
-        "Text": "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the <b>MALT</b> (mucosa-associated lymphoid tissue), placed where {{c1::antigens enter}}",
-        "Extra": "The tonsils and the Peyer patches of the ileum are its organized parts.",
+        "Text": "Because mucosae are where <b>antigens</b> enter the body, diffuse lymphocytes and lymphoid nodules gather under the digestive, respiratory and urinary mucosa as the {{c1::MALT}}",
+        "Extra": "MALT is mucosa-associated lymphoid tissue<br>The tonsils and the Peyer patches of the ileum are its organized parts",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -336,7 +428,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid organs</b> by role:<br><br>Produce and educate lymphocytes, thymus and bone marrow: {{c1::primary}}<br>Host the immune response, lymph nodes, spleen and MALT: {{c1::secondary}}</div>",
-        "Extra": "Lymphocytes travel by blood and lymph from the primary to the secondary organs.",
+        "Extra": "MALT is mucosa-associated lymphoid tissue<br>Lymphocytes travel by blood and lymph from the primary to the secondary organs",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -602,8 +694,8 @@
       "id": "linfonodo-funcao",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymph nodes lie along the {{c1::lymphatic vessels}}, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>",
-        "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation.",
+        "Text": "Lymph nodes lie along the lymphatic vessels, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>, which makes the nodes the {{c1::filter}} of the lymph",
+        "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -625,8 +717,31 @@
       "id": "linfonodo-hilo",
       "origem": "Autoral",
       "campos": {
-        "Text": "Afferent lymphatics pierce the <b>capsule</b> on the convex side of the node, while the efferent lymphatic and the blood vessels use the {{c1::hilum}}",
-        "Extra": "So lymph flows through the node in a single direction.",
+        "Text": "Afferent lymphatics pierce the <b>capsule</b> on the convex side of the node, while the efferent lymphatic and the blood vessels use the {{c1::hilum}} on the concave side",
+        "Extra": "So lymph flows through the node in a single direction",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "trabeculas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi10-trabeculas.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this lymph node diagram, the dense connective tissue capsule sends inward partitions, the {{c1::trabeculae}}, which divide the parenchyma into <b>incomplete</b> compartments",
+        "Extra": "In the thymus the equivalent extensions are called septa and divide the organ into lobules.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -697,7 +812,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
-        "Extra": "These sinuses communicate, so lymph passes from one to the next.",
+        "Extra": "These sinuses communicate, so lymph passes from one to the next.<br>The peritrabecular sinuses are also called cortical sinuses.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -837,7 +952,7 @@
       "id": "seios-filtram",
       "origem": "Autoral",
       "campos": {
-        "Text": "The sponge-like sinuses {{c1::slow}} the <b>lymph</b>, so their macrophages can remove about 99% of foreign particles before it leaves",
+        "Text": "The sponge-like sinuses <b>slow the lymph</b>, so their macrophages can remove about {{c1::99%}} of foreign particles before it leaves",
         "Extra": "The sinuses are lined incompletely by endothelium and crossed by reticular cells.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -908,8 +1023,8 @@
       "id": "baco-funcao",
       "origem": "Autoral",
       "campos": {
-        "Text": "The spleen, the largest lymphoid organ, filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
-        "Extra": "Antigens reach it only through the blood.",
+        "Text": "The spleen filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+        "Extra": "Antigens reach it only through the blood",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1122,8 +1237,31 @@
       "id": "hemocaterese",
       "origem": "Autoral",
       "campos": {
-        "Text": "Old red blood cells, too stiff to squeeze through the slits of the <b>splenic sinusoids</b>, are eaten by macrophages of the {{c1::splenic cords}}",
-        "Extra": "This destruction of aged red cells is hemocatheresis, and the cords are also called cords of Billroth.",
+        "Text": "Old red blood cells lose flexibility, cannot squeeze through the <b>slits</b> of the sinusoid wall and are eaten by macrophages of the {{c1::cords}} of the red pulp",
+        "Extra": "Destroying aged red cells is hemocatheresis, and the cords are also called cords of Billroth.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "sinusoide-parede",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The wall of the splenic sinusoids is {{c1::discontinuous}}, with slits between its endothelial cells and an incomplete <b>basal lamina</b>, so only deformable red cells squeeze through",
+        "Extra": "A continuous endothelium with a reinforced basal lamina is the wrong description of splenic sinusoids.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -1193,7 +1331,7 @@
       "id": "baco-imagem",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel: {{c1::central artery}}</div>",
+        "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel at the arrow: {{c1::central artery}}</div>",
         "Extra": "The artery is called central even when it is off-center, and it is exclusive to the spleen.",
         "Lecture Notes": "",
         "Missed Questions": "",

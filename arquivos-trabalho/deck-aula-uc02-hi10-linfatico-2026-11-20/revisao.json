@@ -1,0 +1,2179 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet-5-5 (subagente revisor único, config/revisor-unico.md)",
+  "execucao": "2026-11-20 01:51 revisor-unico-hi10-20261120"
+ },
+ "plan_hash_revisado": "5565d491bf76ec97",
+ "completude": [
+  {
+   "item": "L2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L17",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L18",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L22",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L23",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L24",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L25",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L26",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L27",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L28",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L29",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L30",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L31",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L32",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L33",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L34",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L35",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L36",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L37",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L38",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L39",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L40",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L42",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L43",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L44",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L45",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L48",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p13",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F24p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p15",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F17p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F10p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F10p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F11p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F5p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F7p17",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F7p18",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F19p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p166",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p167",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p168",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p169",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p170",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p172",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p173",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p174",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p175",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p176",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p177",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p178",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F20p179",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p272",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p273",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p274",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p275",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p276",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p277",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p278",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p281",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p283",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p284",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p285",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p286",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p287",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p288",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p289",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p290",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p292",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p293",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p294",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p295",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F40p296",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  }
+ ],
+ "cards": [
+  {
+   "key": "primeira-linha",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave (T5): pele e mucosas como primeira linha, verso liga a inata e a adquirida e a distinção próprio x não próprio. Cobre L5 e L6. Negrito em \"defense\" é fraco, mas inofensivo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a4f04b9c2064bf127b2350fbea18f3a6db292b6a9b80c71c1854357bd41903fd",
+    "clareza": "Contexto (pele e mucosas), ação (barrar fisicamente) e alvo (a primeira linha de defesa) estão concretos; funciona sozinho daqui a meses e não traz sigla.",
+    "lacunas": [
+     {
+      "resposta": "first line",
+      "pista": "stop invaders physically before any immune response",
+      "alternativa": "second line",
+      "porque_nao": "Innate immunity is the second line, the cellular response after the barrier is crossed, while the front describes surfaces that stop invaders physically before any response."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "defense",
+       "funcao": "Nomeia o conceito que a linha de barreira qualifica, guiando o olhar para a ideia de linhas de defesa sucessivas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "imunidade-adquirida",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: verso com o porquê (memória explica a segunda infecção mais branda) aplicado. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "227418c7831c66bdf8d78f7854694f8b390215be8acf2705cf7b505efae680d6",
+    "clareza": "O título fixa o eixo (tipo de imunidade) e cada linha traz os traços que a definem; funciona sozinho daqui a meses e não traz sigla.",
+    "lacunas": [
+     {
+      "resposta": "innate",
+      "pista": "Acts at once, no previous exposure, no memory",
+      "alternativa": "acquired",
+      "porque_nao": "Acquired immunity needs a previous exposure and leaves memory, the opposite of what this line states."
+     },
+     {
+      "resposta": "acquired",
+      "pista": "Needs a previous exposure, specific, leaves memory",
+      "alternativa": "innate",
+      "porque_nao": "Innate defense acts at once with no previous exposure and no memory, while this line says the exposure is needed and memory is left."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Immunity",
+       "funcao": "Fixa o eixo do organizador no tipo de imunidade, de modo que as duas lacunas sejam lidas como classes opostas definidas pelos traços."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "humoral-celular",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador em pé, critério de função visível por linha (anticorpos no sangue contra patógeno extracelular; T contra célula infectada e tumoral), duas lacunas no mesmo índice. A linha 2 usa \"cells\", raiz de \"cellular\", mas a lacuna se separa pelo critério (T e células infectadas) e a linha 1 é a oposta. Sem repetição relevante com as cópias da UC03.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "9c4e7cb21d9ed50b2d0c610eab2e9128ef3a1d4883ab114b13307ea2c054779a",
+    "clareza": "O título fixa o universo (imunidade adquirida) e cada linha traz o efetor e o alvo, então o aluno reconstrói a divisão sem sigla; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "humoral",
+      "pista": "Antibodies in the blood, against extracellular pathogens",
+      "alternativa": "innate",
+      "porque_nao": "Innate immunity does not use antibodies in the blood, and the title already limits the question to acquired immunity, whose antibody branch is the humoral one."
+     },
+     {
+      "resposta": "cellular",
+      "pista": "T lymphocytes, against infected and tumor cells",
+      "alternativa": "cytotoxic",
+      "porque_nao": "Cytotoxic names one subtype of T cell, while the line asks for the whole branch of acquired immunity run by T lymphocytes, which is cellular."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Acquired immunity",
+       "funcao": "Fixa o universo do organizador na imunidade adquirida para que a divisão humoral e celular não se confunda com a inata."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "plasmocito",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Cadeia curta e correta (antígeno ativa B, proliferação, diferenciação, secreção de anticorpo), lacuna no nome induzido pelo mecanismo, verso com a memória. Falta o lado histológico do plasmócito (citoplasma basófilo, célula transitória do conjuntivo, inflamação crônica), registrado nas faltas F7p17, F10p6 e F11p1.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "137afabd04f181b4a19e6f33e5a2ad1a9c3c5436b67f4f98f8a269d98315420e",
+    "clareza": "Agente (antígeno), célula (linfócito B), ação (proliferar e diferenciar) e alvo (célula secretora de anticorpo) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "plasma cells",
+      "pista": "Activated by an antigen, B lymphocytes proliferate and differentiate into",
+      "alternativa": "memory B cells",
+      "porque_nao": "Memory B cells stay quiescent and answer a later exposure, while the cells that secrete the antibodies are plasma cells, the end of differentiation described in the front."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antibodies",
+       "funcao": "Aponta o produto da célula, que é a pista que separa o plasmócito dos outros destinos da célula B e guia a recuperação do nome."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "mhc-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Terceira passada: título sem MHC e expansão no verso aplicados; o lint de sigla é aceito porque MHC, CD4 e CD8 são definidos no verso. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "55dd01f2a61b92b885ae577afe8938c0423cf311a4b95697cd0383c519ab64f4",
+    "clareza": "Contexto (apresentação de antígeno a células T), célula (quase todas x APC) e alvo (CD8 citotóxico x CD4 helper) estão concretos; MHC e CD4/CD8 são explicados no verso.",
+    "lacunas": [
+     {
+      "resposta": "MHC I",
+      "pista": "On almost every cell, shows internal antigens",
+      "alternativa": "MHC II",
+      "porque_nao": "MHC II is restricted to antigen-presenting cells such as dendritic cells, macrophages and B cells, while this line says almost every cell and internal antigens."
+     },
+     {
+      "resposta": "MHC II",
+      "pista": "On antigen-presenting cells, shows external antigens",
+      "alternativa": "MHC I",
+      "porque_nao": "MHC I sits on almost every cell and presents internal antigens to CD8 cells, while this line is restricted to antigen-presenting cells and external antigens."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Antigen presentation",
+       "funcao": "Fixa o eixo do organizador na apresentação de antígeno às células T, de modo que as duas lacunas sejam lidas como duas vias."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "plasmocito-basofilo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mecanismo na frente (muito anticorpo, RE granuloso e Golgi, logo citoplasma basófilo), verso com célula transitória e inflamação crônica. Cobre F7p17, F10p6 e F11p1.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "859fceafb8d6e39e51e1ddbdebe734c5164598c7032e1fbedcfa223dee46f269",
+    "clareza": "Célula (plasmócito), causa (muito anticorpo), estrutura (RE granuloso e Golgi) e efeito (coloração) estão concretos; RER é expandido na própria frente.",
+    "lacunas": [
+     {
+      "resposta": "basophilic",
+      "pista": "their cytoplasm, full of rough ER",
+      "alternativa": "acidophilic",
+      "porque_nao": "Acidophilic cells stain with eosin because of basic proteins, while a cytoplasm full of rough ER and Golgi is rich in RNA and binds basic dyes, which is basophilia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antibody",
+       "funcao": "Marca o produto em grande quantidade, a causa da riqueza em RE granuloso que explica a basofilia pedida na lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "linfocito-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: lacuna em \"round\" e negrito em \"nucleus\" aplicados; a figura do linfócito vem da cópia 1795123617317. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "937b290ccd9a016925a455b418fa59e450e588eea4c81de2cca436103e21b957",
+    "clareza": "Contexto (esfregaço ou corte), célula (linfócito) e traço (núcleo grande, escuro e redondo) estão concretos; sem figura, funciona só como descrição.",
+    "lacunas": [
+     {
+      "resposta": "round",
+      "pista": "a lymphocyte is recognized by a large, dark,",
+      "alternativa": "indented",
+      "porque_nao": "A monocyte, listed next to the lymphocyte in the lab guide, has an indented kidney-shaped nucleus, while the lymphocyte nucleus is round; the front already gives large and dark, so only the shape discriminates."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "nucleus",
+       "funcao": "Leva o olhar para a estrutura que identifica o linfócito, o núcleo que ocupa quase toda a célula, e não para o citoplasma."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "igm-igd",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Fato-chave (T5): a lacuna é IgD, com IgM visível e IgM e IgD definidos no verso; o verso traz as porcentagens de B e T (F40p277). Cobre L11 e F40p275. Alternativa IgG excluída pelo pareamento de Junqueira.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f7e919274f2e0defaaac464b2a225c8eb095a187c120cd158340a0967dac9ba0",
+    "clareza": "Célula (linfócito B), estrutura (receptor de antígeno de superfície) e classes estão concretos; as siglas IgM e IgD são expandidas no verso.",
+    "lacunas": [
+     {
+      "resposta": "IgD",
+      "pista": "are mainly IgM and",
+      "alternativa": "IgG",
+      "porque_nao": "IgG is the most abundant antibody in plasma, but Junqueira p. 275 pairs IgM with IgD as the immunoglobulins on the B cell surface."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antigen receptors",
+       "funcao": "Marca a função das imunoglobulinas de superfície, receptor de antígeno, o que separa o linfócito B do T na lâmina."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nk",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: B e T definidos na frente, verso com 10 a 15% e a consequência da inata. Ok (frente longa por exigência do lint).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ef962376e80f0beaefc7628598fd72c7f57f8e51b9d36f6666d6e5b3d35045e1",
+    "clareza": "Célula (linfócito sem marcadores B ou T), ação (destruir tumor e célula infectada) e condição (sem estímulo prévio) estão concretas; NK só aparece expandido no verso.",
+    "lacunas": [
+     {
+      "resposta": "natural killer",
+      "pista": "destroy tumor and virus-infected cells",
+      "alternativa": "cytotoxic T",
+      "porque_nao": "Cytotoxic T cells carry the T cell marker and need prior activation, while the front says the cell has neither B nor T markers and needs no previous stimulation."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "without previous stimulation",
+       "funcao": "Marca o traço que dá o nome natural à célula e a separa do linfócito T citotóxico, que precisa de ativação prévia."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "b-receptores",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "O vazamento da versão anterior (letra T) saiu: a lacuna agora é o receptor da célula B, com o TCR visível, e o verso dá o porquê (B e T iguais na lâmina, separadas só pelas proteínas de superfície). Descritivo aceito (fato-chave com porquê no verso). Perda: IgM e IgD (L11, F40p275) não aparecem mais em nenhum card, registrada como falta.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b8f447c5171dad9cdd4d89dbf137d271953def06fc23174f0b7f5a6efcbe5940",
+    "clareza": "Contexto (linfócitos B e T), ação (reconhecer antígeno) e contraste (receptor da célula T) estão concretos; sem sigla; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "immunoglobulins",
+      "pista": "B lymphocytes recognize antigens through surface",
+      "alternativa": "proteins",
+      "porque_nao": "Proteins is too generic: the verso says B and T cells are told apart by surface proteins, so the lacuna asks which ones B cells carry, and only immunoglobulins fit the contrast with the T cell receptor."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "T lymphocytes",
+       "funcao": "Marca o lado do contraste que já está dado, a célula T com receptor próprio, e deixa a lacuna para o receptor da célula B."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "linfocitos-t-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador T4 com critério de função por linha; \"killer\" saiu da linha do helper, então a linha 1 não é entregue. Lint de 32 palavras é aceitável (três linhas curtas). Falta cobrar CD4 x CD8 (monitoria q. 8 e 11, resumo), registrada como falta F24p2.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "2bce67dc05d04814b0ba31820978a5b2d146c0bef9fb767d57754dbd01ec0cd0",
+    "clareza": "O título fixa o universo (linfócitos T) e cada linha traz uma função concreta; funciona sozinho daqui a meses, e a sigla TCR vem com o nome por extenso no verso.",
+    "lacunas": [
+     {
+      "resposta": "cytotoxic",
+      "pista": "Destroy infected and malignant cells with perforins",
+      "alternativa": "NK",
+      "porque_nao": "NK cells also kill with perforins, but they are not T lymphocytes and the title limits the list to T lymphocytes."
+     },
+     {
+      "resposta": "helper",
+      "pista": "Secrete interleukins that activate B cells, other T cells and macrophages",
+      "alternativa": "regulatory",
+      "porque_nao": "Regulatory cells restrain the response, while this line describes cells that activate B cells, other T cells and macrophages through interleukins."
+     },
+     {
+      "resposta": "regulatory",
+      "pista": "Restrain the response and prevent autoimmunity",
+      "alternativa": "helper",
+      "porque_nao": "Helper cells activate the response, whereas the line describes restraining it and preventing autoimmunity."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "T lymphocytes",
+       "funcao": "Delimita o organizador às células T, evitando que o critério de função seja lido como o de outros linfócitos."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "tecido-linfoide",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: tipo III na lacuna. O lint de sigla (\"III\") é falso alarme. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "df617b9847787609a74a7a309a0c123e6b7985c5c89521bf6b46ea26aefac506",
+    "clareza": "Contexto (tecido linfoide), estrutura (arcabouço de células fixas e fibras reticulares) e conteúdo (células livres) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "type III",
+      "pista": "whose reticular fibers are",
+      "alternativa": "type I",
+      "porque_nao": "Type I forms the thick collagen fibers of ordinary connective tissue, while the reticular fibers of lymphoid tissue are type III (Liao p. 168, Junqueira, P4 question on the stroma)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "free cells",
+       "funcao": "Contrasta as células livres que o arcabouço segura com as células fixas que o formam, separando as duas listas da frase."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "arranjos-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "A raiz \"nodular\" saiu da frente e a pista \"often with a pale center\" fecha a linha 3. Três lacunas no mesmo índice, critério visível por linha. Divergência a levar ao relato: o verso funde frouxo com difuso como a monitoria (q. 1 e 4), enquanto o slide 16 e Liao p. 169 definem frouxo pela rede de células fixas dos seios; o card segue o slide.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8db2dff8ebfa6d8e7473ba7d6550597d48a4c2caf6bbaae632849c41aabe4ac9",
+    "clareza": "O título fixa o eixo (arranjo do tecido linfoide) e cada linha traz o predomínio celular e a estrutura; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "loose",
+      "pista": "Mostly fixed meshwork, forming the sinuses",
+      "alternativa": "nodular",
+      "porque_nao": "Nodular tissue is free cells packed into spheres, while this line describes a fixed meshwork forming sinuses."
+     },
+     {
+      "resposta": "dense",
+      "pista": "Mostly free cells, forming the cords",
+      "alternativa": "loose",
+      "porque_nao": "Loose tissue is the fixed meshwork that forms the sinuses, while this line has free cells forming cords."
+     },
+     {
+      "resposta": "nodular",
+      "pista": "Packed free cells in spheres, often with a pale center",
+      "alternativa": "dense",
+      "porque_nao": "Dense tissue forms the cords described in the line above, while packed free cells arranged in spheres with a pale center are the nodular arrangement."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphoid tissue",
+       "funcao": "Fixa o eixo do organizador, o arranjo do tecido, para que as três lacunas sejam lidas como tipos de arranjo."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "centro-germinativo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: lacuna em \"germinal center\" com a causa na frente. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ff38a9332266eba3adee8719cfe52f64ef74d733dad6edd697fea95ca55af544",
+    "clareza": "Contexto (nódulo linfoide), agente (antígeno que ativa B), ação (divisão) e alvo (região interna clara) estão concretos; funciona sozinho daqui a meses e traz o manto escrito.",
+    "lacunas": [
+     {
+      "resposta": "germinal center",
+      "pista": "they divide in the pale inner region, the",
+      "alternativa": "follicle",
+      "porque_nao": "The follicle is the whole nodule, while the pale inner region where activated B cells divide is the germinal center and the dark ring around it is the mantle."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mantle",
+       "funcao": "Nomeia o anel escuro que envolve a região clara, ancorando a posição da lacuna sem apagar a palavra."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nodulo-temporario",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: contraste com o linfonodo aplicado. Conferir ainda a repetição com a cópia 1794849578927. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b657a3640921777f3d8e5a3d19de4d1b34a01fc3b60e16713fc5c2130433a1ec",
+    "clareza": "Contexto (nódulo linfoide), contraste (linfonodo encapsulado) e causa (estrutura temporária que surge onde há antígeno) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "capsule",
+      "pista": "it is temporary and forms only where",
+      "alternativa": "afferent vessels",
+      "porque_nao": "A lymph node is defined against the nodule by its dense capsule, which is what the node has and the nodule lacks, while vessels are not what separates the two (Liao p. 170, P4)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antigens",
+       "funcao": "Aponta o estímulo que forma e mantém o nódulo, o que explica por que ele é temporário e não precisa de cápsula."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "malt",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: lacuna em MALT, expansão no verso (lint de sigla aceito). Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "555cd33ebc2928fa7b5cdfca6d945a2fd40cc236b43bb85101e0d3a202846edc",
+    "clareza": "Contexto (mucosas), causa (entrada de antígeno) e conteúdo (linfócitos difusos e nódulos) estão concretos; a sigla é expandida no verso e funciona sozinha daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "MALT",
+      "pista": "diffuse lymphocytes and lymphoid nodules gather under the digestive, respiratory and urinary mucosa as the",
+      "alternativa": "GALT",
+      "porque_nao": "GALT covers only the digestive tract, while the front lists digestive, respiratory and urinary mucosae, which is the wider mucosa-associated lymphoid tissue."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "antigens",
+       "funcao": "Marca a causa que posiciona o tecido linfoide sob as mucosas, o ponto de entrada de antígenos, e explica por que a lacuna é o tecido das mucosas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "orgaos-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: MALT expandido no verso. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "438ea768f759348fec36d4bfd2ff910edcfd805ae4c3c254f2fcea8e4aac680a",
+    "clareza": "O título fixa o eixo (papel do órgão linfoide) e cada linha traz o papel e os órgãos; MALT é expandido no verso; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "primary",
+      "pista": "Produce and educate lymphocytes, thymus and bone marrow",
+      "alternativa": "secondary",
+      "porque_nao": "Secondary organs host the immune response, which is the next line; the first line names the production and education of lymphocytes done by thymus and bone marrow."
+     },
+     {
+      "resposta": "secondary",
+      "pista": "Host the immune response, lymph nodes, spleen and MALT",
+      "alternativa": "primary",
+      "porque_nao": "Primary organs produce and educate lymphocytes, the previous line; this line names the organs where the response happens."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphoid organs",
+       "funcao": "Fixa o eixo do organizador no papel de cada grupo de órgãos linfoides, que é o critério que separa primário de secundário."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "timo-lobulos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Lacuna no fato do slide 25 (onde os septos param: a medula), com a consequência na frente (lóbulos incompletos e contínuos); verso com o fato extra (sem nódulos). Sem raiz visível. Bom.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "17daa5b3be0bd002936849cbf181b1e6bf9af5da43f77fb7fb596c8c7a66db98",
+    "clareza": "Contexto (timo), estrutura (septos) e consequência (lóbulos incompletos e contínuos) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "medulla",
+      "pista": "Thymic septa do not reach the",
+      "alternativa": "cortex",
+      "porque_nao": "The septa divide the cortex into lobules, which is why each lobule has a peripheral dark cortex; the central medulla is where they stop, so the lobules stay continuous."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "incomplete",
+       "funcao": "Destaca a consequência estrutural, o termo da aula para lóbulos não separados, que o aluno deve ligar ao fato de os septos pararem antes da medula."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "timo-estroma",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Contraste com os outros órgãos linfoides e mecanismo (sem fibras reticulares, malha de prolongamentos epiteliais ligados por desmossomos); a lacuna é única, e o verso dá o nome epithelial reticular cells e a função. O lint de raiz anterior saiu.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "e75d005b1dac4b0ea445efb50c6905f5c50da1984924123f277912cb3d7b698a",
+    "clareza": "Contexto (órgãos linfoides), contraste (timo sem fibras reticulares) e mecanismo (prolongamentos epiteliais com desmossomos) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "reticular fibers",
+      "pista": "its meshwork is made of epithelial cell processes joined by desmosomes",
+      "alternativa": "connective tissue",
+      "porque_nao": "The thymus does have a connective tissue capsule and septa, so no connective tissue would be false; what it lacks is the reticular fibers that fibroblast-like cells make in other organs, because epithelial processes form its mesh."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "thymus",
+       "funcao": "Nomeia o órgão que foge à regra, contrastando-o com os demais órgãos linfoides cuja malha vem de fibras reticulares."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "timo-celulas",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Leitura de figura (T6) com a imagem do simulado e as três estruturas numeradas: Hassall, timócito e célula reticular epitelial, como no gabarito (q. 1, 14, 20, 26); descritivo aceito, o verso diz o que identifica o órgão. Figura aberta: setas certas, mas a faixa branca à direita desperdiça cerca de 30% da largura em 390 px (recortar é opcional). O gabarito aceita timócito ou linfócito. Repete Hassall e as células reticulares epiteliais da cópia 1792240071119 e de timo-estroma, com ganho (reconhecimento na figura).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6969935318cf6c87c357a3dceb7ec19a5250e178fbf9de851f697f3dcd7176d5",
+    "clareza": "A figura numerada e o título (medula tímica) situam o órgão e o campo; cada linha traz o traço observável do núcleo ou da estrutura; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "Hassall",
+      "pista": "concentric eosinophilic layers of degenerated cells",
+      "alternativa": "keratin pearl",
+      "porque_nao": "A keratin pearl is a feature of squamous epithelia, while concentric eosinophilic layers of degenerated epithelial reticular cells in the thymic medulla are the Hassall corpuscle."
+     },
+     {
+      "resposta": "thymocyte",
+      "pista": "small, round, dark nucleus",
+      "alternativa": "macrophage",
+      "porque_nao": "Macrophages have larger, paler nuclei and are few in the thymus, while the small round dark nuclei that fill the field are thymocytes."
+     },
+     {
+      "resposta": "epithelial reticular",
+      "pista": "large, pale, oval nucleus",
+      "alternativa": "endothelial cell",
+      "porque_nao": "Endothelial nuclei are flat and line the capillaries, while the large pale oval nuclei scattered among the thymocytes belong to the epithelial reticular cells (monitoria p. 4)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Thymic medulla",
+       "funcao": "Situa a figura na medula do timo, o que torna o Hassall esperado e restringe os candidatos das outras duas linhas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "timo-selecao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Mecanismo e destino (mais de 95% morrem por apoptose e os macrófagos do córtex os comem), verso com a causa da seleção. Resolve a falta de macrófagos no timo (P4: \"Não há macrófagos no Timo\" é falsa; slide 26). Lacuna única; \"eaten by\" pede fagócito.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5abb21b2e3cb4132b2edec01ecd6f3afa014b3bbb1b12034b17ea5a8e40f456c",
+    "clareza": "Contexto (timo), mecanismo (morte por apoptose) e agente (fagócito do córtex) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "macrophages",
+      "pista": "die by apoptosis and are eaten by",
+      "alternativa": "neutrophils",
+      "porque_nao": "Neutrophils attack microbes, while apoptotic thymocytes are cleared by macrophages, which the slide places mainly in the cortex and Junqueira p. 284 describes as removing them."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "cortex",
+       "funcao": "Marca onde ocorre a eliminação e a limpeza, o córtex das células imaturas, ligando este card à barreira hematotímica."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "barreira-hematotimica",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "A lacuna passou de \"blood-thymus\" (raiz visível) para \"cortex\", o que a lista pede (L30: só no córtex); o nome da barreira fica visível e tem o IO kh-barreira. Descritivo aceito: o verso dá o porquê (afasta antígeno dos T em maturação). Pode repetir a lacuna \"cortex\" da cópia 1792240070345, com fato diferente.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "fc3d38574b338864bb41ce0bc126d3f6616174ff7243d68d612a276bda7862eb",
+    "clareza": "Contexto (timo), estrutura (capilar com endotélio contínuo, lâmina basal e bainha de células reticulares epiteliais) e alvo (onde existe) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "cortex",
+      "pista": "found only in the thymic",
+      "alternativa": "medulla",
+      "porque_nao": "Maturing T cells sit in the cortex, while the medulla receives mature cells and venules and has no barrier (Junqueira p. 283)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blood-thymus barrier",
+       "funcao": "Nomeia a estrutura que a composição descreve, ancorando o nome no card sem apagar a palavra e deixando a lacuna para a localização."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "timo-linfaticos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Causa e consequência na frente (só eferentes, logo não filtra a linfa), contraste com o linfonodo, verso com a razão (afasta antígeno dos T em maturação). Lacuna sem raiz visível. Leech: \"efferent\" aparece também em kh-eferente e na cópia 1792240077144.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1916de1ec2f09d69a3d0d703c036bbf6c36f55c7794a5f2e2a8eec8e8aa48a54",
+    "clareza": "Órgão (timo), estrutura (vasos linfáticos) e consequência (não filtra a linfa) estão concretos, com o contraste do linfonodo; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "efferent",
+      "pista": "so, unlike a lymph node",
+      "alternativa": "afferent",
+      "porque_nao": "Afferent vessels bring lymph into a node and make it a filter, while the front says the thymus does not filter lymph, so afferent vessels are absent and only efferent ones remain."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lymph node",
+       "funcao": "Contrasta o timo com o órgão que de fato filtra a linfa e recebe vasos aferentes, o que explica a ausência de filtragem."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "timo-involucao",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Leitura de figura (T6): imagem real de timo de idoso com tecido adiposo, legível e sem crédito, verso com o que resiste. Descritivo aceito: a figura mostra o que a lacuna pede. Conferido o recorte: o parênquima escuro e a gordura branca se distinguem bem em 390 px.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "021265abda9bb6ac8c86d60e8e47d45bd87727c0d4543ea8834e5325cb248552",
+    "clareza": "Contexto (timo após a puberdade), processo (involução) e resultado (substituição) estão concretos, com figura que mostra o resultado; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "adipose",
+      "pista": "and is largely replaced by",
+      "alternativa": "connective",
+      "porque_nao": "The figure shows many empty round fat cells replacing the dark lymphoid tissue, while connective tissue is only the minor remnant, and the front asks what largely replaces the parenchyma."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "involutes",
+       "funcao": "Nomeia o processo que a figura e o resto da frase descrevem, ligando o envelhecimento à perda do tecido linfoide."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "linfonodo-funcao",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: lacuna em \"filter\" com a causa na frente. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bf319c24b49cbd59585b19edf4c1ba4e7e2163d45a17081bc44ed81cc09e0ff3",
+    "clareza": "Contexto (vasos linfáticos e linfonodos), causa (toda linfa passa por um nó) e função (filtrar) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "filter",
+      "pista": "which makes the nodes the",
+      "alternativa": "reservoir",
+      "porque_nao": "A reservoir would store lymph, but the front says the lymph passes through the node and antigens meet lymphocytes there, which is the filtering role (slide 34, Junqueira p. 289)."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lymphocytes",
+       "funcao": "Aponta quem encontra o antígeno dentro do nó, o fundamento da filtragem que a lacuna nomeia."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "linfonodo-hilo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: \"on the concave side\" na frente deixa \"hilum\" único. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "e5efeba3b7cfb8aaaca7106ec137dbe3569fa182c4145d92c8fb136797d3e7d5",
+    "clareza": "Contexto (linfonodo), vasos (aferentes e eferente) e posição (lado convexo e côncavo) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "hilum",
+      "pista": "on the concave side",
+      "alternativa": "medulla",
+      "porque_nao": "The medulla is the inner region of the node, while the point where the efferent lymphatic leaves and the blood vessels enter, on the concave side, is the hilum."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "capsule",
+       "funcao": "Marca a estrutura que os aferentes atravessam e contrasta com o hilo, ponto de saída, o que separa as duas lacunas possíveis."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "trabeculas",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Terceira passada: figura aberta (esquema do linfonodo com aferentes, eferentes e \"blind end\" rotulados), as trabéculas são as divisórias radiais hachuradas, mas nenhuma está marcada e os rótulos que existem apontam outras estruturas. Pôr uma seta numa trabécula (ou recortar). Ainda sem a seta, o card não se lê só pela figura.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "<img src=\"hi10-trabeculas.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this lymph node diagram, the dense connective tissue capsule sends inward partitions, the {{c1::trabeculae}}, which divide the parenchyma into <b>incomplete</b> compartments",
+   "verso": "In the thymus the equivalent extensions are called septa and divide the organ into lobules.",
+   "revisao_feedback": {
+    "sha256": "e938145378f9d6eb976b9a4b21066e30a9be55b8a70c74b9823d033f38e95dd3",
+    "clareza": "Órgão (linfonodo), estrutura (cápsula) e alvo (extensões internas) estão concretos; com a figura funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "trabeculae",
+      "pista": "the arrow marks one of the inward partitions",
+      "alternativa": "septa",
+      "porque_nao": "Septa is the word used for the thymus, while the extensions of the lymph node capsule are named trabeculae in the slide and in Junqueira; the verso says so."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "incomplete",
+       "funcao": "Marca o traço que explica por que o parênquima fica em compartimentos que se comunicam, o que dá sentido à função da trabécula."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: seta amarela marca uma trabécula na figura, e a frente diz \"the arrow marks\""
+  },
+  {
+   "key": "linfa-trajeto",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: o verso declara os seios corticais como sinônimo, a resposta fica única. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "51820b92b80f1b9c871679c002010031d3017be89c3c7d01f170647637192da0",
+    "clareza": "O título e a ordem fixam o percurso do vaso aferente ao eferente; cada linha traz a posição na sequência; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "subcapsular",
+      "pista": "The afferents empty first into the:",
+      "alternativa": "medullary",
+      "porque_nao": "The first sinus after the afferent vessel lies under the capsule, while the medullary sinuses come last, next to the hilum."
+     },
+     {
+      "resposta": "peritrabecular",
+      "pista": "Then, through the cortex, the:",
+      "alternativa": "cortical",
+      "porque_nao": "Cortical is only another name for the peritrabecular sinuses that the monitoria gives, so the verso states it; the slide and Junqueira name this step peritrabecular."
+     },
+     {
+      "resposta": "medullary",
+      "pista": "Last, toward the efferent at the hilum:",
+      "alternativa": "subcapsular",
+      "porque_nao": "The subcapsular sinus is the first step, while the last sinuses before the efferent vessel at the hilum are the medullary ones."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymph path",
+       "funcao": "Nomeia o percurso que a sequência reconstrói, situando o card no linfonodo e não em outro órgão."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "recirculacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Ciclo descrito (entra pelo paracórtex por vênula de endotélio alto e cúbico, volta ao sangue pela linfa) e lacuna no traço que identifica a vênula; o verso traz o fato de prova (P4: HEV não são típicas do baço). Aceito. Repete em parte a cópia 1791625425583 (HEV no paracórtex) e kh-hev, com ganho (o ciclo).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5a66faa8fcac32d4fe3f64bade6c8ebce64d1ee57b9e8f647aa7d2413843bd96",
+    "clareza": "Agente (linfócito do sangue), via (vênula de endotélio alto) e resultado (volta ao sangue pela linfa) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "cuboidal",
+      "pista": "venules with a tall",
+      "alternativa": "columnar",
+      "porque_nao": "High endothelial venules are lined by tall cuboidal cells (Junqueira p. 290), while columnar would be a different epithelium type; the course term for this endothelium is cuboidal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "recirculation",
+       "funcao": "Nomeia o ciclo que a frase descreve, ancorando o conceito da lâmina 4 sem apagar a palavra."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "paracortex-t",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Organizador T3/T4 da linfa por zona de linfócito (B nos nódulos do córtex externo, T com as HEV no paracórtex), com B e T definidos por extenso. A fuga da versão anterior (letra T na lacuna) saiu. Repete respostas das cópias 1792240073969 e 1792240074220 (outer cortex) e 1792240074794 (paracortex), com ganho declarado: junta os pares que se confundem num organizador.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "96bf61667ab4df7d412a39f78e56e97463454b2480e181d91c478c420f231513",
+    "clareza": "O título fixa o eixo (zona do linfonodo por linfócito) e cada linha traz o linfócito, definido por extenso, e a estrutura que o acompanha; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "outer cortex",
+      "pista": "B (B, bone-marrow derived) lymphocytes and their nodules",
+      "alternativa": "paracortex",
+      "porque_nao": "The paracortex has no nodules and holds T lymphocytes, while the line names B lymphocytes and their nodules, which sit in the outer cortex."
+     },
+     {
+      "resposta": "paracortex",
+      "pista": "T (T, thymus-derived) lymphocytes and the high endothelial venules",
+      "alternativa": "medulla",
+      "porque_nao": "The medulla holds cords with plasma cells and macrophages, while T lymphocytes and the high endothelial venules are in the deep cortex, the paracortex."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymph node",
+       "funcao": "Fixa o órgão do organizador no linfonodo, para que as duas lacunas sejam lidas como zonas do córtex dele."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "seios-filtram",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: a lacuna passou para \"99%\", com o mecanismo visível (seios em esponja lentificam a linfa, macrófagos removem). Número com mecanismo é padrão elogiado; evita repetir \"macrophages\" de timo-selecao.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b2e997271af9d6bf1986e0b7d6bc96cd7287e55ffcd0d57c4831df4ef463d1a4",
+    "clareza": "Estrutura (seios esponjosos), mecanismo (lentificar a linfa) e agente (macrófago) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "99%",
+      "pista": "so their macrophages can remove about",
+      "alternativa": "90%",
+      "porque_nao": "Junqueira p. 290 gives about 99% of foreign molecules, microorganisms and cells removed by macrophages in the node; 90% would understate the figure."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "slow the lymph",
+       "funcao": "Destaca o mecanismo que permite a fagocitose, a causa que liga a arquitetura em esponja à remoção de 99% das partículas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "baco-funcao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: trecho repetido (\"largest lymphoid organ\") saiu. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "39152eb31a7baed5085bef3dcf0c8336018c02b723d7714b95464b8406bfa1db",
+    "clareza": "Órgão (baço), função (filtrar o sangue) e contraste com o linfonodo (sem vasos linfáticos aferentes) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "afferent",
+      "pista": "unlike lymph nodes, has no",
+      "alternativa": "efferent",
+      "porque_nao": "Lymph nodes have both afferent and efferent vessels, and the spleen has no afferent ones, so antigens reach it by the blood; Junqueira p. 291 gives lymphatics only leaving from the trabeculae."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lymphatic vessels",
+       "funcao": "Nomeia o tipo de vaso que falta ao baço e que o linfonodo tem, ligando a ausência ao fato de o antígeno chegar pelo sangue."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "circulacao-aberta",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Descrição do trajeto (sangue das arteríolas peniciladas cai nos cordões antes dos sinusoides) na frente, lacuna no nome, verso com o contraste fechado. Divergência a relatar: Junqueira p. 293 diz que a circulação aberta é a favorecida no humano; o card segue isso com \"is thought to\". Pode repetir kh-circ-aberta e kh-circ-fechada (IO), com ganho de explicação.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "033130b0ea8ced10b85ece1612380a5ed3fd222bd9c129191f8b881f24e957d5",
+    "clareza": "Contexto (baço humano), trajeto (arteríolas peniciladas, cordões, sinusoides) e classificação (circulação aberta) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "open",
+      "pista": "blood from the penicillar arterioles is thought to pour into the cords before entering the sinusoids",
+      "alternativa": "closed",
+      "porque_nao": "Closed means the capillaries open straight into the sinusoids, while here the blood pours into the cords, leaving the vessels and re-entering them."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "circulation",
+       "funcao": "Nomeia o conceito que a descrição classifica, levando o olhar ao termo que a oposição aberta ou fechada qualifica."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "hemocaterese",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Segunda passada: lacuna só em \"cords\", a parede do sinusoide foi para sinusoide-parede. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "80094850a2c42b89f53cd9b02f141c4eb14e43befd2a0793412f97a5f2f869b9",
+    "clareza": "Agente (hemácia velha rígida), mecanismo (não passa pelas fendas) e consequência (fagocitose pelos macrófagos dos cordões) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "cords",
+      "pista": "are eaten by macrophages of the",
+      "alternativa": "sinusoids",
+      "porque_nao": "The sinusoids are the exit channels whose slits trap the old cells, while the macrophages that eat them sit in the cords, between the sinusoids."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "slits",
+       "funcao": "Marca a fenda do sinusoide como o filtro mecânico que retém a hemácia rígida, o mecanismo que leva à lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "sinusoide-parede",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Terceira passada: verso trocado pela afirmação correta, sem P4. Ok.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "e16495daca306629015745b29d1c89d6a76af2320398d8c22931a2ae48008605",
+    "clareza": "Estrutura (parede do sinusoide esplênico), traço (fendas e lâmina basal incompleta) e consequência (só hemácia deformável passa) estão concretos; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "discontinuous",
+      "pista": "with slits between its endothelial cells and an incomplete",
+      "alternativa": "fenestrated",
+      "porque_nao": "Fenestrated capillaries have pores in the cell, while slits between cells and an incomplete basal lamina define a discontinuous wall, the answer the exam trap contrasts with continuous."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "basal lamina",
+       "funcao": "Marca a camada incompleta que acompanha as fendas, o segundo traço de parede descontínua que a prova cobra."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "baco-imagem",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Segunda passada: a seta amarela marca a artéria central (figura aberta, seta na artéria excêntrica abaixo do nódulo), legível em 390 px; a frente diz \"at the arrow\". Descritivo aceito (T6).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1a32cfbcd0a7433bec181516a1f50155c038a9f8a98aa674ce5be3ea533af97b",
+    "clareza": "Figura (nódulo linfoide), achado (vaso pequeno e excêntrico) e órgão estão concretos; com a seta na artéria funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "spleen",
+      "pista": "Lymphoid nodule in the figure",
+      "alternativa": "lymph node",
+      "porque_nao": "Lymph node nodules have no central artery, while a lymphoid nodule with an off-center central artery is exclusive to the spleen."
+     },
+     {
+      "resposta": "central artery",
+      "pista": "Clue, the small eccentric vessel at the arrow",
+      "alternativa": "high endothelial venule",
+      "porque_nao": "High endothelial venules lie in the paracortex of lymph nodes, while the small eccentric artery inside the nodule is the central artery of the spleen."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphoid nodule",
+       "funcao": "Nomeia a estrutura da figura sobre a qual as duas linhas perguntam, orientando o olhar para o nódulo e não para o tecido ao redor."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "diagnostico-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Organizador de diagnóstico diferencial (slides 32, 40, 48; simulado), três achados exclusivos com três lacunas, verso com a regra de uso. Descritivo aceito (fato-chave de diagnóstico). O lint de raiz (\"lymph\" em \"Lymphoid organ\" x \"lymph node\") é falso alarme: lymphoid é o tema. Repete thymus e spleen de outros cards, com ganho (o contraste entre os três).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c63a95c259e5e0aff0bba0ab054a252005fd57e30a7d4cd327045c3a54faf7ea",
+    "clareza": "O título fixa o eixo (achado exclusivo de cada órgão) e cada linha traz o achado concreto; funciona sozinho daqui a meses.",
+    "lacunas": [
+     {
+      "resposta": "thymus",
+      "pista": "Hassall corpuscles in the medulla",
+      "alternativa": "lymph node",
+      "porque_nao": "Lymph nodes have a medulla of cords and sinuses but no Hassall corpuscles, which are exclusive to the thymic medulla (Junqueira p. 283)."
+     },
+     {
+      "resposta": "lymph node",
+      "pista": "A sinus just under the capsule",
+      "alternativa": "spleen",
+      "porque_nao": "The spleen has a capsule but no subcapsular sinus, while this sinus receives the afferent lymph and is found only in lymph nodes."
+     },
+     {
+      "resposta": "spleen",
+      "pista": "Lymphoid nodules with a central artery",
+      "alternativa": "lymph node",
+      "porque_nao": "Lymph node nodules have no central artery, while the off-center central artery inside a nodule is exclusive to the spleen."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lymphoid organ",
+       "funcao": "Fixa o eixo do organizador no órgão a ser identificado, para que as três lacunas sejam lidas como diagnóstico."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista ou fato de prova), como o revisor registrou"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "linfa-trajeto",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "Os seios do linfonodo aparecem em linfa-trajeto, kh-seio-subcapsular, kh-seio-trabecular, kh-seios-medulares, seios-filtram e nas cópias 1792240077395 e 1792240077144 (subcapsular x peritrabecular x medular x posição x conteúdo). linfa-trajeto absorve a posição em ordem; se algum IO ou cópia virar leech, suspender o IO (as cópias vivas da UC03 não se editam).",
+   "resolucao": ""
+  },
+  {
+   "key": "paracortex-t",
+   "posicao": 2,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Zonas do linfonodo x linfócito x HEV em paracortex-t (organizador), recirculacao, kh-ln-paracortex, kh-hev e nas cópias 1792240073969, 1792240074220, 1792240074794 e 1791625425583: as respostas \"outer cortex\" e \"paracortex\" aparecem em quatro cards. paracortex-t é o organizador que absorve; avulsos que repetirem viram linha de verso ou saem.",
+   "resolucao": ""
+  },
+  {
+   "key": "baco-imagem",
+   "posicao": 3,
+   "criterio": "familia",
+   "organizador_que_absorve": "Polpa branca do baço tem 9 cards que cobram T x B x zona marginal x PALS: cópias 1792240076044, 1792240075796, 1792240076294, 1792240076643, 1792240073219, 1792240072970, mais kh-pals, kh-zona-marginal e kh-seio-marginal. Organizador: \"<b>Splenic white pulp</b>: PALS around the central arteriole: {{c1::T}} cells / Follicle: {{c1::B}} cells / Marginal zone, toward the red pulp: macrophages and {{c1::B}} cells\" (T e B definidos no verso). Avulsos cobertos pelo organizador viram linha de verso ou saem.",
+   "resolucao": ""
+  },
+  {
+   "key": "hemocaterese",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Cordões x sinusoides x órgão: cordões medulares do linfonodo (plasmócitos e macrófagos: cópia 1792240077644, kh-cordoes-medulares) x cordões de Billroth (macrófagos que comem hemácia: kh-cordoes, hemocaterese) x cordões do tecido denso (arranjos-org). Organizador: \"<b>Cords</b> of lymphoid organs: lymph node medulla: {{c1::plasma cells}} / spleen red pulp: {{c1::macrophages}} that eat old red cells\".",
+   "resolucao": ""
+  },
+  {
+   "key": "orgaos-org",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Três cópias com o mesmo enunciado \"Which primary lymphoid organ...\" (1792240071369 medula óssea produz, 1792240071619 B amadurece na medula, 1791625422783 T amadurece no timo) mais orgaos-org: o mesmo par de órgãos com perguntas quase idênticas. O organizador orgaos-org absorve o rótulo; manter as três cópias (não editáveis) e não criar card novo sobre primário.",
+   "resolucao": ""
+  },
+  {
+   "key": "timo-celulas",
+   "posicao": 6,
+   "criterio": "familia",
+   "organizador_que_absorve": "Hassall x timo x célula reticular epitelial aparece em timo-celulas, timo-estroma, diagnostico-org, cópia 1792240071119, kh-timo-medula e kh-timocitos. diagnostico-org absorve o Hassall como achado do timo; manter timo-celulas como leitura da figura.",
+   "resolucao": ""
+  },
+  {
+   "key": "timo-linfaticos",
+   "posicao": 7,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Aferente x eferente: timo-linfaticos (\"efferent\"), linfonodo-hilo, baco-funcao (\"afferent\"), kh-aferente, kh-eferente, cópias 1792240072720 (aferentes) e 1792240077144 (seios medulares e eferentes). Organizador: \"<b>Lymphatic vessels</b> of lymph node and thymus: lymph node, convex side: {{c1::afferent}} / lymph node, hilum: {{c1::efferent}} / thymus: only {{c1::efferent}}\", ou linha de verso em linfonodo-hilo.",
+   "resolucao": ""
+  },
+  {
+   "key": "centro-germinativo",
+   "posicao": 8,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Centro germinativo e manto em centro-germinativo, kh-centro-germinativo, kh-manto, kh-manto-baco e kh-nodulo-esplenico: cinco cards sobre a mesma esfera em dois órgãos, com o mesmo verso (\"B-cell proliferation\", \"naive B cells\"). Manter o card autoral e os IOs, que mostram a figura; não criar mais.",
+   "resolucao": ""
+  },
+  {
+   "key": "circulacao-aberta",
+   "posicao": 9,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Aberta x fechada em circulacao-aberta, kh-circ-aberta e kh-circ-fechada: os dois IOs repetem o par em imagem. circulacao-aberta já traz o contraste fechado no verso; se kh-circ-fechada virar leech, suspender o IO.",
+   "resolucao": ""
+  },
+  {
+   "key": "nodulo-temporario",
+   "posicao": 10,
+   "criterio": "familia",
+   "organizador_que_absorve": "Nódulo x linfonodo x MALT x Peyer: nodulo-temporario, cópia 1794849578927, cópias de Peyer e M cells (1790980914855, 1790980915172), kh-peyer, malt. Se a cópia 1794849578927 diz o mesmo que nodulo-temporario, uma das duas sai.",
+   "resolucao": ""
+  },
+  {
+   "key": "linfonodo-funcao",
+   "posicao": 11,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Órgão x o que filtra x como: linfonodo-funcao, baco-funcao, seios-filtram, hemocaterese. Cada um tem causa própria; se houver confusão linfa x sangue, juntar linfonodo-funcao e baco-funcao num card c1+c1 (\"nodes filter the {{c1::lymph}}, the spleen the {{c1::blood}}\").",
+   "resolucao": ""
+  },
+  {
+   "key": "b-receptores",
+   "posicao": 12,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "B x T x NK x plasmócito (receptor, origem, função): b-receptores, linfocitos-t-org, nk, plasmocito e as cópias de maturação (1792240071619, 1791625422783). Risco de trocar receptor, origem e marcador; o card de MHC I x II e o de IgM e IgD propostos entram nesse cruzamento e devem sair com lacunas distintas.",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 22.5,
+  "cards_com_figura": 45,
+  "autorais_ok": 36,
+  "autorais_corrigir": 1,
+  "autorais_graves": 0,
+  "profundidade_descreve": 17,
+  "faltas_completude": 0,
+  "notas": "Segunda passada sobre o plano ff89058feea8ef9a: 37 autorais, 34 ok e 3 leves em corrigir (mhc-org, trabeculas, sinusoide-parede); 1 falta aberta (F19p11, figura das trabéculas). Autorais: 31 (ok 16, corrigir 15, graves 4: linfocito-imagem, centro-germinativo, malt, seios-filtram). Revisado o plano 5fc39aac7bf009db (a entrada mudou durante a leitura; a primeira passada em 0cbaa2729c1389a4 foi descartada). Faltas de completude: 14 itens da lista, que se resolvem em 6 cards novos (linhas de defesa, MHC I x II com naive opcional, IgM e IgD com as porcentagens de B e T, plasmócito basófilo, parede do sinusoide, trabéculas do linfonodo e do timo). Resolvidas pelo plano atual, conferidas: macrófagos no timo (timo-selecao), bainha de macrófagos da penicilada (kh-bainha-penicilada), fato de HEV ausentes do baço (verso de recirculacao, aceito como extra). Profundidade: 13 autorais descrevem (corrigir ou aceitos como T5/T6 com porquê no verso). Autoral 31 de 72 notas e 73 cards (43%, 30% com as 30 associadas): acima de 15%, aceitável em histologia com IO do Kenhub como base, mas a justificativa de busca é o mesmo texto para os 31 e os três espelhos são sempre os mesmos nids; o REVISAO-AUTORAIS repete só dois ou três pares modelo/anti por tipo, sem escolher o modelo pela relação do card. IOs sem comentário embaixo no plano atual (C3b, F-20261116): kh-tonsila-cripta, kh-ln-medula, kh-hev, kh-nodulo-esplenico, kh-trabecula-baco e kh-manto-baco, regenerados às 01:44 sem a linha kh-com que tinham antes; rodar nebli.io_comentario aplicar. kh-tonsila-cripta tem Nome PT 'Cripta tonsilar'. kh-capsula-baco traz verso de hemorragia por ruptura (clínica) e kh-timo-cortex 'positive selection' (não dada na aula). Varredura AnKing: 42 HY decididos fora e 1 entra; 4 das decisões 'fora: coberto pela cópia viva' apontam cópias que NÃO estão entre as 30 associadas (1486945131833 órgãos secundários reagem ao antígeno, 1540066474869 B naive migram aos órgãos secundários, 1486945189088 paracórtex cresce na resposta celular, 1486945186009 paracórtex no DiGeorge): associar as cópias vivas ou dar motivo mais forte. Divergências de fonte a levar ao relato: (1) a monitoria p. 4 diz que o timo não tem folículos 'constituídos de linfócitos T', e os folículos são de B; (2) a monitoria equipara tecido difuso e frouxo, e o slide 16 define frouxo pela rede de células fixas dos seios (o verso de arranjos-org segue a monitoria); (3) a monitoria p. 3 diz que o timo começa a se desenvolver depois do nascimento, e Junqueira p. 283 dá o máximo no recém-nascido e a involução na puberdade; (4) o AnKing ak1489115704079 dá só a 3ª bolsa e Junqueira p. 281 dá a 3ª e a 4ª; (5) Junqueira chama de supressor o T que o slide chama de regulador; (6) Liao p. 177 põe músculo liso na cápsula do baço e Junqueira p. 291 diz que no humano é escasso; (7) o resumo diz que o Hassall não tem função conhecida e o slide 29 diz que auxilia os Treg (o verso de timo-celulas afirma a função do slide). Figuras abertas: hi10-timo-celulas (três setas corretas, faixa branca à direita desperdiça espaço), hi10-timo-idoso (boa) e hi10-baco (boa, sem seta na artéria). Cards com figura no plano: 45 de 73 (3 autorais, 1 AnKing, 41 IO). Nenhuma figura repetida entre autorais."
+ },
+ "plan_hash_final": "cae6bc1d865d8809",
+ "segunda_passada": {
+  "execucao": "2026-11-20 01:56 revisor-unico-hi10-20261120-p2",
+  "plan_hash": "ff89058feea8ef9a",
+  "terceira": {
+   "execucao": "2026-11-20 01:59 revisor-unico-hi10-20261120-p3",
+   "plan_hash": "5565d491bf76ec97"
+  }
+ }
+}

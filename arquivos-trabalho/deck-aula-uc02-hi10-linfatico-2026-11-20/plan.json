@@ -57,6 +57,7 @@
     "kh-hev",
     "baco-funcao",
     "hemocaterese",
+    "sinusoide-parede",
     "baco-imagem",
     "diagnostico-org",
     "kh-polpa-vermelha",
@@ -86,6 +87,80 @@
  "E1": "não solicitada nesta corrida",
  "entries": [
   {
+   "key": "primeira-linha",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "barreiras de superfície",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: timo, linfonodo, baço, linfócitos, MALT, Peyer, tonsila); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Imunologia 07 e 67 e na UC02 Anatomia 05. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"surface barriers first line of defense\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 5 e 6, resumo, Liao e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5",
+    "L6",
+    "L2",
+    "F20p166",
+    "F40p272"
+   ],
+   "lacuna": "busquei \"surface barriers first line of defense\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 1,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::author::uc02-hi10-primeira-linha",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi10-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi10-20261120a"
+   ],
+   "fields": {
+    "Text": "Skin and mucosae, which stop invaders physically before any immune response, are the {{c1::first line}} of <b>defense</b>",
+    "Extra": "Behind them act innate and then acquired immunity, which tell self from non-self.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "62bb8af5f263e590",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "imunidade-adquirida",
    "kind": "autoral",
    "flags": {
@@ -113,7 +188,7 @@
    ],
    "organizador": true,
    "lacuna": "busquei \"acquired immunity memory specific previous exposure\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 1,
+   "order": 2,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -122,13 +197,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-01",
+    "NEBLI::ordem::hi10-02",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
-    "Extra": "Innate defense uses macrophages, neutrophils and natural killer cells.",
+    "Extra": "Memory is why a second infection is milder<br>Innate defense uses macrophages, neutrophils and natural killer cells",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -148,7 +223,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5decdb6090fa143c",
+   "fields_hash": "154916f820f599bd",
    "cards": [
     {
      "n": 1,
@@ -189,7 +264,7 @@
     "F20p167"
    ],
    "lacuna": "busquei \"humoral cellular immunity B T\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 2,
+   "order": 3,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -198,7 +273,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-02",
+    "NEBLI::ordem::hi10-03",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -267,7 +342,7 @@
     "F40p276"
    ],
    "lacuna": "busquei \"B lymphocytes plasma cells antibodies\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 3,
+   "order": 4,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -276,7 +351,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-03",
+    "NEBLI::ordem::hi10-04",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -316,6 +391,154 @@
    "hy": null
   },
   {
+   "key": "mhc-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B1",
+   "alvo": "MHC I × II",
+   "evid": "Slide 8",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: timo, linfonodo, baço, linfócitos, MALT, Peyer, tonsila); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Imunologia 07 e 67 e na UC02 Anatomia 05. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"MHC I MHC II CD8 CD4 antigen presentation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: resumo, monitoria (questões 7 e 14C) e Junqueira",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L2",
+    "F1p2",
+    "F24p2",
+    "F24p7",
+    "F40p278"
+   ],
+   "lacuna": "busquei \"MHC I MHC II CD8 CD4 antigen presentation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 5,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::author::uc02-hi10-mhc-org",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi10-05",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi10-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Antigen presentation</b> to T cells:<br><br>On almost every cell, shows internal antigens to cytotoxic CD8 cells: {{c1::MHC I}}<br>On antigen-presenting cells, shows external antigens to helper CD4 cells: {{c1::MHC II}}</div>",
+    "Extra": "MHC is the major histocompatibility complex.<br>Dendritic cells, macrophages and B cells are the antigen-presenting cells.<br>CD4 and CD8 (cluster of differentiation) mark helper and cytotoxic T cells.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "deaf208b550c7818",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "plasmocito-basofilo",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "plasmócito basófilo",
+   "evid": "Slide 8",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: timo, linfonodo, baço, linfócitos, MALT, Peyer, tonsila); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Imunologia 07 e 67 e na UC02 Anatomia 05. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"plasma cell basophilic rough ER antibody\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: resumo P2 e provas P2",
+   "duplicacao_ok": "",
+   "itens": [
+    "F7p17",
+    "F10p6",
+    "F11p1"
+   ],
+   "lacuna": "busquei \"plasma cell basophilic rough ER antibody\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 6,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::author::uc02-hi10-plasmocito-basofilo",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi10-06",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi10-20261120a"
+   ],
+   "fields": {
+    "Text": "Plasma cells make large amounts of <b>antibody</b>, so their cytoplasm, full of rough ER (endoplasmic reticulum) and Golgi, stains strongly {{c1::basophilic}}",
+    "Extra": "They are transient connective tissue cells from B lymphocytes, gathered where bacteria enter and in chronic inflammation.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d3f4dac1c5aa83ec",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "linfocito-imagem",
    "kind": "autoral",
    "flags": {
@@ -338,7 +561,7 @@
     "F1p4"
    ],
    "lacuna": "busquei \"lymphocyte round nucleus thin cytoplasm\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 6,
+   "order": 9,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -347,13 +570,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-06",
+    "NEBLI::ordem::hi10-09",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "In a smear or section, a lymphocyte is recognized by a large, round, dark {{c1::nucleus}} filling almost the whole <b>cell</b>",
-    "Extra": "That is why lymphoid organs look like a sea of dark dots.",
+    "Text": "In a smear or section, a lymphocyte is recognized by a large, dark, {{c1::round}} <b>nucleus</b> that fills almost the whole cell",
+    "Extra": "That is why lymphoid organs look like a sea of dark dots<br>B and T lymphocytes cannot be told apart by their shape",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -373,13 +596,86 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8de59c33e8da608c",
+   "fields_hash": "c1f7d7a6113fb76e",
    "cards": [
     {
      "n": 1,
      "ord": 0,
      "flag": 4,
      "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "igm-igd",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B1",
+   "alvo": "IgM e IgD de superfície",
+   "evid": "Slide 11",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: timo, linfonodo, baço, linfócitos, MALT, Peyer, tonsila); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Imunologia 07 e 67 e na UC02 Anatomia 05. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"B cell surface IgM IgD receptors\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 11 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L11",
+    "F40p275",
+    "F40p277"
+   ],
+   "lacuna": "busquei \"B cell surface IgM IgD receptors\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 11,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::author::uc02-hi10-igm-igd",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::hi10-11",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi10-20261120a"
+   ],
+   "fields": {
+    "Text": "The antibodies that B cells carry on their surface as <b>antigen receptors</b> are mainly IgM and {{c1::IgD}}",
+    "Extra": "IgM is immunoglobulin M and IgD is immunoglobulin D.<br>In blood about 65 to 75% of lymphocytes are T cells and 5 to 10% are B cells.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "df992bf1def4a708",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
     }
    ],
    "source_fields_hash": null,
@@ -413,7 +709,7 @@
     "F40p277"
    ],
    "lacuna": "busquei \"natural killer cells no previous stimulation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 8,
+   "order": 12,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -422,13 +718,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-08",
+    "NEBLI::ordem::hi10-12",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Lymphocytes without the markers of the other two lineages, 10 to 15% of blood lymphocytes, that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
-    "Extra": "They belong to innate immunity.",
+    "Text": "Lymphocytes with neither B (B, bone-marrow derived) nor T (T, thymus-derived) markers that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+    "Extra": "NK (natural killer) cells are 10 to 15% of blood lymphocytes<br>They belong to innate immunity, so they act at once and leave no memory",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -448,7 +744,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fd208ca061e7666e",
+   "fields_hash": "fbf123a445f9cdba",
    "cards": [
     {
      "n": 1,
@@ -488,7 +784,7 @@
     "F40p278"
    ],
    "lacuna": "busquei \"B cell IgM IgD receptor T cell receptor\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 9,
+   "order": 13,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -498,7 +794,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-09",
+    "NEBLI::ordem::hi10-13",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -566,7 +862,7 @@
     "F7p18"
    ],
    "lacuna": "busquei \"cytotoxic helper regulatory T cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 10,
+   "order": 14,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -575,7 +871,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi10-10",
+    "NEBLI::ordem::hi10-14",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -638,7 +934,7 @@
     "F16p5"
    ],
    "lacuna": "busquei \"lymphoid tissue reticular cells fibers free cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 11,
+   "order": 15,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -647,13 +943,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-11",
+    "NEBLI::ordem::hi10-15",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Lymphoid tissue is a meshwork of fixed cells, with their {{c1::reticular}} fibers, and fixed macrophages, holding <b>free cells</b>: lymphocytes, macrophages and plasma cells",
-    "Extra": "The fibers are type III collagen.",
+    "Text": "Lymphoid tissue is a meshwork of fixed cells (reticular cells and fixed macrophages) whose reticular fibers are {{c1::type III}} collagen, holding <b>free cells</b>: lymphocytes, macrophages and plasma cells",
+    "Extra": "Fixed macrophages are also called histiocytes",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -673,7 +969,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5393b9aadb37ebcc",
+   "fields_hash": "a50ffa30538003bc",
    "cards": [
     {
      "n": 1,
@@ -713,7 +1009,7 @@
     "F20p169"
    ],
    "lacuna": "busquei \"loose dense nodular lymphoid tissue\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 12,
+   "order": 16,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -722,7 +1018,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-12",
+    "NEBLI::ordem::hi10-16",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -788,7 +1084,7 @@
     "F17p3"
    ],
    "lacuna": "busquei \"germinal center mantle B cells proliferate\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 13,
+   "order": 17,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -797,13 +1093,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-13",
+    "NEBLI::ordem::hi10-17",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "In an active lymphoid nodule, the germinal center, where B cells proliferate, looks {{c1::pale}}, ringed by a dark <b>mantle</b> of resting B cells",
-    "Extra": "Many mitoses of B cells are seen there.",
+    "Text": "A lymphoid nodule becomes active when antigen stimulates its B lymphocytes: they divide in the pale inner region, the {{c1::germinal center}}, ringed by a dark <b>mantle</b> of resting B cells",
+    "Extra": "Fewer, loosely packed cells make it look paler than the mantle<br>Many mitoses of B cells are seen in it",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -823,7 +1119,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "bc8ce1c8b112a661",
+   "fields_hash": "7fd20c4d0a2d748c",
    "cards": [
     {
      "n": 1,
@@ -860,7 +1156,7 @@
     "F16p15"
    ],
    "lacuna": "busquei \"lymphoid nodule no capsule temporary\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 14,
+   "order": 18,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -869,13 +1165,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-14",
+    "NEBLI::ordem::hi10-18",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Lymphoid nodules have no {{c1::capsule}}: they are temporary and form where <b>antigens</b> stimulate the tissue",
-    "Extra": "Where antigens never stop arriving, as in the ileum and tonsils, they become permanent.",
+    "Text": "Unlike a lymph node, a lymphoid nodule has no {{c1::capsule}}: it is temporary and forms only where <b>antigens</b> stimulate the tissue",
+    "Extra": "Where antigens never stop arriving, as in the ileum and tonsils, nodules become permanent",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -895,7 +1191,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "b233041c5e95c466",
+   "fields_hash": "52b8f3c4bc10a9a1",
    "cards": [
     {
      "n": 1,
@@ -924,7 +1220,7 @@
     "L19",
     "F24p5"
    ],
-   "order": 16,
+   "order": 20,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -933,7 +1229,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-16",
+    "NEBLI::ordem::hi10-20",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -985,7 +1281,7 @@
     "L20",
     "L17"
    ],
-   "order": 17,
+   "order": 21,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -995,7 +1291,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-17",
+    "NEBLI::ordem::hi10-21",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1054,7 +1350,7 @@
     "F40p272"
    ],
    "lacuna": "busquei \"MALT mucosa associated lymphoid tissue\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 18,
+   "order": 22,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1063,13 +1359,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-18",
+    "NEBLI::ordem::hi10-22",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the <b>MALT</b> (mucosa-associated lymphoid tissue), placed where {{c1::antigens enter}}",
-    "Extra": "The tonsils and the Peyer patches of the ileum are its organized parts.",
+    "Text": "Because mucosae are where <b>antigens</b> enter the body, diffuse lymphocytes and lymphoid nodules gather under the digestive, respiratory and urinary mucosa as the {{c1::MALT}}",
+    "Extra": "MALT is mucosa-associated lymphoid tissue<br>The tonsils and the Peyer patches of the ileum are its organized parts",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1089,7 +1385,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "11f37f625c68a254",
+   "fields_hash": "6b785ca9ea1fac29",
    "cards": [
     {
      "n": 1,
@@ -1117,7 +1413,7 @@
    "itens": [
     "L21"
    ],
-   "order": 22,
+   "order": 26,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -1126,7 +1422,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-22",
+    "NEBLI::ordem::hi10-26",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1175,7 +1471,7 @@
    "itens": [
     "L21"
    ],
-   "order": 23,
+   "order": 27,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -1185,7 +1481,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi10-23",
+    "NEBLI::ordem::hi10-27",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1246,7 +1542,7 @@
     "F40p273"
    ],
    "lacuna": "busquei \"primary secondary lymphoid organs\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 24,
+   "order": 28,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1255,13 +1551,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-24",
+    "NEBLI::ordem::hi10-28",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid organs</b> by role:<br><br>Produce and educate lymphocytes, thymus and bone marrow: {{c1::primary}}<br>Host the immune response, lymph nodes, spleen and MALT: {{c1::secondary}}</div>",
-    "Extra": "Lymphocytes travel by blood and lymph from the primary to the secondary organs.",
+    "Extra": "MALT is mucosa-associated lymphoid tissue<br>Lymphocytes travel by blood and lymph from the primary to the secondary organs",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1281,7 +1577,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f71c6e121c7fb9a3",
+   "fields_hash": "6c3dfb6238a09cec",
    "cards": [
     {
      "n": 1,
@@ -1311,7 +1607,7 @@
     "F2p5",
     "L23"
    ],
-   "order": 27,
+   "order": 32,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -1320,7 +1616,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-27",
+    "NEBLI::ordem::hi10-32",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1378,7 +1674,7 @@
     "F20p175"
    ],
    "lacuna": "busquei \"thymus incomplete lobules septa medulla\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 28,
+   "order": 33,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1387,7 +1683,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-28",
+    "NEBLI::ordem::hi10-33",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -1443,7 +1739,7 @@
     "F2p5",
     "F19p11"
    ],
-   "order": 31,
+   "order": 36,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -1452,7 +1748,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-31",
+    "NEBLI::ordem::hi10-36",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1502,7 +1798,7 @@
     "F2p5",
     "F19p11"
    ],
-   "order": 32,
+   "order": 37,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -1511,7 +1807,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-32",
+    "NEBLI::ordem::hi10-37",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1571,7 +1867,7 @@
     "F20p176"
    ],
    "lacuna": "busquei \"thymus epithelial reticular cells desmosomes\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 33,
+   "order": 38,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1580,7 +1876,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-33",
+    "NEBLI::ordem::hi10-38",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -1634,7 +1930,7 @@
    "itens": [
     "F40p281"
    ],
-   "order": 35,
+   "order": 40,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1665,7 +1961,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-35",
+    "NEBLI::ordem::hi10-40",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi10-20261120a",
     "NEBLI::source::nid-1489115704079"
@@ -1722,7 +2018,7 @@
     "F2p7",
     "L28"
    ],
-   "order": 36,
+   "order": 41,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -1731,7 +2027,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-36",
+    "NEBLI::ordem::hi10-41",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -1796,7 +2092,7 @@
     "L32"
    ],
    "lacuna": "busquei \"Hassall thymocyte epithelial reticular image\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 38,
+   "order": 43,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1805,7 +2101,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-38",
+    "NEBLI::ordem::hi10-43",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -1869,7 +2165,7 @@
     "F40p285"
    ],
    "lacuna": "busquei \"thymus T cells apoptosis self antigens selection\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 39,
+   "order": 44,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1878,7 +2174,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-39",
+    "NEBLI::ordem::hi10-44",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -1944,7 +2240,7 @@
     "F40p283"
    ],
    "lacuna": "busquei \"blood-thymus barrier cortex\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 40,
+   "order": 45,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1953,7 +2249,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-40",
+    "NEBLI::ordem::hi10-45",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -2015,7 +2311,7 @@
     "F40p283"
    ],
    "lacuna": "busquei \"thymus only efferent lymphatics\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 41,
+   "order": 46,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2025,7 +2321,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-41",
+    "NEBLI::ordem::hi10-46",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -2079,7 +2375,7 @@
    "itens": [
     "L30"
    ],
-   "order": 42,
+   "order": 47,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2088,7 +2384,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-42",
+    "NEBLI::ordem::hi10-47",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2146,7 +2442,7 @@
     "F40p284"
    ],
    "lacuna": "busquei \"thymus involution adipose tissue\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 43,
+   "order": 48,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2155,7 +2451,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi10-43",
+    "NEBLI::ordem::hi10-48",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -2220,7 +2516,7 @@
     "F20p172"
    ],
    "lacuna": "busquei \"lymph node filter of lymph\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 44,
+   "order": 49,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2229,13 +2525,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-44",
+    "NEBLI::ordem::hi10-49",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Lymph nodes lie along the {{c1::lymphatic vessels}}, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>",
-    "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation.",
+    "Text": "Lymph nodes lie along the lymphatic vessels, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>, which makes the nodes the {{c1::filter}} of the lymph",
+    "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2255,7 +2551,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "0ee85e488a49a37b",
+   "fields_hash": "7151a1bb9d32c66c",
    "cards": [
     {
      "n": 1,
@@ -2294,7 +2590,7 @@
     "F40p287"
    ],
    "lacuna": "busquei \"afferent convex efferent hilum lymph node\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 46,
+   "order": 51,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2303,13 +2599,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-46",
+    "NEBLI::ordem::hi10-51",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Afferent lymphatics pierce the <b>capsule</b> on the convex side of the node, while the efferent lymphatic and the blood vessels use the {{c1::hilum}}",
-    "Extra": "So lymph flows through the node in a single direction.",
+    "Text": "Afferent lymphatics pierce the <b>capsule</b> on the convex side of the node, while the efferent lymphatic and the blood vessels use the {{c1::hilum}} on the concave side",
+    "Extra": "So lymph flows through the node in a single direction",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2329,7 +2625,80 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6beb6a34f98f6e3a",
+   "fields_hash": "ca694749073683c6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "trabeculas",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "trabéculas",
+   "evid": "Slide 35",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: timo, linfonodo, baço, linfócitos, MALT, Peyer, tonsila); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Imunologia 07 e 67 e na UC02 Anatomia 05. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"lymph node capsule trabeculae\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 35, laminário, resumo e Junqueira",
+   "duplicacao_ok": "ganho: o IO do Kenhub mostra a trabécula do baço; este cobra a trabécula do linfonodo, que o laminário pede",
+   "itens": [
+    "L35",
+    "F19p11",
+    "F1p5",
+    "F40p287"
+   ],
+   "lacuna": "busquei \"lymph node capsule trabeculae\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 52,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::author::uc02-hi10-trabeculas",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::hi10-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi10-20261120a"
+   ],
+   "fields": {
+    "Text": "<img src=\"hi10-trabeculas.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this lymph node diagram, the arrow marks one of the inward partitions that the dense connective tissue capsule sends, the {{c1::trabeculae}}, which divide the parenchyma into <b>incomplete</b> compartments",
+    "Extra": "In the thymus the equivalent extensions are called septa and divide the organ into lobules.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "57108c65dc5a4d2d",
    "cards": [
     {
      "n": 1,
@@ -2359,7 +2728,7 @@
     "F19p11",
     "F24p4"
    ],
-   "order": 47,
+   "order": 53,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2368,7 +2737,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-47",
+    "NEBLI::ordem::hi10-53",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2420,7 +2789,7 @@
     "F19p11",
     "F2p16"
    ],
-   "order": 48,
+   "order": 54,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2429,7 +2798,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-48",
+    "NEBLI::ordem::hi10-54",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2481,7 +2850,7 @@
     "F2p13",
     "F19p11"
    ],
-   "order": 49,
+   "order": 55,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2490,7 +2859,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-49",
+    "NEBLI::ordem::hi10-55",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2538,7 +2907,7 @@
    "itens": [
     "L35"
    ],
-   "order": 50,
+   "order": 56,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2548,7 +2917,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-50",
+    "NEBLI::ordem::hi10-56",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2615,7 +2984,7 @@
     "F1p6"
    ],
    "lacuna": "busquei \"lymph path subcapsular peritrabecular medullary sinus\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 51,
+   "order": 57,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2624,13 +2993,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-51",
+    "NEBLI::ordem::hi10-57",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
-    "Extra": "These sinuses communicate, so lymph passes from one to the next.",
+    "Extra": "These sinuses communicate, so lymph passes from one to the next.<br>The peritrabecular sinuses are also called cortical sinuses.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2650,7 +3019,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f99e14a46051ab85",
+   "fields_hash": "5257afcdacdc8809",
    "cards": [
     {
      "n": 1,
@@ -2682,7 +3051,7 @@
     "F2p3",
     "F19p11"
    ],
-   "order": 54,
+   "order": 60,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2691,7 +3060,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-54",
+    "NEBLI::ordem::hi10-60",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2742,7 +3111,7 @@
     "F2p3",
     "F19p11"
    ],
-   "order": 55,
+   "order": 61,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2751,7 +3120,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-55",
+    "NEBLI::ordem::hi10-61",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2800,7 +3169,7 @@
     "L19",
     "F2p12"
    ],
-   "order": 56,
+   "order": 62,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2809,7 +3178,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-56",
+    "NEBLI::ordem::hi10-62",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2858,7 +3227,7 @@
    "itens": [
     "F40p287"
    ],
-   "order": 57,
+   "order": 63,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -2868,7 +3237,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-57",
+    "NEBLI::ordem::hi10-63",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -2926,7 +3295,7 @@
     "F40p290"
    ],
    "lacuna": "busquei \"lymphocyte recirculation high endothelial venules\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 60,
+   "order": 66,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2935,7 +3304,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-60",
+    "NEBLI::ordem::hi10-66",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -3003,7 +3372,7 @@
    ],
    "organizador": true,
    "lacuna": "busquei \"paracortex T lymphocytes thymus dependent\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 61,
+   "order": 67,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3012,7 +3381,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-61",
+    "NEBLI::ordem::hi10-67",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -3067,7 +3436,7 @@
     "L37",
     "F24p4"
    ],
-   "order": 62,
+   "order": 68,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3076,7 +3445,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-62",
+    "NEBLI::ordem::hi10-68",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -3125,7 +3494,7 @@
    "itens": [
     "L37"
    ],
-   "order": 63,
+   "order": 69,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3134,7 +3503,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-63",
+    "NEBLI::ordem::hi10-69",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -3192,7 +3561,7 @@
     "F40p290"
    ],
    "lacuna": "busquei \"lymph node sinuses slow lymph macrophages remove\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 65,
+   "order": 71,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3201,12 +3570,12 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-65",
+    "NEBLI::ordem::hi10-71",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "The sponge-like sinuses {{c1::slow}} the <b>lymph</b>, so their macrophages can remove about 99% of foreign particles before it leaves",
+    "Text": "The sponge-like sinuses <b>slow the lymph</b>, so their macrophages can remove about {{c1::99%}} of foreign particles before it leaves",
     "Extra": "The sinuses are lined incompletely by endothelium and crossed by reticular cells.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -3227,7 +3596,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "b43643d4f8cf8023",
+   "fields_hash": "297e8191aa30ff2b",
    "cards": [
     {
      "n": 1,
@@ -3257,7 +3626,7 @@
     "F24p4",
     "L18"
    ],
-   "order": 69,
+   "order": 75,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3266,7 +3635,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-69",
+    "NEBLI::ordem::hi10-75",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -3315,7 +3684,7 @@
     "L38",
     "F24p4"
    ],
-   "order": 70,
+   "order": 76,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3324,7 +3693,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-70",
+    "NEBLI::ordem::hi10-76",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -3373,7 +3742,7 @@
     "L39",
     "L33"
    ],
-   "order": 71,
+   "order": 77,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3382,7 +3751,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-71",
+    "NEBLI::ordem::hi10-77",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -3430,7 +3799,7 @@
    "itens": [
     "L39"
    ],
-   "order": 72,
+   "order": 78,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3439,7 +3808,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi10-72",
+    "NEBLI::ordem::hi10-78",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::008",
@@ -3503,7 +3872,7 @@
     "F20p178"
    ],
    "lacuna": "busquei \"spleen filters blood bloodstream\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 73,
+   "order": 79,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3512,13 +3881,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-73",
+    "NEBLI::ordem::hi10-79",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "The spleen, the largest lymphoid organ, filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
-    "Extra": "Antigens reach it only through the blood.",
+    "Text": "The spleen filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+    "Extra": "Antigens reach it only through the blood",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3538,7 +3907,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8884e8af53c2f0f8",
+   "fields_hash": "1a00d00bc9acf273",
    "cards": [
     {
      "n": 1,
@@ -3569,7 +3938,7 @@
     "F2p9",
     "F19p11"
    ],
-   "order": 77,
+   "order": 83,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3578,7 +3947,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-77",
+    "NEBLI::ordem::hi10-83",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -3630,7 +3999,7 @@
     "F2p9",
     "F19p11"
    ],
-   "order": 78,
+   "order": 84,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3639,7 +4008,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-78",
+    "NEBLI::ordem::hi10-84",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -3690,7 +4059,7 @@
     "L43",
     "F24p5"
    ],
-   "order": 79,
+   "order": 85,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3699,7 +4068,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-79",
+    "NEBLI::ordem::hi10-85",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -3749,7 +4118,7 @@
    "itens": [
     "L43"
    ],
-   "order": 80,
+   "order": 86,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3758,7 +4127,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-80",
+    "NEBLI::ordem::hi10-86",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -3807,7 +4176,7 @@
    "itens": [
     "L43"
    ],
-   "order": 81,
+   "order": 87,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3816,7 +4185,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-81",
+    "NEBLI::ordem::hi10-87",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -3874,7 +4243,7 @@
     "F40p293"
    ],
    "lacuna": "busquei \"spleen open closed circulation penicillar\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 86,
+   "order": 92,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3884,7 +4253,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-86",
+    "NEBLI::ordem::hi10-92",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -3938,7 +4307,7 @@
    "itens": [
     "L44"
    ],
-   "order": 87,
+   "order": 93,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -3947,7 +4316,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-87",
+    "NEBLI::ordem::hi10-93",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -3997,7 +4366,7 @@
    "itens": [
     "F24p5"
    ],
-   "order": 88,
+   "order": 94,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4007,7 +4376,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-88",
+    "NEBLI::ordem::hi10-94",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4057,7 +4426,7 @@
     "L44",
     "F2p12"
    ],
-   "order": 89,
+   "order": 95,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4066,7 +4435,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-89",
+    "NEBLI::ordem::hi10-95",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4115,7 +4484,7 @@
    "itens": [
     "L44"
    ],
-   "order": 90,
+   "order": 96,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4125,7 +4494,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-90",
+    "NEBLI::ordem::hi10-96",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4175,7 +4544,7 @@
     "F24p5",
     "F19p11"
    ],
-   "order": 91,
+   "order": 97,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4184,7 +4553,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-91",
+    "NEBLI::ordem::hi10-97",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4234,7 +4603,7 @@
     "L44",
     "F19p11"
    ],
-   "order": 92,
+   "order": 98,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4243,7 +4612,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-92",
+    "NEBLI::ordem::hi10-98",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4293,7 +4662,7 @@
     "L44",
     "F40p293"
    ],
-   "order": 93,
+   "order": 99,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4303,7 +4672,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-93",
+    "NEBLI::ordem::hi10-99",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4351,7 +4720,7 @@
    "itens": [
     "L44"
    ],
-   "order": 94,
+   "order": 100,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4361,7 +4730,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-94",
+    "NEBLI::ordem::hi10-100",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4409,7 +4778,7 @@
    "itens": [
     "L44"
    ],
-   "order": 95,
+   "order": 101,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4419,7 +4788,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-95",
+    "NEBLI::ordem::hi10-101",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4482,7 +4851,7 @@
     "F40p295"
    ],
    "lacuna": "busquei \"hemocatheresis splenic cords macrophages old red cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 97,
+   "order": 103,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4491,13 +4860,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-97",
+    "NEBLI::ordem::hi10-103",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Old red blood cells, too stiff to squeeze through the slits of the <b>splenic sinusoids</b>, are eaten by macrophages of the {{c1::splenic cords}}",
-    "Extra": "This destruction of aged red cells is hemocatheresis, and the cords are also called cords of Billroth.",
+    "Text": "Old red blood cells lose flexibility, cannot squeeze through the <b>slits</b> of the sinusoid wall and are eaten by macrophages of the {{c1::cords}} of the red pulp",
+    "Extra": "Destroying aged red cells is hemocatheresis, and the cords are also called cords of Billroth.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4517,7 +4886,79 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e0450aa9e7474b75",
+   "fields_hash": "03d6b8c890b907ae",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sinusoide-parede",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B5",
+   "alvo": "parede do sinusoide esplênico",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: timo, linfonodo, baço, linfócitos, MALT, Peyer, tonsila); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Imunologia 07 e 67 e na UC02 Anatomia 05. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"splenic sinusoid discontinuous wall incomplete basal lamina\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: P4 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "F17p1",
+    "F16p2",
+    "F40p294"
+   ],
+   "lacuna": "busquei \"splenic sinusoid discontinuous wall incomplete basal lamina\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
+   "order": 104,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::author::uc02-hi10-sinusoide-parede",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi10-104",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi10-20261120a"
+   ],
+   "fields": {
+    "Text": "The wall of the splenic sinusoids is {{c1::discontinuous}}, with slits between its endothelial cells and an incomplete <b>basal lamina</b>, so only deformable red cells squeeze through",
+    "Extra": "A continuous endothelium with a reinforced basal lamina is the wrong description of splenic sinusoids.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "aeeda51ccdd79150",
    "cards": [
     {
      "n": 1,
@@ -4545,7 +4986,7 @@
    "itens": [
     "L45"
    ],
-   "order": 98,
+   "order": 105,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4554,7 +4995,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-98",
+    "NEBLI::ordem::hi10-105",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4603,7 +5044,7 @@
    "itens": [
     "L45"
    ],
-   "order": 99,
+   "order": 106,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4612,7 +5053,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-99",
+    "NEBLI::ordem::hi10-106",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4661,7 +5102,7 @@
    "itens": [
     "L45"
    ],
-   "order": 100,
+   "order": 107,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4671,7 +5112,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-100",
+    "NEBLI::ordem::hi10-107",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4719,7 +5160,7 @@
    "itens": [
     "L45"
    ],
-   "order": 101,
+   "order": 108,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4729,7 +5170,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-101",
+    "NEBLI::ordem::hi10-108",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4795,7 +5236,7 @@
    ],
    "organizador": true,
    "lacuna": "busquei \"spleen central artery nodule image\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 102,
+   "order": 109,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4804,12 +5245,12 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-102",
+    "NEBLI::ordem::hi10-109",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel: {{c1::central artery}}</div>",
+    "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel at the arrow: {{c1::central artery}}</div>",
     "Extra": "The artery is called central even when it is off-center, and it is exclusive to the spleen.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -4830,7 +5271,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e009fcf783ec3f11",
+   "fields_hash": "7ba1c3d8ddecef30",
    "cards": [
     {
      "n": 1,
@@ -4866,7 +5307,7 @@
     "F24p7"
    ],
    "lacuna": "busquei \"Hassall subcapsular sinus central artery organ diagnosis\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 103,
+   "order": 110,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4875,7 +5316,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-103",
+    "NEBLI::ordem::hi10-110",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -4920,8 +5361,8 @@
    "source_nid": "1486945125504",
    "motivo": "A-aula: medula óssea é onde o B amadurece (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 4,
-   "ordem_tag": "NEBLI::ordem::hi10-04",
+   "order": 7,
+   "ordem_tag": "NEBLI::ordem::hi10-07",
    "bloco": "B1",
    "alvo": "B amadurece na medula",
    "evid": "Slide 9",
@@ -4936,8 +5377,8 @@
    "source_nid": "1486945128758",
    "motivo": "V-pilar: timo é onde o T amadurece (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 5,
-   "ordem_tag": "NEBLI::ordem::hi10-05",
+   "order": 8,
+   "ordem_tag": "NEBLI::ordem::hi10-08",
    "bloco": "B1",
    "alvo": "T amadurece no timo",
    "evid": "Slide 9",
@@ -4953,8 +5394,8 @@
    "source_nid": "1792603707370",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 7,
-   "ordem_tag": "NEBLI::ordem::hi10-07",
+   "order": 10,
+   "ordem_tag": "NEBLI::ordem::hi10-10",
    "bloco": "B1",
    "alvo": "linfócito",
    "evid": "Slide 10",
@@ -4969,8 +5410,8 @@
    "source_nid": "",
    "motivo": "A-aula: nódulos sem cápsula nas mucosas (Anatomia 05; P4); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 15,
-   "ordem_tag": "NEBLI::ordem::hi10-15",
+   "order": 19,
+   "ordem_tag": "NEBLI::ordem::hi10-19",
    "bloco": "B2",
    "alvo": "nódulos não são linfonodos",
    "evid": "Slide 19",
@@ -4985,8 +5426,8 @@
    "source_nid": "1486831445995",
    "motivo": "A-aula: placas de Peyer na lâmina própria e submucosa do íleo (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 19,
-   "ordem_tag": "NEBLI::ordem::hi10-19",
+   "order": 23,
+   "ordem_tag": "NEBLI::ordem::hi10-23",
    "bloco": "B2",
    "alvo": "placas de Peyer no íleo",
    "evid": "Slide 21",
@@ -5000,8 +5441,8 @@
    "source_nid": "1486831448616",
    "motivo": "A-aula: células M das placas de Peyer (UC03 Imunologia 07; monitoria 14L); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 20,
-   "ordem_tag": "NEBLI::ordem::hi10-20",
+   "order": 24,
+   "ordem_tag": "NEBLI::ordem::hi10-24",
    "bloco": "B2",
    "alvo": "células M",
    "evid": "Slide 21",
@@ -5016,8 +5457,8 @@
    "source_nid": "1701979294684",
    "motivo": "A-aula: criptas da tonsila palatina (UC03 Imunologia 67); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 21,
-   "ordem_tag": "NEBLI::ordem::hi10-21",
+   "order": 25,
+   "ordem_tag": "NEBLI::ordem::hi10-25",
    "bloco": "B2",
    "alvo": "criptas da tonsila",
    "evid": "Slide 21",
@@ -5028,12 +5469,27 @@
     "F40p296"
    ]
   },
+  "1792240071869": {
+   "source_nid": "1486945131833",
+   "motivo": "A-aula: nos secundários as células reagem ao antígeno (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 29,
+   "ordem_tag": "NEBLI::ordem::hi10-29",
+   "bloco": "B3",
+   "alvo": "órgãos secundários",
+   "evid": "Slide 22",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L22"
+   ]
+  },
   "1792240071369": {
    "source_nid": "1486945122632",
    "motivo": "A-aula: medula óssea produz as células imunes (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 25,
-   "ordem_tag": "NEBLI::ordem::hi10-25",
+   "order": 30,
+   "ordem_tag": "NEBLI::ordem::hi10-30",
    "bloco": "B3",
    "alvo": "medula óssea produz as células",
    "evid": "Slide 22",
@@ -5048,8 +5504,8 @@
    "source_nid": "1792540111363",
    "motivo": "A-aula: IO do timo (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 26,
-   "ordem_tag": "NEBLI::ordem::hi10-26",
+   "order": 31,
+   "ordem_tag": "NEBLI::ordem::hi10-31",
    "bloco": "B3",
    "alvo": "timo no mediastino",
    "evid": "Slide 23",
@@ -5063,8 +5519,8 @@
    "source_nid": "1486952572343",
    "motivo": "V-pilar: córtex denso de T imaturos (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 29,
-   "ordem_tag": "NEBLI::ordem::hi10-29",
+   "order": 34,
+   "ordem_tag": "NEBLI::ordem::hi10-34",
    "bloco": "B3",
    "alvo": "córtex do timo",
    "evid": "Slide 26",
@@ -5080,8 +5536,8 @@
    "source_nid": "1486952576797",
    "motivo": "V-pilar: medula clara com T maduros e Hassall (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 30,
-   "ordem_tag": "NEBLI::ordem::hi10-30",
+   "order": 35,
+   "ordem_tag": "NEBLI::ordem::hi10-35",
    "bloco": "B3",
    "alvo": "medula do timo",
    "evid": "Slide 26",
@@ -5096,8 +5552,8 @@
    "source_nid": "1486952569377",
    "motivo": "R-detalhe: linfócitos do timo vêm do mesoderma (Junqueira: origem dupla); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "rosa",
-   "order": 34,
-   "ordem_tag": "NEBLI::ordem::hi10-34",
+   "order": 39,
+   "ordem_tag": "NEBLI::ordem::hi10-39",
    "bloco": "B3",
    "alvo": "linfócitos do timo são mesodérmicos",
    "evid": "Slide 27",
@@ -5111,8 +5567,8 @@
    "source_nid": "1486952580934",
    "motivo": "V-pilar: Hassall de células reticulares epiteliais (UC03 Imunologia 07; P4); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 37,
-   "ordem_tag": "NEBLI::ordem::hi10-37",
+   "order": 42,
+   "ordem_tag": "NEBLI::ordem::hi10-42",
    "bloco": "B3",
    "alvo": "corpúsculos de Hassall",
    "evid": "Slide 29",
@@ -5128,8 +5584,8 @@
    "source_nid": "1486945137995",
    "motivo": "A-aula: antígenos chegam pelos aferentes (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 45,
-   "ordem_tag": "NEBLI::ordem::hi10-45",
+   "order": 50,
+   "ordem_tag": "NEBLI::ordem::hi10-50",
    "bloco": "B4",
    "alvo": "aferentes trazem antígenos",
    "evid": "Slide 34",
@@ -5143,8 +5599,8 @@
    "source_nid": "1486945149721",
    "motivo": "V-pilar: folículos do córtex externo (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 52,
-   "ordem_tag": "NEBLI::ordem::hi10-52",
+   "order": 58,
+   "ordem_tag": "NEBLI::ordem::hi10-58",
    "bloco": "B4",
    "alvo": "folículos no córtex externo",
    "evid": "Slide 36",
@@ -5159,8 +5615,8 @@
    "source_nid": "1486945155220",
    "motivo": "A-aula: B se localizam e proliferam nos folículos (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 53,
-   "ordem_tag": "NEBLI::ordem::hi10-53",
+   "order": 59,
+   "ordem_tag": "NEBLI::ordem::hi10-59",
    "bloco": "B4",
    "alvo": "B nos folículos",
    "evid": "Slide 36",
@@ -5175,8 +5631,8 @@
    "source_nid": "1486945168998",
    "motivo": "A-aula: paracórtex entre folículos e medula (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 58,
-   "ordem_tag": "NEBLI::ordem::hi10-58",
+   "order": 64,
+   "ordem_tag": "NEBLI::ordem::hi10-64",
    "bloco": "B4",
    "alvo": "paracórtex",
    "evid": "Slide 37",
@@ -5190,8 +5646,8 @@
    "source_nid": "1486945178237",
    "motivo": "V-pilar: vênulas de endotélio alto no paracórtex (UC03 Imunologia 07; monitoria 14I); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 59,
-   "ordem_tag": "NEBLI::ordem::hi10-59",
+   "order": 65,
+   "ordem_tag": "NEBLI::ordem::hi10-65",
    "bloco": "B4",
    "alvo": "HEV no paracórtex",
    "evid": "Slide 37",
@@ -5207,8 +5663,8 @@
    "source_nid": "1486945200481",
    "motivo": "A-aula: seios medulares com células reticulares e macrófagos (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 64,
-   "ordem_tag": "NEBLI::ordem::hi10-64",
+   "order": 70,
+   "ordem_tag": "NEBLI::ordem::hi10-70",
    "bloco": "B4",
    "alvo": "seios com reticulares e macrófagos",
    "evid": "Slide 38",
@@ -5222,8 +5678,8 @@
    "source_nid": "1486945192340",
    "motivo": "A-aula: medula com cordões e seios (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 66,
-   "ordem_tag": "NEBLI::ordem::hi10-66",
+   "order": 72,
+   "ordem_tag": "NEBLI::ordem::hi10-72",
    "bloco": "B4",
    "alvo": "medula do linfonodo",
    "evid": "Slide 38",
@@ -5237,8 +5693,8 @@
    "source_nid": "1486945196492",
    "motivo": "A-aula: seios medulares comunicam com os eferentes (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 67,
-   "ordem_tag": "NEBLI::ordem::hi10-67",
+   "order": 73,
+   "ordem_tag": "NEBLI::ordem::hi10-73",
    "bloco": "B4",
    "alvo": "seios medulares e eferentes",
    "evid": "Slide 38",
@@ -5252,8 +5708,8 @@
    "source_nid": "1486945204408",
    "motivo": "A-aula: cordões com linfócitos e plasmócitos (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 68,
-   "ordem_tag": "NEBLI::ordem::hi10-68",
+   "order": 74,
+   "ordem_tag": "NEBLI::ordem::hi10-74",
    "bloco": "B4",
    "alvo": "cordões medulares",
    "evid": "Slide 38",
@@ -5268,8 +5724,8 @@
    "source_nid": "",
    "motivo": "A-aula: o maior órgão linfoide secundário (Anatomia 05); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 74,
-   "ordem_tag": "NEBLI::ordem::hi10-74",
+   "order": 80,
+   "ordem_tag": "NEBLI::ordem::hi10-80",
    "bloco": "B5",
    "alvo": "baço é o maior órgão linfoide",
    "evid": "Slide 42",
@@ -5283,8 +5739,8 @@
    "source_nid": "1486945314023",
    "motivo": "V-pilar: arteríola central envolta por PALS (UC03 Imunologia 07; monitoria 14J); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 75,
-   "ordem_tag": "NEBLI::ordem::hi10-75",
+   "order": 81,
+   "ordem_tag": "NEBLI::ordem::hi10-81",
    "bloco": "B5",
    "alvo": "PALS",
    "evid": "Slide 43",
@@ -5300,8 +5756,8 @@
    "source_nid": "1486945318448",
    "motivo": "V-pilar: PALS e folículos formam a polpa branca (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 76,
-   "ordem_tag": "NEBLI::ordem::hi10-76",
+   "order": 82,
+   "ordem_tag": "NEBLI::ordem::hi10-82",
    "bloco": "B5",
    "alvo": "polpa branca",
    "evid": "Slide 43",
@@ -5316,8 +5772,8 @@
    "source_nid": "1486945340214",
    "motivo": "A-aula: macrófagos da zona marginal captam antígenos do sangue (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 82,
-   "ordem_tag": "NEBLI::ordem::hi10-82",
+   "order": 88,
+   "ordem_tag": "NEBLI::ordem::hi10-88",
    "bloco": "B5",
    "alvo": "macrófagos da zona marginal",
    "evid": "Slide 44",
@@ -5332,8 +5788,8 @@
    "source_nid": "1486945322037",
    "motivo": "A-aula: T na bainha periarteriolar (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 83,
-   "ordem_tag": "NEBLI::ordem::hi10-83",
+   "order": 89,
+   "ordem_tag": "NEBLI::ordem::hi10-89",
    "bloco": "B5",
    "alvo": "T no PALS",
    "evid": "Slide 44",
@@ -5348,8 +5804,8 @@
    "source_nid": "1486945327076",
    "motivo": "A-aula: B nos folículos e zona marginal (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 84,
-   "ordem_tag": "NEBLI::ordem::hi10-84",
+   "order": 90,
+   "ordem_tag": "NEBLI::ordem::hi10-90",
    "bloco": "B5",
    "alvo": "B nos folículos do baço",
    "evid": "Slide 44",
@@ -5363,8 +5819,8 @@
    "source_nid": "1486945335969",
    "motivo": "A-aula: zona marginal entre as polpas (UC03 Imunologia 07; simulado 23); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 85,
-   "ordem_tag": "NEBLI::ordem::hi10-85",
+   "order": 91,
+   "ordem_tag": "NEBLI::ordem::hi10-91",
    "bloco": "B5",
    "alvo": "zona marginal",
    "evid": "Slide 44",
@@ -5380,8 +5836,8 @@
    "source_nid": "1486945331281",
    "motivo": "A-aula: sinusoides esplênicos da polpa vermelha (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 96,
-   "ordem_tag": "NEBLI::ordem::hi10-96",
+   "order": 102,
+   "ordem_tag": "NEBLI::ordem::hi10-102",
    "bloco": "B5",
    "alvo": "sinusoides na polpa vermelha",
    "evid": "Slide 45",
@@ -5480,6 +5936,7 @@
   "hi10-timo-celulas.png": "img/hi10-timo-celulas.png",
   "hi10-baco.png": "img/hi10-baco.png",
   "hi10-timo-idoso.png": "img/hi10-timo-idoso.png",
+  "hi10-trabeculas.png": "img/hi10-trabeculas.png",
   "khref-surface-invagination-4378bde9-front.jpg": "img/khref-surface-invagination-4378bde9-front.jpg",
   "khref-surface-invagination-4378bde9-back.jpg": "img/khref-surface-invagination-4378bde9-back.jpg",
   "khref-medulla-of-lymph-nod-0e05d6fc-front.jpg": "img/khref-medulla-of-lymph-nod-0e05d6fc-front.jpg",
@@ -5500,25 +5957,25 @@
  },
  "busca_externos": "busca/ext.txt",
  "totais": {
-  "notas": 73,
-  "cards": 73,
-  "verdes": 31,
-  "azuis": 28,
-  "rosas": 14,
+  "notas": 79,
+  "cards": 79,
+  "verdes": 32,
+  "azuis": 31,
+  "rosas": 16,
   "origens_notas": {
    "AnKing": 1,
-   "Autoral": 31,
+   "Autoral": 37,
    "Kenhub": 41
   },
   "origens_cards": {
    "AnKing": 1,
-   "Autoral": 31,
+   "Autoral": 37,
    "Kenhub": 41
   },
-  "compartilhados_associados": 30,
+  "compartilhados_associados": 31,
   "creditos_removidos": 0
  },
- "selection_hash": "5fc39aac7bf009db",
+ "selection_hash": "cae6bc1d865d8809",
  "anking_compartilhados": [
   {
    "key": "sh-1792240071619",
@@ -5651,6 +6108,33 @@
     "Additional Resources": "",
     "One by one": "",
     "NEBLI_Comentario": "cards autorais tem sido superficiais e grandes<br>CORRIGIDO, 17, 11, 26.",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240071869",
+   "src": 1486945131833,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>The {{c1::secondary}} <u>lymphoid organs</u> allow <b>immune cells to react with antigen</b> </div></div>",
+    "Extra": "e.g., spleen, lymph nodes, tonsils, Peyer patches<br><br><img src=\"a05cb5f548622083368e4ff1c9597f04.webp\" width=\"572\"><br><br>- Lymph nodes, spleen and mucosal tissue (Peyer patches, appendix, tonsils of Waldeyer's ring)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    }
