@@ -1,0 +1,365 @@
+{
+  "cards": {
+    "virchow": {
+      "nid": 1795151218628,
+      "campos": {
+        "Text": "A new cell arises only by division of a {{c1::preexisting}} <b>cell</b>, as Virchow stated in 1858",
+        "Extra": "This is why cells form lineages."
+      },
+      "sha256": "fee9714a308cc40e7c8c3c63d623759ce20ac431549b1a9d8b81a4736a87bd0a",
+      "cards": [
+        1795151218628
+      ],
+      "tem_imagem": false
+    },
+    "diferenciacao-def": {
+      "nid": 1795151218880,
+      "campos": {
+        "Text": "Cell differentiation is the specialization of a cell that, by first making its own set of {{c1::proteins}}, comes to perform a few functions with great <b>efficiency</b>",
+        "Extra": "Muscle precursors, for example, make actin and myosin before they elongate into fibers."
+      },
+      "sha256": "8fe7319b5e1076509c8703f9267900c971001b8a076a035df5fb66e28b88e693",
+      "cards": [
+        1795151218880
+      ],
+      "tem_imagem": false
+    },
+    "sinais-org": {
+      "nid": 1795151219130,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Extracellular signals</b> animal cells need:<br><br>To divide, overcoming the cycle brakes: {{c1::mitogens}}<br>To enlarge the cell: {{c1::growth factors}}<br>To escape apoptosis: {{c1::survival factors}}</div>",
+        "Extra": "Without them a cell neither divides nor grows, and it dies by apoptosis.<br>They can be membrane proteins, matrix components or secreted proteins."
+      },
+      "sha256": "ed555010b25cb26cba36baf52421676850efe0e253badead1288e25556314ccb",
+      "cards": [
+        1795151219130
+      ],
+      "tem_imagem": false
+    },
+    "homeostase": {
+      "nid": 1795151219382,
+      "campos": {
+        "Text": "A tissue keeps a constant size when cell <b>death</b> is balanced by new cells made by cell {{c1::division}}",
+        "Extra": "Differentiation then gives the new cells their function."
+      },
+      "sha256": "df3ea62b1c587fd86419f22ae122f70d56449eca79692e69b1d09318bf36c0c0",
+      "cards": [
+        1795151219382
+      ],
+      "tem_imagem": false
+    },
+    "gastrula": {
+      "nid": 1795151219630,
+      "campos": {
+        "Text": "In animals, cell differentiation begins at the {{c1::gastrula}}, when the three <b>germ layers</b> form",
+        "Extra": "Each germ layer can already give only a limited set of tissues."
+      },
+      "sha256": "68272168e4615916ea0ed07d19615d4d216c909d884dccf797d1d8db49d97e0e",
+      "cards": [
+        1795151219631
+      ],
+      "tem_imagem": false
+    },
+    "potencia-inversa": {
+      "nid": 1795151219880,
+      "campos": {
+        "Text": "Along development, as a cell's specialization rises, its <b>potency</b>, the ability to give rise to other cell types, {{c1::falls}}",
+        "Extra": "So the zygote is the most potent cell, and a neuron one of the least."
+      },
+      "sha256": "c314a4b3a30ee7fbb7e9cc2c705833dca5c54e6c1e23ec19ac8ac565978921b4",
+      "cards": [
+        1795151219880
+      ],
+      "tem_imagem": false
+    },
+    "celula-tronco": {
+      "nid": 1795151220132,
+      "campos": {
+        "Text": "A stem cell is not terminally differentiated and divides without limit, and its daughters either <b>differentiate</b> or stay stem cells, which is {{c1::self-renewal}}",
+        "Extra": "Which daughter does what is random, while the type it becomes follows the needs of the body."
+      },
+      "sha256": "038adb3b94171d35218b67f025a8df8abaecbca10498d010c51052cfd75e601a",
+      "cards": [
+        1795151220132
+      ],
+      "tem_imagem": false
+    },
+    "estocastico": {
+      "nid": 1795151220379,
+      "campos": {
+        "Text": "Whether a stem-cell daughter self-renews or differentiates is {{c1::random}}, but the cell type it becomes follows the <b>needs of the body</b>",
+        "Extra": "The first is the stochastic model and the second the inductive model."
+      },
+      "sha256": "4b75ed2c063fcca30164526a4923caa0d0d4de45f7cb0a02203d111e00a8c544",
+      "cards": [
+        1795151220379
+      ],
+      "tem_imagem": false
+    },
+    "tronco-org": {
+      "nid": 1795151220701,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Stem cells</b> by what they generate:<br><br>Embryo plus annexes: {{c1::totipotent}}<br>All three germ layers, no annexes: {{c1::pluripotent}}<br>A few types of one tissue: {{c1::multipotent}}</div>",
+        "Extra": "Embryonic stem cells are pluripotent, while adult or tissue stem cells are multipotent."
+      },
+      "sha256": "22dc5044abea39e847d4b6c58e51dc31c9ccb46f95fa253a3618b907a0880d87",
+      "cards": [
+        1795151220701
+      ],
+      "tem_imagem": false
+    },
+    "expressao-genica": {
+      "nid": 1795151220954,
+      "campos": {
+        "Text": "Every cell of the body has the same <b>DNA</b> (deoxyribonucleic acid), so cell types differ in their pattern of gene {{c1::expression}}",
+        "Extra": "Regulatory proteins switch genes on or off, induced or inhibited by signals."
+      },
+      "sha256": "8659e19e02a401f20419d88d9fc3a809fa58e9a36fc6a7ce569d0b33f904eb39",
+      "cards": [
+        1795151220954
+      ],
+      "tem_imagem": false
+    },
+    "memoria-celular": {
+      "nid": 1795151221205,
+      "campos": {
+        "Text": "The ability of a daughter cell to keep its parent's pattern of gene expression, without any change in the sequence of its <b>DNA</b> (deoxyribonucleic acid), is called cell {{c1::memory}}",
+        "Extra": "So a liver cell divides into liver cells although every cell has the same genes.<br>It is the basis of epigenetic inheritance, which works on chromatin."
+      },
+      "sha256": "c0646608a341cb7e8bdd0e7a5dd714643fd0d0f621d499629a9018a9295ba166",
+      "cards": [
+        1795151221205
+      ],
+      "tem_imagem": false
+    },
+    "mecanismos-cis": {
+      "nid": 1795151221454,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> acting in cis (one copy of a gene):<br><br>Marks on cytosines, copied after each replication: {{c1::methylation}}<br>Chemical tags on the proteins that wrap the chromosome: {{c1::histone modification}}</div>",
+        "Extra": "These marks sit on the chromosome itself, so they affect only one copy of the gene."
+      },
+      "sha256": "953a3a493b6874683ff8900004c910856006acc696bd9cf4873727381b13cf86",
+      "cards": [
+        1795151221454
+      ],
+      "tem_imagem": false
+    },
+    "mecanismos-org": {
+      "nid": 1795151221707,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> in trans (both copies of a gene):<br><br>A regulator that keeps activating its own gene: {{c1::positive feedback}}<br>Misfolded molecule converting its copies, as in prions: {{c1::protein conformation}}</div>",
+        "Extra": "Both are carried by diffusible proteins, which reach both copies of the gene."
+      },
+      "sha256": "1b6635dd582481e8ab6fa430440e0766ed0d27ba747e35b83999797b78c91566",
+      "cards": [
+        1795151221707
+      ],
+      "tem_imagem": false
+    },
+    "eucromatina": {
+      "nid": 1795151221954,
+      "campos": {
+        "Text": "Cells making a lot of <b>protein</b> have more {{c1::euchromatin}}, the loose form in which genes can be transcribed, so their nuclei look pale",
+        "Extra": "Condensed heterochromatin stays silent and looks dark, so the balance of the two sets how pale or dark a nucleus looks."
+      },
+      "sha256": "4f5cac3fb5a2932c846c0dd108082520e099bb3282b7335e967c5ec465c947c0",
+      "cards": [
+        1795151221954
+      ],
+      "tem_imagem": false
+    },
+    "x-mosaico": {
+      "nid": 1795151222205,
+      "campos": {
+        "Text": "Each early <b>female embryo</b> cell condenses one X (X, a sex chromosome), chosen at random, into heterochromatin, and all daughters keep that choice, so the woman is a {{c1::mosaic}}",
+        "Extra": "The two cell populations differ in which X is active.<br>The condensed X is the sex chromatin, seen as a drumstick in female neutrophils."
+      },
+      "sha256": "fc846df736192ba4b86e1f89204cf29626b718c17e34b5b4369c30629a9d6568",
+      "cards": [
+        1795151222205
+      ],
+      "tem_imagem": false
+    },
+    "ambiente": {
+      "nid": 1795151223231,
+      "campos": {
+        "Text": "Epigenetic marks change with the <b>environment</b> and may reach descendants, as first suggested in people whose ancestors survived long periods of {{c1::famine}}",
+        "Extra": "That is how the environment can leave a heritable mark without changing the gene sequence."
+      },
+      "sha256": "319f2de3360a0c83f393f9ceb6cbb4716f27d7da855c034d46ae3d0fd0650c65",
+      "cards": [
+        1795151223231
+      ],
+      "tem_imagem": false
+    },
+    "nicho": {
+      "nid": 1795151223832,
+      "campos": {
+        "Text": "The local microenvironment of a stem cell, whose <b>signals and contacts</b> decide whether its daughters stay stem cells or differentiate, is the {{c1::niche}}",
+        "Extra": "Differentiation is controlled by intracellular factors and by intense communication with neighbors and matrix."
+      },
+      "sha256": "d5fd9030a1ca26ea986847e6fe8d5df30dc2c64717a41dfaf30ffff0d1d5f693",
+      "cards": [
+        1795151223832
+      ],
+      "tem_imagem": false
+    },
+    "assimetrica": {
+      "nid": 1795151224081,
+      "campos": {
+        "Text": "When a stem cell divides at the edge of its niche, the daughter that keeps {{c1::contact}} with the niche stays undifferentiated and the other differentiates, an <b>asymmetric division</b>",
+        "Extra": "The asymmetry comes from the environment, not from the cell itself."
+      },
+      "sha256": "91b8dec71fb68563a4d992a25705b94b5f4a00365866585206fec92e3a24b24c",
+      "cards": [
+        1795151224082
+      ],
+      "tem_imagem": false
+    },
+    "fita-imortal": {
+      "nid": 1795151224331,
+      "campos": {
+        "Text": "A stem cell that keeps the original <b>template</b> DNA (deoxyribonucleic acid) and passes newly copied DNA to the daughter that differentiates follows the {{c1::immortal strand}} hypothesis",
+        "Extra": "Keeping the old strands protects the stem cell from replication errors made in new copies."
+      },
+      "sha256": "c735f18a923aa16d209a406b2acc01744e724b0e3b430d6fcf2f9cd4d7143107",
+      "cards": [
+        1795151224331
+      ],
+      "tem_imagem": false
+    },
+    "combinacoes": {
+      "nid": 1795151224652,
+      "campos": {
+        "Text": "Because each <b>transcriptional regulator</b> can be on or off, three of them already give {{c1::eight}} patterns, so a few can define many cell types",
+        "Extra": "Combinations of a few regulators, not one regulator per cell type, generate the many cell types of the body."
+      },
+      "sha256": "53b165aed07de6eb7d7c28a41c74df9249508097f565a88d5768eb8b153aedd3",
+      "cards": [
+        1795151224652
+      ],
+      "tem_imagem": false
+    },
+    "nicho-vascular": {
+      "nid": 1795151224905,
+      "campos": {
+        "Text": "In the bone marrow, the {{c1::vascular}} niche lets blood cells mature and leave, while the endosteal niche keeps stem cells <b>quiescent</b>",
+        "Extra": "Quiescent means resting, out of division."
+      },
+      "sha256": "01aaac2038dc85a5ee003cc036e222b109b7b6fc9838744920cae6951d9aa3b4",
+      "cards": [
+        1795151224905
+      ],
+      "tem_imagem": false
+    },
+    "teciduais-org": {
+      "nid": 1795151225156,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Tissue renewal</b> lineage:<br><br>Rare, divides seldom, high potency: {{c1::stem cell}}<br>Committed, divides fast, multiplies the number: {{c1::transit amplifying}} cell<br>Works and no longer divides: {{c1::specialized}} cell</div>",
+        "Extra": "The progenitors are multipotent and do the bulk of the dividing."
+      },
+      "sha256": "846bb329d846fec98c3c87c2c068b9c7920b32e9dcd87326549e834cccfde317",
+      "cards": [
+        1795151225156
+      ],
+      "tem_imagem": false
+    },
+    "angiogenese": {
+      "nid": 1795151225405,
+      "campos": {
+        "Text": "<img src=\"bc02-angiogenese.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Sixty hours after a wound (right), new capillaries have formed by <b>angiogenesis</b>, showing that cell differentiation {{c1::continues in adults}}",
+        "Extra": "It is driven by VEGF (vascular endothelial growth factor), which makes endothelial cells divide and sprout new capillaries.<br>An old exam marks as false that differentiation happens only during development."
+      },
+      "sha256": "e5e3ca7077b105c82a6fd3a093956b2c32261fa46dd5a065ff98fd90bb1e095a",
+      "cards": [
+        1795151225405
+      ],
+      "tem_imagem": true
+    },
+    "medula-tronco": {
+      "nid": 1795151225652,
+      "campos": {
+        "Text": "Stem cells taken from the patient's own <b>bone marrow</b> can be grown into other tissues and transplanted back without {{c1::rejection}}",
+        "Extra": "Adult stem cells also avoid the ethical conflicts of embryonic ones."
+      },
+      "sha256": "3488264fbcfa39449aa72f4ff415c7273e6d6fce8281dd91117a3ca7815675b2",
+      "cards": [
+        1795151225652
+      ],
+      "tem_imagem": false
+    },
+    "hematopoese-exemplo": {
+      "nid": 1795151225903,
+      "campos": {
+        "Text": "The classic example of an adult stem cell is the {{c1::hematopoietic}} stem cell of the <b>bone marrow</b>, which feeds myeloid and lymphoid progenitors",
+        "Extra": "Blood cells themselves are highly specialized and short-lived."
+      },
+      "sha256": "988a69c7e1afb2f7fa1788c284df852345200b3c38ab59750a5ad3673bd2e649",
+      "cards": [
+        1795151225903
+      ],
+      "tem_imagem": false
+    },
+    "reversao": {
+      "nid": 1795151226155,
+      "campos": {
+        "Text": "Differentiation can be reversed only with great difficulty, because the cell's <b>epigenetic memory</b> holds its {{c1::gene expression}} pattern",
+        "Extra": "Some animals regenerate whole limbs, including muscle."
+      },
+      "sha256": "ddc59c4ea208603b64bb52985df82ef840038ecd4adc4f02852f72ca915df6d1",
+      "cards": [
+        1795151226155
+      ],
+      "tem_imagem": false
+    },
+    "pax4": {
+      "nid": 1795151226404,
+      "campos": {
+        "Text": "In mice, forcing a single gene, {{c1::Pax4}} (paired box 4), in pancreatic islet cells turns them into <b>insulin-producing</b> cells",
+        "Extra": "Pax4 (paired box 4) is a transcription factor, so one regulator can change a cell's fate, a hope for type 1 diabetes."
+      },
+      "sha256": "869fb2567e9c1b4d23c8107369c6e890b35268d4a92fe5279f80d6f0a8df2455",
+      "cards": [
+        1795151226405
+      ],
+      "tem_imagem": false
+    },
+    "transdiferenciacao": {
+      "nid": 1795151226729,
+      "campos": {
+        "Text": "The direct conversion of one specialized cell type into another, without going back to a stem cell, as islet cells turning into <b>beta cells</b>, is {{c1::transdifferentiation}}",
+        "Extra": "Beta cells make insulin, which is why this is studied for type 1 diabetes."
+      },
+      "sha256": "1e4f07d251b697f7e906cac8b6de4afad7165fbe264d902b33676a6b4ed076b8",
+      "cards": [
+        1795151226729
+      ],
+      "tem_imagem": false
+    },
+    "cultura": {
+      "nid": 1795151226977,
+      "campos": {
+        "Text": "Stem cells in culture are steered into the cell type wanted by adding the right {{c1::signals}}, the same kind that guide the embryo, such as <b>Wnt</b>",
+        "Extra": "The cell reads them in the dish as it would in the body.<br>Wnt is a secreted signaling protein."
+      },
+      "sha256": "a1354c34dfa2ccf420c2a8534a8808fb37729e018e759905d530351c39a9b95c",
+      "cards": [
+        1795151226977
+      ],
+      "tem_imagem": false
+    },
+    "ips-vantagem": {
+      "nid": 1795151227230,
+      "campos": {
+        "Text": "Induced pluripotent stem cells come from <b>adult somatic cells</b> reprogrammed by adding a few genes, so obtaining them needs no {{c1::embryos}}",
+        "Extra": "The four genes are Oct3/4, Sox2, c-Myc and Klf4, and the cells behave like embryonic stem cells."
+      },
+      "sha256": "58169ee626fbede6f28673cfd1e3b01c3d1c12c1fc286351ede463e646e2afe1",
+      "cards": [
+        1795151227230
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

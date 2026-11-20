@@ -1,0 +1,2934 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "Diferenciação celular: especialização e sinais, diferenciação × potencialidade, tipos de célula-tronco, herança epigenética, nicho e células-tronco teciduais, reversão e iPS.",
+  "centrais": [
+   [
+    "conceitos",
+    "diferenciacao-def",
+    "potencia-inversa"
+   ],
+   [
+    "células-tronco",
+    "celula-tronco",
+    "tronco-org"
+   ],
+   [
+    "epigenética",
+    "memoria-celular",
+    "mecanismos-org",
+    "metilacao-heranca"
+   ],
+   [
+    "controle",
+    "nicho",
+    "teciduais-org"
+   ],
+   [
+    "reversão",
+    "reversao",
+    "ips-vantagem"
+   ],
+   [
+    "núcleo verde: características e reconhecimento cobrados em prova",
+    "diferenciacao-def",
+    "potencia-inversa",
+    "celula-tronco",
+    "tronco-org",
+    "expressao-genica",
+    "memoria-celular",
+    "mecanismos-cis",
+    "mecanismos-org",
+    "x-mosaico",
+    "nicho",
+    "teciduais-org",
+    "reversao",
+    "ips-vantagem"
+   ]
+  ],
+  "exemplos": [
+   "inativação do X",
+   "Pax4 e diabetes tipo 1"
+  ],
+  "outras_aulas": [
+   "hematopoese (aula 04)",
+   "biologia molecular (UC01 e UC03)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-bc02-20261120a",
+ "short": "bc02",
+ "lesson_id": "2026-uc02-biologia-celular-02-diferenciacao",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P1::Biologia Celular::02 Diferenciação celular",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 (etapas travadas), 20/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "virchow",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "Virchow",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"Virchow cell from preexisting cell\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 3",
+   "duplicacao_ok": "",
+   "itens": [
+    "L3"
+   ],
+   "lacuna": "busquei \"Virchow cell from preexisting cell\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 1,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-virchow",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::bc02-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "A new cell arises only by division of a {{c1::preexisting}} <b>cell</b>, as Virchow stated in 1858",
+    "Extra": "This is why cells form lineages.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f1e7459aacb4dce9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "diferenciacao-def",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B1",
+   "alvo": "definição de diferenciação",
+   "evid": "Slide 4",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"cell differentiation specialization efficiency proteins\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 4, resumo P1 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L4",
+    "L3",
+    "F3p8",
+    "F38p42"
+   ],
+   "lacuna": "busquei \"cell differentiation specialization efficiency proteins\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 2,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-diferenciacao-def",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::bc02-02",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Cell differentiation is the specialization of a cell that, by first making its own set of {{c1::proteins}}, comes to perform a few functions with great <b>efficiency</b>",
+    "Extra": "Muscle precursors, for example, make actin and myosin before they elongate into fibers.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "1e4cc088c33206ef",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sinais-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "sinais extracelulares",
+   "evid": "Slide 5",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"mitogens growth factors survival factors\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 5 e resumo P1",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L5",
+    "F3p8"
+   ],
+   "lacuna": "busquei \"mitogens growth factors survival factors\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 3,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-sinais-org",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::bc02-03",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Extracellular signals</b> animal cells need:<br><br>To divide, overcoming the cycle brakes: {{c1::mitogens}}<br>To enlarge the cell: {{c1::growth factors}}<br>To escape apoptosis: {{c1::survival factors}}</div>",
+    "Extra": "Without them a cell neither divides nor grows, and it dies by apoptosis.<br>They can be membrane proteins, matrix components or secreted proteins.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a0895e4069328d5a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "homeostase",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "homeostase",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"homeostasis death division differentiation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 6",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6"
+   ],
+   "lacuna": "busquei \"homeostasis death division differentiation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 4,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-homeostase",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::bc02-04",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "A tissue keeps a constant size when cell <b>death</b> is balanced by new cells made by cell {{c1::division}}",
+    "Extra": "Differentiation then gives the new cells their function.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4a5b0650ab9c95ae",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "gastrula",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B1",
+   "alvo": "início na gástrula",
+   "evid": "Slide 7",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"differentiation begins gastrula germ layers\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 7 e resumo P1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L7",
+    "F3p8"
+   ],
+   "lacuna": "busquei \"differentiation begins gastrula germ layers\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 5,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-gastrula",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::bc02-05",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "In animals, cell differentiation begins at the {{c1::gastrula}}, when the three <b>germ layers</b> form",
+    "Extra": "Each germ layer can already give only a limited set of tissues.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "bc93cf043ab3056b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "potencia-inversa",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B1",
+   "alvo": "diferenciação × potencialidade",
+   "evid": "Slide 8",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"differentiation inversely proportional potency\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 8, resumo P1 e P1 2022",
+   "duplicacao_ok": "",
+   "itens": [
+    "L8",
+    "F3p8",
+    "F4p3"
+   ],
+   "lacuna": "busquei \"differentiation inversely proportional potency\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 6,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-potencia-inversa",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B1",
+    "NEBLI::ordem::bc02-06",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Along development, as a cell's specialization rises, its <b>potency</b>, the ability to give rise to other cell types, {{c1::falls}}",
+    "Extra": "So the zygote is the most potent cell, and a neuron one of the least.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6bc072e8d31c489c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "celula-tronco",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "célula-tronco",
+   "evid": "Slide 9",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"stem cell self-renewal differentiate daughters\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 9, 10 e 19, resumo P1 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L9",
+    "L10",
+    "L19",
+    "F3p8",
+    "F38p42"
+   ],
+   "lacuna": "busquei \"stem cell self-renewal differentiate daughters\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 7,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-celula-tronco",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::bc02-07",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "A stem cell is not terminally differentiated and divides without limit, and its daughters either <b>differentiate</b> or stay stem cells, which is {{c1::self-renewal}}",
+    "Extra": "Which daughter does what is random, while the type it becomes follows the needs of the body.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ab483359c41f1451",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "estocastico",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B2",
+   "alvo": "modelo estocástico e indutivo",
+   "evid": "Slide 9",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"stem cell stochastic inductive model\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: resumo P1",
+   "duplicacao_ok": "",
+   "itens": [
+    "F3p8"
+   ],
+   "lacuna": "busquei \"stem cell stochastic inductive model\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 8,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-estocastico",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::bc02-08",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Whether a stem-cell daughter self-renews or differentiates is {{c1::random}}, but the cell type it becomes follows the <b>needs of the body</b>",
+    "Extra": "The first is the stochastic model and the second the inductive model.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9f615dc515db72dc",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "tronco-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B2",
+   "alvo": "tipos de célula-tronco",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"totipotent pluripotent multipotent stem cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 12 a 15, resumo P1 e P1 2022",
+   "duplicacao_ok": "ganho: as três cópias da Patologia 65 cobram cada tipo isolado; este os compara pelo que geram, como a P1 cobra",
+   "organizador": true,
+   "itens": [
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "F3p9",
+    "F4p3"
+   ],
+   "lacuna": "busquei \"totipotent pluripotent multipotent stem cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 9,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-tronco-org",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B2",
+    "NEBLI::ordem::bc02-09",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Stem cells</b> by what they generate:<br><br>Embryo plus annexes: {{c1::totipotent}}<br>All three germ layers, no annexes: {{c1::pluripotent}}<br>A few types of one tissue: {{c1::multipotent}}</div>",
+    "Extra": "Embryonic stem cells are pluripotent, while adult or tissue stem cells are multipotent.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "0495604f02e49302",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "expressao-genica",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "diferenciação por expressão gênica",
+   "evid": "Slide 20",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"differentiation gene expression activated silenced same DNA\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 20 e resumo P1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L20",
+    "F3p9"
+   ],
+   "lacuna": "busquei \"differentiation gene expression activated silenced same DNA\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 14,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-expressao-genica",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-14",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Every cell of the body has the same <b>DNA</b> (deoxyribonucleic acid), so cell types differ in their pattern of gene {{c1::expression}}",
+    "Extra": "Regulatory proteins switch genes on or off, induced or inhibited by signals.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a95239d1f2136cb4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "memoria-celular",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "memória celular",
+   "evid": "Slide 22",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"cell memory epigenetic inheritance gene expression pattern\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 21 a 23 e resumo P1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L21",
+    "L22",
+    "L23",
+    "F3p9",
+    "F3p10"
+   ],
+   "lacuna": "busquei \"cell memory epigenetic inheritance gene expression pattern\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 15,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-memoria-celular",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-15",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "The ability of a daughter cell to keep its parent's pattern of gene expression, without any change in the sequence of its <b>DNA</b> (deoxyribonucleic acid), is called cell {{c1::memory}}",
+    "Extra": "So a liver cell divides into liver cells although every cell has the same genes.<br>It is the basis of epigenetic inheritance, which works on chromatin.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "053bb14482561879",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "mecanismos-cis",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "mecanismos em cis",
+   "evid": "Slide 24",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"epigenetic cis methylation histone modification\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 24 e resumo P1",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L24",
+    "L33",
+    "F3p10"
+   ],
+   "lacuna": "busquei \"epigenetic cis methylation histone modification\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 17,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-mecanismos-cis",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-17",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> acting in cis (one copy of a gene):<br><br>Marks on cytosines, copied after each replication: {{c1::methylation}}<br>Chemical tags on the proteins that wrap the chromosome: {{c1::histone modification}}</div>",
+    "Extra": "These marks sit on the chromosome itself, so they affect only one copy of the gene.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "72349a5f5eb1a607",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "mecanismos-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "mecanismos em trans",
+   "evid": "Slide 24",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"four epigenetic mechanisms positive feedback histone methylation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 24 e resumo P1",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L24",
+    "L25",
+    "L33",
+    "F3p9",
+    "F3p10"
+   ],
+   "lacuna": "busquei \"four epigenetic mechanisms positive feedback histone methylation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 18,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-mecanismos-org",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-18",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Epigenetic mechanisms</b> in trans (both copies of a gene):<br><br>A regulator that keeps activating its own gene: {{c1::positive feedback}}<br>Misfolded molecule converting its copies, as in prions: {{c1::protein conformation}}</div>",
+    "Extra": "Both are carried by diffusible proteins, which reach both copies of the gene.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9f8ea6bf8122a8cc",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "eucromatina",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B3",
+   "alvo": "eucromatina × heterocromatina",
+   "evid": "Slide 27",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"euchromatin active abundant protein synthesis heterochromatin\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 27, resumo P1 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L27",
+    "F38p73",
+    "F3p10"
+   ],
+   "lacuna": "busquei \"euchromatin active abundant protein synthesis heterochromatin\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 19,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-eucromatina",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-19",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Cells making a lot of <b>protein</b> have more {{c1::euchromatin}}, the loose form in which genes can be transcribed, so their nuclei look pale",
+    "Extra": "Condensed heterochromatin stays silent and looks dark, so the balance of the two sets how pale or dark a nucleus looks.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f53f38945f565395",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "x-mosaico",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "inativação do X",
+   "evid": "Slide 29",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"X inactivation random inherited mosaic\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 28 e 29 e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "L28",
+    "L29",
+    "F38p74"
+   ],
+   "lacuna": "busquei \"X inactivation random inherited mosaic\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 22,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-x-mosaico",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-22",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Each early <b>female embryo</b> cell condenses one X (X, a sex chromosome), chosen at random, into heterochromatin, and all daughters keep that choice, so the woman is a {{c1::mosaic}}",
+    "Extra": "The two cell populations differ in which X is active.<br>The condensed X is the sex chromatin, seen as a drumstick in female neutrophils.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "76e036142f0c4fb2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ak1554573463064",
+   "kind": "text",
+   "src": 1554573463064,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "B3",
+   "alvo": "metilação fecha a cromatina",
+   "evid": "Slide 32",
+   "motivo": "A-aula: lâmina 32 e resumo P1 (metilação impede a ligação de proteínas)",
+   "itens": [
+    "L32",
+    "F3p10"
+   ],
+   "order": 25,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::04::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-06-DNA-&-Biotechnology",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::DNA-and-RNA",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1B-Transmission_of_Genetic_Information",
+    "#AK_MCAT_v2::#UWorld::401955",
+    "#AK_MCAT_v2::#UWorld::403709",
+    "#AK_MCAT_v2::#UWorld_Books::Biology::Ch-01-DNA_Structure_Synthesis_and_Repair",
+    "#AK_MCAT_v2::#UWorld_Books::Biology::Ch-02-Gene_Expression",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::DNA_and_RNA",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-25",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bc02-20261120a",
+    "NEBLI::source::nid-1554573463064"
+   ],
+   "fields": {
+    "Text": "{{c2::DNA methylation}}&nbsp;{{c1::decreases::increases or decreases}}&nbsp;the <u>accessibility of&nbsp;chromatin</u>&nbsp;by stopping DNA binding proteins from interacting.",
+    "Extra": "<div><i>This inhibits&nbsp;transcription</i>.<br></div><div><img src=\"796234d1370b8692b59b41ecf12598c5.png\" width=\"540\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f44e3973cd110634",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "4893534ef145d365",
+   "credito_removido": [
+    "Photo Credit: Mariuswalter, CC BY-SA 4.0, via Wikimedia Commons"
+   ],
+   "hy": null
+  },
+  {
+   "key": "ak1467682236755",
+   "kind": "text",
+   "src": 1467682236755,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "B3",
+   "alvo": "metilação de histona reprime",
+   "evid": "Slide 33",
+   "motivo": "V-hy: lâmina 33 e resumo P1 (modificação de histonas)",
+   "itens": [
+    "L33",
+    "F3p10"
+   ],
+   "order": 27,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Molecular,_Cellular,_Genetics",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Step1_v12::#Bootcamp::Genetics::01_DNA_Structure::06_DNA_Tertiary_Structure",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::01_Chromatin_structure::04_Histone_methylation",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::01_Molecular_Biology::01_DNA_Replication",
+    "#AK_Step1_v12::#Physeo::05_Biochem::04_Genetics::02_Imprinting_&_Uniparental_Disomy",
+    "#AK_Step1_v12::#SketchyBiochem::03_Molecular_Biology::01_DNA::01_Chromatin_Structure",
+    "#AK_Step1_v12::^Systems::Biochem::Molecular",
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-27",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bc02-20261120a",
+    "NEBLI::source::nid-1467682236755"
+   ],
+   "fields": {
+    "Text": "<div><b>Histone</b> {{c1::methylation}} <i>usually</i> reversibly {{c2::represses}} DNA transcription</div>",
+    "Extra": "- Can activate it in some cases depending on methylation location<br><div><div>- Histone <b>M</b>ethylation <b>M</b>ostly <b>M</b>akes DNA <b>M</b>ute</div></div><br><div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "82127348ee08dd83",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "91714247fce4715f",
+   "credito_removido": [
+    "Photo credit: OpenStax, CC BY 4.0"
+   ],
+   "hy": "1"
+  },
+  {
+   "key": "ambiente",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B3",
+   "alvo": "ambiente e epigenética",
+   "evid": "Slide 34",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"epigenetic marks environment famine descendants\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 34",
+   "duplicacao_ok": "",
+   "itens": [
+    "L34"
+   ],
+   "lacuna": "busquei \"epigenetic marks environment famine descendants\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 29,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-ambiente",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-29",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Epigenetic marks change with the <b>environment</b> and may reach descendants, as first suggested in people whose ancestors survived long periods of {{c1::famine}}",
+    "Extra": "That is how the environment can leave a heritable mark without changing the gene sequence.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e22ef9611dd6ccf8",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ak1719432902825",
+   "kind": "text",
+   "src": 1719432902825,
+   "manter": true,
+   "flags": {
+    "1": 5,
+    "2": 5
+   },
+   "bloco": "B3",
+   "alvo": "microRNA silencia",
+   "evid": "Slide 36",
+   "motivo": "R-detalhe: lâmina 36 (microRNA)",
+   "itens": [
+    "L36"
+   ],
+   "order": 30,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_MCAT_v2::#UWorld::400428",
+    "#AK_MCAT_v2::$Errata::AKadd",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biology",
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::bc02-30",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bc02-20261120a",
+    "NEBLI::source::nid-1719432902825"
+   ],
+   "fields": {
+    "Text": "<b>Micro RNA</b> (miRNA) <u>bind </u>{{c2::messenger RNA&nbsp;(mRNA)}} to {{c1::silence}} gene expression",
+    "Extra": "Panel C in figure below:<br>Micro RNAs (miRNAs) are embedded in a multi-protein complex termed RNA-induced silencing complex (RISC) and they <b>repress gene expression</b> by complementary binding to 3' untranslated region (3' UTR)<br><br><img alt=\"File:Schematic diagram of epigenetic mechanisms.jpg\" src=\"152666223bf9a71ad7a851e637c66422.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "24adcaba02760f03",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "afb0cf72ce9efbf1",
+   "credito_removido": [
+    "Photo Credit:&nbsp;Wahane S, Halawani D, Zhou X and Zou H, CC BY 4.0, via Wikimedia Commons"
+   ],
+   "hy": null
+  },
+  {
+   "key": "nicho",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "nicho",
+   "evid": "Slide 37",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"stem cell niche microenvironment signals\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 37 e 44 e resumo P1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L37",
+    "F3p9"
+   ],
+   "lacuna": "busquei \"stem cell niche microenvironment signals\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 31,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-nicho",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-31",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "The local microenvironment of a stem cell, whose <b>signals and contacts</b> decide whether its daughters stay stem cells or differentiate, is the {{c1::niche}}",
+    "Extra": "Differentiation is controlled by intracellular factors and by intense communication with neighbors and matrix.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b937b2812413a16d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "assimetrica",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "divisão assimétrica",
+   "evid": "Slide 39",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"asymmetric division niche contact\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 39 e 44",
+   "duplicacao_ok": "",
+   "itens": [
+    "L39"
+   ],
+   "lacuna": "busquei \"asymmetric division niche contact\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 32,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-assimetrica",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-32",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "When a stem cell divides at the edge of its niche, the daughter that keeps {{c1::contact}} with the niche stays undifferentiated and the other differentiates, an <b>asymmetric division</b>",
+    "Extra": "The asymmetry comes from the environment, not from the cell itself.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c9bf6a4b074a003e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "fita-imortal",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B4",
+   "alvo": "fita imortal",
+   "evid": "Slide 41",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"immortal strand hypothesis template DNA stem cell\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 41",
+   "duplicacao_ok": "",
+   "itens": [
+    "L41"
+   ],
+   "lacuna": "busquei \"immortal strand hypothesis template DNA stem cell\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 33,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-fita-imortal",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-33",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "A stem cell that keeps the original <b>template</b> DNA (deoxyribonucleic acid) and passes newly copied DNA to the daughter that differentiates follows the {{c1::immortal strand}} hypothesis",
+    "Extra": "Keeping the old strands protects the stem cell from replication errors made in new copies.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "5cfa4455497749c9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "combinacoes",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "combinação de reguladores",
+   "evid": "Slide 42",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"few transcription regulators combinations many cell types\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 42",
+   "duplicacao_ok": "",
+   "itens": [
+    "L42"
+   ],
+   "lacuna": "busquei \"few transcription regulators combinations many cell types\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 34,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-combinacoes",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-34",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Because each <b>transcriptional regulator</b> can be on or off, three of them already give {{c1::eight}} patterns, so a few can define many cell types",
+    "Extra": "Combinations of a few regulators, not one regulator per cell type, generate the many cell types of the body.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "957824657a3775fa",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "nicho-vascular",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B4",
+   "alvo": "nichos da medula",
+   "evid": "Slide 44",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"bone marrow vascular niche endosteal niche\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: P1 2022 e aula 04",
+   "duplicacao_ok": "",
+   "itens": [
+    "F4p3"
+   ],
+   "lacuna": "busquei \"bone marrow vascular niche endosteal niche\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 35,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-nicho-vascular",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-35",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "In the bone marrow, the {{c1::vascular}} niche lets blood cells mature and leave, while the endosteal niche keeps stem cells <b>quiescent</b>",
+    "Extra": "Quiescent means resting, out of division.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ee1ca06f04dc286b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "teciduais-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B4",
+   "alvo": "células-tronco teciduais",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"tissue stem cell transit amplifying specialized\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 45, resumo P1 e Junqueira",
+   "duplicacao_ok": "",
+   "organizador": true,
+   "itens": [
+    "L45",
+    "L46",
+    "F3p8",
+    "F38p42"
+   ],
+   "lacuna": "busquei \"tissue stem cell transit amplifying specialized\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 36,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-teciduais-org",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-36",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Tissue renewal</b> lineage:<br><br>Rare, divides seldom, high potency: {{c1::stem cell}}<br>Committed, divides fast, multiplies the number: {{c1::transit amplifying}} cell<br>Works and no longer divides: {{c1::specialized}} cell</div>",
+    "Extra": "The progenitors are multipotent and do the bulk of the dividing.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "27f572019ef360ae",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "angiogenese",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "angiogênese",
+   "evid": "Slide 47",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"angiogenesis VEGF adult differentiation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 46 a 48",
+   "duplicacao_ok": "",
+   "itens": [
+    "L46",
+    "L47",
+    "L48"
+   ],
+   "lacuna": "busquei \"angiogenesis VEGF adult differentiation\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 37,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-angiogenese",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-37",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "<img src=\"bc02-angiogenese.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Sixty hours after a wound (right), new capillaries have formed by <b>angiogenesis</b>, showing that cell differentiation {{c1::continues in adults}}",
+    "Extra": "It is driven by VEGF (vascular endothelial growth factor), which makes endothelial cells divide and sprout new capillaries.<br>An old exam marks as false that differentiation happens only during development.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b82342c5b8e8e120",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "medula-tronco",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B4",
+   "alvo": "células-tronco da medula",
+   "evid": "Slide 49",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"bone marrow stem cells no rejection autologous\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "F38p259"
+   ],
+   "lacuna": "busquei \"bone marrow stem cells no rejection autologous\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 38,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-medula-tronco",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-38",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Stem cells taken from the patient's own <b>bone marrow</b> can be grown into other tissues and transplanted back without {{c1::rejection}}",
+    "Extra": "Adult stem cells also avoid the ethical conflicts of embryonic ones.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ed4f4b0685ac21c5",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hematopoese-exemplo",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B4",
+   "alvo": "hematopoese como exemplo",
+   "evid": "Slide 49",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"hematopoietic stem cell multipotent example\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 49 e resumo P1",
+   "duplicacao_ok": "ganho: a cópia da aula 04 cobra as linhagens; este dá a célula hematopoética como exemplo de célula-tronco adulta",
+   "itens": [
+    "L49"
+   ],
+   "lacuna": "busquei \"hematopoietic stem cell multipotent example\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 40,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-hematopoese-exemplo",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B4",
+    "NEBLI::ordem::bc02-40",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "The classic example of an adult stem cell is the {{c1::hematopoietic}} stem cell of the <b>bone marrow</b>, which feeds myeloid and lymphoid progenitors",
+    "Extra": "Blood cells themselves are highly specialized and short-lived.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d6c30447c660b179",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "reversao",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B5",
+   "alvo": "reversão difícil",
+   "evid": "Slide 50",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"differentiation reversible difficult epigenetic memory\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 50 e 51 e P1 2022",
+   "duplicacao_ok": "",
+   "itens": [
+    "L50",
+    "L51",
+    "F4p3"
+   ],
+   "lacuna": "busquei \"differentiation reversible difficult epigenetic memory\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 41,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-reversao",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::bc02-41",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Differentiation can be reversed only with great difficulty, because the cell's <b>epigenetic memory</b> holds its {{c1::gene expression}} pattern",
+    "Extra": "Some animals regenerate whole limbs, including muscle.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a5d9493ddf574255",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "pax4",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B5",
+   "alvo": "Pax4",
+   "evid": "Slide 53",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"Pax4 beta cells type 1 diabetes\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 53",
+   "duplicacao_ok": "",
+   "itens": [
+    "L53"
+   ],
+   "lacuna": "busquei \"Pax4 beta cells type 1 diabetes\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 42,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-pax4",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::bc02-42",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "In mice, forcing a single gene, {{c1::Pax4}} (paired box 4), in pancreatic islet cells turns them into <b>insulin-producing</b> cells",
+    "Extra": "Pax4 (paired box 4) is a transcription factor, so one regulator can change a cell's fate, a hope for type 1 diabetes.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "94adf3be425742de",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "transdiferenciacao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "B5",
+   "alvo": "transdiferenciação",
+   "evid": "Slide 54",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"transdifferentiation islet beta cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 52 a 54",
+   "duplicacao_ok": "",
+   "itens": [
+    "L52",
+    "L54"
+   ],
+   "lacuna": "busquei \"transdifferentiation islet beta cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 43,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-transdiferenciacao",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::bc02-43",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "The direct conversion of one specialized cell type into another, without going back to a stem cell, as islet cells turning into <b>beta cells</b>, is {{c1::transdifferentiation}}",
+    "Extra": "Beta cells make insulin, which is why this is studied for type 1 diabetes.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "39ec74374dc15bd6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "cultura",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B5",
+   "alvo": "diferenciação em cultura",
+   "evid": "Slide 55",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"stem cells culture Wnt signals\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 55",
+   "duplicacao_ok": "",
+   "itens": [
+    "L55"
+   ],
+   "lacuna": "busquei \"stem cells culture Wnt signals\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 44,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-cultura",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::bc02-44",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Stem cells in culture are steered into the cell type wanted by adding the right {{c1::signals}}, the same kind that guide the embryo, such as <b>Wnt</b>",
+    "Extra": "The cell reads them in the dish as it would in the body.<br>Wnt is a secreted signaling protein.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b14b083e1c0803c9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ips-vantagem",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B5",
+   "alvo": "iPS",
+   "evid": "Slide 56",
+   "autoria": "central",
+   "busca": "Caminhos (20/11/2026): seções de recurso do AnKing (busca/secoes: cromatina, metilação e histonas; células-tronco e diferenciação sem seção própria); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); significado em todos os acervos (busca/semantica.jsonl); NEBLI vivo lido na UC03 Patologia 65, Biologia Molecular 52 e 54, UC01 Biologia Celular e UC02 Histologia 04. As notas longas do Mescher (Cloze-AnKingMa) foram lidas só como confirmação: cada uma junta vários fatos em várias lacunas, fora da regra de forma. Para este card: busquei \"induced pluripotent stem cells no embryos\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 56 e resumo P1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L56",
+    "F3p9"
+   ],
+   "lacuna": "busquei \"induced pluripotent stem cells no embryos\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Patologia 65 e Biologia Molecular 52 e 54: nenhum card curto diz a relação deste item",
+   "order": 45,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-biologia-celular-02-diferenciacao",
+    "NEBLI::author::uc02-bc02-ips-vantagem",
+    "NEBLI::cor::2026-uc02-biologia-celular-02-diferenciacao::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::bc02-45",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bc02-20261120a"
+   ],
+   "fields": {
+    "Text": "Induced pluripotent stem cells come from <b>adult somatic cells</b> reprogrammed by adding a few genes, so obtaining them needs no {{c1::embryos}}",
+    "Extra": "The four genes are Oct3/4, Sox2, c-Myc and Klf4, and the cells behave like embryonic stem cells.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e3cfc6e134381425",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1793984244203": {
+   "source_nid": "1554057640901",
+   "motivo": "V-pilar: totipotente gera até a placenta (UC03 Patologia 65); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 10,
+   "ordem_tag": "NEBLI::ordem::bc02-10",
+   "bloco": "B2",
+   "alvo": "totipotente",
+   "evid": "Slide 13",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L13",
+    "F4p3"
+   ]
+  },
+  "1793984244646": {
+   "source_nid": "1554057652314",
+   "motivo": "V-pilar: pluripotente gera tudo menos a placenta (UC03 Patologia 65); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 11,
+   "ordem_tag": "NEBLI::ordem::bc02-11",
+   "bloco": "B2",
+   "alvo": "pluripotente",
+   "evid": "Slide 14",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L14"
+   ]
+  },
+  "1793984245050": {
+   "source_nid": "1554057667664",
+   "motivo": "V-pilar: multipotente gera tipos de uma linhagem (UC03 Patologia 65); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 12,
+   "ordem_tag": "NEBLI::ordem::bc02-12",
+   "bloco": "B2",
+   "alvo": "multipotente",
+   "evid": "Slide 15",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L15"
+   ]
+  },
+  "1791627546300": {
+   "source_nid": "",
+   "motivo": "A-aula: regular a expressão gênica dirige a diferenciação (UC01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 13,
+   "ordem_tag": "NEBLI::ordem::bc02-13",
+   "bloco": "B3",
+   "alvo": "expressão gênica gera diferenciação",
+   "evid": "Slide 20",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L20"
+   ]
+  },
+  "1791631346967": {
+   "source_nid": "",
+   "motivo": "V-pilar: estados epigenéticos passam pela divisão sem mudar a sequência (UC03 Biologia Molecular 52); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 16,
+   "ordem_tag": "NEBLI::ordem::bc02-16",
+   "bloco": "B3",
+   "alvo": "epigenética persiste na divisão",
+   "evid": "Slide 22",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L22"
+   ]
+  },
+  "1791627547178": {
+   "source_nid": "1467682184880",
+   "motivo": "A-aula: heterocromatina inativa e inacessível (UC01 Biologia Molecular 20); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 20,
+   "ordem_tag": "NEBLI::ordem::bc02-20",
+   "bloco": "B3",
+   "alvo": "heterocromatina inativa",
+   "evid": "Slide 27",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L27"
+   ]
+  },
+  "1795123611995": {
+   "source_nid": "",
+   "motivo": "A-aula: cromatina sexual no neutrófilo (aula 04); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 21,
+   "ordem_tag": "NEBLI::ordem::bc02-21",
+   "bloco": "B3",
+   "alvo": "corpúsculo de Barr",
+   "evid": "Slide 28",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L28",
+    "F38p74"
+   ]
+  },
+  "1792786404662": {
+   "source_nid": "1469146766774",
+   "motivo": "A-aula: o X inativo condensa por metilação de citosina (UC03 Biologia Molecular 54); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 23,
+   "ordem_tag": "NEBLI::ordem::bc02-23",
+   "bloco": "B3",
+   "alvo": "lyonização por metilação",
+   "evid": "Slide 29",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L29",
+    "L28"
+   ]
+  },
+  "1791631347092": {
+   "source_nid": "",
+   "motivo": "V-pilar: a metiltransferase de manutenção copia a metilação na fita nova (UC03 Biologia Molecular 52); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 24,
+   "ordem_tag": "NEBLI::ordem::bc02-24",
+   "bloco": "B3",
+   "alvo": "metiltransferase de manutenção",
+   "evid": "Slide 31",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L31",
+    "F3p10"
+   ]
+  },
+  "1791631346617": {
+   "source_nid": "1467682230375",
+   "motivo": "A-aula: metilação em CpG reprime (UC03 Biologia Molecular 52); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 26,
+   "ordem_tag": "NEBLI::ordem::bc02-26",
+   "bloco": "B3",
+   "alvo": "metilação nas ilhas CpG",
+   "evid": "Slide 32",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "L32"
+   ]
+  },
+  "1791627547302": {
+   "source_nid": "1467682246440",
+   "motivo": "A-aula: acetilação de histona ativa a transcrição (UC01); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 28,
+   "ordem_tag": "NEBLI::ordem::bc02-28",
+   "bloco": "B3",
+   "alvo": "acetilação de histona ativa",
+   "evid": "Slide 33",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L33"
+   ]
+  },
+  "1795123622792": {
+   "source_nid": "1480563819782",
+   "motivo": "A-aula: célula-tronco CD34 dá as linhagens mieloide e linfoide (aula 04); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 39,
+   "ordem_tag": "NEBLI::ordem::bc02-39",
+   "bloco": "B4",
+   "alvo": "célula-tronco hematopoética",
+   "evid": "Slide 49",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L49"
+   ]
+  },
+  "1791631347767": {
+   "source_nid": "",
+   "motivo": "V-pilar: fibroblastos reprogramados por quatro fatores (UC03 Biologia Molecular 52); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "verde",
+   "order": 46,
+   "ordem_tag": "NEBLI::ordem::bc02-46",
+   "bloco": "B5",
+   "alvo": "iPS por quatro fatores",
+   "evid": "Slide 56",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L56"
+   ]
+  },
+  "1791631347892": {
+   "source_nid": "",
+   "motivo": "A-aula: risco do c-Myc na reprogramação (UC03 Biologia Molecular 52); cópia NEBLI viva de outra aula, entra por associação",
+   "cor": "azul",
+   "order": 47,
+   "ordem_tag": "NEBLI::ordem::bc02-47",
+   "bloco": "B5",
+   "alvo": "c-Myc é oncogene",
+   "evid": "Slide 56",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L56"
+   ]
+  }
+ },
+ "excluidos": [],
+ "fora_do_recorte": [
+  "Estrutura do nucleossomo e histonas H1 a H4: biologia molecular (UC01).",
+  "Inibidores de HDAC e fármacos epigenéticos: farmacologia.",
+  "Diferenciação sexual e de linfócitos T: embriologia e imunologia."
+ ],
+ "media": {
+  "bc02-angiogenese.png": "img/bc02-angiogenese.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 33,
+  "cards": 36,
+  "verdes": 15,
+  "azuis": 13,
+  "rosas": 8,
+  "origens_notas": {
+   "AnKing": 3,
+   "Autoral": 30
+  },
+  "origens_cards": {
+   "AnKing": 6,
+   "Autoral": 30
+  },
+  "compartilhados_associados": 14,
+  "creditos_removidos": 3
+ },
+ "selection_hash": "67672f0016cd4279",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1793984244203",
+   "src": 1554057640901,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c1::Totipotent}} stem cells can develop into any cell, including {{c2::placental}} cells</div>",
+    "Extra": "-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>-&nbsp;<b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>-&nbsp;<b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br><br><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1793984244646",
+   "src": 1554057652314,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c1::Pluripotent}} stem cells can become any cell except those of the {{c2::placenta}}</div>",
+    "Extra": "<div>-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental. and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>-&nbsp;<b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>-&nbsp;<b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br></div><br><div><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1793984245050",
+   "src": 1554057667664,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c1::Multipotent}} stem cells develop into several specialized cell types of a {{c2::single lineage}}</div>",
+    "Extra": "<div>Most adult stem cells are multipotent stem cells.</div><br>-&nbsp;<b>Totipotent stem cells</b>: the least specialized cells that can give rise to both placental and fetal cells. Only the zygote and the embryo up to 8 cell stage are totipotent.<br>- <b>Pluripotent stem cells</b>: give rise only to fetal cells (ie, all cell lineages from the three germ layers).<br>- <b>Multipotent cells:&nbsp;</b>are able to differentiate only into the specialized cells of certain tissues; these cells are also found in adults.<br><br><img src=\"42b822688a7ced5c1d0e8cd679b3355b.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791627547178",
+   "src": 1467682184880,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><div>What form of <b>chromatin</b> is transcriptionally <u>inactive</u> and sterically inaccessible? </div><br><div>{{c1::Heterochromatin}}</div></div></div>",
+    "Extra": "<div><img src=\"26ca0f558b9842f6854a70d709172177.webp\" width=\"584\"><br></div><img alt=\"File:Sha-Boyer-Fig1-CCBy3.0.jpg\" src=\"a60b5487dea31cac5f8f71147d2bb913.webp\"><br><br>- Chromatin packing limits access of the transcription machinery",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792786404662",
+   "src": 1469146766774,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>In <u>females</u>, one of two X-chromosomes is condensed and its genes turned <i>off</i> by {{c1::cytosine methylation::specific action}}, forming heterochromatin (lyonization)</div></div>",
+    "Extra": "Also known as X-chromosome inactivation; random process that occurs at about time of gastrulation in epiblast:<div><br><div><div>- Both X genes express Xist RNA at low levels,  Xist RNA coats DNA and recruits methylation enzymes to <u>inactivate coated DNA</u></div><br><div>- HOWEVER, due to an <u>autosomally encoded blocking factor</u> (Blocking factor prevents xist coating DNA) and <u>expression of tsix</u> (tsix RNA is antisense for xist and inhibits it) <b>randomly</b> by one of the X genes; one chromosome is NOT coated</div><br><div>- The X chromosome that remains coated becomes inactivated, and then localizes to the periphery forming Barr bodies</div></div></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791631346617",
+   "src": 1467682230375,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>DNA</b> {{c1::<b>methylation</b>}} at {{c2::<b>CpG</b>}} <b>islands</b> {{c3::represses}} transcription</div>",
+    "Extra": "- Methylation is <i>mostly </i>relevant to key developmental genes <br><br><div>- Mechanistically, methylation is used to disrupt binding of transcription factors, recruit \"readers\", recruit heterochromatin protein</div><br><div>- <b>M</b>ethylation <b>M</b>utes DNA</div><div> </div><div><img src=\"7b63cdf8766489b68cf7ce938179e94b.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791627547302",
+   "src": 1467682246440,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Histone </b>{{c1::<b>acetylation</b>}} usually {{c2::<u>activates</u>}} DNA transcription</div>",
+    "Extra": "- Via <u>relaxation</u> of the DNA coil<br>- <u><b>A</b></u>cetylation <b><u>A</u></b>ctivates<br><br><div><img src=\"2b3c014f7b6246215989d136b48c31e2.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1795123622792",
+   "src": 1480563819782,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>The <u>CD34<sup>+</sup> hematopoietic stem cell</u> may differentiate into a(n) <b>{{c1::myeloid}}</b> or <b>{{c2::lymphoid}} stem cell</b></div>",
+    "Extra": "<img src=\"3cc3628727cfe2c485b0540e5caf20c4.jpg\" width=\"680\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}
