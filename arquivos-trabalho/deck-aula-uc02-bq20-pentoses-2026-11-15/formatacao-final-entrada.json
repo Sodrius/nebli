@@ -1,0 +1,365 @@
+{
+  "cards": {
+    "destinos-g6p": {
+      "nid": 1794895116214,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose-6-phosphate</b> fates by what the cell needs:<br><br>Storage for later: {{c1::glycogen}}<br>Energy as ATP: {{c1::glycolysis}}<br>NADPH and a sugar for nucleotides: {{c1::pentose phosphate pathway}}</div>",
+        "Extra": "Glucose is trapped as glucose-6-phosphate right after it enters, so this is the branch point.<br>The third route builds and protects instead of yielding energy."
+      },
+      "sha256": "3130627559b6472f16f23c5117fdde64649653f462b8c2eb013f483c8b177feb",
+      "cards": [
+        1794895116214
+      ],
+      "tem_imagem": false
+    },
+    "tecidos-produto": {
+      "nid": 1794895118132,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Pentose phosphate pathway, <b>product kept</b> by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): {{c1::ribose-5-P}} for nucleotides<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::lipid}} synthesis<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced</div>",
+        "Extra": "The pathway is the same in all of them, and demand decides which product is kept.<br>Lipid synthesis here means fatty acids, cholesterol and steroid hormones."
+      },
+      "sha256": "048c721b6bdc2938dcb8abf05ba3929ea687317d2bf99e7ebc72c0c68ec3f8af",
+      "cards": [
+        1794895118133
+      ],
+      "tem_imagem": false
+    },
+    "nadph-estrutura": {
+      "nid": 1794895120006,
+      "campos": {
+        "Text": "NADPH differs from NADH only by an <b>extra phosphate</b> on carbon {{c1::2'}} of the <u>adenosine ribose</u>, a tag that sends NADPH to biosynthetic enzymes and NADH to catabolic ones",
+        "Extra": "NADPH is nicotinamide adenine dinucleotide phosphate, reduced form.<br><br><img src=\"u2bq01-s9.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "994ad939cf48356154db23cdc3275e587aa11f241bf8aafb7bae06e9c91aa1cf",
+      "cards": [
+        1794895120006
+      ],
+      "tem_imagem": true
+    },
+    "rbc-sem-mito": {
+      "nid": 1794895120673,
+      "campos": {
+        "Text": "Red blood cells have <b>no mitochondria</b>, so their only source of the NADPH that keeps {{c1::glutathione}} reduced against H2O2 is the pentose phosphate pathway",
+        "Extra": "Glutathione reductase turns oxidized glutathione (GSSG) back into 2 GSH, spending this NADPH.<br>Catalase also binds NADPH, which keeps it active.<br><br><img src=\"u2bq01-s41.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "aa845d8a31d2136c121931068ea3310eb1be8bd83e1102c9b027d78cb080a4ee",
+      "cards": [
+        1794895120673
+      ],
+      "tem_imagem": true
+    },
+    "fase-unico-sentido": {
+      "nid": 1794895125269,
+      "campos": {
+        "Text": "Only the <b>oxidative phase</b> is one-way: its two {{c1::dehydrogenase}} steps have a large negative ΔG, while every sugar-reshuffling reaction of the non-oxidative phase is reversible",
+        "Extra": "So control sits at glucose-6-phosphate dehydrogenase, and the non-oxidative phase just follows mass action.<br>The two phases can run at different rates in the cytosol."
+      },
+      "sha256": "a350b695fb868e4300ce75a248433017221186810fde96e2b46b6c153e028e1d",
+      "cards": [
+        1794895125269
+      ],
+      "tem_imagem": false
+    },
+    "estresse-oxidativo": {
+      "nid": 1794895125964,
+      "campos": {
+        "Text": "When oxidants make the cell spend NADPH on <b>glutathione</b>, the rising NADP+ stimulates {{c1::glucose-6-phosphate dehydrogenase}}, so <u>oxidative stress</u> speeds the pentose phosphate pathway",
+        "Extra": "Glutathione reductase spends NADPH to regenerate reduced glutathione, so NADP+ rises.<br>Red cells have no other NADPH source, so this is how they keep up with oxidants."
+      },
+      "sha256": "0e28a6c174a82e2ce21829d2b861cd2992ad629a48b23e83ef40730e4ea38630",
+      "cards": [
+        1794895125964
+      ],
+      "tem_imagem": false
+    },
+    "nao-ox-reacoes": {
+      "nid": 1794895126638,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">Non-oxidative phase, carbon shuffling in order:<br><br>Xylulose-5-P + ribose-5-P, by <b>transketolase</b>: {{c1::sedoheptulose-7-P}} + glyceraldehyde-3-P<br>That sugar + glyceraldehyde-3-P, by <b>transaldolase</b>: fructose-6-P + {{c1::erythrose-4-P}}</div>",
+        "Extra": "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Carbons: 5 + 5 = 7 + 3, then 7 + 3 = 6 + 4, with nothing gained or lost.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "a6156e23de2a5bb5f26742704fed87343cfd0a834cea9d41db18bf7182124410",
+      "cards": [
+        1794895126638
+      ],
+      "tem_imagem": true
+    },
+    "ribose-sem-g6pd": {
+      "nid": 1794895127393,
+      "campos": {
+        "Text": "Because the non-oxidative reactions are <b>reversible</b>, a dividing cell can make ribose-5-phosphate <u>without glucose-6-phosphate dehydrogenase</u>, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
+        "Extra": "Blocking the dehydrogenase (as asbestos does) still leaves this route open, but glycolysis must keep running to supply those sugars, and that needs NAD+ (made from nicotinamide).<br>2 fructose-6-P + 1 glyceraldehyde-3-P give 3 ribose-5-P, with no NADPH made."
+      },
+      "sha256": "46cc9bff13985daf5a668942577f029416a15b725bc6afc4266eafe7908d3904",
+      "cards": [
+        1794895127393
+      ],
+      "tem_imagem": false
+    },
+    "modos-1": {
+      "nid": 1794895127979,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, phase used by demand:<br><br>Mostly <u>ribose-5-P</u> needed (dividing cells): only the {{c1::non-oxidative}} phase<br>NADPH and ribose-5-P needed <u>equally</u>: mostly the {{c1::oxidative}} phase<br><u>Prolonged fasting</u>: {{c1::neither}} phase</div>",
+        "Extra": "The oxidative phase alone gives 2 NADPH per ribose-5-P.<br>In fasting there is no lipogenesis and glucose is spared for the brain.<br><br><img src=\"u2bq01-s21.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "307104a22883add36f834b3440e6b84f24af23fae1541aa20ec7178d9f17424d",
+      "cards": [
+        1794895127979
+      ],
+      "tem_imagem": true
+    },
+    "modos-2": {
+      "nid": 1794895128455,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b> with both phases running:<br><br>Mostly NADPH needed (fatty acid synthesis): ribose-5-P is recycled to {{c1::glucose-6-phosphate}}<br>NADPH and ATP needed: glyceraldehyde-3-P is diverted to {{c1::glycolysis}}</div>",
+        "Extra": "Recycling lets the same carbons pass the dehydrogenase again for more NADPH.<br>Sending glyceraldehyde-3-P to glycolysis trades that NADPH for ATP.<br><br><img src=\"u2bq01-s23.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "8bca195e8c57f8c791bcea50060a0078ea1ff9d16d329513275d63f568924356",
+      "cards": [
+        1794895128455
+      ],
+      "tem_imagem": true
+    },
+    "g6pd-freio": {
+      "nid": 1794895129437,
+      "campos": {
+        "Text": "<b>Glucose-6-phosphate dehydrogenase</b> is inhibited by its own coenzyme product, {{c1::NADPH}}, so the pathway runs only as fast as the cell spends it",
+        "Extra": "Spending NADPH raises NADP+, which activates the enzyme allosterically.<br>NADPH competes with NADP+ for it, so the ratio of the two sets the rate.<br>Acetyl-CoA also inhibits it."
+      },
+      "sha256": "d74e0913cda0ddcff1da5d554dea309dd6e6aa63f87dfd8a0f18d274c673e598",
+      "cards": [
+        1794895129437
+      ],
+      "tem_imagem": false
+    },
+    "fe2-hb": {
+      "nid": 1794895130361,
+      "campos": {
+        "Text": "By keeping red cell proteins reduced, <b>glutathione</b> slows the oxidation of heme iron to <u>Fe3+</u>, which would turn hemoglobin into {{c1::methemoglobin}}",
+        "Extra": "Only Fe2+ heme binds O2, so methemoglobin carries none.<br>Glutathione backs up the main methemoglobin reductase, which uses NADH."
+      },
+      "sha256": "b44cedd1f0d64bf1add02c42f2940085a24d47f72147fc06e66d3301b76fbc44",
+      "cards": [
+        1794895130361
+      ],
+      "tem_imagem": false
+    },
+    "sem-atp": {
+      "nid": 1794895130816,
+      "campos": {
+        "Text": "The <b>pentose phosphate pathway</b> oxidizes glucose yet makes no ATP, because its electrons are captured by {{c1::NADP+}} for biosynthesis instead of going to the respiratory chain",
+        "Extra": "All its enzymes are in the cytosol.<br>Oxaloacetate can feed it only after gluconeogenesis turns it into glucose-6-phosphate."
+      },
+      "sha256": "62ea02c96f6db427ea575d5f08a800faba55c51e04456e833172edef9ccce47c",
+      "cards": [
+        1794895130816
+      ],
+      "tem_imagem": false
+    },
+    "oxidacao-completa": {
+      "nid": 1794895131239,
+      "campos": {
+        "Text": "Oxidizing one glucose completely through the recycling <b>pentose phosphate pathway</b> gives 6 CO2 and {{c1::12}} NADPH, while glycolysis plus the Krebs cycle turn the same carbons into ATP through NADH",
+        "Extra": "The electron acceptor decides the fate: NAD+ leads to ATP, NADP+ to reducing power."
+      },
+      "sha256": "26c7f15a90e36c572aaa1850b9037edcf44af377c487f54ba3ab79edab53c079",
+      "cards": [
+        1794895131239
+      ],
+      "tem_imagem": false
+    },
+    "pools-nad": {
+      "nid": 1794895131815,
+      "campos": {
+        "Text": "<b>NAD</b> is kept mostly oxidized to accept electrons from catabolism and <b>NADP</b> mostly reduced to donate them: NAD+/NADH ≈ {{c1::1000}}, NADP+/NADPH ≈ {{c1::0.1}}",
+        "Extra": "That is why NADH feeds the respiratory chain while NADPH drives fatty acid and cholesterol synthesis.<br>In liver cytosol the NADPH:NADP+ ratio is even more extreme, about 100:1."
+      },
+      "sha256": "23ead8fe18e9f6688ce3aaf784ed94656db56ea399b34dd0ae1f6fb1250ae0a3",
+      "cards": [
+        1794895131815
+      ],
+      "tem_imagem": false
+    },
+    "gsh-cys": {
+      "nid": 1794895132288,
+      "campos": {
+        "Text": "<b>Glutathione</b> reduces peroxides with the <u>SH group</u> of its {{c1::cysteine}} residue, and two oxidized molecules then join by a disulfide bond (GSSG)",
+        "Extra": "GSH is reduced glutathione and GSSG the oxidized dimer, built from γ-Glu-Cys-Gly.<br>Glutathione reductase splits GSSG back into 2 GSH using NADPH.<br><br><img src=\"u2bq01-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "00f19a2291e151cb984e806a7135231626d0f642a8db8a67224447eb965119a2",
+      "cards": [
+        1794895132288
+      ],
+      "tem_imagem": true
+    },
+    "radical-cadeia": {
+      "nid": 1794895132752,
+      "campos": {
+        "Text": "A <b>free radical</b> fills its orbital by taking an electron from a neighboring molecule, which becomes a radical itself, so one radical can start a chain of lipid {{c1::peroxidation}} in a membrane",
+        "Extra": "The chain stops when two radicals meet or an antioxidant such as vitamin E gives an electron."
+      },
+      "sha256": "5956f2f4ab74c204d34fa7e1484e1099749870e4f5da6b2f3dd3cf64b2e8f73a",
+      "cards": [
+        1794895132752
+      ],
+      "tem_imagem": false
+    },
+    "vazamento": {
+      "nid": 1794895133138,
+      "campos": {
+        "Text": "About {{c1::0.2}}% of the O2 reduced by the <b>respiratory chain</b> leaks out as superoxide, because single electrons escape before reaching complex IV",
+        "Extra": "Complex IV gives O2 four electrons at once, so it releases no intermediate.<br>This leak is the main daily source of oxidants.<br>In an adult this adds up to about 400 g of superoxide a year."
+      },
+      "sha256": "eabb5f59e89ce00a2800dde5ee95315b7e435e41d1048f9d91ef6b463a9851d3",
+      "cards": [
+        1794895133138
+      ],
+      "tem_imagem": false
+    },
+    "hemolise-g6pd": {
+      "nid": 1794895136010,
+      "campos": {
+        "Text": "In <b>glucose-6-phosphate dehydrogenase</b> deficiency, an <u>oxidant</u> such as fava beans meets too little {{c1::NADPH}} to keep glutathione reduced, so H2O2 accumulates and attacks the red cell membrane until it breaks (hemolysis)",
+        "Extra": "Primaquine and sulfa drugs are oxidants too.<br>It is X-linked and the most common enzyme deficiency, about 400 million people.<br>The defect is in the pathway, not in glycolysis or heme."
+      },
+      "sha256": "2d77c373aff17e4710547351a1918e87bb6f133421cf5d7960437d5f6b5afadc",
+      "cards": [
+        1794895136010
+      ],
+      "tem_imagem": false
+    },
+    "gsh-dissulfeto": {
+      "nid": 1794895136837,
+      "campos": {
+        "Text": "<b>Reduced glutathione</b> restores oxidized proteins by reducing their {{c1::disulfide}} bonds back to SH groups, becoming GSSG itself",
+        "Extra": "An enzyme with its cysteines oxidized is inactive until they are reduced again.<br><br><img src=\"u2bq01-s44.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "a509a72ebfdb2170c12fb94078fc39cb5604286ac6bc4cec78c588feef134131",
+      "cards": [
+        1794895136837
+      ],
+      "tem_imagem": true
+    },
+    "ribulose-destinos": {
+      "nid": 1794895137412,
+      "campos": {
+        "Text": "<b>Ribulose-5-phosphate</b> from the oxidative phase is isomerized to ribose-5-phosphate for nucleotides, or <u>epimerized</u> to {{c1::xylulose-5-phosphate}}, the ketose donor of transketolase",
+        "Extra": "Isomerase moves the carbonyl (ketose to aldose), epimerase flips one hydroxyl.<br>Both are reversible, so the three pentoses interconvert freely.<br>Ribose-5-P ends up in nucleic acids and in coenzymes such as NAD+, FAD and CoA."
+      },
+      "sha256": "e8de78c8dd8d6d095adf3c29f903a1bcf24260154e5509ecabeea27cf37a932f",
+      "cards": [
+        1794895137412
+      ],
+      "tem_imagem": false
+    },
+    "fase-oxidativa": {
+      "nid": 1794895138617,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Oxidative phase</b> of the pentose phosphate pathway, in order:<br><br>Hexose phosphate oxidized to a cyclic ester, first NADPH: {{c1::glucose-6-phosphate dehydrogenase}}<br>Water opens the ring: {{c1::lactonase}}<br>Acid decarboxylated to ribulose-5-P, second NADPH and CO2: {{c1::6-phosphogluconate dehydrogenase}}</div>",
+        "Extra": "Net: glucose-6-P + 2 NADP+ + H2O → ribulose-5-P + CO2 + 2 NADPH.<br><br><img src=\"u2bq01-s17.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "3464e34c2a44eaf98baa4af4a79c4cff984e5e33f98128b843b1d002e9d6d9a7",
+      "cards": [
+        1794895138617
+      ],
+      "tem_imagem": true
+    },
+    "reciclagem": {
+      "nid": 1794895139088,
+      "campos": {
+        "Text": "When a cell needs NADPH but not ribose, transketolase and transaldolase rearrange {{c1::six}} pentose phosphates into {{c1::five}} hexose phosphates that re-enter the <b>oxidative phase</b>",
+        "Extra": "6 × 5 carbons = 5 × 6 carbons, so no carbon is lost in the rearrangement.<br>Without recycling, each glucose would give only 2 NADPH.<br><br><img src=\"u2bq01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">"
+      },
+      "sha256": "bf0ad7e729ae0c14afcd324dec681ee7dde8c7305e988d27dfde69c2ab4a2614",
+      "cards": [
+        1794895139088
+      ],
+      "tem_imagem": true
+    },
+    "tc-ta": {
+      "nid": 1794895139662,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, small carbon blocks swapped between sugars:<br><br>Moves a <u>2-carbon</u> unit, with thiamine pyrophosphate: {{c1::transketolase}}<br>Moves a <u>3-carbon</u> unit, through a lysine of the enzyme: {{c1::transaldolase}}</div>",
+        "Extra": "Keto 2, aldo 3: both move the piece from a ketose donor to an aldose acceptor.<br>Together they let the cell build a sugar of whatever size it needs."
+      },
+      "sha256": "af1ae970d914227169a6d7682816a0598eced0391d795caab34292642d6eb543",
+      "cards": [
+        1794895139662
+      ],
+      "tem_imagem": false
+    },
+    "nadph-alto-glicolise": {
+      "nid": 1794895140440,
+      "campos": {
+        "Text": "When NADPH is made faster than it is used, it inhibits glucose-6-phosphate dehydrogenase and more <b>glucose-6-phosphate</b> is left for {{c1::glycolysis}}",
+        "Extra": "Glucose-6-phosphatase and hexokinase are not affected.<br>Feedback acts at the first committed step of the pathway."
+      },
+      "sha256": "fbda7d6d3ae0b9d6ca9dabf16ac242d364c1f22aa5f2aac2ed2e2e04240ed2fc",
+      "cards": [
+        1794895140440
+      ],
+      "tem_imagem": false
+    },
+    "atp-alto-vpp": {
+      "nid": 1794895140815,
+      "campos": {
+        "Text": "In the <b>fed state</b>, high ATP slows glycolysis at {{c1::phosphofructokinase-1}} and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the pentose phosphate pathway",
+        "Extra": "Spending NADPH raises NADP+, which releases glucose-6-phosphate dehydrogenase from NADPH inhibition.<br>Low ATP does the opposite: glucose-6-phosphate goes down glycolysis to make ATP.<br>High NADH also slows glycolysis, because glyceraldehyde-3-P dehydrogenase needs NAD+."
+      },
+      "sha256": "fbb8401fdab621fe3cdc226df348017ba002afb04c8cccdc5fb65a7bc5cf9f4f",
+      "cards": [
+        1794895140816
+      ],
+      "tem_imagem": false
+    },
+    "destino-g6p-org": {
+      "nid": 1794895141261,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose-6-phosphate</b> goes where the cell state calls:<br><br>NADPH high (little being spent) or ATP low: {{c1::glycolysis}}<br>ATP high, with fatty acid synthesis spending NADPH: {{c1::pentose phosphate pathway}}</div>",
+        "Extra": "High ATP inhibits phosphofructokinase-1, and the NADP+ made by spending NADPH releases glucose-6-phosphate dehydrogenase."
+      },
+      "sha256": "d84420a4039cf4af82b9b35503629cbf7809bf8fd518ce46fce1c5fb0755b969",
+      "cards": [
+        1794895141261
+      ],
+      "tem_imagem": false
+    },
+    "rp-fecho-ciclo": {
+      "nid": 1795171639968,
+      "campos": {
+        "Text": "In the non-oxidative phase, <b>erythrose-4-P</b> receives two carbons from <u>xylulose-5-P</u> and becomes {{c1::fructose-6-P}}",
+        "Extra": "<b>Em português</b><br>fructose-6-P = frutose-6-fosfato<br><br>The two leftover glyceraldehyde-3-P (one first isomerized to dihydroxyacetone phosphate) join through aldolase and return to glucose-6-P<br>Six pentoses end as five hexoses"
+      },
+      "sha256": "f108cf264761b7f0184dead6719d096bc37e8b96a1d2187ffbf667b737b24dd3",
+      "cards": [
+        1795171639968
+      ],
+      "tem_imagem": false
+    },
+    "rp-acao-massas": {
+      "nid": 1795171640264,
+      "campos": {
+        "Text": "The <b>non-oxidative phase</b> has no regulated enzyme, so <u>the sugar the cell uses up</u> sets its direction by {{c1::mass action}}",
+        "Extra": "<b>Em português</b><br>mass action = ação das massas<br><br>Using ribose-5-P pulls flow toward it, and using only NADPH pushes pentoses back to hexoses"
+      },
+      "sha256": "eb5d5c7a68c9a52d0e78ded4a4b2e16224bada5b536abd9ea2a16483b219846e",
+      "cards": [
+        1795171640264
+      ],
+      "tem_imagem": false
+    },
+    "rp-fenton": {
+      "nid": 1795171640565,
+      "campos": {
+        "Text": "Free <b>Fe²⁺</b> turns {{c1::hydrogen peroxide}} into the <u>hydroxyl radical</u>, the most reactive oxygen species",
+        "Extra": "<b>Em português</b><br>hydrogen peroxide = peróxido de hidrogênio<br><br>This is the Fenton reaction, in which Fe²⁺ becomes Fe³⁺<br>That is why cells keep iron bound to ferritin and transferrin"
+      },
+      "sha256": "3f92a7f1b888a0ed51c882141cca7d42f0962b545b026f2e5b148c08cfc9a603",
+      "cards": [
+        1795171640566
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

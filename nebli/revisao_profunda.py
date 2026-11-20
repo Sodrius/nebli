@@ -1,7 +1,7 @@
 """Revisão profunda de deck já entregue (Davi, 20/11, F-20261120-CLAUDE-03): cruzar todo o material, achar o raso e consertar.
 
     python3 -m nebli.revisao_profunda abrir <corrida>      # base: plano instalado, plano do spec, deck vivo, manifesto de fontes
-    python3 -m nebli.revisao_profunda mesclar <corrida>    # depois de editar o spec e rodar build.py: preserva o que só mudou no vivo
+    python3 -m nebli.revisao_profunda mesclar <corrida>    # depois de editar o spec e rodar `build.py --delta`: preserva o que só mudou no vivo
     python3 -m nebli.revisao_profunda verificar <corrida>  # trava funcional: o que falta para a revisão estar fechada
     python3 -m nebli.revisao_profunda painel UC02          # onde cada deck da UC está
 
@@ -139,7 +139,7 @@ def build_spec(run):
     """Roda build.py da corrida e devolve o plano gerado, sem deixar plan.json alterado."""
     guardado = (run / "plan.json").read_bytes()
     try:
-        r = subprocess.run([sys.executable, "build.py"], cwd=run, capture_output=True, text=True)
+        r = subprocess.run([sys.executable, "build.py", "--delta"], cwd=run, capture_output=True, text=True)  # deck já instalado
         if r.returncode != 0:
             raise SystemExit(f"build.py falhou:\n{r.stdout[-1500:]}\n{r.stderr[-1500:]}")
         return ler(run / "plan.json")
@@ -211,8 +211,32 @@ def mesclar(run):
         raise SystemExit("conflito vivo × revisão (copie o texto vivo para o spec e edite a partir dele): " + ", ".join(reg["conflitos"][:10]))
     gravar(run / "plan.json", plano)
     gravar(rp / "mesclagem.json", dict(reg, plan_hash=plano["selection_hash"]))
+    if (run / "RELATORIO-ANKING.json").exists():
+        relatorio_anking(run, plano, reg)
     print(f"mescla: {len(reg['do_vivo'])} campos preservados do vivo, {len(reg['editados'])} editados, {len(reg['novos'])} notas novas; "
           f"plan {plano['selection_hash']}")
+
+
+def relatorio_anking(run, plano, reg, call=None):
+    """Refaz RELATORIO-ANKING (F-20261111-CODEX-03) sobre o plano mesclado: fonte AnKing lida do Anki, motivos antigos mantidos,
+    campo mudado na mescla com o motivo dela (correção viva preservada ou edição da revisão profunda)."""
+    from nebli import relatorio_anking as ra
+    velho = ler(run / "RELATORIO-ANKING.json")
+    motivos = {}
+    for row in velho.get("notas", []):
+        for c in row.get("alteracoes", []):
+            if c.get("motivo"):
+                motivos.setdefault(row["key"], {})[c["campo"]] = c["motivo"]
+    for x in reg.get("do_vivo", []):
+        k, f = x.split(".", 1)
+        motivos.setdefault(k, {}).setdefault(f, "correção feita no Anki vivo antes da revisão profunda, preservada pela mescla de três vias")
+    for x in reg.get("editados", []):
+        k, f = x.split(".", 1)
+        motivos.setdefault(k, {})[f] = "revisão profunda 20/11 (revisao-profunda/auditoria.json e qualidade.json): linha acrescentada ao Extra, original preservado"
+    srcs = sorted({int(e["src"]) for e in plano["entries"] + plano.get("anking_compartilhados", []) if e.get("origin") == "AnKing" and str(e.get("src", "")).isdigit()})
+    call = call or _anki()
+    fontes = {n["noteId"]: n for n in call("notesInfo", notes=srcs) if n}
+    ra.generate(run, plano, fontes, motivos)
 
 
 # ─────────────────────────── aprendizado ───────────────────────────

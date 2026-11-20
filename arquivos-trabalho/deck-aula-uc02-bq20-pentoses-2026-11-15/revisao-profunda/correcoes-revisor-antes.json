@@ -1,0 +1,54 @@
+{
+ "tecidos-produto": [
+  "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, product kept by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): ribose-5-P for {{c1::nucleotides}}<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::reductive biosynthesis}}<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced</div>",
+  "The pathway is the same in all of them, and demand decides which product is kept.<br>Reductive biosynthesis here means fatty acids, cholesterol and steroid hormones."
+ ],
+ "rbc-sem-mito": [
+  "Red blood cells have <b>no mitochondria</b>, so their only source of the NADPH that keeps {{c1::glutathione}} reduced against H2O2 is the pentose phosphate pathway",
+  "Glutathione reductase turns oxidized glutathione (GSSG) back into 2 GSH, spending this NADPH.<br>Catalase also binds NADPH, which keeps it active.<br><br><img src=\"u2bq01-s41.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "nao-ox-reacoes": [
+  "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>Xylulose-5-P (5C) + ribose-5-P (5C), by transketolase: {{c1::sedoheptulose-7-P}} (7C) + glyceraldehyde-3-P (3C)<br>The 7C sugar + glyceraldehyde-3-P (3C), by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}} (4C)</div>",
+  "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Both enzymes shuffle carbons without any net gain or loss.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "ribose-sem-g6pd": [
+  "Because the non-oxidative reactions are reversible, a dividing cell can make <b>ribose-5-phosphate</b> without glucose-6-phosphate dehydrogenase, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
+  "Blocking the dehydrogenase (as asbestos does) still leaves this route open, but glycolysis must keep running to supply those sugars, and that needs NAD+ (made from nicotinamide).<br>No NADPH is made this way."
+ ],
+ "modos-1": [
+  "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, phase used by demand:<br><br>Mostly <u>ribose-5-P</u> needed (dividing cells): only the {{c1::non-oxidative}} phase<br>NADPH and ribose-5-P needed <u>equally</u>: mostly the {{c1::oxidative}} phase<br><u>Prolonged fasting</u>: {{c1::neither}} phase</div>",
+  "The oxidative phase alone gives 2 NADPH per ribose-5-P.<br>In fasting there is no lipogenesis and glucose is spared for the brain.<br><br><img src=\"u2bq01-s21.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "modos-2": [
+  "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b> with both phases running:<br><br>Mostly NADPH needed (fatty acid synthesis): ribose-5-P is recycled to {{c1::glucose-6-phosphate}}<br>NADPH and ATP needed: glyceraldehyde-3-P is diverted to {{c1::glycolysis}}</div>",
+  "Recycling lets the same carbons pass the dehydrogenase again for more NADPH.<br>Sending glyceraldehyde-3-P to glycolysis trades that NADPH for ATP.<br><br><img src=\"u2bq01-s23.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "pools-nad": [
+  "<b>NAD</b> is kept mostly oxidized to accept electrons from catabolism and <b>NADP</b> mostly reduced to donate them: NAD+/NADH ≈ {{c1::1000}}, NADP+/NADPH ≈ {{c1::0.1}}",
+  "That is why NADH feeds the respiratory chain while NADPH drives fatty acid and cholesterol synthesis.<br>In liver cytosol the NADPH:NADP+ ratio is even more extreme, about 100:1."
+ ],
+ "gsh-cys": [
+  "<b>Glutathione</b> reduces peroxides with the <u>SH group</u> of its {{c1::cysteine}} residue, and two oxidized molecules then join by a disulfide bond (GSSG)",
+  "GSH is reduced glutathione and GSSG the oxidized dimer, built from γ-Glu-Cys-Gly.<br>Glutathione reductase splits GSSG back into 2 GSH using NADPH.<br><br><img src=\"u2bq01-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "hemolise-g6pd": [
+  "In <b>glucose-6-phosphate dehydrogenase</b> deficiency, an <u>oxidant</u> such as fava beans finds too little NADPH to keep glutathione reduced, so H2O2 attacks the red cell membrane and causes {{c1::hemolysis}}",
+  "Primaquine and sulfa drugs are oxidants too.<br>It is X-linked and the most common enzyme deficiency, about 400 million people.<br>The defect is in the pathway, not in glycolysis or heme."
+ ],
+ "ribulose-destinos": [
+  "<b>Ribulose-5-phosphate</b> from the oxidative phase is isomerized to ribose-5-phosphate for nucleotides, or <u>epimerized</u> to {{c1::xylulose-5-phosphate}}, the ketose donor of transketolase",
+  "Isomerase moves the carbonyl (ketose to aldose), epimerase flips one hydroxyl.<br>Both are reversible, so the three pentoses interconvert freely.<br>Ribose-5-P ends up in nucleic acids and in coenzymes such as NAD+, FAD and CoA."
+ ],
+ "fase-oxidativa": [
+  "<div data-nebli-organizacao=\"true\"><b>Oxidative phase</b> of the pentose phosphate pathway, in order:<br><br>Hexose phosphate oxidized to a cyclic ester, first NADPH: {{c1::glucose-6-phosphate dehydrogenase}}<br>Water opens the ring: {{c1::lactonase}}<br>Acid decarboxylated to ribulose-5-P, second NADPH and CO2: {{c1::6-phosphogluconate dehydrogenase}}</div>",
+  "Net: glucose-6-P + 2 NADP+ + H2O → ribulose-5-P + CO2 + 2 NADPH.<br><br><img src=\"u2bq01-s17.png\" style=\"width:100%;max-width:700px;height:auto\">"
+ ],
+ "tc-ta": [
+  "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, small carbon blocks swapped between sugars:<br><br>Moves a <u>2-carbon</u> unit, with thiamine pyrophosphate: {{c1::transketolase}}<br>Moves a <u>3-carbon</u> unit, through a lysine of the enzyme: {{c1::transaldolase}}</div>",
+  "Keto 2, aldo 3: both move the piece from a ketose donor to an aldose acceptor.<br>Together they let the cell build a sugar of whatever size it needs."
+ ],
+ "atp-alto-vpp": [
+  "In the <b>fed state</b>, high ATP slows glycolysis at phosphofructokinase-1 and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the {{c1::pentose phosphate}} pathway",
+  "Spending NADPH raises NADP+, which releases glucose-6-phosphate dehydrogenase from NADPH inhibition.<br>Low ATP does the opposite: glucose-6-phosphate goes down glycolysis to make ATP."
+ ]
+}

@@ -66,10 +66,10 @@
   },
   {
    "key": "tecidos-produto",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Frente com 38 palavras (limite ~28; organizador tolera mais, mas é o maior do deck) e lista incompleta apresentada como completa: a fonte (lâmina 6, Lehninger 14.5, AnKing 'tecidos') inclui glândula mamária lactante entre os tecidos de síntese de ácido graxo e a linha 2 a omite. Sublinhar o critério de cada linha (divisão, exposição ao O2) em vez de deixar o negrito só no título.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [
     "tamanho-card",
     "precisao",
@@ -77,15 +77,15 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, product kept by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): ribose-5-P for {{c1::nucleotides}}<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::reductive biosynthesis}}<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced</div>",
    "verso": "The pathway is the same in all of them, and demand decides which product is kept.<br>Reductive biosynthesis here means fatty acids, cholesterol and steroid hormones.",
-   "resolucao": "aplicado: frente e verso do revisor colados sem mudança (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "nadph-estrutura",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Fato-chave com a função da etiqueta na própria frente (fosfato → enzimas de biossíntese) e a figura focal da lâmina 9 com o fosfato em vermelho; verso expande NADPH. 29 palavras, no limite.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [],
-   "resolucao": ""
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "rbc-sem-mito",
@@ -112,10 +112,10 @@
   },
   {
    "key": "nao-ox-reacoes",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "(1) A linha 2 começa por 'S7P (7C)': a sigla é a resposta apagada da linha 1 (sedoheptulose-7-P), entrega por sigla; trocar por 'The 7C sugar'. (2) X5P/R5P/G3P só são explicados no verso: aceitável, mas o verso deve parar de citar S7P. (3) A figura do slide 18 tem os rótulos 'isomerase' e 'epimerase' cortados na borda esquerda e '(a)' embaixo: recortar com a margem inteira ou tirar as duas setas laterais.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [
     "resposta-visivel",
     "imagem",
@@ -123,21 +123,21 @@
    ],
    "frente": "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>X5P (5C) + R5P (5C), by transketolase: {{c1::sedoheptulose-7-P}} (7C) + G3P (3C)<br>The 7C sugar + G3P (3C), by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}} (4C)</div>",
    "verso": "X5P is xylulose-5-P, R5P ribose-5-P and G3P glyceraldehyde-3-P.<br>Transketolase then joins erythrose-4-P and X5P into fructose-6-P + G3P.<br><br><img src=\"u2bq01-s18.png\" style=\"width:100%;max-width:700px;height:auto\">",
-   "resolucao": "aplicado: frente e verso do revisor colados sem mudança (etapas/correcoes-revisor.json); figura trocada pela da lâmina 49, recorte limpo"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "ribose-sem-g6pd",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "Verso com escrita estranha: 'ribose is still made, but not without NAD+ (nicotinamide), since glycolysis would stop' não se lê de primeira (duplo negativo, nicotinamida sem ligação com NAD+). Reescrever dizendo que a glicólise precisa continuar rodando para fornecer F6P e G3P e que isso exige NAD+. Frente e lacunas estão bons (cadeia: reversível → ribose sem NADPH).",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [
     "escrita",
     "verso"
    ],
    "frente": "Because the non-oxidative reactions are reversible, a dividing cell can make <b>ribose-5-phosphate</b> without glucose-6-phosphate dehydrogenase, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
    "verso": "Blocking the dehydrogenase (as asbestos does) still leaves this route open, but glycolysis must keep running to supply those sugars, and that needs NAD+ (made from nicotinamide).<br>No NADPH is made this way.",
-   "resolucao": "aplicado: frente e verso do revisor colados sem mudança (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "modos-1",
@@ -172,17 +172,17 @@
    "key": "g6pd-freio",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Cadeia clara (produto inibe a própria enzima → a via anda no ritmo do gasto de NADPH), lacuna única no nome, verso de três linhas curtas com NADP+ como ativador e acetil-CoA. Coexiste com nadph-alto-glicolise porque cobra o agente, não o destino da G6P.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [],
-   "resolucao": ""
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "fe2-hb",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Cadeia GSH → proteínas reduzidas → Fe2+ → liga O2, lacuna de um símbolo, verso curto com a meta-hemoglobina como consequência. Faz o que o modelo T1 pede.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [],
-   "resolucao": ""
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "sem-atp",
@@ -233,31 +233,31 @@
    "key": "radical-cadeia",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Mecanismo (roubar elétron → vizinho vira radical → cadeia) com o nome na lacuna, no padrão HDAC elogiado; verso dá a consequência em membrana. Sem defeito a apontar.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [],
-   "resolucao": ""
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "vazamento",
    "veredito": "ok",
    "profundidade": "explica",
-   "problema": "Número (0,2%) situado pelo porquê (elétrons isolados escapam antes do complexo IV) e verso com o contraste do complexo IV (4 elétrons de uma vez). Padrão T5 do 75%/3 meses.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [],
-   "resolucao": ""
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "hemolise-g6pd",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "leve",
-   "problema": "A oração 'because …' depois da lacuna entrega a resposta pelo contexto (membrana peroxidada → hemólise) e deixa a lacuna no meio. Pôr a cadeia na ordem natural (oxidante → sem NADPH → H2O2 → membrana) e a lacuna no fim, como o modelo da vitamina K/HDAC. Verso ganha uma linha de vizinho (outros oxidantes) sem passar de 3 linhas.",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [
     "resposta-visivel",
     "lacuna-ruim"
    ],
    "frente": "In <b>glucose-6-phosphate dehydrogenase</b> deficiency, an <u>oxidant</u> such as fava beans finds too little NADPH to keep glutathione reduced, so H2O2 attacks the red cell membrane and causes {{c1::hemolysis}}",
    "verso": "Primaquine and sulfa drugs are oxidants too.<br>It is X-linked and the most common enzyme deficiency, about 400 million people.<br>The defect is in the pathway, not in glycolysis or heme.",
-   "resolucao": "aplicado: frente e verso do revisor colados sem mudança (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "gsh-dissulfeto",
@@ -329,10 +329,10 @@
   },
   {
    "key": "atp-alto-vpp",
-   "veredito": "corrigir",
+   "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "grave",
-   "problema": "33 palavras e quatro elos numa só oração (ATP alto → PFK-1 inibida → síntese de ácido graxo gasta NADPH → G6PD liberada → G6P desviada); 'lifts the brake on the first dehydrogenase' é metáfora que Davi chama de escrita estranha, e 'diverted to the ___ pathway' completa a ideia. Cortar para dois elos na frente, o resto no verso. O destino por estado da célula inteiro (NADPH alto, ATP baixo, ATP alto) vira o organizador proposto em completude (item L53).",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
    "padroes": [
     "tamanho-card",
     "escrita",
@@ -340,15 +340,15 @@
    ],
    "frente": "In the <b>fed state</b>, high ATP slows glycolysis at phosphofructokinase-1 and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the {{c1::pentose phosphate}} pathway",
    "verso": "Spending NADPH raises NADP+, which releases glucose-6-phosphate dehydrogenase from NADPH inhibition.<br>Low ATP does the opposite: glucose-6-phosphate goes down glycolysis to make ATP.",
-   "resolucao": "aplicado: frente e verso do revisor colados sem mudança (etapas/correcoes-revisor.json)"
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "estresse-oxidativo",
    "veredito": "ok",
    "profundidade": "explica",
    "gravidade": "",
-   "problema": "texto proposto pelo próprio revisor na completude (falta 1); entra sem mudança",
-   "resolucao": "ok"
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): editado; decisões em revisao-profunda/qualidade.json e auditoria.json",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   },
   {
    "key": "destino-g6p-org",
@@ -357,6 +357,27 @@
    "gravidade": "",
    "problema": "texto proposto pelo próprio revisor na completude (falta 2); entra sem mudança",
    "resolucao": "ok"
+  },
+  {
+   "key": "rp-acao-massas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/qualidade.json e auditoria.json",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-fecho-ciclo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/qualidade.json e auditoria.json",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
+  },
+  {
+   "key": "rp-fenton",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "revisão profunda 20/11 (revisor-mestre, passadas 1 e 2): card novo; decisões em revisao-profunda/qualidade.json e auditoria.json",
+   "resolucao": "texto final no plano, conferido pela formatação final independente"
   }
  ],
  "risco_leech": [
@@ -428,5 +449,17 @@
   "media_palavras": 36,
   "cards_com_figura": 15
  },
- "plan_hash_final": "97568c5e3c31959e"
+ "plan_hash_final": "37ebdd00a40532f0",
+ "revisao_profunda": {
+  "2026-11-20": {
+   "execucoes": [
+    "rm-p1-bq20",
+    "rm-p2-bq20"
+   ],
+   "pareceres": [
+    "revisao-profunda/auditoria.json",
+    "revisao-profunda/qualidade.json"
+   ]
+  }
+ }
 }

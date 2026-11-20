@@ -1,7 +1,7 @@
 {
  "revisor": {
   "papel": "independente",
-  "execucao": "claude-sonnet-gate12-u2bq01-20261117-1200"
+  "execucao": "conferente-formatacao-final-uc02-bq20-2026-11-20T10:55:02Z-revisao-profunda-recorrecao"
  },
  "cards": {
   "destinos-g6p": {
@@ -16,23 +16,23 @@
   },
   "tecidos-produto": {
    "nid": 1794895118132,
-   "sha256": "89567349c9322c8572519c50221e0833c13f62faa5de9d557beb7d63d5645dec",
+   "sha256": "048c721b6bdc2938dcb8abf05ba3929ea687317d2bf99e7ebc72c0c68ec3f8af",
    "cards": [
     1794895118133
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Recorreção conferida no vivo: negrito saiu do tema do deck e foi para o eixo 'product kept'; sublinhados Dividing e exposed to O2 seguem como pistas. Três lacunas c1 de 1 palavra (ribose-5-P, lipid, glutathione), critério visível por linha, nenhuma raiz, sigla ou conta entrega as respostas. Verso de 2 linhas sem hífen, ponto e vírgula ou metatexto."
   },
   "nadph-estrutura": {
    "nid": 1794895120006,
-   "sha256": "2ee4574ecd21afaa1b380cbca3124d635ff485725790c85d1d5ad0d1f616919d",
+   "sha256": "994ad939cf48356154db23cdc3275e587aa11f241bf8aafb7bae06e9c91aa1cf",
    "cards": [
     1794895120006
    ],
+   "imagem_vista": true,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem. Figura aberta: focal, legivel, sem legenda nem texto cortado.",
-   "imagem_vista": true
+   "analise": "Lacuna 2' (uma resposta, posição do fosfato extra na ribose da adenosina, fato correto). Teste da derivação: nenhum número no texto leva a 2', sem raiz nem oposição. Negrito 'extra phosphate' é o objeto que diferencia NADPH de NADH; sublinhado 'adenosine ribose' é a pista do local. Verso de uma linha expande a sigla NADPH (B7) acima da figura. Figura u2bq01-s9.png aberta: estrutura do NADP com o fosfato do C2' da ribose adenosínica em vermelho, focal e legível, mostra exatamente o que é cobrado. HTML e cloze bem formados."
   },
   "rbc-sem-mito": {
    "nid": 1794895120673,
@@ -56,37 +56,33 @@
   },
   "estresse-oxidativo": {
    "nid": 1794895125964,
-   "sha256": "1814fbeb137b5dd72e650ee3e2f60ad599118f8d4967f00003a8fbb9e57dfb3e",
+   "sha256": "0e28a6c174a82e2ce21829d2b861cd2992ad629a48b23e83ef40730e4ea38630",
    "cards": [
     1794895125964
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Recorreção conferida: o verso agora diz o porquê (glutationa redutase gasta NADPH, NADP+ sobe) e uma consequência nova (hemácia sem outra fonte de NADPH), sem metatexto e sem repetir a frente. Lacuna glucose-6-phosphate dehydrogenase única e não derivável; negrito glutathione e sublinhado oxidative stress mantidos."
   },
   "nao-ox-reacoes": {
    "nid": 1794895126638,
-   "sha256": "6a7dc13e5140629f25056dcb281640ff924dd4e2bff9a57dbe8b79c54df7412e",
+   "sha256": "a6156e23de2a5bb5f26742704fed87343cfd0a834cea9d41db18bf7182124410",
    "cards": [
     1794895126638
    ],
-   "veredito": "aprovado",
-   "analise": "Frente usa X5P, R5P e G3P sem nome (sigla nunca sozinha, B7); o nome so aparece no verso. Demais itens conferidos; figura s49 focal e legivel. | 17/11: a correção proposta pelo conferente (nomes por extenso na frente) foi gravada literalmente no campo vivo; texto e figura s49 conferidos contra a proposta.",
    "imagem_vista": true,
-   "correcao": {
-    "frente": "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>Xylulose-5-P (5C) + ribose-5-P (5C), by transketolase: {{c1::sedoheptulose-7-P}} (7C) + glyceraldehyde-3-P (3C)<br>The 7C sugar + glyceraldehyde-3-P (3C), by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}} (4C)</div>",
-    "verso": "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Both enzymes shuffle carbons without any net gain or loss.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
-   }
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: negrito saiu do título e foi para transketolase e transaldolase, a palavra que separa cada linha (um destaque por linha). Duas lacunas c1 (sedoheptulose-7-P, erythrose-4-P); a conta dá só o número, não o nome. Figura u2bq01-s49.png (aberta nesta conferência, mesmo src) no verso, legível. HTML e cloze bem formados."
   },
   "ribose-sem-g6pd": {
    "nid": 1794895127393,
-   "sha256": "539c40034c7dfcab6f9b657278662e53c1734aafb17ff404264a412a2e12fbf9",
+   "sha256": "46cc9bff13985daf5a668942577f029416a15b725bc6afc4266eafe7908d3904",
    "cards": [
     1794895127393
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Duas lacunas c1 na mesma frase (fructose-6-phosphate e glyceraldehyde-3-phosphate, 1 palavra hifenizada cada), par que se completa (C4b). Resposta única: são os dois intermediários glicolíticos que a fase não oxidativa usa ao contrário; alternativa plausível 'glucose-6-phosphate' não serve porque a frase exclui a G6PD. Derivação: nenhuma raiz ou conta entrega os nomes (a estequiometria 2 F6P + 1 G3P está só no verso). Negrito reversible = mecanismo; sublinhado 'without glucose-6-phosphate dehydrogenase' = a condição. Verso de 2 linhas (~39 palavras), porquê e consequência, fiel ao exercício Q9 (asbesto, nicotinamida/NAD+, lista M29). Estequiometria 15 C = 3 × 5 correta."
   },
   "modos-1": {
    "nid": 1794895127979,
@@ -110,23 +106,23 @@
   },
   "g6pd-freio": {
    "nid": 1794895129437,
-   "sha256": "a715e39bed2788170cc2c29e6c163013075200836c40abb7f2f2753fe3f35ae1",
+   "sha256": "d74e0913cda0ddcff1da5d554dea309dd6e6aa63f87dfd8a0f18d274c673e598",
    "cards": [
     1794895129437
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Lacuna NADPH, resposta única (o produto-coenzima da própria G6PD que a inibe). Derivação: 'its own coenzyme product' exige saber o que a G6PD produz, que é o conteúdo cobrado; sem raiz nem oposição. Negrito no nome da enzima regulada (objeto do card). Verso de 3 linhas sem hífen nem ponto e vírgula: NADP+ ativa alostericamente e NADPH compete (ambos na lâmina 24 e no Lehninger 14.5), acetil-CoA também inibe (lâmina 24, item L24 da lista). Não repete a frente. HTML e cloze bem formados."
   },
   "fe2-hb": {
    "nid": 1794895130361,
-   "sha256": "714aaa39e76f4164b3650e51915470df4eea0c2d47de57ac1c90fc62e4488b84",
+   "sha256": "b44cedd1f0d64bf1add02c42f2940085a24d47f72147fc06e66d3301b76fbc44",
    "cards": [
     1794895130361
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Recorreção conferida: lacuna agora em methemoglobin (1 palavra); Fe3+ visível e o prefixo met- não está na frente, então não sai por raiz nem oposição; alternativa 'ferrihemoglobin' é sinônimo raro do mesmo conceito. Negrito glutathione no agente, sublinhado Fe3+ na pista. Verso de 2 linhas com o porquê (só Fe2+ liga O2) e a redutase com NADH. 41 palavras."
   },
   "sem-atp": {
    "nid": 1794895130816,
@@ -170,33 +166,33 @@
   },
   "radical-cadeia": {
    "nid": 1794895132752,
-   "sha256": "8d6eae4286716e42811593d93f107538ed61f8b7fd4110c659f0fcc7253ab11f",
+   "sha256": "5956f2f4ab74c204d34fa7e1484e1099749870e4f5da6b2f3dd3cf64b2e8f73a",
    "cards": [
     1794895132752
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Lacuna peroxidation (1 palavra). Resposta efetiva: lipid peroxidation; alternativa plausível 'oxidation' é hiperônimo menos específico, não um conceito diferente, e o aluno que a der reconhece o termo certo; nenhuma raiz ou sigla na frente entrega per-oxi. A frente explica o porquê da reação em cadeia (radical toma elétron, vizinho vira radical). Negrito 'free radical' no agente. Verso de uma linha com o que interrompe a cadeia (dois radicais ou vitamina E), acrescenta e não repete. Sem hífen, travessão ou ponto e vírgula."
   },
   "vazamento": {
    "nid": 1794895133138,
-   "sha256": "dfab6af81831a69e17afea7e0ba2540de76ed603c842fdc1a511781127b4f696",
+   "sha256": "eabb5f59e89ce00a2800dde5ee95315b7e435e41d1048f9d91ef6b463a9851d3",
    "cards": [
     1794895133138
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Lacuna 0.2 (número), resposta única conforme a fonte da aula (lâmina 40 '0.2% do O2 é reduzido a O2-', apostila Etapa 1). Derivação: nenhum outro número na frente leva a 0.2; o 400 g fica no verso. Negrito 'respiratory chain' situa a origem. Frente explica o porquê (elétrons isolados escapam antes do complexo IV). Verso de 3 linhas: porquê do complexo IV não vazar, relevância e a conta anual de 400 g (fonte). Sem hífen, ponto e vírgula nem metatexto."
   },
   "hemolise-g6pd": {
    "nid": 1794895136010,
-   "sha256": "75861bc5d1208e0583d9a90350645300c5a993d04a8db8209b2d608d962b0a5f",
+   "sha256": "2d77c373aff17e4710547351a1918e87bb6f133421cf5d7960437d5f6b5afadc",
    "cards": [
     1794895136010
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Lacuna NADPH, resposta única (o que falta para manter a glutationa reduzida na deficiência de G6PD). Derivação: exige saber que a G6PD gera NADPH e que a glutationa redutase o usa, que é o mecanismo cobrado; sem raiz nem oposição. Negrito no nome da deficiência, sublinhado 'oxidant' na pista do gatilho. Frente encadeia oxidante → falta de NADPH → H2O2 → membrana → hemólise. Verso de 3 linhas com outros oxidantes, herança e prevalência (400 milhões, lâmina e Lehninger). Observação não reprovadora: a linha 'The defect is in the pathway, not in glycolysis or heme' acrescenta pouco."
   },
   "gsh-dissulfeto": {
    "nid": 1794895136837,
@@ -260,13 +256,13 @@
   },
   "atp-alto-vpp": {
    "nid": 1794895140815,
-   "sha256": "d10723e810d13d46db32c58e4edecc32cb25bf2dad1bb3bc9b5ece80d767eb28",
+   "sha256": "fbb8401fdab621fe3cdc226df348017ba002afb04c8cccdc5fb65a7bc5cf9f4f",
    "cards": [
     1794895140816
    ],
+   "imagem_vista": false,
    "veredito": "aprovado",
-   "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
-   "imagem_vista": false
+   "analise": "Lacuna phosphofructokinase-1 (1 palavra), resposta única: alternativa plausível piruvato-quinase também é inibida por ATP, mas não desviaria a glicose-6-fosfato para a via; a frase pede o ponto que represa a G6P. Derivação: nenhuma raiz ou sigla entrega PFK-1. Enquadramento 'fed state' e 'glicólise inibida por ATP; NADH/NAD+' seguem as lâminas 6 e 23 da aula. Negrito 'fed state' situa, sublinhado 'spends NADPH' é o atributo que puxa o desvio. Verso de 3 linhas (~33 palavras) com o porquê (NADP+ libera a G6PD), o oposto e o NADH, sem hífen nem ponto e vírgula."
   },
   "destino-g6p-org": {
    "nid": 1794895141261,
@@ -277,6 +273,36 @@
    "veredito": "aprovado",
    "analise": "Conferi lacuna curta e unica, resposta fora da frente, negrito de 1-2 fragmentos que discriminam, sigla com nome, verso de 1-3 linhas sem hifen inicial, travessao nem ponto e virgula, texto acima da imagem.",
    "imagem_vista": false
+  },
+  "rp-fecho-ciclo": {
+   "nid": 1795171639968,
+   "sha256": "f108cf264761b7f0184dead6719d096bc37e8b96a1d2187ffbf667b737b24dd3",
+   "cards": [
+    1795171639968
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: frente só com a reação da transcetolase, lacuna fructose-6-P única (conta 4+2 dá o número, não o nome cetose); negrito erythrose-4-P, sublinhado xylulose-5-P (doador). Verso sem sigla solta, com a isomerização para di-hidroxiacetona-fosfato antes da aldolase (correto). Bloco Em português presente; 41 palavras (≤45)."
+  },
+  "rp-acao-massas": {
+   "nid": 1795171640264,
+   "sha256": "eb5d5c7a68c9a52d0e78ded4a4b2e16224bada5b536abd9ea2a16483b219846e",
+   "cards": [
+    1795171640264
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Recorreção conferida: sem 'law of' nem 'near-equilibrium' ao lado da lacuna, mass action deixa de sair por química geral; pista sublinhada é o comportamento (o açúcar consumido define a direção). Fato correto (fase não oxidativa sem enzima regulada). Bloco Em português presente; 43 palavras (≤45). Verso diz os dois sentidos do fluxo."
+  },
+  "rp-fenton": {
+   "nid": 1795171640565,
+   "sha256": "3f92a7f1b888a0ed51c882141cca7d42f0962b545b026f2e5b148c08cfc9a603",
+   "cards": [
+    1795171640566
+   ],
+   "imagem_vista": false,
+   "veredito": "aprovado",
+   "analise": "Conferido de novo após troca da notação no verso para Fe²⁺/Fe³⁺, agora coerente com a frente. Lacuna hydrogen peroxide única (substrato do Fe2+ na Fenton), não derivável de hydroxyl. Bloco Em português presente; 44 palavras (≤45). Verso com nome da reação e porquê de ferritina/transferrina."
   }
  }
 }

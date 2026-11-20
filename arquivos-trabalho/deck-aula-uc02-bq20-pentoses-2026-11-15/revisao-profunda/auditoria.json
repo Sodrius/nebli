@@ -1,0 +1,4161 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p1-bq20-2026-11-20T07:30:35"
+ },
+ "aprendizado_lido_sha": "fcccce5f0a440ac0161a5186d42cde1521bced79f44ef755798deee45cf31af8",
+ "unidades": [
+  {
+   "estado": "sem_conteudo",
+   "motivo": "capa (título e professores); nenhuma relação",
+   "id": "F2 p.1"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "capa do bloco de radicais: figura de célula com a rede metabólica e caricatura molécula estável × radical (aberta em visual/lamina-02.png); a definição de radical vem em p.37-38",
+   "id": "F2 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A glicose-6-fosfato tem três destinos: glicogênio (reserva), glicólise (energia) e via das pentoses (NADPH + açúcar de nucleotídeo)",
+     "porque": "a G6P é o ponto de ramificação; o destino depende do que a célula precisa (guardar, queimar ou construir)",
+     "estado": "recuperavel",
+     "cards": [
+      "destinos-g6p",
+      "sh-1794624625753"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A via entrega ribose-5-P (DNA/RNA), interconverte açúcares de 7, 5 e 4 C e reduz NADP+ a NADPH, doador de elétrons para biossíntese e para defesa contra radicais",
+     "porque": "existe para construir e proteger, não para gerar ATP",
+     "estado": "recuperavel",
+     "cards": [
+      "nadph-funcao",
+      "ribose-funcao",
+      "tecidos-produto",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.4"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A glicose entra por GLUT (difusão facilitada, a favor do gradiente) ou por SGLT (cotransporte com Na+, transporte ativo secundário, contra o gradiente)",
+     "porque": "o SGLT usa o gradiente de Na+ criado pela bomba para puxar a glicose; o GLUT só deixa passar a favor",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794624627553",
+      "sh-1794523232394"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.5"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Onde e por que: fígado, adiposo, mamária e eritrócito usam o produto de que precisam (NADPH para síntese e detoxificação; intermediários como ribose para nucleotídeos)",
+     "porque": "cada tecido fica com o produto que consome",
+     "estado": "recuperavel",
+     "cards": [
+      "tecidos",
+      "tecidos-produto",
+      "nadph-funcao",
+      "ribose-funcao",
+      "sh-1791729319338"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Quando: glicose disponível, estado alimentado com insulina, glicólise freada por ATP alto",
+     "porque": "com ATP alto a PFK-1 é inibida e a síntese de ácido graxo gasta NADPH, o que libera a G6PD",
+     "estado": "recuperavel",
+     "cards": [
+      "atp-alto-vpp",
+      "sh-1791729319463",
+      "sh-1791729319338"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Quando (cont.): a glicólise também é freada por NADH/NAD+ alto",
+     "porque": "o NAD+ é consumido na etapa da GAPDH; com NADH alto a G6P sobra para a via das pentoses",
+     "estado": "parcial",
+     "cards": [
+      "atp-alto-vpp"
+     ],
+     "proposta": "Extra de atp-alto-vpp (autoral): acrescentar a linha 'High NADH/NAD+ also slows glycolysis (GAPDH needs NAD+), which leaves more glucose-6-phosphate for the pentose phosphate pathway.' Sem card novo (detalhe secundário, só ATP está na frente).",
+     "decisao": "aceito",
+     "motivo_decisao": "linha no verso de atp-alto-vpp: NADH alto freia a glicólise porque a gliceraldeído-3-P desidrogenase precisa de NAD+"
+    }
+   ],
+   "id": "F2 p.6"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A via roda no citosol de todas as células",
+     "porque": "as enzimas são citosólicas, como as da glicólise",
+     "estado": "recuperavel",
+     "cards": [
+      "citosol",
+      "sem-atp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Tem fase oxidativa e não oxidativa, que podem ter velocidades diferentes na célula",
+     "porque": "a oxidativa é irreversível e regulada; a não oxidativa é reversível e segue as concentrações; a célula liga uma, outra ou as duas",
+     "estado": "recuperavel",
+     "cards": [
+      "modos-1",
+      "modos-2",
+      "fase-unico-sentido"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Cerca de 20% da glicose da célula passa pela via (número do slide); no eritrócito o AnKing dá 10%",
+     "porque": "o número muda com a demanda do tecido",
+     "estado": "parcial",
+     "cards": [
+      "rbc-10"
+     ],
+     "proposta": "Não criar card. Se Davi quiser o número: Extra de 'citosol' (AnKing 1475885151094 já viva) com 'Slides: ~20% of the glucose of a typical cell goes through the pathway; erythrocytes, ~10% (AnKing)'. Atenção: os dois números parecem divergir; o slide não diz 'média de que células'.",
+     "decisao": "aceito",
+     "motivo_decisao": "linha no verso da cópia AnKing citosol (20% da glicose de uma célula típica passa pela via); rbc-10 segue com o número do eritrócito"
+    }
+   ],
+   "id": "F2 p.7"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A via converte G6P (6C) em ribose-5-P (5C) liberando CO2 e 2 NADPH; os açúcares podem voltar como G3P e F6P",
+     "porque": "o carbono que sai como CO2 é o preço da oxidação que reduz o NADP+",
+     "estado": "recuperavel",
+     "cards": [
+      "co2-2nadph",
+      "fase-oxidativa",
+      "reciclagem",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.8"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADPH difere do NADH por um fosfato a mais (carbono 2' da ribose da adenosina)",
+     "porque": "o fosfato é a etiqueta que as enzimas de biossíntese leem",
+     "estado": "recuperavel",
+     "cards": [
+      "nadph-estrutura"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.9"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ao contrário do NADH, o NADPH participa de biossíntese de macromoléculas",
+     "porque": "NADH alimenta a cadeia respiratória (ATP); NADPH doa elétrons para construir",
+     "estado": "recuperavel",
+     "cards": [
+      "pools-nad",
+      "nadph-funcao",
+      "sh-1794623088883"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.10"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "No eritrócito o NADPH regenera a glutationa reduzida (Glu-Cys-Gly), que continua a exercer a função antioxidante",
+     "porque": "sem mitocôndria a via das pentoses é a única fonte de NADPH",
+     "estado": "recuperavel",
+     "cards": [
+      "rbc-sem-mito",
+      "rbc-nadph-h2o2",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.11"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A ribose-5-P origina nucleotídeos, que formam ácidos nucleicos",
+     "porque": "ribose-5-P é o esqueleto de açúcar do nucleotídeo; ativada a PRPP recebe a base",
+     "estado": "recuperavel",
+     "cards": [
+      "ribose-funcao",
+      "prpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Os nucleotídeos também formam moléculas trifosfatadas e coenzimas (ATP, NAD+, FAD, CoA)",
+     "porque": "todo nucleotídeo traz a ribose",
+     "estado": "so_verso",
+     "cards": [
+      "ribulose-destinos"
+     ],
+     "proposta": "Extra de ribose-funcao (AnKing 1475890826960, viva): 'Nucleotides also build ATP and the coenzymes NAD+, FAD and CoA.' Sem card novo; ribulose-destinos já cita as coenzimas no verso.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "coenzimas (NAD+, FAD, CoA) já estão no verso de ribulose-destinos; é desdobramento secundário do destino da ribose-5-P, e o MEMORY §2 manda o que amplia sem virar card para o Extra"
+    }
+   ],
+   "id": "F2 p.12"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A via tem duas fases e entrega poder redutor para síntese e detoxificação; vários intermediários saem da fase não oxidativa",
+     "porque": "a oxidativa dá NADPH e ribose; a não oxidativa devolve carbono à glicólise",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-unico-sentido",
+      "nadph-funcao",
+      "tecidos-produto",
+      "ribulose-destinos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.13"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "título \"Analisando a via\" com o mapa estrutural completo (blocos de 2C e 3C em azul); as relações estão em p.15, p.45 e p.49; nada textual novo (visual/lamina-14.png aberta)",
+   "id": "F2 p.14"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase oxidativa em quatro passos com enzima e cofator: G6PD (G6P → glicono-δ-lactona-6-P, NADPH), lactonase (+H2O → 6-fosfogliconato), 6-fosfogliconato desidrogenase (→ ribulose-5-P, NADPH, CO2), isomerase (→ ribose-5-P)",
+     "porque": "duas oxidações irreversíveis entregam um NADPH cada; a terceira também descarboxila",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "g6p-ribulose",
+      "isomerase",
+      "co2-2nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ribulose-5-P vira ribose-5-P (isomerase) ou xilulose-5-P (epimerase)",
+     "porque": "a xilulose é a cetose doadora da transcetolase",
+     "estado": "recuperavel",
+     "cards": [
+      "ribulose-destinos",
+      "isomerase"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Fase não oxidativa: X5P + R5P →(TC) S7P + G3P; S7P + G3P →(TA) E4P + F6P",
+     "porque": "TC passa 2C e TA passa 3C",
+     "estado": "recuperavel",
+     "cards": [
+      "nao-ox-reacoes",
+      "tc-ta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Terceira troca: transcetolase de novo, E4P + X5P → F6P + G3P",
+     "porque": "é a reação que entrega o segundo par F6P + G3P e fecha o rearranjo",
+     "estado": "so_verso",
+     "cards": [
+      "nao-ox-reacoes"
+     ],
+     "proposta": "AUTORAL (T2, filho de MODELO do organizador nao-ox-reacoes): acrescentar a 3ª linha ao nao-ox-reacoes: 'Transketolase again, erythrose-4-P (4C) + xylulose-5-P (5C): fructose-6-P (6C) + {{c1::glyceraldehyde-3-P}} (3C)' (a contagem de carbonos 4+5=6+3 induz a resposta). Verso: 'The pathway ends by handing F6P and G3P to glycolysis.' Mantém ≤ 4 lacunas por índice.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    },
+    {
+     "relacao": "F6P e G3P (destaque laranja do slide) são os intermediários compartilhados com a glicólise",
+     "porque": "por eles o carbono entra e sai da via",
+     "estado": "recuperavel",
+     "cards": [
+      "ribose-sem-g6pd",
+      "modos-2"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.15"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "G3P e F6P podem seguir a glicólise (via F1,6-bisfosfato até piruvato) ou vir dela para fazer ribose",
+     "porque": "as reações compartilhadas são reversíveis",
+     "estado": "recuperavel",
+     "cards": [
+      "modos-2",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Duas G3P formam F1,6-bisfosfato (aldolase) e voltam a G6P (FBPase-1 + isomerase): é como 6 pentoses viram 5 hexoses",
+     "porque": "usa as enzimas da gliconeogênese",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    }
+   ],
+   "id": "F2 p.16"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase oxidativa: produtos 2 NADPH, ribose-5-P (6C → 5C) e CO2 (1C)",
+     "porque": "a descarboxilação tira C1",
+     "estado": "recuperavel",
+     "cards": [
+      "co2-2nadph",
+      "g6p-ribulose"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Pontos de controle: desidrogenases inibidas por NADPH (competição), puxadas pela necessidade de ribose e por estresse oxidativo",
+     "porque": "o consumo de NADPH gera NADP+ que reativa a enzima",
+     "estado": "recuperavel",
+     "cards": [
+      "g6pd-freio",
+      "estresse-oxidativo",
+      "limitante",
+      "modos-1"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.17"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase não oxidativa: isomerases, transcetolases e transaldolases interconvertem açúcares de 3 a 7C; todas as reações são reversíveis",
+     "porque": "reversíveis: a direção segue as concentrações",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "nao-ox-reacoes",
+      "fase-unico-sentido",
+      "reciclagem"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.18"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "repete a lâmina 10 (texto idêntico: NADPH × NADH na biossíntese)",
+   "id": "F2 p.19"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADPH e ribose-5-P necessários em igual medida: predomina a fase oxidativa",
+     "porque": "a oxidativa já entrega 2 NADPH por ribose-5-P",
+     "estado": "recuperavel",
+     "cards": [
+      "modos-1"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.20"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mais ribose-5-P que NADPH (células em divisão): só a fase não oxidativa, com ribose feita de F6P e G3P da glicólise",
+     "porque": "a não oxidativa é reversível e não faz NADPH que inibiria a G6PD",
+     "estado": "recuperavel",
+     "cards": [
+      "modos-1",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.21"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mais NADPH que ribose-5-P (ácidos graxos): as duas fases agem e a ribose-5-P é reciclada a G6P",
+     "porque": "a reciclagem faz a mesma glicose passar de novo pela G6PD",
+     "estado": "parcial",
+     "cards": [
+      "modos-2",
+      "reciclagem",
+      "sh-1791729319338"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+    }
+   ],
+   "id": "F2 p.22"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADPH e ATP necessários: as duas fases agem, mas o G3P é desviado para a glicólise",
+     "porque": "trocar a reciclagem por energia (2 ATP por G3P)",
+     "estado": "parcial",
+     "cards": [
+      "modos-2"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+    }
+   ],
+   "id": "F2 p.23"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A G6PD é o passo controlador: estimulada por NADP+ e fortemente inibida por NADPH; a razão NADPH:NADP+ é o mecanismo primário; consumir NADPH sobe o NADP+ e reativa a enzima",
+     "porque": "o produto freia a própria produção",
+     "estado": "recuperavel",
+     "cards": [
+      "limitante",
+      "g6pd-freio",
+      "estresse-oxidativo",
+      "atp-alto-vpp",
+      "sh-1791729319463"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "NADPH:NADP+ ≈ 100:1 no citosol hepático (ambiente redutor) e acetil-CoA também inibe a G6PD",
+     "porque": "números do slide",
+     "estado": "so_verso",
+     "cards": [
+      "pools-nad",
+      "g6pd-freio"
+     ],
+     "proposta": "Aceitável no verso (já está nos Extras de pools-nad e g6pd-freio); nada a fazer.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "a razão NADPH:NADP+ e a inibição pela acetil-CoA estão nos versos de pools-nad e g6pd-freio, e pools-nad cobra na frente o estado das duas reservas; não pede outro card"
+    }
+   ],
+   "id": "F2 p.24"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "repete a lâmina 2 (capa do bloco de radicais)",
+   "id": "F2 p.25"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADPH protege contra espécies reativas de O2 porque mantém a glutationa (GSH) reduzida; mutações da G6PD tornam a célula sensível ao estresse oxidativo (hemólise induzida por drogas)",
+     "porque": "GSH se oxida ao reduzir o peróxido; sem NADPH não volta; o •OH sem freio lesa lipídios, proteínas e DNA",
+     "estado": "recuperavel",
+     "cards": [
+      "gr-nadph",
+      "rbc-nadph-h2o2",
+      "estresse-oxidativo",
+      "hemolise-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.26"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "No eritrócito, o NADPH mantém a glutationa, que protege a célula do estresse oxidativo e o ferro da hemoglobina como Fe2+",
+     "porque": "Fe3+ (meta-hemoglobina) não liga O2",
+     "estado": "recuperavel",
+     "cards": [
+      "rbc-sem-mito",
+      "fe2-hb"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.27"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ribose-5-P vai para ácidos nucleicos e coenzimas (NAD+, FAD, CoA, ATP)",
+     "porque": "é o açúcar de todo nucleotídeo",
+     "estado": "recuperavel",
+     "cards": [
+      "ribose-funcao",
+      "prpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "G6P, F6P e G3P da fase não oxidativa são \"reciclados\" na glicólise",
+     "porque": "as três são os intermediários compartilhados",
+     "estado": "recuperavel",
+     "cards": [
+      "ribose-sem-g6pd",
+      "modos-2",
+      "reciclagem"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ribose-5-P → coenzimas (NAD+, FAD, CoA, ATP)",
+     "porque": "detalhe do slide",
+     "estado": "so_verso",
+     "cards": [
+      "ribulose-destinos"
+     ],
+     "proposta": "Ver proposta de F2 p.12: linha no Extra de ribose-funcao.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "coenzimas (NAD+, FAD, CoA) já estão no verso de ribulose-destinos; é desdobramento secundário do destino da ribose-5-P, e o MEMORY §2 manda o que amplia sem virar card para o Extra"
+    }
+   ],
+   "id": "F2 p.28"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Resumo: a via começa na G6P, produz NADPH e ribose-5-P, não produz ATP e os produtos finais voltam à glicólise",
+     "porque": "a energia da oxidação fica como poder redutor",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-atp",
+      "g6pd-nadph",
+      "ribose-funcao",
+      "modos-2"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.29"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Glicose inteira pela via: 6 CO2 + 12 NADPH (C6H12O6 + 6 H2O + 12 NADP+); pela glicólise + Krebs + cadeia: 6 CO2 + ~38 ATP via NADH",
+     "porque": "o aceptor de elétrons decide: NAD+ leva a ATP, NADP+ a poder redutor",
+     "estado": "recuperavel",
+     "cards": [
+      "oxidacao-completa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.30"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADH → ATP (fosforilação oxidativa); NADPH → biossíntese redutora; NAD+/NADH ≈ 1000 e NADP+/NADPH ≈ 0,1",
+     "porque": "pool de NAD oxidado recebe elétrons; pool de NADP reduzido os doa",
+     "estado": "recuperavel",
+     "cards": [
+      "pools-nad",
+      "sh-1794623088883"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.31"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "repete a lâmina 12 (ribose-5-fosfato)",
+   "id": "F2 p.32"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Desoxirribose × ribose: só falta a hidroxila do carbono 2'",
+     "porque": "a ribose da via vira o açúcar do DNA",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794532892110"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.33"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "repete a lâmina 15 (mapa de conexão com a glicólise); o slide rotula \"xilulose 4-fosfato\" por erro de digitação, o correto é 5-fosfato como na lâmina 15",
+   "id": "F2 p.34"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "repete a lâmina 16 (conexão com a glicólise)",
+   "id": "F2 p.35"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Glutationa é o tripeptídeo γ-Glu-Cys-Gly; a ligação Glu-Cys usa a γ-carboxila e o SH da cisteína é o que doa elétrons",
+     "porque": "o tiol se oxida: 2 GSH → GSSG (ponte dissulfeto)",
+     "estado": "recuperavel",
+     "cards": [
+      "gsh-cys",
+      "sh-1794534479856"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.36"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Radical livre = espécie com elétron desemparelhado no orbital externo; por isso rouba elétron de outra molécula",
+     "porque": "orbital incompleto é instável; completá-lo cria novo radical",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794689228785",
+      "radical-cadeia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.37"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Radicais podem ser altamente reativos e gerar outras espécies reativas",
+     "porque": "cada alvo vira radical e propaga a lesão em cadeia",
+     "estado": "recuperavel",
+     "cards": [
+      "radical-cadeia",
+      "sh-1794689228785"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.38"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O2 reduzido um elétron por vez: O2•− → H2O2 → •OH → H2O",
+     "porque": "a água completa pede 4 e− de uma vez; cada passo sozinho deixa uma ERO",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794547292557",
+      "vazamento"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Superóxido dismutase (O2•− → H2O2) e glutationa peroxidase/catalase (H2O2 → H2O)",
+     "porque": "cada enzima desarma um degrau da cascata",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792117369823",
+      "sh-1792117370072",
+      "gpx"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Fenton: H2O2 + Fe2+ → Fe3+ + •OH + OH−",
+     "porque": "ferro livre converte o peróxido no radical mais agressivo",
+     "estado": "parcial",
+     "cards": [
+      "sh-1792117369023"
+     ],
+     "proposta": "AUTORAL (T1, filho de HDAC 1791631347467: agente → efeito): frente 'In the <b>Fenton reaction</b>, <u>Fe²⁺</u> reduces hydrogen peroxide and produces the {{c1::hydroxyl}} radical, which is why free iron is dangerous' ; verso 'H₂O₂ + Fe²⁺ → Fe³⁺ + •OH + OH⁻. •OH is the most reactive ROS (reduction potential 2.31 V on slide 40).' O card AnKing associado só pede o nome 'Fenton', não o par H2O2 + Fe2+.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fenton: Fe2+ livre transforma o peróxido de hidrogênio no radical hidroxila; a equação vai no verso"
+    },
+    {
+     "relacao": "O2 + 4 H+ + 4 e− → 2 H2O: o complexo IV entrega os 4 elétrons juntos e não solta intermediário",
+     "porque": "por isso só o elétron que escapa antes do IV vira ERO",
+     "estado": "so_verso",
+     "cards": [
+      "vazamento",
+      "sh-1794547292557"
+     ],
+     "proposta": "Aceitável no Extra (aparece nos Extras de vazamento e do organizador associado); sem card novo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "o complexo IV entregando 4 elétrons juntos está nos versos de vazamento e da associada sh-1794547292557; é mecanismo da aula de cadeia respiratória (UC01 BQ18), onde mora o card"
+    }
+   ],
+   "id": "F2 p.39"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "~0,2% do O2 reduzido na cadeia vira O2•− (~400 g/ano)",
+     "porque": "elétrons escapam antes do complexo IV",
+     "estado": "recuperavel",
+     "cards": [
+      "vazamento"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Superóxido nasce sobretudo nos complexos I e III",
+     "porque": "FMN e semiquinona do CoQ entregam 1 e− ao O2",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794547293056"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Quanto mais alto o potencial de redução, mais reativa a espécie: •OH (2,31 V) o mais reativo",
+     "porque": "o •OH rouba elétron de quase tudo",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792117368771"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "~400 g de superóxido por ano num adulto",
+     "porque": "quantifica o vazamento",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Extra de vazamento (autoral): 'About 400 g of superoxide a year in an adult.' Sem card novo.",
+     "decisao": "aceito",
+     "motivo_decisao": "linha no verso de vazamento: cerca de 400 g de superóxido por ano num adulto"
+    }
+   ],
+   "id": "F2 p.40"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "GPx reduz H2O2 a 2 H2O oxidando 2 GSH a GSSG",
+     "porque": "a GSH doa elétrons e vira dímero",
+     "estado": "recuperavel",
+     "cards": [
+      "gpx",
+      "rbc-nadph-h2o2"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Glutationa redutase refaz 2 GSH com NADPH que vem da G6PD",
+     "porque": "fecha o circuito G6P → NADPH → GSH → H2O2",
+     "estado": "recuperavel",
+     "cards": [
+      "gr",
+      "gr-nadph",
+      "g6pd-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "O dano oxidativo atinge lipídios, proteínas e DNA",
+     "porque": "o •OH sem freio",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792117369568",
+      "radical-cadeia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Fontes de ERO: respiração mitocondrial, radiação ionizante, sulfas, herbicidas, antimaláricos, divicina",
+     "porque": "oxidantes externos aumentam a demanda de NADPH",
+     "estado": "parcial",
+     "cards": [
+      "hemolise-g6pd",
+      "vazamento"
+     ],
+     "proposta": "Associar a cópia UC03 'ionizing radiation → •OH' (AnKing 1487470234455, viva como 1792117369271) e deixar fármacos/herbicidas no Extra de hemolise-g6pd (já cita primaquina e sulfas). Sem card novo.",
+     "decisao": "ajustado",
+     "motivo_decisao": "associada sh-1792117369271 (radiação ionizante gera hidroxila); fármacos e herbicidas ficam fora por ser clínica/toxicologia (MEMORY §2, bioquímica sem clínica)"
+    }
+   ],
+   "id": "F2 p.41"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Deficiência de G6PD: primaquina e glicosídeos da fava geram peróxido e a célula deficiente não supre NADPH",
+     "porque": "sem NADPH a GSH não é refeita, o H2O2 peroxida a membrana",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "~400 milhões de pessoas; deficiência enzimática mais comum (acúmulo de mutações que baixam a atividade, não a função)",
+     "porque": "frequência alta onde há malária",
+     "estado": "so_verso",
+     "cards": [
+      "hemolise-g6pd"
+     ],
+     "proposta": "Aceitável no Extra de hemolise-g6pd (já tem '400 million' e 'most common'); 'atividade, não função' pode entrar como meia linha. Clínica ≤ 5%: não criar card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "número de afetados e 'atividade, não função' são epidemiologia/genética clínica da deficiência; MEMORY §2 tira clínica da bioquímica, e o essencial já está no verso de hemolise-g6pd"
+    },
+    {
+     "relacao": "A frequência alta em regiões de malária sugere resistência ao P. falciparum",
+     "porque": "a vantagem equilibra a desvantagem e a seleção natural mantém o alelo",
+     "estado": "recuperavel",
+     "cards": [
+      "malaria"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.42"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A deficiência de G6PD se associa a resistência à malária por P. falciparum (descendentes mediterrâneos e africanos)",
+     "porque": "a hemácia deficiente é fraca demais para sustentar o ciclo do parasita",
+     "estado": "recuperavel",
+     "cards": [
+      "malaria"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Mecanismo da resistência: parasita mais sensível ao estresse oxidativo que o hospedeiro",
+     "porque": "a membrana enfraquecida não sustenta o ciclo",
+     "estado": "so_verso",
+     "cards": [
+      "malaria"
+     ],
+     "proposta": "Aceitável no Extra de malaria (AnKing 1478995141903 viva; Extra 'The parasite dies from oxidative stress that the host red cell still tolerates').",
+     "decisao": "rejeitado",
+     "motivo_decisao": "o mecanismo da proteção contra malária já está no verso da cópia AnKing malaria; aprofundar seria clínica (MEMORY §2)"
+    }
+   ],
+   "id": "F2 p.43"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "GSH reduz pontes dissulfeto de proteínas oxidadas e vira GSSG; o NADPH regenera a GSH",
+     "porque": "proteína com SH oxidado fica inativa até ser reduzida",
+     "estado": "recuperavel",
+     "cards": [
+      "gsh-dissulfeto",
+      "gr"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.44"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase oxidativa: 1) G6P + NADP+ → lactona-6-P + NADPH; 2) lactona + H2O → 6-fosfogliconato; 3) 6-fosfogliconato + NADP+ → ribulose-5-P + NADPH + CO2; 4) ribulose-5-P → ribose-5-P",
+     "porque": "as duas oxidações são as etapas irreversíveis",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "g6p-ribulose",
+      "co2-2nadph",
+      "isomerase"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.45"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "No fagócito a NADPH oxidase (NOX) usa NADPH para fazer superóxido no fagossomo e a mieloperoxidase faz HOCl que mata o patógeno",
+     "porque": "a mesma química que lesa a célula vira arma",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791743343758",
+      "sh-1791780361432",
+      "sh-1791780361607",
+      "sh-1792240189395"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A MPO que vaza do neutrófilo lesa o tecido do hospedeiro (síndromes inflamatórias)",
+     "porque": "HOCl não distingue patógeno de tecido",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora por regra (patologia/clínica de outra aula, UC03). Se Davi quiser uma linha: Extra de sh-1791780361607, 'HClO that leaks from neutrophils also damages host tissue'. Não criar card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "lesão do hospedeiro pela mieloperoxidase é patologia da inflamação (UC03), não desta aula de bioquímica; a lâmina 46 serve aqui para o burst usar NADPH, já coberto pelas associadas"
+    }
+   ],
+   "id": "F2 p.46"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase oxidativa: G6P + 2 NADP+ + H2O → ribose-5-P + CO2 + 2 NADPH + 2 H+ (nucleotídeos, coenzimas, DNA, RNA)",
+     "porque": "duas oxidações e uma descarboxilação",
+     "estado": "recuperavel",
+     "cards": [
+      "co2-2nadph",
+      "fase-oxidativa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.47"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "6 G6P → 6 R5P + 6 CO2 + 12 NADPH; as 6 pentoses refazem 5 G6P; saldo: 1 glicose → 6 CO2 + 12 NADPH",
+     "porque": "6 × 5C = 5 × 6C: nenhum carbono se perde no rearranjo",
+     "estado": "recuperavel",
+     "cards": [
+      "reciclagem",
+      "oxidacao-completa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.48"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Transcetolase transfere 2C de cetose para aldose; transaldolase 3C de cetose para aldose; isomerase e epimerase só rearranjam",
+     "porque": "o nome diz o bloco: cetol 2C, aldol 3C",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.49"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A fase não oxidativa regenera a pentose-fosfato em intermediários da glicólise (ou o inverso) por transaldolases e transcetolases",
+     "porque": "é a ponte reversível entre as duas vias",
+     "estado": "recuperavel",
+     "cards": [
+      "ribose-sem-g6pd",
+      "reciclagem",
+      "tc-ta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.50"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A G6PD é inibida pelo NADPH por competição",
+     "porque": "NADPH e NADP+ disputam o mesmo sítio",
+     "estado": "recuperavel",
+     "cards": [
+      "g6pd-freio"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.51"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Lipogênese: ATP alto (cadeia) freia o Krebs, o citrato sai da mitocôndria, vira acetil-CoA/malonil-CoA no citosol e o ácido graxo consome NADPH; o citrato também inibe a PFK-1 (seta pontilhada do slide)",
+     "porque": "consumir NADPH libera NADP+ que ativa a G6PD, e a PFK-1 freada empurra a G6P para a via",
+     "estado": "parcial",
+     "cards": [
+      "atp-alto-vpp",
+      "destino-g6p-org",
+      "sh-1791729319338",
+      "sh-1791729319463"
+     ],
+     "proposta": "ASSOCIAR (AnKing primeiro): cópia viva do AnKing 1474164763461 'PFK-1 is inhibited by ATP and citrate' = nid 1791647347871 (UC03 Integração metabólica I) e o card do deck 15 desta UC 1794896360083 ('High mitochondrial ATP inhibits isocitrate dehydrogenase, so citrate accumulates and leaves... carrying acetyl-CoA'). Dois sh() fecham o caminho figura 52 sem card autoral novo.",
+     "decisao": "aceito",
+     "motivo_decisao": "associadas sh-1791647347871 (ATP e citrato inibem a PFK-1) e sh-1794896360083 (citrato leva acetil-CoA ao citosol), AnKing antes de autoral"
+    }
+   ],
+   "id": "F2 p.52"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Destino da G6P: NADPH/NADP+ alta → glicólise; ATP/ADP baixa → glicólise; ATP/ADP alta → via das pentoses",
+     "porque": "ATP alto inibe PFK-1 e a lipogênese gasta NADPH, liberando a G6PD",
+     "estado": "recuperavel",
+     "cards": [
+      "destino-g6p-org",
+      "nadph-alto-glicolise",
+      "atp-alto-vpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F2 p.53"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "repete a lâmina 24 (regulação da G6PD, texto idêntico)",
+   "id": "F2 p.54"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "link para animação externa (lume-re-demonstracao.ufrgs.br); sem conteúdo no PDF; link não acessado nesta auditoria",
+   "id": "F2 p.55"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "links de três vídeos do e-aulas (eaulas.usp.br idItem 20900, 21329, 21660); sem conteúdo no PDF; vídeos não acessados (limitação: fala do professor nesses vídeos não foi auditada)",
+   "id": "F2 p.56"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mapa da fase oxidativa com estruturas: G6P → 6-fosfoglicono-δ-lactona → 6-fosfogliconato → D-ribulose-5-P → D-ribose-5-P, com enzimas (G6PD, lactonase, 6-PG desidrogenase, fosfopentose isomerase)",
+     "porque": "duas oxidações com NADP+ → NADPH; a 3ª descarboxila",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "g6p-ribulose",
+      "isomerase",
+      "co2-2nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F3 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ex.1 transaldolase × transcetolase com exemplos de reação",
+     "porque": "transaldolase 3C (S7P + G3P → E4P + F6P); transcetolase 2C (X5P + R5P → S7P + G3P)",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.2-4 aceptor NADP+ (sai NADPH), sem ATP, produtos e usos, citosol",
+     "porque": "a energia da oxidação fica como poder redutor",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-atp",
+      "g6pd-nadph",
+      "nadph-funcao",
+      "ribose-funcao",
+      "citosol",
+      "tecidos-produto"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.5 compostos comuns à glicólise: G6P, F6P e G3P",
+     "porque": "intermediários compartilhados",
+     "estado": "recuperavel",
+     "cards": [
+      "destinos-g6p",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.6 tecidos da fase oxidativa (lipídios, nucleotídeos, estresse oxidativo)",
+     "porque": "o tecido usa o produto de que precisa",
+     "estado": "recuperavel",
+     "cards": [
+      "tecidos-produto",
+      "tecidos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.7 regulação principal: G6PD inibida pelo NADPH",
+     "porque": "o produto freia a enzima de comando",
+     "estado": "recuperavel",
+     "cards": [
+      "g6pd-freio",
+      "limitante"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.8 situações das fases oxidativa e não oxidativa",
+     "porque": "cada demanda liga uma combinação de fases",
+     "estado": "parcial",
+     "cards": [
+      "modos-1",
+      "modos-2"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+    },
+    {
+     "relacao": "Ex.9 asbesto: ribose-5-P ainda sai pela fase não oxidativa; sem nicotinamida (NAD+) não, porque a glicólise para",
+     "porque": "a fase não oxidativa não depende da G6PD, mas depende do F6P/G3P que a glicólise fornece",
+     "estado": "parcial",
+     "cards": [
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "A frente de ribose-sem-g6pd cobra F6P/G3P; a parte 'sem NAD+ a glicólise para' está só no Extra. Aceitável como está: é raciocínio (sem NAD+ a glicólise para e não fornece F6P/G3P), escrito no Extra de ribose-sem-g6pd; cobrar em lacuna entregaria a resposta. Sem card novo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "o raciocínio do NAD+ (sem nicotinamida a glicólise para) já está no verso de ribose-sem-g6pd, cuja frente cobra o que a questão pergunta: a ribose sai de F6P e G3P pela fase não oxidativa"
+    }
+   ],
+   "id": "F3 p.4"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ex.10 NADPH protege: restaura a glutationa que recebe elétrons dos radicais",
+     "porque": "sem GSH os radicais atacam proteínas, lipídios e DNA",
+     "estado": "recuperavel",
+     "cards": [
+      "gr-nadph",
+      "rbc-nadph-h2o2",
+      "gsh-cys",
+      "radical-cadeia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.11 vantagem da deficiência de G6PD: resistência à malária",
+     "porque": "parasita sensível ao estresse oxidativo",
+     "estado": "recuperavel",
+     "cards": [
+      "malaria"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.12 radicais na cadeia respiratória: elétrons escapam e o O2 é reduzido parcialmente",
+     "porque": "elétron isolado reduz O2 a superóxido",
+     "estado": "recuperavel",
+     "cards": [
+      "vazamento",
+      "sh-1794547293056"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F3 p.5"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Produto da via varia com o tecido: ribose-5-P em medula, pele e mucosa intestinal; NADPH contra radicais em eritrócitos e células oculares",
+     "porque": "tecidos de renovação rápida precisam de nucleotídeos",
+     "estado": "recuperavel",
+     "cards": [
+      "tecidos-produto",
+      "tecidos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Enzimas no citosol; destino da G6P depende da necessidade e do NADP+; sem NADP+ a via fica inoperante e a conversão NADPH → NADP+ estimula a G6PD",
+     "porque": "NADP+ é o aceptor da 1ª reação",
+     "estado": "recuperavel",
+     "cards": [
+      "citosol",
+      "estresse-oxidativo",
+      "atp-alto-vpp",
+      "g6pd-freio",
+      "sh-1791729319463"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "NADH → ATP por fosforilação oxidativa; NADPH → elétrons para biossíntese redutora",
+     "porque": "dois pools separados",
+     "estado": "recuperavel",
+     "cards": [
+      "pools-nad",
+      "sh-1794623088883"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Fase oxidativa em 4 passos e equação líquida G6P + 2 NADP+ + H2O → R5P + CO2 + 2 NADPH + 2 H+",
+     "porque": "1ª e 3ª reações oxidam",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "co2-2nadph",
+      "isomerase"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F6 p.27"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase não oxidativa: epimerase (Ru5P → X5P); TC passa C1-C2 da X5P à R5P (→ S7P + G3P); TA leva 3C da S7P ao F6P (→ E4P + F6P); TC de novo: E4P + X5P → F6P + G3P; 2 G3P → F1,6BP; isomerases → G6P; 6 pentoses → 5 hexoses",
+     "porque": "a série fecha o ciclo e regenera a G6P",
+     "estado": "parcial",
+     "cards": [
+      "nao-ox-reacoes",
+      "ribulose-destinos",
+      "reciclagem",
+      "tc-ta"
+     ],
+     "proposta": "AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário. + AUTORAL (T2, filho de MODELO do organizador nao-ox-reacoes): acrescentar a 3ª linha ao nao-ox-reacoes: 'Transketolase again, erythrose-4-P (4C) + xylulose-5-P (5C): fructose-6-P (6C) + {{c1::glyceraldehyde-3-P}} (3C)' (a contagem de carbonos 4+5=6+3 induz a resposta). Verso: 'The pathway ends by handing F6P and G3P to glycolysis.' Mantém ≤ 4 lacunas por índice.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    },
+    {
+     "relacao": "Deficiência de G6PD ligada ao X (homens mais afetados), resistência à malária em heterozigotas e hemizigotos, hemólise e anemia",
+     "porque": "gene no cromossomo X",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "malaria"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "O rodapé da página trata do metabolismo de frutose/galactose (outra aula); não entra aqui.",
+   "id": "F6 p.28"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito \"somente I\": NADPH inibe a G6PD, por isso mais G6P fica para a glicólise",
+     "porque": "o produto freia a primeira enzima da via",
+     "estado": "recuperavel",
+     "cards": [
+      "nadph-alto-glicolise",
+      "g6pd-freio"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "O topo da página traz o gabarito das etapas da síntese de ácido graxo (outra aula: Lipídios, deck 15, card 1794896361338).",
+   "id": "F8 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fases por situação: jejum nenhuma; NADPH = ribose oxidativa; ATP para lipídio as duas; muito NADPH as duas; nucleotídeo não oxidativa",
+     "porque": "cada demanda liga uma combinação de fases",
+     "estado": "parcial",
+     "cards": [
+      "modos-1",
+      "modos-2"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+    }
+   ],
+   "id": "F8 p.5"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Deficiência de G6PD → anemia por desbalanço redox (falta de NADPH) que mata hemácias, não por bloqueio da glicólise nem do heme",
+     "porque": "G6PD ≠ G6P: enzima da via das pentoses, não da glicólise",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "As demais questões da página (histologia do conjuntivo; regulação de ácido graxo pós-refeição) são de outras aulas.",
+   "id": "F9 p.6"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADPH formado mais rápido que consumido sobe e inibe a G6PD, deixando mais G6P para a glicólise (alternativa I)",
+     "porque": "as outras opções (G6Pase, hexoquinase, TAG) não ligam ao NADPH",
+     "estado": "recuperavel",
+     "cards": [
+      "nadph-alto-glicolise"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "As demais questões da página (gliconeogênese a partir de ácido graxo; ATP da oxidação do estearato) são de outras aulas.",
+   "id": "F9 p.7"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "capa do capítulo \"Via das Pentoses Fosfato e metabolismo de radicais livres\"",
+   "id": "F20 p.3"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "título \"A via das pentoses fosfato\" e figura do fluxo (fosfofrutoquinase no diagrama); conteúdo nas p.5-8",
+   "id": "F20 p.4"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase oxidativa numerada I-IV (G6PD, lactonase, 6PGlu desidrogenase com CO2, fosfopentose isomerase) e G6P + 2 NADP+ + H2O → R5P + CO2 + 2 NADPH + 2 H+",
+     "porque": "duas desidrogenases, dois NADPH",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "co2-2nadph",
+      "isomerase",
+      "g6p-ribulose"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F20 p.5"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Epimerases e isomerases sintetizam qualquer pentose; transcetolase (2C, cofator TPP) e transaldolase (3C) passam blocos de cetose para aldose",
+     "porque": "TPP estabiliza o fragmento de 2C",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "tpp",
+      "ribulose-destinos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "R5P + X5P → G3P + S7P (TC); S7P + G3P → E4P + F6P (TA)",
+     "porque": "rearranjo 5+5 → 7+3 e 7+3 → 6+4",
+     "estado": "recuperavel",
+     "cards": [
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F20 p.6"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Combinando epimerases, isomerases, TC e TA é possível sintetizar qualquer açúcar; 6 G6P + 12 NADP+ + 6 H2O → 6 R5P + 6 CO2 + 12 NADPH; 6 R5P regeneram 5 G6P quando a via não está muito consumida",
+     "porque": "a reciclagem permite oxidar a glicose inteira a CO2",
+     "estado": "recuperavel",
+     "cards": [
+      "reciclagem",
+      "oxidacao-completa",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Diagrama final: X5P + E4P → F6P + G3P; 2 G3P → F1,6BP (aldolase/triose-fosfato isomerase) → F6P (FBPase)",
+     "porque": "é o fecho do ciclo",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    }
+   ],
+   "id": "F20 p.7"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Regulação no passo de compromisso (G6PD), modulada negativamente pelo NADPH; a fase não oxidativa é regulada por ação de massas; F6P, G3P e G6P ligam a via à glicólise",
+     "porque": "só a fase irreversível precisa de enzima regulada",
+     "estado": "parcial",
+     "cards": [
+      "g6pd-freio",
+      "limitante",
+      "fase-unico-sentido",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "AUTORAL (T3, filho de MODELO 1791625434983 Tregs/CTLA-4 só no formato 'mecanismo → nome'): frente 'The <b>non-oxidative phase</b> has no regulated enzyme: its reactions sit near equilibrium, so the direction follows the concentrations by {{c1::mass action}}' ; verso 'Substrate excess pushes pentoses to F6P/G3P; excess of F6P/G3P pushes to ribose-5-P. Only G6PD is switched by NADPH.' (gabarito M28/M43 pede 'ação de massas'; hoje só aparece no Extra de fase-unico-sentido.)",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-acao-massas (fase não oxidativa regulada por ação de massas) e g6pd-freio sem 'competitively', com o verso explicando ativação alostérica pelo NADP+ e competição com o NADPH"
+    }
+   ],
+   "id": "F20 p.8"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Radicais livres = elétrons desemparelhados, muito reativos; fontes: erros da cadeia, NADPH oxidase imune, citocromo P450, H2O2 + ferro",
+     "porque": "elétrons mal destinados",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794689228785",
+      "vazamento",
+      "sh-1792117369023",
+      "sh-1791743343758"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "SOD (O2•− → H2O2), glutationa peroxidase (H2O2 → H2O com 2 GSH → GSSG), glutationa redutase (GSSG → GSH com NADPH)",
+     "porque": "cadeia de elétrons até a água",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792117369823",
+      "gpx",
+      "gr",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Citocromo P450 como uma das fontes de radicais (sistema de remoção de moléculas raras)",
+     "porque": "a página lista a fonte, sem mecanismo",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora por regra: P450 é da aula de metabolismo de fármacos (UC19); registrar como rejeitado com esse motivo. Se Davi quiser: Extra de sh-1792117369023 'Cytochrome P450 and NADPH oxidase are other sources of radicals'.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "citocromo P450 como fonte de radicais é metabolismo de fármacos (UC19); a aula só o cita de passagem e não o ensina"
+    }
+   ],
+   "id": "F20 p.9"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q1 transaldolase (grupo aldol 3C; S7P + G3P ↔ E4P + F6P) e transcetolase (grupo cetol 2C; X5P + R5P ↔ S7P + G3P)",
+     "porque": "nome diz o bloco",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q2-Q4 aceptor NADP+ (NADPH), sem ATP, produtos (ribulose-5-P, 2 NADPH, CO2) e usos (ácidos graxos, colesterol, glutationa, nucleotídeos), citosol",
+     "porque": "a energia fica como poder redutor",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-atp",
+      "g6pd-nadph",
+      "nadph-funcao",
+      "ribose-funcao",
+      "citosol"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q5 comuns: G6P, F6P e G3P",
+     "porque": "intermediários compartilhados",
+     "estado": "recuperavel",
+     "cards": [
+      "destinos-g6p",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q6 tecidos: lipídios (adiposo, mamária, adrenal, fígado), nucleotídeos (medula, epiderme, tumores), estresse oxidativo (hemácia)",
+     "porque": "cada tecido consome um produto",
+     "estado": "recuperavel",
+     "cards": [
+      "tecidos-produto",
+      "tecidos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F24 p.1"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q7-Q8 regulação: G6PD inibida alostericamente pelo NADPH; fase não oxidativa por balanço de massas; oxidativa ativada por ácidos graxos/colesterol/glutationa, não oxidativa por nucleotídeos ou muito NADPH",
+     "porque": "as duas fases se ligam conforme a demanda",
+     "estado": "parcial",
+     "cards": [
+      "g6pd-freio",
+      "modos-1",
+      "modos-2",
+      "fase-unico-sentido"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado. + (ação de massas) ver proposta de F20 p.8; (alostérica × competição) ver achado de G6PD.",
+     "decisao": "ajustado",
+     "motivo_decisao": "rp-acao-massas e g6pd-freio corrigidos; a parte dos modos fica com modos-1/modos-2 (ver motivo do modos-3)"
+    },
+    {
+     "relacao": "Q9 asbesto inibe a G6PD: ribose-5-P ainda sai da glicólise (F6P + G3P) pela fase não oxidativa; sem nicotinamida não, porque o NAD+ entra em colapso e a glicólise para",
+     "porque": "a fase não oxidativa não depende da G6PD",
+     "estado": "parcial",
+     "cards": [
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "Parte 'sem nicotinamida' só no Extra de ribose-sem-g6pd; aceitável (detalhe de raciocínio, não de decoreba).",
+     "decisao": "rejeitado",
+     "motivo_decisao": "o raciocínio do NAD+ (sem nicotinamida a glicólise para) já está no verso de ribose-sem-g6pd, cuja frente cobra o que a questão pergunta: a ribose sai de F6P e G3P pela fase não oxidativa"
+    },
+    {
+     "relacao": "Q10 (início) o NADPH restaura os estoques de glutationa",
+     "porque": "a GSH recebe os elétrons dos radicais",
+     "estado": "recuperavel",
+     "cards": [
+      "gr-nadph",
+      "rbc-nadph-h2o2"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q11 vantagem da deficiência de G6PD: resistência à malária; desvantagem: fava gera anemia hemolítica",
+     "porque": "parasita sensível ao oxidante",
+     "estado": "recuperavel",
+     "cards": [
+      "malaria",
+      "hemolise-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F24 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q12 radicais na fosforilação oxidativa: reações de oxirredução \"erradas\" em que outro composto que não a água absorve os elétrons",
+     "porque": "elétron isolado reduz O2 parcialmente",
+     "estado": "recuperavel",
+     "cards": [
+      "vazamento",
+      "sh-1794547292557"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F24 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "G6P é ponto de ramificação; a via não gera ATP e dá NADPH e ribose-5-P; mais ativa em síntese de ácidos graxos, esteroides e estresse oxidativo (eritrócito, córnea, cristalino)",
+     "porque": "cada tecido consome um produto",
+     "estado": "recuperavel",
+     "cards": [
+      "destinos-g6p",
+      "sem-atp",
+      "tecidos-produto",
+      "tecidos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.1"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase oxidativa irreversível: duas oxidações geram NADPH; passo 1 G6PD → 6-fosfoglicono-δ-lactona (éster cíclico)",
+     "porque": "grande ΔG negativo",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-unico-sentido",
+      "fase-oxidativa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Lactonase hidrolisa a lactona; 6-PG desidrogenase oxida e descarboxila (2º NADPH, CO2, ribulose-5-P); equação da fase",
+     "porque": "duas desidrogenases",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "co2-2nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ribulose-5-P isomeriza a ribose-5-P ou epimeriza a xilulose-5-P conforme a necessidade; fase não oxidativa não gera NADPH nem CO2",
+     "porque": "reversível",
+     "estado": "recuperavel",
+     "cards": [
+      "ribulose-destinos",
+      "isomerase",
+      "fase-unico-sentido"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Funções da não oxidativa: reciclar pentoses a G6P e fazer R5P sem NADPH a partir de F6P e G3P",
+     "porque": "as duas necessidades diferentes da célula",
+     "estado": "recuperavel",
+     "cards": [
+      "reciclagem",
+      "ribose-sem-g6pd"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Transcetolase usa TPP e passa 2C de cetose para aldose (X5P + R5P → S7P + G3P)",
+     "porque": "TPP estabiliza o carbânion",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "tpp",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.4"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Transaldolase passa 3C (S7P + G3P → F6P + E4P); isomerases/epimerases; 6 pentoses → 5 hexoses",
+     "porque": "6 × 5C = 5 × 6C",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "nao-ox-reacoes",
+      "reciclagem"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.5"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Balanço final C6H12O6 + 12 NADP+ + 6 H2O → 6 CO2 + 12 NADPH + 12 H+",
+     "porque": "oxidação completa",
+     "estado": "recuperavel",
+     "cards": [
+      "oxidacao-completa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Integração: G3P → DHAP (triose-fosfato isomerase) + G3P → F1,6BP (aldolase) ou glicólise; F6P → G6P ou F1,6BP; destino do G3P (2 ATP por G3P)",
+     "porque": "o carbono vai para onde a célula precisa",
+     "estado": "parcial",
+     "cards": [
+      "modos-2",
+      "ribose-sem-g6pd",
+      "reciclagem"
+     ],
+     "proposta": "AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    },
+    {
+     "relacao": "Regulação: G6PD inibida por NADPH (competitiva), ativada por NADP+; ATP alto inibe PFK-1",
+     "porque": "repartição da G6P",
+     "estado": "recuperavel",
+     "cards": [
+      "g6pd-freio",
+      "estresse-oxidativo",
+      "atp-alto-vpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.6"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Quatro modos: só R5P (divisão, só não oxidativa); NADPH = R5P (oxidativa); NADPH > R5P (lipogênese, ribose reciclada); NADPH + ATP (G3P vai à glicólise)",
+     "porque": "cada demanda liga uma combinação de fases",
+     "estado": "parcial",
+     "cards": [
+      "modos-1",
+      "modos-2"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+    },
+    {
+     "relacao": "Deficiência de G6PD: eritrócitos sem mitocôndria dependem da via; sem NADPH a GSH não é refeita e o H2O2 não é neutralizado",
+     "porque": "a GSH neutraliza H2O2",
+     "estado": "recuperavel",
+     "cards": [
+      "rbc-sem-mito",
+      "hemolise-g6pd",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.7"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Favismo: oxidantes (divicina, primaquina, sulfas) acumulam H2O2: peroxidação da membrana, oxidação de proteínas e DNA, hemólise; vantagem evolutiva contra P. falciparum",
+     "porque": "o parasita é sensível ao estresse oxidativo",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "malaria",
+      "radical-cadeia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "EROs (O2•−, H2O2, •OH) vêm da cadeia (0,2% do O2), peroxissomos e NADPH oxidase; em excesso causam peroxidação lipídica, oxidação de proteínas, quebras de DNA e morte celular",
+     "porque": "vazamento de elétrons",
+     "estado": "recuperavel",
+     "cards": [
+      "vazamento",
+      "sh-1792117369568",
+      "radical-cadeia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.8"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Antioxidantes (NADPH, GSH, catalase, SOD); burst oxidativo: NOX usa NADPH para O2•−, SOD faz H2O2 no fagossomo, MPO faz HOCl",
+     "porque": "radicais como arma antimicrobiana",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792117369823",
+      "sh-1792117370072",
+      "sh-1791743343758",
+      "sh-1791780361432",
+      "sh-1791780361607",
+      "sh-1792242115594"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.9"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "NADPH = poder redutor para biossíntese e defesa; elétrons para a NOX; cofator da catalase",
+     "porque": "três usos do mesmo doador",
+     "estado": "so_verso",
+     "cards": [
+      "nadph-funcao",
+      "sh-1791743343758",
+      "rbc-sem-mito"
+     ],
+     "proposta": "Catalase só no Extra de rbc-sem-mito ('Catalase also binds NADPH'); aceitável (detalhe secundário, sem card).",
+     "decisao": "rejeitado",
+     "motivo_decisao": "catalase que também liga NADPH é detalhe secundário já no verso de rbc-sem-mito; a frente cobra o essencial (sem mitocôndria, o NADPH da via mantém a glutationa)"
+    },
+    {
+     "relacao": "Transcetolase requer TPP (vitamina B1); a parte clínica (beribéri, Wernicke-Korsakoff) fica fora por regra de bioquímica sem clínica",
+     "porque": "o cofator liga a enzima à vitamina",
+     "estado": "recuperavel",
+     "cards": [
+      "tpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F30 p.10"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Esquema geral: G6P → NADPH (glutationa redutase, biossíntese redutora) e ribose-5-P (nucleotídeos), com TC/TA reciclando",
+     "porque": "visão geral das duas fases",
+     "estado": "recuperavel",
+     "cards": [
+      "nadph-funcao",
+      "ribose-funcao",
+      "gr-nadph",
+      "fase-unico-sentido"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F31 p.1"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q1 NADPH aumentado (consumido mais devagar que formado) inibe a G6PD e aumenta a G6P para a glicólise",
+     "porque": "produto inibe a 1ª enzima",
+     "estado": "recuperavel",
+     "cards": [
+      "nadph-alto-glicolise",
+      "g6pd-freio"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q2 a via não produz ATP, ocorre no citosol e tem fase não oxidativa; oxaloacetato gera NADPH (só depois de virar glicose)",
+     "porque": "a energia vai para o NADPH; OAA → gliconeogênese → G6P → via",
+     "estado": "so_verso",
+     "cards": [
+      "sem-atp",
+      "citosol"
+     ],
+     "proposta": "AUTORAL leve (T2): frente 'Oxaloacetate can end up making NADPH only <u>indirectly</u>: gluconeogenesis turns it into {{c1::glucose-6-phosphate}}, which can enter the pentose phosphate pathway' ; verso: 'The pathway starts at G6P, so any carbon that reaches G6P can feed it.' Hoje só no Extra de sem-atp. Opcional (M52 foi 'fora: outra aula', mas a afirmação é a resposta D do simulado).",
+     "decisao": "rejeitado",
+     "motivo_decisao": "oxaloacetato só gera NADPH depois de virar G6P: é a alternativa falsa do simulado, e se resolve com sem-atp (verso) e destinos-g6p/fase-oxidativa (a via começa na G6P); um card próprio cobraria uma pegadinha, não um processo"
+    }
+   ],
+   "id": "F31 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q3-Q4 completar: transaldolase transfere 3C (S7P + G3P → E4P + F6P), fase não oxidativa; transcetolase 2C",
+     "porque": "blocos de 3C e 2C",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q5 deficiência de G6PD: menos NADPH, hemácia vulnerável, hemólise; vantagem: malária",
+     "porque": "ambiente oxidante hostil ao parasita",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "malaria"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q6 radicais na cadeia: escape de elétrons; NADPH reduz a GSSG para a GSH reagir com radicais",
+     "porque": "NADPH → GSH → radical",
+     "estado": "recuperavel",
+     "cards": [
+      "vazamento",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F31 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q1: NADPH inibidor competitivo da G6PD e principal regulador; ↑NADPH ↓ consumo de G6P pela via e ↑G6P para a glicólise",
+     "porque": "produto freia a via",
+     "estado": "recuperavel",
+     "cards": [
+      "g6pd-freio",
+      "nadph-alto-glicolise"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Gabarito Q2: via não produz ATP, é citosólica; fase oxidativa quando demandas de NADPH e ribose são próximas; não oxidativa quando ribose >> NADPH",
+     "porque": "duas fases ligadas à demanda",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-atp",
+      "citosol",
+      "modos-1"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F31 p.4"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q3-Q6: sem G6PD a via bloqueia, NADPH falta, eritrócitos vulneráveis (anemia hemolítica) e vantagem contra malária; radicais na cadeia por escape de elétrons",
+     "porque": "mesma lógica de F31 p.3",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "malaria",
+      "vazamento",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F31 p.5"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q1: a energia da oxidação fica só como NADPH (não NADH nem ATP); vias catabólicas × anabólicas usam NADH × NADPH; a via produz ribose-5-P e NADPH (não NADP+); ribose-5-P compõe nucleotídeos e coenzimas",
+     "porque": "o aceptor é NADP+",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-atp",
+      "pools-nad",
+      "sh-1794623088883",
+      "ribulose-destinos",
+      "oxidacao-completa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q2 enunciado: fatores intracelulares que decidem entre glicólise e via das pentoses",
+     "porque": "razões ATP/ADP e NADPH/NADP+",
+     "estado": "recuperavel",
+     "cards": [
+      "destino-g6p-org"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F32 p.1"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q3-Q5 enunciados: hemólise por deficiência de G6PD com vantagem contra malária; afirmações sobre as fases (reversíveis; compartilham G6P, F6P, G3P; fases separadas); reciclagem em tecidos que precisam de NADPH sem ribose",
+     "porque": "cada item testa uma relação da via",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "malaria",
+      "fase-unico-sentido",
+      "modos-1",
+      "reciclagem"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F32 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q1/Q4: item incorreto é \"a fase não oxidativa é irreversível\" (é reversível e permite canalizar açúcares nos dois sentidos)",
+     "porque": "ΔG próximo de zero",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-unico-sentido"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Gabarito Q2: destino da G6P depende de ATP/ADP e NADPH/NADP+; ATP/ADP baixa → glicólise (NADPH/NADP+ alta inibe a via); ATP/ADP alta inibe PFK-1 e a síntese de ácido graxo consome NADPH, liberando as desidrogenases",
+     "porque": "a G6P é disputada pela PFK-1 e pela G6PD",
+     "estado": "recuperavel",
+     "cards": [
+      "destino-g6p-org",
+      "atp-alto-vpp",
+      "nadph-alto-glicolise"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Gabarito Q3: peroxidação dos fosfolipídios da membrana lisa a hemácia; a fase oxidativa dá o NADPH que a enzima usa para desfazer a ponte dissulfeto da GSSG",
+     "porque": "NADPH → GSH → H2O2",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "radical-cadeia",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F32 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q5: R5P (aldose) e X5P (cetose) vêm de isomerização e epimerização da Ru5P; TC/TA dão F6P e E4P; X5P + E4P (TC) → F6P + G3P; 2 G3P → 1 F6P (neoglicogênese); 6 pentoses → 5 hexoses",
+     "porque": "é a sequência que fecha o ciclo",
+     "estado": "parcial",
+     "cards": [
+      "ribulose-destinos",
+      "nao-ox-reacoes",
+      "reciclagem"
+     ],
+     "proposta": "AUTORAL (T2, filho de MODELO do organizador nao-ox-reacoes): acrescentar a 3ª linha ao nao-ox-reacoes: 'Transketolase again, erythrose-4-P (4C) + xylulose-5-P (5C): fructose-6-P (6C) + {{c1::glyceraldehyde-3-P}} (3C)' (a contagem de carbonos 4+5=6+3 induz a resposta). Verso: 'The pathway ends by handing F6P and G3P to glycolysis.' Mantém ≤ 4 lacunas por índice. + AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    }
+   ],
+   "id": "F32 p.4"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "G6P tem destinos além da glicólise; células que se dividem (medula, pele, mucosa, tumores) usam R5P para RNA, DNA e coenzimas; outros tecidos usam o NADPH (ácidos graxos, colesterol/esteroides; eritrócito, córnea, cristalino contra radicais por ambiente redutor)",
+     "porque": "a via é a mesma e a demanda decide o produto",
+     "estado": "recuperavel",
+     "cards": [
+      "tecidos-produto",
+      "tecidos",
+      "destinos-g6p"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Esquema geral (Fig 14-21): oxidativa dá NADPH e R5P; não oxidativa recicla 6 pentoses → 5 hexoses",
+     "porque": "produção contínua de NADPH",
+     "estado": "recuperavel",
+     "cards": [
+      "reciclagem",
+      "fase-unico-sentido"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F33 p.605"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "1ª reação: G6PD → lactona, NADP+ aceptor, equilíbrio deslocado para NADPH; lactonase; 6-PG desidrogenase (2º NADPH); fosfopentose isomerase; equação",
+     "porque": "2 NADPH por G6P",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-oxidativa",
+      "co2-2nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Quadro 14-4: NADPH protege do H2O2 e superóxido (GPx com GSH; GR com NADPH; catalase também requer NADPH); deficiência de G6PD só vira doença com oxidante; malária: a vantagem equilibra a desvantagem",
+     "porque": "a seleção mantém o alelo onde há malária",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "malaria",
+      "gr-nadph",
+      "rbc-nadph-h2o2"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Catalase também requer NADPH",
+     "porque": "mantém a catalase ativa",
+     "estado": "so_verso",
+     "cards": [
+      "rbc-sem-mito"
+     ],
+     "proposta": "Aceitável no Extra de rbc-sem-mito; sem card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "catalase que também liga NADPH é detalhe secundário já no verso de rbc-sem-mito; a frente cobra o essencial (sem mitocôndria, o NADPH da via mantém a glutationa)"
+    }
+   ],
+   "id": "F33 p.606"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Fase não oxidativa: epimerização Ru5P → X5P; 6 pentoses → 5 hexoses; TC passa C1-C2 (cetose → aldose) e TA passa 3C (como a aldolase); TC de novo E4P + X5P → F6P + G3P; 2 G3P → F1,6BP → G6P (FBPase-1 + isomerase)",
+     "porque": "o ciclo se fecha em 6 → 5",
+     "estado": "parcial",
+     "cards": [
+      "nao-ox-reacoes",
+      "ribulose-destinos",
+      "tc-ta",
+      "reciclagem"
+     ],
+     "proposta": "AUTORAL (T2, filho de MODELO do organizador nao-ox-reacoes): acrescentar a 3ª linha ao nao-ox-reacoes: 'Transketolase again, erythrose-4-P (4C) + xylulose-5-P (5C): fructose-6-P (6C) + {{c1::glyceraldehyde-3-P}} (3C)' (a contagem de carbonos 4+5=6+3 induz a resposta). Verso: 'The pathway ends by handing F6P and G3P to glycolysis.' Mantém ≤ 4 lacunas por índice. + AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    },
+    {
+     "relacao": "Transcetolase usa TPP (carbânion de 2C); transaldolase usa Lys em base de Schiff",
+     "porque": "duas químicas para estabilizar o fragmento",
+     "estado": "recuperavel",
+     "cards": [
+      "tc-ta",
+      "tpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F33 p.607"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Figuras 14-23 e 14-24: esquema 6C→5C... e reação geral da transcetolase (TPP, cetose doadora → aldose aceptora), todas as setas reversíveis",
+     "porque": "visual da reciclagem",
+     "estado": "recuperavel",
+     "cards": [
+      "reciclagem",
+      "tc-ta",
+      "nao-ox-reacoes"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F33 p.608"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "1ª e 3ª reações oxidativas são irreversíveis; as não oxidativas são reversíveis e também fazem hexose → pentose; via redutora das pentoses na fotossíntese (inverso)",
+     "porque": "grande ΔG negativo",
+     "estado": "recuperavel",
+     "cards": [
+      "fase-unico-sentido"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Todas as enzimas no citosol; vias conectadas por intermediários; G3P → DHAP (triose-fosfato isomerase) → F1,6BP (aldolase) ou piruvato; destino das trioses decidido por necessidade de pentoses, NADPH e ATP",
+     "porque": "a célula escolhe pelo que falta",
+     "estado": "parcial",
+     "cards": [
+      "citosol",
+      "modos-2",
+      "reciclagem"
+     ],
+     "proposta": "AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+     "decisao": "aceito",
+     "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+    }
+   ],
+   "nota": "Via redutora das pentoses (fotossíntese) é o inverso da fase não oxidativa; fora desta aula.",
+   "id": "F33 p.609"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A transcetolase depende de TPP (o defeito de afinidade que agrava Wernicke-Korsakoff é clínica e fica fora)",
+     "porque": "cofator da enzima",
+     "estado": "recuperavel",
+     "cards": [
+      "tpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Entrada da G6P na glicólise ou na via depende das necessidades e do NADP+ no citosol; sem NADP+ a G6PD não age; NADP+ sobe com o gasto de NADPH e estimula alostericamente a G6PD; Fig 14-28: NADPH alto inibe a G6PD e sobra G6P para glicólise",
+     "porque": "NADP+ é o sinal de demanda",
+     "estado": "recuperavel",
+     "cards": [
+      "estresse-oxidativo",
+      "atp-alto-vpp",
+      "nadph-alto-glicolise",
+      "g6pd-freio",
+      "sh-1791729319463"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Resumo 14.5 (tecidos em crescimento e de lipogênese enviam mais G6P para a via; 6 pentoses ↔ 5 hexoses; TPP)",
+     "porque": "síntese do capítulo",
+     "estado": "recuperavel",
+     "cards": [
+      "tecidos-produto",
+      "reciclagem",
+      "tpp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F33 p.610"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "q-0266: deficiência de G6PD → anemia por desbalanço redox (sem redução de NADP+ a GSH não é refeita), não por glicólise nem heme (D)",
+     "porque": "G6PD ≠ G6P",
+     "estado": "recuperavel",
+     "cards": [
+      "hemolise-g6pd",
+      "gr-nadph"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "id": "F35 p.1"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "q-0267: NADPH acumulado inibe a G6PD e sobra G6P; NADPH é o redutor da lipogênese",
+     "porque": "produto inibe a primeira enzima; lipogênese consome NADPH",
+     "estado": "parcial",
+     "cards": [
+      "nadph-alto-glicolise",
+      "g6pd-freio",
+      "nadph-funcao",
+      "sh-1791729319338"
+     ],
+     "proposta": "Questão do banco malformada (enunciado perguntando 'aumento da síntese de lipídios' e gabarito A = 'NADPH ativa a degradação de TAG', que a prova original P2 2023 marca como alternativa FALSA; a original é 'por que NADPH↑ aumenta a G6P para a glicólise', resposta I). Os cards respondem a original. Sem card novo; corrigir o banco q-0267.",
+     "decisao": "adiado",
+     "motivo_decisao": "a questão q-0267 do banco está malformada (enunciado e gabarito de outra pergunta); corrigir banco é outra rota (banco/CLAUDE.md) e fica para Davi; a resposta da prova original (NADPH inibe a G6PD) já é recuperável por g6pd-freio e nadph-alto-glicolise"
+    }
+   ],
+   "id": "F35 p.2"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "q-0268: fases por situação (jejum nenhuma; NADPH = ribose oxidativa; ATP para lipídio as duas; muito NADPH as duas; nucleotídeo não oxidativa)",
+     "porque": "cada demanda liga uma combinação de fases",
+     "estado": "parcial",
+     "cards": [
+      "modos-1",
+      "modos-2"
+     ],
+     "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+    }
+   ],
+   "id": "F35 p.3"
+  },
+  {
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "q-0291: só ribose-5-P: ramo não oxidativo a partir de F6P + G3P (2 F6P + G3P → 3 R5P), citosol, sem NADPH nem síntese de ATP (só 1 ATP gasto na hexoquinase)",
+     "porque": "reversibilidade da fase não oxidativa; balanço de carbono 2×6 + 3 = 3×5",
+     "estado": "parcial",
+     "cards": [
+      "ribose-sem-g6pd",
+      "citosol",
+      "sem-atp",
+      "tc-ta"
+     ],
+     "proposta": "AUTORAL (T2): frente 'To make <b>ribose-5-phosphate</b> without NADPH, the non-oxidative phase runs <u>backwards</u>: 2 fructose-6-P + 1 glyceraldehyde-3-P give {{c1::3}} ribose-5-P (6+6+3 = 3×5 carbons)' ; verso 'No ATP is made or spent in these steps; the only cost is the ATP of hexokinase upstream.' Mais o complemento da proposta 3ª linha de nao-ox-reacoes (proposta de F2 p.15) (ordem das trocas ao inverso).",
+     "decisao": "aceito",
+     "motivo_decisao": "linha no verso de ribose-sem-g6pd (2 F6P + 1 G3P dão 3 ribose-5-P, sem NADPH) e rp-fecho-ciclo para o caminho inverso"
+    }
+   ],
+   "id": "F35 p.4"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.1 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.1\"",
+   "id": "slides p.1"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.2 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.2\"",
+   "id": "slides p.2"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.3 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.3\"",
+   "id": "slides p.3"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.4 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.4\"",
+   "id": "slides p.4"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.5 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.5\"",
+   "id": "slides p.5"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.6 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.6\"",
+   "id": "slides p.6"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.7 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.7\"",
+   "id": "slides p.7"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.8 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.8\"",
+   "id": "slides p.8"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.9 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.9\"",
+   "id": "slides p.9"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.10 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.10\"",
+   "id": "slides p.10"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.11 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.11\"",
+   "id": "slides p.11"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.12 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.12\"",
+   "id": "slides p.12"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.13 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.13\"",
+   "id": "slides p.13"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.14 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.14\"",
+   "id": "slides p.14"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.15 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.15\"",
+   "id": "slides p.15"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.16 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.16\"",
+   "id": "slides p.16"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.17 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.17\"",
+   "id": "slides p.17"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.18 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.18\"",
+   "id": "slides p.18"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.19 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.19\"",
+   "id": "slides p.19"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.20 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.20\"",
+   "id": "slides p.20"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.21 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.21\"",
+   "id": "slides p.21"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.22 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.22\"",
+   "id": "slides p.22"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.23 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.23\"",
+   "id": "slides p.23"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.24 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.24\"",
+   "id": "slides p.24"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.25 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.25\"",
+   "id": "slides p.25"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.26 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.26\"",
+   "id": "slides p.26"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.27 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.27\"",
+   "id": "slides p.27"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.28 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.28\"",
+   "id": "slides p.28"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.29 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.29\"",
+   "id": "slides p.29"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.30 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.30\"",
+   "id": "slides p.30"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.31 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.31\"",
+   "id": "slides p.31"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.32 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.32\"",
+   "id": "slides p.32"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.33 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.33\"",
+   "id": "slides p.33"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.34 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.34\"",
+   "id": "slides p.34"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.35 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.35\"",
+   "id": "slides p.35"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.36 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.36\"",
+   "id": "slides p.36"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.37 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.37\"",
+   "id": "slides p.37"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.38 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.38\"",
+   "id": "slides p.38"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.39 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.39\"",
+   "id": "slides p.39"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.40 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.40\"",
+   "id": "slides p.40"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.41 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.41\"",
+   "id": "slides p.41"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.42 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.42\"",
+   "id": "slides p.42"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.43 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.43\"",
+   "id": "slides p.43"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.44 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.44\"",
+   "id": "slides p.44"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.45 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.45\"",
+   "id": "slides p.45"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.46 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.46\"",
+   "id": "slides p.46"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.47 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.47\"",
+   "id": "slides p.47"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.48 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.48\"",
+   "id": "slides p.48"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.49 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.49\"",
+   "id": "slides p.49"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.50 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.50\"",
+   "id": "slides p.50"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.51 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.51\"",
+   "id": "slides p.51"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.52 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.52\"",
+   "id": "slides p.52"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.53 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.53\"",
+   "id": "slides p.53"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.54 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.54\"",
+   "id": "slides p.54"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.55 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.55\"",
+   "id": "slides p.55"
+  },
+  {
+   "estado": "sem_conteudo",
+   "motivo": "texto idêntico à lâmina F2 p.56 (diff entre fontes/slides.txt e fontes/aula/Via das pentoses - slides.txt vazio); auditada em \"F2 p.56\"",
+   "id": "slides p.56"
+  }
+ ],
+ "provas": [
+  {
+   "id": "M25",
+   "pergunta": "Gabarito exercícios Q1/Q5: definir transaldolase e transcetolase com reação-exemplo; compostos comuns à glicólise",
+   "gabarito": "Transaldolase: grupo aldol (3C), S7P + G3P ↔ E4P + F6P; transcetolase: grupo cetol (2C), X5P + R5P ↔ S7P + G3P; comuns: G6P, F6P e G3P",
+   "resposta_pelos_cards": "tc-ta: transcetolase move 2C (com TPP) e transaldolase 3C (por uma lisina), ambas de cetose doadora para aldose aceptora; nao-ox-reacoes dá X5P (5C) + R5P (5C) → S7P (7C) + G3P (3C) pela transcetolase e S7P + G3P → F6P (6C) + E4P (4C) pela transaldolase. Comuns: destinos-g6p (G6P é o ponto de ramificação) e ribose-sem-g6pd (F6P e G3P são os intermediários da glicólise que dão R5P). Resposta completa só combinando três cards.",
+   "cards": [
+    "tc-ta",
+    "nao-ox-reacoes",
+    "ribose-sem-g6pd",
+    "destinos-g6p"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M26",
+   "pergunta": "Q2-Q4: aceptor dos elétrons, produz ATP?, produtos principais e usos, compartimento",
+   "gabarito": "NADP+ (sai NADPH); não produz ATP; produtos NADPH (ácidos graxos, colesterol, glutationa) e R5P (nucleotídeos); citosol",
+   "resposta_pelos_cards": "sem-atp: a via oxida a glicose sem ATP porque o NADP+ captura os elétrons para biossíntese; g6pd-nadph e co2-2nadph dão o NADPH e o CO2; nadph-funcao (NADPH para reduções, glutationa nos eritrócitos, ácido graxo e colesterol no Extra) e ribose-funcao (R5P → nucleotídeos); citosol e sem-atp (Extra: enzimas citosólicas).",
+   "cards": [
+    "sem-atp",
+    "g6pd-nadph",
+    "co2-2nadph",
+    "nadph-funcao",
+    "ribose-funcao",
+    "citosol"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M27",
+   "pergunta": "Q6: tecidos em que ocorre a parte oxidativa",
+   "gabarito": "Síntese de lipídios (adiposo, mamária, adrenal, fígado), nucleotídeos (medula, epiderme, tumores) e estresse oxidativo (hemácia)",
+   "resposta_pelos_cards": "tecidos-produto organiza por produto: células em divisão (medula, pele, intestino) → R5P; fígado, adiposo, mama lactante, adrenais, gônadas → NADPH de biossíntese; hemácia, córnea, cristalino → NADPH mantém a glutationa; tecidos (AnKing) dá adrenal, fígado, mama lactante e hemácias. Falta só \"tumores\" (lateral).",
+   "cards": [
+    "tecidos-produto",
+    "tecidos"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M28",
+   "pergunta": "Q7-Q8: regulação principal; quando ativa a oxidativa e quando a não oxidativa",
+   "gabarito": "G6PD regulada alostericamente pelo NADPH; não oxidativa por ação de massas; oxidativa na demanda de ácidos graxos/colesterol/glutationa; não oxidativa para nucleotídeos ou muito NADPH",
+   "resposta_pelos_cards": "g6pd-freio e limitante: a G6PD é o passo limitante, inibida competitivamente pelo NADPH (e ativada por NADP+, estresse-oxidativo, atp-alto-vpp); modos-1 dá só ribose → só não oxidativa e NADPH = ribose → oxidativa; modos-2 dá NADPH >> ribose e NADPH + ATP com reciclagem/glicólise. A expressão \"ação de massas\" só está no Extra de fase-unico-sentido, e a palavra \"alostérica\" do gabarito não aparece (os cards dizem \"competitiva\", como o slide).",
+   "cards": [
+    "g6pd-freio",
+    "limitante",
+    "estresse-oxidativo",
+    "modos-1",
+    "modos-2",
+    "fase-unico-sentido"
+   ],
+   "estado": "parcial",
+   "falta": "Ação de massas só no verso; \"alostérica\" (gabarito) × \"competitiva\" (slide) sem aviso; as duas fases em NADPH>>ribose e NADPH+ATP são dadas na frente de modos-2, não cobradas. Propostas: F20 p.8 (card mass action), nota no Extra de g6pd-freio e modos-3 (proposta de F2 p.22) em F2 p.22.",
+   "decisao": "aceito",
+   "motivo_decisao": "rp-acao-massas e g6pd-freio (ativação alostérica pelo NADP+, competição com o NADPH)"
+  },
+  {
+   "id": "M29",
+   "pergunta": "Q9: com G6PD inibida (asbesto) ainda há ribose-5-P? e sem nicotinamida?",
+   "gabarito": "Sim, pela fase não oxidativa a partir de F6P e G3P da glicólise; sem nicotinamida (NAD+) não, porque a glicólise para",
+   "resposta_pelos_cards": "ribose-sem-g6pd: como as reações não oxidativas são reversíveis, a célula faz R5P de F6P e G3P sem a G6PD (lacunas F6P e G3P); o Extra diz que bloquear a desidrogenase (como o asbesto) deixa a rota aberta, mas a glicólise precisa continuar e isso exige NAD+ (feito de nicotinamida), e que não se faz NADPH. Resposta inteira só lendo o Extra.",
+   "cards": [
+    "ribose-sem-g6pd",
+    "fase-unico-sentido"
+   ],
+   "estado": "reconstruivel",
+   "falta": "A parte \"sem nicotinamida\" está no Extra; é raciocínio, não decoreba.",
+   "decisao": ""
+  },
+  {
+   "id": "M30",
+   "pergunta": "Q10-Q12: como o NADPH protege dos radicais; vantagem da deficiência de G6PD; radicais na fosforilação oxidativa",
+   "gabarito": "NADPH restaura a glutationa que recebe elétrons dos radicais; resistência à malária; reações erradas da cadeia em que o elétron vai para outro composto que não a água",
+   "resposta_pelos_cards": "gr-nadph, gr, rbc-nadph-h2o2, gsh-cys, gsh-dissulfeto: NADPH → glutationa redutase → 2 GSH → reduz H2O2/peróxidos e dissulfetos; radical-cadeia explica o dano sem GSH; malaria: alelo frequente por proteção contra P. falciparum (Extra: o parasita morre do estresse oxidativo que a hemácia tolera); vazamento e sh-1794547293056: ~0,2% do O2 vira superóxido porque elétrons isolados escapam antes do complexo IV (I e III).",
+   "cards": [
+    "gr-nadph",
+    "gr",
+    "rbc-nadph-h2o2",
+    "gsh-cys",
+    "radical-cadeia",
+    "malaria",
+    "vazamento",
+    "sh-1794547293056"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M37",
+   "pergunta": "P2 bioquímica 2023 p.2: por que NADPH aumentado aumenta a G6P para a glicólise (resp. I)",
+   "gabarito": "Somente I: o NADPH inibe a G6PD, primeira enzima da via das pentoses",
+   "resposta_pelos_cards": "nadph-alto-glicolise: NADPH feito mais rápido que usado inibe a G6PD e sobra G6P para a glicólise (Extra exclui G6Pase e hexoquinase); g6pd-freio dá o mecanismo (inibição competitiva pelo produto).",
+   "cards": [
+    "nadph-alto-glicolise",
+    "g6pd-freio"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M38",
+   "pergunta": "P2 bioquímica 2023 p.5: fase(s) por situação (jejum; NADPH = ribose; ATP para lipídio; muito NADPH; nucleotídeo)",
+   "gabarito": "Nenhuma; oxidativa; as duas; as duas; não oxidativa",
+   "resposta_pelos_cards": "modos-1 cobra três: só ribose → só não oxidativa (nucleotídeo), NADPH = ribose → oxidativa, jejum → nenhuma (Extra: sem lipogênese e glicose poupada para o cérebro). modos-2 mostra \"both phases running\" na frente para NADPH >> ribose (ácido graxo) e NADPH + ATP; \"as duas\" para esses dois itens é lido, não recordado (as lacunas cobram a reciclagem a G6P e o desvio à glicólise).",
+   "cards": [
+    "modos-1",
+    "modos-2",
+    "reciclagem"
+   ],
+   "estado": "parcial",
+   "falta": "Os itens 3 e 4 (ATP para lipídio; muito NADPH) têm \"as duas\" dado na abertura de modos-2. Proposta: modos-3 ou ajuste da abertura de modos-2 (modos-3 (proposta de F2 p.22) em F2 p.22).",
+   "decisao": "rejeitado",
+   "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+  },
+  {
+   "id": "M39",
+   "pergunta": "P2 composta p.6: por que a deficiência de G6PD se manifesta como anemia",
+   "gabarito": "Desbalanço redox por falta de NADPH que leva à morte das hemácias",
+   "resposta_pelos_cards": "hemolise-g6pd: oxidante (fava) encontra pouco NADPH, a glutationa fica oxidada, o H2O2 ataca a membrana e causa hemólise; o Extra afirma que o defeito é da via, não da glicólise nem do heme; rbc-sem-mito e gr-nadph dão a dependência da hemácia da via das pentoses e o elo NADPH → GSH.",
+   "cards": [
+    "hemolise-g6pd",
+    "rbc-sem-mito",
+    "gr-nadph"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M40",
+   "pergunta": "P2 composta p.7: NADPH formado mais rápido que consumido → mais G6P para a glicólise (alt. I)",
+   "gabarito": "Alternativa I: o NADPH inibe a G6PD",
+   "resposta_pelos_cards": "nadph-alto-glicolise e g6pd-freio (mesma resposta de M37); destino-g6p-org: NADPH alto → glicólise.",
+   "cards": [
+    "nadph-alto-glicolise",
+    "g6pd-freio",
+    "destino-g6p-org"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M41",
+   "pergunta": "Liao p.3-5: fase oxidativa numerada I-IV com equação",
+   "gabarito": "I G6PD, II lactonase, III 6-fosfogliconato desidrogenase (CO2), IV fosfopentose isomerase; G6P + 2 NADP+ + H2O → R5P + CO2 + 2 NADPH + 2 H+",
+   "resposta_pelos_cards": "fase-oxidativa dá a ordem e as três enzimas (hexose-P oxidada a éster cíclico/NADPH, água abre o anel, ácido descarboxilado a Ru5P/NADPH/CO2) e a equação líquida até Ru5P no Extra; isomerase dá Ru5P → ribose-5-P pela fosfopentose isomerase; co2-2nadph dá 1 CO2 e 2 NADPH.",
+   "cards": [
+    "fase-oxidativa",
+    "isomerase",
+    "co2-2nadph",
+    "g6p-ribulose"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M42",
+   "pergunta": "Liao p.6-7: não oxidativa sintetiza qualquer açúcar; TC (2C, TPP) e TA (3C); 6 R5P → 5 G6P",
+   "gabarito": "Com epimerases, isomerases, TC e TA sintetiza-se qualquer açúcar; 6 R5P regeneram 5 G6P",
+   "resposta_pelos_cards": "tc-ta (2C com TPP; 3C por lisina), ribulose-destinos (isomerase × epimerase, interconversão livre das pentoses), reciclagem (6 pentoses → 5 hexoses, 6×5C = 5×6C), nao-ox-reacoes (duas primeiras trocas). Falta como as 2 G3P voltam a G6P (aldolase + FBPase) e a 3ª troca da transcetolase (só no Extra).",
+   "cards": [
+    "tc-ta",
+    "ribulose-destinos",
+    "reciclagem",
+    "nao-ox-reacoes"
+   ],
+   "estado": "parcial",
+   "falta": "Fecho do ciclo (2 G3P → F1,6BP → F6P) ausente; 3ª troca só no Extra. Propostas 3ª linha de nao-ox-reacoes (proposta de F2 p.15) e card de fecho aldolase/FBPase (proposta de F2 p.16).",
+   "decisao": "aceito",
+   "motivo_decisao": "card novo rp-fecho-ciclo (3ª troca da transcetolase e aldolase juntando as duas G3P, com FBPase-1 e isomerase no verso) + associada sh-1794626743672 (FBPase-1: F1,6BP → F6P)"
+  },
+  {
+   "id": "M43",
+   "pergunta": "Liao p.8: regulação no passo de compromisso por NADPH; não oxidativa por ação de massas; F6P, G3P e G6P ligam à glicólise",
+   "gabarito": "G6PD modulada negativamente pelo NADPH; fase não oxidativa por ação de massas; intermediários compartilhados F6P, G3P e G6P",
+   "resposta_pelos_cards": "g6pd-freio/limitante dão o ponto de controle e o inibidor; ribose-sem-g6pd (F6P e G3P) e destinos-g6p (G6P) dão os intermediários compartilhados; fase-unico-sentido (Extra) diz que a não oxidativa \"just follows mass action\". \"Ação de massas\" não é pedida por nenhuma frente.",
+   "cards": [
+    "g6pd-freio",
+    "limitante",
+    "ribose-sem-g6pd",
+    "destinos-g6p",
+    "fase-unico-sentido"
+   ],
+   "estado": "parcial",
+   "falta": "Ação de massas só no Extra. Proposta: card mass action (F20 p.8).",
+   "decisao": "aceito",
+   "motivo_decisao": "rp-acao-massas; intermediários de ligação com a glicólise já em ribose-sem-g6pd e associadas da lâmina 52"
+  },
+  {
+   "id": "M44",
+   "pergunta": "Liao p.9: remoção de radicais (SOD, GPx, GR) e fontes (NADPH oxidase, P450, Fenton)",
+   "gabarito": "SOD O2•− → H2O2; GPx H2O2 → H2O com 2 GSH → GSSG; GR GSSG → GSH com NADPH; fontes: NADPH oxidase, citocromo P450, H2O2 + Fe",
+   "resposta_pelos_cards": "sh-1792117369823 (SOD), sh-1792117370072 e gpx (catalase/GPx, 2 GSH → GSSG), gr e gr-nadph (GR com NADPH da G6PD); fontes: sh-1791743343758 e sh-1791780361432 (NADPH oxidase → superóxido), sh-1792117369023 (Fenton, só o nome), vazamento. P450 não aparece (outra aula).",
+   "cards": [
+    "sh-1792117369823",
+    "sh-1792117370072",
+    "gpx",
+    "gr",
+    "gr-nadph",
+    "sh-1791743343758",
+    "sh-1791780361432",
+    "sh-1792117369023"
+   ],
+   "estado": "reconstruivel",
+   "falta": "Fenton só pelo nome (proposta em F2 p.39); P450 é de UC19.",
+   "decisao": ""
+  },
+  {
+   "id": "Q0266",
+   "pergunta": "q-0266: por que a deficiência de G6PD se manifesta como anemia (D)",
+   "gabarito": "D: desbalanço redox causado pela falta de redução de NADP+ que leva à morte das hemácias",
+   "resposta_pelos_cards": "hemolise-g6pd (hemólise por H2O2 e pouca NADPH; Extra: o defeito está na via, não na glicólise nem no heme); rbc-sem-mito; gr-nadph. As alternativas A, B, C e E são desmontadas pelo Extra e por sem-atp/citosol (G6PD é enzima da via das pentoses, não da glicólise).",
+   "cards": [
+    "hemolise-g6pd",
+    "rbc-sem-mito",
+    "gr-nadph"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "Q0267",
+   "pergunta": "q-0267: NADPH aumentado e o efeito sobre G6P/lipídios",
+   "gabarito": "Banco: A (\"NADPH ativa a degradação de TAG, aumentando o glicerol...\"), com enunciado sobre síntese de lipídios",
+   "resposta_pelos_cards": "Os cards respondem a questão ORIGINAL da prova (NADPH alto inibe a G6PD e sobra G6P para a glicólise: nadph-alto-glicolise, g6pd-freio) e o papel do NADPH como redutor da lipogênese (nadph-funcao, sh-1791729319338). Eles contradizem o gabarito do banco: ativar a degradação de TAG não decorre de nada da aula.",
+   "cards": [
+    "nadph-alto-glicolise",
+    "g6pd-freio",
+    "nadph-funcao",
+    "sh-1791729319338"
+   ],
+   "estado": "parcial",
+   "falta": "O item do banco está malformado (enunciado e gabarito de outra pergunta; ver F35 p.2); corrigir o banco q-0267. Nenhum card novo.",
+   "decisao": "adiado",
+   "motivo_decisao": "q-0267 do banco malformada; corrigir o banco é outra rota e fica para Davi; a resposta da prova original é recuperável por g6pd-freio e nadph-alto-glicolise"
+  },
+  {
+   "id": "Q0268",
+   "pergunta": "q-0268: fases por situação (jejum; NADPH = ribose; ATP para lipídio; muito NADPH; nucleotídeo)",
+   "gabarito": "Nenhuma; oxidativa; as duas; as duas; não oxidativa",
+   "resposta_pelos_cards": "Idem M38: modos-1 cobra nucleotídeo → não oxidativa, NADPH = ribose → oxidativa, jejum → nenhuma; modos-2 traz \"both phases running\" na frente para ATP/lipídio e muito NADPH (lido, não recordado).",
+   "cards": [
+    "modos-1",
+    "modos-2"
+   ],
+   "estado": "parcial",
+   "falta": "Itens 3 e 4 dados na abertura de modos-2; proposta modos-3 (proposta de F2 p.22).",
+   "decisao": "rejeitado",
+   "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+  },
+  {
+   "id": "Q0291",
+   "pergunta": "q-0291: só precisa de ribose-5-P: caminho, composto de partida, compartimento, ATP",
+   "gabarito": "Ramo não oxidativo a partir de F6P + G3P (2 F6P + G3P → 3 R5P), citosol, sem NADPH, sem síntese de ATP (só 1 ATP da hexoquinase)",
+   "resposta_pelos_cards": "ribose-sem-g6pd: ribose a partir de F6P e G3P pela fase não oxidativa reversível, sem G6PD e sem NADPH (Extra); citosol; sem-atp (nenhum ATP). tc-ta e nao-ox-reacoes dão as trocas de 2C e 3C na direção oxidativa; a direção inversa e a estequiometria 2 F6P + G3P → 3 R5P não estão em frente nenhuma; o \"1 ATP da hexoquinase\" não aparece.",
+   "cards": [
+    "ribose-sem-g6pd",
+    "citosol",
+    "sem-atp",
+    "tc-ta",
+    "nao-ox-reacoes"
+   ],
+   "estado": "parcial",
+   "falta": "Esquematizar \"completo\" exige a direção inversa e a estequiometria; proposta em F35 p.4 (card \"3 ribose-5-P\") + 3ª linha de nao-ox-reacoes (proposta de F2 p.15).",
+   "decisao": "aceito",
+   "motivo_decisao": "rp-fecho-ciclo + linha no verso de ribose-sem-g6pd com a estequiometria (2 F6P + 1 G3P → 3 R5P) e sem-atp (nenhum ATP feito)"
+  },
+  {
+   "id": "q-0287",
+   "pergunta": "banco extra q-0287 (Gliconeogênese): glicose → ácido graxo; NADPH vem da via das pentoses",
+   "gabarito": "a) sim: citrato, ATP-citrato liase, ACC, FAS, com NADPH da via das pentoses; demais itens são de gliconeogênese/aminoácidos",
+   "resposta_pelos_cards": "Só o trecho \"NADPH da síntese de ácido graxo vem da via das pentoses\" toca esta aula: sh-1791729319338, tecidos-produto, nadph-funcao; a rota do citrato está no deck 15 (1794896360083). O resto é de outras aulas.",
+   "cards": [
+    "sh-1791729319338",
+    "tecidos-produto",
+    "nadph-funcao",
+    "sh-1794896360083"
+   ],
+   "estado": "reconstruivel",
+   "falta": "Nada desta questão exige card novo aqui.",
+   "decisao": ""
+  },
+  {
+   "id": "q-0347",
+   "pergunta": "banco extra q-0347 (Hemoglobina I): metaloproteínas (… Se na glutationa-peroxidase)",
+   "gabarito": "Metaloproteínas: Fe (Hb), Cu (SOD, complexo IV), Zn, Mg, Mn (SOD mitocondrial), Mo, Se (glutationa peroxidase)",
+   "resposta_pelos_cards": "Nenhum card da aula diz que a glutationa peroxidase contém selênio; só gpx e sh-1792117370072 dão a reação. O selênio é conteúdo da aula de Hemoglobina/metaloproteínas (UC01).",
+   "cards": [
+    "gpx"
+   ],
+   "estado": "nao",
+   "falta": "Selênio na GPx não é desta aula (fora; só menção no gabarito de outra aula). Sem proposta.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "selênio da glutationa peroxidase é da aula de hemoglobina/metais (UC01) e não aparece nesta aula"
+  },
+  {
+   "id": "q-0265",
+   "pergunta": "banco extra q-0265 (Lipídios regulação 2023): etapas da síntese de ácido graxo (NADPH na redução)",
+   "gabarito": "1 malonil; 2 condensação; 3 redução; 4 hidratação; 5 liberação",
+   "resposta_pelos_cards": "Fora desta aula: o deck 15 (Metabolismo de lipídios) tem o card das etapas do FAS (1794896361338: \"Fatty acid synthase, steps after condensation\") e do NADPH (1794896354311, 1794896362160). Nada a fazer aqui.",
+   "cards": [
+    "sh-1794896361338"
+   ],
+   "estado": "reconstruivel",
+   "falta": "Fora desta aula; coberto no deck 15.",
+   "decisao": ""
+  }
+ ],
+ "descartes": [
+  {
+   "arquivo": "F1",
+   "confere": true,
+   "motivo": "lido p.1-13 e varrido o resto: é a apostila NEBLI antiga (Etapas 1 a 3) escrita a partir dos mesmos slides; só repete as relações das lâminas 3-53 (incluindo 20% da glicose, 0,2% e ~400 g/ano), sem fonte nova."
+  },
+  {
+   "arquivo": "F4",
+   "confere": true,
+   "motivo": "varrido por 20 termos (pentose, NADPH, ribose, G6PD, glutationa, radical, superóxido, catalase, peroxidase…): os acertos são hematologia, mutação/reparo e DNA recombinante; p.6 \"peroxidase\" é grânulo do eosinófilo e p.23 \"radical\" é \"introdução brusca e radical de plasmídeos\"; nada de pentoses."
+  },
+  {
+   "arquivo": "F5",
+   "confere": true,
+   "motivo": "P1 composta 2022 lida: mutação/reparo (UvrABC, dímeros de timina), hematopoese e DNA recombinante; sem pentoses."
+  },
+  {
+   "arquivo": "F7",
+   "confere": true,
+   "motivo": "P2 anatomia 2023: texto curto de anatomia; varredura sem nenhum termo da aula."
+  },
+  {
+   "arquivo": "F10",
+   "confere": true,
+   "motivo": "P2 histologia 2023: histologia; varredura sem nenhum termo da aula."
+  },
+  {
+   "arquivo": "F11",
+   "confere": true,
+   "motivo": "P3 anatomia gabarito (423 caracteres): só anatomia."
+  },
+  {
+   "arquivo": "F12",
+   "confere": true,
+   "motivo": "P3 anatomia gabarito v2 (423 caracteres): só anatomia."
+  },
+  {
+   "arquivo": "F13",
+   "confere": true,
+   "motivo": "p.11 lida: afirmativas sobre ciclo da ureia (\"oxaloacetato → aspartato gera NADPH\" é afirmativa falsa de aminoácidos); a ligação OAA → gliconeogênese → G6P → via das pentoses é o item F31 Q2d, cuja proposta está em F31 p.2; demais páginas (p.3, 9, 10, 12) são de anatomia, histologia e curvas pós-prandiais."
+  },
+  {
+   "arquivo": "F14",
+   "confere": true,
+   "motivo": "P4 anatomia v2: só anatomia; varredura vazia."
+  },
+  {
+   "arquivo": "F15",
+   "confere": true,
+   "motivo": "P4 composta online 108 lida por varredura: histologia, anatomia e embriologia; sem pentoses."
+  },
+  {
+   "arquivo": "F16",
+   "confere": true,
+   "motivo": "P4 histologia v2: histologia (linfonodo, gametogênese, placenta); sem pentoses."
+  },
+  {
+   "arquivo": "F17",
+   "confere": true,
+   "motivo": "diff entre fontes/aula/Via das Pentoses.txt e fontes/aula/Via das pentoses - slides.txt vazio: duplicata exata de F2 (56 páginas)."
+  },
+  {
+   "arquivo": "F18",
+   "confere": true,
+   "motivo": "diff entre \"Exercícios de Bioquímica I\" e a apostila F3 vazio: mesmo texto, os 12 exercícios de pentoses já auditados em F3 p.4-5."
+  },
+  {
+   "arquivo": "F19",
+   "confere": true,
+   "motivo": "Exercícios de Bioquímica II (5 mil caracteres) lido: aminoácidos e glicogênio; varredura sem nenhum termo da aula."
+  },
+  {
+   "arquivo": "F21",
+   "confere": true,
+   "motivo": "gabarito de aminoácidos: aminoácidos essenciais/ciclo da ureia; único acerto da varredura é \"essenciais\"."
+  },
+  {
+   "arquivo": "F22",
+   "confere": true,
+   "motivo": "p.5 Q10 lida: \"enzima málica e G6PD ambas produzem NADPH\" para síntese de ácido graxo, colesterol e glutationa; é a aula de Lipídios e o deck 15 já tem os cards (1794896360336, 1794896364984); o resto é de lipídios."
+  },
+  {
+   "arquivo": "F23",
+   "confere": true,
+   "motivo": "gabarito de glicogênio: só G6P/fosfoglicomutase."
+  },
+  {
+   "arquivo": "F25",
+   "confere": true,
+   "motivo": "monitoria de aminoácidos A: glutamato desidrogenase reduz NAD+/NADP+, ureia; sem pentoses."
+  },
+  {
+   "arquivo": "F26",
+   "confere": true,
+   "motivo": "monitoria de aminoácidos B: p.5 item d afirma \"no jejum há priorização da via das pentoses no fígado\" (afirmativa de prova de aminoácidos, falsa); só reforça o \"nenhuma fase no jejum\" de modos-1; demais páginas ureia/glutamato."
+  },
+  {
+   "arquivo": "F27",
+   "confere": true,
+   "motivo": "monitoria de glicogênio A: p.4 diz que a G6P pode ir à via das pentoses (já em destinos-g6p); o resto é glicogênio."
+  },
+  {
+   "arquivo": "F28",
+   "confere": true,
+   "motivo": "monitoria de lipídeos A: p.4 \"enzima málica forma NADPH citosólico\" é do deck 15; resto é β-oxidação/lipólise."
+  },
+  {
+   "arquivo": "F29",
+   "confere": true,
+   "motivo": "monitoria de lipídeos B: p.5 Q10 (enzima málica e G6PD produzem NADPH) é o mesmo trecho de F22, coberto no deck 15."
+  },
+  {
+   "arquivo": "F34",
+   "confere": true,
+   "motivo": "NÃO VERIFICADO: o PDF do Marzzoco (60 MB no Drive da turma, em nuvem) não abre (PyMuPDF \"Invalid number of pages\"; leitura do final expira). O motivo original (Lehninger 14.5 é a referência lida; a monitoria A cita Lehninger) é plausível, mas o capítulo de pentoses do Marzzoco não foi lido por mim; o executor deve baixar o arquivo e conferir."
+  }
+ ],
+ "anking": {
+  "secoes": [
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+   "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency (0 notas com a tag; conteúdo coberto pelas outras seções)",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+   "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+   "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt::Extra",
+   "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::03_Respiratory_(Oxidative)_Burst:_Pathway",
+   "#AK_Step1_v12::#B&B::18_Pathology::01_General::03_Free_Radicals",
+   "#AK_Step1_v12::#B&B::18_Pathology::01_General::03_Free_Radicals::Extra",
+   "#AK_Step1_v12::#FirstAid::04_Pathology::01_Cellular_Injury::07_Free_radical_injury",
+   "#AK_Step1_v12::#Pathoma::01_Growth_Adaptations::04_Free_Radical_Injury",
+   "#AK_Step1_v12::#FirstAid::02_Immunology::03_Immune_Responses::07_Respiratory_burst::*Basics",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::04_Respiratory_(Oxidative)_Burst:_Clinical_Implications",
+   "+ consultas de leitura por texto no AnkiConnect (transketolase, transaldolase, sedoheptulose, xylulose, erythrose, ribulose, ribonucleotide reductase, citrate shuttle, ATP citrate lyase, PFK-1 citrate, NADPH, glutathione, methemoglobin, PRPP, deoxyribose, catalase peroxisome, GLUT, SGLT, superoxide)"
+  ],
+  "candidatos": [
+   {
+    "nid": 1475890836190,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: sem-atp (a via oxida a glicose sem ATP porque o NADP+ captura os elétrons)"
+   },
+   {
+    "nid": 1475890843277,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: sem-atp (a via oxida a glicose sem ATP porque o NADP+ captura os elétrons)"
+   },
+   {
+    "nid": 1475890887804,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: fase-unico-sentido (as duas desidrogenases são irreversíveis)"
+   },
+   {
+    "nid": 1475890905198,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: isomerase (Extra: reação reversível) e ribulose-destinos"
+   },
+   {
+    "nid": 1475890910326,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: tecidos-produto e sh-1791729319338 (fígado: NADPH para ácido graxo, colesterol e esteroides)"
+   },
+   {
+    "nid": 1475890914685,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1791743343758 (neutrófilo, NADPH para a NADPH oxidase)"
+   },
+   {
+    "nid": 1475890974023,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: gsh-cys (Extra define GSH e GSSG); nomenclatura isolada tem pouco rendimento"
+   },
+   {
+    "nid": 1475890978430,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: gsh-cys (Extra define GSH e GSSG); nomenclatura isolada tem pouco rendimento"
+   },
+   {
+    "nid": 1475890986375,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: gpx e rbc-nadph-h2o2 (GPx usa GSH para reduzir H2O2)"
+   },
+   {
+    "nid": 1475890995812,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: gpx e rbc-nadph-h2o2 (GPx usa GSH para reduzir H2O2)"
+   },
+   {
+    "nid": 1475891003010,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1475891005930,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1475896526687,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: deck 15 Lipídios (nid 1794896364984 \"FA synthesis requires NADPH from the HMP shunt and malic enzyme\"); fora desta aula"
+   },
+   {
+    "nid": 1475896586329,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: ácido graxo sintase é da aula de Lipídios (deck 15 tem 1794896361589)"
+   },
+   {
+    "nid": 1476660873231,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: sh-1794623088883 (NADPH em processos anabólicos)"
+   },
+   {
+    "nid": 1476660880633,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: NADPH no citocromo P450 é da aula de metabolismo de fármacos (UC19); Liao p.9 só lista o P450 como fonte de radicais"
+   },
+   {
+    "nid": 1478995081660,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995084616,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: Extra de hemolise-g6pd (herança ligada ao X)"
+   },
+   {
+    "nid": 1478995088324,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: rbc-nadph-h2o2 (H2O2 como oxidante da hemácia)"
+   },
+   {
+    "nid": 1478995091598,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "ja_no_deck: gpx e rbc-nadph-h2o2 (GPx usa GSH para reduzir H2O2)"
+   },
+   {
+    "nid": 1478995099150,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "ja_no_deck: gr-nadph (NADPH da G6PD regenera a GSH)"
+   },
+   {
+    "nid": 1478995106799,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "ja_no_deck: hemolise-g6pd (suscetibilidade ao estresse oxidativo por pouco NADPH)"
+   },
+   {
+    "nid": 1478995115024,
+    "secao": "#FirstAid::17_G6PD_deficiency; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995118248,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995125325,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995133721,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995145279,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995187528,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995199354,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995205947,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995213583,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #FirstAid::17_G6PD_deficiency",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995216607,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995219493,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995222614,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995225570,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995228255,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1478995236801,
+    "secao": "#FirstAid::17_G6PD_deficiency; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1479267263688,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: rbc-10 (par complementar 10%/90%)"
+   },
+   {
+    "nid": 1489874896895,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1508367073933,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt; #Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1554354494537,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: ácidos nucleicos são de outra aula; ribose × desoxirribose já entra por sh-1794532892110"
+   },
+   {
+    "nid": 1556832606906,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: nadph-funcao e ribose-funcao (a via produz NADPH e pentose)"
+   },
+   {
+    "nid": 1556850621291,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "fora: repete a figura do pentose-fosfato já usada em mcat-figura e sh-1794624625753 (mesma série GdenBesten); NADP+ → NADPH já está em g6pd-nadph e co2-2nadph"
+   },
+   {
+    "nid": 1556850884842,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: sh-1794624625753 (cópia viva da mesma nota, G6P → via das pentoses)"
+   },
+   {
+    "nid": 1556902300947,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: hmp-nome"
+   },
+   {
+    "nid": 1556903383639,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: limitante"
+   },
+   {
+    "nid": 1556903713756,
+    "secao": "#Bootcamp::07_Oxidative_Stress::01-02 / #FirstAid::16 / #SketchyBiochem::13 / #Pixorize::11 Pentose Phosphate",
+    "decisao": "ja_no_deck: citosol"
+   },
+   {
+    "nid": 1474164736251,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: hexoquinase/glicoquinase são da Glicólise (UC01 Bioquímica 28)"
+   },
+   {
+    "nid": 1474164741147,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: hexoquinase/glicoquinase são da Glicólise (UC01 Bioquímica 28)"
+   },
+   {
+    "nid": 1476496170803,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: síntese de purinas é da aula de nucleotídeos; ribose-5-P → PRPP já está em prpp"
+   },
+   {
+    "nid": 1476583315863,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica da tiamina (Wernicke-Korsakoff, tratamento) não dada na aula; o cofator TPP fica no card tpp"
+   },
+   {
+    "nid": 1476583349919,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: diagnóstico de deficiência de tiamina pela atividade da transcetolase é clínica; a enzima e o TPP já estão em tpp"
+   },
+   {
+    "nid": 1481562848895,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica da tiamina (Wernicke-Korsakoff, tratamento) não dada na aula; o cofator TPP fica no card tpp"
+   },
+   {
+    "nid": 1487470227188,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1794547292557 (sequência O2 → superóxido → H2O2 → •OH → água)"
+   },
+   {
+    "nid": 1487470250734,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1792117370323 (antioxidantes)"
+   },
+   {
+    "nid": 1487470252945,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1792117369823 (SOD)"
+   },
+   {
+    "nid": 1487642714884,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1792240189395 (burst respiratório usa O2)"
+   },
+   {
+    "nid": 1487642718524,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1791780361781 (HOCl como produto final do burst)"
+   },
+   {
+    "nid": 1487642722079,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1791780361432 (NADPH oxidase faz superóxido)"
+   },
+   {
+    "nid": 1487642726245,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1792242115594 (SOD no burst)"
+   },
+   {
+    "nid": 1487642730357,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "ja_no_deck: sh-1791780361607 (mieloperoxidase faz HOCl)"
+   },
+   {
+    "nid": 1487642733736,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1487642739271,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1487642744886,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1487642775452,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1497106587707,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1497440307298,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1500234392681,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1503265059281,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1506190688913,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1506204165300,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1506212687876,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1509845141903,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1509845141904,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1540413420290,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica da tiamina (Wernicke-Korsakoff, tratamento) não dada na aula; o cofator TPP fica no card tpp"
+   },
+   {
+    "nid": 1555543966985,
+    "secao": "#B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: clínica/diagnóstico/fármaco da deficiência de G6PD (MEMORY §2: bioquímica sem clínica; G6PD só como mecanismo do NADPH); o mecanismo está em hemolise-g6pd"
+   },
+   {
+    "nid": 1556127893296,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury; #B&B::05_HMP_Shunt / #Physeo::12_HMP_Shunt / #DirtyMedicine::03_HMP_Shunt",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1471899221722,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1471899234512,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1474254027249,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1476584071161,
+    "secao": "texto: glutathione",
+    "decisao": "fora: vitaminas antioxidantes não dadas; a cópia 1792117370323/1794689229190 já cobre"
+   },
+   {
+    "nid": 1478834050609,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486590791883,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486590976651,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486590985316,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486590994020,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486590997246,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486591044900,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1486776374938,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1486776394241,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1486776399210,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1487470229408,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "ja_no_deck: sh-1794547292557 (sequência O2 → superóxido → H2O2 → •OH → água)"
+   },
+   {
+    "nid": 1487470231445,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "ja_no_deck: sh-1794547292557 (sequência O2 → superóxido → H2O2 → •OH → água)"
+   },
+   {
+    "nid": 1487470234455,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "entra: fonte de radicais por radiação ionizante (lâmina 41): associar a cópia viva 1792117369271 (sem card novo)"
+   },
+   {
+    "nid": 1487470236560,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "ja_no_deck: sh-1792117368771 (•OH é o radical mais danoso)"
+   },
+   {
+    "nid": 1487470238614,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "ja_no_deck: sh-1792117369023 (Fenton); mecanismo H2O2 + Fe2+ → •OH virou proposta autoral em F2 p.39"
+   },
+   {
+    "nid": 1487470244885,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "ja_no_deck: sh-1792117369568 (peroxidação de lipídios e oxidação de DNA e proteínas)"
+   },
+   {
+    "nid": 1487470255062,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "ja_no_deck: sh-1792117370072 (catalase e GPx); atenção ao Extra errado dessa cópia (achado)"
+   },
+   {
+    "nid": 1487470260293,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: transferrina e ceruloplasmina não dadas na aula (UC03 Lesão celular)"
+   },
+   {
+    "nid": 1487470262097,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1487470267945,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1487470274721,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1487642751066,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1488855193129,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: toxicologia do paracetamol (UC19/UC03), não dada na aula"
+   },
+   {
+    "nid": 1488855196597,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: toxicologia do paracetamol (UC19/UC03), não dada na aula"
+   },
+   {
+    "nid": 1488855200902,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: toxicologia do paracetamol (UC19/UC03), não dada na aula"
+   },
+   {
+    "nid": 1490066261471,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1490066265387,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1496159743226,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1520709291667,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1521306536672,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: doença granulomatosa crônica, catalase-positivos e imunodeficiência são de Imunologia/Microbiologia (UC03); a aula dá só o burst como arma"
+   },
+   {
+    "nid": 1522249953943,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: patologia/clínica de lesão por radical (UC03 Lesão celular), toxicologia ou vitaminas, não dadas nesta aula; as que servem (antioxidantes, radiação, ferro) já têm cópia associada"
+   },
+   {
+    "nid": 1525561591368,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: zonas do lóbulo, CYP2E1/P450 e fases do metabolismo de fármacos são de UC08/UC19"
+   },
+   {
+    "nid": 1530807383669,
+    "secao": "#B&B::03_Free_Radicals / #FirstAid::07_Free_radical_injury / #Pathoma::04_Free_Radical_Injury",
+    "decisao": "fora: toxicologia do paracetamol (UC19/UC03), não dada na aula"
+   },
+   {
+    "nid": 1474164763461,
+    "secao": "texto: PFK-1 + citrate (cópia viva 1791647347871, UC03 Integração I)",
+    "decisao": "entra: lâmina 52 (o citrato inibe a PFK-1 e empurra a G6P para a via): associar a cópia viva 1791647347871 (sem card novo)"
+   },
+   {
+    "nid": 1475896543773,
+    "secao": "texto: citrate shuttle (cópia viva 1791729318437, UC03 Integração II)",
+    "decisao": "entra: lâmina 52 (ATP alto → citrato sai da mitocôndria → acetil-CoA citosólico): associar o card do deck 15 desta UC, nid 1794896360083, ou a cópia UC03 1791729318437 (sem card novo)"
+   },
+   {
+    "nid": 1475896519521,
+    "secao": "texto: citrate shuttle",
+    "decisao": "fora: repete 1475896543773; o deck 15 já cobre o citrato como fonte de acetil-CoA citosólico"
+   },
+   {
+    "nid": 1475896551561,
+    "secao": "texto: citrate shuttle",
+    "decisao": "fora: ATP-citrato liase é da aula de Lipídios (deck 15 1794896360083 Extra)"
+   },
+   {
+    "nid": 1475896509771,
+    "secao": "texto: citrate shuttle",
+    "decisao": "fora: regulação da acetil-CoA carboxilase é da aula de Lipídios"
+   },
+   {
+    "nid": 1474164957556,
+    "secao": "texto: methemoglobin",
+    "decisao": "entra: precisão de fe2-hb (lâmina 27): AnKing diz que é a falta de NADH que impede reduzir Fe3+ em Fe2+ (metaemoglobina redutase); o card autoral atribui só à glutationa. Usar como fonte do ajuste do Extra, não como card novo (ver achado)"
+   },
+   {
+    "nid": 1473375503319,
+    "secao": "texto: methemoglobin",
+    "decisao": "fora: ferro ferroso da hemoglobina é da aula de Hemoglobina (UC01 Bioquímica 08); o Extra de fe2-hb já define metaemoglobina"
+   },
+   {
+    "nid": 1475982673637,
+    "secao": "texto: NADPH",
+    "decisao": "fora: HMG-CoA redutase exige 2 NADPH é da aula de colesterol/lipídios"
+   },
+   {
+    "nid": 1462128186045,
+    "secao": "texto: GLUT",
+    "decisao": "fora: GLUT-4 e insulina são de outra aula (UC01); a lâmina 5 só contrasta GLUT × SGLT e já tem duas cópias associadas"
+   },
+   {
+    "nid": 1462809621604,
+    "secao": "texto: GLUT",
+    "decisao": "fora: GLUT-2 bidirecional é de outra aula; a lâmina 5 já está coberta por sh-1794523232394 e sh-1794624627553"
+   },
+   {
+    "nid": 1476496092981,
+    "secao": "texto: ribonucleotide reductase",
+    "decisao": "fora: ribonucleotídeo redutase é da aula de nucleotídeos; a lâmina 33 só mostra ribose × desoxirribose (sh-1794532892110)"
+   }
+  ]
+ },
+ "achados": [
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.15-16; F33 p.607; F32 p.4; F6 p.28; Liao p.7 (provas M24, M42, M48, Q0291)",
+   "evidencia": "nao-ox-reacoes cobra só as duas primeiras trocas (c1 em sedoheptulose-7-P e erythrose-4-P); a 3ª (\"Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P\") está só no Extra, e nenhum card diz como as duas G3P voltam a G6P (aldolase + FBPase-1 + isomerase). reciclagem diz \"six pentose phosphates into five hexose phosphates\" sem o como.",
+   "impacto": "O fecho do ciclo (6 pentoses → 5 hexoses) é o núcleo \"processo de verdade\" da fase não oxidativa e o que as monitorias C, Lehninger e Liao desenham; a prova pede \"esquematize o caminho completo\" (q-0291). Hoje o aluno recita o resultado sem refazer as etapas.",
+   "gravidade": "grave",
+   "proposta": "AUTORAL (T2, filho de MODELO do organizador nao-ox-reacoes): acrescentar a 3ª linha ao nao-ox-reacoes: 'Transketolase again, erythrose-4-P (4C) + xylulose-5-P (5C): fructose-6-P (6C) + {{c1::glyceraldehyde-3-P}} (3C)' (a contagem de carbonos 4+5=6+3 induz a resposta). Verso: 'The pathway ends by handing F6P and G3P to glycolysis.' Mantém ≤ 4 lacunas por índice. || AUTORAL (T2): frente '<b>Non-oxidative phase</b>, closing the cycle: two glyceraldehyde-3-P join as fructose-1,6-bisphosphate by {{c1::aldolase}}, and fructose-1,6-bisphosphatase then removes the phosphate' ; verso: 'F6P isomerizes to glucose-6-P, so 6 pentoses end as 5 hexoses and can re-enter the dehydrogenase. These are the same enzymes of gluconeogenesis.' (Lehninger p.577; Monitoria C Q5; F6 p.28; Liao p.7). Lacuna 'aldolase' tem vizinho FBPase no verso; trocar para 'fructose-1,6-bisphosphate' se Davi preferir o nome do intermediário.",
+   "decisao": "aceito",
+   "motivo_decisao": "rp-fecho-ciclo (a 3ª troca e o fecho numa frente própria, sem saturar o organizador nao-ox-reacoes, cuja 3ª linha teria a resposta G3P visível nas linhas de cima) + associada da FBPase-1"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.22-23; F8 p.5; F35 p.3 (Q0268 itens 3 e 4; M38)",
+   "evidencia": "modos-2 abre com \"Pentose phosphate pathway with both phases running:\" e cobra só G6P (reciclagem) e glicólise (desvio do G3P). \"As duas fases\" para \"muito NADPH\" e \"ATP para lipídio\" é lido, nunca recordado; modos-1 cobra apenas jejum, NADPH = ribose e nucleotídeo.",
+   "impacto": "Dois dos cinco itens da questão de prova P2 2023 (q-0268) dependem de \"as duas\" e ficam passivos.",
+   "gravidade": "leve",
+   "proposta": "AUTORAL modos-3 (T4, filho de MODELO 1793476864632/organizador de micoses): frente '<b>Pentose phosphate pathway</b>, phases by demand (continued): / / Much more <u>NADPH</u> than ribose-5-P needed (fatty acid synthesis): {{c1::both}} phases / <u>NADPH and ATP</u> needed: {{c1::both}} phases, glyceraldehyde-3-P sent to glycolysis' ; verso: 'The oxidative phase makes the NADPH; the non-oxidative phase either recycles ribose-5-P to glucose-6-P (more NADPH) or hands trioses to glycolysis (ATP).' Alternativa mais barata: em modos-2 trocar a abertura 'with both phases running' por 'Pentose phosphate pathway, when much NADPH is needed:' e pôr c1 em 'both' (mantendo o c2 na reciclagem/desvio), para que 'as duas fases' passe a ser cobrado e não dado.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "modos-2 já diz na frente que as duas fases rodam e cobra o que distingue cada situação (ribose-5-P reciclada a G6P × G3P para a glicólise); um card com {{both}} sairia das próprias linhas (reciclar exige a fase não oxidativa e gerar NADPH a oxidativa), lacuna derivável pelo teste da derivação; a questão se reconstrói raciocinando com modos-1 e modos-2"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.39 (Fenton); prova M44",
+   "evidencia": "sh-1792117369023: \"Pathologic generation of free radicals arises with metals (e.g., copper and iron) via the {{c1::Fenton}} reaction\" (Extra: \"Generates •OH\"). O slide traz H2O2 + Fe2+ → Fe3+ + •OH + OH−.",
+   "impacto": "O card associado pede o nome; o par H2O2 + Fe2+ (o porquê do ferro livre ser perigoso) só aparece no Extra.",
+   "gravidade": "leve",
+   "proposta": "AUTORAL (T1, filho de HDAC 1791631347467): frente 'In the <b>Fenton reaction</b>, <u>Fe²⁺</u> reduces hydrogen peroxide and produces the {{c1::hydroxyl}} radical, which is why free iron is dangerous' ; verso 'H₂O₂ + Fe²⁺ → Fe³⁺ + •OH + OH⁻; •OH is the most reactive ROS (2.31 V).'",
+   "decisao": "ajustado",
+   "motivo_decisao": "rp-fenton com a lacuna no peróxido de hidrogênio, porque 'hydroxyl' já é resposta da associada sh-1792117368771 e sairia de 'OH' na própria frente (teste da derivação)"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F20 p.8; F24 p.2; F2 p.17/51 (provas M28, M43)",
+   "evidencia": "Gabarito M28/M43: \"regulada alostericamente pelo NADPH; a fase não oxidativa é regulada por ação de massas\". g6pd-freio diz \"competitively inhibited\"; \"ação de massas\" só em fase-unico-sentido (Extra: \"the non-oxidative phase just follows mass action\").",
+   "impacto": "A fonte diverge (slide e monitoria A: competição; Liao, gabarito e Lehninger: alostérica/NADP+ ativa alostericamente). O aluno que responde só pelos cards diz \"competitiva\" e não tem \"ação de massas\".",
+   "gravidade": "leve",
+   "proposta": "1) Extra de g6pd-freio: 'Slides call the NADPH inhibition competitive; textbooks and answer keys call the NADP+/NADPH control allosteric: both mean the two bind the same site and their ratio sets the rate.' 2) AUTORAL (T3): frente 'The <b>non-oxidative phase</b> has no regulated enzyme: its reactions sit near equilibrium, so direction follows the concentrations by {{c1::mass action}}' ; verso 'Substrate excess pushes pentoses to F6P/G3P; excess F6P/G3P pushes to ribose-5-P. Only G6PD is switched by NADPH.'",
+   "decisao": "aceito",
+   "motivo_decisao": "g6pd-freio sem 'competitively' e verso com as duas descrições; rp-acao-massas"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F35 p.4 (Q0291); F3 p.4 Ex.5/Ex.9",
+   "evidencia": "ribose-sem-g6pd pede F6P e G3P, mas a estequiometria \"2 F6P + G3P → 3 R5P\" (6+6+3 = 3×5) e o custo \"1 ATP da hexoquinase\" não estão em nenhuma frente; modos-1 e ribose-sem-g6pd só mostram o sentido inverso por reversibilidade.",
+   "impacto": "q-0291 pede esquema completo, compartimento e discussão do ATP; sem a estequiometria o aluno não fecha o balanço.",
+   "gravidade": "leve",
+   "proposta": "AUTORAL (T2): frente 'To make <b>ribose-5-phosphate</b> without NADPH, the non-oxidative phase runs <u>backwards</u>: 2 fructose-6-P + 1 glyceraldehyde-3-P give {{c1::3}} ribose-5-P (6+6+3 = 3×5 carbons)' ; verso 'No ATP is made or spent in these steps; the only cost is the ATP of hexokinase upstream.'",
+   "decisao": "ajustado",
+   "motivo_decisao": "estequiometria como linha do verso de ribose-sem-g6pd em vez de card próprio: o número 3 sairia da conta de carbonos (15 = 3 × 5), lacuna derivável"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.52; prova M43 (intermediários) e Q0267",
+   "evidencia": "Lâmina 52 (figura \"Via das pentoses da biossíntese de lipídeos\"): ATP alto bloqueia a cadeia, o citrato sai da mitocôndria, vira acetil-CoA → malonil-CoA → ácido graxo com gasto de NADPH, e uma seta pontilhada do citrato citosólico inibe a PFK-1. atp-alto-vpp só diz \"high ATP slows glycolysis at phosphofructokinase-1\"; nenhum card da aula tem a figura 52 nem o citrato.",
+   "impacto": "Falta o elo ATP → citrato → PFK-1/lipogênese que a lâmina desenha; AnKing e o deck 15 já têm os cards.",
+   "gravidade": "leve",
+   "proposta": "ASSOCIAR (AnKing primeiro, sem card autoral): sh-1791647347871 (cópia viva de 1474164763461, \"PFK-1 is inhibited by ATP and citrate\") e sh-1794896360083 (deck 15, \"High mitochondrial ATP inhibits isocitrate dehydrogenase, so citrate accumulates and leaves... carrying acetyl-CoA\"). Opcional: usar a figura da lâmina 52 (visual/lamina-52.png) como imagem de um deles.",
+   "decisao": "aceito",
+   "motivo_decisao": "associadas sh-1791647347871 e sh-1794896360083"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "hemolise-g6pd (ponteiro para a passada 2)",
+   "evidencia": "Front: \"...an oxidant such as fava beans finds too little NADPH to keep glutathione reduced, so H2O2 attacks the red cell membrane and causes {{c1::hemolysis}}\". A frente entrega toda a cadeia e a lacuna fica no desfecho, derivável do verbo \"attacks the red cell membrane and causes\".",
+   "impacto": "Teste da derivação (APRENDIZADO-REVISOR, padrão consolidado, caso 5): a relação G6PD baixa → NADPH → GSH → H2O2 → membrana está recuperável só pela soma de gr-nadph, rbc-nadph-h2o2 e rbc-sem-mito, não por este card. Registrado aqui para a passada 2 julgar a lacuna.",
+   "gravidade": "leve",
+   "proposta": "Passada 2 decide. Candidata: lacuna em \"glutathione\" ou \"peroxidation\" mantendo \"hemolysis\" no verso.",
+   "decisao": "adiado",
+   "motivo_decisao": "decisão da lacuna de hemolise-g6pd fica para a passada 2 (qualidade), que julga o teste da derivação card a card"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "fe2-hb (F2 p.27)",
+   "evidencia": "Front: \"By keeping red cell proteins reduced, glutathione also keeps heme iron as {{c1::Fe2+}}, the only form that binds O2\". O slide 27 diz isso, mas o AnKing 1474164957556 atribui a redução de Fe3+ em Fe2+ à falta de NADH (metaemoglobina redutase).",
+   "impacto": "A afirmação \"glutationa mantém o Fe2+\" é fiel ao slide mas incompleta: o sistema principal que reduz a metaemoglobina é o NADH (citocromo b5 redutase); o caminho NADPH/glutationa é reserva. Risco de ensinar a hierarquia errada.",
+   "gravidade": "leve",
+   "proposta": "Conferir com Lehninger/Hemoglobina antes de mudar. Se confirmar: Extra de fe2-hb com \"The main metHb-reducing system is NADH-cytochrome b5 reductase; the NADPH/glutathione route is the backup.\" (sem card novo).",
+   "decisao": "ajustado",
+   "motivo_decisao": "a lâmina 27 afirma que a glutationa mantém o Fe2+ da hemoglobina, então o card fica; verso ganha a linha de que a principal enzima que reduz a metemoglobina usa NADH"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "sh-1792117370072 (cópia viva, UC03 Lesão celular)",
+   "evidencia": "Extra: \"O2 +(NADPH oxidase)→ O2- +(Superoxide Dismutase)→ H2O2 +(Catalase)→ OH- +(Glutathione peroxidase)→ H2O\". O Extra do AnKing original põe \"OH-\" como produto da catalase e depois GPx → H2O.",
+   "impacto": "Cadeia errada: catalase e GPx levam H2O2 a H2O (+O2), não passam por OH-/•OH. Esse card conta como cobertura desta aula (slide 39).",
+   "gravidade": "leve",
+   "proposta": "Corrigir o Extra da cópia NEBLI (não o original AnKing): \"O2 →(NADPH oxidase) O2•− →(SOD) H2O2 →(catalase / glutathione peroxidase) H2O (+ O2 with catalase)\". Mesma correção em 1487470255062 se a cópia aparecer em outros decks.",
+   "decisao": "aceito",
+   "motivo_decisao": "Extra da cópia NEBLI sh-1792117370072 corrigido no vivo: catalase ou glutationa peroxidase levam o H2O2 a água (a cadeia mostrava catalase → OH−); original AnKing intocado"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.7 × rbc-10",
+   "evidencia": "Slide 7: \"Ocorre no citosol de todas as células (20% da glicose)\"; rbc-10 (AnKing): \"In erythrocytes, 10% of glucose is used for the HMP shunt\". O número do slide não está em nenhum card.",
+   "impacto": "Dois números aparentemente em conflito, sem que nenhum card diga de qual célula é cada um.",
+   "gravidade": "leve",
+   "proposta": "Não criar card. Extra de citosol (AnKing viva 1475885151094): \"Slides: ~20% of glucose in a typical cell; erythrocytes ~10% (AnKing)\". Ou deixar de fora de propósito.",
+   "decisao": "aceito",
+   "motivo_decisao": "linha no verso da cópia AnKing citosol com os 20% da lâmina 7"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.12/28 (ribose-funcao, ribulose-destinos)",
+   "evidencia": "Slide 12: nucleotídeos geram \"molécula trifosfatadas, coenzimas, ácidos nucleicos\"; slide 28: \"coenzimas (NAD+, FAD, CoA, ATP)\". Só o Extra de ribulose-destinos cita NAD+, FAD e CoA.",
+   "impacto": "Detalhe do slide só no verso; aceitável pela regra \"detalhe secundário no verso pode bastar\", mas a prova M32 (Q3) pede os usos da ribose-5-P.",
+   "gravidade": "leve",
+   "proposta": "Extra de ribose-funcao (AnKing 1475890826960): \"Nucleotides also build ATP and the coenzymes NAD+, FAD and CoA.\" Sem card novo.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "coenzimas (NAD+, FAD, CoA) já estão no verso de ribulose-destinos; é desdobramento secundário do destino da ribose-5-P, e o MEMORY §2 manda o que amplia sem virar card para o Extra"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F31 p.2 Q2d (gabarito D) e F13 p.11 (afirmativa)",
+   "evidencia": "Gabarito do simulado de monitoria: \"O oxaloacetato pode gerar NADPH\" (via gliconeogênese → G6P → via). Só sem-atp traz no Extra: \"Oxaloacetate can feed it only after gluconeogenesis turns it into glucose-6-phosphate\".",
+   "impacto": "A mesma afirmação aparece como afirmativa FALSA na prova de aminoácidos (F13 p.11): o aluno precisa saber distinguir \"indiretamente, após virar G6P\" de \"diretamente na transaminação\". Hoje só no verso.",
+   "gravidade": "leve",
+   "proposta": "AUTORAL leve (T2): frente 'Oxaloacetate can end up making NADPH only <u>indirectly</u>: gluconeogenesis turns it into {{c1::glucose-6-phosphate}}, which can enter the pentose phosphate pathway' ; verso 'The pathway starts at G6P, so any carbon that reaches G6P can feed it.' Opcional (M52 foi \"fora\" na lista; decisão do executor).",
+   "decisao": "rejeitado",
+   "motivo_decisao": "ver motivo em F31 p.2: pegadinha de simulado já resolvida pelos cards da entrada da via"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.6 (NADH/NAD+)",
+   "evidencia": "Slide 6, \"Quando\": \"Glicólise inibida (ATP; NADH/NAD+)\". atp-alto-vpp cobra só o ATP.",
+   "impacto": "Metade da condição do slide; baixo rendimento.",
+   "gravidade": "leve",
+   "proposta": "Extra de atp-alto-vpp: \"High NADH/NAD+ also slows glycolysis (GAPDH needs NAD+), which leaves more glucose-6-phosphate for the pathway.\" Sem card novo.",
+   "decisao": "aceito",
+   "motivo_decisao": "linha no verso de atp-alto-vpp"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F35 p.2 (banco q-0267)",
+   "evidencia": "q-0267 no banco: enunciado \"Por que um dos efeitos do aumento de NADPH é o aumento da síntese de lipídios?\", gabarito A \"NADPH ativa a degradação de triacilgliceróis...\". A prova original (F8 p.2 e F9 p.7) pergunta por que o NADPH aumenta a G6P para a glicólise e dá \"somente I\" (NADPH inibe a G6PD).",
+   "impacto": "O banco mistura enunciado e alternativas de outra pergunta; a Q0267 da lista (saber) herdou a confusão. Os cards respondem a questão original, mas a lista e o banco mentem.",
+   "gravidade": "leve",
+   "proposta": "Corrigir banco/questoes/q-0267.md (enunciado e gabarito da prova P2 2023 p.2) e o item Q0267 da lista; sem card novo.",
+   "decisao": "adiado",
+   "motivo_decisao": "corrigir o banco é outra rota (banco/CLAUDE.md), fica para Davi"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.56; F2 p.55; F34 (descarte)",
+   "evidencia": "p.56 traz três vídeos do e-aulas (idItem 20900, 21329, 21660) e p.55 uma animação externa; F34 (Marzzoco) não abre (PDF em nuvem, 60 MB). A fala do professor desses vídeos e o capítulo do Marzzoco não foram auditados.",
+   "impacto": "Limitação declarada da passada 1: o Marzzoco é o livro-base da disciplina e os vídeos podem trazer a ênfase do professor.",
+   "gravidade": "leve",
+   "proposta": "Executor: baixar o Marzzoco (capítulo da via das pentoses-fosfato), extrair texto e, se possível, a transcrição dos vídeos; reabrir só as relações novas. Não bloqueia o deck.",
+   "decisao": "adiado",
+   "motivo_decisao": "o Marzzoco está só na nuvem e a cópia estourou o tempo (20/11); o Lehninger 14.5, referência da aula, foi lido; os vídeos do e-aulas não são acessíveis daqui"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "gr × gr-nadph × rbc-nadph-h2o2 × rbc-sem-mito × estresse-oxidativo",
+   "evidencia": "Cinco cards cobram o mesmo elo NADPH → glutationa redutase → GSH: gr (\"glutathione reductase\", Extra: NADPH e FAD), gr-nadph (\"glutathione reductase requires NADPH provided by G6PD\"), rbc-nadph-h2o2, rbc-sem-mito, estresse-oxidativo. gr e gr-nadph têm as mesmas duas respostas (enzima e NADPH).",
+   "impacto": "Peso: o circuito da glutationa ocupa ~11 dos 46 cards (fora os associados), enquanto a fase não oxidativa tem 8 e o fecho do ciclo, nenhum. gr × gr-nadph repetem a mesma relação (A3).",
+   "gravidade": "leve",
+   "proposta": "Preservar tudo (AnKing originais, Davi aceita avulso + organizador); no máximo, suspender ou fundir gr em gr-nadph pelo Extra se Davi achar repetitivo. Priorizar os cards de F2 p.15-16 antes de mexer aqui.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "os cards da glutationa são AnKing originais com ganhos distintos (enzima, cofator, órgão) e Davi aceita avulso ao lado de organizador; sem duplicata de resposta no gate 9"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "tpp (Extra), hemolise-g6pd (Extra), tecidos de F2 p.42",
+   "evidencia": "tpp Extra: \"Abnormal variants of transketolase may predispose to Wernicke-Korsakoff syndrome\"; hemolise-g6pd Extra cita \"Primaquine and sulfa drugs\", \"400 million\".",
+   "impacto": "Clínica no verso de AnKing e autoral, dentro do teto de 5% (hemolise-g6pd e malaria = 2 de 46 cards = 4,3%); só vale a atenção de não ampliar.",
+   "gravidade": "leve",
+   "proposta": "Nada a fazer: manter. Não puxar os 25 AnKing de G6PD clínico (fora, listados em anking.candidatos).",
+   "decisao": "rejeitado",
+   "motivo_decisao": "nada a mudar: o revisor confirma que manter está certo"
+  }
+ ]
+}

@@ -1,35 +1,38 @@
 {
  "leitura_aprendizados": {
   "MEMORY.md": [
-   "§2 Bioquímica (F-20261113-CLAUDE-09 e F-20261114-CLAUDE-01): na via das pentoses o deck é completude e muito AnKing; nada de clínica, então deficiência de G6PD, favismo, anemia hemolítica por fármaco e Heinz bodies ficam fora mesmo sendo HY, e o que sobra é o mecanismo: NADPH mantém a glutationa reduzida.",
-   "§2 e §4 de 16/11 (F-20261116-CLAUDE-03): todo autoral leva na frente o porquê (por que a fase oxidativa é irreversível, por que a demanda de NADPH x ribose muda o destino da ribulose-5-P) e todo HY 1–3 das seções de pentoses e radicais livres do AnKing é decidido card a card em busca/varredura-anking.json.",
-   "§3: o slide vem do Drive pessoal (pasta 01 - Via das pentoses); o material 'Etapas 1 a 3' é NEBLI antigo, confirma e não origina; monitorias A/B/C e gabarito de exercício de pentoses entram ponto a ponto na lista."
+   "Revisão profunda de 20/11 (§8, F-20261120-CLAUDE-11): parto do deck vivo da Pentoses, audito toda página de cada fonte e respondo cada questão de prova só com os cards; o que faltar entra por AnKing primeiro, e a Bioquímica segue sem clínica (G6PD/favismo ficam fora como doença, só o mecanismo do NADPH entra).",
+   "§4 de 20/11 (F-20261120-CLAUDE-02): 'para todos os decks tenta puxar mt anking' — na varredura de novo das seções de pentoses, radicais livres e glutationa, todo card de mecanismo, definição ou número que serve a um item entra, mesmo LowYield; autoral só para o fio que o acervo não tem.",
+   "§2 e §4 reescritos em 20/11 (F-20261120-CLAUDE-03): metástase da UC02 mora no deck 82 da UC03 e segue associada; 'em todo deck puxar muito AnKing' vale para a revisão profunda, inclusive associar cópias vivas de outras aulas antes de escrever autoral."
   ],
   "flashcards/projeto/MODELOS-AUTORAL.md": [
-   "A1b na bioquímica: 'G6PD is the rate-limiting enzyme' é descritivo; o card deve dizer que NADPH alto inibe a G6PD, por isso a via só acelera quando a célula consome NADPH, e a lacuna fica no nome da enzima ou do produto.",
-   "C4 e C4b: os modos da via conforme a demanda (só NADPH, só ribose, os dois, NADPH+ATP) são família paralela da fonte, então viram organizador de até 3 lacunas por nota; frase de duas lacunas parte do mesmo fato (transcetolase e transaldolase) fica em índice único.",
-   "B3: em transcetolase a lacuna sairia por raiz se a frente falar 'transfere cetol de dois carbonos'; a pista tem que ser o cofator (tiamina) ou o número de carbonos sem o radical do nome."
+   "C1 de 20/11 'ao bater o olho': olhando só o negrito e o sublinhado de cada card da Pentoses tenho de saber do que ele trata e qual pista leva à resposta; destaque em palavra de contexto ou excesso que apaga tudo é defeito a corrigir na revisão.",
+   "B3 e o teste da derivação: em bioquímica o vazamento típico é a raiz (oxidativa → oxidative phase na pista), a oposição (irreversível × reversível na mesma frase) e o número nos dados; cada lacuna da Pentoses passa por esse teste antes de eu aceitar o parecer.",
+   "A1b: card 'X é a enzima limitante' descreve; o card explica quando diz por que (NADPH inibe a G6PD, então a razão NADP+/NADPH controla o fluxo) e a lacuna fica no nome que esse mecanismo produz.",
+   "Parte F de 20/11: autoral novo acima de 45 palavras (frente + verso) é reprovação grave; os três cards novos da Pentoses foram encurtados para 41-45, cortando o rótulo de abertura e deixando o verso em uma linha de porquê.",
+   "F5 de 20/11: termo técnico em inglês que é resposta leva no verso o bloco '<b>Em português</b><br>termo = tradução'; e F3: resposta entregue por sigla, raiz, cognato ou oposição, inclusive a conta de carbonos que dá o número do açúcar."
   ],
   "flashcards/projeto/GUIA-4-AULA.md": [
-   "Pergunta 1: a aula é sobre como a célula produz NADPH e ribose-5-P e por que isso protege contra radicais livres; o eritrócito e a G6PD são exemplo do princípio, não carro-chefe, e o bloco de radicais livres é princípio próprio (formação de ERO, defesas enzimáticas).",
-   "§3b checklist 1: ler todas as provas da UC02, não só as marcadas com a aula, porque pentoses pode aparecer em questão composta com glicólise ou lipídios; cada questão vira linha com o gabarito."
+   "§3b.1: toda prova da UC, não só as marcadas com a aula — na Pentoses o fontes.json descartou 10 provas; a revisão reconfere cada descarte, porque o anti-exemplar de mucosas mostra que questões de anos não marcados eram as que faltavam.",
+   "§4 auditoria nos dois sentidos: aula → cards (cada relação com a chave que obriga a lembrar, sem abrir o Tab) e cards → aula (cada card aponta a relação; duplicado e lateral saem), contando as associadas da tag da aula antes de declarar falta."
   ],
   "flashcards/projeto/EXECUCAO-DECK-AULA.md": [
-   "Lista versão 2: o esqueleto cria uma linha por página da pasta da aula, inclusive as 56 páginas do slide e as do material de monitoria; página sem conteúdo novo vai a paginas_sem_conteudo com motivo, e cada trecho de prova ou livro declarado vira item.",
-   "Etapas travadas: a corrida estava só com fontes de 15/11; refazer o passo 2 com o nebli.fontes atual antes do esqueleto, porque a lista v2 depende do fontes.json vigente."
+   "Na revisão, refazer o plano pelo build.py só com a mescla de três vias depois (nebli.revisao_profunda mesclar), porque rpe_instalar sobrescreve campo vivo sem revisão; cards novos entram suspensos e com chave rp-.",
+   "Gate 11 com revisao_feedback: autoral novo ou reescrito na revisão precisa de parecer por ocorrência de lacuna (pista visível, alternativa, porque_nao) e de cada negrito, ligado por hash aos campos finais, antes do rpe_instalar.",
+   "Tabela de 20/11 (o que Davi quer → etapa → trava): para corrida congelada desde 20/11 o gate 7 mede média ≤ 45 palavras por autoral e o gate 8 reprova figura repetida; a Pentoses é de 15/11 e não reabre essas travas, mas os cards novos da revisão já seguem o limite."
   ]
  },
  "leitura_sha256": {
-  "MEMORY.md": "6a1ec5645f85d8bc52de9411b5e24e7c26e2f3bfc5bbc713b50977d476b48212",
-  "flashcards/projeto/MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd",
+  "MEMORY.md": "460aec74eb0bd9f30815c0caacb55c656961cb07ebbe03e4db38b74adb6480a3",
+  "flashcards/projeto/MODELOS-AUTORAL.md": "55ab8086a259c3cead65bfce37a0b66f77d2488b648829685bc5a187e98cd2f0",
   "flashcards/projeto/GUIA-4-AULA.md": "43a6ff8069edb00fec9186b039d07740d9bd6c200c7d1e51ba757a3f11feaf4e",
-  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "eb1974a65035a75b4730c1758a159a0b752d228e3a0dd74b3308602bf9de4c97"
+  "flashcards/projeto/EXECUCAO-DECK-AULA.md": "004b6b221776d20cdec5947538dc3a452e1de05a211703fd2ff3d88c13578290"
  },
  "guias_sha256": {
-  "GUIA-1-REGRAS.md": "70c0bd385bba02d515e0ef399036ef0145f36e036812958315a0a88cf8b2cfc1",
-  "MODELOS-AUTORAL.md": "18f2711be69fcac50cf1d873ee2aef41df479aba552a8e6dfbfd79f7d79daccd"
+  "GUIA-1-REGRAS.md": "8a5dc20b83f7aabaa1bf6d36beb3fe2fb5967cb4ef52827abe938738ce402d95",
+  "MODELOS-AUTORAL.md": "55ab8086a259c3cead65bfce37a0b66f77d2488b648829685bc5a187e98cd2f0"
  },
  "guia_sha256": "c769e4ecdaec2ad44ee6320c8e19c9d568bf9b2d357526f485cb86266544e007",
- "feedbacks_lidos_ate": "F-20261119-CODEX-02",
+ "feedbacks_lidos_ate": "F-20261120-CLAUDE-12",
  "guias_aprendizados": {}
 }

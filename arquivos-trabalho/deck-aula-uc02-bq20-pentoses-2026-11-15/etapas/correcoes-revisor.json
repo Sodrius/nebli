@@ -1,19 +1,19 @@
 {
  "tecidos-produto": [
-  "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, product kept by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): ribose-5-P for {{c1::nucleotides}}<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::reductive biosynthesis}}<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced</div>",
-  "The pathway is the same in all of them, and demand decides which product is kept.<br>Reductive biosynthesis here means fatty acids, cholesterol and steroid hormones."
+  "<div data-nebli-organizacao=\"true\">Pentose phosphate pathway, <b>product kept</b> by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): {{c1::ribose-5-P}} for nucleotides<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::lipid}} synthesis<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced</div>",
+  "The pathway is the same in all of them, and demand decides which product is kept.<br>Lipid synthesis here means fatty acids, cholesterol and steroid hormones."
  ],
  "rbc-sem-mito": [
   "Red blood cells have <b>no mitochondria</b>, so their only source of the NADPH that keeps {{c1::glutathione}} reduced against H2O2 is the pentose phosphate pathway",
   "Glutathione reductase turns oxidized glutathione (GSSG) back into 2 GSH, spending this NADPH.<br>Catalase also binds NADPH, which keeps it active.<br><br><img src=\"u2bq01-s41.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "nao-ox-reacoes": [
-  "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>Xylulose-5-P (5C) + ribose-5-P (5C), by transketolase: {{c1::sedoheptulose-7-P}} (7C) + glyceraldehyde-3-P (3C)<br>The 7C sugar + glyceraldehyde-3-P (3C), by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}} (4C)</div>",
-  "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Both enzymes shuffle carbons without any net gain or loss.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
+  "<div data-nebli-organizacao=\"true\">Non-oxidative phase, carbon shuffling in order:<br><br>Xylulose-5-P + ribose-5-P, by <b>transketolase</b>: {{c1::sedoheptulose-7-P}} + glyceraldehyde-3-P<br>That sugar + glyceraldehyde-3-P, by <b>transaldolase</b>: fructose-6-P + {{c1::erythrose-4-P}}</div>",
+  "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Carbons: 5 + 5 = 7 + 3, then 7 + 3 = 6 + 4, with nothing gained or lost.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "ribose-sem-g6pd": [
-  "Because the non-oxidative reactions are reversible, a dividing cell can make <b>ribose-5-phosphate</b> without glucose-6-phosphate dehydrogenase, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
-  "Blocking the dehydrogenase (as asbestos does) still leaves this route open, but glycolysis must keep running to supply those sugars, and that needs NAD+ (made from nicotinamide).<br>No NADPH is made this way."
+  "Because the non-oxidative reactions are <b>reversible</b>, a dividing cell can make ribose-5-phosphate <u>without glucose-6-phosphate dehydrogenase</u>, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
+  "Blocking the dehydrogenase (as asbestos does) still leaves this route open, but glycolysis must keep running to supply those sugars, and that needs NAD+ (made from nicotinamide).<br>2 fructose-6-P + 1 glyceraldehyde-3-P give 3 ribose-5-P, with no NADPH made."
  ],
  "modos-1": [
   "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, phase used by demand:<br><br>Mostly <u>ribose-5-P</u> needed (dividing cells): only the {{c1::non-oxidative}} phase<br>NADPH and ribose-5-P needed <u>equally</u>: mostly the {{c1::oxidative}} phase<br><u>Prolonged fasting</u>: {{c1::neither}} phase</div>",
@@ -32,7 +32,7 @@
   "GSH is reduced glutathione and GSSG the oxidized dimer, built from γ-Glu-Cys-Gly.<br>Glutathione reductase splits GSSG back into 2 GSH using NADPH.<br><br><img src=\"u2bq01-s36.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ],
  "hemolise-g6pd": [
-  "In <b>glucose-6-phosphate dehydrogenase</b> deficiency, an <u>oxidant</u> such as fava beans finds too little NADPH to keep glutathione reduced, so H2O2 attacks the red cell membrane and causes {{c1::hemolysis}}",
+  "In <b>glucose-6-phosphate dehydrogenase</b> deficiency, an <u>oxidant</u> such as fava beans meets too little {{c1::NADPH}} to keep glutathione reduced, so H2O2 accumulates and attacks the red cell membrane until it breaks (hemolysis)",
   "Primaquine and sulfa drugs are oxidants too.<br>It is X-linked and the most common enzyme deficiency, about 400 million people.<br>The defect is in the pathway, not in glycolysis or heme."
  ],
  "ribulose-destinos": [
@@ -48,7 +48,31 @@
   "Keto 2, aldo 3: both move the piece from a ketose donor to an aldose acceptor.<br>Together they let the cell build a sugar of whatever size it needs."
  ],
  "atp-alto-vpp": [
-  "In the <b>fed state</b>, high ATP slows glycolysis at phosphofructokinase-1 and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the {{c1::pentose phosphate}} pathway",
-  "Spending NADPH raises NADP+, which releases glucose-6-phosphate dehydrogenase from NADPH inhibition.<br>Low ATP does the opposite: glucose-6-phosphate goes down glycolysis to make ATP."
+  "In the <b>fed state</b>, high ATP slows glycolysis at {{c1::phosphofructokinase-1}} and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the pentose phosphate pathway",
+  "Spending NADPH raises NADP+, which releases glucose-6-phosphate dehydrogenase from NADPH inhibition.<br>Low ATP does the opposite: glucose-6-phosphate goes down glycolysis to make ATP.<br>High NADH also slows glycolysis, because glyceraldehyde-3-P dehydrogenase needs NAD+."
+ ],
+ "g6pd-freio": [
+  "<b>Glucose-6-phosphate dehydrogenase</b> is inhibited by its own coenzyme product, {{c1::NADPH}}, so the pathway runs only as fast as the cell spends it",
+  "Spending NADPH raises NADP+, which activates the enzyme allosterically.<br>NADPH competes with NADP+ for it, so the ratio of the two sets the rate.<br>Acetyl-CoA also inhibits it."
+ ],
+ "fe2-hb": [
+  "By keeping red cell proteins reduced, <b>glutathione</b> slows the oxidation of heme iron to <u>Fe3+</u>, which would turn hemoglobin into {{c1::methemoglobin}}",
+  "Only Fe2+ heme binds O2, so methemoglobin carries none.<br>Glutathione backs up the main methemoglobin reductase, which uses NADH."
+ ],
+ "vazamento": [
+  "About {{c1::0.2}}% of the O2 reduced by the <b>respiratory chain</b> leaks out as superoxide, because single electrons escape before reaching complex IV",
+  "Complex IV gives O2 four electrons at once, so it releases no intermediate.<br>This leak is the main daily source of oxidants.<br>In an adult this adds up to about 400 g of superoxide a year."
+ ],
+ "estresse-oxidativo": [
+  "When oxidants make the cell spend NADPH on <b>glutathione</b>, the rising NADP+ stimulates {{c1::glucose-6-phosphate dehydrogenase}}, so <u>oxidative stress</u> speeds the pentose phosphate pathway",
+  "Glutathione reductase spends NADPH to regenerate reduced glutathione, so NADP+ rises.<br>Red cells have no other NADPH source, so this is how they keep up with oxidants."
+ ],
+ "radical-cadeia": [
+  "A <b>free radical</b> fills its orbital by taking an electron from a neighboring molecule, which becomes a radical itself, so one radical can start a chain of lipid {{c1::peroxidation}} in a membrane",
+  "The chain stops when two radicals meet or an antioxidant such as vitamin E gives an electron."
+ ],
+ "nadph-estrutura": [
+  "NADPH differs from NADH only by an <b>extra phosphate</b> on carbon {{c1::2'}} of the <u>adenosine ribose</u>, a tag that sends NADPH to biosynthetic enzymes and NADH to catabolic ones",
+  "NADPH is nicotinamide adenine dinucleotide phosphate, reduced form.<br><br><img src=\"u2bq01-s9.png\" style=\"width:100%;max-width:700px;height:auto\">"
  ]
 }

@@ -1,0 +1,35 @@
+{
+ "do_vivo": [
+  "nadph-funcao.Extra",
+  "g6p-ribulose.Extra"
+ ],
+ "editados": [
+  "tecidos-produto.Text",
+  "tecidos-produto.Extra",
+  "citosol.Extra",
+  "nadph-estrutura.Text",
+  "estresse-oxidativo.Text",
+  "estresse-oxidativo.Extra",
+  "nao-ox-reacoes.Text",
+  "nao-ox-reacoes.Extra",
+  "ribose-sem-g6pd.Text",
+  "ribose-sem-g6pd.Extra",
+  "g6pd-freio.Text",
+  "g6pd-freio.Extra",
+  "fe2-hb.Text",
+  "fe2-hb.Extra",
+  "radical-cadeia.Text",
+  "radical-cadeia.Extra",
+  "vazamento.Extra",
+  "hemolise-g6pd.Text",
+  "atp-alto-vpp.Text",
+  "atp-alto-vpp.Extra"
+ ],
+ "novos": [
+  "rp-fecho-ciclo",
+  "rp-acao-massas",
+  "rp-fenton"
+ ],
+ "conflitos": [],
+ "plan_hash": "37ebdd00a40532f0"
+}

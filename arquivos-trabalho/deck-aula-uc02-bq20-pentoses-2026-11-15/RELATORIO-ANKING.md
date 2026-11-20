@@ -36,7 +36,7 @@ e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesi
 ```
 Depois:
 ```html
-e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br>
+e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br></div>
 ```
 
 ## ribose-funcao — fonte 1475890826960
@@ -89,7 +89,16 @@ Depois:
 
 ## citosol — fonte 1475885151094
 
-Sem alteração nos campos de conteúdo.
+**Extra** — revisão profunda 20/11 (revisao-profunda/auditoria.json e qualidade.json): linha acrescentada ao Extra, original preservado
+
+Antes:
+```html
+AKA the <b>pentose-5-pathway </b>or the<b> 6-phosphogluconate pathway</b>
+```
+Depois:
+```html
+AKA the <b>pentose-5-pathway </b>or the<b> 6-phosphogluconate pathway</b><br><br>About 20% of the glucose of a typical cell goes through this pathway.
+```
 
 ## co2-2nadph — fonte 1475890881661
 
@@ -153,7 +162,7 @@ Antes:
 ```
 Depois:
 ```html
-<b>6-phosphogluconate</b> is an <u>intermediate</u> in this reaction<div><br>
+<b>6-phosphogluconate</b> is an <u>intermediate</u> in this reaction<div><br></div>
 ```
 
 ## limitante — fonte 1475890802493
@@ -391,6 +400,30 @@ Depois:
 <b>NADPH</b> is generally used as an electron carrier in {{c1::anabolic}} processes
 ```
 
+## sh-1794626743672 — fonte 1474253964425
+
+**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div>{{c3::<b>Fructose-1,6-bisphosphate</b>}} may be converted to {{c1::<b>fructose-6-phosphate</b>}} via the enzyme {{c2::<i style="font-weight: bold;">fructose-1,6-bisphosphatase</i>}}</div>
+```
+Depois:
+```html
+<div>{{c3::Fructose-1,6-bisphosphate}} may be converted to {{c1::fructose-6-phosphate}} via the enzyme {{c2::<i style="font-weight: bold;">fructose-1,6-bisphosphatase}}</div>
+```
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img src="d49bfd1081ec2cb613076a8ee75648dc.jpg" width="800"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span>
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="d49bfd1081ec2cb613076a8ee75648dc.jpg">
+```
+
 ## sh-1794689228785 — fonte 1553876113909
 
 **Text** — nota NEBLI viva de outra aula; esta corrida não a altera
@@ -447,7 +480,16 @@ Depois:
 
 ## sh-1792117370072 — fonte 1487470255062
 
-Sem alteração nos campos de conteúdo.
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><b>O<sub>2</sub></b> +(NADPH oxidase)→ <b>O<sub>2</sub><sup>-</sup></b> +(<i>Superoxide Dismutase</i>)→ <b>H<sub>2</sub>O<sub>2</sub></b> +(<i>Catalase</i>)→ <b>OH<sup>-</sup></b> +(<i>Glutathione peroxidase</i>)→ <b>H<sub>2</sub>O</b></div><br><div><img src="97e4b7968a32192733cffe943919c723.webp" width="1346"><br></div>
+```
+Depois:
+```html
+<div><b>O<sub>2</sub></b> +(NADPH oxidase)→ <b>O<sub>2</sub><sup>-</sup></b> +(<i>Superoxide Dismutase</i>)→ <b>H<sub>2</sub>O<sub>2</sub></b> +(<i>Catalase</i> or <i>glutathione peroxidase</i>)→ <b>H<sub>2</sub>O</b></div><br><div><img src="97e4b7968a32192733cffe943919c723.webp" width="1346"><br></div>
+```
 
 ## sh-1792117369568 — fonte 1487470244885
 
@@ -464,6 +506,19 @@ Antes:
 Depois:
 ```html
 - When radicals outpace these defenses, oxidative stress injures the cell
+```
+
+## sh-1792117369271 — fonte 1487470234455
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+
+```
+Depois:
+```html
+- That is why radiation damages cells through free radicals
 ```
 
 ## sh-1791743343758 — fonte 1475890914685
@@ -548,4 +603,17 @@ Antes:
 Depois:
 ```html
 - The pathway also makes ribose 5-phosphate for nucleotides
+```
+
+## sh-1791647347871 — fonte 1474164763461
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800" style="width: 800px;"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span></div>
+```
+Depois:
+```html
+And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src="b8b5066021c0523b1b5b412377292ef5.jpg" width="800" style="width: 800px;"></div>
 ```

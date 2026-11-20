@@ -51,7 +51,8 @@ CARDS = [
     'A-aula', A_, 'produto usado por tecido', 6, "lâmina 6; monitoria A p. 1; gabarito Q6; resumo P2 p. 27; Lehninger 14.5",
     extra='The pathway is the same in all of them, and demand decides which product is kept.<br>Reductive biosynthesis here means fatty acids, cholesterol and steroid hormones.',
     itens=['L6', 'M1', 'M27', 'M33', 'M45', 'L11'], organizador=True, lacuna=LAC_),
- ak('citosol', 1475885151094, 'R-detalhe', A_, 'via no citosol', 7, "lâmina 7; gabarito Q4", itens=['L7', 'M26']),
+ ak('citosol', 1475885151094, 'R-detalhe', A_, 'via no citosol', 7, "lâmina 7; gabarito Q4", itens=['L7', 'M26'],
+    extra_add='About 20% of the glucose of a typical cell goes through this pathway.'),
  ak('co2-2nadph', 1475890881661, 'V-pilar', A_, 'G6P → ribulose-5-P: 1 CO2 e 2 NADPH', 8, "lâminas 8, 17 e 47", itens=['L8', 'L17', 'L47']),
  au('nadph-estrutura', 'NADPH differs from NADH only by an extra phosphate on carbon {{c1::2\'}} of the adenosine ribose, a tag that sends NADPH to <b>biosynthetic</b> enzymes and NADH to catabolic ones',
     'A-aula', A_, 'NADPH × NADH: fosfato 2\'', 9, "lâmina 9",
@@ -186,6 +187,23 @@ CARDS = [
     'V-pilar', A_, 'destino da G6P por estado', 53, "lâmina 53; monitoria C Q2; prova P2 composta p. 7 (falta do revisor)",
     extra='High ATP inhibits phosphofructokinase-1, and the NADP+ made by spending NADPH releases glucose-6-phosphate dehydrogenase.',
     itens=['L53', 'M21', 'M7', 'M15', 'Q0267'], organizador=True, lacuna=LAC_),
+ # 20/11 — revisão profunda (F-20261120-CLAUDE-11): faltas e rasos achados na auditoria das fontes (revisao-profunda/auditoria.json)
+ au('rp-fecho-ciclo', 'In the non-oxidative phase, <b>erythrose-4-P</b> receives two carbons from <u>xylulose-5-P</u> and becomes {{c1::fructose-6-P}}',
+    'A-aula', A_, 'fecho do ciclo: 6 pentoses → 5 hexoses', 16, "lâminas 15-16; Lehninger p. 577; Liao p. 7; monitoria C Q5; resumo P2 p. 28 (revisão profunda)",
+    extra='<b>Em português</b><br>fructose-6-P = frutose-6-fosfato<br><br>The two leftover glyceraldehyde-3-P (one first isomerized to dihydroxyacetone phosphate) join through aldolase and return to glucose-6-P<br>Six pentoses end as five hexoses',
+    itens=['M24', 'M42', 'M48', 'L16', 'Q0291'], lacuna=LAC_),
+ au('rp-acao-massas', 'The <b>non-oxidative phase</b> has no regulated enzyme, so <u>the sugar the cell uses up</u> sets its direction by {{c1::mass action}}',
+    'A-aula', A_, 'fase não oxidativa regulada por ação de massas', 24, "lâmina 24; Liao p. 8; monitoria gabarito Q7-Q8 (revisão profunda)",
+    extra='<b>Em português</b><br>mass action = ação das massas<br><br>Using ribose-5-P pulls flow toward it, and using only NADPH pushes pentoses back to hexoses',
+    itens=['M28', 'M43', 'L18'], lacuna=LAC_),
+ au('rp-fenton', 'Free <b>Fe²⁺</b> turns {{c1::hydrogen peroxide}} into the <u>hydroxyl radical</u>, the most reactive oxygen species',
+    'A-aula', A_, 'Fenton: H2O2 + Fe2+ → hidroxila', 40, "lâminas 39-40; Lehninger Quadro 14-4 (revisão profunda)",
+    extra='<b>Em português</b><br>hydrogen peroxide = peróxido de hidrogênio<br><br>This is the Fenton reaction, in which Fe²⁺ becomes Fe³⁺<br>That is why cells keep iron bound to ferritin and transferrin',
+    itens=['L40', 'L39'], lacuna=LAC_),
+ sh(1794626743672, 'azul', A_, 'FBPase-1: F1,6BP → F6P', 16, "lâmina 16 (NEBLI UC01 BQ16; revisão profunda)", itens=['M24']),
+ sh(1792117369271, 'azul', A_, 'radiação ionizante gera hidroxila', 41, "lâmina 41 (NEBLI UC03 Lesão celular; revisão profunda)", itens=['L41']),
+ sh(1791647347871, 'azul', A_, 'ATP e citrato inibem a PFK-1', 52, "lâmina 52 (NEBLI UC01 BQ28; revisão profunda)", itens=['L52']),
+ sh(1794896360083, 'azul', A_, 'citrato leva acetil-CoA ao citosol', 52, "lâmina 52 (NEBLI UC02 BQ15; revisão profunda)", itens=['L52']),
 ]
 
 import json as _json
@@ -212,6 +230,7 @@ DUPLICACAO = {
     "g6pd-nadph": "ganho: AnKing do primeiro NADPH na reação da G6PD (lâmina 45), enquanto co2-2nadph dá o balanço da fase",
     "atp-alto-vpp": "ganho: o porquê do desvio (ATP alto, PFK-1, consumo de NADPH) que o AnKing do nome da via não dá",
     "fase-oxidativa": "ganho: organizador das três enzimas na ordem (lâmina 45); o AnKing só nomeia a G6PD",
+    "hemolise-g6pd": "ganho: aqui o NADPH é o que falta na deficiência e explica a hemólise; em co2-2nadph é o produto da fase oxidativa (revisão profunda 20/11)",
     "g6pd-freio": "ganho: o porquê do controle (produto inibe, NADP+ ativa) que o AnKing 'rate-limiting' não dá",
 }
 for c in CARDS:  # rotas de busca registradas por autoral (lint: 'busca')

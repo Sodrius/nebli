@@ -1,0 +1,1148 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p2-bq20-2026-11-20T07:41:30"
+ },
+ "aprendizado_lido_sha": "fcccce5f0a440ac0161a5186d42cde1521bced79f44ef755798deee45cf31af8",
+ "cards": {
+  "hmp-nome": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "destinos-g6p": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "c1 nas três linhas, recuperadas juntas: glycogen, glycolysis, pentose phosphate pathway. Pista de cada linha é a função (\"Storage for later\", \"Energy as ATP\", \"NADPH and a sugar for nucleotides\"), sem raiz da resposta; alternativa plausível não existe porque o conjunto é fechado em três destinos."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só o título em negrito, como no modelo de organizador de Davi; olhando o destaque sei que é sobre os destinos da G6P."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: por que a G6P é o ponto de ramificação (presa na célula) e o que a 3ª rota faz; acrescenta, sem repetir."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "nadph-funcao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "ribose-funcao": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "tecidos": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "tecidos-produto": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Linha 2: {{reductive biosynthesis}} tem alternativas igualmente certas (fatty acid synthesis, lipid synthesis; o verso mesmo lista ácidos graxos, colesterol e esteroides). Linha 1: \"ribose-5-P for ___\" entrega nucleotides por dedução. As três recuperadas juntas em c1."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Título em negrito; sublinhado em \"Dividing\" e \"exposed to O2\", que separam as linhas; falta apenas destaque na linha 2, aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz por que a via é a mesma e a demanda decide, e define \"reductive biosynthesis\"."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "<b>Pentose phosphate pathway</b>, product kept by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): {{c1::ribose-5-P}} for nucleotides<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::lipid}} synthesis<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced",
+    "verso": "The pathway is the same in all of them, and demand decides which product is kept. / Lipid synthesis here means fatty acids, cholesterol and steroid hormones."
+   }
+  },
+  "citosol": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing mais a linha nossa \"About 20% of the glucose of a typical cell goes through this pathway\": acrescenta o número da lâmina 7 sem repetir a frente; coerente com rbc-10 por dizer \"typical cell\"."
+    }
+   }
+  },
+  "co2-2nadph": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "nadph-estrutura": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{2'}}: número não deduzível do resto; alternativa 3' falha porque o fosfato do NADPH está no 2' da ribose da adenosina."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito em \"biosynthetic\", que não é o que separa NADPH de NADH nem o que leva à resposta; o olho cai numa palavra de contexto e não em \"extra phosphate\"/\"adenosine ribose\"."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Expande a sigla e mostra a figura com o fosfato em vermelho."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s9: estrutura do NADP+ com o fosfato do 2' em vermelho, sem moldura nem crédito, focal e legível; não repetida. Sem rótulos de átomo, o 2' só se vê pela posição na ribose da adenina.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "NADPH differs from NADH only by an <b>extra phosphate</b> on carbon {{c1::2'}} of the <u>adenosine ribose</u>, a tag that sends NADPH to biosynthetic enzymes and NADH to catabolic ones",
+    "verso": "(igual)"
+   }
+  },
+  "rbc-sem-mito": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Lacuna em \"glutathione\", elo que \"keeps ... reduced against H2O2\" já sugere (antioxidante) e que tem alternativa igualmente correta (catalase, hemoglobina, proteínas; o próprio verso diz que a catalase também liga NADPH). O que o card promete ensinar, por que a via das pentoses é a única fonte, vem dado na frente."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"no mitochondria\" em negrito: é o fragmento que explica a dependência da via."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas acrescentam (glutationa redutase gasta o NADPH; catalase) e a figura mostra o circuito; sem repetir."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s41: esquema do NADPH → GSH → H2O2 com as fontes de ERO; sem crédito, legível; mostra o circuito que o card cobra, embora também traga o ramo O2•− → •OH que é de outro card.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "Red blood cells have <b>no mitochondria</b>, so their only source of the NADPH that keeps glutathione reduced against H2O2 is the {{c1::pentose phosphate}} <u>pathway</u>",
+    "verso": "(igual)"
+   }
+  },
+  "rbc-10": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "prpp": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "mcat-figura": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "51e810…: figura PPP com o rótulo \"ribose 5-phosphate\" apagado (caixa branca), real e focal; o verso mostra a mesma figura completa. Sem crédito.",
+     "vista": true
+    }
+   }
+  },
+  "g6p-ribulose": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "rp-fecho-ciclo": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Duas respostas independentes no mesmo c1 (fructose-6-P e fructose-1,6-bisphosphate): resposta composta, um erro derruba o card. Precisão: aldolase junta DHAP + G3P (uma G3P vira DHAP antes), não \"two leftover glyceraldehyde-3-P\". A 1ª lacuna sai da conta 4C + 2C = 6C."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em \"non-oxidative phase\" e sublinhado em \"aldolase\": direcionam ao enzima-chave; sem excesso."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: FBPase-1 e isomerase terminam a regeneração; 6 pentoses → 5 hexoses. Acrescenta e fecha o ciclo."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "In the <b>non-oxidative phase</b>, <u>erythrose-4-P</u> takes two carbons from a second xylulose-5-P and becomes {{c1::fructose-6-P}}; the two glyceraldehyde-3-P left over join as fructose-1,6-bisphosphate through <u>aldolase</u>",
+    "verso": "One G3P first becomes dihydroxyacetone phosphate (triose-phosphate isomerase), and aldolase joins the two trioses. / Fructose-1,6-bisphosphatase then removes one phosphate and the isomerase turns fructose-6-P into glucose-6-P, so six pentoses end as five hexoses that can enter the dehydrogenase again.",
+    "nota": "Se quiser separar, a 2ª metade ({{c1::fructose-1,6-bisphosphate}}) vira card próprio; Davi pediu não encurtar por tamanho, então só se achar que cai junto."
+   }
+  },
+  "fase-unico-sentido": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{dehydrogenase}}: \"oxidative phase ... two ___ steps\" é dedutível (oxidação = desidrogenase), e a metade que ensina (reversibilidade da não oxidativa) fica visível, sem lacuna."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"oxidative phase\" em negrito: separa as duas fases."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz onde fica o controle e a ação de massas; acrescenta."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "Which phase of the <b>pentose phosphate pathway</b> is <u>one-way</u>, because its two dehydrogenase steps have a large negative ΔG? {{c1::Oxidative}}",
+    "verso": "Every sugar-reshuffling reaction of the non-oxidative phase is reversible, so control sits at glucose-6-phosphate dehydrogenase and that phase just follows mass action. / The two phases can run at different rates in the cytosol."
+   }
+  },
+  "estresse-oxidativo": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{NADP+}}: a frente diz \"spend NADPH\" e \"rising ___\": o que o NADPH vira ao ser gasto é dedução (raiz NADP em NADPH), e a relação que ensina (NADP+ estimula a G6PD) fica visível parcialmente. Teste da derivação, caso 1 e 5."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"glutathione\" em negrito e \"oxidative stress\" sublinhado: dizem do que trata e o que acelera."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: glutationa redutase gasta NADPH; liga as duas metades da aula."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "When oxidants make the cell spend NADPH on <b>glutathione</b>, the rising NADP+ stimulates {{c1::glucose-6-phosphate dehydrogenase}}, so <u>oxidative stress</u> speeds the pentose phosphate pathway",
+    "verso": "(igual)"
+   }
+  },
+  "nao-ox-reacoes": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{sedoheptulose-7-P}} com \"(7C)\" e {{erythrose-4-P}} com \"(4C)\" na frente: o número da resposta está nos dados (7 em sedoheptulose-7 e 7C; 4 em erythrose-4 e 4C), e a linha 2 repete \"The 7C sugar\"."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só o título em negrito, como no organizador-modelo; as linhas trazem os números de carbono que ajudam a ordem."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "A 3ª troca está agora em rp-fecho-ciclo; o verso explica que as enzimas só reembaralham carbono."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s49: reação da transcetolase (X5P + R5P → S7P + G3P) com blocos de 2C em vermelho e TPP; real, focal, sem crédito, no verso; não repetida.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "<b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>Xylulose-5-P (5C) + ribose-5-P (5C), by transketolase: {{c1::sedoheptulose-7-P}} + glyceraldehyde-3-P (3C)<br>The long sugar of line 1 + glyceraldehyde-3-P, by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}}",
+    "verso": "(igual, mais \"7C and 4C sugars\" no Extra)"
+   }
+  },
+  "ribose-sem-g6pd": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Duas lacunas no mesmo c1 (fructose-6-P e glyceraldehyde-3-P), recuperadas juntas; \"glycolytic intermediates\" tem outros membros (DHAP, F1,6BP), mas o contexto \"make ribose without G6PD\" só admite esses dois; sem raiz da resposta."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito só em \"ribose-5-phosphate\" (produto), que é dado de contexto; o que discrimina é \"reversible\" e \"without ... dehydrogenase\", sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas acrescentam o raciocínio do NAD+ e a estequiometria 2 F6P + 1 G3P → 3 R5P; sem repetir a frente."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "Because the non-oxidative reactions are <b>reversible</b>, a dividing cell can make ribose-5-phosphate <u>without glucose-6-phosphate dehydrogenase</u>, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
+    "verso": "(igual)"
+   }
+  },
+  "modos-1": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Conjunto fechado de três (non-oxidative, oxidative, neither) em c1 juntos: não há oposição entre linhas; \"only\" e \"equally\" são o discriminador. \"neither\" sai de \"Prolonged fasting\" por conhecimento."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Título em negrito, sublinhado em \"ribose-5-P\", \"equally\", \"Prolonged fasting\": os discriminadores de cada linha."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: a oxidativa dá 2 NADPH por ribose; no jejum não há lipogênese. Acrescenta."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "evidencia": "s21: figura \"Mode 1\" (livro) só ilustra a 1ª das três linhas, e o rótulo \"Mode 1\" não corresponde a nada no card.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "figura": "Manter, mas dizer no Extra \"Figure: first line (ribose only, from glycolytic F6P and G3P)\"."
+   }
+  },
+  "modos-2": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Duas lacunas (glucose-6-phosphate, glycolysis) c1 juntas; \"recycled to ___\" e \"diverted to ___\" não têm raiz; glycolysis é deduzível de \"glyceraldehyde-3-P\" por conhecimento, não do texto. A abertura \"with both phases running\" dá o que o gabarito pede, já decidido na passada 1."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Título em negrito; sem outros destaques; aceitável em organizador de duas linhas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: reciclar devolve o carbono à desidrogenase; desviar o G3P troca NADPH por ATP."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "evidencia": "s23: figura \"Mode 4\" (NADPH + ATP) cobre a 2ª linha; a 1ª (reciclagem) só aparece como seta R5P → F6P; rótulo \"Mode 4\" sem correspondência no card.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "figura": "Manter, com \"Figure: second line (NADPH and ATP)\" no Extra."
+   }
+  },
+  "limitante": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "c369b6…: via com NADPH, G6PD (estrela) e transcetolase, legível; é a mesma família de figura de tpp (Physeo): ver deck.imagens.",
+     "vista": true
+    }
+   }
+  },
+  "g6pd-freio": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{NADPH}}: \"inhibited by its own product ... only as fast as the cell spends reducing power\": \"reducing power\" entrega NADPH (dedução do resto do texto), e \"its own product\" é ambíguo (a lactona também é produto)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Enzima em negrito: é o assunto do card; nenhum excesso."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Três linhas: NADP+ ativa alostericamente, NADPH compete com NADP+, acetil-CoA também inibe; o conflito competitiva × alostérica está resolvido."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "<b>Glucose-6-phosphate dehydrogenase</b> is inhibited by its own coenzyme product, {{c1::NADPH}}, so the pathway runs only as fast as the cell spends it",
+    "verso": "(igual)"
+   }
+  },
+  "rp-acao-massas": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{mass action}} em \"the direction of its flow is set by ___\": alternativa igualmente correta (\"substrate concentrations\", \"the concentrations\"), e o resto do texto (\"near equilibrium\") a sugere."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"non-oxidative phase\" em negrito; faltaria sublinhar \"near equilibrium\", ajuste opcional."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: o sentido do fluxo conforme o consumo e o único ponto de controle (G6PD)."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "Every reaction of the <b>non-oxidative phase</b> is <u>near equilibrium</u>, so no enzyme there is regulated and the direction of its flow follows the law of {{c1::mass action}}",
+    "verso": "(igual)"
+   }
+  },
+  "rbc-nadph-h2o2": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "c779cb…: esquema ED/EMP/PPP com NADPH em verde; mostra a via das pentoses gerando NADPH, mas não mostra glutationa nem H2O2, que são o que o card cobra (figura do AnKing, sem edição nossa).",
+     "vista": true
+    }
+   }
+  },
+  "fe2-hb": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Fe2+: \"keeps ... reduced\" entrega o estado reduzido do ferro; o que resta é conhecer Fe2+ × Fe3+."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"glutathione\" em negrito."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "O verso novo diz que a principal enzima que reduz a metaemoglobina usa NADH, o que contradiz a frente (\"glutathione also keeps heme iron as Fe2+\"): o aluno lê duas hierarquias opostas no mesmo card."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "Fe³⁺ heme (<b>methemoglobin</b>) cannot bind O2, so red cells reduce it back to Fe²⁺ with {{c1::NADH}}-dependent methemoglobin reductase",
+    "verso": "Glutathione, kept reduced by the NADPH of the pentose phosphate pathway, is a backup that also keeps red cell proteins reduced (slide 27). / Only Fe²⁺ binds O2."
+   }
+  },
+  "sem-atp": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{NADP+}}: \"captured by ___ for biosynthesis instead of going to the respiratory chain\" exclui NAD+; sem raiz da resposta na frente (NADPH não aparece)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"pentose phosphate pathway\" em negrito."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "As duas linhas (enzimas no citosol; oxaloacetato só depois de virar G6P) não explicam por que não há ATP: falam de outra coisa (compartimento, entrada de carbono)."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "(igual)",
+    "verso": "No ATP is made, and the only ATP of the route is the one spent upstream by hexokinase. / All its enzymes are in the cytosol, and oxaloacetate can feed it only after gluconeogenesis turns it into glucose-6-phosphate."
+   }
+  },
+  "oxidacao-completa": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{12}}: o 12 não sai de \"6 CO2\" (dois NADPH por CO2 é conhecimento); sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"pentose phosphate pathway\" em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Uma linha causal: o aceptor decide o destino."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "pools-nad": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Duas respostas numéricas no mesmo c1 (1000 e 0.1): resposta composta de dois números para recuperar de uma vez, risco de leech; a direção (oxidado → razão alta; reduzido → baixa) já está na frase."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "NAD e NADP em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: por que NADH alimenta a cadeia e NADPH a síntese; 100:1 no fígado."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "<b>NAD</b> is kept mostly oxidized to accept electrons from catabolism and <b>NADP</b> mostly reduced to donate them: NAD+/NADH ≈ {{c1::1000}}, NADP+/NADPH ≈ {{c2::0.1}}",
+    "verso": "(igual)"
+   }
+  },
+  "gsh-cys": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{cysteine}}: \"SH group of its ___ residue\": a figura e o verso mostram γ-Glu-Cys-Gly, mas a frente não tem Cys; alternativa methionine não tem SH livre."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Glutathione em negrito, \"SH group\" sublinhado: aponta o grupo que doa elétrons."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: define GSH/GSSG e a regeneração por NADPH."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s36: estrutura γ-Glu-Cys-Gly com o SH da cisteína, colorida, sem moldura nem crédito, legível; no verso.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica"
+  },
+  "radical-cadeia": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{chain reaction}}: \"which then becomes a radical itself, so oxidative damage spreads as a ___\" é dedução do próprio texto (propagação); alternativas (\"cascade\", \"propagation\") satisfazem a frase."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"free radical\" em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Uma linha acrescenta: um radical peroxida muitos lipídios da membrana."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "A <b>free radical</b> fills its orbital by taking an electron from a neighboring molecule, which becomes a radical itself, so one radical can start a chain of lipid {{c1::peroxidation}} in a membrane",
+    "verso": "That is why one radical can damage many lipids of a membrane. / The chain stops when two radicals meet or an antioxidant gives an electron."
+   }
+  },
+  "vazamento": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{0.2}}: número que não sai do resto; sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"respiratory chain\" em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Três linhas: IV dá 4 elétrons de uma vez; principal fonte diária; 400 g por ano. Acrescentam, sem repetir."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "rp-fenton": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{hydrogen peroxide}}: \"Fe²⁺ turns ___ into the hydroxyl radical\": a alternativa plausível (superóxido) não satisfaz a frase, porque o par de Fenton é H2O2; \"hydroxyl\" fora da lacuna evita a derivação (\"OH\" na própria resposta); sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Fe²⁺ sublinhado e \"hydroxyl radical\" em negrito: o olho vê agente e produto; sem excesso."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: nome da reação com o elétron cedido e por que a célula guarda o ferro; acrescenta o porquê."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "gpx": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "gr": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "eb6a9d…: ciclo glutationa redutase/peroxidase com NADPH, limpo, focal, sem crédito.",
+     "vista": true
+    }
+   }
+  },
+  "gr-nadph": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "b38d73…: GIF do AnKing com \"© The AnKing, LLC\" e \"GIF by Mujeeb Mohammed\" no rodapé e moldura de caixas (crédito dentro da figura); original do recurso, não alterado por nós.",
+     "vista": true
+    }
+   }
+  },
+  "hemolise-g6pd": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{hemolysis}}: \"H2O2 attacks the red cell membrane and causes ___\" entrega a resposta (lise da hemácia é o desfecho natural de atacar a membrana; teste da derivação, caso 5). A cadeia inteira vem dada na frente e o card recupera só o desfecho."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em \"glucose-6-phosphate dehydrogenase\" (contexto) e sublinhado em \"oxidant\"; o que discrimina é \"too little NADPH\", sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Três linhas: primaquina e sulfas, X-linked/400 milhões, defeito na via e não na glicólise nem no heme."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "In <b>G6PD deficiency</b>, an <u>oxidant</u> such as fava beans finds too <u>little {{c1::NADPH}}</u> to keep glutathione reduced, so H2O2 accumulates and the red cell membrane is attacked, ending in hemolysis",
+    "verso": "(igual)"
+   }
+  },
+  "malaria": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "gsh-dissulfeto": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{disulfide}}: \"restores oxidized proteins by reducing their ___ bonds back to SH groups\": a figura mostra S-S → SH; a resposta é dedutível por quem sabe química de tióis, mas é o conhecimento que o card quer fixar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"Reduced glutathione\" em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Uma linha causal (enzima oxidada fica inativa) mais a figura."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s44: esquema da proteína oxidada → reduzida com GSH/GSSG e NADPH, em português (\"Proteína inativa\"), sem moldura nem crédito; legível; não repetido; uma língua diferente do resto do deck, aceitável.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica"
+  },
+  "ribulose-destinos": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{xylulose-5-phosphate}}: \"epimerized to ___, the ketose donor of transketolase\": o que a frente sabe é epimerizar e doar; sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Ribulose-5-phosphate em negrito e \"epimerized\" sublinhado: separam isomerização de epimerização."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Três linhas: isomerase × epimerase, reversibilidade, coenzimas."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "isomerase": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "g6pd-nadph": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    }
+   }
+  },
+  "fase-oxidativa": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Três enzimas em c1 juntas; as pistas são a ação (\"cyclic ester\", \"Water opens the ring\", \"decarboxylated\"), sem raiz do nome na frente (lactone/gluconate não aparecem)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só o título em negrito, como no organizador-modelo."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Equação líquida."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s17: figura do Lehninger com as quatro reações, NADPH e CO2 destacados, sem crédito, legível; no verso.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica"
+  },
+  "reciclagem": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{six}}/{{five}}: números não saem do resto; sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"oxidative phase\" em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: 6×5 = 5×6, e sem reciclagem só 2 NADPH por glicose."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "s48: esquema 5C → 6C com os seis pentoses e as cinco hexoses, sem rótulos de moléculas mas com a conta de carbonos; limpo, no verso.",
+     "vista": true
+    }
+   },
+   "profundidade": "explica"
+  },
+  "tc-ta": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{transketolase}}/{{transaldolase}}: pistas são TPP e lisina, não a raiz; conjunto fechado de duas, com 50% de acaso, mas as pistas distinguem."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Título em negrito, \"2-carbon\" e \"3-carbon\" sublinhados: exatamente o discriminador."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: keto 2, aldo 3; construir açúcar de qualquer tamanho."
+    }
+   },
+   "profundidade": "descreve"
+  },
+  "tpp": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original sem edição nossa na lacuna; não reprovado por gosto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Destaques do AnKing preservados (gate destaque_anking)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra do AnKing preservado."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "evidencia": "0c2a20…: mesma via com \"Figure 2.5.12 - HMP Shunt\" e destaque verde na legenda (crédito/legenda dentro da figura); original do AnKing; repete a de limitante.",
+     "vista": true
+    }
+   }
+  },
+  "nadph-alto-glicolise": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{glycolysis}}: \"more G6P is left for ___\": o contexto (NADPH inibe a G6PD) restringe ao destino que sobra; glycogen é a alternativa remota, descartada pelo verso e pelo organizador."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"glucose-6-phosphate\" em negrito: o objeto cujo destino se cobra."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Duas linhas: G6Pase e hexoquinase não são afetadas; onde age o feedback."
+    }
+   },
+   "profundidade": "explica"
+  },
+  "atp-alto-vpp": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "{{pentose phosphate}}: \"fatty acid synthesis spends NADPH, so more G6P is diverted to the ___ pathway\": quem gasta NADPH precisa dele da via das pentoses (dedução do resto), e o tema do deck é a resposta. A relação nova (ATP alto inibe a PFK-1) fica visível."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "\"fed state\" em negrito e \"spends NADPH\" sublinhado: dizem o contexto e a pista."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Três linhas: NADP+ libera a G6PD, ATP baixo faz o contrário, NADH alto também freia a glicólise (a linha nova acrescenta)."
+    }
+   },
+   "profundidade": "explica",
+   "proposta": {
+    "frente": "In the <b>fed state</b>, high ATP slows glycolysis at {{c1::phosphofructokinase-1}} and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the pentose phosphate pathway",
+    "verso": "(igual)"
+   }
+  },
+  "destino-g6p-org": {
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "{{glycolysis}} × {{pentose phosphate pathway}} em c1 juntas: dois destinos opostos pelas pistas \"NADPH high or ATP low\" × \"ATP high, with fatty acid synthesis spending NADPH\"; sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Só o título em negrito."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Uma linha causal: ATP alto inibe a PFK-1 e o NADP+ libera a G6PD."
+    }
+   },
+   "profundidade": "explica"
+  }
+ },
+ "deck": {
+  "fio": "Lido na ordem do plan: nome e função (hmp-nome, destinos-g6p, nadph-funcao, ribose-funcao, tecidos) → onde e quanto (citosol, rbc-10) → fase oxidativa (co2-2nadph, g6p-ribulose, fase-oxidativa) e reversibilidade → fase não oxidativa (isomerase, ribulose-destinos, nao-ox-reacoes, tc-ta, tpp, rp-fecho-ciclo, reciclagem) → regulação (limitante, g6pd-freio, rp-acao-massas, nadph-alto-glicolise, atp-alto-vpp, destino-g6p-org) → modos (modos-1, modos-2) → NADPH × NADH → glutationa e radicais → G6PD. A cadeia conta a aula e cada card puxa o seguinte; o fecho do ciclo (rp-fecho-ciclo) agora existe.",
+  "duplicados": "Sem duplicata de resposta dentro da aula. gr × gr-nadph e os três cards de regulação (nadph-alto-glicolise, atp-alto-vpp, destino-g6p-org) compartilham a relação mas com ganhos distintos; Davi aceita avulso ao lado de organizador. hmp-nome, citosol e limitante repetem o título do tema por serem AnKing, sem prejuízo.",
+  "organizadores": "Oito: destinos-g6p, tecidos-produto, nao-ox-reacoes, modos-1, modos-2, fase-oxidativa, tc-ta e destino-g6p-org. Todos com título que nomeia o eixo, uma linha por item, 2 a 3 lacunas, sem índices cruzados; os dois defeitos reais são lacuna (tecidos-produto, nao-ox-reacoes). Nenhum passa de quatro lacunas.",
+  "peso_principio_exemplo": "Princípio pesa mais que exemplo: dos 49 cards, só hemolise-g6pd e malaria são clínica (4%, dentro do teto); as fases, a regulação e o circuito NADPH → glutationa são mecanismo. O circuito da glutationa ocupa 11 cards e a fase não oxidativa 9 (com rp-fecho-ciclo e rp-acao-massas), equilíbrio razoável depois da passada 1.",
+  "imagens": "Todas as 18 figuras abertas. Próprias (s9, s17, s21, s23, s36, s41, s44, s48, s49): reais, sem crédito nem moldura, legíveis a 390 px; nenhuma repetida. Repetição: limitante e tpp usam a mesma figura Physeo da via (tpp com legenda \"Figure 2.5.12\" dentro da imagem); o ciclo da glutationa aparece em rbc-sem-mito (s41), gr (eb6a9d) e gr-nadph (b38d73, com \"© The AnKing, LLC\" e \"GIF by\" na imagem): três cards da mesma ideia com figuras parecidas, todos AnKing originais salvo s41. s21 e s23 mostram só um modo (Mode 1 e Mode 4) para cards de várias linhas, e rbc-nadph-h2o2 mostra a via sem glutationa nem H2O2. Conceito visual sem figura: nenhum."
+ },
+ "achados": [
+  {
+   "dimensao": "lacuna",
+   "localizador": "hemolise-g6pd (achado 6 da passada 1)",
+   "evidencia": "{{hemolysis}}: \"H2O2 attacks the red cell membrane and causes ___\" entrega a resposta (lise da hemácia é o desfecho natural de atacar a membrana; teste da derivação, caso 5). A cadeia inteira vem dada na frente e o card recupera só o desfecho.",
+   "impacto": "Card-âncora da clínica; o aluno acerta sem lembrar a relação G6PD baixa → NADPH.",
+   "gravidade": "grave",
+   "proposta": "{\"frente\": \"In <b>G6PD deficiency</b>, an <u>oxidant</u> such as fava beans finds too <u>little {{c1::NADPH}}</u> to keep glutathione reduced, so H2O2 accumulates and the red cell membrane is attacked, ending in hemolysis\", \"verso\": \"(igual)\"}",
+   "decisao": "ajustado",
+   "motivo_decisao": "lacuna no NADPH aceita; mantive o nome por extenso da enzima (sigla sozinha, MODELOS B7) e tirei o sublinhado de dentro da lacuna; hemolysis vira o desfecho visível"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "estresse-oxidativo",
+   "evidencia": "{{NADP+}}: a frente diz \"spend NADPH\" e \"rising ___\": o que o NADPH vira ao ser gasto é dedução (raiz NADP em NADPH), e a relação que ensina (NADP+ estimula a G6PD) fica visível parcialmente. Teste da derivação, caso 1 e 5.",
+   "impacto": "Resposta sai de \"spend NADPH\".",
+   "gravidade": "grave",
+   "proposta": "{\"frente\": \"When oxidants make the cell spend NADPH on <b>glutathione</b>, the rising NADP+ stimulates {{c1::glucose-6-phosphate dehydrogenase}}, so <u>oxidative stress</u> speeds the pentose phosphate pathway\", \"verso\": \"(igual)\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "lacuna na glucose-6-phosphate dehydrogenase, NADP+ visível"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "g6pd-freio",
+   "evidencia": "{{NADPH}}: \"inhibited by its own product ... only as fast as the cell spends reducing power\": \"reducing power\" entrega NADPH (dedução do resto do texto), e \"its own product\" é ambíguo (a lactona também é produto).",
+   "impacto": "Frente reescrita na passada 1 trouxe \"reducing power\" que entrega o NADPH.",
+   "gravidade": "grave",
+   "proposta": "{\"frente\": \"<b>Glucose-6-phosphate dehydrogenase</b> is inhibited by its own coenzyme product, {{c1::NADPH}}, so the pathway runs only as fast as the cell spends it\", \"verso\": \"(igual)\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "'its own coenzyme product' e 'spends it', sem 'reducing power'"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "fe2-hb",
+   "evidencia": "O verso novo diz que a principal enzima que reduz a metaemoglobina usa NADH, o que contradiz a frente (\"glutathione also keeps heme iron as Fe2+\"): o aluno lê duas hierarquias opostas no mesmo card.",
+   "impacto": "Frente e verso afirmam hierarquias opostas.",
+   "gravidade": "grave",
+   "proposta": "{\"frente\": \"Fe³⁺ heme (<b>methemoglobin</b>) cannot bind O2, so red cells reduce it back to Fe²⁺ with {{c1::NADH}}-dependent methemoglobin reductase\", \"verso\": \"Glutathione, kept reduced by the NADPH of the pentose phosphate pathway, is a backup that also keeps red cell proteins reduced (slide 27). / Only Fe²⁺ binds O2.\"}",
+   "decisao": "ajustado",
+   "motivo_decisao": "a frente segue a lâmina 27 (a glutationa mantém o Fe2+, é o que a aula ensina; a redutase de NADH é da aula de hemoglobina); a contradição vinha do verso que acrescentei na passada 1, que agora diz que a glutationa é reserva da redutase principal de NADH"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rbc-sem-mito",
+   "evidencia": "Lacuna em \"glutathione\", elo que \"keeps ... reduced against H2O2\" já sugere (antioxidante) e que tem alternativa igualmente correta (catalase, hemoglobina, proteínas; o próprio verso diz que a catalase também liga NADPH). O que o card promete ensinar, por que a via das pentoses é a única fonte, vem dado na frente.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"Red blood cells have <b>no mitochondria</b>, so their only source of the NADPH that keeps glutathione reduced against H2O2 is the {{c1::pentose phosphate}} <u>pathway</u>\", \"verso\": \"(igual)\"}",
+   "decisao": "rejeitado",
+   "motivo_decisao": "glutationa é o que se decora (o NADPH da hemácia serve à glutationa); catalase não é 'mantida reduzida', e pôr a lacuna em 'pentose phosphate' num deck de pentoses seria resposta trivial pelo contexto"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "tecidos-produto",
+   "evidencia": "Linha 2: {{reductive biosynthesis}} tem alternativas igualmente certas (fatty acid synthesis, lipid synthesis; o verso mesmo lista ácidos graxos, colesterol e esteroides). Linha 1: \"ribose-5-P for ___\" entrega nucleotides por dedução. As três recuperadas juntas em c1.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"<b>Pentose phosphate pathway</b>, product kept by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): {{c1::ribose-5-P}} for nucleotides<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::lipid}} synthesis<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced\", \"verso\": \"The pathway is the same in all of them, and demand decides which product is kept. / Lipid synthesis here means fatty acids, cholesterol and steroid hormones.\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "ribose-5-P na lacuna da linha 1 e 'lipid' no lugar de 'reductive biosynthesis'"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "fase-unico-sentido",
+   "evidencia": "{{dehydrogenase}}: \"oxidative phase ... two ___ steps\" é dedutível (oxidação = desidrogenase), e a metade que ensina (reversibilidade da não oxidativa) fica visível, sem lacuna.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"Which phase of the <b>pentose phosphate pathway</b> is <u>one-way</u>, because its two dehydrogenase steps have a large negative ΔG? {{c1::Oxidative}}\", \"verso\": \"Every sugar-reshuffling reaction of the non-oxidative phase is reversible, so control sits at glucose-6-phosphate dehydrogenase and that phase just follows mass action. / The two phases can run at different rates in the cytosol.\"}",
+   "decisao": "rejeitado",
+   "motivo_decisao": "a proposta (cobrar 'Oxidative' a partir de 'dehydrogenase steps') é tão derivável quanto o original; a reversibilidade da fase não oxidativa, que a evidência diz ficar sem lacuna, ganhou card próprio (rp-acao-massas)"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "atp-alto-vpp",
+   "evidencia": "{{pentose phosphate}}: \"fatty acid synthesis spends NADPH, so more G6P is diverted to the ___ pathway\": quem gasta NADPH precisa dele da via das pentoses (dedução do resto), e o tema do deck é a resposta. A relação nova (ATP alto inibe a PFK-1) fica visível.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"In the <b>fed state</b>, high ATP slows glycolysis at {{c1::phosphofructokinase-1}} and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the pentose phosphate pathway\", \"verso\": \"(igual)\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "lacuna em phosphofructokinase-1; 'pentose phosphate' saía do contexto do deck"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "nao-ox-reacoes",
+   "evidencia": "{{sedoheptulose-7-P}} com \"(7C)\" e {{erythrose-4-P}} com \"(4C)\" na frente: o número da resposta está nos dados (7 em sedoheptulose-7 e 7C; 4 em erythrose-4 e 4C), e a linha 2 repete \"The 7C sugar\".",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"<b>Non-oxidative phase</b>, carbon shuffling in order:<br><br>Xylulose-5-P (5C) + ribose-5-P (5C), by transketolase: {{c1::sedoheptulose-7-P}} + glyceraldehyde-3-P (3C)<br>The long sugar of line 1 + glyceraldehyde-3-P, by transaldolase: fructose-6-P (6C) + {{c1::erythrose-4-P}}\", \"verso\": \"(igual, mais \\\"7C and 4C sugars\\\" no Extra)\"}",
+   "decisao": "ajustado",
+   "motivo_decisao": "tirados (7C) e (4C) das lacunas; os números foram para o verso"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rp-acao-massas",
+   "evidencia": "{{mass action}} em \"the direction of its flow is set by ___\": alternativa igualmente correta (\"substrate concentrations\", \"the concentrations\"), e o resto do texto (\"near equilibrium\") a sugere.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"Every reaction of the <b>non-oxidative phase</b> is <u>near equilibrium</u>, so no enzyme there is regulated and the direction of its flow follows the law of {{c1::mass action}}\", \"verso\": \"(igual)\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "'follows the law of mass action', com 'near equilibrium' sublinhado"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "rp-fecho-ciclo",
+   "evidencia": "Duas respostas independentes no mesmo c1 (fructose-6-P e fructose-1,6-bisphosphate): resposta composta, um erro derruba o card. Precisão: aldolase junta DHAP + G3P (uma G3P vira DHAP antes), não \"two leftover glyceraldehyde-3-P\". A 1ª lacuna sai da conta 4C + 2C = 6C.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"In the <b>non-oxidative phase</b>, <u>erythrose-4-P</u> takes two carbons from a second xylulose-5-P and becomes {{c1::fructose-6-P}}; the two glyceraldehyde-3-P left over join as fructose-1,6-bisphosphate through <u>aldolase</u>\", \"verso\": \"One G3P first becomes dihydroxyacetone phosphate (triose-phosphate isomerase), and aldolase joins the two trioses. / Fructose-1,6-bisphosphatase then removes one phosphate and the isomerase turns fructose-6-P into glucose-6-P, so six pentoses end as five hexoses that can enter the dehydrogenase again.\", \"nota\": \"Se quiser separar, a 2ª metade ({{c1::fructose-1,6-bisphosphate}}) vira card próprio; Davi pediu não encurtar por tamanho, então só se achar que cai junto.\"}",
+   "decisao": "ajustado",
+   "motivo_decisao": "uma lacuna só (fructose-6-P) e a aldolase juntando DHAP + G3P no verso; troquei o ';' por ', and' (MODELOS B6)"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "pools-nad",
+   "evidencia": "Duas respostas numéricas no mesmo c1 (1000 e 0.1): resposta composta de dois números para recuperar de uma vez, risco de leech; a direção (oxidado → razão alta; reduzido → baixa) já está na frase.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"<b>NAD</b> is kept mostly oxidized to accept electrons from catabolism and <b>NADP</b> mostly reduced to donate them: NAD+/NADH ≈ {{c1::1000}}, NADP+/NADPH ≈ {{c2::0.1}}\", \"verso\": \"(igual)\"}",
+   "decisao": "rejeitado",
+   "motivo_decisao": "1000 e 0,1 formam o par que se opõe (NAD oxidado × NADP reduzido), e a regra C4b de Davi manda o par no mesmo índice; separar daria dois cards de um fato"
+  },
+  {
+   "dimensao": "lacuna",
+   "localizador": "radical-cadeia",
+   "evidencia": "{{chain reaction}}: \"which then becomes a radical itself, so oxidative damage spreads as a ___\" é dedução do próprio texto (propagação); alternativas (\"cascade\", \"propagation\") satisfazem a frase.",
+   "impacto": "Lacuna derivável, composta ou com alternativa correta.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"A <b>free radical</b> fills its orbital by taking an electron from a neighboring molecule, which becomes a radical itself, so one radical can start a chain of lipid {{c1::peroxidation}} in a membrane\", \"verso\": \"That is why one radical can damage many lipids of a membrane. / The chain stops when two radicals meet or an antioxidant gives an electron.\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "lacuna em peroxidation (termo do AnKing para lipídio); verso com como a cadeia para"
+  },
+  {
+   "dimensao": "negrito_sublinhado",
+   "localizador": "nadph-estrutura",
+   "evidencia": "Único negrito em \"biosynthetic\", que não é o que separa NADPH de NADH nem o que leva à resposta; o olho cai numa palavra de contexto e não em \"extra phosphate\"/\"adenosine ribose\".",
+   "impacto": "Destaque ou verso fora do que discrimina.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"NADPH differs from NADH only by an <b>extra phosphate</b> on carbon {{c1::2'}} of the <u>adenosine ribose</u>, a tag that sends NADPH to biosynthetic enzymes and NADH to catabolic ones\", \"verso\": \"(igual)\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "negrito em 'extra phosphate', sublinhado em 'adenosine ribose'"
+  },
+  {
+   "dimensao": "negrito_sublinhado",
+   "localizador": "ribose-sem-g6pd",
+   "evidencia": "Negrito só em \"ribose-5-phosphate\" (produto), que é dado de contexto; o que discrimina é \"reversible\" e \"without ... dehydrogenase\", sem destaque.",
+   "impacto": "Destaque ou verso fora do que discrimina.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"Because the non-oxidative reactions are <b>reversible</b>, a dividing cell can make ribose-5-phosphate <u>without glucose-6-phosphate dehydrogenase</u>, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}\", \"verso\": \"(igual)\"}",
+   "decisao": "aceito",
+   "motivo_decisao": "negrito em reversible, sublinhado em 'without glucose-6-phosphate dehydrogenase'"
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "sem-atp",
+   "evidencia": "As duas linhas (enzimas no citosol; oxaloacetato só depois de virar G6P) não explicam por que não há ATP: falam de outra coisa (compartimento, entrada de carbono).",
+   "impacto": "Destaque ou verso fora do que discrimina.",
+   "gravidade": "leve",
+   "proposta": "{\"frente\": \"(igual)\", \"verso\": \"No ATP is made, and the only ATP of the route is the one spent upstream by hexokinase. / All its enzymes are in the cytosol, and oxaloacetate can feed it only after gluconeogenesis turns it into glucose-6-phosphate.\"}",
+   "decisao": "rejeitado",
+   "motivo_decisao": "a frente já explica por que não há ATP (os elétrons vão para o NADP+); o verso traz o citosol e o oxaloacetato, que são itens de prova (gabarito Q2-Q4, monitoria B Q2)"
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "modos-1 e modos-2",
+   "evidencia": "s23: figura \"Mode 4\" (NADPH + ATP) cobre a 2ª linha; a 1ª (reciclagem) só aparece como seta R5P → F6P; rótulo \"Mode 4\" sem correspondência no card. s21: figura \"Mode 1\" (livro) só ilustra a 1ª das três linhas, e o rótulo \"Mode 1\" não corresponde a nada no card.",
+   "impacto": "Figura de um só modo para card de várias linhas.",
+   "gravidade": "leve",
+   "proposta": "Manter e nomear no Extra qual linha a figura ilustra.",
+   "decisao": "rejeitado",
+   "motivo_decisao": "escrever no verso qual linha a figura ilustra seria metatexto (MEMORY §5); a figura mostra um dos modos cobrados e é legível"
+  }
+ ]
+}

@@ -1,0 +1,4949 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "via das pentoses (NADPH e ribose-5-P), fases, modos, regulação e defesa contra radicais pela glutationa",
+  "centrais": [
+   [
+    "núcleo da aula: fases, modos, regulação, glutationa e ERO",
+    "destinos-g6p",
+    "nadph-funcao",
+    "ribose-funcao",
+    "sem-atp",
+    "co2-2nadph",
+    "rbc-sem-mito",
+    "fase-unico-sentido",
+    "ribose-sem-g6pd",
+    "g6pd-nadph",
+    "fase-oxidativa",
+    "reciclagem",
+    "tc-ta",
+    "tpp",
+    "modos-1",
+    "modos-2",
+    "limitante",
+    "g6pd-freio",
+    "nadph-alto-glicolise",
+    "rbc-nadph-h2o2",
+    "radical-cadeia",
+    "gr",
+    "hemolise-g6pd",
+    "estresse-oxidativo",
+    "destino-g6p-org"
+   ]
+  ],
+  "exemplos": [
+   "deficiência de G6PD"
+  ],
+  "outras_aulas": [
+   "síntese de ácido graxo (Lipídios)",
+   "burst respiratório (UC03 Imunologia)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-bq01-20261116a",
+ "short": "u2bq01",
+ "lesson_id": "2026-uc02-bioquimica-01-via-pentoses-radicais",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P2::Bioquímica::11 Via das pentoses e radicais livres",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 16/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "hmp-nome",
+   "kind": "text",
+   "src": 1475890833194,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "HMP shunt = via das pentoses",
+   "evid": "Slide 3",
+   "motivo": "A-aula: lâmina 3; varredura HY",
+   "itens": [
+    "L3"
+   ],
+   "order": 2,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-02",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890833194"
+   ],
+   "fields": {
+    "Text": "<div>The <b>HMP shunt</b> may be referred to as the <b>{{c1::pentose phosphate}} pathway</b></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "362937b94a18b95a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "4fccab3f66737be5",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "destinos-g6p",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "três destinos da G6P",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 3 e 4; Lehninger 14.5",
+   "duplicacao_ok": "",
+   "itens": [
+    "L3",
+    "L4"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 3,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-destinos-g6p",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-03",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose-6-phosphate</b> fates by what the cell needs:<br><br>Storage for later: {{c1::glycogen}}<br>Energy as ATP: {{c1::glycolysis}}<br>NADPH and a sugar for nucleotides: {{c1::pentose phosphate pathway}}</div>",
+    "Extra": "Glucose is trapped as glucose-6-phosphate right after it enters, so this is the branch point.<br>The third route builds and protects instead of yielding energy.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "62e3f9f00cc28bae",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "nadph-funcao",
+   "kind": "text",
+   "src": 1475890819443,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "NADPH para reações redutoras",
+   "evid": "Slide 4",
+   "motivo": "V-pilar: lâminas 4, 13 e 29",
+   "itens": [
+    "L4",
+    "L13",
+    "M14",
+    "L10"
+   ],
+   "order": 4,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::09_Lipid_Metabolism::15_Fatty_Acid_Synthesis",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::04_Normocytic_Anemia::06_G6PD_Deficiency",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-04",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890819443"
+   ],
+   "fields": {
+    "Text": "<div><div>One function of the {{c3::HMP}}<b> shunt</b> is to provide a source of {{c1::NADPH}}, which is required for {{c2::reductive}}<u> reactions</u> </div></div>",
+    "Extra": "e.g., glutathione reduction inside RBCs, fatty acid, and cholesterol biosynthesis<div><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "683c439097b1ee65",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "0bfae186f4d0b87d",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "ribose-funcao",
+   "kind": "text",
+   "src": 1475890826960,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "ribose-5-P para nucleotídeos",
+   "evid": "Slide 4",
+   "motivo": "V-pilar: lâminas 4, 12 e 28",
+   "itens": [
+    "L4",
+    "L12",
+    "L28",
+    "L13"
+   ],
+   "order": 5,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#AMBOSS::YManMO",
+    "#AK_Step1_v12::#AMBOSS::zOarEk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Genetics::01_DNA_Structure::02_Purine_Synthesis_and_Salvage",
+    "#AK_Step1_v12::#Bootcamp::Genetics::01_DNA_Structure::04_Pyrimidine_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-05",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890826960"
+   ],
+   "fields": {
+    "Text": "<div><div>One function of the <b>HMP shunt</b> is to provide a source of {{c1::ribose-5-phosphate}}, which is used for {{c2::nucleotide}}<u> synthesis</u> and glycolytic intermediates</div></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "5c2fb1787ab38a00",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "b2bb2921b52f274b",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "tecidos",
+   "kind": "text",
+   "src": 1475890848978,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "tecidos com via ativa",
+   "evid": "Slide 6",
+   "motivo": "A-aula: lâmina 6; monitoria A; Lehninger",
+   "itens": [
+    "L6",
+    "M1",
+    "M45"
+   ],
+   "order": 8,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-08",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890848978"
+   ],
+   "fields": {
+    "Text": "<div><div><b>HMP shunt activity</b> is primarily found in the {{c1::adrenal}} <b>glands</b>, {{c2::liver}}, {{c3::lactating mammary}} <b>glands</b> (females), and {{c4::RBCs}} </div></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4de934f867b27465",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 4,
+     "ord": 3,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "8a01316c0962cd2a",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "4"
+  },
+  {
+   "key": "tecidos-produto",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "produto usado por tecido",
+   "evid": "Slide 6",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 6; monitoria A p. 1; gabarito Q6; resumo P2 p. 27; Lehninger 14.5",
+   "duplicacao_ok": "",
+   "itens": [
+    "L6",
+    "M1",
+    "M27",
+    "M33",
+    "M45",
+    "L11"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 9,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-tecidos-produto",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-09",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Pentose phosphate pathway, <b>product kept</b> by tissue:<br><br><u>Dividing</u> cells (marrow, skin, gut): {{c1::ribose-5-P}} for nucleotides<br>Liver, adipose, lactating breast, adrenals, gonads: NADPH for {{c1::lipid}} synthesis<br>Red cells, cornea, lens (<u>exposed to O2</u>): NADPH keeps {{c1::glutathione}} reduced</div>",
+    "Extra": "The pathway is the same in all of them, and demand decides which product is kept.<br>Lipid synthesis here means fatty acids, cholesterol and steroid hormones.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "bd73a8e9972af3d9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "citosol",
+   "kind": "text",
+   "src": 1475885151094,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "via no citosol",
+   "evid": "Slide 7",
+   "motivo": "R-detalhe: lâmina 7; gabarito Q4",
+   "itens": [
+    "L7",
+    "M26"
+   ],
+   "extra_add": "About 20% of the glucose of a typical cell goes through this pathway.",
+   "order": 10,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::YManMO",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::01_B_Vitamins::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24230",
+    "#AK_Step1_v12::#UWorld::Step::1119",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-10",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475885151094"
+   ],
+   "fields": {
+    "Text": "<div><div>Where in the <u>cell</u> does <b>hexosemonophosphate </b>(HMP)<b> shunt</b> activity occur? </div><br><div>{{c1::Cytoplasm}}</div></div>",
+    "Extra": "AKA the <b>pentose-5-pathway </b>or the<b> 6-phosphogluconate pathway</b><br><br>About 20% of the glucose of a typical cell goes through this pathway.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "9febcba7c12720fc",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "76543774dd24941b",
+   "credito_removido": [],
+   "hy": "4"
+  },
+  {
+   "key": "co2-2nadph",
+   "kind": "text",
+   "src": 1475890881661,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "G6P → ribulose-5-P: 1 CO2 e 2 NADPH",
+   "evid": "Slide 8",
+   "motivo": "V-hy: lâminas 8, 17 e 47",
+   "itens": [
+    "L8",
+    "L17",
+    "L47"
+   ],
+   "order": 11,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#AMBOSS::CVaq9j",
+    "#AK_Step1_v12::#AMBOSS::zOarEk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-11",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890881661"
+   ],
+   "fields": {
+    "Text": "<div><div>Conversion of <b>glucose-6-P</b> into <b>ribulose-5-P</b> (HMP shunt) produces <u>one</u> molecule of <b>CO<sub>2</sub></b> and <u>two</u> molecules of {{c1::NADPH}}</div></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "dd10484ff3ee1874",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "a2c0e64a8c6da22f",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "2"
+  },
+  {
+   "key": "nadph-estrutura",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "NADPH × NADH: fosfato 2'",
+   "evid": "Slide 9",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 9",
+   "duplicacao_ok": "",
+   "itens": [
+    "L9"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 12,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-nadph-estrutura",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-12",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "NADPH differs from NADH only by an <b>extra phosphate</b> on carbon {{c1::2'}} of the <u>adenosine ribose</u>, a tag that sends NADPH to biosynthetic enzymes and NADH to catabolic ones",
+    "Extra": "NADPH is nicotinamide adenine dinucleotide phosphate, reduced form.<br><br><img src=\"u2bq01-s9.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a734b53c432ddbcb",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rbc-sem-mito",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "hemácia depende da via",
+   "evid": "Slide 11",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 11 e 26; monitoria A p. 7; Lehninger Quadro 14-4",
+   "duplicacao_ok": "",
+   "itens": [
+    "L11",
+    "L26",
+    "M9",
+    "M19",
+    "M30",
+    "M12",
+    "L41"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 14,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-rbc-sem-mito",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-14",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "Red blood cells have <b>no mitochondria</b>, so their only source of the NADPH that keeps {{c1::glutathione}} reduced against H2O2 is the pentose phosphate pathway",
+    "Extra": "Glutathione reductase turns oxidized glutathione (GSSG) back into 2 GSH, spending this NADPH.<br>Catalase also binds NADPH, which keeps it active.<br><br><img src=\"u2bq01-s41.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "449ae1bc2e7f89e4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rbc-10",
+   "kind": "text",
+   "src": 1479267268809,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "10% da glicose da hemácia na via",
+   "evid": "Slide 11",
+   "motivo": "R-detalhe: lâmina 11; varredura HY",
+   "itens": [
+    "L11"
+   ],
+   "order": 15,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::RBC_Misc.",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::01_Glucose::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::02_Anatomy::03_Erythrocytes",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC::Anatomy",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-15",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1479267268809"
+   ],
+   "fields": {
+    "Text": "<div>In <u>erythrocytes</u>, <b>10%</b> of <b>glucose</b> is used for the {{c1::HMP shunt}}</div>",
+    "Extra": "The remaining 90% is used in glycolysis",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ac21ef42df683cb3",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "e922ba6f56467d09",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "prpp",
+   "kind": "text",
+   "src": 1476496175184,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "ribose-5-P → PRPP",
+   "evid": "Slide 12",
+   "motivo": "A-aula: lâminas 12 e 28; varredura (palavra)",
+   "itens": [
+    "L12",
+    "L28"
+   ],
+   "order": 16,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::V3aGh4",
+    "#AK_Step1_v12::#B&B::04_Biochem::01_Molecular::02_Purine_Metabolism",
+    "#AK_Step1_v12::#Bootcamp::Genetics::01_DNA_Structure::02_Purine_Synthesis_and_Salvage",
+    "#AK_Step1_v12::#Bootcamp::Genetics::01_DNA_Structure::04_Pyrimidine_Synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::03_De_novo_pyrimidine_and_purine_synthesis",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::01_Molecular::03_De_novo_pyrimidine_and_purine_synthesis::02_Purine_synthesis::*Purine_Metabolism",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::18_Purines_&_Pyrimidines",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::05_De_Novo_Purine_Synthesis",
+    "#AK_Step1_v12::#SketchyBiochem::03_Molecular_Biology::01_DNA::05_Purine_(De-Novo)_Pyrimidine_Synthesis",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-16",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1476496175184"
+   ],
+   "fields": {
+    "Text": "<div><div><b>Ribose-5-phosphate</b> is converted to {{c1::phosphoribosyl pyrophosphate (PRPP)}} via the enzyme {{c2::PRPP synthetase}}</div></div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f0336fd9acb3b572",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "e01b53f98892dc3f",
+   "credito_removido": [],
+   "hy": "4"
+  },
+  {
+   "key": "mcat-figura",
+   "kind": "text",
+   "src": 1556850816231,
+   "manter": true,
+   "flags": {
+    "1": 5,
+    "2": 5
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "figura da via: ribose-5-P para nucleotídeos",
+   "evid": "Slide 13",
+   "motivo": "R-detalhe: lâmina 13",
+   "itens": [
+    "L13",
+    "M14",
+    "L12"
+   ],
+   "origin": "AnKing-MCAT",
+   "order": 17,
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "!AK_UpdateTags::^temporary::ImageFix_MCAT::12::done",
+    "#AK_MCAT_v2::#Kaplan::Biochemistry::Ch-09-Carbohydrate-Metabolism-I",
+    "#AK_MCAT_v2::#KhanAcademy::Biochemistry::Biomolecules::Metabolism::Pentose-Phosphate-Pathway",
+    "#AK_MCAT_v2::#Pixorize_MCAT::Metabolism::Pentose_Phosphate_Pathway_Oxidative_Phase",
+    "#AK_MCAT_v2::#Subjects::B/B::Foundational_Concept_1::1D-Bioenergetics_and_Fuel_Metabolism",
+    "#AK_MCAT_v2::#UWorld_Books::Biochemistry::Ch-11-Carbohydrate_Metabolism",
+    "#AK_MCAT_v2::AK_Original_Decks::MileDown::Biochemistry::Metabolism::Pentose_Phosphate_Pathway",
+    "AnkiHub_Subdeck::AnKing-MCAT::Biochemistry",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-17",
+    "NEBLI::origem::AnKing-MCAT",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1556850816231"
+   ],
+   "fields": {
+    "Text": "<div>In the below image of the&nbsp;<b>pentose phosphate pathway</b>, the whited-out label is for {{c1::ribose 5-phosphate}}, which is used in {{c2::nucleotide synthesis}}.<br></div><br><div><img src=\"51e810b1ae1cc90c4c465fe2eb194707.jpg\"></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"181a8f06e334c0a237d389f89a092a9e.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c1c0bda747228a48",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "bba592f312a9b989",
+   "credito_removido": [
+    "Photo credit: GdenBesten,&nbsp;CC BY-SA 3.0, via Wikimedia Commons (text was removed)"
+   ],
+   "hy": null
+  },
+  {
+   "key": "g6p-ribulose",
+   "kind": "text",
+   "src": 1475890872086,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4,
+    "3": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "G6PD leva G6P a ribulose-5-P",
+   "evid": "Slide 15",
+   "motivo": "A-aula: lâminas 15 e 45",
+   "itens": [
+    "L45",
+    "L15"
+   ],
+   "order": 18,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#AMBOSS::zOarEk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24147",
+    "#AK_Step1_v12::#UWorld::Step::1036",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyIM::08_Hematology_&_Oncology::02_Anemia::07_Extravascular_Hemolytic_Anemia:_Intrinsic_DDx",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-18",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890872086"
+   ],
+   "fields": {
+    "Text": "<div><div>{{c3::Glucose-6-phosphate}} is <i>ultimately</i> converted to {{c1::ribulose}}<b>-5-phosphate</b> via the enzyme {{c2::glucose-6-phosphate dehydrogenase (G6PD)}} </div></div>",
+    "Extra": "<b>6-phosphogluconate</b> is an <u>intermediate</u> in this reaction<div><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "faa3140b387345e0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "ed65debce9f45972",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "rp-fecho-ciclo",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "fecho do ciclo: 6 pentoses → 5 hexoses",
+   "evid": "Slide 16",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 15-16; Lehninger p. 577; Liao p. 7; monitoria C Q5; resumo P2 p. 28 (revisão profunda)",
+   "duplicacao_ok": "",
+   "itens": [
+    "M24",
+    "M42",
+    "M48",
+    "L16",
+    "Q0291"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 19,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-rp-fecho-ciclo",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-19",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "In the non-oxidative phase, <b>erythrose-4-P</b> receives two carbons from <u>xylulose-5-P</u> and becomes {{c1::fructose-6-P}}",
+    "Extra": "<b>Em português</b><br>fructose-6-P = frutose-6-fosfato<br><br>The two leftover glyceraldehyde-3-P (one first isomerized to dihydroxyacetone phosphate) join through aldolase and return to glucose-6-P<br>Six pentoses end as five hexoses",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "cc24617a0c3818d3",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "fase-unico-sentido",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "oxidativa irreversível × não oxidativa reversível",
+   "evid": "Slide 17",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 7, 17 e 18; monitoria A p. 2-3; Lehninger p. 579",
+   "duplicacao_ok": "",
+   "itens": [
+    "L7",
+    "L17",
+    "L18",
+    "M2",
+    "M23",
+    "M28",
+    "M50",
+    "M43"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 21,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-fase-unico-sentido",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-21",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "Only the <b>oxidative phase</b> is one-way: its two {{c1::dehydrogenase}} steps have a large negative ΔG, while every sugar-reshuffling reaction of the non-oxidative phase is reversible",
+    "Extra": "So control sits at glucose-6-phosphate dehydrogenase, and the non-oxidative phase just follows mass action.<br>The two phases can run at different rates in the cytosol.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "686461fc5f2c394e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "estresse-oxidativo",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "estresse oxidativo acelera a via",
+   "evid": "Slide 17",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 17; monitoria A p. 6 (falta do revisor)",
+   "duplicacao_ok": "ganho: NADP+ aqui é o sinal que acelera a via sob estresse oxidativo; em sem-atp é o aceptor de elétrons",
+   "itens": [
+    "L17",
+    "M12",
+    "L26",
+    "M34"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 22,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-estresse-oxidativo",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-22",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "When oxidants make the cell spend NADPH on <b>glutathione</b>, the rising NADP+ stimulates {{c1::glucose-6-phosphate dehydrogenase}}, so <u>oxidative stress</u> speeds the pentose phosphate pathway",
+    "Extra": "Glutathione reductase spends NADPH to regenerate reduced glutathione, so NADP+ rises.<br>Red cells have no other NADPH source, so this is how they keep up with oxidants.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ddc6d8ab604e1f00",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "nao-ox-reacoes",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "reações da fase não oxidativa",
+   "evid": "Slide 18",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 4, 18 e 49; monitoria C Q5; resumo P2 p. 28; Lehninger p. 577",
+   "duplicacao_ok": "",
+   "itens": [
+    "L18",
+    "L4",
+    "M24",
+    "M35",
+    "M48",
+    "L15"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 23,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-nao-ox-reacoes",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-23",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Non-oxidative phase, carbon shuffling in order:<br><br>Xylulose-5-P + ribose-5-P, by <b>transketolase</b>: {{c1::sedoheptulose-7-P}} + glyceraldehyde-3-P<br>That sugar + glyceraldehyde-3-P, by <b>transaldolase</b>: fructose-6-P + {{c1::erythrose-4-P}}</div>",
+    "Extra": "Transketolase then joins erythrose-4-P and xylulose-5-P into fructose-6-P + glyceraldehyde-3-P.<br>Carbons: 5 + 5 = 7 + 3, then 7 + 3 = 6 + 4, with nothing gained or lost.<br><br><img src=\"u2bq01-s49.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f1928dbce9a6ceee",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ribose-sem-g6pd",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "ribose pela fase não oxidativa",
+   "evid": "Slide 21",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâminas 15, 16 e 21; prova q-0291; gabarito Q9",
+   "duplicacao_ok": "",
+   "itens": [
+    "L21",
+    "L16",
+    "L15",
+    "Q0291",
+    "M29",
+    "L50",
+    "M23"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 24,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-ribose-sem-g6pd",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-24",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "Because the non-oxidative reactions are <b>reversible</b>, a dividing cell can make ribose-5-phosphate <u>without glucose-6-phosphate dehydrogenase</u>, from the glycolytic intermediates {{c1::fructose-6-phosphate}} and {{c1::glyceraldehyde-3-phosphate}}",
+    "Extra": "Blocking the dehydrogenase (as asbestos does) still leaves this route open, but glycolysis must keep running to supply those sugars, and that needs NAD+ (made from nicotinamide).<br>2 fructose-6-P + 1 glyceraldehyde-3-P give 3 ribose-5-P, with no NADPH made.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "dbfd8c47714905da",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "modos-1",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "modos 1 e 2 e jejum",
+   "evid": "Slide 21",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 20 e 21; monitoria A p. 7; P2 2023 p. 5; q-0268",
+   "duplicacao_ok": "",
+   "itens": [
+    "L20",
+    "L21",
+    "M8",
+    "M38",
+    "Q0268"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 25,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-modos-1",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-25",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b>, phase used by demand:<br><br>Mostly <u>ribose-5-P</u> needed (dividing cells): only the {{c1::non-oxidative}} phase<br>NADPH and ribose-5-P needed <u>equally</u>: mostly the {{c1::oxidative}} phase<br><u>Prolonged fasting</u>: {{c1::neither}} phase</div>",
+    "Extra": "The oxidative phase alone gives 2 NADPH per ribose-5-P.<br>In fasting there is no lipogenesis and glucose is spared for the brain.<br><br><img src=\"u2bq01-s21.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c2eca782dedda036",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "modos-2",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "modos 3 e 4",
+   "evid": "Slide 22",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 22 e 23; monitoria A p. 6-7; P2 2023 p. 5; q-0268",
+   "duplicacao_ok": "",
+   "itens": [
+    "L22",
+    "L23",
+    "M8",
+    "M38",
+    "Q0268",
+    "M6"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 26,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-modos-2",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-26",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Pentose phosphate pathway</b> with both phases running:<br><br>Mostly NADPH needed (fatty acid synthesis): ribose-5-P is recycled to {{c1::glucose-6-phosphate}}<br>NADPH and ATP needed: glyceraldehyde-3-P is diverted to {{c1::glycolysis}}</div>",
+    "Extra": "Recycling lets the same carbons pass the dehydrogenase again for more NADPH.<br>Sending glyceraldehyde-3-P to glycolysis trades that NADPH for ATP.<br><br><img src=\"u2bq01-s23.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a7ea7dc91432e1da",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "limitante",
+   "kind": "text",
+   "src": 1475890802493,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "G6PD limitante",
+   "evid": "Slide 24",
+   "motivo": "V-pilar: lâminas 17 e 24; gabarito Q7",
+   "itens": [
+    "L24",
+    "L17"
+   ],
+   "order": 27,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::5aaiOQ",
+    "#AK_Step1_v12::#AMBOSS::CVaq9j",
+    "#AK_Step1_v12::#AMBOSS::zOarEk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#SketchyPath::09_Blood_&_Coagulation::02_Normocytic_&_Macrocytic_Anemias::03_G6PD_Deficiency_&_Autoimmune_Hemolytic_Anemia_(AIHA)",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-27",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890802493"
+   ],
+   "fields": {
+    "Text": "<div><div>What is the <u>rate-limiting enzyme</u> of the <b>HMP shunt</b>? </div><br><div>{{c1::Glucose-6-phosphate dehydrogenase (G6PD)}}</div></div>",
+    "Extra": "<b>Hexose monophosphate</b> (HMP) shunt AKA <b>Pentose phosphate pathway</b> (PPP)<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"c369b653b6eee15e6e793c0ab4b31d57.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2e611468e8b34ed0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "a5aeac0221a055ad",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "g6pd-freio",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "NADPH inibe a G6PD",
+   "evid": "Slide 24",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 24 e 51; monitoria B Q1; resumo P2 p. 27; Lehninger p. 580",
+   "duplicacao_ok": "ganho: o porquê do controle (produto inibe, NADP+ ativa) que o AnKing 'rate-limiting' não dá",
+   "itens": [
+    "L24",
+    "L51",
+    "M34",
+    "M51",
+    "M28",
+    "M43",
+    "L17"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 28,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-g6pd-freio",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-28",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<b>Glucose-6-phosphate dehydrogenase</b> is inhibited by its own coenzyme product, {{c1::NADPH}}, so the pathway runs only as fast as the cell spends it",
+    "Extra": "Spending NADPH raises NADP+, which activates the enzyme allosterically.<br>NADPH competes with NADP+ for it, so the ratio of the two sets the rate.<br>Acetyl-CoA also inhibits it.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ea722575cc4cf8ff",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-acao-massas",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "fase não oxidativa regulada por ação de massas",
+   "evid": "Slide 24",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 24; Liao p. 8; monitoria gabarito Q7-Q8 (revisão profunda)",
+   "duplicacao_ok": "",
+   "itens": [
+    "M28",
+    "M43",
+    "L18"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 29,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-rp-acao-massas",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-29",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "The <b>non-oxidative phase</b> has no regulated enzyme, so <u>the sugar the cell uses up</u> sets its direction by {{c1::mass action}}",
+    "Extra": "<b>Em português</b><br>mass action = ação das massas<br><br>Using ribose-5-P pulls flow toward it, and using only NADPH pushes pentoses back to hexoses",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "b07a3d6811d50da2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rbc-nadph-h2o2",
+   "kind": "text",
+   "src": 1475890918882,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "hemácia: NADPH reduz H2O2 via GSH",
+   "evid": "Slide 26",
+   "motivo": "V-hy: lâminas 11 e 26",
+   "itens": [
+    "L26",
+    "L11"
+   ],
+   "order": 30,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::5aaiOQ",
+    "#AK_Step1_v12::#AMBOSS::CVaq9j",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::12_Hematology::02_Red_Blood_Cells::03_Intrinsic_Hemolysis",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::03_Free_Radicals",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::04_Normocytic_Anemia::06_G6PD_Deficiency",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24177",
+    "#AK_Step1_v12::#UWorld::Step::1066",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyIM::08_Hematology_&_Oncology::02_Anemia::07_Extravascular_Hemolytic_Anemia:_Intrinsic_DDx",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-30",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890918882"
+   ],
+   "fields": {
+    "Text": "<div><div>In the <u>RBCs</u>, the <b>HMP shunt</b> provides a source of <b>NADPH</b> for <u>reduction</u> of {{c1::H₂O₂}} (via reduced glutathione)</div></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"c779cbf73cecca53cf3f2f05f4130be8.jpg\" alt=\"www.frontiersin.org\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e9e5d5cf52d09642",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "614388eb27460431",
+   "credito_removido": [
+    "Photo credit: Spaans SK, Weusthuis RA, van der Oost J and Kengen SWM (2015) NADPH-generating systems in bacteria and archaea. Front. Microbiol. 6:742. doi: 10.3389/fmicb.2015.00742, CC BY 3.0"
+   ],
+   "hy": "2"
+  },
+  {
+   "key": "fe2-hb",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "GSH mantém Fe2+ na hemoglobina",
+   "evid": "Slide 27",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 27",
+   "duplicacao_ok": "",
+   "itens": [
+    "L27"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 31,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-fe2-hb",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-31",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "By keeping red cell proteins reduced, <b>glutathione</b> slows the oxidation of heme iron to <u>Fe3+</u>, which would turn hemoglobin into {{c1::methemoglobin}}",
+    "Extra": "Only Fe2+ heme binds O2, so methemoglobin carries none.<br>Glutathione backs up the main methemoglobin reductase, which uses NADH.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "08c1555b9f31881e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sem-atp",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "via oxida glicose sem ATP",
+   "evid": "Slide 29",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 4 e 29; monitoria B Q2; monitoria C Q1; gabarito Q2-Q4",
+   "duplicacao_ok": "ganho: NADP+ aqui é o aceptor dos elétrons (por que não há ATP); em estresse-oxidativo é o sinal que acelera a via",
+   "itens": [
+    "L29",
+    "L4",
+    "M16",
+    "M20",
+    "M26",
+    "M32"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 32,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-sem-atp",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-32",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "The <b>pentose phosphate pathway</b> oxidizes glucose yet makes no ATP, because its electrons are captured by {{c1::NADP+}} for biosynthesis instead of going to the respiratory chain",
+    "Extra": "All its enzymes are in the cytosol.<br>Oxaloacetate can feed it only after gluconeogenesis turns it into glucose-6-phosphate.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "97b12c85a5f101b0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "oxidacao-completa",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "12 NADPH × ATP",
+   "evid": "Slide 30",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 30 e 48; Liao p. 7",
+   "duplicacao_ok": "",
+   "itens": [
+    "L30",
+    "L48"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 33,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-oxidacao-completa",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-33",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "Oxidizing one glucose completely through the recycling <b>pentose phosphate pathway</b> gives 6 CO2 and {{c1::12}} NADPH, while glycolysis plus the Krebs cycle turn the same carbons into ATP through NADH",
+    "Extra": "The electron acceptor decides the fate: NAD+ leads to ATP, NADP+ to reducing power.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f2c714c6698134a1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "pools-nad",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "razões NAD+/NADH e NADP+/NADPH",
+   "evid": "Slide 31",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 31 e 24",
+   "duplicacao_ok": "",
+   "itens": [
+    "L31",
+    "L10",
+    "L24"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 34,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-pools-nad",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-34",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<b>NAD</b> is kept mostly oxidized to accept electrons from catabolism and <b>NADP</b> mostly reduced to donate them: NAD+/NADH ≈ {{c1::1000}}, NADP+/NADPH ≈ {{c1::0.1}}",
+    "Extra": "That is why NADH feeds the respiratory chain while NADPH drives fatty acid and cholesterol synthesis.<br>In liver cytosol the NADPH:NADP+ ratio is even more extreme, about 100:1.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "02c6e53bfb2e485f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "gsh-cys",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "SH da cisteína é o grupo ativo",
+   "evid": "Slide 36",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 36; monitoria C Q3",
+   "duplicacao_ok": "",
+   "itens": [
+    "L36",
+    "M22"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 37,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-gsh-cys",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-37",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<b>Glutathione</b> reduces peroxides with the <u>SH group</u> of its {{c1::cysteine}} residue, and two oxidized molecules then join by a disulfide bond (GSSG)",
+    "Extra": "GSH is reduced glutathione and GSSG the oxidized dimer, built from γ-Glu-Cys-Gly.<br>Glutathione reductase splits GSSG back into 2 GSH using NADPH.<br><br><img src=\"u2bq01-s36.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a79373f70d9bedf1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "radical-cadeia",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "radical propaga em cadeia",
+   "evid": "Slide 38",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 37 e 38; monitoria A p. 8",
+   "duplicacao_ok": "",
+   "itens": [
+    "L37",
+    "L38",
+    "M10"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 39,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-radical-cadeia",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-39",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "A <b>free radical</b> fills its orbital by taking an electron from a neighboring molecule, which becomes a radical itself, so one radical can start a chain of lipid {{c1::peroxidation}} in a membrane",
+    "Extra": "The chain stops when two radicals meet or an antioxidant such as vitamin E gives an electron.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "450feba05d7bfed6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "vazamento",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "0,2% do O2 vira superóxido",
+   "evid": "Slide 40",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 40; monitoria B Q6; gabarito Q12",
+   "duplicacao_ok": "",
+   "itens": [
+    "L40",
+    "M19",
+    "M30",
+    "L39"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 42,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-vazamento",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-42",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "About {{c1::0.2}}% of the O2 reduced by the <b>respiratory chain</b> leaks out as superoxide, because single electrons escape before reaching complex IV",
+    "Extra": "Complex IV gives O2 four electrons at once, so it releases no intermediate.<br>This leak is the main daily source of oxidants.<br>In an adult this adds up to about 400 g of superoxide a year.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4c3b8333bc5bd379",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-fenton",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "Fenton: H2O2 + Fe2+ → hidroxila",
+   "evid": "Slide 40",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 39-40; Lehninger Quadro 14-4 (revisão profunda)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L40",
+    "L39"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 45,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-rp-fenton",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-45",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "Free <b>Fe²⁺</b> turns {{c1::hydrogen peroxide}} into the <u>hydroxyl radical</u>, the most reactive oxygen species",
+    "Extra": "<b>Em português</b><br>hydrogen peroxide = peróxido de hidrogênio<br><br>This is the Fenton reaction, in which Fe²⁺ becomes Fe³⁺<br>That is why cells keep iron bound to ferritin and transferrin",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "901fec841d613ab6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "gpx",
+   "kind": "text",
+   "src": 1475890970176,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "glutationa peroxidase oxida GSH",
+   "evid": "Slide 41",
+   "motivo": "A-aula: lâmina 41; Liao p. 9",
+   "itens": [
+    "L41",
+    "M44"
+   ],
+   "order": 48,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::G6PD_Deficiency",
+    "#AK_Other::AnKing_Image::Mujeeb::G6PD_Deficiency",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::18_Pathology::01_General::03_Free_Radicals::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyIM::08_Hematology_&_Oncology::02_Anemia::07_Extravascular_Hemolytic_Anemia:_Intrinsic_DDx",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-48",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890970176"
+   ],
+   "fields": {
+    "Text": "<div><div>{{c1::Reduced}}<b> glutathione</b> may be converted to {{c1::oxidized}}<b> glutathione</b> via the enzyme {{c2::glutathione peroxidase}} </div></div>",
+    "Extra": "<div><br></div><br><div></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "af733074f1a38730",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "c5e4f9ffe3f634ed",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "gr",
+   "kind": "text",
+   "src": 1475890923717,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "glutationa redutase refaz GSH",
+   "evid": "Slide 41",
+   "motivo": "V-hy: lâmina 41; Liao p. 9",
+   "itens": [
+    "L41"
+   ],
+   "order": 49,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::G6PD_Deficiency",
+    "#AK_Other::AnKing_Image::Mujeeb::G6PD_Deficiency",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::07_Vitamin_E_Antioxidant_Pathway_and_Functions",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::12_Vitamin_B6_Pyridoxine",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#DirtyMedicine::04_Pathology::02_Anemia_(Types,_Findings,_Lab_Values)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24148",
+    "#AK_Step1_v12::#UWorld::Step::1037",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyIM::08_Hematology_&_Oncology::02_Anemia::07_Extravascular_Hemolytic_Anemia:_Intrinsic_DDx",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-49",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890923717"
+   ],
+   "fields": {
+    "Text": "<div><div>{{c1::Oxidized}}<b> glutathione</b> may be converted to {{c1::reduced}}<b> glutathione</b> via the enzyme {{c2::glutathione reductase}}</div></div>",
+    "Extra": "<div>Glutathione reductase uses <b>NADPH</b> and <b>FAD</b> as cofactors for this reaction</div><br><div><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"eb6a9d9998309d0651ac2b77dfc1b226.webp\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "52f459fae5f1b8f9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "fcbd593f40811cfa",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "2"
+  },
+  {
+   "key": "gr-nadph",
+   "kind": "text",
+   "src": 1475890928293,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "glutationa redutase usa o NADPH da G6PD",
+   "evid": "Slide 41",
+   "motivo": "A-aula: lâminas 26 e 41; monitoria C Q3",
+   "itens": [
+    "L41",
+    "M22"
+   ],
+   "order": 50,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::G6PD_Deficiency",
+    "#AK_Other::AnKing_Image::Mujeeb::G6PD_Deficiency",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::5aaiOQ",
+    "#AK_Step1_v12::#AMBOSS::CVaq9j",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::07_Vitamin_E_Antioxidant_Pathway_and_Functions",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::04_Normocytic_Anemia::06_G6PD_Deficiency",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#DirtyMedicine::04_Pathology::02_Anemia_(Types,_Findings,_Lab_Values)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24148",
+    "#AK_Step1_v12::#UWorld::Step::1037",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#AK_Step2_v12::#SketchyIM::08_Hematology_&_Oncology::02_Anemia::07_Extravascular_Hemolytic_Anemia:_Intrinsic_DDx",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-50",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890928293"
+   ],
+   "fields": {
+    "Text": "<div><div>The enzyme <b><i>glutathione</i></b> {{c2::reductase}} requires a molecule of {{c1::NADPH}}, which is provided by the activity of the enzyme <i><b>G6PD</b></i></div></div>",
+    "Extra": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"b38d738e8ffb7be7e030673ac66e2fd7.webp\"px\"><br></div><br><div></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "605e0f10d76f9b2e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "05afe4fb3de5e1f0",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "hemolise-g6pd",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "deficiência de G6PD → hemólise",
+   "evid": "Slide 42",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 42; prova q-0266 e P2 composta p. 6; monitorias A, B e C; Lehninger Quadro 14-4",
+   "duplicacao_ok": "ganho: aqui o NADPH é o que falta na deficiência e explica a hemólise; em co2-2nadph é o produto da fase oxidativa (revisão profunda 20/11)",
+   "itens": [
+    "L42",
+    "Q0266",
+    "M9",
+    "M18",
+    "M22",
+    "M39",
+    "M46",
+    "M36",
+    "L26"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 54,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-hemolise-g6pd",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-54",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "In <b>glucose-6-phosphate dehydrogenase</b> deficiency, an <u>oxidant</u> such as fava beans meets too little {{c1::NADPH}} to keep glutathione reduced, so H2O2 accumulates and attacks the red cell membrane until it breaks (hemolysis)",
+    "Extra": "Primaquine and sulfa drugs are oxidants too.<br>It is X-linked and the most common enzyme deficiency, about 400 million people.<br>The defect is in the pathway, not in glycolysis or heme.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "48735bb8254e0d35",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "malaria",
+   "kind": "text",
+   "src": 1478995141903,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "deficiência de G6PD protege contra malária",
+   "evid": "Slide 43",
+   "motivo": "A-aula: lâmina 43; monitoria B Q5",
+   "itens": [
+    "L43",
+    "M18",
+    "M46"
+   ],
+   "extra_add": "The parasite dies from oxidative stress that the host red cell still tolerates.",
+   "order": 55,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Hematology_&_Oncology::Pathoma_RBC",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt::Extra",
+    "#AK_Step1_v12::#B&B::12_Hematology::02_Red_Blood_Cells::03_Intrinsic_Hemolysis::Extra",
+    "#AK_Step1_v12::#B&B::14_Infectious_Disease::05_Parasites_and_Helminths::01_Malaria::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::04_Normocytic_Anemia::06_G6PD_Deficiency",
+    "#AK_Step1_v12::#Bootcamp::Microbiology::21_Systemic_Protozoa::05_Plasmodium",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*G6PD_Deficiency",
+    "#AK_Step1_v12::#FirstAid::10_Hematology_and_Oncology::04_Pathology::11_Intrinsic_hemolytic_anemias::*G6PD_Deficiency",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Pathoma::05_RBC::06_Normocytic_Anemias_with_Intravascular_Hemolysis",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Physeo::11_Pathology::10_HemeOnc_Pathology::08_Hemolytic_Anemia_Intrinsic_Causes",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#SketchyMicro::04_Parasites::03_Protozoa_of_the_Blood::03_Plasmodium_Infection_&_Lifecycle",
+    "#AK_Step1_v12::#SketchyPath::09_Blood_&_Coagulation::02_Normocytic_&_Macrocytic_Anemias::03_G6PD_Deficiency_&_Autoimmune_Hemolytic_Anemia_(AIHA)",
+    "#AK_Step1_v12::^Systems::HemeOnc::RBC",
+    "#PANCE::GI::metabolic_disorders",
+    "#PANCE::HEME::hereditary_disorders",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-55",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1478995141903"
+   ],
+   "fields": {
+    "Text": "<div><b>High carrier frequency</b> of the <u>mutant G6PD allele</u> is likely due to its <i>protective</i> role against {{c1::Plasmodium falciparum}} malaria</div>",
+    "Extra": "The parasite dies from oxidative stress that the host red cell still tolerates.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "973e50d47bc910ff",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "8a5c0ecffb6ce966",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "gsh-dissulfeto",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "GSH reduz pontes dissulfeto de proteínas",
+   "evid": "Slide 44",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 44",
+   "duplicacao_ok": "",
+   "itens": [
+    "L44"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 56,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-gsh-dissulfeto",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<b>Reduced glutathione</b> restores oxidized proteins by reducing their {{c1::disulfide}} bonds back to SH groups, becoming GSSG itself",
+    "Extra": "An enzyme with its cysteines oxidized is inactive until they are reduced again.<br><br><img src=\"u2bq01-s44.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6915dbd1c1ebb30e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ribulose-destinos",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "ribulose-5-P → ribose ou xilulose",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 45; monitoria A p. 3; Liao p. 6",
+   "duplicacao_ok": "",
+   "itens": [
+    "M3",
+    "L45",
+    "M41"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 57,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-ribulose-destinos",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-57",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<b>Ribulose-5-phosphate</b> from the oxidative phase is isomerized to ribose-5-phosphate for nucleotides, or <u>epimerized</u> to {{c1::xylulose-5-phosphate}}, the ketose donor of transketolase",
+    "Extra": "Isomerase moves the carbonyl (ketose to aldose), epimerase flips one hydroxyl.<br>Both are reversible, so the three pentoses interconvert freely.<br>Ribose-5-P ends up in nucleic acids and in coenzymes such as NAD+, FAD and CoA.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "81bb40d0c0a61733",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "isomerase",
+   "kind": "text",
+   "src": 1475890894516,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "fosfopentose isomerase",
+   "evid": "Slide 45",
+   "motivo": "R-detalhe: lâmina 45",
+   "itens": [
+    "M3"
+   ],
+   "order": 58,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#AMBOSS::zOarEk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::16_Pentose_phosphate_pathway",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-58",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890894516"
+   ],
+   "fields": {
+    "Text": "<div><div><b>Ribulose-5-phosphate</b> may be converted to <b>{{c1::ribose}}-5-phosphate</b> via the enzyme <i>phosphopentose isomerase </i>(HMP shunt)</div></div>",
+    "Extra": "<div><i>- This reaction also may produce <b>glyceraldehyde-3-phosphate</b> and <b>fructose-6-phosphate</b></i>  </div><br><div>This is <u>reversible</u> and thus is governed by the <u>cellular demand</u> for <b>ribose-5-phosphate</b>:</div><div>- If in <u>excess</u>:</div><div><span style=\"font-size: 1rem;\">Shunted to make </span><b>G3P</b><span style=\"font-size: 1rem;\"> and </span><b>F6P</b><span style=\"font-size: 1rem;\"> for </span><b>ATP generation</b></div><div>- If in <u>demand</u>:</div><div><span style=\"font-size: 1rem;\">Enzymes act in reverse to take G3P and F6P to make </span><b>ribose-5-phosphate</b><span style=\"font-size: 1rem;\"> for </span><b>nucleotide synthesis</b></div><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "fe57a8b58daf9b65",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "e9f7680b4cb723d9",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "4"
+  },
+  {
+   "key": "g6pd-nadph",
+   "kind": "text",
+   "src": 1475890933862,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "G6PD forma o primeiro NADPH",
+   "evid": "Slide 45",
+   "motivo": "V-hy: lâmina 45",
+   "itens": [
+    "L45"
+   ],
+   "duplicacao_ok": "ganho: AnKing do primeiro NADPH na reação da G6PD (lâmina 45), enquanto co2-2nadph dá o balanço da fase",
+   "order": 59,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::G6PD_Deficiency",
+    "#AK_Other::AnKing_Image::Mujeeb::G6PD_Deficiency",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2laTwk",
+    "#AK_Step1_v12::#AMBOSS::CVaq9j",
+    "#AK_Step1_v12::#AMBOSS::YManMO",
+    "#AK_Step1_v12::#AMBOSS::zOarEk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::12_Hematology::02_Red_Blood_Cells::03_Intrinsic_Hemolysis::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::02_Pentose_Phosphate_Pathway:_Uses_of_NADPH_and_Clinical_Implications",
+    "#AK_Step1_v12::#Bootcamp::Hematology_and_Oncology::04_Normocytic_Anemia::06_G6PD_Deficiency",
+    "#AK_Step1_v12::#DirtyMedicine::01_Biochemistry_&_Genetics::03_HMP_Shunt_(Pentose_Pathway)",
+    "#AK_Step1_v12::#DirtyMedicine::04_Pathology::02_Anemia_(Types,_Findings,_Lab_Values)",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::17_Glucose-6-phosphate_dehydrogenase_deficiency::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::19_Fatty_Acid_Synthesis:_Part_2",
+    "#AK_Step1_v12::#NinjaNerd::09_Hematology::02_Pathology::22_Normocytic_Anemia_(Clinical_Medicine)",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24148",
+    "#AK_Step1_v12::#UWorld::COMLEX::24177",
+    "#AK_Step1_v12::#UWorld::Step::1037",
+    "#AK_Step1_v12::#UWorld::Step::1066",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::carbs",
+    "#PANCE::GI::metabolic_disorders",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-59",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1475890933862"
+   ],
+   "fields": {
+    "Text": "<div><div><div>Conversion of <b>glucose-6-phosphate</b> to <b>6-phosphogluconate</b>, via <i>G6PD</i>, produces a molecule of {{c1::NADPH}}</div></div></div>",
+    "Extra": "<div><div>This NADPH is then utilized by the enzyme glutathione reductase</div></div><br><div><br></div><br><div></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "815c5b72b5728f99",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "15796367fc5a680b",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "2"
+  },
+  {
+   "key": "fase-oxidativa",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "três enzimas da fase oxidativa",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 15, 45 e 47; apostila p. 3; Liao p. 5",
+   "duplicacao_ok": "ganho: organizador das três enzimas na ordem (lâmina 45); o AnKing só nomeia a G6PD",
+   "itens": [
+    "L45",
+    "L47",
+    "M31",
+    "M41",
+    "L17",
+    "L8"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 60,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-fase-oxidativa",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-60",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Oxidative phase</b> of the pentose phosphate pathway, in order:<br><br>Hexose phosphate oxidized to a cyclic ester, first NADPH: {{c1::glucose-6-phosphate dehydrogenase}}<br>Water opens the ring: {{c1::lactonase}}<br>Acid decarboxylated to ribulose-5-P, second NADPH and CO2: {{c1::6-phosphogluconate dehydrogenase}}</div>",
+    "Extra": "Net: glucose-6-P + 2 NADP+ + H2O → ribulose-5-P + CO2 + 2 NADPH.<br><br><img src=\"u2bq01-s17.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d21cb59b03f7f6f2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "reciclagem",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "6 pentoses → 5 hexoses",
+   "evid": "Slide 48",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 48; monitoria A p. 5-6; monitoria C Q5; Liao p. 7",
+   "duplicacao_ok": "",
+   "itens": [
+    "L48",
+    "M5",
+    "M24",
+    "L22",
+    "L50",
+    "M42"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 67,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-reciclagem",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-67",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "When a cell needs NADPH but not ribose, transketolase and transaldolase rearrange {{c1::six}} pentose phosphates into {{c1::five}} hexose phosphates that re-enter the <b>oxidative phase</b>",
+    "Extra": "6 × 5 carbons = 5 × 6 carbons, so no carbon is lost in the rearrangement.<br>Without recycling, each glucose would give only 2 NADPH.<br><br><img src=\"u2bq01-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "71aeffdc79422287",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "tc-ta",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "transcetolase 2C × transaldolase 3C",
+   "evid": "Slide 49",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 49; monitoria B Q3-Q4; gabarito Q1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L49",
+    "M17",
+    "M25",
+    "M4",
+    "M49",
+    "M42"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "organizador": true,
+   "order": 68,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-tc-ta",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-68",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Non-oxidative phase</b>, small carbon blocks swapped between sugars:<br><br>Moves a <u>2-carbon</u> unit, with thiamine pyrophosphate: {{c1::transketolase}}<br>Moves a <u>3-carbon</u> unit, through a lysine of the enzyme: {{c1::transaldolase}}</div>",
+    "Extra": "Keto 2, aldo 3: both move the piece from a ketose donor to an aldose acceptor.<br>Together they let the cell build a sugar of whatever size it needs.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "09283a6dde3a5f96",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "tpp",
+   "kind": "text",
+   "src": 1476583290698,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "TPP na transcetolase",
+   "evid": "Slide 49",
+   "motivo": "V-hy: lâmina 49; monitoria A p. 4; Lehninger p. 577",
+   "itens": [
+    "M4",
+    "M49"
+   ],
+   "order": 69,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Vitamins",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Step1_v12::#AMBOSS::3MaSoO",
+    "#AK_Step1_v12::#AMBOSS::wkahJk",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::05_HMP_Shunt",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::07_Pyruvate_Dehydrogenase::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::04_Vitamins::01_B_Vitamins",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::07_Oxidative_Stress::01_Pentose_Phosphate_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::12_Vitamins::10_Vitamin_B1_Thiamine",
+    "#AK_Step1_v12::#Bootcamp::Neurology::23_Diencephalon::03_Hypothalamic_Disorders",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::05_Nutrition::06_Vitamin_B1",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::05_Nutrition::06_Vitamin_B1::01_Function",
+    "#AK_Step1_v12::#Low/HighYield::1-HighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Pyruvate_Dehydrogenase",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::12_HMP_Shunt",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::28_Nutrition",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::29_Thiamine_(B1)_-_Nutrition",
+    "#AK_Step1_v12::#Physeo::^physeo_image_update",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::01_Vitamins::01_Vitamin_B1_(Thiamine)_Biochemistry",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::11_HMP_Shunt_(Pentose_Phosphate_Pathway)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::01_Carbohydrates::13_Pentose_Phosphate_Pathway_&_G6PD_Deficiency",
+    "#AK_Step1_v12::#SketchyBiochem::04_Vitamins/Minerals::01_Water_Soluble::01_Vitamin_B1",
+    "#AK_Step1_v12::#UWorld::COMLEX::108337",
+    "#AK_Step1_v12::#UWorld::COMLEX::24146",
+    "#AK_Step1_v12::#UWorld::COMLEX::24230",
+    "#AK_Step1_v12::#UWorld::Step::1035",
+    "#AK_Step1_v12::#UWorld::Step::107111",
+    "#AK_Step1_v12::#UWorld::Step::1119",
+    "#AK_Step1_v12::^Systems::Biochem::vitamins",
+    "#AK_Step2_v12::#SketchyNeurology::09_Encephalopathy::01_Encephalopathies::03_Wernicke_Encephalopathy_(Thiamine_Deficiency)",
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-69",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq01-20261116a",
+    "NEBLI::source::nid-1476583290698"
+   ],
+   "fields": {
+    "Text": "<div><div><div><div><b>Thiamine pyrophosphate</b> (vitamin B<sub>1</sub>) is a <u>cofactor</u> for the enzyme {{c1::transketolase}} (HMP shunt)</div></div></div></div>",
+    "Extra": "- <b>Transketolase</b> is an enzyme of the <u>pentose phosphate pathway</u> that <u>uses</u> <b>vitamin</b> <b>B<sub>1</sub></b> as a <u>cofactor to shuttle</u> <b>2-carbon fragments</b> between <b>sugar molecules</b><br><br>- <u>Abnormal variants of transketolase</u> may predispose to <b>Wernicke-Korsakoff syndrome</b><br><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"0c2a203da6997e830ef9fe35853c22ab.jpg\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2517f8ec6e94551d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "071025a1c8883ac2",
+   "credito_removido": [
+    "Image licensed by Physeo and used with permission. Purchase full access here."
+   ],
+   "hy": "1"
+  },
+  {
+   "key": "nadph-alto-glicolise",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "NADPH alto → mais G6P para a glicólise",
+   "evid": "Slide 53",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 53; prova P2 composta p. 7; prova P2 2023 p. 2; monitoria B Q1; q-0267",
+   "duplicacao_ok": "",
+   "itens": [
+    "L53",
+    "M15",
+    "M37",
+    "M40",
+    "Q0267",
+    "M7"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 74,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-nadph-alto-glicolise",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-74",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "When NADPH is made faster than it is used, it inhibits glucose-6-phosphate dehydrogenase and more <b>glucose-6-phosphate</b> is left for {{c1::glycolysis}}",
+    "Extra": "Glucose-6-phosphatase and hexokinase are not affected.<br>Feedback acts at the first committed step of the pathway.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "2980d226ef158af1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "atp-alto-vpp",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "ATP alto → via das pentoses",
+   "evid": "Slide 53",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 6 e 53; monitoria C Q2; monitoria A p. 6-7",
+   "duplicacao_ok": "ganho: o porquê do desvio (ATP alto, PFK-1, consumo de NADPH) que o AnKing do nome da via não dá",
+   "itens": [
+    "L53",
+    "L6",
+    "M21",
+    "M7",
+    "L52"
+   ],
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 75,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-atp-alto-vpp",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-75",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "In the <b>fed state</b>, high ATP slows glycolysis at {{c1::phosphofructokinase-1}} and fatty acid synthesis <u>spends NADPH</u>, so more glucose-6-phosphate is diverted to the pentose phosphate pathway",
+    "Extra": "Spending NADPH raises NADP+, which releases glucose-6-phosphate dehydrogenase from NADPH inhibition.<br>Low ATP does the opposite: glucose-6-phosphate goes down glycolysis to make ATP.<br>High NADH also slows glycolysis, because glyceraldehyde-3-P dehydrogenase needs NAD+.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f501f566a9ec6b37",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "destino-g6p-org",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq01",
+   "alvo": "destino da G6P por estado",
+   "evid": "Slide 53",
+   "autoria": "central",
+   "busca": "Três caminhos (16/11/2026): seções do recurso do tema lidas inteiras (First Aid PPP e G6PD, B&B HMP Shunt e Free Radicals, Bootcamp Oxidative Stress, Sketchy, Physeo, Pixorize, Dirty Medicine, Pathoma, First Aid Free radical injury e Respiratory burst; busca/secoes); palavra no NEBLI vivo (G6PD, glutathione, NADPH, superoxide, respiratory burst, SGLT/GLUT, deoxyribose, myeloperoxidase); significado em todos os acervos (busca/semantica.jsonl). busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 53; monitoria C Q2; prova P2 composta p. 7 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L53",
+    "M21",
+    "M7",
+    "M15",
+    "Q0267"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções HMP shunt, PPP, G6PD, Oxidative stress, Free radicals, Respiratory burst), AnKing-MCAT e Referências Externas (pentose phosphate, HMP shunt, NADPH, G6PD, transketolase, transaldolase, ribulose, xylulose, PRPP, glutathione, superoxide, free radical) e no NEBLI vivo; nenhum card cobra esta relação do item",
+   "order": 76,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-01-via-pentoses-radicais",
+    "NEBLI::author::uc02-u2bq01-destino-g6p-org",
+    "NEBLI::cor::2026-uc02-bioquimica-01-via-pentoses-radicais::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq01",
+    "NEBLI::ordem::u2bq01-76",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq01-20261116a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Glucose-6-phosphate</b> goes where the cell state calls:<br><br>NADPH high (little being spent) or ATP low: {{c1::glycolysis}}<br>ATP high, with fatty acid synthesis spending NADPH: {{c1::pentose phosphate pathway}}</div>",
+    "Extra": "High ATP inhibits phosphofructokinase-1, and the NADP+ made by spending NADPH releases glucose-6-phosphate dehydrogenase.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "1dd538b6fe3fca7d",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1794624625753": {
+   "source_nid": "1556850884842",
+   "motivo": "lâmina 3 (NEBLI UC01 BQ28)",
+   "cor": "azul",
+   "order": 1,
+   "ordem_tag": "NEBLI::ordem::u2bq01-01",
+   "bloco": "A-u2bq01",
+   "alvo": "G6P segue para a via das pentoses",
+   "evid": "Slide 3",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L3"
+   ]
+  },
+  "1794624627553": {
+   "source_nid": "",
+   "motivo": "lâmina 5 (NEBLI UC01 BQ28)",
+   "cor": "azul",
+   "order": 6,
+   "ordem_tag": "NEBLI::ordem::u2bq01-06",
+   "bloco": "A-u2bq01",
+   "alvo": "SGLT contra o gradiente",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5"
+   ]
+  },
+  "1794523232394": {
+   "source_nid": "1474922409905",
+   "motivo": "lâmina 5 (NEBLI UC01 Fisio 07)",
+   "cor": "azul",
+   "order": 7,
+   "ordem_tag": "NEBLI::ordem::u2bq01-07",
+   "bloco": "A-u2bq01",
+   "alvo": "GLUT: difusão facilitada",
+   "evid": "Slide 5",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L5"
+   ]
+  },
+  "1794623088883": {
+   "source_nid": "1476660873231",
+   "motivo": "lâmina 10 (NEBLI UC01 BQ27)",
+   "cor": "azul",
+   "order": 13,
+   "ordem_tag": "NEBLI::ordem::u2bq01-13",
+   "bloco": "A-u2bq01",
+   "alvo": "NADPH em vias anabólicas",
+   "evid": "Slide 10",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L10",
+    "M12"
+   ]
+  },
+  "1794626743672": {
+   "source_nid": "1474253964425",
+   "motivo": "lâmina 16 (NEBLI UC01 BQ16; revisão profunda)",
+   "cor": "azul",
+   "order": 20,
+   "ordem_tag": "NEBLI::ordem::u2bq01-20",
+   "bloco": "A-u2bq01",
+   "alvo": "FBPase-1: F1,6BP → F6P",
+   "evid": "Slide 16",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "M24"
+   ]
+  },
+  "1794532892110": {
+   "source_nid": "",
+   "motivo": "lâmina 33 (NEBLI UC01 BM20)",
+   "cor": "azul",
+   "order": 35,
+   "ordem_tag": "NEBLI::ordem::u2bq01-35",
+   "bloco": "A-u2bq01",
+   "alvo": "desoxirribose sem 2'-OH",
+   "evid": "Slide 33",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L33"
+   ]
+  },
+  "1794534479856": {
+   "source_nid": "",
+   "motivo": "lâmina 36 (NEBLI UC01 BQ06)",
+   "cor": "rosa",
+   "order": 36,
+   "ordem_tag": "NEBLI::ordem::u2bq01-36",
+   "bloco": "A-u2bq01",
+   "alvo": "ligação γ na glutationa",
+   "evid": "Slide 36",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L36"
+   ]
+  },
+  "1794689228785": {
+   "source_nid": "1553876113909",
+   "motivo": "lâmina 37 (NEBLI UC01 BQ18)",
+   "cor": "verde",
+   "order": 38,
+   "ordem_tag": "NEBLI::ordem::u2bq01-38",
+   "bloco": "A-u2bq01",
+   "alvo": "radical = elétron desemparelhado",
+   "evid": "Slide 37",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L37"
+   ]
+  },
+  "1794547292557": {
+   "source_nid": "",
+   "motivo": "lâmina 39 (NEBLI UC01 BQ18)",
+   "cor": "verde",
+   "order": 40,
+   "ordem_tag": "NEBLI::ordem::u2bq01-40",
+   "bloco": "A-u2bq01",
+   "alvo": "redução do O2 elétron a elétron",
+   "evid": "Slide 39",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L39"
+   ]
+  },
+  "1792117368771": {
+   "source_nid": "1487470236560",
+   "motivo": "lâmina 39 (NEBLI UC03 Lesão celular)",
+   "cor": "azul",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::u2bq01-41",
+   "bloco": "A-u2bq01",
+   "alvo": "hidroxila o mais danoso",
+   "evid": "Slide 39",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L39"
+   ]
+  },
+  "1794547293056": {
+   "source_nid": "",
+   "motivo": "lâmina 40 (NEBLI UC01 BQ18)",
+   "cor": "azul",
+   "order": 43,
+   "ordem_tag": "NEBLI::ordem::u2bq01-43",
+   "bloco": "A-u2bq01",
+   "alvo": "superóxido nos complexos I e III",
+   "evid": "Slide 40",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L40"
+   ]
+  },
+  "1792117369023": {
+   "source_nid": "1487470238614",
+   "motivo": "lâmina 40 (NEBLI UC03 Lesão celular)",
+   "cor": "azul",
+   "order": 44,
+   "ordem_tag": "NEBLI::ordem::u2bq01-44",
+   "bloco": "A-u2bq01",
+   "alvo": "reação de Fenton",
+   "evid": "Slide 40",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L40"
+   ]
+  },
+  "1792117369823": {
+   "source_nid": "1487470252945",
+   "motivo": "lâmina 41 (NEBLI UC03 Lesão celular)",
+   "cor": "verde",
+   "order": 46,
+   "ordem_tag": "NEBLI::ordem::u2bq01-46",
+   "bloco": "A-u2bq01",
+   "alvo": "SOD: superóxido → H2O2",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L41",
+    "M44"
+   ]
+  },
+  "1792117370072": {
+   "source_nid": "1487470255062",
+   "motivo": "lâmina 41; Lehninger Quadro 14-4 (NEBLI UC03 Lesão celular)",
+   "cor": "verde",
+   "order": 47,
+   "ordem_tag": "NEBLI::ordem::u2bq01-47",
+   "bloco": "A-u2bq01",
+   "alvo": "catalase e glutationa peroxidase",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L41",
+    "M44",
+    "M47"
+   ]
+  },
+  "1792117369568": {
+   "source_nid": "1487470244885",
+   "motivo": "lâmina 41; monitoria A p. 8 (NEBLI UC03 Lesão celular)",
+   "cor": "azul",
+   "order": 51,
+   "ordem_tag": "NEBLI::ordem::u2bq01-51",
+   "bloco": "A-u2bq01",
+   "alvo": "dano: peroxidação e oxidação",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L41",
+    "M10"
+   ]
+  },
+  "1792117370323": {
+   "source_nid": "1487470250734",
+   "motivo": "monitoria A p. 9 (NEBLI UC03 Lesão celular)",
+   "cor": "rosa",
+   "order": 52,
+   "ordem_tag": "NEBLI::ordem::u2bq01-52",
+   "bloco": "A-u2bq01",
+   "alvo": "antioxidantes",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M10"
+   ]
+  },
+  "1792117369271": {
+   "source_nid": "1487470234455",
+   "motivo": "lâmina 41 (NEBLI UC03 Lesão celular; revisão profunda)",
+   "cor": "azul",
+   "order": 53,
+   "ordem_tag": "NEBLI::ordem::u2bq01-53",
+   "bloco": "A-u2bq01",
+   "alvo": "radiação ionizante gera hidroxila",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L41"
+   ]
+  },
+  "1791743343758": {
+   "source_nid": "1475890914685",
+   "motivo": "lâmina 46 (NEBLI UC03 Imunologia)",
+   "cor": "azul",
+   "order": 61,
+   "ordem_tag": "NEBLI::ordem::u2bq01-61",
+   "bloco": "A-u2bq01",
+   "alvo": "neutrófilo: NADPH para a NADPH oxidase",
+   "evid": "Slide 46",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L46",
+    "M12"
+   ]
+  },
+  "1792240189395": {
+   "source_nid": "1487642714884",
+   "motivo": "lâmina 46 (NEBLI UC03 Imunologia)",
+   "cor": "rosa",
+   "order": 62,
+   "ordem_tag": "NEBLI::ordem::u2bq01-62",
+   "bloco": "A-u2bq01",
+   "alvo": "burst usa O2",
+   "evid": "Slide 46",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L46"
+   ]
+  },
+  "1791780361432": {
+   "source_nid": "1487642722079",
+   "motivo": "lâmina 46; monitoria A p. 9 (NEBLI UC03 Imunologia)",
+   "cor": "azul",
+   "order": 63,
+   "ordem_tag": "NEBLI::ordem::u2bq01-63",
+   "bloco": "A-u2bq01",
+   "alvo": "NADPH oxidase faz superóxido",
+   "evid": "Slide 46",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L46",
+    "M11"
+   ]
+  },
+  "1792242115594": {
+   "source_nid": "1487642726245",
+   "motivo": "monitoria A p. 9 (NEBLI UC03 Imunologia)",
+   "cor": "azul",
+   "order": 64,
+   "ordem_tag": "NEBLI::ordem::u2bq01-64",
+   "bloco": "A-u2bq01",
+   "alvo": "SOD no burst",
+   "evid": "Slide 46",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "M11"
+   ]
+  },
+  "1791780361607": {
+   "source_nid": "1487642730357",
+   "motivo": "lâmina 46; monitoria A p. 9 (NEBLI UC03 Imunologia)",
+   "cor": "azul",
+   "order": 65,
+   "ordem_tag": "NEBLI::ordem::u2bq01-65",
+   "bloco": "A-u2bq01",
+   "alvo": "mieloperoxidase faz HOCl",
+   "evid": "Slide 46",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L46",
+    "M11"
+   ]
+  },
+  "1791780361781": {
+   "source_nid": "1487642718524",
+   "motivo": "lâmina 46 (NEBLI UC03 Imunologia)",
+   "cor": "rosa",
+   "order": 66,
+   "ordem_tag": "NEBLI::ordem::u2bq01-66",
+   "bloco": "A-u2bq01",
+   "alvo": "HOCl produto final",
+   "evid": "Slide 46",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L46"
+   ]
+  },
+  "1791729319338": {
+   "source_nid": "1475890910326",
+   "motivo": "lâmina 52 (NEBLI UC03 BQ33)",
+   "cor": "verde",
+   "order": 70,
+   "ordem_tag": "NEBLI::ordem::u2bq01-70",
+   "bloco": "A-u2bq01",
+   "alvo": "fígado alimentado: via dá NADPH à síntese de ácido graxo",
+   "evid": "Slide 52",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L52",
+    "L22"
+   ]
+  },
+  "1791729319463": {
+   "source_nid": "",
+   "motivo": "lâmina 52 (NEBLI UC03 BQ33)",
+   "cor": "verde",
+   "order": 71,
+   "ordem_tag": "NEBLI::ordem::u2bq01-71",
+   "bloco": "A-u2bq01",
+   "alvo": "NADP+ da síntese de ácido graxo ativa a G6PD",
+   "evid": "Slide 52",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L52",
+    "L24",
+    "M34",
+    "M51"
+   ]
+  },
+  "1791647347871": {
+   "source_nid": "1474164763461",
+   "motivo": "lâmina 52 (NEBLI UC01 BQ28; revisão profunda)",
+   "cor": "azul",
+   "order": 72,
+   "ordem_tag": "NEBLI::ordem::u2bq01-72",
+   "bloco": "A-u2bq01",
+   "alvo": "ATP e citrato inibem a PFK-1",
+   "evid": "Slide 52",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L52"
+   ]
+  },
+  "1794896360083": {
+   "source_nid": "",
+   "motivo": "lâmina 52 (NEBLI UC02 BQ15; revisão profunda)",
+   "cor": "azul",
+   "order": 73,
+   "ordem_tag": "NEBLI::ordem::u2bq01-73",
+   "bloco": "A-u2bq01",
+   "alvo": "citrato leva acetil-CoA ao citosol",
+   "evid": "Slide 52",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L52"
+   ]
+  }
+ },
+ "excluidos": [],
+ "fora_do_recorte": [],
+ "media": {
+  "u2bq01-s9.png": "img/u2bq01-s9.png",
+  "u2bq01-s17.png": "img/u2bq01-s17.png",
+  "u2bq01-s21.png": "img/u2bq01-s21.png",
+  "u2bq01-s23.png": "img/u2bq01-s23.png",
+  "u2bq01-s36.png": "img/u2bq01-s36.png",
+  "u2bq01-s41.png": "img/u2bq01-s41.png",
+  "u2bq01-s44.png": "img/u2bq01-s44.png",
+  "u2bq01-s48.png": "img/u2bq01-s48.png",
+  "u2bq01-s49.png": "img/u2bq01-s49.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 49,
+  "cards": 62,
+  "verdes": 28,
+  "azuis": 29,
+  "rosas": 5,
+  "origens_notas": {
+   "AnKing": 18,
+   "AnKing-MCAT": 1,
+   "Autoral": 30
+  },
+  "origens_cards": {
+   "AnKing": 30,
+   "AnKing-MCAT": 2,
+   "Autoral": 30
+  },
+  "compartilhados_associados": 27,
+  "creditos_removidos": 15
+ },
+ "selection_hash": "37ebdd00a40532f0",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1794624625753",
+   "src": 1556850884842,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><img src=\"d7e90dc68028836c275a5b6a2721ee4d.jpg\" style=\"width:100%;max-width:700px;height:auto\"></div><br><div><u>Glycolysis</u> sends {{c1::glucose 6-phosphate}} to the <b>pentose phosphate pathway</b>.</div>",
+    "Extra": "<div><img src=\"181a8f06e334c0a237d389f89a092a9e.jpg\" style=\"width:100%;max-width:700px;height:auto\"><br><br>Glucose 6-phosphate is a branch point: it can also go to glycogen synthesis, depending on the tissue.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794523232394",
+   "src": 1474922409905,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What type of <u>transport mechanism</u> is glucose transport through <b>GLUT-1 </b>and <b>GLUT-2</b>? </div><br><div>{{c1::Facilitated diffusion}}</div>",
+    "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794623088883",
+   "src": 1476660873231,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>NADPH</b> is generally used as an electron carrier in {{c1::anabolic}} processes",
+    "Extra": "- e.g., steroid and fatty acid synthesis; supplies reducing equivalents<br><i> </i><br>- vs. <b>NAD+ </b>which is generally used as an electron carrier in <b>catabolic </b>processes",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794626743672",
+   "src": 1474253964425,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c3::Fructose-1,6-bisphosphate}} may be converted to {{c1::fructose-6-phosphate}} via the enzyme {{c2::<i style=\"font-weight: bold;\">fructose-1,6-bisphosphatase}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"d49bfd1081ec2cb613076a8ee75648dc.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794689228785",
+   "src": 1553876113909,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "A/an {{c1::free radical}} is an atom or molecule with {{c2::an unpaired}}&nbsp;<i>electron</i>.",
+    "Extra": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"db7b1ce42d320c3388046cedbfa768a6.png\"><br><br>Unstable and highly reactive, it starts chain reactions.<br>Superoxide and hydroxyl radical are radicals; hydrogen peroxide is not, but can form hydroxyl radical.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117368771",
+   "src": 1487470236560,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Which <i>oxygen</i>-derived <u>free radical</u> is the <b>most damaging</b>?</div><br><div>{{c1::Hydroxyl radical (<sup>•</sup><span class=\"chemf nowrap\">OH)</span>}}</div>",
+    "Extra": "- It reacts instantly with lipids, proteins and DNA",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117369023",
+   "src": 1487470238614,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><i>Pathologic</i> generation of <u>free radicals</u> arises with<b> metals</b> (e.g., copper and iron) via the <b>{{c1::Fenton}} reaction</b> </div>",
+    "Extra": "- Generates <sup>•</sup>OH<br><br>- e.g., hemochromatosis (iron) and Wilson disease (copper)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117369823",
+   "src": 1487470252945,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What <u>enzyme</u> reduces <b>superoxide</b> (<b>O<sub>2</sub></b><b>·</b><sup>-</sup>) to <b>H<sub>2</sub>O<sub>2</sub></b>?</div><br><div>{{c1::Superoxide dismutase}}</div>",
+    "Extra": "<img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"834\"><br><br>- H2O2 is then removed by catalase or glutathione peroxidase",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117370072",
+   "src": 1487470255062,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>What <u>enzymes</u> reduce <b>hydrogen peroxide </b>(<b>H<sub>2</sub>O<sub>2</sub></b>) to <b>O<sub>2</sub> </b>and <b>H<sub>2</sub>O</b>? </div><br><div>{{c1::Catalase}} and {{c1::glutathione peroxidase}}</div></div>",
+    "Extra": "<div><b>O<sub>2</sub></b> +(NADPH oxidase)→ <b>O<sub>2</sub><sup>-</sup></b> +(<i>Superoxide Dismutase</i>)→ <b>H<sub>2</sub>O<sub>2</sub></b> +(<i>Catalase</i> or <i>glutathione peroxidase</i>)→ <b>H<sub>2</sub>O</b></div><br><div><img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"1346\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117369568",
+   "src": 1487470244885,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Free radicals</b> cause cellular injury via {{c1::<u>peroxidation</u>}} of <b>lipids</b> and {{c1::<u>oxidation</u>}} of <b>DNA</b> and <b>proteins</b></div>",
+    "Extra": "<b>DNA</b> <b>damage</b> is implicated in <b>aging</b> and <b>oncogenesis</b>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117370323",
+   "src": 1487470250734,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>Free radicals</b> may be <i>eliminated</i> via {{c1::<u>antioxidants</u>}} (e.g., reduced glutathione and vitamins A, C, and E)</div>",
+    "Extra": "- When radicals outpace these defenses, oxidative stress injures the cell",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792117369271",
+   "src": 1487470234455,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><i>Pathologic</i> generation of <u>free radicals</u> arises with <b>ionizing radiation</b>, which hydrolyzes <b>H<sub>2</sub>O</b> to {{c1::<b><sup>•</sup></b><b><span class=\"chemf nowrap\">OH</span></b>}}</div>",
+    "Extra": "- That is why radiation damages cells through free radicals",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791743343758",
+   "src": 1475890914685,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div>In {{c1::neutrophils}}, the <b>HMP shunt</b> provides a source of <b>NADPH</b> for <i>NADPH oxidase</i> activity, which is used for <b><u>respiratory burst</u></b> </div></div>",
+    "Extra": "The pentose phosphate pathway supplies NADPH; NADPH oxidase transfers electrons to oxygen to generate superoxide. Downstream oxidants help kill ingested microbes.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240189395",
+   "src": 1487642714884,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><u>Destruction</u> of <b>phagocytosed</b> <b>material</b> occurs through {{c2::<b>respiratory</b> (<b>oxidative</b>) <b>burst</b>}}, which utilizes {{c1::<b>O<sub>2</sub></b>}} as a substrate</div>",
+    "Extra": "<img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"834\"><br><br>- NADPH oxidase makes superoxide; myeloperoxidase turns H2O2 into bleach (HOCl)",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791780361432",
+   "src": 1487642722079,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>O<sub>2</sub></b> is converted to {{c2::<b>superoxide</b> (<b>O<sub>2</sub><sup>-</sup></b>)}} by the enzyme {{c1::<b><i>NADPH oxidase</i></b>}} (oxidative burst)",
+    "Extra": "Chronic granulomatous disease (CGD) → NADPH oxidase mutation → decreased production of superoxide anions<br><br><img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"834\"><br><br><img src=\"6aaed4afeddf2c7569e4fe82da6e8d0b.webp\" width=\"846\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792242115594",
+   "src": 1487642726245,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>O<sub>2</sub><sup>-</sup><sup>•</sup></b> is converted to {{c1::<b>H</b><sub style=\"font-weight: bold;\">2</sub><b>O</b><sub style=\"font-weight: bold;\">2</sub>}} by the enzyme <b><i>superoxide dismutase</i></b> (oxidative burst)</div>",
+    "Extra": "<img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"834\"><br><br>- Then myeloperoxidase turns H2O2 into hypochlorous acid",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791780361607",
+   "src": 1487642730357,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b>H<sub>2</sub>O<sub>2</sub></b> is converted to {{c1::<b>HClO</b> (hypochlorous acid)}} by the enzyme {{c2::<b><i>myeloperoxidase</i></b>}}<i> </i>(oxidative burst)</div>",
+    "Extra": "<div>HClO (hypochlorous acid) may also be referred to as bleach </div><br><div><img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"834\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791780361781",
+   "src": 1487642718524,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What is the <u>end product</u> of <b>oxidative</b> <b>burst</b> that destroys phagocytosed microbes? </div><br><div>{{c1::Hypochlorous acid (HClO)}}</div>",
+    "Extra": "<img src=\"97e4b7968a32192733cffe943919c723.webp\" width=\"834\"><br><br>- Hypochlorite acts by halogenation and by oxidation of proteins and lipids",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729319338",
+   "src": 1475890910326,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "In the fed liver, the <b>pentose phosphate pathway</b> supplies the {{c1::NADPH}} consumed by <b>fatty acid synthesis</b>",
+    "Extra": "- The pathway also makes ribose 5-phosphate for nucleotides",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647347871",
+   "src": 1474164763461,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><b><i>Phosphofructokinase-1</i></b> is regulated via <u>negative feedback</u> by {{c1::ATP}} and {{c1::citrate}}</div>",
+    "Extra": "And <u>stimulated</u> by <b>insulin</b>, <b>AMP</b>, and <b>fructose 2,6-bisphosphate</b><div><br><img src=\"b8b5066021c0523b1b5b412377292ef5.jpg\" width=\"800\" style=\"width: 800px;\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}
