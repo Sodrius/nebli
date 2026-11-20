@@ -157,7 +157,7 @@
    "texto": ".cache/fontes/UC02/75d58a927a85-UC02_P2_composta_online_turma108.txt",
    "paginas": 7,
    "estado": "descartado",
-   "motivo": "prova da UC02 sem aminoácidos na busca de 10 termos",
+   "motivo": "prova da UC02 sem aminoácidos na busca de 10 termos | revisão profunda 20/11: p. 7 (glicose a partir de ácido graxo) auditada, recuperável pelo card esqueleto",
    "caracteres": 12329
   },
   {
@@ -481,7 +481,7 @@
    "texto": null,
    "paginas": 0,
    "estado": "descartado",
-   "motivo": "referência pedida é o Lehninger cap. 18, a extrair na montagem; Marzzoco não usado"
+   "motivo": "Marzzoco p. 240-250 e Lehninger p. 726-740 (texto em .cache/fontes/UC01) lidos na revisão profunda de 20/11; relações auditadas em revisao-profunda/auditoria.json (regulação por síntese de enzimas, AST, custo da ureia)"
   }
  ],
  "busca_uc": {

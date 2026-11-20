@@ -1,0 +1,459 @@
+{
+  "selection_hash": "9c06b8a78c4fe63e",
+  "notas": [
+    {
+      "key": "excrecao-n",
+      "source_nid": 1476241357917,
+      "fields_hash": "4cea69c8ce6b4430de6f704db791439737a9f916aa4a25764146f63a497f7634",
+      "source_hash": "5378300b53f6508f618ca71ade071c0045c1ea1105daecabae967bbd01d9e65a",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>NH<sub>3</sub></b> is excreted in the <u>urine</u> primarily in the form of {{c1::<b>urea</b>}} (from the liver) and {{c2::<b>NH<sub>4</sub><sup>+</sup></b>}} (from glutamine breakdown)</div>",
+          "depois": "<div><b>NH<sub>3</sub></b> is excreted in the <u>urine</u> primarily in the form of {{c1::urea}} (from the liver) and {{c2::NH<sub>4</sub><sup>+</sup>}} (from glutamine breakdown)</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"2fa39418270463e08f7a166ed3085358.png\" width=\"577\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"2fa39418270463e08f7a166ed3085358.png\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "arginina-crescimento",
+      "source_nid": 1472426443887,
+      "fields_hash": "d5cbfd1bee34eb6e019c91e4dc1d88e1377342316e9780d762f9e6b09e3529c3",
+      "source_hash": "bffdc9f35692ad6e842a9c96233d632bcf8d65e210d3e98d8aa2a9904bc6c0d4",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>The amino acid {{c1::<b>arginine</b>}} is essential during periods of {{c2::<u>positive</u>}} <b>nitrogen balance</b> </div>",
+          "depois": "<div>The amino acid {{c1::arginine}} is essential during periods of {{c2::positive}} <b>nitrogen balance</b> </div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        }
+      ]
+    },
+    {
+      "key": "rp-diabetes-catabolismo",
+      "source_nid": 1462327073683,
+      "fields_hash": "fa0f9604563bcb1e9eb4f1c62025658c8984f144d061f6644516dbfd6ab0cde2",
+      "source_hash": "e8bbc56a248baa8165cf4ca931dd40689352ba8efdd7e505b2ce7103027a0df5",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::<u>lipolysis</u> and <u>proteolysis</u>::2}} due to unopposed {{c1::glucagon from lack of insulin}}</div>",
+          "depois": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>",
+          "motivo": "lacuna reduzida a glucagon, o resto da expressão fica visível (MODELOS-AUTORAL B4; revisão profunda 20/11)"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"22993d36835f411dc6956c53337acb76.webp\" width=\"850px\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"22993d36835f411dc6956c53337acb76.webp\"px\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-ast",
+      "source_nid": 1476241324062,
+      "fields_hash": "051400f8c51e32edd8ec1862c7bfef4667e3b9e8696711808657eb0005c7b029",
+      "source_hash": "70e39c09e5ec299d9686fc818a6bbfa30b4969a2d8ddf5c52629a8f42af3f659",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In the <i>liver</i>, <b>glutamate</b> may transfer its NH<sub>3</sub> to {{c1::<b>oxaloacetate</b>}}, forming {{c2::<b>aspartate</b>}} and {{c3::<b>α-ketoglutarate</b>}}</div>",
+          "depois": "<div>In the <i>liver</i>, <b>glutamate</b> may transfer its NH<sub>3</sub> to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br></div>",
+          "depois": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"115291b7559767dad1b510d9b420364d.webp\"><br></div>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "glutaminase-rim",
+      "source_nid": 1476241353018,
+      "fields_hash": "097ada366d1f52061c80bebf3a9bb839fa58a33b3f792f9af397dfbc7648e20f",
+      "source_hash": "24b0cf100159eaee5316221eb45cd8997baa8fc1d36ed063b85e2838ce95437b",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In the <i>kidney</i>, <b>glutamine</b> may be broken down into {{c1::<b>NH<sub>4</sub><sup>+</sup></b>}} and {{c2::<b>glutamate</b>}} via the enzyme <i>glutaminase</i></div>",
+          "depois": "<div>In the <i>kidney</i>, <b>glutamine</b> may be broken down into {{c1::NH<sub>4</sub><sup>+</sup>}} and {{c2::glutamate}} via the enzyme <i>glutaminase</i></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"2fa39418270463e08f7a166ed3085358.png\" width=\"442\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"2fa39418270463e08f7a166ed3085358.png\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "ureia-2n",
+      "source_nid": 1476241236345,
+      "fields_hash": "ac32049cbfcb07dda5f941bc142e1307ac8c0d7e46e9dc9777468f6210901f3d",
+      "source_hash": "dd9f6a06ab7b3428e3276715a7c1cef1eb243e82555a30b9d5f212aba3521b25",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Urea</b> has <u>two</u> <b>nitrogen molecules</b>, one from {{c1::<b>NH<sub>3</sub></b>}} and one from {{c2::<b>aspartate</b>}}</div>",
+          "depois": "<div><b>Urea</b> has <u>two</u> <b>nitrogen molecules</b>, one from {{c1::NH<sub>3</sub>}} and one from {{c2::aspartate}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img src=\"865aeb4798e6fefe9eff9a343397874c.webp\" width=\"1061\"><br></div><br><img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\"><br>",
+          "depois": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"865aeb4798e6fefe9eff9a343397874c.webp\"><br></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "ureia-figado",
+      "source_nid": 1476312230861,
+      "fields_hash": "88a1d7762146a7f96cc29e451da9ada8dd60297fbc9096ee1ed90a095896dc29",
+      "source_hash": "7f887fb7c4b041806a4b8d52041d5a22e2055d57690fc179ec634207be4e0434",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "ureia-compartimentos",
+      "source_nid": 1476308261892,
+      "fields_hash": "c3dcdc85bfb2151560154a1cb0116bf47fc225be80858f22efc19b0e9ca65ec5",
+      "source_hash": "378c800f2ae928fed42cccc9ca9e93be8592b4b8f8523ebf0288f860525780ed",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div><img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\"><br></div><br><div><img alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\" width=\"452\"></div><div><em style=\"font-size: 10pt;\">Photo credit: <a href=\"https://www.wikidoc.org/index.php/File:Urea_Cycle.jpg\">WikiDoc </a>by <a href=\"https://www.wikidoc.org/index.php/User:YazanDaaboul\">Yazan Daaboul</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a></em></div>",
+          "depois": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\"></div>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "otc",
+      "source_nid": 1476312274542,
+      "fields_hash": "d41888c75a53f2ad9b071942e803512af09b50002b4b70a690c46ad5589d501f",
+      "source_hash": "e9a3cf73db62ae3a4d084b5db7e5a9151726375ecc9f46661c9095a707b6b345",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c4::<b>Carbamoyl phosphate</b>}} may be <i>combined</i> with {{c1::<b>ornithine</b>}} to form {{c2::<b>citrulline</b>}} via the enzyme {{c3::<i>ornithine transcarbamylase </i>(OTC)}}</div>",
+          "depois": "<div>{{c4::Carbamoyl phosphate}} may be <i>combined</i> with {{c1::ornithine}} to form {{c2::citrulline}} via the enzyme {{c3::ornithine transcarbamylase (OTC)}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "argininossuccinase",
+      "source_nid": 1476312287986,
+      "fields_hash": "5cd52184b57988f2282ee5fd1e8132ded9bbacd081925c70304f0ea95e4cef78",
+      "source_hash": "64135948d4b0fe12689cbeb3478151071e4c4957c307856c0e41307a534cc42a",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Argininosuccinate</b> may be broken down into {{c1::<b>arginine</b>}} and {{c2::<b>fumarate</b>}} via the enzyme <i>argininosuccinase</i></div>",
+          "depois": "<div><b>Argininosuccinate</b> may be broken down into {{c1::arginine}} and {{c2::fumarate}} via the enzyme <i>argininosuccinase</i></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "arginase",
+      "source_nid": 1476312293646,
+      "fields_hash": "45f9aa35e819a1aa6c12ac0f69ca5cbb9ace8dd8be006e670bd7f88ea8490155",
+      "source_hash": "6fc4519ee031ad016c2a09125e2d822373cbd9c6b0fcb6f80ff5de0c0766ca5b",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Arginine</b> may be broken down into<b> </b>{{c1::<b>ornithine</b>}} and {{c1::<b>urea</b>}} via the enzyme {{c3::<i><u>arginase</u></i>}}</div>",
+          "depois": "<div><b>Arginine</b> may be broken down into<b> </b>{{c1::ornithine}} and {{c1::urea}} via the enzyme {{c3::arginase}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\"><br></div>",
+          "depois": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div>",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "pah-bh4",
+      "source_nid": 1476328041130,
+      "fields_hash": "26f476331390427b525a9b14fbfaa32f8408c31dc1f4dff1d74b99aa95a0c69b",
+      "source_hash": "6cc37a38adb815207fabed06dd196fa2d064f07c10a4f4c392bba7faa128243d",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c3::<b>Phenylalanine</b>}} may be converted to {{c1::<b>tyrosine</b>}} via the enzyme {{c2::<i>phenylalanine hydroxylase</i>}},<i> </i>with {{c4::<b>BH<sub>4</sub></b> (tetrahydrobiopterin)}} as a cofactor<div></div>",
+          "depois": "{{c3::Phenylalanine}} may be converted to {{c1::tyrosine}} via the enzyme {{c2::phenylalanine hydroxylase}},<i> </i>with {{c4::BH<sub>4</sub> (tetrahydrobiopterin)}} as a cofactor<div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Tetrahydrobiopterin is also known as BH<sub>4</sub></div><br><img src=\"221f8d2f147147b5a33205c2f1d12a90.webp\" width=\"948\"><br>",
+          "depois": "<div>Tetrahydrobiopterin is also known as BH<sub>4</sub></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"221f8d2f147147b5a33205c2f1d12a90.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "rp-maleilacetoacetato",
+      "source_nid": 1476328302039,
+      "fields_hash": "e52d187bd214116203f5c4c40e6feecfcf32316494294494c87654131821dca0",
+      "source_hash": "6b0b5c5a60e8966024ac98dbef370b76477acaad48250dc5b5b155426804627c",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Maleylacetoacetate</b>, from <u>homogentisic acid</u>, is used to make {{c1::<b>fumarate</b>}}, which then enters the Krebs cycle </div>",
+          "depois": "<div><b>Maleylacetoacetate</b>, from <u>homogentisic acid</u>, is used to make {{c1::fumarate}}, which then enters the Krebs cycle </div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div><u>Degradative</u> pathway from <b>tyrosine</b> to <b>fumarate</b> </div><br><div><img src=\"c732c03b9977c0b76bf30c9bccb69236.webp\" width=\"1050\"><br></div>",
+          "depois": "<div><u>Degradative</u> pathway from <b>tyrosine</b> to <b>fumarate</b> </div><br>The same pathway also yields acetoacetate, so phenylalanine and tyrosine are both glucogenic and ketogenic.<br><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"c732c03b9977c0b76bf30c9bccb69236.webp\"><br></div>",
+          "motivo": "linha acrescentada acima da figura: a mesma via dá acetoacetato, por isso Phe e Tyr são glicogênicos e cetogênicos (revisão profunda 20/11)"
+        }
+      ]
+    },
+    {
+      "key": "hiperamonemia-akg",
+      "source_nid": 1476312404296,
+      "fields_hash": "7e26f5fa4ca9e2e3d9a7182d6db8f25e95beb4e6b476992c8c1c4777d626d34f",
+      "source_hash": "0c60f554b6af4ac952a2932538e0c541340ca8f9f2d9bf434117e0aec7bd8bd3",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Hyperammonemia</b> results in <u>excess</u> <b>NH<sub>3</sub></b>, which <i>depletes</i> {{c1::<b>α-ketoglutarate</b>}}, leading to inhibition of the TCA cycle </div>",
+          "depois": "<div><b>Hyperammonemia</b> results in <u>excess</u> <b>NH<sub>3</sub></b>, which <i>depletes</i> {{c1::α-ketoglutarate}}, leading to inhibition of the TCA cycle </div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img src=\"f2152759b7556a1c6b3fddb2349029d1.jpg\" width=\"932\"><br><i><span style=\"font-size: 10pt;\">Photo credit: Voss CM, Arildsen L, Nissen JD, Waagepetersen HS, Schousboe A, Maechler P, Ott P, Vilstrup H and Walls AB (2021) Glutamate Dehydrogenase Is Important for Ammonia Fixation and Amino Acid Homeostasis in Brain During Hyperammonemia. Front. Neurosci. 15:646291. doi: <a href=\"https://doi.org/10.3389/fnins.2021.646291\">10.3389/fnins.2021.646291</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span></i>",
+          "depois": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"f2152759b7556a1c6b3fddb2349029d1.jpg\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "homogentisato",
+      "source_nid": 1476328264132,
+      "fields_hash": "e5609ef5595c3edf7d9e9232b7649bd424a9cfd21804fbd9be806e1c060e7d40",
+      "source_hash": "627a22336d555960cfde325595aa8b3be6b0151954f2e9a7b4920a23f01a7136",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>{{c3::<b>Homogentisic acid</b>}} (from tyrosine) may be converted to {{c1::<b>maleylacetoacetate</b>}} via the enzyme {{c2::<i><b>homogentisate oxidase</b></i>}}</div>",
+          "depois": "<div>{{c3::Homogentisic acid}} (from tyrosine) may be converted to {{c1::maleylacetoacetate}} via the enzyme {{c2::homogentisate oxidase}}</div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"c732c03b9977c0b76bf30c9bccb69236.webp\" width=\"1050\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"c732c03b9977c0b76bf30c9bccb69236.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "nag",
+      "source_nid": 1476312261165,
+      "fields_hash": "c8f3e01abbc492e45251ed0269649d495f7873ca39d14610e10318a4f34ff29e",
+      "source_hash": "b844708a69b375d01a70283cea27b012896333b44fd624c770337294950587e8",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><div>{{c1::<b>N-acetylglutamate</b>}} is a(n) <u>{{c2::obligate}} activator</u> of <i style=\"font-weight: bold;\">carbamoyl phosphate synthetase I</i></div></div>",
+          "depois": "<div><div>{{c1::N-acetylglutamate}} is a(n) <u>{{c2::obligate}} activator</u> of <i style=\"font-weight: bold;\">carbamoyl phosphate synthetase I</i></div></div>",
+          "motivo": "negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\" width=\"803\">",
+          "depois": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+          "motivo": "créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794686901670",
+      "source_nid": 1472426412384,
+      "fields_hash": "47c417e7b6f3ffdca33ed1ea0b5c9e4791d188cf1469491f4a9e4bb0396080a8",
+      "source_hash": "2fd580c067a9088c8eef3950d8420e21363c8150142da4173d8cf5853374ada8",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1791729322363",
+      "source_nid": 1472426420971,
+      "fields_hash": "6011403af9ef2563d5606ca95bf8e14ef1536a43cd426b5479b8a527616a3c65",
+      "source_hash": "42c4a8bc6ecd1959adf0eeaf172cccf08e8938d203cb43e8317cb93f58accb19",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "",
+          "depois": "- Other amino acids are glucogenic or both",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794626747076",
+      "source_nid": 1472426435478,
+      "fields_hash": "b5302cafefa154293268b35b9034252f07ef53f4a1cd0d2f635afc5644effc2f",
+      "source_hash": "c4266a4cca3a52768e24986e829669c98752dc7ea3a4278303943e1b31c63ecc",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Note that Tyrosine is not an essential amino acid",
+          "depois": "Note that Tyrosine is not an essential amino acid<br><br>Their carbon skeletons split into a glucogenic part (pyruvate or a Krebs intermediate) and a ketogenic part (acetyl-CoA or acetoacetate).",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791000306927",
+      "source_nid": 1482115484108,
+      "fields_hash": "adb52545ef86c41cba495d2a462b69de1b77692fe4d180a45689eecc83664246",
+      "source_hash": "0d84a7029ae7c125b7737559b285d2e224c77069774a1f94fd99d6063b284084",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "Activated by low pH (1-3), inactivated by high pH (&gt; 5)",
+          "depois": "Activated by low pH (1-3), inactivated by high pH (&gt; 5)<br><br>Pepsin does only 10–15% of protein digestion; pancreatic proteases do most of it",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794500225735",
+      "source_nid": 1482115492876,
+      "fields_hash": "37661336f9908ff3270bfba06ad1944fc261c0433156e86dd321efc29774f34d",
+      "source_hash": "8b3968174f4c6bb1b8feda0e0089343c81c722bfc8133768c917e6348fee34d5",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div><b>Trypsinogen</b> is converted to <b>trypsin</b> via {{c1::<b>enteropeptidase </b><span style=\"font-style: italic;\">(</span><b style=\"font-style: italic;\">enterokinase</b><span style=\"font-style: italic;\">)</span>}}, a brush-border enzyme on duodenal and jejunal mucosa</div>",
+          "depois": "<b>Trypsinogen</b> is converted to <b>trypsin</b> by {{c1::enteropeptidase}} (enterokinase), a brush-border enzyme on duodenal and jejunal mucosa",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img src=\"572302ac92e9226fee3d992f84c72478.webp\" width=\"1176\">",
+          "depois": "- This keeps protein digestion away from the pancreas itself<br><br>Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img style=\"width:100%;max-width:850px;height:auto\" src=\"572302ac92e9226fee3d992f84c72478.webp\">",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729318263",
+      "source_nid": 1474253931216,
+      "fields_hash": "19bac6718ee4d8e647d4622e67c9d01ecff255db19418b39d0727e4fd5d4edc7",
+      "source_hash": "e71a51c210dbd2f2a3c16c0bfb9fcc5909eccb5e7f49e2d8f587dcf0a2fc3a35",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg\" width=\"900\"><br><span style=\"font-size: 10pt;\"><em>Image licensed by <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/\" rel=\"noopener noreferrer\" data-token-index=\"1\"><span class=\"link-annotation-unknown-block-id-1492241425\">Physeo</span></a> and used with permission. Purchase full access <a class=\"notion-link-token notion-enable-hover\" href=\"https://physeo.com/#sign-up\" rel=\"noopener noreferrer\" data-token-index=\"3\"><span class=\"link-annotation-unknown-block-id--382602695\">here</span></a>.</em></span>",
+          "depois": "<img src=\"9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg\" width=\"900\"><br><br>- Acetyl-CoA accumulates when fatty acids are oxidized in fasting",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1792240572244",
+      "source_nid": 1495595300874,
+      "fields_hash": "1f2e63f5001b35b09425df74c524bd4bce79eb4b75ce55b349ed4392b53d8c7b",
+      "source_hash": "e8e693f3ab4b6e564b7413d51e2220bc1ab87b196b8e1f0610a06fbd1ba2d6ce",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"e77b301f8cfb70075262e19fd1667c93.jpg\"><br><span style=\"font-size: 10pt;\"><em>Photo credit: Lumen learning [<a href=\"https://courses.lumenlearning.com/suny-osbiology2e/chapter/eukaryotic-translational-and-post-translational-gene-regulation/\">https://courses.lumenlearning.com/suny-osbiology2e/chapter/eukaryotic-translational-and-post-translational-gene-regulation/</a>]</em></span>",
+          "depois": "<img src=\"e77b301f8cfb70075262e19fd1667c93.jpg\"><br><br>- In atrophy this pathway removes cytoskeleton and contractile proteins",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729321990",
+      "source_nid": 1476241277886,
+      "fields_hash": "609f311ab8c0aecd044b9f1aced523b6aac572b95450150eb398920446aa8ac5",
+      "source_hash": "31bb8ca846ee56caa7e76e079261e89c300f91d95d9805e00e7b100b39699e4f",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<div>e.g., alanine aminotransferase (ALT) or aspartate aminotransferase (AST)</div><br><div><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br></div>",
+          "depois": "- Alanine aminotransferase moves the amino group onto pyruvate",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791647348620",
+      "source_nid": 1476661001248,
+      "fields_hash": "fd4c4a464656bb1a91e806660f36c35cdffdf0c7ebd0a13c083fc0f89044da35",
+      "source_hash": "3cafe54fc73b3330deb08a6ee639b0f334bfca70b8e1d0d4328de06f5d35384f",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"ff06a1d46437148c55cb193066739d6a.webp\" width=\"1062\"><br><i><span style=\"font-size: 10pt;\">Image licensed by <a href=\"https://physeo.com/\">Physeo</a> and used with permission. Purchase full access <a href=\"https://physeo.com/#sign-up\">here</a>.<br></span></i><br><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\">",
+          "depois": "<img src=\"ff06a1d46437148c55cb193066739d6a.webp\" width=\"1062\"><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br><br>- Muscle sends amino groups to the liver as alanine",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794626751550",
+      "source_nid": 1476241294748,
+      "fields_hash": "0c8af382767746564625240305aa2184181b746d53b455129580cce425375ab6",
+      "source_hash": "fb11a9e0bc59df961ff2b37abd53013bbfa4ca01003f22be9d34fcefc138b769",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<div>In the <i>liver</i>, <b>alanine</b> transfers its NH<sub>3</sub> group to {{c1::<b>α-ketoglutarate</b>}}, forming {{c2::<b>glutamate</b>}} and {{c3::<b>pyruvate</b>}}</div>",
+          "depois": "<div>In the <i>liver</i>, <b>alanine</b> transfers its NH<sub>3</sub> group to {{c1::α-ketoglutarate}}, forming {{c2::glutamate}} and {{c3::pyruvate}}</div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>This reaction occurs via the enzyme <b>alanine aminotransferase</b> (ALT) </div><br><div><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br></div>",
+          "depois": "<div>This reaction occurs via the enzyme <b>alanine aminotransferase</b> (ALT) </div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"115291b7559767dad1b510d9b420364d.webp\"><br></div>",
+          "motivo": "nota NEBLI viva de outra aula; esta corrida não a altera"
+        }
+      ]
+    },
+    {
+      "key": "sh-1791729322112",
+      "source_nid": 1476241344675,
+      "fields_hash": "86c017676ab058cbc4d39c562f1450a60a0d0a2ab02e0c7117e3ce7f053d4246",
+      "source_hash": "7d93497c90b98528e64b67184e8181cb60ce246907faacf79a9a5c4b407630da",
+      "alteracoes": []
+    }
+  ]
+}

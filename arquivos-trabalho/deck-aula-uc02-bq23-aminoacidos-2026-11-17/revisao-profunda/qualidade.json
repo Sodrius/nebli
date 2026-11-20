@@ -1,0 +1,1021 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p2-bq23-2026-11-20T18:01:51"
+ },
+ "aprendizado_lido_sha": "56ad8568eb1f19b83f7cd64290e68a2f0a9d176035510cfc88d4546e3931dcb9",
+ "cards": {
+  "sem-estoque": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada '50 to 100': sobra 'adult must eat about ___ g of protein to replace the nitrogen lost'; é número da fonte (slide 4, monitoria A p.7), não sai do texto; alternativa 0,8 g/kg (~56 g) cai dentro da faixa."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'no store', a palavra que carrega a causa (sem estoque → repor); nenhum destaque no tema do deck."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá 400 g e 300 a 350 g reciclados e o destino do excesso (desaminado, carbono em gordura ou queimado); explica o porquê do número. 61 palavras, entregue sem comentário: fica pela exceção de 20/11."
+    }
+   }
+  },
+  "nitrogenados": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada a linha 'Phosphocreatine: {{creatinine}}', a raiz creatin- da pista entrega a resposta; além disso 'creatine' é alternativa plausível se a frente não disser 'excretado'."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é o título do organizador ('Nonprotein nitrogen compounds'), que é o tema do card; as linhas não têm destaque no fragmento que separa (padrão consolidado 4)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz que o N sai e não volta à proteína, e que o mesmo vale para mucosa, pele, cabelo e unhas; cumpre o papel de porquê. 49 palavras, entregue, exceção."
+    }
+   },
+   "proposta": "Reescrever linhas e destaques: Frente: Nonprotein nitrogen compounds made from amino acids:<br><br>Muscle <b>energy reserve</b>, excreted form: {{c1::creatinine}}<br><b>Purine</b> bases: {{c1::uric acid}}<br><b>Heme</b>: {{c1::bilirubin}} | Verso: Their nitrogen is excreted, not recycled, so the diet must replace it<br>Shed mucosa, skin, hair and nails lose protein too<br><br><b>Em português</b><br>creatinine = creatinina<br>uric acid = ácido úrico<br>bilirubin = bilirrubina  (42 palavras)"
+  },
+  "excrecao-n": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original compartilhado com a Depuração. '(from the liver)' ao lado de urea é pista leve, mas urea e NH4+ são os dois nomes que a aula pede; preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em NH3 e sublinhado em urine, como no original; zero destaque dentro das lacunas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só a figura do rim (urea 86% e NH4+ 3%), padrão AnKing; sem texto, aceitável em original."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura do rim aberta: glutaminase → glutamato + NH3 → NH4+ e urina com urea 86% e NH4+ 3%; focal, legível, mostra as duas formas do card."
+    }
+   }
+  },
+  "balanco-n": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas as três lacunas, os sinais saem do raciocínio entrada − saída da própria aula (conhecimento da matéria, não raiz nem oposição de palavra); uma palavra por linha."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Só o título 'Nitrogen balance' está em negrito (tema do card); as linhas, que separam crescimento, dieta adequada e jejum, ficam sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá os 90% de N como ureia e o porquê de o balanço mostrar construção ou perda (sem estoque); duas linhas."
+    }
+   },
+   "proposta": "Mover o negrito para o fragmento que separa cada linha: Nitrogen balance, nitrogen eaten minus nitrogen excreted:<br><br><b>Growing</b>, pregnant or repairing tissue: {{c1::positive}}<br><b>Adequate</b> diet in a healthy adult: {{c1::zero}}<br><b>Fasting</b>, illness or a missing essential amino acid: {{c1::negative}} (só destaque; mesmas palavras, verso intacto)."
+  },
+  "arginina-crescimento": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: 'positive' vem do raciocínio de crescimento e 'arginine' é o fato; c1 e c2 independentes."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'nitrogen balance' como no original; nada dentro da lacuna."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso curto do original ('e.g., a growing child'); preservar."
+    }
+   }
+  },
+  "pool": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'ammonia and then {{urea}}' e 'glucose or fat' vêm do conteúdo da aula; as três lacunas no mesmo índice se recuperam juntas; sem raiz na pista."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Um negrito por linha, em 'amino group' e 'carbon skeleton', que separam as duas metades; título sem destaque. Modelo do que se quer."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz de onde o pool recebe e para que usa; 53 palavras, entregue, exceção."
+    }
+   }
+  },
+  "lactente": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'about {{eight}} times' é número da tabela do slide 10 (714 × 84), não deriva do texto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'infant', o termo que separa do adulto; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá os mg/kg/dia e a fonte; fecha o número."
+    }
+   }
+  },
+  "sintese-11": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'{{11}} of the 20' é número da fonte; 20 − 9 essenciais exigiria conhecimento da lista, não está na frente."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'Human cells' (sujeito de todo o deck); a palavra que discrimina é 'only', sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Define essencial e dá Tyr e Cys condicionais; explica por que a dieta é necessária."
+    }
+   },
+   "proposta": "Trocar o destaque: Human cells can synthesize <u>only</u> {{c1::11}} of the 20 amino acids and keep no amino acid reserve, so the rest must come from the diet (mesmas palavras)."
+  },
+  "complementar": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Lisina no arroz e metionina no feijão são fatos da lâmina 13; as duas lacunas no mesmo índice se pedem juntas (par que se inverte: risco de leech, mas a frente já separa Rice e beans)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em Rice e beans, que separam as duas lacunas, e sublinhado em 'same meal', o atributo da relação; bom."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Nomeia o efeito complementar e a razão da dieta vegetariana."
+    }
+   }
+  },
+  "kwashiorkor": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'low plasma {{albumin}} lowers oncotic pressure': albumina é o fato; a frente dá o mecanismo, a lacuna é o nome."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito no nome da doença, que é o gancho (versus marasmo); aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá o marasmo como contraste; explica por que só o kwashiorkor tem edema."
+    }
+   }
+  },
+  "esqueleto": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'acetyl-CoA': a frente diz 'cannot be turned back into oxaloacetate', que só o acetil-CoA cumpre; acetoacetato não é 'convertido de volta a oxaloacetato' no vocabulário da aula."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'ketogenic' (o discriminador) e sublinhado em 'cannot be turned back into oxaloacetate' (o mecanismo); modelo de destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá o glicogênico, Leu e Lys como únicos puramente cetogênicos e a figura."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura u2bq04-s49 aberta (800 px): glicogênicos em vermelho, cetogênicos em verde, mistos em roxo, com os pontos de entrada; legível, mostra a relação do card."
+    }
+   }
+  },
+  "absorcao": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'driven by the {{sodium}} gradient': sódio é o fato; neutros, ácidos e básicos na frente não o entregam."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'enterocyte' é contexto; o atributo que leva à resposta, 'group-specific', fica sem sublinhado (ajuste opcional)."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Explica o transporte ativo secundário e dá o carregador de di e tripeptídeos."
+    }
+   }
+  },
+  "proteases": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'From the C-terminal end: {{carboxypeptidase}}' e 'N-terminal … {{aminopeptidase}}': carboxy- e amino- são os próprios terminais da cadeia, resposta sai da pista (padrão consolidado 1 e 2)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é 'Protein digestion', tema do card; as duas linhas ficam sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá endopeptidases e dipeptidases intracelulares; ok (47 palavras, entregue)."
+    }
+   },
+   "proposta": "Trocar os terminais por sítio: Frente: Exopeptidases that free amino acids from the chain ends:<br><br><b>Pancreatic</b>: {{c1::carboxypeptidase}}<br><b>Brush border</b>: {{c1::aminopeptidase}} | Verso: Endopeptidases such as trypsin cut inside the chain first<br>Di- and tripeptides are finished inside the enterocyte<br><br><b>Em português</b><br>carboxypeptidase = carboxipeptidase<br>aminopeptidase = aminopeptidase  (33 palavras) Teste: 'pancreatic exopeptidase' só tem a carboxipeptidase como resposta (a associada 1794500221408 diz isso)."
+  },
+  "endopeptidases": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Pistas 'basic', 'aromatic', 'small aliphatic' não têm raiz em trypsin, chymotrypsin, elastase; é conhecimento da tabela do slide 25."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é o título 'Protein digestion'; o tipo de resíduo que separa as linhas não tem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz que as três cortam por dentro e as exopeptidases encurtam depois."
+    }
+   },
+   "proposta": "Só destaque: Protein digestion, where the pancreatic endopeptidases cut:<br><br>After <b>basic</b> residues: {{c1::trypsin}}<br>After <b>aromatic</b> residues: {{c1::chymotrypsin}}<br>After <b>small aliphatic</b> residues: {{c1::elastase}}"
+  },
+  "meia-vida": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{half-life}}': 'last minutes … 120 days' entrega meia-vida e 'lifespan' é alternativa igualmente boa (duas respostas)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Regulatory enzymes', o sujeito que a regra separa da hemoglobina; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Define meia-vida e dá a proteína defeituosa; 50 palavras, entregue."
+    }
+   },
+   "proposta": "Reescrever com a lacuna no valor: Frente: <b>Ornithine decarboxylase</b> has a half-life of only {{c1::minutes}}, so the cell can change its level quickly, unlike hemoglobin, which lasts 120 days | Verso: Half-life is the time for half the molecules to be degraded<br><br><b>Em português</b><br>ornithine decarboxylase = ornitina descarboxilase<br>half-life = meia-vida  (33 palavras) Teste: 'minutes' contra 'hours' é o único risco; o contraste de 120 dias da frente puxa para minutos."
+  },
+  "glutamato-coletor": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "α-cetoglutarato e glutamato são o par da transaminação que a aula ensina (conhecimento da matéria); raízes glutar- e glutam- diferem; 'before being disposed of' não entrega."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'glutamate', o hub; a lacuna é o seu cetoácido. Aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz que o esqueleto que sobra é um α-cetoácido; fato curto que fecha a reação."
+    }
+   }
+  },
+  "transaminacao": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{reversible}}': 'only swaps … so it is ___ and releases no free ammonia' entrega reversível por 'swap'; 'non-oxidative' e 'readily reversible' seriam respostas igualmente boas."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'Transamination', o tema do card, e nada no que separa transaminação de desaminação."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá a PLP e a AST como exemplo, com a figura da lâmina 36."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura u2bq04-s36 aberta: glutamato + oxaloacetato ⇌ aspartato + α-cetoglutarato com (aspartato aminotransferase); foca a reação; tem um traço preto cortado na borda superior, recortar sem ele."
+    }
+   },
+   "proposta": "Lacuna no fato cobrado em M17 (K≈1): Frente: Transaminases move an amino group between two substrates without releasing ammonia, and their equilibrium constant is close to {{c1::1}}, so they are <u>reversible</u> | Verso: PLP carries the amino group between the substrates<br>Aspartate aminotransferase moves it from glutamate to oxaloacetate<br><br><b>Em português</b><br>equilibrium constant = constante de equilíbrio  (39 palavras)"
+  },
+  "plp": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'pyridoxal phosphate', coenzima da vitamina B6: dois termos, nome obscuro, pista 'vitamin B6' leva ao nome só quem sabe; sem raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'aminotransferase', o grupo que a regra separa; aceitável. 'Every' vale (toda aminotransferase usa PLP)."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "Verso 'The coenzyme takes the amino group from one substrate and hands it to the α-keto acid' repete a frente ('carries the amino group between its two substrates')."
+    }
+   },
+   "proposta": "Trocar o verso por fato novo (Marzzoco p.240): The amino group sits on the coenzyme as pyridoxamine phosphate between the two half-reactions (12 palavras; frente 21 → 33)."
+  },
+  "glutaminase-rim": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original compartilhado com a Depuração; 'glutamate' vem de 'glutamine' mas NH4+ fecha o par; preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em glutamine e itálico em kidney e glutaminase, como no original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Figura do rim como verso padrão AnKing."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Mesma figura do rim de excrecao-n (2 cards no deck); mostra glutaminase → glutamato + NH3 → NH4+ e H+, exatamente a relação do card."
+    }
+   }
+  },
+  "alanina-pk": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapada 'pyruvate kinase': 'glycolysis slows and pyruvate is free' aponta o último passo da glicólise, mas PFK-1 seria alternativa; a frente dá o vizinho 'pyruvate' que favorece a piruvato quinase, é conhecimento; ok."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'alanine', o agente; ok."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Liga o glucagon à frutose 2,6-bisfosfato, que é o Ex.3; frase única."
+    }
+   }
+  },
+  "glutamina-2n": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'carries {{two}} nitrogens': número que a frente justifica por 'nontoxic', mas não entrega; ok."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'Peripheral tissues' e 'glutamine', os dois polos da relação; dois destaques, sem excesso."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Três linhas: glutamina sintetase com ATP sem B6, alanina leva só um N e carbono, glutaminase libera a amônia; cobre Q2b do F26."
+    }
+   }
+  },
+  "gdh": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{glutamate dehydrogenase}}': 'oxidizes glutamate' entrega o nome pela raiz do substrato e por 'oxidize' = desidrogenar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'liver mitochondria', o local que separa da glutaminase; correto."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá α-KG, NAD(P)+ e o N do aspartato; ok."
+    }
+   },
+   "proposta": "Esconder o substrato: Frente: In <b>liver mitochondria</b>, the main nitrogen carrier is deaminated by {{c1::glutamate dehydrogenase}}, releasing free ammonium for urea | Verso: The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup><br>The other nitrogen of urea comes from aspartate<br><br><b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase  (38 palavras) Teste: 'main nitrogen carrier' só vira glutamato para quem fez a aula; a raiz sumiu."
+  },
+  "ureia-2n": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: NH3 e aspartato são as duas respostas da aula, c1 e c2 independentes."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em Urea e nitrogen molecules, sublinhado em two, como no original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz de onde vem o NH3; sem o porquê do aspartato (hoje coberto pela nova rp-ast)."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Primeira figura (865aeb…, 'Lactic acid and alanine cycle') não mostra aspartato nem o ciclo da ureia; a segunda (90c36…, ciclo da ureia) mostra NH3 e aspartato entrando. Tirar a primeira e deixar só a 90c36."
+    }
+   }
+  },
+  "ureia-figado": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: 'excreted as {{urea}}, made in the liver' é fato da aula; preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Itálico em Most, sublinhado em excess, negrito em nitrogen e catabolism: quatro destaques em 20 palavras, mas é o original; preservar."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só a figura; padrão AnKing."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Mesma figura do ciclo da ureia (90c36…) já usada em 7 cards do deck (ureia-2n, ureia-figado, ureia-compartimentos, otc, argininossuccinase, arginase, nag); a régua de 20/11 manda ficar em até 3 onde aponta algo que a lacuna cobra. Aqui o que o card cobra (ureia no sangue → rim → urina) é o trecho inferior esquerdo: recortar essa região."
+    }
+   }
+  },
+  "ureia-compartimentos": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original ('Both :)' com a pergunta traz as alternativas); preservar; a nova rp-ureia-compartimentos cobra a atribuição por enzima."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Sublinhado em cytoplasm e mitochondria, negrito em urea cycle, como no original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só figuras, padrão AnKing."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Duas figuras: a 16ff2… (Urea Cycle em caixas Mitochondrion e Cytoplasm) é exatamente o que o card cobra; a 90c36… é a 5ª–7ª vez da mesma figura e não mostra compartimento. Tirar a 90c36 deste card."
+    }
+   }
+  },
+  "otc": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original com quatro índices; preservar (enzima OTC e citrulina têm raiz transcarbamil-, mas o original é intocável)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Itálico em combined, como no original; sem excesso."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só a figura."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura 90c36 aberta: mostra Ornithine transcarbamylase com a caixa de deficiência; aponta o que o card cobra. Aceitável neste card."
+    }
+   }
+  },
+  "argininossuccinato": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'condenses with aspartate, spending ATP down to AMP, to form {{argininosuccinate}}': o nome do produto não sai da frente; 'ATP down to AMP' não dá o nome."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'citrulline', o substrato que separa o passo; aceitável. Sublinhado ausente, ajuste opcional."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá o 2º N e o custo de 2 ATP equivalentes e o passo seguinte; ok."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "u2bq04-ciclo-ureia-limpo.png aberta: a limpeza deixou um retângulo branco com faixa creme sobre 'NH4+ + HCO3−', o '+' do amônio ficou cortado (lê-se NH4−) e a moldura do '2 ATP' foi comida. Substituir por recorte da Figura 17.5 do Marzzoco (PDF p.243 de '976b2d5f9301-Marzzoco - Bioquímica Básica.pdf' em .cache/fontes/UC01, bloco abaixo da equação e acima da legenda 'Figura 17.5', renderizar a ≥220 dpi). Para este card cortar o lado direito (citrulina → aspartato + ATP → argininossuccinato → fumarato), região diferente da figura inteira que vai para rp-ureia-compartimentos. Alternativa: Lehninger Figura 18-10 (livro p.705, PDF p.735)."
+    }
+   }
+  },
+  "argininossuccinase": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: 'arginine' sai pela raiz arginino- de argininosuccinate, mas 'fumarate' fecha o par e o original é intocável."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em Argininosuccinate, itálico na enzima; original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só a figura."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura 90c36 de novo (6ª vez). O que o card cobra (argininosuccinato → arginina + fumarato → TCA) está no lado direito da figura: recortar essa região."
+    }
+   }
+  },
+  "arginase": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'via the enzyme {{arginase}}' (c3) sai pela raiz de arginine; original AnKing, preservar; o defeito é o verso, não a lacuna."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em Arginine e no meio de 'broken down into'; original."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "O Extra traz tratamento ('low protein diet without arginine') e quadro clínico (diplegia espástica, coreoatetose, atraso do crescimento): clínica e tratamento numa aula de Bioquímica sem clínica, e 60 palavras."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura 90c36 de novo (7ª vez). O trecho que o card cobra (arginina + H2O → ureia + ornitina, arginase) fica embaixo da figura: recortar essa região."
+    }
+   },
+   "proposta": "Cortar do Extra tudo menos a primeira linha: Ornithine is now ready to accept another carbamoyl phosphate in order to excrete its ammonia (13 palavras) e a figura recortada."
+  },
+  "ciclo-citosol": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Linha 1 não dá o nome (condensa citrulina e aspartato gastando ATP); linha 2 'A lyase splits that into fumarate and: arginine' fica sem a raiz porque o 'that' é a lacuna da linha 1 (c1 juntas); linha 3 'regenerates: ornithine' é fato do ciclo."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é 'Urea cycle' (tema); o que separa as linhas (join, lyase, hydrolysis) fica sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá as enzimas, o retorno da ornitina e o destino do fumarato."
+    }
+   },
+   "proposta": "Só destaque: Urea cycle, the cytosolic steps in order:<br><br>Citrulline <b>joins</b> aspartate, spending ATP: {{c1::argininosuccinate}}<br>A <b>lyase</b> splits that into fumarate and: {{c1::arginine}}<br><b>Hydrolysis</b> then frees urea and regenerates: {{c1::ornithine}} (mesmas palavras)."
+  },
+  "cps1-etapa": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'spending {{2}} ATP': número da aula, não sai do texto."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito no nome da enzima (visível, não é a lacuna); aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz que é o 1º passo e traz o 1º N, e que os outros 2 ATP vão na argininossuccinato sintetase."
+    }
+   }
+  },
+  "bicicleta": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{NADH}}': 'that oxidation yields ___' entrega NADH por química geral de oxidação com cofator (padrão consolidado 3)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'urea cycle' (tema); nada no passo que faz o NADH."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Fecha o empréstimo de aspartato; figura da lâmina 48."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "u2bq04-s48 aberta: ciclo da ureia, 4 ATP, fumarato → malato → oxaloacetato → aspartato e NADH → 3 ATP; focal e legível."
+    }
+   },
+   "proposta": "Esconder o fumarato e destacar o passo: Frente: The urea cycle releases {{c1::fumarate}}, which becomes malate and oxaloacetate; the <b>malate</b> step yields NADH, paying back part of the 4 ATP spent | Verso: Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles<br><br><b>Em português</b><br>fumarate = fumarato  (37 palavras) Teste: fumarate sai de quem sabe o Krebs, é conhecimento da matéria; a oxidação deixa de entregar o cofator."
+  },
+  "custo-ureia": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'net gain of about {{2}} ATP': número que depende de 4 gastos e 3 por NADH, que não estão na frente; não deriva."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'each urea'; aceitável."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "Contradiz o irmão bicicleta ('pays back part of the 4 ATP', ou seja, ainda custa) e a lâmina 48; o '+2' soma o NADH da glutamato desidrogenase, que é da desaminação, não do ciclo (Marzzoco p.244: 'gasto de apenas uma ligação')."
+    }
+   },
+   "proposta": "Frente: Counting the NADH from glutamate dehydrogenase and from malate dehydrogenase, <b>each urea</b> leaves a net gain of about {{c1::2}} ATP, or 1 per amino acid deaminated | Verso: Spent: 4 ATP<br>Without the glutamate dehydrogenase NADH, the net is a cost of about 1 ATP<br><br><b>Em português</b><br>glutamate dehydrogenase = glutamato desidrogenase  (43 palavras) Decisão de convenção a confirmar com Davi (3 ATP por NADH na monitoria, 2,5 no Lehninger)."
+  },
+  "pah-bh4": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original com quatro índices; BH4 com a expansão dentro da lacuna, como o original."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Itálico em um espaço vazio, sem destaque que atrapalhe; original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá o sinônimo BH4 e a figura."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura 221f8… aberta: fenilalanina → tirosina → DOPA com BH4/BH2 e di-hidrobiopterina redutase; foca o card."
+    }
+   }
+  },
+  "cps-deficiencia": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'blood ammonia rises while blood {{urea}} falls': ureia é o produto do ciclo e a frente dá o bloqueio; conhecimento, não raiz."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em 'ammonia', palavra que carrega o efeito; ok."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz que a OTC dá o mesmo resultado; curto e correto."
+    }
+   }
+  },
+  "hiperamonemia-akg": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: α-cetoglutarato é a resposta, pista 'depletes' e 'TCA'; preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito, sublinhado e itálico do original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso do original com fatos curtos (adquirida ou hereditária)."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura f2152… aberta: dois painéis de metabolismo astrocitário (A, B) com rótulos de ~8 px, ilegível no celular, e não é direcionada à depleção de α-KG (mostra GDH bloqueada e ALAT). Trocar por figura focal ou tirar; sem a figura o card ainda se sustenta."
+    }
+   }
+  },
+  "pku": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{phenylpyruvate}}': 'phenylalanine and ___ accumulate' admite phenylketones, phenylacetate e phenyllactate (o AnKing 1476328240281 lista os três) e o prefixo phenyl- vem da frente."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'phenylketonuria', o tema do card; o que separa a causa (hydroxylase missing) não tem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso novo diz o porquê: fenilpiruvato compete com o piruvato no carregador mitocondrial, tirosina baixa dá menos melanina; com o bloco Em português."
+    }
+   },
+   "proposta": "Frente: Frente: In phenylketonuria, <u>phenylalanine hydroxylase is missing</u>, so phenylalanine and its keto acid, {{c1::phenylpyruvate}}, accumulate and damage the developing brain | Verso: Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale<br><br><b>Em português</b><br>phenylpyruvate = fenilpiruvato  (43 palavras) Teste: 'its keto acid' (cetoácido da fenilalanina por transaminação) exclui fenilacetato e feniláctico."
+  },
+  "homogentisato": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original com enzima 'homogentisate oxidase' (raiz do substrato), preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Sem destaques; original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só a figura."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura c732… aberta: tirosina → ácido homogentísico → ácido maleilacetoacético → fumarato com a caixa de alcaptonúria; focal. Repetida em rp-maleilacetoacetato (2 cards, tolerável)."
+    }
+   }
+  },
+  "bloqueios": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'Arginase missing: {{arginine}}' e 'Argininosuccinase missing: {{argininosuccinate}}' saem pela raiz da enzima; 'OTC' aparece sem o nome por extenso."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Único negrito é 'Urea cycle blocks' (tema); nada separa as três linhas."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Dá a regra (acumula o substrato antes do bloco) e a citrulinemia pela argininossuccinato sintetase."
+    }
+   },
+   "proposta": "Pistas pela etapa, sem nome de enzima nem sigla: Frente: Urea cycle block, what piles up behind it:<br><br>Step releasing <b>fumarate</b>: {{c1::argininosuccinate}}<br>Step releasing <b>urea</b>: {{c1::arginine}}<br>Steps making or using <b>carbamoyl phosphate</b>: {{c1::ammonia}} | Verso: Each block piles up the substrate just before it<br>Blocking argininosuccinate synthetase raises citrulline<br><br><b>Em português</b><br>argininosuccinate = argininossuccinato<br>arginine = arginina<br>ammonia = amônia  (40 palavras) Teste: 'step releasing fumarate' exige saber qual enzima libera fumarato; nenhuma raiz visível."
+  },
+  "alt-ast": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{tissue damage}}': 'work inside cells … a high level in the blood means ___' sai da oposição dentro/sangue; 'cell injury', 'leakage' e 'lesão' são respostas igualmente boas."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em ALT e AST e sublinhado em 'inside', que é o mecanismo; bom uso."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Separa ALT citosólica e hepática de AST também mitocondrial, cardíaca e muscular."
+    }
+   },
+   "proposta": "Lacuna no que separa as duas: Frente: Enzymes that leak into blood when cells are injured:<br><br><b>ALT</b>, alanine aminotransferase, mostly in liver: {{c1::cytosolic}}<br><b>AST</b>, aspartate aminotransferase, also in heart and muscle: {{c1::mitochondrial}} | Verso: Both rise in blood only when cells break, because the enzymes work inside cells<br><br><b>Em português</b><br>cytosolic = citosólica<br>mitochondrial = mitocondrial  (41 palavras) Teste: citosólica × mitocondrial é conhecimento do slide 59 (50% de chute sem a aula)."
+  },
+  "nag": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original: NAG e 'obligate' em c1 e c2, enzima escrita na frente; preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Sublinhado e itálico do original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Só a figura."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura 90c36 aberta: N-acetylglutamate como ativador alostérico de Carbamoyl phosphate synthetase 1; aponta o que o card cobra."
+    }
+   }
+  },
+  "nag-arginina": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "'raises liver {{arginine}}' fecha a cadeia; entre os 20 aminoácidos só a arginina ativa a NAG sintase; ok."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em N-acetylglutamate (visível); aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Liga a saída de ureia à carga de aminoácidos e dá o glucagon no jejum (M13)."
+    }
+   }
+  },
+  "cps1-limitante": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{rate-limiting}}': 'commits ammonia to the cycle and needs an activator' entrega 'committed/rate-limiting step'; a lacuna está no adjetivo, não no nome que se decora (B1)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito no nome da enzima, que é o tema do card; aceitável."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Diz que só funciona com NAG ligado e segue a carga de aminoácidos."
+    }
+   },
+   "proposta": "Frente: The enzyme that commits ammonia to the urea cycle and needs N-acetylglutamate is {{c1::carbamoyl phosphate synthetase}} I | Verso: It works only with N-acetylglutamate bound, so its activity follows the amino acid load<br><br><b>Em português</b><br>carbamoyl phosphate synthetase I = carbamoil-fosfato sintetase I  (31 palavras) Sobrepõe-se ao AnKing 'nag' no sentido inverso (A3: respostas diferentes, convive)."
+  },
+  "rp-proteolise-ubiquitina": {
+   "profundidade": "explica",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{ubiquitin}}': 'the proteasome degrades them' no fim da frase entrega a ubiquitina (par exclusivo, G5); depois de tirar 'proteasome' a pista 'tag … for destruction' ainda leva a ela, mas só por conhecimento."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Negrito em 'proteasome', a palavra que entrega a resposta; sublinhado em 'tag its proteins' certo; glucagon e TNF, que são o conteúdo novo, sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso com o destino (alanina e glutamina para a gliconeogênese) e o papel da insulina baixa; Em português presente."
+    }
+   },
+   "proposta": "Frente: In fasting, <b>glucagon</b> and tumor necrosis factor make muscle <u>tag its proteins</u> for destruction with {{c1::ubiquitin}} | Verso: The proteasome then degrades them, and the freed amino acids leave muscle as alanine and glutamine<br>Low insulin lets this run unchecked<br><br><b>Em português</b><br>ubiquitin = ubiquitina<br>proteasome = proteassomo  (38 palavras)"
+  },
+  "rp-diabetes-catabolismo": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "'{{lipolysis and proteolysis::2}}' fica derivável da própria pergunta ('weight loss' → lipólise, 'decreased muscle mass' → proteólise) e 'unopposed {{glucagon}} from lack of insulin' cai no mesmo c1: três itens numa resposta; a redução anunciada não aparece no texto do plano."
+    },
+    "negrito_sublinhado": {
+     "veredito": "defeito",
+     "evidencia": "Três negritos na pergunta ('type 1 diabetes mellitus', 'weight loss', 'decreased muscle mass?') contra nenhum no mecanismo; destaque excessivo no que já se entende."
+    },
+    "verso": {
+     "veredito": "defeito",
+     "evidencia": "Extra com HTML quebrado: src=\"…webp\"px\"> deixa 'px\">' solto no verso; sem texto de porquê."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura 22993… aberta: tabela 'Diabetes mellitus' tipo 1 × tipo 2 (HLA, tratamento, cetoacidose, idade), clínica sem relação com proteólise e legível só a 700 px largos. Tirar a figura."
+    }
+   },
+   "proposta": "Deixar só o hormônio em c1, tirar a figura e consertar a tag: <div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass</b>?</div><br><div>Increased lipolysis and proteolysis due to unopposed {{c1::glucagon}} from lack of insulin</div> e Extra sem imagem, com uma linha: Without insulin, glucagon drives muscle protein breakdown and fat release (22 palavras; AnKing original, destaques preservados)."
+  },
+  "rp-ast": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "AnKing original com três índices: 'aspartate + α-ketoglutarate' pedem oxaloacetato por pareamento aminoácido ↔ cetoácido, que é a matéria; preservar."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em glutamate e itálico em liver, como no original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Extra nomeia a enzima e a sigla (aspartate transaminase (AST))."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Figura 115291… aberta: 'Lactic acid and alanine cycle' (ALT, piruvato), sem oxaloacetato nem aspartato; não mostra a reação do card (G6). Trocar por u2bq04-s36.png (glutamato + oxaloacetato ⇌ aspartato + α-cetoglutarato, aspartato aminotransferase), recortando o traço preto superior; a figura passa a estar em 2 cards."
+    }
+   }
+  },
+  "rp-ureia-compartimentos": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "ok",
+     "evidencia": "Tapadas 'mitochondria' e 'cytosol', as linhas só trazem nomes de enzimas e 'Steps 1 and 2 / 3 to 5': sem raiz; chute de 50% sem a aula, igual ao AnKing 'Both'; ASS, liase e arginase citosólicas e CPS-I e OTC mitocondriais conferidos com o Marzzoco p.243-244 e o Lehninger p.736."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Um negrito por linha, em 'Steps 1 and 2' e 'Steps 3 to 5', que separam as duas linhas; título sem destaque."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso diz o porquê (citrulina sai, ornitina volta) e traz Em português; 41 palavras."
+    },
+    "imagem": {
+     "veredito": "defeito",
+     "vista": true,
+     "evidencia": "Card sem figura numa via que cruza dois compartimentos. Colocar a Figura 17.5 inteira do Marzzoco (PDF p.243, caixa MITOCÔNDRIA com os passos 1 e 2 dentro e 3 a 5 fora), sem os recortes usados em argininossuccinato."
+    }
+   }
+  },
+  "rp-maleilacetoacetato": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{fumarate}}': 'enters the Krebs cycle' e a relação cis/trans maleyl- × fumar- levam ao fumarato por química geral; acetoacetato é co-produto, mas a frase só pede o que entra no Krebs. AnKing original: preservar e aceitar como leve."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Negrito em Maleylacetoacetate e sublinhado em homogentisic acid, como no original."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Linha nova (Phe e Tyr são glicogênicos e cetogênicos) vem antes da figura, sem hífen, como manda a regra."
+    },
+    "imagem": {
+     "veredito": "ok",
+     "vista": true,
+     "evidencia": "Figura c732… aberta: tirosina → homogentisato → maleilacetoacetato → fumarato → TCA; mostra a relação. Repetida em homogentisato (2 cards)."
+    }
+   }
+  },
+  "rp-ureia-regulacao": {
+   "profundidade": "descreve",
+   "dimensoes": {
+    "lacuna": {
+     "veredito": "defeito",
+     "evidencia": "Tapada '{{enzymes}}': 'more cycle ___' admite activity, flux, output e capacity; 'enzymes' é palavra genérica, não o nome que se decora (B2 e B1)."
+    },
+    "negrito_sublinhado": {
+     "veredito": "ok",
+     "evidencia": "Um negrito por linha, em 'Fast' e 'Slow'; título sem destaque; certo."
+    },
+    "verso": {
+     "veredito": "ok",
+     "evidencia": "Verso diz o porquê da outra ponta (dieta sem proteína poupa N) e traz Em português; 38 palavras."
+    }
+   },
+   "proposta": "Frente: Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, fasting or a protein-rich diet: higher {{c1::enzyme synthesis}} | Verso: A protein-free diet lowers the enzymes, sparing nitrogen<br><br><b>Em português</b><br>N-acetylglutamate = N-acetilglutamato<br>enzyme synthesis = síntese de enzimas  (38 palavras) Teste: 'enzyme synthesis' (2 palavras) aceita 'expression'; as duas outras respostas deixam de caber em 'higher'."
+  }
+ },
+ "deck": {
+  "fio": "A ordem do plano segue a aula: reposição e balanço de N → essenciais → digestão e absorção → degradação intracelular → transaminação e PLP → transporte de amônia (glutamina, alanina) → ciclo da ureia (passos, custo, regulação) → doenças. Os novos entram ao lado do vizinho (rp-ast na transaminação, rp-ureia-compartimentos e regulacao no ciclo, rp-proteolise-ubiquitina no jejum); sem salto.",
+  "duplicados": "Nenhum par com a mesma resposta. Atenção: custo-ureia contradiz bicicleta no saldo de ATP (+2 contra 'paga parte'); transaminacao e rp-ast tratam a mesma reação pela frente e pelo AnKing (convivem: um cobra reversibilidade, o outro os produtos); nag, nag-arginina, cps1-limitante e rp-ureia-regulacao giram em torno do NAG com respostas diferentes (A3 respeitado).",
+  "organizadores": "Seis organizadores antigos (nitrogenados, balanco-n, proteases, endopeptidases, ciclo-citosol, bloqueios) trazem o título como único negrito (os dois novos, rp-ureia-compartimentos e rp-ureia-regulacao, destacam o fragmento de cada linha); nenhum tem linha sem lacuna e todos têm até 3 lacunas por índice. Pistas com raiz: nitrogenados (creatin-), proteases (carboxy-, amino-), bloqueios (arginase/arginine).",
+  "peso_principio_exemplo": "Princípio pesa mais que exemplo: o ciclo da ureia e a transaminação têm mais cards que PKU e alcaptonúria. Rótulo de doença nos cards: pku, bloqueios, cps-deficiencia, kwashiorkor, rp-diabetes-catabolismo, homogentisato e o Extra de arginase (6 a 7 de 49, 12 a 14%); todos têm mecanismo na frente, exceto o Extra de arginase (tratamento e quadro) e rp-diabetes (apresentação clínica); ambos para cortar.",
+  "imagens": "Treze figuras abertas. Defeitos: 90c36 (ciclo da ureia AnKing) em 7 cards sem recorte; 865aeb (alanina) em ureia-2n não mostra aspartato; f2152 (astrócito) ilegível e fora de foco; 22993 (tabela DM1×DM2) clínica; 115291 em rp-ast não mostra a AST (trocar por s36); ciclo-ureia-limpo com retângulo branco e NH4+ cortado (recortar o Marzzoco Figura 17.5, PDF p.243); rp-ureia-compartimentos sem figura. Boas: s48, s49, s36 (com o traço superior a cortar), 16ff2, kidney (2fa39), c732, 221f8, 90c36 em otc e nag."
+ },
+ "achados": [
+  {
+   "dimensao": "deck",
+   "localizador": "bloqueios, proteases, cps1-limitante, meia-vida (achado 12)",
+   "evidencia": "bloqueios: 'Arginase missing: {{c1::arginine}}'; proteases: 'From the C-terminal end: {{c1::carboxypeptidase}}'; cps1-limitante: '… needs an activator, … is the {{c1::rate-limiting}} enzyme'; meia-vida: 'last minutes … 120 days … {{c1::half-life}}'.",
+   "impacto": "Resposta derivável da raiz ou da própria descrição (Padrões consolidados 1 e 2).",
+   "gravidade": "grave",
+   "proposta": "Propostas prontas nas quatro chaves do qualidade.json (cards › proposta); todas com até 45 palavras, Em português e teste da derivação.",
+   "decisao": "",
+   "motivo_decisao": ""
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "u2bq04-ciclo-ureia-limpo.png em argininossuccinato (achado 13)",
+   "evidencia": "Retângulo branco com faixa creme sobre 'NH4+ + HCO3−', '+' do amônio cortado, moldura do '2 ATP' comida.",
+   "impacto": "Figura da rota principal com resto de retoque e carga errada.",
+   "gravidade": "grave",
+   "proposta": "Recortar a Figura 17.5 do Marzzoco (PDF p.243 de 976b2d5f9301-Marzzoco - Bioquímica Básica.pdf, em .cache/fontes/UC01), a ≥220 dpi, do topo da caixa 'NH4+ + HCO3−' até 'FUMARATO', sem a equação nem a legenda. Em argininossuccinato usar só o lado direito (citrulina → argininossuccinato → fumarato); a figura inteira vai para rp-ureia-compartimentos. Alternativa: Lehninger Figura 18-10 (PDF p.735).",
+   "decisao": "",
+   "motivo_decisao": ""
+  },
+  {
+   "dimensao": "imagem",
+   "localizador": "90c36d4a82c3c9e712a85a6cf310cc6b.webp em 7 cards",
+   "evidencia": "ureia-2n, ureia-figado, ureia-compartimentos, otc, argininossuccinase, arginase, nag.",
+   "impacto": "A mesma figura sete vezes deixa de agregar; só otc e nag apontam o que a lacuna cobra.",
+   "gravidade": "leve",
+   "proposta": "Manter inteira em otc e nag; recortar por região em ureia-figado (ureia → sangue → rim → urina), argininossuccinase (argininosuccinato → arginina + fumarato → TCA) e arginase (arginina + H2O → ureia + ornitina); tirar de ureia-2n (a figura 865aeb é a errada, ficar com a 90c36 inteira) e de ureia-compartimentos (fica a 16ff2).",
+   "decisao": "",
+   "motivo_decisao": ""
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "custo-ureia × bicicleta",
+   "evidencia": "custo-ureia: 'net gain of about {{c1::2}} ATP'; bicicleta: 'pays back part of the 4 ATP spent'.",
+   "impacto": "Dois irmãos dão saldos contrários.",
+   "gravidade": "grave",
+   "proposta": "Ver proposta em custo-ureia (verso com o custo sem o NADH da desaminação).",
+   "decisao": "",
+   "motivo_decisao": ""
+  },
+  {
+   "dimensao": "verso",
+   "localizador": "arginase (Extra) e rp-diabetes-catabolismo",
+   "evidencia": "Extra de arginase: 'Treatment of arginase deficiency consists of low protein diet without arginine … spastic diplegia'. rp-diabetes: figura de tabela DM1×DM2 com HLA e tratamento.",
+   "impacto": "Clínica e tratamento na Bioquímica.",
+   "gravidade": "leve",
+   "proposta": "Cortar o Extra de arginase e tirar a figura de rp-diabetes-catabolismo (propostas nos cards).",
+   "decisao": "",
+   "motivo_decisao": ""
+  }
+ ]
+}

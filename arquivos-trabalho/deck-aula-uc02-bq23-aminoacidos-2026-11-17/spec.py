@@ -146,6 +146,27 @@ CARDS = [
     'A-aula', A_, 'bloqueios do ciclo da ureia', 58, "lâminas 50, 54 e 58 (falta do revisor)", extra="Each block piles up the substrate just before it.<br>Citrullinemia (argininosuccinate synthetase) raises citrulline.", itens=['L50', 'L54', 'L58'], organizador=True, lacuna=LAC_),
  au('alanina-pk', "In the liver, <b>alanine</b> arriving from muscle inhibits {{c1::pyruvate kinase}}, so glycolysis slows and pyruvate is free for gluconeogenesis",
     'A-aula', A_, 'alanina inibe a piruvato quinase', 41, "gabarito dos exercícios p. 1 (falta do revisor)", extra="Glucagon adds to this by lowering fructose 2,6-bisphosphate, which switches glycolysis off.", itens=['M13', 'L41'], lacuna=LAC_),
+ # 20/11 — revisão profunda (F-20261120-CLAUDE-11): faltas da auditoria das fontes, AnKing e cópias vivas primeiro
+ sh(1794625915351, 'azul', A_, 'onde os esqueletos entram no Krebs', 15, "lâminas 15 e 49; Lehninger 18.3 (NEBLI UC01 Krebs; revisão profunda 20/11)", itens=['L15', 'L49']),
+ sh(1794500225735, 'rosa', A_, 'enteropeptidase ativa o tripsinogênio', 21, "lâmina 21 (NEBLI; revisão profunda 20/11)", itens=['L21']),
+ au('rp-proteolise-ubiquitina', 'In fasting, glucagon and tumor necrosis factor make muscle <u>tag its proteins</u> with {{c1::ubiquitin}}, so the <b>proteasome</b> degrades them',
+    'A-aula', A_, 'gatilho da proteólise muscular', 29, "lâmina 29; monitorias A p. 1 e B p. 1; Liao p. 26; Ex. 3-4 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>ubiquitin = ubiquitina<br><br>The freed amino acids leave muscle as alanine and glutamine for liver gluconeogenesis<br>Low insulin lets this run unchecked',
+    itens=['L29', 'M13', 'M18'], lacuna=LAC_),
+ ak('rp-diabetes-catabolismo', 1462327073683, 'A-aula', A_, 'glucagon sem oposição: lipólise e proteólise', 29, "Ex. 4 da apostila; M13 (revisão profunda 20/11)", itens=['M13', 'L29'],
+    fields_override={'Text': '<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>'}),
+ ak('rp-ast', 1476241324062, 'V-pilar', A_, 'AST: glutamato + oxaloacetato → aspartato', 36, "lâminas 36, 39 e 45; Lehninger (revisão profunda 20/11)", itens=['L36', 'L39']),
+ au('rp-ureia-compartimentos', ORG('Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>, carbamoyl phosphate synthetase I and ornithine transcarbamylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>, argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}}'),
+    'A-aula', A_, 'compartimento de cada enzima do ciclo', 46, "lâminas 46 e 58; monitoria A p. 4; Lehninger 18.2 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>mitochondria = mitocôndria<br>cytosol = citosol<br><br>Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments',
+    itens=['L46', 'L58'], organizador=True, lacuna=LAC_),
+ au('rp-ureia-regulacao', ORG('Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, fasting or protein-rich diet: more cycle {{c1::enzymes}}'),
+    'A-aula', A_, 'regulação do ciclo em dois níveis', 58, "Lehninger p. 738; monitoria A p. 6 (revisão profunda 20/11)",
+    extra='<b>Em português</b><br>N-acetylglutamate = N-acetilglutamato<br><br>A protein-free diet lowers the enzymes, sparing nitrogen',
+    itens=['M20', 'L58'], organizador=True, lacuna=LAC_),
+ ak('rp-maleilacetoacetato', 1476328302039, 'R-detalhe', A_, 'Phe/Tyr terminam em fumarato', 52, "lâminas 52 e 56 (revisão profunda 20/11)", itens=['L52'],
+    fields_override={'Extra': '<div><u>Degradative</u> pathway from <b>tyrosine</b> to <b>fumarate</b> </div><br>The same pathway also yields acetoacetate, so phenylalanine and tyrosine are both glucogenic and ketogenic.<br><br><div><img style="width:100%;max-width:700px;height:auto" src="c732c03b9977c0b76bf30c9bccb69236.webp"><br></div>'}),
+ sh(1791729318263, 'azul', A_, 'acetil-CoA ativa a piruvato carboxilase', 29, "Ex. 3 da apostila; M13 (NEBLI UC03; revisão profunda 20/11)", itens=['M13']),
 ]
 
 for _k, (_f, _v) in _json.loads((HERE / "etapas" / "correcoes-revisor.json").read_text()).items():  # correções do revisor único, texto pronto
@@ -164,8 +185,11 @@ REESCRITA_MOTIVOS = {c["key"]: {"Extra": "créditos de imagem tirados do fim, la
                      for c in CARDS if c["kind"] == "text"}
 _SH = {"Text": "nota NEBLI viva de outra aula; esta corrida não a altera", "Extra": "nota NEBLI viva de outra aula; esta corrida não a altera"}
 REESCRITA_MOTIVOS.update({c["key"]: dict(_SH) for c in CARDS if c["kind"] == "compartilhado"})
+REESCRITA_MOTIVOS_RP = {'rp-diabetes-catabolismo': {'Text': 'lacuna reduzida a glucagon, o resto da expressão fica visível (MODELOS-AUTORAL B4; revisão profunda 20/11)'}, 'rp-maleilacetoacetato': {'Extra': 'linha acrescentada acima da figura: a mesma via dá acetoacetato, por isso Phe e Tyr são glicogênicos e cetogênicos (revisão profunda 20/11)'}}
+for _k, _v in REESCRITA_MOTIVOS_RP.items():
+    REESCRITA_MOTIVOS[_k] = {**REESCRITA_MOTIVOS.get(_k, {}), **_v}
 VERSO = {}
-DUPLICACAO = {"custo-ureia": "ganho: saldo líquido do ciclo somando o NADH; cps1-etapa cobra o gasto de uma etapa", "cps1-etapa": "ganho: gasto de 2 ATP na etapa da CPS-I; custo-ureia cobra o saldo líquido", "nag-arginina": "ganho: a cadeia refeição → arginina → NAG que o AnKing do ativador obrigatório não traz", "cps-deficiencia": "ganho: ureia baixa como consequência do bloqueio da CPS-I; ureia-figado diz onde a ureia é feita", "hiperamonemia-akg": "ganho: amônia esgota o α-cetoglutarato e trava o Krebs; glutamato-coletor usa o α-cetoglutarato como aceptor"}
+DUPLICACAO = {"rp-ureia-regulacao": "ganho: organizador dos dois níveis (alostérico e síntese de enzimas); nag e nag-arginina cobram só o ativador", "custo-ureia": "ganho: saldo líquido do ciclo somando o NADH; cps1-etapa cobra o gasto de uma etapa", "cps1-etapa": "ganho: gasto de 2 ATP na etapa da CPS-I; custo-ureia cobra o saldo líquido", "nag-arginina": "ganho: a cadeia refeição → arginina → NAG que o AnKing do ativador obrigatório não traz", "cps-deficiencia": "ganho: ureia baixa como consequência do bloqueio da CPS-I; ureia-figado diz onde a ureia é feita", "hiperamonemia-akg": "ganho: amônia esgota o α-cetoglutarato e trava o Krebs; glutamato-coletor usa o α-cetoglutarato como aceptor"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {"u2bq04-s36.png": "lâmina 36 sem título: glutamato + oxaloacetato ⇄ α-cetoglutarato + aspartato pela aspartato aminotransferase", "u2bq04-ciclo-ureia-limpo.png": "lâmina 46 recortada sem título e sem as molduras coloridas: ciclo da ureia completo, mitocôndria e citosol", "u2bq04-s48.png": "lâmina 48: glutamato dando NH4+ e aspartato ao ciclo, fumarato → malato → oxaloacetato gerando NADH (3 ATP)", "u2bq04-s49.png": "lâmina 49: pontos de entrada dos esqueletos de aminoácidos (glicogênicos, cetogênicos, ambos)"}

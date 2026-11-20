@@ -39,6 +39,54 @@ Depois:
 <div>The amino acid {{c1::arginine}} is essential during periods of {{c2::positive}} <b>nitrogen balance</b> </div>
 ```
 
+## rp-diabetes-catabolismo — fonte 1462327073683
+
+**Text** — lacuna reduzida a glucagon, o resto da expressão fica visível (MODELOS-AUTORAL B4; revisão profunda 20/11)
+
+Antes:
+```html
+<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::<u>lipolysis</u> and <u>proteolysis</u>::2}} due to unopposed {{c1::glucagon from lack of insulin}}</div>
+```
+Depois:
+```html
+<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<img src="22993d36835f411dc6956c53337acb76.webp" width="850px">
+```
+Depois:
+```html
+<img style="width:100%;max-width:700px;height:auto" src="22993d36835f411dc6956c53337acb76.webp"px">
+```
+
+## rp-ast — fonte 1476241324062
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div>In the <i>liver</i>, <b>glutamate</b> may transfer its NH<sub>3</sub> to {{c1::<b>oxaloacetate</b>}}, forming {{c2::<b>aspartate</b>}} and {{c3::<b>α-ketoglutarate</b>}}</div>
+```
+Depois:
+```html
+<div>In the <i>liver</i>, <b>glutamate</b> may transfer its NH<sub>3</sub> to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}</div>
+```
+
+**Extra** — créditos de imagem tirados do fim, largura responsiva e, quando a mesma figura se repetia em outros AnKing do deck, ela fica num card só (MEMORY §5); texto da frente igual ao original
+
+Antes:
+```html
+<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img src="115291b7559767dad1b510d9b420364d.webp" width="954"><br></div>
+```
+Depois:
+```html
+<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img style="width:100%;max-width:700px;height:auto" src="115291b7559767dad1b510d9b420364d.webp"><br></div>
+```
+
 ## glutaminase-rim — fonte 1476241353018
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
@@ -209,6 +257,30 @@ Depois:
 <div>Tetrahydrobiopterin is also known as BH<sub>4</sub></div><br><img style="width:100%;max-width:700px;height:auto" src="221f8d2f147147b5a33205c2f1d12a90.webp">
 ```
 
+## rp-maleilacetoacetato — fonte 1476328302039
+
+**Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
+
+Antes:
+```html
+<div><b>Maleylacetoacetate</b>, from <u>homogentisic acid</u>, is used to make {{c1::<b>fumarate</b>}}, which then enters the Krebs cycle </div>
+```
+Depois:
+```html
+<div><b>Maleylacetoacetate</b>, from <u>homogentisic acid</u>, is used to make {{c1::fumarate}}, which then enters the Krebs cycle </div>
+```
+
+**Extra** — linha acrescentada acima da figura: a mesma via dá acetoacetato, por isso Phe e Tyr são glicogênicos e cetogênicos (revisão profunda 20/11)
+
+Antes:
+```html
+<div><u>Degradative</u> pathway from <b>tyrosine</b> to <b>fumarate</b> </div><br><div><img src="c732c03b9977c0b76bf30c9bccb69236.webp" width="1050"><br></div>
+```
+Depois:
+```html
+<div><u>Degradative</u> pathway from <b>tyrosine</b> to <b>fumarate</b> </div><br>The same pathway also yields acetoacetate, so phenylalanine and tyrosine are both glucogenic and ketogenic.<br><br><div><img style="width:100%;max-width:700px;height:auto" src="c732c03b9977c0b76bf30c9bccb69236.webp"><br></div>
+```
+
 ## hiperamonemia-akg — fonte 1476312404296
 
 **Text** — negrito/sublinhado tirado de dentro da lacuna quando havia (MODELOS-AUTORAL C1); palavras iguais
@@ -322,6 +394,43 @@ Activated by low pH (1-3), inactivated by high pH (&gt; 5)
 Depois:
 ```html
 Activated by low pH (1-3), inactivated by high pH (&gt; 5)<br><br>Pepsin does only 10–15% of protein digestion; pancreatic proteases do most of it
+```
+
+## sh-1794500225735 — fonte 1482115492876
+
+**Text** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<div><b>Trypsinogen</b> is converted to <b>trypsin</b> via {{c1::<b>enteropeptidase </b><span style="font-style: italic;">(</span><b style="font-style: italic;">enterokinase</b><span style="font-style: italic;">)</span>}}, a brush-border enzyme on duodenal and jejunal mucosa</div>
+```
+Depois:
+```html
+<b>Trypsinogen</b> is converted to <b>trypsin</b> by {{c1::enteropeptidase}} (enterokinase), a brush-border enzyme on duodenal and jejunal mucosa
+```
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img src="572302ac92e9226fee3d992f84c72478.webp" width="1176">
+```
+Depois:
+```html
+- This keeps protein digestion away from the pancreas itself<br><br>Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img style="width:100%;max-width:850px;height:auto" src="572302ac92e9226fee3d992f84c72478.webp">
+```
+
+## sh-1791729318263 — fonte 1474253931216
+
+**Extra** — nota NEBLI viva de outra aula; esta corrida não a altera
+
+Antes:
+```html
+<img src="9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg" width="900"><br><span style="font-size: 10pt;"><em>Image licensed by <a class="notion-link-token notion-enable-hover" href="https://physeo.com/" rel="noopener noreferrer" data-token-index="1"><span class="link-annotation-unknown-block-id-1492241425">Physeo</span></a> and used with permission. Purchase full access <a class="notion-link-token notion-enable-hover" href="https://physeo.com/#sign-up" rel="noopener noreferrer" data-token-index="3"><span class="link-annotation-unknown-block-id--382602695">here</span></a>.</em></span>
+```
+Depois:
+```html
+<img src="9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg" width="900"><br><br>- Acetyl-CoA accumulates when fatty acids are oxidized in fasting
 ```
 
 ## sh-1792240572244 — fonte 1495595300874

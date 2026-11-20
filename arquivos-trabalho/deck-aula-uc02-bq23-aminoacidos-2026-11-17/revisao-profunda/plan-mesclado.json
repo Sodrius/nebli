@@ -1,0 +1,4506 @@
+{
+ "pipeline": "anking-primeiro",
+ "pipeline_versao": 20,
+ "modo": "aula",
+ "escopo": {
+  "objetivo": "destino do nitrogênio e do carbono dos aminoácidos",
+  "centrais": [
+   [
+    "núcleo: transaminação, transporte de amônia, ciclo da ureia, esqueletos",
+    "sem-estoque",
+    "balanco-n",
+    "glutamato-coletor",
+    "gdh",
+    "ureia-2n",
+    "otc",
+    "bicicleta",
+    "nag",
+    "nag-arginina",
+    "esqueleto",
+    "pah-bh4",
+    "cps-deficiencia",
+    "pool",
+    "ciclo-citosol",
+    "cps1-etapa",
+    "cps1-limitante",
+    "rp-diabetes-catabolismo",
+    "rp-ast"
+   ]
+  ],
+  "exemplos": [
+   "fenilcetonúria",
+   "kwashiorkor",
+   "ALT/AST"
+  ],
+  "outras_aulas": [
+   "gliconeogênese (UC01)",
+   "integração (UC03)",
+   "digestão (UC08)"
+  ]
+ },
+ "autoral_excecao": "",
+ "secoes_da_aula": [],
+ "secoes_motivo": "",
+ "run_id": "uc02-bq04-20261117a",
+ "short": "u2bq04",
+ "lesson_id": "2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+ "deck": "NEBLI::Primeiro ano::Primeiro semestre::UC02::P3::Bioquímica::25 Metabolismo de aminoácidos",
+ "criterios": "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20, 17/11/2026",
+ "E1": "não solicitada nesta corrida",
+ "entries": [
+  {
+   "key": "sem-estoque",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "sem estoque de proteína",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 2, 3, 4 e 28; monitoria A p. 1 e 7; gabarito Ex. 1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L2",
+    "L3",
+    "L4",
+    "L28",
+    "M1",
+    "M9",
+    "M15"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 1,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-sem-estoque",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-01",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "With <b>no store</b> of protein and some amino acids oxidized every day, an adult must eat about {{c1::50 to 100}} g of protein to replace the nitrogen lost",
+    "Extra": "About 400 g of body protein are broken down daily and 300 to 350 g are recycled.<br>Amino acids eaten beyond need are deaminated and their carbon is stored as fat or burned.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c95364dd3a095f8a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "nitrogenados",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "compostos nitrogenados não proteicos",
+   "evid": "Slide 3",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 3 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L3"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 2,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-nitrogenados",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-02",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Nonprotein nitrogen compounds</b> made from amino acids, and what they become:<br><br>Phosphocreatine: {{c1::creatinine}}<br>Purines: {{c1::uric acid}}<br>Heme: {{c1::bilirubin}}</div>",
+    "Extra": "Their nitrogen leaves in urine and feces and is not recycled into protein, so the diet must replace it.<br>The same happens to proteins lost with mucosa, skin, hair and nails.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ce576416358f1914",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "excrecao-n",
+   "kind": "text",
+   "src": 1476241357917,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "N excretado como ureia e NH4+",
+   "evid": "Slide 6",
+   "motivo": "A-aula: lâmina 6",
+   "itens": [
+    "L6"
+   ],
+   "order": 3,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Ammonia_Transport",
+    "#AK_Other::AnKing_Image::AhmedA::Ammonia_Transport",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::7da4rj",
+    "#AK_Step1_v12::#AMBOSS::eUaxXP",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia::Extra",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::24_Transport_of_ammonia_by_alanine",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "#AK_Step2_v12::#B&B::15_Renal_and_Genitourinary::03_Acid_Base::05_Renal_Tubular_Acidosis::Extra",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-03",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476241357917"
+   ],
+   "fields": {
+    "Text": "<div><b>NH<sub>3</sub></b> is excreted in the <u>urine</u> primarily in the form of {{c1::urea}} (from the liver) and {{c2::NH<sub>4</sub><sup>+</sup>}} (from glutamine breakdown)</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"2fa39418270463e08f7a166ed3085358.png\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "4cea69c8ce6b4430",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "5378300b53f6508f",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "balanco-n",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "balanço de nitrogênio",
+   "evid": "Slide 7",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 5, 6 e 7; monitoria A p. 6; gabarito Ex. 2",
+   "duplicacao_ok": "",
+   "itens": [
+    "L5",
+    "L6",
+    "L7",
+    "M9",
+    "M13"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 4,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-balanco-n",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-04",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Nitrogen balance</b>, nitrogen eaten minus nitrogen excreted:<br><br>Growth, pregnancy, tissue repair: {{c1::positive}}<br>Adequate diet in a healthy adult: {{c1::zero}}<br>Fasting, illness, diet missing an essential amino acid: {{c1::negative}}</div>",
+    "Extra": "About 90% of excreted nitrogen leaves as urea in the urine.<br>With no protein store, the balance shows whether the body is building or losing tissue.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "980a2d8a116bae4f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "arginina-crescimento",
+   "kind": "text",
+   "src": 1472426443887,
+   "manter": true,
+   "flags": {
+    "1": 5,
+    "2": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "arginina essencial no balanço positivo",
+   "evid": "Slide 7",
+   "motivo": "R-detalhe: lâmina 7",
+   "itens": [
+    "L7"
+   ],
+   "order": 6,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Basics",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::01_Amino_Acids_Overview",
+    "#AK_Step1_v12::^Systems::Biochem::amino_acids",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-06",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1472426443887"
+   ],
+   "fields": {
+    "Text": "<div>The amino acid {{c1::arginine}} is essential during periods of {{c2::positive}} <b>nitrogen balance</b> </div>",
+    "Extra": "e.g., a growing child",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d5cbfd1bee34eb6e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "bffdc9f35692ad6e",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "pool",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "pool de aminoácidos",
+   "evid": "Slide 8",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 8 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L8"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 7,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-pool",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-07",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Free amino acid pool</b>, after catabolism:<br><br>The <b>amino group</b> leaves as ammonia and then {{c1::urea}}<br>The <b>carbon skeleton</b> becomes {{c1::glucose}} or {{c1::fat}}, or is burned for energy</div>",
+    "Extra": "Amino acids enter the pool from the diet and from body protein.<br>Anabolism draws on it for proteins, nonprotein nitrogen products and nonessential amino acids.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c9b03371c5d45269",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "lactente",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "necessidade do lactente",
+   "evid": "Slide 10",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 10 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L10"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 8,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-lactente",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-08",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Per kilogram of body weight, an <b>infant</b> needs about {{c1::eight}} times more essential amino acids than an adult, because growth keeps nitrogen balance positive",
+    "Extra": "About 714 against 84 mg/kg/day (FAO/WHO/UNU table, slide 10).",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "de4a715fdd579f24",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "sintese-11",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "só 11 dos 20 são sintetizados",
+   "evid": "Slide 12",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 12 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L12"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 10,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-sintese-11",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-10",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Human cells</b> can synthesize only {{c1::11}} of the 20 amino acids and keep no amino acid reserve, so the rest must come from the diet",
+    "Extra": "Essential amino acids are the ones with no synthetic pathway in the body.<br>Tyrosine comes from phenylalanine and cysteine from methionine, so they turn essential if those run short.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "cc67ba5f5190334e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "complementar",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "efeito complementar",
+   "evid": "Slide 13",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 9, 10 e 13",
+   "duplicacao_ok": "",
+   "itens": [
+    "L13",
+    "L9",
+    "L10"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 11,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-complementar",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-11",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Rice</b> is short of {{c1::lysine}} and <b>beans</b> of {{c1::methionine}}, so eating them in the <u>same meal</u> supplies every essential amino acid",
+    "Extra": "This is the <b>complementary effect</b>, vital in vegetarian diets, whose proteins are less abundant and less digestible.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6c30593a1c2c0f41",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "kwashiorkor",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "kwashiorkor × marasmo",
+   "evid": "Slide 14",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 14",
+   "duplicacao_ok": "",
+   "itens": [
+    "L14"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 12,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-kwashiorkor",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-12",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Kwashiorkor</b>, a lack of protein with enough calories, causes edema because low plasma {{c1::albumin}} lowers oncotic pressure",
+    "Extra": "Marasmus is the lack of both calories and protein, with wasting but little edema.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "f5f293929996ad02",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "esqueleto",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "glicogênico × cetogênico",
+   "evid": "Slide 16",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 15, 16, 17 e 49; Lehninger 18.3",
+   "duplicacao_ok": "",
+   "itens": [
+    "L16",
+    "L15",
+    "L17",
+    "L49",
+    "M21"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 16,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-esqueleto",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-16",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "A <b>ketogenic</b> amino acid cannot make glucose because its carbon skeleton ends as {{c1::acetyl-CoA}}, which <u>cannot be turned back into oxaloacetate</u>",
+    "Extra": "Glucogenic amino acids give pyruvate or a Krebs intermediate, so their carbon can become glucose.<br>Leucine and lysine are the only purely ketogenic ones.<br><br><img src=\"u2bq04-s49.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "8402a1b76c9577db",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "absorcao",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "absorção de aminoácidos",
+   "evid": "Slide 24",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 24",
+   "duplicacao_ok": "",
+   "itens": [
+    "L24"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 20,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-absorcao",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-20",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Free amino acids enter the <b>enterocyte</b> on group-specific carriers (neutral, acidic, basic) driven by the {{c1::sodium}} gradient",
+    "Extra": "Because the carriers need that gradient, absorption is secondary active transport, kept up by the Na<sup>+</sup>/K<sup>+</sup> pump.<br>Di- and tripeptides use a separate H<sup>+</sup>-coupled carrier.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "8a4f235bb94843c0",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "proteases",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "especificidade das proteases",
+   "evid": "Slide 25",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 20 e 25",
+   "duplicacao_ok": "",
+   "itens": [
+    "L25",
+    "L20"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 21,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-proteases",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-21",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Protein digestion</b>, enzymes that cut from the chain ends:<br><br>From the C-terminal end: {{c1::carboxypeptidase}}<br>From the N-terminal end, on the brush border: {{c1::aminopeptidase}}",
+    "Extra": "Di- and tripeptides are finished inside the enterocyte by intracellular peptidases.<br>Endopeptidases such as trypsin, chymotrypsin and elastase cut inside the chain first.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "957e65b7050c7a49",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "endopeptidases",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "endopeptidases pancreáticas",
+   "evid": "Slide 25",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 20 e 25 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L25",
+    "L20"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 22,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-endopeptidases",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-22",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Protein digestion</b>, where the pancreatic endopeptidases cut:<br><br>After basic residues: {{c1::trypsin}}<br>After aromatic residues: {{c1::chymotrypsin}}<br>After small aliphatic residues: {{c1::elastase}}</div>",
+    "Extra": "All three cut inside the chain, so they make peptides that the exopeptidases then shorten.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "732ec88ebea0e51c",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-proteolise-ubiquitina",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "gatilho da proteólise muscular",
+   "evid": "Slide 29",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 29; monitorias A p. 1 e B p. 1; Liao p. 26; Ex. 3-4 (revisão profunda 20/11)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L29",
+    "M13",
+    "M18"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 24,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-rp-proteolise-ubiquitina",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-24",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "In fasting, glucagon and tumor necrosis factor make muscle <u>tag its proteins</u> with {{c1::ubiquitin}}, so the <b>proteasome</b> degrades them",
+    "Extra": "<b>Em português</b><br>ubiquitin = ubiquitina<br><br>The freed amino acids leave muscle as alanine and glutamine for liver gluconeogenesis<br>Low insulin lets this run unchecked",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "67c84bc43b73fcf1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-diabetes-catabolismo",
+   "kind": "text",
+   "src": 1462327073683,
+   "manter": true,
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "glucagon sem oposição: lipólise e proteólise",
+   "evid": "Slide 29",
+   "motivo": "V-hy: Ex. 4 da apostila; M13 (revisão profunda 20/11)",
+   "itens": [
+    "M13",
+    "L29"
+   ],
+   "order": 25,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Endocrine::Endocrine_Pathology",
+    "#AK_Other::AnKing_Image::!Subjects::Endocrinology::Diabetes_mellitus",
+    "#AK_Other::AnKing_Image::Mujeeb::Diabetes_mellitus",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::09_Endocrinology::03_Pancreas::03_Type_I_Diabetes::Extra",
+    "#AK_Step1_v12::#Bootcamp::Endocrinology::07_Pancreas::04_Diabetes_Type_1_and_Type_2",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::04_Pathology::15_Diabetes_mellitus::*Type_1",
+    "#AK_Step1_v12::#FirstAid::08_Endocrine::04_Pathology::16_Type_1_vs_type_2_diabetes_mellitus::*Type_1",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NinjaNerd::07_Endocrinology::02_Pathology::11_Diabetes_Mellitus",
+    "#AK_Step1_v12::#OME::04_Organ_Systems::06_Endocrine::05_Pancreas::02_Diabetes",
+    "#AK_Step1_v12::#OME::PreClinical::04_Organ_Systems::06_Endocrine::05_Pancreas::02_Diabetes",
+    "#AK_Step1_v12::#Pathoma::15_Endocrine::09_Endocrine_Pancreas",
+    "#AK_Step1_v12::#Physeo::03_Physiology::06_Endocrinology::06_Diabetes",
+    "#AK_Step1_v12::#Physeo::11_Pathology::02_Endocrine_Pathology::06_Endocrine_Pancreas",
+    "#AK_Step1_v12::#SketchyPath::07_Endocrine::03_Diabetes::01_Diabetes_Mellitus:_Pathogenesis_&_Acute_Clinical_Manifestations",
+    "#AK_Step1_v12::#SketchyPath::07_Endocrine::03_Diabetes::02_Diabetic_Ketoacidosis_(DKA)_&_Hyperosmolar_Hyperglycemic_State_(HHS)",
+    "#AK_Step1_v12::#UWorld::COMLEX::24033",
+    "#AK_Step1_v12::#UWorld::Step::921",
+    "#AK_Step1_v12::^Systems::Endocrine::Pathology",
+    "#AK_Step2_v12::#AMBOSS::kp0mpS",
+    "#AK_Step2_v12::#Bootcamp::Medicine::05_Endocrinology::01_Disorders_of_Glucose_Metabolism::02_Type_1_Diabetes_Mellitus",
+    "#AK_Step2_v12::#FirstAid::03_Endocrinology::01_Disorders_of_Glucose_Metabolism::02_Diabetes_Mellitus",
+    "#AK_Step2_v12::#NBME::Form12",
+    "#AK_Step2_v12::#SketchyIM::05_Endocrinology::01_Diabetes_Mellitus::01_Diabetes_SOAP",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-25",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1462327073683"
+   ],
+   "fields": {
+    "Text": "<div>Why does <b>type 1 diabetes mellitus</b> present with <b>weight loss</b> and <b>decreased muscle mass?</b></div><br><div>Increased {{c1::lipolysis and proteolysis::2}} due to unopposed {{c1::glucagon}} from lack of insulin</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"22993d36835f411dc6956c53337acb76.webp\"px\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "fa0f9604563bcb1e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "e8bbc56a248baa81",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "meia-vida",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "meia-vida das proteínas",
+   "evid": "Slide 30",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâminas 19 e 30",
+   "duplicacao_ok": "",
+   "itens": [
+    "L19",
+    "L30"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 27,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-meia-vida",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-27",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Regulatory enzymes</b> such as ornithine decarboxylase last minutes while hemoglobin lasts 120 days, because a short {{c1::half-life}} lets the cell change an enzyme's level quickly",
+    "Extra": "Half-life is the time for half of the molecules to be degraded.<br>Defective proteins also have very short half-lives, so the cell clears them fast.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "48ab89eb3399a98a",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "glutamato-coletor",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "glutamato coleta os grupos amino",
+   "evid": "Slide 34",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 17, 27, 34, 35 e 44; Lehninger 18.1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L34",
+    "L44",
+    "L17",
+    "L27",
+    "M19"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 30,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-glutamato-coletor",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-30",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Most amino acids hand their amino group to {{c1::α-ketoglutarate}}, so nitrogen from many sources converges on one carrier, <b>glutamate</b>, before being disposed of",
+    "Extra": "The carbon skeleton left behind is an α-keto acid.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7c7a4fab08ff0818",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "transaminacao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "transaminação reversível",
+   "evid": "Slide 36",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 36 e 37; prova P3 composta",
+   "duplicacao_ok": "",
+   "itens": [
+    "L36",
+    "L37",
+    "L38",
+    "M17"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 31,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-transaminacao",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-31",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Transamination</b> only swaps an amino group between an amino acid and an α-keto acid, so it is {{c1::reversible}} and releases no free ammonia",
+    "Extra": "The amino group rides on pyridoxal phosphate (vitamin B6) between the two substrates.<br>Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate.<br><br><img src=\"u2bq04-s36.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7ba1f76744e0488f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-ast",
+   "kind": "text",
+   "src": 1476241324062,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3,
+    "3": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "AST: glutamato + oxaloacetato → aspartato",
+   "evid": "Slide 36",
+   "motivo": "V-pilar: lâminas 36, 39 e 45; Lehninger (revisão profunda 20/11)",
+   "itens": [
+    "L36",
+    "L39"
+   ],
+   "order": 32,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Lactic_Acid_&_Alanine_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Lactic_Acid_&_Alanine_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::04_Energy_Production::08_Tricarboxylic_Acid_Cycle:_Key_Enzymes",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::05_Carbohydrates::03_Malate-Aspartate_Shuttle",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::14_Ammonia_Transport_Cahill_(Alanine)_Cycle",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::24_Transport_of_ammonia_by_alanine",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::16_Gluconeogenesis",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::04_TCA_Cycle",
+    "#AK_Step1_v12::#UWorld::COMLEX::24593",
+    "#AK_Step1_v12::#UWorld::Step::1482",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-32",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476241324062"
+   ],
+   "fields": {
+    "Text": "<div>In the <i>liver</i>, <b>glutamate</b> may transfer its NH<sub>3</sub> to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}</div>",
+    "Extra": "<div>Mediated by the enzyme <b>aspartate transaminase</b> (AST)<br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"115291b7559767dad1b510d9b420364d.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "051400f8c51e32ed",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "70e39c09e5ec299d",
+   "credito_removido": [],
+   "hy": "4"
+  },
+  {
+   "key": "plp",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "PLP nas aminotransferases",
+   "evid": "Slide 37",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 37 e 38; AnKing 1476241290183 reescrito com lacuna curta (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L37",
+    "L38"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 33,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-plp",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-33",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Every <b>aminotransferase</b> carries the amino group between its two substrates on {{c1::pyridoxal phosphate}}, the coenzyme made from vitamin B6",
+    "Extra": "The coenzyme takes the amino group from one substrate and hands it to the α-keto acid.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ab58832f5631e7a6",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "glutaminase-rim",
+   "kind": "text",
+   "src": 1476241353018,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "glutaminase no rim",
+   "evid": "Slide 40",
+   "motivo": "A-aula: lâminas 40 e 42",
+   "itens": [
+    "L40",
+    "L42"
+   ],
+   "order": 34,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::7da4rj",
+    "#AK_Step1_v12::#AMBOSS::eUaxXP",
+    "#AK_Step1_v12::#B&B::21_Renal::02_Acid-Base::01_Acid_Excretion",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::24_Transport_of_ammonia_by_alanine",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::13_Renal::02_Physiology::03_Proximal_Convoluted_Tubule",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-34",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476241353018"
+   ],
+   "fields": {
+    "Text": "<div>In the <i>kidney</i>, <b>glutamine</b> may be broken down into {{c1::NH<sub>4</sub><sup>+</sup>}} and {{c2::glutamate}} via the enzyme <i>glutaminase</i></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"2fa39418270463e08f7a166ed3085358.png\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "097ada366d1f5206",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "24b0cf100159eaee",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "alanina-pk",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "alanina inibe a piruvato quinase",
+   "evid": "Slide 41",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: gabarito dos exercícios p. 1 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "M13",
+    "L41"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 39,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-alanina-pk",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-39",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "In the liver, <b>alanine</b> arriving from muscle inhibits {{c1::pyruvate kinase}}, so glycolysis slows and pyruvate is free for gluconeogenesis",
+    "Extra": "Glucagon adds to this by lowering fructose 2,6-bisphosphate, which switches glycolysis off.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "051d3e865e136872",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "glutamina-2n",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "glutamina leva 2 N",
+   "evid": "Slide 42",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 42 e 40; monitoria A p. 2; monitoria B p. 1",
+   "duplicacao_ok": "",
+   "itens": [
+    "L42",
+    "M3",
+    "M10",
+    "M14",
+    "M18"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 40,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-glutamina-2n",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-40",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<b>Peripheral tissues</b> ship ammonia to the liver mostly as <b>glutamine</b> because it is nontoxic and carries {{c1::two}} nitrogens",
+    "Extra": "Glutamine synthetase adds free ammonia to glutamate using ATP and needs no vitamin B6.<br>Alanine carries only one nitrogen, plus carbon for glucose.<br>In the liver and kidney, glutaminase frees the ammonia again.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ba5cd70b78afa517",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "gdh",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "glutamato desidrogenase",
+   "evid": "Slide 45",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâminas 39, 40 e 45; monitoria B p. 2",
+   "duplicacao_ok": "",
+   "itens": [
+    "L45",
+    "L39",
+    "L40",
+    "M10"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 43,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-gdh",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-43",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Of the two nitrogens of urea, one is released as free ammonium when {{c1::glutamate dehydrogenase}} oxidizes glutamate in <b>liver mitochondria</b>",
+    "Extra": "The reaction also regenerates α-ketoglutarate and reduces NAD<sup>+</sup> or NADP<sup>+</sup>.<br>The other nitrogen of urea comes from aspartate.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ead85caa7de85874",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "ureia-2n",
+   "kind": "text",
+   "src": 1476241236345,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "os 2 N da ureia",
+   "evid": "Slide 46",
+   "motivo": "V-pilar: lâminas 39 e 46; monitoria A p. 3; prova P3",
+   "itens": [
+    "L46",
+    "L39",
+    "M5",
+    "M17"
+   ],
+   "order": 44,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::8MaOqO",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::24_Transport_of_ammonia_by_alanine",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::15_Alanine_(Cahill)_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-44",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476241236345"
+   ],
+   "fields": {
+    "Text": "<div><b>Urea</b> has <u>two</u> <b>nitrogen molecules</b>, one from {{c1::NH<sub>3</sub>}} and one from {{c2::aspartate}}</div>",
+    "Extra": "<div>NH<sub>3</sub> comes from <b>glutamine</b> or <b>glutamate</b> </div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"865aeb4798e6fefe9eff9a343397874c.webp\"><br></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "ac32049cbfcb07dd",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "dd9f6a06ab7b3428",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "ureia-figado",
+   "kind": "text",
+   "src": 1476312230861,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "excesso de N sai como ureia do fígado",
+   "evid": "Slide 46",
+   "motivo": "A-aula: lâmina 46",
+   "itens": [
+    "L46"
+   ],
+   "order": 45,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::8MaOqO",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::23216",
+    "#AK_Step1_v12::#UWorld::COMLEX::24483",
+    "#AK_Step1_v12::#UWorld::Step::102",
+    "#AK_Step1_v12::#UWorld::Step::1372",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-45",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476312230861"
+   ],
+   "fields": {
+    "Text": "<div><i>Most</i> <u>excess</u> <b>nitrogen</b> generated by <b>catabolism of amino acids</b> is excreted as {{c1::urea}}, which is made in the liver </div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "88a1d7762146a7f9",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "7f887fb7c4b04180",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "ureia-compartimentos",
+   "kind": "text",
+   "src": 1476308261892,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "ciclo na mitocôndria e no citosol",
+   "evid": "Slide 46",
+   "motivo": "A-aula: lâmina 46; monitoria B Q6",
+   "itens": [
+    "L46",
+    "M12"
+   ],
+   "order": 46,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-46",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476308261892"
+   ],
+   "fields": {
+    "Text": "Does the <b>urea cycle</b> occur in the <u>cytoplasm</u> or <u>mitochondria</u>? <br><br><div>{{c1::Both :)}}</div>",
+    "Extra": "<div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div><br><div><img style=\"width:100%;max-width:700px;height:auto\" alt=\"File:Urea Cycle.jpg\" src=\"16ff2c73f58fe2c4e800fcda196996e0.jpg\"></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c3dcdc85bfb21515",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "378c800f2ae928fe",
+   "credito_removido": [
+    "Photo credit: WikiDoc by Yazan Daaboul, CC BY-SA 3.0"
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "otc",
+   "kind": "text",
+   "src": 1476312274542,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "OTC faz citrulina",
+   "evid": "Slide 46",
+   "motivo": "V-hy: lâmina 46",
+   "itens": [
+    "L46",
+    "M11"
+   ],
+   "order": 47,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::8MaOqO",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::01_Molecular::03_Pyrimidine_Metabolism::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::18_Disorders_Of_The_Urea_Cycle",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24481",
+    "#AK_Step1_v12::#UWorld::Step::1370",
+    "#AK_Step1_v12::#UWorld::Step::6716",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-47",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476312274542"
+   ],
+   "fields": {
+    "Text": "<div>{{c4::Carbamoyl phosphate}} may be <i>combined</i> with {{c1::ornithine}} to form {{c2::citrulline}} via the enzyme {{c3::ornithine transcarbamylase (OTC)}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d41888c75a53f2ad",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 4,
+     "ord": 3,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "e9a3cf73db62ae3a",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "argininossuccinato",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "argininossuccinato",
+   "evid": "Slide 46",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 46; monitoria B p. 4",
+   "duplicacao_ok": "",
+   "itens": [
+    "L46",
+    "M5",
+    "M11"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 48,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-argininossuccinato",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-48",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "In the cytosol, <b>citrulline</b> condenses with aspartate, spending ATP down to AMP, to form {{c1::argininosuccinate}}",
+    "Extra": "This step brings in the second nitrogen of urea and costs 2 ATP equivalents.<br>Argininosuccinase then cleaves it into arginine and fumarate.<br><br><img src=\"u2bq04-ciclo-ureia-limpo.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d5e797cc002d47b3",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "argininossuccinase",
+   "kind": "text",
+   "src": 1476312287986,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "2": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "argininossuccinase",
+   "evid": "Slide 46",
+   "motivo": "A-aula: lâmina 46",
+   "itens": [
+    "L46"
+   ],
+   "order": 49,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::8MaOqO",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NBME::28",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-49",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476312287986"
+   ],
+   "fields": {
+    "Text": "<div><b>Argininosuccinate</b> may be broken down into {{c1::arginine}} and {{c2::fumarate}} via the enzyme <i>argininosuccinase</i></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "5cd52184b57988f2",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "64135948d4b0fe12",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "arginase",
+   "kind": "text",
+   "src": 1476312293646,
+   "manter": true,
+   "flags": {
+    "1": 4,
+    "3": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "arginase libera ureia",
+   "evid": "Slide 46",
+   "motivo": "A-aula: lâmina 46",
+   "itens": [
+    "L46"
+   ],
+   "order": 50,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Step1_v12::#AMBOSS::8MaOqO",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::18_Disorders_Of_The_Urea_Cycle",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::#UWorld::COMLEX::24591",
+    "#AK_Step1_v12::#UWorld::Step::1480",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-50",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476312293646"
+   ],
+   "fields": {
+    "Text": "<div><b>Arginine</b> may be broken down into<b> </b>{{c1::ornithine}} and {{c1::urea}} via the enzyme {{c3::arginase}}</div>",
+    "Extra": "<div>- Ornithine is now ready to <u>accept</u> another <b>carbamoyl phosphate</b> in order to <u>excrete</u> its <b>ammonia</b></div><br><div>- <u>Treatment</u> of arginase deficiency consists of <b>low protein diet</b> <u>without</u> <b>arginine</b><br></div><br><div><u>Arginase deficiency</u> manifests as:</div><div>- Progressive development of <b>spastic diplegia</b></div><div>- <b>Abnormal choreoathetoid movements</b></div><div>- <b>Growth delay</b></div><div>- <u>Elevated</u> <b>arginine levels</b> with mild / no hyperammonemia</div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "45f9aa35e819a1aa",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "6fc4519ee031ad01",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "ciclo-citosol",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "ciclo da ureia no citosol em ordem",
+   "evid": "Slide 46",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 46; monitoria B p. 4 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L46",
+    "M11"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 51,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-ciclo-citosol",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-51",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Urea cycle</b>, the cytosolic steps in order:<br><br>Citrulline joins aspartate, spending ATP: {{c1::argininosuccinate}}<br>A lyase splits that into fumarate and: {{c1::arginine}}<br>Hydrolysis then frees urea and regenerates: {{c1::ornithine}}</div>",
+    "Extra": "The enzymes are argininosuccinate synthetase, argininosuccinase and arginase.<br>Ornithine goes back into the mitochondria to take up another carbamoyl phosphate.<br>Fumarate leaves the cycle toward the Krebs cycle.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "36246a65c20e668f",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "cps1-etapa",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "CPS-I e 2 ATP",
+   "evid": "Slide 46",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 46; AnKing 1476312244851 reescrito com lacuna curta (falta do revisor)",
+   "duplicacao_ok": "ganho: gasto de 2 ATP na etapa da CPS-I; custo-ureia cobra o saldo líquido",
+   "itens": [
+    "L46",
+    "M6"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 52,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-cps1-etapa",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-52",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "In liver mitochondria, <b>carbamoyl phosphate synthetase I</b> fixes ammonia and bicarbonate into carbamoyl phosphate, spending {{c1::2}} ATP",
+    "Extra": "This is the first step of the urea cycle and brings in its first nitrogen.<br>The other 2 ATP of the cycle are spent at argininosuccinate synthetase.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "6f00f93d07778519",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-ureia-compartimentos",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "compartimento de cada enzima do ciclo",
+   "evid": "Slide 46",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 46 e 58; monitoria A p. 4; Lehninger 18.2 (revisão profunda 20/11)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L46",
+    "L58"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 53,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-rp-ureia-compartimentos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-53",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>, carbamoyl phosphate synthetase I and ornithine transcarbamylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>, argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}}</div>",
+    "Extra": "<b>Em português</b><br>mitochondria = mitocôndria<br>cytosol = citosol<br><br>Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7a6a78b8fe05f465",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "bicicleta",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "bicicleta de Krebs",
+   "evid": "Slide 47",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâminas 47 e 48; prova P3 composta p. 11",
+   "duplicacao_ok": "",
+   "itens": [
+    "L47",
+    "L48",
+    "M16",
+    "M20"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 54,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-bicicleta",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-54",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "The fumarate released by the <b>urea cycle</b> returns to malate and oxaloacetate, and that oxidation yields {{c1::NADH}}, which pays back part of the 4 ATP spent per urea",
+    "Extra": "Oxaloacetate is then transaminated back to aspartate, closing the loop between the two cycles.<br><br><img src=\"u2bq04-s48.png\" style=\"width:100%;max-width:700px;height:auto\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "18d83a49d5d88a85",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "custo-ureia",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "saldo de ATP da ureia",
+   "evid": "Slide 48",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: monitoria A p. 4; monitoria B p. 4",
+   "duplicacao_ok": "ganho: saldo líquido do ciclo somando o NADH; cps1-etapa cobra o gasto de uma etapa",
+   "itens": [
+    "M6",
+    "M11",
+    "L48"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 55,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-custo-ureia",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-55",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Counting the NADH from glutamate dehydrogenase and from malate dehydrogenase, <b>each urea</b> leaves a net gain of about {{c1::2}} ATP, or 1 per amino acid deaminated",
+    "Extra": "4 ATP are spent: 2 at carbamoyl phosphate synthetase I and 2 at argininosuccinate synthetase.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c72a4aebdf7564d1",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "pah-bh4",
+   "kind": "text",
+   "src": 1476328041130,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "fenilalanina → tirosina pela PAH com BH4",
+   "evid": "Slide 51",
+   "motivo": "V-hy: lâminas 51, 52 e 56; Lehninger 18.3",
+   "itens": [
+    "L51",
+    "L52",
+    "L56",
+    "M21"
+   ],
+   "order": 57,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Phenylalanine_Metabolism",
+    "#AK_Other::AnKing_Image::Aiman",
+    "#AK_Other::AnKing_Image::Aiman::Phenylalanine_Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::2haTW4",
+    "#AK_Step1_v12::#AMBOSS::OhaIV4",
+    "#AK_Step1_v12::#AMBOSS::eT0xp2",
+    "#AK_Step1_v12::#AMBOSS::hhacd4",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::02_Phenylalanine_and_Tyrosine",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::04_Phenylalanine_Tyrosine_and_Catecholamines",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::05_Clinical_Implications_of_Phenylalanine_Metabolism:_Phenylketonuria",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Amino_Acid_Breakdown",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::28_Catecholamine_synthesis/tyrosine_catabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::29_Phenylketonuria",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#NBME::29",
+    "#AK_Step1_v12::#NBME::30",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::16_Catecholamine_Synthesis_&_Breakdown",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::11_Phenylketonuria_(PKU)",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::03_Catecholamine_Synthesis_&_Degradation",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::04_Inborn_Errors_Amino_Acid_Metabolism_Phenylketonuria_(PKU)",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "#AK_Step2_v12::#SketchyPeds::15_Genetics_&_Metabolism::02_Inborn_Errors_of_Metabolism::03_Inborn_Errors_of_Amino_Acid_Metabolism_&_Phenylketonuria_(PKU)",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-57",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476328041130"
+   ],
+   "fields": {
+    "Text": "{{c3::Phenylalanine}} may be converted to {{c1::tyrosine}} via the enzyme {{c2::phenylalanine hydroxylase}},<i> </i>with {{c4::BH<sub>4</sub> (tetrahydrobiopterin)}} as a cofactor<div></div>",
+    "Extra": "<div>Tetrahydrobiopterin is also known as BH<sub>4</sub></div><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"221f8d2f147147b5a33205c2f1d12a90.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "26f476331390427b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 4,
+     "ord": 3,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "6cc37a38adb81520",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "rp-maleilacetoacetato",
+   "kind": "text",
+   "src": 1476328302039,
+   "manter": true,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "Phe/Tyr terminam em fumarato",
+   "evid": "Slide 52",
+   "motivo": "R-detalhe: lâminas 52 e 56 (revisão profunda 20/11)",
+   "itens": [
+    "L52"
+   ],
+   "order": 59,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Tyrosine_Catabolism",
+    "#AK_Other::AnKing_Image::Aiman",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::08_TCA_Cycle::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::02_Phenylalanine_and_Tyrosine",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::04_Phenylalanine_Tyrosine_and_Catecholamines",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::06_Clinical_Implications_of_Phenylalanine_Metabolism:_Alkaptonuria_and_Albinism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Amino_Acid_Breakdown",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::28_Catecholamine_synthesis/tyrosine_catabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::31_Alkaptonuria",
+    "#AK_Step1_v12::#Low/HighYield::4-LowerYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::20_Amino_Acids",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::13_Alkaptonuria",
+    "#AK_Step1_v12::#Pixorize::^Missing_image",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::05_Disorders_Tyrosine_Catabolism_Alkaptonuria",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-59",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476328302039"
+   ],
+   "fields": {
+    "Text": "<div><b>Maleylacetoacetate</b>, from <u>homogentisic acid</u>, is used to make {{c1::fumarate}}, which then enters the Krebs cycle </div>",
+    "Extra": "<div><u>Degradative</u> pathway from <b>tyrosine</b> to <b>fumarate</b> </div><br>The same pathway also yields acetoacetate, so phenylalanine and tyrosine are both glucogenic and ketogenic.<br><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"c732c03b9977c0b76bf30c9bccb69236.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e52d187bd2141162",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "6b0b5c5a60e89660",
+   "credito_removido": [],
+   "hy": "4"
+  },
+  {
+   "key": "cps-deficiencia",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "deficiência de CPS-I",
+   "evid": "Slide 54",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâminas 54 e 58; prova P3 composta p. 11",
+   "duplicacao_ok": "ganho: ureia baixa como consequência do bloqueio da CPS-I; ureia-figado diz onde a ureia é feita",
+   "itens": [
+    "L54",
+    "L58",
+    "M16",
+    "M12"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 60,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-cps-deficiencia",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-60",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Without carbamoyl phosphate synthetase I the liver cannot fix <b>ammonia</b>, so blood ammonia rises while blood {{c1::urea}} falls",
+    "Extra": "Ornithine transcarbamoylase deficiency blocks the next step with the same result.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "565095f286919962",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "hiperamonemia-akg",
+   "kind": "text",
+   "src": 1476312404296,
+   "manter": true,
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "amônia esgota α-cetoglutarato",
+   "evid": "Slide 54",
+   "motivo": "A-aula: lâminas 54 e 58",
+   "itens": [
+    "L54",
+    "L58"
+   ],
+   "duplicacao_ok": "ganho: amônia esgota o α-cetoglutarato e trava o Krebs; glutamato-coletor usa o α-cetoglutarato como aceptor",
+   "order": 61,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::Only_Step_1",
+    "#AK_Other::^EXPN::BGedit",
+    "#AK_Other::^EXPN::Uworld",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::02_Metabolism::14_Inborn_Errors_of_Metabolism::Extra",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::17_Urea_Cycle_Clinical_Implications",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::25_Hyperammonemia",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#NinjaNerd::01_Biochemistry::01_Physiology::08_The_Krebs_Cycle",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::08_Cahill_Cori_Cycles",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-61",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476312404296"
+   ],
+   "fields": {
+    "Text": "<div><b>Hyperammonemia</b> results in <u>excess</u> <b>NH<sub>3</sub></b>, which <i>depletes</i> {{c1::α-ketoglutarate}}, leading to inhibition of the TCA cycle </div>",
+    "Extra": "Can be <u>acquired</u> (e.g., liver disease) or <u>hereditary</u> (e.g., urea cycle enzyme deficiencies)<br><br><img style=\"width:100%;max-width:700px;height:auto\" src=\"f2152759b7556a1c6b3fddb2349029d1.jpg\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "7e26f5fa4ca9e2e3",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": "0c60f554b6af4ac9",
+   "credito_removido": [
+    "Photo credit: Voss CM, Arildsen L, Nissen JD, Waagepetersen HS, Schousboe A, Maechler P, Ott P, Vilstrup H and Walls AB (2021) Glutamate Dehydrogenase Is Important for Ammonia Fixation and Amino Acid Homeostasis in Brain During Hyperammonemia. Front. Neurosci. 15:646291. doi: 10.3389/fnins.2021.646291, CC BY 4.0"
+   ],
+   "hy": "3"
+  },
+  {
+   "key": "pku",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "fenilcetonúria",
+   "evid": "Slide 55",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 51, 53, 55 e 57",
+   "duplicacao_ok": "",
+   "itens": [
+    "L51",
+    "L53",
+    "L55",
+    "L57",
+    "L50"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 62,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-pku",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-62",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "In <b>phenylketonuria</b>, phenylalanine hydroxylase is missing, so phenylalanine and {{c1::phenylpyruvate}} accumulate and damage the developing brain",
+    "Extra": "<b>Em português</b><br>phenylpyruvate = fenilpiruvato<br><br>Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "1fcc04e947af1db8",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "homogentisato",
+   "kind": "text",
+   "src": 1476328264132,
+   "manter": true,
+   "flags": {
+    "1": 5,
+    "2": 5,
+    "3": 5
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "homogentisato dioxigenase",
+   "evid": "Slide 56",
+   "motivo": "R-detalhe: lâmina 56",
+   "itens": [
+    "L56"
+   ],
+   "order": 63,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Tyrosine_Catabolism",
+    "#AK_Other::AnKing_Image::Aiman",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::Y6anjl",
+    "#AK_Step1_v12::#AMBOSS::uVapwj",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::02_Phenylalanine_and_Tyrosine::Extra",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::04_Phenylalanine_Tyrosine_and_Catecholamines",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::06_Clinical_Implications_of_Phenylalanine_Metabolism:_Alkaptonuria_and_Albinism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Amino_Acid_Breakdown",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::28_Catecholamine_synthesis/tyrosine_catabolism",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::31_Alkaptonuria",
+    "#AK_Step1_v12::#Low/HighYield::3-HighYield-temporary",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::13_Alkaptonuria",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::05_Disorders_Tyrosine_Catabolism_Alkaptonuria",
+    "#AK_Step1_v12::#UWorld::Step::1502",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-63",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476328264132"
+   ],
+   "fields": {
+    "Text": "<div>{{c3::Homogentisic acid}} (from tyrosine) may be converted to {{c1::maleylacetoacetate}} via the enzyme {{c2::homogentisate oxidase}}</div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"c732c03b9977c0b76bf30c9bccb69236.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e5609ef5595c3edf",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 5,
+     "cor": "rosa"
+    },
+    {
+     "n": 3,
+     "ord": 2,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "627a22336d555960",
+   "credito_removido": [],
+   "hy": "3"
+  },
+  {
+   "key": "bloqueios",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "bloqueios do ciclo da ureia",
+   "evid": "Slide 58",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâminas 50, 54 e 58 (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L50",
+    "L54",
+    "L58"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 64,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-bloqueios",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-64",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Urea cycle blocks</b>, what builds up before the missing enzyme:<br><br>Argininosuccinase missing: {{c1::argininosuccinate}}<br>Arginase missing: {{c1::arginine}}<br>Carbamoyl phosphate synthetase I or OTC missing: {{c1::ammonia}}</div>",
+    "Extra": "Each block piles up the substrate just before it.<br>Citrullinemia (argininosuccinate synthetase) raises citrulline.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e0a704288b2efa34",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "rp-ureia-regulacao",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "regulação do ciclo em dois níveis",
+   "evid": "Slide 58",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: Lehninger p. 738; monitoria A p. 6 (revisão profunda 20/11)",
+   "duplicacao_ok": "ganho: organizador dos dois níveis (alostérico e síntese de enzimas); nag e nag-arginina cobram só o ativador",
+   "itens": [
+    "M20",
+    "L58"
+   ],
+   "organizador": true,
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 65,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-rp-ureia-regulacao",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-65",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "<div data-nebli-organizacao=\"true\">Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, fasting or protein-rich diet: more cycle {{c1::enzymes}}</div>",
+    "Extra": "<b>Em português</b><br>N-acetylglutamate = N-acetilglutamato<br><br>A protein-free diet lowers the enzymes, sparing nitrogen",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "e50b90f00c8a233e",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "alt-ast",
+   "kind": "autoral",
+   "flags": {
+    "1": 4
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "ALT e AST como sinal de lesão",
+   "evid": "Slide 59",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "A-aula: lâmina 59; monitoria A p. 2-3; gabarito Ex. 5; prova P3 composta",
+   "duplicacao_ok": "",
+   "itens": [
+    "L59",
+    "M4",
+    "M14",
+    "M17"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 66,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-alt-ast",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::azul",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-66",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Because <b>ALT</b> and <b>AST</b> (alanine and aspartate aminotransferases) work <u>inside</u> liver, muscle and heart cells, a high level in the blood means {{c1::tissue damage}}",
+    "Extra": "ALT is cytosolic and more specific for liver.<br>AST is also mitochondrial and abundant in heart and muscle.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "41d7983d43255346",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 4,
+     "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "nag",
+   "kind": "text",
+   "src": 1476312261165,
+   "manter": true,
+   "flags": {
+    "1": 3,
+    "2": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "NAG ativador obrigatório da CPS-I",
+   "evid": "Slide 60",
+   "motivo": "V-hy: lâmina 60",
+   "itens": [
+    "L60"
+   ],
+   "order": 67,
+   "origin": "AnKing",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "#AK_Other::#AK_Original_Decks::Step_1::Zanki_Step_Decks::Zanki_Biochemistry::Metabolism",
+    "#AK_Other::AnKing_Image::!Subjects::Biochemistry::Urea_Cycle",
+    "#AK_Other::AnKing_Image::Aiman::Urea_Cycle",
+    "#AK_Other::Only_Step_1",
+    "#AK_Step1_v12::#AMBOSS::c3aah4",
+    "#AK_Step1_v12::#AMBOSS::oca0Wj",
+    "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+    "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::18_Disorders_Of_The_Urea_Cycle",
+    "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+    "#AK_Step1_v12::#Low/HighYield::2-RelativelyHighYield",
+    "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+    "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+    "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+    "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+    "#AK_Step1_v12::^Systems::Biochem::metabolism::protein",
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-67",
+    "NEBLI::origem::AnKing",
+    "NEBLI::run::uc02-bq04-20261117a",
+    "NEBLI::source::nid-1476312261165"
+   ],
+   "fields": {
+    "Text": "<div><div>{{c1::N-acetylglutamate}} is a(n) <u>{{c2::obligate}} activator</u> of <i style=\"font-weight: bold;\">carbamoyl phosphate synthetase I</i></div></div>",
+    "Extra": "<img style=\"width:100%;max-width:700px;height:auto\" src=\"90c36d4a82c3c9e712a85a6cf310cc6b.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "c8f3e01abbc492e4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    },
+    {
+     "n": 2,
+     "ord": 1,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": "b844708a69b375d0",
+   "credito_removido": [],
+   "hy": "2"
+  },
+  {
+   "key": "nag-arginina",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "arginina → NAG → CPS-I",
+   "evid": "Slide 60",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 60; monitoria A p. 6; gabarito Ex. 3",
+   "duplicacao_ok": "ganho: a cadeia refeição → arginina → NAG que o AnKing do ativador obrigatório não traz",
+   "itens": [
+    "L60",
+    "M8",
+    "M13",
+    "M20"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 68,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-nag-arginina",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-68",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "A protein-rich meal raises liver {{c1::arginine}}, which activates the enzyme that makes <b>N-acetylglutamate</b>, the activator of carbamoyl phosphate synthetase I",
+    "Extra": "So urea output follows the amount of amino acid being broken down.<br>Glucagon in fasting also raises N-acetylglutamate.<br><br>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d6a46c69db301c78",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "cps1-limitante",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "A-u2bq04",
+   "alvo": "CPS-I limitante",
+   "evid": "Slide 60",
+   "autoria": "central",
+   "busca": "Três caminhos (17/11/2026): seções do recurso do tema lidas inteiras (First Aid Urea cycle, Amino acids, Transport of ammonia; B&B Amino Acids e Ammonia; Bootcamp Protein Metabolism 14-16; busca/secoes); palavra no NEBLI vivo (transaminase, glutamine, urea, proteasome, essential amino); significado. busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item.",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-pilar: lâmina 60; AnKing 1476312255300 reescrito com lacuna curta (falta do revisor)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L60"
+   ],
+   "lacuna": "busquei em AnKing (seções de ciclo da ureia, amônia e aminoácidos), AnKing-MCAT e Referências Externas (urea cycle, transamination, glutamine, alanine, nitrogen balance, phenylketonuria, proteases) e no NEBLI vivo (UC01 BQ06/16/21, UC03 Integração, UC08 digestão); nenhum card cobra esta relação do item",
+   "order": 69,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-bioquimica-04-metabolismo-aminoacidos",
+    "NEBLI::author::uc02-u2bq04-cps1-limitante",
+    "NEBLI::cor::2026-uc02-bioquimica-04-metabolismo-aminoacidos::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::A-u2bq04",
+    "NEBLI::ordem::u2bq04-69",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-bq04-20261117a"
+   ],
+   "fields": {
+    "Text": "Because it commits ammonia to the cycle and needs an activator, <b>carbamoyl phosphate synthetase I</b> is the {{c1::rate-limiting}} enzyme of the urea cycle",
+    "Extra": "It works only with N-acetylglutamate bound, so its activity follows the amino acid load.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a88a87153909f187",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  }
+ ],
+ "compartilhados": {
+  "1791729322660": {
+   "source_nid": "",
+   "motivo": "lâmina 7 (NEBLI UC03 Integração II)",
+   "cor": "azul",
+   "order": 5,
+   "ordem_tag": "NEBLI::ordem::u2bq04-05",
+   "bloco": "A-u2bq04",
+   "alvo": "proteólise de jejum: balanço negativo",
+   "evid": "Slide 7",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L7"
+   ]
+  },
+  "1794686901670": {
+   "source_nid": "1472426412384",
+   "motivo": "lâminas 11 e 12 (NEBLI UC01 BQ06)",
+   "cor": "verde",
+   "order": 9,
+   "ordem_tag": "NEBLI::ordem::u2bq04-09",
+   "bloco": "A-u2bq04",
+   "alvo": "aminoácidos essenciais",
+   "evid": "Slide 11",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "L11",
+    "L12",
+    "L8"
+   ]
+  },
+  "1794625915351": {
+   "source_nid": "",
+   "motivo": "lâminas 15 e 49; Lehninger 18.3 (NEBLI UC01 Krebs; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 13,
+   "ordem_tag": "NEBLI::ordem::u2bq04-13",
+   "bloco": "A-u2bq04",
+   "alvo": "onde os esqueletos entram no Krebs",
+   "evid": "Slide 15",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L15",
+    "L49"
+   ]
+  },
+  "1791729322363": {
+   "source_nid": "1472426420971",
+   "motivo": "lâmina 16 (NEBLI UC01 BQ16)",
+   "cor": "azul",
+   "order": 14,
+   "ordem_tag": "NEBLI::ordem::u2bq04-14",
+   "bloco": "A-u2bq04",
+   "alvo": "só cetogênicos: leucina e lisina",
+   "evid": "Slide 16",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L16"
+   ]
+  },
+  "1794626747076": {
+   "source_nid": "1472426435478",
+   "motivo": "lâmina 16 (NEBLI UC01 BQ16)",
+   "cor": "rosa",
+   "order": 15,
+   "ordem_tag": "NEBLI::ordem::u2bq04-15",
+   "bloco": "A-u2bq04",
+   "alvo": "glicogênicos e cetogênicos ao mesmo tempo",
+   "evid": "Slide 16",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L16"
+   ]
+  },
+  "1791000306927": {
+   "source_nid": "1482115484108",
+   "motivo": "lâminas 20 e 22 (NEBLI UC08)",
+   "cor": "azul",
+   "order": 17,
+   "ordem_tag": "NEBLI::ordem::u2bq04-17",
+   "bloco": "A-u2bq04",
+   "alvo": "digestão começa pela pepsina",
+   "evid": "Slide 20",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L20",
+    "L22",
+    "L21"
+   ]
+  },
+  "1794500221408": {
+   "source_nid": "",
+   "motivo": "lâmina 20 (NEBLI UC08)",
+   "cor": "azul",
+   "order": 18,
+   "ordem_tag": "NEBLI::ordem::u2bq04-18",
+   "bloco": "A-u2bq04",
+   "alvo": "endopeptidases e exopeptidase pancreáticas",
+   "evid": "Slide 20",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L20"
+   ]
+  },
+  "1794500225735": {
+   "source_nid": "1482115492876",
+   "motivo": "lâmina 21 (NEBLI; revisão profunda 20/11)",
+   "cor": "rosa",
+   "order": 19,
+   "ordem_tag": "NEBLI::ordem::u2bq04-19",
+   "bloco": "A-u2bq04",
+   "alvo": "enteropeptidase ativa o tripsinogênio",
+   "evid": "Slide 21",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L21"
+   ]
+  },
+  "1791729321815": {
+   "source_nid": "",
+   "motivo": "lâmina 29; monitoria A p. 1 (NEBLI UC03 Integração II)",
+   "cor": "verde",
+   "order": 23,
+   "ordem_tag": "NEBLI::ordem::u2bq04-23",
+   "bloco": "A-u2bq04",
+   "alvo": "jejum: aminoácidos saem como alanina e glutamina",
+   "evid": "Slide 29",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L29",
+    "M2",
+    "M12"
+   ]
+  },
+  "1791729318263": {
+   "source_nid": "1474253931216",
+   "motivo": "Ex. 3 da apostila; M13 (NEBLI UC03; revisão profunda 20/11)",
+   "cor": "azul",
+   "order": 26,
+   "ordem_tag": "NEBLI::ordem::u2bq04-26",
+   "bloco": "A-u2bq04",
+   "alvo": "acetil-CoA ativa a piruvato carboxilase",
+   "evid": "Slide 29",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "M13"
+   ]
+  },
+  "1794535362952": {
+   "source_nid": "",
+   "motivo": "lâminas 31 e 32 (NEBLI UC01 BC18)",
+   "cor": "azul",
+   "order": 28,
+   "ordem_tag": "NEBLI::ordem::u2bq04-28",
+   "bloco": "A-u2bq04",
+   "alvo": "vias de degradação de proteína",
+   "evid": "Slide 31",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L31",
+    "L32"
+   ]
+  },
+  "1792240572244": {
+   "source_nid": "1495595300874",
+   "motivo": "lâmina 32 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 29,
+   "ordem_tag": "NEBLI::ordem::u2bq04-29",
+   "bloco": "A-u2bq04",
+   "alvo": "ubiquitinação recruta o proteassomo",
+   "evid": "Slide 32",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L32",
+    "M2"
+   ]
+  },
+  "1791729321990": {
+   "source_nid": "1476241277886",
+   "motivo": "lâmina 41 (NEBLI UC01 BQ16)",
+   "cor": "azul",
+   "order": 35,
+   "ordem_tag": "NEBLI::ordem::u2bq04-35",
+   "bloco": "A-u2bq04",
+   "alvo": "músculo envia NH3 como alanina",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L41"
+   ]
+  },
+  "1791647348620": {
+   "source_nid": "1476661001248",
+   "motivo": "lâmina 41 (NEBLI UC01 BQ16)",
+   "cor": "azul",
+   "order": 36,
+   "ordem_tag": "NEBLI::ordem::u2bq04-36",
+   "bloco": "A-u2bq04",
+   "alvo": "ALT: piruvato → alanina",
+   "evid": "Slide 41",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L41",
+    "M4"
+   ]
+  },
+  "1794626751048": {
+   "source_nid": "",
+   "motivo": "lâmina 41; Lehninger 18.1 (NEBLI UC01 BQ16)",
+   "cor": "verde",
+   "order": 37,
+   "ordem_tag": "NEBLI::ordem::u2bq04-37",
+   "bloco": "A-u2bq04",
+   "alvo": "ciclo glicose-alanina",
+   "evid": "Slide 41",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L41",
+    "M19"
+   ]
+  },
+  "1794626751550": {
+   "source_nid": "1476241294748",
+   "motivo": "lâmina 41 (NEBLI UC01 BQ16)",
+   "cor": "azul",
+   "order": 38,
+   "ordem_tag": "NEBLI::ordem::u2bq04-38",
+   "bloco": "A-u2bq04",
+   "alvo": "no fígado a alanina dá NH3 ao α-cetoglutarato",
+   "evid": "Slide 41",
+   "n_cards": 3,
+   "deck_proprio": false,
+   "itens": [
+    "L41"
+   ]
+  },
+  "1791729322112": {
+   "source_nid": "1476241344675",
+   "motivo": "lâmina 42 (NEBLI UC03)",
+   "cor": "azul",
+   "order": 41,
+   "ordem_tag": "NEBLI::ordem::u2bq04-41",
+   "bloco": "A-u2bq04",
+   "alvo": "glutamina: principal transporte de NH3",
+   "evid": "Slide 42",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L42"
+   ]
+  },
+  "1791729322489": {
+   "source_nid": "",
+   "motivo": "lâmina 42 (NEBLI UC03 Integração II)",
+   "cor": "azul",
+   "order": 42,
+   "ordem_tag": "NEBLI::ordem::u2bq04-42",
+   "bloco": "A-u2bq04",
+   "alvo": "rim: glutamina → amônia e ácido-base",
+   "evid": "Slide 42",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L42"
+   ]
+  },
+  "1794626746825": {
+   "source_nid": "",
+   "motivo": "lâminas 15, 49; Lehninger 18.3 (NEBLI UC01 BQ16)",
+   "cor": "azul",
+   "order": 56,
+   "ordem_tag": "NEBLI::ordem::u2bq04-56",
+   "bloco": "A-u2bq04",
+   "alvo": "glicogênicos por ponto de entrada",
+   "evid": "Slide 49",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L49",
+    "L15",
+    "M21"
+   ]
+  },
+  "1794547844502": {
+   "source_nid": "",
+   "motivo": "lâmina 52 (NEBLI UC01 Fisio 24)",
+   "cor": "rosa",
+   "order": 58,
+   "ordem_tag": "NEBLI::ordem::u2bq04-58",
+   "bloco": "A-u2bq04",
+   "alvo": "fenilalanina hidroxilase nas catecolaminas",
+   "evid": "Slide 52",
+   "n_cards": 2,
+   "deck_proprio": false,
+   "itens": [
+    "L52"
+   ]
+  }
+ },
+ "excluidos": [],
+ "fora_do_recorte": [],
+ "media": {
+  "u2bq04-s36.png": "img/u2bq04-s36.png",
+  "u2bq04-s48.png": "img/u2bq04-s48.png",
+  "u2bq04-s49.png": "img/u2bq04-s49.png",
+  "u2bq04-ciclo-ureia-limpo.png": "img/u2bq04-ciclo-ureia-limpo.png"
+ },
+ "clones": {
+  "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
+  "NEBLI Image Occlusion Enhanced+ independente - v2": "NEBLI Image Occlusion Enhanced+ independente - v1",
+  "NEBLI AnatoKing independente - v2": "NEBLI UC08 AnatoKing V2 v1"
+ },
+ "busca_externos": "busca/ext.txt",
+ "totais": {
+  "notas": 49,
+  "cards": 66,
+  "verdes": 28,
+  "azuis": 27,
+  "rosas": 11,
+  "origens_notas": {
+   "AnKing": 16,
+   "Autoral": 33
+  },
+  "origens_cards": {
+   "AnKing": 33,
+   "Autoral": 33
+  },
+  "compartilhados_associados": 20,
+  "creditos_removidos": 2
+ },
+ "selection_hash": "9c06b8a78c4fe63e",
+ "anking_compartilhados": [
+  {
+   "key": "sh-1794686901670",
+   "src": 1472426412384,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What are the <u>9 (10*)</u> <b>essential amino acids</b>? </div><div><div class=\"mnemonics\"><br><div>{{c1::Phenylalanine}}</div><div>{{c1::Valine}}</div><div>{{c1::Threonine}}</div><br><div>{{c2::Tryptophan}} </div><div>{{c2::Isoleucine}}</div><div>{{c2::Methionine}}</div><br><div>{{c3::Histidine}} </div><div>{{c3::Arginine}}* <i>during periods of growth</i></div><div>{{c3::Lysine}}</div><div>{{c3::Leucine}}</div></div></div>",
+    "Extra": "Mnemonic: PVT TIM HALL",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729322363",
+   "src": 1472426420971,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Which <b>amino acids</b> are <i>only</i> <b>ketogenic</b>? </div><br><div>{{c1::Leucine and lysine::2}}</div>",
+    "Extra": "- Other amino acids are glucogenic or both",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794626747076",
+   "src": 1472426435478,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Are the<i> </i>amino acids <b>phenylalanine</b>, <b>isoleucine</b>, <b>threonine</b>, <b>tryptophan, </b>and <b>tyrosine </b><u>ketogenic</u> or <u>glucogenic</u>? </div><br><div>{{c1::Both :)}}</div>",
+    "Extra": "Note that Tyrosine is not an essential amino acid<br><br>Their carbon skeletons split into a glucogenic part (pyruvate or a Krebs intermediate) and a ketogenic part (acetyl-CoA or acetoacetate).",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791000306927",
+   "src": 1482115484108,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>Digestion of <b>protein</b> begins in the <u>stomach</u> with the action of {{c1::pepsin}}</div>",
+    "Extra": "Activated by low pH (1-3), inactivated by high pH (&gt; 5)<br><br>Pepsin does only 10–15% of protein digestion; pancreatic proteases do most of it",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794500225735",
+   "src": 1482115492876,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<b>Trypsinogen</b> is converted to <b>trypsin</b> by {{c1::enteropeptidase}} (enterokinase), a brush-border enzyme on duodenal and jejunal mucosa",
+    "Extra": "- This keeps protein digestion away from the pancreas itself<br><br>Thus, an enteropeptidase deficiency will result in <u>protein and fat malabsorption<br></u><br><img style=\"width:100%;max-width:850px;height:auto\" src=\"572302ac92e9226fee3d992f84c72478.webp\">",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729318263",
+   "src": 1474253931216,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c1::<b>Acetyl-CoA</b>}} is a(n) {{c2::<u>obligate</u>}}<u> activator</u> of <b><i>pyruvate carboxylase</i></b> </div>",
+    "Extra": "<img src=\"9e6bb33dc3ed3eb71a401df14dc4a6e7.jpg\" width=\"900\"><br><br>- Acetyl-CoA accumulates when fatty acids are oxidized in fasting",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1792240572244",
+   "src": 1495595300874,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>{{c1::<b>Ubiquitin</b>}}<b>ation</b> of proteins recruits the {{c2::<b>proteasome</b>}} to degrade them</div>",
+    "Extra": "<img src=\"e77b301f8cfb70075262e19fd1667c93.jpg\"><br><br>- In atrophy this pathway removes cytoskeleton and contractile proteins",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729321990",
+   "src": 1476241277886,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>The <b>NH<sub>3</sub></b> from <i>amino acid breakdown</i> in <u>muscle</u> is transported into the blood in the form of {{c1::<b>alanine</b>}}</div>",
+    "Extra": "- Alanine aminotransferase moves the amino group onto pyruvate",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791647348620",
+   "src": 1476661001248,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div><div><b>Pyruvate</b> is converted to <b>{{c2::alanine}}</b> via the enzyme {{c1::<b><i>alanine aminotransferase</i> (ALT)</b>}} (Cahill cycle)</div></div>",
+    "Extra": "<img src=\"ff06a1d46437148c55cb193066739d6a.webp\" width=\"1062\"><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br><br>- Muscle sends amino groups to the liver as alanine",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1794626751550",
+   "src": 1476241294748,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>In the <i>liver</i>, <b>alanine</b> transfers its NH<sub>3</sub> group to {{c1::α-ketoglutarate}}, forming {{c2::glutamate}} and {{c3::pyruvate}}</div>",
+    "Extra": "<div>This reaction occurs via the enzyme <b>alanine aminotransferase</b> (ALT) </div><br><div><img style=\"width:100%;max-width:700px;height:auto\" src=\"115291b7559767dad1b510d9b420364d.webp\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1791729322112",
+   "src": 1476241344675,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What is the <u>major transport</u> form of <b>NH<sub>3</sub></b> in the blood (from <i>most tissues</i>)? </div><br><div>{{c1::Glutamine}}</div>",
+    "Extra": "<div>Exceptions are the <u>intestines</u> (delivered via portal blood) and <u>muscle</u> (delivered as alanine)<br></div><br><div><img src=\"115291b7559767dad1b510d9b420364d.webp\" width=\"954\"><br></div>",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  }
+ ]
+}

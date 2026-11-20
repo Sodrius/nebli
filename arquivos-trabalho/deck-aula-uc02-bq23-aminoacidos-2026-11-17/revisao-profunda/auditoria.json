@@ -1,0 +1,2993 @@
+{
+ "revisor": {
+  "identidade": "revisor-mestre/sonnet",
+  "execucao": "rm-p1-bq23-2026-11-20T17:51:27"
+ },
+ "aprendizado_lido_sha": "56ad8568eb1f19b83f7cd64290e68a2f0a9d176035510cfc88d4546e3931dcb9",
+ "unidades": [
+  {
+   "id": "F2 p.1",
+   "estado": "sem_conteudo",
+   "motivo": "capa do deck de slides: só o título 'Metabolismo de aminoácidos'"
+  },
+  {
+   "id": "F2 p.2",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mesmo com síntese e degradação contínuas de proteína é preciso repor aminoácidos pela dieta",
+     "porque": "o que se degrada não volta inteiro ao pool: parte é oxidada e parte sai do corpo",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.3",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Os aminoácidos nunca são reaproveitados por inteiro: parte é oxidada e o esqueleto glicogênico alimenta a gliconeogênese",
+     "porque": "as proteínas refeitas não são as mesmas que se degradaram, e o N das oxidadas sai pela urina",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque",
+      "pool"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Compostos nitrogenados não proteicos saem de aminoácidos: fosfocreatina → creatinina, purinas → ácido úrico, heme → bilirrubina",
+     "porque": "o N desses produtos é excretado e não volta à proteína",
+     "estado": "recuperavel",
+     "cards": [
+      "nitrogenados"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Proteínas de mucosa, epiderme, cabelo e unhas são perdidas sem devolver aminoácidos ao pool",
+     "porque": "é a quarta razão do slide para repor aminoácidos pela dieta",
+     "estado": "so_verso",
+     "cards": [
+      "nitrogenados"
+     ],
+     "proposta": "Manter como está: o Extra de nitrogenados diz 'proteins lost with mucosa, skin, hair and nails'; é razão secundária e um card só com ela teria lacuna derivável ('replace'). Sem card novo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Manter como está: o Extra de nitrogenados diz 'proteins lost with mucosa, skin, hair and nails'; é razão secundária e um card só com ela teria lacuna derivável "
+    }
+   ]
+  },
+  {
+   "id": "F2 p.4",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "400 g/dia de proteína são degradados, 300-350 g reciclados, 50-100 g/dia precisam vir da dieta",
+     "porque": "a fração não reciclada sai como N",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Os aminoácidos essenciais são fenilalanina, histidina, isoleucina, leucina, lisina, metionina, treonina, triptofano e valina (cisteína e tirosina condicionais)",
+     "porque": "não têm via de síntese no corpo",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794686901670"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.5",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Os dois ciclos endógenos do nitrogênio (ingestão/excreção e degradação/síntese de proteína) passam pelo pool de aminoácidos livres",
+     "porque": "o equilíbrio corporal depende do que entra e sai do pool",
+     "estado": "recuperavel",
+     "cards": [
+      "pool"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.6",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O balanço de N é N ingerido − N excretado, e a maior parte do N excretado sai como ureia na urina",
+     "porque": "a ureia é a forma de eliminar o N dos aminoácidos oxidados",
+     "estado": "recuperavel",
+     "cards": [
+      "balanco-n",
+      "excrecao-n"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "O balanço de N só aproxima o balanço proteico (N não proteico dos alimentos, N usado em compostos não proteicos, excreção difícil de medir)",
+     "porque": "ressalva metodológica do slide",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora: ressalva sem consequência cobrada nas provas; se o executor quiser, uma linha no verso de balanco-n, sem card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "fora da aula ou sem mecanismo cobrado: Fora: ressalva sem consequência cobrada nas provas; se o executor quiser, uma linha no verso de balanco-n, sem card."
+    }
+   ]
+  },
+  {
+   "id": "F2 p.7",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Balanço zero na dieta adequada, positivo em crescimento, gravidez e recuperação, negativo em jejum, doença e falta de aminoácido essencial",
+     "porque": "o balanço mostra se o corpo constrói ou perde tecido, porque não há estoque de proteína",
+     "estado": "recuperavel",
+     "cards": [
+      "balanco-n",
+      "arginina-crescimento",
+      "sh-1791729322660"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Diabetes e dieta sem carboidrato dão balanço negativo porque glucagon alto e insulina baixa aumentam a proteólise muscular",
+     "porque": "sem insulina o músculo é desmontado e os esqueletos vão para gliconeogênese e cetogênese (Ex. 4 da apostila)",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    },
+    {
+     "relacao": "O excesso de proteína não vira músculo: o N sai como ureia e o carbono é armazenado como gordura ou queimado",
+     "porque": "não há estoque de aminoácidos",
+     "estado": "recuperavel",
+     "cards": [
+      "pool"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.8",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Pool de aminoácidos livres: entra da dieta e da proteína corporal e sai para proteínas, compostos nitrogenados, aminoácidos não essenciais, e no catabolismo para ureia, glicose, gordura ou energia",
+     "porque": "o pool é o ponto de encontro dos dois ciclos",
+     "estado": "recuperavel",
+     "cards": [
+      "pool"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.9",
+   "estado": "fora",
+   "motivo": "tabela de teor proteico dos alimentos (g/100 g): dado numérico de composição, sem relação reconstruível"
+  },
+  {
+   "id": "F2 p.10",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O lactente precisa de cerca de oito vezes mais aminoácidos essenciais por kg que o adulto (714 contra 84 mg/kg/dia)",
+     "porque": "o crescimento mantém o balanço de N positivo",
+     "estado": "recuperavel",
+     "cards": [
+      "lactente"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "a segunda tabela (padrões ONU, Surrey e MIT) é dado de revisão metodológica, fora"
+  },
+  {
+   "id": "F2 p.11",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "11 dos 20 aminoácidos são não essenciais e a arginina vira essencial no crescimento",
+     "porque": "o corpo não sintetiza a arginina na velocidade que o crescimento exige",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794686901670",
+      "sintese-11",
+      "arginina-crescimento"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Tirosina e cisteína são condicionalmente essenciais (saem de fenilalanina e metionina)",
+     "porque": "a falta do precursor torna o produto essencial",
+     "estado": "so_verso",
+     "cards": [
+      "sintese-11"
+     ],
+     "proposta": "Manter no verso de sintese-11, que já diz 'Tyrosine comes from phenylalanine and cysteine from methionine' (detalhe secundário que o verso sustenta); a tirosina na PKU entra pelo verso novo de pku.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Manter no verso de sintese-11, que já diz 'Tyrosine comes from phenylalanine and cysteine from methionine' (detalhe secundário que o verso sustenta); a tirosina"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.12",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Humanos sintetizam só 11 dos 20 aminoácidos e não têm reserva, por isso precisam dos exógenos",
+     "porque": "sem via de síntese e sem estoque o corpo depende da dieta",
+     "estado": "recuperavel",
+     "cards": [
+      "sintese-11"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.13",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Efeito complementar: combinar numa refeição proteínas com falta de essenciais diferentes (arroz sem lisina, feijão sem metionina)",
+     "porque": "cada alimento cobre o que falta ao outro, e a dieta vegetariana precisa disso",
+     "estado": "recuperavel",
+     "cards": [
+      "complementar"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "as três razões da dieta vegetariana (menos proteína, falta de essenciais, baixa digestibilidade) estão no verso de complementar, suficiente"
+  },
+  {
+   "id": "F2 p.14",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Kwashiorkor: falta de proteína com calorias suficientes, edema por albumina baixa",
+     "porque": "menos albumina baixa a pressão oncótica e a água sai para o interstício",
+     "estado": "recuperavel",
+     "cards": [
+      "kwashiorkor"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Marasmo: falta de calorias e proteína, sem edema, com perda de peso e músculo (a mobilização de proteína tecidual mantém a albumina)",
+     "porque": "é o contraste que explica por que só o kwashiorkor tem edema",
+     "estado": "so_verso",
+     "cards": [
+      "kwashiorkor"
+     ],
+     "proposta": "Manter no verso de kwashiorkor ('Marasmus is the lack of both calories and protein, with wasting but little edema'). Opcional: AnKing 1476584164425 como associado, clínica leve; fora se o executor mantiver o teto de clínica.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Manter no verso de kwashiorkor ('Marasmus is the lack of both calories and protein, with wasting but little edema'). Opcional: AnKing 1476584164425 como associa"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.15",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mapa de convergência: o esqueleto de carbono dos aminoácidos entra no metabolismo como piruvato, acetil-CoA ou intermediários do Krebs (Gly, Ala, Ser, Cys → piruvato; Leu, Ile, Lys, Phe → acetil-CoA; Glu → α-cetoglutarato; Asp → oxaloacetato)",
+     "porque": "as vias de cada aminoácido convergem para poucos produtos",
+     "estado": "parcial",
+     "cards": [
+      "esqueleto",
+      "sh-1794626746825"
+     ],
+     "proposta": "Associar a cópia NEBLI viva sh-1794625915351 (UC01 Krebs: 'Amino acids that enter the Krebs cycle as: Phe/Tyr fumarate, Ile/Met/Thr/Val succinyl-CoA, Asp/Asn oxaloacetate'), que completa o organizador de piruvato e α-cetoglutarato já associado.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1794625915351 (onde os esqueletos entram no Krebs)"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.16",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Aminoácidos glicogênicos dão piruvato ou intermediários do Krebs e viram glicose; cetogênicos dão acetil-CoA ou acetoacetil-CoA (só Leu e Lys); Phe, Ile, Thr, Trp e Tyr são os dois",
+     "porque": "acetil-CoA não volta a oxaloacetato, por isso não faz glicose",
+     "estado": "recuperavel",
+     "cards": [
+      "esqueleto",
+      "sh-1791729322363",
+      "sh-1794626747076"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.17",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Oxidação dos aminoácidos: o grupo amino sai como amônia e vira ureia; o α-cetoácido vira CO2 e água, glicose ou corpos cetônicos",
+     "porque": "as duas metades do aminoácido têm destinos separados",
+     "estado": "recuperavel",
+     "cards": [
+      "pool",
+      "glutamato-coletor",
+      "esqueleto"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.18",
+   "estado": "sem_conteudo",
+   "motivo": "título 'Degradação de proteínas' com a figura repetida da lâmina 17 (proteínas da dieta e endógenas → aminoácidos)"
+  },
+  {
+   "id": "F2 p.19",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Nem todos os aminoácidos degradados são reciclados: o conjunto obtido não é o conjunto necessário, o excedente é oxidado e o N correspondente (≈100 g/dia) precisa ser reposto",
+     "porque": "a síntese pede uma mistura diferente da que a degradação libera",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A degradação das proteínas endógenas é regulada e cada proteína tem meia-vida própria",
+     "porque": "proteínas reguladoras e defeituosas precisam sumir rápido",
+     "estado": "recuperavel",
+     "cards": [
+      "meia-vida"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.20",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Endopeptidases (pepsina, tripsina, quimotripsina, elastase) cortam dentro da cadeia; exopeptidases (carboxipeptidases A e B, aminopeptidases) cortam as pontas C e N",
+     "porque": "só as exopeptidases liberam aminoácidos soltos",
+     "estado": "recuperavel",
+     "cards": [
+      "proteases",
+      "endopeptidases",
+      "sh-1794500221408",
+      "sh-1791000306927"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.21",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "As peptidases quebram a ligação peptídica consumindo água (hidrólise)",
+     "porque": "química geral da ligação peptídica",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora: hidrólise é química geral e qualquer lacuna ('water', 'hydrolysis') é derivável; sem card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "fora da aula ou sem mecanismo cobrado: Fora: hidrólise é química geral e qualquer lacuna ('water', 'hydrolysis') é derivável; sem card."
+    }
+   ]
+  },
+  {
+   "id": "F2 p.22",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Locais da digestão proteica: estômago e intestino; enzimas sintetizadas no estômago (pepsina), no pâncreas e no intestino (aminopeptidase da borda em escova)",
+     "porque": "cada enzima corta numa região do tubo",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791000306927",
+      "sh-1794500221408",
+      "proteases"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.23",
+   "estado": "fora",
+   "motivo": "figura da mucosa do delgado, repete a lâmina 22 (digestão no intestino)"
+  },
+  {
+   "id": "F2 p.24",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A absorção dos aminoácidos é por transporte ativo seletivo para neutros, ácidos e básicos, movido pelo gradiente de sódio",
+     "porque": "o carregador depende do Na+ mantido pela bomba Na+/K+",
+     "estado": "recuperavel",
+     "cards": [
+      "absorcao"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.25",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Tabela das enzimas: tripsina corta após básicos, quimotripsina após aromáticos, elastase após alifáticos pequenos, carboxipeptidase pela ponta C, aminopeptidase da borda pela ponta N, di e tripeptidases dentro do enterócito",
+     "porque": "cada enzima reconhece o resíduo ao lado da ligação",
+     "estado": "recuperavel",
+     "cards": [
+      "endopeptidases",
+      "proteases"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.26",
+   "estado": "sem_conteudo",
+   "motivo": "link para capítulo sobre pancreatite aguda, sem conteúdo da aula"
+  },
+  {
+   "id": "F2 p.27",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Destinos dos aminoácidos absorvidos: síntese de proteínas, de compostos nitrogenados (purinas), de outros aminoácidos (transaminação) e catabolismo (desaminação)",
+     "porque": "o pool abastece quatro usos",
+     "estado": "recuperavel",
+     "cards": [
+      "pool",
+      "glutamato-coletor",
+      "nitrogenados"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Equilíbrio dinâmico: no jejum o catabolismo desmonta proteína de tecidos e leva ao fígado; no período absortivo o anabolismo leva aminoácidos do intestino aos outros tecidos (músculo)",
+     "porque": "as proteínas oscilam entre os dois períodos",
+     "estado": "parcial",
+     "cards": [
+      "sh-1791729322660",
+      "sh-1791729321815"
+     ],
+     "proposta": "Aceitar: o lado do jejum tem associadas; o lado anabólico do período absortivo é uma linha de figura sem lacuna própria (leve). Sem card novo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Aceitar: o lado do jejum tem associadas; o lado anabólico do período absortivo é uma linha de figura sem lacuna própria (leve). Sem card novo."
+    }
+   ]
+  },
+  {
+   "id": "F2 p.28",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "No período absortivo o excesso de aminoácidos vai ao fígado: N para ureia, carbono para proteína, piruvato e gordura/glicogênio",
+     "porque": "com o pool cheio nada é estocado como aminoácido",
+     "estado": "recuperavel",
+     "cards": [
+      "pool",
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.29",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "No jejum o músculo mobiliza proteína e exporta alanina e glutamina para o fígado fazer glicose e ureia",
+     "porque": "são formas não tóxicas e econômicas de levar o N",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791729321815",
+      "sh-1791729321990",
+      "sh-1791729322112",
+      "sh-1794626751048"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "O que dispara a mobilização: glucagon e fator de necrose tumoral ativam ubiquitinação e proteassomo no músculo",
+     "porque": "é o gatilho da proteólise de jejum (monitoria A p.1, B p.1, Liao p.26, Ex. 3 e 4)",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.30",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Meias-vidas variam de minutos (ornitina descarboxilase) a 120 dias (hemoglobina); enzimas reguladoras e proteínas defeituosas vivem pouco",
+     "porque": "vida curta deixa a célula mudar o nível da enzima depressa",
+     "estado": "recuperavel",
+     "cards": [
+      "meia-vida"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.31",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A proteína endógena é degradada no lisossomo (catepsinas) ou pelo sistema ubiquitina-proteassomo",
+     "porque": "duas vias com marcação e energia diferentes",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794535362952",
+      "sh-1792240572244"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A dieta fornece 1/4 dos aminoácidos e as proteínas endógenas 3/4",
+     "porque": "a maior parte do pool é reciclada",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Opcional e de baixo ganho: trocar a 2ª frase do Extra de pool por 'About three quarters of the pool comes from body protein and one quarter from the diet' (sem crescer o card); fora se o executor preferir manter.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Opcional e de baixo ganho: trocar a 2ª frase do Extra de pool por 'About three quarters of the pool comes from body protein and one quarter from the diet' (sem "
+    }
+   ]
+  },
+  {
+   "id": "F2 p.32",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O proteassomo reconhece a ubiquitina ligada à proteína e a quebra em peptídeos curtos",
+     "porque": "a marca de ubiquitina dirige a degradação",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1792240572244",
+      "sh-1794535362952"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "as tabelas de doenças ligadas à ubiquitina e a polimorfismos do proteassomo são clínica, fora"
+  },
+  {
+   "id": "F2 p.33",
+   "estado": "fora",
+   "motivo": "repete a lâmina 17 (oxidação dos aminoácidos)"
+  },
+  {
+   "id": "F2 p.34",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O grupo amino da maioria dos aminoácidos é coletado como glutamato: transfere-se ao α-cetoglutarato e o esqueleto vira α-cetoácido",
+     "porque": "muitos aminoácidos convergem para um único carregador",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamato-coletor"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Lista dos aminoácidos que transaminam direto com α-cetoglutarato (Ala, Arg, Asp, Cys, Phe, Ile, Leu, Tyr, Trp, Val)",
+     "porque": "são os doadores da reação geral",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora: lista de 10 nomes sem mecanismo; o mecanismo geral está em glutamato-coletor e transaminacao.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "fora da aula ou sem mecanismo cobrado: Fora: lista de 10 nomes sem mecanismo; o mecanismo geral está em glutamato-coletor e transaminacao."
+    }
+   ]
+  },
+  {
+   "id": "F2 p.35",
+   "estado": "fora",
+   "motivo": "repete a lâmina 34 (reação geral de transaminação)"
+  },
+  {
+   "id": "F2 p.36",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A aspartato aminotransferase troca o grupo amino do glutamato com o oxaloacetato, formando aspartato e α-cetoglutarato",
+     "porque": "é como o 2º N da ureia (aspartato) nasce na mitocôndria hepática",
+     "estado": "so_verso",
+     "cards": [
+      "transaminacao"
+     ],
+     "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.37",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Aminotransferases atuam no citosol e na mitocôndria com piridoxal-fosfato, a coenzima derivada da vitamina B6",
+     "porque": "a coenzima carrega o grupo amino entre os dois substratos",
+     "estado": "recuperavel",
+     "cards": [
+      "plp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.38",
+   "estado": "fora",
+   "motivo": "fontes alimentares da vitamina B6 (trigo, nozes, gema, carnes): trivia sem relação"
+  },
+  {
+   "id": "F2 p.39",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O glutamato vira aspartato (transaminação com oxaloacetato) ou amônia (desaminação no fígado), os dois precursores da ureia",
+     "porque": "as duas rotas entregam os dois N da ureia",
+     "estado": "parcial",
+     "cards": [
+      "gdh",
+      "ureia-2n"
+     ],
+     "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.40",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A glutaminase libera NH4+ da glutamina no fígado (mitocôndria), no rim e nos astrócitos; a glutamato desidrogenase libera NH4+ do glutamato na mitocôndria hepática",
+     "porque": "são as duas fontes de NH4+ livre para a ureia",
+     "estado": "parcial",
+     "cards": [
+      "glutaminase-rim",
+      "gdh"
+     ],
+     "proposta": "Aceitar: o rim tem card AnKing, o fígado aparece no Extra de glutamina-2n e em ureia-2n ('NH3 comes from glutamine or glutamate'); uma lacuna 'glutaminase' seria derivável de 'glutamine'. Sem card novo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Aceitar: o rim tem card AnKing, o fígado aparece no Extra de glutamina-2n e em ureia-2n ('NH3 comes from glutamine or glutamate'); uma lacuna 'glutaminase' seri"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.41",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ciclo glicose-alanina: o músculo transamina piruvato a alanina, o fígado devolve glicose",
+     "porque": "a alanina leva N e esqueleto de carbono sem NH3 livre no sangue",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791647348620",
+      "sh-1794626751048",
+      "sh-1791729321990",
+      "sh-1794626751550"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.42",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A amônia é tóxica, então chega ao fígado como glutamina (glutamina sintetase, gasta ATP) ou alanina; no rim a glutaminase ajuda o equilíbrio ácido-base",
+     "porque": "glutamina é não tóxica e leva dois N",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "glutaminase-rim",
+      "sh-1791729322112",
+      "sh-1791729322489"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "O excesso de NH3 consome α-cetoglutarato e inibe o ciclo de Krebs",
+     "porque": "a amônia desvia o α-KG para glutamato/glutamina",
+     "estado": "recuperavel",
+     "cards": [
+      "hiperamonemia-akg"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.43",
+   "estado": "sem_conteudo",
+   "motivo": "link para figura do ciclo glutamato-GABA-glutamina, sem conteúdo extraível"
+  },
+  {
+   "id": "F2 p.44",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O grupo amino passa indiretamente ao glutamato ou ao NH4+, conforme o aminoácido (T → glutamato; GD → NH4+; aspartato leva à ureia)",
+     "porque": "glutamato é a encruzilhada",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamato-coletor"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.45",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Do glutamato sai NH4+ pela glutamato desidrogenase (NAD(P)+) ou aspartato pela aspartato aminotransferase, os dois N da ureia",
+     "porque": "as duas portas de saída do N do glutamato",
+     "estado": "parcial",
+     "cards": [
+      "gdh"
+     ],
+     "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.46",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Passos do ciclo da ureia: CPS-I faz carbamoil-fosfato (mitocôndria), OTC dá citrulina, argininossuccinato sintetase junta aspartato (citosol), liase libera fumarato e arginina, arginase dá ureia e ornitina",
+     "porque": "cada passo traz um N ou fecha o ciclo",
+     "estado": "recuperavel",
+     "cards": [
+      "cps1-etapa",
+      "otc",
+      "argininossuccinato",
+      "argininossuccinase",
+      "arginase",
+      "ciclo-citosol",
+      "ureia-2n"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Compartimentos por enzima: CPS-I e OTC na mitocôndria, argininossuccinato sintetase, liase e arginase no citosol; citrulina sai e ornitina volta",
+     "porque": "a via cruza duas organelas",
+     "estado": "parcial",
+     "cards": [
+      "ureia-compartimentos",
+      "cps1-etapa",
+      "argininossuccinato"
+     ],
+     "proposta": "AUTORAL rp-ureia-compartimentos (organizador, T4, modelo 1792065031181). Frente: Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>: carbamoyl phosphate synthetase I and ornithine transcarbamylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>: argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}} | Verso: Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments<br><br><b>Em português</b>: mitocôndria, citosol (41 palavras; uma lacuna e um negrito por linha; teste do aluno que nunca viu a via: 50% de chute, o mesmo do AnKing 'Both :)', e o ganho é a atribuição por enzima, que hoje não é cobrada).",
+     "decisao": "aceito",
+     "motivo_decisao": "organizador novo rp-ureia-compartimentos"
+    },
+    {
+     "relacao": "O ciclo gasta 4 ATP (2 na CPS-I, 2 na argininossuccinato sintetase)",
+     "porque": "um ATP vira AMP, o que vale 2 ligações fosfato",
+     "estado": "recuperavel",
+     "cards": [
+      "cps1-etapa",
+      "custo-ureia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.47",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Bicicleta de Krebs: o fumarato volta a malato e oxaloacetato e o oxaloacetato é transaminado a aspartato",
+     "porque": "fecha o empréstimo de aspartato do ciclo da ureia",
+     "estado": "recuperavel",
+     "cards": [
+      "bicicleta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.48",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Malato → oxaloacetato gera NADH (≈3 ATP) que compensa parte dos 4 ATP da ureia",
+     "porque": "a ligação com o Krebs reduz o custo",
+     "estado": "recuperavel",
+     "cards": [
+      "bicicleta",
+      "custo-ureia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.49",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mapa de entrada dos 20 esqueletos: piruvato, acetil-CoA, α-cetoglutarato, succinil-CoA, fumarato, oxaloacetato, com glicogênicos × cetogênicos em cor",
+     "porque": "cada aminoácido entra em um ponto ou dois",
+     "estado": "parcial",
+     "cards": [
+      "esqueleto",
+      "sh-1794626746825",
+      "sh-1791729322363",
+      "sh-1794626747076"
+     ],
+     "proposta": "Associar a cópia NEBLI viva sh-1794625915351 (UC01 Krebs: 'Amino acids that enter the Krebs cycle as: Phe/Tyr fumarate, Ile/Met/Thr/Val succinyl-CoA, Asp/Asn oxaloacetate'), que completa o organizador de piruvato e α-cetoglutarato já associado.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1794625915351 (onde os esqueletos entram no Krebs)"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.50",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Enzima defeituosa nas doenças do ciclo da ureia (CPS-I, argininossuccinase, arginase), PKU e alcaptonúria",
+     "porque": "o bloco acumula o substrato antes dele",
+     "estado": "recuperavel",
+     "cards": [
+      "bloqueios",
+      "pku",
+      "homogentisato",
+      "pah-bh4",
+      "cps-deficiencia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Acidemia metilmalônica, albinismo, xarope de bordo e homocistinúria (enzima e via afetada)",
+     "porque": "linhas da tabela de doenças",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora: clínica (MEMORY §2). Albinismo e xarope de bordo só entram se o executor decidir ligar o mecanismo (tirosinase e BCKD) a um AnKing; hoje ficam fora.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "fora da aula ou sem mecanismo cobrado: Fora: clínica (MEMORY §2). Albinismo e xarope de bordo só entram se o executor decidir ligar o mecanismo (tirosinase e BCKD) a um AnKing; hoje ficam fora."
+    }
+   ]
+  },
+  {
+   "id": "F2 p.51",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "PKU: doença autossômica recessiva por falta da fenilalanina hidroxilase",
+     "porque": "a enzima faz fenilalanina → tirosina",
+     "estado": "recuperavel",
+     "cards": [
+      "pku",
+      "pah-bh4"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.52",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Via da fenilalanina: Phe → Tyr → homogentisato → maleilacetoacetato → fumarato + acetoacetato",
+     "porque": "explica por que Phe e Tyr são glicogênicos e cetogênicos",
+     "estado": "parcial",
+     "cards": [
+      "pah-bh4",
+      "homogentisato"
+     ],
+     "proposta": "AnKing 1476328302039 entra: 'Maleylacetoacetate, from homogentisic acid, is used to make {{c1::fumarate}}, which then enters the Krebs cycle'; no Extra acrescentar 'The same pathway also yields acetoacetate, so phenylalanine and tyrosine are both glucogenic and ketogenic'.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-maleilacetoacetato com a linha do acetoacetato acima da figura"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.53",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Consequência metabólica da PKU: fenilalanina e fenilpiruvato se acumulam",
+     "porque": "o bloqueio desvia a Phe para fenilcetonas",
+     "estado": "recuperavel",
+     "cards": [
+      "pku"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.54",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Deficiência de CPS-I ou de OTC: amônia alta e ureia baixa",
+     "porque": "o bloco impede fixar a amônia",
+     "estado": "recuperavel",
+     "cards": [
+      "cps-deficiencia",
+      "bloqueios"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "o painel com benzoato e fenilacetato é tratamento (fármaco), fora (MEMORY §2)"
+  },
+  {
+   "id": "F2 p.55",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Mecanismo da PKU: o fenilpiruvato compete com o piruvato na translocase mitocondrial (menos ATP no cérebro), a Phe se acumula no cérebro e a falta de tirosina reduz melanina (hipopigmentação)",
+     "porque": "é o porquê do dano cerebral e da pele clara",
+     "estado": "parcial",
+     "cards": [
+      "pku"
+     ],
+     "proposta": "Reescrever só o verso de pku (G7: o verso hoje não explica por que o cérebro sofre). Verso: Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale<br>Autosomal recessive<br><br><b>Em português</b>: fenilpiruvato (frente 17 + verso 25 = 42 palavras).",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de pku reescrito com o mecanismo (fenilpiruvato compete com o transportador de piruvato; menos tirosina, menos melanina)"
+    }
+   ]
+  },
+  {
+   "id": "F2 p.56",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "PKU bloqueia a fenilalanina hidroxilase (com tetraidrobiopterina) e a alcaptonúria o homogentisato 1,2-dioxigenase, mais adiante na via",
+     "porque": "dois bloqueios em pontos diferentes da mesma via",
+     "estado": "recuperavel",
+     "cards": [
+      "pah-bh4",
+      "homogentisato"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.57",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Na PKU a fenilalanina sérica fica alta",
+     "porque": "o bloqueio impede o consumo da Phe",
+     "estado": "recuperavel",
+     "cards": [
+      "pku"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.58",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Doenças do ciclo da ureia por enzima: hiperamonemia I (CPS-I) e II (OTC), citrulinemia, acidúria argininossuccínica, argininemia",
+     "porque": "cada deficiência acumula o intermediário antes do bloco",
+     "estado": "recuperavel",
+     "cards": [
+      "bloqueios",
+      "cps-deficiencia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "a citrulinemia está só no Extra de bloqueios, suficiente para papel secundário"
+  },
+  {
+   "id": "F2 p.59",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "ALT (citosólica) e AST (mitocondrial) no sangue indicam lesão de fígado, músculo e coração",
+     "porque": "são enzimas intracelulares que vazam quando a célula se rompe",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F2 p.60",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "N-acetilglutamato ativa alostericamente a CPS-I e a arginina ativa a N-acetilglutamato sintase",
+     "porque": "muita arginina sinaliza muito aminoácido sendo degradado",
+     "estado": "recuperavel",
+     "cards": [
+      "nag",
+      "nag-arginina",
+      "cps1-limitante"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "a síntese do NAG a partir de glutamato e acetil-CoA (figura) é detalhe sem teste, fora"
+  },
+  {
+   "id": "F2 p.61",
+   "estado": "sem_conteudo",
+   "motivo": "link para artigo sobre ciclo da ureia astrocitário na doença de Alzheimer"
+  },
+  {
+   "id": "F2 p.62",
+   "estado": "sem_conteudo",
+   "motivo": "link para vídeo"
+  },
+  {
+   "id": "F3 p.8",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ex.1: o adulto precisa de 50-100 g de proteína por dia porque é isso que se perde (fezes, urina, descamação) e o corpo não fixa N; essenciais = sem via de síntese",
+     "porque": "sem fixação de N e sem estoque a dieta repõe a perda",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque",
+      "sintese-11",
+      "sh-1794686901670"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.2: destino do carbono e balanço de N em dieta normal (0), rica em proteína (0 na aula, +? no gabarito da monitoria), pobre em carboidrato e rica em proteína (carbono oxidado) e deficiente em essencial (negativo)",
+     "porque": "a proteína extra é desaminada e o N sai como ureia; sem um essencial a síntese para e a proteína é degradada",
+     "estado": "parcial",
+     "cards": [
+      "balanco-n",
+      "sem-estoque",
+      "pool"
+     ],
+     "proposta": "Atenção a conflito de fonte: o gabarito da monitoria (F21 Ex.2b/c) diz balanço POSITIVO na dieta rica em proteína, enquanto o slide 7 e a monitoria A p.6 dizem equilíbrio (excesso desaminado). Acrescentar ao verso de balanco-n, sem crescer o card, 'A high-protein diet in a healthy adult stays at zero: the excess is deaminated' (substituir a linha 'With no protein store…'). Dieta pobre em carboidrato (carbono oxidado, balanço negativo) fica no card P1.",
+     "decisao": "adiado",
+     "motivo_decisao": "conflito entre o gabarito da monitoria (balanço positivo na dieta rica em proteína) e a lâmina/livro (equilíbrio): decisão de Davi sobre qual conta cai em prova; o card balanco-n fica como está até lá"
+    },
+    {
+     "relacao": "Ex.3: o glucagon inibe a glicólise (F2,6-BP cai, PFK-1 para), a alanina inibe a piruvato quinase, o acetil-CoA dos esqueletos ativa a piruvato carboxilase e o glucagon eleva o NAG e o ciclo da ureia",
+     "porque": "a proteólise alimenta gliconeogênese e ureia ao mesmo tempo",
+     "estado": "parcial",
+     "cards": [
+      "alanina-pk",
+      "nag-arginina",
+      "nag"
+     ],
+     "proposta": "Associar a cópia NEBLI viva sh-1791729318263 ('Acetyl-CoA is an obligate activator of pyruvate carboxylase', cópia do AnKing 1474253931216): é o elo que o gabarito do Ex. 3 usa para ligar a oxidação dos esqueletos à gliconeogênese.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1791729318263 (acetil-CoA ativa a piruvato carboxilase)"
+    },
+    {
+     "relacao": "Ex.4: perda de massa proteica no diabético: glucagon estimula ubiquitinação e ciclo da ureia, os esqueletos vão para gliconeogênese (glicogênicos) e cetogênese (cetogênicos), o N sai como ureia",
+     "porque": "sem insulina o glucagon domina",
+     "estado": "ausente",
+     "cards": [
+      "esqueleto"
+     ],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    },
+    {
+     "relacao": "Ex.5: AST e ALT (TGO e TGP) catalisam a transferência do amino ao α-cetoglutarato e, elevadas no sangue, indicam lesão do tecido",
+     "porque": "são enzimas intracelulares",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast",
+      "plp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F13 p.11",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "M16-a: a bicicleta de Krebs compensa parte do ATP da ureia porque fumarato → malato → oxaloacetato gera NADH",
+     "porque": "a opção do NADPH e a da glutamato desidrogenase são distratores",
+     "estado": "recuperavel",
+     "cards": [
+      "bicicleta",
+      "custo-ureia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "M16-b: deficiência de CPS-I: amônia alta e ureia baixa",
+     "porque": "sem carbamoil-fosfato não há ciclo",
+     "estado": "recuperavel",
+     "cards": [
+      "cps-deficiencia",
+      "bloqueios"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "o caso clínico da glicogenina-1 é de Glicogênio, outra aula"
+  },
+  {
+   "id": "F13 p.12",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "M17: as reações das transaminases são reversíveis (K≈1)",
+     "porque": "trocam amino entre aminoácido e α-cetoácido sem liberar NH3",
+     "estado": "recuperavel",
+     "cards": [
+      "transaminacao"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "M17: a degradação de aminoácidos ocorre no período pós-prandial por excesso de proteína ingerida, e a curva de formação de glicose a partir de aminoácidos glicogênicos",
+     "porque": "a degradação ocorre sempre que o aminoácido passa do necessário, e a gliconeogênese a partir deles sobe no jejum",
+     "estado": "parcial",
+     "cards": [
+      "pool",
+      "sem-estoque",
+      "sh-1791729321815"
+     ],
+     "proposta": "Aceitar: o pool e sem-estoque deixam responder o pós-prandial; a leitura das curvas A/B/C é de Integração metabólica (UC03 33), fora desta aula. Sem card novo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Aceitar: o pool e sem-estoque deixam responder o pós-prandial; a leitura das curvas A/B/C é de Integração metabólica (UC03 33), fora desta aula. Sem card novo."
+    }
+   ],
+   "nota": "as afirmações sobre glicólise, glicogenólise e curva de insulina são de outras aulas"
+  },
+  {
+   "id": "F13 p.13",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "M17: as transaminases ALT e AST em excesso no sangue podem significar lesão hepática",
+     "porque": "vazam do hepatócito",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "M17: os 2 N da ureia vêm de um íon amônio e do N do aspartato",
+     "porque": "são as duas portas do N",
+     "estado": "recuperavel",
+     "cards": [
+      "ureia-2n",
+      "gdh"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "as demais afirmações da página (acetil-CoA carboxilase, AMPc, carnitina acil-transferase, Krebs em C) são de outras aulas"
+  },
+  {
+   "id": "F13 p.14",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "M17: a alanina é glicogênica e leva grupos amina do músculo ao fígado",
+     "porque": "seu carbono é piruvato",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794626751048",
+      "sh-1791647348620"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "o restante (fosforilase quinase, glicose-6-fosfatase, receptores, insulina) é de outras aulas"
+  },
+  {
+   "id": "F13 p.15",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "M17: alanina e glutamina são os aminoácidos mais abundantes no sangue e levam N ao fígado",
+     "porque": "são as formas não tóxicas de transporte",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "sh-1791729322112"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "a razão glicólise/gliconeogênese em A e B é de Integração metabólica"
+  },
+  {
+   "id": "F19 p.1",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q1: alanina e glutamina são os dois aminoácidos mais abundantes que levam amina ao fígado",
+     "porque": "carregam o N sem NH3 livre",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "sh-1791729322112",
+      "sh-1791729321815"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q2: a alanina é glicogênica e leva também o esqueleto de carbono do músculo ao fígado",
+     "porque": "o carbono é piruvato",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794626751048",
+      "sh-1791647348620"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q4: ALT e AST elevadas indicam lesão celular",
+     "porque": "vazam",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q7: há degradação de aminoácidos logo após a refeição quando passam do necessário à síntese",
+     "porque": "não há estoque",
+     "estado": "recuperavel",
+     "cards": [
+      "pool",
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q8: os dois N da ureia vêm do amônio (desaminação do glutamato) e do aspartato",
+     "porque": "portas diferentes",
+     "estado": "recuperavel",
+     "cards": [
+      "ureia-2n",
+      "gdh"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "Q3 (hexoquinase II e GSK3), Q5 (glicogênio × lipídios) e Q6 (três estados) são de Glicogênio e Integração metabólica"
+  },
+  {
+   "id": "F19 p.2",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q1 e Q2: transporte por alanina e glutamina e alanina como carregadora de carbono",
+     "porque": "as duas formas",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "sh-1794626751048"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Gabarito Q4: ALT mais específica do fígado, AST também em músculo e coração",
+     "porque": "localização das isoformas",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "Q3 e Q5 são de outras aulas"
+  },
+  {
+   "id": "F19 p.3",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q7 e Q8: o excesso de aminoácidos é metabolizado (amina → ureia, esqueleto → energia, glicogênio ou lipídio) e os 2 N da ureia vêm do amônio e do aspartato",
+     "porque": "sem reserva de aminoácidos",
+     "estado": "recuperavel",
+     "cards": [
+      "pool",
+      "sem-estoque",
+      "ureia-2n"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "a parte final do gabarito Q6 (estado de jejum) é de Integração metabólica"
+  },
+  {
+   "id": "F20 p.24",
+   "estado": "sem_conteudo",
+   "motivo": "lâmina-título 'Metabolismo de aminoácidos' do capítulo do Liao"
+  },
+  {
+   "id": "F20 p.25",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Situações em que aminoácidos são degradados: excesso da dieta, fim da vida útil, gliconeogênese (glucagon e TNF), síntese de outras moléculas com N",
+     "porque": "as quatro causas de catabolismo",
+     "estado": "parcial",
+     "cards": [
+      "sem-estoque",
+      "meia-vida",
+      "sh-1791729321815",
+      "nitrogenados"
+     ],
+     "proposta": "Aceitar: cada causa tem card próprio (sem-estoque, meia-vida, jejum, nitrogenados); a causa 'gliconeogênese por glucagon e TNF' é a que falta (ver P1). Sem card-resumo.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Aceitar: cada causa tem card próprio (sem-estoque, meia-vida, jejum, nitrogenados); a causa 'gliconeogênese por glucagon e TNF' é a que falta (ver P1). Sem card"
+    }
+   ]
+  },
+  {
+   "id": "F20 p.26",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Baixa glicemia, glucagon e TNF altos: proteínas musculares são ubiquitinadas, passam por proteólise e saem como alanina ou glutamina",
+     "porque": "ligação entre hormônio e proteassomo",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    }
+   ]
+  },
+  {
+   "id": "F20 p.27",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A glutamina sintetase usa 1 ATP e 1 NH4+, que vem de outro glutamato pela glutamato desidrogenase",
+     "porque": "a amônia é fixada no glutamato",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "gdh"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.28",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A alanina nasce por transaminação do glutamato ao piruvato (ALT) com PLP, e o glutamato vem de outras transaminações (AST)",
+     "porque": "o glutamato é o doador comum",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791647348620",
+      "plp",
+      "sh-1791729321990"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.29",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Transaminases no plasma indicam lesão de fígado, músculo e coração",
+     "porque": "não estão no plasma normal",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.30",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "No fígado ocorre a reversão da transaminação: alanina → piruvato + glutamato e glutamina → glutamato",
+     "porque": "o fígado é rico em transaminases e libera os grupos amino",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794626751550",
+      "glutaminase-rim"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F20 p.31",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Os dois N da ureia vêm de NH4+ (glutaminase ou glutamato desidrogenase) e de aspartato",
+     "porque": "são obrigatoriamente aminados antes",
+     "estado": "recuperavel",
+     "cards": [
+      "ureia-2n",
+      "gdh",
+      "glutaminase-rim"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "O aspartato é formado pelo glutamato + oxaloacetato emprestado (AST)",
+     "porque": "o oxaloacetato volta pelo fumarato",
+     "estado": "so_verso",
+     "cards": [
+      "bicicleta",
+      "transaminacao"
+     ],
+     "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+    }
+   ]
+  },
+  {
+   "id": "F21 p.1",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ex.1: o adulto precisa de 50-100 g de proteína por dia porque é isso que se perde (fezes, urina, descamação) e o corpo não fixa N; essenciais = sem via de síntese",
+     "porque": "sem fixação de N e sem estoque a dieta repõe a perda",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque",
+      "sintese-11",
+      "sh-1794686901670"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Ex.2: destino do carbono e balanço de N em dieta normal (0), rica em proteína (0 na aula, +? no gabarito da monitoria), pobre em carboidrato e rica em proteína (carbono oxidado) e deficiente em essencial (negativo)",
+     "porque": "a proteína extra é desaminada e o N sai como ureia; sem um essencial a síntese para e a proteína é degradada",
+     "estado": "parcial",
+     "cards": [
+      "balanco-n",
+      "sem-estoque",
+      "pool"
+     ],
+     "proposta": "Atenção a conflito de fonte: o gabarito da monitoria (F21 Ex.2b/c) diz balanço POSITIVO na dieta rica em proteína, enquanto o slide 7 e a monitoria A p.6 dizem equilíbrio (excesso desaminado). Acrescentar ao verso de balanco-n, sem crescer o card, 'A high-protein diet in a healthy adult stays at zero: the excess is deaminated' (substituir a linha 'With no protein store…'). Dieta pobre em carboidrato (carbono oxidado, balanço negativo) fica no card P1.",
+     "decisao": "adiado",
+     "motivo_decisao": "conflito entre o gabarito da monitoria (balanço positivo na dieta rica em proteína) e a lâmina/livro (equilíbrio): decisão de Davi sobre qual conta cai em prova; o card balanco-n fica como está até lá"
+    }
+   ]
+  },
+  {
+   "id": "F21 p.2",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ex.3: o glucagon inibe a glicólise (F2,6-BP cai, PFK-1 para), a alanina inibe a piruvato quinase, o acetil-CoA dos esqueletos ativa a piruvato carboxilase e o glucagon eleva o NAG e o ciclo da ureia",
+     "porque": "a proteólise alimenta gliconeogênese e ureia ao mesmo tempo",
+     "estado": "parcial",
+     "cards": [
+      "alanina-pk",
+      "nag-arginina",
+      "nag"
+     ],
+     "proposta": "Associar a cópia NEBLI viva sh-1791729318263 ('Acetyl-CoA is an obligate activator of pyruvate carboxylase', cópia do AnKing 1474253931216): é o elo que o gabarito do Ex. 3 usa para ligar a oxidação dos esqueletos à gliconeogênese.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1791729318263 (acetil-CoA ativa a piruvato carboxilase)"
+    },
+    {
+     "relacao": "Ex.4: perda de massa proteica no diabético: glucagon estimula ubiquitinação e ciclo da ureia, os esqueletos vão para gliconeogênese (glicogênicos) e cetogênese (cetogênicos), o N sai como ureia",
+     "porque": "sem insulina o glucagon domina",
+     "estado": "ausente",
+     "cards": [
+      "esqueleto"
+     ],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    },
+    {
+     "relacao": "Ex.5: AST e ALT (TGO e TGP) catalisam a transferência do amino ao α-cetoglutarato e, elevadas no sangue, indicam lesão do tecido",
+     "porque": "são enzimas intracelulares",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast",
+      "plp"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F25 p.1",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Não há estoque de proteína: o excesso é desaminado, o N sai como ureia (o fígado sobe a atividade do ciclo) e o carbono vira gordura ou energia",
+     "porque": "proteína extra não vira músculo sem estímulo",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque",
+      "nag-arginina",
+      "pool"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Em baixa glicemia, glucagon e TNF ativam a ubiquitina e o proteassomo no músculo; os aminoácidos viram alanina (3 C) e glutamina (2 N)",
+     "porque": "é o gatilho do catabolismo muscular",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    },
+    {
+     "relacao": "Alanina e glutamina são as formas econômicas de transporte (a glutamina leva dois N)",
+     "porque": "detalhe de carga",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "sh-1791729321815"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F25 p.2",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Glutamina = glutamato + NH3 (glutamina sintetase, ATP) com o NH3 vindo de outro glutamato pela GDH (reduz NAD+ ou NADP+); alanina = glutamato + piruvato (ALT, PLP)",
+     "porque": "o glutamato é o centralizador",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "gdh",
+      "plp",
+      "sh-1791647348620"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "As transaminases são intracelulares e vazam na lesão (ALT, AST)",
+     "porque": "elevação no sangue",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F25 p.3",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "ALT é citosólica (GPT), AST mitocondrial (GOT)",
+     "porque": "isoformas",
+     "estado": "recuperavel",
+     "cards": [
+      "alt-ast"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "No fígado alanina e glutamina perdem o N (ureia) e o esqueleto alimenta a gliconeogênese",
+     "porque": "uso do carbono no jejum",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794626751550",
+      "pool",
+      "ureia-2n"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Um N da ureia vem do amônio livre (glutaminase ou GDH) e outro do aspartato, formado por transaminação do glutamato com oxaloacetato, que será regenerado no ciclo",
+     "porque": "o oxaloacetato é emprestado",
+     "estado": "so_verso",
+     "cards": [
+      "ureia-2n",
+      "gdh",
+      "bicicleta"
+     ],
+     "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+    }
+   ]
+  },
+  {
+   "id": "F25 p.4",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ciclo da ureia passo a passo: CPS (mitocôndria, 2 ATP) → carbamoil-fosfato + ornitina → citrulina (sai) → + aspartato → argininossuccinato (2 ATP-eq) → fumarato + arginina → ureia + ornitina",
+     "porque": "cinco passos e dois compartimentos",
+     "estado": "recuperavel",
+     "cards": [
+      "cps1-etapa",
+      "otc",
+      "argininossuccinato",
+      "argininossuccinase",
+      "arginase",
+      "ciclo-citosol"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Saldo: 4 ATP gastos, NADH da GDH e da malato desidrogenase devolvem 6, saldo +2 por ureia (1 por aminoácido)",
+     "porque": "bicicleta de Krebs",
+     "estado": "recuperavel",
+     "cards": [
+      "custo-ureia",
+      "bicicleta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Destino do esqueleto: glicogênicos (piruvato ou Krebs), cetogênicos (só acetil-CoA), mistos",
+     "porque": "define glicose ou corpos cetônicos",
+     "estado": "recuperavel",
+     "cards": [
+      "esqueleto",
+      "sh-1791729322363",
+      "sh-1794626747076"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F25 p.5",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "PKU: falta a fenilalanina hidroxilase (Phe → Tyr); Phe e fenilpiruvato se acumulam e prejudicam o cérebro; a tirosina fica baixa e falta melanina",
+     "porque": "a primeira enzima da via",
+     "estado": "recuperavel",
+     "cards": [
+      "pku",
+      "pah-bh4"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Pele e cabelo mais claros na PKU porque a tirosina é matéria-prima da melanina",
+     "porque": "tirosina baixa → menos melanina",
+     "estado": "so_verso",
+     "cards": [],
+     "proposta": "Reescrever só o verso de pku (G7: o verso hoje não explica por que o cérebro sofre). Verso: Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale<br>Autosomal recessive<br><br><b>Em português</b>: fenilpiruvato (frente 17 + verso 25 = 42 palavras).",
+     "decisao": "aceito",
+     "motivo_decisao": "verso de pku reescrito com o mecanismo (fenilpiruvato compete com o transportador de piruvato; menos tirosina, menos melanina)"
+    },
+    {
+     "relacao": "A CPS-I é o passo de compromisso e precisa do N-acetilglutamato",
+     "porque": "irreversível, regulação alostérica",
+     "estado": "recuperavel",
+     "cards": [
+      "cps1-limitante",
+      "nag"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "teste do pezinho e dieta restrita são diagnóstico e conduta, fora"
+  },
+  {
+   "id": "F25 p.6",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A NAG sintase depende de arginina: muita arginina → NAG → CPS-I ativa → mais ureia; dieta pobre reduz o ciclo",
+     "porque": "poupa N",
+     "estado": "recuperavel",
+     "cards": [
+      "nag-arginina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Dieta sem carboidrato, diabetes e jejum dão balanço negativo (baixa insulina e glucagon alto estimulam a perda muscular)",
+     "porque": "mecanismo hormonal",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    },
+    {
+     "relacao": "Balanço positivo em crescimento e recuperação; equilíbrio em dieta hiperproteica porque o excesso é desaminado",
+     "porque": "o excesso não vira músculo",
+     "estado": "recuperavel",
+     "cards": [
+      "balanco-n",
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Fixação do N2 por microrganismos → plantas → animais: o humano não fixa N",
+     "porque": "por isso depende da dieta",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora: raciocínio auxiliar do gabarito Ex.1; se couber, uma linha no verso de sintese-11, sem card.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "fora da aula ou sem mecanismo cobrado: Fora: raciocínio auxiliar do gabarito Ex.1; se couber, uma linha no verso de sintese-11, sem card."
+    }
+   ]
+  },
+  {
+   "id": "F25 p.7",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Entre 50 e 100 g de proteína por dia não são reciclados e precisam vir da dieta (400 g de carne, 8 ovos)",
+     "porque": "perda diária de N",
+     "estado": "recuperavel",
+     "cards": [
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Transaminases fazem só aminoácidos não essenciais; essenciais vêm da dieta; Cys e Tyr são condicionais",
+     "porque": "sem via de síntese",
+     "estado": "recuperavel",
+     "cards": [
+      "sintese-11",
+      "sh-1794686901670"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "desnutrição e excesso proteico/obesidade repetem balanco-n e sem-estoque"
+  },
+  {
+   "id": "F25 p.8",
+   "estado": "sem_conteudo",
+   "motivo": "página de referências bibliográficas"
+  },
+  {
+   "id": "F26 p.1",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Degradação diária de proteína, N que sobra é excretado, ingestão recomendada, balanço negativo em jejum, diabetes e dieta sem carboidrato; glutamina vem de glutamato + NH3 (1 ATP)",
+     "porque": "balanço de N e transporte",
+     "estado": "recuperavel",
+     "cards": [
+      "balanco-n",
+      "glutamina-2n",
+      "sem-estoque"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Glucagon ou TNF ativam a proteólise muscular: proteínas ubiquitinadas e degradadas no proteassomo, convertidas em alanina (1 N) e glutamina (2 N)",
+     "porque": "gatilho",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+     "decisao": "ajustado",
+     "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+    }
+   ]
+  },
+  {
+   "id": "F26 p.2",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "O aminoácido é desaminado pela GDH (reduz NAD+ ou NADP+), e alanina e glutamato nascem por transaminação (ALT; AST)",
+     "porque": "transaminases transferem amino a α-cetoácido",
+     "estado": "recuperavel",
+     "cards": [
+      "gdh",
+      "transaminacao",
+      "plp",
+      "glutamato-coletor"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "No fígado, durante o jejum, glutamina e alanina perdem o amino (ureia) e o α-cetoácido vira glicose",
+     "porque": "gliconeogênese",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794626751550",
+      "pool"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F26 p.3",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A ureia sai de dois amônios: aspartato e amônio livre (glutaminase ou GDH)",
+     "porque": "dois N",
+     "estado": "recuperavel",
+     "cards": [
+      "ureia-2n",
+      "gdh"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A AST transamina glutamato com oxaloacetato formando aspartato e α-cetoglutarato",
+     "porque": "fonte do aspartato",
+     "estado": "so_verso",
+     "cards": [
+      "transaminacao"
+     ],
+     "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+     "decisao": "aceito",
+     "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+    }
+   ]
+  },
+  {
+   "id": "F26 p.4",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Ciclo da ureia: CPS1 (2 ATP) → OTC → citrulina ao citosol → ASS (1 ATP → AMP + 2 Pi) → ASL (fumarato + arginina) → arginase (ureia + ornitina)",
+     "porque": "cinco enzimas",
+     "estado": "recuperavel",
+     "cards": [
+      "cps1-etapa",
+      "otc",
+      "argininossuccinato",
+      "argininossuccinase",
+      "arginase",
+      "ciclo-citosol"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Saldo +2 ATP por ciclo (6 − 4), 1 ATP por aminoácido",
+     "porque": "convenção de 3 ATP por NADH",
+     "estado": "recuperavel",
+     "cards": [
+      "custo-ureia",
+      "bicicleta"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Aminoácidos neoglicogênicos geram intermediários do Krebs, cetogênicos geram acetil-CoA",
+     "porque": "destino do esqueleto",
+     "estado": "recuperavel",
+     "cards": [
+      "esqueleto",
+      "sh-1794626746825",
+      "sh-1791729322363"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F26 p.5",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q1-Q2: no jejum, aminoácidos do músculo viram alanina e glutamina que levam substrato à gliconeogênese; glutamina sintetase usa ATP e não precisa de B6; alanina = transaminação glutamato + piruvato",
+     "porque": "V/F de formação de aminoácidos",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791729321815",
+      "glutamina-2n",
+      "sh-1794626751048"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q2 (d-j): α-cetoglutarato recebe amino das transaminases; o α-cetoácido da alanina é piruvato; transaminases no sangue indicam lesão; GDH libera NH4+; glutamina não vira glicose direto",
+     "porque": "afirmativas V/F",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamato-coletor",
+      "alt-ast",
+      "gdh",
+      "sh-1794626751550"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q3: ordem no fígado: glutamato entra na mitocôndria → desaminação oxidativa → NH4+ no ciclo da ureia; o carbono vira glicose",
+     "porque": "sequência",
+     "estado": "recuperavel",
+     "cards": [
+      "gdh",
+      "glutamato-coletor",
+      "ureia-compartimentos"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F26 p.6",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q4: contas de ATP do ciclo (2 + 2 gastos; 3 por NADH; saldo 2 por 2 aminoácidos)",
+     "porque": "cálculo",
+     "estado": "recuperavel",
+     "cards": [
+      "custo-ureia",
+      "cps1-etapa"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q6: o ciclo da ureia começa na mitocôndria e termina no citosol do hepatócito",
+     "porque": "dois compartimentos",
+     "estado": "recuperavel",
+     "cards": [
+      "ureia-compartimentos",
+      "cps1-etapa",
+      "argininossuccinato"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Q5: arginina ativa a NAG sintase, que ativa a CPS-I (dieta proteica)",
+     "porque": "regulação",
+     "estado": "recuperavel",
+     "cards": [
+      "nag-arginina",
+      "nag"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "Q7 (classificação da ureia como excreta de baixa toxicidade) é de concurso, fora do recorte da aula"
+  },
+  {
+   "id": "F26 p.7",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Q8: a leucina não é doadora do 2º N da ureia: é o aspartato; a deficiência de enzimas do ciclo causa hiperamonemia",
+     "porque": "distrator",
+     "estado": "recuperavel",
+     "cards": [
+      "ureia-2n",
+      "cps-deficiencia"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "Correção: em jejum, glucagon e TNF levam à ubiquitinação (vide acima) e os aminoácidos vão ao fígado como alanina ou glutamina",
+     "porque": "transporte",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1791729321815",
+      "glutamina-2n"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F26 p.8",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Gabarito Q1-Q8: glutamina por glutamato + amônio (ATP), alanina por transaminação com B6, glutamato desidrogenase reduz NAD(P)+, glutamato entra na mitocôndria, saldo +2 ATP, arginina → NAG sintase → CPS-I",
+     "porque": "explicações do gabarito",
+     "estado": "recuperavel",
+     "cards": [
+      "glutamina-2n",
+      "gdh",
+      "plp",
+      "custo-ureia",
+      "nag-arginina"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A glutamina é formada do glutamato, 'centralizador', por glutamina sintetase (a enzima não depende de piridoxina)",
+     "porque": "distrator V/F",
+     "estado": "so_verso",
+     "cards": [
+      "glutamina-2n"
+     ],
+     "proposta": "Manter: o Extra de glutamina-2n já diz 'needs no vitamin B6'; sem card novo (leve).",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Manter: o Extra de glutamina-2n já diz 'needs no vitamin B6'; sem card novo (leve)."
+    }
+   ]
+  },
+  {
+   "id": "F33 p.734",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "A amônia é conduzida à mitocôndria hepática, NH4+ + HCO3− + ATP → carbamoil-fosfato; 1º N da amônia, 2º do aspartato produzido por transaminação",
+     "porque": "dois N, dois compartimentos",
+     "estado": "recuperavel",
+     "cards": [
+      "cps1-etapa",
+      "ureia-2n",
+      "glutamato-coletor"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "No cérebro a amônia é fixada como glutamina (osmólito que atrai água para os astrócitos) e depleta glutamato",
+     "porque": "por que a hiperamonemia dá edema cerebral",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Opcional (leve, mecanismo de toxicidade do Lehninger p.734, não é slide): hiperamonemia-akg já cobre a depleção de α-KG. Se o executor quiser, linha no verso de hiperamonemia-akg ('Glutamine also piles up and swells astrocytes'); nenhum AnKing traz isso.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "detalhe já no verso ou coberto por outro card, sem ganho para card próprio: Opcional (leve, mecanismo de toxicidade do Lehninger p.734, não é slide): hiperamonemia-akg já cobre a depleção de α-KG. Se o executor quiser, linha no verso de"
+    },
+    {
+     "relacao": "Animais aquáticos excretam amônia, terrestres ureia e aves/répteis ácido úrico",
+     "porque": "ureotelismo",
+     "estado": "ausente",
+     "cards": [],
+     "proposta": "Fora: comparativo evolutivo não dado na aula.",
+     "decisao": "rejeitado",
+     "motivo_decisao": "fora da aula ou sem mecanismo cobrado: Fora: comparativo evolutivo não dado na aula."
+    }
+   ]
+  },
+  {
+   "id": "F33 p.740",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "As 20 vias de catabolismo convergem para seis produtos; o catabolismo de aminoácidos responde por 10-15% da energia",
+     "porque": "mapa de convergência",
+     "estado": "parcial",
+     "cards": [
+      "esqueleto",
+      "sh-1794626746825"
+     ],
+     "proposta": "Associar a cópia NEBLI viva sh-1794625915351 (UC01 Krebs: 'Amino acids that enter the Krebs cycle as: Phe/Tyr fumarate, Ile/Met/Thr/Val succinyl-CoA, Asp/Asn oxaloacetate'), que completa o organizador de piruvato e α-cetoglutarato já associado.",
+     "decisao": "aceito",
+     "motivo_decisao": "associada sh-1794625915351 (onde os esqueletos entram no Krebs)"
+    },
+    {
+     "relacao": "O ciclo da ureia é regulado na síntese de suas enzimas e por alosteria da CPS-I",
+     "porque": "dois níveis: dias (expressão) e minutos (NAG)",
+     "estado": "parcial",
+     "cards": [
+      "nag",
+      "nag-arginina",
+      "cps1-limitante"
+     ],
+     "proposta": "AUTORAL rp-ureia-regulacao (organizador, T4, modelo 1792787231967). Frente: Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, fasting or a protein-rich diet: more enzyme {{c1::synthesis}} | Verso: A protein-free diet lowers the enzymes, sparing nitrogen<br><br><b>Em português</b>: N-acetilglutamato, síntese (38 palavras; fonte: Lehninger p.738 e monitoria A p.6). Teste: 'synthesis' aceita 'expression'; 'N-acetylglutamate' já tem avulsos e o organizador convive com eles (C4).",
+     "decisao": "ajustado",
+     "motivo_decisao": "organizador novo rp-ureia-regulacao com a lacuna em enzymes, porque 'synthesis' aceitava 'expression'"
+    }
+   ],
+   "nota": "benzoato e fenilbutirato (Figura 18-14) são tratamento, fora"
+  },
+  {
+   "id": "F33 p.755",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "Aminoácidos que dão piruvato: Ala, Cys, Gly, Ser, Thr, Trp; Leu, Lys, Phe, Trp dão acetil-CoA via acetoacetil-CoA",
+     "porque": "entradas no Krebs",
+     "estado": "recuperavel",
+     "cards": [
+      "sh-1794626746825",
+      "esqueleto",
+      "sh-1794626747076"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    },
+    {
+     "relacao": "A fenilalanina hidroxilase usa tetraidrobiopterina",
+     "porque": "cofator",
+     "estado": "recuperavel",
+     "cards": [
+      "pah-bh4"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ]
+  },
+  {
+   "id": "F9 p.7",
+   "estado": "com_conteudo",
+   "relacoes": [
+    {
+     "relacao": "P2 composta online turma 108 p.7: o organismo humano não sintetiza glicose a partir de ácidos graxos (não há via de acetil-CoA para piruvato ou fosfoenolpiruvato nos mamíferos)",
+     "porque": "é o mesmo porquê de o aminoácido cetogênico não fazer glicose: o acetil-CoA não volta a oxaloacetato",
+     "estado": "recuperavel",
+     "cards": [
+      "esqueleto"
+     ],
+     "proposta": "",
+     "decisao": "",
+     "motivo_decisao": ""
+    }
+   ],
+   "nota": "página lida ao reconferir o descarte de F9 (a busca por 10 termos não achava aminoácido, mas a pergunta é a mesma lógica do card esqueleto)"
+  }
+ ],
+ "provas": [
+  {
+   "id": "M13",
+   "pergunta": "Ex. 3 e 4 da monitoria: como o glucagon regula glicólise, gliconeogênese e ciclo da ureia; por que o diabético perde massa proteica e para onde vão as cadeias carbônicas",
+   "gabarito": "Glucagon cai F2,6-BP: PFK-1 inativa, FBPase-1 ativa; alanina inibe a piruvato quinase; acetil-CoA dos esqueletos ativa a piruvato carboxilase; glucagon eleva NAG e o ciclo da ureia; no diabético o glucagon estimula ubiquitinação e ciclo da ureia, esqueletos vão à gliconeogênese e à cetogênese",
+   "resposta_pelos_cards": "Só com os cards: alanina-pk (alanina inibe a piruvato quinase), nag e nag-arginina (NAG ativa a CPS-I; a arginina liga a carga de aminoácido ao ciclo), esqueleto (glicogênico × cetogênico). O Extra de alanina-pk diz que o glucagon baixa a frutose 2,6-bisfosfato e o de nag-arginina que o glucagon eleva o NAG, mas são Extras. Não há card nenhum que ligue glucagon ou TNF à ubiquitinação e ao proteassomo, nem que diga por que o diabético perde proteína muscular, nem que o acetil-CoA ativa a piruvato carboxilase (a cópia sh-1791729318263 existe e não está associada).",
+   "cards": [
+    "alanina-pk",
+    "nag",
+    "nag-arginina",
+    "esqueleto",
+    "sh-1791729322660"
+   ],
+   "estado": "parcial",
+   "falta": "glucagon/TNF → proteólise muscular e perda de proteína no diabético; acetil-CoA → piruvato carboxilase; glucagon → NAG só no Extra",
+   "decisao": "aceito",
+   "motivo_decisao": "rp-proteolise-ubiquitina, rp-diabetes-catabolismo e sh-1791729318263"
+  },
+  {
+   "id": "M14",
+   "pergunta": "Exercícios de Bioquímica II p.1-3: aminoácidos mais abundantes no sangue, alanina glicogênica, ALT/AST, degradação logo após a refeição, origem dos 2 N da ureia",
+   "gabarito": "Alanina e glutamina levam N ao fígado; alanina é glicogênica e leva também o esqueleto de carbono; ALT/AST elevadas indicam lesão; o excesso de aminoácidos é degradado mesmo após refeição; os 2 N da ureia vêm do amônio e do aspartato",
+   "resposta_pelos_cards": "Com os cards: glutamina-2n e sh-1791729322112 (glutamina é a forma de transporte e leva dois N), sh-1794626751048 e sh-1791647348620 (alanina → fígado: N para ureia e carbono para glicose), alt-ast (lesão celular), pool e sem-estoque (sem estoque, o excesso é desaminado, o N vai a ureia e o carbono a glicose ou gordura), ureia-2n e gdh (um N do NH3, outro do aspartato). Responde tudo; o aspartato como produto da transaminação do glutamato com oxaloacetato só aparece no Extra.",
+   "cards": [
+    "glutamina-2n",
+    "sh-1791729322112",
+    "sh-1794626751048",
+    "sh-1791647348620",
+    "alt-ast",
+    "pool",
+    "sem-estoque",
+    "ureia-2n",
+    "gdh"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M16",
+   "pergunta": "P3 composta p.11: por que a bicicleta de Krebs compensa parcialmente o ATP da ureia; consequência da deficiência de CPS-I sobre amônia e ureia",
+   "gabarito": "Fumarato → malato → oxaloacetato gera NADH; CPS-I deficiente: amônia alta, ureia baixa",
+   "resposta_pelos_cards": "bicicleta: o fumarato do ciclo da ureia volta a malato e oxaloacetato e essa oxidação rende NADH, que devolve parte dos 4 ATP; custo-ureia dá a conta; cps-deficiencia: sem CPS-I a amônia sobe e a ureia cai. Responde os dois itens e os distratores (NADPH, adenilato quinase).",
+   "cards": [
+    "bicicleta",
+    "custo-ureia",
+    "cps-deficiencia",
+    "bloqueios"
+   ],
+   "estado": "reconstruivel",
+   "falta": "",
+   "decisao": ""
+  },
+  {
+   "id": "M17",
+   "pergunta": "P3 composta p.12-15, V/F: transaminases irreversíveis, degradação de aminoácidos pós-prandial, ALT/AST e lesão hepática, alanina leva amina e lactato, os 2 N da ureia, alanina e glutamina mais abundantes",
+   "gabarito": "Transaminases são reversíveis; ALT/AST altas indicam lesão; os 2 N vêm do amônio e do aspartato; alanina e glutamina são os mais abundantes; alanina leva amina e carbono do músculo",
+   "resposta_pelos_cards": "transaminacao diz que a transaminação é reversível e sem NH3 livre; alt-ast, ureia-2n, glutamina-2n e sh-1791729322112 resolvem os três outros itens; sh-1794626751048 diz que alanina leva N e carbono. A afirmativa sobre degradação no período A por excesso de proteína sai de pool e sem-estoque. As curvas de insulina, glicólise e glicogenólise são de Integração metabólica e não se resolvem aqui. Atenção: o Extra de sh-1794626751048 diz que o músculo manda lactato no esforço e alanina no jejum, o que contrasta onde a prova diz que a alanina leva 'amina e lactato'.",
+   "cards": [
+    "transaminacao",
+    "alt-ast",
+    "ureia-2n",
+    "glutamina-2n",
+    "sh-1791729322112",
+    "sh-1794626751048",
+    "pool",
+    "sem-estoque"
+   ],
+   "estado": "parcial",
+   "falta": "curvas A/B/C de estados metabólicos (outra aula); nuance alanina × lactato no Extra da associada",
+   "decisao": "rejeitado",
+   "motivo_decisao": "as curvas de estado metabólico são da aula de Integração metabólica (UC03); a nuance alanina × lactato fica para quem tocar a associada da UC01"
+  },
+  {
+   "id": "M18",
+   "pergunta": "Liao p.24-31: situações de degradação, proteólise muscular, glutamina sintetase, ALT com PLP, transaminases no sangue, reversão no fígado, formação da ureia",
+   "gabarito": "Degradação por excesso, fim da vida útil, gliconeogênese (glucagon e TNF) e síntese de outros N; ubiquitina-proteassomo → alanina e glutamina; glutamina sintetase 1 ATP e NH4+ da GDH; ALT com PLP; AST e ALT lesão; fígado reverte a transaminação; ureia = NH4+ + aspartato",
+   "resposta_pelos_cards": "glutamina-2n e gdh (ATP, NH3 do glutamato), plp e sh-1791647348620 (ALT com PLP), alt-ast (lesão), sh-1794626751550 (alanina → piruvato + glutamato no fígado), ureia-2n e glutaminase-rim (2 N, glutamina → NH4+), sem-estoque, meia-vida e nitrogenados (causas de degradação). A causa 'gliconeogênese por glucagon e TNF' e a etapa ubiquitina-proteassomo comandada por eles não têm card.",
+   "cards": [
+    "glutamina-2n",
+    "gdh",
+    "plp",
+    "sh-1791647348620",
+    "alt-ast",
+    "sh-1794626751550",
+    "ureia-2n",
+    "glutaminase-rim",
+    "sem-estoque",
+    "meia-vida"
+   ],
+   "estado": "parcial",
+   "falta": "gatilho glucagon e TNF da proteólise muscular",
+   "decisao": "aceito",
+   "motivo_decisao": "rp-proteolise-ubiquitina (gatilho glucagon e TNF)"
+  }
+ ],
+ "descartes": [
+  {
+   "arquivo": "F1",
+   "confere": true,
+   "motivo": "lido: material NEBLI antigo (apostila Etapas 1 a 3, sumário e Etapa 1) derivado dos slides, sem fonte própria; só aponta seções AnKing"
+  },
+  {
+   "arquivo": "F4",
+   "confere": true,
+   "motivo": "lido: resumo da P1 da UC02; 'aminoácido' só em plasma (p.3), mutação de bases (p.15) e plasmídeo (p.18); nada de metabolismo de aminoácidos"
+  },
+  {
+   "arquivo": "F5",
+   "confere": true,
+   "motivo": "lido: P1 composta 2022 turma 110 (2,8 mil caracteres); só DNA recombinante e insulina; sem aminoácidos"
+  },
+  {
+   "arquivo": "F6",
+   "confere": true,
+   "motivo": "lido p.3, 4, 5, 13, 19-21: ureia como soluto osmótico, arginina no canal de água, glicina e prolina do colágeno e elastina; nada da aula"
+  },
+  {
+   "arquivo": "F7",
+   "confere": true,
+   "motivo": "lido: P2 de anatomia 2023, 1,6 mil caracteres, sem bioquímica"
+  },
+  {
+   "arquivo": "F8",
+   "confere": true,
+   "motivo": "lido: P2 de bioquímica 2023 (gabarito curto): FAS, via das pentoses; sem aminoácidos"
+  },
+  {
+   "arquivo": "F9",
+   "confere": false,
+   "motivo": "lido todo: P2 composta online turma 108; único acerto de termo é metaloprotease (p.5), mas a p.7 pergunta se o humano faz glicose a partir de ácidos graxos (não há via de acetil-CoA a piruvato), o mesmo porquê do card esqueleto; página auditada como unidade extra 'F9 p.7' (recuperável por esqueleto). Descarte certo para aminoácidos, errado como 'sem relação'",
+   "decisao": "aceito",
+   "motivo_decisao": "motivo atualizado no fontes.json; páginas auditadas em unidades"
+  },
+  {
+   "arquivo": "F10",
+   "confere": true,
+   "motivo": "lido: P2 de histologia 2023; só metaloproteases da matriz (p.6)"
+  },
+  {
+   "arquivo": "F11",
+   "confere": true,
+   "motivo": "lido: gabarito de anatomia P3 (423 caracteres)"
+  },
+  {
+   "arquivo": "F12",
+   "confere": true,
+   "motivo": "lido: gabarito de anatomia P3 v2 (423 caracteres)"
+  },
+  {
+   "arquivo": "F14",
+   "confere": true,
+   "motivo": "lido: P4 de anatomia v2 (1,2 mil caracteres)"
+  },
+  {
+   "arquivo": "F15",
+   "confere": true,
+   "motivo": "lido: P4 composta online turma 108; 'essencial' só como adjetivo (p.10 e 13, gametogênese); sem aminoácidos nem metabolismo"
+  },
+  {
+   "arquivo": "F16",
+   "confere": true,
+   "motivo": "lido: P4 de histologia v2; 'essencial' só como adjetivo (p.4 e 8)"
+  },
+  {
+   "arquivo": "F17",
+   "confere": true,
+   "motivo": "lido e comparado linha a linha com F2: mesmo PDF da turma em outra extração (54 páginas, um slide a menos); nenhuma linha de conteúdo própria além de ruído de OCR"
+  },
+  {
+   "arquivo": "F18",
+   "confere": true,
+   "motivo": "lido p.6 e 8: 'Exercícios de Bioquímica I' traz os mesmos 5 exercícios de aminoácidos da apostila F3 p.8 (audita-se em F3 e F21)"
+  },
+  {
+   "arquivo": "F22",
+   "confere": true,
+   "motivo": "lido: monitoria de lipídios (gabarito); 'essencial' só como adjetivo"
+  },
+  {
+   "arquivo": "F23",
+   "confere": true,
+   "motivo": "lido: monitoria de glicogênio (gabarito); 'tirosina' só como o resíduo da glicogenina"
+  },
+  {
+   "arquivo": "F24",
+   "confere": true,
+   "motivo": "lido: monitoria da via das pentoses (gabarito), sem termos de aminoácidos"
+  },
+  {
+   "arquivo": "F27",
+   "confere": true,
+   "motivo": "lido: monitoria de glicogênio (A), sem termos de aminoácidos"
+  },
+  {
+   "arquivo": "F28",
+   "confere": true,
+   "motivo": "lido: monitoria de lipídios (A), sem termos de aminoácidos"
+  },
+  {
+   "arquivo": "F29",
+   "confere": true,
+   "motivo": "lido: monitoria de lipídios (B); 'essencial' só como adjetivo"
+  },
+  {
+   "arquivo": "F30",
+   "confere": true,
+   "motivo": "lido: monitoria das pentoses (A); 'essencial' só como adjetivo"
+  },
+  {
+   "arquivo": "F31",
+   "confere": true,
+   "motivo": "lido: monitoria das pentoses (B), sem termos de aminoácidos"
+  },
+  {
+   "arquivo": "F32",
+   "confere": true,
+   "motivo": "lido: monitoria das pentoses (C); 'essencial' só como adjetivo"
+  },
+  {
+   "arquivo": "F34",
+   "confere": false,
+   "motivo": "descarte errado: diz 'Lehninger cap. 18 a extrair na montagem; Marzzoco não usado', mas a monitoria A cita o Marzzoco, e os dois estão extraídos em .cache/fontes/UC01 (Marzzoco p.240-250; Lehninger p.726-740). Lidos: regulação do ciclo por síntese das enzimas (Lehninger p.738, hoje sem card), NADH de 2,5 ATP (p.739) e líquido de custo de 1 ligação (Marzzoco p.244) contra o card custo-ureia, AST como a aminotransferase mais ativa e fonte do aspartato (p.738), glutamato desidrogenase única para glutamato, 90% do N urinário como ureia",
+   "decisao": "aceito",
+   "motivo_decisao": "motivo atualizado no fontes.json; páginas auditadas em unidades"
+  }
+ ],
+ "anking": {
+  "secoes": [
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::01_Amino_Acids",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::01_Amino_Acids::Extra",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::02_Phenylalanine_and_Tyrosine",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::02_Phenylalanine_and_Tyrosine::Extra",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::03_Other_Amino_Acids",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::03_Other_Amino_Acids::Extra",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia",
+   "#AK_Step1_v12::#B&B::04_Biochem::03_Amino_Acids::04_Ammonia::Extra",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::05_Clinical_Implications_of_Phenylalanine_Metabolism:_Phenylketonuria",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::09_Metabolism_of_Charged_Amino_Acids",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::12_Branched_Chain_Amino_Acids",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::13_Summary_of_High_Yield_Disorders_of_Amino_Acid_Metabolism",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::14_Ammonia_Transport_Cahill_(Alanine)_Cycle",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::15_Ammonia_Transport_Cori_(Lactic_Acid)_Cycle_Glutamine",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::16_Urea_Cycle_Pathway",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::17_Urea_Cycle_Clinical_Implications",
+   "#AK_Step1_v12::#Bootcamp::Biochemistry::10_Protein_Metabolism::18_Disorders_Of_The_Urea_Cycle",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Amino_Acid_Breakdown",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::22_Amino_acids::*Basics",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle::*Urea_Cycle_Disorders::Basics",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle::*Urea_Cycle_Disorders::Carbamoyl_Phosphate_Synthetase_1_Deficiency",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle::*Urea_Cycle_Disorders::N-Acetylglutamate_Synthase_Deficiency",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::23_Urea_cycle::*Urea_Cycle_Disorders::Ornithine_Transcarbamylase_Deficiency",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::24_Transport_of_ammonia_by_alanine",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::27_Amino_acid_derivatives",
+   "#AK_Step1_v12::#FirstAid::01_Biochem::06_Metabolism::29_Phenylketonuria",
+   "#AK_Step1_v12::#FirstAid::14_Renal::03_Physiology::21_Acid-base_physiology::*Acid_Excretion::Ammonia_Metabolism",
+   "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_1:_DNA_to_Protein::Amino_Acids_Form_Proteins",
+   "#AK_Step1_v12::#OME::PreClinical::Biochemistry::Biochemistry_2:_Metabolism::Urea_Cycle",
+   "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::19_Ammonia",
+   "#AK_Step1_v12::#Physeo::05_Biochem::05_Metabolism::20_Amino_Acids",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::02_Biochemical_Pathways::14_Urea_Cycle",
+   "#AK_Step1_v12::#Pixorize::01_Biochemistry::03_Metabolic_Disorders::11_Phenylketonuria_(PKU)",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::01_Amino_Acids_Overview",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::02_Amino_Acid_Derivatives",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::03_Catecholamine_Synthesis_&_Degradation",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::04_Inborn_Errors_Amino_Acid_Metabolism_Phenylketonuria_(PKU)",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::05_Disorders_Tyrosine_Catabolism_Alkaptonuria",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::06_Branched-Chain_Amino_Acid_Catabolism_Maple_Syrup_Urine_Disease",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::07_Urea_Cycle_Hyperammonemia_Ornithine_Transcarbamylase(OTC)_Deficiency",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::08_Cahill_Cori_Cycles",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::09_Organic_Acidemias",
+   "#AK_Step1_v12::#SketchyBiochem::01_Metabolism::02_Amino_Acids_&_Proteins::10_Homocystinuria"
+  ],
+  "candidatos": [
+   {
+    "nid": 1476241324062,
+    "secao": "B&B Ammonia / First Aid Transport of ammonia by alanine",
+    "decisao": "entra: item L36/L39 (aspartato pela AST, 2º N da ureia); hoje só no Extra de transaminacao, gdh e bicicleta"
+   },
+   {
+    "nid": 1476328302039,
+    "secao": "First Aid Amino acid breakdown",
+    "decisao": "entra: item L52 (Phe/Tyr terminam em fumarato, por isso glicogênicos); complementa homogentisato"
+   },
+   {
+    "nid": 1462327073683,
+    "secao": "busca por texto: proteólise (cópia viva NEBLI 1791054011545 é outra redação, sem proteólise)",
+    "decisao": "entra: item M13/Ex.4 (diabetes: lipólise e proteólise por glucagon sem oposição); entra como cópia nova do AnKing, ou vira linha de verso se o autoral rp-glucagon-proteolise for aceito (A3)"
+   },
+   {
+    "nid": 1474253931216,
+    "secao": "busca por texto: pyruvate carboxylase (cópia viva NEBLI 1791729318263)",
+    "decisao": "entra: item Ex.3 (acetil-CoA ativa a piruvato carboxilase); como associada sh-1791729318263, sem card novo"
+   },
+   {
+    "nid": 1482115492876,
+    "secao": "busca por texto: zimogênios (cópia viva NEBLI 1794500225735)",
+    "decisao": "entra: item L20/L22 (tripsinogênio ativado pela enteropeptidase, a abertura das proteases pancreáticas); como associada sh-1794500225735, leve"
+   },
+   {
+    "nid": 1476312282882,
+    "secao": "Bootcamp Urea cycle pathway",
+    "decisao": "fora: passo coberto pelo autoral argininossuccinato (ATP → AMP, figura); a corrida registrou 'nenhum card cobre', o que não é verdade, mas o ganho de trocar é só a enzima em texto plano"
+   },
+   {
+    "nid": 1476312200519,
+    "secao": "Bootcamp Urea cycle pathway / First Aid Urea cycle",
+    "decisao": "fora: 'onde começa o ciclo' repete a 1ª linha do organizador proposto rp-ureia-compartimentos e a ureia-compartimentos já viva"
+   },
+   {
+    "nid": 1476496158004,
+    "secao": "B&B Ammonia Extra",
+    "decisao": "fora: CPS-I na mitocôndria entra na 1ª linha do organizador proposto rp-ureia-compartimentos"
+   },
+   {
+    "nid": 1476312238802,
+    "secao": "First Aid Urea cycle",
+    "decisao": "fora: 'NH3, CO2 e 2 ATP' repete cps1-etapa"
+   },
+   {
+    "nid": 1476312299221,
+    "secao": "First Aid Urea cycle",
+    "decisao": "fora: destino da ureia (urina) já em excrecao-n"
+   },
+   {
+    "nid": 1476312303788,
+    "secao": "First Aid Urea cycle",
+    "decisao": "fora: ornitina reciclada já no Extra de ciclo-citosol e na arginase AnKing"
+   },
+   {
+    "nid": 1476241263781,
+    "secao": "B&B Ammonia",
+    "decisao": "fora: aminoácidos do músculo → glutamato repete glutamato-coletor e a associada 1791729322363 não precisa"
+   },
+   {
+    "nid": 1476241270228,
+    "secao": "B&B Ammonia",
+    "decisao": "fora: glutamato + piruvato → alanina já em sh-1791647348620 e sh-1794626751048"
+   },
+   {
+    "nid": 1476241312085,
+    "secao": "B&B Ammonia",
+    "decisao": "fora: aminoácidos → αKG → glutamato no fígado repete glutamato-coletor"
+   },
+   {
+    "nid": 1476241303279,
+    "secao": "B&B Ammonia",
+    "decisao": "fora: glutamato → ciclo da ureia + αKG repete gdh"
+   },
+   {
+    "nid": 1476241294748,
+    "secao": "B&B Ammonia",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1476241282388,
+    "secao": "B&B Ammonia",
+    "decisao": "fora: 'aminotransferases' é nome de classe, sem relação"
+   },
+   {
+    "nid": 1476328309512,
+    "secao": "First Aid Amino acid breakdown",
+    "decisao": "fora: BCKD só aparece na tabela de doenças (xarope de bordo), clínica; não é da aula"
+   },
+   {
+    "nid": 1476328314896,
+    "secao": "First Aid Amino acid breakdown",
+    "decisao": "fora: propionil-CoA de Ile e Val não é da aula; o succinil-CoA está em sh-1794625915351"
+   },
+   {
+    "nid": 1476328209207,
+    "secao": "Bootcamp PKU",
+    "decisao": "fora: 'tirosina essencial na PKU' já no verso de pku e coberto pelo verso novo proposto"
+   },
+   {
+    "nid": 1488680325485,
+    "secao": "busca por texto: melanina",
+    "decisao": "fora: dermatologia; a relação (tirosina → melanina → pele clara na PKU) entra como linha do verso de pku"
+   },
+   {
+    "nid": 1476584164425,
+    "secao": "busca por texto: kwashiorkor",
+    "decisao": "fora: marasmo já no verso de kwashiorkor e clínica no teto de 5%"
+   },
+   {
+    "nid": 1476584108843,
+    "secao": "busca por texto: kwashiorkor",
+    "decisao": "fora: o autoral kwashiorkor explica pela albumina e já está vivo"
+   },
+   {
+    "nid": 1476241236345,
+    "secao": "B&B Ammonia",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1476312274542,
+    "secao": "Bootcamp Urea cycle pathway",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1476312287986,
+    "secao": "Bootcamp Urea cycle pathway",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1476312293646,
+    "secao": "Bootcamp Urea cycle pathway",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1476312404296,
+    "secao": "B&B Ammonia",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1472426412384,
+    "secao": "B&B Amino acids",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1472426443887,
+    "secao": "B&B Amino acids",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1468101810757,
+    "secao": "busca por texto: ubiquitina",
+    "decisao": "fora: cópia viva sh-1794535362704 é do deck de Biologia Celular 18; a associada sh-1792240572244 já cobre ubiquitina → proteassomo"
+   },
+   {
+    "nid": 1487461046220,
+    "secao": "busca por texto: proteassomo",
+    "decisao": "ja_no_deck"
+   },
+   {
+    "nid": 1476502551897,
+    "secao": "busca por texto: jejum",
+    "decisao": "fora: preservar proteína no jejum é de Integração metabólica"
+   },
+   {
+    "nid": 1462061124035,
+    "secao": "busca por texto: proteólise",
+    "decisao": "fora: glicocorticoide e proteólise não é da aula (o gatilho da aula é glucagon e TNF)"
+   },
+   {
+    "nid": 1520280254392,
+    "secao": "B&B Ammonia Extra",
+    "decisao": "fora: tratamento da hiperamonemia (benzoato e fenilacetato), fora por regra"
+   },
+   {
+    "nid": 1502927648775,
+    "secao": "First Aid Transport of ammonia by alanine",
+    "decisao": "fora: 'alanina é o principal aminoácido glicogênico do fígado' repete sh-1794626751048 (carbono → glicose)"
+   },
+   {
+    "nid": 1476660943147,
+    "secao": "B&B Amino acids",
+    "decisao": "fora: arginina é precursora da creatina é dado lateral; o slide 3 pede só fosfocreatina → creatinina (nitrogenados)"
+   }
+  ],
+  "buscas_por_texto": "anking-extra.txt: 18 consultas (proteólise, AST, piruvato carboxilase, succinil-CoA, fumarato/tirosina, glutaminase, astrócito, glutamina sintetase, GDH, transaminação, ceto/glicogênico, zimogênio, balanço de N, ASS/ASL, NAG, melanina, BCAA, creatina); semântica abandonada após 9 min sem resposta (índice carrega e não retorna)"
+ },
+ "achados": [
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.7, 29, 31; F25 p.1, 6; F26 p.1, 7; F20 p.26; M13; apostila Ex.3-4",
+   "evidencia": "Lista congelada: 'M2 No jejum, glucagon e TNF ativam ubiquitinação e proteassomo no músculo' e 'L32 O proteassomo reconhece a ubiquitina'. Mapa item → card: M2 'SEM CARD'; a associada 1791729321815 só diz 'amino acids are converted to alanine and glutamine before leaving muscle'.",
+   "impacto": "O gatilho da proteólise muscular (glucagon e TNF) e a perda proteica do diabético são perguntas explícitas do Ex.4 da apostila, da monitoria A e B, do Liao e de M13; nenhum card as exige. O que há é o destino (alanina e glutamina) e o proteassomo, sem o hormônio que os liga.",
+   "gravidade": "grave",
+   "proposta": "AUTORAL rp-glucagon-proteolise (T1, modelo 1791625434983). Frente: In fasting, {{c1::glucagon}} from pancreatic <u>α cells</u> and tumor necrosis factor push muscle to <b>tag its proteins</b> with ubiquitin for the proteasome | Verso: The freed amino acids leave muscle as alanine and glutamine to feed liver gluconeogenesis<br>Low insulin lets this proteolysis run unchecked<br><br><b>Em português</b>: glucagon, ubiquitina, proteassomo (44 palavras; pista 'α cells' exclui cortisol e adrenalina; a atribuição ao glucagon e ao TNF é a da aula, da monitoria A p.1 e B p.1 e do Liao p.26, que não citam cortisol). Em paralelo, AnKing 1462327073683 (diabetes: lipólise e proteólise por glucagon sem oposição, a pergunta do Ex. 4 da apostila); se o AnKing entrar, o autoral vira linha de verso dele (A3).",
+   "decisao": "ajustado",
+   "motivo_decisao": "card novo rp-proteolise-ubiquitina com a lacuna em ubiquitin: 'α cells' entregava glucagon (célula exclusiva, Parte G5); glucagon sem oposição no diabetes entrou pelo AnKing rp-diabetes-catabolismo"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.36, 39, 45; F20 p.31; F25 p.3; F26 p.3; Lehninger p.736-738",
+   "evidencia": "transaminacao Extra: 'Aspartate aminotransferase, for example, moves the amino group of glutamate onto oxaloacetate'; gdh Extra: 'The other nitrogen of urea comes from aspartate'; bicicleta Extra: 'Oxaloacetate is then transaminated back to aspartate'. Nenhuma frente pede a reação.",
+   "impacto": "O 2º N da ureia vem do aspartato e a AST é a reação que o produz (a aminotransferase mais ativa, Lehninger p.738), mas só aparece em Extra. O ciclo da ureia ensinado como 'um N do NH3, outro do aspartato' deixa o aluno sem saber de onde sai o aspartato.",
+   "gravidade": "grave",
+   "proposta": "AnKing 1476241324062 entra como cópia: 'In the liver, glutamate may transfer its NH3 to {{c1::oxaloacetate}}, forming {{c2::aspartate}} and {{c3::α-ketoglutarate}}'. Acrescentar no Extra 'This is aspartate aminotransferase (AST)' e a figura s36 que hoje está em transaminacao.",
+   "decisao": "aceito",
+   "motivo_decisao": "AnKing rp-ast (glutamato + oxaloacetato → aspartato; o verso original já nomeia a AST)"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.46, 58; F25 p.4; F26 p.4, 6 (Q6); Lehninger p.736; Marzzoco p.244",
+   "evidencia": "ureia-compartimentos: 'Does the urea cycle occur in the cytoplasm or mitochondria? {{c1::Both :)}}'; cps1-etapa e argininossuccinato já dizem na frente 'In liver mitochondria' e 'In the cytosol'; otc, argininossuccinase e arginase não trazem compartimento.",
+   "impacto": "O pedido da revisão é 'cinco enzimas e compartimentos': nada obriga a lembrar qual enzima é mitocondrial (CPS-I, OTC) e qual é citosólica, nem que citrulina sai e ornitina volta. A questão FSE-RJ da monitoria B (Q6) cobra exatamente 'começa na mitocôndria e termina no citosol'.",
+   "gravidade": "grave",
+   "proposta": "AUTORAL rp-ureia-compartimentos (organizador, T4, modelo 1792065031181). Frente: Urea cycle enzymes by compartment:<br><br><b>Steps 1 and 2</b>: carbamoyl phosphate synthetase I and ornithine transcarbamylase: {{c1::mitochondria}}<br><b>Steps 3 to 5</b>: argininosuccinate synthetase, argininosuccinate lyase and arginase: {{c1::cytosol}} | Verso: Citrulline leaves the mitochondrion and ornithine returns, so the cycle spans both compartments<br><br><b>Em português</b>: mitocôndria, citosol (41 palavras; uma lacuna e um negrito por linha; teste do aluno que nunca viu a via: 50% de chute, o mesmo do AnKing 'Both :)', e o ganho é a atribuição por enzima, que hoje não é cobrada).",
+   "decisao": "aceito",
+   "motivo_decisao": "organizador novo rp-ureia-compartimentos"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "M20 (lista); F33 p.740; Lehninger p.738; F25 p.6",
+   "evidencia": "Lista: 'M20 O ciclo da ureia ... é regulado pela síntese das enzimas e pela regulação alostérica da CPS-I', mapeado para bicicleta e nag-arginina; nenhum dos dois fala de síntese de enzimas. nag-arginina Extra: 'So urea output follows the amount of amino acid being broken down'.",
+   "impacto": "A regulação em dois níveis (alostérica em minutos, expressão das cinco enzimas em dias: sobe no jejum e na dieta proteica, cai sem proteína) é o resumo 18.2 do Lehninger e a frase final da monitoria A p.6; só o nível alostérico tem card.",
+   "gravidade": "grave",
+   "proposta": "AUTORAL rp-ureia-regulacao (organizador, T4, modelo 1792787231967). Frente: Urea cycle output follows the amino acid load at two speeds:<br><br><b>Fast</b>, allosteric: {{c1::N-acetylglutamate}} activates carbamoyl phosphate synthetase I<br><b>Slow</b>, fasting or a protein-rich diet: more enzyme {{c1::synthesis}} | Verso: A protein-free diet lowers the enzymes, sparing nitrogen<br><br><b>Em português</b>: N-acetilglutamato, síntese (38 palavras; fonte: Lehninger p.738 e monitoria A p.6). Teste: 'synthesis' aceita 'expression'; 'N-acetylglutamate' já tem avulsos e o organizador convive com eles (C4).",
+   "decisao": "ajustado",
+   "motivo_decisao": "organizador novo rp-ureia-regulacao com a lacuna em enzymes, porque 'synthesis' aceitava 'expression'"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.15, 16, 49; F33 p.740; Lehninger resumo 18.3",
+   "evidencia": "esqueleto Extra: 'The others enter as succinyl-CoA, fumarate or oxaloacetate' (associada 1794626746825 cobre piruvato e α-cetoglutarato; 1794626747076 cobre 'both'). A lâmina 49 e a 16 desenham os seis pontos de entrada.",
+   "impacto": "Três dos seis grupos de entrada (oxaloacetato: Asp e Asn; fumarato: Phe e Tyr; succinil-CoA: Ile, Met, Thr e Val) só estão em Extra. Existe cópia viva exata em UC01 Krebs.",
+   "gravidade": "grave",
+   "proposta": "Associar a cópia NEBLI viva sh-1794625915351 (UC01 Krebs: 'Amino acids that enter the Krebs cycle as: Phe/Tyr fumarate, Ile/Met/Thr/Val succinyl-CoA, Asp/Asn oxaloacetate'), que completa o organizador de piruvato e α-cetoglutarato já associado.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada sh-1794625915351 (onde os esqueletos entram no Krebs)"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F21 p.2 (Ex.3); Ex.3 da apostila",
+   "evidencia": "Gabarito: 'a oxidação dos esqueletos carbônicos dos aminoácidos gera Acetil-CoA, que funciona como um ativador alostérico obrigatório da piruvato carboxilase'. Nenhum card do deck ou associada diz isso; a cópia sh-1791729318263 existe fora do deck.",
+   "impacto": "É o elo entre catabolismo de aminoácidos e gliconeogênese que o gabarito usa; sem ele o Ex.3 fica pela metade (F2,6-BP e alanina estão, o acetil-CoA não).",
+   "gravidade": "leve",
+   "proposta": "Associar a cópia NEBLI viva sh-1791729318263 ('Acetyl-CoA is an obligate activator of pyruvate carboxylase', cópia do AnKing 1474253931216): é o elo que o gabarito do Ex. 3 usa para ligar a oxidação dos esqueletos à gliconeogênese.",
+   "decisao": "aceito",
+   "motivo_decisao": "associada sh-1791729318263 (acetil-CoA ativa a piruvato carboxilase)"
+  },
+  {
+   "dimensao": "completude",
+   "localizador": "F2 p.52, 56",
+   "evidencia": "pah-bh4 e homogentisato cobrem Phe → Tyr e homogentisato → maleilacetoacetato; a lâmina 52 fecha em 'fumarato' e 'acetoacetato'. sh-1794626747076 diz só 'Their carbon skeletons split into a glucogenic part and a ketogenic part'.",
+   "impacto": "Falta o elo que explica por que Phe e Tyr são glicogênicos e cetogênicos ao mesmo tempo: a via termina em fumarato (Krebs) e acetoacetato (corpo cetônico).",
+   "gravidade": "leve",
+   "proposta": "AnKing 1476328302039 entra: 'Maleylacetoacetate, from homogentisic acid, is used to make {{c1::fumarate}}, which then enters the Krebs cycle'; no Extra acrescentar 'The same pathway also yields acetoacetate, so phenylalanine and tyrosine are both glucogenic and ketogenic'.",
+   "decisao": "aceito",
+   "motivo_decisao": "AnKing rp-maleilacetoacetato com a linha do acetoacetato acima da figura"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "pku (autoral); F2 p.55; F25 p.5",
+   "evidencia": "Frente: 'phenylalanine and {{c1::phenylpyruvate}} accumulate and damage the developing brain'; verso: 'Tyrosine becomes an essential amino acid for these patients. Autosomal recessive.' A lâmina 55 dá o mecanismo: 'Fenilpiruvato compete com a piruvato translocase na mitocôndria. Restringe produção de ATP e o cérebro' e tirosina baixa → melanina baixa → hipopigmentação.",
+   "impacto": "O verso não responde por que a lacuna importa nem por que o cérebro sofre (MODELOS G7). O mecanismo da lâmina está ausente do deck.",
+   "gravidade": "leve",
+   "proposta": "Reescrever só o verso de pku (G7: o verso hoje não explica por que o cérebro sofre). Verso: Phenylpyruvate competes with pyruvate for the mitochondrial carrier, so brain ATP falls<br>Less tyrosine means less melanin, so skin and hair are pale<br>Autosomal recessive<br><br><b>Em português</b>: fenilpiruvato (frente 17 + verso 25 = 42 palavras).",
+   "decisao": "aceito",
+   "motivo_decisao": "verso de pku reescrito com o mecanismo (fenilpiruvato compete com o transportador de piruvato; menos tirosina, menos melanina)"
+  },
+  {
+   "dimensao": "profundidade",
+   "localizador": "custo-ureia (autoral) × bicicleta, F2 p.48, Marzzoco p.244, Lehninger p.739, M16 p.11",
+   "evidencia": "custo-ureia: 'each urea leaves a net gain of about {{c1::2}} ATP, or 1 per amino acid deaminated'; bicicleta: 'pays back part of the 4 ATP spent per urea'; lâmina 48: '4 ATP' gastos e 'Regeneração de 3 ATPs'; Marzzoco: 'no cômputo geral há gasto de apenas uma ligação rica em energia'; Lehninger: 'até 2,5 ATP' por NADH; a resposta de M16 na P3 composta p.11 é só o NADH de fumarato → malato → oxaloacetato, e a opção que cita o NADH da glutamato desidrogenase não é a resposta.",
+   "impacto": "O '+2' vem da monitoria (F25/F26, 3 ATP por NADH somando também a GDH, que é da desaminação, não do ciclo) e contradiz bicicleta e a lâmina, que falam em custo parcialmente compensado. O aluno lê duas respostas diferentes para o saldo.",
+   "gravidade": "leve",
+   "proposta": "Manter a lacuna, mas dizer a convenção no verso e o outro cálculo: verso 'Convention of the course, 3 ATP per NADH, counting the glutamate dehydrogenase NADH too<br>Counting only the cycle itself, the cost falls to about 1 ATP' (24 palavras; frente 26 → 50, acima de 45 e fica pela exceção dos entregues; se tocar, cortar 'Counting the NADH from…' da frente). Decisão pendente de Davi sobre qual conta cai em prova.",
+   "decisao": "adiado",
+   "motivo_decisao": "o custo da ureia depende de qual conta o professor cobra (monitoria +2 ATP contando o NADH da GDH × lâmina 48 '4 ATP' × Marzzoco e Lehninger); decisão de Davi"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "sh-1794626751048 Extra e M17 p.14",
+   "evidencia": "Extra da associada: 'Muscle sends lactate in intense effort and alanine in fasting.' Afirmativa de prova (P3 composta p.14): 'Alanina é um aminoácido glicogênico que pode funcionar como transportador de grupos amina e de lactato do músculo para o fígado'.",
+   "impacto": "O Extra opõe os dois carregadores, enquanto a prova trata a alanina como carregadora do carbono que vem de piruvato/lactato; o aluno que lê só o Extra marca a afirmativa como falsa.",
+   "gravidade": "leve",
+   "proposta": "Cópia viva de outra aula (UC01 Gliconeogênese): não editar aqui. Se o executor tocar nela, trocar a frase por 'Alanine carries the carbon of pyruvate, which muscle can make from glucose or lactate'. Caso contrário, adiar.",
+   "decisao": "adiado",
+   "motivo_decisao": "cópia viva de outra aula (UC01 Gliconeogênese); não editada aqui"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "descartes F9 e F34; plano busca",
+   "evidencia": "plan.json › argininossuccinato: 'nenhum card cobra esta relação do item' (AnKing 1476312282882 cobre); F34: 'Marzzoco não usado' (a monitoria A cita o Marzzoco; Lehninger p.738 dá regulação por síntese, não extraída); F9 p.7 lida só agora.",
+   "impacto": "Padrão já visto na Lipídios (F34 e F6): a corrida declara ausência ou descarta livro/prova por busca de termo. Aqui isso escondeu a regulação por síntese de enzimas e o conflito do custo da ureia.",
+   "gravidade": "leve",
+   "proposta": "Registrar F34 como lido (Marzzoco p.240-250 e Lehninger p.726-740) e F9 p.7 como unidade; nenhuma mudança em cards além das propostas acima.",
+   "decisao": "aceito",
+   "motivo_decisao": "F34 e F9 registrados no fontes.json"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "30 autorais do deck (contagem frente + verso, sem tags)",
+   "evidencia": "Acima de 45 palavras: sem-estoque 61, ciclo-citosol 57, balanco-n 55, sintese-11 54, pool 53, glutamina-2n 51, meia-vida 50, nitrogenados 49, transaminacao 48, proteases 47, absorcao 47; média 42,5. Nenhum autoral tem o bloco 'Em português'.",
+   "impacto": "Cinco passam de 51 (grave pela régua de 20/11). O deck foi entregue em 17/11, antes do comentário de Davi sobre tamanho, então vale a exceção dos longos entregues sem comentário.",
+   "gravidade": "leve",
+   "proposta": "Não cortar nem traduzir em massa (lição da Depuração): cortar e acrescentar 'Em português' só nos autorais que forem tocados por outro motivo (sem-estoque, ciclo-citosol, balanco-n, pool, pku, custo-ureia). Todos os cards propostos aqui têm 35 a 42 palavras e o bloco.",
+   "decisao": "aceito",
+   "motivo_decisao": "sem corte nem tradução em massa nos autorais antigos; os novos e o pku reescrito têm o bloco"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "lacunas deriváveis a conferir na passada 2 (lidas ao ler as rotas)",
+   "evidencia": "bloqueios: 'Arginase missing: {{c1::arginine}}' e 'Argininosuccinase missing: {{c1::argininosuccinate}}' (raiz da enzima); proteases: 'From the C-terminal end: {{c1::carboxypeptidase}}', 'From the N-terminal end … {{c1::aminopeptidase}}' (carboxy- e amino- são os próprios terminais); cps1-limitante: 'Because it commits ammonia to the cycle and needs an activator … {{c1::rate-limiting}}'; meia-vida: 'last minutes … 120 days … {{c1::half-life}}'.",
+   "impacto": "É o escape que mais passou (Padrões consolidados 1 e 2): resposta derivável da raiz ou da própria descrição. Fica para a passada 2 julgar com o teste completo.",
+   "gravidade": "leve",
+   "proposta": "Para a passada 2. Propostas de partida: bloqueios com a etapa em vez do nome ('Block at the step that releases fumarate: {{c1::argininosuccinate}} piles up / at the step that releases urea: {{c1::arginine}} piles up'); cps1-limitante com a lacuna na enzima ('The enzyme that commits ammonia to the cycle and needs an activator is {{c1::carbamoyl phosphate synthetase I}}' tem 4 palavras na lacuna: usar 'CPS I' com o nome por extenso na frente).",
+   "decisao": "adiado",
+   "motivo_decisao": "lacunas deriváveis apontadas vão para a passada 2"
+  },
+  {
+   "dimensao": "deck",
+   "localizador": "img/u2bq04-ciclo-ureia-limpo.png (argininossuccinato)",
+   "evidencia": "Figura aberta: a limpeza deixou um retângulo branco e uma faixa creme sobre 'NH4+ + HCO3−', com o '+' do amônio cortado (lê-se NH4⁻) e a borda do quadro '2 ATP' comida.",
+   "impacto": "Figura da rota principal com resto de retoque e carga errada no amônio.",
+   "gravidade": "leve",
+   "proposta": "Passada 2: refazer a limpeza da região superior (ou recortar da lâmina 46 do Marzzoco/Lehninger fig. 18-10) e conferir o sinal do NH4+.",
+   "decisao": "adiado",
+   "motivo_decisao": "figura do ciclo da ureia vai para a passada 2"
+  }
+ ]
+}
