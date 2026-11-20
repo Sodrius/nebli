@@ -1,0 +1,2459 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "7f602e7b9754cb15",
+  "fontes_disponiveis": [
+    "fontes.json",
+    "lista.json",
+    "fontes"
+  ],
+  "cards": [
+    {
+      "id": "conjuntivos-especiais-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Specialized connective tissues</b> by their matrix:<br><br>Cells that store fat with little matrix: {{c1::adipose}} tissue<br>Firm, avascular, highly hydrated matrix: {{c1::cartilage}}<br>Mineralized, rigid matrix: {{c1::bone}}</div>",
+        "Extra": "All come from mesenchyme and consist of cells in a matrix they produce<br>Blood-forming tissue is the fourth special type",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cartilagem-funcoes-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage functions</b>:<br><br>Keeps the trachea open and the ear in shape: {{c1::support}} of soft tissues<br>Covers bone ends so they glide and cushion shocks: lining of {{c1::joint}} surfaces<br>Template that bone replaces in the embryo: formation and {{c1::growth}} of long bones</div>",
+        "Extra": "The firm, hydrated matrix bears pressure and stays smooth.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "cartilagem-avascular",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cartilage has <b>no blood vessels</b>, lymphatics or nerves, so its cells are fed by {{c1::diffusion}} through the hydrated matrix from capillaries of the perichondrium",
+        "Extra": "Articular cartilage is fed by synovial fluid instead<br>Compression and release of the cartilage also pump fluid in and out",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "matriz-funcional",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "About <b>95%</b> of cartilage volume lies outside the cells, so its firmness and resilience come from the {{c1::extracellular matrix}}, not from the few cells",
+        "Extra": "Cells are only 3 to 5% of the tissue.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "pericondrio-ausente",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Most cartilage is <b>wrapped in perichondrium</b>, but {{c1::articular}} cartilage and fibrocartilage have none",
+        "Extra": "Articular cartilage is fed by synovial fluid<br>Fibrocartilage merges with dense connective tissue",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "tipos-cartilagem-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage types</b> by matrix fiber:<br><br>Fine type II collagen fibrils only: {{c1::hyaline}}<br>Type II plus a network of fibers that recoil after stretching: {{c1::elastic}}<br>Thick bundles of type I collagen: {{c1::fibrocartilage}}</div>",
+        "Extra": "Hyaline is the most common and forms the embryo's first skeleton.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "pericondrio-camadas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The perichondrium has an outer {{c1::fibrous}} layer of collagen and fibroblasts and an <b>inner chondrogenic layer</b> whose cells divide and become chondroblasts",
+        "Extra": "The inner layer is continuous with the cartilage.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-pericondrio-fibrosa",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Camada fibrosa do pericôndrio",
+        "Nome EN": "Fibrous layer of perichondrium",
+        "Imagem Frente": "<img src=\"khref-b203e4bdfb85adc21ef0-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-b203e4bdfb85adc21ef0-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Dense collagen with <b>vessels</b> that nourish avascular cartilage</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-hyaline-cartilage:fibrous-layer-of-perichondrium:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "pericondrio-vasos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cartilage <b>lacks vessels</b>, so the dense connective sheath around it, the {{c1::perichondrium}}, carries the blood and lymphatic vessels that nourish it and remove its wastes",
+        "Extra": "It is rich in type I collagen and is also the source of new chondrocytes.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "condroblasto-condrocito",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Chondroblasts near the perichondrium and chondrocytes deep in the matrix are the <b>same cell line</b> at different stages of {{c1::maturity}}, and both secrete matrix",
+        "Extra": "The chondroblast is already a differentiated cell, not a stem cell.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-condroblasto",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Condroblasto",
+        "Nome EN": "Chondroblast",
+        "Imagem Frente": "<img src=\"khref-04e3e91f16a0eeb9d314-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-04e3e91f16a0eeb9d314-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Secretes <b>type II collagen</b> and proteoglycans of new matrix</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-hyaline-cartilage:chondroblasts:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-lacuna-cartilagem",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lacuna",
+        "Nome EN": "Cartilage lacuna",
+        "Imagem Frente": "<img src=\"khref-1eef6f0d21cf5ab12513-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-1eef6f0d21cf5ab12513-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Matrix space housing a <b>chondrocyte</b>, shrunken in fixed sections</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-fibrocartilage:lacuna:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-condrocito",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Condrócito",
+        "Nome EN": "Chondrocyte",
+        "Imagem Frente": "<img src=\"khref-4d106a2bae414ab7713b-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-4d106a2bae414ab7713b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Produces <b>collagen II</b> and proteoglycans of the matrix</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-fibrocartilage:chondrocytes:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "condrocito-forma",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Near the surface</b> of cartilage the cells are flattened, while the more mature chondrocytes deeper inside are {{c1::rounded}}",
+        "Extra": "This gradient shows cells moving inward as they mature.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "condrocito-superficie",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Chondrocytes live far from any vessel, and <b>folds</b> on their surface enlarge the area for {{c1::exchange}} with the matrix",
+        "Extra": "The folds are larger and more frequent in young chondrocytes.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "espessura-limitada",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Nutrients reach chondrocytes <b>only by diffusion</b> through the matrix, so the lack of capillaries limits the maximum {{c1::thickness}} of cartilage",
+        "Extra": "Deep cells are farthest from the perichondrial capillaries.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "condrocito-anaerobio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "With no capillaries, <b>oxygen tension</b> in cartilage is low, so chondrocytes break down glucose {{c1::anaerobically}}, producing lactate",
+        "Extra": "This is why cartilage can be thick only up to a limit.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "grupo-isogeno",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Daughter cells of a <b>single chondroblast</b> stay close because the rigid matrix holds them, forming an {{c1::isogenous}} group",
+        "Extra": "Up to eight cells, often sharing one lacuna<br>They form by interstitial growth",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-grupo-isogeno",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Grupo isógeno de condrócitos",
+        "Nome EN": "Isogenous group of chondrocytes",
+        "Imagem Frente": "<img src=\"khref-a0e2c8d996f92062c89d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-a0e2c8d996f92062c89d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Daughter cells of one chondrocyte from <b>interstitial growth</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-fibrocartilage:isogenous-group-of-chondrocytes:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-matriz-cartilaginosa",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Matriz cartilaginosa",
+        "Nome EN": "Cartilage matrix",
+        "Imagem Frente": "<img src=\"khref-79a117865ee430a1f1e4-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-79a117865ee430a1f1e4-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Hydrated <b>aggrecan</b> ground substance resists compression without vessels</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-fibrocartilage:cartilage-matrix:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "colageno-tensao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In cartilage matrix, type II collagen fibrils resist {{c1::tension}}, while the water held by proteoglycans <b>resists compression</b>",
+        "Extra": "Collagen and elastin are flexible, so firmness comes from the glycosaminoglycans.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "proteoglicano-escova",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A proteoglycan is a <b>protein core</b> from which unbranched chains of {{c1::glycosaminoglycans}} radiate like the bristles of a brush",
+        "Extra": "In cartilage the chains are chondroitin sulfate and keratan sulfate.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "agregado-hialuronico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Up to 200 proteoglycans bind one long molecule of {{c1::hyaluronic acid}}, forming <b>giant aggregates</b> that keep cartilage matrix rigid",
+        "Extra": "The aggregates attach to the type II collagen fibrils.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "agua-solvatacao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Negatively charged</b> glycosaminoglycans hold a large amount of {{c1::water}}, which lets cartilage absorb mechanical shocks like a spring",
+        "Extra": "Water makes up 60 to 80% of the matrix and also lets small molecules diffuse.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "condronectina",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Chondrocytes secrete type II collagen, proteoglycans and {{c1::chondronectin}}, a glycoprotein that <b>binds cells</b>, collagen and glycosaminoglycans together",
+        "Extra": "It also responds to mechanical, electric and chemical signals and directs chondrocyte synthesis.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "matrizes-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Hyaline matrix</b> around an isogenous group, from the cells outward:<br><br>Narrow ring, most basophilic: {{c1::capsular}} matrix<br>Surrounding the whole group: {{c1::territorial}} matrix<br>Between groups, palest: {{c1::interterritorial}} matrix</div>",
+        "Extra": "Proteoglycans are most concentrated near the cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-matriz-territorial",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Matriz territorial",
+        "Nome EN": "Territorial matrix",
+        "Imagem Frente": "<img src=\"khref-acd9f26ff6d33554bd89-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-acd9f26ff6d33554bd89-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Strongly <b>basophilic</b> halo rich in proteoglycans around chondrocyte groups</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-hyaline-cartilage:territorial-matrix:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-matriz-interterritorial",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Matriz intraterritorial",
+        "Nome EN": "Interterritorial matrix",
+        "Imagem Frente": "<img src=\"khref-e677b5ab2a3ecde0df16-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e677b5ab2a3ecde0df16-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Paler matrix between <b>isogenous groups</b>, poorer in proteoglycans</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-hyaline-cartilage:interterritorial-matrix:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "capsular-basofilia",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The capsular matrix right around chondrocytes stains <b>deep purple</b> because it is rich in {{c1::sulfated}} glycosaminoglycans",
+        "Extra": "Its collagen is type VI (one student summary says IV, which is wrong).",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "crescimento-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage growth</b>:<br><br>Mitosis of chondrocytes inside the existing mass: {{c1::interstitial}} growth<br>New chondroblasts from the perichondrium added at the surface: {{c1::appositional}} growth</div>",
+        "Extra": "New cells at once make matrix, so the cartilage grows much more than its cell count",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "aposicao-adulto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "As the <b>matrix stiffens</b>, chondrocytes can no longer push it apart, so after early life cartilage grows almost only by {{c1::apposition}} from the perichondrium",
+        "Extra": "Interstitial growth persists mainly in the epiphyseal plate.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-hialina-traqueia",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Cartilagem hialina da traqueia",
+        "Nome EN": "Hyaline cartilage of trachea",
+        "Imagem Frente": "<img src=\"khref-6086336d158e5d80ca2f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-6086336d158e5d80ca2f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">C-shaped rings keep the <b>airway lumen</b> open</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-hyaline-cartilage:hyaline-cartilage-of-trachea:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "elastica",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Elastic cartilage bends and <b>springs back</b> because, besides type II collagen, its matrix has a network of {{c1::elastic fibers}}, as in the ear and epiglottis",
+        "Extra": "Like hyaline cartilage it has perichondrium and grows mainly by apposition, unlike the false item of slide 63.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-elastica-orelha",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Cartilagem elástica da orelha",
+        "Nome EN": "Elastic cartilage of ear",
+        "Imagem Frente": "<img src=\"khref-839d9956e2a2f3bdfb39-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-839d9956e2a2f3bdfb39-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Stains with <b>orcein</b>, flexible support that recoils after bending</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-elastic-cartilage:elastic-cartilage-of-ear:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-fibras-elasticas",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fibras elásticas",
+        "Nome EN": "Elastic fibers",
+        "Imagem Frente": "<img src=\"khref-eacee120b83c1e9e5791-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-eacee120b83c1e9e5791-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\"><b>Elastin</b> core with fibrillin microfibrils, lets tissue recoil</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-elastic-cartilage:elastic-fibers:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "fibro-intermediaria",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Fibrocartilage has <b>no perichondrium</b> and always merges with the {{c1::dense connective}} tissue around it, being intermediate between that tissue and hyaline cartilage",
+        "Extra": "Its matrix mixes type I collagen of dense connective tissue with type II of hyaline cartilage.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "fibro-fileiras",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi06-fibrocartilagem-disco.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this <b>intervertebral disc</b>, chondrocytes lie in {{c1::rows}} between parallel bundles of collagen, the pattern of fibrocartilage",
+        "Extra": "Rounded nuclei in lacunae mark chondrocytes, unlike the elongated nuclei of tendon fibrocytes.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-fasciculos-colageno",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Fascículos de fibras colágenas",
+        "Nome EN": "Collagen bundles",
+        "Imagem Frente": "<img src=\"khref-35ad13ef6557d9e9ca60-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-35ad13ef6557d9e9ca60-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Type I collagen gives fibrocartilage <b>tensile resistance</b> in discs</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-fibrocartilage:collagen-bundles:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "fibro-acidofila",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Fibrocartilage matrix <b>stains pink</b> because it is packed with type I {{c1::collagen}} fibers, with ground substance only around the lacunae",
+        "Extra": "The scarce glycosaminoglycans would stain purple.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "fibro-locais",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Intervertebral discs</b>, the pubic symphysis and tendon insertions into bone are made of {{c1::fibrocartilage}}, which resists tension and compression",
+        "Extra": "A tendon itself is dense regular connective tissue.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "nucleo-pulposo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The soft, <b>water-rich</b> center of an intervertebral disc, full of hyaluronic acid, is the {{c1::nucleus pulposus}}, surrounded by the fibrocartilage of the annulus fibrosus",
+        "Extra": "It cushions pressure on the vertebrae.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "degeneracao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "With <b>aging</b>, the matrix of hyaline cartilage tends to {{c1::calcify}}, and its chondrocytes die",
+        "Extra": "Crystals block diffusion to the cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "regeneracao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Cartilage has no vessels and <b>few cells</b>, so it repairs poorly and large lesions heal with a {{c1::scar}} of dense connective tissue made by the perichondrium",
+        "Extra": "Small lesions in children may be repaired with new cartilage.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osso-mineral",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "What sets bone apart from <b>other connective tissues</b> is its {{c1::mineralized}} matrix, which makes it rigid enough to support and protect",
+        "Extra": "Bone is not cartilage that mineralized, nor an epithelium.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osso-ativo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Despite its <b>rigidity</b>, bone is richly vascularized and metabolically very {{c1::active}}",
+        "Extra": "It is constantly remodeled and exchanges calcium with the blood.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "reservatorio-calcio",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Bone <b>stores</b> calcium and phosphate and releases them as needed, so it keeps their concentration in the {{c1::blood}} constant",
+        "Extra": "Young, less mineralized lamellae exchange calcium most easily.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-matriz-ossea",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Matriz óssea",
+        "Nome EN": "Bone matrix",
+        "Imagem Frente": "<img src=\"khref-a84cf1280e5653b62232-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-a84cf1280e5653b62232-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\"><b>Osteoid</b> collagen I calcified into hard lamellae</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-fibrocartilage:bone-matrix:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "matriz-ossea-proporcao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Bone matrix is <b>roughly half</b> {{c1::inorganic}}, mostly hydroxyapatite, and half organic, mostly type I collagen",
+        "Extra": "The mineral resists compression and the collagen resists tension.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "hidroxiapatita",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The calcium phosphate crystals of bone are {{c1::hydroxyapatite}}, and their <b>hydration shell</b> lets ions exchange with the interstitial fluid",
+        "Extra": "Magnesium, sodium and citrate appear in small amounts.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "colageno-osso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "About <b>90%</b> of the organic bone matrix is collagen type {{c1::I}}, with noncollagen proteins such as glycoproteins that help mineralize and growth factors that guide repair",
+        "Extra": "Mature bone keeps its organic part after mineralization.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osso-quebradico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Bone <b>stripped of mineral</b> bends like a tendon, and bone stripped of collagen becomes {{c1::brittle}}, so hydroxyapatite and collagen together give hardness and toughness",
+        "Extra": "Acid removes the mineral but leaves collagen intact.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osteoblasto-camada",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Osteoblasts line bone surfaces side by side in a <b>single layer</b>, like a simple {{c1::epithelium}}",
+        "Extra": "Inactive osteoblasts flatten.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osteoblasto-basofilo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Active osteoblasts are cuboidal with strongly {{c1::basophilic}} cytoplasm, full of <b>rough endoplasmic reticulum</b> making collagen",
+        "Extra": "Inactive osteoblasts become flat and less basophilic.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497379168285",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<b>Osteo</b>{{c1::blasts}} build bone by <i>secreting</i> {{c2::collagen}}, and catalyze {{c3::mineralization}} via secretion of {{c4::alkaline phosphatase (ALP)}}",
+        "Extra": "<div>Mineralization must occur in an alkaline environment so osteoblasts make the environment more favorable</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "marcadores-osteoblasto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Besides alkaline phosphatase, osteoblasts make a bone protein whose blood level also <b>tracks bone formation</b>, {{c1::osteocalcin}}",
+        "Extra": "Osteocalcin also stimulates osteoblasts, locally and at a distance.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osteoide",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The freshly made bone matrix lying between osteoblasts and mineralized bone, <b>not yet calcified</b>, is the {{c1::osteoid}}",
+        "Extra": "It mineralizes soon after, trapping some osteoblasts.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "junções-osso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Osteoblasts and osteocytes <b>communicate</b> through {{c1::gap}} junctions at the tips of their processes",
+        "Extra": "Small molecules and ions pass from cell to cell.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osteocito-origem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "An osteoblast <b>trapped</b> in the matrix it secreted slows its synthesis and becomes an {{c1::osteocyte}} inside a lacuna",
+        "Extra": "Each lacuna holds one osteocyte<br>It has little rough endoplasmic reticulum and condensed chromatin",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "canaliculos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Nothing diffuses</b> through mineralized matrix, so osteocytes are fed through {{c1::canaliculi}} that hold their processes and link them to the capillaries",
+        "Extra": "Transport works only over about 100 µm.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osteocito-manutencao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Osteocytes <b>maintain</b> the bone matrix, so when they die the matrix around them is {{c1::resorbed}}",
+        "Extra": "Their synthetic activity is low but essential.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "mecanotransducao",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Osteocytes sense the <b>mechanical forces</b> applied to bone and signal its remodeling, a process called {{c1::mechanotransduction}}",
+        "Extra": "They can be quiescent, forming or resorbing, the last helping keep blood calcium.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497379561184",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "Osteo{{c1::clasts}} differentiate from a <u>fusion</u> of {{c2::monocyte/macrophage}} lineage precursors",
+        "Extra": "<div>Think of macrophages eating all the things, including bone!</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1463675577271",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<div><b>Chronic exposure of PTH</b> stimulates <b>osteoblasts</b> to express {{c1::RANKL}}, which binds to {{c1::RANK}} on <b>osteoclast </b>surfaces to <u>increase activity</u></div>",
+        "Extra": "<div>- RANKL = receptor activator of nuclear factor kappaB ligand </div><br><div>- Also stimulates proliferation and differentiation of osteoclast precursors</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "howship",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A resorbing osteoclast sits in a <b>shallow pit</b> it digs in the matrix, the {{c1::Howship}} lacuna",
+        "Extra": "The osteoclast is large, about 100 µm, and polarized toward the bone.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-howship",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lacuna de Howship",
+        "Nome EN": "Resorption bay (of Howship)",
+        "Imagem Frente": "<img src=\"khref-415a2b21e947cdec49b9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-415a2b21e947cdec49b9-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Pit dug by an <b>osteoclast</b> resorbing the bone surface</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue:howship-s-lacuna:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "zona-clara",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The osteoclast's clear zone, a ring rich in <b>actin</b>, {{c1::seals}} the resorption compartment so acid and enzymes act only there",
+        "Extra": "The sealed space is acidified by a proton pump.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "borda-franzida",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>Facing the bone</b> inside the sealed zone, the osteoclast's {{c1::ruffled}} border multiplies its membrane to secrete acid and enzymes",
+        "Extra": "After resorbing, osteoclasts die by apoptosis.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-borda-pregueada",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Borda pregueada do osteoclasto",
+        "Nome EN": "Ruffled border of osteoclast",
+        "Imagem Frente": "<img src=\"khref-4cd5bd616d547d68fe5f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-4cd5bd616d547d68fe5f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Secretes <b>H+ and proteases</b> to dissolve bone matrix</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:ruffled-border-of-osteoclast:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "ak1497379531634",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "Osteo{{c1::clasts}} <i>dissolve</i> bone by <u>secreting</u> {{c2::H<sup>+</sup>}} and {{c3::collagenases}}",
+        "Extra": "",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osteoprogenitora",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Osteoblasts come from {{c1::osteoprogenitor}} cells of mesenchymal origin, whereas osteoclasts come from <b>hematopoietic precursors</b>",
+        "Extra": "So osteoblasts and osteoclasts do not share a progenitor.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "celulas-revestimento",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "When bone <b>deposition stops</b>, osteoblasts left flat on the surface become bone {{c1::lining}} cells",
+        "Extra": "They can be reactivated for remodeling.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "periosteo-osteogenico",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The <b>inner</b>, {{c1::osteogenic}} layer of the periosteum holds osteoprogenitor cells that become osteoblasts for growth and fracture repair",
+        "Extra": "The outer layer has collagen fibers, fibroblasts and vessels.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "endosteo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A thin layer of <b>flat osteogenic cells</b>, the {{c1::endosteum}}, lines the spongy bone cavities, the marrow canal and the Haversian and Volkmann canals",
+        "Extra": "Periosteum and endosteum nourish bone and supply new osteoblasts.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "compacto-esponjoso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Compact and spongy bone are told apart <b>by eye</b>, since their {{c1::histological}} structure is the same",
+        "Extra": "Long-bone ends are spongy under a thin compact shell, the shaft is mostly compact.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-osso-esponjoso",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Osso esponjoso",
+        "Nome EN": "Spongy bone",
+        "Imagem Frente": "<img src=\"khref-fad4fab69d92b690a7ba-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-fad4fab69d92b690a7ba-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Trabeculae house <b>red marrow</b> and follow stress lines</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue:spongy-bone:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "medula-amarela",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Marrow in bone cavities is red and blood-forming in the newborn, and with age it is <b>infiltrated by fat</b> and turns {{c1::yellow}}",
+        "Extra": "Yellow marrow makes few blood cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "primario-adulto",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<b>In adults</b>, primary bone persists only near skull sutures, in tooth {{c1::sockets}} and at some tendon insertions",
+        "Extra": "It also reappears in a fracture callus.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497378883453",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "In adults, <u>woven</u> bone is seen {{c1::after fractures}} and in {{c2::Paget disease}}",
+        "Extra": "<img src=\"32c8904b1b2c2da2cca9e153f416d1c5.webp\" width=\"1100\">",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osso-primario",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi06-osso-primario.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes scattered <b>at random</b> in a matrix whose collagen runs in all directions mark this as primary, or {{c1::woven}}, bone",
+        "Extra": "It is the first bone formed, in the embryo and in fracture repair, and is later replaced by lamellar bone<br>It has less mineral and more osteocytes",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "osso-lamelar",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi06-osso-lamelar.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes aligned in <b>concentric layers</b> around vascular canals mark this as {{c1::lamellar}}, or secondary, bone",
+        "Extra": "Collagen fibers form lamellae 3 to 7 µm thick, parallel within each lamella and changing direction between them.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "sistemas-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lamellar systems</b> of the long-bone shaft:<br><br>Concentric around a vascular canal: {{c1::Haversian}} systems<br>Parallel under periosteum and endosteum: {{c1::circumferential}} lamellae<br>Remnants of old osteons between them: {{c1::interstitial}} lamellae</div>",
+        "Extra": "The external circumferential system is the thicker one.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-lamelas-externas",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lamelas circunferenciais externas",
+        "Nome EN": "External circumferential lamellae",
+        "Imagem Frente": "<img src=\"khref-13fb5504b993c3382718-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-13fb5504b993c3382718-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Lie beneath <b>periosteum</b>, pierced by Sharpey fibers</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue:external-circumferential-lamellae:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-lamelas-internas",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lamelas circunferenciais internas",
+        "Nome EN": "Internal circumferential lamellae",
+        "Imagem Frente": "<img src=\"khref-a826a657d8746880711f-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-a826a657d8746880711f-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Border the <b>endosteum</b> facing the medullary cavity</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue:internal-circumferential-lamellae:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-lamelas-intersticiais",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Lamelas intersticiais",
+        "Nome EN": "Interstitial lamellae",
+        "Imagem Frente": "<img src=\"khref-8060c6e556cc1c341960-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-8060c6e556cc1c341960-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\"><b>Remnants</b> of old osteons partly resorbed during remodeling</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue:interstitial-lamellae:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "linha-cimento",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Groups of lamellae are separated by mineralized matrix with <b>very little collagen</b>, the {{c1::cement}} line that outlines each osteon",
+        "Extra": "It marks where a remodeling unit stopped.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-linha-cimentacao",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Linha de cimentação",
+        "Nome EN": "Cement line",
+        "Imagem Frente": "<img src=\"khref-baff80254d4fe456e18e-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-baff80254d4fe456e18e-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\"><b>Collagen-poor</b> boundary marking where resorption stopped around an osteon</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue:cement-line:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "ak1497379005837",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "In {{c3::membranous}} ossification, {{c1::woven}} bone is formed {{c4::directly (without cartilage)::how?}} before later being <i>remodeled </i>to {{c2::lamellar}} bone",
+        "Extra": "<div>As opposed to endochondral ossification, which is formed from a cartilaginous model</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "centro-primario-intra",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The spot of a connective membrane where bone <b>first forms</b> is the primary ossification {{c1::center}}, from which bone spreads radially",
+        "Extra": "Several centers fuse, giving a spongy look at first.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "fontanelas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Soft spots of a <b>newborn</b>'s skull, where the connective membranes are not yet replaced by bone, are the {{c1::fontanelles}}",
+        "Extra": "The flat skull bones form by intramembranous ossification.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "endocondral-cartilagem",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "In endochondral ossification, chondrocytes enlarge and <b>die by apoptosis</b> as their thinned matrix {{c1::calcifies}}, leaving empty cavities",
+        "Extra": "Calcified matrix stops nutrients from reaching the cells.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-condrocito-hipertrofico",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Condrócito hipertrófico",
+        "Nome EN": "Hypertrophic chondrocyte",
+        "Imagem Frente": "<img src=\"khref-0c6e8a22206c521954db-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-0c6e8a22206c521954db-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Enlarges and secretes <b>VEGF</b>, then dies, triggering matrix calcification</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:hypertrophic-chondrocyte:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "ak1497378692922",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "In {{c1::endochondral}} ossification, <b>osteoblasts</b> and <b>osteoclasts</b> <i>replace</i> cartilage with a matrix of {{c2::woven}} bone and then remodel to {{c3::lamellar}} bone",
+        "Extra": "<div>- This occurs at the diaphysis (primary center ossification) and the epiphyses (secondary centers of ossification).</div><br><div>- <b>B</b>lasts = <b>B</b>uild Bone</div><div>- <b>C</b>lasts = <b>C</b>rush (resorb)</div><br><div>- <b>Woven </b>= random fiber orientation</div><div>- <b>Lamellar </b>= parallel fibers arranged in layers (each layer is perpendicular to the adjacent lamellae)</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "endocondral-osso",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Capillaries and osteogenic cells invade the cavities, and osteoblasts lay bone on the calcified cartilage septa, so cartilage is {{c1::replaced}} by bone, <b>not transformed</b> into it",
+        "Extra": "The cartilage septa serve only as scaffolding.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "espicula-mista",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "A bone spicule with a core of <b>calcified cartilage</b>, basophilic, under a coat of acidophilic bone is a {{c1::mixed}} spicule",
+        "Extra": "It is really a wall seen in section.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-cartilagem-calcificada",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Cartilagem calcificada",
+        "Nome EN": "Calcified cartilage",
+        "Imagem Frente": "<img src=\"khref-8344f7e7462a17efadf9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-8344f7e7462a17efadf9-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Mineralized matrix serving as <b>scaffold</b> for bone deposition</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:calcified-cartilage:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "colar-osseo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The first bone of a long bone forms by intramembranous ossification of the <b>perichondrium</b> around the shaft, the bone {{c1::collar}}",
+        "Extra": "Vessels from it then carry osteogenic cells into the calcified cartilage.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-colar-osseo",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Colar ósseo",
+        "Nome EN": "Periosteal bone collar",
+        "Imagem Frente": "<img src=\"khref-b4905e8a450c461b101a-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-b4905e8a450c461b101a-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">First bone formed, by <b>intramembranous</b> deposition around diaphysis</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:bony-collar:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "cartilagem-persistente",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Once the epiphyses ossify, cartilage remains as articular cartilage, which <b>never forms bone</b>, and as the epiphyseal {{c1::plate}}, which makes the bone grow in length",
+        "Extra": "Width grows instead by apposition under the periosteum.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "placa-20-anos",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Ossification of the epiphyseal plate at around age {{c1::20}} stops <b>growth in length</b>",
+        "Extra": "Sex hormones speed this closure, so early puberty shortens final height.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497379898641",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<b>Estrogens </b>(hormone) cause {{c2::closure}} of the epiphyseal growth plate (<u><b>physis</b></u>) during {{c1::puberty}}",
+        "Extra": "Sex steroids initially increase linear growth, but they also encourage closure of growth plate",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "picrosirius",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<img src=\"hi06-picrosirius.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In picrosirius with hematoxylin, <b>calcified cartilage</b> with type II collagen stains purple and the new bone laid on it, with type I collagen, stains {{c1::red}}",
+        "Extra": "Marrow cells and fat cells fill the spaces between the trabeculae.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "zonas-1-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epiphyseal plate</b>, from the epiphysis toward the shaft:<br><br>Unchanged hyaline cartilage: {{c1::resting}} zone<br>Flattened chondrocytes dividing in stacked columns: {{c1::proliferation}} zone<br>Swollen chondrocytes storing glycogen, matrix thinned to septa: {{c1::hypertrophic}} zone</div>",
+        "Extra": "The proliferation zone is also called the seriate zone.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "zonas-2-org",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Epiphyseal plate</b>, toward the shaft, after the hypertrophic zone:<br><br>Septa mineralize and the last chondrocytes die: {{c1::calcified cartilage}} zone<br>Capillaries and osteoblasts lay bone on the septa: {{c1::ossification}} zone</div>",
+        "Extra": "This sequence is endochondral ossification repeated at each step of growth.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "kh-zona-repouso",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Zona de repouso",
+        "Nome EN": "Resting zone",
+        "Imagem Frente": "<img src=\"khref-36e1bd6f065d1fdbb1eb-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-36e1bd6f065d1fdbb1eb-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Reserve chondrocytes <b>anchor</b> the growth plate to the epiphysis</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:zone-of-reserve-cartilage:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-zona-proliferacao",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Zona de proliferação",
+        "Nome EN": "Proliferation zone",
+        "Imagem Frente": "<img src=\"khref-c8c886da8fb861a1c505-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-c8c886da8fb861a1c505-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Rapid <b>mitosis</b> stacks chondrocytes into columns</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:zone-of-proliferation:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-coluna-condrocitos",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Coluna de condrócitos",
+        "Nome EN": "Chondrocyte column",
+        "Imagem Frente": "<img src=\"khref-bc763eaadeef3a9ff431-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-bc763eaadeef3a9ff431-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Stacked daughter cells driving <b>longitudinal growth</b> of the bone</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:chondrocyte-column:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-zona-hipertrofica",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Zona de cartilagem hipertrófica",
+        "Nome EN": "Hypertrophic zone",
+        "Imagem Frente": "<img src=\"khref-9ae0775d23a56dc13e94-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-9ae0775d23a56dc13e94-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Chondrocytes swell and <b>accumulate glycogen</b>, thinning matrix septa</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:zone-of-maturation-and-hypertrophy:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-zona-calcificada",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Zona de cartilagem calcificada",
+        "Nome EN": "Calcification and erosion zone",
+        "Imagem Frente": "<img src=\"khref-817140882f0782093238-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-817140882f0782093238-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Matrix mineralizes and chondrocytes die, opening space for <b>vascular invasion</b></div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:zone-of-calcified-cartilage:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "kh-zona-ossificacao",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Zona de ossificação",
+        "Nome EN": "Ossification zone",
+        "Imagem Frente": "<img src=\"khref-e0256c2c397802beb90d-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-e0256c2c397802beb90d-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Osteoblasts lay <b>new bone</b> on calcified cartilage remnants</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:histology-bone-tissue-formation:ossification-zone:ciano-uc02-hi06"
+      }
+    },
+    {
+      "id": "largura-diafise",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "The shaft of a long bone grows in {{c1::width}} as bone is laid down <b>under the periosteum</b> while the inner surface is resorbed, widening the marrow canal",
+        "Extra": "Periosteal growth is intramembranous.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "plasticidade",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Bone reshapes its inner structure to the forces on it, as when <b>orthodontic</b> pressure moves a tooth by resorption on one side and bone {{c1::formation}} on the other",
+        "Extra": "Remodeling continues for life, much faster in children.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "remodelacao-celulas",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Bone remodeling needs <b>both cell types</b>, osteoclasts resorbing old bone and {{c1::osteoblasts}} laying down new lamellae",
+        "Extra": "New osteons form inside resorption canals.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "ak1497379939080",
+      "origem": "AnKing",
+      "campos": {
+        "Text": "<b>Estrogen deficiency</b> leads to increased cycling of bone {{c2::remodeling}} and resorption, increasing risk of {{c1::osteoporosis}}",
+        "Extra": "<div>Estrogen deficiency can be iatrogenic (e.g., GnRH agonist) or due to menopause</div>",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "calo-mole",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "After a fracture, macrophages clear the clot, then granulation tissue, dense connective tissue and cartilage fill the gap as a <b>soft</b> {{c1::callus}}",
+        "Extra": "Periosteum and endosteum near the break proliferate intensely.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    },
+    {
+      "id": "calo-osseo",
+      "origem": "Autoral",
+      "campos": {
+        "Text": "Osteoprogenitor cells turn the soft callus into a <b>bony callus</b> of {{c1::primary}} bone, which loading later remodels into lamellar bone",
+        "Extra": "Unlike other connective tissues, bone heals without a scar.",
+        "Lecture Notes": "",
+        "Missed Questions": "",
+        "Pathoma": "",
+        "Boards and Beyond": "",
+        "First Aid": "",
+        "Sketchy": "",
+        "Sketchy 2": "",
+        "Sketchy Extra": "",
+        "Picmonic": "",
+        "Pixorize": "",
+        "Physeo": "",
+        "Bootcamp": "",
+        "OME": "",
+        "Additional Resources": "",
+        "One by one": ""
+      }
+    }
+  ],
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "exemplos_disponiveis": [
+    {
+      "frente": "<b>Bound Lac repressor</b> lowers <b>lac operon transcription</b> about {{c1::1000}}-fold",
+      "verso": "- Even repressed, a few β-galactosidase molecules remain",
+      "rotulo": "defeito",
+      "feedback": "escrita estranha + sem negrito + faltou ensinar e colocar cloze que pede para lembrar algo",
+      "nid": 1791664582151
+    },
+    {
+      "frente": "Polyomavirus <b>early</b> genes encode the {{c1::<b>T antigens</b>}}, while late genes encode the capsid proteins VP1–VP3",
+      "verso": "- Early proteins prepare replication, late ones build the virion",
+      "rotulo": "defeito",
+      "feedback": "card mal escrito",
+      "nid": 1792695027165
+    },
+    {
+      "frente": "<div>The {{c2::<b>aorta</b>}}, <b>thoracic duct</b>, and <b>azygos vein</b> perforate the <u>diaphragm</u> at the level of {{c1::<b>T12</b>}} </div>",
+      "verso": "<div>- At T-1-2, its the<b> red</b> (aorta), <b>white </b>(thoracic duct), and<b> blue </b>(azygos vein)</div><br><div> </div><div>- \"<b>I</b> (IVC) <b>ate</b> (8) <b>ten</b> (10) <b>eggs</b> (esophagus) <b>at</b> (aorta) <b>twelve</b> (12)\"</div><br><div><img src=\"figura\" width=\"565\"><br></div><img src=\"figura\" width=\"600\">",
+      "rotulo": "defeito",
+      "feedback": "falta um card organizador de atravessar o diafragma card novo em tabela com clozes",
+      "nid": 1790972065310
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Viral genomes</b> vary in:<br>- strands: single or {{c1::<b>double</b>}}<br>- shape: linear or {{c1::<b>circular</b>}}<br>- pieces: one molecule or {{c2::<b>segmented</b>}}<br>- RNA polarity: {{c2::<b>positive</b>}} or negative</div>",
+      "verso": "- Each virus has only DNA or only RNA<br>- Retroviruses are the diploid exception, with two RNA copies",
+      "rotulo": "defeito",
+      "feedback": "INDUÇÃO RUIM, ACERTO POR CONTEXTO",
+      "nid": 1792677737476
+    },
+    {
+      "frente": "<div><div>The <b>ductal cells </b>modify the <i>initial</i> <b>pancreatic secretion</b> via {{c1::secretion::absorption/secretion}} of <b>HCO<sub>3</sub><sup>-</sup></b></div></div>",
+      "verso": "<img src=\"figura\" style=\"width:100%;max-width:1055px;height:auto;margin:18px auto 8px;display:block\"><br><br>- This makes the juice alkaline, which protects the duodenum from the stomach acid",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário o principal hormônio que estimula isso",
+      "nid": 1792659602475
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Renal clearance</b> has three processes:<br>- {{c1::<b>filtration</b>}} and {{c2::<b>secretion</b>}} add drug to the urine<br>- {{c3::<b>reabsorption</b>}} takes drug back</div>",
+      "verso": "- The creatinine and inulin clearances estimate only the filtration<br>- Urinary pH and probenecid change secretion and reabsorption",
+      "rotulo": "defeito",
+      "feedback": "card ruim",
+      "nid": 1792657548581
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>(-) ssRNA virus cycle</b>:<br>- virion {{c1::<b>RdRp</b>}} transcribes mRNAs<br>- new RdRp makes a full-length {{c2::<b>(+)</b>}} copy<br>- that copy templates new (-) genomes</div>",
+      "verso": "- Non-segmented: cytoplasm · segmented (influenza): nucleus",
+      "rotulo": "defeito",
+      "feedback": "mais clozes juntos",
+      "nid": 1792695035363
+    },
+    {
+      "frente": "In the <b>wound cell time course</b>, the first cell to <b>peak</b>, within the first two days, is the {{c1::neutrophil}}",
+      "verso": "Macrophages peak a few days later and outlast them, then fibroblasts and endothelial cells dominate the proliferative phase.<br>Short-lived neutrophils fall fast once damage signals fade.<br><br><img src=\"figura\" style=\"width:100%;max-width:850px;height:auto\">",
+      "rotulo": "defeito",
+      "feedback": "colocar ordem de forma sucinta no comentário",
+      "nid": 1793984252425
+    },
+    {
+      "frente": "<b>Adenovirus</b> uses the host RNA polymerase to make its mRNAs but encodes its own {{c1::<b>DNA polymerase</b>}} as an early protein",
+      "verso": "- A large DNA virus, partly independent of the cell",
+      "rotulo": "defeito",
+      "feedback": "comentário tem que explicar pq",
+      "nid": 1792695030040
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Why antivirals are few</b>:<br>- few obvious targets<br>- each virus has its own proteins<br>- {{c1::<b>latency</b>}} escapes treatment<br>- works only {{c2::<b>early</b>}}</div>",
+      "verso": "- Similar symptoms from different viruses also delay diagnosis",
+      "rotulo": "defeito",
+      "feedback": "card com boa ideia, mas mal aplicado no nome do que organiza ajusta e agrupa 2 clozes por card",
+      "nid": 1792695057292
+    },
+    {
+      "frente": "<u>Lymphoid nodules</u> and free immune cells in the gut mucosa and submucosa form the {{c1::<b>MALT</b>}}",
+      "verso": "- Example: <b>Peyer patches</b> in the ileum<br><br><img src=\"figura\" style=\"max-width:100%;max-height:52vh\">",
+      "rotulo": "defeito",
+      "feedback": "negrito",
+      "nid": 1791023357519
+    },
+    {
+      "frente": "<b>{{c2::Poxvirus}}</b> has its own {{c1::<u>DNA-dependent RNA polymerase</u>}} which <u>allows it to replicate in the <b>cytoplasm</b></u>",
+      "verso": "<div>- Recall <b>Poxvirus</b> is <b>dsDNA</b></div><br><div>- <u>Most other DNA viruses</u> must <u>enter</u> the <b>nucleus</b> in order to make use of <b>cellular RNA polymerase</b></div><br><br>- That is why vaccinia DNA stripped of proteins is not infectious",
+      "rotulo": "defeito",
+      "feedback": "coloca no comentário como teria dna no citoplasma para ser transcrito",
+      "nid": 1792695031916
+    },
+    {
+      "frente": "Which viral <u>virulence factor</u> causes<b> respiratory cell fusion</b> and <b>multinucleated giant cell</b> production?<br><br><div>{{c1::F (fusion) protein}}</div>",
+      "verso": "The F protein sits in the cell membrane and fuses it with neighbors, which is how a syncytium forms.",
+      "rotulo": "defeito",
+      "feedback": "comentário pode ter o vírus que dá isso",
+      "nid": 1793199690258
+    },
+    {
+      "frente": "<div>What is the <u>first change</u> that occurs in the <b>kidney</b> in a diabetes mellitus patient?</div><br><div>{{c1::Non-enzymatic glycation of the GBM}}</div>",
+      "verso": "<img src=\"figura\" width=\"1100px\"><br><br>The GBM thickens but becomes more permeable to albumin<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "cloze com muitas palavras (8), difícil de lembrar",
+      "nid": 1791054015697
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>The pattern of a viral infection</b> depends on:<br>- the virus, its virulence and {{c1::<b>tropism</b>::t…}}<br>- the {{c1::<b>route</b>::r…}} of transmission<br>- the host {{c1::<b>immune response</b>::i…}}</div>",
+      "verso": "HBV by needle in adults: mostly acute.<br>HBV from mother to child: mostly chronic.",
+      "rotulo": "defeito",
+      "feedback": "CARD RUIM",
+      "nid": 1792787428653
+    },
+    {
+      "frente": "The projection of the terminal ileum into the cecum, closing the ileal orifice with two lips, is the {{c1::ileal papilla}}",
+      "verso": "Also called the ileocecal valve; its upper (ileocolic) and lower (ileocecal) lips meet at the ileal orifice<br><br><img src=\"figura\">",
+      "rotulo": "defeito",
+      "feedback": "[oclusão substituída io-papila-ileal, 03/10] cloze zuado",
+      "nid": 1791034105561
+    },
+    {
+      "frente": "<div data-nebli-organizacao=\"true\"><b>Trajeto da bile</b>:<br><br>Ductos hepáticos direito e esquerdo<br>Ducto {{c1::hepático comum}} + ducto {{c1::cístico}}<br>Ducto colédoco<br>{{c1::Ampola}} hepatopancreática<br>Papila duodenal maior</div>",
+      "verso": "- The gallbladder joins the path through the cystic duct, in both directions<br><img src=\"figura\">",
+      "rotulo": "bom",
+      "feedback": "lindo card",
+      "nid": 1792713403703
+    }
+  ]
+}

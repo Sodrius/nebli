@@ -1,0 +1,3931 @@
+{
+ "revisor": {
+  "identidade": "claude-sonnet revisor-autorais (subagente)",
+  "execucao": "2026-11-19 23:31 revisor-unico-hi06-20261119"
+ },
+ "plan_hash_revisado": "7f602e7b9754cb15",
+ "completude": [
+  {
+   "item": "L3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L11",
+   "veredito": "falta",
+   "o_que_falta": "Condrogênese sem card: só o verso de conjuntivos-especiais-org diz \"mesenchyme\". A prova P3 (p. 6) pergunta se os condroblastos vêm de fibroblastos (falso), e a monitoria (p. 2) e o Junqueira descrevem células mesenquimais que arredondam, se multiplicam e viram condroblastos basófilos.",
+   "proposta": "Frente: In chondrogenesis, <b>mesenchymal</b> cells round up, retract their processes and multiply into basophilic {{c1::chondroblasts}} that start to secrete matrix<br>Verso: Cartilage arises from mesenchyme, not from fibroblasts<br>The secreted matrix then pushes the cells apart",
+   "resolucao": "aceita: card novo condrogenese"
+  },
+  {
+   "item": "L12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L13",
+   "veredito": "ok",
+   "o_que_falta": "\"Vasos podem atravessar a cartilagem\": detalhe aceito como fora; o resto está em cartilagem-avascular.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L14",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L15",
+   "veredito": "ok",
+   "o_que_falta": "Cartilagem articular tem a cópia viva do AnKing sem figura de histologia; motivo aceito: articulações são da janela C e os IOs do Kenhub da articular foram excluídos pelo plano.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L16",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L19",
+   "veredito": "falta",
+   "o_que_falta": "Estrutura sem figura: a camada condrogênica interna não tem IO (só a fibrosa); simulado Q2 e Q10, laminário p. 4 e P3 p. 6 e 7 pedem reconhecer as camadas do pericôndrio.",
+   "proposta": "Pôr no verso de pericondrio-camadas o corte da lâmina 19 (pericôndrio com as chaves \"fibrosa\" e \"condrogênica\"), recortado sem texto lateral. Registrar em IMAGENS_VISTAS.",
+   "resolucao": "aceita: figura da lâmina 19 no verso de pericondrio-camadas"
+  },
+  {
+   "item": "L20",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L21",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L23",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L24",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L25",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L26",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L27",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L28",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L31",
+   "veredito": "ok",
+   "o_que_falta": "Coberto por proteoglicano-escova, agregado-hialuronico, agua-solvatacao, condronectina e o IO da matriz. A ligação eletrostática entre GAG sulfatados e colágeno entra no verso proposto para colageno-tensao.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L32",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L34",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L35",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L37",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L38",
+   "veredito": "falta",
+   "o_que_falta": "Composição da matriz (colágeno 15%, proteoglicanos 9%, glicoproteínas 5%) sem card; só a água (60 a 80%, no verso) e as células (3 a 5%) aparecem.",
+   "proposta": "Substitui matriz-funcional (ver a proposta daquele card): <div data-nebli-organizacao=\"true\"><b>Cartilage matrix</b>, about 95% of the volume, is mostly water (60 to 80%) and then:<br><br>15%, resists tension: {{c1::collagen}}<br>9%, holds the water: {{c1::proteoglycans}}<br>5%, binds cells to the matrix: {{c1::glycoproteins}}</div><br>Verso: Cells are only 3 to 5% of the tissue, so firmness and resilience come from the matrix",
+   "resolucao": "aceita: matriz-funcional virou o organizador de porcentagens"
+  },
+  {
+   "item": "L39",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L40",
+   "veredito": "ok",
+   "o_que_falta": "Metaloproteinases na separação das células: detalhe aceito como fora, sem card.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L41",
+   "veredito": "falta",
+   "o_que_falta": "Estrutura sem figura: matriz capsular só tem card de texto (o Kenhub não tem IO dela). A lâmina 40 traz o esquema com capsular, territorial e interterritorial rotulados, e a 41 a foto com \"Matriz capsular\" apontada.",
+   "proposta": "Pôr no verso de matrizes-org o esquema da lâmina 40 (círculo com as três matrizes), largura total e sem legenda de fonte, ou a foto da lâmina 41 no verso de capsular-basofilia. Registrar em IMAGENS_VISTAS.",
+   "resolucao": "aceita: figuras das lâminas 40 e 41 no verso de matrizes-org e capsular-basofilia"
+  },
+  {
+   "item": "L42",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L43",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L46",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L48",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L51",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L52",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L54",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L55",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L56",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L57",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L58",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L59",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L61",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L62",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L63",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L67",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L68",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L69",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L70",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L72",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L73",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L74",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L75",
+   "veredito": "ok",
+   "o_que_falta": "Células de revestimento e osteoprogenitoras sem figura: a aula e o Kenhub não trazem imagem delas; motivo aceito, deve constar no relatório de imagens.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L76",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L77",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L79",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L81",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L83",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L85",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L86",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L87",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L89",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L90",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L91",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L93",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L94",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L95",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L96",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L97",
+   "veredito": "falta",
+   "o_que_falta": "Estrutura sem figura: a zona clara só tem card de texto; a lâmina 97 mostra o osteoclasto com a \"clear zone\" em destaque.",
+   "proposta": "Pôr no verso de zona-clara o recorte do esquema da lâmina 97 com a caixa vermelha da zona clara, largura total.",
+   "resolucao": "aceita: figura da lâmina 97 no verso de zona-clara"
+  },
+  {
+   "item": "L98",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L101",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L102",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L105",
+   "veredito": "ok",
+   "o_que_falta": "Idem L75: células de revestimento e osteoprogenitoras sem figura na aula; motivo aceito.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L106",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L107",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L108",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L109",
+   "veredito": "ok",
+   "o_que_falta": "Fibras de Sharpey: o IO do periósteo e o esquema da lâmina 107 mostram as fibras perfurantes; motivo aceito, sem card de imagem próprio.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L110",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L112",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L114",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L116",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L117",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L118",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L120",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L122",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L123",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L124",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L125",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L128",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L130",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L131",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L132",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L133",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L134",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L136",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L137",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L138",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L139",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L140",
+   "veredito": "falta",
+   "o_que_falta": "Estrutura sem figura própria: a espícula mista só tem card de texto (o IO de cartilagem calcificada é de outra estrutura); a lâmina 140 traz a imagem com cartilagem calcificada, tecido ósseo e espícula mista rotulados, e a P3 (p. 5) pede reconhecer os tabiques.",
+   "proposta": "Pôr em espicula-mista o recorte da lâmina 140 com os três rótulos (frente ou verso), sem repetir a figura do picrosirius.",
+   "resolucao": "aceita: figura da lâmina 140 na frente de espicula-mista"
+  },
+  {
+   "item": "L143",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L146",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L148",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L149",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L151",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L153",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L154",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L155",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L158",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L159",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p2",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p3",
+   "veredito": "falta",
+   "o_que_falta": "Critério de identificação da elástica sem card: a fibra elástica não aparece bem em rotina e precisa de corante especial (simulado Q5 e Q9, gabarito: \"não corada em HE\", matriz rosada onde há elastina; Junqueira cita a orceína).",
+   "proposta": "Frente: The <b>elastic fibers</b> of elastic cartilage are barely visible in routine staining, so they are shown with a special stain such as {{c1::orcein}}<br>Verso: With hematoxylin and eosin the matrix looks blue, with pink areas where elastin concentrates",
+   "resolucao": "aceita: card novo orceina"
+  },
+  {
+   "item": "F2p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p11",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p12",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F2p13",
+   "veredito": "falta",
+   "o_que_falta": "Gabarito do simulado: critério \"condrócitos envoltos por matriz basofílica\" (Q1, Q3, Q4) da hialina não tem card geral; só a matriz capsular (rica em GAG) e a fibrocartilagem rosa estão cobertas.",
+   "proposta": "Frente: Under hematoxylin and eosin, the matrix of <b>hyaline</b> cartilage looks bluish-purple, or {{c1::basophilic}}, because its sulfated glycosaminoglycans are acidic<br>Verso: Chondrocytes in lacunae surrounded by a basophilic matrix identify hyaline cartilage<br>The matrix is most basophilic right around the cells",
+   "resolucao": "aceita: card novo hialina-basofila"
+  },
+  {
+   "item": "F1p1",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p2",
+   "veredito": "ok",
+   "o_que_falta": "Menisco da fibrocartilagem citado no resumo, não na lâmina 59; fibro-locais não o lista, omissão aceita.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p3",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p5",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p8",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p9",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F1p10",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F6p1",
+   "veredito": "falta",
+   "o_que_falta": "O mapa mental lista movimento (alavanca para os músculos) como função do osso; só a reserva mineral e a hematopoese (medula vermelha) estão em cards.",
+   "proposta": "Frente: Bone is a {{c1::lever}} for muscles, turning their contraction into useful movement<br>Verso: Muscles pull on bones to move the body<br>Bone also stores minerals and houses the blood-forming marrow",
+   "resolucao": "aceita: card novo alavanca"
+  },
+  {
+   "item": "F16p4a",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p4b",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p4c",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p5d",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p5e",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p6f",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p6g",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p6h",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F16p7i",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p4",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p6",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F21p7",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p93",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p94",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p95",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p96",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p97",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p98",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p99",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p100",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p101",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p103",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p108",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p109",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p110",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p111",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p112",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p113",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p114",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p115",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p116",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p117",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p118",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F22p119",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p146",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p147",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p148",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p149",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p150",
+   "veredito": "ok",
+   "o_que_falta": "Hérnia de disco é clínica e fica fora; o núcleo pulposo está coberto por nucleo-pulposo.",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p152",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p153",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p154",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p155",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p156",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p157",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p158",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p159",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p160",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p161",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p162",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p163",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p164",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "F42p165",
+   "veredito": "ok",
+   "o_que_falta": "",
+   "proposta": "",
+   "resolucao": ""
+  },
+  {
+   "item": "L22",
+   "veredito": "falta",
+   "o_que_falta": "A lâmina 22 está marcada sem conteúdo, mas traz \"lipídeos e glicogênio\" do condroblasto (a monitoria diz que são a fonte de energia da síntese de matriz); nenhum card diz isso.",
+   "proposta": "Frente: Active <b>chondroblasts</b> burn stored {{c1::lipids}} and {{c1::glycogen}} to fuel their intense matrix synthesis<br>Verso: They are the young, matrix-secreting cells at the periphery of the cartilage",
+   "resolucao": "aceita: card novo condroblasto-reserva, ligado a L21 porque L22 está como lâmina sem conteúdo na lista congelada"
+  },
+  {
+   "item": "VARREDURA",
+   "veredito": "falta",
+   "o_que_falta": "Varredura HY: as seções de recurso do tema se limitam a FirstAid 19 e 20; o HY 1 \"What type of collagen makes up bone, skin, and tendon? Type I\" (1468250234549, seção Physeo de osteoblastos e osteoclastos) não está em `decisoes`, e o autoral colageno-osso cobra o mesmo \"I\".",
+   "proposta": "Decidir 1468250234549: entra (e colageno-osso perde a lacuna de um numeral) ou fora com motivo; registrar as outras notas das seções Physeo, Sketchy Physiology e B&B de osso (osteopetrose, Paget, osteoporose, PTH) como fora por serem clínica ou endocrinologia.",
+   "resolucao": "aceita: AnKing 1468250234549 entra no lugar do autoral colageno-osso"
+  }
+ ],
+ "cards": [
+  {
+   "key": "conjuntivos-especiais-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Ressalva leve: o título diz \"by their matrix\", mas a linha do adiposo descreve a célula (armazena gordura), não a matriz; o eixo real é o critério que separa cada tecido. O hematopoético fica no verso, como na lâmina 3. Descrever é aceitável aqui: organizador de lista da lâmina 3, com a origem comum no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5cc716206dd81502779a2164922d77d29dabf1fa888f15510eb613814e9f8964",
+    "clareza": "Título nomeia o universo e cada linha traz um critério concreto e distinto (gordura, matriz firme avascular, matriz mineralizada); lê-se sozinho e o verso dá a origem comum.",
+    "lacunas": [
+     {
+      "resposta": "adipose",
+      "pista": "Cells that store fat with little matrix:",
+      "alternativa": "fat",
+      "porque_nao": "Fat tissue é o nome leigo e caberia no sentido, mas a linha termina em \"tissue\" e a aula nomeia o tecido como adiposo; \"fat tissue\" não é o termo técnico cobrado."
+     },
+     {
+      "resposta": "cartilage",
+      "pista": "Firm, avascular, highly hydrated matrix:",
+      "alternativa": "bone",
+      "porque_nao": "O osso também é firme, mas é muito vascularizado e de matriz mineralizada, não hidratada; a linha seguinte já o descreve, e só a cartilagem é avascular e muito hidratada."
+     },
+     {
+      "resposta": "bone",
+      "pista": "Mineralized, rigid matrix:",
+      "alternativa": "cartilage",
+      "porque_nao": "A cartilagem é firme, mas sua matriz não é mineralizada e ela ocupa a linha anterior; só o osso tem matriz mineralizada e rígida."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Specialized connective tissues",
+       "funcao": "Título: nomeia o universo (conjuntivos especializados) sem ser resposta; orienta a ler as três linhas como tipos dele, fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "cartilagem-funcoes-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Frente encurtada (33 palavras) e \"articular\" é o termo da aula. Ressalva leve: \"joint\" ainda cabe. Descrever é aceitável aqui: organizador de lista (funções da lâmina 9), com o porquê no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "213e02ac10206386494c715df6a750dfb0dc0794c6423a3283e5730f9312ec5e",
+    "clareza": "Título do eixo e três funções com exemplo concreto cada; lê-se sozinho e o verso dá o porquê comum.",
+    "lacunas": [
+     {
+      "resposta": "support",
+      "pista": "Keeps the trachea open and the ear in shape:",
+      "alternativa": "protection",
+      "porque_nao": "Proteção aparece no resumo da monitoria, mas traqueia aberta e orelha com forma é suporte mecânico, e a frase continua com \"of soft tissues\", par fixo de suporte na lâmina 9."
+     },
+     {
+      "resposta": "articular",
+      "pista": "Lets bone ends glide and absorb shock: lining of",
+      "alternativa": "joint",
+      "porque_nao": "Joint surfaces diz o mesmo e cabe em sentido; articular é o adjetivo da aula (lâmina 9, Junqueira), por isso a ressalva leve de sinônimo."
+     },
+     {
+      "resposta": "growth",
+      "pista": "Template for bone: formation and",
+      "alternativa": "development",
+      "porque_nao": "Development é sinônimo parcial, mas a lâmina contrasta formação e crescimento dos ossos longos e \"growth\" é o par fixo; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cartilage functions",
+       "funcao": "Título: nomeia o eixo (funções) sem ser resposta; orienta que cada linha é uma função, fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "cartilagem-avascular",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. \"Usually avascular\" e o verso (vasos podem atravessar, linfáticos não) corrigem o absoluto e seguem a lâmina 13. Redundância parcial com pericondrio-vasos e espessura-limitada (ver risco_leech).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a27a6de5af7c4128169576ae5fd8b23843e32c123aceba206e4646e587ec74f2",
+    "clareza": "Premissa (geralmente sem vasos, sem linfáticos nem nervos), mecanismo (difusão pela matriz hidratada) e origem (capilares do pericôndrio); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "diffusion",
+      "pista": "so its cells are fed by",
+      "alternativa": "perfusion",
+      "porque_nao": "Perfusão exige fluxo vascular, que a frente nega; só a difusão atravessa a matriz hidratada citada logo depois."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "usually avascular",
+       "funcao": "Contexto causal: dá a premissa (geralmente sem vasos), com o \"usually\" que respeita as exceções da lâmina 13; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "matriz-funcional",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado com ressalvas leves: glycosaminoglycans e chondronectin cabem em sentido nas linhas 9% e 5%, e são números de uma lâmina só (risco de leech de números). Descrever é aceitável aqui: lista de composição da lâmina 38 (L38), com o porquê (células poucas) no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "ecad17c1050096bc964f26e71fb51b78fc8897d5d454c638e24ba28a26bc6ad8",
+    "clareza": "Título com o dado de 95% e três linhas com percentual e função; lê-se sozinho e recupera as três frações de uma vez.",
+    "lacunas": [
+     {
+      "resposta": "collagen",
+      "pista": "15%, resists tension:",
+      "alternativa": "elastin",
+      "porque_nao": "Elastina não compõe a matriz hialina (só a elástica) e não é 15%; \"resists tension\" mais o percentual da lâmina 38 fecham colágeno."
+     },
+     {
+      "resposta": "proteoglycans",
+      "pista": "9%, holds the water:",
+      "alternativa": "glycosaminoglycans",
+      "porque_nao": "GAG são as cadeias dos proteoglicanos que prendem a água e cabem em sentido, mas a lâmina 38 dá os 9% aos proteoglicanos; ressalva leve."
+     },
+     {
+      "resposta": "glycoproteins",
+      "pista": "5%, binds cells to the matrix:",
+      "alternativa": "chondronectin",
+      "porque_nao": "Condronectina é a glicoproteína que liga células, mas é uma entre as glicoproteínas e a fração de 5% é do grupo; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cartilage matrix",
+       "funcao": "Título: nomeia o assunto e o dado de 95% do volume sem ser resposta; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "pericondrio-ausente",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave (T5): a frente é descritiva, mas o verso dá o porquê (articular nutrida pelo líquido sinovial, fibrocartilagem se funde ao conjuntivo denso). Cobre também a falsa da lâmina 63 e a questão de prova. Descrever é aceitável aqui: fato de prova (P3 e lâmina 63), com o porquê no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "759b885fbcc7eed0f929ecf7d427cd1bfc926f522022558b3cbdb45d8de75a09",
+    "clareza": "Regra geral (envolta por pericôndrio) contra a exceção, com as duas exceções da aula; lê-se sozinho e o verso explica por que faltam.",
+    "lacunas": [
+     {
+      "resposta": "articular",
+      "pista": "cartilage and fibrocartilage have none",
+      "alternativa": "elastic",
+      "porque_nao": "A cartilagem elástica tem pericôndrio (lâminas 50 e 51), então não cabe em \"have none\"; só a articular fecha o par com a fibrocartilagem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "wrapped in perichondrium",
+       "funcao": "Contexto: estabelece a regra geral (cartilagem envolta por pericôndrio) contra a qual a exceção se lê; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "tipos-cartilagem-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. O tipo de fibra define cada cartilagem, como a lâmina 16 e o Junqueira dizem. \"II\" no lint é numeral romano, não sigla. Título só em negrito é aceitável num organizador de três linhas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "9bed3513fd587e99cb99acab47f95d2c46b145be843b58e562e8821d917dc3bf",
+    "clareza": "Eixo (fibra da matriz) com critério visível em cada linha e lacunas curtas no tipo; recupera o conjunto completo de três e o verso situa a hialina como a mais comum.",
+    "lacunas": [
+     {
+      "resposta": "hyaline",
+      "pista": "Fine type II collagen fibrils only:",
+      "alternativa": "elastic",
+      "porque_nao": "A elástica tem fibras elásticas além do colágeno, e a linha pede só fibrilas finas de colágeno II; a linha seguinte já descreve a elástica."
+     },
+     {
+      "resposta": "elastic",
+      "pista": "Type II plus a network of fibers that recoil after stretching:",
+      "alternativa": "fibrocartilage",
+      "porque_nao": "A fibrocartilagem tem feixes grossos de colágeno I, não fibras que voltam após o estiramento; a terceira linha já a descreve."
+     },
+     {
+      "resposta": "fibrocartilage",
+      "pista": "Thick bundles of type I collagen:",
+      "alternativa": "dense connective tissue",
+      "porque_nao": "O conjuntivo denso também tem colágeno I em feixes, mas não é um tipo de cartilagem, e o título pede tipos de cartilagem."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cartilage types",
+       "funcao": "Título: nomeia o eixo (tipos pela fibra da matriz) sem ser resposta; orienta a comparar as três linhas, fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "pericondrio-camadas",
+   "veredito": "corrigir",
+   "profundidade": "explica",
+   "gravidade": "leve",
+   "problema": "Texto aprovado. A figura refeita (434 por 653 px, 389 por 585 a 390 px) está limpa de letras e setas, mas ficou sem chaves nem rótulos e com um resto do epitélio no topo, então não indica qual faixa é a fibrosa e qual a condrogênica; é baixa em resolução e alta na tela. Proposta: uma linha no verso dizendo a ordem (acima, a faixa fibrosa de núcleos achatados; abaixo, a condrogênica, e depois a cartilagem com lacunas) ou devolver as chaves.",
+   "padroes": [
+    "imagem"
+   ],
+   "frente": "The perichondrium has an outer layer of collagen and fibroblasts and an <b>inner layer</b> whose cells divide into new cartilage cells, the {{c1::chondrogenic}} layer",
+   "verso": "The outer fibrous layer carries the vessels and type I collagen<br>The inner layer is continuous with the cartilage<br>In the figure, the flat nuclei on top are the fibrous layer, with the chondrogenic layer below and cartilage with lacunae at the bottom",
+   "revisao_feedback": {
+    "sha256": "fba8525af358ae22776c00cc4f68cf6da0470b40408be8637b3eea71184326be",
+    "clareza": "Contrasta as duas camadas e dá a função da interna; o verso dá a fibrosa e a continuidade com a cartilagem.",
+    "lacunas": [
+     {
+      "resposta": "chondrogenic",
+      "pista": "The perichondrium has an outer layer of collagen and fibroblasts and an",
+      "alternativa": "cellular",
+      "porque_nao": "Cellular layer é o nome da camada interna do periósteo na lâmina 107 e cabe em sentido; a frente diz que as células geram células de cartilagem, e a lâmina 19 e a prova usam condrogênica; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "inner layer",
+       "funcao": "Contraste: separa a camada interna da externa, de modo que a lacuna nomeie a função da interna; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: verso ganhou a linha que diz qual faixa é a fibrosa e qual a condrogênica na figura"
+  },
+  {
+   "key": "pericondrio-vasos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. \"No capillaries of its own\" respeita as exceções da lâmina 13 e dá a razão de outra estrutura carregar os vasos.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "882bd64320ec725b8945387a3a1a04a55b5b153c1506de0c9f8baa17c6359f43",
+    "clareza": "Premissa (cartilagem sem capilares próprios) leva à bainha que os carrega; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "perichondrium",
+      "pista": "so the dense connective sheath around it, the",
+      "alternativa": "synovial membrane",
+      "porque_nao": "A membrana sinovial nutre a cartilagem articular, mas não é bainha de conjuntivo denso em volta que carrega vasos sanguíneos e linfáticos; o termo da aula é pericôndrio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "capillaries",
+       "funcao": "Contexto causal: premissa de que a cartilagem não tem capilares próprios, razão para outra estrutura carregá-los; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "condroblasto-condrocito",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve: \"differentiation\" compete com \"maturity\" na frente; só o Extra (o condroblasto já é diferenciado) a descarta. Se o executor quiser blindar, acrescentar \"both already differentiated\" na frente.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "67bac1a88f8698e6cb0f064ef84b8df5a7f1e591571c364ff68a342d915c0bce",
+    "clareza": "Afirma uma linhagem e dois estágios; a lacuna cobra o eixo (maturidade) que a lâmina 21 usa, e o Extra desfaz o equívoco de achar o condroblasto uma célula-tronco.",
+    "lacunas": [
+     {
+      "resposta": "maturity",
+      "pista": "and chondrocytes deep in the matrix are the",
+      "alternativa": "differentiation",
+      "porque_nao": "Differentiation cabe na frase, mas o condroblasto já é uma célula diferenciada (Extra e resumo); a lâmina 21 diz grau de maturidade. A frente não afasta a alternativa, só o verso, o que é a ressalva."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "same cell line",
+       "funcao": "Contexto: afirma que as duas células são da mesma linhagem, de modo que a lacuna cobre só a diferença de estágio; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "condrocito-forma",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Os dois polos no mesmo índice resolvem a oposição. Descrever é aceitável aqui: fato morfológico da lâmina 24, cujo porquê (as células migram para dentro ao amadurecer) está no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0181aeb1b742b2689b31c9c3cbb311ff4e480274c5d07f77317337934cd4dcfc",
+    "clareza": "Gradiente de forma da superfície para o interior com os dois polos recuperados juntos; o verso liga a forma à maturação.",
+    "lacunas": [
+     {
+      "resposta": "flattened",
+      "pista": "of cartilage the young cells are",
+      "alternativa": "elongated",
+      "porque_nao": "Elongated (alongadas, lâmina 24) é sinônimo parcial e caberia; flattened é a forma das células jovens periféricas; ressalva leve de sinônimo."
+     },
+     {
+      "resposta": "rounded",
+      "pista": "while the more mature chondrocytes deeper inside are",
+      "alternativa": "larger",
+      "porque_nao": "Larger também descreveria condrócitos maduros, mas a lâmina 24 diz arredondados e o par com o polo achatado fecha a forma."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Near the surface",
+       "funcao": "Contexto espacial: localiza o polo superficial do gradiente, de modo que as lacunas descrevam os dois polos; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "condrocito-superficie",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Premissa (longe dos vasos) e mecanismo (dobras ampliam a área de troca); alvo é a função e o Extra acrescenta que as dobras são maiores nas células jovens (Junqueira).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "49a381d2c69454edac3c7d997f0a488168a4c629829d203e904f4f54d028230e",
+    "clareza": "Liga localização (longe dos vasos) à estrutura (dobras) e à função (troca com a matriz); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "exchange",
+      "pista": "enlarge the area for",
+      "alternativa": "diffusion",
+      "porque_nao": "Diffusion nomeia o transporte, mas a frase fala em \"area for ... with the matrix\", e a aula e o Junqueira dizem trocas com o meio extracelular; diffusion pediria \"through\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "folds",
+       "funcao": "Estrutura: nomeia o agente visível (as dobras) cujo efeito (área de troca) é cobrado; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "espessura-limitada",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. \"Thickness\" é o termo do Junqueira (\"espessura máxima\"). Ressalva leve: o Extra de condrocito-anaerobio (\"thick only up to a limit\") entrega a resposta deste card quando visto antes.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "095c368cc73e17b1f169d2bb9e54b0639cd3018ca1fbf818620e8b8d548d6af8",
+    "clareza": "Causa (nutrição só por difusão, sem capilares) e consequência (limite de espessura); o Extra explica que as células profundas ficam mais longe dos capilares.",
+    "lacunas": [
+     {
+      "resposta": "thickness",
+      "pista": "so the lack of capillaries limits the maximum",
+      "alternativa": "size",
+      "porque_nao": "Size é sinônimo amplo e caberia, mas a causa citada é a distância até os capilares do pericôndrio, que limita espessura, e a fonte diz espessura máxima; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "only by diffusion",
+       "funcao": "Mecanismo: mostra que a difusão é o único meio de nutrição, a premissa que leva ao limite de espessura; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "condrocito-anaerobio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Ressalva leve: \"low oxygen, break down glucose ___\" torna \"anaerobically\" previsível; o ganho está na cadeia sem capilares, pouco O2, lactato. Se editar, pôr lactate na mesma lacuna.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "88a8d4f762ebc086465a9a18694ed8b26978707b95ea59beff08914a62a8bbc4",
+    "clareza": "Cadeia curta (sem capilares, pouco oxigênio, glicólise anaeróbia, lactato) que explica o metabolismo citado na lâmina 26.",
+    "lacunas": [
+     {
+      "resposta": "anaerobically",
+      "pista": "so chondrocytes break down glucose",
+      "alternativa": "glycolytically",
+      "porque_nao": "Glycolytically descreve a via e cabe, mas a frente fala em baixa tensão de oxigênio e a aula nomeia o metabolismo como anaeróbio; só a ideia de ausência de oxigênio decide."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "oxygen tension",
+       "funcao": "Contexto causal: dá a condição (pouco oxigênio) que leva ao metabolismo anaeróbio; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "grupo-isogeno",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Origem (única célula), mecanismo (matriz rígida segura as filhas) e nome; o verso traz até 8 células e o crescimento intersticial. A prova escreve \"isogênico\"; o termo da aula é isógeno.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4f48c12a7fb2fd78e55b7206fc85773eb0835a69a1f9d38c1a45bb8ecedf6bd5",
+    "clareza": "Explica por que as filhas ficam juntas e dá o nome; lê-se sozinho. O IO de grupo isógeno cobre o reconhecimento na lâmina.",
+    "lacunas": [
+     {
+      "resposta": "isogenous",
+      "pista": "stay close because the rigid matrix holds them, forming an",
+      "alternativa": "isogenic",
+      "porque_nao": "Isogenic aparece como variante de grafia na prova, mas o termo da aula e do IO é grupo isógeno; a lacuna cobra o termo da aula."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "single chondroblast",
+       "funcao": "Contexto de origem: o grupo vem de uma única célula, critério que define o nome; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "colageno-tensao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Oposição resolvida com os dois polos em c1; o verso traz a ligação eletrostática de GAG sulfatados com o colágeno (L31). Ressalvas leves de sinônimo (traction, pressure).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "396b0f4efbdd4245770e5ff299e7622c7ef061cf4c9f5731116bf6d1a9680fcf",
+    "clareza": "Atribui função a cada componente (colágeno II e água dos proteoglicanos) e o verso explica a firmeza; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "tension",
+      "pista": "In cartilage matrix, type II collagen fibrils resist",
+      "alternativa": "traction",
+      "porque_nao": "Traction é sinônimo de tension e caberia em inglês técnico; o par com compression no mesmo índice tira a saída por oposição, ressalva leve."
+     },
+     {
+      "resposta": "compression",
+      "pista": "while the water held by proteoglycans resists",
+      "alternativa": "pressure",
+      "porque_nao": "Pressure é sinônimo de compression e cabe; ressalva leve; o contraste com a lacuna anterior fixa o sentido."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "type II collagen",
+       "funcao": "Contexto: nomeia o primeiro componente cuja função se cobra; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "proteoglicano-escova",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado com ressalva leve: \"polysaccharides\" cabe em sentido e a raiz \"glycan\" de proteoglycan está visível; \"negatively charged\" na frente fecharia. Estrutura é fato-chave (analogia da escova ajuda a visualizar). Descrever é aceitável aqui: fato-chave estrutural da lâmina 34 com analogia visual e os dois GAG no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "fb690ca4e8b9fb3842a5795a341dad87bc7c499b3bdfcc36d33040c9173dacae",
+    "clareza": "Define a estrutura (cerne proteico e cadeias não ramificadas) com uma analogia que se lembra; o Extra dá os dois GAG da cartilagem.",
+    "lacunas": [
+     {
+      "resposta": "glycosaminoglycans",
+      "pista": "from which unbranched chains of",
+      "alternativa": "polysaccharides",
+      "porque_nao": "Polysaccharides descreve a classe química e caberia em sentido, mas a aula nomeia as cadeias como glicosaminoglicanos, que dão nome ao proteoglicano; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "protein core",
+       "funcao": "Estrutura: nomeia o cerne proteico da analogia da escova; fora da lacuna, o que ancora a imagem das cadeias que irradiam."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "agregado-hialuronico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Número (até 200) confere com o Junqueira; o agregado explica a rigidez da matriz. O ácido hialurônico é o eixo e não é sulfatado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "e87363476929657e4ad57d35c55d56da5cbd1fea1092e09797dbfc5f35f7a137",
+    "clareza": "Liga proteoglicanos, ácido hialurônico e agregado gigante à rigidez da matriz; o Extra acrescenta a fixação às fibrilas de colágeno II.",
+    "lacunas": [
+     {
+      "resposta": "hyaluronic acid",
+      "pista": "Up to 200 proteoglycans bind one long molecule of",
+      "alternativa": "chondroitin sulfate",
+      "porque_nao": "Chondroitin sulfate é um GAG que compõe o proteoglicano, não a molécula longa à qual até 200 proteoglicanos se ligam; só o ácido hialurônico forma o eixo do agregado."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "giant aggregates",
+       "funcao": "Resultado: nomeia o produto da ligação (agregados gigantes) que mantém a matriz rígida; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "agua-solvatacao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Cadeia carga negativa, água, amortecimento; o Extra traz 60 a 80% e a difusão de pequenas moléculas. Cobre a questão de prova da água estrutural.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b523ea062a05369d69852d4b291c16a7a0917fa053a3e16022ce0d519b74c05d",
+    "clareza": "Causa (carga negativa dos GAG) leva ao alvo (água) e à consequência (absorção de choque); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "water",
+      "pista": "hold a large amount of",
+      "alternativa": "sodium",
+      "porque_nao": "Íons sódio são atraídos pelas cargas negativas, mas é a água de solvatação que amortece e que a aula nomeia; a frase pede o que absorve o choque como mola."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Negatively charged",
+       "funcao": "Causa: a carga negativa dos GAG é o que atrai a água; fica fora da lacuna e guia o raciocínio."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "condronectina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. \"Chondro-\" de Chondrocytes dá uma pista lexical leve ao nome; a função (ligar células, colágeno e GAG) é o que a frente induz. \"II\" no lint é numeral.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "83e7edc50c355c136434d298676cbcc95230048d9046d2d444a7e00a145b4bae",
+    "clareza": "Diz quem secreta e o que a glicoproteína faz (une células, colágeno e GAG), com o Extra sobre sinais mecânicos, elétricos e químicos.",
+    "lacunas": [
+     {
+      "resposta": "chondronectin",
+      "pista": "a glycoprotein that",
+      "alternativa": "fibronectin",
+      "porque_nao": "Fibronectin é a glicoproteína multiadesiva clássica de outros conjuntivos e caberia, mas a frase diz que os condrócitos a secretam e que une colágeno II e GAG na cartilagem; ressalva leve de vazamento por \"chondro\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "binds cells",
+       "funcao": "Ação: a função de ligar células ao arcabouço caracteriza a glicoproteína multiadesiva; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "matrizes-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Figura refeita só com o esquema da lâmina 40 e os três rótulos (1806 por 745 px, 389 por 160 a 390 px); sem fragmento de foto nem texto cortado. Descrever é aceitável aqui: lista de três matrizes com a ordem espacial como critério.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c548869209b82bc5c675affa9a4732c3afe46f9131fdabf11a1fe420b6b0dd62",
+    "clareza": "Eixo espacial (das células para fora) e critério visível por linha; recupera as três matrizes do grupo isógeno, que a prova e o simulado cobram.",
+    "lacunas": [
+     {
+      "resposta": "capsular",
+      "pista": "Narrow ring, most basophilic:",
+      "alternativa": "pericellular",
+      "porque_nao": "Pericellular descreve a posição, mas não é o nome da aula; \"narrow ring\" e \"most basophilic\" na primeira posição a partir das células fecham a capsular."
+     },
+     {
+      "resposta": "territorial",
+      "pista": "Surrounding the whole group:",
+      "alternativa": "capsular",
+      "porque_nao": "A capsular é o anel estreito junto de cada célula e já ocupa a linha 1; \"whole group\" fala do conjunto isógeno."
+     },
+     {
+      "resposta": "interterritorial",
+      "pista": "Between groups, palest:",
+      "alternativa": "territorial",
+      "porque_nao": "A territorial envolve cada grupo, não fica entre grupos; \"between groups\" e \"palest\" só cabem à interterritorial."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Hyaline matrix",
+       "funcao": "Título: nomeia o tipo de matriz e o eixo (das células para fora), sem ser resposta; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "capsular-basofilia",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Duas respostas resolvidas (lacuna agora é \"basophilic\", com a causa visível) e o ruído do \"student summary\" saiu. Figura nova do verso limpa (943 por 481 px, 389 por 198 a 390 px; \"Matriz capsular\" apontada); ressalva leve: o esquema é rosa e o verso diz \"deep purple\".",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8b354583a805299550b82a9ebea332b8fdf50d23956d53463851071993f1c2e0",
+    "clareza": "Dá a causa química (GAG sulfatados ácidos ligam hematoxilina) e cobra o termo basofilia; o verso traz o colágeno VI e a figura.",
+    "lacunas": [
+     {
+      "resposta": "basophilic",
+      "pista": "part of the matrix because its",
+      "alternativa": "purple",
+      "porque_nao": "Purple descreve a cor, mas a frase dá a causa química (GAG ácidos que ligam hematoxilina) e a aula cobra o termo basofilia."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "sulfated glycosaminoglycans",
+       "funcao": "Causa: nomeia o componente ácido que liga hematoxilina e explica a basofilia; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "crescimento-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Intersticial (dentro) e aposicional (superfície) com o agente de cada um. Ressalva leve: \"grows much more than its cell count\" no verso é obscuro; melhor \"the tissue expands more than the cells alone would\".",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "08d800cc671f0ae056e408fe9caf87cd403661ba518d9e2ec60c7b56fcd43d46",
+    "clareza": "Contrasta os dois modos pelo lugar e pelo agente; fecha o par e o verso liga o crescimento à produção de matriz.",
+    "lacunas": [
+     {
+      "resposta": "interstitial",
+      "pista": "Mitosis of chondrocytes inside the existing mass:",
+      "alternativa": "endogenous",
+      "porque_nao": "Endogenous não é termo da aula; a aula contrasta intersticial (dentro) e aposicional (superfície), e \"inside the existing mass\" fecha o primeiro."
+     },
+     {
+      "resposta": "appositional",
+      "pista": "New chondroblasts from the perichondrium added at the surface:",
+      "alternativa": "superficial",
+      "porque_nao": "Superficial descreve a posição, mas o termo da aula para adição pela superfície a partir do pericôndrio é aposicional, e o par intersticial/aposicional é o que se cobra."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Cartilage growth",
+       "funcao": "Título: nomeia o assunto (crescimento da cartilagem) sem ser resposta; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "aposicao-adulto",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Explica por que o crescimento intersticial deixa de ser viável (matriz rígida) e leva à aposição; confere com o Junqueira. O Extra revela \"interstitial\", resposta do organizador crescimento-org.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "56a2aa2d07d8a0a15edef45937e02c132b23221169abc758e8daff8e06f8a5dc",
+    "clareza": "Causa (matriz que enrijece), consequência (só aposição) e origem (pericôndrio); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "apposition",
+      "pista": "so after early life cartilage grows almost only by",
+      "alternativa": "interstitial growth",
+      "porque_nao": "Interstitial exige que os condrócitos empurrem a matriz, exatamente o que a frente diz não ser mais possível."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "matrix stiffens",
+       "funcao": "Causa: a rigidez crescente da matriz impede a divisão intersticial; fora da lacuna, sustenta o porquê."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "elastica",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. O verso deixou de revelar a orceína e traz um fato próprio; a frente já não repete a raiz da resposta. Ressalva leve: \"elastin\" ainda cabe em \"a network of ___\".",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "dac75f43afb1abf7e68743b0da06818bae4bf540f27ad923f0d137b9c19e4c3b",
+    "clareza": "Mecanismo (colágeno II mais rede de fibras que voltam à forma) com os locais; a lacuna não repete mais a palavra inicial.",
+    "lacunas": [
+     {
+      "resposta": "elastic fibers",
+      "pista": "because its matrix has, besides type II collagen, a network of",
+      "alternativa": "elastin",
+      "porque_nao": "Elastin é a proteína das fibras e a frase aceita \"a network of elastin\" em sentido; o termo da aula e do Junqueira é fibras elásticas; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "springs back",
+       "funcao": "Ação: descreve o comportamento mecânico que a lacuna explica; fora da lacuna e sem repetir a raiz da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "fibro-intermediaria",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Sobreposição leve com pericondrio-ausente (sem pericôndrio) e com fibro-acidofila; o ganho aqui é o porquê (intermediária, herda colágeno I do denso e II da hialina).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0969c4db34684e6840cb8c350993cad760a69d4d7b3f88eadfb94323c873cf34",
+    "clareza": "Posiciona a fibrocartilagem entre o conjuntivo denso e a hialina e explica pela mistura de colágenos no verso; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "dense connective",
+      "pista": "and always merges with the",
+      "alternativa": "hyaline cartilage",
+      "porque_nao": "A frente já diz \"intermediate between that tissue and hyaline cartilage\", então a hialina não pode ser o tecido ao redor; \"always merges with ... around it\" só cabe ao conjuntivo denso."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "no perichondrium",
+       "funcao": "Atributo discriminante: separa a fibrocartilagem das outras duas; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "fibro-fileiras",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. A figura com letras soltas saiu (a lâmina 54 passou ao IO de fibrocartilagem) e o discriminante contra o tendão (sem lacunas) está no verso. Descrever é aceitável aqui: leitura de lâmina cujo porquê vem no verso. Ressalva leve: a linha 2 do verso repete fibro-locais.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cf9fae1bd056f95242af3d6b637a4e11b5a46adaec2db40753e6af0f0a999102",
+    "clareza": "Define o arranjo (fileiras entre feixes paralelos) e cobra a lacuna como discriminante do tendão; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "lacunae",
+      "pista": "line up in rows between parallel",
+      "alternativa": "cavities",
+      "porque_nao": "Cavities descreve o mesmo espaço e cabe em sentido, mas a aula e o Junqueira usam lacunas; o contraste com o tendão, sem lacunas (Extra), faz do termo o discriminante; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "collagen bundles",
+       "funcao": "Contexto: nomeia os feixes paralelos entre os quais as fileiras se alinham; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "fibro-acidofila",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve: \"eosinophilic\" é sinônimo exato de \"acidophilic\" e vem da palavra \"eosin\" visível; o verso poderia registrar o sinônimo. A lacuna agora cobra a propriedade, não \"collagen\".",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5d1c90d6ebf74159434698136c5c3b88b31b52638d5de44e30d4ec48019260ad",
+    "clareza": "Dá a causa (colágeno I, proteína que liga eosina) e o resultado (rosa, acidófilo); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "acidophilic",
+      "pista": "a protein that takes up eosin, so it",
+      "alternativa": "eosinophilic",
+      "porque_nao": "Eosinophilic é sinônimo exato de acidophilic e deriva da palavra eosin visível, então cabe; a lâmina 58 usa acidófilo; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "stains pink",
+       "funcao": "Atributo observável: a cor rosa é o que se vê na lâmina; fora da lacuna, que nomeia a propriedade."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "fibro-locais",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave. O resumo da monitoria cita também o menisco; a lista da lâmina 59 não. Descrever é aceitável aqui: lista de locais da lâmina 59, com o contraste com o tendão no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "73d7186f0c584c5b55cd18464855c1266a757f2ac32b12f7a3d760e601e01c2c",
+    "clareza": "Lista os locais de tração e compressão que a lâmina 59 dá e liga ao tipo de tecido; o verso evita confundir tendão com fibrocartilagem.",
+    "lacunas": [
+     {
+      "resposta": "fibrocartilage",
+      "pista": "the pubic symphysis and tendon insertions into bone are made of",
+      "alternativa": "hyaline cartilage",
+      "porque_nao": "A hialina forra articulações e forma moldes, mas disco intervertebral, sínfise púbica e inserções de tendão são fibrocartilagem; \"resists tension and compression\" reforça o tipo com colágeno I."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Intervertebral discs",
+       "funcao": "Exemplo âncora: nomeia o primeiro local da lista, ajudando a situar o tecido; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "nucleo-pulposo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave (Junqueira, sem lâmina); sem figura própria: o IO do disco intervertebral de outra aula serviria como associação. Descrever é aceitável aqui: fato-chave do Junqueira, com a função (amortecer) no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4959db6b12f60ffaffab9bdaed8a2f3920af0055d1f0f6ccc79a4c255aba0189",
+    "clareza": "Define o centro mole do disco pelas propriedades (água, ácido hialurônico) e o contrapõe ao anel de fibrocartilagem.",
+    "lacunas": [
+     {
+      "resposta": "nucleus pulposus",
+      "pista": "center of an intervertebral disc, full of hyaluronic acid, is the",
+      "alternativa": "annulus fibrosus",
+      "porque_nao": "O anel fibroso aparece depois na frase como o envoltório fibrocartilaginoso; o centro mole rico em água e ácido hialurônico é o núcleo pulposo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "water-rich",
+       "funcao": "Atributo: descreve o centro como rico em água, o que explica o amortecimento; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "degeneracao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. A frente agora traz o mecanismo (calcificação bloqueia a difusão e as células morrem). Ressalva leve de sinônimo (\"mineralizes\").",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "dfe5a347721b00b6308a34067085d80508d92572ae4e74e97e4a12ac13ebcabd",
+    "clareza": "Cadeia envelhecimento, calcificação, difusão bloqueada, morte celular; o verso lembra por que a difusão importa.",
+    "lacunas": [
+     {
+      "resposta": "calcifies",
+      "pista": "the matrix of hyaline cartilage",
+      "alternativa": "mineralizes",
+      "porque_nao": "Mineralizes é sinônimo e cabe; a aula usa calcificação, e o verso fala em difusão, ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "aging",
+       "funcao": "Condição: marca a época em que ocorre a calcificação; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "regeneracao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Causa (sem vasos, poucas células) e consequência (cicatriz de conjuntivo denso pelo pericôndrio); o verso diz que lesões pequenas em crianças podem se reparar com cartilagem nova (Junqueira).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "2b3cf14ab2e052ff715c89b444382ccdf90a62a0d1aa3a9906b18aa9320717d0",
+    "clareza": "Liga o reparo pobre à ausência de vasos e de células; lê-se sozinho e cobre a questão de prova.",
+    "lacunas": [
+     {
+      "resposta": "scar",
+      "pista": "so it repairs poorly and large lesions heal with a",
+      "alternativa": "fibrocartilage",
+      "porque_nao": "A lâmina 62 chama a cicatriz de tecido conjuntivo (fibrocartilagem), mas a frente já escreve \"of dense connective tissue\", então fibrocartilage repetiria o tecido; scar completa a expressão."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "few cells",
+       "funcao": "Contexto causal: junto com a ausência de vasos explica o reparo pobre; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "osso-mineral",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve de sinônimo (\"calcified\"). Define o osso pelo que o distingue e dá a consequência (rigidez para sustentar e proteger); o verso desfaz as falsas da lâmina 158.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "af809b7aed982ecd7ca61556efb46c9d77645323f9464ff973d9fe7e52b19ca8",
+    "clareza": "Contrasta o osso com os outros conjuntivos e liga mineralização a rigidez e função.",
+    "lacunas": [
+     {
+      "resposta": "mineralized",
+      "pista": "which makes it rigid enough to support and protect",
+      "alternativa": "calcified",
+      "porque_nao": "Calcified é sinônimo corrente e cabe em sentido; o slide 67 e a aula usam mineralização e a frente não separa os dois, ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "other connective tissues",
+       "funcao": "Contraste: define o universo de comparação (os outros conjuntivos), de modo que a lacuna isole o traço que distingue o osso."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "osso-ativo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. A frente agora dá o porquê (remodelação constante e troca de cálcio com o sangue). Ressalva leve: o negrito em \"blood\" sublinha a pista da resposta.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "e67324eaa4a798d4cd6bfba84af805eed5a729a165ea64420a5488fe9840b837",
+    "clareza": "Liga remodelação e troca de cálcio à rica vascularização e à atividade metabólica; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "vascularized",
+      "pista": "and metabolically very active",
+      "alternativa": "innervated",
+      "porque_nao": "Liao diz vascularizado e inervado, mas a frente fala em trocar cálcio com o sangue, o que só fecha vascularized."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blood",
+       "funcao": "Contexto causal: aponta com o que o cálcio é trocado; fora da lacuna, mas aponta para a resposta (leve)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "reservatorio-calcio",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Deixou de repetir o card compartilhado do cálcio e cobra o fato do Junqueira (lamelas jovens, pouco calcificadas). Ressalva leve de sinônimo (\"less mineralized\").",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "60d532c40d8b99b8a10a194eed673ed23d830a2fb40621ef9faa303fd3b01c1b",
+    "clareza": "Cadeia remodelação, lamelas jovens pouco calcificadas, saída fácil de cálcio para o sangue; o verso dá o papel de reservatório.",
+    "lacunas": [
+     {
+      "resposta": "less calcified",
+      "pista": "Even adult bone keeps young,",
+      "alternativa": "less mineralized",
+      "porque_nao": "Less mineralized é sinônimo e cabe; a lâmina 68 e o Junqueira dizem pouco calcificadas, ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "blood",
+       "funcao": "Destino: nomeia para onde sai o cálcio, ligando ao papel de reservatório; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "matriz-ossea-proporcao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Lacunas em compression e tension no mesmo índice: a resposta deixou de sair por conteúdo e por oposição. Duplicação declarada com colageno-tensao (cartilagem × osso), aceita por ter contraste próprio; ressalvas leves de sinônimo (pressure, traction).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4f7ee22135af7c881e78f497c596ff96654a91945a9dc430f2c93cfefe06c1dd",
+    "clareza": "Atribui a cada parte da matriz óssea a força que resiste (mineral à compressão, colágeno à tração) e o verso traz a divergência de fontes.",
+    "lacunas": [
+     {
+      "resposta": "compression",
+      "pista": "mostly hydroxyapatite, gives rigidity against",
+      "alternativa": "pressure",
+      "porque_nao": "Pressure é sinônimo de compression e caberia; o par com tension no mesmo índice e o mineral dado fixam o sentido; ressalva leve."
+     },
+     {
+      "resposta": "tension",
+      "pista": "mostly type I collagen, gives flexibility against",
+      "alternativa": "traction",
+      "porque_nao": "Traction é sinônimo de tension e caberia; o contraste com compression no mesmo índice fixa o sentido; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "rigidity",
+       "funcao": "Atributo: liga a rigidez à parte mineral; fora das lacunas, e já não entrega a resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "hidroxiapatita",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Nomeia o cristal e dá o mecanismo da troca iônica (capa de hidratação), com a fórmula e os íons menores no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a0a36f1400b6cb6554bed1f0e6b8000228cd6628132494424b469481f9eca76d",
+    "clareza": "Liga o cristal à capa de hidratação e à troca de íons com o líquido intersticial, o que explica o papel de reservatório.",
+    "lacunas": [
+     {
+      "resposta": "hydroxyapatite",
+      "pista": "The calcium phosphate crystals of bone are",
+      "alternativa": "apatite",
+      "porque_nao": "Apatite é a classe e caberia em parte, mas a aula nomeia hidroxiapatita e a capa de hidratação citada é a desse cristal."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hydration shell",
+       "funcao": "Mecanismo: nomeia a capa de hidratação que permite a troca de íons, o ganho explicativo do card; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "osso-quebradico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Os dois polos no mesmo índice resolvem a oposição. Ressalvas leves de sinônimo (soft, fragile).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "44c13e8c7d49f672abf21b39f46d2d1d52d06338f551dc5abd638dc15b5bdfe9",
+    "clareza": "Mostra o que cada componente garante e o que falta sem ele; o verso diz como a remoção do mineral se faz.",
+    "lacunas": [
+     {
+      "resposta": "flexible",
+      "pista": "Bone stripped of its mineral becomes",
+      "alternativa": "soft",
+      "porque_nao": "Soft cabe em sentido, mas \"like a tendon\" pede flexibilidade e não maciez; ressalva leve."
+     },
+     {
+      "resposta": "brittle",
+      "pista": "like a tendon, and bone stripped of its collagen becomes",
+      "alternativa": "fragile",
+      "porque_nao": "Fragile é sinônimo de brittle e caberia; o par com flexible no mesmo índice fixa a oposição; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "hydroxyapatite and collagen",
+       "funcao": "Síntese: nomeia os dois componentes cuja soma dá dureza e resistência; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "osteoblasto-camada",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado com ressalva: \"simple ___\" torna \"epithelium\" previsível; o ganho é a analogia visual para reconhecer os osteoblastos em fila (o IO de osteoblasto ajuda). Descrever é aceitável aqui: leitura de lâmina (o IO do osteoblasto cobre o reconhecimento), com a analogia no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bc3e025ce046dd1146adb54cf4f4851a0d1923d35081facf8205c1b22d9fea34",
+    "clareza": "Fixa a disposição em camada única lado a lado e a analogia com epitélio simples, que a falsa da lâmina 158 desfaz no sentido tecidual.",
+    "lacunas": [
+     {
+      "resposta": "epithelium",
+      "pista": "line bone surfaces side by side in a",
+      "alternativa": "monolayer",
+      "porque_nao": "Monolayer repete \"single layer\" em outra palavra, mas \"like a simple ___\" pede o tecido, e a lacuna forma a expressão \"simple epithelium\"."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "single layer",
+       "funcao": "Atributo discriminante: fixa a disposição em camada única, que a analogia com epitélio resume; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "osteoblasto-basofilo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. A basofilia vem do retículo rugoso e dos ribossomos que sintetizam colágeno; o verso traz o oposto no osteoblasto inativo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f53e70edaaf27ab5f6f802b18b77d9c1c5f760c33922c1ac03cc6f98a6a206d6",
+    "clareza": "Liga a causa (RER abundante fazendo colágeno) à aparência (citoplasma basófilo); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "basophilic",
+      "pista": "Active osteoblasts are cuboidal with strongly",
+      "alternativa": "eosinophilic",
+      "porque_nao": "O RER e os ribossomos ligam hematoxilina e dão basofilia; eosinofilia seria o oposto, e a frente cita o retículo rugoso fazendo colágeno."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "rough endoplasmic reticulum",
+       "funcao": "Mecanismo: o retículo rugoso abundante é a causa da basofilia; fora da lacuna, guia a recuperação do porquê."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "marcadores-osteoblasto",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave. O Extra (osteocalcina estimula os osteoblastos, local e à distância) confere com o Junqueira. Fosfatase alcalina vem por extenso. Descrever é aceitável aqui: fato de aula e de prova clínica (lâmina 81), com a ação da osteocalcina no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "85fcd66dff911e86aac5779fb3232c1016cba1c270cc420c19785e6f4d6f547c",
+    "clareza": "Associa o marcador sanguíneo à formação óssea e ao osteoblasto; o Extra acrescenta a ação da osteocalcina.",
+    "lacunas": [
+     {
+      "resposta": "osteocalcin",
+      "pista": "osteoblasts make a bone protein whose blood level also",
+      "alternativa": "osteonectin",
+      "porque_nao": "A osteonectina também é feita por osteoblastos (Junqueira, mapa mental), mas a frase pede a proteína cujo nível no sangue acompanha a formação óssea, que a lâmina 81 liga à osteocalcina."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "tracks bone formation",
+       "funcao": "Função clínica: o nível sanguíneo que acompanha a formação óssea discrimina o marcador; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "osteoide",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave. O aviso de raiz do lint (\"osteoid\" em \"osteoblasts\") é falso positivo: a raiz comum é osteo-, o sufixo -oid é o que se decora. IO de osteoide existe em outra aula. Descrever é aceitável aqui: definição de termo (lâmina 69), com o destino no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "a694dbdf2432fc3b6830159844a5609c7934c4bf0902968ae89706d72bfd9dc8",
+    "clareza": "Define o osteoide pela posição (entre osteoblasto e osso mineralizado) e pelo estado (não calcificado).",
+    "lacunas": [
+     {
+      "resposta": "osteoid",
+      "pista": "The freshly made bone matrix lying between osteoblasts and mineralized bone,",
+      "alternativa": "prebone matrix",
+      "porque_nao": "Matriz pré-óssea é paráfrase, não o termo da aula; \"between osteoblasts and mineralized bone\" e \"not yet calcified\" definem o osteoide."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "not yet calcified",
+       "funcao": "Atributo discriminante: o estado não mineralizado separa o osteoide do osso maduro; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "junções-osso",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave. Ressalva leve: o nome português é junção comunicante, e \"communicating\" cabe como tradução; o termo do card e do AnKing é gap junction. Descrever é aceitável aqui: fato-chave da lâmina 83, com o que passa pela junção no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "e4dddfb2341df2f4e85caf2ab00cf0d7f23db4b73b8f321d9042f1569381f70e",
+    "clareza": "Associa a comunicação entre osteoblastos e osteócitos ao tipo de junção; o Extra diz o que passa por ela.",
+    "lacunas": [
+     {
+      "resposta": "gap",
+      "pista": "junctions at the tips of their processes",
+      "alternativa": "communicating",
+      "porque_nao": "Communicating junction é a tradução literal de junção comunicante usada nos slides em português, mas o termo em inglês do card é gap junction; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "communicate",
+       "funcao": "Ação: a função de comunicar identifica o tipo de junção; fora da lacuna, mas é quase sinônimo do nome português \"comunicante\"."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "osteocito-origem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Mecanismo (aprisionamento na matriz secretada reduz a síntese) e nome; o verso traz o osteócito pouco ativo (RER escasso, cromatina condensada).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f01e5e212e1c975e70e25a5976dba9fe4dbaa5369b3ca9ad0b26ccf123d46e5e",
+    "clareza": "Cadeia osteoblasto, aprisionamento, osteócito em lacuna, com o motivo da menor atividade.",
+    "lacunas": [
+     {
+      "resposta": "osteocyte",
+      "pista": "in the matrix it secreted slows its synthesis and becomes an",
+      "alternativa": "osteoclast",
+      "porque_nao": "Osteoclastos vêm de precursores hematopoéticos e não de osteoblastos; \"trapped in the matrix it secreted\" e \"inside a lacuna\" só descrevem o osteócito."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "trapped",
+       "funcao": "Mecanismo: o aprisionamento na matriz secretada é o que transforma o osteoblasto em osteócito; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "canaliculos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. \"Nothing diffuses\" é absoluto, mas é o que o Junqueira diz da matriz calcificada; o verso dá o limite de cerca de 100 µm. IO de canalículo existe em outra aula.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "29626b20cdd4f0f7220267080b5633b96da5d45957b38f04348b68aab5b02e0f",
+    "clareza": "Causa (sem difusão na matriz mineralizada) leva à estrutura (canalículos) e à função (ligar aos capilares).",
+    "lacunas": [
+     {
+      "resposta": "canaliculi",
+      "pista": "that hold their processes and link them to the capillaries",
+      "alternativa": "lacunae",
+      "porque_nao": "As lacunas alojam os corpos celulares, enquanto os prolongamentos correm nos canalículos; \"hold their processes and link them\" descreve canais, não cavidades."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Nothing diffuses",
+       "funcao": "Causa: a ausência de difusão na matriz mineralizada justifica a rede de canalículos; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "osteocito-manutencao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Agora nomeia quem reabsorve (osteoclastos) e liga o card às células.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "794a4dcd0c2bc58d6e2dfc541e9e8fe6219d5cd5bcf4d4386053986edee6e8d2",
+    "clareza": "Função do osteócito (manter a matriz) e consequência da morte (reabsorção pelo osteoclasto); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "osteoclasts",
+      "pista": "so when they die the matrix around them is resorbed by",
+      "alternativa": "osteoblasts",
+      "porque_nao": "Osteoblastos depositam matriz em vez de reabsorvê-la; \"resorbed by\" só cabe ao osteoclasto."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "maintain",
+       "funcao": "Ação: a função de manutenção explica por que a matriz some sem a célula; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "mecanotransducao",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. A raiz \"mechano-\" deixou de entregar a resposta; o termo mechanotransduction passou ao verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0ac83474207ebd4cfdc469b64d136e2fffc9990e7d6fc410df634a5689be9734",
+    "clareza": "Descreve a função (sentir a carga e sinalizar a remodelação) e cobra a célula; o verso nomeia o processo e os estados.",
+    "lacunas": [
+     {
+      "resposta": "osteocytes",
+      "pista": "on bone and signal its remodeling are",
+      "alternativa": "osteoblasts",
+      "porque_nao": "Osteoblastos ficam na superfície e não \"embedded in the matrix\"; osteócitos são as células aprisionadas que sentem a carga."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mechanical forces",
+       "funcao": "Estímulo: nomeia a entrada que a célula sente; fora da lacuna e sem a raiz da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "howship",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado como fato-chave. Ressalva leve: \"resorption lacuna\" (resorption bay) é nome alternativo; a aula e o IO usam o epônimo. O IO de Howship cobre o reconhecimento; este explica a origem da escavação.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "8ca491ce3078e0e98031b407922b7a4da5caa7b21eba596ac71cf89dc2e05469",
+    "clareza": "Liga o osteoclasto à escavação que ele faz e ao epônimo; o verso traz o tamanho e a polarização da célula.",
+    "lacunas": [
+     {
+      "resposta": "Howship",
+      "pista": "it digs in the matrix, the",
+      "alternativa": "resorption",
+      "porque_nao": "Resorption lacuna é sinônimo descritivo (resorption bay) e cabe; a aula e o IO usam o epônimo Howship e a frente não separa os dois, ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "shallow pit",
+       "funcao": "Atributo morfológico: a escavação rasa que o osteoclasto faz identifica a estrutura; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "zona-clara",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve: \"sealing\" cabe como sinônimo (o verso o registra). Figura nova do verso (968 por 782 px, 389 por 314 a 390 px): legível e com a caixa vermelha na zona clara, mas carregada de rótulos e mostra \"ruffled border\", resposta do card borda-franzida (leve).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "1313fb59f3d044eb4c0d0b93d2acfc761f09a16ec2d9c2766cb541d2928266da",
+    "clareza": "Mecanismo (anel de actina que isola o compartimento) e cobra o nome da zona, que o verso completa com o sinônimo.",
+    "lacunas": [
+     {
+      "resposta": "clear",
+      "pista": "inside the resorption compartment of an osteoclast is its",
+      "alternativa": "sealing",
+      "porque_nao": "Sealing zone é o nome alternativo (lâmina 97, \"ou de vedação\") e \"keeps ... inside\" o descreve, então cabe; o verso registra o sinônimo; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "actin",
+       "funcao": "Atributo molecular: a actina em anel identifica a zona; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "borda-franzida",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Localização e função (multiplica a membrana para secretar ácido e enzimas); o Extra sobre apoptose não é do tema do card (leve).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bfba67551c10f76405713202a8a8fc15c14a9dae89e13bd4e4666ce983dc21ae",
+    "clareza": "Liga a face voltada ao osso à dobra da membrana e à secreção de ácido e enzimas; o IO de borda pregueada cobre o reconhecimento.",
+    "lacunas": [
+     {
+      "resposta": "ruffled",
+      "pista": "border multiplies its membrane to secrete acid and enzymes",
+      "alternativa": "brush",
+      "porque_nao": "Brush border é de enterócitos e do túbulo proximal; a aula e o IO chamam a membrana do osteoclasto de borda franzida (ruffled), e \"multiplies its membrane to secrete\" descreve dobras."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Facing the bone",
+       "funcao": "Localização: situa a borda na face voltada ao osso dentro da zona selada; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "osteoprogenitora",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. As lacunas passaram às duas origens, no mesmo índice. Ressalvas leves de sinônimo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f557f810e6d2001c5644c56eb12d34ff95db6aea1849e23d864e116114415f1b",
+    "clareza": "Contraste de origem (mesenquimal × hematopoética) com o verso explicando que não dividem progenitor; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "mesenchymal",
+      "pista": "osteoprogenitor cells, whereas osteoclasts come from",
+      "alternativa": "stem",
+      "porque_nao": "Mesenchymal stem cells caberia como adjetivo composto, mas a lâmina diz que as osteoprogenitoras derivam das células-tronco mesenquimais; a frente já escreve osteoprogenitor; ressalva leve."
+     },
+     {
+      "resposta": "hematopoietic",
+      "pista": "whereas osteoclasts come from",
+      "alternativa": "monocytic",
+      "porque_nao": "Monocytic descreve a linhagem (monócito-macrófago) citada no verso; hematopoietic é o termo da prova e da lâmina; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Osteoblasts",
+       "funcao": "Contexto: nomeia a célula cuja origem se cobra; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "celulas-revestimento",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Condição (a deposição para) e destino (célula de revestimento, reativável); lâmina 105.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c20b8a738c6646d8ea245a117f920df34003e1d9612903484bbc835c10244722",
+    "clareza": "Liga a parada da deposição à mudança de estado do osteoblasto; o verso diz que elas se reativam na remodelação.",
+    "lacunas": [
+     {
+      "resposta": "lining",
+      "pista": "osteoblasts left flat on the surface become bone",
+      "alternativa": "resting",
+      "porque_nao": "Resting descreve o estado, mas o nome da célula na aula é de revestimento ósseo; \"left flat on the surface\" aponta o revestimento."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "deposition stops",
+       "funcao": "Condição: a parada da deposição é o gatilho que transforma osteoblasto em célula de revestimento; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "periosteo-osteogenico",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve: Ross/Pawlina (lâmina 107) chama a camada interna de \"celular\"; a lâmina 109 e o IO dizem osteogênica. O verso cita a camada externa com vasos.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cc2109c9b8e39bca11d73fb81e6b70c287196be9a5e068cf973f9f271b00cc90",
+    "clareza": "Localiza a camada (interna) e explica a função (osteoprogenitoras viram osteoblastos para crescimento e reparo).",
+    "lacunas": [
+     {
+      "resposta": "osteogenic",
+      "pista": "layer of the periosteum holds osteoprogenitor cells that become osteoblasts for growth and fracture repair",
+      "alternativa": "cellular",
+      "porque_nao": "Cellular layer é o nome da figura de Ross na lâmina 107 e caberia; a lâmina 109 e o IO usam osteogênica, e \"holds osteoprogenitor cells\" aponta osteogenic; ressalva de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "inner",
+       "funcao": "Contraste: distingue a camada interna da fibrosa externa; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "endosteo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave. Cobre a questão de prova (endósteo reveste canais de Havers). O verso dá o papel nutritivo e de fonte de osteoblastos. Descrever é aceitável aqui: fato de prova (P3), com o papel nutritivo no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "c034cb85375a148dcf05a69af8e110d089725244154cbd2f4e105c794907a1da",
+    "clareza": "Define o endósteo pela célula e pelos espaços que reveste, em contraste com o periósteo externo.",
+    "lacunas": [
+     {
+      "resposta": "endosteum",
+      "pista": "lines the spongy bone cavities, the marrow canal and the Haversian and Volkmann canals",
+      "alternativa": "periosteum",
+      "porque_nao": "O periósteo reveste a face externa; a frente lista cavidades internas (esponjoso, canal medular, Havers e Volkmann), que só o endósteo reveste."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "flat osteogenic cells",
+       "funcao": "Atributo: células osteogênicas achatadas descrevem a camada; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "compacto-esponjoso",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. A raiz \"trabeculae\" saiu da frente e a afirmação \"fed from the marrow\" do verso saiu. Descrever é aceitável aqui: classificação macroscópica da lâmina 112 com a ausência de Havers no verso. Ressalvas leves de sinônimo (cortical, trabecular/cancellous), que o verso registra em parte.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b4caf3ad7f5555c2f0ed3725328ae8c2deecc5d2df5cfd3d935e7bdbe71a0a9d",
+    "clareza": "Define compacto e esponjoso pela estrutura e diz que a histologia é a mesma; o verso nomeia as trabéculas e traz a ausência de Havers.",
+    "lacunas": [
+     {
+      "resposta": "compact",
+      "pista": "Dense, solid bone is",
+      "alternativa": "cortical",
+      "porque_nao": "Cortical é sinônimo de compacto e caberia; \"dense, solid\" cabe aos dois nomes; ressalva leve de sinônimo."
+     },
+     {
+      "resposta": "spongy",
+      "pista": "with marrow in between is",
+      "alternativa": "cancellous",
+      "porque_nao": "Cancellous (e trabecular) é sinônimo de spongy e caberia; o verso registra trabecular, e a lâmina 112 usa esponjoso; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "lattice of thin plates",
+       "funcao": "Atributo estrutural: a malha de placas finas com medula caracteriza o esponjoso; fora das lacunas, sem a raiz da resposta."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "medula-amarela",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Troca de medula vermelha hematopoética por gordura com a idade (lâmina 114); traz de quebra a função hematopoética do osso do mapa mental.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "d99c722d23243866af0659314fbb74b8174dae1002e6fbde3a606220e0528fe6",
+    "clareza": "Mostra a mudança com a idade e sua causa (infiltração de gordura).",
+    "lacunas": [
+     {
+      "resposta": "yellow",
+      "pista": "Marrow in bone cavities is red and blood-forming in the newborn, and with age it is",
+      "alternativa": "adipose",
+      "porque_nao": "\"Turns\" pede a cor, par de \"red\" no início da frase; adipose descreve o tecido de infiltração, mas não completa \"turns ___\" e a aula nomeia medula amarela."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "infiltrated by fat",
+       "funcao": "Mecanismo: a infiltração por gordura é a causa da mudança de cor; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "primario-adulto",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave (questão de prova: alvéolos e calo). Ressalva leve: \"alveoli\" é o termo da aula e sinônimo de \"sockets\". Descrever é aceitável aqui: fato de prova (P3, alvéolos e calo), com o calo no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0cdd36fe6eac03717608f6ad043c57653b025eab92e2f98ab977c04a5345be6f",
+    "clareza": "Lista os três locais onde o osso primário persiste e o verso o liga ao calo de fratura.",
+    "lacunas": [
+     {
+      "resposta": "sockets",
+      "pista": "primary bone persists only near skull sutures, in tooth",
+      "alternativa": "alveoli",
+      "porque_nao": "Alveoli é o termo anatômico da aula para o alvéolo dentário e nomeia o mesmo lugar de \"sockets\"; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "In adults",
+       "funcao": "Contexto temporal: restringe a persistência do osso primário à vida adulta; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "osso-primario",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Descrever é aceitável aqui: leitura de figura (T6) com o sinal visual na frente. Figura limpa (917 por 1112 px, 389 por 472 a 390 px). Ressalva leve: \"woven\" cabe, mas o par \"secondary\" fecha primary.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "73e6fdb3a4c42506ebdd93a785051f92fdd548e40babc1036f6bd391ec1dfa6c",
+    "clareza": "Sinal visual (osteócitos ao acaso, colágeno em todas as direções) leva ao osso primário; o verso dá os sinônimos, a época e o mineral.",
+    "lacunas": [
+     {
+      "resposta": "primary",
+      "pista": "matrix whose collagen runs in all directions mark this as",
+      "alternativa": "woven",
+      "porque_nao": "Woven é sinônimo de osso primário no AnKing e cabe; o par \"later replaced by secondary bone\" fecha primary; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "at random",
+       "funcao": "Atributo visual: a distribuição ao acaso dos osteócitos é o sinal que a figura mostra; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "osso-lamelar",
+   "veredito": "corrigir",
+   "profundidade": "descreve",
+   "gravidade": "leve",
+   "problema": "Figura com chamadas \"O\" e linhas horizontais da fonte, sem legenda (chamadas órfãs, barra de imagem); recorte sem elas ou \"O marks the osteons\" no verso. \"mature\" cabe junto de \"secondary\". Proposta de verso inclui a legenda das marcas, se o recorte não as retirar. Descrever é aceitável aqui: leitura de figura (T6), com o arranjo das lamelas no verso.",
+   "padroes": [
+    "imagem",
+    "duas-respostas"
+   ],
+   "frente": "<img src=\"hi06-osso-lamelar.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes aligned in <b>concentric layers</b> around vascular canals mark this as {{c1::lamellar}}, or secondary, bone",
+   "verso": "Collagen fibers form lamellae 3 to 7 µm thick, parallel within each lamella and changing direction between them<br>The O marks in the figure are osteons",
+   "revisao_feedback": {
+    "sha256": "77b899c6310354462fea98a0a41644d74d8d9f55ea9d316dc562a6c290d1cdb2",
+    "clareza": "Leitura de figura (T6): osteócitos em camadas concêntricas em volta de canais indicam osso lamelar; o verso dá a espessura das lamelas e a alternância de direção.",
+    "lacunas": [
+     {
+      "resposta": "lamellar",
+      "pista": "around vascular canals mark this as",
+      "alternativa": "mature",
+      "porque_nao": "Mature (osso maduro, Liao) é sinônimo de secundário/lamelar e caberia; a frente já dá \"or secondary\", que fecha o par com primário, mas deixa \"mature\" possível; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "concentric layers",
+       "funcao": "Atributo visual: o arranjo concêntrico em volta dos canais é o sinal que a figura mostra; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "mantido: o verso explica que as marcas O da figura são ósteons, e o recorte sem elas perderia os canais"
+  },
+  {
+   "key": "sistemas-org",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Posição e relação por linha (lâmina 122, Junqueira, Liao); cada sistema tem IO. O verso (circunferencial externo mais espesso) confere com o Junqueira. Descrever é aceitável aqui: classificação da lâmina 122 em lista, com o sistema mais desenvolvido no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "bce90e44c81b378acc6f6a1c8177ce4a51c9da57166fa46e32f45bec75df30d6",
+    "clareza": "Eixo (sistemas lamelares da diáfise) com critério de posição visível; recupera o conjunto de três e o verso acrescenta qual circunferencial é mais desenvolvido.",
+    "lacunas": [
+     {
+      "resposta": "Haversian",
+      "pista": "Concentric around a vascular canal:",
+      "alternativa": "osteonic",
+      "porque_nao": "Osteonic é adjetivo derivado de ósteon e menos usado; a aula nomeia sistemas de Havers (ou ósteons) e a linha continua com \"systems\", que casa com Haversian."
+     },
+     {
+      "resposta": "circumferential",
+      "pista": "Parallel under periosteum and endosteum:",
+      "alternativa": "interstitial",
+      "porque_nao": "Interstitial são os restos de ósteons entre os sistemas, descritos na linha seguinte; \"parallel under periosteum and endosteum\" é o circunferencial."
+     },
+     {
+      "resposta": "interstitial",
+      "pista": "Remnants of old osteons between them:",
+      "alternativa": "intermediate",
+      "porque_nao": "Intermediário é o nome alternativo (Liao, Junqueira) e cabe como sinônimo; a lâmina 122 e o IO usam intersticiais; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Lamellar systems",
+       "funcao": "Título: nomeia o eixo (sistemas lamelares da diáfise) sem ser resposta; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "linha-cimento",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. O pouco colágeno explica a linha e o verso diz que marca onde a unidade de remodelação parou. Ressalva leve: \"cementing line\" é variante do inglês.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6e13ddb9fd2a6abe1268e5aee555ab38a55d1e0455213819d9b12c4e3461bfad",
+    "clareza": "Liga a composição (pouco colágeno) à função de delimitar cada ósteon.",
+    "lacunas": [
+     {
+      "resposta": "cement",
+      "pista": "line that outlines each osteon",
+      "alternativa": "cementing",
+      "porque_nao": "Cementing line é variante comum do inglês e cabe; o IO usa linha de cimentação e a aula substância cimentante; a lacuna \"cement\" é o termo do card."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "very little collagen",
+       "funcao": "Atributo: o pouco colágeno é o traço que define a linha de cimento; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "centro-primario-intra",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Descrever é aceitável aqui: definição de termo (lâmina 134) com o espalhamento radial na frente e a fusão dos centros no verso; a lacuna cobra a expressão inteira.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "38af7caa95f4631c7f6c67e74b4d3d7ceb2715a265b3997f37ab91cb8d8b93f1",
+    "clareza": "Define onde o osso se forma primeiro e como se espalha, e cobra o nome completo.",
+    "lacunas": [
+     {
+      "resposta": "primary ossification center",
+      "pista": "from which ossification spreads radially, is the",
+      "alternativa": "secondary ossification center",
+      "porque_nao": "O centro secundário aparece nas epífises da ossificação endocondral; \"first forms\" numa membrana conjuntiva só cabe ao primário."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "first forms",
+       "funcao": "Condição: onde o osso se forma primeiro define o centro de ossificação; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "fontanelas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado como fato-chave (Junqueira, sem lâmina). Define as fontanelas por serem áreas ainda membranosas e liga ao tipo de ossificação.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "f064e2f0763f913854e2d2edbcaace199576d73f91e64e617bbaf1844ead60fa",
+    "clareza": "Dá a causa dos pontos moles do crânio do recém-nascido (membranas não ossificadas) e o nome.",
+    "lacunas": [
+     {
+      "resposta": "fontanelles",
+      "pista": "skull, where the connective membranes are not yet replaced by bone, are the",
+      "alternativa": "sutures",
+      "porque_nao": "Suturas são as junções fibrosas já formadas entre os ossos; \"not yet replaced by bone\" descreve áreas ainda membranosas, que são as fontanelas."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "newborn",
+       "funcao": "Contexto de idade: restringe ao recém-nascido, quando as membranas ainda não ossificaram; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "endocondral-cartilagem",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve de sinônimo (\"mineralizes\"). Sequência hipertrofia, calcificação, apoptose, cavidade (lâmina 139); o verso dá o porquê da morte celular.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "787c59f15266775b5dbeb40a09fa11edc5001fd7d340f9bc6e6333a6c08b5665",
+    "clareza": "Cadeia de eventos da cartilagem na ossificação endocondral, com o motivo da morte celular no verso.",
+    "lacunas": [
+     {
+      "resposta": "calcifies",
+      "pista": "as their thinned matrix",
+      "alternativa": "mineralizes",
+      "porque_nao": "Mineralizes é sinônimo e cabe; a aula usa mineralização e cartilagem calcificada, e o verso fala em calcified matrix; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "die by apoptosis",
+       "funcao": "Consequência: a morte por apoptose é o efeito que a calcificação provoca; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "endocondral-osso",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. A lacuna passou a \"osteoblasts\" e o jargão \"scaffolding\" saiu do verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "3ef64b729f0787dc65713da59f3c0850dc8635a5b6bb7ec095e71276a2dbe32d",
+    "clareza": "Mecanismo certo (invasão vascular, osteoblastos depositam osso sobre os septos calcificados) e contraste substituição × transformação visível.",
+    "lacunas": [
+     {
+      "resposta": "osteoblasts",
+      "pista": "they form lay bone on the calcified cartilage septa, so cartilage is",
+      "alternativa": "osteocytes",
+      "porque_nao": "Osteócitos são osteoblastos já aprisionados e não depositam matriz; \"they form lay bone\" só cabe ao osteoblasto."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "replaced",
+       "funcao": "Conceito-chave: nomeia o mecanismo (substituição, não transformação); fora da lacuna, que cobra quem deposita o osso."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "espicula-mista",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado com ressalva leve. A seta azul saiu e a figura ficou mais baixa (668 por 915 px, 389 por 533 a 390 px); restam duas setas brancas sem legenda, uma delas cortada na borda inferior. Descrever é aceitável aqui: leitura de figura com a definição visível.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "307a6693d8399b154428a91933400af95b7b69b073322725be0f0d6e502734b6",
+    "clareza": "Define a espícula pelas duas camadas e suas colorações, com a figura da lâmina 140; o verso explica a origem e a forma.",
+    "lacunas": [
+     {
+      "resposta": "mixed",
+      "pista": "under a coat of acidophilic bone, as here, is a",
+      "alternativa": "composite",
+      "porque_nao": "Composite ou hybrid descrevem a mistura e caberiam; a aula nomeia espícula mista e a definição (núcleo de cartilagem sob osso) é o que induz o termo; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "calcified cartilage",
+       "funcao": "Atributo estrutural: nomeia o núcleo da espícula, metade da definição; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "colar-osseo",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. Descrever é aceitável aqui: definição de termo com a origem pericondral na frente e o broto vascular no verso; a lacuna cobra o nome inteiro. Ressalva leve: \"periosteal collar\" é variante.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "274d2af97b44632d4012027b6d409227e417d17f6af2d774a97d6ac2da842fd1",
+    "clareza": "Origem (ossificação intramembranosa do pericôndrio) e nome inteiro; o verso liga ao passo seguinte.",
+    "lacunas": [
+     {
+      "resposta": "bone collar",
+      "pista": "ossification of the perichondrium around the shaft, the",
+      "alternativa": "periosteal bone collar",
+      "porque_nao": "Periosteal bone collar é variante do nome (o pericôndrio vira periósteo) e cabe; a frente diz \"perichondrium\", o que favorece bone collar; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "perichondrium",
+       "funcao": "Origem: indica de onde nasce o primeiro osso (do pericôndrio); fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "cartilagem-persistente",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. A lacuna passou ao efeito (comprimento) e deixou de ser entregue pelos irmãos. Ressalva leve: o verso revela \"width\", resposta de largura-diafise.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "725e02e1b93c0fd5ba4709891db103ac6f35d20b01715abfad7aea655598be51",
+    "clareza": "Contrasta o que nunca vira osso (articular) e a placa que alonga o osso; o verso dá a contraparte (largura).",
+    "lacunas": [
+     {
+      "resposta": "length",
+      "pista": "and as the epiphyseal plate, which makes the bone grow in",
+      "alternativa": "height",
+      "porque_nao": "Height descreve o resultado no corpo, mas o osso cresce em comprimento (longitudinal, lâmina 149); a contraparte (width) está no verso; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "never forms bone",
+       "funcao": "Atributo discriminante: separa a cartilagem articular, que não ossifica, da placa, que cumpre outra função; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "placa-20-anos",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado como fato-chave numérico: \"20\" é o valor da lâmina 146 e do Junqueira, enquanto o fechamento real varia (14 a 19 anos). Risco de leech; sobrepõe o AnKing do estrógeno que fecha a placa.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "4433042fc7247866cb3510df7b3c4df2c0b3af45d36948a2d2f362b6ad848bf8",
+    "clareza": "Liga a ossificação da placa ao fim do crescimento em comprimento; o verso traz o efeito dos hormônios sexuais.",
+    "lacunas": [
+     {
+      "resposta": "20",
+      "pista": "Ossification of the epiphyseal plate at around age",
+      "alternativa": "18",
+      "porque_nao": "O fechamento varia entre cerca de 14 e 19 anos conforme sexo e osso; o slide e o Junqueira dizem cerca de 20, então 18 ou 25 caberiam fora do contexto; a lacuna cobra o valor da aula, ressalva de número."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "growth in length",
+       "funcao": "Consequência: o que cessa com a ossificação da placa (crescimento em comprimento); fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "picrosirius",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado com ressalva leve. Figura mais baixa (720 por 751 px, 389 por 406 a 390 px) e legível, mas com uma faixa branca à esquerda que ocupa espaço; recortar a faixa é opcional. Texto confere com o Junqueira. Descrever é aceitável aqui: leitura de figura com o par de cores dado.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6189f19a554f33dd88afec8653fedc2b33b0b8c814360d1d7b58e259a337bc39",
+    "clareza": "Leitura de figura (T6): a cor separa cartilagem calcificada e osso novo; a lacuna cobra a cor do osso novo, com o par roxo dado.",
+    "lacunas": [
+     {
+      "resposta": "red",
+      "pista": "with type I collagen, stains",
+      "alternativa": "pink",
+      "porque_nao": "Pink ou orange aparecem em picrosirius com luz polarizada; aqui o slide 148 e o Junqueira dizem vermelho para colágeno I, e \"purple\" dado à cartilagem fecha o par, com saída parcial por oposição."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "calcified cartilage",
+       "funcao": "Contexto estrutural: nomeia o tecido que se cora de roxo, em contraste com o osso novo; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "zonas-1-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Ordem da epífise para a diáfise e critério celular por linha (repouso, proliferação em colunas, hipertrofia com glicogênio e septos); cada zona tem IO. 32 palavras do lint é aceitável num organizador de três linhas.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "6186765102ba561f47be35cbdf3277cf8c6ead39ba0806fd42b099f569554bfa",
+    "clareza": "Eixo espacial e critério visível por zona; cobre a lâmina 149, as questões de prova e o Junqueira.",
+    "lacunas": [
+     {
+      "resposta": "resting",
+      "pista": "Unchanged hyaline cartilage:",
+      "alternativa": "reserve",
+      "porque_nao": "Reserve zone é sinônimo usado em alguns textos para a zona de repouso; a aula e o IO dizem repouso e \"unchanged\" sustenta resting; ressalva leve."
+     },
+     {
+      "resposta": "proliferation",
+      "pista": "Flattened chondrocytes dividing in stacked columns:",
+      "alternativa": "seriate",
+      "porque_nao": "Seriate (seriada) é o nome alternativo citado no verso; a frente fala em \"dividing\", que induz proliferation; só um dos nomes é cobrado e o verso registra o outro."
+     },
+     {
+      "resposta": "hypertrophic",
+      "pista": "Swollen chondrocytes storing glycogen, matrix thinned to septa:",
+      "alternativa": "calcified cartilage",
+      "porque_nao": "A zona calcificada vem depois, com septos mineralizados e células mortas; aqui as células estão inchadas e vivas, armazenando glicogênio."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Epiphyseal plate",
+       "funcao": "Título: nomeia o assunto (placa epifisária) e a direção, sem ser resposta; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "zonas-2-org",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Continuação da sequência (calcificação com morte celular e ossificação com osso sobre os septos). O título repete \"Epiphyseal plate\", que entrega o termo de cartilagem-persistente (ver aquele card).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "eb1a1bdd6fe230baf49aff348281fa91df63c20341c7604d9e594ed19aade8df",
+    "clareza": "Completa a sequência em duas zonas com critério visível; liga o disco à ossificação endocondral.",
+    "lacunas": [
+     {
+      "resposta": "calcified cartilage",
+      "pista": "Septa mineralize and the last chondrocytes die:",
+      "alternativa": "hypertrophic",
+      "porque_nao": "A hipertrófica é a zona anterior (células inchadas, vivas); aqui os septos mineralizam e as últimas células morrem, que é a zona de cartilagem calcificada."
+     },
+     {
+      "resposta": "ossification",
+      "pista": "Capillaries and osteoblasts lay bone on the septa:",
+      "alternativa": "calcified cartilage",
+      "porque_nao": "Seria a linha anterior; aqui há capilares e osteoblastos depositando osso, o que define a zona de ossificação."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "Epiphyseal plate",
+       "funcao": "Título: nomeia o assunto e o ponto da sequência, sem ser resposta; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "largura-diafise",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. \"Widening\" saiu da frente; \"thickness\" e \"diameter\" ainda cabem (ressalva leve), mas o verso e a lâmina 151 usam largura.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "b5e1552c4ce8c846f87cfc06133d7cfe0b1d8047b1207cfc1c91d6348020c484",
+    "clareza": "Mecanismo (aposição sob o periósteo e reabsorção interna) bem explicado, sem raiz vazando.",
+    "lacunas": [
+     {
+      "resposta": "width",
+      "pista": "while osteoclasts resorb the inner surface, enlarging the marrow canal",
+      "alternativa": "thickness",
+      "porque_nao": "Thickness cabe em sentido e a lâmina diz crescimento em largura; ressalva leve de sinônimo."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "under the periosteum",
+       "funcao": "Localização: mostra onde o osso novo é depositado (sob o periósteo), mecanismo do crescimento em largura; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "plasticidade",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Os dois lados no mesmo índice, com a causa (lado pressionado × tracionado), como no Junqueira. Ressalvas leves de sinônimo.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "08f1d8e279886206aec8a76c0d5782e3e631a05381289931f495f3850260f381",
+    "clareza": "Exemplo ortodôntico com os dois processos acoplados da remodelação; lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "resorption",
+      "pista": "pressure moves a tooth by bone",
+      "alternativa": "removal",
+      "porque_nao": "Removal é paráfrase e caberia; o termo ósseo é reabsorção (resorption), usado pela aula e pelo Junqueira; ressalva leve."
+     },
+     {
+      "resposta": "formation",
+      "pista": "on the side it presses and bone",
+      "alternativa": "deposition",
+      "porque_nao": "Deposition é sinônimo de formação óssea e cabe; o lado tracionado fixa o sentido; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "orthodontic",
+       "funcao": "Exemplo: o aparelho ortodôntico é o caso concreto de remodelação sob força; fora das lacunas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "remodelacao-celulas",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Remodelação precisa dos dois tipos celulares (falsa da lâmina 159); o verso acrescenta que novos ósteons se formam em canais de reabsorção.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "cfe45b7200f3821bc9f4cb5e971d58f8d6a7ccdd62fdeaaa94d34aa49408b2f3",
+    "clareza": "Liga reabsorção (osteoclasto) e deposição (osteoblasto) como o par que remodela.",
+    "lacunas": [
+     {
+      "resposta": "osteoblasts",
+      "pista": "osteoclasts resorbing old bone and",
+      "alternativa": "osteocytes",
+      "porque_nao": "Osteócitos mantêm a matriz e sinalizam, mas quem deposita lamelas novas é o osteoblasto; a frente já nomeia osteoclastos reabsorvendo e pede o par que deposita."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "both cell types",
+       "funcao": "Contexto: indica que a remodelação precisa dos dois tipos celulares, de modo que a lacuna complete o par; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "calo-mole",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como sequência de fato-chave (lâmina 154). Ressalva leve: o negrito em \"soft\" faz parte da expressão \"soft callus\", cuja segunda palavra é a lacuna. Descrever é aceitável aqui: sequência da lâmina 154, com a origem das células no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "18c0d585af5846472e1c09eb648d98393469db51da8f717b84cd9de33180ecd1",
+    "clareza": "Descreve o que ocupa a falha logo após a fratura e o nomeia; o verso diz de onde vêm as células.",
+    "lacunas": [
+     {
+      "resposta": "callus",
+      "pista": "fill the gap as a",
+      "alternativa": "scar",
+      "porque_nao": "Scar (cicatriz) cabe como metáfora, mas o osso consolida sem cicatriz e o termo da aula é calo mole; \"soft\" já está visível."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "soft",
+       "funcao": "Atributo: o adjetivo \"soft\" distingue este calo do ósseo da fase seguinte; fora da lacuna, mas completa a expressão \"soft callus\"."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "calo-osseo",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve de sinônimo (\"woven\", do AnKing). Sequência calo mole, calo ósseo de osso primário, remodelação em lamelar; o verso diz que o osso cicatriza sem cicatriz.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "80ad4011c9bac586a789122302b7967e2a7364cf30a4ca81d10a2d23ae6fae5b",
+    "clareza": "Cadeia reparo (osteoprogenitoras, calo ósseo de osso primário, remodelação pela carga).",
+    "lacunas": [
+     {
+      "resposta": "primary",
+      "pista": "bone, which loading later remodels into lamellar bone",
+      "alternativa": "woven",
+      "porque_nao": "Woven é sinônimo de osso primário no AnKing e cabe; o slide 155 e a prova usam primário e \"lamellar\" na frase fecha o par; ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "bony callus",
+       "funcao": "Contexto: nomeia a fase em que o calo ósseo é feito de osso primário; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "condrogenese",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado. Cobre L11 e a questão de prova (condroblasto vem de célula mesenquimal, não de fibroblasto). Ressalva leve: a raiz \"chondro-\" de chondrogenesis fica ao lado de chondroblasts; o que se decide é blasto × cito, e \"start to secrete matrix\" resolve.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "18ec83d5f352a8ad03bd1954a18b5733d88e26c4e541b9984295be3d18ffe718",
+    "clareza": "Cadeia curta (célula mesenquimal arredonda, se multiplica, vira condroblasto basófilo e começa a secretar matriz); lê-se sozinho e o verso afasta o fibroblasto.",
+    "lacunas": [
+     {
+      "resposta": "chondroblasts",
+      "pista": "cells round up, retract their processes and multiply into basophilic",
+      "alternativa": "chondrocytes",
+      "porque_nao": "Chondrocytes são as células maduras presas na matriz que as afasta; quem \"começa a secretar\" a matriz é o condroblasto recém-formado; a raiz chondro- comum aos dois não separa, daí a ressalva leve."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "mesenchymal",
+       "funcao": "Origem: nomeia o ponto de partida mesenquimal, contra o fibroblasto da questão falsa da prova; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "condroblasto-reserva",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve: \"lipids and glycogen\" são dois itens numa lacuna de três palavras ({{c1::lipids}} and {{c1::glycogen}} seria mais limpo), e o Extra repete o condroblasto periférico de condroblasto-condrocito. A lâmina 22 traz mesmo o fato (não é vazia).",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "3473b3a7a2e9d142d8499078270f779176e9ff3c7328eed9b26d5224169ec601",
+    "clareza": "Diz o que a célula jovem armazena e para que (combustível da secreção intensa de matriz); lê-se sozinho.",
+    "lacunas": [
+     {
+      "resposta": "lipids and glycogen",
+      "pista": "to fuel their intense secretion of matrix",
+      "alternativa": "glucose",
+      "porque_nao": "Glucose é a fonte imediata, mas a lâmina 22 e a monitoria falam em lipídeos e glicogênio como reserva, e \"store\" favorece reservas e não glicose circulante."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "chondroblasts",
+       "funcao": "Contexto: nomeia a célula jovem que sintetiza matriz, sujeito do verbo; fora da lacuna."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "hialina-basofila",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado. A frente agora exclui a elástica (matriz uniforme, sem áreas rosadas) e a fibrocartilagem (rosa). Descrever é aceitável aqui: critério de identificação do simulado (Q1, Q3, Q4), com o porquê no verso.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "5cde9feff2c6c0a55f16591fdbff8c14b9b44beae20a7854c5f4e2a15983cf9b",
+    "clareza": "Critério de identificação da hialina (condrócitos em lacunas, matriz basófila uniforme, sem fibras nem áreas rosadas); o verso explica por que as fibrilas não aparecem.",
+    "lacunas": [
+     {
+      "resposta": "hyaline",
+      "pista": "matrix, with no pink areas and no visible fibers, identify",
+      "alternativa": "elastic",
+      "porque_nao": "A elástica mostra áreas rosadas de elastina (gabarito Q4 e verso de orceina), que a frente exclui com \"no pink areas\"; a fibrocartilagem também é rosa."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "basophilic",
+       "funcao": "Atributo observável: a basofilia é o critério do simulado; fora da lacuna, agora acompanhada da exclusão das áreas rosadas."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  },
+  {
+   "key": "orceina",
+   "veredito": "ok",
+   "profundidade": "explica",
+   "problema": "Aprovado com ressalva leve: \"such as\" abre outros corantes de elástica (resorcina-fucsina), embora as fontes citem só a orceína. O verso de elastica revelava \"orcein\" (corrigir lá). Descreve pouco: explica por que precisa de corante especial.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "91e06612ba60d2accb778d50975fd0f5a03da18e866257f4880e0c57f204dcc9",
+    "clareza": "Liga a fibra pouco visível em rotina ao corante especial; o verso diz como a matriz aparece em hematoxilina e eosina.",
+    "lacunas": [
+     {
+      "resposta": "orcein",
+      "pista": "so they are revealed with a special stain such as",
+      "alternativa": "resorcin-fuchsin",
+      "porque_nao": "Resorcina-fucsina também cora fibras elásticas, mas não aparece na aula, no Junqueira nem no simulado, que só citam a orceína; a lacuna cobra o exemplo das fontes."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "elastic fibers",
+       "funcao": "Alvo do corante: nomeia o que fica invisível na rotina; fora da lacuna, guia a ligar o corante especial à fibra."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": ""
+  },
+  {
+   "key": "alavanca",
+   "veredito": "ok",
+   "profundidade": "descreve",
+   "problema": "Aprovado como fato-chave do mapa mental (F6p1). Descrever é aceitável aqui (função citada na aula e no Junqueira, com mecanismo \"turning contraction into movement\" e o verso somando proteção e medula). Ressalva leve: \"levers\" é previsível pelo contexto.",
+   "padroes": [],
+   "revisao_feedback": {
+    "sha256": "0cf9b59681ec5e8acc3e1b901506c9f047eb1ff2cda422e4c3a64c3382bcb7f9",
+    "clareza": "Diz que o osso é alavanca e o que ela produz; o verso acrescenta proteção e hematopoese.",
+    "lacunas": [
+     {
+      "resposta": "levers",
+      "pista": "for skeletal muscles, turning their contraction into",
+      "alternativa": "anchors",
+      "porque_nao": "Anchors caberia em sentido, mas \"turning their contraction into useful movement\" é a definição de alavanca; ressalva leve de resposta previsível."
+     }
+    ],
+    "destaques": {
+     "Text": [
+      {
+       "trecho": "useful movement",
+       "funcao": "Resultado: nomeia o que a alavanca produz; fora da lacuna, mas ajuda a inferir a resposta (leve)."
+      }
+     ],
+     "Extra": []
+    }
+   },
+   "resolucao": "aceito: descrever é aceitável aqui (figura, lista da lâmina ou fato de prova), como o revisor registrou"
+  }
+ ],
+ "risco_leech": [
+  {
+   "key": "cartilagem-avascular",
+   "posicao": 1,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador \"Como a cartilagem é nutrida\": pericôndrio com capilares (maioria), líquido sinovial (articular) e difusão pela água; avascular, pericondrio-vasos, espessura-limitada e condrocito-anaerobio (cinco cards na mesma cadeia sem vasos, difusão, limite de espessura) viram linhas de verso ou se fundem em dois cards",
+   "resolucao": ""
+  },
+  {
+   "key": "espessura-limitada",
+   "posicao": 2,
+   "criterio": "duplica-organizador",
+   "organizador_que_absorve": "Fundir com condrocito-anaerobio numa cadeia: sem capilares, pouco oxigênio, glicólise anaeróbia, limite de espessura; o Extra de um já dá a resposta do outro",
+   "resolucao": ""
+  },
+  {
+   "key": "crescimento-org",
+   "posicao": 3,
+   "criterio": "familia",
+   "organizador_que_absorve": "Mantê-lo como único organizador de crescimento (intersticial × aposicional) e reduzir aposicao-adulto e o verso de grupo-isogeno a linhas de verso; hoje intersticial e aposicional se repetem em três cards",
+   "resolucao": ""
+  },
+  {
+   "key": "matrizes-org",
+   "posicao": 4,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Capsular, territorial e interterritorial se confundem pelo nome; manter o organizador com c1 nos três, retirar a lacuna \"capsular\" de capsular-basofilia (duplica a mesma resposta) e usar a figura da lâmina 40",
+   "resolucao": ""
+  },
+  {
+   "key": "osso-primario",
+   "posicao": 5,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Osso primário × lamelar\" com os sinônimos no verso (woven, imaturo, não lamelar; maduro, secundário) e c1 nos dois nomes; osso-primario, osso-lamelar, primario-adulto e calo-osseo repetem o par",
+   "resolucao": ""
+  },
+  {
+   "key": "howship",
+   "posicao": 6,
+   "criterio": "familia",
+   "organizador_que_absorve": "Organizador do osteoclasto \"do lado do osso para dentro\": lacuna de Howship, zona clara, borda franzida (três partes com nomes parecidos e IOs de Howship e borda já no deck); howship e borda-franzida repetem a resposta dos IOs",
+   "resolucao": ""
+  },
+  {
+   "key": "zonas-1-org",
+   "posicao": 7,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Cinco zonas com nomes semelhantes (repouso, proliferação, hipertrófica, calcificada, ossificação) mais seis IOs; os dois organizadores já absorvem, e os IOs podem ficar só com o reconhecimento; atenção a \"calcified cartilage\" × \"ossification\"",
+   "resolucao": ""
+  },
+  {
+   "key": "placa-20-anos",
+   "posicao": 8,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Número isolado \"20\" mais o AnKing do estrógeno que fecha a placa e cartilagem-persistente: um organizador \"Números e marcos da aula\" com 95% da matriz, 90% do colágeno ósseo, 20 anos e 100 µm, ou fundir placa-20-anos no verso de cartilagem-persistente",
+   "resolucao": ""
+  },
+  {
+   "key": "matriz-ossea-proporcao",
+   "posicao": 9,
+   "criterio": "arbitrario",
+   "organizador_que_absorve": "Número com fontes divergentes (50 a 65%); cobrar compressão × tração no mesmo índice, como proposto, absorve o número no verso",
+   "resolucao": ""
+  },
+  {
+   "key": "osteoblasto-basofilo",
+   "posicao": 10,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Entidade osteoblasto × atributos (camada única, basofilia, fosfatase alcalina e osteocalcina, junção gap) em quatro autorais mais o IO; um organizador \"Osteoblasto: o que se vê, o que secreta\" absorve camada, basofilia e marcadores",
+   "resolucao": ""
+  },
+  {
+   "key": "osteocito-origem",
+   "posicao": 11,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Entidade osteócito × atributos (origem, canalículos, manutenção, mecanotransdução) em quatro autorais mais os IOs; as lacunas por célula (osteoblasto aprisionado, osteócito que sente a carga) absorvem origem e função",
+   "resolucao": ""
+  },
+  {
+   "key": "fibro-intermediaria",
+   "posicao": 12,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Fibrocartilagem × hialina\" (pericôndrio, colágeno I e II, cor, fileiras, locais) absorve fibro-intermediaria, fibro-acidofila, fibro-locais e pericondrio-ausente",
+   "resolucao": ""
+  },
+  {
+   "key": "pericondrio-camadas",
+   "posicao": 13,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Pericôndrio × periósteo\" (fibrosa × condrogênica, fibrosa × osteogênica, vasos, fibras de Sharpey); pericondrio-camadas, pericondrio-vasos e periosteo-osteogenico repetem o paralelo",
+   "resolucao": ""
+  },
+  {
+   "key": "largura-diafise",
+   "posicao": 14,
+   "criterio": "cruzamento",
+   "organizador_que_absorve": "Organizador \"Crescimento do osso longo\": comprimento pela placa epifisária (endocondral) × largura por aposição no periósteo (intramembranosa); absorve largura-diafise e a lacuna de cartilagem-persistente",
+   "resolucao": ""
+  }
+ ],
+ "deck": {
+  "media_palavras": 20.7,
+  "cards_com_figura": 54,
+  "autorais_total": 81,
+  "autorais_ok": 79,
+  "autorais_corrigir": 2,
+  "autorais_graves": 0,
+  "profundidade_descreve": 27,
+  "faltas": 11,
+  "autoral_pct_cards": 59.7,
+  "figuras_autorais": 4,
+  "io_kenhub_novos": 29,
+  "io_kenhub_compartilhados": 20,
+  "anking_com_imagem": 1
+ },
+ "observacoes": {
+  "idioma": "UC02-JANELAS pede frente em português para o autoral; a corrida inteira (e a hi05) usa frente em inglês, como o AnKing (MODELOS-AUTORAL C6). As propostas seguem o inglês; a decisão fica com o executor e com Davi.",
+  "autoral_acima_de_15pct": "77 de 129 cards (59,7%) são autorais, acima dos 15% que pedem busca auditada; a justificativa de lacuna é padronizada (\"nenhum card curto diz a relação deste item\"). Existem candidatos longos da família Cloze-AnKingMa para cartilagem-avascular (1701423191551), elastica (1701429038974), pericondrio-ausente (1701428923159 e 1701423410270), endosteo (1701432809826), osteocito-origem (1701433880335) e matriz-ossea/colageno-osso (1701436153132, 1701436495652); são parágrafos fora do padrão curto, aceitáveis como motivo, mas o executor deve registrar por que não os adaptou.",
+  "lint_falso_positivo": "Avisos de \"sigla sem nome por extenso: II\" (cartilagem, colágeno tipo II) e \"raiz da resposta: osteoid\" são falsos positivos; o aviso de raiz em pericondrio-camadas e em elastica é real.",
+  "figuras": "As quatro figuras abertas e medidas: fibrocartilagem 668 por 723 px (389 por 421 a 390 px), osso lamelar 925 por 1075, osso primário 917 por 1112, picrosirius 951 por 1423 (389 por 582, alto demais). Fibrocartilagem traz letras T, F, C, M e setas da fonte sem legenda e parece uma inserção tendão-cartilagem; osso lamelar traz chamadas \"O\". Primário e picrosirius estão limpos e focais.",
+  "compartilhados_e_io": "Não vi o conteúdo dos 29 IO novos, dos IO e cópias vivas compartilhados nem dos 9 AnKing, só os nomes e motivos do plano; julguei repetição entre IO e autoral pelo alvo (Howship, borda franzida, linha de cimento, colar ósseo, grupo isógeno): o IO cobre o reconhecimento e o autoral o porquê, o que é ganho declarado, mas ver risco_leech.",
+  "excluidos_e_fora": "Os 13 IO excluídos e os três itens fora do recorte (doenças ósseas, hormônios do osso, articulações) têm motivo plausível e foram aceitos.",
+  "fidelidade": "Conferidos contra o Junqueira (pdf 146 a 165): até 200 proteoglicanos por ácido hialurônico, espessura máxima limitada pelos capilares, elástica com pericôndrio e crescimento aposicional, osteocalcina local e à distância, ausência de difusão na matriz calcificada, lamelas jovens pouco calcificadas, exemplo ortodôntico, circunferencial externo mais desenvolvido, picrosirius com cartilagem calcificada roxa e osso novo vermelho. Divergência anotada: proporção mineral do osso (slide 50 a 60%, Junqueira cerca de 50%, mapa mental 65%)."
+ },
+ "plan_hash_final": "f2d5ac39bf1112a2",
+ "segunda_passada": {
+  "execucao": "2026-11-19 23:55 revisor-unico-hi06-segunda-20261119",
+  "plan_hash": "ec5b68295b55bfd4",
+  "resumo": "Rejulgados 34 autorais (29 mudados e 5 novos) e a figura nova de matrizes-org; colageno-osso removido. Sem graves. Ainda corrigir (leves): pericondrio-camadas, matrizes-org, elastica, matriz-ossea-proporcao, compacto-esponjoso, osso-lamelar, espicula-mista, picrosirius, hialina-basofila. Terceira passada: ainda corrigir (leve): pericondrio-camadas, osso-lamelar.",
+  "terceira": {
+   "execucao": "2026-11-20 00:10 revisor-unico-hi06-terceira-20261119",
+   "plan_hash": "3479aa205ce56ece"
+  }
+ }
+}

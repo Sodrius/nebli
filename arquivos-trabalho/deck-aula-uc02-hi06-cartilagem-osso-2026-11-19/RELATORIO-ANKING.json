@@ -1,0 +1,254 @@
+{
+  "selection_hash": "f2d5ac39bf1112a2",
+  "notas": [
+    {
+      "key": "ak1497379168285",
+      "source_nid": 1497379168285,
+      "fields_hash": "e49df268c21c1cc6bd688ba4ca90da84d444d404918233f828f390c771fad6a9",
+      "source_hash": "6909798526826da929a3c18efbd4f37a91a6782a0e590fe419bf8b11be2a06db",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Osteo</b>{{c1::<b>blasts</b>}} build bone by <i>secreting</i> {{c2::<b>collagen</b>}}, and catalyze {{c3::<b>mineralization</b>}} via secretion of {{c4::<b>alkaline phosphatase </b>(ALP)}}",
+          "depois": "<b>Osteo</b>{{c1::blasts}} build bone by <i>secreting</i> {{c2::collagen}}, and catalyze {{c3::mineralization}} via secretion of {{c4::alkaline phosphatase (ALP)}}",
+          "motivo": "negrito tirado de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1497379561184",
+      "source_nid": 1497379561184,
+      "fields_hash": "30930748b60123a326188ca561a87e083ecee7f530aa1e69438a7381cde42d80",
+      "source_hash": "d8e4615bbbd9410b23f7ce9505e6fdc10d41a310c0a9183b3c4b32a11c322219",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Osteo{{c1::clasts}} differentiate from a <u>fusion</u> of {{c2::<b>monocyte</b>/<b>macrophage</b> <b>lineage</b> <b>precursors</b>}}",
+          "depois": "Osteo{{c1::clasts}} differentiate from a <u>fusion</u> of {{c2::monocyte/macrophage}} lineage precursors",
+          "motivo": "lacuna reduzida a monocyte/macrophage, com lineage precursors fora dela e sem negrito (regra de forma: lacuna até 3 palavras); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1463675577271",
+      "source_nid": 1463675577271,
+      "fields_hash": "bc490a0f8395651d6079559cd547f3fa1e4df68d0e70d91b7173d12c2551a535",
+      "source_hash": "894e9ed5518776eae76a388cfeaff7f870d7a7203d0c6c62ec5605c449a63e92",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1497379531634",
+      "source_nid": 1497379531634,
+      "fields_hash": "6ef0b548a7313cce9ea27aee618db6c554be52f04bd2fff419546ab3f2751ea2",
+      "source_hash": "2287fe13deaf38c183ee9e7590a482e0a33602fbcb7054fc6941602140525ddb",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Osteo{{c1::clasts}} <i>dissolve</i> bone by <u>secreting</u> {{c2::<b>H<sup>+</sup></b>}} and {{c3::<b>collagenases</b>}}",
+          "depois": "Osteo{{c1::clasts}} <i>dissolve</i> bone by <u>secreting</u> {{c2::H<sup>+</sup>}} and {{c3::collagenases}}",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1497378883453",
+      "source_nid": 1497378883453,
+      "fields_hash": "e59028e6caaa36586e8cf709e770ff2116a37c699610e8b8dd101852ee047f75",
+      "source_hash": "842aeba0916c25b4003dc83a54c0c83c23423c2cf6dd7b05b47206a695de94ad",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "In adults, <u>woven</u> bone is seen {{c1::after <b>fractures</b>}} and in {{c2::<b>Paget disease</b>}}",
+          "depois": "In adults, <u>woven</u> bone is seen {{c1::after fractures}} and in {{c2::Paget disease}}",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1497379005837",
+      "source_nid": 1497379005837,
+      "fields_hash": "8a9b00a711190fdc30f83da2467b288c5c5d9204dacf402b5875d5398c198614",
+      "source_hash": "24a60249638396450b0285567d8f2efd9a6f8b2e07c9386fc8b58b1e3a9ee355",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "In {{c3::<b>membranous</b>}} ossification, {{c1::<b>woven</b>}} bone is formed <b>{{c4::directly (without cartilage)::how?}}</b> before later being <i>remodeled </i>to {{c2::<b>lamellar</b>}} bone",
+          "depois": "In {{c3::membranous}} ossification, {{c1::woven}} bone is formed {{c4::directly (without cartilage)::how?}} before later being <i>remodeled </i>to {{c2::lamellar}} bone",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1497378692922",
+      "source_nid": 1497378692922,
+      "fields_hash": "0d2044ff518f1571f1c12d10608cf74c8f0594b99182da5fe897dd0c0f96c6ee",
+      "source_hash": "7edd8dd0754f69d8764d8b4f0d8aef696603806eaee7a7c4e52154521d29e50b",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "In {{c1::<u>endochondral</u>}} ossification, <b>osteoblasts</b> and <b>osteoclasts</b> <i>replace</i> cartilage with a matrix of {{c2::<b>woven</b>}} bone and then remodel to {{c3::<b>lamellar</b>}} bone",
+          "depois": "In {{c1::endochondral}} ossification, <b>osteoblasts</b> and <b>osteoclasts</b> <i>replace</i> cartilage with a matrix of {{c2::woven}} bone and then remodel to {{c3::lamellar}} bone",
+          "motivo": "formatação tirada de dentro das lacunas (regra de forma); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "ak1497379898641",
+      "source_nid": 1497379898641,
+      "fields_hash": "4f7f62d62ea3d921af1a6929a65d023ea5e139707992f57e87dd62b03648346f",
+      "source_hash": "cae5604c7940d1bf68f403aeda2e539a7b5c2735015a7580b194252a7b5e448a",
+      "alteracoes": []
+    },
+    {
+      "key": "ak1497379939080",
+      "source_nid": 1497379939080,
+      "fields_hash": "db94f427d8ab6531402c913b31beb0f72b4ee4a1d2fe9059afe2d04e9eccde37",
+      "source_hash": "b370c1c2ba26341bfb15f8c335755c948ebd1b1366cd8b0d6d9452307369b23e",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "<b>Estrogen deficiency</b> leads to increased cycling of {{c2::bone remodeling and resorption}}, increasing risk of {{c1::osteoporosis}}",
+          "depois": "<b>Estrogen deficiency</b> leads to increased cycling of bone {{c2::remodeling}} and resorption, increasing risk of {{c1::osteoporosis}}",
+          "motivo": "lacuna reduzida a remodeling, com and resorption fora dela (regra de forma: lacuna até 3 palavras); conteúdo igual"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794810605447",
+      "source_nid": 1488235653746,
+      "fields_hash": "68804a6e0cca09eb3159b1042b31cc8620b877bed1bb180567b5807fd030a43d",
+      "source_hash": "390d4290b501b8188749fb640c8bc13a4080bac348691260d5d843265c56233b",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1795108624160",
+      "source_nid": 1468250242901,
+      "fields_hash": "9702e9584752b854d73fd5ddb33ad97ac8316b562671e0f11a8ccea6352f50fb",
+      "source_hash": "0ab87df5eeb8eb3d638571428c3257db863e3c975122f91cef7ff95f62d91825",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1794791975394",
+      "source_nid": 1497378642558,
+      "fields_hash": "12d6a4d168c79fa29fb9190d8eb8584e9c4e63713f9607477f767c733f8fd8d3",
+      "source_hash": "356e5728df0f0daae4a64a2d2055577b86456b543894f8fded50b9aaa8d75cb0",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "In {{c1::<u>endochondral</u>}} ossification, a(n) {{c2::<b>hyaline cartilage</b>::specific}} model is first made by <b>chondrocytes</b>",
+          "depois": "In {{c1::endochondral}} ossification, a(n) {{c2::hyaline cartilage::specific}} model is first made by <b>chondrocytes</b>",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1795108623785",
+      "source_nid": 1468250234549,
+      "fields_hash": "c9e6a0cd3528e32cd0480460cc8478d6ff63adb0b554a388c7accb10553bce27",
+      "source_hash": "e88376d9fe876cd2e24c7ad7645f61d81ae5c148d5fc76592e85f5e9a8468b62",
+      "alteracoes": []
+    },
+    {
+      "key": "sh-1794791977916",
+      "source_nid": 1497379370911,
+      "fields_hash": "d272fac51e3ff81a5302b80491356b47749e28ff0ea5921923fa62c2f982ff14",
+      "source_hash": "6c70f50ac758d50d6b2aa86f580a8277175698d1b46459405f5d94d336d8d6d2",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Osteo{{c3::blasts}} differentiate from {{c1::<b>mesenchymal stem</b>}} cells in the {{c2::<b>periosteum</b>}}",
+          "depois": "Osteo{{c3::blasts}} differentiate from {{c1::mesenchymal stem}} cells in the {{c2::periosteum}}",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<em><img src=\"75a97de334a431e0910dd9a6915c6424.jpg\"></em><br><span style=\"font-size: 10pt;\"><em>Photo credit: <a href=\"https://commons.wikimedia.org/wiki/File:Bone_cross-section.svg\">Pbroks13</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons</em></span>",
+          "depois": "<em><img src=\"75a97de334a431e0910dd9a6915c6424.jpg\"></em>",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794791983266",
+      "source_nid": 1792603707437,
+      "fields_hash": "6012fbadc72bf928e057d29dd58b003d82275cefd9b9dec236e199855b76fefa",
+      "source_hash": "6d44ba46f65220845efd4656a1188bf91ded72654c276f2c24352a5490301211",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Os feixes colágenos que ancoram o periósteo ao osso são as {{c1::Perforating collagen fibre bundles (Sharpey fibers)}}.",
+          "depois": "Os feixes de colágeno que ancoram o <b>periósteo</b> ao <u>osso</u> são as fibras {{c1::perfurantes}} (de Sharpey).",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "Perforating collagen fibre bundles (Sharpey fibers)",
+          "depois": "Tendons and ligaments insert into the periosteum and, through these fibers, into the bone.",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794791980943",
+      "source_nid": 1559529270761,
+      "fields_hash": "ab2d948f5e605bfe3f602e8a1136375539b3f2839832901ea79a4b31755d161b",
+      "source_hash": "e919cc0edbeca4645d4444f3759943064152f955f37137c94317c4352f73d18c",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "{{c1::Osteon}} is&nbsp;the chief&nbsp;structural unit&nbsp;of {{c2::<i>compact (cortical)</i>}}<i>&nbsp;bone</i>.",
+          "depois": "{{c1::Osteon}} is&nbsp;the chief&nbsp;structural unit&nbsp;of {{c2::compact (cortical)}}<i>&nbsp;bone</i>.",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        },
+        {
+          "campo": "Extra",
+          "antes": "<div>Consist of concentric bone layers&nbsp;called&nbsp;<b>lamellae</b>, which surround a long hollow passageway, the&nbsp;<u>Haversian canal</u>.</div><div><img src=\"92194ac4b5883395bb96fdf53f59e5e0.jpg\" width=\"400\"><br></div><div><span style=\"font-size: 10pt;\"><i>Photo credit:&nbsp;<a href=\"https://commons.wikimedia.org/wiki/File:Bone_unit_-_Osteon_--_Smart-Servier.jpg\">Laboratoires Servier</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons</i></span></div><br><div><a href=\"https://boxes.khanacademy.org/science/health-and-medicine/human-anatomy-and-physiology/skeletal-system/v/microscopic-structure-of-bone-haversian-system\">Microscopic Structure of Bone (Khan Academy)</a></div>",
+          "depois": "Concentric bone layers called <b>lamellae</b> surround a long hollow passageway, the <u>Haversian canal</u>.<br><br><img src=\"92194ac4b5883395bb96fdf53f59e5e0.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794791981791",
+      "source_nid": 1559530027775,
+      "fields_hash": "63aef2103a7506f8fcf0ea683e6440153142f5c0ad855a1fcb25e0ae7e0cbd46",
+      "source_hash": "c0857624db5b6da7bf1009eb47d28f57e98fc823cc50327199e88d084a515682",
+      "alteracoes": [
+        {
+          "campo": "Extra",
+          "antes": "<img src=\"865c3041e2a7f65c493fbd7464ebf60e.jpg\" width=\"400\"><br><span style=\"font-size: 10pt;\"><i>Photo credt:&nbsp;<a href=\"https://commons.wikimedia.org/wiki/File:Figure_33_02_09.jpg\">CNX OpenStax</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>, via Wikimedia Commons</i></span><br><br><a href=\"https://boxes.khanacademy.org/science/health-and-medicine/human-anatomy-and-physiology/skeletal-system/v/microscopic-structure-of-bone-haversian-system\">Microscopic Structure of Bone (Khan Academy)</a>",
+          "depois": "They run along the long axis of the bone, one in the center of each osteon.<br><br><img src=\"865c3041e2a7f65c493fbd7464ebf60e.jpg\" style=\"width:100%;max-width:850px;height:auto\">",
+          "motivo": "cópia NEBLI viva associada: o verso já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794791973293",
+      "source_nid": 1497378973098,
+      "fields_hash": "618be6772c6eee50f7166b4036a482b67015005135c74fe800b91caedfe96b2e",
+      "source_hash": "bd7f74b10c9fbc43f6e3c0028f73a21721ffe89f6012d53d823579104d9a1c98",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Bones of the {{c2::<b>calvarium</b>}}, {{c4::<b>clavicle</b>}}, and {{c3::<b>face</b>}} are formed via {{c1::<u>membranous</u>}} ossification",
+          "depois": "Bones of the {{c2::calvarium}}, {{c4::clavicle}}, and {{c3::face}} are formed via {{c1::membranous}} ossification",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    },
+    {
+      "key": "sh-1794791974818",
+      "source_nid": 1497378575778,
+      "fields_hash": "a22639e177ee28e28164be5357bb2d6f644682dfaa310821cb7e2561b101fe0b",
+      "source_hash": "a3e4e11b65fea21b06ba35ca68c9df71dea95ed23c61886e7e9057dfdd70661c",
+      "alteracoes": [
+        {
+          "campo": "Text",
+          "antes": "Bones of the {{c1::<b>axial</b>}} skeleton, {{c2::<b>appendicular</b>}} skeleton, and {{c3::<b>base of the skull</b>}} are <i>formed</i> via {{c4::<u>endochondral</u>}} ossification",
+          "depois": "Bones of the {{c1::axial}} skeleton, {{c2::appendicular}} skeleton, and {{c3::skull base}} are <i>formed</i> via {{c4::endochondral}} ossification",
+          "motivo": "cópia NEBLI viva associada: o texto já foi reescrito na aula de origem; esta corrida não altera o campo"
+        }
+      ]
+    }
+  ]
+}

@@ -19,8 +19,9 @@ SHORT = "hi06"
 LESSON = "2026-uc02-histologia-06-cartilagem-osso"
 DECK = "NEBLI::UC02::P1::Histologia::06 Tecido cartilaginoso e ósseo"
 CRITERIOS = "MEMORY + MODELOS-AUTORAL + GUIA-4 + pipeline v20 (etapas travadas), 19/11/2026"
-IMGS = ("hi06-fibrocartilagem-disco.png", "hi06-osso-primario.png", "hi06-osso-lamelar.png", "hi06-picrosirius.png")
+IMGS = ("hi06-pericondrio-camadas.png", "hi06-matrizes.png", "hi06-capsular.png", "hi06-zona-clara.png", "hi06-espicula-mista.png", "hi06-osso-primario.png", "hi06-osso-lamelar.png", "hi06-picrosirius.png")
 MEDIA = {n: f"img/{n}" for n in IMGS}
+IMG = lambda n: f'<br><br><img src="{n}" style="width:100%;max-width:850px;height:auto">'
 FIG = lambda n: f'<img src="{n}" style="width:100%;max-width:850px;height:auto"><br>'
 BUSCA = ("Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); "
          "palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. ")
@@ -79,18 +80,18 @@ CARDS = [
     "A-aula", "B1", "funções da cartilagem", 9, "lâminas 7–9, resumo e Liao", organizador=True,
     extra="The firm, hydrated matrix bears pressure and stays smooth.",
     itens=["L9", "F1p1", "F22p93"], lacuna=LAC('"cartilage functions support joint growth"')),
- au("cartilagem-avascular", "Cartilage has no blood vessels, lymphatics or nerves, so its cells are fed by {{c1::diffusion}} through the hydrated matrix from capillaries of the perichondrium",
+ au("cartilagem-avascular", "Cartilage is usually avascular and has no lymphatics or nerves, so its cells are fed by {{c1::diffusion}} through the hydrated matrix from capillaries of the perichondrium",
     "V-pilar", "B1", "nutrição por difusão", 13, "lâminas 12–13, Junqueira e P3 (hialina sem vasos nem nervos)",
-    extra="Articular cartilage is fed by synovial fluid instead<br>Compression and release of the cartilage also pump fluid in and out",
+    extra="Articular cartilage is fed by synovial fluid instead<br>A few blood vessels may cross cartilage to supply other tissues, but lymphatics never do",
     itens=["L12", "L13", "F42p146", "F42p148", "F16p6g"], lacuna=LAC('"cartilage avascular nutrition diffusion perichondrium"')),
  au("espessura-limitada", "Nutrients reach chondrocytes only by diffusion through the matrix, so the lack of capillaries limits the maximum {{c1::thickness}} of cartilage",
     "A-aula", "B1", "espessura limitada", 26, "lâmina 26 e Junqueira",
     extra="Deep cells are farthest from the perichondrial capillaries.",
     itens=["L26", "F42p148"], lacuna=LAC('"cartilage thickness limited diffusion"')),
- au("matriz-funcional", "About 95% of cartilage volume lies outside the cells, so its firmness and resilience come from the {{c1::extracellular matrix}}, not from the few cells",
-    "V-prova", "B1", "matriz como elemento funcional", 14, "lâminas 14 e 38 e falsa da lâmina 63 (pouca matriz)",
-    extra="Cells are only 3 to 5% of the tissue.",
-    itens=["L14", "L38", "L63"], lacuna=LAC('"cartilage matrix 95 percent functional element"')),
+ au("matriz-funcional", ORG("<b>Cartilage matrix</b>, about 95% of the volume, is mostly water (60 to 80%) and then:<br><br>15%, resists tension: {{c1::collagen}}<br>9%, holds the water: {{c1::proteoglycans}}<br>5%, binds cells to the matrix: {{c1::glycoproteins}}"),
+    "V-pilar", "B1", "matriz como elemento funcional", 14, "lâminas 14 e 38 e falsa da lâmina 63 (pouca matriz)", organizador=True,
+    extra="Cells are only 3 to 5% of the tissue, so firmness and resilience come from the matrix.",
+    itens=["L14", "L38", "L63"], lacuna=LAC('"cartilage matrix composition percent"')),
  au("pericondrio-ausente", "Most cartilage is wrapped in perichondrium, but {{c1::articular}} cartilage and fibrocartilage have none",
     "V-prova", "B1", "onde falta pericôndrio", 15, "lâminas 15 e 20, P3 e falsa da lâmina 63 (sempre pericôndrio)",
     extra="Articular cartilage is fed by synovial fluid<br>Fibrocartilage merges with dense connective tissue",
@@ -103,7 +104,7 @@ CARDS = [
     itens=["L16", "L63", "F42p146", "F22p94"], lacuna=LAC('"types of cartilage hyaline elastic fibrocartilage"')),
 
  # ───────── B2 · pericôndrio ─────────
- au("pericondrio-vasos", "Cartilage lacks vessels, so the dense connective sheath around it, the {{c1::perichondrium}}, carries the blood and lymphatic vessels that nourish it and remove its wastes",
+ au("pericondrio-vasos", "Cartilage has no capillaries of its own, so the dense connective sheath around it, the {{c1::perichondrium}}, carries the blood and lymphatic vessels that nourish it and remove its wastes",
     "V-pilar", "B2", "função do pericôndrio", 20, "lâmina 20, P3 e Junqueira",
     extra="It is rich in type I collagen and is also the source of new chondrocytes.",
     itens=["L20", "F42p147", "F22p98", "F1p6"], lacuna=LAC('"perichondrium vessels nutrition cartilage"')),
@@ -115,6 +116,14 @@ CARDS = [
  KH("pericondrio-fibrosa", 1792603707122, "A-aula", "B2", "camada fibrosa do pericôndrio", 19, "IO do Kenhub", ["L19", "F1p10"]),
 
  # ───────── B3 · condroblastos e condrócitos ─────────
+ au("condrogenese", "In chondrogenesis, <b>mesenchymal</b> cells round up, retract their processes and multiply into basophilic {{c1::chondroblasts}} that start to secrete matrix",
+    "V-prova", "B3", "condrogênese", 11, "lâmina 11, Junqueira e P3 (condroblasto não vem de fibroblasto)",
+    extra="Cartilage arises from mesenchyme, not from fibroblasts<br>The secreted matrix then pushes the cells apart",
+    itens=["L11", "F42p148", "F16p6h"], lacuna=LAC('"chondrogenesis mesenchymal cells chondroblasts"')),
+ au("condroblasto-reserva", "Young <b>chondroblasts</b> store {{c1::lipids and glycogen}} to fuel their intense secretion of matrix",
+    "R-detalhe", "B3", "reservas do condroblasto", 22, "lâmina 22",
+    extra="They are the matrix-secreting cells at the periphery of the cartilage.",
+    itens=["L21"], lacuna=LAC('"chondroblast lipid glycogen"')),
  au("condroblasto-condrocito", "Chondroblasts near the perichondrium and chondrocytes deep in the matrix are the same cell line at different stages of {{c1::maturity}}, and both secrete matrix",
     "A-aula", "B3", "condroblasto × condrócito", 21, "lâminas 21–22 e gabarito da monitoria (condroblasto não é célula-tronco)",
     extra="The chondroblast is already a differentiated cell, not a stem cell.",
@@ -163,14 +172,14 @@ CARDS = [
     itens=["L37", "L38", "L63", "F42p146", "F16p6g"], lacuna=LAC('"glycosaminoglycans water of solvation shock absorption"')),
  au("matrizes-org", ORG("<b>Hyaline matrix</b> around an isogenous group, from the cells outward:<br><br>Narrow ring, most basophilic: {{c1::capsular}} matrix<br>Surrounding the whole group: {{c1::territorial}} matrix<br>Between groups, palest: {{c1::interterritorial}} matrix"),
     "A-aula", "B4", "matriz capsular, territorial e interterritorial", 40, "lâminas 40–41, resumo e Liao", organizador=True,
-    extra="Proteoglycans are most concentrated near the cells.",
+    extra="Proteoglycans are most concentrated near the cells." + IMG("hi06-matrizes.png"),
     itens=["L40", "L41", "F1p4", "F22p101", "F1p7"], lacuna=LAC('"capsular territorial interterritorial matrix"')),
  au("capsular-basofilia", "The capsular matrix right around chondrocytes stains deep purple because it is rich in {{c1::sulfated}} glycosaminoglycans",
     "A-aula", "B4", "basofilia da matriz capsular", 41, "lâmina 41 e Junqueira",
     extra="Its collagen is type VI (one student summary says IV, which is wrong).",
     itens=["L41", "F42p147"], lacuna=LAC('"capsular matrix basophilia sulfated glycosaminoglycans"')),
  KH("matriz-territorial", 1792603707128, "A-aula", "B4", "matriz territorial", 40, "IO do Kenhub", ["L40", "F1p8"]),
- KH("matriz-interterritorial", 1792603707126, "A-aula", "B4", "matriz interterritorial", 40, "IO do Kenhub", ["L40"]),
+ kh("kh-matriz-interterritorial", 1792603707126, "A-aula", "B4", "matriz interterritorial", 40, "IO do Kenhub; nome PT corrigido de intraterritorial para interterritorial (lâminas 40 e 41)", nome="Matriz interterritorial", itens=["L40"]),
  KH("matriz-cartilaginosa", 1792603707113, "A-aula", "B4", "matriz cartilaginosa", 31, "IO do Kenhub", ["L31"]),
 
  # ───────── B5 · crescimento ─────────
@@ -190,6 +199,14 @@ CARDS = [
     "V-prova", "B6", "cartilagem elástica", 51, "lâmina 51, simulado, Liao, Junqueira e lâmina 63 (epiglote)",
     extra="Like hyaline cartilage it has perichondrium and grows mainly by apposition, unlike the false item of slide 63.",
     itens=["L51", "L63", "F2p2", "F2p3", "F22p99", "F42p149", "F1p2"], lacuna=LAC('"elastic cartilage elastic fibers ear epiglottis"')),
+ au("orceina", "The <b>elastic fibers</b> of elastic cartilage barely show in routine staining, so they are revealed with a special stain such as {{c1::orcein}}",
+    "V-prova", "B6", "corar a elástica", 51, "simulado (elástica não corada em HE) e Junqueira",
+    extra="With hematoxylin and eosin the matrix looks bluish, with pink areas where elastin concentrates.",
+    itens=["F2p3", "F2p13", "F42p149"], lacuna=LAC('"elastic cartilage orcein stain"')),
+ au("hialina-basofila", "Chondrocytes in lacunae inside a bluish-purple, <b>basophilic</b> matrix with no visible fibers identify {{c1::hyaline}} cartilage",
+    "V-prova", "B6", "reconhecer hialina", 47, "simulado (matriz basófila da hialina) e Liao",
+    extra="Its fine type II collagen fibrils have the same refractive index as the ground substance, so they do not show.",
+    itens=["F2p13", "F2p1", "F22p97", "F42p146"], lacuna=LAC('"hyaline cartilage basophilic matrix recognize"')),
  KH("elastica-orelha", 1792603707133, "V-pilar", "B6", "cartilagem elástica da orelha", 51, "IO do Kenhub", ["L51", "F2p2", "F2p3", "F21p4"]),
  KH("fibras-elasticas", 1792603707134, "A-aula", "B6", "fibras elásticas", 51, "IO do Kenhub", ["L51"]),
  au("fibro-fileiras", FIG("hi06-fibrocartilagem-disco.png") + "In this intervertebral disc, chondrocytes lie in {{c1::rows}} between parallel bundles of collagen, the pattern of fibrocartilage",
@@ -208,7 +225,7 @@ CARDS = [
     "V-prova", "B6", "onde há fibrocartilagem", 59, "lâmina 59 e falsas da lâmina 63 (tendão não é fibrocartilagem, fibrocartilagem não forma ossos)",
     extra="A tendon itself is dense regular connective tissue.",
     itens=["L59", "L52", "L63", "F1p2"], lacuna=LAC('"fibrocartilage intervertebral disc pubic symphysis"')),
- KH("fibrocartilagem", 1792603707120, "V-pilar", "B6", "fibrocartilagem", 56, "IO do Kenhub", ["L56", "F2p4", "F21p4"]),
+ KH("fibrocartilagem", 1792603707120, "V-pilar", "B6", "fibrocartilagem", 56, "IO do Kenhub", ["L56", "L54", "F2p4", "F21p4"]),
  KH("fasciculos-colageno", 1792603707116, "A-aula", "B6", "fascículos colágenos", 57, "IO do Kenhub", ["L57"]),
  au("nucleo-pulposo", "The soft, water-rich center of an intervertebral disc, full of hyaluronic acid, is the {{c1::nucleus pulposus}}, surrounded by the fibrocartilage of the annulus fibrosus",
     "R-detalhe", "B6", "disco intervertebral", 59, "Junqueira",
@@ -238,6 +255,10 @@ CARDS = [
     "A-aula", "B8", "reserva de cálcio", 68, "lâminas 68 e 159 e Junqueira",
     extra="Young, less mineralized lamellae exchange calcium most easily.",
     itens=["L68", "L159", "F42p164", "F6p1"], lacuna=LAC('"bone calcium reservoir calcemia"')),
+ au("alavanca", "Bones act as {{c1::levers}} for skeletal muscles, turning their contraction into useful movement",
+    "R-detalhe", "B8", "osso como alavanca", 68, "mapa mental e Junqueira",
+    extra="Bone also protects organs and houses the blood-forming marrow.",
+    itens=["F6p1", "F42p152"], lacuna=LAC('"bone lever muscles movement"')),
  S(1794896693684, "azul", "B8", "99% do cálcio", 68, "A-aula: osso guarda quase todo o cálcio (Anatomia 08)", ["L68"]),
  au("matriz-ossea-proporcao", "Bone matrix is roughly half {{c1::inorganic}}, mostly hydroxyapatite, and half organic, mostly type I collagen",
     "A-aula", "B8", "partes da matriz óssea", 70, "lâminas 70–73 e mapa mental",
@@ -247,10 +268,7 @@ CARDS = [
     "A-aula", "B8", "hidroxiapatita", 72, "lâmina 72 e Junqueira",
     extra="Magnesium, sodium and citrate appear in small amounts.",
     itens=["L72", "F42p154", "F22p103"], lacuna=LAC('"hydroxyapatite hydration shell ion exchange"')),
- au("colageno-osso", "About 90% of the organic bone matrix is collagen type {{c1::I}}, with noncollagen proteins such as glycoproteins that help mineralize and growth factors that guide repair",
-    "A-aula", "B8", "parte orgânica", 73, "lâmina 73 e Junqueira",
-    extra="Mature bone keeps its organic part after mineralization.",
-    itens=["L73", "L158", "F42p155"], lacuna=LAC('"bone organic matrix type I collagen noncollagen proteins"')),
+ K(1468250234549, "A-aula", "B8", "colágeno tipo I do osso", 73, "colágeno do osso", itens=["L73", "L158", "F42p155"]),
  au("osso-quebradico", "Bone stripped of mineral bends like a tendon, and bone stripped of collagen becomes {{c1::brittle}}, so hydroxyapatite and collagen together give hardness and toughness",
     "V-prova", "B8", "mineral + colágeno", 74, "lâminas 74 e 102, Junqueira e lâmina 158",
     extra="Acid removes the mineral but leaves collagen intact.",
@@ -483,8 +501,8 @@ CARDS = [
  K(1497379939080, "A-aula", "B14", "estrógeno e osteoporose", 153, "remodelação com predomínio da reabsorção", itens=["F42p165"], fields_override={"Text": "<b>Estrogen deficiency</b> leads to increased cycling of bone {{c2::remodeling}} and resorption, increasing risk of {{c1::osteoporosis}}"}),
 ]
 
-BOLD = {"cartilagem-avascular": "no blood vessels", "espessura-limitada": "only by diffusion", "matriz-funcional": "95%", "fibro-fileiras": "intervertebral disc", "osso-primario": "at random", "osso-lamelar": "concentric layers", "picrosirius": "calcified cartilage", "pericondrio-ausente": "wrapped in perichondrium",
-        "pericondrio-vasos": "lacks vessels", "pericondrio-camadas": "inner chondrogenic layer", "condroblasto-condrocito": "same cell line", "condrocito-forma": "Near the surface",
+BOLD = {"cartilagem-avascular": "usually avascular", "alavanca": "useful movement", "espessura-limitada": "only by diffusion", "matriz-funcional": "95%", "fibro-fileiras": "intervertebral disc", "osso-primario": "at random", "osso-lamelar": "concentric layers", "picrosirius": "calcified cartilage", "pericondrio-ausente": "wrapped in perichondrium",
+        "pericondrio-vasos": "capillaries", "pericondrio-camadas": "inner chondrogenic layer", "condroblasto-condrocito": "same cell line", "condrocito-forma": "Near the surface",
         "condrocito-superficie": "folds", "condrocito-anaerobio": "oxygen tension", "grupo-isogeno": "single chondroblast", "condronectina": "binds cells",
         "colageno-tensao": "resists compression", "proteoglicano-escova": "protein core", "agregado-hialuronico": "giant aggregates", "agua-solvatacao": "Negatively charged",
         "capsular-basofilia": "deep purple", "aposicao-adulto": "matrix stiffens", "elastica": "springs back", "fibro-intermediaria": "no perichondrium",
@@ -550,11 +568,15 @@ for c in CARDS:
         c["busca"] = BUSCA + "Para este card: " + c.get("lacuna", "")
 
 VERSO = {}
-DUPLICACAO = {}
+DUPLICACAO = {"matriz-ossea-proporcao": "ganho: o card da cartilagem divide tensão e compressão entre colágeno II e água; este divide entre colágeno I e mineral do osso", "calo-osseo": "ganho: o card de imagem reconhece o osso primário; este cobra que o calo da fratura é feito dele e depois remodelado", "osteoblasto-basofilo": "ganho: o osteoblasto é basófilo pelo RER; aqui a basofilia vem dos GAG sulfatados da matriz capsular", "endocondral-cartilagem": "ganho: na endocondral a calcificação é programada; aqui é degenerativa, do envelhecimento", "remodelacao-celulas": "ganho: na endocondral o osteoblasto deposita osso sobre a cartilagem; aqui reconstrói lamelas na remodelação", "hialina-basofila": "ganho: o organizador dos tipos cobra a fibra de cada um; este cobra o reconhecimento da hialina na lâmina (simulado)"}
 for _k, _v in DUPLICACAO.items():
     next(c for c in CARDS if c["key"] == _k)["duplicacao_ok"] = _v
 IMAGENS_VISTAS = {
- "hi06-fibrocartilagem-disco.png": "lâmina 54 (direita): disco intervertebral com condrócitos arredondados em fileiras entre feixes de colágeno, rótulos T, F, C e M do atlas, recortado sem o tendão nem as legendas",
+ "hi06-pericondrio-camadas.png": "lâmina 19: corte com o pericôndrio e as chaves fibrosa e condrogênica sobre a hialina, recortado sem o esquema",
+ "hi06-matrizes.png": "lâmina 40: esquema do grupo isógeno com matriz capsular, territorial e interterritorial e um trecho da foto com MT e Int",
+ "hi06-capsular.png": "lâmina 41: desenho de condrócitos com a matriz capsular rotulada, recortado sem o texto",
+ "hi06-zona-clara.png": "lâmina 97: esquema do osteoclasto com zona clara destacada, borda pregueada e bomba de prótons",
+ "hi06-espicula-mista.png": "lâmina 140: ossificação endocondral com cartilagem calcificada roxa coberta por osso, recortada sem os rótulos de texto",
  "hi06-osso-primario.png": "lâmina 118 (a): osso não lamelar com osteócitos distribuídos ao acaso, recortado sem o título",
  "hi06-osso-lamelar.png": "lâmina 118 (b): osso lamelar com lamelas concêntricas em volta de canais e osteócitos alinhados, recortado sem o título e sem a letra do painel",
  "hi06-picrosirius.png": "lâmina 148: disco epifisário em picrosirius-hematoxilina, cartilagem com colágeno II em roxo e osso novo com colágeno I em vermelho, recortado sem o texto",

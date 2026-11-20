@@ -34,6 +34,7 @@
     "tipos-cartilagem-org",
     "pericondrio-vasos",
     "pericondrio-camadas",
+    "condrogenese",
     "kh-condrocito",
     "grupo-isogeno",
     "kh-grupo-isogeno",
@@ -41,6 +42,8 @@
     "crescimento-org",
     "kh-hialina-traqueia",
     "elastica",
+    "orceina",
+    "hialina-basofila",
     "kh-elastica-orelha",
     "fibro-fileiras",
     "fibro-locais",
@@ -203,8 +206,8 @@
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage functions</b>:<br><br>Keeps the trachea open and the ear in shape: {{c1::support}} of soft tissues<br>Covers bone ends so they glide and cushion shocks: lining of {{c1::joint}} surfaces<br>Template that bone replaces in the embryo: formation and {{c1::growth}} of long bones</div>",
-    "Extra": "The firm, hydrated matrix bears pressure and stays smooth.",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage functions</b>:<br><br>Keeps the trachea open and the ear in shape: {{c1::support}} of soft tissues<br>Lets bone ends glide and absorb shock: lining of {{c1::articular}} surfaces<br>Template for bone: formation and {{c1::growth}} of long bones</div>",
+    "Extra": "The firm, hydrated matrix bears pressure and stays smooth",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -224,13 +227,85 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f6732f7ae7a333a1",
+   "fields_hash": "73931b6496986c59",
    "cards": [
     {
      "n": 1,
      "ord": 0,
      "flag": 4,
      "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "condrogenese",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B3",
+   "alvo": "condrogênese",
+   "evid": "Slide 11",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"chondrogenesis mesenchymal cells chondroblasts\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: lâmina 11, Junqueira e P3 (condroblasto não vem de fibroblasto) (cobrado na prova, no simulado ou nas questões das lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "L11",
+    "F42p148",
+    "F16p6h"
+   ],
+   "lacuna": "busquei \"chondrogenesis mesenchymal cells chondroblasts\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "order": 3,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
+    "NEBLI::author::uc02-hi06-condrogenese",
+    "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi06-03",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi06-20261119a"
+   ],
+   "fields": {
+    "Text": "In chondrogenesis, <b>mesenchymal</b> cells round up, retract their processes and multiply into basophilic {{c1::chondroblasts}} that start to secrete matrix",
+    "Extra": "Cartilage arises from mesenchyme, not from fibroblasts<br>The secreted matrix then pushes the cells apart",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "be9f35c7bcb4426b",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
     }
    ],
    "source_fields_hash": null,
@@ -263,7 +338,7 @@
     "F16p6g"
    ],
    "lacuna": "busquei \"cartilage avascular nutrition diffusion perichondrium\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 3,
+   "order": 4,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -272,13 +347,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi06-03",
+    "NEBLI::ordem::hi06-04",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Cartilage has <b>no blood vessels</b>, lymphatics or nerves, so its cells are fed by {{c1::diffusion}} through the hydrated matrix from capillaries of the perichondrium",
-    "Extra": "Articular cartilage is fed by synovial fluid instead<br>Compression and release of the cartilage also pump fluid in and out",
+    "Text": "Cartilage is <b>usually avascular</b> and has no lymphatics or nerves, so its cells are fed by {{c1::diffusion}} through the hydrated matrix from capillaries of the perichondrium",
+    "Extra": "Articular cartilage is fed by synovial fluid instead<br>A few blood vessels may cross cartilage to supply other tissues, but lymphatics never do",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -298,7 +373,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "bc5d606128e01e50",
+   "fields_hash": "04ee184d886eee6f",
    "cards": [
     {
      "n": 1,
@@ -321,21 +396,22 @@
    "alvo": "matriz como elemento funcional",
    "evid": "Slide 14",
    "autoria": "central",
-   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"cartilage matrix 95 percent functional element\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"cartilage matrix composition percent\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
    "espelhos": [
     1487463871778,
     1487470255062,
     1487469931164
    ],
-   "motivo": "V-prova: lâminas 14 e 38 e falsa da lâmina 63 (pouca matriz) (cobrado na prova, no simulado ou nas questões das lâminas)",
+   "motivo": "V-pilar: lâminas 14 e 38 e falsa da lâmina 63 (pouca matriz)",
    "duplicacao_ok": "",
+   "organizador": true,
    "itens": [
     "L14",
     "L38",
     "L63"
    ],
-   "lacuna": "busquei \"cartilage matrix 95 percent functional element\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 4,
+   "lacuna": "busquei \"cartilage matrix composition percent\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "order": 5,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -344,13 +420,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi06-04",
+    "NEBLI::ordem::hi06-05",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "About <b>95%</b> of cartilage volume lies outside the cells, so its firmness and resilience come from the {{c1::extracellular matrix}}, not from the few cells",
-    "Extra": "Cells are only 3 to 5% of the tissue.",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Cartilage matrix</b>, about 95% of the volume, is mostly water (60 to 80%) and then:<br><br>15%, resists tension: {{c1::collagen}}<br>9%, holds the water: {{c1::proteoglycans}}<br>5%, binds cells to the matrix: {{c1::glycoproteins}}</div>",
+    "Extra": "Cells are only 3 to 5% of the tissue, so firmness and resilience come from the matrix.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -370,7 +446,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fb3a61e4f95fb349",
+   "fields_hash": "7730467354044645",
    "cards": [
     {
      "n": 1,
@@ -410,7 +486,7 @@
     "F22p98"
    ],
    "lacuna": "busquei \"articular cartilage no perichondrium\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 5,
+   "order": 6,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -419,7 +495,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi06-05",
+    "NEBLI::ordem::hi06-06",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -484,7 +560,7 @@
     "F22p94"
    ],
    "lacuna": "busquei \"types of cartilage hyaline elastic fibrocartilage\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 7,
+   "order": 8,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -493,7 +569,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi06-07",
+    "NEBLI::ordem::hi06-08",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -555,10 +631,11 @@
     "F16p6f",
     "F1p4",
     "F1p9",
-    "F42p147"
+    "F42p147",
+    "F21p4"
    ],
    "lacuna": "busquei \"perichondrium fibrous chondrogenic layers\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 8,
+   "order": 9,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -567,13 +644,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi06-08",
+    "NEBLI::ordem::hi06-09",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "The perichondrium has an outer {{c1::fibrous}} layer of collagen and fibroblasts and an <b>inner chondrogenic layer</b> whose cells divide and become chondroblasts",
-    "Extra": "The inner layer is continuous with the cartilage.",
+    "Text": "The perichondrium has an outer layer of collagen and fibroblasts and an <b>inner layer</b> whose cells divide into new cartilage cells, the {{c1::chondrogenic}} layer",
+    "Extra": "The outer fibrous layer carries the vessels and type I collagen<br>The inner layer is continuous with the cartilage<br>In the figure the pink fibrous band lies on top and the darker band of flattened cells just above the cartilage is chondrogenic<br><br><img src=\"hi06-pericondrio-camadas.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -593,7 +670,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "b6723148e996706f",
+   "fields_hash": "81dcd02e3732aa08",
    "cards": [
     {
      "n": 1,
@@ -622,7 +699,7 @@
     "L19",
     "F1p10"
    ],
-   "order": 9,
+   "order": 10,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -631,7 +708,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi06-09",
+    "NEBLI::ordem::hi06-10",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -689,7 +766,7 @@
     "F1p6"
    ],
    "lacuna": "busquei \"perichondrium vessels nutrition cartilage\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 10,
+   "order": 11,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -698,12 +775,12 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B2",
-    "NEBLI::ordem::hi06-10",
+    "NEBLI::ordem::hi06-11",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Cartilage <b>lacks vessels</b>, so the dense connective sheath around it, the {{c1::perichondrium}}, carries the blood and lymphatic vessels that nourish it and remove its wastes",
+    "Text": "Cartilage has no <b>capillaries</b> of its own, so the dense connective sheath around it, the {{c1::perichondrium}}, carries the blood and lymphatic vessels that nourish it and remove its wastes",
     "Extra": "It is rich in type I collagen and is also the source of new chondrocytes.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -724,7 +801,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6cfc1269afc50f1e",
+   "fields_hash": "5a02aee97409f7c2",
    "cards": [
     {
      "n": 1,
@@ -761,7 +838,7 @@
     "F1p9"
    ],
    "lacuna": "busquei \"chondroblast chondrocyte maturity\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 12,
+   "order": 13,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -770,7 +847,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-12",
+    "NEBLI::ordem::hi06-13",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -825,7 +902,7 @@
     "L21",
     "F21p4"
    ],
-   "order": 13,
+   "order": 14,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -834,7 +911,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-13",
+    "NEBLI::ordem::hi06-14",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -869,6 +946,77 @@
    "hy": null
   },
   {
+   "key": "condroblasto-reserva",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B3",
+   "alvo": "reservas do condroblasto",
+   "evid": "Slide 22",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"chondroblast lipid glycogen\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: lâmina 22",
+   "duplicacao_ok": "",
+   "itens": [
+    "L21"
+   ],
+   "lacuna": "busquei \"chondroblast lipid glycogen\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "order": 15,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
+    "NEBLI::author::uc02-hi06-condroblasto-reserva",
+    "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B3",
+    "NEBLI::ordem::hi06-15",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi06-20261119a"
+   ],
+   "fields": {
+    "Text": "Young <b>chondroblasts</b> store {{c1::lipids and glycogen}} to fuel their intense secretion of matrix",
+    "Extra": "They are the matrix-secreting cells at the periphery of the cartilage.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "a1cd29d432ff9bbf",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "kh-lacuna-cartilagem",
    "kind": "kenhub",
    "src": 1792603707118,
@@ -884,7 +1032,7 @@
     "L23",
     "L42"
    ],
-   "order": 14,
+   "order": 16,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -893,7 +1041,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-14",
+    "NEBLI::ordem::hi06-16",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -946,7 +1094,7 @@
     "F21p4",
     "F16p7i"
    ],
-   "order": 15,
+   "order": 17,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -955,7 +1103,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-15",
+    "NEBLI::ordem::hi06-17",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -1014,7 +1162,7 @@
     "F42p148"
    ],
    "lacuna": "busquei \"chondrocyte shape periphery rounded deep\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 16,
+   "order": 18,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1024,13 +1172,13 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-16",
+    "NEBLI::ordem::hi06-18",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "<b>Near the surface</b> of cartilage the cells are flattened, while the more mature chondrocytes deeper inside are {{c1::rounded}}",
-    "Extra": "This gradient shows cells moving inward as they mature.",
+    "Text": "<b>Near the surface</b> of cartilage the young cells are {{c1::flattened}}, while the more mature chondrocytes deeper inside are {{c1::rounded}}",
+    "Extra": "This gradient shows cells moving inward as they mature",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1050,7 +1198,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ec0948305eaae0b8",
+   "fields_hash": "e1ad345032b08a0c",
    "cards": [
     {
      "n": 1,
@@ -1086,7 +1234,7 @@
     "F42p148"
    ],
    "lacuna": "busquei \"chondrocyte surface folds exchange\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 17,
+   "order": 19,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1096,7 +1244,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-17",
+    "NEBLI::ordem::hi06-19",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1158,7 +1306,7 @@
     "F42p148"
    ],
    "lacuna": "busquei \"cartilage thickness limited diffusion\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 18,
+   "order": 20,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1167,7 +1315,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B1",
-    "NEBLI::ordem::hi06-18",
+    "NEBLI::ordem::hi06-20",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1229,7 +1377,7 @@
     "F42p148"
    ],
    "lacuna": "busquei \"chondrocyte anaerobic metabolism low oxygen\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 19,
+   "order": 21,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1238,7 +1386,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-19",
+    "NEBLI::ordem::hi06-21",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1303,7 +1451,7 @@
     "F22p97"
    ],
    "lacuna": "busquei \"isogenous group chondrocytes one chondroblast\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 20,
+   "order": 22,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1312,7 +1460,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-20",
+    "NEBLI::ordem::hi06-22",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1369,7 +1517,7 @@
     "F2p7",
     "F1p10"
    ],
-   "order": 21,
+   "order": 23,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -1378,7 +1526,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-21",
+    "NEBLI::ordem::hi06-23",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -1428,7 +1576,7 @@
    "itens": [
     "L31"
    ],
-   "order": 23,
+   "order": 25,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -1437,7 +1585,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-23",
+    "NEBLI::ordem::hi06-25",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -1496,7 +1644,7 @@
     "F22p93"
    ],
    "lacuna": "busquei \"type II collagen tension cartilage\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 24,
+   "order": 26,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1505,13 +1653,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-24",
+    "NEBLI::ordem::hi06-26",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "In cartilage matrix, type II collagen fibrils resist {{c1::tension}}, while the water held by proteoglycans <b>resists compression</b>",
-    "Extra": "Collagen and elastin are flexible, so firmness comes from the glycosaminoglycans.",
+    "Text": "In cartilage matrix, <b>type II collagen</b> fibrils resist {{c1::tension}}, while the water held by proteoglycans resists {{c1::compression}}",
+    "Extra": "Sulfated glycosaminoglycans bind the collagen electrostatically and trap water, so the matrix is firm<br>Collagen alone is flexible",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1531,7 +1679,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "a3ed569c6841c3ec",
+   "fields_hash": "6d57e6a5c373b6ac",
    "cards": [
     {
      "n": 1,
@@ -1568,7 +1716,7 @@
     "F42p147"
    ],
    "lacuna": "busquei \"proteoglycan core protein glycosaminoglycan brush\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 25,
+   "order": 27,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1577,7 +1725,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-25",
+    "NEBLI::ordem::hi06-27",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1641,7 +1789,7 @@
     "F1p3"
    ],
    "lacuna": "busquei \"proteoglycan aggregate hyaluronic acid\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 26,
+   "order": 28,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1650,7 +1798,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-26",
+    "NEBLI::ordem::hi06-28",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1715,7 +1863,7 @@
     "F16p6g"
    ],
    "lacuna": "busquei \"glycosaminoglycans water of solvation shock absorption\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 27,
+   "order": 29,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1724,7 +1872,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-27",
+    "NEBLI::ordem::hi06-29",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1788,7 +1936,7 @@
     "F1p9"
    ],
    "lacuna": "busquei \"chondronectin glycoprotein cartilage\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 28,
+   "order": 30,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1797,7 +1945,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B3",
-    "NEBLI::ordem::hi06-28",
+    "NEBLI::ordem::hi06-30",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -1863,7 +2011,7 @@
     "F1p7"
    ],
    "lacuna": "busquei \"capsular territorial interterritorial matrix\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 29,
+   "order": 31,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -1872,13 +2020,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-29",
+    "NEBLI::ordem::hi06-31",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
     "Text": "<div data-nebli-organizacao=\"true\"><b>Hyaline matrix</b> around an isogenous group, from the cells outward:<br><br>Narrow ring, most basophilic: {{c1::capsular}} matrix<br>Surrounding the whole group: {{c1::territorial}} matrix<br>Between groups, palest: {{c1::interterritorial}} matrix</div>",
-    "Extra": "Proteoglycans are most concentrated near the cells.",
+    "Extra": "Proteoglycans are most concentrated near the cells.<br><br><img src=\"hi06-matrizes.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1898,7 +2046,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "eaf99f148fa771e0",
+   "fields_hash": "df033ed0aee4b032",
    "cards": [
     {
      "n": 1,
@@ -1927,7 +2075,7 @@
     "L40",
     "F1p8"
    ],
-   "order": 30,
+   "order": 32,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -1936,7 +2084,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-30",
+    "NEBLI::ordem::hi06-32",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -1979,12 +2127,13 @@
    "bloco": "B4",
    "alvo": "matriz interterritorial",
    "evid": "Slide 40",
-   "motivo": "A-aula: IO do Kenhub",
+   "motivo": "A-aula: IO do Kenhub; nome PT corrigido de intraterritorial para interterritorial (lâminas 40 e 41)",
    "origin": "Kenhub",
+   "nome": "Matriz interterritorial",
    "itens": [
     "L40"
    ],
-   "order": 31,
+   "order": 33,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -1993,7 +2142,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-31",
+    "NEBLI::ordem::hi06-33",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -2004,16 +2153,16 @@
     "NEBLI::source::nid-1792603707126"
    ],
    "fields": {
-    "Nome PT": "Matriz intraterritorial",
+    "Nome PT": "Matriz interterritorial",
     "Nome EN": "Interterritorial matrix",
-    "Imagem Frente": "<img src=\"khref-e677b5ab2a3ecde0df16-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-e677b5ab2a3ecde0df16-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Paler matrix between <b>isogenous groups</b>, poorer in proteoglycans</div>",
+    "Imagem Frente": "<img src=\"khref-interterritorial-mat-cea7afc2-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-interterritorial-mat-cea7afc2-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:histology-hyaline-cartilage:interterritorial-matrix:ciano-uc02-hi06",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "8bbaf6aa47d34011",
+   "fields_hash": "dea6066cadb25d87",
    "cards": [
     {
      "n": 1,
@@ -2043,13 +2192,13 @@
     1487469931164
    ],
    "motivo": "A-aula: lâmina 41 e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o osteoblasto é basófilo pelo RER; aqui a basofilia vem dos GAG sulfatados da matriz capsular",
    "itens": [
     "L41",
     "F42p147"
    ],
    "lacuna": "busquei \"capsular matrix basophilia sulfated glycosaminoglycans\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 32,
+   "order": 34,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2058,13 +2207,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B4",
-    "NEBLI::ordem::hi06-32",
+    "NEBLI::ordem::hi06-34",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "The capsular matrix right around chondrocytes stains <b>deep purple</b> because it is rich in {{c1::sulfated}} glycosaminoglycans",
-    "Extra": "Its collagen is type VI (one student summary says IV, which is wrong).",
+    "Text": "The capsular matrix right around chondrocytes is the most {{c1::basophilic}} part of the matrix because its <b>sulfated glycosaminoglycans</b> are acidic and bind hematoxylin",
+    "Extra": "Its collagen is type VI, unlike the type II of the rest of the matrix<br>It looks deep purple with hematoxylin and eosin<br><br><img src=\"hi06-capsular.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2084,7 +2233,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "accd0d3015f4bee4",
+   "fields_hash": "f5beb6da3bd2dade",
    "cards": [
     {
      "n": 1,
@@ -2125,7 +2274,7 @@
     "F22p96"
    ],
    "lacuna": "busquei \"interstitial appositional cartilage growth\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 33,
+   "order": 35,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2134,7 +2283,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi06-33",
+    "NEBLI::ordem::hi06-35",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -2196,7 +2345,7 @@
     "F42p149"
    ],
    "lacuna": "busquei \"interstitial growth early appositional later\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 34,
+   "order": 36,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2205,7 +2354,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi06-34",
+    "NEBLI::ordem::hi06-36",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -2263,7 +2412,7 @@
     "F21p4",
     "F1p1"
    ],
-   "order": 35,
+   "order": 37,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -2272,7 +2421,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-35",
+    "NEBLI::ordem::hi06-37",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -2306,6 +2455,77 @@
    "hy": null
   },
   {
+   "key": "hialina-basofila",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "reconhecer hialina",
+   "evid": "Slide 47",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"hyaline cartilage basophilic matrix recognize\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: simulado (matriz basófila da hialina) e Liao (cobrado na prova, no simulado ou nas questões das lâminas)",
+   "duplicacao_ok": "ganho: o organizador dos tipos cobra a fibra de cada um; este cobra o reconhecimento da hialina na lâmina (simulado)",
+   "itens": [
+    "F22p97",
+    "F42p146"
+   ],
+   "lacuna": "busquei \"hyaline cartilage basophilic matrix recognize\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "order": 38,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
+    "NEBLI::author::uc02-hi06-hialina-basofila",
+    "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi06-38",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi06-20261119a"
+   ],
+   "fields": {
+    "Text": "Chondrocytes in lacunae inside a uniformly bluish-purple, <b>basophilic</b> matrix, with no pink areas and no visible fibers, identify {{c1::hyaline}} cartilage",
+    "Extra": "Its fine type II collagen fibrils have the same refractive index as the ground substance, so they do not show<br>Elastic cartilage shows pink areas where elastin concentrates",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "d4bc928078d15be4",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "elastica",
    "kind": "autoral",
    "flags": {
@@ -2331,7 +2551,7 @@
     "F1p2"
    ],
    "lacuna": "busquei \"elastic cartilage elastic fibers ear epiglottis\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 37,
+   "order": 40,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2340,13 +2560,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-37",
+    "NEBLI::ordem::hi06-40",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Elastic cartilage bends and <b>springs back</b> because, besides type II collagen, its matrix has a network of {{c1::elastic fibers}}, as in the ear and epiglottis",
-    "Extra": "Like hyaline cartilage it has perichondrium and grows mainly by apposition, unlike the false item of slide 63.",
+    "Text": "The cartilage of the ear and epiglottis <b>springs back</b> after bending because its matrix has, besides type II collagen, a network of {{c1::elastic fibers}}",
+    "Extra": "Like hyaline cartilage it has perichondrium and grows mainly by apposition<br>It is more flexible and recovers its shape better than hyaline cartilage",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2366,7 +2586,77 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f616efebc6d36854",
+   "fields_hash": "cea9c5ed93f8b978",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 3,
+     "cor": "verde"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "orceina",
+   "kind": "autoral",
+   "flags": {
+    "1": 3
+   },
+   "bloco": "B6",
+   "alvo": "corar a elástica",
+   "evid": "Slide 51",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"elastic cartilage orcein stain\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "V-prova: simulado (elástica não corada em HE) e Junqueira (cobrado na prova, no simulado ou nas questões das lâminas)",
+   "duplicacao_ok": "",
+   "itens": [
+    "F42p149"
+   ],
+   "lacuna": "busquei \"elastic cartilage orcein stain\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "order": 41,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
+    "NEBLI::author::uc02-hi06-orceina",
+    "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
+    "NEBLI::escopo::aula",
+    "NEBLI::objetivo::B6",
+    "NEBLI::ordem::hi06-41",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi06-20261119a"
+   ],
+   "fields": {
+    "Text": "The <b>elastic fibers</b> of elastic cartilage barely show in routine staining, so they are revealed with a special stain such as {{c1::orcein}}",
+    "Extra": "With hematoxylin and eosin the matrix looks bluish, with pink areas where elastin concentrates.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "db2d351561e682f8",
    "cards": [
     {
      "n": 1,
@@ -2397,7 +2687,7 @@
     "F2p3",
     "F21p4"
    ],
-   "order": 38,
+   "order": 42,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -2406,7 +2696,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-38",
+    "NEBLI::ordem::hi06-42",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -2454,7 +2744,7 @@
    "itens": [
     "L51"
    ],
-   "order": 39,
+   "order": 43,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -2463,7 +2753,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-39",
+    "NEBLI::ordem::hi06-43",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -2522,7 +2812,7 @@
     "F42p149"
    ],
    "lacuna": "busquei \"fibrocartilage intermediate dense connective tissue no perichondrium\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 40,
+   "order": 44,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2531,7 +2821,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-40",
+    "NEBLI::ordem::hi06-44",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -2589,16 +2879,11 @@
    "motivo": "V-prova: lâminas 54 e 56, simulado e P3 (tendão × fibrocartilagem) (cobrado na prova, no simulado ou nas questões das lâminas)",
    "duplicacao_ok": "",
    "itens": [
-    "L54",
     "L56",
-    "F2p4",
-    "F2p5",
-    "F16p7i",
-    "F22p100",
-    "F1p8"
+    "F22p100"
    ],
    "lacuna": "busquei \"fibrocartilage chondrocytes rows collagen bundles\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 41,
+   "order": 45,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2607,13 +2892,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-41",
+    "NEBLI::ordem::hi06-45",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "<img src=\"hi06-fibrocartilagem-disco.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this <b>intervertebral disc</b>, chondrocytes lie in {{c1::rows}} between parallel bundles of collagen, the pattern of fibrocartilage",
-    "Extra": "Rounded nuclei in lacunae mark chondrocytes, unlike the elongated nuclei of tendon fibrocytes.",
+    "Text": "In fibrocartilage, cells with rounded nuclei sitting in {{c1::lacunae}} line up in rows between parallel <b>collagen bundles</b>",
+    "Extra": "Tendon fibrocytes also lie in rows, but their nuclei are elongated and have no lacunae<br>The disc, symphysis and tendon insertions are fibrocartilage",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2633,7 +2918,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5cc79f38a5b20aea",
+   "fields_hash": "f68ee38fc443d566",
    "cards": [
     {
      "n": 1,
@@ -2661,7 +2946,7 @@
    "itens": [
     "L57"
    ],
-   "order": 43,
+   "order": 47,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -2670,7 +2955,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-43",
+    "NEBLI::ordem::hi06-47",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -2726,7 +3011,7 @@
     "L57"
    ],
    "lacuna": "busquei \"fibrocartilage acidophilic collagen ground substance\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 44,
+   "order": 48,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2735,13 +3020,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-44",
+    "NEBLI::ordem::hi06-48",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Fibrocartilage matrix <b>stains pink</b> because it is packed with type I {{c1::collagen}} fibers, with ground substance only around the lacunae",
-    "Extra": "The scarce glycosaminoglycans would stain purple.",
+    "Text": "Fibrocartilage matrix is packed with type I collagen, a protein that takes up eosin, so it <b>stains pink</b>, or {{c1::acidophilic}}",
+    "Extra": "The scarce glycosaminoglycans would stain purple",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2761,7 +3046,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "12f81184338da1f6",
+   "fields_hash": "c099721eb9f6ffe6",
    "cards": [
     {
      "n": 1,
@@ -2799,7 +3084,7 @@
     "F1p2"
    ],
    "lacuna": "busquei \"fibrocartilage intervertebral disc pubic symphysis\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 45,
+   "order": 49,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2808,7 +3093,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-45",
+    "NEBLI::ordem::hi06-49",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -2869,7 +3154,7 @@
     "F42p150"
    ],
    "lacuna": "busquei \"nucleus pulposus annulus fibrosus\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 46,
+   "order": 50,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2879,7 +3164,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B6",
-    "NEBLI::ordem::hi06-46",
+    "NEBLI::ordem::hi06-50",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -2935,13 +3220,13 @@
     1487469931164
    ],
    "motivo": "A-aula: lâmina 61 e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: na endocondral a calcificação é programada; aqui é degenerativa, do envelhecimento",
    "itens": [
     "L61",
     "F42p149"
    ],
    "lacuna": "busquei \"cartilage degeneration calcification aging\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 47,
+   "order": 51,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -2950,13 +3235,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B7",
-    "NEBLI::ordem::hi06-47",
+    "NEBLI::ordem::hi06-51",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "With <b>aging</b>, the matrix of hyaline cartilage tends to {{c1::calcify}}, and its chondrocytes die",
-    "Extra": "Crystals block diffusion to the cells.",
+    "Text": "With <b>aging</b>, the matrix of hyaline cartilage {{c1::calcifies}}, blocking diffusion to the chondrocytes, which then die",
+    "Extra": "Cartilage has no vessels, so its cells depend on diffusion through the matrix",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2976,7 +3261,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "77ddc867ab1e5cfb",
+   "fields_hash": "178af55d0abbcf67",
    "cards": [
     {
      "n": 1,
@@ -3015,7 +3300,7 @@
     "F1p9"
    ],
    "lacuna": "busquei \"cartilage regeneration poor scar perichondrium\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 48,
+   "order": 52,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3024,7 +3309,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B7",
-    "NEBLI::ordem::hi06-48",
+    "NEBLI::ordem::hi06-52",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -3087,7 +3372,7 @@
     "F42p152"
    ],
    "lacuna": "busquei \"bone mineralized matrix defines\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 49,
+   "order": 53,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3096,7 +3381,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-49",
+    "NEBLI::ordem::hi06-53",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -3158,7 +3443,7 @@
     "L158"
    ],
    "lacuna": "busquei \"bone metabolically active vascularized\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 50,
+   "order": 54,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3167,13 +3452,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-50",
+    "NEBLI::ordem::hi06-54",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Despite its <b>rigidity</b>, bone is richly vascularized and metabolically very {{c1::active}}",
-    "Extra": "It is constantly remodeled and exchanges calcium with the blood.",
+    "Text": "Because bone is constantly remodeled and exchanges calcium with the <b>blood</b>, it is richly {{c1::vascularized}} and metabolically very active",
+    "Extra": "Rigid does not mean inert<br>Its cells keep remodeling the matrix for life",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3193,7 +3478,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "cd5b01094d2c4f1e",
+   "fields_hash": "c5ff10c825d86400",
    "cards": [
     {
      "n": 1,
@@ -3231,7 +3516,7 @@
     "F6p1"
    ],
    "lacuna": "busquei \"bone calcium reservoir calcemia\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 51,
+   "order": 55,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3240,13 +3525,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-51",
+    "NEBLI::ordem::hi06-55",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Bone <b>stores</b> calcium and phosphate and releases them as needed, so it keeps their concentration in the {{c1::blood}} constant",
-    "Extra": "Young, less mineralized lamellae exchange calcium most easily.",
+    "Text": "Even adult bone keeps young, {{c1::less calcified}} lamellae because of remodeling, and calcium leaves these most easily for the <b>blood</b>",
+    "Extra": "Bone stores calcium and phosphate and releases them to keep blood levels constant",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3266,13 +3551,85 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "70aa524d186e7c7d",
+   "fields_hash": "e225a76e2160917c",
    "cards": [
     {
      "n": 1,
      "ord": 0,
      "flag": 4,
      "cor": "azul"
+    }
+   ],
+   "source_fields_hash": null,
+   "credito_removido": [],
+   "hy": null
+  },
+  {
+   "key": "alavanca",
+   "kind": "autoral",
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B8",
+   "alvo": "osso como alavanca",
+   "evid": "Slide 68",
+   "autoria": "central",
+   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"bone lever muscles movement\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "espelhos": [
+    1487463871778,
+    1487470255062,
+    1487469931164
+   ],
+   "motivo": "R-detalhe: mapa mental e Junqueira",
+   "duplicacao_ok": "",
+   "itens": [
+    "F6p1",
+    "F42p152"
+   ],
+   "lacuna": "busquei \"bone lever muscles movement\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
+   "order": 56,
+   "origin": "Autoral",
+   "model": "NEBLI AnKing independente - v3",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
+    "NEBLI::author::uc02-hi06-alavanca",
+    "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B8",
+    "NEBLI::ordem::hi06-56",
+    "NEBLI::origem::Autoral",
+    "NEBLI::run::uc02-hi06-20261119a"
+   ],
+   "fields": {
+    "Text": "Bones act as {{c1::levers}} for skeletal muscles, turning their contraction into <b>useful movement</b>",
+    "Extra": "Bone also protects organs and houses the blood-forming marrow.",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   },
+   "fields_hash": "8630cc34acec8507",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
     }
    ],
    "source_fields_hash": null,
@@ -3294,7 +3651,7 @@
    "itens": [
     "L69"
    ],
-   "order": 53,
+   "order": 58,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -3303,7 +3660,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-53",
+    "NEBLI::ordem::hi06-58",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -3355,14 +3712,14 @@
     1487469931164
    ],
    "motivo": "A-aula: lâminas 70–73 e mapa mental",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o card da cartilagem divide tensão e compressão entre colágeno II e água; este divide entre colágeno I e mineral do osso",
    "itens": [
     "L70",
     "F6p1",
     "L158"
    ],
    "lacuna": "busquei \"bone matrix inorganic organic proportion\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 55,
+   "order": 60,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3371,13 +3728,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-55",
+    "NEBLI::ordem::hi06-60",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Bone matrix is <b>roughly half</b> {{c1::inorganic}}, mostly hydroxyapatite, and half organic, mostly type I collagen",
-    "Extra": "The mineral resists compression and the collagen resists tension.",
+    "Text": "Bone's mineral part, mostly hydroxyapatite, gives <b>rigidity</b> against {{c1::compression}}, while the organic part, mostly type I collagen, gives flexibility against {{c1::tension}}",
+    "Extra": "The matrix is roughly half mineral and half organic by weight<br>Sources give 50 to 65% mineral",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3397,7 +3754,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "1d0d7e75c76a3288",
+   "fields_hash": "202b3ce76f02ada5",
    "cards": [
     {
      "n": 1,
@@ -3434,7 +3791,7 @@
     "F22p103"
    ],
    "lacuna": "busquei \"hydroxyapatite hydration shell ion exchange\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 56,
+   "order": 61,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3443,7 +3800,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-56",
+    "NEBLI::ordem::hi06-61",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -3483,78 +3840,6 @@
    "hy": null
   },
   {
-   "key": "colageno-osso",
-   "kind": "autoral",
-   "flags": {
-    "1": 4
-   },
-   "bloco": "B8",
-   "alvo": "parte orgânica",
-   "evid": "Slide 73",
-   "autoria": "central",
-   "busca": "Caminhos (19/11/2026): seções de recurso do AnKing (busca/secoes: FirstAid Musculoskeletal 19_Bone_formation e 20_Cell_biology_of_bone); palavra-chave em AnKing e Referências Externas, inclusive Kenhub (busca/anking.txt); NEBLI vivo lido nos decks UC02 Anatomia 08 e 10 e nas aulas 02 e 04 de histologia. Para este card: busquei \"bone organic matrix type I collagen noncollagen proteins\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "espelhos": [
-    1487463871778,
-    1487470255062,
-    1487469931164
-   ],
-   "motivo": "A-aula: lâmina 73 e Junqueira",
-   "duplicacao_ok": "",
-   "itens": [
-    "L73",
-    "L158",
-    "F42p155"
-   ],
-   "lacuna": "busquei \"bone organic matrix type I collagen noncollagen proteins\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 57,
-   "origin": "Autoral",
-   "model": "NEBLI AnKing independente - v3",
-   "tags": [
-    "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
-    "NEBLI::author::uc02-hi06-colageno-osso",
-    "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
-    "NEBLI::escopo::aula",
-    "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-57",
-    "NEBLI::origem::Autoral",
-    "NEBLI::run::uc02-hi06-20261119a"
-   ],
-   "fields": {
-    "Text": "About <b>90%</b> of the organic bone matrix is collagen type {{c1::I}}, with noncollagen proteins such as glycoproteins that help mineralize and growth factors that guide repair",
-    "Extra": "Mature bone keeps its organic part after mineralization.",
-    "Lecture Notes": "",
-    "Missed Questions": "",
-    "Pathoma": "",
-    "Boards and Beyond": "",
-    "First Aid": "",
-    "Sketchy": "",
-    "Sketchy 2": "",
-    "Sketchy Extra": "",
-    "Picmonic": "",
-    "Pixorize": "",
-    "Physeo": "",
-    "Bootcamp": "",
-    "OME": "",
-    "Additional Resources": "",
-    "One by one": "",
-    "NEBLI_Comentario": "",
-    "NEBLI_Resposta": "",
-    "ankihub_id": ""
-   },
-   "fields_hash": "995bf26050ad6b2c",
-   "cards": [
-    {
-     "n": 1,
-     "ord": 0,
-     "flag": 4,
-     "cor": "azul"
-    }
-   ],
-   "source_fields_hash": null,
-   "credito_removido": [],
-   "hy": null
-  },
-  {
    "key": "osso-quebradico",
    "kind": "autoral",
    "flags": {
@@ -3579,7 +3864,7 @@
     "F42p155"
    ],
    "lacuna": "busquei \"decalcified bone flexible collagen removed brittle\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 58,
+   "order": 63,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3588,13 +3873,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B8",
-    "NEBLI::ordem::hi06-58",
+    "NEBLI::ordem::hi06-63",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Bone <b>stripped of mineral</b> bends like a tendon, and bone stripped of collagen becomes {{c1::brittle}}, so hydroxyapatite and collagen together give hardness and toughness",
-    "Extra": "Acid removes the mineral but leaves collagen intact.",
+    "Text": "Bone stripped of its mineral becomes {{c1::flexible}} like a tendon, and bone stripped of its collagen becomes {{c1::brittle}}, so <b>hydroxyapatite and collagen</b> together give hardness and toughness",
+    "Extra": "Acid removes the mineral but leaves collagen intact",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3614,7 +3899,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "e2711681b70be293",
+   "fields_hash": "3510076a6b0ba9fc",
    "cards": [
     {
      "n": 1,
@@ -3650,7 +3935,7 @@
     "F22p108"
    ],
    "lacuna": "busquei \"osteoblasts single layer epithelium\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 61,
+   "order": 66,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3660,7 +3945,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-61",
+    "NEBLI::ordem::hi06-66",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -3716,13 +4001,13 @@
     1487469931164
    ],
    "motivo": "A-aula: lâmina 79 e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o osteoblasto é basófilo pelo RER; aqui a basofilia vem dos GAG sulfatados da matriz capsular",
    "itens": [
     "L79",
     "F42p153"
    ],
    "lacuna": "busquei \"osteoblast basophilic cytoplasm rough endoplasmic reticulum\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 63,
+   "order": 68,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3731,7 +4016,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-63",
+    "NEBLI::ordem::hi06-68",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -3789,7 +4074,7 @@
     "L81",
     "L83"
    ],
-   "order": 64,
+   "order": 69,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3814,7 +4099,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-64",
+    "NEBLI::ordem::hi06-69",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497379168285"
@@ -3896,7 +4181,7 @@
     "F6p1"
    ],
    "lacuna": "busquei \"osteocalcin alkaline phosphatase osteoblast activity markers\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 65,
+   "order": 70,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3905,7 +4190,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-65",
+    "NEBLI::ordem::hi06-70",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -3968,7 +4253,7 @@
     "F22p108"
    ],
    "lacuna": "busquei \"osteoid unmineralized matrix\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 66,
+   "order": 71,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -3977,7 +4262,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-66",
+    "NEBLI::ordem::hi06-71",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -4040,7 +4325,7 @@
     "F22p109"
    ],
    "lacuna": "busquei \"osteoblast osteocyte gap junctions\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 67,
+   "order": 72,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4050,7 +4335,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-67",
+    "NEBLI::ordem::hi06-72",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -4115,7 +4400,7 @@
     "F22p109"
    ],
    "lacuna": "busquei \"osteoblast trapped becomes osteocyte\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 68,
+   "order": 73,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4124,7 +4409,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-68",
+    "NEBLI::ordem::hi06-73",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -4186,7 +4471,7 @@
     "F42p152"
    ],
    "lacuna": "busquei \"osteocyte canaliculi nutrition mineralized matrix\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 70,
+   "order": 75,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4195,7 +4480,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-70",
+    "NEBLI::ordem::hi06-75",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -4257,7 +4542,7 @@
     "F42p153"
    ],
    "lacuna": "busquei \"osteocyte death matrix resorption\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 72,
+   "order": 77,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4266,13 +4551,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-72",
+    "NEBLI::ordem::hi06-77",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Osteocytes <b>maintain</b> the bone matrix, so when they die the matrix around them is {{c1::resorbed}}",
-    "Extra": "Their synthetic activity is low but essential.",
+    "Text": "Osteocytes <b>maintain</b> the bone matrix, so when they die the matrix around them is resorbed by {{c1::osteoclasts}}",
+    "Extra": "Their synthetic activity is low but essential",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4292,7 +4577,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8ebf00e899a48154",
+   "fields_hash": "7b849d2e247fa156",
    "cards": [
     {
      "n": 1,
@@ -4327,7 +4612,7 @@
     "L91"
    ],
    "lacuna": "busquei \"osteocyte mechanotransduction\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 73,
+   "order": 78,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4336,13 +4621,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-73",
+    "NEBLI::ordem::hi06-78",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Osteocytes sense the <b>mechanical forces</b> applied to bone and signal its remodeling, a process called {{c1::mechanotransduction}}",
-    "Extra": "They can be quiescent, forming or resorbing, the last helping keep blood calcium.",
+    "Text": "Cells embedded in the matrix that sense <b>mechanical forces</b> on bone and signal its remodeling are {{c1::osteocytes}}",
+    "Extra": "This sensing is called mechanotransduction<br>They can be quiescent, forming or resorbing, the last helping keep blood calcium",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4362,7 +4647,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ff777a4bb7917cb4",
+   "fields_hash": "a8ad8ac08e997968",
    "cards": [
     {
      "n": 1,
@@ -4393,7 +4678,7 @@
     "L93",
     "L159"
    ],
-   "order": 75,
+   "order": 80,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4412,7 +4697,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-75",
+    "NEBLI::ordem::hi06-80",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497379561184"
@@ -4473,7 +4758,7 @@
    "itens": [
     "L95"
    ],
-   "order": 76,
+   "order": 81,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4512,7 +4797,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-76",
+    "NEBLI::ordem::hi06-81",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1463675577271"
@@ -4575,7 +4860,7 @@
     "F42p153"
    ],
    "lacuna": "busquei \"Howship lacuna osteoclast resorption pit\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 77,
+   "order": 82,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4584,7 +4869,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-77",
+    "NEBLI::ordem::hi06-82",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -4638,7 +4923,7 @@
    "itens": [
     "L96"
    ],
-   "order": 78,
+   "order": 83,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -4647,7 +4932,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-78",
+    "NEBLI::ordem::hi06-83",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -4703,7 +4988,7 @@
     "F42p154"
    ],
    "lacuna": "busquei \"osteoclast clear zone sealing actin\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 79,
+   "order": 84,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4712,13 +4997,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-79",
+    "NEBLI::ordem::hi06-84",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "The osteoclast's clear zone, a ring rich in <b>actin</b>, {{c1::seals}} the resorption compartment so acid and enzymes act only there",
-    "Extra": "The sealed space is acidified by a proton pump.",
+    "Text": "A ring rich in <b>actin</b> that keeps acid and enzymes inside the resorption compartment of an osteoclast is its {{c1::clear}} zone",
+    "Extra": "It is also called the sealing zone<br>The sealed space is acidified by a proton pump<br><br><img src=\"hi06-zona-clara.png\" style=\"width:100%;max-width:850px;height:auto\">",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4738,7 +5023,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "591c0914e6768615",
+   "fields_hash": "83a24b49ebecaee6",
    "cards": [
     {
      "n": 1,
@@ -4775,7 +5060,7 @@
     "F42p154"
    ],
    "lacuna": "busquei \"osteoclast ruffled border\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 80,
+   "order": 85,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4784,7 +5069,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-80",
+    "NEBLI::ordem::hi06-85",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -4838,7 +5123,7 @@
    "itens": [
     "L98"
    ],
-   "order": 81,
+   "order": 86,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -4847,7 +5132,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-81",
+    "NEBLI::ordem::hi06-86",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -4898,7 +5183,7 @@
     "L101",
     "L102"
    ],
-   "order": 82,
+   "order": 87,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4916,7 +5201,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-82",
+    "NEBLI::ordem::hi06-87",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497379531634"
@@ -4993,7 +5278,7 @@
     "F16p4b"
    ],
    "lacuna": "busquei \"osteoprogenitor osteoblast hematopoietic osteoclast origin\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 83,
+   "order": 88,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5002,13 +5287,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-83",
+    "NEBLI::ordem::hi06-88",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Osteoblasts come from {{c1::osteoprogenitor}} cells of mesenchymal origin, whereas osteoclasts come from <b>hematopoietic precursors</b>",
-    "Extra": "So osteoblasts and osteoclasts do not share a progenitor.",
+    "Text": "<b>Osteoblasts</b> come from {{c1::mesenchymal}} osteoprogenitor cells, whereas osteoclasts come from {{c1::hematopoietic}} precursors",
+    "Extra": "So osteoblasts and osteoclasts do not share a progenitor<br>Osteoclasts fuse from monocyte-macrophage precursors",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -5028,7 +5313,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "1c2dbbacbbfaedf6",
+   "fields_hash": "240a356cc60abd8e",
    "cards": [
     {
      "n": 1,
@@ -5064,7 +5349,7 @@
     "L75"
    ],
    "lacuna": "busquei \"bone lining cells inactive osteoblasts\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 84,
+   "order": 89,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5074,7 +5359,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B9",
-    "NEBLI::ordem::hi06-84",
+    "NEBLI::ordem::hi06-89",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -5138,7 +5423,7 @@
     "F42p156"
    ],
    "lacuna": "busquei \"periosteum osteogenic layer osteoprogenitor\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 90,
+   "order": 95,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5147,7 +5432,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B10",
-    "NEBLI::ordem::hi06-90",
+    "NEBLI::ordem::hi06-95",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -5211,7 +5496,7 @@
     "F22p110"
    ],
    "lacuna": "busquei \"endosteum lines Haversian canals marrow cavity\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 93,
+   "order": 98,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5220,7 +5505,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B10",
-    "NEBLI::ordem::hi06-93",
+    "NEBLI::ordem::hi06-98",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -5283,7 +5568,7 @@
     "F22p113"
    ],
    "lacuna": "busquei \"compact spongy bone macroscopic same histology\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 95,
+   "order": 100,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5292,13 +5577,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-95",
+    "NEBLI::ordem::hi06-100",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Compact and spongy bone are told apart <b>by eye</b>, since their {{c1::histological}} structure is the same",
-    "Extra": "Long-bone ends are spongy under a thin compact shell, the shaft is mostly compact.",
+    "Text": "Dense, solid bone is {{c1::compact}} and bone made of a <b>lattice of thin plates</b> with marrow in between is {{c1::spongy}}, though both are built of the same lamellar bone tissue",
+    "Extra": "Its bony plates are called trabeculae, so it is also called trabecular bone<br>Spongy bone has no Haversian systems<br>Long-bone ends are spongy under a thin compact shell",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -5318,7 +5603,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "22b078d88240971f",
+   "fields_hash": "e33f0abb169df53c",
    "cards": [
     {
      "n": 1,
@@ -5346,7 +5631,7 @@
    "itens": [
     "L112"
    ],
-   "order": 96,
+   "order": 101,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -5355,7 +5640,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-96",
+    "NEBLI::ordem::hi06-101",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -5411,7 +5696,7 @@
     "F42p156"
    ],
    "lacuna": "busquei \"red yellow marrow age fat\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 99,
+   "order": 104,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5421,7 +5706,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-99",
+    "NEBLI::ordem::hi06-104",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -5484,7 +5769,7 @@
     "F42p156"
    ],
    "lacuna": "busquei \"primary bone adult tooth sockets sutures\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 100,
+   "order": 105,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5494,7 +5779,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-100",
+    "NEBLI::ordem::hi06-105",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -5549,7 +5834,7 @@
    "itens": [
     "L116"
    ],
-   "order": 101,
+   "order": 106,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5575,7 +5860,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-101",
+    "NEBLI::ordem::hi06-106",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497378883453"
@@ -5650,7 +5935,7 @@
     "F22p111"
    ],
    "lacuna": "busquei \"woven primary bone random collagen osteocytes\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 102,
+   "order": 107,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5659,13 +5944,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-102",
+    "NEBLI::ordem::hi06-107",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "<img src=\"hi06-osso-primario.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes scattered <b>at random</b> in a matrix whose collagen runs in all directions mark this as primary, or {{c1::woven}}, bone",
-    "Extra": "It is the first bone formed, in the embryo and in fracture repair, and is later replaced by lamellar bone<br>It has less mineral and more osteocytes",
+    "Text": "<img src=\"hi06-osso-primario.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes scattered <b>at random</b> in a matrix whose collagen runs in all directions mark this as {{c1::primary}} bone, the first bone formed, later replaced by secondary bone",
+    "Extra": "Also called woven, immature or non-lamellar bone<br>It forms in the embryo and in fracture repair<br>It has less mineral and more osteocytes",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -5685,7 +5970,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8332023bb74bcb76",
+   "fields_hash": "e1effc31b03df26d",
    "cards": [
     {
      "n": 1,
@@ -5726,7 +6011,7 @@
     "F22p111"
    ],
    "lacuna": "busquei \"lamellar secondary bone osteocytes concentric\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 103,
+   "order": 108,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5735,13 +6020,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-103",
+    "NEBLI::ordem::hi06-108",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
     "Text": "<img src=\"hi06-osso-lamelar.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Osteocytes aligned in <b>concentric layers</b> around vascular canals mark this as {{c1::lamellar}}, or secondary, bone",
-    "Extra": "Collagen fibers form lamellae 3 to 7 µm thick, parallel within each lamella and changing direction between them.",
+    "Extra": "Collagen fibers form lamellae 3 to 7 µm thick, parallel within each lamella and changing direction between them<br>The O marks in the figure are osteons",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -5761,7 +6046,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c2bfce775e0a82db",
+   "fields_hash": "749d0dddb7385b02",
    "cards": [
     {
      "n": 1,
@@ -5801,7 +6086,7 @@
     "F22p112"
    ],
    "lacuna": "busquei \"Haversian circumferential interstitial lamellae\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 104,
+   "order": 109,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -5810,7 +6095,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-104",
+    "NEBLI::ordem::hi06-109",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -5864,7 +6149,7 @@
    "itens": [
     "L122"
    ],
-   "order": 106,
+   "order": 111,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -5873,7 +6158,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-106",
+    "NEBLI::ordem::hi06-111",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -5921,7 +6206,7 @@
    "itens": [
     "L122"
    ],
-   "order": 107,
+   "order": 112,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -5930,7 +6215,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-107",
+    "NEBLI::ordem::hi06-112",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -5978,7 +6263,7 @@
    "itens": [
     "L122"
    ],
-   "order": 108,
+   "order": 113,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -5987,7 +6272,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-108",
+    "NEBLI::ordem::hi06-113",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -6043,7 +6328,7 @@
     "F42p157"
    ],
    "lacuna": "busquei \"cement line osteon\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 115,
+   "order": 120,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6053,7 +6338,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-115",
+    "NEBLI::ordem::hi06-120",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -6107,7 +6392,7 @@
    "itens": [
     "L124"
    ],
-   "order": 116,
+   "order": 121,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -6117,7 +6402,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B11",
-    "NEBLI::ordem::hi06-116",
+    "NEBLI::ordem::hi06-121",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -6170,7 +6455,7 @@
     "L130",
     "L159"
    ],
-   "order": 118,
+   "order": 123,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6190,7 +6475,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B12",
-    "NEBLI::ordem::hi06-118",
+    "NEBLI::ordem::hi06-123",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497379005837"
@@ -6271,7 +6556,7 @@
     "F42p159"
    ],
    "lacuna": "busquei \"primary ossification center membrane\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 120,
+   "order": 125,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6281,13 +6566,13 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B12",
-    "NEBLI::ordem::hi06-120",
+    "NEBLI::ordem::hi06-125",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "The spot of a connective membrane where bone <b>first forms</b> is the primary ossification {{c1::center}}, from which bone spreads radially",
-    "Extra": "Several centers fuse, giving a spongy look at first.",
+    "Text": "The spot of a connective membrane where bone <b>first forms</b>, from which ossification spreads radially, is the {{c1::primary ossification center}}",
+    "Extra": "Several centers fuse, giving a spongy look at first",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6307,7 +6592,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "88121c6ed9133d82",
+   "fields_hash": "5feea38840071046",
    "cards": [
     {
      "n": 1,
@@ -6342,7 +6627,7 @@
     "F42p159"
    ],
    "lacuna": "busquei \"fontanelles newborn skull membrane\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 121,
+   "order": 126,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6352,7 +6637,7 @@
     "NEBLI::escopo::aula",
     "NEBLI::lateral",
     "NEBLI::objetivo::B12",
-    "NEBLI::ordem::hi06-121",
+    "NEBLI::ordem::hi06-126",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -6408,13 +6693,13 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 139 e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: na endocondral a calcificação é programada; aqui é degenerativa, do envelhecimento",
    "itens": [
     "L139",
     "F42p159"
    ],
    "lacuna": "busquei \"endochondral chondrocyte hypertrophy apoptosis calcification\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 125,
+   "order": 130,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6423,7 +6708,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-125",
+    "NEBLI::ordem::hi06-130",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -6477,7 +6762,7 @@
    "itens": [
     "L139"
    ],
-   "order": 126,
+   "order": 131,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -6486,7 +6771,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-126",
+    "NEBLI::ordem::hi06-131",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -6537,7 +6822,7 @@
     "L140",
     "L128"
    ],
-   "order": 127,
+   "order": 132,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6558,7 +6843,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-127",
+    "NEBLI::ordem::hi06-132",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497378692922"
@@ -6634,7 +6919,7 @@
     "F42p159"
    ],
    "lacuna": "busquei \"endochondral replaced not transformed osteoblasts calcified septa\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 128,
+   "order": 133,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6643,13 +6928,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-128",
+    "NEBLI::ordem::hi06-133",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Capillaries and osteogenic cells invade the cavities, and osteoblasts lay bone on the calcified cartilage septa, so cartilage is {{c1::replaced}} by bone, <b>not transformed</b> into it",
-    "Extra": "The cartilage septa serve only as scaffolding.",
+    "Text": "Capillaries and osteogenic cells invade the cavities, and the {{c1::osteoblasts}} they form lay bone on the calcified cartilage septa, so cartilage is <b>replaced</b> by bone, not transformed into it",
+    "Extra": "The cartilage septa are only a support on which bone is laid",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6669,7 +6954,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "c8bd2a35201af20f",
+   "fields_hash": "01f34ea78caa03f9",
    "cards": [
     {
      "n": 1,
@@ -6705,7 +6990,7 @@
     "F42p162"
    ],
    "lacuna": "busquei \"mixed spicule calcified cartilage bone\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 129,
+   "order": 134,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6714,13 +6999,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-129",
+    "NEBLI::ordem::hi06-134",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "A bone spicule with a core of <b>calcified cartilage</b>, basophilic, under a coat of acidophilic bone is a {{c1::mixed}} spicule",
-    "Extra": "It is really a wall seen in section.",
+    "Text": "<img src=\"hi06-espicula-mista.png\" style=\"width:100%;max-width:850px;height:auto\"><br>A bone spicule with a core of basophilic <b>calcified cartilage</b> under a coat of acidophilic bone, as here, is a {{c1::mixed}} spicule",
+    "Extra": "It forms where osteoblasts lay bone on calcified cartilage septa<br>In three dimensions it is really a wall",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6740,7 +7025,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "eb7a0181bb821845",
+   "fields_hash": "c5133bc364033206",
    "cards": [
     {
      "n": 1,
@@ -6769,7 +7054,7 @@
     "L140",
     "F16p5e"
    ],
-   "order": 130,
+   "order": 135,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -6778,7 +7063,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-130",
+    "NEBLI::ordem::hi06-135",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -6834,7 +7119,7 @@
     "L143"
    ],
    "lacuna": "busquei \"periosteal bone collar\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 131,
+   "order": 136,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6843,13 +7128,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-131",
+    "NEBLI::ordem::hi06-136",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "The first bone of a long bone forms by intramembranous ossification of the <b>perichondrium</b> around the shaft, the bone {{c1::collar}}",
-    "Extra": "Vessels from it then carry osteogenic cells into the calcified cartilage.",
+    "Text": "The first bone of a long bone forms by intramembranous ossification of the <b>perichondrium</b> around the shaft, the {{c1::bone collar}}",
+    "Extra": "Vessels from it then carry osteogenic cells into the calcified cartilage",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6869,7 +7154,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "56be438e776f710a",
+   "fields_hash": "93e038f8efef0141",
    "cards": [
     {
      "n": 1,
@@ -6897,7 +7182,7 @@
    "itens": [
     "L143"
    ],
-   "order": 132,
+   "order": 137,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -6906,7 +7191,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-132",
+    "NEBLI::ordem::hi06-137",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -6963,7 +7248,7 @@
     "F42p161"
    ],
    "lacuna": "busquei \"articular cartilage epiphyseal plate length growth\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 134,
+   "order": 139,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -6972,13 +7257,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-134",
+    "NEBLI::ordem::hi06-139",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Once the epiphyses ossify, cartilage remains as articular cartilage, which <b>never forms bone</b>, and as the epiphyseal {{c1::plate}}, which makes the bone grow in length",
-    "Extra": "Width grows instead by apposition under the periosteum.",
+    "Text": "Once the ends of a long bone ossify, cartilage remains as articular cartilage, which <b>never forms bone</b>, and as the epiphyseal plate, which makes the bone grow in {{c1::length}}",
+    "Extra": "Width grows instead by apposition under the periosteum",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -6998,7 +7283,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "82ab70af5d30bedd",
+   "fields_hash": "eea404b9dcee2366",
    "cards": [
     {
      "n": 1,
@@ -7035,7 +7320,7 @@
     "F42p165"
    ],
    "lacuna": "busquei \"epiphyseal plate closure age 20\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 135,
+   "order": 140,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7044,7 +7329,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-135",
+    "NEBLI::ordem::hi06-140",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -7100,7 +7385,7 @@
     "L146",
     "F42p165"
    ],
-   "order": 136,
+   "order": 141,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7120,7 +7405,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-136",
+    "NEBLI::ordem::hi06-141",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497379898641"
@@ -7189,7 +7474,7 @@
     "F42p162"
    ],
    "lacuna": "busquei \"picrosirius endochondral type II purple type I red\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 138,
+   "order": 143,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7198,7 +7483,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-138",
+    "NEBLI::ordem::hi06-143",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -7262,7 +7547,7 @@
     "F22p116"
    ],
    "lacuna": "busquei \"epiphyseal plate zones resting proliferation hypertrophic\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 139,
+   "order": 144,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7271,7 +7556,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-139",
+    "NEBLI::ordem::hi06-144",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -7335,7 +7620,7 @@
     "F22p117"
    ],
    "lacuna": "busquei \"calcified cartilage zone ossification zone\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 140,
+   "order": 145,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7344,7 +7629,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-140",
+    "NEBLI::ordem::hi06-145",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -7398,7 +7683,7 @@
    "itens": [
     "L149"
    ],
-   "order": 141,
+   "order": 146,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -7407,7 +7692,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-141",
+    "NEBLI::ordem::hi06-146",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -7455,7 +7740,7 @@
    "itens": [
     "L149"
    ],
-   "order": 142,
+   "order": 147,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -7464,7 +7749,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-142",
+    "NEBLI::ordem::hi06-147",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -7513,7 +7798,7 @@
     "L149",
     "F2p7"
    ],
-   "order": 143,
+   "order": 148,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -7522,7 +7807,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-143",
+    "NEBLI::ordem::hi06-148",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -7570,7 +7855,7 @@
    "itens": [
     "L149"
    ],
-   "order": 144,
+   "order": 149,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -7579,7 +7864,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-144",
+    "NEBLI::ordem::hi06-149",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -7627,7 +7912,7 @@
    "itens": [
     "L149"
    ],
-   "order": 145,
+   "order": 150,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -7636,7 +7921,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-145",
+    "NEBLI::ordem::hi06-150",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -7684,7 +7969,7 @@
    "itens": [
     "L149"
    ],
-   "order": 146,
+   "order": 151,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-06-cartilagem-osso",
@@ -7693,7 +7978,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-146",
+    "NEBLI::ordem::hi06-151",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::007",
@@ -7750,7 +8035,7 @@
     "F42p162"
    ],
    "lacuna": "busquei \"long bone width growth periosteal apposition\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 147,
+   "order": 152,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7759,13 +8044,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B13",
-    "NEBLI::ordem::hi06-147",
+    "NEBLI::ordem::hi06-152",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "The shaft of a long bone grows in {{c1::width}} as bone is laid down <b>under the periosteum</b> while the inner surface is resorbed, widening the marrow canal",
-    "Extra": "Periosteal growth is intramembranous.",
+    "Text": "The shaft of a long bone grows in {{c1::width}} as bone is laid down <b>under the periosteum</b> while osteoclasts resorb the inner surface, enlarging the marrow canal",
+    "Extra": "Periosteal growth is intramembranous",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -7785,7 +8070,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8ce4bc03a145f08d",
+   "fields_hash": "b5fa60b603c80cc4",
    "cards": [
     {
      "n": 1,
@@ -7822,7 +8107,7 @@
     "F42p164"
    ],
    "lacuna": "busquei \"bone plasticity remodeling orthodontic\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 149,
+   "order": 154,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7831,13 +8116,13 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::azul",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B14",
-    "NEBLI::ordem::hi06-149",
+    "NEBLI::ordem::hi06-154",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
    "fields": {
-    "Text": "Bone reshapes its inner structure to the forces on it, as when <b>orthodontic</b> pressure moves a tooth by resorption on one side and bone {{c1::formation}} on the other",
-    "Extra": "Remodeling continues for life, much faster in children.",
+    "Text": "Bone reshapes its inner structure to the forces on it, as when <b>orthodontic</b> pressure moves a tooth by bone {{c1::resorption}} on the side it presses and bone {{c1::formation}} on the stretched side",
+    "Extra": "Remodeling continues for life, much faster in children",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -7857,7 +8142,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "8ca7e18bf1747db1",
+   "fields_hash": "8ee274a95c5b11c4",
    "cards": [
     {
      "n": 1,
@@ -7887,14 +8172,14 @@
     1487469931164
    ],
    "motivo": "V-prova: falsa da lâmina 159 e Liao (cobrado na prova, no simulado ou nas questões das lâminas)",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: na endocondral o osteoblasto deposita osso sobre a cartilagem; aqui reconstrói lamelas na remodelação",
    "itens": [
     "L159",
     "F22p118",
     "L128"
    ],
    "lacuna": "busquei \"bone remodeling osteoclasts osteoblasts\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 150,
+   "order": 155,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7903,7 +8188,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B14",
-    "NEBLI::ordem::hi06-150",
+    "NEBLI::ordem::hi06-155",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -7958,7 +8243,7 @@
    "itens": [
     "F42p165"
    ],
-   "order": 151,
+   "order": 156,
    "origin": "AnKing",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -7996,7 +8281,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B14",
-    "NEBLI::ordem::hi06-151",
+    "NEBLI::ordem::hi06-156",
     "NEBLI::origem::AnKing",
     "NEBLI::run::uc02-hi06-20261119a",
     "NEBLI::source::nid-1497379939080"
@@ -8066,7 +8351,7 @@
     "F42p164"
    ],
    "lacuna": "busquei \"fracture repair soft callus granulation cartilage\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 152,
+   "order": 157,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -8075,7 +8360,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B14",
-    "NEBLI::ordem::hi06-152",
+    "NEBLI::ordem::hi06-157",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -8131,7 +8416,7 @@
     1487469931164
    ],
    "motivo": "V-prova: lâmina 155, P3 (osso primário no calo), Liao e Junqueira (cobrado na prova, no simulado ou nas questões das lâminas)",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o card de imagem reconhece o osso primário; este cobra que o calo da fratura é feito dele e depois remodelado",
    "itens": [
     "L155",
     "F16p5d",
@@ -8139,7 +8424,7 @@
     "F22p119"
    ],
    "lacuna": "busquei \"bony callus primary bone remodeled lamellar\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), e li os decks vivos UC02 Anatomia 08 e 10 e as aulas 02 e 04 de histologia: nenhum card curto diz a relação deste item",
-   "order": 153,
+   "order": 158,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -8148,7 +8433,7 @@
     "NEBLI::cor::2026-uc02-histologia-06-cartilagem-osso::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B14",
-    "NEBLI::ordem::hi06-153",
+    "NEBLI::ordem::hi06-158",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi06-20261119a"
    ],
@@ -8193,8 +8478,8 @@
    "source_nid": "1488235653746",
    "motivo": "A-aula: superfície articular de hialina (cópia NEBLI viva da nota AnKing 1488235653746)",
    "cor": "azul",
-   "order": 6,
-   "ordem_tag": "NEBLI::ordem::hi06-06",
+   "order": 7,
+   "ordem_tag": "NEBLI::ordem::hi06-07",
    "bloco": "B1",
    "alvo": "cartilagem articular hialina",
    "evid": "Slide 15",
@@ -8209,8 +8494,8 @@
    "source_nid": "1792603707129",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 11,
-   "ordem_tag": "NEBLI::ordem::hi06-11",
+   "order": 12,
+   "ordem_tag": "NEBLI::ordem::hi06-12",
    "bloco": "B2",
    "alvo": "pericôndrio",
    "evid": "Slide 20",
@@ -8227,8 +8512,8 @@
    "source_nid": "1468250242901",
    "motivo": "V-hy: colágeno da cartilagem (cópia NEBLI viva da nota AnKing 1468250242901)",
    "cor": "verde",
-   "order": 22,
-   "ordem_tag": "NEBLI::ordem::hi06-22",
+   "order": 24,
+   "ordem_tag": "NEBLI::ordem::hi06-24",
    "bloco": "B1",
    "alvo": "colágeno tipo II",
    "evid": "Slide 28",
@@ -8244,8 +8529,8 @@
    "source_nid": "1497378642558",
    "motivo": "V-hy: molde cartilaginoso da endocondral (cópia NEBLI viva da nota AnKing 1497378642558)",
    "cor": "verde",
-   "order": 36,
-   "ordem_tag": "NEBLI::ordem::hi06-36",
+   "order": 39,
+   "ordem_tag": "NEBLI::ordem::hi06-39",
    "bloco": "B6",
    "alvo": "molde de hialina",
    "evid": "Slide 48",
@@ -8260,8 +8545,8 @@
    "source_nid": "1792603707120",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 42,
-   "ordem_tag": "NEBLI::ordem::hi06-42",
+   "order": 46,
+   "ordem_tag": "NEBLI::ordem::hi06-46",
    "bloco": "B6",
    "alvo": "fibrocartilagem",
    "evid": "Slide 56",
@@ -8269,6 +8554,7 @@
    "deck_proprio": false,
    "itens": [
     "L56",
+    "L54",
     "F2p4",
     "F21p4"
    ]
@@ -8277,8 +8563,8 @@
    "source_nid": "",
    "motivo": "A-aula: osso guarda quase todo o cálcio (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 52,
-   "ordem_tag": "NEBLI::ordem::hi06-52",
+   "order": 57,
+   "ordem_tag": "NEBLI::ordem::hi06-57",
    "bloco": "B8",
    "alvo": "99% do cálcio",
    "evid": "Slide 68",
@@ -8292,8 +8578,8 @@
    "source_nid": "1792603707148",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 54,
-   "ordem_tag": "NEBLI::ordem::hi06-54",
+   "order": 59,
+   "ordem_tag": "NEBLI::ordem::hi06-59",
    "bloco": "B8",
    "alvo": "osteoide",
    "evid": "Slide 69",
@@ -8304,12 +8590,29 @@
     "F42p163"
    ]
   },
+  "1795108623785": {
+   "source_nid": "1468250234549",
+   "motivo": "V-hy: colágeno do osso (cópia NEBLI viva da nota AnKing 1468250234549)",
+   "cor": "verde",
+   "order": 62,
+   "ordem_tag": "NEBLI::ordem::hi06-62",
+   "bloco": "B8",
+   "alvo": "colágeno tipo I do osso",
+   "evid": "Slide 73",
+   "n_cards": 1,
+   "deck_proprio": false,
+   "itens": [
+    "L73",
+    "L158",
+    "F42p155"
+   ]
+  },
   "1794791979243": {
    "source_nid": "",
    "motivo": "V-pilar: organizador osteoblasto, osteócito, osteoclasto (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 59,
-   "ordem_tag": "NEBLI::ordem::hi06-59",
+   "order": 64,
+   "ordem_tag": "NEBLI::ordem::hi06-64",
    "bloco": "B9",
    "alvo": "células do osso",
    "evid": "Slide 75",
@@ -8323,8 +8626,8 @@
    "source_nid": "1497379370911",
    "motivo": "V-hy: osteoblasto da célula mesenquimal (cópia NEBLI viva da nota AnKing 1497379370911)",
    "cor": "verde",
-   "order": 60,
-   "ordem_tag": "NEBLI::ordem::hi06-60",
+   "order": 65,
+   "ordem_tag": "NEBLI::ordem::hi06-65",
    "bloco": "B9",
    "alvo": "origem do osteoblasto",
    "evid": "Slide 76",
@@ -8338,8 +8641,8 @@
    "source_nid": "1792603707147",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 62,
-   "ordem_tag": "NEBLI::ordem::hi06-62",
+   "order": 67,
+   "ordem_tag": "NEBLI::ordem::hi06-67",
    "bloco": "B9",
    "alvo": "osteoblasto",
    "evid": "Slide 77",
@@ -8354,8 +8657,8 @@
    "source_nid": "1792603707141",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 69,
-   "ordem_tag": "NEBLI::ordem::hi06-69",
+   "order": 74,
+   "ordem_tag": "NEBLI::ordem::hi06-74",
    "bloco": "B9",
    "alvo": "osteócito",
    "evid": "Slide 86",
@@ -8371,8 +8674,8 @@
    "source_nid": "1792603707136",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 71,
-   "ordem_tag": "NEBLI::ordem::hi06-71",
+   "order": 76,
+   "ordem_tag": "NEBLI::ordem::hi06-76",
    "bloco": "B9",
    "alvo": "canalículo ósseo",
    "evid": "Slide 87",
@@ -8388,8 +8691,8 @@
    "source_nid": "1792603707139",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 74,
-   "ordem_tag": "NEBLI::ordem::hi06-74",
+   "order": 79,
+   "ordem_tag": "NEBLI::ordem::hi06-79",
    "bloco": "B9",
    "alvo": "osteoclasto",
    "evid": "Slide 93",
@@ -8404,8 +8707,8 @@
    "source_nid": "",
    "motivo": "A-aula: osso reúne vários tecidos (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 85,
-   "ordem_tag": "NEBLI::ordem::hi06-85",
+   "order": 90,
+   "ordem_tag": "NEBLI::ordem::hi06-90",
    "bloco": "B10",
    "alvo": "osso como órgão",
    "evid": "Slide 106",
@@ -8419,8 +8722,8 @@
    "source_nid": "1792603707102",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 86,
-   "ordem_tag": "NEBLI::ordem::hi06-86",
+   "order": 91,
+   "ordem_tag": "NEBLI::ordem::hi06-91",
    "bloco": "B10",
    "alvo": "periósteo",
    "evid": "Slide 107",
@@ -8435,8 +8738,8 @@
    "source_nid": "",
    "motivo": "A-aula: periósteo por fora e endósteo por dentro (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 87,
-   "ordem_tag": "NEBLI::ordem::hi06-87",
+   "order": 92,
+   "ordem_tag": "NEBLI::ordem::hi06-92",
    "bloco": "B10",
    "alvo": "superfícies do osso",
    "evid": "Slide 108",
@@ -8450,8 +8753,8 @@
    "source_nid": "",
    "motivo": "A-aula: camadas fibrosa e interna (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 88,
-   "ordem_tag": "NEBLI::ordem::hi06-88",
+   "order": 93,
+   "ordem_tag": "NEBLI::ordem::hi06-93",
    "bloco": "B10",
    "alvo": "lâminas do periósteo",
    "evid": "Slide 109",
@@ -8465,8 +8768,8 @@
    "source_nid": "1792603707437",
    "motivo": "A-aula: fibras perfurantes prendem o periósteo (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 89,
-   "ordem_tag": "NEBLI::ordem::hi06-89",
+   "order": 94,
+   "ordem_tag": "NEBLI::ordem::hi06-94",
    "bloco": "B10",
    "alvo": "fibras de Sharpey",
    "evid": "Slide 109",
@@ -8480,8 +8783,8 @@
    "source_nid": "1792603707159",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 91,
-   "ordem_tag": "NEBLI::ordem::hi06-91",
+   "order": 96,
+   "ordem_tag": "NEBLI::ordem::hi06-96",
    "bloco": "B10",
    "alvo": "camada fibrosa do periósteo",
    "evid": "Slide 109",
@@ -8495,8 +8798,8 @@
    "source_nid": "1792603707160",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 92,
-   "ordem_tag": "NEBLI::ordem::hi06-92",
+   "order": 97,
+   "ordem_tag": "NEBLI::ordem::hi06-97",
    "bloco": "B10",
    "alvo": "camada osteogênica do periósteo",
    "evid": "Slide 109",
@@ -8510,8 +8813,8 @@
    "source_nid": "1792603707145",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 94,
-   "ordem_tag": "NEBLI::ordem::hi06-94",
+   "order": 99,
+   "ordem_tag": "NEBLI::ordem::hi06-99",
    "bloco": "B10",
    "alvo": "endósteo",
    "evid": "Slide 110",
@@ -8525,8 +8828,8 @@
    "source_nid": "1792603707144",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 97,
-   "ordem_tag": "NEBLI::ordem::hi06-97",
+   "order": 102,
+   "ordem_tag": "NEBLI::ordem::hi06-102",
    "bloco": "B11",
    "alvo": "trabécula óssea",
    "evid": "Slide 112",
@@ -8541,8 +8844,8 @@
    "source_nid": "1792603707149",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 98,
-   "ordem_tag": "NEBLI::ordem::hi06-98",
+   "order": 103,
+   "ordem_tag": "NEBLI::ordem::hi06-103",
    "bloco": "B11",
    "alvo": "cavidade medular",
    "evid": "Slide 114",
@@ -8556,8 +8859,8 @@
    "source_nid": "1792603707138",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 105,
-   "ordem_tag": "NEBLI::ordem::hi06-105",
+   "order": 110,
+   "ordem_tag": "NEBLI::ordem::hi06-110",
    "bloco": "B11",
    "alvo": "lamelas concêntricas",
    "evid": "Slide 122",
@@ -8572,8 +8875,8 @@
    "source_nid": "1559529270761",
    "motivo": "A-aula: ósteon é a unidade do osso compacto (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 109,
-   "ordem_tag": "NEBLI::ordem::hi06-109",
+   "order": 114,
+   "ordem_tag": "NEBLI::ordem::hi06-114",
    "bloco": "B11",
    "alvo": "ósteon",
    "evid": "Slide 123",
@@ -8587,8 +8890,8 @@
    "source_nid": "1559530027775",
    "motivo": "A-aula: canais de Havers com vasos e nervos (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 110,
-   "ordem_tag": "NEBLI::ordem::hi06-110",
+   "order": 115,
+   "ordem_tag": "NEBLI::ordem::hi06-115",
    "bloco": "B11",
    "alvo": "canais de Havers",
    "evid": "Slide 123",
@@ -8602,8 +8905,8 @@
    "source_nid": "",
    "motivo": "A-aula: canal central longitudinal e perfurantes transversais (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 111,
-   "ordem_tag": "NEBLI::ordem::hi06-111",
+   "order": 116,
+   "ordem_tag": "NEBLI::ordem::hi06-116",
    "bloco": "B11",
    "alvo": "Havers × Volkmann",
    "evid": "Slide 123",
@@ -8618,8 +8921,8 @@
    "source_nid": "1792603707143",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 112,
-   "ordem_tag": "NEBLI::ordem::hi06-112",
+   "order": 117,
+   "ordem_tag": "NEBLI::ordem::hi06-117",
    "bloco": "B11",
    "alvo": "ósteon",
    "evid": "Slide 123",
@@ -8637,8 +8940,8 @@
    "source_nid": "1792603707140",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 113,
-   "ordem_tag": "NEBLI::ordem::hi06-113",
+   "order": 118,
+   "ordem_tag": "NEBLI::ordem::hi06-118",
    "bloco": "B11",
    "alvo": "canal de Havers",
    "evid": "Slide 123",
@@ -8654,8 +8957,8 @@
    "source_nid": "1792603707146",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "azul",
-   "order": 114,
-   "ordem_tag": "NEBLI::ordem::hi06-114",
+   "order": 119,
+   "ordem_tag": "NEBLI::ordem::hi06-119",
    "bloco": "B11",
    "alvo": "canal de Volkmann",
    "evid": "Slide 123",
@@ -8669,8 +8972,8 @@
    "source_nid": "1497378973098",
    "motivo": "V-hy: calvária, clavícula e face (cópia viva do AnKing 1497378973098, Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 117,
-   "ordem_tag": "NEBLI::ordem::hi06-117",
+   "order": 122,
+   "ordem_tag": "NEBLI::ordem::hi06-122",
    "bloco": "B12",
    "alvo": "ossos membranosos",
    "evid": "Slide 131",
@@ -8685,8 +8988,8 @@
    "source_nid": "",
    "motivo": "A-aula: intramembranosa sem molde (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 119,
-   "ordem_tag": "NEBLI::ordem::hi06-119",
+   "order": 124,
+   "ordem_tag": "NEBLI::ordem::hi06-124",
    "bloco": "B12",
    "alvo": "mesênquima vira osteoblasto",
    "evid": "Slide 133",
@@ -8701,8 +9004,8 @@
    "source_nid": "1792603707169",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 122,
-   "ordem_tag": "NEBLI::ordem::hi06-122",
+   "order": 127,
+   "ordem_tag": "NEBLI::ordem::hi06-127",
    "bloco": "B12",
    "alvo": "ossificação intramembranosa",
    "evid": "Slide 136",
@@ -8717,8 +9020,8 @@
    "source_nid": "1497378575778",
    "motivo": "V-hy: esqueleto axial, apendicular e base do crânio (cópia viva do AnKing 1497378575778, Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "verde",
-   "order": 123,
-   "ordem_tag": "NEBLI::ordem::hi06-123",
+   "order": 128,
+   "ordem_tag": "NEBLI::ordem::hi06-128",
    "bloco": "B13",
    "alvo": "ossos endocondrais",
    "evid": "Slide 137",
@@ -8733,8 +9036,8 @@
    "source_nid": "1792603707119",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 124,
-   "ordem_tag": "NEBLI::ordem::hi06-124",
+   "order": 129,
+   "ordem_tag": "NEBLI::ordem::hi06-129",
    "bloco": "B13",
    "alvo": "ossificação endocondral",
    "evid": "Slide 138",
@@ -8750,8 +9053,8 @@
    "source_nid": "",
    "motivo": "A-aula: primário na diáfise, secundários nas epífises (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 133,
-   "ordem_tag": "NEBLI::ordem::hi06-133",
+   "order": 138,
+   "ordem_tag": "NEBLI::ordem::hi06-138",
    "bloco": "B13",
    "alvo": "centros primário e secundários",
    "evid": "Slide 143",
@@ -8767,8 +9070,8 @@
    "source_nid": "1792603707121",
    "motivo": "IO do Kenhub; a nota já é de outra aula e entra aqui por associação",
    "cor": "verde",
-   "order": 137,
-   "ordem_tag": "NEBLI::ordem::hi06-137",
+   "order": 142,
+   "ordem_tag": "NEBLI::ordem::hi06-142",
    "bloco": "B13",
    "alvo": "placa epifisária",
    "evid": "Slide 146",
@@ -8783,8 +9086,8 @@
    "source_nid": "",
    "motivo": "A-aula: osteoblastos por fora e osteoclastos por dentro (Anatomia 08); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 148,
-   "ordem_tag": "NEBLI::ordem::hi06-148",
+   "order": 153,
+   "ordem_tag": "NEBLI::ordem::hi06-153",
    "bloco": "B13",
    "alvo": "aposição e reabsorção",
    "evid": "Slide 151",
@@ -8855,10 +9158,16 @@
   "Articulações: anatomia da janela C."
  ],
  "media": {
-  "hi06-fibrocartilagem-disco.png": "img/hi06-fibrocartilagem-disco.png",
+  "hi06-pericondrio-camadas.png": "img/hi06-pericondrio-camadas.png",
+  "hi06-matrizes.png": "img/hi06-matrizes.png",
+  "hi06-capsular.png": "img/hi06-capsular.png",
+  "hi06-zona-clara.png": "img/hi06-zona-clara.png",
+  "hi06-espicula-mista.png": "img/hi06-espicula-mista.png",
   "hi06-osso-primario.png": "img/hi06-osso-primario.png",
   "hi06-osso-lamelar.png": "img/hi06-osso-lamelar.png",
-  "hi06-picrosirius.png": "img/hi06-picrosirius.png"
+  "hi06-picrosirius.png": "img/hi06-picrosirius.png",
+  "khref-interterritorial-mat-cea7afc2-front.jpg": "img/khref-interterritorial-mat-cea7afc2-front.jpg",
+  "khref-interterritorial-mat-cea7afc2-back.jpg": "img/khref-interterritorial-mat-cea7afc2-back.jpg"
  },
  "clones": {
   "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
@@ -8867,25 +9176,25 @@
  },
  "busca_externos": "busca/ext.txt",
  "totais": {
-  "notas": 115,
-  "cards": 129,
-  "verdes": 61,
-  "azuis": 56,
-  "rosas": 12,
+  "notas": 119,
+  "cards": 133,
+  "verdes": 64,
+  "azuis": 55,
+  "rosas": 14,
   "origens_notas": {
    "AnKing": 9,
-   "Autoral": 77,
+   "Autoral": 81,
    "Kenhub": 29
   },
   "origens_cards": {
    "AnKing": 23,
-   "Autoral": 77,
+   "Autoral": 81,
    "Kenhub": 29
   },
-  "compartilhados_associados": 38,
+  "compartilhados_associados": 39,
   "creditos_removidos": 0
  },
- "selection_hash": "7f602e7b9754cb15",
+ "selection_hash": "f2d5ac39bf1112a2",
  "anking_compartilhados": [
   {
    "key": "sh-1794810605447",
@@ -8948,6 +9257,33 @@
    "fields": {
     "Text": "In {{c1::endochondral}} ossification, a(n) {{c2::hyaline cartilage::specific}} model is first made by <b>chondrocytes</b>",
     "Extra": "",
+    "Lecture Notes": "",
+    "Missed Questions": "",
+    "Pathoma": "",
+    "Boards and Beyond": "",
+    "First Aid": "",
+    "Sketchy": "",
+    "Sketchy 2": "",
+    "Sketchy Extra": "",
+    "Picmonic": "",
+    "Pixorize": "",
+    "Physeo": "",
+    "Bootcamp": "",
+    "OME": "",
+    "Additional Resources": "",
+    "One by one": "",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": "",
+    "ankihub_id": ""
+   }
+  },
+  {
+   "key": "sh-1795108623785",
+   "src": 1468250234549,
+   "origin": "AnKing",
+   "fields": {
+    "Text": "<div>What <u>type</u> of <b>collagen</b> makes up <b>bone</b>, <b>skin</b>, and <b>tendon</b>? </div><br><div>{{c1::Type I}}</div>",
+    "Extra": "- Also makes up <b>dentin</b>, fascia, cornea, and is part of <u>late</u> wound repair <br><br>- Defective in <b>osteogenesis imperfecta</b>",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",

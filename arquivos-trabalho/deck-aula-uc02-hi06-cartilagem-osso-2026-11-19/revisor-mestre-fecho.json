@@ -1,0 +1,15 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "7f602e7b9754cb15",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus (subagente revisor-autorais)",
+  "estado": "concluido",
+  "motivo": "Julguei os 115 cards novos de revisor-mestre-entrada.json (77 autorais, 29 IO Kenhub, 9 AnKing) com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos, calibrado pelos 17 exemplos de feedback de Davi. Para a cobertura, li inteiro fontes/slides.txt (159 lâminas) e extraí as relações antes de abrir a lista congelada. Depois li o resumo da monitoria (10 p.), o gabarito do simulado, o mapa mental, o laminário, a P3 p.4–7 e o Junqueira pdf 146–165, além do Liao p.98 e p.113 para os pontos em disputa. Renderizei as lâminas 54, 56, 118, 123, 125, 140, 148 e 149 e abri as quatro figuras de img/. Também li lista.json (182 itens), plan.json (ordem, 38 compartilhadas, excluídos e fora do recorte), o texto das 9 AnKing compartilhadas, o texto das cópias de Anatomia em deck-aula-uc02-an02-ossos-2026-11-15/plan.json e busca/anking.txt para conferir a prioridade de acervo. Todos os itens da lista têm ao menos um card associado. As faltas estão na qualidade da recuperação e em relações que a prova cobra e o deck deixa só no verso.",
+  "achados": 25,
+  "decisoes": {
+    "aceito": 8,
+    "ajustado": 7,
+    "rejeitado": 10
+  },
+  "feedback": {}
+}
