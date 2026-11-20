@@ -1,0 +1,15 @@
+{
+  "versao": "F01-piloto-2",
+  "hash_revisado": "0cbaa2729c1389a4",
+  "exemplos_sha256": "509d8752e4b868a6d4d66e6c94f520232d19d3e6b939c617d884e24c8bd15463",
+  "modelo": "claude-opus-5-5 (subagente Revisor Mestre F01)",
+  "estado": "concluido",
+  "motivo": "Julguei as 72 notas novas de revisor-mestre-entrada.json (31 autorais, 1 AnKing e 40 IO Kenhub; as imagens khref-* não vieram no pacote e a pasta io/ está vazia) com a lacuna oculta, procurando alternativa plausível, pista lexical e vazamento entre irmãos e entre cards do deck, inclusive as 26 cópias vivas associadas cujo texto está em plan.json anking_compartilhados (quase todas da UC03 Imunologia 07). Calibrei com os 17 exemplos de feedback de Davi, em especial 'INDUÇÃO RUIM, ACERTO POR CONTEXTO', 'negrito' (a nota de MALT), 'cloze com muitas palavras' e o 'lindo card' do trajeto da bile. Para a cobertura, li antes de abrir lista.json: fontes/slides.txt (lâminas 1–49, integral); fontes/aula/Resumo da Aula 9 - Sistema Linfático (1).txt (p. 1–8); fontes/aula/Simulado_Linf-tico (1)_240513_183736.txt (p. 1–16, com gabarito); .cache/fontes/UC02/b4f6dec497a4-Monitoria - Linfático (A).txt (p. 1–7, questões 1–22 e gabarito); Liao - Histologia p. 166–179; Junqueira cap. 14 pdf 272–296; fontes/material/laminario.txt p. 11–13. Também li as páginas de prova que lista.json cita (P4 composta F16 p. 2, 4, 5, 7 e 15; P4 histologia F17 p. 1, 2, 3, 5, 7 e 8). Depois conferi lista.json (127 itens), plan.json (entries, compartilhados, anking_compartilhados, excluidos, fora_do_recorte, totais) e abri as três figuras de img/. A prioridade dos acervos foi vista em busca/anking.txt. Não li REVISAO-AUTORAIS.md nem revisao.json.",
+  "achados": 25,
+  "decisoes": {
+    "aceito": 21,
+    "ajustado": 3,
+    "rejeitado": 1
+  },
+  "feedback": {}
+}

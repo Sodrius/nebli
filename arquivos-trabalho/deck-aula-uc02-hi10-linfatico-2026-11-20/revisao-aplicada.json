@@ -1,0 +1,86 @@
+{
+ "malt": [
+  "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the <b>MALT</b> (mucosa-associated lymphoid tissue), placed where {{c1::antigens enter}}",
+  "The tonsils and the Peyer patches of the ileum are its organized parts."
+ ],
+ "paracortex-t": [
+  "<div data-nebli-organizacao=\"true\"><b>Lymph node</b> by lymphocyte zone:<br><br>B (B, bone-marrow derived) lymphocytes and their nodules: {{c1::outer cortex}}<br>T (T, thymus-derived) lymphocytes and the high endothelial venules: {{c1::paracortex}}</div>",
+  "So the paracortex is the thymus-dependent zone."
+ ],
+ "linfa-trajeto": [
+  "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
+  "These sinuses communicate, so lymph passes from one to the next."
+ ],
+ "baco-funcao": [
+  "The spleen, the largest lymphoid organ, filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+  "Antigens reach it only through the blood."
+ ],
+ "barreira-hematotimica": [
+  "Capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the <b>blood-thymus barrier</b>, found only in the thymic {{c1::cortex}}",
+  "It keeps blood antigens away from the T cells still maturing there."
+ ],
+ "baco-imagem": [
+  "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel: {{c1::central artery}}</div>",
+  "The artery is called central even when it is off-center, and it is exclusive to the spleen."
+ ],
+ "timo-selecao": [
+  "More than 95% of the T lymphocytes formed in the thymus die by apoptosis and are eaten by {{c1::macrophages}}, mostly in the <b>cortex</b>",
+  "They die because they fail to react or react to self antigens.<br>The survivors settle in the thymus-dependent areas of other organs."
+ ],
+ "seios-filtram": [
+  "The sponge-like sinuses {{c1::slow}} the <b>lymph</b>, so their macrophages can remove about 99% of foreign particles before it leaves",
+  ""
+ ],
+ "imunidade-adquirida": [
+  "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
+  "Innate defense uses macrophages, neutrophils and natural killer cells."
+ ],
+ "b-receptores": [
+  "B lymphocytes recognize antigens through surface {{c1::immunoglobulins}}, while <b>T lymphocytes</b> use a different receptor, the T cell receptor",
+  "B and T cells look alike on a slide and are told apart only by these surface proteins."
+ ],
+ "nk": [
+  "Lymphocytes without the markers of the other two lineages, 10 to 15% of blood lymphocytes, that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+  "They belong to innate immunity."
+ ],
+ "linfocito-imagem": [
+  "In a smear or section, a lymphocyte is recognized by a large, round, dark {{c1::nucleus}} filling almost the whole <b>cell</b>",
+  "That is why lymphoid organs look like a sea of dark dots."
+ ],
+ "timo-lobulos": [
+  "Thymic septa do not reach the {{c1::medulla}}, so the lobules are <b>incomplete</b> and continuous with each other",
+  "The thymus has no lymphoid nodules, unlike the other lymphoid organs."
+ ],
+ "timo-estroma": [
+  "Unlike other lymphoid organs, the <b>thymus</b> has no {{c1::reticular fibers}}: its meshwork is made of epithelial cell processes joined by desmosomes",
+  "These epithelial reticular cells also secrete thymic hormones and help T cells mature."
+ ],
+ "linfonodo-funcao": [
+  "Lymph nodes lie along the {{c1::lymphatic vessels}}, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>",
+  "They also produce B lymphocytes and take part in lymphocyte recirculation."
+ ],
+ "recirculacao": [
+  "Blood lymphocytes enter the paracortex through venules with a tall {{c1::cuboidal}} endothelium and go back to the blood by lymph, a <b>recirculation</b>",
+  "No such venules exist in the spleen."
+ ],
+ "centro-germinativo": [
+  "In an active lymphoid nodule, the germinal center, where B cells proliferate, looks {{c1::pale}}, ringed by a dark <b>mantle</b> of resting B cells",
+  "Many mitoses of B cells are seen there."
+ ],
+ "timo-celulas": [
+  "",
+  "The Hassall corpuscle may keratinize, helps form regulatory T cells and exists only in the thymic medulla, which identifies the organ."
+ ],
+ "humoral-celular": [
+  "<div data-nebli-organizacao=\"true\"><b>Acquired immunity</b> by its effector:<br><br>Antibodies in the blood, against extracellular pathogens: {{c1::humoral}}<br>T lymphocytes, against infected and tumor cells: {{c1::cellular}}</div>",
+  "Both usually act together against the same invader."
+ ],
+ "linfocitos-t-org": [
+  "<div data-nebli-organizacao=\"true\"><b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, other T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}</div>",
+  ""
+ ],
+ "arranjos-org": [
+  "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, often with a pale center: {{c1::nodular}}</div>",
+  ""
+ ]
+}

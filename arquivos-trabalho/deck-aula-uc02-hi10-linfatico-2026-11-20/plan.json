@@ -111,6 +111,7 @@
     "F24p2",
     "F20p166"
    ],
+   "organizador": true,
    "lacuna": "busquei \"acquired immunity memory specific previous exposure\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
    "order": 1,
    "origin": "Autoral",
@@ -126,8 +127,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Unlike innate defense, acquired immunity needs a <b>previous exposure</b> to the antigen, is highly specific and leaves immunological {{c1::memory}}",
-    "Extra": "Innate defense, by macrophages, neutrophils and natural killer cells, acts at once and leaves no memory.",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
+    "Extra": "Innate defense uses macrophages, neutrophils and natural killer cells.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -147,7 +148,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "01b29ea4dade1850",
+   "fields_hash": "5decdb6090fa143c",
    "cards": [
     {
      "n": 1,
@@ -202,7 +203,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Acquired immunity</b> by its effector:<br><br>Antibodies from plasma cells, against extracellular pathogens: {{c1::humoral}}<br>T lymphocytes, against infected and tumor cells: {{c1::cellular}}</div>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Acquired immunity</b> by its effector:<br><br>Antibodies in the blood, against extracellular pathogens: {{c1::humoral}}<br>T lymphocytes, against infected and tumor cells: {{c1::cellular}}</div>",
     "Extra": "Both usually act together against the same invader.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -223,7 +224,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "83301e3a9d9623d0",
+   "fields_hash": "2a9c1aa9556097b9",
    "cards": [
     {
      "n": 1,
@@ -351,7 +352,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "In a smear or section, a lymphocyte is recognized by its large, round, dark <b>nucleus</b> with only a thin rim of {{c1::cytoplasm}}",
+    "Text": "In a smear or section, a lymphocyte is recognized by a large, round, dark {{c1::nucleus}} filling almost the whole <b>cell</b>",
     "Extra": "That is why lymphoid organs look like a sea of dark dots.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -372,7 +373,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "6cd4714a16e2a0f1",
+   "fields_hash": "8de59c33e8da608c",
    "cards": [
     {
      "n": 1,
@@ -426,7 +427,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Lymphocytes with neither B (B, bone marrow) nor T (T, thymus) markers, 10 to 15% of blood lymphocytes, that kill tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+    "Text": "Lymphocytes without the markers of the other two lineages, 10 to 15% of blood lymphocytes, that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
     "Extra": "They belong to innate immunity.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -447,7 +448,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "b004e3825bb50a46",
+   "fields_hash": "fd208ca061e7666e",
    "cards": [
     {
      "n": 1,
@@ -502,7 +503,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "B lymphocytes recognize antigens through surface immunoglobulins, mainly <b>IgM</b> and IgD, while T lymphocytes use the {{c1::T cell receptor}}",
+    "Text": "B lymphocytes recognize antigens through surface {{c1::immunoglobulins}}, while <b>T lymphocytes</b> use a different receptor, the T cell receptor",
     "Extra": "B and T cells look alike on a slide and are told apart only by these surface proteins.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -523,7 +524,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "0e18e56f716177e1",
+   "fields_hash": "00a50361dd8f6780",
    "cards": [
     {
      "n": 1,
@@ -579,7 +580,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, killer T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}</div>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, other T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}</div>",
     "Extra": "All carry the T cell receptor (TCR), and memory T cells answer faster to the same antigen.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -600,7 +601,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "dbf3cfd8dc5d8bb2",
+   "fields_hash": "b099a48c8bc0ea78",
    "cards": [
     {
      "n": 1,
@@ -726,7 +727,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, forming the nodules: {{c1::nodular}}</div>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, often with a pale center: {{c1::nodular}}</div>",
     "Extra": "Loose tissue is also called diffuse when cells are scattered under mucosae.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -747,7 +748,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "566abf94ddbf971a",
+   "fields_hash": "11170f36df1cd878",
    "cards": [
     {
      "n": 1,
@@ -801,8 +802,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "In a lymphoid nodule, the pale center where activated B lymphocytes proliferate is the {{c1::germinal center}}, ringed by a dark <b>mantle</b> of resting B cells",
-    "Extra": "P4 also cobra that mitoses of B cells are seen in germinal centers.",
+    "Text": "In an active lymphoid nodule, the germinal center, where B cells proliferate, looks {{c1::pale}}, ringed by a dark <b>mantle</b> of resting B cells",
+    "Extra": "Many mitoses of B cells are seen there.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -822,7 +823,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "5e08850546c2d87b",
+   "fields_hash": "bc8ce1c8b112a661",
    "cards": [
     {
      "n": 1,
@@ -1067,7 +1068,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the {{c1::MALT}} (mucosa-associated lymphoid tissue), placed where <b>antigens</b> enter",
+    "Text": "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the <b>MALT</b> (mucosa-associated lymphoid tissue), placed where {{c1::antigens enter}}",
     "Extra": "The tonsils and the Peyer patches of the ileum are its organized parts.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1088,7 +1089,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "57d8daf72a9b0dcf",
+   "fields_hash": "11f37f625c68a254",
    "cards": [
     {
      "n": 1,
@@ -1170,6 +1171,7 @@
    "evid": "Slide 21",
    "motivo": "R-detalhe: IO do Kenhub",
    "origin": "Kenhub",
+   "nome": "Cripta tonsilar",
    "itens": [
     "L21"
    ],
@@ -1194,16 +1196,16 @@
     "NEBLI::source::nid-1792624062679"
    ],
    "fields": {
-    "Nome PT": "Invaginação superficial",
+    "Nome PT": "Cripta tonsilar",
     "Nome EN": "Surface invagination",
-    "Imagem Frente": "<img src=\"khref-de474c2c9f88d25bb227-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-de474c2c9f88d25bb227-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Deep crypts trapping antigens and debris, forming <b>tonsilloliths</b></div>",
+    "Imagem Frente": "<img src=\"khref-surface-invagination-4378bde9-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-surface-invagination-4378bde9-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:palatine-tonsil-histology:surface-invagination:ciano-uc02-hi10",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "873b7210d766365d",
+   "fields_hash": "003232ae75edc383",
    "cards": [
     {
      "n": 1,
@@ -1368,7 +1370,7 @@
     1487469931164
    ],
    "motivo": "A-aula: lâmina 25, resumo e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: a cópia viva cobra a medula pelos T maduros; este cobra por que os lóbulos são incompletos",
    "itens": [
     "L25",
     "F1p3",
@@ -1390,7 +1392,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Thymic septa do not reach the medulla, so the thymic lobules are {{c1::incomplete}} and their <b>medullas</b> are continuous",
+    "Text": "Thymic septa do not reach the {{c1::medulla}}, so the lobules are <b>incomplete</b> and continuous with each other",
     "Extra": "The thymus has no lymphoid nodules, unlike the other lymphoid organs.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1411,7 +1413,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "461be2f328e78ceb",
+   "fields_hash": "39b63b69d881c579",
    "cards": [
     {
      "n": 1,
@@ -1583,8 +1585,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Unlike other lymphoid organs, held by reticular connective tissue, the <b>thymus</b> is held by {{c1::epithelial reticular}} cells joined by desmosomes",
-    "Extra": "They also secrete thymic hormones and help T cells mature.",
+    "Text": "Unlike other lymphoid organs, the <b>thymus</b> has no {{c1::reticular fibers}}: its meshwork is made of epithelial cell processes joined by desmosomes",
+    "Extra": "These epithelial reticular cells also secrete thymic hormones and help T cells mature.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1604,7 +1606,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "cf7944b183b83eaa",
+   "fields_hash": "599bb0a7d3d77b97",
    "cards": [
     {
      "n": 1,
@@ -1809,7 +1811,7 @@
    ],
    "fields": {
     "Text": "<img src=\"hi10-timo-celulas.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Thymic medulla</b> by number:<br><br>1, concentric eosinophilic layers of degenerated cells: {{c1::Hassall}} corpuscle<br>2, small, round, dark nucleus: {{c1::thymocyte}}<br>3, large, pale, oval nucleus: {{c1::epithelial reticular}} cell</div>",
-    "Extra": "The Hassall corpuscle, found only in the thymic medulla, identifies the organ.",
+    "Extra": "The Hassall corpuscle may keratinize, helps form regulatory T cells and exists only in the thymic medulla, which identifies the organ.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1829,7 +1831,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "05838330a9b30e71",
+   "fields_hash": "4a59a38fbb6ae5f9",
    "cards": [
     {
      "n": 1,
@@ -1881,8 +1883,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "More than 95% of the T lymphocytes formed in the thymus die by {{c1::apoptosis}}, those that fail to react and those that react to <b>self antigens</b>",
-    "Extra": "Those that survive leave through venules and settle in the thymus-dependent areas of other organs.",
+    "Text": "More than 95% of the T lymphocytes formed in the thymus die by apoptosis and are eaten by {{c1::macrophages}}, mostly in the <b>cortex</b>",
+    "Extra": "They die because they fail to react or react to self antigens.<br>The survivors settle in the thymus-dependent areas of other organs.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1902,7 +1904,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "21b9b6a72f4b8d3f",
+   "fields_hash": "873ad96450119d2f",
    "cards": [
     {
      "n": 1,
@@ -1932,7 +1934,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 30, resumo, monitoria (questão 14G), P4 e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: a cópia viva cobra o córtex como lugar dos T imaturos; este cobra que a barreira só existe ali",
    "itens": [
     "L30",
     "F1p3",
@@ -1956,7 +1958,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Only in the <b>thymic cortex</b>, capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the {{c1::blood-thymus}} barrier",
+    "Text": "Capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the <b>blood-thymus barrier</b>, found only in the thymic {{c1::cortex}}",
     "Extra": "It keeps blood antigens away from the T cells still maturing there.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -1977,7 +1979,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "2d4585ecb92c2d39",
+   "fields_hash": "75d21dc4221afab2",
    "cards": [
     {
      "n": 1,
@@ -2232,7 +2234,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Lymph nodes lie along lymphatic vessels and act as the {{c1::filter}} of the lymph, where antigens meet <b>lymphocytes</b>",
+    "Text": "Lymph nodes lie along the {{c1::lymphatic vessels}}, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>",
     "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2253,7 +2255,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "58bdda6c27cfa98b",
+   "fields_hash": "0ee85e488a49a37b",
    "cards": [
     {
      "n": 1,
@@ -2472,6 +2474,7 @@
    "evid": "Slide 35",
    "motivo": "V-pilar: IO do Kenhub",
    "origin": "Kenhub",
+   "nome": "Medula do linfonodo",
    "itens": [
     "L35",
     "F2p4",
@@ -2498,16 +2501,16 @@
     "NEBLI::source::nid-1792624062655"
    ],
    "fields": {
-    "Nome PT": "Medulla do linfonodo",
+    "Nome PT": "Medula do linfonodo",
     "Nome EN": "Medulla of lymph node",
-    "Imagem Frente": "<img src=\"khref-47f4de8a86b755a28b6b-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-47f4de8a86b755a28b6b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Cords and sinuses where <b>plasma cells</b> secrete antibodies</div>",
+    "Imagem Frente": "<img src=\"khref-medulla-of-lymph-nod-0e05d6fc-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-medulla-of-lymph-nod-0e05d6fc-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:lymph-node-histology:medulla-of-lymph-node:ciano-uc02-hi10",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "4d6d3931c0d8ce83",
+   "fields_hash": "a85a98ae6c3776fa",
    "cards": [
     {
      "n": 1,
@@ -2626,7 +2629,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node:<br><br>Under the capsule, where the afferents empty: {{c1::subcapsular}} sinus<br>Along the trabeculae into the cortex: {{c1::peritrabecular}} sinuses<br>Between the cords of the inner region, toward the hilum: {{c1::medullary}} sinuses</div>",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
     "Extra": "These sinuses communicate, so lymph passes from one to the next.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2647,7 +2650,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "bf51e28d95be353f",
+   "fields_hash": "f99e14a46051ab85",
    "cards": [
     {
      "n": 1,
@@ -2937,8 +2940,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "Blood lymphocytes enter the paracortex through venules with a <b>cuboidal endothelium</b> and go back to the blood by lymph, a cycle called lymphocyte {{c1::recirculation}}",
-    "Extra": "It lets lymphocytes stimulated in one node alert the whole immune system.",
+    "Text": "Blood lymphocytes enter the paracortex through venules with a tall {{c1::cuboidal}} endothelium and go back to the blood by lymph, a <b>recirculation</b>",
+    "Extra": "No such venules exist in the spleen.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -2958,7 +2961,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "29f845d638356004",
+   "fields_hash": "5e76e3dcdb531ea8",
    "cards": [
     {
      "n": 1,
@@ -2988,7 +2991,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâminas 37 e 39, resumo, Liao e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: a cópia viva define a posição do paracórtex; este cobra qual linfócito ocupa cada zona",
    "itens": [
     "L37",
     "L39",
@@ -2998,6 +3001,7 @@
     "F40p285",
     "F40p288"
    ],
+   "organizador": true,
    "lacuna": "busquei \"paracortex T lymphocytes thymus dependent\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
    "order": 61,
    "origin": "Autoral",
@@ -3013,8 +3017,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "The deep cortex, or paracortex, has no nodules and holds mostly {{c1::T}} lymphocytes (T, thymus-derived), so it is <b>thymus-dependent</b>",
-    "Extra": "The outer cortex, with its nodules, holds mostly B lymphocytes.",
+    "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph node</b> by lymphocyte zone:<br><br>B (B, bone-marrow derived) lymphocytes and their nodules: {{c1::outer cortex}}<br>T (T, thymus-derived) lymphocytes and the high endothelial venules: {{c1::paracortex}}</div>",
+    "Extra": "So the paracortex is the thymus-dependent zone.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3034,7 +3038,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "99bb07895a700275",
+   "fields_hash": "d90c200b4aff6cca",
    "cards": [
     {
      "n": 1,
@@ -3117,6 +3121,7 @@
    "evid": "Slide 37",
    "motivo": "V-pilar: IO do Kenhub",
    "origin": "Kenhub",
+   "nome": "Vênula de endotélio alto",
    "itens": [
     "L37"
    ],
@@ -3141,16 +3146,16 @@
     "NEBLI::source::nid-1792624062674"
    ],
    "fields": {
-    "Nome PT": "Vênula endoteliais alta",
+    "Nome PT": "Vênula de endotélio alto",
     "Nome EN": "High endothelial venule",
-    "Imagem Frente": "<img src=\"khref-e8d28b6f282062e72739-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-e8d28b6f282062e72739-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Cuboidal endothelium where <b>lymphocytes</b> enter the node from blood</div>",
+    "Imagem Frente": "<img src=\"khref-high-endothelial-ven-4e4c4bcd-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-high-endothelial-ven-4e4c4bcd-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:lymph-node-histology:high-endothelial-venules:ciano-uc02-hi10",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "16dc52122a2afd62",
+   "fields_hash": "a6e73d80c5ce6007",
    "cards": [
     {
      "n": 1,
@@ -3201,7 +3206,7 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "The sponge-like sinuses <b>slow the lymph</b>, so their {{c1::macrophages}} can remove about 99% of foreign particles before it leaves",
+    "Text": "The sponge-like sinuses {{c1::slow}} the <b>lymph</b>, so their macrophages can remove about 99% of foreign particles before it leaves",
     "Extra": "The sinuses are lined incompletely by endothelium and crossed by reticular cells.",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -3222,7 +3227,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "ea5af2f9aab3e369",
+   "fields_hash": "b43643d4f8cf8023",
    "cards": [
     {
      "n": 1,
@@ -3486,7 +3491,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâminas 42 e 43, resumo, monitoria (questão 9) e Junqueira",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: a cópia associada cobra que os antígenos entram pelos aferentes do linfonodo; este cobra que o baço não os tem",
    "itens": [
     "L42",
     "F1p7",
@@ -3512,8 +3517,8 @@
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "The spleen, the largest lymphoid organ and the only one placed in the <b>bloodstream</b>, filters the {{c1::blood}}, as lymph nodes filter the lymph",
-    "Extra": "It has no afferent lymphatics.",
+    "Text": "The spleen, the largest lymphoid organ, filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+    "Extra": "Antigens reach it only through the blood.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3533,7 +3538,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "fea2f9e7fbd86c8e",
+   "fields_hash": "8884e8af53c2f0f8",
    "cards": [
     {
      "n": 1,
@@ -3680,6 +3685,7 @@
    "evid": "Slide 43",
    "motivo": "A-aula: IO do Kenhub",
    "origin": "Kenhub",
+   "nome": "Nódulo linfático esplênico",
    "itens": [
     "L43",
     "F24p5"
@@ -3705,16 +3711,16 @@
     "NEBLI::source::nid-1792591018116"
    ],
    "fields": {
-    "Nome PT": "Nódulo linfático esplénico",
+    "Nome PT": "Nódulo linfático esplênico",
     "Nome EN": "Splenic lymphoid nodule",
-    "Imagem Frente": "<img src=\"khref-d19f2d389fb24b72c029-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-d19f2d389fb24b72c029-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Malpighian corpuscle housing <b>B lymphocytes</b> along the central arteriole</div>",
+    "Imagem Frente": "<img src=\"khref-splenic-nodule-fdbc6eec-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-splenic-nodule-fdbc6eec-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:anatomy-spleen-microcirculation:splenic-nodule:ciano-uc02-hi10",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "56843d0a4e44a1a7",
+   "fields_hash": "7b5389da8d79f0ff",
    "cards": [
     {
      "n": 1,
@@ -3739,6 +3745,7 @@
    "evid": "Slide 43",
    "motivo": "A-aula: IO do Kenhub",
    "origin": "Kenhub",
+   "nome": "Trabécula esplênica",
    "itens": [
     "L43"
    ],
@@ -3763,16 +3770,16 @@
     "NEBLI::source::nid-1792591018097"
    ],
    "fields": {
-    "Nome PT": "Trabécula esplénica",
+    "Nome PT": "Trabécula esplênica",
     "Nome EN": "Splenic trabeculae",
-    "Imagem Frente": "<img src=\"khref-f7b14640feb68278db07-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-f7b14640feb68278db07-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Extend inward from capsule, carrying <b>trabecular vessels</b> into parenchyma</div>",
+    "Imagem Frente": "<img src=\"khref-trabeculae-of-spleen-433845e4-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-trabeculae-of-spleen-433845e4-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:structure-of-spleen:trabeculae-of-spleen:ciano-uc02-hi10",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "a248542ff2eb9638",
+   "fields_hash": "037b5574b0ecbf0b",
    "cards": [
     {
      "n": 1,
@@ -3986,6 +3993,7 @@
    "evid": "Slide 44",
    "motivo": "R-detalhe: IO do Kenhub",
    "origin": "Kenhub",
+   "nome": "Zona do manto do nódulo esplênico",
    "itens": [
     "F24p5"
    ],
@@ -4011,16 +4019,16 @@
     "NEBLI::source::nid-1792591018118"
    ],
    "fields": {
-    "Nome PT": "Zona do manto do nódulo linfático esplénico",
+    "Nome PT": "Zona do manto do nódulo esplênico",
     "Nome EN": "Mantle zone of splenic lymphoid nodule",
-    "Imagem Frente": "<img src=\"khref-56fefa7302d7f943d147-front.jpg\">",
-    "Imagem Verso": "<img src=\"khref-56fefa7302d7f943d147-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ring of <b>naive B cells</b> surrounding the germinal center</div>",
+    "Imagem Frente": "<img src=\"khref-mantle-zone-of-splen-af61e860-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-mantle-zone-of-splen-af61e860-back.jpg\">",
     "Fonte": "Kenhub",
     "ID (hidden)": "khref:anatomy-spleen-microcirculation:mantle-zone-of-splenic-nodule:ciano-uc02-hi10",
     "NEBLI_Comentario": "",
     "NEBLI_Resposta": ""
    },
-   "fields_hash": "6d6a95b06f48edb8",
+   "fields_hash": "915a208c8d689e1e",
    "cards": [
     {
      "n": 1,
@@ -4270,6 +4278,65 @@
    "hy": null
   },
   {
+   "key": "kh-bainha-penicilada",
+   "kind": "kenhub",
+   "src": 1792591018123,
+   "flags": {
+    "1": 5
+   },
+   "bloco": "B5",
+   "alvo": "bainha de macrófagos da arteríola penicilada",
+   "evid": "Slide 44",
+   "motivo": "R-detalhe: IO do Kenhub (P4 cobra a bainha)",
+   "origin": "Kenhub",
+   "itens": [
+    "L44",
+    "F40p293"
+   ],
+   "order": 93,
+   "model": "NEBLI Kenhub Referência v1",
+   "tags": [
+    "NEBLI::2026-uc02-histologia-10-linfatico",
+    "NEBLI::cor::2026-uc02-histologia-10-linfatico::rosa",
+    "NEBLI::escopo::aula",
+    "NEBLI::fonte::kenhub",
+    "NEBLI::io-comentario-2026-11-16",
+    "NEBLI::lateral",
+    "NEBLI::objetivo::B5",
+    "NEBLI::ordem::hi10-93",
+    "NEBLI::origem::Kenhub",
+    "NEBLI::referencia-externa::kenhub",
+    "NEBLI::referencia-externa::lote::004",
+    "NEBLI::referencia-externa::modulo::abdome",
+    "NEBLI::referencia-externa::tema::ciano",
+    "NEBLI::referencia-externa::unidade::anatomy-spleen-microcirculation",
+    "NEBLI::run::uc02-hi10-20261120a",
+    "NEBLI::source::nid-1792591018123"
+   ],
+   "fields": {
+    "Nome PT": "Macrófagos da bainha da arteríola penicilada",
+    "Nome EN": "Periarteriolar macrophage sheath",
+    "Imagem Frente": "<img src=\"khref-bf1cbabcc960c9eb945a-front.jpg\">",
+    "Imagem Verso": "<img src=\"khref-bf1cbabcc960c9eb945a-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ellipsoid sheath around capillaries that <b>filters blood</b> before red pulp</div>",
+    "Fonte": "Kenhub",
+    "ID (hidden)": "khref:anatomy-spleen-microcirculation:periarteriolar-macrophage-sheath:ciano-uc02-hi10",
+    "NEBLI_Comentario": "",
+    "NEBLI_Resposta": ""
+   },
+   "fields_hash": "48de989fc10958de",
+   "cards": [
+    {
+     "n": 1,
+     "ord": 0,
+     "flag": 5,
+     "cor": "rosa"
+    }
+   ],
+   "source_fields_hash": "043e39bdbe02dedf",
+   "credito_removido": [],
+   "hy": null
+  },
+  {
    "key": "kh-veia-polpa",
    "kind": "kenhub",
    "src": 1792591018124,
@@ -4284,7 +4351,7 @@
    "itens": [
     "L44"
    ],
-   "order": 93,
+   "order": 94,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4294,7 +4361,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-93",
+    "NEBLI::ordem::hi10-94",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4342,7 +4409,7 @@
    "itens": [
     "L44"
    ],
-   "order": 94,
+   "order": 95,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4352,7 +4419,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-94",
+    "NEBLI::ordem::hi10-95",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4415,7 +4482,7 @@
     "F40p295"
    ],
    "lacuna": "busquei \"hemocatheresis splenic cords macrophages old red cells\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 96,
+   "order": 97,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4424,7 +4491,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-96",
+    "NEBLI::ordem::hi10-97",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -4478,7 +4545,7 @@
    "itens": [
     "L45"
    ],
-   "order": 97,
+   "order": 98,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4487,7 +4554,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-97",
+    "NEBLI::ordem::hi10-98",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4536,7 +4603,7 @@
    "itens": [
     "L45"
    ],
-   "order": 98,
+   "order": 99,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4545,7 +4612,7 @@
     "NEBLI::fonte::kenhub",
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-98",
+    "NEBLI::ordem::hi10-99",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4594,7 +4661,7 @@
    "itens": [
     "L45"
    ],
-   "order": 99,
+   "order": 100,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4604,7 +4671,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-99",
+    "NEBLI::ordem::hi10-100",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4652,7 +4719,7 @@
    "itens": [
     "L45"
    ],
-   "order": 100,
+   "order": 101,
    "model": "NEBLI Kenhub Referência v1",
    "tags": [
     "NEBLI::2026-uc02-histologia-10-linfatico",
@@ -4662,7 +4729,7 @@
     "NEBLI::io-comentario-2026-11-16",
     "NEBLI::lateral",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-100",
+    "NEBLI::ordem::hi10-101",
     "NEBLI::origem::Kenhub",
     "NEBLI::referencia-externa::kenhub",
     "NEBLI::referencia-externa::lote::004",
@@ -4712,7 +4779,7 @@
     1487469931164
    ],
    "motivo": "V-pilar: lâmina 48, simulado (questões 4, 13, 16, 19, 21 e 22) e P4",
-   "duplicacao_ok": "",
+   "duplicacao_ok": "ganho: o organizador cobra o achado de cada órgão; este o reconhece na imagem do simulado",
    "itens": [
     "L48",
     "F2p2",
@@ -4726,8 +4793,9 @@
     "F17p1",
     "F17p8"
    ],
+   "organizador": true,
    "lacuna": "busquei \"spleen central artery nodule image\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 101,
+   "order": 102,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4736,13 +4804,13 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-101",
+    "NEBLI::ordem::hi10-102",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
    "fields": {
-    "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This lymphoid nodule has a small artery in an eccentric position, the <b>central artery</b>, so the organ is the {{c1::spleen}}",
-    "Extra": "The artery is called central even when it is off-center, and P4 says it is exclusive to the spleen.",
+    "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel: {{c1::central artery}}</div>",
+    "Extra": "The artery is called central even when it is off-center, and it is exclusive to the spleen.",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -4762,7 +4830,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f6100f54f82e8ea1",
+   "fields_hash": "e009fcf783ec3f11",
    "cards": [
     {
      "n": 1,
@@ -4798,7 +4866,7 @@
     "F24p7"
    ],
    "lacuna": "busquei \"Hassall subcapsular sinus central artery organ diagnosis\" por palavra-chave no AnKing e nas Referências Externas, inclusive Kenhub (busca/anking.txt), por significado (busca/semantica.jsonl) e li os decks vivos da UC03 Imunologia 07 e 67 e da UC02 Anatomia 05: nenhum card curto diz a relação deste item",
-   "order": 102,
+   "order": 103,
    "origin": "Autoral",
    "model": "NEBLI AnKing independente - v3",
    "tags": [
@@ -4807,7 +4875,7 @@
     "NEBLI::cor::2026-uc02-histologia-10-linfatico::verde",
     "NEBLI::escopo::aula",
     "NEBLI::objetivo::B5",
-    "NEBLI::ordem::hi10-102",
+    "NEBLI::ordem::hi10-103",
     "NEBLI::origem::Autoral",
     "NEBLI::run::uc02-hi10-20261120a"
    ],
@@ -5312,8 +5380,8 @@
    "source_nid": "1486945331281",
    "motivo": "A-aula: sinusoides esplênicos da polpa vermelha (UC03 Imunologia 07); cópia NEBLI viva de outra aula, entra por associação",
    "cor": "azul",
-   "order": 95,
-   "ordem_tag": "NEBLI::ordem::hi10-95",
+   "order": 96,
+   "ordem_tag": "NEBLI::ordem::hi10-96",
    "bloco": "B5",
    "alvo": "sinusoides na polpa vermelha",
    "evid": "Slide 45",
@@ -5375,10 +5443,6 @@
    "motivo": "IO 'miofibroblastos' do baço: não dados"
   },
   {
-   "nid": 1792591018123,
-   "motivo": "IO 'macrófagos da bainha da arteríola penicilada': detalhe não dado"
-  },
-  {
    "nid": 1792591018098,
    "motivo": "IO 'polpa esplênica' genérica: as duas polpas entram"
   },
@@ -5415,7 +5479,19 @@
  "media": {
   "hi10-timo-celulas.png": "img/hi10-timo-celulas.png",
   "hi10-baco.png": "img/hi10-baco.png",
-  "hi10-timo-idoso.png": "img/hi10-timo-idoso.png"
+  "hi10-timo-idoso.png": "img/hi10-timo-idoso.png",
+  "khref-surface-invagination-4378bde9-front.jpg": "img/khref-surface-invagination-4378bde9-front.jpg",
+  "khref-surface-invagination-4378bde9-back.jpg": "img/khref-surface-invagination-4378bde9-back.jpg",
+  "khref-medulla-of-lymph-nod-0e05d6fc-front.jpg": "img/khref-medulla-of-lymph-nod-0e05d6fc-front.jpg",
+  "khref-medulla-of-lymph-nod-0e05d6fc-back.jpg": "img/khref-medulla-of-lymph-nod-0e05d6fc-back.jpg",
+  "khref-high-endothelial-ven-4e4c4bcd-front.jpg": "img/khref-high-endothelial-ven-4e4c4bcd-front.jpg",
+  "khref-high-endothelial-ven-4e4c4bcd-back.jpg": "img/khref-high-endothelial-ven-4e4c4bcd-back.jpg",
+  "khref-splenic-nodule-fdbc6eec-front.jpg": "img/khref-splenic-nodule-fdbc6eec-front.jpg",
+  "khref-splenic-nodule-fdbc6eec-back.jpg": "img/khref-splenic-nodule-fdbc6eec-back.jpg",
+  "khref-trabeculae-of-spleen-433845e4-front.jpg": "img/khref-trabeculae-of-spleen-433845e4-front.jpg",
+  "khref-trabeculae-of-spleen-433845e4-back.jpg": "img/khref-trabeculae-of-spleen-433845e4-back.jpg",
+  "khref-mantle-zone-of-splen-af61e860-front.jpg": "img/khref-mantle-zone-of-splen-af61e860-front.jpg",
+  "khref-mantle-zone-of-splen-af61e860-back.jpg": "img/khref-mantle-zone-of-splen-af61e860-back.jpg"
  },
  "clones": {
   "NEBLI Anatomy independente - v2": "NEBLI Anatomy independente - v1",
@@ -5424,25 +5500,25 @@
  },
  "busca_externos": "busca/ext.txt",
  "totais": {
-  "notas": 72,
-  "cards": 72,
+  "notas": 73,
+  "cards": 73,
   "verdes": 31,
   "azuis": 28,
-  "rosas": 13,
+  "rosas": 14,
   "origens_notas": {
    "AnKing": 1,
    "Autoral": 31,
-   "Kenhub": 40
+   "Kenhub": 41
   },
   "origens_cards": {
    "AnKing": 1,
    "Autoral": 31,
-   "Kenhub": 40
+   "Kenhub": 41
   },
   "compartilhados_associados": 30,
   "creditos_removidos": 0
  },
- "selection_hash": "0cbaa2729c1389a4",
+ "selection_hash": "5fc39aac7bf009db",
  "anking_compartilhados": [
   {
    "key": "sh-1792240071619",

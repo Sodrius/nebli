@@ -1,6 +1,6 @@
 {
   "versao": "F01-piloto-2",
-  "hash_revisado": "0cbaa2729c1389a4",
+  "hash_revisado": "5fc39aac7bf009db",
   "fontes_disponiveis": [
     "fontes.json",
     "lista.json",
@@ -11,8 +11,8 @@
       "id": "imunidade-adquirida",
       "origem": "Autoral",
       "campos": {
-        "Text": "Unlike innate defense, acquired immunity needs a <b>previous exposure</b> to the antigen, is highly specific and leaves immunological {{c1::memory}}",
-        "Extra": "Innate defense, by macrophages, neutrophils and natural killer cells, acts at once and leaves no memory.",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Immunity</b> by its traits:<br><br>Acts at once, no previous exposure, no memory: {{c1::innate}}<br>Needs a previous exposure, specific, leaves memory: {{c1::acquired}}</div>",
+        "Extra": "Innate defense uses macrophages, neutrophils and natural killer cells.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -34,7 +34,7 @@
       "id": "humoral-celular",
       "origem": "Autoral",
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Acquired immunity</b> by its effector:<br><br>Antibodies from plasma cells, against extracellular pathogens: {{c1::humoral}}<br>T lymphocytes, against infected and tumor cells: {{c1::cellular}}</div>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Acquired immunity</b> by its effector:<br><br>Antibodies in the blood, against extracellular pathogens: {{c1::humoral}}<br>T lymphocytes, against infected and tumor cells: {{c1::cellular}}</div>",
         "Extra": "Both usually act together against the same invader.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -80,7 +80,7 @@
       "id": "linfocito-imagem",
       "origem": "Autoral",
       "campos": {
-        "Text": "In a smear or section, a lymphocyte is recognized by its large, round, dark <b>nucleus</b> with only a thin rim of {{c1::cytoplasm}}",
+        "Text": "In a smear or section, a lymphocyte is recognized by a large, round, dark {{c1::nucleus}} filling almost the whole <b>cell</b>",
         "Extra": "That is why lymphoid organs look like a sea of dark dots.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -103,7 +103,7 @@
       "id": "nk",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymphocytes with neither B (B, bone marrow) nor T (T, thymus) markers, 10 to 15% of blood lymphocytes, that kill tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
+        "Text": "Lymphocytes without the markers of the other two lineages, 10 to 15% of blood lymphocytes, that destroy tumor and virus-infected cells <b>without previous stimulation</b> are the {{c1::natural killer}} cells",
         "Extra": "They belong to innate immunity.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -126,7 +126,7 @@
       "id": "b-receptores",
       "origem": "Autoral",
       "campos": {
-        "Text": "B lymphocytes recognize antigens through surface immunoglobulins, mainly <b>IgM</b> and IgD, while T lymphocytes use the {{c1::T cell receptor}}",
+        "Text": "B lymphocytes recognize antigens through surface {{c1::immunoglobulins}}, while <b>T lymphocytes</b> use a different receptor, the T cell receptor",
         "Extra": "B and T cells look alike on a slide and are told apart only by these surface proteins.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -149,7 +149,7 @@
       "id": "linfocitos-t-org",
       "origem": "Autoral",
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, killer T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}</div>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>T lymphocytes</b> by their job:<br><br>Destroy infected and malignant cells with perforins: {{c1::cytotoxic}}<br>Secrete interleukins that activate B cells, other T cells and macrophages: {{c1::helper}}<br>Restrain the response and prevent autoimmunity: {{c1::regulatory}}</div>",
         "Extra": "All carry the T cell receptor (TCR), and memory T cells answer faster to the same antigen.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -195,7 +195,7 @@
       "id": "arranjos-org",
       "origem": "Autoral",
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, forming the nodules: {{c1::nodular}}</div>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymphoid tissue</b> by arrangement:<br><br>Mostly fixed meshwork, forming the sinuses: {{c1::loose}}<br>Mostly free cells, forming the cords: {{c1::dense}}<br>Packed free cells in spheres, often with a pale center: {{c1::nodular}}</div>",
         "Extra": "Loose tissue is also called diffuse when cells are scattered under mucosae.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -218,8 +218,8 @@
       "id": "centro-germinativo",
       "origem": "Autoral",
       "campos": {
-        "Text": "In a lymphoid nodule, the pale center where activated B lymphocytes proliferate is the {{c1::germinal center}}, ringed by a dark <b>mantle</b> of resting B cells",
-        "Extra": "P4 also cobra that mitoses of B cells are seen in germinal centers.",
+        "Text": "In an active lymphoid nodule, the germinal center, where B cells proliferate, looks {{c1::pale}}, ringed by a dark <b>mantle</b> of resting B cells",
+        "Extra": "Many mitoses of B cells are seen there.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -288,7 +288,7 @@
       "id": "malt",
       "origem": "Autoral",
       "campos": {
-        "Text": "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the {{c1::MALT}} (mucosa-associated lymphoid tissue), placed where <b>antigens</b> enter",
+        "Text": "Diffuse lymphocytes and lymphoid nodules under the mucosa of the digestive, respiratory and urinary tracts form the <b>MALT</b> (mucosa-associated lymphoid tissue), placed where {{c1::antigens enter}}",
         "Extra": "The tonsils and the Peyer patches of the ileum are its organized parts.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -323,10 +323,10 @@
       "id": "kh-tonsila-cripta",
       "origem": "Kenhub",
       "campos": {
-        "Nome PT": "Invaginação superficial",
+        "Nome PT": "Cripta tonsilar",
         "Nome EN": "Surface invagination",
-        "Imagem Frente": "<img src=\"khref-de474c2c9f88d25bb227-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-de474c2c9f88d25bb227-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Deep crypts trapping antigens and debris, forming <b>tonsilloliths</b></div>",
+        "Imagem Frente": "<img src=\"khref-surface-invagination-4378bde9-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-surface-invagination-4378bde9-back.jpg\">",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:palatine-tonsil-histology:surface-invagination:ciano-uc02-hi10"
       }
@@ -370,7 +370,7 @@
       "id": "timo-lobulos",
       "origem": "Autoral",
       "campos": {
-        "Text": "Thymic septa do not reach the medulla, so the thymic lobules are {{c1::incomplete}} and their <b>medullas</b> are continuous",
+        "Text": "Thymic septa do not reach the {{c1::medulla}}, so the lobules are <b>incomplete</b> and continuous with each other",
         "Extra": "The thymus has no lymphoid nodules, unlike the other lymphoid organs.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -417,8 +417,8 @@
       "id": "timo-estroma",
       "origem": "Autoral",
       "campos": {
-        "Text": "Unlike other lymphoid organs, held by reticular connective tissue, the <b>thymus</b> is held by {{c1::epithelial reticular}} cells joined by desmosomes",
-        "Extra": "They also secrete thymic hormones and help T cells mature.",
+        "Text": "Unlike other lymphoid organs, the <b>thymus</b> has no {{c1::reticular fibers}}: its meshwork is made of epithelial cell processes joined by desmosomes",
+        "Extra": "These epithelial reticular cells also secrete thymic hormones and help T cells mature.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -476,7 +476,7 @@
       "origem": "Autoral",
       "campos": {
         "Text": "<img src=\"hi10-timo-celulas.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Thymic medulla</b> by number:<br><br>1, concentric eosinophilic layers of degenerated cells: {{c1::Hassall}} corpuscle<br>2, small, round, dark nucleus: {{c1::thymocyte}}<br>3, large, pale, oval nucleus: {{c1::epithelial reticular}} cell</div>",
-        "Extra": "The Hassall corpuscle, found only in the thymic medulla, identifies the organ.",
+        "Extra": "The Hassall corpuscle may keratinize, helps form regulatory T cells and exists only in the thymic medulla, which identifies the organ.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -498,8 +498,8 @@
       "id": "timo-selecao",
       "origem": "Autoral",
       "campos": {
-        "Text": "More than 95% of the T lymphocytes formed in the thymus die by {{c1::apoptosis}}, those that fail to react and those that react to <b>self antigens</b>",
-        "Extra": "Those that survive leave through venules and settle in the thymus-dependent areas of other organs.",
+        "Text": "More than 95% of the T lymphocytes formed in the thymus die by apoptosis and are eaten by {{c1::macrophages}}, mostly in the <b>cortex</b>",
+        "Extra": "They die because they fail to react or react to self antigens.<br>The survivors settle in the thymus-dependent areas of other organs.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -521,7 +521,7 @@
       "id": "barreira-hematotimica",
       "origem": "Autoral",
       "campos": {
-        "Text": "Only in the <b>thymic cortex</b>, capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the {{c1::blood-thymus}} barrier",
+        "Text": "Capillaries with continuous endothelium, a thick basal lamina and a sheath of epithelial reticular cells form the <b>blood-thymus barrier</b>, found only in the thymic {{c1::cortex}}",
         "Extra": "It keeps blood antigens away from the T cells still maturing there.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -602,7 +602,7 @@
       "id": "linfonodo-funcao",
       "origem": "Autoral",
       "campos": {
-        "Text": "Lymph nodes lie along lymphatic vessels and act as the {{c1::filter}} of the lymph, where antigens meet <b>lymphocytes</b>",
+        "Text": "Lymph nodes lie along the {{c1::lymphatic vessels}}, so all lymph passes through at least one node, where antigens meet <b>lymphocytes</b>",
         "Extra": "They also produce B lymphocytes and take part in lymphocyte recirculation.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -672,10 +672,10 @@
       "id": "kh-ln-medula",
       "origem": "Kenhub",
       "campos": {
-        "Nome PT": "Medulla do linfonodo",
+        "Nome PT": "Medula do linfonodo",
         "Nome EN": "Medulla of lymph node",
-        "Imagem Frente": "<img src=\"khref-47f4de8a86b755a28b6b-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-47f4de8a86b755a28b6b-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Cords and sinuses where <b>plasma cells</b> secrete antibodies</div>",
+        "Imagem Frente": "<img src=\"khref-medulla-of-lymph-nod-0e05d6fc-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-medulla-of-lymph-nod-0e05d6fc-back.jpg\">",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:lymph-node-histology:medulla-of-lymph-node:ciano-uc02-hi10"
       }
@@ -696,7 +696,7 @@
       "id": "linfa-trajeto",
       "origem": "Autoral",
       "campos": {
-        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node:<br><br>Under the capsule, where the afferents empty: {{c1::subcapsular}} sinus<br>Along the trabeculae into the cortex: {{c1::peritrabecular}} sinuses<br>Between the cords of the inner region, toward the hilum: {{c1::medullary}} sinuses</div>",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph path</b> through a lymph node, in order:<br><br>The afferents empty first into the: {{c1::subcapsular}} sinus<br>Then, through the cortex, the: {{c1::peritrabecular}} sinuses<br>Last, toward the efferent at the hilum: {{c1::medullary}} sinuses</div>",
         "Extra": "These sinuses communicate, so lymph passes from one to the next.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -767,8 +767,8 @@
       "id": "recirculacao",
       "origem": "Autoral",
       "campos": {
-        "Text": "Blood lymphocytes enter the paracortex through venules with a <b>cuboidal endothelium</b> and go back to the blood by lymph, a cycle called lymphocyte {{c1::recirculation}}",
-        "Extra": "It lets lymphocytes stimulated in one node alert the whole immune system.",
+        "Text": "Blood lymphocytes enter the paracortex through venules with a tall {{c1::cuboidal}} endothelium and go back to the blood by lymph, a <b>recirculation</b>",
+        "Extra": "No such venules exist in the spleen.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -790,8 +790,8 @@
       "id": "paracortex-t",
       "origem": "Autoral",
       "campos": {
-        "Text": "The deep cortex, or paracortex, has no nodules and holds mostly {{c1::T}} lymphocytes (T, thymus-derived), so it is <b>thymus-dependent</b>",
-        "Extra": "The outer cortex, with its nodules, holds mostly B lymphocytes.",
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Lymph node</b> by lymphocyte zone:<br><br>B (B, bone-marrow derived) lymphocytes and their nodules: {{c1::outer cortex}}<br>T (T, thymus-derived) lymphocytes and the high endothelial venules: {{c1::paracortex}}</div>",
+        "Extra": "So the paracortex is the thymus-dependent zone.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -825,10 +825,10 @@
       "id": "kh-hev",
       "origem": "Kenhub",
       "campos": {
-        "Nome PT": "Vênula endoteliais alta",
+        "Nome PT": "Vênula de endotélio alto",
         "Nome EN": "High endothelial venule",
-        "Imagem Frente": "<img src=\"khref-e8d28b6f282062e72739-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-e8d28b6f282062e72739-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Cuboidal endothelium where <b>lymphocytes</b> enter the node from blood</div>",
+        "Imagem Frente": "<img src=\"khref-high-endothelial-ven-4e4c4bcd-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-high-endothelial-ven-4e4c4bcd-back.jpg\">",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:lymph-node-histology:high-endothelial-venules:ciano-uc02-hi10"
       }
@@ -837,7 +837,7 @@
       "id": "seios-filtram",
       "origem": "Autoral",
       "campos": {
-        "Text": "The sponge-like sinuses <b>slow the lymph</b>, so their {{c1::macrophages}} can remove about 99% of foreign particles before it leaves",
+        "Text": "The sponge-like sinuses {{c1::slow}} the <b>lymph</b>, so their macrophages can remove about 99% of foreign particles before it leaves",
         "Extra": "The sinuses are lined incompletely by endothelium and crossed by reticular cells.",
         "Lecture Notes": "",
         "Missed Questions": "",
@@ -908,8 +908,8 @@
       "id": "baco-funcao",
       "origem": "Autoral",
       "campos": {
-        "Text": "The spleen, the largest lymphoid organ and the only one placed in the <b>bloodstream</b>, filters the {{c1::blood}}, as lymph nodes filter the lymph",
-        "Extra": "It has no afferent lymphatics.",
+        "Text": "The spleen, the largest lymphoid organ, filters the blood and, unlike lymph nodes, has no {{c1::afferent}} <b>lymphatic vessels</b>",
+        "Extra": "Antigens reach it only through the blood.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
@@ -955,10 +955,10 @@
       "id": "kh-nodulo-esplenico",
       "origem": "Kenhub",
       "campos": {
-        "Nome PT": "Nódulo linfático esplénico",
+        "Nome PT": "Nódulo linfático esplênico",
         "Nome EN": "Splenic lymphoid nodule",
-        "Imagem Frente": "<img src=\"khref-d19f2d389fb24b72c029-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-d19f2d389fb24b72c029-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Malpighian corpuscle housing <b>B lymphocytes</b> along the central arteriole</div>",
+        "Imagem Frente": "<img src=\"khref-splenic-nodule-fdbc6eec-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-splenic-nodule-fdbc6eec-back.jpg\">",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:anatomy-spleen-microcirculation:splenic-nodule:ciano-uc02-hi10"
       }
@@ -967,10 +967,10 @@
       "id": "kh-trabecula-baco",
       "origem": "Kenhub",
       "campos": {
-        "Nome PT": "Trabécula esplénica",
+        "Nome PT": "Trabécula esplênica",
         "Nome EN": "Splenic trabeculae",
-        "Imagem Frente": "<img src=\"khref-f7b14640feb68278db07-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-f7b14640feb68278db07-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Extend inward from capsule, carrying <b>trabecular vessels</b> into parenchyma</div>",
+        "Imagem Frente": "<img src=\"khref-trabeculae-of-spleen-433845e4-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-trabeculae-of-spleen-433845e4-back.jpg\">",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:structure-of-spleen:trabeculae-of-spleen:ciano-uc02-hi10"
       }
@@ -1026,10 +1026,10 @@
       "id": "kh-manto-baco",
       "origem": "Kenhub",
       "campos": {
-        "Nome PT": "Zona do manto do nódulo linfático esplénico",
+        "Nome PT": "Zona do manto do nódulo esplênico",
         "Nome EN": "Mantle zone of splenic lymphoid nodule",
-        "Imagem Frente": "<img src=\"khref-56fefa7302d7f943d147-front.jpg\">",
-        "Imagem Verso": "<img src=\"khref-56fefa7302d7f943d147-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ring of <b>naive B cells</b> surrounding the germinal center</div>",
+        "Imagem Frente": "<img src=\"khref-mantle-zone-of-splen-af61e860-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-mantle-zone-of-splen-af61e860-back.jpg\">",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:anatomy-spleen-microcirculation:mantle-zone-of-splenic-nodule:ciano-uc02-hi10"
       }
@@ -1080,6 +1080,18 @@
         "Imagem Verso": "<img src=\"khref-ef56bdd06543bd7b5cb5-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Brush-like terminal branches carrying blood into <b>red pulp</b></div>",
         "Fonte": "Kenhub",
         "ID (hidden)": "khref:anatomy-spleen-microcirculation:penicillar-arterioles:ciano-uc02-hi10"
+      }
+    },
+    {
+      "id": "kh-bainha-penicilada",
+      "origem": "Kenhub",
+      "campos": {
+        "Nome PT": "Macrófagos da bainha da arteríola penicilada",
+        "Nome EN": "Periarteriolar macrophage sheath",
+        "Imagem Frente": "<img src=\"khref-bf1cbabcc960c9eb945a-front.jpg\">",
+        "Imagem Verso": "<img src=\"khref-bf1cbabcc960c9eb945a-back.jpg\"><div class=\"kh-com\" style=\"margin-top:10px\">Ellipsoid sheath around capillaries that <b>filters blood</b> before red pulp</div>",
+        "Fonte": "Kenhub",
+        "ID (hidden)": "khref:anatomy-spleen-microcirculation:periarteriolar-macrophage-sheath:ciano-uc02-hi10"
       }
     },
     {
@@ -1181,8 +1193,8 @@
       "id": "baco-imagem",
       "origem": "Autoral",
       "campos": {
-        "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This lymphoid nodule has a small artery in an eccentric position, the <b>central artery</b>, so the organ is the {{c1::spleen}}",
-        "Extra": "The artery is called central even when it is off-center, and P4 says it is exclusive to the spleen.",
+        "Text": "<img src=\"hi10-baco.png\" style=\"width:100%;max-width:850px;height:auto\"><br><div data-nebli-organizacao=\"true\"><b>Lymphoid nodule</b> in the figure:<br><br>Organ: {{c1::spleen}}<br>Clue, the small eccentric vessel: {{c1::central artery}}</div>",
+        "Extra": "The artery is called central even when it is off-center, and it is exclusive to the spleen.",
         "Lecture Notes": "",
         "Missed Questions": "",
         "Pathoma": "",
