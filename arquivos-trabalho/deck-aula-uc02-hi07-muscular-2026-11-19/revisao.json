@@ -961,7 +961,7 @@
    "problema": "Descreve, aceitável: fato de lâmina 12 com a função dita (liga e ancora os filamentos finos de sarcômeros vizinhos). A raiz \"actin\" saiu da frente. Ressalva: a nebulina também parte do disco Z, mas \"cross-linked and anchored\" a exclui.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "53d09d7abe06753a01d19f9f5dc80cc4a737b6315f82e01acd8de62302ae2f0d",
+    "sha256": "7fb30914daa88452cd2b9765d5c26d6cb3438229681417feb1b94883132e1983",
     "clareza": "Situa o disco e diz a ação; o verso liga ao par espesso (linha M, creatina quinase). Sem raiz visível.",
     "lacunas": [
      {
@@ -1357,14 +1357,14 @@
    "problema": "Explica: poucas fibras por neurônio, unidades pequenas, movimento preciso. A lacuna passou a \"motor units\", expressão inteira, e o verso dá o porquê da força graduada.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "15dda4447d1b1ab4bd0ef3441e7dd9ba6bca0b508c744e1abe3b170648773030",
+    "sha256": "7f730c54dd0d91f30029eb71d3259a7623cae83602204c69a58a6b4faa09a612",
     "clareza": "Causa e efeito visíveis; a lacuna é o conceito completo e o verso acrescenta a graduação da força.",
     "lacunas": [
      {
       "resposta": "motor units",
-      "pista": "because each motor neuron supplies few fibers, which keeps their",
+      "pista": "because each neuron supplies few fibers, which keeps their",
       "alternativa": "neurons",
-      "porque_nao": "Neurons já aparece como \"each motor neuron\"; o conjunto neurônio mais fibras, que fica pequeno, é a unidade motora."
+      "porque_nao": "Neurons já aparece como \"each neuron\"; o conjunto neurônio mais fibras, que fica pequeno, é a unidade motora."
      }
     ],
     "destaques": {
@@ -1737,12 +1737,12 @@
    "problema": "Explica o mecanismo (entrada de cálcio, receptor de rianodina, liberação ampliada). Lacuna com a expressão inteira (3 palavras). Ressalva: a frase quase a prevê, mas o termo é o alvo legítimo.",
    "padroes": [],
    "revisao_feedback": {
-    "sha256": "5a7ba25696504da7d2ef3bf324b74c912adce14e345f4fcc9afc9f7fcf41306a",
+    "sha256": "7cecb961ae0f3c57cc8fb9dc41b331c95b1921a96acca168fffc6697397b8cc2",
     "clareza": "A cadeia causal está na frente e a lacuna nomeia o processo; o verso contrasta com o esquelético.",
     "lacunas": [
      {
       "resposta": "calcium-induced calcium release",
-      "pista": "triggers a large release, called",
+      "pista": "triggers a much larger discharge of its stores, called",
       "alternativa": "calcium-triggered calcium release",
       "porque_nao": "Calcium-triggered seria aceito em sentido; o termo da aula e do mapa mental é calcium-induced calcium release."
      }
@@ -2199,5 +2199,5 @@
    "plan_hash": "ce4f02047d6c7735"
   }
  },
- "plan_hash_final": "8900dc3ede227912"
+ "plan_hash_final": "fef5c8563cdc78d2"
 }

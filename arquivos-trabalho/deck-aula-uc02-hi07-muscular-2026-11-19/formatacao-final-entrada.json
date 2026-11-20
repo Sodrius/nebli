@@ -1,0 +1,545 @@
+{
+  "cards": {
+    "miostatina": {
+      "nid": 1795144193672,
+      "campos": {
+        "Text": "The protein that acts as a <b>brake on muscle growth</b>, whose absence leads to muscle hypertrophy, is {{c1::myostatin}}",
+        "Extra": "During development, myoblasts under myostatin control fuse into myotubes."
+      },
+      "sha256": "0d1f5144288b2bdf315bb87ea8f5285e5641ef176451db0e41f429d89313d7da",
+      "cards": [
+        1795144193672
+      ],
+      "tem_imagem": false
+    },
+    "contracao-tipos-org": {
+      "nid": 1795144193919,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Contraction</b> of each muscle type:<br><br>Skeletal: fast, voluntary and {{c1::discontinuous}}<br>Cardiac: strong, involuntary and {{c1::continuous}}<br>Smooth: slow, involuntary and {{c1::weak}}</div>",
+        "Extra": "All three use actin, myosin, ATP (adenosine triphosphate) and calcium, and all come from mesoderm."
+      },
+      "sha256": "1d41bb28050c0112499128a830afd9807592ae64dd55b851bf1b5d0f9b963641",
+      "cards": [
+        1795144193919
+      ],
+      "tem_imagem": false
+    },
+    "nomes-sarco-org": {
+      "nid": 1795144194170,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Special names</b> in muscle cells:<br><br>Plasma membrane: {{c1::sarcolemma}}<br>Cytoplasm: {{c1::sarcoplasm}}<br>Calcium store made of smooth endoplasmic cisternae: {{c1::sarcoplasmic reticulum}}</div>",
+        "Extra": "The mitochondrion is the sarcosome, and the prefix sarco- means flesh, that is, muscle."
+      },
+      "sha256": "b9e539bad44b2d437cf78f11e0dc02038d2e7fce61859c77b4809ec6d31fb971",
+      "cards": [
+        1795144194170
+      ],
+      "tem_imagem": false
+    },
+    "endomisio-composicao": {
+      "nid": 1795144195045,
+      "campos": {
+        "Text": "The endomysium around each skeletal fiber is the fiber's <b>basal lamina</b> plus a delicate net of thin collagen fibers called {{c1::reticular}} fibers",
+        "Extra": "Connective sheaths tie the fibers together so each fiber's pull reaches the tendon."
+      },
+      "sha256": "a9063f2510507bf63012a166009f155f3597a345bdd9fc39d4a19ef79c5fba6f",
+      "cards": [
+        1795144195045
+      ],
+      "tem_imagem": false
+    },
+    "bainhas-vasos": {
+      "nid": 1795144195545,
+      "campos": {
+        "Text": "Blood vessels and nerves enter a muscle along the <b>connective septa</b> of the {{c1::perimysium}}, which carry them to the fibers",
+        "Extra": "The septa start at the epimysium and wrap each fascicle, so together they form the perimysium<br>Capillaries then run between the fibers, inside the endomysium"
+      },
+      "sha256": "b1d9a2c1821672a5cb0a04e4315618778c055cf9fcb30f01200ca1dc1d9e61de",
+      "cards": [
+        1795144195545
+      ],
+      "tem_imagem": false
+    },
+    "sarcomero-unidade": {
+      "nid": 1795144196665,
+      "campos": {
+        "Text": "Myofibrils are chains of repeating units, each bounded by two <b>dense transverse discs</b>, the {{c1::sarcomeres}}, which are the basic units of contraction",
+        "Extra": "Each sarcomere is about 2.5 µm long, and their alignment across myofibrils makes the striations."
+      },
+      "sha256": "96537fa2734e7f5f44cb1505e150fdb367fe5471c56b3c5f9ab31e1a3244d17d",
+      "cards": [
+        1795144196665
+      ],
+      "tem_imagem": false
+    },
+    "filamento-fino-org": {
+      "nid": 1795144196919,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Thin filament</b> proteins:<br><br>Double helix of globular units with myosin-binding sites: {{c1::actin}}<br>Long rod lying in the groove and covering those sites: {{c1::tropomyosin}}<br>Three-subunit complex that binds calcium: {{c1::troponin}}</div>",
+        "Extra": "Troponin has subunits T (binds tropomyosin), C (binds calcium) and I (covers the active site)."
+      },
+      "sha256": "9325974b6aa8d2a56264b37937c8eb9e9dd2584fdcf8426fbfe943d7631696b5",
+      "cards": [
+        1795144196919
+      ],
+      "tem_imagem": false
+    },
+    "zona-h": {
+      "nid": 1795144197171,
+      "campos": {
+        "Text": "In the pale <b>H zone</b> (H) at the center of the A band, the only filaments present are the {{c1::thick}} myosin filaments",
+        "Extra": "H comes from hell, German for bright<br>Thin filaments slide in during contraction, so this zone shrinks and can disappear"
+      },
+      "sha256": "e48d45df23dfd911de9d39ffdab8b257159ef2a77325e1997530bec060e7b00b",
+      "cards": [
+        1795144197171
+      ],
+      "tem_imagem": false
+    },
+    "alfa-actinina": {
+      "nid": 1795144197421,
+      "campos": {
+        "Text": "At the disc that <b>bounds each sarcomere</b>, the thin filaments of neighboring sarcomeres are cross-linked and anchored by {{c1::α-actinin}}",
+        "Extra": "The M line holds the thick filaments together with creatine kinase, which refills adenosine triphosphate (ATP)<br>So Z disc and M line are the anchors of thin and thick filaments"
+      },
+      "sha256": "7fb30914daa88452cd2b9765d5c26d6cb3438229681417feb1b94883132e1983",
+      "cards": [
+        1795144197421
+      ],
+      "tem_imagem": false
+    },
+    "miosina-cabeca": {
+      "nid": 1795144198419,
+      "campos": {
+        "Text": "Myosin molecules pack into bipolar thick filaments with their globular heads pointing outward, and each head <b>splits adenosine triphosphate (ATP)</b> and binds actin, forming the {{c1::cross-bridges}}",
+        "Extra": "The central part of the thick filament is made only of tails, which corresponds to the H zone<br>The cross-bridges are the contacts seen between thin and thick filaments by electron microscopy"
+      },
+      "sha256": "f51e0cbcee623ab5013e0350ffd1f2eec4d5f6216c103aba3f1d1567475c2481",
+      "cards": [
+        1795144198420
+      ],
+      "tem_imagem": false
+    },
+    "titina-nebulina": {
+      "nid": 1795144198794,
+      "campos": {
+        "Text": "A <b>giant protein</b> running from the sarcomere border to its center line keeps the thick filaments centered and springs back after stretch, the {{c1::titin}}",
+        "Extra": "Nebulin runs along each thin filament and sets its length."
+      },
+      "sha256": "408cabaa5a45f7c9e8df5118654cd4e6e467ae023087a4efae69aaea65de10a4",
+      "cards": [
+        1795144198794
+      ],
+      "tem_imagem": false
+    },
+    "calcio-troponina": {
+      "nid": 1795144199044,
+      "campos": {
+        "Text": "<b>At rest</b> tropomyosin covers the myosin sites on actin, and calcium binding to the calcium-binding subunit of {{c1::troponin}} shifts it into the groove, exposing them",
+        "Extra": "That is why troponin is called the trigger of contraction."
+      },
+      "sha256": "bb08ce8b0dace8332618e5e266a6d011b1836f3f1879f840fac3c31891beb57e",
+      "cards": [
+        1795144199045
+      ],
+      "tem_imagem": false
+    },
+    "rigor-mortis": {
+      "nid": 1795144199645,
+      "campos": {
+        "Text": "Myosin lets go of actin only when a new <b>ATP</b> (adenosine triphosphate) binds its head, so after death, with no ATP, the bridges stay locked and the muscle stiffens in {{c1::rigor mortis}}",
+        "Extra": "Each contraction is thousands of cycles of binding, pulling and ATP-driven release."
+      },
+      "sha256": "b743823c606895ef7ac5bb7df6a817dd356a3d325b99f5862205ccb07e723f09",
+      "cards": [
+        1795144199645
+      ],
+      "tem_imagem": false
+    },
+    "triade": {
+      "nid": 1795144199894,
+      "campos": {
+        "Text": "<img src=\"hi07-triade.png\" style=\"width:100%;max-width:850px;height:auto\"><br>One transverse (T) tubule flanked by two terminal cisternae of the sarcoplasmic reticulum, at each meeting of <b>A and I bands</b> of skeletal muscle, forms a {{c1::triad}}",
+        "Extra": "T tubules are invaginations of the sarcolemma that carry the impulse deep into the fiber, so all myofibrils contract together<br>The A band is the dark band and the I band the light one"
+      },
+      "sha256": "9d15b47ce5ad6b815746ae33dc2a729ec1bf9f75dae356b87a43c070412f94e2",
+      "cards": [
+        1795144199894
+      ],
+      "tem_imagem": true
+    },
+    "hexagono": {
+      "nid": 1795144201243,
+      "campos": {
+        "Text": "In <b>cross section</b> where thick and thin filaments overlap, each thick filament is surrounded by {{c1::six}} thin filaments",
+        "Extra": "Together they form a hexagon<br>The thin filaments reach the A band from the discs at each end of the sarcomere"
+      },
+      "sha256": "985dabf03a0b28525160e9b411dc83dbb08bcbac6998bff119eee24ac491a83c",
+      "cards": [
+        1795144201243
+      ],
+      "tem_imagem": false
+    },
+    "anisotropica": {
+      "nid": 1795144201494,
+      "campos": {
+        "Text": "Under <b>polarized light</b> the dark band of a sarcomere is {{c1::anisotropic}}",
+        "Extra": "That is why it is called the A band<br>The light band is isotropic, the I band"
+      },
+      "sha256": "0ba6152b3a1a551f30fb936f2968cefa9b3bc2d5d90af882b5ca1982798fcba1",
+      "cards": [
+        1795144201494
+      ],
+      "tem_imagem": false
+    },
+    "distrofina": {
+      "nid": 1795144201745,
+      "campos": {
+        "Text": "The protein that links actin filaments to the sarcolemma, missing or defective in <b>Duchenne</b> disease, is {{c1::dystrophin}}",
+        "Extra": "Without that anchor the fibers are damaged by each contraction."
+      },
+      "sha256": "470b1f864dd8f0a6f87201f75e66950bb092f323fc19a1aa3eba4ac01a6ff530",
+      "cards": [
+        1795144201745
+      ],
+      "tem_imagem": false
+    },
+    "sincicio": {
+      "nid": 1795144202001,
+      "campos": {
+        "Text": "A skeletal muscle fiber holds <b>many nuclei</b> because it forms in the embryo by {{c1::fusion}} of many myoblasts",
+        "Extra": "Myofibrils and mitochondria fill about 80% of the fiber and push the nuclei to the edge<br>Fibers are 10 to 100 µm wide and can be several centimeters long"
+      },
+      "sha256": "4d555e58fcd4f8eed85f6cfc57d2b77c59923f9e8a7db9eda01d9ac80fa1c4e7",
+      "cards": [
+        1795144202001
+      ],
+      "tem_imagem": false
+    },
+    "placa-motora": {
+      "nid": 1795144202244,
+      "campos": {
+        "Text": "<img src=\"hi07-placa-motora.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Where a motor axon terminal full of vesicles sits on a fiber whose sarcolemma forms <b>deep folds</b>, the junction is the motor {{c1::end plate}}",
+        "Extra": "VS marks synaptic vesicles, PJ junctional folds, FS the cleft, M mitochondria and Sa sarcoplasm<br>Acetylcholine released here depolarizes the sarcolemma"
+      },
+      "sha256": "2010bc25ef9bc652760be0245d00aa023456641ef68cc6bbe3748fbe8596be0b",
+      "cards": [
+        1795144202244
+      ],
+      "tem_imagem": true
+    },
+    "acoplamento-org": {
+      "nid": 1795144203644,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\">From <b>nerve impulse</b> to contraction, in order:<br><br>Acetylcholine at the motor end plate depolarizes the {{c1::sarcolemma}}<br>The action potential runs down the {{c1::transverse tubules}} to the triads<br>The sarcoplasmic reticulum releases calcium, which binds {{c1::troponin}}</div>",
+        "Extra": "Calcium leaves the reticulum passively and is pumped back with energy for relaxation."
+      },
+      "sha256": "c39ce43d7c29419c4d0676e6f28c12b553c4f18370fb2bff98ae6df1c252b472",
+      "cards": [
+        1795144203644
+      ],
+      "tem_imagem": false
+    },
+    "placa-lamina-basal": {
+      "nid": 1795144203895,
+      "campos": {
+        "Text": "At the motor end plate the <b>synaptic cleft</b> between nerve terminal and fiber still contains {{c1::basal lamina}}, where cholinesterase breaks down acetylcholine",
+        "Extra": "The sarcolemma there forms junctional folds full of acetylcholine receptors."
+      },
+      "sha256": "c99ddb02adfbbd3359592f1aee9a074aa28f1b8917a02653b2981c77609ff692",
+      "cards": [
+        1795144203895
+      ],
+      "tem_imagem": false
+    },
+    "unidade-motora-fino": {
+      "nid": 1795144204145,
+      "campos": {
+        "Text": "Eye muscles make <b>very precise</b> movements because each neuron supplies few fibers, which keeps their {{c1::motor units}} small",
+        "Extra": "A fiber contracts fully or not at all, so force is graded by how many units fire"
+      },
+      "sha256": "7f730c54dd0d91f30029eb71d3259a7623cae83602204c69a58a6b4faa09a612",
+      "cards": [
+        1795144204145
+      ],
+      "tem_imagem": false
+    },
+    "reconhecer-esqueletico": {
+      "nid": 1795144204394,
+      "campos": {
+        "Text": "<img src=\"hi07-pratica-esqueletico.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Large acidophilic fibers with cross striations and <b>many flattened nuclei</b> at their periphery mark {{c1::skeletal}} muscle in hematoxylin and eosin",
+        "Extra": "In cross section the fibers look polygonal with nuclei at the edge<br>Cardiac fibers also have striations but only one or two central nuclei"
+      },
+      "sha256": "3e3b7b38d93d98e117656c7e0229bd83ebdd9bec9761c4df6747919cd967bbc6",
+      "cards": [
+        1795144204395
+      ],
+      "tem_imagem": true
+    },
+    "fuso": {
+      "nid": 1795144204770,
+      "campos": {
+        "Text": "<img src=\"hi07-fuso.png\" style=\"width:100%;max-width:850px;height:auto\"><br>This <b>capsule</b> of connective tissue enclosing a few thin, modified fibers among ordinary skeletal fibers is a muscle {{c1::spindle}}, which senses stretch",
+        "Extra": "The fibers inside are intrafusal, and its sensory nerves report changes in muscle length to the spinal cord."
+      },
+      "sha256": "929f1125799d7b110a62ff67fe1a8406d5219091a2576b0a22e322aa974dc442",
+      "cards": [
+        1795144204770
+      ],
+      "tem_imagem": true
+    },
+    "orgao-tendinoso": {
+      "nid": 1795144205018,
+      "campos": {
+        "Text": "<img src=\"hi07-orgao-tendinoso.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Encapsulated collagen bundles near the muscle insertion, entered by sensory nerve fibers, form the {{c1::Golgi tendon organ}}, which <b>senses tension</b>",
+        "Extra": "The spindle reports length, the tendon organ reports force<br>In the figure the left line marks the receptor organ and the right line the tendon"
+      },
+      "sha256": "4a44734f9fb10dac30a6f01bd859461c7e17c1d05d1a8e5a79edf178cdb7b89c",
+      "cards": [
+        1795144205018
+      ],
+      "tem_imagem": true
+    },
+    "regeneracao-org": {
+      "nid": 1795144205268,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Regeneration</b> of each muscle type:<br><br>Skeletal: partial, from {{c1::satellite}} cells<br>Cardiac: very limited, the injury heals as a {{c1::scar}}<br>Smooth: regenerates well, since its cells can still {{c1::divide}}</div>",
+        "Extra": "That is why a myocardial infarct leaves fibrous tissue."
+      },
+      "sha256": "286d6d2392058aba58a3a61bea61b41fc960451e605e00ceb876e3a348647bbf",
+      "cards": [
+        1795144205268
+      ],
+      "tem_imagem": false
+    },
+    "satelite": {
+      "nid": 1795144205518,
+      "campos": {
+        "Text": "<img src=\"hi07-satelite-me.png\" style=\"width:100%;max-width:850px;height:auto\"><br>The flat cells lying <b>between</b> a skeletal fiber's sarcolemma and its basal lamina, which divide and fuse with damaged fibers, are {{c1::satellite}} cells",
+        "Extra": "Skeletal fibers cannot divide, so regeneration is only partial."
+      },
+      "sha256": "bebac5b1ba012a38dd2bbb6f4087129559d90e35d55f0fdf427a3ae012926693",
+      "cards": [
+        1795144205518
+      ],
+      "tem_imagem": true
+    },
+    "satelite-lm": {
+      "nid": 1795144205771,
+      "campos": {
+        "Text": "<img src=\"hi07-satelite.png\" style=\"width:100%;max-width:850px;height:auto\"><br>In this longitudinal skeletal muscle, the <b>black arrow</b> points to a small dense nucleus pressed against a fiber, a {{c1::satellite}} cell, unlike the fiber nuclei marked in yellow",
+        "Extra": "Fibroblast nuclei instead lie in the endomysium between fibers."
+      },
+      "sha256": "e364e3c36af0516f62fba7a502bd9f8676e883d065046fd7b2bf02c2d488c311",
+      "cards": [
+        1795144205771
+      ],
+      "tem_imagem": true
+    },
+    "hipertrofia": {
+      "nid": 1795144206020,
+      "campos": {
+        "Text": "Exercise enlarges skeletal muscle by adding myofibrils to existing fibers, which is {{c1::hypertrophy}}, because these fibers <b>do not divide</b>",
+        "Extra": "Fiber diameter also varies with sex, age and nutrition<br>Smooth muscle, unlike skeletal and cardiac, can also grow by hyperplasia"
+      },
+      "sha256": "7cc34fcfee47fdd6817a74fdaeb085fe1d15bd54be13ec90f6404e59b868898d",
+      "cards": [
+        1795144206020
+      ],
+      "tem_imagem": false
+    },
+    "rabdomiolise": {
+      "nid": 1795144207126,
+      "campos": {
+        "Text": "<b>Rapid breakdown</b> of skeletal muscle, called rhabdomyolysis, releases {{c1::myoglobin}} into the blood, which harms the kidneys",
+        "Extra": "Creatine kinase from the fibers also rises in the blood."
+      },
+      "sha256": "32ecf61b0780e63f13d8cf6477faec552ef5edd18febd71711430bd4e52e1a65",
+      "cards": [
+        1795144207126
+      ],
+      "tem_imagem": false
+    },
+    "musculo-tendao": {
+      "nid": 1795144207372,
+      "campos": {
+        "Text": "<img src=\"hi07-musculo-tendao.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Where muscle meets tendon, <b>collagen fibers</b> of the tendon insert into deep {{c1::folds}} of the sarcolemma, so the pull passes without tearing",
+        "Extra": "Here the tendon collagen is pink and the muscle fibers are yellowish."
+      },
+      "sha256": "705c834b6cc2514fc599c8635e6546fea01a26ac3c41de396c994a77df9b79de",
+      "cards": [
+        1795144207372
+      ],
+      "tem_imagem": true
+    },
+    "disco-intercalar-org": {
+      "nid": 1795144207618,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Intercalated disc</b> junctions by job:<br><br>Anchor the actin of the last sarcomeres: {{c1::adherens}} junctions<br>Link intermediate filaments so cells do not pull apart: {{c1::desmosomes}}<br>Let ions pass so cells beat as one: {{c1::gap}} junctions</div>",
+        "Extra": "Adherens and desmosomes lie in the transverse part, gap junctions in the lateral part where pull is weak"
+      },
+      "sha256": "817ecb5c85e0d93a522ae44b6e32c09aeb2626f0a415477f0af61426d4713003",
+      "cards": [
+        1795144207618
+      ],
+      "tem_imagem": false
+    },
+    "cardiaco-nucleo": {
+      "nid": 1795144207868,
+      "campos": {
+        "Text": "A <b>branched</b> cardiac muscle cell has {{c1::one or two}} nuclei, located in the {{c1::center}} of the cell",
+        "Extra": "Skeletal fibers instead hold many nuclei at the edge<br>This is the quickest way to tell the two striated types apart"
+      },
+      "sha256": "cbce6e98339b202873fb19d80b7238c3d03f6c2515322dfcd4e129bc9761f0cf",
+      "cards": [
+        1795144207868
+      ],
+      "tem_imagem": false
+    },
+    "cicr": {
+      "nid": 1795144208373,
+      "campos": {
+        "Text": "In cardiac muscle, a small entry of the ion from outside opens the <b>ryanodine receptors</b> of the reticulum and triggers a much larger discharge of its stores, called {{c1::calcium-induced calcium release}}",
+        "Extra": "Skeletal muscle needs no calcium entry, its transverse (T) tubule sensor opens the ryanodine receptor directly<br>The sparse cardiac reticulum and the dyads fit this design"
+      },
+      "sha256": "7cecb961ae0f3c57cc8fb9dc41b331c95b1921a96acca168fffc6697397b8cc2",
+      "cards": [
+        1795144208373
+      ],
+      "tem_imagem": false
+    },
+    "cardiaco-mitocondrias": {
+      "nid": 1795144209220,
+      "campos": {
+        "Text": "Mitochondria fill about <b>40%</b> of a cardiac cell, against about 2% in skeletal muscle, reflecting the heart's continuous {{c1::aerobic}} metabolism",
+        "Extra": "The heart burns mostly fatty acids stored in lipid droplets."
+      },
+      "sha256": "221088514e90056b1bb3b47f3c463f58492c2e0286be4b0288e455257d30432e",
+      "cards": [
+        1795144209220
+      ],
+      "tem_imagem": false
+    },
+    "cardiaco-tubulo-t": {
+      "nid": 1795144209471,
+      "campos": {
+        "Text": "Cardiac transverse (T) tubules are larger and lie at the Z discs (Z, the discs bounding each sarcomere), not at the {{c1::A-I junction}} of each sarcomere, as in <b>skeletal</b> muscle",
+        "Extra": "The A-I junction is where the dark A band meets the light I band<br>Each T tubule pairs with a single cisterna of the sparse sarcoplasmic reticulum, forming a dyad"
+      },
+      "sha256": "56fa2a687212da918517e225a03fdb1111a19c26c027ad9519951134d9cadc3a",
+      "cards": [
+        1795144209471
+      ],
+      "tem_imagem": false
+    },
+    "natriuretico": {
+      "nid": 1795144209720,
+      "campos": {
+        "Text": "Atrial cardiac cells hold granules of a hormone that makes the kidney <b>excrete sodium</b> and water and lowers blood pressure, the {{c1::natriuretic}} peptide",
+        "Extra": "Its action opposes that of aldosterone."
+      },
+      "sha256": "6b61cc225511f5996790c8e377e175f627e41b2217f8fff7926acd1c1c40ac1f",
+      "cards": [
+        1795144209720
+      ],
+      "tem_imagem": false
+    },
+    "purkinje": {
+      "nid": 1795144211044,
+      "campos": {
+        "Text": "In the heart, large pale cells packed with glycogen and few myofibrils, specialized to <b>conduct the impulse</b> quickly, are {{c1::Purkinje}} fibers",
+        "Extra": "They are modified cardiac muscle cells, not neurons."
+      },
+      "sha256": "8aeec367e834a43f893325f81244fcd9f95c4f6302fb878d2f837e99aed0f77e",
+      "cards": [
+        1795144211044
+      ],
+      "tem_imagem": false
+    },
+    "liso-lamina-basal": {
+      "nid": 1795144212047,
+      "campos": {
+        "Text": "A delicate net of reticular fibers and a surrounding {{c1::basal lamina}} tie smooth muscle cells together and <b>transmit tension</b> between them",
+        "Extra": "So the pull of a few cells becomes the contraction of the whole muscle."
+      },
+      "sha256": "fd4cd34c85bf4202e3c4e05dcbcb246551571882e98ddfff205fec9a8045f92e",
+      "cards": [
+        1795144212047
+      ],
+      "tem_imagem": false
+    },
+    "liso-calmodulina": {
+      "nid": 1795144212297,
+      "campos": {
+        "Text": "Smooth muscle has <b>no troponin</b>, so incoming calcium binds {{c1::calmodulin}}, which activates myosin light-chain kinase and starts contraction",
+        "Extra": "Here the calcium comes mainly from outside the cell, through membrane channels."
+      },
+      "sha256": "5114c0fc16f52e9bf4db62e5f81576d40027fc290d8f74f12464a891abd6e03f",
+      "cards": [
+        1795144212297
+      ],
+      "tem_imagem": false
+    },
+    "caveolas": {
+      "nid": 1795144212617,
+      "campos": {
+        "Text": "Smooth muscle cells <b>lack transverse tubules</b>, and the many membrane pits called {{c1::caveolae}} take their place in bringing calcium in",
+        "Extra": "Gap junctions between neighboring cells pass the stimulus along."
+      },
+      "sha256": "34bcd7031883dfdd9993dff669b56c2d45a673b03d32078f9f0760e4ecbbca3e",
+      "cards": [
+        1795144212617
+      ],
+      "tem_imagem": false
+    },
+    "corpos-densos": {
+      "nid": 1795144212872,
+      "campos": {
+        "Text": "In smooth muscle, actin filaments are anchored to {{c1::dense bodies}}, which contain α-actinin and play the <b>role of the discs</b> that bound the sarcomeres of striated muscle",
+        "Extra": "With no sarcomeres there are no striations, and the cell shortens as a whole<br>Intermediate filaments of desmin and vimentin attach to the dense bodies as well"
+      },
+      "sha256": "8c64b387ec535746d8fc33e07abc33ceb51600231f8d4472ca8547124d81560b",
+      "cards": [
+        1795144212872
+      ],
+      "tem_imagem": false
+    },
+    "liso-sintese": {
+      "nid": 1795144213122,
+      "campos": {
+        "Text": "<b>Besides contracting</b>, smooth muscle cells make the collagen of reticular fibers, called type {{c1::III}} collagen, plus elastic fibers and proteoglycans",
+        "Extra": "In vessel walls they build the reticular and elastic fibers of the media"
+      },
+      "sha256": "66b36ba235c96760aa6f47fe339b2d076b99cf7c2e270f582068ec899240d052",
+      "cards": [
+        1795144213122
+      ],
+      "tem_imagem": false
+    },
+    "liso-saca-rolhas": {
+      "nid": 1795144213375,
+      "campos": {
+        "Text": "<img src=\"hi07-liso-longitudinal.png\" style=\"width:100%;max-width:850px;height:auto\"><br>Spindle cells with one central nucleus and <b>no striations</b>, the nucleus wavy like a {{c1::corkscrew}} when the cell contracts, mark smooth muscle",
+        "Extra": "In cross section the cells look small and polygonal, many cut without their nucleus."
+      },
+      "sha256": "0b69261587f1ac502bc7c29d9680088a3edd2e96ce6f3679b26e94893170f003",
+      "cards": [
+        1795144213376
+      ],
+      "tem_imagem": true
+    },
+    "pratica-org": {
+      "nid": 1795144214371,
+      "campos": {
+        "Text": "<div data-nebli-organizacao=\"true\"><b>Recognizing muscle</b> in hematoxylin and eosin:<br><br>Skeletal: striated large fibers, many nuclei at the {{c1::periphery}}<br>Cardiac: striated branched cells, intercalated discs, one or two {{c1::central}} nuclei<br>Smooth: no striations, {{c1::spindle}}-shaped cells</div>",
+        "Extra": "Cardiac fibers also look irregular in cross section."
+      },
+      "sha256": "b6ef826c10ac0a5cadb5427d92672224dacd9371279722e9931f1b02e0f25617",
+      "cards": [
+        1795144214371
+      ],
+      "tem_imagem": false
+    }
+  },
+  "instrucoes": "Agente independente: abrir e conferir todas as faces, tamanho do verso, negrito, sublinhado, clozes e figuras no Anki; emitir parecer por card."
+}

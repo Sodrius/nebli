@@ -1043,7 +1043,7 @@
    ],
    "fields": {
     "Text": "At the disc that <b>bounds each sarcomere</b>, the thin filaments of neighboring sarcomeres are cross-linked and anchored by {{c1::α-actinin}}",
-    "Extra": "The M line holds the thick filaments together with creatine kinase, which refills ATP<br>So Z disc and M line are the anchors of thin and thick filaments",
+    "Extra": "The M line holds the thick filaments together with creatine kinase, which refills adenosine triphosphate (ATP)<br>So Z disc and M line are the anchors of thin and thick filaments",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -1063,7 +1063,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "7110ecf595942d77",
+   "fields_hash": "b9b299215796a841",
    "cards": [
     {
      "n": 1,
@@ -2731,7 +2731,7 @@
     "NEBLI::run::uc02-hi07-20261119a"
    ],
    "fields": {
-    "Text": "Eye muscles make <b>very precise</b> movements because each motor neuron supplies few fibers, which keeps their {{c1::motor units}} small",
+    "Text": "Eye muscles make <b>very precise</b> movements because each neuron supplies few fibers, which keeps their {{c1::motor units}} small",
     "Extra": "A fiber contracts fully or not at all, so force is graded by how many units fire",
     "Lecture Notes": "",
     "Missed Questions": "",
@@ -2752,7 +2752,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "f082e9b1bf3a38e6",
+   "fields_hash": "fa89b21a6ed9d30f",
    "cards": [
     {
      "n": 1,
@@ -3909,8 +3909,8 @@
     "NEBLI::run::uc02-hi07-20261119a"
    ],
    "fields": {
-    "Text": "In cardiac muscle, a small entry of calcium from outside opens the <b>ryanodine receptors</b> of the reticulum and triggers a large release, called {{c1::calcium-induced calcium release}}",
-    "Extra": "Skeletal muscle needs no calcium entry, its T-tubule sensor opens the ryanodine receptor directly<br>The sparse cardiac reticulum and the dyads fit this design",
+    "Text": "In cardiac muscle, a small entry of the ion from outside opens the <b>ryanodine receptors</b> of the reticulum and triggers a much larger discharge of its stores, called {{c1::calcium-induced calcium release}}",
+    "Extra": "Skeletal muscle needs no calcium entry, its transverse (T) tubule sensor opens the ryanodine receptor directly<br>The sparse cardiac reticulum and the dyads fit this design",
     "Lecture Notes": "",
     "Missed Questions": "",
     "Pathoma": "",
@@ -3930,7 +3930,7 @@
     "NEBLI_Resposta": "",
     "ankihub_id": ""
    },
-   "fields_hash": "15b8dbc2012c9f33",
+   "fields_hash": "ee1355b1f078ca07",
    "cards": [
     {
      "n": 1,
@@ -5823,7 +5823,7 @@
   "compartilhados_associados": 21,
   "creditos_removidos": 2
  },
- "selection_hash": "8900dc3ede227912",
+ "selection_hash": "fef5c8563cdc78d2",
  "anking_compartilhados": [
   {
    "key": "sh-1794532770361",

@@ -1,0 +1,40 @@
+[
+ {
+  "nid": 1795144204145,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "Eye muscles make <b>very precise</b> movements because each neuron supplies few fibers, which keeps their {{c1::motor units}} small"
+  },
+  "corrigido": true,
+  "motivo": "conferente de formatação final: A palavra 'motor' da resposta 'motor units' aparece na frente em 'motor neuron', o que entrega parte da lacuna."
+ },
+ {
+  "nid": 1795144208373,
+  "comentario_visto": "",
+  "fields": {
+   "Text": "In cardiac muscle, a small entry of the ion from outside opens the <b>ryanodine receptors</b> of the reticulum and triggers a much larger discharge of its stores, called {{c1::calcium-induced calcium release}}",
+   "Extra": "Skeletal muscle needs no calcium entry, its transverse (T) tubule sensor opens the ryanodine receptor directly<br>The sparse cardiac reticulum and the dyads fit this design"
+  },
+  "corrigido": true,
+  "motivo": "conferente de formatação final: Na frente aparecem 'calcium' e 'release', duas das três palavras da lacuna, restando só 'induced' escondido; além disso 'T-tubule' no verso traz a let"
+ },
+ {
+  "nid": 1795144197421,
+  "comentario_visto": "",
+  "fields": {
+   "Extra": "The M line holds the thick filaments together with creatine kinase, which refills adenosine triphosphate (ATP)<br>So Z disc and M line are the anchors of thin and thick filaments"
+  },
+  "corrigido": true,
+  "motivo": "conferente de formatação final: O verso usa a sigla ATP sem defini-la no card."
+ },
+ {
+  "nid": 1795144199894,
+  "comentario_visto": "",
+  "fields": {},
+  "media": [
+   "arquivos-trabalho/deck-aula-uc02-hi07-muscular-2026-11-19/img/hi07-triade.png"
+  ],
+  "corrigido": true,
+  "motivo": "conferente: linha de chamada órfã na borda inferior da figura, apagada"
+ }
+]
